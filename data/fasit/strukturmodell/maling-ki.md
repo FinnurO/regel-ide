@@ -22,7 +22,7 @@ samme eId + kategori + type + fra/til-tekstform som et mønsterutsagn. **Bare m�
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Mønster | 1825 | 937 | 867 | 92,5 % | 47,5 % | 94,9 % | 48,7 % |
 | KI | 1825 | 1051 | 398 | 37,9 % | 21,8 % | 45,3 % | 26,1 % |
-| Mønster ∪ KI | 1825 | 1730 | 1017 | 58,8 % | 55,7 % | 63,3 % | 60,0 % |
+| Mønster ∪ KI | 1825 | 1731 | 1018 | 58,8 % | 55,8 % | 63,3 % | 60,1 % |
 
 Av 1825 fasitutsagn traff bare mønsterlaget 622, bare KI-laget 153.
 
@@ -33,7 +33,7 @@ P = presisjon, G = gjenfinning (med endepunktkrav).
 | Kategori | Fasit | Mønster pred. | Mønster P | Mønster G | KI pred. | KI P | KI G | Union P | Union G | Bare mønster | Bare KI |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | R | 104 | 4 | 75,0 % | 2,9 % | 81 | 33,3 % | 26,0 % | 32,5 % | 26,0 % | 0 | 24 |
-| K | 595 | 321 | 87,9 % | 47,4 % | 717 | 46,4 % | 56,0 % | 48,2 % | 64,0 % | 51 | 102 |
+| K | 595 | 321 | 87,9 % | 47,4 % | 717 | 46,4 % | 56,0 % | 48,3 % | 64,2 % | 51 | 102 |
 | P | 77 | 31 | 58,1 % | 23,4 % | 41 | 34,1 % | 18,2 % | 40,3 % | 35,1 % | 13 | 9 |
 | F | 52 | 6 | 66,7 % | 7,7 % | 29 | 51,7 % | 28,8 % | 50,0 % | 30,8 % | 1 | 12 |
 | M | 47 | 0 | – | 0,0 % | 22 | 4,5 % | 2,1 % | 4,5 % | 2,1 % | 0 | 1 |
@@ -43,7 +43,7 @@ P = presisjon, G = gjenfinning (med endepunktkrav).
 | I | 0 | 0 | – | – | 0 | – | – | – | – | 0 | 0 |
 | T | 19 | 0 | – | 0,0 % | 14 | 14,3 % | 10,5 % | 14,3 % | 10,5 % | 0 | 2 |
 | annet | 262 | 28 | 100,0 % | 10,7 % | 53 | 1,9 % | 0,4 % | 35,8 % | 11,1 % | 28 | 1 |
-| **Alle** | 1825 | 937 | 92,5 % | 47,5 % | 1051 | 37,9 % | 21,8 % | 58,8 % | 55,7 % | 622 | 153 |
+| **Alle** | 1825 | 937 | 92,5 % | 47,5 % | 1051 | 37,9 % | 21,8 % | 58,8 % | 55,8 % | 622 | 153 |
 
 ### KI uten endepunktkrav (bare eId + kategori + type)
 
@@ -69,7 +69,7 @@ Avstanden til tabellen over er utsagn KI-en gjenkjente, men med feil eller mangl
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | domstolloven | 779 | 542 | 95,6 % | 66,5 % | 344 | 18,3 % | 8,1 % | 64,0 % | 69,2 % | 476 | 21 |
 | energiloven | 242 | 117 | 94,0 % | 45,5 % | 211 | 59,7 % | 52,1 % | 62,7 % | 62,4 % | 26 | 42 |
-| helse-og-omsorgstjenesteloven | 200 | 58 | 89,7 % | 26,0 % | 136 | 55,1 % | 37,5 % | 53,9 % | 38,0 % | 3 | 26 |
+| helse-og-omsorgstjenesteloven | 200 | 58 | 89,7 % | 26,0 % | 136 | 55,1 % | 37,5 % | 54,2 % | 38,5 % | 3 | 26 |
 | sameloven | 288 | 133 | 88,7 % | 41,0 % | 70 | 30,0 % | 7,3 % | 68,6 % | 44,8 % | 108 | 11 |
 | spesialisthelsetjenesteloven | 316 | 87 | 79,3 % | 21,8 % | 290 | 39,0 % | 35,8 % | 38,4 % | 38,6 % | 9 | 53 |
 
@@ -92,7 +92,7 @@ Alle typer fra FORMAT.md-listene som står i fasiten eller som et av lagene pred
 | R konstituerende / avvikler | 1 | 0 | – | 0,0 % | 4 | 0,0 % | 0,0 % | 0,0 % | 0,0 % | 0 | 0 |
 | R organsammensetning / ledes_av | 1 | 0 | – | 0,0 % | 0 | – | 0,0 % | – | 0,0 % | 0 | 0 |
 | R relasjon / sekretariat_for | 1 | 0 | – | 0,0 % | 2 | 50,0 % | 100,0 % | 50,0 % | 100,0 % | 0 | 1 |
-| K kompetanse / normgivningskompetanse | 208 | 198 | 92,4 % | 88,0 % | 196 | 90,3 % | 85,1 % | 89,7 % | 92,3 % | 16 | 10 |
+| K kompetanse / normgivningskompetanse | 208 | 198 | 92,4 % | 88,0 % | 196 | 90,3 % | 85,1 % | 89,8 % | 92,8 % | 16 | 10 |
 | K kompetanse / vedtakskompetanse | 144 | 78 | 78,2 % | 42,4 % | 345 | 27,0 % | 64,6 % | 29,0 % | 75,0 % | 16 | 48 |
 | K kompetanse / oppnevningskompetanse | 82 | 10 | 70,0 % | 8,5 % | 56 | 32,1 % | 22,0 % | 34,8 % | 28,0 % | 5 | 16 |
 | K kompetanse / instruksjonskompetanse | 26 | 4 | 100,0 % | 15,4 % | 32 | 31,3 % | 38,5 % | 38,9 % | 53,8 % | 4 | 10 |
@@ -251,7 +251,7 @@ Eksempler (én fra hver kategori i tur, inntil 20):
 | Kategori / type | Fasit | Ikke funnet av KI | Ikke funnet av mønster | Ikke funnet av noen |
 |---|---:|---:|---:|---:|
 | A ansvarsomrade / har_ansvarsomrade | 379 | 379 | 22 | 22 |
-| K kompetanse / normgivningskompetanse | 208 | 31 | 25 | 16 |
+| K kompetanse / normgivningskompetanse | 208 | 31 | 25 | 15 |
 | O sammensetning_omrade / bestar_av | 177 | 177 | 68 | 68 |
 | K kompetanse / vedtakskompetanse | 144 | 51 | 83 | 36 |
 | K kompetanse / oppnevningskompetanse | 82 | 64 | 75 | 59 |
