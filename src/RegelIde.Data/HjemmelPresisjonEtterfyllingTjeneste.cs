@@ -116,30 +116,10 @@ public sealed class HjemmelPresisjonEtterfyllingTjeneste(RegelIdeDbContext db)
     }
 
     /// <summary>
-    /// Samme oppløsning som <c>RettskildeImportTjeneste.LosPresiseringAsync</c> — dypest først, mot
-    /// EKTE noder, aldri mot en konstruert eId. Bevisst duplisert i stedet for delt: importstien
-    /// arbeider på uskrevne <c>RettskildeHjemmel</c>-records i en pågående transaksjon, denne på
-    /// lagrede rader, og å tvinge dem gjennom én signatur ville gjort begge vanskeligere å lese enn de
-    /// tolv linjene sparer. Endres den ene, skal den andre endres med — derfor denne merknaden.
+    /// [ENDRET, issue #508] Samme oppløsning som importen, nå delt: <see cref="PresiseringOppslag"/> (via nummer, ikke eId). Merknaden
+    /// som sto her om bevisst duplisering er ikke lenger riktig; begge veier bruker samme regel.
     /// </summary>
-    private async Task<(string Eid, string? Ulost)> LosAsync(
-        string paragrafEid, string presisering, Guid hjemmelRettskildeId, CancellationToken ct)
-    {
-        var deler = presisering.Split('/');
-        var segmenter = new List<string>();
-        for (var i = 0; i + 1 < deler.Length; i += 2)
-        {
-            segmenter.Add($"{deler[i]}-{deler[i + 1]}");
-        }
-
-        for (var dybde = segmenter.Count; dybde > 0; dybde--)
-        {
-            var kandidat = $"{paragrafEid}/{string.Join('/', segmenter.Take(dybde))}";
-            if (await db.RettskildeNoder.AnyAsync(n => n.RettskildeId == hjemmelRettskildeId && n.Eid == kandidat, ct))
-            {
-                return (kandidat, dybde == segmenter.Count ? null : string.Join('/', segmenter.Skip(dybde)));
-            }
-        }
-        return (paragrafEid, segmenter.Count > 0 ? string.Join('/', segmenter) : presisering);
-    }
+    private Task<(string Eid, string? Ulost)> LosAsync(
+        string paragrafEid, string presisering, Guid hjemmelRettskildeId, CancellationToken ct) =>
+        PresiseringOppslag.LosAsync(db, hjemmelRettskildeId, paragrafEid, presisering, ct);
 }

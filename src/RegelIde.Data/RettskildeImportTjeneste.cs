@@ -373,39 +373,18 @@ public sealed class RettskildeImportTjeneste(RegelIdeDbContext db)
     /// </para>
     ///
     /// <para>
+    /// [ENDRET, issue #508] Avsnittet under beskriver den gamle regelen (eId-oppslag). Nå: <see cref="PresiseringOppslag"/>.
     /// Lovdatas form er «ledd/4», nodenes er «ledd-4». Presiseringen prøves fra DYPEST til grunnest
     /// («ledd/3/bokstav/a» → først <c>ledd-3/bokstav-a</c>, så <c>ledd-3</c>): nodetreet har målt bare
     /// paragraf/ledd/punkt/kapittel, så bokstav-nivået faller av seg selv tilbake til leddet uten at
     /// noe gjettes, og den dagen bokstav-noder finnes vil samme kode treffe dem.
     /// </para>
     /// </summary>
-    private async Task<(string Eid, string? UlostPresisering)> LosPresiseringAsync(
-        RettskildeHjemmel hjemmel, Guid hjemmelRettskildeId, CancellationToken ct)
-    {
-        if (string.IsNullOrEmpty(hjemmel.Presisering)) return (hjemmel.Eid, null);
-
-        var ledd = hjemmel.Presisering.Split('/');
-        // Par sammen ("ledd", "4") → "ledd-4"; en ujevn hale ignoreres i stedet for å gjettes.
-        var segmenter = new List<string>();
-        for (var i = 0; i + 1 < ledd.Length; i += 2)
-        {
-            segmenter.Add($"{ledd[i]}-{ledd[i + 1]}");
-        }
-
-        for (var dybde = segmenter.Count; dybde > 0; dybde--)
-        {
-            var kandidat = $"{hjemmel.Eid}/{string.Join('/', segmenter.Take(dybde))}";
-            if (await db.RettskildeNoder.AnyAsync(n => n.RettskildeId == hjemmelRettskildeId && n.Eid == kandidat, ct))
-            {
-                // Løste vi bare deler av presiseringen, er resten fortsatt et tap som skal være synlig.
-                var rest = dybde == segmenter.Count ? null : string.Join('/', segmenter.Skip(dybde));
-                return (kandidat, rest);
-            }
-        }
-        // Ingenting løste. Presiseringen lagres i NODEFORM («ledd-4»), samme form som den
-        // delvis-løste resten over — feltet skal ha én form, ikke to avhengig av hvor langt vi kom.
-        return (hjemmel.Eid, segmenter.Count > 0 ? string.Join('/', segmenter) : hjemmel.Presisering);
-    }
+    private Task<(string Eid, string? UlostPresisering)> LosPresiseringAsync(
+        RettskildeHjemmel hjemmel, Guid hjemmelRettskildeId, CancellationToken ct) =>
+        // [ENDRET, issue #508 AK4, juristrunden J3] Slår opp via forelder, nodetype og nummer (PresiseringOppslag), ikke ved å bygge
+        // eId-en «ledd-N» av Lovdatas trykte nummer. Uløst rest lagres i nodeform som før.
+        PresiseringOppslag.LosAsync(db, hjemmelRettskildeId, hjemmel.Eid, hjemmel.Presisering, ct);
 
     /// <summary>
     /// Endring (2026-09-02, docs-kommentar RettskildeEndringEntitet) — DOKUMENTNIVÅ, semantisk MOTSATT
