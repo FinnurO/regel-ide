@@ -418,3 +418,38 @@ Gjenstående uenighet: om uendrede, faglig vurderte strukturkanter skal flyttes 
 2. Faglig vurderte kanter listes i #508. Maskinell flytting gjøres i #509.
 3. Alle tre PR-ene bygges, med pekerflyttingen. Løpetekstreferanser, mellomoverskrifter som blir ledd og avslutning midt i en liste blir
    egne saker.
+
+## 9. Samlekjøringen prøvd i kopi (2026-12-02, #508 PR 3)
+
+Kjørt med `POST /api/rettskilder/samlekonvertering?skriv=true` mot `regelide_508b` (pg_dump av den delte basen 2026-12-02, master 61d550c +
+PR 1–3), API på 5487. Ingen kjøring mot den delte basen før demoen (prosjekteierens føring 2026-12-02).
+
+**Kjøretid:** samlekjøringen 41 minutter (2 462 s) for 6 656 kilder; tørrkjøring om lag 18 minutter. Etterkjøringene 6 minutter til sammen:
+hjemmelsstatus 126 s, vedtaksform 169 s, utgått aktør 33 s, hjemmel opphevet 3 s, statsråd 12 s, regjeringen 20 s, norge-staten 2 s.
+
+**Kildene:** 741 fikk ny versjon, 5 915 «Uendret», 0 feil. 11 338 nye eId-er (1 834 nye avslutningsnoder, 1 949 underledd), 184 eId-er
+borte (#397, ingen koblinger peker på dem), 3 514 noder med ny tekst. Innfylling på stedet: 209 990 noder fikk `nummer` og/eller
+`nummer_kilde` fra sin egen lagrede HTML (logget per node), og 515 710 andre fikk `nummer_kilde = lopenummer`.
+
+**Pekere:** hjemler til erstattet versjon 494 → 491 (8 399 flyttet med likt deltre, 389 på dokumentnivå; 420 ikke flyttet fordi deltreet er
+endret, 71 fordi eId-en ikke finnes i den gamle versjonen). Løpetekstreferanser til erstattet versjon 48 987 → 7 480 (90 251 flyttet med likt
+deltre, 7 401 på dokumentnivå; 6 945 ikke flyttet fordi deltreet er endret, 535 fordi eId-en ikke finnes). 13 hjemler fikk ny peker via
+presiseringen; alle 13 går fra leddet til punktet (bokstav eller nummer), ingen til et annet ledd.
+
+**Koblinger** (versjonene som ble erstattet i kjøringen):
+- Flagget: 2 strukturkanter (helse- og omsorgstjenesteloven § 12-4 fjerde ledd), 5 navneformbindinger, 4 funn («kilde endret»),
+  5 tagger «krever gjennomgang» (§ 12-4 fjerde ledd «Kongen»; lov 1909-03-23 § 1 første ledd «statsråd», «Regjeringens», «statsrådet»;
+  forskrift 2012-06-07-518 § 68 første ledd «regjeringen»).
+- Faglig vurderte kanter som ble stående på erstattet versjon uten flagg: 234 (229 faglig vurdert, 5 godkjent). Listes; flytting i #509.
+- Står på erstattet versjon uten flagg: begrepsforekomster 1 651 (8 til noder med ny tekst), navnekandidater 270 (1), virksomhetskandidater
+  222 (7), disposisjonstyper 713 (1; den nye versjonen er klassifisert på nytt), kildefeil 34, handlingsreferanser 666, tjenestereferanser
+  2, aktørtypeutsagn 7.
+- `begreper` (bare eId): ingen med full eId er berørt. 11 har en lokal eId («kap-I/ledd-1») uten dokument og kan ikke kontrolleres slik.
+- Fasit: 2 rader flyttet med `konvertering-508-eid.py` (u179 og KI-utdata u122 til `§12-4/ledd-4/avslutning`, #361 AK7), 1 910 uendret,
+  0 ikke løst.
+
+**Gjennomgangslisten:** 63 punktlister i løpende tekst, 34 overskrifter uten kursiv (bl.a. permitteringslønnsloven og ferieloven § 11),
+10 kursive tekster som ikke er overskrift (sjøtransportloven art. 3 og 5 m.fl.).
+
+**Etterkjøringene** i kopien: hjemmelsstatus skrev 30 358 rader og har 0 mål på erstattet versjon etterpå (9 218 før den ble kjørt).
+Tallet på rader er ikke isolert fra regelendringen i #514 (regelversjon 514-2026-11-27). Statsråd- og regjeringstaggingen la til 7 tagger.
