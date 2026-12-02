@@ -1,0 +1,1376 @@
+{
+ "sak": "CPRMV-vurdering (docs/profil/11-cprmv-vurdering.md)",
+ "dato": "2026-12-02",
+ "runder": 1,
+ "merknad": "Én runde. Juristen fikk kortene uten modellererens begrunnelser. Svarene «delvis» (K16, T8) er ikke replisert. Uenigheten som står igjen, står i 11 §9.",
+ "inndata": {
+  "kontekst": "CPRMV (Core Public Rule Management Vocabulary) 0.4.3, første offentlige arbeidsutkast datert 2026-11-06, fra det nederlandske innenriksdepartementet (MinBZK), redigert i ICTU. Vokabularet utvider CPSV-AP 3.2.0: en RuleSet er en samling regler (cprmv:Rule) som er resultatet (cv:Output) av en offentlig tjeneste (cprmv:isOutputOf → cpsv:PublicService, påkrevd), laget med en metode (cprmv:hasMethod → RuleMethod, påkrevd), med gyldighet (validFrom påkrevd). Regler og regelsett kan bygge på andre (cprmv:isBasedOn). Registre for organisasjoner og tjenester er egne regelsett (OrganisationCatalog, ServiceCatalog) med regler som anerkjenner en organisasjon eller tjeneste (AcknowledgedOrganisation, AcknowledgedService, egenskapen cprmv:acknowledges). Echelon er lag fra naturlig språk til kjørbart, knyttet til metodene (refinesFrom/refinesTowards). Prosjekteieren har besluttet 2026-12-02 at CPRMV skal inn som standard i profilforslaget (informativ mapping, som de andre standardene i docs/profil/04), og at CPRMV og CPSV-AP-NO skal være modellen for tjenesteleddet (rettskilde → organisasjon → tjeneste) i en demo på barnehageloven. Kortene er koblinger mellom vår modell og CPRMV (K1–K27), forslaget til tjenesteleddet (T1–T9) og to påstander om status og bruk (B1–B2). Koblingstypene er grunnlagsdokumentets §5.7: nært beslektet, snevrere (vårt begrep er snevrere), bredere (vårt begrep er bredere), ingen match. Lokale kilder i mappen over denne fila: cprmv.ttl og cprmv.shacl.ttl (vokabularet og SHACL, 0.4.3), cprmv-respec-0.4.3.txt (spesifikasjonen som tekst), test.ttl og testbwb.ttl (eksempler fra repoet), repo_ROADMAP.md og repo_CHANGELOG.md, cpsv-ap-no-1.2.0.txt (data.norge.no, hentet 2026-12-02), role-type.ttl (rolletypene i CPSV-AP-NO), barnehageloven-lovdata-2026-12-02.txt (LOV-2005-06-17-64, Lovdata, hentet 2026-12-02). Vår modell: docs/33-strukturmodell-aktor-omrade-kompetanse.md (§4.1 noder, §4.3 kanter, §4.6 kunnskapsstatus og godkjenning, §4.7 F), docs/profil/04-mappingnotat.md (§1 inventar, §7.2 CPOV og CPSV-AP, §7.5 CPSV-AP-NO), docs/profil/07-pilot-barnehageloven.md (klassen kommune, rollen lokal barnehagemyndighet). Dette er ikke klassifisering av lovtekst, men vurdering av koblinger og et modellforslag. Bruk feltene i 'foreslatt' når du foreslår retting.",
+  "kort": [
+   {
+    "id": "K1",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Rettskilde i én versjon (rettskilder-rad; ny konsolidert versjon er ny rad i erstatter-kjeden)",
+     "cprmv": "cprmv:RuleSet med cprmv:id (versjonsbærende, jf. BWB-eksempelet BWBR0015703_2025-07-01_0), validFrom (1..1), validUntil, publishedOn, hasMethod (1..*), isOutputOf (1..*)",
+     "kobling": "snevrere",
+     "merknad": "RuleSet dekker alle slags spesifikasjoner (lov, policy, beslutningsmodell, testsett). Vår rettskilde er bare rettskilder."
+    }
+   },
+   {
+    "id": "K2",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Rettskildenode (kapittel, paragraf, ledd, punkt) med eId og tekst",
+     "cprmv": "cprmv:Rule med cprmv:id, cprmv:definition (teksten) og cprmv:hasPart (ordnet liste av underregler)",
+     "kobling": "nært beslektet",
+     "merknad": "cprmv:id er definert som 'universal unique id', men i eksemplene er den en lokal adresse inne i et versjonert regelsett ('onderdeel a.'). Vår eId er en adresse i én lagret versjon, ikke en varig identitet (#495). Paret (RuleSet-versjon, eId) er en adresse, ikke en varig ID."
+    }
+   },
+   {
+    "id": "K3",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Avslutning: tekst etter en punktliste (#361, egen node)",
+     "cprmv": "cprmv:postDefinition (halen av en regel som har underregler)",
+     "kobling": "nært beslektet",
+     "merknad": "CPRMV setter regelen sammen som definition + underreglene + postDefinition."
+    }
+   },
+   {
+    "id": "K4",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Kildetype (Lov, Forskrift, Rundskriv, Presedens, Virksomhetsdokument)",
+     "cprmv": "cprmv:hasMethod (f.eks. bwb for nasjonale nederlandske regler, cvdr for lokale)",
+     "kobling": "ingen match",
+     "merknad": "CPRMV har ingen dokumenttype. Metoden sier hvor og hvordan regelsettet er publisert, ikke hva slags rettskilde det er."
+    }
+   },
+   {
+    "id": "K5",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Merknader og veiledning i forskriftsteksten, som aldri er hjemmel (#419)",
+     "cprmv": "cprmv:Explanation (en regel laget med ExplanationMethod, cprmv:explains → Rule eller RuleSet, 1..1)",
+     "kobling": "nært beslektet",
+     "merknad": "Begge forklarer en regel uten selv å være regelen. CPRMV krever nøyaktig én regel eller ett regelsett som forklares."
+    }
+   },
+   {
+    "id": "K6",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Hjemmel-eId per kant (hjemmel_eid, hjemmel_node_id)",
+     "cprmv": "cprmv:isBasedOn fra en cprmv:Rule (utsagnet, pakket som regel) til bestemmelsens cprmv:Rule i lovens RuleSet",
+     "kobling": "snevrere",
+     "merknad": "isBasedOn betyr at en regel er avledet av en annen (analyse, formalisering), ikke at den har rettslig hjemmel. Krever at analysen (regelsettet utsagnet står i) selv har isBasedOn til lovens regelsett."
+    }
+   },
+   {
+    "id": "K7",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Sitat og tekst-tag (W3C-sitatvelger)",
+     "cprmv": "cprmv:sourcequote",
+     "kobling": "nært beslektet",
+     "merknad": "sourcequote gjengir (deler av) regelen som utvides. Ingen posisjon i teksten."
+    }
+   },
+   {
+    "id": "K8",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Avgrensning (paragrafspenn og tekst: hva kanten gjelder for)",
+     "cprmv": "–",
+     "kobling": "ingen match",
+     "merknad": ""
+    }
+   },
+   {
+    "id": "K9",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Kilde utenfor korpus (art: kgl_res, instruks, tildelingsbrev, vedtekter, forarbeider …; dokumentasjon primær eller sekundær)",
+     "cprmv": "Et eget cprmv:RuleSet publisert med en annen metode, isOutputOf tjenesten som laget det",
+     "kobling": "nært beslektet (kilden) / ingen match (primær eller sekundær dokumentasjon)",
+     "merknad": "CPRMV kan beskrive kilden, men ikke skillet mellom selve kilden og en tekst som omtaler den."
+    }
+   },
+   {
+    "id": "K10",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Dokumentrelasjonen forskrift → hjemmelsbestemmelse ('gitt i medhold av'), ikke bygget",
+     "cprmv": "cprmv:isBasedOn mellom regelsett (forskriftens RuleSet isBasedOn lovens)",
+     "kobling": "snevrere",
+     "merknad": "isBasedOn dekker all avledning. Hjemmel for delegert normgivning er ett tilfelle. ELI har eli:based_on for akkurat dette, men CPRMV koblet seg fra eli:based_on i 0.4.1."
+    }
+   },
+   {
+    "id": "K11",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Aktør (rettssubjekt eller organ) og hjemmelen for aktøren (#441)",
+     "cprmv": "cprmv:AcknowledgedOrganisation (acknowledges → cv:PublicOrganisation) i en cprmv:OrganisationCatalog, med cprmv:isBasedOn til bestemmelsen som oppretter aktøren",
+     "kobling": "nært beslektet",
+     "merknad": "Anerkjennelsen er en registeroppføring laget med et organisasjonsregister (OrganisationRegister). Folkevalgte organer har ingen motpart i cv:PublicOrganisation (CPOV), og kan derfor ikke anerkjennes."
+    }
+   },
+   {
+    "id": "K12",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Klasse (f.eks. kommune) og M medlem_av",
+     "cprmv": "–",
+     "kobling": "ingen match",
+     "merknad": "CPRMV har ikke grupper av organisasjoner. CPOV har org:classification (04 §7.2)."
+    }
+   },
+   {
+    "id": "K13",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Rolle (f.eks. lokal barnehagemyndighet) og I innehar",
+     "cprmv": "–",
+     "kobling": "ingen match",
+     "merknad": ""
+    }
+   },
+   {
+    "id": "K14",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "K kompetanse (alle familier, med motpart, polaritet og delegeringsadgang)",
+     "cprmv": "–",
+     "kobling": "ingen match",
+     "merknad": "cprmv:isOutputOf sier hvilken tjeneste som laget et regelsett. Det er ikke K normgivning (hvem som har kompetansen)."
+    }
+   },
+   {
+    "id": "K15",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "P plikt overfor motpart (modalitet skal/kan/bør)",
+     "cprmv": "–",
+     "kobling": "ingen match",
+     "merknad": ""
+    }
+   },
+   {
+    "id": "K16",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "F sorge_for med en tjeneste som objekt",
+     "cprmv": "cprmv:AcknowledgedService (acknowledges → cpsv:PublicService) der tjenesten har cv:hasCompetentAuthority",
+     "kobling": "nært beslektet",
+     "merknad": "Koblingen går gjennom CPSV-AP(-NO). 04 §7.2 har F sorge_for ↔ cv:hasCompetentAuthority som nært beslektet."
+    }
+   },
+   {
+    "id": "K17",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Område, A har_ansvarsomrade og O bestar_av",
+     "cprmv": "–",
+     "kobling": "ingen match",
+     "merknad": "CPSV-AP-NO har dct:spatial på tjenesten (verdier fra EUs stedslister eller GeoNames), uten hjemmel."
+    }
+   },
+   {
+    "id": "K18",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Kunnskapsstatus (tekstfunn, normalisering, fortolkning, avledet, eksternt dokumentert, uavklart, omstridt, foreldet)",
+     "cprmv": "–",
+     "kobling": "ingen match",
+     "merknad": "Echelon og metodetypen sier hvilken form regelen har (naturlig språk, semantisk, logisk, kjørbar), ikke hvor sikker lesningen er."
+    }
+   },
+   {
+    "id": "K19",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Godkjenning (maskinelt_foreslatt, manuelt_foreslatt, faglig_vurdert, godkjent, avvist)",
+     "cprmv": "–",
+     "kobling": "ingen match",
+     "merknad": "RuleSet er definert som noe som er 'agreed upon' etter en overveielse. AcknowledgedService/Organisation er offisiell anerkjennelse i et register, ikke faglig godkjenning av et utsagn."
+    }
+   },
+   {
+    "id": "K20",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Oppdagelseskilde per utsagn (manuell, monster:<id>, ki:<modell>)",
+     "cprmv": "cprmv:hasMethod per regelsett",
+     "kobling": "nært beslektet",
+     "merknad": "Ulik granularitet: vi har det per utsagn, CPRMV per regelsett."
+    }
+   },
+   {
+    "id": "K21",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "gyldig_fra/gyldig_til på kanten",
+     "cprmv": "cprmv:validFrom/validUntil (bare på RuleSet)",
+     "kobling": "ingen match",
+     "merknad": "Gyldighet finnes bare for hele regelsettet, ikke for den enkelte regel eller kobling."
+    }
+   },
+   {
+    "id": "K22",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Strukturmodellens utsagn for en rettskilde, samlet",
+     "cprmv": "cprmv:Analysis (RuleSet laget med en AnalysisMethod), isBasedOn lovens RuleSet",
+     "kobling": "nært beslektet",
+     "merknad": "AnalysisMethod: deler opp og beriker regler uten full semantisk formalisering."
+    }
+   },
+   {
+    "id": "K23",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Lagene: rettskildetekst → begreper → strukturmodell → regellag → kjøring",
+     "cprmv": "Echelon: Natural → Semantic → Ontologic → Logic → Operable (pluss Support)",
+     "kobling": "nært beslektet",
+     "merknad": "[slutning] Strukturmodellen (relasjoner mellom begreper og normer) svarer best til OntologicEchelon, regellaget til LogicEchelon. Echelon står på metoden, ikke på regelsettet."
+    }
+   },
+   {
+    "id": "K24",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Regellaget (vilkår, regelnoder OG/ELLER/IKKE, unntak, rettsfølge)",
+     "cprmv": "cprmv:DecisionModel (RuleSet laget med en FormalisationMethod, f.eks. dmn13), hasAnalysis",
+     "kobling": "nært beslektet",
+     "merknad": ""
+    }
+   },
+   {
+    "id": "K25",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Satser, beløp og frister i regelverket (ingen egen node hos oss)",
+     "cprmv": "cprmv:Parameter (regel med enkel verdi som endres oftere enn resten)",
+     "kobling": "ingen match",
+     "merknad": "Mangler hos oss."
+    }
+   },
+   {
+    "id": "K26",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Fasiten (data/fasit/strukturmodell): annoterte utsagn som konverteringen måles mot",
+     "cprmv": "cprmv:TestSet og cprmv:TestCase (TestMethod, refinesFrom OperableEchelon)",
+     "kobling": "ingen match",
+     "merknad": "CPRMV-testsett tester kjørbare regler. Fasiten tester en analyse av lovtekst."
+    }
+   },
+   {
+    "id": "K27",
+    "type": "kobling",
+    "foreslatt": {
+     "vart_begrep": "Vedtak i en konkret sak (regellaget, docs/01 §7) og K vedtak (kompetansen)",
+     "cprmv": "cprmv:Decision og cprmv:Case (regler laget med ExecutionMethod)",
+     "kobling": "ingen match",
+     "merknad": "Vi lagrer ikke konkrete vedtak. K vedtak er kompetansen til å treffe dem."
+    }
+   },
+   {
+    "id": "T1",
+    "type": "forslag",
+    "foreslatt": {
+     "tema": "Barnehageloven som regelsett",
+     "forslag": "Barnehageloven (LOV-2005-06-17-64), konsolidert versjon 2026-08-01, eksporteres som cprmv:RuleSet med cprmv:id = Lovdata-ELI + versjonsdato, cprmv:validFrom = versjonens dato, cprmv:hasMethod = en egen metode for Lovdata (AnalysisMethod og PublicationMethod, refinesTowards NaturalEchelon), prov:wasDerivedFrom = Lovdata-ELI, og cprmv:isOutputOf = en ikke navngitt cpsv:PublicService (lovgivning). Hver node blir en cprmv:Rule med cprmv:id = vår eId.",
+     "merknad": "Stortinget kan ikke stå som kompetent organ for lovgivningstjenesten, fordi folkevalgte organer er utenfor CPOV. CPRMV har ingen metode for Lovdata eller norsk ELI; den må vi lage selv, og den blir ikke 'anerkjent' i CPRMVs verdiliste."
+    }
+   },
+   {
+    "id": "T2",
+    "type": "forslag",
+    "foreslatt": {
+     "tema": "Tjenesten plass i barnehage, én kommune",
+     "forslag": "cpsv:PublicService «Plass i barnehage – Oslo kommune» med cv:hasCompetentAuthority Oslo kommune (cv:PublicOrganisation, orgnr), dct:spatial Oslo (GeoNames), cv:hasLegalResource Lovdata-ELI for barnehageloven og cpsv:follows en cpsv:Rule som cpsv:implements loven. Hjemmelen for at kommunen er ansvarlig er § 10 annet ledd første punktum, lest som F sorge_for fra klassen kommune med objekt «plass i barnehage for barn under opplæringspliktig alder bosatt i kommunen», modalitet skal, kunnskapsstatus normalisering. § 16 (barnets rett) og § 17 (samordnet opptak) er tilknyttet regelverk, ikke hjemmel for ansvaret.",
+     "merknad": "04 §7.2: F sorge_for ↔ cv:hasCompetentAuthority er nært beslektet."
+    }
+   },
+   {
+    "id": "T3",
+    "type": "forslag",
+    "foreslatt": {
+     "tema": "Hjemmel per kobling",
+     "forslag": "CPSV-AP-NO-tripler (hasCompetentAuthority, hasLegalResource) har ingen hjemmel. Derfor eksporteres hver kobling i tillegg som en cprmv:Rule i en cprmv:Analysis («DigRett strukturmodell, barnehageloven»): cprmv:definition = RDF-utsagnet, cprmv:isBasedOn = Rule-en for bestemmelsen (§ 10 annet ledd), cprmv:sourcequote = sitatet, og egne egenskaper (regelide:) for kunnskapsstatus, godkjenning og avgrensning. Analysen har cprmv:isBasedOn til lovens RuleSet og hasMethod = en AnalysisMethod for DigRett (refinesFrom NaturalEchelon, refinesTowards OntologicEchelon).",
+     "merknad": "cprmv:definition tillater 'any representation of knowledge in the form of rdf'."
+    }
+   },
+   {
+    "id": "T4",
+    "type": "forslag",
+    "foreslatt": {
+     "tema": "Tjeneste som gjelder alle kommuner (klassen kommune)",
+     "forslag": "Lagres én gang på klassenivå: F sorge_for fra klassen kommune, hjemmel § 10 annet ledd. Eksporteres som én cpsv:PublicService per kommune (357), avledet ved eksport av klasseutsagnet og M medlem_av, med kunnskapsstatus avledet (aldri sterkere enn svakeste premiss) og cprmv:isBasedOn til begge premissene. dct:spatial er kommunens territorium. Ikke én tjeneste med 357 kompetente organer.",
+     "merknad": "Én tjeneste med mange kompetente organer leses som felles ansvar og mister koblingen mellom kommune og område. De avledede tjenestene lagres ikke (docs/33 §4.6, avledede svar)."
+    }
+   },
+   {
+    "id": "T5",
+    "type": "forslag",
+    "foreslatt": {
+     "tema": "Tjenestetypen og klassen",
+     "forslag": "En skos:Concept «Plass i barnehage» i et eget tjenestetypevokabular brukes i cv:isClassifiedBy på alle de 357 tjenestene. Klassen kommune eksporteres som org:classification på organisasjonen (og dct:type = Brregs organisasjonsform KOMM der den finnes).",
+     "merknad": "CPSV-AP-NO krever 1..n kompetente organer, så en tjeneste på klassenivå uten organisasjon validerer ikke."
+    }
+   },
+   {
+    "id": "T6",
+    "type": "forslag",
+    "foreslatt": {
+     "tema": "Spesialpedagogisk hjelp, to ansvarlige",
+     "forslag": "To tjenestefamilier: kommunen for barn bosatt i kommunen (§ 31 fjerde ledd) og fylkeskommunen for barn i barnevernsinstitusjon og barn som er pasient i helseinstitusjon eid av regionalt helseforetak eller i privat helseinstitusjon med avtale med regionalt helseforetak (§ 31 femte ledd), hver med egen hjemmel og avgrensning i Rule-pakken (T3). Vedtaket treffes av kommunen eller fylkeskommunen (§ 35 første ledd). Ikke én tjeneste med begge som kompetent organ.",
+     "merknad": "CPSV-AP-NO kan ikke uttrykke avgrensningen på hasCompetentAuthority."
+    }
+   },
+   {
+    "id": "T7",
+    "type": "forslag",
+    "foreslatt": {
+     "tema": "Klageinstansen",
+     "forslag": "Statsforvalteren som klageinstans for vedtak etter §§ 35–38 (§ 12) er K klage. Den eksporteres ikke som cv:hasCompetentAuthority, men som cv:Participation med en egen rolle «klageinstans», fordi rolletypene i CPSV-AP-NO (tjenesteyter, tjenesteprodusent, tjenestemottaker, dataleverandør, datakonsument) ikke har den.",
+     "merknad": "Rollen må merkes som vår utvidelse."
+    }
+   },
+   {
+    "id": "T8",
+    "type": "forslag",
+    "foreslatt": {
+     "tema": "Tjenesteregisteret i demoen",
+     "forslag": "CPRMV-mønsteret for tjenesteregister (cprmv:ServiceCatalog med cprmv:AcknowledgedService, laget med en ServiceRegister-metode) brukes i demoen bare som illustrasjon, merket «ikke offisiell anerkjennelse». DigRett er ikke et tjenesteregister. I Norge er Felles datakatalog (CPSV-AP-NO) registeret.",
+     "merknad": "En anerkjennelse er en offisiell registeroppføring."
+    }
+   },
+   {
+    "id": "T9",
+    "type": "forslag",
+    "foreslatt": {
+     "tema": "Forslag og godkjente utsagn",
+     "forslag": "Bare godkjente utsagn eksporteres som cprmv:Rule uten forbehold. Utsagn som er maskinelt eller manuelt foreslått, eksporteres bare i en egen cprmv:Analysis som er merket som forslag, med godkjenningsstatus på hver regel.",
+     "merknad": "RuleSet er definert som noe som er 'agreed upon'."
+    }
+   },
+   {
+    "id": "B1",
+    "type": "påstand",
+    "foreslatt": {
+     "tema": "Status, styring og lisens",
+     "pastand": "CPRMV 0.4.3 er et første offentlige arbeidsutkast ('First public working draft', 6. november 2026), merket som standard fra MinBZK, men 'not a recommendation approved by TO'. En av forfatterne kalte det i SEMIC-saken CPSV-AP #139 (1. juni 2026) uoffisielt og åpent for debatt. Lisensen er CC0 for spesifikasjonsteksten, CC BY 4.0 i vokabularfila og EUPL-1.2 for koden. Versjonsnummeret står i namespace-adressen.",
+     "merknad": ""
+    }
+   },
+   {
+    "id": "B2",
+    "type": "påstand",
+    "foreslatt": {
+     "tema": "Hvordan CPRMV tas inn",
+     "pastand": "CPRMV tas inn som informativ mapping i profilforslaget (som de andre standardene i 04), bundet til versjon 0.4.3, ikke som normativ del av profilen. Grunnen er at 0.4.4 (varslet til 21. desember 2026) gjør Echelon og RuleMethod om fra klasser til typer angitt med en egenskap.",
+     "merknad": "Prosjekteieren besluttet 2026-12-02 at CPRMV skal inn som standard."
+    }
+   }
+  ]
+ },
+ "runde1_utfordringer": [
+  {
+   "id": "K1",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Retningen er riktig: RuleSet dekker alle slags spesifikasjoner og er siden 0.4.3 en frbr:Endeavor (verk, uttrykk, manifestasjon eller eksemplar), mens vår rad er én versjon av en rettskilde. Vårt begrep er snevrere på to akser (bare rettskilder, og bare versjonsnivå).",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:RuleSet (rdfs:subClassOf frbr:Endeavor)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "repo_CHANGELOG.md v0.4.3, første punkt",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "testbwb.ttl (versjonsbærende id BWBR0015703_2025-07-01_0)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K2",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. Merknaden om at cprmv:id er definert som universell, men brukes lokalt i eksempelet («onderdeel a.»), er korrekt og viktig for T1.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:Rule, cprmv:id, cprmv:hasPart",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "testbwb.ttl",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K3",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Strukturforskjell som påvirker hjemmel: vår avslutning er en egen node med egen eId og kan være hjemmel for en kant. cprmv:postDefinition er en egenskap (maks 1) på foreldreregelen, ikke en egen Rule, og kan derfor ikke være mål for cprmv:isBasedOn. En kant med hjemmel i avslutningen må ved eksport peke til foreldreregelen, og presisjonen bæres bare av sourcequote. Koblingstypen kan stå, men merknaden må si dette.",
+   "retting": {
+    "merknad": "CPRMV setter regelen sammen som definition + underreglene + postDefinition. postDefinition er en egenskap på foreldreregelen, ikke en egen Rule: en kant med hjemmel i avslutningen eksporteres med isBasedOn til foreldreregelen og avslutningsteksten som sourcequote. Granulariteten i hjemmelen går tapt."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:postDefinition",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) RuleShape (postDefinition maxCount 1; isBasedOn sh:class cprmv:Rule)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/33 §4.6 (avslutningsnoder fra #361 i hjemmelsdeltreet)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K4",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. CPRMV har ingen dokumenttype; metoden sier publiserings- og analyseform. Tips til eksporten (ikke feil i raden): kildetypen kan bæres i CPSV-AP-NO-laget (Regulativ ressurs – type, dct:type) eller ELI, ikke i CPRMV.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv-respec-0.4.3.txt kap. 5.1 bwb og 5.2 cvdr (metodene beskriver publisering og struktur)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) «Regulativ ressurs – type (dct:type)»",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K5",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Det som gjør begrepet vårt verdifullt (#419: aldri hjemmel), uttrykkes ikke av CPRMV. cprmv:Explanation er en subklasse av cprmv:Rule, og ingenting i vokabularet hindrer at en annen regel har cprmv:isBasedOn til en Explanation. Spesifikasjonen er dessuten selvmotsigende: definisjonen sier «one or multiple» regler, SHACL krever nøyaktig én (explains 1..1), så en merknad som gjelder flere paragrafer må deles. Nært beslektet kan stå, men merknaden må si at ikke-hjemmel-egenskapen må bevares med en egen regelide-egenskap eller en eksportregel.",
+   "retting": {
+    "merknad": "Begge forklarer en regel uten selv å være regelen. Men Explanation er en subklasse av Rule, og CPRMV forbyr ikke isBasedOn til en Explanation: at merknaden aldri er hjemmel (#419), må bevares av oss (eksportregel: aldri isBasedOn til en Explanation, eller egen regelide-egenskap). SHACL krever nøyaktig én regel eller ett regelsett som forklares, mens definisjonen sier «one or multiple»; en merknad til flere paragrafer må deles."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:Explanation (rdfs:subClassOf cprmv:Rule), cprmv:explains",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) ExplanationShape (explains minCount 1, maxCount 1)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/33 §5.14 (#419)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K6",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Snevrere kan forsvares: å lese et utsagn ut av en bestemmelse er avledning ved analyse, som isBasedOn dekker. Merknaden mangler likevel to forhold. (1) [slutning fra definisjonsteksten] Når regelsettene har ulik metode, skal reglene i kilderegelsettet ha matchende regler i det avledede («can or must have matching ones», og fritaket gjelder bare ved samme metode). DigRett-analysen og Lovdata-regelsettet har ulik metode, så analysen må i prinsippet ha en regel for hver node i loven. (2) isBasedOn skiller ikke direkte hjemmel fra forutsatt kilde (f.eks. § 16 via «jf. § 16» i § 10 annet ledd); den forskjellen og hjemmelsstatusen (#472) må bæres av egne egenskaper.",
+   "retting": {
+    "merknad": "isBasedOn betyr at en regel er avledet av en annen (analyse, formalisering), ikke at den har rettslig hjemmel. Krever at analysen selv har isBasedOn til lovens regelsett, og [slutning] ved ulik metode at alle lovens regler har en matchende regel i analysen. isBasedOn skiller ikke direkte hjemmel fra forutsatt kilde; det og hjemmelsstatusen må bæres av egne regelide-egenskaper."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:isBasedOn (definisjonen)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) RuleShape/RuleSetShape isBasedOn",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/33 §4.6 og §5.20 (hjemmel_node_id, hjemmelsstatus)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K7",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Nært beslektet holder, men sourcequote er ikke knyttet til et bestemt isBasedOn-mål: den «replicates (a part of) the definition of the cprmv:Rule that is being extended», og en regel kan ha flere isBasedOn og flere sourcequote (0..*). Har et utsagn flere hjemler (f.eks. § 10 annet ledd og § 16), går paret sitat–hjemmel tapt. SHACL krever dessuten ren streng, så prefiks/suffiks i sitatvelgeren kan ikke bæres.",
+   "retting": {
+    "merknad": "sourcequote gjengir (deler av) regelen som utvides. Ingen posisjon i teksten, ingen prefiks/suffiks (SHACL: xsd:string), og ingen kobling mellom et sitat og et bestemt isBasedOn-mål når regelen har flere."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:sourcequote",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) RuleShape sourcequote (xsd:string, 0..*)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K8",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. Ingen egenskap i CPRMV avgrenser en regel eller kobling. (CPSV-AP-NO har krav/kriterier, men det er ikke CPRMV.)",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) (ingen egenskap for avgrensning)",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "K9",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "«Nært beslektet (kilden)» er for sterkt. Vårt begrep er en henvisning til en kilde vi ikke har lastet. Et cprmv:RuleSet krever id, validFrom (nøyaktig 1), hasMethod, isOutputOf og minst én Rule i hasPart (SHACL hasPartShape minCount 1). For kilder vi ikke har teksten eller datoene til (kgl. res., instruks, tildelingsbrev), må vi da dikte opp gyldighetsdato og regelinnhold. Forarbeider er ikke regler som er «agreed upon» i CPRMVs forstand; støtte for parlamentsdokumenter er først varslet i 0.4.5. Koblingen bør være «ingen match» som hovedregel, og nært beslektet bare når kilden faktisk er hentet med tekst og dato.",
+   "retting": {
+    "kobling": "ingen match (henvisningen) / nært beslektet bare når kilden er hentet med tekst og gyldighetsdato",
+    "merknad": "Et RuleSet krever validFrom og minst én Rule (SHACL). For kilder vi ikke har teksten til, kan påkrevde felt ikke fylles uten å finne på data. Forarbeider er ikke regelsett i CPRMVs forstand før eventuelt 0.4.5. CPRMV har heller ikke skillet mellom kilden og en tekst som omtaler den."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) RuleSetShape (validFrom 1..1, isOutputOf 1..*, hasMethod 1..*, hasPartShape minCount 1)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "repo_ROADMAP.md 0.4.5 (parlamentsdokumenter)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K10",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "isBasedOn er ikke en hjemmelsrelasjon og passer dårlig på «gitt i medhold av». Definisjonen gjelder avledning av regelsettet «in their entirety», med matchende regler, ved analyse eller formalisering. En forskrift er ny norm gitt av et annet organ med delegert kompetanse, ikke en avledning av loven. Å kalle den en avledning skjuler skillet mellom hjemmel (myndighet) og avledning (innhold). I tillegg kan RuleSet-nivået bare peke til loven som helhet (SHACL: sh:class RuleSet), så hjemmelsbestemmelsen går tapt; regelnivået krever igjen at forskriften er avledet av loven. CPRMV-API-et bruker isBasedOn løst som proveniens, men normteksten gjør det ikke. Riktig motpart er eli:based_on, som CPRMV koblet seg fra i 0.4.1.",
+   "retting": {
+    "cprmv": "– (nærmeste i CPRMV er cprmv:isBasedOn mellom regelsett, som betyr avledning; den riktige motparten er eli:based_on i ELI)",
+    "kobling": "ingen match",
+    "merknad": "isBasedOn er avledning av hele regelsettet med matchende regler, ikke delegert normgivning, og kan på RuleSet-nivå ikke peke til hjemmelsbestemmelsen. Eksporter hjemmelen med eli:based_on (paragrafnivå) og eventuelt isBasedOn som løs proveniens, merket som det. CPRMV koblet seg fra eli:based_on i 0.4.1."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:isBasedOn (definisjonen)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) RuleSetShape isBasedOn sh:class RuleSet",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "repo_CHANGELOG.md v0.4.1 (fra eli:based_on) og v0.4.1 API (automatisk isBasedOn til kilden)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K11",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "To feil. (1) Koblingstypen: AcknowledgedOrganisation er en offisiell registeroppføring, laget av en registerfører med en OrganisationRegister-metode. Den gjelder organisasjoner som produserer regelsett i sin tjenesteyting. Vårt begrep er aktøren slik loven oppretter eller forutsetter den, og hjemmelen for det. Det er en rettslig etablering, ikke en anerkjennelse i et register. Aktør ↔ cv:PublicOrganisation (CPOV) er motparten (04 §7.2). Mot CPRMV er koblingen «ingen match». isBasedOn fra en katalogoppføring til lovens bestemmelse krever dessuten at hele katalogen er avledet av loven. (2) Merknaden om folkevalgte organer er feil. CPOV 2.1.2 holder bare beskrivelsen av folkevalgte representanter utenfor, ikke organene. cv:PublicOrganisation er en organisasjon som er del av offentlig sektor etter et rettslig rammeverk, og det omfatter Stortinget (Grl. § 75 bokstav a; orgnr 971524960, som docs/33 #311 alt har som virksomhet). Det samme feilaktige utsagnet står i 04 §7.2.",
+   "retting": {
+    "cprmv": "– (AcknowledgedOrganisation er registeranerkjennelse; motparten til aktøren er cv:PublicOrganisation i CPOV, 04 §7.2)",
+    "kobling": "ingen match",
+    "merknad": "En anerkjennelse er en offisiell registeroppføring av en organisasjon som produserer regelsett, laget med et organisasjonsregister. Den er ikke den rettslige etableringen av aktøren. Folkevalgte organer er ikke utenfor CPOV: CPOV holder bare beskrivelsen av folkevalgte representanter utenfor, og Stortinget er en offentlig organisasjon etter definisjonen."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:AcknowledgedOrganisation, cprmv:OrganisationRegister, cprmv:OrganisationCatalog",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "CPOV 2.1.2, https://semiceu.github.io/CPOV/releases/2.1.2/ (innledningen om folkevalgte representanter; definisjonen av Public Organisation)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "Grunnloven § 75 bokstav a",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/33 §4.1 (#311, Stortinget som virksomhet)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/profil/04 §7.2 (samme feil, linje om CPOV og organ)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K12",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. CPRMV har ikke grupper av organisasjoner; merknaden peker riktig til org:classification i CPOV.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "docs/profil/04 §7.2 (M medlem_av ↔ org:classification)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K13",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. CPRMV har ingen roller. (Nærmeste i nabolaget er cv:Participation med cv:role i CPSV-AP-NO, ikke CPRMV.)",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) 3.4 Deltagelse",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K14",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. isOutputOf sier hvilken tjeneste som faktisk laget et regelsett (utøvelse), ikke hvem som har kompetansen.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:isOutputOf",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "K15",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3)",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "K16",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Feil motpart. AcknowledgedService er en offisiell anerkjennelse av en tjeneste «in which RuleSet's are produced», laget med en ServiceRegister-metode. Det er en registerhandling, ikke resultatansvar. Den er også ment for tjenester som produserer regelsett (lovgivning, forskriftsarbeid), ikke for plass i barnehage. Nærheten til F sorge_for ligger helt i cv:hasCompetentAuthority i CPSV-AP. Det er en annen standard og står alt i 04 §7.2. Å pakke det inn i AcknowledgedService legger til en påstand om offisiell anerkjennelse som DigRett ikke kan gi (jf. T8).",
+   "retting": {
+    "cprmv": "– (motparten er cv:hasCompetentAuthority i CPSV-AP, ikke CPRMV)",
+    "kobling": "ingen match",
+    "merknad": "Mot CPSV-AP(-NO) er F sorge_for ↔ cv:hasCompetentAuthority nært beslektet (04 §7.2). AcknowledgedService er en offisiell registeranerkjennelse av en tjeneste som produserer regelsett og hører ikke med i koblingen."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:AcknowledgedService, cprmv:ServiceRegister",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) 3.18.1.2 har kompetent organ",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/profil/04 §7.2",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K17",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. Merknaden om dct:spatial uten hjemmel er riktig (CPSV-AP-NO 3.18.2.2).",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) 3.18.2.2",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K18",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. Echelon og metode beskriver form, ikke hvor sikker lesningen er.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:Echelon og underklassene",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "K19",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. Merknaden skiller riktig mellom «agreed upon», registeranerkjennelse og faglig godkjenning.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:RuleSet, cprmv:AcknowledgedService",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "K20",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Ikke bare ulik granularitet, men ulik art. cprmv:hasMethod peker til en anerkjent RuleMethod (som bwb eller dmn13). For oss tilsvarer det DigRetts analysemetode som helhet, ikke om et utsagn kom fra et mønster, en KI-modell eller et menneske. «monster:<id>» og «ki:<modell>» er verktøy eller agenter. CPRMV skiller cprmv:Tool fra cprmv:Method, men har ingen egenskap for verktøy per regel. Fordi cprmv:Rule er en prov:Entity, er PROV per regel den naturlige bæreren (prov:wasGeneratedBy en aktivitet, prov:wasAssociatedWith verktøyet eller modellen). Bruker vi hasMethod, må regelsettet deles per oppdagelseskilde, og det forvrenger analysen.",
+   "retting": {
+    "cprmv": "– (hasMethod tilsvarer DigRetts analysemetode som helhet; oppdagelseskilden bæres best av PROV på hver cprmv:Rule, som er en prov:Entity)",
+    "kobling": "ingen match",
+    "merknad": "hasMethod er en metode per regelsett, mens oppdagelseskilden er et verktøy eller en agent per utsagn. Eksporter den som prov:wasGeneratedBy/prov:wasAssociatedWith på regelen, ikke som egne regelsett."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:hasMethod, cprmv:Tool, cprmv:Method, cprmv:Rule (rdfs:subClassOf prov:Entity)",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "K21",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. Merk for T3: analysens påkrevde validFrom er analysens gyldighet, ikke kantens.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:validFrom/validUntil (domain RuleSet)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) RuleSetShape validFrom 1..1",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K22",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder som kobling. AnalysisMethod kan gå mot OntologicEchelon (SHACL). Forbeholdene om isOutputOf og «agreed upon» hører til T3 og T9.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:Analysis, cprmv:AnalysisMethod",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) AnalysisMethodShape",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K23",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Koblingen og slutningen holder for de fire første lagene. Merknaden bør si at vår «kjøring» ikke er OperableEchelon: det laget gjelder regler som faktisk følges i den operative prosessen til en bestemt tjeneste i en bestemt organisasjon. DigRetts kjøring i en demo er ikke det. Å merke den som Operable gir inntrykk av at reglene følges i tjenesteyting. Echelon blir dessuten «soft typed» i 0.4.4 (B2).",
+   "retting": {
+    "merknad": "[slutning] Strukturmodellen svarer best til OntologicEchelon, regellaget til LogicEchelon. Echelon står på metoden, ikke på regelsettet. Vår kjøring er ikke OperableEchelon, som gjelder regler som faktisk følges i en bestemt organisasjons tjenesteyting; den eksporteres ikke som Operable. Echelon blir egenskapsbasert i 0.4.4."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv-respec-0.4.3.txt 1.3 (Operable Echelon)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:OperableEchelon",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "repo_ROADMAP.md 0.4.4",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "K24",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:DecisionModel, cprmv:FormalisationMethod, cprmv:hasAnalysis",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "K25",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. Raden registrerer et hull hos oss, ikke en kobling.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:Parameter",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "K26",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. TestMethod har refinesFrom OperableEchelon i SHACL, så CPRMV-testsett er for kjørbare regler.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) TestMethodShape",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "K27",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:Decision, cprmv:Case",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "T1",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Fire feil. (1) Valideringsfeil: en metode som er typet som PublicationMethod, må ifølge SHACL ha refinesTowards OperableEchelon (PublicationMethodShape). Dobbeltypen AnalysisMethod + PublicationMethod med refinesTowards NaturalEchelon validerer derfor ikke. BWB-eksempelet har dobbeltypen, men ingen refinesTowards. (2) cprmv:id = vår eId er ikke unik på tvers av regelsett (jf. K2). id-en må settes sammen av ELI, versjon og eId. (3) Begrunnelsen for den anonyme lovgivningstjenesten bygger på en feillesning av CPOV (se K11). Rettslig er det Stortinget som gir lover (Grl. § 75 bokstav a, med sanksjon etter §§ 77–78). CPRMVs eget BWB-eksempel navngir et ansvarlig organ (departementet) på tjenesten. En tjeneste uten kompetent organ validerer heller ikke mot CPSV-AP-NO, som krever 1..n. Kunnskapsdepartementet står i Lovdatas felt som forvaltende departement og er ikke lovgiver. (4) Den konsoliderte teksten er Lovdatas bearbeiding, ikke lovgivers vedtak. Lovdatas ELI er merket «beta». Gyldighetsdatoen 2026-08-01 stemmer med Lovdata (sist endret ved LOV-2026-06-19-59 fra 01.08.2026). Om Lovdatas ELI har versjons- og paragrafform, er ikke kontrollert.",
+   "retting": {
+    "forslag": "Barnehageloven (LOV-2005-06-17-64), konsolidert versjon 2026-08-01, eksporteres som cprmv:RuleSet med cprmv:id = Lovdata-ELI + versjonsdato, cprmv:validFrom = 2026-08-01 (ingen validUntil), cprmv:hasMethod = en egen Lovdata-metode typet bare som AnalysisMethod med refinesTowards NaturalEchelon (eller AnalysisMethod + PublicationMethod uten refinesTowards, som BWB-eksempelet), prov:wasDerivedFrom = Lovdatas konsoliderte tekst med cprmv:comment om at konsolideringen er Lovdatas og ikke autentisk lovtekst, og cprmv:isOutputOf = en cpsv:PublicService «lovgivning» med Stortinget (orgnr 971524960) som kompetent organ, merket som vår eksport. Hver node blir en cprmv:Rule med cprmv:id = regelsettets id + eId.",
+    "merknad": "Folkevalgte organer er ikke utenfor CPOV: bare beskrivelsen av folkevalgte representanter er det. Kunnskapsdepartementet er forvaltende departement etter Lovdatas felt, ikke lovgiver. CPRMV har ingen metode for Lovdata eller norsk ELI, og vår metode blir ikke «anerkjent» i CPRMVs verdiliste."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) PublicationMethodShape (refinesTowards sh:class OperableEchelon)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "testbwb.ttl (metoden bwb: AnalysisMethod + PublicationMethod uten refinesTowards; providedBy authority på tjenesten)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "Grunnloven § 75 bokstav a, §§ 77–78",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) 3.18.1.2 (hasCompetentAuthority 1..n)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 (metadata: Sist endret, Departement, ELI)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "CPOV 2.1.2 (innledningen)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Subjektet og hovedhjemmelen er riktige: § 10 annet ledd første punktum pålegger kommunen plikten for barn bosatt i kommunen. Normaliseringen til F sorge_for følger begrepsmanualen (resultatansvar, jf. hotl.-eksempelet). To presiseringer. (1) § 16 er ikke bare tilknyttet regelverk. § 10 annet ledd henviser selv med «jf. § 16», og [slutning] innholdet og tidspunktet for plikten (alder ved utgangen av november, fra august eller fødselsmåneden, etter søknad) følger av § 16 første og annet ledd. Objektet «barn under opplæringspliktig alder» isolert sett er videre enn den plikten som kan håndheves. § 16 bør stå som forutsatt kilde i avgrensningen, mens § 17 kan stå som tilknyttet regelverk. (2) cv:hasLegalResource peker på hele loven; hjemmelen på ledd- eller punktumnivå finnes bare i Rule-pakken (T3). Om kanten finnes med kunnskapsstatus normalisering, er ikke kontrollert (databasen). Piloten (07) melder 0 godkjente kanter i pilotkildene.",
+   "retting": {
+    "forslag": "cpsv:PublicService «Plass i barnehage – Oslo kommune» med cv:hasCompetentAuthority Oslo kommune (cv:PublicOrganisation, orgnr), dct:spatial Oslo (GeoNames), cv:hasLegalResource Lovdata-ELI for barnehageloven og cpsv:follows en cpsv:Rule som cpsv:implements loven. Hjemmelen for at kommunen er ansvarlig er § 10 annet ledd første punktum, lest som F sorge_for fra klassen kommune med objekt «plass i barnehage for barn bosatt i kommunen», modalitet skal, kunnskapsstatus normalisering, og med avgrensning «barn med rett til plass etter § 16 første og annet ledd (etter søknad, fra august eller fødselsmåneden)». § 16 er forutsatt kilde for avgrensningen, ikke hjemmel for ansvaret. § 17 (samordnet opptak) er tilknyttet regelverk."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 § 10 annet ledd første punktum",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 § 16 første til tredje ledd",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 § 17",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/profil/02 §F (sorge_for)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/profil/07 (0 godkjente i pilotkildene)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Dette er det rette stedet å bevare hjemmelen, men forslaget er ufullstendig og gir et feil bilde. (1) Valideringsfeil: Analysis er et RuleSet og krever isOutputOf (1..*) en cpsv:PublicService, validFrom (1..1) og minst én Rule. Forslaget oppgir ikke isOutputOf eller validFrom. Å fylle isOutputOf betyr å erklære DigRetts analyse som en offentlig tjeneste med et kompetent organ (cv:PublicOrganisation). Det må avklares hvem det er, og det må ikke være en myndighet som ikke står bak analysen. (2) [slutning] Ved ulik metode skal alle lovens regler ha en matchende regel i analysen (se K6); en analyse som bare dekker §§ 10, 16, 31 osv., oppfyller ikke det uten et utvalgsregelsett eller et uttrykt avvik. (3) Hjemmelen bevares bare i CPRMV-laget. Den som leser CPSV-AP-NO alene (f.eks. FDK), ser bare hasLegalResource til hele loven. Og isBasedOn sier avledning, ikke hjemmel, så funksjonen (direkte hjemmel eller forutsatt kilde) og hjemmelsstatusen må ligge i regelide-egenskaper. (4) definition = «RDF-utsagnet» må være et sitert (reifisert) utsagn, ikke et påstått tripel. Ellers står hasCompetentAuthority som faktum uten Rule-ens status. Lovens regler går til ledd (T2 sier første punktum); punktumet bæres bare av sourcequote.",
+   "retting": {
+    "forslag": "CPSV-AP-NO-tripler (hasCompetentAuthority, hasLegalResource) har ingen hjemmel. Derfor eksporteres hver kobling i tillegg som en cprmv:Rule i en cprmv:Analysis («DigRett strukturmodell, barnehageloven»). Analysen har cprmv:id, cprmv:validFrom = analysens dato (ikke lovens), cprmv:isOutputOf = en eksplisitt beskrevet analysetjeneste med det faktiske ansvarlige organet bak DigRett (avklares; ingen annen myndighet settes inn), cprmv:isBasedOn til lovens RuleSet, og hasMethod = en AnalysisMethod for DigRett (refinesFrom NaturalEchelon, refinesTowards OntologicEchelon). Hver regel har cprmv:definition = det reifiserte RDF-utsagnet (ikke påstått), cprmv:isBasedOn = Rule-en for bestemmelsen (§ 10 annet ledd), cprmv:sourcequote = sitatet (punktumet), og egne regelide-egenskaper for hjemmelens funksjon (direkte hjemmel eller forutsatt kilde), hjemmelsstatus, kunnskapsstatus, godkjenning og avgrensning. Kravet om matchende regler ved ulik metode løses med et utvalgsregelsett eller dokumenteres som avvik.",
+    "merknad": "cprmv:definition tillater «any representation of knowledge in the form of rdf». Hjemmelen bevares bare i CPRMV-laget, ikke i CPSV-AP-NO-laget."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) RuleSetShape (isOutputOf, validFrom, hasPartShape)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:isBasedOn, cprmv:definition",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) 3.18.3.13 hasLegalResource",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Kjernen holder. § 10 annet ledd er distributiv: hver kommune har plikten for barn bosatt i den kommunen, og ansvaret er ikke felles. Én tjeneste per kommune er derfor rettslig riktig, og CPSV-AP-NO-eksempelet (skjenkebevilling i Brønnøy kommune) gjør det samme. Innvendingene gjelder utførelsen. (1) Status: 357 tjenester med kommunens navn og kommunen som kompetent organ ligner kommunenes egne tjenestebeskrivelser. De må ha DigRetts navnerom og utgiver, være merket «avledet fra lovtekst, ikke kommunens tjenestebeskrivelse» og ikke kollidere med kommunenes oppføringer i FDK. (2) CPSV-AP-NO krever blant annet kontaktpunkt (1..n), mulig tjenesteresultat (1..n) og identifikator. Det kan ikke fylles uten å hente eller finne på data per kommune. (3) isBasedOn til begge premissene krever at premissene står som regler i regelsett som den avledede analysen er isBasedOn. Medlemskapet kommer ikke fra barnehageloven, men fra registerkantene (docs/33 §5.13), og en regel kan ikke være isBasedOn en regel i samme regelsett. (4) Tallet 357 må utledes fra gjeldende medlemskap, ikke skrives fast. Longyearbyen er ikke kommune (§ 52, forskrift), og det må vises som hull, ikke som at ingen har ansvaret. (5) dct:spatial = territoriet er en tilnærming. Kriteriet er bosted (§ 10 annet ledd, § 16 tredje ledd), ikke opphold, og barn kan få plass i en annen kommune (§ 17).",
+   "retting": {
+    "forslag": "Lagres én gang på klassenivå: F sorge_for fra klassen kommune, hjemmel § 10 annet ledd. Eksporteres som én cpsv:PublicService per kommune som er medlem av klassen på eksporttidspunktet (i dag 357), avledet ved eksport av klasseutsagnet og M medlem_av, med kunnskapsstatus avledet (aldri sterkere enn svakeste premiss). Tjenestene ligger i DigRetts navnerom med DigRett som utgiver og er merket «avledet fra lovtekst, ikke kommunens tjenestebeskrivelse». De ligger i en egen avledet cprmv:Analysis som er isBasedOn både klasseanalysen og regelsettet med medlemskapene, med cprmv:isBasedOn fra hver regel til de to premissene. dct:spatial er kommunens territorium som tilnærming, og avgrensningen «bosatt i kommunen» står i Rule-pakken. Påkrevde CPSV-AP-NO-felt som ikke kan utledes (kontaktpunkt), hentes fra en oppgitt kilde eller rapporteres som mangel, de diktes ikke opp. Ikke én tjeneste med 357 kompetente organer. Longyearbyen (§ 52) vises som hull.",
+    "merknad": "Én tjeneste med mange kompetente organer leses som felles ansvar og mister koblingen mellom kommune og område. Plikten i § 10 annet ledd er distributiv. De avledede tjenestene lagres ikke (docs/33 §4.6, avledede svar)."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 § 10 annet ledd",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 §§ 16 tredje ledd, 17 første ledd, 52",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) 3.18.1 (obligatoriske egenskaper) og eksempelet med Brønnøy",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:isBasedOn (regelnivå)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/33 §4.6 og §5.13",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "T5",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Feil egenskap for organisasjonsformen. I CPSV-AP-NO er dct:type på Offentlig organisasjon 0..1, og verdien skal velges fra ADMS Publisher Type (en kommune er adms:LocalAuthority). Brregs organisasjonsform KOMM hører ikke hjemme der. FDKs organisasjonskatalog bruker rov:orgType til den (04 §7.5). org:classification er en CPOV-egenskap som CPSV-AP-NO ikke definerer, og den må merkes som vår utvidelse. Et eget tjenestetypevokabular i cv:isClassifiedBy er tillatt, men cv:thematicArea (anbefalt, LOS eller EuroVoc) og dct:type (hovedformål) bør fylles i tillegg, og vokabularet må merkes som DigRetts.",
+   "retting": {
+    "forslag": "En skos:Concept «Plass i barnehage» i et eget tjenestetypevokabular (merket som DigRetts) brukes i cv:isClassifiedBy på alle tjenestene. I tillegg fylles cv:thematicArea fra LOS. Klassen kommune eksporteres som org:classification på organisasjonen (CPOV, merket som utvidelse av CPSV-AP-NO). dct:type på organisasjonen er adms:LocalAuthority, og Brregs organisasjonsform KOMM eksporteres med rov:orgType som i FDKs organisasjonskatalog."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) 3.17.2.1 Offentlig organisasjon – type (dct:type, ADMS Publisher Type, 0..1)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) 3.18.2.7 temaområde, 3.18.3.5 er klassifisert under",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/profil/04 §7.5 (rov:orgType i FDK)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "T6",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Riktig fordeling: § 31 fjerde ledd gir kommunen ansvaret, § 31 femte ledd gir fylkeskommunen ansvaret for de to institusjonsgruppene, og § 35 første ledd legger vedtaket til «kommunen eller fylkeskommunen» [slutning: den som har oppfyllelsesansvaret etter § 31]. To mangler. (1) Barn i barnevernsinstitusjon eller helseinstitusjon er normalt også bosatt i en kommune. Kommunefamilien må derfor ha negativ avgrensning («unntatt barn omfattet av § 31 femte ledd»), ellers blir det to ansvarlige for samme barn. (2) Hva som regnes som bosatt, og fylkeskommunens ansvar, er overlatt til forskrift (§ 31 sjette ledd). Forskriften om spesialpedagogisk hjelp er en pilotkilde og bør stå som forutsatt kilde i avgrensningen. Merk også at skyss etter § 36 tredje ledd alltid ligger hos kommunen. Det er en egen tjeneste og ikke en del av fylkeskommunefamilien.",
+   "retting": {
+    "forslag": "To tjenestefamilier: kommunen for barn bosatt i kommunen, unntatt barn som omfattes av § 31 femte ledd (§ 31 fjerde ledd), og fylkeskommunen for barn i barnevernsinstitusjon og barn som er pasient i helseinstitusjon eid av regionalt helseforetak eller i privat helseinstitusjon med avtale med regionalt helseforetak (§ 31 femte ledd), hver med egen hjemmel og avgrensning i Rule-pakken (T3) og med forskriften gitt med hjemmel i § 31 sjette ledd som forutsatt kilde for «bosatt» og fylkeskommunens ansvar. Vedtaket treffes av kommunen eller fylkeskommunen (§ 35 første ledd). Skyss (§ 36 tredje ledd) er kommunens i begge tilfeller og beskrives eventuelt som egen tjeneste. Ikke én tjeneste med begge som kompetent organ."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 § 31 fjerde til sjette ledd",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 § 35 første ledd",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 § 36 tredje ledd",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/profil/07 (forskriften om spesialpedagogisk hjelp som pilotkilde)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "T7",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "K klage og at det ikke er hasCompetentAuthority, holder (§ 12). Det er også tillatt å lage en egen rolle, fordi CPSV-AP-NO bare krever rolletypevokabularet «når verdien finnes i vokabularet». Tre presiseringer. (1) Vokabularets norske etikett er «tjenestetilbyder», ikke «tjenesteyter» (role-type.ttl). (2) cv:Participation krever en aktør. Statsforvalteren er en klasse med ti embeter, så den enkelte kommunetjenesten (T4) må få det embetet som har kommunen i sitt område (docs/33 §4.2). Det er en avledning med status etter svakeste premiss. (3) Deltagelsen hører til tjenestene for spesialpedagogisk hjelp, skyss og tegnspråk (§§ 35–38), både kommunens og fylkeskommunens. Den hører ikke til «plass i barnehage» (T2): opptak er ikke nevnt i § 12, og fvl. kap. IV–VI gjelder ikke for opptak (§ 17 annet ledd).",
+   "retting": {
+    "forslag": "Statsforvalteren som klageinstans for vedtak etter §§ 35–38 fattet av kommunen eller fylkeskommunen (§ 12) er K klage. Den eksporteres ikke som cv:hasCompetentAuthority, men som cv:Participation med en egen rolle «klageinstans», fordi rolletypene i CPSV-AP-NO (tjenestetilbyder, tjenesteprodusent, tjenestemottaker, dataleverandør, datakonsument) ikke har den. Aktøren i deltagelsen er det statsforvalterembetet som har kommunen i sitt ansvarsområde, avledet (svakeste premiss). Deltagelsen knyttes til tjenestene for spesialpedagogisk hjelp, skyss og tegnspråk, ikke til «plass i barnehage».",
+    "merknad": "Rollen må merkes som vår utvidelse. CPSV-AP-NO tillater egne verdier når verdien ikke finnes i Rolletype."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 § 12",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "barnehageloven (LOV-2005-06-17-64), Lovdata hentet 2026-12-02 § 17 annet ledd",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "role-type.ttl (service-provider = «tjenestetilbyder»)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "CPSV-AP-NO 1.2.0 (cpsv-ap-no-1.2.0.txt) 3.4.1.4 Deltagelse – rolle",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/33 §4.2 (paring via område)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "T8",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Forbeholdet holder ikke. En AcknowledgedService betyr per definisjon offisiell anerkjennelse, og en etikett som sier «ikke offisiell anerkjennelse», endrer ikke betydningen av triplene for en maskin som leser dem. Publiserte eller eksporterbare tripler blir dermed en offisiell anerkjennelse fra DigRett som ikke finnes. I tillegg krever ServiceCatalog isOutputOf en offentlig tjeneste (et registerorgan), og ServiceRegister er ment for tjenester som produserer regelsett, ikke plass i barnehage. Mønsteret bør bare vises som figur eller dokumentasjon, ikke som data. «I Norge er Felles datakatalog registeret» går også for langt [slutning]: FDK høster beskrivelser som virksomhetene selv publiserer, og gir ikke offisiell anerkjennelse i CPRMVs forstand.",
+   "retting": {
+    "forslag": "CPRMV-mønsteret for tjenesteregister (cprmv:ServiceCatalog med cprmv:AcknowledgedService, laget med en ServiceRegister-metode) vises i demoen bare som figur eller dokumentasjon. Det eksporteres ikke som RDF, fordi en AcknowledgedService betyr offisiell anerkjennelse uansett etikett. DigRett er ikke et tjenesteregister. Nærmeste norske motpart er Felles datakatalog (CPSV-AP-NO), der virksomhetene selv publiserer tjenestebeskrivelser. Det er ikke kjent at noe norsk register gir offisiell anerkjennelse i CPRMVs forstand.",
+    "merknad": "En anerkjennelse er en offisiell registeroppføring, og en etikett i dataene opphever ikke det."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:AcknowledgedService, cprmv:ServiceCatalog, cprmv:ServiceRegister",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.shacl.ttl (0.4.3) ServiceCatalogShape, RuleSetShape isOutputOf",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/profil/04 §7.5 (FDK)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "T9",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Ordene «uten forbehold» gir feil status. Hos oss betyr «godkjent» faglig godkjent i DigRett, ikke en vedtatt eller autoritativ tolkning. cprmv:RuleSet og cprmv:Rule er definert som noe som er «agreed upon as the output of a deliberation process within the service delivery» av en offentlig tjeneste. En godkjent DigRett-lesning eksportert uten forbehold ser derfor ut som offisielt vedtatt innhold. Også godkjente utsagn må ha kunnskapsstatus, godkjenning med betydningen «faglig godkjent i DigRett» og en merknad om at dette ikke er en offisiell tolkning. I dag gir T9 dessuten nesten ingenting: piloten melder 0 godkjente kanter i barnehagelovens pilotkilder, så demoen (T2–T7) vil i praksis bare ligge i forslagsanalysen. Det må sies i demoen.",
+   "retting": {
+    "forslag": "Ingen utsagn eksporteres uten forbehold. Godkjente utsagn eksporteres som cprmv:Rule i DigRetts cprmv:Analysis med kunnskapsstatus, godkjenning (= faglig godkjent i DigRett) og en cprmv:comment på analysen om at innholdet er DigRetts lesning og ikke en offisiell eller vedtatt tolkning. Utsagn som er maskinelt eller manuelt foreslått, eksporteres bare i en egen cprmv:Analysis som er merket som forslag, med godkjenningsstatus på hver regel. Demoen sier hvor mange utsagn som er godkjent (i dag 0 i pilotkildene, ikke kontrollert mot databasen).",
+    "merknad": "RuleSet er definert som noe som er 'agreed upon' i en offentlig tjeneste. Vår godkjenning er faglig og intern, og det må stå i dataene."
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv.ttl (0.4.3) cprmv:RuleSet, cprmv:Rule (definisjonene)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "docs/33 §4.6 (godkjenning)",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "docs/profil/07 (0 godkjente i pilotkildene)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Kontrollert: forsiden sier «First public working draft», 6. november 2026, «MinBZK - Dutch Ministry of Internal Affairs Standard» og «It is not a recommendation approved by TO». Spesifikasjonen er CC0, vokabularfila har dct:license CC BY 4.0, og repoet git.open-regels.nl/standards/cprmv oppgir EUPL 1.2. Namespace er …/cprmv/0.4.3#. Bas Kaptijn (forfatter) skrev 1. juni 2026 i SEMICeu/CPSV-AP #139 at det var arbeid i gang, åpent for debatt og uoffisielt. Det var før arbeidsutkastet 6. november, så det bør stå i fortid. Ordet «Standard» i ReSpec-malen betyr ikke at noe er vedtatt.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "cprmv-respec-0.4.3.txt (forside og status)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "cprmv.ttl (0.4.3) (dct:license, owl:versionIRI)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://github.com/SEMICeu/CPSV-AP/issues/139 (kommentar fra bkaptijn 2026-06-01)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://git.open-regels.nl/standards/cprmv/ (lisens: European Union Public License 1.2)",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Holder. Veikartet varsler 0.4.4 til 21. desember 2026 med Echelon og RuleMethod «soft typed using a type property», og sier selv at det kan endres uten varsel. Informativ mapping bundet til 0.4.3 passer også med statusen i B1.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "repo_ROADMAP.md (0.4.4)",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "repo_CHANGELOG.md (innledningen: «highly subjected to change»)",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  }
+ ],
+ "svar": [
+  {
+   "id": "K3",
+   "svar": "aksepter",
+   "tekst": "Merknaden er rettet: postDefinition er en egenskap på foreldreregelen, og presisjonen i hjemmelen går tapt."
+  },
+  {
+   "id": "K5",
+   "svar": "aksepter",
+   "tekst": "Merknaden er rettet med eksportregelen (aldri isBasedOn til en Explanation) og deling av merknader som gjelder flere paragrafer."
+  },
+  {
+   "id": "K6",
+   "svar": "aksepter",
+   "tekst": "Merknaden er rettet. Kravet om matchende regler er tatt inn som slutning, og hjemmelsfunksjon og hjemmelsstatus ligger i egne egenskaper (11 §7.3)."
+  },
+  {
+   "id": "K7",
+   "svar": "aksepter",
+   "tekst": "Merknaden er rettet."
+  },
+  {
+   "id": "K9",
+   "svar": "aksepter",
+   "tekst": "Koblingen er rettet til «ingen match» for henvisningen og «nært beslektet» bare når kilden er hentet med tekst og dato."
+  },
+  {
+   "id": "K10",
+   "svar": "aksepter",
+   "tekst": "Koblingen er rettet til «ingen match». eli:based_on er motparten, og 11 §7.6 sier at isBasedOn ikke brukes som hjemmel for forskrifter."
+  },
+  {
+   "id": "K11",
+   "svar": "aksepter",
+   "tekst": "Koblingen er rettet til «ingen match». Påstanden om folkevalgte organer er kontrollert mot CPOV 2.1.2 (innledningen: «elected representatives … out of scope») og rettet i 11, i 04 §7.2 og på profilsiden."
+  },
+  {
+   "id": "K16",
+   "svar": "delvis",
+   "tekst": "Koblingen er rettet til «ingen match», og AcknowledgedService er tatt ut av forslaget. Begrunnelsen om at registeret bare gjelder tjenester som lager regelsett, godtas ikke: definisjonen av ServiceRegister sier at alle tjenester gjør det («There is none that does not»), og enkeltavgjørelser er regler (cprmv:Decision)."
+  },
+  {
+   "id": "K20",
+   "svar": "aksepter",
+   "tekst": "Koblingen er rettet til «ingen match». Oppdagelseskilden eksporteres med PROV på regelen."
+  },
+  {
+   "id": "K23",
+   "svar": "aksepter",
+   "tekst": "Merknaden er rettet: kjøring i DigRett er ikke Operable."
+  },
+  {
+   "id": "T1",
+   "svar": "aksepter",
+   "tekst": "Forslaget er rettet: Lovdata-metoden er bare AnalysisMethod, id er regelsettets id + eId, og Stortinget er kompetent organ for lovgivningstjenesten."
+  },
+  {
+   "id": "T2",
+   "svar": "aksepter",
+   "tekst": "Forslaget er rettet: § 16 er forutsatt kilde i avgrensningen, § 17 tilknyttet regelverk."
+  },
+  {
+   "id": "T3",
+   "svar": "aksepter",
+   "tekst": "Forslaget er rettet. Hvem som står bak analysen (isOutputOf), er lagt fram som et åpent spørsmål til prosjekteieren."
+  },
+  {
+   "id": "T4",
+   "svar": "aksepter",
+   "tekst": "Forslaget er rettet: tallet utledes, tjenestene er merket som DigRetts, premissene ligger i en egen avledet analyse, påkrevde felt diktes ikke opp, og Longyearbyen vises som hull."
+  },
+  {
+   "id": "T5",
+   "svar": "aksepter",
+   "tekst": "Forslaget er rettet: dct:type = adms:LocalAuthority, rov:orgType = KOMM, org:classification merket som utvidelse, cv:thematicArea fra LOS."
+  },
+  {
+   "id": "T6",
+   "svar": "aksepter",
+   "tekst": "Forslaget er rettet med negativ avgrensning, forskriften etter § 31 sjette ledd som forutsatt kilde, og skyss som egen tjeneste."
+  },
+  {
+   "id": "T7",
+   "svar": "aksepter",
+   "tekst": "Forslaget er rettet: «tjenestetilbyder», konkret embete avledet via område, og klageinstansen hører ikke til opptak. Samme etikettfeil i 04 §7.5 er rettet."
+  },
+  {
+   "id": "T8",
+   "svar": "delvis",
+   "tekst": "Aksepteres at mønsteret ikke eksporteres som data, og at Felles datakatalog ikke gir offisiell anerkjennelse. Samme forbehold som K16 om hvilke tjenester registeret gjelder."
+  },
+  {
+   "id": "T9",
+   "svar": "aksepter",
+   "tekst": "Forslaget er rettet: ingen utsagn eksporteres uten forbehold, og demoen skal oppgi antallet godkjente."
+  }
+ ]
+}
