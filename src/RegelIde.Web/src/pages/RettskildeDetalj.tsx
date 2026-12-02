@@ -37,7 +37,8 @@ import { paragrafEtikett } from '../rettskilde/paragrafEtikett';
 import { KontekstPanel, type KontekstPanelGruppe } from '../entitet/KontekstPanel';
 // [Ny, issue #429]
 import type { FunnDto, HjemmelsstatusDto } from '../api/types';
-import { PUNKTMERKE_FORKLARING, harTekstEtterListen, underordnetInnhold } from '../rettskilde/punktliste';
+import { harTekstEtterListen, punktmerkeForklaring, underordnetInnhold } from '../rettskilde/punktliste';
+import { punktmerke } from '../rettskilde/nummer';
 import type { PunktVisning, Underblokk } from '../rettskilde/punktliste';
 import { Metatekst } from '../entitet/Metatekst';
 import { Hjemmelsstatus } from '../rettskilde/Hjemmelsstatus';
@@ -73,9 +74,19 @@ interface TreNode extends RettskildeNodeDto {
 function Punktliste({ punkter, onVelgNode }: { punkter: PunktVisning[]; onVelgNode: (eid: string) => void }) {
   if (punkter.length === 0) return null;
   return (
-    <ol style={{ margin: '0.5rem 0 0', paddingLeft: '1.5rem', display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
+    // [ENDRET, issue #508] Merket skrives selv («f)», «1.», «–»), ikke av <ol>: lovens bokstav kan ikke uttrykkes med value, og et
+    // <ol>-tall ville sett ut som lovens merke også der det bare er posisjonen. Et merke som ikke er lovens eget, er dempet.
+    <ol style={{ margin: '0.5rem 0 0', paddingLeft: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
       {punkter.map((punkt) => (
-        <li key={punkt.eid} value={Number(punkt.merke) || undefined}>
+        <li key={punkt.eid} style={{ display: 'flex', gap: '0.5rem' }}>
+          <span
+            title={punkt.trykt ? undefined : 'Posisjon i lista, ikke lovens eget merke'}
+            style={{ flex: '0 0 auto', minWidth: '1.5rem', textAlign: 'right',
+              color: punkt.trykt ? 'inherit' : 'var(--ds-color-neutral-text-subtle)' }}
+          >
+            {punkt.merke}
+          </span>
+          <div style={{ flex: '1 1 auto', minWidth: 0 }}>
           <button
             type="button"
             onClick={() => onVelgNode(punkt.eid)}
@@ -93,6 +104,7 @@ function Punktliste({ punkter, onVelgNode }: { punkter: PunktVisning[]; onVelgNo
             {punkt.tekst}
           </button>
           <Underinnhold blokker={punkt.innhold} onVelgNode={onVelgNode} />
+          </div>
         </li>
       ))}
     </ol>
@@ -115,6 +127,25 @@ function Underinnhold({ blokker, onVelgNode }: { blokker: Underblokk[]; onVelgNo
     <>
       {blokker.map((blokk) => blokk.type === 'punkter' ? (
         <Punktliste key={blokk.punkter[0].eid} punkter={blokk.punkter} onVelgNode={onVelgNode} />
+      ) : blokk.type === 'underledd' ? (
+        // [Ny, issue #508] Et underledd («annet ledd» i et nummerert ledd) er et eget ledd i loven, ikke fortsettelsen av lista: det
+        // står som et nytt avsnitt med en liten etikett, og er en knapp som velger noden, som punktene og avslutningen.
+        <div key={blokk.eid} style={{ margin: '0.75rem 0 0' }}>
+          <Metatekst as="div">{blokk.etikett}</Metatekst>
+          <button
+            type="button"
+            onClick={() => onVelgNode(blokk.eid)}
+            title="Åpne underleddet for å tagge det"
+            style={{
+              background: 'none', border: 'none', padding: 0, margin: 0, font: 'inherit', color: 'inherit',
+              textAlign: 'left', cursor: 'pointer', textDecoration: 'underline', textDecorationStyle: 'dotted',
+              textUnderlineOffset: '0.2em',
+            }}
+          >
+            {blokk.tekst}
+          </button>
+          <Underinnhold blokker={blokk.innhold} onVelgNode={onVelgNode} />
+        </div>
       ) : (
         <p key={blokk.eid} style={{ margin: '0.5rem 0 0' }}>
           <button
@@ -159,7 +190,9 @@ function tilTreVm(noder: TreNode[], taggAntallPerNode: Map<string, number>): Tre
   return noder.map((n) => ({
     eId: n.eid,
     nodeType: n.nodeType as TreNodeVm['nodeType'],
-    merke: n.nummer ?? '',
+    // [ENDRET, issue #508] Punktets merke er lovens («f)», «1.») når nummeret er trykt; ellers posisjonen. Underleddet har ikke noe
+    // trykt merke og vises med tom markør, som avslutningen. Ledd og paragrafer som før.
+    merke: n.nodeType === 'punkt' ? punktmerke(n).merke : n.nodeType === 'underledd' ? '' : n.nummer ?? '',
     tittel: n.overskrift ?? undefined,
     tekst: n.tekst ?? undefined,
     opphevet: n.opphevet,
@@ -1061,7 +1094,8 @@ export default function RettskildeDetalj() {
   // [ENDRET, avslutningsnode-runden, 2026-10-09, issue #361] + 'avslutning': teksten etter en punktliste er
   // lovtekst på linje med leddets innledning og punktene, og skal kunne tagges på sin egen node.
   const kanTagges = valgtNode && valgtNode.tekst
-    && (valgtNode.nodeType === 'ledd' || valgtNode.nodeType === 'punkt' || valgtNode.nodeType === 'avslutning');
+    && (valgtNode.nodeType === 'ledd' || valgtNode.nodeType === 'punkt' || valgtNode.nodeType === 'avslutning'
+      || valgtNode.nodeType === 'underledd'); // [ENDRET, #508] + underledd
   // Håndbok-/nettside-importerte "kapittel"-noder (HandbokImportTjeneste) kan ha EGEN løpetekst
   // direkte på kapittel-nivå (se HandbokNode.Tekst-kommentaren: "Kapittel 6/7/9/10 har HELE sin
   // tekst direkte på kapittel-nivå") — uten dette ville teksten vært usynlig i UI-et, ikke bare
@@ -1656,12 +1690,14 @@ export default function RettskildeDetalj() {
                           setningen henger dårlig sammen.
                         </Paragraph>
                       )}
-                      <Paragraph
-                        data-size="sm"
-                        style={{ marginTop: '0.35rem', color: 'var(--ds-color-neutral-text-subtle)' }}
-                      >
-                        {PUNKTMERKE_FORKLARING}
-                      </Paragraph>
+                      {punktmerkeForklaring(innholdUnderValgt) && (
+                        <Paragraph
+                          data-size="sm"
+                          style={{ marginTop: '0.35rem', color: 'var(--ds-color-neutral-text-subtle)' }}
+                        >
+                          {punktmerkeForklaring(innholdUnderValgt)}
+                        </Paragraph>
+                      )}
                     </>
                   )}
 

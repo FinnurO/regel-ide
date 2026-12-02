@@ -1694,3 +1694,21 @@ fordi det registrerer at virksomheten ER medlem/innehaver.
   - funnene `?kategori=…&status=…&mangel=kunngjort` (`passerMangelfilter` i `funn/funnTekst.ts`);
   - aktørsiden `?fane=navneformer`.
   En ukjent verdi i lenken gir ingen filter (ingen gjettet verdi).
+
+## 59. Trykt bokstav og nummer, og underledd (issue #508, prosjekteierens avgjørelse 2026-11-27)
+
+- **Etiketten følger hvordan loven siterer.** `paragrafEtikett` bygger hele stien fra paragrafen: «nr. 4 andre ledd» (ferieloven § 5),
+  «Artikkel 6 (1) bokstav f», «§ 3 første ledd bokstav a) i)», «første strekpunkt». Reglene for hver del står i
+  `src/rettskilde/nummer.ts` og er testet i `nummer.test.ts` og `paragrafEtikett.test.ts`.
+- **Nummerert ledd:** paragrafens `siteringsform` fra API-et (`RegelIde.Data.Siteringsform`) avgjør: `ledd` gir «sjette ledd», `nr` gir
+  «nr. 6», og uten svar vises bare etiketten «(6)». Dokumentets art (norsk lov eller EØS-rettsakt) avgjør ikke: ferieloven er norsk lov og
+  siterer «nr. 4 annet ledd» (juristrunden J4). Et utrykt ledd i en paragraf med trykte ledd (mellomoverskrifter, tekst etter en liste)
+  heter «utrykt ledd», ikke «femte ledd».
+- **Et løpenummer vises aldri som lovens merke.** Punktlista skriver merket selv («f)», «21.», «ii)», «1.1»); strek blir «–», og et
+  løpenummer vises dempet med `title` «Posisjon i lista, ikke lovens eget merke». Forklaringen under lista (`punktmerkeForklaring`) vises
+  bare når minst ett merke ikke er lovens eget. I etiketten blir et løpenummer «punkt 3 (utrykt nummer)», aldri «bokstav» eller «nr.».
+- **Underledd** («andre ledd» i et nummerert ledd) står etter leddets punkter og avslutning, som et eget avsnitt med en liten etikett
+  (`Metatekst`) over teksten. Det er en knapp som velger noden, som punktene og avslutningen, og det er taggbart når det er valgt. I treet
+  har det tom markør, som avslutningen.
+- **Data importert før samlekjøringen** har `nummer_kilde = lopenummer` på alle ledd og punkt. De vises derfor med posisjonen og
+  forklaringen, som før #508, til kilden er konvertert på nytt eller nummeret er fylt inn.

@@ -8,7 +8,7 @@
  * konstruerte eksempler, siden det nettopp var virkelighetens sammenskjøtinger regelen må tåle.
  */
 import { describe, expect, it } from 'vitest';
-import { PUNKTMERKE_FORKLARING, harTekstEtterListen, underordnedePunkter, underordnetInnhold, type PunktNode } from './punktliste';
+import { PUNKTMERKE_FORKLARING, harTekstEtterListen, punktmerkeForklaring, underordnedePunkter, underordnetInnhold, type PunktNode } from './punktliste';
 
 const BASE = 'https://lovdata.no/eli/forskrift/2009/12/15/1540/nor';
 
@@ -17,6 +17,7 @@ function node(p: Partial<PunktNode>): PunktNode {
     eid: p.eid ?? `${BASE}/§1-3-1`,
     nodeType: p.nodeType ?? 'ledd',
     nummer: p.nummer ?? null,
+    nummerKilde: p.nummerKilde,
     tekst: p.tekst ?? null,
     barn: p.barn ?? [],
   };
@@ -136,9 +137,26 @@ describe('harTekstEtterListen', () => {
 });
 
 describe('PUNKTMERKE_FORKLARING', () => {
-  it('sier at merket er eId-ens punktnummer og ikke Lovdatas egen merking — hele poenget med å vise den', () => {
-    expect(PUNKTMERKE_FORKLARING).toContain('punkt-1');
-    expect(PUNKTMERKE_FORKLARING).toContain('«a.»');
+  // [ENDRET, issue #508] Merket er nå lovens eget når nummeret er trykt. Forklaringen sier hva et merke som IKKE er trykt, er.
+  it('sier at et merke som ikke er lovens eget, er posisjonen', () => {
+    expect(PUNKTMERKE_FORKLARING).toContain('posisjon');
+  });
+
+  it('[#508] vises bare når minst ett merke ikke er trykt', () => {
+    const trykt = node({ barn: [node({ eid: 'a', nodeType: 'punkt', nummer: 'a', nummerKilde: 'bokstav', tekst: 'første' })] });
+    const utrykt = node({ barn: [node({ eid: 's', nodeType: 'punkt', nummer: '1', nummerKilde: 'strek', tekst: 'første' })] });
+    expect(punktmerkeForklaring(underordnetInnhold(trykt))).toBeNull();
+    expect(punktmerkeForklaring(underordnetInnhold(utrykt))).toBe(PUNKTMERKE_FORKLARING);
+  });
+
+  it('[#508] merket er lovens bokstav med parentes, og et underledd blir en egen blokk med etikett', () => {
+    const ledd = node({ barn: [
+      node({ eid: 'f', nodeType: 'punkt', nummer: 'f', nummerKilde: 'bokstav', tekst: 'berettigede interesser' }),
+      node({ eid: 'u2', nodeType: 'underledd', nummer: '2', nummerKilde: 'lopenummer', tekst: 'Nr. 1 bokstav f) får ikke anvendelse …' }),
+    ] });
+    const blokker = underordnetInnhold(ledd);
+    expect(blokker[0]).toMatchObject({ type: 'punkter', punkter: [{ merke: 'f)', trykt: true }] });
+    expect(blokker[1]).toMatchObject({ type: 'underledd', eid: 'u2', etikett: 'andre ledd' });
   });
 });
 

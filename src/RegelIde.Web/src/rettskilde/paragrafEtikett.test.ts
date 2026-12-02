@@ -18,6 +18,8 @@ function node(p: Partial<RettskildeNodeDto>): RettskildeNodeDto {
     nummer: p.nummer ?? null,
     overskrift: p.overskrift ?? null,
     parentNodeId: p.parentNodeId ?? null,
+    nummerKilde: p.nummerKilde,
+    siteringsform: p.siteringsform,
   } as RettskildeNodeDto;
 }
 
@@ -51,8 +53,8 @@ describe('paragrafEtikett', () => {
       .toBe('Konkurranseklagenemndas organisasjon, avgjørelser og vedtak');
   });
 
-  it('klatrer to nivåer for et punkt', () => {
-    expect(paragrafEtikett(noder, `${BASE}/§36/ledd-6/punkt-2`)?.tekst).toBe('§ 36 punkt 2');
+  it('klatrer to nivåer for et punkt, og tar med leddet (#508: hele stien, slik loven siterer)', () => {
+    expect(paragrafEtikett(noder, `${BASE}/§36/ledd-6/punkt-2`)?.tekst).toBe('§ 36 sjette ledd punkt 2');
   });
 
   it('viser paragrafen alene når eId-en peker på paragrafnoden selv', () => {
@@ -86,5 +88,40 @@ describe('paragrafEtikett', () => {
     const a = node({ id: 'a', eid: `${BASE}/§2/ledd-1`, nodeType: 'ledd', nummer: '1', parentNodeId: 'b' });
     const b = node({ id: 'b', eid: `${BASE}/§2/ledd-2`, nodeType: 'ledd', nummer: '2', parentNodeId: 'a' });
     expect(paragrafEtikett([a, b], `${BASE}/§2/ledd-1`)).toBeUndefined();
+  });
+
+  // ---------- [Ny, issue #508] Trykt nummer og siteringsform ----------
+  const GDPR = 'https://lovdata.no/eli/lov/2018/06/15/38/nor';
+  const a6 = node({ id: 'a6', eid: `${GDPR}/a6`, nodeType: 'paragraf', nummer: 'Artikkel 6' });
+  const nr1 = node({ id: 'n1', eid: `${GDPR}/a6/ledd-1`, nodeType: 'ledd', nummer: '1', nummerKilde: 'tall', parentNodeId: 'a6' });
+  const f = node({ id: 'f', eid: `${GDPR}/a6/ledd-1/punkt-6`, nodeType: 'punkt', nummer: 'f', nummerKilde: 'bokstav', parentNodeId: 'n1' });
+  const u2 = node({ id: 'u2', eid: `${GDPR}/a6/ledd-1/underledd-2`, nodeType: 'underledd', nummer: '2', nummerKilde: 'lopenummer', parentNodeId: 'n1' });
+
+  it('[#508] uten siteringsform vises bare etiketten (6), aldri et gjettet «sjette ledd»', () => {
+    expect(paragrafEtikett([a6, nr1, f], f.eid)?.tekst).toBe('Artikkel 6 (1) bokstav f');
+  });
+
+  it('[#508] siteringsform nr gir «nr. 1 bokstav f», og underleddet «nr. 1 andre ledd»', () => {
+    const a6nr = { ...a6, siteringsform: 'nr' };
+    expect(paragrafEtikett([a6nr, nr1, f, u2], f.eid)?.tekst).toBe('Artikkel 6 nr. 1 bokstav f');
+    expect(paragrafEtikett([a6nr, nr1, f, u2], u2.eid)?.tekst).toBe('Artikkel 6 nr. 1 andre ledd');
+  });
+
+  it('[#508] siteringsform ledd gir ordenstall, og et utrykt ledd i en paragraf med trykte ledd kalles utrykt', () => {
+    const p = node({ id: 'p', eid: `${BASE}/§10-5`, nodeType: 'paragraf', nummer: '§ 10-5', siteringsform: 'ledd' });
+    const l5 = node({ id: 'l5', eid: `${BASE}/§10-5/ledd-5`, nodeType: 'ledd', nummer: '5', nummerKilde: 'lopenummer', parentNodeId: 'p' });
+    const l7 = node({ id: 'l7', eid: `${BASE}/§10-5/ledd-7`, nodeType: 'ledd', nummer: '6', nummerKilde: 'tall', parentNodeId: 'p' });
+    expect(paragrafEtikett([p, l5, l7], l7.eid)?.tekst).toBe('§ 10-5 sjette ledd');
+    expect(paragrafEtikett([p, l5, l7], l5.eid)?.tekst).toBe('§ 10-5 utrykt ledd');
+  });
+
+  it('[#508] romertall under bokstav og strekpunkt', () => {
+    const p = node({ id: 'p', eid: `${BASE}/§3`, nodeType: 'paragraf', nummer: '§ 3' });
+    const l1 = node({ id: 'l1', eid: `${BASE}/§3/ledd-1`, nodeType: 'ledd', nummer: '1', nummerKilde: 'lopenummer', parentNodeId: 'p' });
+    const a = node({ id: 'a', eid: `${BASE}/§3/ledd-1/punkt-1`, nodeType: 'punkt', nummer: 'a', nummerKilde: 'bokstav', parentNodeId: 'l1' });
+    const i = node({ id: 'i', eid: `${BASE}/§3/ledd-1/punkt-1/punkt-1`, nodeType: 'punkt', nummer: 'i', nummerKilde: 'romertall', parentNodeId: 'a' });
+    const s = node({ id: 's', eid: `${BASE}/§3/ledd-1/punkt-2`, nodeType: 'punkt', nummer: '2', nummerKilde: 'strek', parentNodeId: 'l1' });
+    expect(paragrafEtikett([p, l1, a, i, s], i.eid)?.tekst).toBe('§ 3 første ledd bokstav a) i)');
+    expect(paragrafEtikett([p, l1, a, i, s], s.eid)?.tekst).toBe('§ 3 første ledd andre strekpunkt');
   });
 });

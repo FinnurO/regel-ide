@@ -39,7 +39,7 @@ import { Tag } from '@digdir/designsystemet-react';
 
 /* ------------------------------ typer ------------------------------ */
 
-export type NodeType = 'kapittel' | 'underinndeling' | 'paragraf' | 'ledd' | 'punkt' | 'avslutning';
+export type NodeType = 'kapittel' | 'underinndeling' | 'paragraf' | 'ledd' | 'punkt' | 'avslutning' | 'underledd'; // [ENDRET, #508] + underledd
 
 /** Status på virksomhetens kommentar knyttet til noden (ikke på lovteksten). */
 export type KommentarStatus = 'under_arbeid' | 'til_godkjenning' | 'publisert' | 'ma_revideres';
@@ -77,7 +77,7 @@ export interface RettskildeTreProps {
 /* --------------------------- nivåstiler --------------------------- */
 
 const INDENT: Record<NodeType, number> = {
-  kapittel: 0, underinndeling: 1, paragraf: 1, ledd: 2, punkt: 3, avslutning: 3,
+  kapittel: 0, underinndeling: 1, paragraf: 1, ledd: 2, punkt: 3, avslutning: 3, underledd: 3,
 };
 
 const STATUS_META: Record<KommentarStatus, { label: string; color: string }> = {
@@ -105,6 +105,7 @@ function rowType(t: NodeType, opphevet?: boolean) {
       return { fontSize: 'var(--ds-font-size-1)', fontWeight: 'var(--ds-font-weight-regular)', color: 'var(--ds-color-neutral-text-subtle)' };
     case 'punkt':
     case 'avslutning':
+    case 'underledd':
       return { fontSize: 'var(--ds-font-size-1)', fontWeight: 'var(--ds-font-weight-regular)', color: 'var(--ds-color-neutral-text-subtle)' };
   }
 }
@@ -131,6 +132,7 @@ function markStyle(t: NodeType, opphevet?: boolean): React.CSSProperties {
         border: '1px solid var(--ds-color-neutral-border-subtle)', color: 'var(--ds-color-neutral-text-subtle)',
         fontSize: 'var(--ds-font-size-1)' };
     case 'punkt':
+    case 'underledd': // [Ny, #508] tom markør, som avslutningen: underleddet har ikke noe trykt nummer
     case 'avslutning': // tom markør (nummer er null), men samme bredde, så teksten flukter med punktene
       return { ...base, width: 20, color: 'var(--ds-color-neutral-text-subtle)',
         fontSize: 'var(--ds-font-size-1)', fontWeight: 'var(--ds-font-weight-medium)' };
@@ -198,7 +200,7 @@ export function RettskildeTre({
             }}
             style={{
               position: 'relative',
-              display: 'flex', alignItems: n.nodeType === 'ledd' || n.nodeType === 'punkt' || n.nodeType === 'avslutning' ? 'flex-start' : 'center',
+              display: 'flex', alignItems: n.nodeType === 'ledd' || n.nodeType === 'punkt' || n.nodeType === 'avslutning' || n.nodeType === 'underledd' ? 'flex-start' : 'center',
               gap: 'var(--ds-size-2)',
               // Kapittel får luft over + skillelinje: markerer seksjonsstart.
               marginTop: n.nodeType === 'kapittel' ? 'var(--ds-size-4)' : 0,
@@ -237,7 +239,7 @@ export function RettskildeTre({
             {/* Etikett: tittel for kapittel/underinndeling/paragraf, tekstutdrag for ledd/punkt */}
             <span style={{
               flex: 1, minWidth: 0, ...type,
-              display: '-webkit-box', WebkitLineClamp: n.nodeType === 'ledd' || n.nodeType === 'punkt' || n.nodeType === 'avslutning' ? 2 : 1,
+              display: '-webkit-box', WebkitLineClamp: n.nodeType === 'ledd' || n.nodeType === 'punkt' || n.nodeType === 'avslutning' || n.nodeType === 'underledd' ? 2 : 1,
               WebkitBoxOrient: 'vertical', overflow: 'hidden',
               lineHeight: 'var(--ds-line-height-sm)',
             }}>
