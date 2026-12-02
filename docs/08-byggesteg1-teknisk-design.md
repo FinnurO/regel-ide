@@ -431,6 +431,27 @@ konverterer den LAGREDE kilde-HTML-en med dagens parser. Tørrkjøring viser eId
 disposisjonstyper med en gang. [Kjent hull, gjelder også resynken] En ny versjon fra resynken klassifiseres ikke automatisk, og livsløpet
 finner vedtakene gjennom disposisjonstypene.
 
+### 3.1.4 Samlekjøringen (issue #508 PR 3, prosjekteierens avgjørelse 2026-11-27)
+
+`POST /api/rettskilder/samlekonvertering[?skriv=true][&antall=N]` (`SamlekonverteringTjeneste`) konverterer den lagrede kilde-HTML-en til
+alle gjeldende Lovdata-kilder, lover før forskrifter, og importerer dem som «konverter på nytt» gjør. Tørrkjøring er standard.
+- **Ny versjon** når AKN endres (#361, #397, underledd). Koblingene håndteres som ved en resynk (§2.1, docs/35 §2.2): tagger flyttes etter
+  sitatet, strukturkanter, bindinger og funn flagges når deltreet er endret. Faglig vurderte kanter som ikke flagges, blir stående på den
+  gamle versjonen og listes; maskinell flytting hører til #509.
+- **Innfylling (alternativ B):** uten ny versjon fylles `nummer` og `nummer_kilde` inn på lagrede noder der eId og tekst-hash er uendret,
+  fra versjonens egen lagrede HTML, med gammel og ny verdi i `konverteringslogg` og en proveniensrad per kilde. Alle andre Lovdata-ledd og
+  -punkt får `nummer_kilde = lopenummer`.
+- **Dokumentpekere:** hjemler og løpetekstreferanser til en erstattet versjon pekes om til gjeldende versjon av samme verk bare når eId-en
+  finnes i begge og deltreet (eId, overskrift, hash) er likt; ellers listes de. Hjemler med presisering løses på nytt via `nummer`
+  (`PresiseringOppslag`). Alt logges i `konverteringslogg`.
+- **Rapporten** gir tall per utfall, feilede kilder, pekere, presiseringer, gjennomgangslisten (overskriftsunntaket og punktlister i
+  løpende tekst) og koblingsrapporten per tabell.
+- **Idempotent:** en kilde som alt er konvertert, gir «Uendret», og innfyllingen finner ingenting. Hver kilde har egne transaksjoner, så en
+  avbrutt kjøring kan startes på nytt. Tilbakerulling: pg_dump før kjøringen; endringene på stedet kan også rulles tilbake fra loggen.
+- **Etterkjøringer**, først tørt og så med skriving: hjemmelsstatus, funnreglene (utgått aktør, hjemmel opphevet), statsråd, regjeringen,
+  norge-staten, vedtaksform, hjemmelvalideringen (kildefeil), og `konvertering-508-eid.py` for fasit og KI-utdata.
+- **Mot den delte basen** bare etter pg_dump og prosjekteierens godkjenning, og ikke før demoen av barnehageloven (føring 2026-12-02).
+
 ### 3.2 Kjente vanskelige tilfeller
 
 Funnet i den ekte teksten, ikke antatt:
