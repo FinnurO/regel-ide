@@ -35,7 +35,7 @@ export function GrunnlagSteg({
   disabled: boolean;
 }) {
   const perId = new Map((noder ?? []).map((n) => [n.id, n]));
-  const hjemmelnoder = (noder ?? []).filter((n) => !n.opphevet && ['side', 'paragraf', 'ledd', 'punkt', 'avslutning'].includes(n.nodeType));
+  const hjemmelnoder = (noder ?? []).filter((n) => !n.opphevet && ['side', 'paragraf', 'ledd', 'punkt', 'avslutning', 'underledd'].includes(n.nodeType));
   const her = hjemmelnoder.find((n) => n.eid === kandidatEid);
   const sortert = her ? [her, ...hjemmelnoder.filter((n) => n !== her)] : hjemmelnoder;
   const feil = grunnlagFeil(verdi);

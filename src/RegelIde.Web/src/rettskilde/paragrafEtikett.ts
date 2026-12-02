@@ -1,4 +1,5 @@
 import type { RettskildeNodeDto } from '../api/types';
+import { erTrykt, leddSitat, punktSitat, underleddSitat } from './nummer';
 
 /**
  * [Ny, nemnd/sekretariat-runden, 2026-09-09] «§ 36 sjette ledd» for en eId som peker på et LEDD
@@ -30,38 +31,55 @@ export function paragrafEtikett(
   if (paragraf.nodeType !== 'paragraf' || !paragraf.nummer) return undefined;
 
   // Lovdata-importen legger «§» inn i paragrafnodens nummer («§ 36»), men ikke i leddets («6»).
-  const paragrafnummer = paragraf.nummer.startsWith('§') ? paragraf.nummer : `§ ${paragraf.nummer}`;
+  // [ENDRET, #508] Bare et nummer får «§» foran; en artikkel («Artikkel 6», GDPR-teksten) ga før «§ Artikkel 6».
+  const paragrafnummer = /^\d/.test(paragraf.nummer) ? `§ ${paragraf.nummer}` : paragraf.nummer;
   return {
-    tekst: `${paragrafnummer}${node.nodeType === 'avslutning' ? avslutningDel(noder, node) : leddDel(node)}`,
+    tekst: `${paragrafnummer}${stiDel(noder, paragraf, node)}`,
     overskrift: paragraf.overskrift ?? null,
   };
 }
 
 /**
- * Ordenstall opp til tiende ledd. Over det skrives «ledd 11» — en bestemmelse med elleve ledd finnes
- * knapt, og «ellevte» i en etikett ingen leser er ikke verdt en lengre tabell.
+ * [ENDRET, issue #508 AK5, juristrunden J4] Etiketten bygges av hele stien fra paragrafen ned til noden, slik loven siterer den:
+ * «§ 5 nr. 4 annet ledd» (ferieloven), «art. 6 (1) bokstav f», «§ 3 første ledd bokstav a) i)». Før #508 ble bare nodens egen del
+ * skrevet («§ 36 punkt 2»), og punktets nummer var posisjonen. Reglene for hver del står i `nummer.ts`.
  */
-const LEDD_ORDENSTALL = ['', 'første', 'andre', 'tredje', 'fjerde', 'femte', 'sjette', 'sjuende',
-  'åttende', 'niende', 'tiende'];
-
-/**
- * [Ny, avslutningsnode-runden, 2026-10-09, issue #361] En avslutningsnode (teksten etter en punktliste)
- * har ikke noe eget nummer. Etiketten er forelderens («§ 10-2 andre ledd») + «, tekst etter punktene»,
- * så den ikke kan forveksles med leddet selv. Ved flere avslutninger i samme ledd nummereres de som i
- * eId-en («avslutning-2» → «(2)»).
- */
-function avslutningDel(noder: RettskildeNodeDto[], node: RettskildeNodeDto): string {
-  const forelder = noder.find((n) => n.id === node.parentNodeId);
-  const lopenummer = /\/avslutning-(\d+)$/.exec(node.eid)?.[1];
-  return `${forelder ? leddDel(forelder) : ''}, tekst etter punktene${lopenummer ? ` (${lopenummer})` : ''}`;
+function stiDel(noder: RettskildeNodeDto[], paragraf: RettskildeNodeDto, node: RettskildeNodeDto): string {
+  const sti: RettskildeNodeDto[] = [];
+  let n: RettskildeNodeDto | undefined = node;
+  const besokt = new Set<string>();
+  while (n && n.id !== paragraf.id && !besokt.has(n.id)) {
+    besokt.add(n.id);
+    sti.unshift(n);
+    n = noder.find((x) => x.id === n!.parentNodeId);
+  }
+  const paragrafHarTrykteLedd = noder.some((x) => x.parentNodeId === paragraf.id && x.nodeType === 'ledd' && erTrykt(x.nummerKilde));
+  let tekst = '';
+  let forrige: RettskildeNodeDto | undefined;
+  for (const del of sti) {
+    if (del.nodeType === 'ledd') {
+      const sitat = leddSitat(del, paragraf.siteringsform, paragrafHarTrykteLedd);
+      if (sitat) tekst += ` ${sitat}`;
+    } else if (del.nodeType === 'underledd') {
+      tekst += ` ${underleddSitat(del)}`;
+    } else if (del.nodeType === 'punkt') {
+      // Romertall under en bokstav siteres «bokstav a) i)» (docs/35 §3.3).
+      if (del.nummerKilde === 'romertall' && forrige?.nodeType === 'punkt' && forrige.nummerKilde === 'bokstav') tekst += ')';
+      tekst += ` ${punktSitat(del)}`;
+    } else if (del.nodeType === 'avslutning') {
+      tekst += avslutningDel(del);
+    }
+    forrige = del;
+  }
+  return tekst;
 }
 
-function leddDel(node: RettskildeNodeDto): string {
-  if (!node.nummer) return '';
-  if (node.nodeType === 'ledd') {
-    const ordenstall = LEDD_ORDENSTALL[Number(node.nummer)];
-    return ordenstall ? ` ${ordenstall} ledd` : ` ledd ${node.nummer}`;
-  }
-  if (node.nodeType === 'punkt') return ` punkt ${node.nummer}`;
-  return '';
+/**
+ * [Ny, avslutningsnode-runden, 2026-10-09, issue #361] En avslutningsnode (teksten etter en punktliste) har ikke noe eget nummer. Etiketten
+ * er forelderens («§ 10-2 andre ledd») + «, tekst etter punktene», så den ikke kan forveksles med leddet selv. Ved flere avslutninger i
+ * samme ledd nummereres de som i eId-en («avslutning-2» → «(2)»). [ENDRET, #508] Forelderens del skrives nå av stien over.
+ */
+function avslutningDel(node: RettskildeNodeDto): string {
+  const lopenummer = /\/avslutning-(\d+)$/.exec(node.eid)?.[1];
+  return `, tekst etter punktene${lopenummer ? ` (${lopenummer})` : ''}`;
 }

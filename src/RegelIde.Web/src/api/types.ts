@@ -129,6 +129,10 @@ export interface RettskildeNodeDto {
   versjon: number;
   /** Kun satt for håndbok-kommentarseksjoner (docs/03-domenemodell.md §1.1.1). */
   handbokMetadata: HandbokKommentarMetadataDto | null;
+  /** [Ny, #508] Hvor `nummer` kommer fra: bokstav, tall, romertall, trykt, strek eller lopenummer (ikke trykt). Se rettskilde/nummer.ts. */
+  nummerKilde?: string | null;
+  /** [Ny, #508] Bare på paragrafer med trykte leddnummer: «nr» eller «ledd» når det kan leses av teksten, ellers null. */
+  siteringsform?: string | null;
 }
 
 /** Håndbok-kommentarseksjonens 1:1-metadata. 'dokumenttype': kommentar|retningslinje|instruks|handbok. 'status': under_arbeid|til_godkjenning|publisert|ma_revideres. */

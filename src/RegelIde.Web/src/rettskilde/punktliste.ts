@@ -1,3 +1,5 @@
+import { punktmerke, underleddSitat } from './nummer';
+
 /**
  * [Ny, punktliste-runden, 2026-09-09, issue #213] Definisjonens punktliste — de reglene som avgjør
  * HVA som vises når man åpner et ledd med underordnede punkt-noder.
@@ -25,6 +27,8 @@ export interface PunktNode {
   eid: string;
   nodeType: string;
   nummer: string | null;
+  /** [Ny, #508] Se `nummer.ts`. Mangler på eldre data; da er merket posisjonen, som før. */
+  nummerKilde?: string | null;
   tekst: string | null;
   barn: readonly PunktNode[];
 }
@@ -34,21 +38,13 @@ export interface PunktVisning {
   /** Punktnodens EGEN eId — det er den en tagg i punktet skal lagres mot, ikke leddets. */
   eid: string;
   /**
-   * Listemerket som vises. Dette er punktnodens `nummer`, som Lovdata-importen setter til punktets
-   * POSISJON i lista (`punktIndeks` i `LovdataHtmlParser.ParseEnListe`), ikke til lovens egen
-   * listemerking.
-   *
-   * <p><b>[LÅST] Merket er vår posisjon, ikke lovens bokstav — og det skal sies høyt i visningen.</b>
-   * Lovdatas HTML har den ekte merkingen i `<li data-name="a.">`, og en opptelling over alle åtte
-   * råfixturene i `data/kilder/raw-lovdata` (2026-09-09) viser at DEN VANLIGSTE formen er bokstaver:
-   * 554 av 891 `<li>` har `data-name="a."`/`"b."`/… mot 285 med `"1."`/`"2."`/… (52 andre, mest
-   * `"-"`). Importen leser ikke `data-name` i det hele tatt, så feltet finnes ikke i basen. Å rendre «1.» der loven sier «a.»
-   * ville vært nøyaktig feilen `docs/09` §18 dokumenterer for paragrafnummer: en etikett som ser
-   * riktig ut, men er feil, er verre enn en rå identifikator. Kalleren viser derfor merket sammen med
-   * en synlig fotnote om hva det ER (se `PUNKTMERKE_FORKLARING`), og en skjemaendring som bærer
-   * lovens egen merking er rapportert som funn — den eies ikke av denne runden.</p>
+   * Listemerket som vises. [ENDRET, issue #508] Lovens egen merking («a)», «1.», «i)») når `nummerKilde` sier at nummeret er trykt;
+   * ellers posisjonen («3») eller en strek. Den gamle [LÅST]-regelen («merket er vår posisjon, og det skal sies høyt») gjelder fortsatt
+   * for det som ikke er trykt: se {@link PunktVisning.trykt} og {@link punktmerkeForklaring}.
    */
   merke: string;
+  /** [Ny, #508] Er merket lovens eget? False for strek, løpenummer og data importert før #508. */
+  trykt: boolean;
   tekst: string;
   punkter: PunktVisning[];
   /**
@@ -69,7 +65,9 @@ export interface PunktVisning {
  */
 export type Underblokk =
   | { type: 'punkter'; punkter: PunktVisning[] }
-  | { type: 'avslutning'; eid: string; tekst: string };
+  | { type: 'avslutning'; eid: string; tekst: string }
+  /** [Ny, #508] Et underledd i et nummerert ledd («annet ledd» i GDPR art. 8 nr. 1), med sitt eget innhold (punkter, avslutning). */
+  | { type: 'underledd'; eid: string; tekst: string; etikett: string; innhold: Underblokk[] };
 
 /**
  * Teksten som må stå ved en punktliste for at leseren skal vite hva listemerkene er. Ligger her, ved
@@ -77,8 +75,19 @@ export type Underblokk =
  * «forklaringen bor sammen med det den forklarer»-linje som `KandidatflytForklaring` (`docs/09` §19).
  */
 export const PUNKTMERKE_FORKLARING =
-  'Listemerkene er punktnummeret i eId-en (punkt-1, punkt-2 …), altså punktets posisjon i lista. ' +
-  'Lovdatas egen merking (ofte «a.», «b.» …) importeres ikke, og er derfor ikke vist.';
+  'Listemerker i parentes eller med punktum er lovens egne. Der loven ikke har trykt noe merke (strekpunkt, kulepunkt, ' +
+  'eller teksten er importert før merkingen ble lest), er merket punktets posisjon i lista.';
+
+/**
+ * [Ny, issue #508] Forklaringen vises bare når minst ett merke i blokkene IKKE er lovens eget. Er alle trykt, er det ingenting å
+ * forklare.
+ */
+export function punktmerkeForklaring(blokker: readonly Underblokk[]): string | null {
+  const noenUtrykte = (bs: readonly Underblokk[]): boolean => bs.some((b) =>
+    b.type === 'punkter' ? b.punkter.some((p) => !p.trykt || noenUtrykte(p.innhold))
+      : b.type === 'underledd' ? noenUtrykte(b.innhold) : false);
+  return noenUtrykte(blokker) ? PUNKTMERKE_FORKLARING : null;
+}
 
 /**
  * Punktbarna til en node, i dokumentrekkefølge, rekursivt.
@@ -101,9 +110,11 @@ export function underordnedePunkter(node: PunktNode): PunktVisning[] {
 }
 
 function tilPunktVisning(barn: PunktNode): PunktVisning {
+  const { merke, trykt } = punktmerke(barn);
   return {
     eid: barn.eid,
-    merke: barn.nummer ?? sisteEidSegment(barn.eid),
+    merke: merke || sisteEidSegment(barn.eid),
+    trykt,
     tekst: barn.tekst!,
     punkter: underordnedePunkter(barn),
     innhold: underordnetInnhold(barn),
@@ -129,6 +140,9 @@ export function underordnetInnhold(node: PunktNode): Underblokk[] {
       else blokker.push({ type: 'punkter', punkter: [tilPunktVisning(barn)] });
     } else if (barn.nodeType === 'avslutning') {
       blokker.push({ type: 'avslutning', eid: barn.eid, tekst: barn.tekst });
+    } else if (barn.nodeType === 'underledd') {
+      // [Ny, #508] Underleddet står etter leddets punkter og avslutning, i lovens rekkefølge, med sitt eget innhold under seg.
+      blokker.push({ type: 'underledd', eid: barn.eid, tekst: barn.tekst, etikett: underleddSitat(barn), innhold: underordnetInnhold(barn) });
     }
   }
   return blokker;
