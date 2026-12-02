@@ -3468,3 +3468,27 @@ public sealed class AktortypeUtsagnEntitet
     public string? SistEndretAv { get; set; }
     public DateTimeOffset? SistEndretTidspunkt { get; set; }
 }
+
+/// <summary>
+/// [Ny, issue #508 PR 3, juristrunden J5, prosjekteierens avgjørelse 2026-11-27] Én endring samlekjøringen gjorde PÅ STEDET, uten ny
+/// versjon: et nummer fylt inn på en lagret node, en hjemmel eller løpetekstreferanse pekt om til gjeldende versjon, eller en presisering
+/// løst på nytt. Gammel og ny verdi står her, så endringen kan etterprøves og rulles tilbake rad for rad. Det som ble en ny versjon,
+/// logges ikke her: den gamle versjonen står urørt.
+/// </summary>
+public sealed class KonverteringsloggEntitet
+{
+    public Guid Id { get; set; }
+    /// <summary>Samme verdi for alle rader fra én kjøring.</summary>
+    public required Guid KjoringId { get; set; }
+    /// <summary><c>nummer</c>, <c>hjemmel_peker</c>, <c>referanse_peker</c> eller <c>presisering</c>.</summary>
+    public required string Art { get; set; }
+    /// <summary>Tabellen raden står i (<c>rettskilde_noder</c>, <c>rettskilde_hjemler</c>, <c>rettskilde_referanser</c>).</summary>
+    public required string Tabell { get; set; }
+    public required Guid RadId { get; set; }
+    public Guid? RettskildeId { get; set; }
+    public string? Eid { get; set; }
+    public string? Gammel { get; set; }
+    public string? Ny { get; set; }
+    public DateTimeOffset Tidspunkt { get; set; }
+    public required string Bruker { get; set; }
+}
