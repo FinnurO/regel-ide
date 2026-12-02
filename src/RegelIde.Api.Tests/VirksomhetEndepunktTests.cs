@@ -87,4 +87,18 @@ public class VirksomhetEndepunktTests
         var godtatt = await _client.PutAsJsonAsync($"/api/virksomheter/{agder.Id}/forvaltningsniva", new { forvaltningsniva = "statsforvalter" });
         Assert.Equal(System.Net.HttpStatusCode.OK, godtatt.StatusCode);
     }
+
+    /// <summary>[Ny, barnehagedemoen PR 1] Etter hele oppstartsseedingen er hvert forvaltningsnivå en kode i KL-FORVALTNINGSNIVA.</summary>
+    [Fact]
+    public async Task Alle_forvaltningsnivaer_er_koder_i_kodelista()
+    {
+        var virksomheter = await _client.GetFromJsonAsync<List<VirksomhetDto>>("/api/virksomheter", JsonInnstillinger);
+        var kodelister = await _client.GetFromJsonAsync<List<KodelisteDto>>("/api/kodelister", JsonInnstillinger);
+        var koder = kodelister!.Single(k => k.Kode == "KL-FORVALTNINGSNIVA").Koder.Select(k => k.Kode).ToHashSet();
+
+        var brukt = virksomheter!.Where(v => v.Forvaltningsniva is not null).Select(v => v.Forvaltningsniva!).ToHashSet();
+        Assert.NotEmpty(brukt);
+        Assert.Subset(koder, brukt);
+        Assert.Equal(10, virksomheter!.Count(v => v.Forvaltningsniva == "statsforvalter"));
+    }
 }

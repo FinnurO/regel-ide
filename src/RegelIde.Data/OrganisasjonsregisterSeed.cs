@@ -182,7 +182,7 @@ public static class OrganisasjonsregisterSeed
     /// ServeringsbevillingModellSeed.cs — Type="teknisk", eid av Testkommunen (samme eier-konvensjon
     /// som de andre tekniske kodelistene, selv om verdisettet reelt er delt/nasjonalt).
     /// </summary>
-    private static async Task SeedForvaltningsnivaKodelisteAsync(RegelIdeDbContext db, Guid virksomhetId, CancellationToken ct)
+    internal static async Task SeedForvaltningsnivaKodelisteAsync(RegelIdeDbContext db, Guid virksomhetId, CancellationToken ct)
     {
         const string kode = "KL-FORVALTNINGSNIVA";
         if (await db.Kodelister.AnyAsync(k => k.Kode == kode, ct)) return;

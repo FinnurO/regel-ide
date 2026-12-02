@@ -42,7 +42,7 @@ public class OrganisasjonsregisterSeedTests
     /// pluss Agder og Bergen — hvert ledd er idempotent/guardet på et stabilt navn, derfor trygt å kalle
     /// fra flere testklasser i samme delte database uansett rekkefølge.
     /// </summary>
-    internal static async Task ForberedEksisterendeVirksomheterAsync(RegelIdeDbContext db)
+    private static async Task ForberedEksisterendeVirksomheterAsync(RegelIdeDbContext db)
     {
         await AgderFylkeskommuneSeed.SeedAsync(db);
         await BergenKorpusSeed.SeedAsync(db, FinnDataKilderRotmappe());
