@@ -1180,11 +1180,15 @@ rettskilder.MapPatch("/{id:guid}/irrelevant", async (Guid id, HttpRequest reques
     .WithSummary("Setter/fjerner header-nivå «irrelevant for regel-ide»-markering + fritekstkommentar. " +
         "Menneskelig, eksplisitt valg — ALDRI utledet fra tittelmønster e.l.");
 
-rettskilder.MapGet("/{id:guid}/noder", async (Guid id, RettskildeRepository repo) =>
+rettskilder.MapGet("/{id:guid}/noder", async (Guid id, RettskildeRepository repo, RegelIdeDbContext db, CancellationToken ct) =>
     {
-        if (await repo.FinnAsync(id) is null) return Results.NotFound(new { feil = $"Ingen rettskilde med id '{id}'." });
+        if (await repo.FinnAsync(id) is not { } rettskilde) return Results.NotFound(new { feil = $"Ingen rettskilde med id '{id}'." });
         var noder = await repo.NoderForAsync(id);
-        return Results.Ok(noder.Select(RettskildeNodeDto.FraEntitet));
+        // [Ny, issue #508 AK5] Siteringsformen per paragraf med trykte leddnummer, til etiketten («nr. 4» / «fjerde ledd» / «(4)»).
+        var former = await Siteringsform.ForRettskildeAsync(db, rettskilde.Eli, noder, ct);
+        return Results.Ok(noder.Select(n => former.TryGetValue(n.Eid, out var form) && n.NodeType == "paragraf"
+            ? RettskildeNodeDto.FraEntitet(n) with { Siteringsform = form }
+            : RettskildeNodeDto.FraEntitet(n)));
     })
     .WithName("HentRettskildeNoder")
     .WithSummary("Henter hele nodetreet (flat liste, eId+parentNodeId) for tre-navigasjon.");

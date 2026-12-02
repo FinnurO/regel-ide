@@ -52,7 +52,10 @@ public static class PresiseringOppslag
         if (steg.Count == 0) return (startEid, null);
         if (start is null) return (startEid, string.Join('/', steg.Select(s => s.Nodeform)));
 
-        var barnPerForelder = noder.Where(n => n.ParentNodeId is not null).ToLookup(n => n.ParentNodeId!.Value);
+        // Barna finnes på eId-en (forelderens eId + ett segment), ikke på parent_node_id: eId-en er bygget av treet, og en node uten
+        // parent_node_id (en paragraf- og kapittelfri lov, eller testdata) skal gi samme svar.
+        static bool ErBarn(string eid, string forelder) =>
+            eid.Length > forelder.Length + 1 && eid.StartsWith(forelder + "/", StringComparison.Ordinal) && eid.IndexOf('/', forelder.Length + 1) < 0;
         var gjeldende = start;
         var løst = 0;
         foreach (var s in steg)
@@ -64,7 +67,7 @@ public static class PresiseringOppslag
                 _ => null,
             };
             if (nodetype is null) break;
-            var barn = barnPerForelder[gjeldende.Id].Where(n => n.NodeType == nodetype).ToList();
+            var barn = noder.Where(n => n.NodeType == nodetype && ErBarn(n.Eid, gjeldende.Eid)).ToList();
             if (barn.Any(n => Nummerkilder.ErTrykt(n.NummerKilde))) barn = barn.Where(n => Nummerkilder.ErTrykt(n.NummerKilde)).ToList();
             var treff = barn.Where(n => string.Equals(n.Nummer, s.Verdi, StringComparison.Ordinal)).ToList();
             if (treff.Count != 1) break;

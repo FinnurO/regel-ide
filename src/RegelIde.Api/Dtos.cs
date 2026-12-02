@@ -164,13 +164,17 @@ public sealed record OppdaterRettskildeMetadataRequest(
 public sealed record OppdaterRettskildeIrrelevantRequest(bool ErIrrelevant, string? IrrelevantKommentar);
 
 /// <summary>Én node i rettskildens tre (kapittel/underinndeling/paragraf/ledd/punkt), for tre-navigasjon.</summary>
+/// <param name="NummerKilde">[Ny, issue #508] Hvor <c>Nummer</c> kommer fra (bokstav, tall, romertall, trykt, strek, lopenummer).</param>
+/// <param name="Siteringsform">[Ny, issue #508 AK5] Bare på paragrafer med trykte leddnummer: «nr» eller «ledd» når det kan leses av
+/// teksten (RegelIde.Data.Siteringsform), ellers null, og da vises bare etiketten.</param>
 public sealed record RettskildeNodeDto(
     Guid Id, string Eid, Guid? ParentNodeId, string NodeType, string? Nummer, string? Overskrift, string? Tekst,
-    bool Opphevet, DateOnly? OpphevetDato, int Versjon, HandbokKommentarMetadataDto? HandbokMetadata)
+    bool Opphevet, DateOnly? OpphevetDato, int Versjon, HandbokKommentarMetadataDto? HandbokMetadata,
+    string? NummerKilde = null, string? Siteringsform = null)
 {
     public static RettskildeNodeDto FraEntitet(RettskildeNodeEntitet n) => new(
         n.Id, n.Eid, n.ParentNodeId, n.NodeType, n.Nummer, n.Overskrift, n.Tekst, n.Opphevet, n.OpphevetDato,
-        n.Versjon, n.HandbokMetadata is null ? null : HandbokKommentarMetadataDto.FraEntitet(n.HandbokMetadata));
+        n.Versjon, n.HandbokMetadata is null ? null : HandbokKommentarMetadataDto.FraEntitet(n.HandbokMetadata), n.NummerKilde);
 }
 
 /// <summary>Håndbok-kommentarseksjonens 1:1-metadata (docs/03-domenemodell.md §1.1.1). Kun satt for kommentar-noder.</summary>
