@@ -772,3 +772,17 @@ la til `Virksomhet.Aktiv` og seedet kommuner/fylkeskommuner fra Johanns eksport.
 forutsatte ingen del av dette notatet og trenger ingen endring for å være forenlig med beslutningene
 over — `Organisasjonstype`-kodelisten kobles på i etterkant, samme mønster som `Aktiv` ble lagt til
 uten å røre eksisterende rader.
+
+## 12. [ENDRET] Barnehagedemoen, desember 2026 (Johanns avgjørelser 2026-12-02)
+
+- **«Organisasjonstype» i dette notatet leses som `Virksomhet.Forvaltningsniva`.** docs/20 §0 punkt 2 (2026-08-22) slo de to aksene
+  sammen og opphevet §3 her. Kodelista §11 krever, er KL-FORVALTNINGSNIVA (en `KodelisteEntitet`, seedet i `OrganisasjonsregisterSeed`).
+  Det bygges ingen egen organisasjonstype-tabell. Kommune og fylkeskommune settes fra Brreg-formene KOMM og FYLK (docs/20 §4).
+- **Statsforvalter** settes fra lista `Seed/statsforvalter-embetsomrader.json` (ti organisasjonsnumre, godkjent av prosjekteieren i PR 1),
+  i migrasjonen `ForvaltningsnivaStatsforvalterOgKlasse` og i `OrganisasjonsregisterSeed`. Bare NULL fylles. Brreg-formen ORGL avgjør
+  det ikke (docs/20 §7.2).
+- **Koden peker på klassen** (`kodeliste_koder.klasse_begrep_id`): kommune → klassen kommune (kommuneloven § 2-1), fylkeskommune og
+  statsforvalter → klassene med de navnene. Om en virksomhet yter en mastertjeneste, avgjøres av forvaltningsnivået; klassen gir hjemmelen
+  i kjeden. Sier nivået og klassemedlemskapet ulikt, vises det som hull og velges aldri stille.
+- **«regjering»** var brukt som nivå på to departementer og rettes til «stat». Ukjente verdier avvises (`Forvaltningsnivaer.ErGyldigAsync`).
+- Mastertjenesten (§5.3) får `gjelder_forvaltningsniva` i stedet for `GjelderOrganisasjonstype` (PR 2).
