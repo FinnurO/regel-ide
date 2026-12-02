@@ -84,7 +84,21 @@ public sealed class SamlekonverteringTjeneste(IServiceScopeFactory scopes)
             }
         }
 
+        // Alle andre Lovdata-ledd og -punkt (erstattede versjoner, noder som ikke ble fylt inn) får nummer_kilde 'lopenummer': nummeret er
+        // løpenummeret og er ikke trykt (juristrunden J5). Lå først i migrasjonen, men brukte over 30 sekunder på 726 000 rader.
+        var lopenummerSatt = 0;
+        await using (var scope = scopes.CreateAsyncScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<RegelIdeDbContext>();
+            db.Database.SetCommandTimeout(TimeSpan.FromMinutes(20));
+            const string vilkar = "kildesystem = 'lovdata' AND node_type IN ('ledd', 'punkt') AND nummer IS NOT NULL AND nummer_kilde IS NULL";
+            lopenummerSatt = skriv
+                ? await db.Database.ExecuteSqlRawAsync("UPDATE rettskilde_noder SET nummer_kilde = 'lopenummer' WHERE " + vilkar, ct)
+                : await db.Database.SqlQueryRaw<int>("SELECT count(*)::int AS \"Value\" FROM rettskilde_noder WHERE " + vilkar).SingleAsync(ct);
+        }
+
         var (pekere, ikkeFlyttet, presisering) = await PekOmAsync(skriv, kjoringId, ct);
+        pekere["nummer_kilde_lopenummer_satt"] = lopenummerSatt;
         var koblinger = await KoblingsrapportAsync(resultater, start, ct);
 
         return new Rapport(
