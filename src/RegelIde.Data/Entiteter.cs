@@ -508,8 +508,8 @@ public sealed class RettskildeNodeEntitet
     /// <summary>
     /// [Ny, issue #508, prosjekteierens avgjørelse 2026-11-25] Hvor <see cref="Nummer"/> kommer fra: bokstav, tall, romertall, trykt
     /// (en trykt etikett), strek eller lopenummer (ikke trykt). Se <see cref="RegelIde.Kildekonvertering.Nummerkilder"/>. Satt for ledd, punkt
-    /// og underledd fra Lovdata. Migrasjonen satte <c>lopenummer</c> på alle eksisterende Lovdata-ledd og -punkt (det var det Nummer var);
-    /// samlekjøringen (#508 PR 3) fyller inn den trykte etiketten med logg (juristrunden J5).
+    /// og underledd fra Lovdata. NULL på noder importert før #508 (løpenummer, ikke trykt); samlekjøringen (#508 PR 3) fyller inn den trykte
+    /// etiketten med logg og setter <c>lopenummer</c> på resten (juristrunden J5).
     /// </summary>
     public string? NummerKilde { get; set; }
     public string? Overskrift { get; set; }
