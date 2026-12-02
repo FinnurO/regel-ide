@@ -872,8 +872,35 @@ public sealed class TjenesteEntitet
 {
     public Guid Id { get; set; }
 
-    /// <summary>Påkrevd (§0.1) — en tjeneste er alltid virksomhetens eget arbeidsprodukt, aldri delt.</summary>
-    public required Guid VirksomhetId { get; set; }
+    /// <summary>
+    /// Eieren. [ENDRET, barnehagedemoen PR 2, docs/17 §5.3 alternativ C og §12] NULL betyr samlenivå: en mastertjeneste uten eier
+    /// (<see cref="Tjenestenivaa"/> = master). Påkrevd for instanser (CHECK ck_tjenester_nivaa_konsistens).
+    /// </summary>
+    public Guid? VirksomhetId { get; set; }
+
+    /// <summary>[Ny, barnehagedemoen PR 2, docs/17 §5.3] «master» (samlenivå, eierløs) eller «instans» (en virksomhets egen tjeneste).
+    /// Eksplisitt, ikke utledet av at VirksomhetId er NULL. Eksisterende rader er instanser.</summary>
+    public string Tjenestenivaa { get; set; } = Tjenestenivaer.Instans;
+
+    /// <summary>[Ny, barnehagedemoen PR 2, docs/17 §5.3 lest etter docs/20, se docs/17 §12] Bare på master: koden i KL-FORVALTNINGSNIVA
+    /// masteren gjelder for (for eksempel «kommune»). En virksomhet med samme <see cref="Virksomhet.Forvaltningsniva"/> yter tjenesten.</summary>
+    public string? GjelderForvaltningsniva { get; set; }
+
+    /// <summary>[Ny, barnehagedemoen PR 2, docs/17 §5.3] Bare på instans: masteren instansen er knyttet til. Ren kobling, ingen feltarv (§5.1).</summary>
+    public Guid? MasterTjenesteId { get; set; }
+
+    /// <summary>[Ny, barnehagedemoen PR 2, Johanns avgjørelse 2026-12-02] Hvem som har godkjent raden, med samme ordliste som
+    /// strukturkantene (godkjent, faglig_vurdert, maskinelt_foreslatt, manuelt_foreslatt, avvist). Egen akse, atskilt fra
+    /// publiseringsløpet i <see cref="Status"/>. NULL = ikke vurdert (eldre rader).</summary>
+    public string? Godkjenning { get; set; }
+
+    /// <summary>[Ny, barnehagedemoen PR 2] Hvor raden kommer fra, for eksempel <c>fasit:tjenester/barnehageloven.json:t01</c>. Samme form som
+    /// strukturkantenes oppdagelseskilde, slik at «Fra fasiten, faglig vurdert» kan vises (docs/09 §46).</summary>
+    public string? OppdagelsesKilde { get; set; }
+
+    /// <summary>[Ny, barnehagedemoen PR 2] Kjente hull fra fasiten, i klartekst (for eksempel «loven sier ikke hvem som tildeler plass i private
+    /// barnehager»). Vises som hull, ikke som data (CLAUDE.md §8).</summary>
+    public List<string> KjenteHull { get; set; } = [];
 
     public required string Tittel { get; set; }
     public string? Beskrivelse { get; set; }
@@ -970,6 +997,36 @@ public sealed class TjenesteEntitet
 /// en handling uten eget vilkårstre bruker Rettighetens; en handling MED eget vilkårstre overstyrer
 /// det for sin egen saksbehandling (f.eks. en klage kan ha andre vilkår enn selve søknaden).
 /// </summary>
+/// <summary>[Ny, barnehagedemoen PR 2, docs/17 §12: tillegg] Nivåene til <see cref="TjenesteEntitet.Tjenestenivaa"/> og rollene til
+/// <see cref="TjenestePremissEntitet.Rolle"/>.</summary>
+public static class Tjenestenivaer
+{
+    public const string Master = "master";
+    public const string Instans = "instans";
+
+    public const string Ansvarlig = "ansvarlig";
+    public const string Klageinstans = "klageinstans";
+    public const string Deltaker = "deltaker";
+    public static readonly string[] Roller = [Ansvarlig, Klageinstans, Deltaker];
+}
+
+/// <summary>
+/// [Ny, barnehagedemoen PR 2, docs/17 §12: tillegg til docs/17, Johanns avgjørelse 2026-12-02] Et premiss for en tjeneste: en strukturkant
+/// som sier hvem som er ansvarlig, klageinstans eller deltaker, med hjemmel og status fra kanten. Erstatter fritekst i
+/// <see cref="TjenesteEntitet.KompetentMyndighet"/> for de tjenestene som har premisser. Tjenestens status er aldri sterkere enn det
+/// svakeste premisset (docs/09 §47).
+/// </summary>
+public sealed class TjenestePremissEntitet
+{
+    public Guid Id { get; set; }
+    public Guid TjenesteId { get; set; }
+    public Guid StrukturkantId { get; set; }
+    public required string Rolle { get; set; } // ansvarlig | klageinstans | deltaker
+    public int Rekkefolge { get; set; }
+    public required string OpprettetAv { get; set; }
+    public DateTimeOffset OpprettetTidspunkt { get; set; }
+}
+
 public sealed class HandlingEntitet
 {
     public Guid Id { get; set; }

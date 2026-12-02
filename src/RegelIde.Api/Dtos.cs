@@ -297,20 +297,28 @@ public sealed record SettStatusRequest(string Status, string? GodkjentAv = null)
 /// docs/18-vurdering-rettighet-samhandling-modell.md). <see cref="Kanaler"/>/<see cref="Sprak"/>/
 /// <see cref="Malgruppe"/>/<see cref="Livshendelser"/> er postgres text[]; hendelser/tjenesteavhengigheter
 /// (jsonb) er ikke eksponert i v1 (ingen forfatter-UI ennå).</summary>
+// [ENDRET, barnehagedemoen PR 2, docs/17 §5.6 punkt 3] VirksomhetId er NULL for en mastertjeneste (samlenivå). De fem nye feltene står
+// sist med standardverdi, så eksisterende positional-kall kompilerer uendret.
 public sealed record TjenesteDto(
-    Guid Id, Guid VirksomhetId, string Tittel, string? Beskrivelse, string? KompetentMyndighet, string? Output,
+    Guid Id, Guid? VirksomhetId, string Tittel, string? Beskrivelse, string? KompetentMyndighet, string? Output,
     string? Tjenestetype, IReadOnlyList<string> Malgruppe, IReadOnlyList<string> Kanaler, string? Kostnad, string? Behandlingstid,
     string? Kontaktpunkt, string? KonsekvensVedBrudd, IReadOnlyList<string> Sprak, string Status, int Versjon,
     Guid? RotnodeId, IReadOnlyList<string> Livshendelser, string? LosKlassifisering, string? Tjenesteomrade,
-    string? Type, string? Formal, TjenesteInnholdInput? Innhold, IReadOnlyList<EgetInnholdselementInput> EgneInnholdselementer)
+    string? Type, string? Formal, TjenesteInnholdInput? Innhold, IReadOnlyList<EgetInnholdselementInput> EgneInnholdselementer,
+    string Tjenestenivaa = Tjenestenivaer.Instans, string? GjelderForvaltningsniva = null, Guid? MasterTjenesteId = null,
+    string? Godkjenning = null, string? OppdagelsesKilde = null)
 {
     public static TjenesteDto FraEntitet(TjenesteEntitet t) => new(
         t.Id, t.VirksomhetId, t.Tittel, t.Beskrivelse, t.KompetentMyndighet, t.Output, t.Tjenestetype, t.Malgruppe,
         t.Kanaler, t.Kostnad, t.Behandlingstid, t.Kontaktpunkt, t.KonsekvensVedBrudd, t.Sprak, t.Status, t.Versjon,
         t.RotnodeId, t.Livshendelser, t.LosKlassifisering, t.Tjenesteomrade, t.Type, t.Formal,
         t.InnholdJson is null ? null : System.Text.Json.JsonSerializer.Deserialize<TjenesteInnholdInput>(t.InnholdJson),
-        System.Text.Json.JsonSerializer.Deserialize<List<EgetInnholdselementInput>>(t.EgneInnholdselementerJson) ?? []);
+        System.Text.Json.JsonSerializer.Deserialize<List<EgetInnholdselementInput>>(t.EgneInnholdselementerJson) ?? [],
+        t.Tjenestenivaa, t.GjelderForvaltningsniva, t.MasterTjenesteId, t.Godkjenning, t.OppdagelsesKilde);
 }
+
+/// <summary>[Ny, barnehagedemoen PR 2] POST /api/tjenester/{id}/godkjenning: «godkjent» eller «avvist».</summary>
+public sealed record SettTjenestegodkjenningRequest(string Godkjenning);
 
 /// <summary>Forespørsel for POST/PUT /api/tjenester. De tre feltene fra 2026-08-20-runden(e) har
 /// defaultverdi (null) slik at eksisterende positional-kall fortsatt kompilerer uendret.</summary>
@@ -391,7 +399,7 @@ public sealed record TjenesteRegelverksreferanseDto(Guid Id, Guid TjenesteId, Gu
 /// <see cref="RegelIde.Data.TjenesteRegelverksreferanseforslagTjeneste.ListerMedTjenesteAsync"/>), samme
 /// "klienten trenger ikke ett kall per rad"-mønster som <see cref="BegrepDefinisjonRelasjonKandidatDto"/>.</summary>
 public sealed record TjenesteRegelverksreferanseForslagDto(
-    Guid Id, Guid TjenesteId, string TjenesteTittel, Guid VirksomhetId, Guid TilRettskildeId, string TilEid,
+    Guid Id, Guid TjenesteId, string TjenesteTittel, Guid? VirksomhetId, Guid TilRettskildeId, string TilEid,
     string? Begrunnelse, string Status, string? AiForslagVersjon,
     string OpprettetAv, DateTimeOffset OpprettetTidspunkt, string? BehandletAv, DateTimeOffset? BehandletTidspunkt)
 {
@@ -784,6 +792,37 @@ public sealed record KommuneTilhorighetDto(
 
 /// <summary>[Ny, issue #390 AK 1] Svaret på GET /api/virksomheter/{id}/omrade-tilhorighet — se <see cref="OmradeTilhorighetTjeneste"/>.
 /// <c>premisser</c> er kantene svarene bygger på (én gang hver); hvert svar viser til dem med id, i kjedens rekkefølge.</summary>
+/// <summary>[Ny, barnehagedemoen PR 2] Svaret på GET /api/kjeden/{rettskildeId} — se <see cref="KjedeTjeneste"/>.</summary>
+public sealed record KjedeDto(
+    Guid RettskildeId, string RettskildeTittel, IReadOnlyList<KjedeForskriftDto> Forskrifter, KjedeVirksomhet? Virksomhet,
+    IReadOnlyList<KjedeTjenesteDto> Tjenester, IReadOnlyList<StrukturkantDto> Kanter, IReadOnlyList<string> Hull)
+{
+    public static KjedeDto Fra(KjedeResultat r) => new(
+        r.RettskildeId, r.RettskildeTittel, r.Forskrifter.Select(f => new KjedeForskriftDto(f.Id, f.Tittel)).ToList(), r.Virksomhet,
+        r.Tjenester.Select(KjedeTjenesteDto.Fra).ToList(), r.Kanter.Select(StrukturkantDto.FraVisning).ToList(), r.Hull);
+}
+
+public sealed record KjedeForskriftDto(Guid Id, string Tittel);
+
+public sealed record KjedeLostDto(string Rolle, Guid PremissKantId, StrukturnodeDto? Aktor, IReadOnlyList<Guid> Premisser, string? Kunnskapsstatus,
+    bool Forslag, string? Hull)
+{
+    public static KjedeLostDto Fra(KjedeLost l) => new(l.Rolle, l.PremissKantId, l.Aktor is null ? null : StrukturnodeDto.FraVisning(l.Aktor),
+        l.Premisser, l.Kunnskapsstatus, l.Forslag, l.Hull);
+}
+
+public sealed record KjedeTjenesteDto(
+    Guid Id, string Tittel, string? Beskrivelse, string? Type, string? Tjenesteomrade, IReadOnlyList<string> Malgruppe, string? Godkjenning,
+    string? OppdagelsesKilde, string? GjelderForvaltningsniva, IReadOnlyList<KjedeHjemmel> Hjemler, IReadOnlyList<KjedePremiss> Premisser,
+    IReadOnlyList<string> KjenteHull, string Kunnskapsstatus, Guid? SvakestePremissId, bool Forslag, bool? Yter,
+    IReadOnlyList<KjedeLostDto> Lost, IReadOnlyList<Guid> Instanser)
+{
+    public static KjedeTjenesteDto Fra(KjedeTjenesteRad t) => new(
+        t.Id, t.Tittel, t.Beskrivelse, t.Type, t.Tjenesteomrade, t.Malgruppe, t.Godkjenning, t.OppdagelsesKilde, t.GjelderForvaltningsniva,
+        t.Hjemler, t.Premisser, t.KjenteHull, t.Kunnskapsstatus, t.SvakestePremissId, t.Forslag, t.Yter, t.Lost.Select(KjedeLostDto.Fra).ToList(),
+        t.Instanser);
+}
+
 public sealed record VirksomhetTilhorighetDto(
     StrukturnodeDto Aktor, OmradeVisning? Territorium, Guid? TerritoriekantId, string? Hull,
     IReadOnlyList<TilhorighetSvarDto> Svar, IReadOnlyList<TilhorighetKandidatDto> Klasser, IReadOnlyList<StrukturkantDto> Premisser)

@@ -4459,6 +4459,14 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnType("text")
                         .HasColumnName("formal");
 
+                    b.Property<string>("GjelderForvaltningsniva")
+                        .HasColumnType("text")
+                        .HasColumnName("gjelder_forvaltningsniva");
+
+                    b.Property<string>("Godkjenning")
+                        .HasColumnType("text")
+                        .HasColumnName("godkjenning");
+
                     b.Property<DateOnly?>("GyldigFra")
                         .HasColumnType("date")
                         .HasColumnName("gyldig_fra");
@@ -4475,6 +4483,13 @@ namespace RegelIde.Data.Migrasjoner
                         .IsRequired()
                         .HasColumnType("text[]")
                         .HasColumnName("kanaler");
+
+                    b.PrimitiveCollection<List<string>>("KjenteHull")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text[]")
+                        .HasColumnName("kjente_hull")
+                        .HasDefaultValueSql("'{}'");
 
                     b.Property<string>("KompetentMyndighet")
                         .HasColumnType("text")
@@ -4507,6 +4522,14 @@ namespace RegelIde.Data.Migrasjoner
                         .IsRequired()
                         .HasColumnType("text[]")
                         .HasColumnName("malgruppe");
+
+                    b.Property<Guid?>("MasterTjenesteId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("master_tjeneste_id");
+
+                    b.Property<string>("OppdagelsesKilde")
+                        .HasColumnType("text")
+                        .HasColumnName("oppdagelses_kilde");
 
                     b.Property<string>("OpprettetAv")
                         .IsRequired()
@@ -4552,6 +4575,13 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnType("text")
                         .HasColumnName("tittel");
 
+                    b.Property<string>("Tjenestenivaa")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text")
+                        .HasDefaultValue("instans")
+                        .HasColumnName("tjenestenivaa");
+
                     b.Property<string>("Tjenesteomrade")
                         .HasColumnType("text")
                         .HasColumnName("tjenesteomrade");
@@ -4570,7 +4600,7 @@ namespace RegelIde.Data.Migrasjoner
                         .HasDefaultValue(1)
                         .HasColumnName("versjon");
 
-                    b.Property<Guid>("VirksomhetId")
+                    b.Property<Guid?>("VirksomhetId")
                         .HasColumnType("uuid")
                         .HasColumnName("virksomhet_id");
 
@@ -4579,12 +4609,26 @@ namespace RegelIde.Data.Migrasjoner
 
                     b.HasIndex("ErstatterId");
 
+                    b.HasIndex("MasterTjenesteId")
+                        .HasDatabaseName("ix_tjenester_master")
+                        .HasFilter("master_tjeneste_id IS NOT NULL");
+
                     b.HasIndex("RotnodeId");
 
                     b.HasIndex("VirksomhetId")
                         .HasDatabaseName("ix_tjenester_virksomhet");
 
-                    b.ToTable("tjenester", (string)null);
+                    b.HasIndex("Tjenestenivaa", "GjelderForvaltningsniva")
+                        .HasDatabaseName("ix_tjenester_nivaa_type");
+
+                    b.ToTable("tjenester", null, t =>
+                        {
+                            t.HasCheckConstraint("ck_tjenester_godkjenning", "godkjenning IS NULL OR godkjenning IN ('godkjent', 'faglig_vurdert', 'maskinelt_foreslatt', 'manuelt_foreslatt', 'avvist')");
+
+                            t.HasCheckConstraint("ck_tjenester_nivaa_konsistens", "(tjenestenivaa = 'master' AND virksomhet_id IS NULL AND gjelder_forvaltningsniva IS NOT NULL AND master_tjeneste_id IS NULL) OR (tjenestenivaa = 'instans' AND virksomhet_id IS NOT NULL AND gjelder_forvaltningsniva IS NULL)");
+
+                            t.HasCheckConstraint("ck_tjenester_tjenestenivaa", "tjenestenivaa IN ('master', 'instans')");
+                        });
                 });
 
             modelBuilder.Entity("RegelIde.Data.TjenesteHendelseEntitet", b =>
@@ -4611,6 +4655,56 @@ namespace RegelIde.Data.Migrasjoner
                         .HasDatabaseName("ux_tjeneste_hendelser");
 
                     b.ToTable("tjeneste_hendelser", (string)null);
+                });
+
+            modelBuilder.Entity("RegelIde.Data.TjenestePremissEntitet", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("OpprettetAv")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("opprettet_av");
+
+                    b.Property<DateTimeOffset>("OpprettetTidspunkt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("opprettet_tidspunkt")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<int>("Rekkefolge")
+                        .HasColumnType("integer")
+                        .HasColumnName("rekkefolge");
+
+                    b.Property<string>("Rolle")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("rolle");
+
+                    b.Property<Guid>("StrukturkantId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("strukturkant_id");
+
+                    b.Property<Guid>("TjenesteId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("tjeneste_id");
+
+                    b.HasKey("Id")
+                        .HasName("tjeneste_premisser_pkey");
+
+                    b.HasIndex("StrukturkantId")
+                        .HasDatabaseName("ix_tjeneste_premisser_kant");
+
+                    b.HasIndex("TjenesteId", "StrukturkantId", "Rolle")
+                        .IsUnique()
+                        .HasDatabaseName("ux_tjeneste_premisser");
+
+                    b.ToTable("tjeneste_premisser", null, t =>
+                        {
+                            t.HasCheckConstraint("ck_tjeneste_premisser_rolle", "rolle IN ('ansvarlig', 'klageinstans', 'deltaker')");
+                        });
                 });
 
             modelBuilder.Entity("RegelIde.Data.TjenesteRegelverksreferanseEntitet", b =>
@@ -6073,6 +6167,11 @@ namespace RegelIde.Data.Migrasjoner
                         .HasForeignKey("ErstatterId")
                         .OnDelete(DeleteBehavior.SetNull);
 
+                    b.HasOne("RegelIde.Data.TjenesteEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("MasterTjenesteId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
                     b.HasOne("RegelIde.Data.RegelnodeEntitet", null)
                         .WithMany()
                         .HasForeignKey("RotnodeId");
@@ -6080,8 +6179,7 @@ namespace RegelIde.Data.Migrasjoner
                     b.HasOne("RegelIde.Data.Virksomhet", null)
                         .WithMany()
                         .HasForeignKey("VirksomhetId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .OnDelete(DeleteBehavior.Cascade);
                 });
 
             modelBuilder.Entity("RegelIde.Data.TjenesteHendelseEntitet", b =>
@@ -6090,6 +6188,21 @@ namespace RegelIde.Data.Migrasjoner
                         .WithMany()
                         .HasForeignKey("HendelseId")
                         .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("RegelIde.Data.TjenesteEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("TjenesteId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("RegelIde.Data.TjenestePremissEntitet", b =>
+                {
+                    b.HasOne("RegelIde.Data.StrukturkantEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("StrukturkantId")
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.HasOne("RegelIde.Data.TjenesteEntitet", null)
