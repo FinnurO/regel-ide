@@ -361,7 +361,14 @@ public sealed class SamlekonverteringTjeneste(IServiceScopeFactory scopes)
         // Koblinger som bare lagrer eId (slås opp i gjeldende versjon): treffer de en eId som fikk ny tekst eller forsvant?
         var endretEider = endretEller.Select(x => x.Eid).ToHashSet(StringComparer.Ordinal);
         var begreper = await db.Begreper.AsNoTracking().Where(b => b.LovreferanseEid != null).Select(b => new { b.Id, b.LovreferanseEid }).ToListAsync(ct);
-        rapport["begreper_bare_eid"] = new { Antall = begreper.Count, Berort = begreper.Where(b => endretEider.Contains(b.LovreferanseEid!)).ToList() };
+        // En lokal eId («kap-I/ledd-1», ledd direkte under et kapittel) sier ikke hvilket dokument den gjelder, så den kan ikke kontrolleres
+        // her; den listes for seg (prøven i kopien 2026-12-02 ga 11 falske treff før dette skillet).
+        rapport["begreper_bare_eid"] = new
+        {
+            Antall = begreper.Count,
+            Berort = begreper.Where(b => b.LovreferanseEid!.StartsWith("https://", StringComparison.Ordinal) && endretEider.Contains(b.LovreferanseEid)).ToList(),
+            LokalEidUtenDokument = begreper.Count(b => !b.LovreferanseEid!.StartsWith("https://", StringComparison.Ordinal)),
+        };
         return rapport;
     }
 }
