@@ -1,10 +1,12 @@
 # CPRMV vurdert mot profilforslaget og strukturmodellen
 
-[Ny, 2026-12-02] Prosjekteieren ba 2. desember 2026 om en vurdering av CPRMV (Core Public Rule Management Vocabulary), og bestemte samme dag at CPRMV skal inn som standard i profilforslaget, og at CPRMV og CPSV-AP-NO skal være modellen for tjenesteleddet (rettskilde → organisasjon → tjeneste) i en demo av barnehageloven. Notatet sier hva CPRMV er, hvordan det forholder seg til de andre standardene og til vår modell, og hvordan tjenesteleddet bør uttrykkes (§7). Demoen bygges ikke her.
+[Ny, 2026-12-02] Prosjekteieren ba 2. desember 2026 om en vurdering av CPRMV (Core Public Rule Management Vocabulary). Notatet sier hva CPRMV er, hvordan det forholder seg til de andre standardene og til vår modell, og hvordan tjenesteleddet (rettskilde → organisasjon → tjeneste) i en demo av barnehageloven kan illustreres med CPRMV og CPSV-AP-NO (§7). Demoen bygges ikke her.
 
-Status: besluttet 2. desember 2026, tatt inn som standard. Mappingen er informativ, som resten av 04, og bundet til versjon 0.4.3 (§8). Koblingsradene står i 04 §7.9.
+**Besluttet 2. desember 2026: følge med.** [ENDRET, prosjekteierens avgjørelse 2026-12-02, etter funnene i dette notatet. Prosjekteieren hadde først bestemt at CPRMV skulle inn som standard i profilforslaget.] CPRMV føres som RUML (09) og HTML4EU (10): det står i sjekklisten (08) med utløserne i §8, og mappingnotatet (04) får ingen koblingsrader for CPRMV. Koblingene i §4 er forslag hvis CPRMV tas opp igjen. Demoen bruker CPRMV bare som illustrasjon. Juristrunden rettet to feil i 04 som gjelder uansett (§9).
 
-**Kortversjon.** CPRMV er et RDF-vokabular for å beskrive regler som offentlige organer lager og publiserer: lover, analyser, beslutningsmodeller, testsett og forklaringer. Det kommer fra det nederlandske innenriksdepartementet (MinBZK), er redigert i ICTU og er et første offentlige arbeidsutkast (versjon 0.4.3, 6. november 2026). Kjerneideen er at et regelsett er resultatet av en offentlig tjeneste, laget med en kjent metode, og at regelsett bygger på hverandre i lag fra naturlig språk til kjørbar kode. CPRMV utvider CPSV-AP. Det har ingen kompetanse, plikter, klasser, roller, områder, kunnskapsstatus eller hjemmel per kobling. Det gir oss en konvolutt for rettskilder og analyser (`RuleSet` og `Rule`), en kjede for hva som bygger på hva (`isBasedOn`), lagdeling (Echelon) og en verdiliste over metoder. Hjemmel per kobling kan bevares ved å pakke hvert utsagn vårt som en regel i en analyse som bygger på lovens bestemmelse (§7.3). Juristrunden (§9) viste at registerbegrepene `AcknowledgedOrganisation` og `AcknowledgedService` er offisiell anerkjennelse i et register, ikke rettslig ansvar. De kan ikke brukes av oss som data. Ansvaret for en tjeneste uttrykkes med `cv:hasCompetentAuthority` i CPSV-AP-NO.
+Status: besluttet (følge med). Normativt: nei (informativt, som 04).
+
+**Kortversjon.** CPRMV er et RDF-vokabular for å beskrive regler som offentlige organer lager og publiserer: lover, analyser, beslutningsmodeller, testsett og forklaringer. Det kommer fra det nederlandske innenriksdepartementet (MinBZK), er redigert i ICTU og er et første offentlige arbeidsutkast (versjon 0.4.3, 6. november 2026). Kjerneideen er at et regelsett er resultatet av en offentlig tjeneste, laget med en kjent metode, og at regelsett bygger på hverandre i lag fra naturlig språk til kjørbar kode. CPRMV utvider CPSV-AP. Det har ingen kompetanse, plikter, klasser, roller, områder, kunnskapsstatus eller hjemmel per kobling. Det gir oss en konvolutt for rettskilder og analyser (`RuleSet` og `Rule`), en kjede for hva som bygger på hva (`isBasedOn`), lagdeling (Echelon) og en verdiliste over metoder. Hjemmel per kobling kan bevares ved å pakke hvert utsagn vårt som en regel i en analyse som bygger på lovens bestemmelse (§7.3). Juristrunden (§9) viste at registerbegrepene `AcknowledgedOrganisation` og `AcknowledgedService` er offisiell anerkjennelse i et register, ikke rettslig ansvar. De kan ikke brukes av oss som data. Ansvaret for en tjeneste uttrykkes med `cv:hasCompetentAuthority` i CPSV-AP-NO. Prosjekteieren valgte **følge med** (§8): CPRMV er et første utkast med uklar status og selvmotsigende lisens, og CPSV-AP-NO har fjernet `cv:Output`, som et CPRMV-regelsett bygger på.
 
 ---
 
@@ -131,7 +133,9 @@ Laget står ikke på regelsettet, men på metoden (`refinesFrom` og `refinesTowa
 
 ## 4. Mappingtabell
 
-Koblingstypene er grunnlagsdokumentets §5.7: **nært beslektet**, **snevrere** (vårt begrep er snevrere), **bredere** (vårt begrep er bredere), **ingen match**. Radene er rettet etter juristrunden (§9). Kolonnen «Runde» viser hva som ble endret. Radene står også i 04 §7.9.
+Koblingstypene er grunnlagsdokumentets §5.7: **nært beslektet**, **snevrere** (vårt begrep er snevrere), **bredere** (vårt begrep er bredere), **ingen match**. Radene er rettet etter juristrunden (§9). Kolonnen «Runde» viser hva som ble endret.
+
+**Status for tabellen:** mapping vurdert, ikke del av profilen. Prosjekteieren valgte 2. desember 2026 å følge med, så radene føres ikke inn i 04. De er forslag til rader i 04 §7 hvis CPRMV tas opp igjen.
 
 ### 4.1 Kildelaget (04 §1c)
 
@@ -206,7 +210,9 @@ Koblingstypene er grunnlagsdokumentets §5.7: **nært beslektet**, **snevrere** 
 
 ## 7. Forslag: tjenesteleddet i barnehageloven
 
-Rettet etter juristrunden (§9). Forslaget er til demoen som planlegges separat. Det er ikke bygget.
+Rettet etter juristrunden (§9). Forslaget er til demoen som planlegges separat. Det er ikke bygget. [ENDRET, prosjekteierens avgjørelse 2026-12-02] Demoen bruker CPRMV **bare som illustrasjon** av kjeden fra barnehageloven via kommunen til tjenesten. CPRMV er ikke en standard i profilen (§8).
+
+**Organet bak DigRetts analyser.** Prosjekteieren avgjorde 2. desember 2026 at `cprmv:isOutputOf` for DigRetts analyser er en analysetjeneste med **Digdir** som kompetent organ, merket som **utprøving**: analysene er ikke offisielle tolkninger. Merkingen står både i `cprmv:comment` på analysen og i tjenestebeskrivelsen (§7.3).
 
 ### 7.1 Prinsippet
 
@@ -236,10 +242,10 @@ Hver kobling eksporteres i tillegg som en `cprmv:Rule` i DigRetts `cprmv:Analysi
 | Hva | Egenskap | Verdi |
 |---|---|---|
 | Analysen | `cprmv:id`, `cprmv:validFrom` | Analysens id og dato (ikke lovens) |
-| | `cprmv:isOutputOf` | En analysetjeneste med det organet som faktisk står bak DigRett som kompetent organ. **Må avklares av prosjekteieren.** Ingen annen myndighet settes inn |
+| | `cprmv:isOutputOf` | En analysetjeneste (`cpsv:PublicService`) med Digdir som kompetent organ, merket som utprøving (prosjekteierens avgjørelse 2026-12-02). Ingen annen myndighet settes inn |
 | | `cprmv:isBasedOn` | Lovens regelsett |
 | | `cprmv:hasMethod` | DigRetts analysemetode (`AnalysisMethod`, `refinesFrom` Natural, `refinesTowards` Ontologic) |
-| | `cprmv:comment` | At innholdet er DigRetts lesning og ikke en offisiell eller vedtatt tolkning |
+| | `cprmv:comment` | At analysen er utprøving, og at innholdet er DigRetts lesning og ikke en offisiell eller vedtatt tolkning |
 | Hver regel | `cprmv:definition` | Utsagnet som sitert (reifisert) RDF, ikke som påstått tripel. Ellers står for eksempel `cv:hasCompetentAuthority` som faktum uten regelens status |
 | | `cprmv:isBasedOn` | Regelen for bestemmelsen (leddet), for eksempel § 10 annet ledd |
 | | `cprmv:sourcequote` | Sitatet (punktumet) |
@@ -285,15 +291,28 @@ Plikten i § 10 annet ledd første punktum er distributiv: hver kommune skal til
 
 ---
 
-## 8. Hvordan CPRMV tas inn
+## 8. Beslutning: følge med
 
-Prosjekteieren besluttet 2. desember 2026 at CPRMV skal inn som standard. Det betyr:
-- **Informativ mapping**, som de andre standardene i 04 (README, rangordningen: mappinger er informative i første versjon). Radene står i 04 §7.9.
-- **Bundet til 0.4.3.** Versjonsnummeret står i namespace-adressen, og 0.4.4 (varslet til 21. desember 2026) gjør Echelon og RuleMethod om fra klasser til typer. Koblingene K23 og metodene i §7 må vurderes på nytt da.
-- **Modell for tjenesteleddet** i demoen, sammen med CPSV-AP-NO, slik §7 beskriver.
-- **I sjekklisten (08)**, med disse utløserne for ny vurdering: ny versjon (0.4.4 eller senere), endret status (anbefaling fra MinBZK eller SEMIC), lisensen ryddes, eller CPRMV tas inn i CPSV-AP eller en annen SEMIC-utgivelse.
+[ENDRET, prosjekteierens avgjørelse 2026-12-02] Prosjekteieren bestemte først at CPRMV skulle inn som standard. Etter funnene i dette notatet ble avgjørelsen endret samme dag til **følge med**, som for RUML (09) og HTML4EU (10). CPRMV står i sjekklisten (08), og mappingnotatet (04) har ingen koblingsrader for CPRMV.
 
-**Hva det koster:** rader i 04, 08 og README, en omtale i docs/33 og en artikkel på nettsiden. Ingen kode. Eksport til CPRMV er ikke bygget; den hører til eksportsaken (#476) eller demoen.
+**Hvorfor ikke ta det inn i profilen nå:**
+1. Versjon 0.4.3 er et første offentlige arbeidsutkast. Det er ikke godkjent («not a recommendation approved by TO»), og en av forfatterne har kalt det uoffisielt (§2.1).
+2. Lisensen er selvmotsigende: CC0 i spesifikasjonen, CC BY 4.0 i vokabularfila og EUPL-1.2 for koden (§2.5).
+3. CPSV-AP-NO har fjernet `cv:Output`. Et CPRMV-regelsett er definert som en `cv:Output`, så det faller utenfor den norske profilen (§3).
+4. 0.4.4 (varslet til 21. desember 2026) gjør Echelon og RuleMethod om fra klasser til typer. Versjonsnummeret står i namespace-adressen, så hver versjon gir nye IRI-er.
+5. CPRMV har ingen av de rettslige begrepene i strukturlaget (§6), og registerbegrepene kan ikke brukes av oss som data (§7.6).
+
+**Hvorfor ikke se bort fra det:** CPRMV er det eneste forslaget vi har funnet som beskriver regelsett som resultatet av offentlige tjenester, med en kjede fra lovtekst til kjørbare regler. Det bygger på CPSV-AP, er tatt opp i SEMIC-arbeidet (CPSV-AP #139) og utvikles i et EU-finansiert pilotprosjekt. Det er nyttig som illustrasjon av tjenesteleddet i demoen (§7).
+
+**Utløsere for å ta det opp igjen** (kan kontrolleres, står i 08):
+1. CPRMV kommer i versjon 1.0, eller får status som anbefaling eller godkjent standard hos MinBZK.
+2. CPRMV får anerkjent status hos Forum Standaardisatie (listen over åpne standarder i Nederland).
+3. Lisensen avklares, slik at spesifikasjon og vokabularfil har samme lisens.
+4. SEMIC tar CPRMV, eller begrepene for regelsett, inn i CPSV-AP eller en annen SEMIC-utgivelse.
+5. CPSV-AP-NO får tilbake `cv:Output`, eller Digdir tar inn begreper for regelsett.
+6. Prosjekteieren bestemmer å bygge eksport av analysene til CPRMV (eksportsaken #476).
+
+**Hva følge med koster:** én rad i 08. Ingen kode. **Hva å ta det inn ville kostet:** koblingsradene i §4 inn i 04, en ny juristrunde mot den versjonen som da gjelder, egne metoder for Lovdata, norsk ELI og DigRetts analyse, og egne egenskaper for kunnskapsstatus, godkjenning og hjemmelsfunksjon (§7.3).
 
 ---
 
@@ -307,12 +326,12 @@ Prosjekteieren besluttet 2. desember 2026 at CPRMV skal inn som standard. Det be
 Det runden endret:
 - **Register er ikke rett (K11, K16, T8):** anerkjent organisasjon og anerkjent tjeneste er registerbegreper. Koblingene er «ingen match», og registermønsteret eksporteres ikke som data.
 - **Folkevalgte organer (K11, T1):** CPOV holder bare beskrivelsen av folkevalgte representanter utenfor, ikke organene. Stortinget er kompetent organ for lovgivningstjenesten. Samme feil i 04 §7.2 og på nettsiden er rettet.
-- **Status (T3, T4, T9):** ingen utsagn eksporteres uten forbehold, de avledede tjenestene merkes som DigRetts, og hvem som står bak analysen må avklares.
+- **Status (T3, T4, T9):** ingen utsagn eksporteres uten forbehold, de avledede tjenestene merkes som DigRetts, og hvem som står bak analysen må avklares. Avklart av prosjekteieren 2. desember 2026: Digdir, merket som utprøving (§7).
 - **Hjemmel (K6, K7, K10, T2, T3):** hjemmelen finnes bare i analysen. Direkte hjemmel og forutsatt kilde skilles i egne egenskaper. «Gitt i medhold av» er ikke avledning.
 - **Valideringsfeil (T1, T3, T5, K9):** publiseringsmetoder må gå mot Operable, analysen trenger `isOutputOf` og `validFrom`, `dct:type` er `adms:LocalAuthority`, og kilder vi ikke har teksten til, blir ikke regelsett.
 - **Lovtolkingen (T2, T4, T6, T7):** § 16 er forutsatt kilde, kommunefamilien i § 31 trenger negativ avgrensning, klageinstansen hører ikke til opptak, og Longyearbyen er et hull.
 
-**Endret etter runden (ikke vurdert av juristen):** prosjekteieren valgte 2. desember 2026 kodelisten over organisasjonstyper og master-tjenesten i docs/17 (alternativ C) for «gjelder alle kommuner», i stedet for klassen kommune som T4 og T5 brukte. §7.2 og §7.4 er skrevet om. Den nye formen bør gjennom en kort juristrunde før demoen publiseres, særlig premisset om at organisasjonstypen i registeret svarer til kommunen i lovens forstand.
+**Endret etter runden (ikke vurdert av juristen):** prosjekteieren endret beslutningen fra «standard» til «følge med» (§8), og bestemte at Digdir er organet bak DigRetts analyser, merket som utprøving. B2 (informativ mapping bundet til 0.4.3) gjaldt den første beslutningen. Prosjekteieren valgte også 2. desember 2026 kodelisten over organisasjonstyper og master-tjenesten i docs/17 (alternativ C) for «gjelder alle kommuner», i stedet for klassen kommune som T4 og T5 brukte. §7.2 og §7.4 er skrevet om. Den nye formen bør gjennom en kort juristrunde før demoen publiseres, særlig premisset om at organisasjonstypen i registeret svarer til kommunen i lovens forstand.
 
 **Uenighet som står igjen** (bare én runde, juristen har ikke replisert):
 

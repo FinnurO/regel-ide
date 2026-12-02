@@ -798,14 +798,15 @@ Strukturmodellen er vår egen. Koblingene til internasjonale og norske standarde
 (docs/profil/04): ELI og Akoma Ntoso for kildelaget (§2), LKIF Core, UFO-L og LegalRuleML (§3), og standardlandskapet i §7
 (LOMO, CPOV, CPSV-AP og CPSV-AP-NO, ELI-ontologien, FLINT, ODRL og nordiske initiativer). Mappingene er informative.
 
-**CPRMV** (Core Public Rule Management Vocabulary, 0.4.3, MinBZK/ICTU) ble tatt inn som standard 2. desember 2026
-(prosjekteierens beslutning). Det beskriver regelsett som resultatet av offentlige tjenester, med en kjede for hva som bygger
-på hva og lag fra lovtekst til kjørbare regler. Det har **ingen** av begrepene i §4.1–4.7: ingen kompetanse (K), plikt (P),
-oppgave (F), klasse, rolle, område, kunnskapsstatus, godkjenning eller hjemmel per kant. Hjemmel per kant kan likevel
-eksporteres ved å pakke hvert utsagn som en CPRMV-regel som bygger på bestemmelsen. Sammen med CPSV-AP-NO er CPRMV
-modellen for tjenesteleddet (rettskilde → organisasjon → tjeneste) i demoen av barnehageloven. Registerbegrepene i CPRMV
+**CPRMV** (Core Public Rule Management Vocabulary, 0.4.3, MinBZK/ICTU) er vurdert, og prosjekteieren besluttet
+2. desember 2026 å **følge med**, som for RUML og HTML4EU. Det er ikke en standard i profilen, og 04 har ingen koblingsrader
+for det. CPRMV beskriver regelsett som resultatet av offentlige tjenester, med en kjede for hva som bygger på hva og lag fra
+lovtekst til kjørbare regler. Det har **ingen** av begrepene i §4.1–4.7: ingen kompetanse (K), plikt (P), oppgave (F),
+klasse, rolle, område, kunnskapsstatus, godkjenning eller hjemmel per kant. Demoen av barnehageloven bruker CPRMV, sammen
+med CPSV-AP-NO, bare som illustrasjon av tjenesteleddet (rettskilde → organisasjon → tjeneste). Registerbegrepene i CPRMV
 (anerkjent organisasjon, anerkjent tjeneste) er offisiell anerkjennelse i et register og skal ikke kobles til aktørene
-eller til F `sorge_for`. Vurderingen, koblingene og forslaget: docs/profil/11-cprmv-vurdering.md, og 04 §7.9.
+eller til F `sorge_for`. Vurderingen, forslaget til koblinger og utløserne for å ta det opp igjen:
+docs/profil/11-cprmv-vurdering.md.
 
 ## 5. Automatisk konvertering
 
