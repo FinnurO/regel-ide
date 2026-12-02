@@ -2193,6 +2193,10 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnType("date")
                         .HasColumnName("gyldig_til");
 
+                    b.Property<Guid?>("KlasseBegrepId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("klasse_begrep_id");
+
                     b.Property<string>("Kode")
                         .IsRequired()
                         .HasColumnType("text")
@@ -2211,6 +2215,9 @@ namespace RegelIde.Data.Migrasjoner
                         .HasName("kodeliste_koder_pkey");
 
                     b.HasIndex("ErstattesAvKodeId");
+
+                    b.HasIndex("KlasseBegrepId")
+                        .HasDatabaseName("ix_kodeliste_koder_klasse");
 
                     b.HasIndex("KodelisteId", "Kode")
                         .IsUnique()
@@ -5727,6 +5734,11 @@ namespace RegelIde.Data.Migrasjoner
                     b.HasOne("RegelIde.Data.KodelisteKodeEntitet", null)
                         .WithMany()
                         .HasForeignKey("ErstattesAvKodeId");
+
+                    b.HasOne("RegelIde.Data.BegrepEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("KlasseBegrepId")
+                        .OnDelete(DeleteBehavior.SetNull);
 
                     b.HasOne("RegelIde.Data.KodelisteEntitet", null)
                         .WithMany("Koder")

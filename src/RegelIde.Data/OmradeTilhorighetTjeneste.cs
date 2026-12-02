@@ -151,8 +151,13 @@ public sealed class OmradeTilhorighetTjeneste(RegelIdeDbContext db, Strukturkant
 
         List<TilhorighetKandidat> Omradetype(string type) => Beste(vei.Where(x => x.Key != t.Id && omrader.TryGetValue(x.Key, out var o) && o.Omradetype == type)
             .Select(x => Kandidat(Omradenode(omrader[x.Key]), x.Value)));
-        List<TilhorighetKandidat> AnsvarligeFor(string type) => Beste(ansvar
+        // [ENDRET, barnehagedemoen PR 1] Statsforvalterrubrikken tar bare aktører med forvaltningsnivået «statsforvalter» (docs/20; lista
+        // over embetene er godkjent av prosjekteieren). Før kom alle med ansvarsområde i fylket med, også fylkeskommunen, og svaret ble
+        // «ikke entydig» for hver kommune. Nivået er registerdata, ikke et premiss, så det legges ikke i kjeden.
+        var nivaer = await db.Virksomheter.Where(x => aktorIder.Contains(x.Id)).ToDictionaryAsync(x => x.Id, x => x.Forvaltningsniva, ct);
+        List<TilhorighetKandidat> AnsvarligeFor(string type, string? kunNiva = null) => Beste(ansvar
             .Where(a => vei.ContainsKey(a.TilBegrepId!.Value) && a.TilBegrepId != t.Id && omrader[a.TilBegrepId!.Value].Omradetype == type)
+            .Where(a => kunNiva is null || nivaer.GetValueOrDefault(a.FraVirksomhetId!.Value) == kunNiva)
             .Select(a => Kandidat(aktorer[a.FraVirksomhetId!.Value], [.. vei[a.TilBegrepId!.Value], a.Id])));
 
         // Tingretten: de ANDRE aktørene med ansvarsområde direkte i territoriet (samme regel som OmradeOppslagTjeneste, docs/33 §4.1).
@@ -177,7 +182,8 @@ public sealed class OmradeTilhorighetTjeneste(RegelIdeDbContext db, Strukturkant
             Svar("lagsogn", Omradetype(Omradetyper.Lagsogn)),
             Svar("lagdømme", Omradetype(Omradetyper.Lagdomme)),
             Svar("lagmannsrett", AnsvarligeFor(Omradetyper.Lagdomme)),
-            Svar("statsforvalter", AnsvarligeFor(Omradetyper.Fylke)),
+            Svar("statsforvalter", AnsvarligeFor(Omradetyper.Fylke, Forvaltningsnivaer.Statsforvalter), hullVedMangel:
+                "Ingen aktør med forvaltningsnivået statsforvalter har ansvarsområde i fylket. Nivået settes fra statsforvalterlista, ikke av navnet."),
             Svar("helseregion", Omradetype(Omradetyper.Helseregion)),
             Svar("RHF", AnsvarligeFor(Omradetyper.Helseregion)),
             // Valgkretsene er ikke en områdetype i registeret (#312). Ikke funnet ≠ oppfunnet: ingen avledning fra fylket.

@@ -2192,6 +2192,8 @@ export interface KodelisteKodeDto {
   gyldigFra: string | null;
   gyldigTil: string | null;
   erstattesAvKodeId: string | null;
+  /** Barnehagedemoen PR 1: klassen koden svarer til (bare KL-FORVALTNINGSNIVA). */
+  klasseBegrepId: string | null;
 }
 
 /** Kodeliste/verdidomene (docs/03-domenemodell.md §1.4). 'type': juridisk|teknisk|ekstern-referanse. */

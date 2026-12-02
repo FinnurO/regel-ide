@@ -135,6 +135,38 @@ public class KommuneTilhorighetTests
         Assert.False(await db.Strukturkanter.AnyAsync(k => k.FraVirksomhetId == r.V && k.TilBegrepId != r.K));
     }
 
+    /// <summary>[Ny, barnehagedemoen PR 1] Statsforvalterrubrikken: bare aktører med forvaltningsnivået statsforvalter. Fylkeskommunen har
+    /// også ansvarsområde i fylket, men er ikke en kandidat (før ga det «ikke entydig» for hver kommune). Uten nivå: mangler, med hull.</summary>
+    [Fact]
+    public async Task Statsforvalteren_er_aktoren_med_nivaet_statsforvalter_ikke_fylkeskommunen()
+    {
+        await using var db = await DbAsync();
+        var r = await RegisterAsync(db, Kode());
+        var kanter = new StrukturkantTjeneste(db);
+        var embete = new Virksomhet { Id = Guid.NewGuid(), Navn = "Testembete", Forvaltningsniva = Forvaltningsnivaer.Statsforvalter };
+        var fylkeskommune = new Virksomhet { Id = Guid.NewGuid(), Navn = "Testfylkeskommune", Forvaltningsniva = Forvaltningsnivaer.Fylkeskommune };
+        db.Virksomheter.AddRange(embete, fylkeskommune);
+        await db.SaveChangesAsync();
+        var embeteA = await KantAsync(kanter, Strukturkanter.Ansvarsomrade, "har_ansvarsomrade", Kantnode.Virksomhet(embete.Id), Kantnode.Begrep(r.F), "kgl_res");
+        await KantAsync(kanter, Strukturkanter.Ansvarsomrade, "har_ansvarsomrade", Kantnode.Virksomhet(fylkeskommune.Id), Kantnode.Begrep(r.F));
+
+        var svar = await new OmradeTilhorighetTjeneste(db, new StrukturkantTjeneste(db)).ForVirksomhetAsync(r.V);
+        var statsforvalter = svar!.Svar.Single(x => x.Rubrikk == "statsforvalter");
+
+        Assert.Equal("entydig", statsforvalter.Status);
+        var kandidat = Assert.Single(statsforvalter.Kandidater);
+        Assert.Equal(embete.Id, kandidat.Node.Id);
+        Assert.Equal([r.Territorie, r.FylkeO, embeteA], kandidat.Premisser);
+
+        // Uten nivået finnes ingen statsforvalter: hull, ikke en gjettet kandidat.
+        embete.Forvaltningsniva = null;
+        await db.SaveChangesAsync();
+        var uten = (await new OmradeTilhorighetTjeneste(db, new StrukturkantTjeneste(db)).ForVirksomhetAsync(r.V))!
+            .Svar.Single(x => x.Rubrikk == "statsforvalter");
+        Assert.Equal("mangler", uten.Status);
+        Assert.Contains("statsforvalterlista", uten.Hull);
+    }
+
     /// <summary>Svakeste premiss: et fortolket premiss gir et svar som er fortolkning, ikke avledet; tingretten er ikke svakere enn det.</summary>
     [Fact]
     public async Task Svaret_far_aldri_sterkere_status_enn_det_svakeste_premisset()

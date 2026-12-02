@@ -2635,6 +2635,14 @@ public sealed class KodelisteKodeEntitet
     public DateOnly? GyldigFra { get; set; }
     public DateOnly? GyldigTil { get; set; }
     public Guid? ErstattesAvKodeId { get; set; }
+
+    /// <summary>
+    /// [Ny, barnehagedemoen PR 1, Johanns avgjørelse A 2026-12-02] Klassen (begrep med kategori klasse) som koden svarer til, for
+    /// eksempel koden «kommune» i KL-FORVALTNINGSNIVA og klassen kommune (hjemmel kommuneloven § 2-1). Valgfri; brukes bare av
+    /// KL-FORVALTNINGSNIVA. Om en virksomhet yter en mastertjeneste, avgjøres av <see cref="Virksomhet.Forvaltningsniva"/> (docs/17,
+    /// lest etter docs/20 §0 punkt 2); klassen gir hjemmelen i kjeden. Sier koden og klassemedlemskapet ulikt, er det et hull.
+    /// </summary>
+    public Guid? KlasseBegrepId { get; set; }
 }
 
 /// <summary>
