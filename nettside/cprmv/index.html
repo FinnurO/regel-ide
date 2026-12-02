@@ -55,23 +55,24 @@
   <!-- [NY, CPRMV, 2026-12-02] Artikkel om CPRMV. Innholdet er hentet fra docs/profil/11-cprmv-vurdering.md, der
        hver påstand har kilde og merking (v / ikke verifisert / slutning). Siden er skrevet av DigRett og skal ikke
        se ut som den kommer fra dem som lager CPRMV: ingen logo, ingen grafikk og ingen lange sitater (høyst ett, under 15 ord).
-       Ingen personnavn; rollen er «prosjekteieren». Prosjekteieren besluttet 2026-12-02: tatt inn som standard, og
-       modell for tjenesteleddet i en demo av barnehageloven. Demoen er ikke bygget.
+       Ingen personnavn; rollen er «prosjekteieren». Prosjekteieren besluttet 2026-12-02 først «tatt inn som standard», men
+       endret samme dag til «følge med» etter vurderingen (docs/profil/11 §8). Demoen av barnehageloven bruker CPRMV bare
+       som illustrasjon; Digdir står som organ bak DigRetts analyser, merket som utprøving. Demoen er ikke bygget.
        [ENDRET, prosjekteierens valg 2026-12-02] «Alle kommuner» beskrives med kodelisten over organisasjonstyper og
        master-tjenesten i docs/17 (alternativ C), ikke med klassen kommune. Se docs/profil/11 §7.4. -->
   <div class="wrap page-head">
     <span class="eyebrow">Standardlandskapet · 2. desember 2026</span>
     <h1>CPRMV: et vokabular for regelsett</h1>
-    <p class="lead">CPRMV er et nederlandsk forslag til en felles måte å beskrive regler som det offentlige lager, fra lovtekst til kjørbare regler. Her er hva det er, hvordan det passer med DigRett, og hvordan vi bruker det for tjenester etter barnehageloven.</p>
+    <p class="lead">CPRMV er et nederlandsk forslag til en felles måte å beskrive regler som det offentlige lager, fra lovtekst til kjørbare regler. Her er hva det er, hvordan det passer med DigRett, og hvorfor vi følger med.</p>
   </div>
 
   <div class="wrap">
     <div class="purpose-box">
       <span class="purpose-box__label">Om denne siden</span>
       <div class="purpose-box__pills">
-        <span class="pill" data-tone="success">Besluttet: tatt inn som standard</span><span class="pill" data-tone="neutral">Skrevet av DigRett</span>
+        <span class="pill" data-tone="success">Besluttet: følge med</span><span class="pill" data-tone="neutral">Skrevet av DigRett</span>
       </div>
-      <p>Siden er skrevet av DigRett-prosjektet. Den er ikke laget av eller sammen med dem som utvikler CPRMV, og vi har ikke noe samarbeid med dem. Alt vi skriver om CPRMV, er hentet fra deres offentlige spesifikasjon, vokabularfilene og repoet 2. desember 2026, med lenker under. Prosjekteieren besluttet 2. desember 2026 å ta CPRMV inn som standard i forslaget til norsk profil.</p>
+      <p>Siden er skrevet av DigRett-prosjektet. Den er ikke laget av eller sammen med dem som utvikler CPRMV, og vi har ikke noe samarbeid med dem. Alt vi skriver om CPRMV, er hentet fra deres offentlige spesifikasjon, vokabularfilene og repoet 2. desember 2026, med lenker under. Prosjekteieren besluttet 2. desember 2026 å følge med på CPRMV.</p>
     </div>
     <ul class="nytt-innhold" aria-label="Innhold på siden">
       <li><a href="#hva-er-cprmv">Hva er CPRMV?</a></li>
@@ -170,7 +171,7 @@
       <div class="section-head">
         <span class="kicker">Tjenester etter barnehageloven</span>
         <h2>Fra lov til kommune til tjeneste</h2>
-        <p>Prosjekteieren vil bruke CPRMV, sammen med den norske profilen for tjenestebeskrivelser (CPSV-AP-NO), til å vise kjeden lov → organisasjon → tjeneste for barnehageloven. Demoen planlegges for seg. Her er forslaget den bygger på.</p>
+        <p>En demo av barnehageloven bruker CPRMV som illustrasjon, sammen med den norske profilen for tjenestebeskrivelser (CPSV-AP-NO), for å vise kjeden lov → organisasjon → tjeneste. Demoen planlegges for seg. Her er forslaget den bygger på. Analysene er merket som utprøving med Digdir som ansvarlig organ, og de er ikke offisielle tolkninger.</p>
       </div>
       <div class="prose">
         <ol>
@@ -200,25 +201,36 @@
   <section class="section" id="beslutning">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Beslutningen <span class="pill" data-tone="success">Besluttet 2. desember 2026: tatt inn som standard</span></span>
-        <h2>Tatt inn i forslaget, bundet til versjon 0.4.3</h2>
-        <p>Prosjekteieren besluttet 2. desember 2026 å ta CPRMV inn som standard i forslaget til norsk profil, og å bruke det som modell for tjenesteleddet i barnehagedemoen.</p>
+        <span class="kicker">Beslutningen <span class="pill" data-tone="success">Besluttet 2. desember 2026: følge med</span></span>
+        <h2>Vi følger med</h2>
+        <p>Vi følger med på CPRMV, men tar det ikke inn i forslaget til norsk profil nå. Prosjekteieren tok valget 2. desember 2026 etter vurderingen.</p>
       </div>
       <div class="nytt-kort-grid">
         <div class="nytt-kort">
-          <h3>Hva det betyr</h3>
+          <h3>Hvorfor ikke ta det inn nå</h3>
           <ul>
-            <li>Koblingene står i mappingnotatet, som for de andre standardene.</li>
-            <li>De er veiledende, ikke bindende.</li>
-            <li>De gjelder versjon 0.4.3 og må sjekkes igjen når 0.4.4 kommer.</li>
+            <li>Det er et første utkast, ikke en godkjent standard. En av forfatterne kaller det selv uoffisielt.</li>
+            <li>Lisensen er uklar: tre ulike lisenser for tekst, vokabular og kode.</li>
+            <li>Den norske profilen for tjenestebeskrivelser (CPSV-AP-NO) har fjernet begrepet for et konkret resultat av en tjeneste (<code>cv:Output</code>). Det er nettopp det CPRMV bygger et regelsett på.</li>
+            <li>Neste versjon, varslet til 21. desember 2026, endrer hvordan lag og metoder skrives.</li>
+            <li>Det har ingen begreper for kompetanse, plikter eller hjemmel per kobling.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Hvorfor ikke se bort fra det</h3>
+          <ul>
+            <li>Det er det eneste forslaget vi har funnet som beskriver regler som resultatet av offentlige tjenester, fra lovtekst til kjørbare regler.</li>
+            <li>Det bygger på EUs vokabular for offentlige tjenester og er tatt opp i arbeidet med det.</li>
+            <li>Det er nyttig som illustrasjon i demoen av barnehageloven.</li>
           </ul>
         </div>
         <div class="nytt-kort">
           <h3>Når vi ser på det igjen</h3>
           <ul>
-            <li>Når en ny versjon kommer.</li>
-            <li>Når statusen endres, for eksempel til anbefalt standard i Nederland eller i EU.</li>
-            <li>Når lisensen blir ryddet opp i.</li>
+            <li>Når CPRMV kommer i versjon 1.0, eller blir godkjent som standard i Nederland.</li>
+            <li>Når lisensen er avklart.</li>
+            <li>Når EU (SEMIC) tar det inn i vokabularet for offentlige tjenester.</li>
+            <li>Når den norske profilen for tjenestebeskrivelser får tilbake begrepet for et konkret resultat.</li>
           </ul>
         </div>
       </div>
