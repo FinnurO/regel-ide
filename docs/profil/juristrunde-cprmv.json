@@ -1232,7 +1232,7 @@
    "dom": "holder",
    "gjelder": "raden",
    "alvor": null,
-   "innvending": "Kontrollert: forsiden sier «First public working draft», 6. november 2026, «MinBZK - Dutch Ministry of Internal Affairs Standard» og «It is not a recommendation approved by TO». Spesifikasjonen er CC0, vokabularfila har dct:license CC BY 4.0, og repoet git.open-regels.nl/standards/cprmv oppgir EUPL 1.2. Namespace er …/cprmv/0.4.3#. Bas Kaptijn (forfatter) skrev 1. juni 2026 i SEMICeu/CPSV-AP #139 at det var arbeid i gang, åpent for debatt og uoffisielt. Det var før arbeidsutkastet 6. november, så det bør stå i fortid. Ordet «Standard» i ReSpec-malen betyr ikke at noe er vedtatt.",
+   "innvending": "Kontrollert: forsiden sier «First public working draft», 6. november 2026, «MinBZK - Dutch Ministry of Internal Affairs Standard» og «It is not a recommendation approved by TO». Spesifikasjonen er CC0, vokabularfila har dct:license CC BY 4.0, og repoet git.open-regels.nl/standards/cprmv oppgir EUPL 1.2. Namespace er …/cprmv/0.4.3#. En av forfatterne skrev 1. juni 2026 i SEMICeu/CPSV-AP #139 at det var arbeid i gang, åpent for debatt og uoffisielt. Det var før arbeidsutkastet 6. november, så det bør stå i fortid. Ordet «Standard» i ReSpec-malen betyr ikke at noe er vedtatt.",
    "retting": null,
    "ny_rad": null,
    "implementeringsstatus": null,
