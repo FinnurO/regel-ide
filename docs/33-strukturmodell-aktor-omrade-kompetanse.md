@@ -792,6 +792,21 @@ saksbehandling («Retten skal sørge for at dom i straffesak blir forkynt»), og
 konsultasjon eller P avtale. Den står under «Forkastede mønstre» i maling-monster.md. F-gjenfinningen i mønsterlaget er derfor lav (7,7 %);
 sørge-for-ansvaret settes av juristrunder og KI-laget (KI F 51,7 / 28,8 %). KI-tallene er de lagrede utdataene fra #308 konvertert med samme skript, ikke en ny kjøring.
 
+### 4.8 Standardene modellen kobles mot [NY, CPRMV, 2026-12-02]
+
+Strukturmodellen er vår egen. Koblingene til internasjonale og norske standarder står i profilforslagets mappingnotat
+(docs/profil/04): ELI og Akoma Ntoso for kildelaget (§2), LKIF Core, UFO-L og LegalRuleML (§3), og standardlandskapet i §7
+(LOMO, CPOV, CPSV-AP og CPSV-AP-NO, ELI-ontologien, FLINT, ODRL og nordiske initiativer). Mappingene er informative.
+
+**CPRMV** (Core Public Rule Management Vocabulary, 0.4.3, MinBZK/ICTU) ble tatt inn som standard 2. desember 2026
+(prosjekteierens beslutning). Det beskriver regelsett som resultatet av offentlige tjenester, med en kjede for hva som bygger
+på hva og lag fra lovtekst til kjørbare regler. Det har **ingen** av begrepene i §4.1–4.7: ingen kompetanse (K), plikt (P),
+oppgave (F), klasse, rolle, område, kunnskapsstatus, godkjenning eller hjemmel per kant. Hjemmel per kant kan likevel
+eksporteres ved å pakke hvert utsagn som en CPRMV-regel som bygger på bestemmelsen. Sammen med CPSV-AP-NO er CPRMV
+modellen for tjenesteleddet (rettskilde → organisasjon → tjeneste) i demoen av barnehageloven. Registerbegrepene i CPRMV
+(anerkjent organisasjon, anerkjent tjeneste) er offisiell anerkjennelse i et register og skal ikke kobles til aktørene
+eller til F `sorge_for`. Vurderingen, koblingene og forslaget: docs/profil/11-cprmv-vurdering.md, og 04 §7.9.
+
 ## 5. Automatisk konvertering
 
 ### 5.1 Kontrakten er fasit-formatet
