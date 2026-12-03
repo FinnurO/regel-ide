@@ -172,7 +172,7 @@ export default function VirksomheterListe() {
                       )}
                       {v.livsstatus === 'nedlagt' && (
                         <span style={{ marginLeft: '0.4rem' }}>
-                          <NedlagtTag livsstatus={v.livsstatus} gyldigFra={v.gyldigFra} gyldigTil={v.gyldigTil} />
+                          <NedlagtTag livsstatus={v.livsstatus} aktiv={v.aktiv} gyldigFra={v.gyldigFra} gyldigTil={v.gyldigTil} />
                           <HovedetterfolgerUkjentTag ukjent={v.hovedetterfolgerUkjent} />
                         </span>
                       )}

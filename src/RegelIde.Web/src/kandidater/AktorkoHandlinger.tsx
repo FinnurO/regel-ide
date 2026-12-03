@@ -6,6 +6,7 @@ import type { AktorkoDetalj, AktorkoKvittering, Aktorkotype, GeneriskOmtaleRappo
 import { Metatekst } from '../entitet/Metatekst';
 import { VirksomhetVelger } from '../virksomhet/VirksomhetVelger';
 import { NAVNEFORMGRUNN_VALG } from '../virksomhet/Navneformgrunn';
+import { navneformgrunnEtikett } from '../virksomhet/nedlagtAktor';
 import { KUNNSKAPSSTATUS_VISNING } from '../strukturkant/Utsagnsstatus';
 import type { Kunnskapsstatus } from '../api/types';
 import { TOLKNINGSARGUMENTER } from './utsagnsgrunnlag';
@@ -328,7 +329,8 @@ export function AndreHandlinger({ detalj, onFerdig, forslag }: {
           <Label>Grunn til at navneformen peker dit</Label>
           <Select data-size="sm" value={grunn} onChange={(e) => setGrunn(e.target.value)}>
             <Select.Option value="">Velg grunn …</Select.Option>
-            {NAVNEFORMGRUNN_VALG.map((v) => <Select.Option key={v.verdi} value={v.verdi}>{v.label}</Select.Option>)}
+            {/* [ENDRET, nedlagte aktører, 2026-12-03] Etiketten fra den felles funksjonen: «Offisielt navn (fra–til)» når aktøren er nedlagt. */}
+            {NAVNEFORMGRUNN_VALG.map((v) => <Select.Option key={v.verdi} value={v.verdi}>{navneformgrunnEtikett(v.verdi, aktor)}</Select.Option>)}
           </Select>
         </Field>
         {varsel && <Alert data-color="warning" data-size="sm" style={{ marginBottom: '0.5rem', maxWidth: '40rem' }}>{varsel}</Alert>}

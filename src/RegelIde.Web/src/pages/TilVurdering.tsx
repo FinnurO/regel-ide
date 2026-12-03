@@ -5,9 +5,11 @@ import { ApiError, api } from '../api/client';
 import { Metatekst } from '../entitet/Metatekst';
 import type { Navneformgrunn, TilVurderingDto } from '../api/types';
 import { NavneformgrunnTag } from '../virksomhet/Navneformgrunn';
+import { NedlagtTag } from '../virksomhet/NedlagtTag';
 import { BarnehagedemoKort } from '../tilvurdering/BarnehagedemoKort';
 import {
-  aktorLenke, byggTilVurdering, startHerDepartementer, tidPerElement, tidTotalt, type Blokkering, type EnkelRad, type KoRad,
+  ALLE_AKTORER_ID, aktorLenke, byggTilVurdering, seAlleTekst, startHerDepartementer, startHerOverskrift, tidPerElement, tidTotalt,
+  type Blokkering, type EnkelRad, type KoRad,
 } from '../tilvurdering/tilVurdering';
 
 /**
@@ -49,11 +51,19 @@ function Departementliste({ tv, antall }: { tv: TilVurderingDto; antall?: number
       <Table.Body>
         {aktorer.map((a) => (
           <Table.Row key={a.virksomhetId}>
-            <Table.Cell><Link asChild><RouterLink to={aktorLenke(a.virksomhetId)}>{a.navn}</RouterLink></Link></Table.Cell>
+            {/* [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] «Nedlagt fra <dato>» ved navnet, og navneformen `gjeldende` på en nedlagt
+              * aktør som «Offisielt navn (fra–til)», ikke «Gjeldende navn» (docs/09 §61). To departementer med samme navn (Barne- og
+              * familiedepartementet) skilles nå også i lista. */}
+            <Table.Cell>
+              <span style={{ display: 'inline-flex', gap: '0.4rem', alignItems: 'center', flexWrap: 'wrap' }}>
+                <Link asChild><RouterLink to={aktorLenke(a.virksomhetId)}>{a.navn}</RouterLink></Link>
+                <NedlagtTag livsstatus={a.livsstatus} aktiv={a.aktiv} gyldigFra={a.gyldigFra} gyldigTil={a.gyldigTil} />
+              </span>
+            </Table.Cell>
             <Table.Cell>
               {a.navneformer.map((n) => (
                 <span key={n.begrepId} style={{ display: 'inline-flex', gap: '0.25rem', alignItems: 'center', marginRight: '0.5rem' }}>
-                  {n.term} <NavneformgrunnTag grunn={n.navneformgrunn as Navneformgrunn | null} />
+                  {n.term} <NavneformgrunnTag grunn={n.navneformgrunn as Navneformgrunn | null} aktor={a} />
                 </span>
               ))}
             </Table.Cell>
@@ -65,17 +75,25 @@ function Departementliste({ tv, antall }: { tv: TilVurderingDto; antall?: number
   );
 }
 
-function StartHerKort({ tv, rad }: { tv: TilVurderingDto; rad: KoRad }) {
+function StartHerKort({ tv, rad, visAlle }: { tv: TilVurderingDto; rad: KoRad; visAlle: () => void }) {
   if (rad.id === 'departementer') {
     const s = startHerDepartementer(tv);
     const forste = s.aktorer[0];
+    const seAlle = seAlleTekst(s.aktorer.length, s.alle);
     return (
       <Card data-color="accent" variant="tinted" style={{ padding: '1rem', marginBottom: '1rem' }}>
         <Paragraph data-size="sm" style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
           <Tag data-size="sm" data-color="info">Start her</Tag>
           <Metatekst as="span">{s.minutter} (anslag)</Metatekst>
         </Paragraph>
-        <Heading level={2} data-size="sm">Godkjenn navneformene til {s.aktorer.length} departementer</Heading>
+        {/* [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] «7 av 25» og «Se alle 25», så tallet ikke leses som hele rad 1. */}
+        <Heading level={2} data-size="sm">{startHerOverskrift(s.aktorer.length, s.alle)}</Heading>
+        {seAlle && (
+          <Paragraph data-size="sm" style={{ margin: '0 0 0.5rem' }}>
+            De {tall(s.aktorer.length)} som holder igjen flest funn står under.{' '}
+            <Link href={`#${ALLE_AKTORER_ID}`} onClick={(e) => { e.preventDefault(); visAlle(); }}>{seAlle}</Link>
+          </Paragraph>
+        )}
         <Paragraph data-size="sm">
           Navneformene er foreslått av maskinen og ikke vurdert. De holder igjen {tall(s.funn)} av de {tall(s.iAlt)} funnene om utgåtte aktører.
           Navnet og hjemmelen står på aktørsiden, så du bekrefter et faktum om navnehistorikken, ikke en tolkning.
@@ -112,7 +130,9 @@ function StartHerKort({ tv, rad }: { tv: TilVurderingDto; rad: KoRad }) {
   );
 }
 
-function Kotabell({ rader, nummerert, tv }: { rader: KoRad[]; nummerert: boolean; tv: TilVurderingDto }) {
+function Kotabell({ rader, nummerert, tv, alleApen, setAlleApen }: {
+  rader: KoRad[]; nummerert: boolean; tv: TilVurderingDto; alleApen?: boolean; setAlleApen?: (apen: boolean) => void;
+}) {
   return (
     <Table data-size="sm" data-density="compact" style={{ width: '100%' }}>
       <Table.Head>
@@ -141,7 +161,8 @@ function Kotabell({ rader, nummerert, tv }: { rader: KoRad[]; nummerert: boolean
                 </Details>
               )}
               {rad.id === 'departementer' && tv.departementer.aktorer.length > 0 && (
-                <Details>
+                // [ENDRET, 2026-12-03] Styrt åpen/lukket, så «Se alle N» i «Start her» kan åpne lista og rulle dit.
+                <Details id={ALLE_AKTORER_ID} open={alleApen} onToggle={(e) => setAlleApen?.((e.target as HTMLDetailsElement).open)}>
                   <Details.Summary>Alle {tall(tv.departementer.aktorer.length)} aktørene</Details.Summary>
                   <Details.Content><Departementliste tv={tv} /></Details.Content>
                 </Details>
@@ -193,6 +214,12 @@ export default function TilVurdering() {
 
   const visning = useMemo(() => (tv ? byggTilVurdering(tv) : null), [tv]);
   const startRad = visning?.klare.find((k) => k.id === visning.startHer) ?? null;
+  // [Ny, 2026-12-03] Lista over alle aktørene i rad 1. «Se alle N» åpner den og ruller dit (den indre panelen ruller, ikke siden, §22).
+  const [alleApen, setAlleApen] = useState(false);
+  const visAlle = () => {
+    setAlleApen(true);
+    requestAnimationFrame(() => document.getElementById(ALLE_AKTORER_ID)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  };
 
   return (
     <>
@@ -215,7 +242,7 @@ export default function TilVurdering() {
       {tv && visning && (
         <>
           <div style={{ marginTop: '1rem' }}>
-            {startRad ? <StartHerKort tv={tv} rad={startRad} /> : (
+            {startRad ? <StartHerKort tv={tv} rad={startRad} visAlle={visAlle} /> : (
               <Card style={{ padding: '1rem', marginBottom: '1rem' }}><Paragraph data-size="sm">Ingen av køene i rekkefølgen har noe som venter.</Paragraph></Card>
             )}
           </div>
@@ -225,7 +252,7 @@ export default function TilVurdering() {
               <Heading level={2} data-size="sm">Klar til vurdering</Heading>
               <Metatekst>Rekkefølgen er satt etter hva vurderingen låser opp delt på tiden den tar. {tall(visning.klarTeller)} elementer i alt.</Metatekst>
             </div>
-            <Kotabell rader={visning.klare} nummerert tv={tv} />
+            <Kotabell rader={visning.klare} nummerert tv={tv} alleApen={alleApen} setAlleApen={setAlleApen} />
           </Card>
 
           <Card style={{ padding: 0, overflow: 'hidden', marginBottom: '1rem' }}>

@@ -4,6 +4,7 @@ import { Alert, Button, Card, Details, Fieldset, Heading, Link, Paragraph, Radio
 import { ApiError, api } from '../api/client';
 import { rettskildeLenkeForId } from '../api/eidLenker';
 import type { AktorHjemmelDto, AktorHjemmelNavneformDto, HjemmelArt } from '../api/types';
+import type { AktorLivslop } from './nedlagtAktor';
 import { Metatekst } from '../entitet/Metatekst';
 import { StrukturkantTabell } from '../strukturkant/StrukturkantTabell';
 import { GodkjenningTag, KunnskapsstatusTag } from '../strukturkant/Utsagnsstatus';
@@ -28,11 +29,12 @@ const HJEMMEL_ART_TEKST: Record<HjemmelArt, string> = {
   navnevedtak: 'Navnevedtak',
 };
 
-function Navneformrad({ n, etikett }: { n: AktorHjemmelNavneformDto; etikett: string }) {
+// [ENDRET, nedlagte aktører, 2026-12-03] `aktor`: navneformen `gjeldende` på en nedlagt aktør vises som «Offisielt navn (fra–til)».
+function Navneformrad({ n, etikett, aktor }: { n: AktorHjemmelNavneformDto; etikett: string; aktor?: AktorLivslop | null }) {
   return (
     <Table.Row>
       <Table.Cell>
-        {etikett} «{n.term}» <NavneformgrunnTag grunn={n.navneformgrunn} />
+        {etikett} «{n.term}» <NavneformgrunnTag grunn={n.navneformgrunn} aktor={aktor} />
         {n.rettskildeId && n.eid && (
           <Metatekst style={{ margin: 0 }}>
             <Link asChild><RouterLink to={rettskildeLenkeForId(n.rettskildeId, n.eid)}>{n.rettskildeTittel ?? 'Rettskilden'} {eidKort(n.eid)}</RouterLink></Link>
@@ -50,7 +52,9 @@ function Navneformrad({ n, etikett }: { n: AktorHjemmelNavneformDto; etikett: st
   );
 }
 
-export function AktorHjemmelKort({ virksomhetId, hjemmel, onEndret }: { virksomhetId: string; hjemmel: AktorHjemmelDto | null; onEndret: () => void }) {
+export function AktorHjemmelKort({ virksomhetId, aktor, hjemmel, onEndret }: {
+  virksomhetId: string; aktor?: AktorLivslop | null; hjemmel: AktorHjemmelDto | null; onEndret: () => void;
+}) {
   const [valgtArt, setValgtArt] = useState<HjemmelArt | null>(null);
   const [kjorer, setKjorer] = useState(false);
   const [feil, setFeil] = useState<string | null>(null);
@@ -191,7 +195,7 @@ export function AktorHjemmelKort({ virksomhetId, hjemmel, onEndret }: { virksomh
               </Table.Row>
             </Table.Head>
             <Table.Body>
-              {hjemmel.navneform && <Navneformrad n={hjemmel.navneform} etikett={hjemmel.navnevedtak ? 'Navnet:' : 'Navneform'} />}
+              {hjemmel.navneform && <Navneformrad n={hjemmel.navneform} etikett={hjemmel.navnevedtak ? 'Navnet:' : 'Navneform'} aktor={aktor} />}
               {hjemmel.oppretterkant && (
                 <Table.Row>
                   <Table.Cell>{hjemmel.oppretterkant.visningstekst}</Table.Cell>

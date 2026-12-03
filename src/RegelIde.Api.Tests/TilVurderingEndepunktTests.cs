@@ -36,4 +36,48 @@ public class TilVurderingEndepunktTests(EmbeddedPostgresApiFixture fixture)
 
         Assert.Equal((forBegreper, forKanter), (await db.Begreper.CountAsync(), await db.Strukturkanter.IgnoreQueryFilters().CountAsync()));
     }
+
+    /// <summary>[Ny, nedlagte aktører, Johanns avgjørelse 2026-12-03] Svaret bærer livsløpet per aktør med de feltnavnene frontenden leser
+    /// (<c>livsstatus</c>, <c>aktiv</c>, <c>gyldigFra</c>, <c>gyldigTil</c>, datoene som ÅÅÅÅ-MM-DD), og verdiene er aktørens egne.</summary>
+    [Fact]
+    public async Task Aktorene_har_livslopet_med_feltnavnene_frontenden_leser()
+    {
+        await using var db = fixture.NyDbContext();
+        var oppsett = new NedlagtOppsett(db);
+        var (aktor, navneform) = await oppsett.NedlagtAktorMedFunnAsync();
+
+        var svar = await _client.GetFromJsonAsync<JsonElement>("/api/til-vurdering", Json);
+        var rad = svar.GetProperty("departementer").GetProperty("aktorer").EnumerateArray()
+            .Single(a => a.GetProperty("virksomhetId").GetGuid() == aktor.Id);
+        Assert.Equal("nedlagt", rad.GetProperty("livsstatus").GetString());
+        Assert.False(rad.GetProperty("aktiv").GetBoolean());
+        Assert.Equal("2002-01-01", rad.GetProperty("gyldigFra").GetString());
+        Assert.Equal("2004-09-30", rad.GetProperty("gyldigTil").GetString());
+        Assert.Equal(navneform.Id, rad.GetProperty("navneformer")[0].GetProperty("begrepId").GetGuid());
+    }
+
+    /// <summary>En nedlagt aktør med en gjeldende navneform (forslag) og et oppdaget funn om utgått aktør som peker på den.</summary>
+    private sealed class NedlagtOppsett(RegelIdeDbContext db)
+    {
+        public async Task<(Virksomhet Aktor, BegrepEntitet Navneform)> NedlagtAktorMedFunnAsync()
+        {
+            var term = "Testsosial" + Guid.NewGuid().ToString("N")[..8] + "departementet";
+            var v = new Virksomhet
+            {
+                Id = Guid.NewGuid(), Navn = term, Livsstatus = "nedlagt", Aktiv = false,
+                GyldigFra = new DateOnly(2002, 1, 1), GyldigTil = new DateOnly(2004, 9, 30),
+            };
+            db.Virksomheter.Add(v);
+            var b = new BegrepEntitet
+            {
+                Id = Guid.NewGuid(), Begrepskategori = "virksomhet", VirksomhetReferanseId = v.Id, Navneformgrunn = "gjeldende", Term = term,
+                Status = "publisert", OpprettetAv = "test", Godkjenning = Strukturkanter.MaskineltForeslatt,
+            };
+            db.Begreper.Add(b);
+            await db.SaveChangesAsync();
+            await new FunnTjeneste(db).OpprettAsync(new NyttFunn(Funn.UtgattAktor, "nedlagt_aktor", $"Nedlagt {Guid.NewGuid():N}", "Test.", "test",
+                Koblinger: [new NyKobling(Funn.Navneform, b.Term, BegrepId: b.Id)]), "test");
+            return (v, b);
+        }
+    }
 }

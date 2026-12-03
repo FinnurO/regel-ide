@@ -36,7 +36,8 @@ export default function BegrepDetalj() {
   const [bruktIRettskilder, setBruktIRettskilder] = useState<BegrepBruktIRettskildeDto[]>([]);
   const [taggedeForekomster, setTaggedeForekomster] = useState<BegrepTaggetForekomstDto[]>([]);
   const [definisjonsrelasjoner, setDefinisjonsrelasjoner] = useState<BegrepDefinisjonRelasjonDto[]>([]);
-  const { visEier } = useVirksomheter();
+  // [ENDRET, nedlagte aktører, 2026-12-03] + virksomheterPerId: aktøren navneformen peker på, for «Offisielt navn (fra–til)».
+  const { visEier, virksomheterPerId } = useVirksomheter();
 
   const [term, setTerm] = useState('');
   const [definisjon, setDefinisjon] = useState('');
@@ -153,7 +154,10 @@ export default function BegrepDetalj() {
         {/* [Ny, navneformgrunn-runden, 2026-09-07] Grunnen står PÅ statuslinjen rett under H1 (docs/09
           * §6-mønsteret: Paragraph som wrapper med Tag-er inni) — for en navneform er «hvorfor peker
           * dette hit» like viktig identitetsinformasjon som selve kategorien ved siden av. */}
-        {begrep.begrepskategori === 'virksomhet' && <NavneformgrunnTag grunn={begrep.navneformgrunn} visUspesifisert />}
+        {begrep.begrepskategori === 'virksomhet' && (
+          <NavneformgrunnTag grunn={begrep.navneformgrunn} visUspesifisert
+            aktor={begrep.virksomhetReferanseId ? virksomheterPerId.get(begrep.virksomhetReferanseId) : null} />
+        )}
         {/* [ENDRET, issue #310] Var to faste `success`-tagger («Gruppebegrep», «Administrativ inndeling»).
           * Nå typen selv, via den delte BegrepskategoriTag (docs/09 §15) — klasse/rolle/område/organ, og
           * «Gruppe (type ikke avgjort)» for rader som ikke er reklassifisert. «Fast, nasjonalt» står ved
