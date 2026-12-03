@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import type { TilVurderingDto } from '../api/types';
-import { START_HER_ANTALL, aktorLenke, byggTilVurdering, startHerDepartementer, tidPerElement, tidTotalt } from './tilVurdering';
+import {
+  START_HER_ANTALL, aktorLenke, byggTilVurdering, seAlleTekst, startHerDepartementer, startHerOverskrift, tidPerElement, tidTotalt,
+} from './tilVurdering';
 
 /** [Ny, issue #517] Tallene fra kartleggingen 2026-11-27 (kopi av den delte basen). */
 function dto(endre: (d: TilVurderingDto) => void = () => {}): TilVurderingDto {
@@ -116,6 +118,18 @@ describe('Start her', () => {
     const s = startHerDepartementer(dto((d) => { d.departementer.aktorer = d.departementer.aktorer.slice(0, 2); }));
     expect(s.aktorer).toHaveLength(2);
     expect(s.funn).toBe(146);
+    expect(s.alle).toBe(2);
+  });
+
+  // [Ny, Johanns avgjørelse 2026-12-03] «7 departementer» mens rad 1 hadde 25 aktører forvirret: overskriften sier «7 av 25».
+  it('overskriften sier hvor mange av alle, og lenken «Se alle N» står bare når ikke alle vises', () => {
+    const s = startHerDepartementer(dto());
+    expect(s.alle).toBe(25);
+    expect(startHerOverskrift(s.aktorer.length, s.alle)).toBe('Godkjenn navneformene til 7 av 25 departementer');
+    expect(seAlleTekst(s.aktorer.length, s.alle)).toBe('Se alle 25');
+    expect(startHerOverskrift(2, 2)).toBe('Godkjenn navneformene til 2 departementer');
+    expect(startHerOverskrift(1, 1)).toBe('Godkjenn navneformene til 1 departement');
+    expect(seAlleTekst(2, 2)).toBeNull();
   });
 });
 

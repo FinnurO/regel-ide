@@ -1,6 +1,7 @@
 import { Field, Label, Select, Tag } from '@digdir/designsystemet-react';
 import type { Navneformgrunn } from '../api/types';
 import { Metatekst } from '../entitet/Metatekst';
+import { NAVNEFORMGRUNN_ETIKETT, navneformgrunnEtikett, type AktorLivslop } from './nedlagtAktor';
 
 /**
  * [Ny, navneformgrunn-runden, 2026-09-07] Delt presentasjon av `BegrepDto.navneformgrunn` — ÉN kilde
@@ -35,15 +36,17 @@ export const NAVNEFORMGRUNN_VALG: ReadonlyArray<{
   /** Kort forklaring vist i velgerens hjelpetekst — Johanns egne eksempler, ikke oppdiktede. */
   hjelp: string;
 }> = [
-  { verdi: 'gjeldende', label: 'Gjeldende navn', farge: 'success', hjelp: 'Virksomhetens gjeldende, offisielle navn — normaltilfellet.' },
-  { verdi: 'utgatt', label: 'Utgått navn', farge: 'warning', hjelp: 'Historisk navn som fortsatt står i lovteksten, f.eks. «Arkivverket» (nå Nasjonalarkivet).' },
-  { verdi: 'kortform', label: 'Kortform', farge: 'info', hjelp: 'Kontekstavhengig kortform, f.eks. «Suldal» som i denne sammenhengen betyr Suldal kommune.' },
-  { verdi: 'feilskriving', label: 'Feilskriving', farge: 'danger', hjelp: 'Skrivefeil i kildeteksten, f.eks. «Matilsynet» med bare én t.' },
+  // [ENDRET, nedlagte aktører, 2026-12-03] Tekstene står i `nedlagtAktor.ts` (NAVNEFORMGRUNN_ETIKETT), der den felles funksjonen
+  // `navneformgrunnEtikett` gir «Offisielt navn (fra–til)» i stedet for «Gjeldende navn» på en nedlagt aktør (docs/09 §61).
+  { verdi: 'gjeldende', label: NAVNEFORMGRUNN_ETIKETT.gjeldende, farge: 'success', hjelp: 'Virksomhetens gjeldende, offisielle navn — normaltilfellet.' },
+  { verdi: 'utgatt', label: NAVNEFORMGRUNN_ETIKETT.utgatt, farge: 'warning', hjelp: 'Historisk navn som fortsatt står i lovteksten, f.eks. «Arkivverket» (nå Nasjonalarkivet).' },
+  { verdi: 'kortform', label: NAVNEFORMGRUNN_ETIKETT.kortform, farge: 'info', hjelp: 'Kontekstavhengig kortform, f.eks. «Suldal» som i denne sammenhengen betyr Suldal kommune.' },
+  { verdi: 'feilskriving', label: NAVNEFORMGRUNN_ETIKETT.feilskriving, farge: 'danger', hjelp: 'Skrivefeil i kildeteksten, f.eks. «Matilsynet» med bare én t.' },
   // [Ny, registernavn-runden, 2026-09-08] Se klassekommentarens avsnitt om fargevalget for hvorfor
   // denne må være `accent` og ikke `success`.
   {
     verdi: 'parallellnavn',
-    label: 'Parallellnavn',
+    label: NAVNEFORMGRUNN_ETIKETT.parallellnavn,
     farge: 'accent',
     hjelp: 'Likestilt offisielt navn på et annet språk, f.eks. «Gáivuona suohkan» for Kåfjord kommune.',
   },
@@ -55,7 +58,7 @@ export const NAVNEFORMGRUNN_VALG: ReadonlyArray<{
  * `accent` er tatt over, og `neutral` er «Uspesifisert grunn»). docs/09 §15.
  */
 const GENERISK_VISNING = {
-  verdi: 'generisk' as const, label: 'Generisk omtale', farge: 'brand1' as const,
+  verdi: 'generisk' as const, label: NAVNEFORMGRUNN_ETIKETT.generisk, farge: 'brand1' as const,
   hjelp: 'Generisk omtale som «styret» eller «departementet» — hva den betyr, bindes per rettskilde.',
 };
 
@@ -69,10 +72,14 @@ const PER_VERDI = new Map<string, { label: string; hjelp: string; farge: 'succes
  * ennå (ingen datamigrering, se `BegrepEntitet.Navneformgrunn`), og en «Uspesifisert»-tag på hver av
  * dem ville vært ren støy i en tabell. Sett `visUspesifisert` der fraværet er selve poenget (f.eks.
  * en oversikt over hva som mangler å bli utfylt).
+ *
+ * [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] `aktor` = aktøren navneformen hører til, når kalleren kjenner den. På en
+ * nedlagt aktør vises `gjeldende` som «Offisielt navn (fra–til)», ikke «Gjeldende navn», som leses som at aktøren finnes i dag. Fargen er
+ * fortsatt `success`: det var det offisielle navnet (§15 låser `success` til `gjeldende`). Teksten kommer fra `navneformgrunnEtikett`.
  */
 export function NavneformgrunnTag({
-  grunn, visUspesifisert = false,
-}: { grunn: Navneformgrunn | null; visUspesifisert?: boolean }) {
+  grunn, visUspesifisert = false, aktor,
+}: { grunn: Navneformgrunn | null; visUspesifisert?: boolean; aktor?: AktorLivslop | null }) {
   if (grunn === null) {
     return visUspesifisert
       ? <Tag data-size="sm" data-color="neutral" variant="outline">Uspesifisert grunn</Tag>
@@ -82,7 +89,7 @@ export function NavneformgrunnTag({
   // Ukjent verdi (f.eks. en verdi lagt til i backend men ikke her ennå) vises RÅ i stedet for å
   // skjules — «ikke funnet ≠ oppfunnet»: saksbehandleren skal se at det står noe vi ikke kjenner.
   if (!valg) return <Tag data-size="sm" data-color="neutral">{grunn}</Tag>;
-  return <Tag data-size="sm" data-color={valg.farge}>{valg.label}</Tag>;
+  return <Tag data-size="sm" data-color={valg.farge}>{navneformgrunnEtikett(grunn, aktor)}</Tag>;
 }
 
 /**
@@ -95,13 +102,15 @@ export function NavneformgrunnTag({
  * «ingen gjettet fallback»-holdningen i resten av kodebasen unngår.
  */
 export function NavneformgrunnVelger({
-  value, onChange, label = 'Grunn til at navneformen peker hit', visHjelp = true, style,
+  value, onChange, label = 'Grunn til at navneformen peker hit', visHjelp = true, style, aktor,
 }: {
   value: Navneformgrunn | null;
   onChange: (verdi: Navneformgrunn | null) => void;
   label?: string;
   visHjelp?: boolean;
   style?: React.CSSProperties;
+  /** [Ny, nedlagte aktører, 2026-12-03] Aktøren navneformen legges til på, når den er kjent: gir «Offisielt navn (…)» for en nedlagt. */
+  aktor?: AktorLivslop | null;
 }) {
   const valgtHjelp = value === null ? null : PER_VERDI.get(value)?.hjelp ?? null;
   return (
@@ -113,7 +122,7 @@ export function NavneformgrunnVelger({
       >
         <Select.Option value="">Uspesifisert</Select.Option>
         {NAVNEFORMGRUNN_VALG.map((v) => (
-          <Select.Option key={v.verdi} value={v.verdi}>{v.label}</Select.Option>
+          <Select.Option key={v.verdi} value={v.verdi}>{navneformgrunnEtikett(v.verdi, aktor)}</Select.Option>
         ))}
       </Select>
       {visHjelp && valgtHjelp && (

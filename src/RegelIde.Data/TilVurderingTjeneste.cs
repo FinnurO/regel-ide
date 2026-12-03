@@ -126,14 +126,21 @@ public sealed class TilVurderingTjeneste(RegelIdeDbContext db, AktorkoTjeneste a
         var iBruk = navneformmangler.Select(k => k.BegrepId!.Value).ToHashSet();
         var aktorIder = funnPerAktor.Select(g => g.Key).ToList();
         var visning = await new VirksomhetVisningsnavnTjeneste(db).AlleAsync(ct);
-        var registernavn = await db.Virksomheter.AsNoTracking().Where(v => aktorIder.Contains(v.Id)).ToDictionaryAsync(v => v.Id, v => v.Navn, ct);
+        // [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] Livsløpet hentes med registernavnet, så lista kan vise «Nedlagt <dato>» og
+        // «Offisielt navn (fra–til)» i stedet for «Gjeldende navn» for et nedlagt departement (docs/09 §61). Bare lesing, ingen ny spørring.
+        var aktorData = await db.Virksomheter.AsNoTracking().Where(v => aktorIder.Contains(v.Id))
+            .Select(v => new { v.Id, v.Navn, v.Livsstatus, v.Aktiv, v.GyldigFra, v.GyldigTil }).ToDictionaryAsync(v => v.Id, ct);
         var rader = aktorIder
             .Select(id => new TilVurderingDepartement(
                 id,
-                visning.GetValueOrDefault(id) ?? registernavn.GetValueOrDefault(id) ?? id.ToString(),
+                visning.GetValueOrDefault(id) ?? aktorData.GetValueOrDefault(id)?.Navn ?? id.ToString(),
                 ventende.Values.Where(b => b.Aktor == id && iBruk.Contains(b.Id)).OrderBy(b => b.Term, StringComparer.Ordinal)
                     .Select(b => new TilVurderingNavneform(b.Id, b.Term, b.Navneformgrunn, b.Godkjenning!)).ToList(),
-                funnPerAktor[id].Count()))
+                funnPerAktor[id].Count(),
+                aktorData.GetValueOrDefault(id)?.Livsstatus,
+                aktorData.GetValueOrDefault(id)?.Aktiv ?? true,
+                aktorData.GetValueOrDefault(id)?.GyldigFra,
+                aktorData.GetValueOrDefault(id)?.GyldigTil))
             .OrderByDescending(r => r.Funn).ThenBy(r => r.Navn, StringComparer.Ordinal).ToList();
         // Et funn kan vente på navneformer hos flere aktører. Summen av radene teller det da flere ganger; den kumulative lista gjør ikke det,
         // så «de sju første holder igjen N funn» er riktig (Start her, docs/09 §59).
@@ -247,7 +254,12 @@ public sealed record TilVurdering(
 /// <param name="FunnKumulativt">Element i: antall ulike funn de i+1 første aktørene i lista holder igjen.</param>
 public sealed record TilVurderingDepartementer(IReadOnlyList<TilVurderingDepartement> Aktorer, int FunnMedNavneformmangel, IReadOnlyList<int> FunnKumulativt);
 
-public sealed record TilVurderingDepartement(Guid VirksomhetId, string Navn, IReadOnlyList<TilVurderingNavneform> Navneformer, int Funn);
+/// <param name="Livsstatus">[Ny, nedlagte aktører, 2026-12-03] <c>nedlagt</c> eller null, fra <see cref="Virksomhet.Livsstatus"/>.</param>
+/// <param name="Aktiv">Fra <see cref="Virksomhet.Aktiv"/>. <c>false</c> alene er «sovende», ikke nedlagt (CLAUDE.md §9).</param>
+/// <param name="GyldigFra">Når aktøren fantes etter vedtakene; null = ikke kjent (<see cref="Virksomhet.GyldigFra"/>).</param>
+/// <param name="GyldigTil">Siste dag aktøren fantes; null = ikke kjent eller finnes i dag.</param>
+public sealed record TilVurderingDepartement(Guid VirksomhetId, string Navn, IReadOnlyList<TilVurderingNavneform> Navneformer, int Funn,
+    string? Livsstatus = null, bool Aktiv = true, DateOnly? GyldigFra = null, DateOnly? GyldigTil = null);
 
 public sealed record TilVurderingNavneform(Guid BegrepId, string Term, string? Navneformgrunn, string Godkjenning);
 

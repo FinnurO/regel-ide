@@ -84,6 +84,29 @@ public class TilVurderingTjenesteTests(EmbeddedPostgresFixture fixture)
         Assert.Equal(for_.Etterfolgere.Manuelle - 1, etter.Etterfolgere.Manuelle);
     }
 
+    /// <summary>[Ny, nedlagte aktører, Johanns avgjørelse 2026-12-03] Kan lista vise at et departement er nedlagt, og når? Raden bærer
+    /// livsløpet fra aktøren (livsstatus, aktiv, gyldig fra/til), så «Gjeldende navn» ikke leses som at departementet finnes i dag.</summary>
+    [Fact]
+    public async Task En_nedlagt_aktor_i_lista_har_livslopet_og_en_levende_har_det_ikke()
+    {
+        await using var db = fixture.NyDbContext();
+        var oppsett = new UtgattAktorFunnregelTests.Oppsett(db);
+        var (nedlagt, navneform) = await oppsett.AktorAsync(UtgattAktorFunnregelTests.Departement("Nedlagt"), nedlagt: true);
+        nedlagt.GyldigFra = new DateOnly(2002, 1, 1);
+        await db.SaveChangesAsync();
+        await new FunnTjeneste(db).OpprettAsync(new NyttFunn(Funn.UtgattAktor, "nedlagt_aktor", Unik("Nedlagt"), "Test.", "test",
+            Koblinger: [new NyKobling(Funn.Navneform, navneform.Term, BegrepId: navneform.Id)]), "test");
+        var (levende, _, _, _) = await UtgattAsync(db);
+
+        var tv = await Tjeneste(db).HentAsync();
+
+        var rad = Assert.Single(tv.Departementer.Aktorer, a => a.VirksomhetId == nedlagt.Id);
+        Assert.Equal(("nedlagt", false, new DateOnly(2002, 1, 1), new DateOnly(2013, 12, 31)), (rad.Livsstatus, rad.Aktiv, rad.GyldigFra, rad.GyldigTil));
+        Assert.Equal("gjeldende", Assert.Single(rad.Navneformer).Navneformgrunn);
+        var levendeRad = Assert.Single(tv.Departementer.Aktorer, a => a.VirksomhetId == levende.Id);
+        Assert.Equal((null, true, null, null), (levendeRad.Livsstatus, levendeRad.Aktiv, levendeRad.GyldigFra, levendeRad.GyldigTil));
+    }
+
     [Fact]
     public async Task Klasseforslag_kildefeil_og_forekomster_teller_bare_det_som_venter()
     {

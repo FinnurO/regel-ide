@@ -9,6 +9,7 @@ import { Metatekst } from '../entitet/Metatekst';
 import { KILDETYPE_VISNING } from '../strukturkant/KildeUtenforKorpus';
 import { GodkjenningTag, KunnskapsstatusTag } from '../strukturkant/Utsagnsstatus';
 import { NavneformgrunnTag } from './Navneformgrunn';
+import { erNedlagt, navneformgrunnEtikett } from './nedlagtAktor';
 
 /**
  * [Ny, issue #385 «aktøridentitet», Johann 2026-10-16] «Strengt tatt så er orgnummer og orgnavnet i Brreg kun attributter.» Aktørens
@@ -115,7 +116,9 @@ export function AktoridentitetKort({
         <Table data-size="sm" style={{ width: '100%', marginBottom: '0.5rem' }}>
           <Table.Body>
             <Table.Row>
-              <Table.HeaderCell scope="row">Gjeldende navneform</Table.HeaderCell>
+              {/* [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] For en nedlagt aktør: «Offisielt navn (fra–til)», ikke «Gjeldende
+                * navneform», som leses som at aktøren finnes i dag. Samme felles funksjon som merket (nedlagtAktor.ts). */}
+              <Table.HeaderCell scope="row">{erNedlagt(virksomhet) ? navneformgrunnEtikett('gjeldende', virksomhet) : 'Gjeldende navneform'}</Table.HeaderCell>
               <Table.Cell>
                 {godkjentGjeldende ? (
                   <span style={{ display: 'flex', gap: '0.4rem', alignItems: 'center', flexWrap: 'wrap' }}>
@@ -136,7 +139,7 @@ export function AktoridentitetKort({
                 <Table.HeaderCell scope="row">Forslag til navneform</Table.HeaderCell>
                 <Table.Cell>
                   <span style={{ display: 'flex', gap: '0.4rem', alignItems: 'center', flexWrap: 'wrap' }}>
-                    «{n.term}» <NavneformgrunnTag grunn={n.navneformgrunn} />
+                    «{n.term}» <NavneformgrunnTag grunn={n.navneformgrunn} aktor={virksomhet} />
                     <KunnskapsstatusTag status={n.kunnskapsstatus ?? null} />
                     <GodkjenningTag status={n.godkjenning!} oppdagelsesKilde={n.oppdagelsesKilde ?? 'ukjent'} />
                     <Button data-size="sm" variant="secondary" disabled={kjorer !== null}

@@ -278,9 +278,29 @@ export function byggTilVurdering(tv: TilVurderingDto): TilVurderingVisning {
   };
 }
 
-/** «Start her» når det er departementene: de første aktørene og hvor mange ulike funn de holder igjen. */
+/** «Start her» når det er departementene: de første aktørene og hvor mange ulike funn de holder igjen.
+ * [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] + `alle`: hvor mange aktører rad 1 har, så overskriften kan si «7 av N». */
 export function startHerDepartementer(tv: TilVurderingDto) {
   const aktorer = tv.departementer.aktorer.slice(0, START_HER_ANTALL);
   const funn = aktorer.length === 0 ? 0 : tv.departementer.funnKumulativt[aktorer.length - 1] ?? 0;
-  return { aktorer, funn, iAlt: tv.utgattAktor.oppdaget, minutter: tidTotalt(aktorer.length, DEPARTEMENT_MINUTTER) };
+  return {
+    aktorer, alle: tv.departementer.aktorer.length, funn, iAlt: tv.utgattAktor.oppdaget, minutter: tidTotalt(aktorer.length, DEPARTEMENT_MINUTTER),
+  };
 }
+
+/**
+ * [Ny, nedlagte aktører, Johanns avgjørelse 2026-12-03] Overskriften i «Start her». Før sto det «… til 7 departementer» mens rad 1 hadde
+ * 25 aktører, og det forvirret: nå sier den at dette er de første av alle («7 av 25»). Er alle med, står bare antallet.
+ */
+export function startHerOverskrift(vist: number, alle: number): string {
+  if (vist >= alle) return `Godkjenn navneformene til ${tall(alle)} ${alle === 1 ? 'departement' : 'departementer'}`;
+  return `Godkjenn navneformene til ${tall(vist)} av ${tall(alle)} departementer`;
+}
+
+/** [Ny, 2026-12-03] Lenketeksten til hele lista i rad 1, eller null når «Start her» alt viser alle. */
+export function seAlleTekst(vist: number, alle: number): string | null {
+  return vist < alle ? `Se alle ${tall(alle)}` : null;
+}
+
+/** [Ny, 2026-12-03] Id-en på lista over alle aktørene i rad 1, som «Se alle N» lenker til. */
+export const ALLE_AKTORER_ID = 'til-vurdering-alle-aktorer';

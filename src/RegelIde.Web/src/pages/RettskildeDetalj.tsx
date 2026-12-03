@@ -28,6 +28,7 @@ import { useVirksomheter } from '../virksomhet/useVirksomheter';
 import { FOREKOMSTLESNING_TEKST, ForekomstforslagTagger, GeneriskKildeTagger, forekomstforslagTekst, generiskKildeTekst } from '../kandidater/GeneriskKilde';
 import { utenforAktorkoenTekst } from '../kandidater/aktorkorute';
 import { NavneformgrunnTag } from '../virksomhet/Navneformgrunn';
+import { navneformgrunnEtikett } from '../virksomhet/nedlagtAktor';
 import { finnHovedledd } from '../virksomhet/navneformKjede';
 import { RaaTekstMedLenker } from '../rettskilde/RaaTekstMedLenker';
 import { forsokFormaterXml } from '../rettskilde/formaterXml';
@@ -290,7 +291,9 @@ export default function RettskildeDetalj() {
   const [leggerTilOmfang, setLeggerTilOmfang] = useState(false);
   const [omfangFeil, setOmfangFeil] = useState<string | null>(null);
 
-  const { visEier } = useVirksomheter();
+  // [ENDRET, nedlagte aktører, 2026-12-03] + virksomheterPerId (hele DTO-en; `virksomhetPerId` under har bare navnet): aktøren en tagget
+  // navneform peker på, så `gjeldende` på en nedlagt aktør vises som «Offisielt navn (fra–til)» i kjeden.
+  const { visEier, virksomheterPerId: aktorPerId } = useVirksomheter();
 
   // Metadata-redigering (2026-08-13, avklaringsrunde punkt 3) — Eli forblir ALLTID skrivebeskyttet
   // (kun vist, aldri i dette skjemaet); de seks andre feltene fantes allerede på entiteten, men var
@@ -664,9 +667,10 @@ export default function RettskildeDetalj() {
         href: `/virksomheter/${navneform.virksomhetReferanseId}`,
         // NavneformgrunnTag er ÉN delt kilde for visning av navneformgrunn (docs/09 §15) — bygget her
         // i kalleren, siden TagTekst bevisst ikke kjenner navneform-domenet.
-        mellomledd: <NavneformgrunnTag grunn={navneform.navneformgrunn} />,
+        mellomledd: <NavneformgrunnTag grunn={navneform.navneformgrunn} aktor={aktorPerId.get(navneform.virksomhetReferanseId)} />,
+        // [ENDRET, nedlagte aktører, 2026-12-03] Tooltipet bruker samme etikett som merket (før den rå koden, f.eks. «gjeldende»).
         mellomleddTekst: navneform.navneformgrunn
-          ? `${navneform.term} (${navneform.navneformgrunn})`
+          ? `${navneform.term} (${navneformgrunnEtikett(navneform.navneformgrunn, aktorPerId.get(navneform.virksomhetReferanseId))})`
           : navneform.term,
         titleTillegg: kjede.registernavn && `Registernavn: ${kjede.registernavn}`,
       };

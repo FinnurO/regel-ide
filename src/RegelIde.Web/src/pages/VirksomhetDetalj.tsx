@@ -20,6 +20,7 @@ import { AktoridentitetKort, erForslag, Registerdata, UtsagnKilde } from '../vir
 import { GodkjenningTag, KunnskapsstatusTag } from '../strukturkant/Utsagnsstatus';
 import { AktorHjemmelKort } from '../virksomhet/AktorHjemmelKort';
 import { AktorRettskilder } from '../virksomhet/AktorRettskilder';
+import { Etterfolgerlinje } from '../virksomhet/Etterfolgerlinje';
 
 /** [Ny, issue #157] Rad-etiketter for bekreftelsesdialogen — KUN de feltene som faktisk kan være > 0
  * for en reell virksomhet vises (0-rader skjules, se `SlettVirksomhetSeksjon` under). Rekkefølgen her
@@ -321,10 +322,13 @@ export default function VirksomhetDetalj() {
           </Tag>
         )}
         {begrep?.some((b) => erForslag(b.godkjenning)) && <Tag data-size="sm" data-color="info">Navneforslag venter</Tag>}
-        <NedlagtTag livsstatus={virksomhet.livsstatus} gyldigFra={virksomhet.gyldigFra} gyldigTil={virksomhet.gyldigTil} />
+        {/* [ENDRET, nedlagte aktører, 2026-12-03] «Nedlagt <dato>»; `aktiv` med, se `erNedlagt` i nedlagtAktor.ts. */}
+        <NedlagtTag livsstatus={virksomhet.livsstatus} aktiv={virksomhet.aktiv} gyldigFra={virksomhet.gyldigFra} gyldigTil={virksomhet.gyldigTil} />
         <HovedetterfolgerUkjentTag ukjent={virksomhet.hovedetterfolgerUkjent} />
         <ErstattetTag erstattetAvId={virksomhet.erstattetAvId} />
       </Paragraph>
+      {/* [Ny, nedlagte aktører, Johanns avgjørelse 2026-12-03] Hvem som tok over: erstattet av, etterfølger, forslag, eller «ikke registrert». */}
+      <Etterfolgerlinje aktor={virksomhet} virksomheterPerId={virksomheterPerId} />
 
       {feil && <Alert data-color="danger" style={{ marginBottom: '1rem' }}>{feil}</Alert>}
 
@@ -345,7 +349,7 @@ export default function VirksomhetDetalj() {
       {/* [Ny, issue #441] Oversikten: hjemmelen for aktøren øverst og uthevet, identiteten, og de andre rettskildene som relasjoner (docs/09 §52). */}
       {fane === 'oversikt' && id && (
         <>
-          <AktorHjemmelKort virksomhetId={id} hjemmel={hjemmel} onEndret={() => { lastAlt(); oppdaterVirksomheter(); }} />
+          <AktorHjemmelKort virksomhetId={id} aktor={virksomhet} hjemmel={hjemmel} onEndret={() => { lastAlt(); oppdaterVirksomheter(); }} />
           <AktoridentitetKort virksomhet={virksomhet} navneformer={begrep} rettskilder={rettskilder}
             onEndret={() => { lastAlt(); oppdaterVirksomheter(); setAktortypeOverstyrt(undefined); }} />
           <AktorRettskilder virksomhetId={id} svar={aktorRettskilder} feil={aktorRettskilderFeil} onEndret={lastAlt} />
@@ -538,7 +542,8 @@ export default function VirksomhetDetalj() {
                       * En utgått/feilskrevet navneform skal ALDRI se ut som det offisielle navnet —
                       * se Navneformgrunn.tsx for fargevalget. Tom celle for uspesifisert grunn
                       * (de fleste eksisterende radene), bevisst i stedet for «Uspesifisert»-støy. */}
-                    <Table.Cell><NavneformgrunnTag grunn={b.navneformgrunn} /></Table.Cell>
+                    {/* [ENDRET, nedlagte aktører, 2026-12-03] `aktor`: «Offisielt navn (fra–til)» for `gjeldende` på en nedlagt aktør. */}
+                    <Table.Cell><NavneformgrunnTag grunn={b.navneformgrunn} aktor={virksomhet} /></Table.Cell>
                     {/* [Ny, issue #385] Navneformen som modellutsagn: kunnskapsstatus og godkjenning (docs/09 §35). Eldre rader
                       * (godkjenning null) har ingen godkjenningsmerke — de var i bruk før forslag fantes. */}
                     <Table.Cell>
@@ -688,6 +693,7 @@ export default function VirksomhetDetalj() {
             label="Grunn"
             visHjelp={false}
             style={{ minWidth: '12rem' }}
+            aktor={virksomhet}
           />
           <Button data-size="sm" type="submit" disabled={leggerTil || !nyTerm.trim()}>
             {leggerTil ? 'Legger til …' : 'Legg til'}

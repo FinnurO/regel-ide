@@ -3249,6 +3249,9 @@ export interface TilVurderingDto {
     aktorer: {
       virksomhetId: string; navn: string; funn: number;
       navneformer: { begrepId: string; term: string; navneformgrunn: string | null; godkjenning: string }[];
+      /** [Ny, nedlagte aktører, 2026-12-03] Livsløpet, så lista kan vise «Nedlagt <dato>» og «Offisielt navn (fra–til)» (`nedlagtAktor.ts`).
+       * Valgfrie: et eldre API uten feltene gir den vanlige visningen. */
+      livsstatus?: string | null; aktiv?: boolean; gyldigFra?: string | null; gyldigTil?: string | null;
     }[];
     funnMedNavneformmangel: number;
     /** Element i: antall ulike funn de i+1 første aktørene holder igjen. */
