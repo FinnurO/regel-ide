@@ -1,0 +1,395 @@
+{
+ "oppgave": "Mål presisjonen til regelen som foreslår at et kommunalt skjema hører til en mastertjeneste etter barnehageloven, og finn skjema som burde vært koblet.",
+ "mastertjenester": "se data/fasit/tjenester/barnehageloven.json (t01–t16)",
+ "regler": "se data/fasit/tjenester/barnehageloven-skjemaregler.json",
+ "forslag_utvalg": [
+  {
+   "nr": 1,
+   "skjema": "Søknad om barnehageplass til Varatun mottaksavdeling",
+   "foreslatt_tjeneste": "Barnehageplass",
+   "grunnlag": "Navnet inneholder «barnehageplass» (regel t01)."
+  },
+  {
+   "nr": 2,
+   "skjema": "Barnehageplass: Søke, endre, si opp, redusert betaling",
+   "foreslatt_tjeneste": "Barnehageplass",
+   "grunnlag": "Navnet inneholder «Barnehageplass» (regel t01)."
+  },
+  {
+   "nr": 3,
+   "skjema": "Barnehageplass",
+   "foreslatt_tjeneste": "Barnehageplass",
+   "grunnlag": "Navnet inneholder «Barnehageplass» (regel t01)."
+  },
+  {
+   "nr": 4,
+   "skjema": "Søknad om barnehageplass u.fnr.",
+   "foreslatt_tjeneste": "Barnehageplass",
+   "grunnlag": "Navnet inneholder «barnehageplass» (regel t01)."
+  },
+  {
+   "nr": 5,
+   "skjema": "Barnehageplass - søknad",
+   "foreslatt_tjeneste": "Barnehageplass",
+   "grunnlag": "Navnet inneholder «Barnehageplass» (regel t01)."
+  },
+  {
+   "nr": 6,
+   "skjema": "Barnehageplass - valg av plass",
+   "foreslatt_tjeneste": "Barnehageplass",
+   "grunnlag": "Navnet inneholder «Barnehageplass» (regel t01)."
+  },
+  {
+   "nr": 7,
+   "skjema": "Midlertidig dispensasjon fra grunnbemanningen i barnehage - søknad",
+   "foreslatt_tjeneste": "Dispensasjon fra grunnbemanningen",
+   "grunnlag": "Navnet inneholder «grunnbemanning» (regel t13)."
+  },
+  {
+   "nr": 8,
+   "skjema": "Barnehage – søknad om midlertidig dispensasjon fra norm for pedagogisk bemanning - jfr. forskrift om pedagogisk bemanning og dispensasjon i barnehager",
+   "foreslatt_tjeneste": "Dispensasjon fra pedagognormen",
+   "grunnlag": "Navnet inneholder «pedagogisk bemanning» (regel t12)."
+  },
+  {
+   "nr": 9,
+   "skjema": "Barnehage - Midlertidig dispensasjon fra norm for pedagogisk bemanning",
+   "foreslatt_tjeneste": "Dispensasjon fra pedagognormen",
+   "grunnlag": "Navnet inneholder «pedagogisk bemanning» (regel t12)."
+  },
+  {
+   "nr": 10,
+   "skjema": "Søknad om dispensasjon fra utdanningskrav - barnehage",
+   "foreslatt_tjeneste": "Dispensasjon fra utdannings- og norskkravet",
+   "grunnlag": "Navnet inneholder «utdanningskrav» (regel t11)."
+  },
+  {
+   "nr": 11,
+   "skjema": "Barnehage - søknad om midlertidig dispensasjon fra utdanningskrav for pedagogisk leder/styrer",
+   "foreslatt_tjeneste": "Dispensasjon fra utdannings- og norskkravet",
+   "grunnlag": "Navnet inneholder «utdanningskrav» (regel t11)."
+  },
+  {
+   "nr": 12,
+   "skjema": "Barnehage – søknad om dispensasjon fra kravet om norskferdigheter for personer med yrkeskvalifikasjoner som styrer eller pedagogisk leder, jfr. 28 i barnehageloven",
+   "foreslatt_tjeneste": "Dispensasjon fra utdannings- og norskkravet",
+   "grunnlag": "Navnet inneholder «kravet om norsk» (regel t11)."
+  },
+  {
+   "nr": 13,
+   "skjema": "Barnehage – søknad om dispensasjon fra kravet om norskferdigheter for personer med yrkeskvalifikasjoner som styrer eller pedagogisk leder, jfr. 28 i barnehageloven",
+   "foreslatt_tjeneste": "Dispensasjon fra utdannings- og norskkravet",
+   "grunnlag": "Navnet inneholder «kravet om norsk» (regel t11)."
+  },
+  {
+   "nr": 14,
+   "skjema": "Søknad om mellombels dispensasjon frå utdanningskravet",
+   "foreslatt_tjeneste": "Dispensasjon fra utdannings- og norskkravet",
+   "grunnlag": "Navnet inneholder «utdanningskrav» (regel t11)."
+  },
+  {
+   "nr": 15,
+   "skjema": "Tilskot ved etablering og ved utviding av private barnehagar",
+   "foreslatt_tjeneste": "Etableringsgodkjenning av privat barnehage",
+   "grunnlag": "Navnet inneholder «etablering» (regel t08)."
+  },
+  {
+   "nr": 16,
+   "skjema": "Barnehage - søknad om godkjenning av etablering/utvidelse",
+   "foreslatt_tjeneste": "Etableringsgodkjenning av privat barnehage",
+   "grunnlag": "Navnet inneholder «etablering» (regel t08)."
+  },
+  {
+   "nr": 17,
+   "skjema": "Søknad om kommunal godkjenning av barnehagedrift",
+   "foreslatt_tjeneste": "Godkjenning av barnehagedriften",
+   "grunnlag": "Navnet inneholder «godkjenning av barnehagedrift» (regel t09)."
+  },
+  {
+   "nr": 18,
+   "skjema": "Søknad om redusert foreldrebetaling/gratis kjernetid - barnehage",
+   "foreslatt_tjeneste": "Gratis kjernetid",
+   "grunnlag": "Navnet inneholder «gratis kjernetid» (regel t04)."
+  },
+  {
+   "nr": 19,
+   "skjema": "Gratis kjernetid/redusert foreldrebetaling i barnehage Lenke til et annet nettsted.",
+   "foreslatt_tjeneste": "Gratis kjernetid",
+   "grunnlag": "Navnet inneholder «Gratis kjernetid» (regel t04)."
+  },
+  {
+   "nr": 20,
+   "skjema": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+   "foreslatt_tjeneste": "Gratis kjernetid",
+   "grunnlag": "Navnet inneholder «gratis kjernetid» (regel t04)."
+  },
+  {
+   "nr": 21,
+   "skjema": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+   "foreslatt_tjeneste": "Gratis kjernetid",
+   "grunnlag": "Navnet inneholder «gratis kjernetid» (regel t04)."
+  },
+  {
+   "nr": 22,
+   "skjema": "Redusert foreldrebetaling / gratis kjernetid i barnehage - søknad (KF-574)",
+   "foreslatt_tjeneste": "Gratis kjernetid",
+   "grunnlag": "Navnet inneholder «gratis kjernetid» (regel t04)."
+  },
+  {
+   "nr": 23,
+   "skjema": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+   "foreslatt_tjeneste": "Gratis kjernetid",
+   "grunnlag": "Navnet inneholder «gratis kjernetid» (regel t04)."
+  },
+  {
+   "nr": 24,
+   "skjema": "Søknad om egnet individuelt tilrettelagt barnehagetilbud for barn med nedsatt funksjonsevne i barnehagen. § 37",
+   "foreslatt_tjeneste": "Individuelt tilrettelagt barnehagetilbud",
+   "grunnlag": "Navnet inneholder «§ 37» (regel t06)."
+  },
+  {
+   "nr": 25,
+   "skjema": "Melding om behov for tilrettelagt barnehagetilbud for barn med nedsatt funksjonsevne  (fra barnehage)",
+   "foreslatt_tjeneste": "Individuelt tilrettelagt barnehagetilbud",
+   "grunnlag": "Navnet inneholder «nedsatt funksjonsevne» (regel t06)."
+  },
+  {
+   "nr": 26,
+   "skjema": "Samarbeidsavtale for §37 vedtak med barnehagen og §37 ekstraressurs",
+   "foreslatt_tjeneste": "Individuelt tilrettelagt barnehagetilbud",
+   "grunnlag": "Navnet inneholder «§37» (regel t06)."
+  },
+  {
+   "nr": 27,
+   "skjema": "Kartlegging av behov for individuelt tilrettelagt barnehagetilbud - § 37",
+   "foreslatt_tjeneste": "Individuelt tilrettelagt barnehagetilbud",
+   "grunnlag": "Navnet inneholder «§ 37» (regel t06)."
+  },
+  {
+   "nr": 28,
+   "skjema": "Søknad om tilrettelegging for barn med nedsatt funksjonsevne iht. lov om barnehager §37",
+   "foreslatt_tjeneste": "Individuelt tilrettelagt barnehagetilbud",
+   "grunnlag": "Navnet inneholder «§37» (regel t06)."
+  },
+  {
+   "nr": 29,
+   "skjema": "Melding om behov for tilrettelagt barnehagetilbod for born med nedsett funksjonsevne frå barnehagen",
+   "foreslatt_tjeneste": "Individuelt tilrettelagt barnehagetilbud",
+   "grunnlag": "Navnet inneholder «nedsett funksjonsevne» (regel t06)."
+  },
+  {
+   "nr": 30,
+   "skjema": "Dokumenttilsyn barnehagar",
+   "foreslatt_tjeneste": "Kommunens tilsyn med barnehager",
+   "grunnlag": "Navnet inneholder «tilsyn» (regel t14)."
+  },
+  {
+   "nr": 31,
+   "skjema": "Tilsyn i barnehage (KF-250)",
+   "foreslatt_tjeneste": "Kommunens tilsyn med barnehager",
+   "grunnlag": "Navnet inneholder «Tilsyn» (regel t14)."
+  },
+  {
+   "nr": 32,
+   "skjema": "Søknad om redusert foreldrebetaling SFO",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 33,
+   "skjema": "Søknad om redusert foreldrebetaling Barnehage",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 34,
+   "skjema": "Refusjon - Redusert foreldrebetaling og gratis kjernetid",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «Redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 35,
+   "skjema": "Barnehage - redusert foreldrebetaling og gratis kjernetid",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 36,
+   "skjema": "Redusert foreldrebetaling og gratis kjernetid i barnehage",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «Redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 37,
+   "skjema": "Barnehage og SFO - redusert foreldrebetaling",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 38,
+   "skjema": "Søknad om redusert foreldrebetaling/gratis kjernetid i barnehage",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 39,
+   "skjema": "Redusert foreldrebetaling og gratis kjernetid - Barnehage",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «Redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 40,
+   "skjema": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 41,
+   "skjema": "Redusert foreldrebetaling barnehage",
+   "foreslatt_tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+   "grunnlag": "Navnet inneholder «Redusert foreldrebetaling» (regel t03)."
+  },
+  {
+   "nr": 42,
+   "skjema": "Samtykke til enkeltvedtak om spesialpedagogisk hjelp",
+   "foreslatt_tjeneste": "Spesialpedagogisk hjelp",
+   "grunnlag": "Navnet inneholder «spesialpedagogisk» (regel t05)."
+  },
+  {
+   "nr": 43,
+   "skjema": "Tilvisningskjema ved behov for vurdering av spesialpedagogisk hjelp",
+   "foreslatt_tjeneste": "Spesialpedagogisk hjelp",
+   "grunnlag": "Navnet inneholder «spesialpedagogisk» (regel t05)."
+  },
+  {
+   "nr": 44,
+   "skjema": "Skyss for barn med rett til spesialpedagogisk hjelp i barnehage - søknad",
+   "foreslatt_tjeneste": "Spesialpedagogisk hjelp",
+   "grunnlag": "Navnet inneholder «spesialpedagogisk» (regel t05)."
+  },
+  {
+   "nr": 45,
+   "skjema": "Søknad om søskenmoderasjon for familiar med barn i barnehage og SFO",
+   "foreslatt_tjeneste": "Søskenmoderasjon",
+   "grunnlag": "Navnet inneholder «søskenmoderasjon» (regel t02)."
+  },
+  {
+   "nr": 46,
+   "skjema": "Høring – Forslag til lokal forskrift om satser for beregning av tilskudd til private barnehager",
+   "foreslatt_tjeneste": "Tilskudd til private barnehager",
+   "grunnlag": "Navnet inneholder «tilskudd til private barnehager» (regel t10)."
+  },
+  {
+   "nr": 47,
+   "skjema": "Høyring –forskrift om satsar for utrekning av grunntilskot til private barnehagar i Time kommune for 2027",
+   "foreslatt_tjeneste": "Tilskudd til private barnehager",
+   "grunnlag": "Navnet inneholder «tilskot til private barnehagar» (regel t10)."
+  }
+ ],
+ "ukoblede_utvalg": [
+  {
+   "nr": 1,
+   "skjema_og_kategori": "Godkjenning av barnehager, skoler og SFO - meldeskjema | Skole og barnehage"
+  },
+  {
+   "nr": 2,
+   "skjema_og_kategori": "Miljørettet helsevern - Skole/barnehage - Søknad om godkjenning - trinn 2 | Miljørettet helsevern"
+  },
+  {
+   "nr": 3,
+   "skjema_og_kategori": "Barnehage - Søknad om mellombels dispensasjon frå utdanningskrav, norskkrav eller minimumsnorm | Arbeid"
+  },
+  {
+   "nr": 4,
+   "skjema_og_kategori": "Barnehage - søknad om midlertidig dispensasjon fra krav til personale | Arbeid"
+  },
+  {
+   "nr": 5,
+   "skjema_og_kategori": "Ny henvisning logoped/PPT – Barnehage og skole | Interne skjema"
+  },
+  {
+   "nr": 6,
+   "skjema_og_kategori": "Barnehageplass - overføring, endring, permisjon, oppsigelse | Familie og barn"
+  },
+  {
+   "nr": 7,
+   "skjema_og_kategori": "Barnehage - søknad om godkjenning (barnehagelova) | Næring"
+  },
+  {
+   "nr": 8,
+   "skjema_og_kategori": "Helseskjema i barnehagen | Barnehage"
+  },
+  {
+   "nr": 9,
+   "skjema_og_kategori": "Barnehage - kontroll av barnehagens regeletterlevelse | Barn, unge og familie"
+  },
+  {
+   "nr": 10,
+   "skjema_og_kategori": "Søknad om endret godkjenning av skole etter § 15 i forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger | Drift av skole og barnehage"
+  },
+  {
+   "nr": 11,
+   "skjema_og_kategori": "Henvisning til logoped (ansatte skole/barnehage) |"
+  },
+  {
+   "nr": 12,
+   "skjema_og_kategori": "Barnehage – søknad om godkjenning etter Barnehageloven § 14 | Barn, unge og familie"
+  },
+  {
+   "nr": 13,
+   "skjema_og_kategori": "Helseerklæring for kommunal barnehage | Barnehage, skole og utdanning"
+  },
+  {
+   "nr": 14,
+   "skjema_og_kategori": "Godkjenning ved ny-/ ombygging av barnehager - miljørettet helsevern - trinn 2 | Plan, bygg og eiendom, Barnehage"
+  },
+  {
+   "nr": 15,
+   "skjema_og_kategori": "Pedagogisk rapport - Barnehage | Oppvekst, Barnehage"
+  },
+  {
+   "nr": 16,
+   "skjema_og_kategori": "Søknad om godkjenning av barnehage | Skole og utdanning"
+  },
+  {
+   "nr": 17,
+   "skjema_og_kategori": "Barnehage - Ny plass, endring og overflytting Lenke til et annet nettsted. | Skjema"
+  },
+  {
+   "nr": 18,
+   "skjema_og_kategori": "Barnehage - Søknad om plass. Oppsigelse av plass. | Barnehage og skole"
+  },
+  {
+   "nr": 19,
+   "skjema_og_kategori": "Skole/barnehage/skolefritidsordning - Søknad om godkjenning (helse og miljø) | Næring"
+  },
+  {
+   "nr": 20,
+   "skjema_og_kategori": "Barnehage - Melding om bekymring for trygt og godt barnehagemiljø i barnehagen - Til barnehagemyndighet |"
+  },
+  {
+   "nr": 21,
+   "skjema_og_kategori": "Private barnehager - søknad om tilskudd | Oppvekst"
+  },
+  {
+   "nr": 22,
+   "skjema_og_kategori": "Miljørettet helsevern - egenmelding for barnehager | Ukategorisert"
+  },
+  {
+   "nr": 23,
+   "skjema_og_kategori": "Barnehage - erklæring om barnets helsetilstand | Barnehage"
+  },
+  {
+   "nr": 24,
+   "skjema_og_kategori": "Søknad om skyss til skole og barnehage | Skole og utdanning"
+  },
+  {
+   "nr": 25,
+   "skjema_og_kategori": "Avtale og instruks for medisinering i skoler/SFO/barnehager | Utskrift"
+  }
+ ],
+ "totalt": {
+  "forslag": 393,
+  "ukoblede_med_barnehage_i_navnet": 408
+ }
+}

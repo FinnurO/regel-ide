@@ -9,6 +9,7 @@ namespace RegelIde.Data;
 public sealed record Skjemaregler(
     [property: JsonPropertyName("fasit")] string Fasit,
     [property: JsonPropertyName("kontekst")] string Kontekst,
+    [property: JsonPropertyName("kontekst_bare_kategori_utelat")] string? KontekstBareKategoriUtelat,
     [property: JsonPropertyName("utelat_alltid")] IReadOnlyList<string> UtelatAlltid,
     [property: JsonPropertyName("tillatte_par")] IReadOnlyList<IReadOnlyList<string>> TillattePar,
     [property: JsonPropertyName("regler")] IReadOnlyList<Skjemaregel> Regler)
@@ -43,8 +44,13 @@ public sealed class SkjemakoblingTjeneste(RegelIdeDbContext db)
     /// <summary>Ren funksjon: hvilke tjenester passer navnet og kategorien? Null når skjemaet er utenfor konteksten eller utelatt.</summary>
     public static Skjematreff? Vurder(Skjemaregler regler, string navn, string? kategori)
     {
-        var tekst = $"{navn} {kategori}";
-        if (!Regex.IsMatch(tekst, regler.Kontekst, RegexOptions.IgnoreCase)) return null;
+        // Konteksten står i navnet, eller bare i kategorien. I det siste tilfellet utelates skjema som navngir skole, SFO eller opplæring
+        // (kategorier som «Barnehage og skule» dekker begge).
+        if (!Regex.IsMatch(navn, regler.Kontekst, RegexOptions.IgnoreCase))
+        {
+            if (kategori is null || !Regex.IsMatch(kategori, regler.Kontekst, RegexOptions.IgnoreCase)) return null;
+            if (regler.KontekstBareKategoriUtelat is { } u && Regex.IsMatch(navn, u, RegexOptions.IgnoreCase)) return null;
+        }
         if (regler.UtelatAlltid.Any(u => Regex.IsMatch(navn, u, RegexOptions.IgnoreCase))) return null;
         var treff = new List<(string, string)>();
         foreach (var r in regler.Regler)
