@@ -129,6 +129,7 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
         KjedeVirksomhet? valgt = null;
         TilhorighetSvar? statsforvalterSvar = null;
         var ekstraPremisser = new List<Guid>();
+        var organPerRolle = new Dictionary<Guid, List<(KantnodeVisning Organ, List<Guid> Premisser)>>();
         if (virksomhetId is { } vid)
         {
             var v = await db.Virksomheter.FirstOrDefaultAsync(x => x.Id == vid, ct);
@@ -157,6 +158,26 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
                 }
             }
             valgt = new KjedeVirksomhet(v.Id, v.Navn, v.Organisasjonsnummer, v.Forvaltningsniva, klasseId, klasseTerm, klassePremiss, klasseStatus, hull);
+            // [Ny, barnehagedemoen PR 6] Rollene virksomhetens egne organer innehar: organ (G har_organ fra virksomheten) som innehar rollen
+            // (I innehar). Et premiss med rollen som aktør løses da til organet for denne virksomheten (for eksempel «kommunens klageorgan» →
+            // Stavanger kommunes særskilte klagenemnd). Avviste og foreldede kanter brukes ikke.
+            var organKanter = await db.Strukturkanter.Where(k => k.Entitetsstatus == "gjeldende" && k.Status != Strukturkanter.Avvist
+                    && k.Kategori == Strukturkanter.Organtilhorighet && k.Typekode == "har_organ" && k.FraVirksomhetId == vid && k.TilVirksomhetId != null)
+                .ToListAsync(ct);
+            var organIder = organKanter.Select(k => k.TilVirksomhetId!.Value).ToList();
+            var rolleKanter = await db.Strukturkanter.Where(k => k.Entitetsstatus == "gjeldende" && k.Status != Strukturkanter.Avvist
+                    && k.Kategori == Strukturkanter.Rolleinnehav && k.Typekode == "innehar" && k.FraVirksomhetId != null
+                    && organIder.Contains(k.FraVirksomhetId.Value) && k.TilBegrepId != null)
+                .ToListAsync(ct);
+            var organNavn = await db.Virksomheter.Where(x => organIder.Contains(x.Id)).ToDictionaryAsync(x => x.Id, x => (x.Navn, x.Aktortype), ct);
+            foreach (var r in rolleKanter)
+            {
+                var g = organKanter.First(k => k.TilVirksomhetId == r.FraVirksomhetId);
+                var (n, a) = organNavn[r.FraVirksomhetId!.Value];
+                if (!organPerRolle.TryGetValue(r.TilBegrepId!.Value, out var liste)) organPerRolle[r.TilBegrepId!.Value] = liste = [];
+                liste.Add((new KantnodeVisning("virksomhet", r.FraVirksomhetId.Value, n, a), [g.Id, r.Id]));
+                ekstraPremisser.AddRange([g.Id, r.Id]);
+            }
             var tilh = await tilhorighet.ForVirksomhetAsync(vid, ct);
             statsforvalterSvar = tilh?.Svar.FirstOrDefault(s => s.Rubrikk == "statsforvalter");
             if (statsforvalterSvar?.Kandidater is [var sf]) ekstraPremisser.AddRange(sf.Premisser);
@@ -181,7 +202,7 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
             {
                 foreach (var p in egne.Where(p => p.Rolle is Tjenestenivaer.Klageinstans or Tjenestenivaer.Ansvarlig))
                 {
-                    lost.Add(Los(p, kanter[p.StrukturkantId], valgt, statsforvalterKlasse, statsforvalterSvar, visningPerId));
+                    lost.Add(Los(p, kanter[p.StrukturkantId], valgt, statsforvalterKlasse, statsforvalterSvar, visningPerId, organPerRolle, kanter));
                 }
             }
             var kjedeIder = egne.Select(p => p.StrukturkantId)
@@ -217,7 +238,8 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
     }
 
     private static KjedeLost Los(TjenestePremissEntitet p, StrukturkantEntitet kant, KjedeVirksomhet valgt, Guid? statsforvalterKlasse,
-        TilhorighetSvar? statsforvalterSvar, Dictionary<Guid, StrukturkantVisning> visningPerId)
+        TilhorighetSvar? statsforvalterSvar, Dictionary<Guid, StrukturkantVisning> visningPerId,
+        Dictionary<Guid, List<(KantnodeVisning Organ, List<Guid> Premisser)>> organPerRolle, Dictionary<Guid, StrukturkantEntitet> kanter)
     {
         var status = kant.Kunnskapsstatus;
         var forslag = kant.Status != Strukturkanter.Godkjent;
@@ -246,6 +268,21 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
             }
             return new KjedeLost(p.Rolle, kant.Id, null, [kant.Id], null, forslag,
                 statsforvalterSvar?.Hull ?? "Statsforvalteren for virksomheten er ikke entydig i områdeoppslaget.");
+        }
+        // [Ny, PR 6] En rolle som et av virksomhetens organer innehar: organet, med G har_organ og I innehar som premisser.
+        if (kant.FraBegrepId is { } rolleId && organPerRolle.TryGetValue(rolleId, out var organer))
+        {
+            if (organer.Count > 1)
+            {
+                return new KjedeLost(p.Rolle, kant.Id, null, [kant.Id], null, forslag,
+                    $"{organer.Count} organer i {valgt.Navn} innehar rollen: {string.Join(", ", organer.Select(o => o.Organ.Navn))}. Ikke valgt.");
+            }
+            var (organ, organPremisser) = organer[0];
+            var alle = new List<Guid> { kant.Id };
+            alle.AddRange(organPremisser);
+            var svakest = SvakestePremiss.Finn(alle.Where(kanter.ContainsKey).Select(id => (id, kanter[id].Kunnskapsstatus)));
+            return new KjedeLost(p.Rolle, kant.Id, organ, alle, SvakestePremiss.SvarStatus(svakest?.Kunnskapsstatus),
+                alle.Where(kanter.ContainsKey).Any(id => kanter[id].Status != Strukturkanter.Godkjent), null);
         }
         var navn = visningPerId.TryGetValue(kant.Id, out var v2) ? v2.Fra?.Navn : null;
         return new KjedeLost(p.Rolle, kant.Id, null, [kant.Id], null, forslag,

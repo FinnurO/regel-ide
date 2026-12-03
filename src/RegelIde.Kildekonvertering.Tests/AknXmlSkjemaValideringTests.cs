@@ -50,7 +50,7 @@ public class AknXmlSkjemaValideringTests
     /// alle skjemafeil/-advarsler (linje:posisjon + melding), i motsetning til å kaste på første feil —
     /// slik at et testfeilende assert viser HELE listen, ikke bare den første feilen.
     /// </summary>
-    private List<string> Valider(string aknXml)
+    internal static List<string> Valider(string aknXml)
     {
         var feil = new List<string>();
         IXmlLineInfo? posisjon = null;

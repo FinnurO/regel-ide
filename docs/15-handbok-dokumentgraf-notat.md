@@ -1134,3 +1134,10 @@ som egen oppfølgingssak, se `13-backlog.md`.
 
 Ingenting nytt fra denne runden — de to opprinnelige, juridiske spørsmålene fra §13 (Schartum,
 veiledning-provenans) er uendret åpne.
+
+## [ENDRET] Kommunalt reglement med AKN (barnehagedemoen PR 6, 2026-12-03)
+
+Stavanger kommunes delegeringsreglement er den første kommunale rettskilden med ekte AKN: `KommunaltReglementParser` leser HTML-en til samme
+nodemodell som Lovdata-importen (paragraf, ledd, punkt med dokumentets egen nummerering) og skriver AKN med `AknXmlSkriver` (`act name="reglement"`).
+URI-en bruker organisasjonsnummeret (§3.3, LÅST), ikke kommunenummeret, og er ikke en ELI. `Kildetype` er `Reglement`, `Eli` er tom, og
+`NormativVirkning`/`FunksjonellRolle` settes ikke (juristfelt). Se data/kilder/raw-kommunal/README.md og `GET /api/rettskilder/{id}/akn`.

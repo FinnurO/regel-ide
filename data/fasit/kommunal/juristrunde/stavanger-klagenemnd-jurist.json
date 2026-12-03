@@ -1,0 +1,88 @@
+{
+  "runde": 1,
+  "inndata": "data/fasit/kommunal/stavanger-klagenemnd.json",
+  "vurdert_av": "jurist-utfordrer (KI-agent), 2026-12-03",
+  "utfordringer": [
+    {
+      "id": "u1",
+      "dom": "innvending",
+      "gjelder": "raden",
+      "alvor": "middels",
+      "innvending": "Slik u1 står, har den samme ender (kommunen → nemnda) og samme eId som u2. Den sier derfor ikke noe mer enn u2. § 2-1 c («skal Stavanger kommune ha følgende folkevalgte organ») er en G har_organ-setning, ikke en hendelse. Oppretting er bystyrets handling: § 2-1 b («Den politiske organiseringen i ulike organ fastsettes av bystyret … kan bare endres av bystyret selv») og § 1-1 a (reglementet er bystyrets delegering etter kl. § 5-3). Til dette kommer § 2-4 e: «Kommunens særskilte klagenemnd, jf. forvaltningsloven § 28, andre ledd». R oppretter bør derfor gå fra Stavanger bystyre. Det er ikke bare kosmetikk. Fvl. § 28 andre ledd godtar bare en særskilt klagenemnd som klageinstans når den er «oppnevnt av kommunestyret». Med fra = bystyret blir u1 premisset som viser at det vilkåret er oppfylt, og raden er ikke lenger en kopi av u2. [slutning] Kunnskapsstatus tekstfunn kan stå, fordi § 2-1 b sier det rett ut.",
+      "retting": {
+        "fra": "organ:Stavanger bystyre",
+        "eid": "§2-1/ledd-b",
+        "kommentar": "§ 2-1 b: organiseringen «fastsettes av bystyret … kan bare endres av bystyret selv»; § 2-1 c nr. 9 navngir organet; § 2-4 e: «Kommunens særskilte klagenemnd, jf. forvaltningsloven § 28, andre ledd» (klagenemnd «oppnevnt av kommunestyret»)."
+      },
+      "ny_rad": null,
+      "kilder": [
+        { "ref": "Stavanger delegeringsreglement § 2-1 b og c nr. 9", "funksjon": "direkte_hjemmel" },
+        { "ref": "Stavanger delegeringsreglement § 2-4 e", "funksjon": "direkte_hjemmel" },
+        { "ref": "Stavanger delegeringsreglement § 1-1 a", "funksjon": "forutsatt_kilde" },
+        { "ref": "fvl. 1967 § 28 andre ledd første punktum (lov/1967/02/10/nor/§28/ledd-2)", "funksjon": "forutsatt_kilde" },
+        { "ref": "FORMAT.md, konstituerende: oppretter = hendelsen («organ nedsatt av»)", "funksjon": "forutsatt_kilde" }
+      ]
+    },
+    {
+      "id": "u2",
+      "dom": "holder",
+      "gjelder": "raden",
+      "alvor": null,
+      "innvending": "Riktig type. FORMAT.md beskriver har_organ som rettssubjekt → organ, og § 2-1 c sier rett ut at kommunen «skal … ha» organet (nr. 9). Tekstfunn er riktig.",
+      "retting": null,
+      "ny_rad": null,
+      "kilder": [
+        { "ref": "Stavanger delegeringsreglement § 2-1 c nr. 9", "funksjon": "direkte_hjemmel" }
+      ]
+    },
+    {
+      "id": "u3",
+      "dom": "innvending",
+      "gjelder": "raden",
+      "alvor": "middels",
+      "innvending": "Typen (I innehar) og hjemmelen (§ 4-9 a) holder. Det er reglementet som peker ut hvem i Stavanger som har rollen, mens fvl. § 28 andre ledd bare gir kommunestyret myndighet til å peke ut klageinstansen og beskriver rollen generelt. Fvl. § 28 andre ledd er derfor ikke riktig hjemmel for innehavet, men § 2-4 e bør nevnes som støtte i teksten («jf. forvaltningsloven § 28, andre ledd»). Begrunnelsen har likevel tre svakheter. (1) For opptak gjelder ikke fvl. kap. VI, og § 28 står i det kapitlet: barnehageloven § 17 andre ledd sier at «Forvaltningsloven kapittel IV til VI gjelder ikke for opptak i barnehage». Klageordningen for opptak følger av opptaksforskriften §§ 6–8. Ordet «Kommunens klageorgan» står ordrett i § 8 første ledd. Begrunnelsen må derfor ikke bygge opptak på fvl. § 28 andre ledd. (2) Opptaksforskriften gjelder alle barnehager, også private (§ 1 andre ledd), og klagen går gjennom kommunen (§ 7). § 4-9 a dekker etter ordlyden bare vedtak «fattet av forvaltningsorgan i Stavanger kommune». For klager på private barnehagers egne opptaksvedtak er det derfor u3 alene som bærer konklusjonen. Det bør stå uttrykkelig i begrunnelsen. (3) Nemnda har rollen med de samme grensene som i § 4-9 a i–iii. Særlig gjelder ii: har bystyret lagt et saksområde til en annen særskilt klageinstans, har den instansen rollen der. u3 har ikke noe felt for avgrensning, så grensene må stå i begrunnelsen. Det er en mangel i formatet. Kunnskapsstatus fortolkning er riktig.",
+      "retting": {
+        "begrunnelse": "§ 4-9 a gjør nemnda til klageinstans for enkeltvedtak fattet av forvaltningsorgan i Stavanger kommune, med unntakene i–iii. § 2-4 e knytter nemnda til fvl. § 28 andre ledd (særskilt klagenemnd oppnevnt av kommunestyret). [slutning] Nemnda er derfor «kommunens klageorgan». (a) Opptak: rollen står ordrett i opptaksforskriften § 8 første ledd. Fvl. kap. VI gjelder ikke for opptak (bhl. § 17 andre ledd), så grunnlaget er forskriften § 8 og reglementet, ikke fvl. § 28. For private barnehagers opptaksvedtak (forskriften § 1 andre ledd og § 7) dekker ordlyden i § 4-9 a ikke underinstansen, og konklusjonen bygger bare på denne rolleslutningen. (b) Foreldrebetaling: vedtak etter forskrift om foreldrebetaling §§ 3a–3c fattes av kommunen (§ 3d), og klageinstans er fvl. § 28 andre ledd jf. § 4-9 a. Rollen gjelder med de samme grensene som § 4-9 a i–iii. Reglementet nevner ikke barnehage særskilt."
+      },
+      "ny_rad": null,
+      "kilder": [
+        { "ref": "Stavanger delegeringsreglement § 4-9 a", "funksjon": "direkte_hjemmel" },
+        { "ref": "Stavanger delegeringsreglement § 2-4 e", "funksjon": "direkte_hjemmel" },
+        { "ref": "FOR-2005-12-16-1477 § 8 første ledd («Kommunens klageorgan er klageinstans»), § 1 andre ledd, § 7", "funksjon": "forutsatt_kilde" },
+        { "ref": "barnehageloven § 17 andre ledd (lov/2005/06/17/64/nor/§17/ledd-2)", "funksjon": "forutsatt_kilde" },
+        { "ref": "fvl. 1967 § 28 andre ledd", "funksjon": "forutsatt_kilde" },
+        { "ref": "aktorko-forhand n127: rollen «Kommunens klageorgan» (rolle_for kommune, fvl. § 28 andre ledd, fortolkning)", "funksjon": "forutsatt_kilde" }
+      ]
+    },
+    {
+      "id": "u4",
+      "dom": "innvending",
+      "gjelder": "raden",
+      "alvor": "lav",
+      "innvending": "K klage, retningen og tekstfunn er riktig, og unntakene i–iii er korrekt gjengitt. To mindre ting. (1) Parentesen «(forvaltningsloven § 28 andre ledd)» i objekt står ikke i § 4-9 a. For opptak er den også feil, fordi fvl. kap. VI ikke gjelder (bhl. § 17 andre ledd). Koblingen til fvl. § 28 hører til § 2-4 e og u1/u3, ikke til objektet. Opptaksvedtak er fortsatt enkeltvedtak, siden fvl. § 2 gjelder og bare kap. IV–VI er unntatt, så «klager på enkeltvedtak» dekker dem. (2) Unntak iii viser til fvl. § 28 andre ledd «siste punkt». I gjeldende tekst står departementet som klageinstans i tredje punktum (vedtak truffet av kommunestyret). Siste punktum gjelder vedtak truffet etter myndighet delegert fra et statlig organ, og da er det statlige organet klageinstans. [slutning] Henvisningen ser ut til å stamme fra en eldre ordlyd. Avgrensningen bør gjengi reglementet ordrett og merke at det som er ment, er tredje punktum. Ingen av unntakene slår til for barnehage, se konklusjonen.",
+      "retting": {
+        "objekt": "klager på enkeltvedtak fattet av forvaltningsorgan i Stavanger kommune",
+        "avgrensning_tekst": "Unntatt: i) der særlov fastsetter en annen klageinstans; ii) der bystyret har lagt avgjørelsesmyndigheten til en annen særskilt klageinstans; iii) der departementet er klageinstans etter forvaltningsloven § 28 andre ledd «siste punkt» (reglementets ordlyd; [slutning] i gjeldende tekst er det tredje punktum, vedtak truffet av kommunestyret)."
+      },
+      "ny_rad": null,
+      "kilder": [
+        { "ref": "Stavanger delegeringsreglement § 4-9 a i–iii", "funksjon": "direkte_hjemmel" },
+        { "ref": "fvl. 1967 § 28 andre ledd tredje og fjerde punktum", "funksjon": "forutsatt_kilde" },
+        { "ref": "barnehageloven § 17 andre ledd", "funksjon": "forutsatt_kilde" }
+      ]
+    }
+  ],
+  "konklusjon": {
+    "dom": "holder",
+    "status": "fortolkning er riktig (ikke tekstfunn, og ikke omstridt)",
+    "opptak": "Holder, men grunnlaget må rettes. Kjeden er opptaksforskriften § 8 første ledd («Kommunens klageorgan») + reglementet § 4-9 a/§ 2-4 e + u3. Fvl. § 28 andre ledd er ikke grunnlaget, fordi kap. VI er utelukket av bhl. § 17 andre ledd. Unntak i slår ikke til: § 8 viser til kommunens eget klageorgan og utpeker ikke en annen instans, og bhl. § 12 nevner ikke opptak. For vedtak fattet av kommunen (kommunale barnehager og samordnet opptak) følger konklusjonen av ordlyden i § 4-9 a. For private barnehagers egne opptaksvedtak bygger den bare på rolleslutningen i u3. [ikke kontrollert, bare søketreff] Stavangers vedtekter for kommunale barnehager (2023) skal gjøre direktør for oppvekst og utdanning til opptaksmyndighet.",
+    "foreldrebetaling": "Holder som fortolkning, men begrunnelsen må uttrykkelig ta stilling til unntak i. Forskrift om foreldrebetaling § 5 sier: «Fastsetting av foreldrebetaling kan påklages til statsforvalteren», og bhl. § 12 gjør statsforvalteren til klageinstans «der det følger av forskrift». Leses § 5 vidt, er det en særlov med en annen klageinstans (unntak i), og da faller konklusjonen. Den snevre lesningen er bedre. Vedtak om moderasjon er «kommunens vedtak» etter søknad (§ 3d). Med «fastsetting» menes barnehageeierens fastsetting av prisen: merknaden «Med foreldrebetaling menes foreldrebetalingen barnehagen har fastsatt», og § 5 andre ledd om retting av «ulovlig fastsetting». Merknaden er ikke hjemmel (#419), men et tolkningsargument. Udirs tolkning 17.02.2015 peker samme vei (ikke kontrollert av meg). Klager på selve prisfastsettingen (§§ 1, 2 og 4) går fortsatt til statsforvalteren og ikke til klagenemnda.",
+    "andre_klageinstanser_i_reglementet": "Reglementet viser ikke at barnehageklager er lagt til en annen instans. Utvalg for oppvekst og utdanning (§ 4-7) har bare prinsipielle saker om barnehage, ikke klager. Formannskapet (§ 4-1 a vi) har «anker fra andre organ», som er en politisk ankeordning etter saksbehandlingsreglementet og ikke klage etter fvl. Utvalg for by- og samfunnsutvikling (§ 4-3 e) vurderer klager på reguleringsvedtak, et saksområde etter plan- og bygningsloven. Klagenemnd for eiendomsskatt (§ 4-16) faller inn under unntak i. § 2-1 b og c gir en uttømmende liste over organene for perioden.",
+    "kontroller": [
+      "Unntak ii kan også oppfylles av bystyrevedtak utenfor delegeringsreglementet, for eksempel vedtektene for kommunale barnehager eller en egen klageordning for opptak. Les klagebestemmelsen i Stavangers vedtekter for kommunale barnehager. PDF-en (siteassets/…/vedtekter-for-kommunale-barnehager-i-stavanger-01012023.pdf) ga 404.",
+      "Bekreft Udirs tolkning fra 17.02.2015 av forskriften § 5 opp mot moderasjonsvedtak.",
+      "Den nye forvaltningsloven (lov 20.06.2025 nr. 81 § 62 andre ledd, «særskilt klageutvalg») er ikke satt i kraft (§ 99, ingen ikraftsetting i korpuset). Ved ikraftsetting må henvisningene i § 2-4 e og § 4-9 a iii, og u3/u4, oppdateres."
+    ]
+  },
+  "tall": { "holder": 1, "innvending": 3, "kontroller": 0, "prinsipiell": 0, "alvor": { "lav": 1, "middels": 2, "hoy": 0 } }
+}
