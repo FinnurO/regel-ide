@@ -3270,3 +3270,62 @@ export interface TilVurderingDto {
   forslagskoTotalt: number;
   eldre: { begrepskandidater: number; relaterteDefinisjoner: number; virksomhetskandidater: number };
 }
+
+// ---------- [Ny, barnehagedemoen PR 4] Kjeden rettskilde → virksomhet → tjeneste (GET /api/kjeden, docs/17 §12, docs/09 §60) ----------
+
+export interface KjedeoversiktDto { rettskildeId: string; tittel: string; antallTjenester: number }
+
+export interface KjedeHjemmelDto { rettskildeId: string; rettskildeTittel: string; eid: string; nodeId: string | null }
+export interface KjedePremissDto { rolle: 'ansvarlig' | 'klageinstans' | 'deltaker'; strukturkantId: string; rekkefolge: number }
+export interface KjedeLostDto {
+  rolle: 'ansvarlig' | 'klageinstans' | 'deltaker';
+  premissKantId: string;
+  aktor: StrukturnodeDto | null;
+  premisser: string[];
+  kunnskapsstatus: Kunnskapsstatus | null;
+  forslag: boolean;
+  hull: string | null;
+}
+export interface KjedeSkjemaDto { handlingId: string; forslagId: string; navn: string; url: string | null; status: 'Venter' | 'Godkjent'; grunnlag: string }
+export interface KjedeTjenesteDto {
+  id: string;
+  tittel: string;
+  beskrivelse: string | null;
+  type: string | null;
+  tjenesteomrade: string | null;
+  malgruppe: string[];
+  godkjenning: Godkjenning | null;
+  oppdagelsesKilde: string | null;
+  gjelderForvaltningsniva: string | null;
+  hjemler: KjedeHjemmelDto[];
+  premisser: KjedePremissDto[];
+  kjenteHull: string[];
+  kunnskapsstatus: Kunnskapsstatus;
+  svakestePremissId: string | null;
+  forslag: boolean;
+  /** null når ingen virksomhet er valgt, eller virksomheten mangler forvaltningsnivå. */
+  yter: boolean | null;
+  lost: KjedeLostDto[];
+  instanser: string[];
+  lokaleSkjema: KjedeSkjemaDto[];
+}
+export interface KjedeVirksomhetDto {
+  id: string;
+  navn: string;
+  organisasjonsnummer: string | null;
+  forvaltningsniva: string | null;
+  klasseId: string | null;
+  klasseTerm: string | null;
+  klassePremissKantId: string | null;
+  klasseKunnskapsstatus: Kunnskapsstatus | null;
+  hull: string | null;
+}
+export interface KjedeDto {
+  rettskildeId: string;
+  rettskildeTittel: string;
+  forskrifter: { id: string; tittel: string }[];
+  virksomhet: KjedeVirksomhetDto | null;
+  tjenester: KjedeTjenesteDto[];
+  kanter: StrukturkantDto[];
+  hull: string[];
+}
