@@ -69,8 +69,7 @@ builder.Services.AddScoped<RegelIde.Data.Strukturkonvertering.KiStrukturkonverte
 builder.Services.AddScoped<OmradeOppslagTjeneste>();
 builder.Services.AddScoped<KjedeTjeneste>();
 builder.Services.AddScoped<TjenestefasitImport>(); // [Ny, barnehagedemoen PR 3]
-builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b]
-builder.Services.AddScoped<BarnehagedemoTjeneste>(); // [Ny, barnehagedemoen PR 7] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
+builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
 builder.Services.AddScoped<OmradeTilhorighetTjeneste>(); // [Ny, issue #390] «Område og tilhørighet» sett fra aktøren
 builder.Services.AddScoped<KompetanseViaKlasseTjeneste>(); // [Ny, issue #418] kompetanse via klasse og rolle, avledet
 builder.Services.AddScoped<RegisterkantKunnskapsstatusTjeneste>(); // [Ny, issue #390 AK 4] registerkanter → eksternt dokumentert
@@ -101,6 +100,7 @@ builder.Services.AddScoped<HjemmelValideringTjeneste>();
 builder.Services.AddScoped<KildefeilTjeneste>();
 // [Ny, issue #429] Funn til vurdering — se FunnTjeneste og FunnEndepunkter.
 builder.Services.AddScoped<FunnTjeneste>();
+builder.Services.AddScoped<BarnehagedemoTjeneste>(); // [Ny, barnehagedemoen PR 7] sjekklista på «Til vurdering»
 builder.Services.AddScoped<UtgattAktorFunnregel>(); // [Ny, #429 PR 2] maskinregelen for utgåtte aktører, tørrkjøring som standard
 // [Ny, #472 PR 1] Hjemmelsstatus per hjemmel. Ingen oppstartsjobb: regelen kjøres bare fra endepunktet, tørrkjøring som standard. Den
 // kunngjorte teksten hentes fra Lovtidend-arkivet bare når endepunktet ber om det (?lovtidend, standard true).
