@@ -1700,6 +1700,8 @@ fordi det registrerer at virksomheten ER medlem/innehaver.
   stegene står i fast rekkefølge (aktørene, tjenesteimporten, utsagnene, tjenestene, skjemaforslaget). Tallene kommer fra
   `GET /api/til-vurdering/barnehagedemoen` (`BarnehagedemoTjeneste`). Et steg med 0 igjen får `Tag` `neutral` «Ferdig». Steg 2 har ingen lenke,
   fordi importen kjøres utenfor appen. Kortet skjules når alle stegene er ferdige. Feiler kallet, står en `warning`-`Alert` og ingen tall.
+  Lenken i steg 3 bruker forslagskøens utsagnsfilter `?kant=id,id`, så køen viser like mange utsagn som kortet teller (Chip «Bare N utsagn»).
+  Med det filteret står ikke «Godkjenn alle» og «Avvis alle» per hjemmel, av samme grunn som med typefilteret.
 
 ## 60. Kjeden for en lov (barnehagedemoen PR 4, Johanns avgjørelser 2026-12-02)
 

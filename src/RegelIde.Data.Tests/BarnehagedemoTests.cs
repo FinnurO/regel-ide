@@ -52,7 +52,8 @@ public class BarnehagedemoTests
         int G(BarnehagedemoSjekkliste l, string id) => l.Steg.Single(s => s.Id == id).Gjenstar ?? -1;
         Assert.Equal(G(for_, "utsagn") + 1, G(etter, "utsagn"));
         Assert.Equal(G(for_, "tjenester") + 1, G(etter, "tjenester"));
-        Assert.Contains("ki-oppdagelse?hjemmel=", etter.Steg.Single(s => s.Id == "utsagn").Lenke);
+        Assert.Contains(kant.Kant.Id.ToString(), etter.Steg.Single(s => s.Id == "utsagn").Lenke);
+        Assert.StartsWith("/ki-oppdagelse?kant=", etter.Steg.Single(s => s.Id == "utsagn").Lenke);
         Assert.False(etter.Ferdig);
 
         // Godkjent tjeneste og godkjent utsagn: tallene går ned igjen.

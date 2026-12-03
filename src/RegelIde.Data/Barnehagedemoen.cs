@@ -13,7 +13,7 @@ public sealed record BarnehagedemoSjekkliste(bool Ferdig, IReadOnlyList<Barnehag
 /// <list type="number">
 /// <item>Aktørene: rollen «kommunens klageorgan» og Utdanningsdirektoratet (970018131).</item>
 /// <item>Tjenesteimporten kjøres på nytt (gjøres av koordinatoren, ikke i appen): tjenester som mangler fra fasiten, og premisser som står som hull.</item>
-/// <item>Utsagnene tjenestene bygger på (premissene) som ikke er godkjent, med forslagskøen filtrert på hjemlene deres.</item>
+/// <item>Utsagnene tjenestene bygger på (premissene) som ikke er godkjent, med forslagskøen filtrert på akkurat dem.</item>
 /// <item>Tjenestene fra fasiten som ikke er godkjent eller avvist, på kjeden for demokommunen.</item>
 /// <item>Skjemaforslagene for demokommunen som venter.</item>
 /// </list>
@@ -55,7 +55,6 @@ public sealed class BarnehagedemoTjeneste(RegelIdeDbContext db)
             .Join(db.Strukturkanter, p => p.StrukturkantId, k => k.Id, (p, k) => new { k.Id, k.Status, k.HjemmelRettskildeId })
             .Distinct().ToListAsync(ct);
         var ventende = premisser.Where(p => p.Status != Strukturkanter.Godkjent && p.Status != Strukturkanter.Avvist).ToList();
-        var hjemler = ventende.Where(p => p.HjemmelRettskildeId != null).Select(p => p.HjemmelRettskildeId!.Value).Distinct().ToList();
 
         // 4. Tjenestene som ikke er godkjent eller avvist.
         var tjenesterIgjen = tjenester.Count(t => t.Godkjenning is not ("godkjent" or "avvist"));
@@ -78,8 +77,9 @@ public sealed class BarnehagedemoTjeneste(RegelIdeDbContext db)
                 [.. manglendeTjenester > 0 ? new[] { $"{manglendeTjenester} av {AntallTjenesterIFasiten} tjenester er ikke importert." } : [],
                  .. premissHull > 0 ? new[] { $"{premissHull} premisser står som hull fordi en aktør manglet ved forrige import." } : []]),
             new(3, "utsagn", "Utsagnene tjenestene bygger på", ventende.Count,
-                hjemler.Count == 0 ? "/ki-oppdagelse" : $"/ki-oppdagelse?hjemmel={string.Join(',', hjemler)}",
-                "Godkjenn eller avvis utsagnene i forslagskøen. Lenken filtrerer på hjemlene deres.", []),
+                // Køen filtrert på akkurat disse utsagnene (?kant=), så den viser like mange som kortet teller.
+                ventende.Count == 0 ? "/ki-oppdagelse" : $"/ki-oppdagelse?kant={string.Join(',', ventende.Select(p => p.Id))}",
+                "Godkjenn eller avvis utsagnene i forslagskøen. Lenken viser bare disse utsagnene.", []),
             new(4, "tjenester", "Tjenestene", tjenesterIgjen, kjeden,
                 "Fold ut hver tjeneste på kjeden for demokommunen og trykk «Godkjenn tjenesten» eller «Avvis».", []),
             new(5, "skjema", "Skjemaforslaget for demokommunen", skjema, kjeden,
