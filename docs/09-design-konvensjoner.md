@@ -1208,7 +1208,7 @@ fordi det registrerer at virksomheten ER medlem/innehaver.
 - **Filter:** to `Select` ved fritekstfilteret (Kildeform: Alle / Konsolidert / Kunngjort / Ukjent; Disposisjonstype: Alle / de ni / Uklassifisert),
   på fanene «Aktive rettskilder» og «Utenfor korpuset». «Ukjent» og «Uklassifisert» betyr at feltet mangler — ikke en gjettet verdi.
 - **[Ny, #395 M5] `NedlagtTag`** (`virksomhet/NedlagtTag.tsx`): «Nedlagt (til ÅÅÅÅ-MM-DD)» som `warning` på aktørsiden og i aktørlisten for
-  en aktør med `livsstatus = 'nedlagt'`, med perioden i `title`. Samme rolle som en utgått navneform (§15): en nedlagt aktør skal aldri kunne
+  en aktør med `livsstatus = 'nedlagt'`, med perioden i `title`. [ENDRET 2026-12-03, se §61: «Nedlagt <dato>».] Samme rolle som en utgått navneform (§15): en nedlagt aktør skal aldri kunne
   leses som en som finnes i dag. Ikke forveksle med «sovende» (`aktiv = false` alene), som ikke sier at noe er nedlagt (CLAUDE.md §9).
 
 ## 43. Omfang på en etterfølger (issue #397, 2026-10-26)
@@ -1722,3 +1722,26 @@ fordi det registrerer at virksomheten ER medlem/innehaver.
   kommunens instans av masteren.
 - **Kaldsjekket 2026-12-03** i kopien `regelide_demo` (API 5387, web 5373): fra forsiden via menyen, barnehageloven, «Vis for» Stavanger
   kommune. 15 tjenester; Statsforvaltaren i Rogaland som klageinstans der § 12 gjelder; hull for kommunens klageorgan.
+
+## 61. Visning av nedlagte aktører (Johanns avgjørelse 2026-12-03)
+
+En nedlagt aktør skal aldri kunne leses som en som finnes i dag. Før sto det «Sosialdepartementet – Gjeldende navn» på «Til vurdering»:
+dataene var riktige (navneformen `gjeldende` er navnet aktøren hadde mens den fantes, docs/33 §5.9), men etiketten sa noe annet. Rettelsen
+er i visningen, ikke i data. Regelen og tekstene står i den rene modulen `virksomhet/nedlagtAktor.ts` (vitest), og ingen side lager sin
+egen variant.
+
+- **Nedlagt** = `livsstatus = 'nedlagt'`, eller `aktiv = false` med `gyldigTil` (`erNedlagt`). `aktiv = false` alene er «sovende» og
+  merkes ikke (CLAUDE.md §9).
+- **«Nedlagt <dato>»** (`NedlagtTag`, `warning`) ved navnet på startsiden («Start her» og lista i rad 1), i toppen av aktørsiden og i
+  aktørlisten. Datoen er nedleggelsen, dagen etter `gyldigTil` (siste dag), som «Nedlagt 01.10.2004». Mangler datoen, står bare
+  «Nedlagt». Perioden og siste dag står i `title`.
+- **«Offisielt navn (fra–til)»** i stedet for «Gjeldende navn» for navneformen `gjeldende` på en nedlagt aktør, og «Offisielt navn (til
+  …)» når fra-datoen mangler. Perioden er aktørens `gyldigFra`/`gyldigTil`. Fargen er fortsatt `success` (§15). Alle steder går gjennom
+  `navneformgrunnEtikett`, via `NavneformgrunnTag`/`NavneformgrunnVelger` med `aktor`: «Til vurdering», aktørsiden (Identitet, hjemmelkortet,
+  fanen Navneformer og «Legg til»), begrepssiden, taggene i lovteksten og grunnvelgeren i aktørkøen. Uten kjent aktør er etiketten den vanlige.
+- **Etterfølgerlinjen** under merkene i toppen av aktørsiden (`virksomhet/Etterfolgerlinje.tsx`, regelen i `etterfolgerVisning`):
+  «Erstattet av <aktør>» når `erstattetAvId` finnes; ellers «Etterfølger: <aktør>» for en godkjent R etterfolger og «Etterfølger foreslått:
+  <aktør> (forslag)» for en som venter, med lenke til aktøren og til forslagskøen (`?type=etterfolger`); ellers `Metatekst` «Etterfølger
+  ikke registrert». Kanten går fra etterfølgeren til den nedlagte (docs/33 §5.9). Mens kantene lastes, eller når kallet feiler, står ingen
+  påstand om etterfølgeren.
+- **«Start her»** sier «7 av N departementer» og har lenken «Se alle N», som åpner lista over alle aktørene i rad 1 og ruller dit.
