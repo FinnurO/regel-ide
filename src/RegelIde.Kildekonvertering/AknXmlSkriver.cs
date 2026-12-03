@@ -27,7 +27,8 @@ public static class AknXmlSkriver
     public static string Skriv(RettskildeMetadata m, IReadOnlyList<RettskildeNode> noder, DateOnly importDato)
     {
         var sb = new StringBuilder();
-        var rotnavn = m.Kildetype == Kildetype.Lov ? "lov" : "forskrift";
+        // [ENDRET, barnehagedemoen PR 6] Reglement har eget navn; lov og forskrift skrives bit-identisk som før.
+        var rotnavn = m.Kildetype switch { Kildetype.Lov => "lov", Kildetype.Reglement => "reglement", _ => "forskrift" };
 
         sb.Append("<akomaNtoso xmlns=\"http://docs.oasis-open.org/legaldocml/ns/akn/3.0\" xmlns:regelIde=\"https://regel-ide.no/ns/akn-utvidelse/1.0\">");
         sb.Append($"<act name=\"{rotnavn}\">");
@@ -72,7 +73,8 @@ public static class AknXmlSkriver
         sb.Append($"<FRBRthis value=\"{Escape(expressionUri)}\"/>");
         sb.Append($"<FRBRuri value=\"{Escape(expressionUri)}\"/>");
         SkrivFrbrDato(sb, m.KonsolidertDato is { } konsolidert ? (konsolidert, "konsolidering") : null, m.Ikrafttredelse);
-        sb.Append("<FRBRauthor href=\"#lovdata\"/>");
+        // [ENDRET, barnehagedemoen PR 6] Et kommunalt reglement er ikke publisert av Lovdata: uttrykket har vedtaksorganet som forfatter.
+        sb.Append(m.Kildetype == Kildetype.Reglement ? $"<FRBRauthor href=\"#{Escape(m.FrbrAuthorHref)}\"/>" : "<FRBRauthor href=\"#lovdata\"/>");
         sb.Append("<FRBRlanguage language=\"nor\"/>");
         sb.Append("</FRBRExpression>");
 
@@ -97,7 +99,7 @@ public static class AknXmlSkriver
             organisasjoner.Add(("stortinget", "/ontology/organization/no/stortinget", "Stortinget"));
         }
         organisasjoner.Add((m.FrbrAuthorHref, $"/ontology/organization/no/{m.FrbrAuthorHref}", m.FrbrAuthorShowAs));
-        organisasjoner.Add(("lovdata", "/ontology/organization/no/lovdata", "Lovdata"));
+        if (m.Kildetype != Kildetype.Reglement) organisasjoner.Add(("lovdata", "/ontology/organization/no/lovdata", "Lovdata"));
 
         foreach (var org in organisasjoner.DistinctBy(o => o.EId))
         {

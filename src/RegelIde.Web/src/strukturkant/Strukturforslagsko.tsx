@@ -15,7 +15,7 @@ import { useKandidatvalg } from '../kandidater/useKandidatvalg';
 import { STRUKTURKANT_KATEGORI_VISNING, StrukturkantTabell } from './StrukturkantTabell';
 import { AKTORKORUTE_TEKST, blirNavnekandidatIAktorsveipet, erGeneriskOrdUtenBinding } from '../kandidater/aktorkorute';
 import {
-  AKTORSTATUS_VISNING, avvisningstekst, filtrerForslag, forslagsfilterFra, grupperPerHjemmel, gruppehandlingerTillatt, tillitFor, UTFALL_VISNING,
+  AKTORSTATUS_VISNING, avvisningstekst, filterErTomt, filtrerForslag, forslagsfilterFra, grupperPerHjemmel, gruppehandlingerTillatt, tillitFor, UTFALL_VISNING,
   type Hjemmelgruppe,
 } from './forslagsko';
 
@@ -223,7 +223,7 @@ export function Strukturforslagsko() {
       </div>
       {feil && <Alert data-color="danger" style={{ marginBottom: '0.75rem' }}>{feil}</Alert>}
 
-      {(filter.type || filter.hjemler.length > 0) && forslag && (
+      {!filterErTomt(filter) && forslag && (
         <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap', alignItems: 'center', marginBottom: '0.75rem' }}>
           {filter.type && (
             <Chip.Removable data-size="sm" aria-label="Fjern typefilteret"
@@ -237,9 +237,15 @@ export function Strukturforslagsko() {
               Bare {filter.hjemler.length} hjemler
             </Chip.Removable>
           )}
+          {filter.kanter.length > 0 && (
+            <Chip.Removable data-size="sm" aria-label="Fjern utsagnsfilteret"
+              onClick={() => { sokeparametre.delete('kant'); setSokeparametre(sokeparametre); }}>
+              Bare {filter.kanter.length} utsagn
+            </Chip.Removable>
+          )}
           <Metatekst as="span" style={{ margin: 0 }}>
             Viser {synlige.length.toLocaleString('nb-NO')} av {forslag.length.toLocaleString('nb-NO')} forslag.
-            {!gruppehandlingerTillatt(filter) && ' «Godkjenn alle» og «Avvis alle» per hjemmel står ikke med typefilter: de virker på alle forslagene med hjemmelen.'}
+            {!gruppehandlingerTillatt(filter) && ' «Godkjenn alle» og «Avvis alle» per hjemmel står ikke med type- eller utsagnsfilter: de virker på alle forslagene med hjemmelen.'}
           </Metatekst>
         </div>
       )}

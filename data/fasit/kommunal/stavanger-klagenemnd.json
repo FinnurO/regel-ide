@@ -1,0 +1,76 @@
+{
+  "annotert_av": "KI-agent (Claude) 2026-12-03 etter Johanns avgjørelse samme dag. Én juristrunde (data/fasit/kommunal/juristrunde/): u2 holdt; u1, u3 og u4 er rettet etter innvendingene. Ikke uavhengig kontrollert: skrives som faglig_vurdert, aldri godkjent.",
+  "kilder": {
+    "reglement": {
+      "eier": "964965226",
+      "tittel": "Delegeringsreglement for Stavanger kommune",
+      "kildetype": "Reglement"
+    },
+    "fvl": {
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor"
+    }
+  },
+  "organ": {
+    "navn": "Stavanger kommunes særskilte klagenemnd",
+    "aktortype": "organ",
+    "eier": "964965226"
+  },
+  "utsagn": [
+    {
+      "id": "u1",
+      "kategori": "R",
+      "type": "oppretter",
+      "fra": "organnavn:Stavanger bystyre",
+      "til": "organ",
+      "kilde": "reglement",
+      "eid": "§2-1/ledd-b",
+      "kunnskapsstatus": "tekstfunn",
+      "kommentar": "§ 2-1 b: «Den politiske organiseringen i ulike organ fastsettes av bystyret …». Juristrunden: det er bystyret som oppretter organet (oppnevnt av kommunestyret, slik forvaltningsloven § 28 andre ledd krever; § 2-4 e knytter nemnda til § 28). Bystyret finnes ikke som aktør ennå, og da står utsagnet som hull."
+    },
+    {
+      "id": "u2",
+      "kategori": "G",
+      "type": "har_organ",
+      "fra": "virksomhet:964965226",
+      "til": "organ",
+      "kilde": "reglement",
+      "eid": "§2-1/ledd-c/punkt-9",
+      "kunnskapsstatus": "tekstfunn",
+      "kommentar": "Klagenemnda er et folkevalgt organ i Stavanger kommune (§ 2-1 c nr. 9)."
+    },
+    {
+      "id": "u3",
+      "kategori": "I",
+      "type": "innehar",
+      "fra": "organ",
+      "til": "rolle:kommunens klageorgan",
+      "kilde": "reglement",
+      "eid": "§4-9/ledd-a",
+      "kunnskapsstatus": "fortolkning",
+      "begrunnelse": "§ 4-9 a sier at klagenemnda behandler klager på enkeltvedtak fattet av forvaltningsorgan i kommunen, med unntakene i–iii, og § 2-4 e oppretter den som «Kommunens særskilte klagenemnd, jf. forvaltningsloven § 28, andre ledd». At nemnda er «kommunens klageorgan» for barnehagevedtak, er en slutning, fordi reglementet ikke nevner barnehage: (1) For opptak gjelder ikke forvaltningsloven kap. IV–VI (barnehageloven § 17 andre ledd); grunnlaget er opptaksforskriften § 8 («Kommunens klageorgan er klageinstans»). § 4-9 a dekker bare vedtak fattet av kommunale organer, så for private barnehagers egne opptaksavgjørelser bærer dette utsagnet konklusjonen alene. (2) For moderasjon i foreldrebetalingen er forskriften § 5 (statsforvalteren) lest snevert, som fastsetting av prisen, og er derfor ikke unntak i. Rollen gjelder med de samme unntakene i–iii som § 4-9 a. Uavklart: om bystyret ved et eget vedtak (for eksempel barnehagevedtektene) har lagt klagene til en annen instans (unntak ii); vedtektene kunne ikke leses i juristrunden.",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system",
+        "praksis"
+      ]
+    },
+    {
+      "id": "u4",
+      "kategori": "K",
+      "type": "klage",
+      "fra": "organ",
+      "til": "virksomhet:964965226",
+      "kilde": "reglement",
+      "eid": "§4-9/ledd-a",
+      "kunnskapsstatus": "tekstfunn",
+      "objekt": "klager på enkeltvedtak fattet av forvaltningsorgan i Stavanger kommune",
+      "avgrensning_tekst": "Unntatt: i) der særlov fastsetter en annen klageinstans; ii) der bystyret har lagt avgjørelsesmyndigheten til en annen særskilt klageinstans; iii) der departementet er klageinstans etter forvaltningsloven § 28 andre ledd (reglementet: «siste punkt»; i gjeldende lovtekst tredje punktum).",
+      "paragrafspenn": [
+        [
+          "§4-9/ledd-a/punkt-i",
+          "§4-9/ledd-a/punkt-iii"
+        ]
+      ]
+    }
+  ]
+}

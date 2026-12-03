@@ -22,28 +22,36 @@ export interface Hjemmelgruppe {
 /**
  * [Ny, issue #517 PR 3] Filteret fra lenkene på «Til vurdering»: `?type=etterfolger` (typekoden) og `?hjemmel=id,id` (hjemmelens rettskilde,
  * pilotens kilder). Tomt filter gir alle forslagene.
+ * [ENDRET, barnehagedemoen PR 7] `?kant=id,id`: bare disse utsagnene (premissene tjenestene bygger på, fra sjekklistekortet), så køen viser
+ * like mange som kortet teller.
  */
 export interface Forslagsfilter {
   type: string | null;
   hjemler: string[];
+  kanter: string[];
 }
+
+const liste = (verdi: string | null) => (verdi ?? '').split(',').map((x) => x.trim()).filter((x) => x.length > 0);
 
 export function forslagsfilterFra(parametre: URLSearchParams): Forslagsfilter {
   const type = parametre.get('type')?.trim() || null;
-  const hjemler = (parametre.get('hjemmel') ?? '').split(',').map((x) => x.trim()).filter((x) => x.length > 0);
-  return { type, hjemler };
+  return { type, hjemler: liste(parametre.get('hjemmel')), kanter: liste(parametre.get('kant')) };
 }
 
-export function filtrerForslag<T extends Pick<StrukturkantDto, 'typekode' | 'hjemmelRettskildeId'>>(kanter: T[], f: Forslagsfilter): T[] {
-  if (!f.type && f.hjemler.length === 0) return kanter;
+export const filterErTomt = (f: Forslagsfilter) => !f.type && f.hjemler.length === 0 && f.kanter.length === 0;
+
+export function filtrerForslag<T extends Pick<StrukturkantDto, 'id' | 'typekode' | 'hjemmelRettskildeId'>>(kanter: T[], f: Forslagsfilter): T[] {
+  if (filterErTomt(f)) return kanter;
   const hjemler = new Set(f.hjemler);
+  const ider = new Set(f.kanter);
   return kanter.filter((k) => (!f.type || k.typekode === f.type)
-    && (hjemler.size === 0 || (k.hjemmelRettskildeId !== null && hjemler.has(k.hjemmelRettskildeId))));
+    && (hjemler.size === 0 || (k.hjemmelRettskildeId !== null && hjemler.has(k.hjemmelRettskildeId)))
+    && (ider.size === 0 || ider.has(k.id)));
 }
 
-/** «Godkjenn alle N» og «Avvis alle N» i en hjemmelgruppe virker på alle forslagene med hjemmelen i API-et. Med et typefilter er gruppen bare
- *  en del av dem, så knappene står ikke: tallet på knappen ville ikke vært det knappen gjør. Et hjemmelfilter tar med hele grupper. */
-export const gruppehandlingerTillatt = (f: Forslagsfilter) => !f.type;
+/** «Godkjenn alle N» og «Avvis alle N» i en hjemmelgruppe virker på alle forslagene med hjemmelen i API-et. Med et type- eller utsagnsfilter er
+ *  gruppen bare en del av dem, så knappene står ikke: tallet på knappen ville ikke vært det knappen gjør. Et hjemmelfilter tar med hele grupper. */
+export const gruppehandlingerTillatt = (f: Forslagsfilter) => !f.type && f.kanter.length === 0;
 
 /** Forslagene gruppert per hjemmel (rettskilde), flest først; kanter uten hjemmel i korpus samles sist. */
 export function grupperPerHjemmel(kanter: StrukturkantDto[]): Hjemmelgruppe[] {

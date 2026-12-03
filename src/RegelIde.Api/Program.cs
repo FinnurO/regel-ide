@@ -69,7 +69,9 @@ builder.Services.AddScoped<RegelIde.Data.Strukturkonvertering.KiStrukturkonverte
 builder.Services.AddScoped<OmradeOppslagTjeneste>();
 builder.Services.AddScoped<KjedeTjeneste>();
 builder.Services.AddScoped<TjenestefasitImport>(); // [Ny, barnehagedemoen PR 3]
-builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
+builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b]
+builder.Services.AddScoped<KommunaltReglementImport>(); // [Ny, barnehagedemoen PR 6]
+builder.Services.AddScoped<KommunaltOrganImport>(); // [Ny, barnehagedemoen PR 6] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
 builder.Services.AddScoped<OmradeTilhorighetTjeneste>(); // [Ny, issue #390] «Område og tilhørighet» sett fra aktøren
 builder.Services.AddScoped<KompetanseViaKlasseTjeneste>(); // [Ny, issue #418] kompetanse via klasse og rolle, avledet
 builder.Services.AddScoped<RegisterkantKunnskapsstatusTjeneste>(); // [Ny, issue #390 AK 4] registerkanter → eksternt dokumentert
@@ -100,6 +102,7 @@ builder.Services.AddScoped<HjemmelValideringTjeneste>();
 builder.Services.AddScoped<KildefeilTjeneste>();
 // [Ny, issue #429] Funn til vurdering — se FunnTjeneste og FunnEndepunkter.
 builder.Services.AddScoped<FunnTjeneste>();
+builder.Services.AddScoped<BarnehagedemoTjeneste>(); // [Ny, barnehagedemoen PR 7] sjekklista på «Til vurdering»
 builder.Services.AddScoped<UtgattAktorFunnregel>(); // [Ny, #429 PR 2] maskinregelen for utgåtte aktører, tørrkjøring som standard
 // [Ny, #472 PR 1] Hjemmelsstatus per hjemmel. Ingen oppstartsjobb: regelen kjøres bare fra endepunktet, tørrkjøring som standard. Den
 // kunngjorte teksten hentes fra Lovtidend-arkivet bare når endepunktet ber om det (?lovtidend, standard true).
@@ -1116,6 +1119,17 @@ rettskilder.MapGet("/{id:guid}", async (Guid id, RettskildeRepository repo,
     .WithName("HentRettskilde")
     .WithSummary("Henter full metadata + kanonisk AKN-XML for én rettskilde.");
 
+// [Ny, barnehagedemoen PR 6] AKN-eksport av én rettskilde som XML-fil (også et kommunalt reglement, se KommunaltReglementParser).
+rettskilder.MapGet("/{id:guid}/akn", async (Guid id, RettskildeRepository repo) =>
+    {
+        var r = await repo.FinnAsync(id);
+        if (r is null) return Results.NotFound(new { feil = $"Ingen rettskilde med id '{id}'." });
+        if (string.IsNullOrEmpty(r.AknXml)) return Results.NotFound(new { feil = "Rettskilden har ingen AKN." });
+        return Results.Text(r.AknXml, "application/akn+xml", System.Text.Encoding.UTF8);
+    })
+    .WithName("HentRettskildeAkn")
+    .WithSummary("Barnehagedemoen PR 6 — AKN 3.0 (LegalDocML) for én rettskilde.");
+
 rettskilder.MapGet("/{id:guid}/kilde", async (Guid id, RettskildeRepository repo) =>
     {
         var r = await repo.FinnAsync(id);
@@ -1409,6 +1423,42 @@ app.MapPost("/api/tjenester-masterforslag/{id:guid}/{handling}", async (Guid id,
     })
     .WithName("BehandleMasterforslag")
     .WithSummary("Barnehagedemoen PR 3b — godkjenn (knytter skjemaet til kommunens instans av masteren) eller avvis et forslag.");
+
+// [Ny, barnehagedemoen PR 6] Et kommunalt reglement fra data/kilder/raw-kommunal (<navn>.json + HTML-fila den peker på) som virksomhetseid
+// rettskilde av typen Reglement. Tørrkjøring er standard.
+app.MapPost("/api/kilder/kommunalt-reglement/import", async (string fil, bool? torrkjoring, HttpRequest request, RegelIdeDbContext db,
+        KommunaltReglementImport import, IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var mappe = konfig["RegelIde:KommunalKildemappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "kilder", "raw-kommunal"));
+        var sti = Path.Combine(mappe, Path.GetFileName(fil));
+        if (!File.Exists(sti)) return Results.NotFound(new { feil = $"Fant ikke {sti}." });
+        var kilde = KommunaltReglementKilde.Les(sti);
+        var html = Path.Combine(mappe, Path.GetFileName(kilde.Fil));
+        if (!File.Exists(html)) return Results.NotFound(new { feil = $"Fant ikke {html}." });
+        return Results.Ok(await import.ImporterAsync(kilde, await File.ReadAllTextAsync(html, ct), torrkjoring ?? true, bruker.Navn, ct));
+    })
+    .WithName("ImporterKommunaltReglement")
+    .WithSummary("Barnehagedemoen PR 6 — et kommunalt reglement (HTML) som virksomhetseid rettskilde av typen Reglement: paragraf, ledd og punkt, " +
+        "AKN og rå-HTML. Tørrkjøring er standard.");
+
+// [Ny, barnehagedemoen PR 6] Et kommunalt organ og utsagnene om det (data/fasit/kommunal/<fil>), faglig vurdert. Tørrkjøring er standard.
+app.MapPost("/api/fasit/kommunal/import", async (string fil, bool? torrkjoring, HttpRequest request, RegelIdeDbContext db,
+        KommunaltOrganImport import, IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var mappe = konfig["RegelIde:KommunalFasitmappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", KommunaltOrganImport.Mappe));
+        var sti = Path.Combine(mappe, Path.GetFileName(fil));
+        if (!File.Exists(sti)) return Results.NotFound(new { feil = $"Fant ikke {sti}." });
+        var r = await import.ImporterAsync(Path.GetFileName(fil), KommunaltOrganFil.Les(sti), torrkjoring ?? true, bruker.Navn, ct);
+        return Results.Ok(new { r.Organ, r.Torrkjoring, r.OrganUtfall, utsagn = r.Utsagn.Select(u => new { id = u.Id, utfall = u.Utfall }), r.Hull });
+    })
+    .WithName("ImporterKommunaltOrgan")
+    .WithSummary("Barnehagedemoen PR 6 — et kommunalt organ og utsagnene om det fra et reglement (faglig vurdert). Tørrkjøring er standard.");
 
 app.MapPost("/api/fasit/strukturmodell/import", async (string[]? fil, bool? torrkjoring, bool? navnekandidater, HttpRequest request,
         RegelIdeDbContext db, RegelIde.Data.Strukturkonvertering.StrukturforslagTjeneste laster, IConfiguration konfig, IWebHostEnvironment miljo,
