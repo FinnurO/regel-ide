@@ -785,4 +785,14 @@ uten å røre eksisterende rader.
   statsforvalter → klassene med de navnene. Om en virksomhet yter en mastertjeneste, avgjøres av forvaltningsnivået; klassen gir hjemmelen
   i kjeden. Sier nivået og klassemedlemskapet ulikt, vises det som hull og velges aldri stille.
 - **«regjering»** var brukt som nivå på to departementer og rettes til «stat». Ukjente verdier avvises (`Forvaltningsnivaer.ErGyldigAsync`).
-- Mastertjenesten (§5.3) får `gjelder_forvaltningsniva` i stedet for `GjelderOrganisasjonstype` (PR 2).
+- Mastertjenesten (§5.3) får `gjelder_forvaltningsniva` i stedet for `GjelderOrganisasjonstype` (PR 2, migrasjonen
+  `MastertjenesteOgPremisser`): `virksomhet_id` valgfri, `tjenestenivaa`, `gjelder_forvaltningsniva`, `master_tjeneste_id` og CHECK-ene fra §5.4.
+- **Skrivebeskyttet master (§5.6 punkt 2):** API-et avviser skrivende kall på `/api/tjenester/{id}/…` med 409 når `{id}` er en master;
+  tjenestelaget har samme sluse. Bare fasitimporten skriver mastere. Unntaket er `POST /api/tjenester/{id}/godkjenning`.
+- **`godkjenning`** (egen akse, samme ordliste som strukturkantene) og **`oppdagelses_kilde`** på tjenester. Fasitimporten skriver
+  «faglig_vurdert»; et menneske godkjenner eller avviser.
+- **Tillegg til docs/17: `tjeneste_premisser`.** Tjenesten kobles til strukturkantene som er ansvarlig, klageinstans eller deltaker, i stedet for
+  fritekst i `kompetent_myndighet`. Hjemmel og status kommer fra kanten, og tjenestens status er aldri sterkere enn det svakeste premisset.
+- **Kjeden:** `GET /api/kjeden/{rettskildeId}?virksomhet=` (`KjedeTjeneste`) gir mastertjenestene med hjemmel i loven eller en forskrift etter
+  den, premissene, og for en virksomhet: om den yter tjenesten (forvaltningsnivået), klassen nivået peker på (avvik = hull) og klageinstansen.
+  En klageinstans som er klassen koden «statsforvalter» peker på, løses via områdeoppslaget (#390); det som ikke kan løses, står som hull.

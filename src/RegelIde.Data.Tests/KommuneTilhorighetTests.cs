@@ -29,7 +29,7 @@ public class KommuneTilhorighetTests
         return db;
     }
 
-    private static string Kode() => "T" + Guid.NewGuid().ToString("N")[..7];
+    internal static string Kode() => "T" + Guid.NewGuid().ToString("N")[..7];
 
     private static async Task<Guid> OmradeAsync(RegelIdeDbContext db, string type, string? kode, string term)
     {
@@ -51,7 +51,7 @@ public class KommuneTilhorighetTests
         return v.Id;
     }
 
-    private static async Task<Guid> KantAsync(StrukturkantTjeneste kanter, string kategori, string type, Kantnode fra, Kantnode til,
+    internal static async Task<Guid> KantAsync(StrukturkantTjeneste kanter, string kategori, string type, Kantnode fra, Kantnode til,
         string kildetype = Strukturkanter.Register, string? kunnskapsstatus = null, string status = Strukturkanter.Godkjent) =>
         (await kanter.OpprettAsync(new NyStrukturkant(kategori, type, fra, til,
             KildeUtenforKorpusTekst: $"Testkilde ({kildetype})", KildeUtenforKorpusType: kildetype,
@@ -59,10 +59,10 @@ public class KommuneTilhorighetTests
 
     /// <summary>Et lite register: kommune K i fylke F, kommunens rettssubjekt V, tingrett D med sete i S og lagsogn L, lagdømme LD og
     /// lagmannsrett LM.</summary>
-    private sealed record Register(Guid K, Guid F, Guid V, Guid D, Guid S, Guid L, Guid LD, Guid LM,
+    internal sealed record Register(Guid K, Guid F, Guid V, Guid D, Guid S, Guid L, Guid LD, Guid LM,
         Guid Territorie, Guid FylkeO, Guid TingrettA, Guid SeteA, Guid SognerA, Guid LagdommeO, Guid LagmannsrettA);
 
-    private static async Task<Register> RegisterAsync(RegelIdeDbContext db, string kode, string? tingrettStatus = null)
+    internal static async Task<Register> RegisterAsync(RegelIdeDbContext db, string kode, string? tingrettStatus = null)
     {
         var kanter = new StrukturkantTjeneste(db);
         var k = await OmradeAsync(db, Omradetyper.Kommune, kode, $"Testby{kode}");
@@ -362,7 +362,7 @@ public class KommuneTilhorighetTests
         Assert.Equal(Aktorstatus.Flertydig, (await KlassifiserAsync(rettskretser)).Status);
     }
 
-    private static async Task<(Guid Id, string Eid)> RettskildeAsync(RegelIdeDbContext db, string tekst)
+    internal static async Task<(Guid Id, string Eid)> RettskildeAsync(RegelIdeDbContext db, string tekst)
     {
         var id = Guid.NewGuid();
         db.Rettskilder.Add(new RettskildeEntitet

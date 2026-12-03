@@ -110,6 +110,8 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
     public DbSet<BegrepEntitet> Begreper => Set<BegrepEntitet>();
     public DbSet<KodelisteEntitet> Kodelister => Set<KodelisteEntitet>();
     public DbSet<KodelisteKodeEntitet> KodelisteKoder => Set<KodelisteKodeEntitet>();
+    public DbSet<TjenestePremissEntitet> TjenestePremisser => Set<TjenestePremissEntitet>();
+    public DbSet<HandlingMasterforslagEntitet> HandlingMasterforslag => Set<HandlingMasterforslagEntitet>();
     public DbSet<DatasettEntitet> Datasett => Set<DatasettEntitet>();
     public DbSet<DatasettVerdiEntitet> DatasettVerdier => Set<DatasettVerdiEntitet>();
     public DbSet<VilkarEntitet> Vilkar => Set<VilkarEntitet>();
@@ -1153,8 +1155,28 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.Property(x => x.SistEndretAv).HasColumnName("sist_endret_av");
             e.Property(x => x.SistEndretTidspunkt).HasColumnName("sist_endret_tidspunkt");
             e.Property(x => x.RotnodeId).HasColumnName("rotnode_id");
+            // [Ny, barnehagedemoen PR 2, docs/17 §5.3/§5.4 og §12]
+            e.Property(x => x.Tjenestenivaa).HasColumnName("tjenestenivaa").HasDefaultValue(Tjenestenivaer.Instans);
+            e.Property(x => x.GjelderForvaltningsniva).HasColumnName("gjelder_forvaltningsniva");
+            e.Property(x => x.MasterTjenesteId).HasColumnName("master_tjeneste_id");
+            e.Property(x => x.Godkjenning).HasColumnName("godkjenning");
+            e.Property(x => x.OppdagelsesKilde).HasColumnName("oppdagelses_kilde");
+            e.Property(x => x.KjenteHull).HasColumnName("kjente_hull").HasDefaultValueSql("'{}'");
+            e.HasOne<TjenesteEntitet>().WithMany().HasForeignKey(x => x.MasterTjenesteId).OnDelete(DeleteBehavior.Restrict);
+            e.HasIndex(x => x.MasterTjenesteId).HasDatabaseName("ix_tjenester_master").HasFilter("master_tjeneste_id IS NOT NULL");
+            e.HasIndex(x => new { x.Tjenestenivaa, x.GjelderForvaltningsniva }).HasDatabaseName("ix_tjenester_nivaa_type");
+            e.ToTable(t =>
+            {
+                t.HasCheckConstraint("ck_tjenester_tjenestenivaa", "tjenestenivaa IN ('master', 'instans')");
+                t.HasCheckConstraint("ck_tjenester_nivaa_konsistens",
+                    "(tjenestenivaa = 'master' AND virksomhet_id IS NULL AND gjelder_forvaltningsniva IS NOT NULL AND master_tjeneste_id IS NULL)"
+                    + " OR (tjenestenivaa = 'instans' AND virksomhet_id IS NOT NULL AND gjelder_forvaltningsniva IS NULL)");
+                t.HasCheckConstraint("ck_tjenester_godkjenning",
+                    "godkjenning IS NULL OR godkjenning IN ('godkjent', 'faglig_vurdert', 'maskinelt_foreslatt', 'manuelt_foreslatt', 'avvist')");
+            });
 
-            e.HasOne<Virksomhet>().WithMany().HasForeignKey(x => x.VirksomhetId);
+            // Cascade som før (FK-en var påkrevd); en master har ingen eier og berøres ikke.
+            e.HasOne<Virksomhet>().WithMany().HasForeignKey(x => x.VirksomhetId).OnDelete(DeleteBehavior.Cascade);
             // [Endret, 2026-08-29] Var uspesifisert (dermed Postgres NO ACTION/Restrict) — oppdaget via
             // kodegjennomgang at TjenesteregisterTjeneste.SlettForslagAsync sin hard-sletting av en
             // ubehandlet forslag-tjeneste ville kastet en ufanget FK-brudd-exception (500, ikke den
@@ -1788,6 +1810,43 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.HasOne<KodelisteEntitet>().WithMany().HasForeignKey(x => x.ErstatterId);
             e.HasIndex(x => x.Kode).IsUnique().HasDatabaseName("ux_kodelister_kode")
                 .HasFilter("entitetsstatus = 'gjeldende'");
+        });
+
+        // [Ny, barnehagedemoen PR 2, docs/17 §12] Tjenestens premisser: strukturkanter i rollene ansvarlig, klageinstans og deltaker.
+        b.Entity<TjenestePremissEntitet>(e =>
+        {
+            e.ToTable("tjeneste_premisser", t => t.HasCheckConstraint("ck_tjeneste_premisser_rolle", "rolle IN ('ansvarlig', 'klageinstans', 'deltaker')"));
+            e.HasKey(x => x.Id).HasName("tjeneste_premisser_pkey");
+            e.Property(x => x.TjenesteId).HasColumnName("tjeneste_id");
+            e.Property(x => x.StrukturkantId).HasColumnName("strukturkant_id");
+            e.Property(x => x.Rolle).HasColumnName("rolle");
+            e.Property(x => x.Rekkefolge).HasColumnName("rekkefolge");
+            e.Property(x => x.OpprettetAv).HasColumnName("opprettet_av");
+            e.Property(x => x.OpprettetTidspunkt).HasColumnName("opprettet_tidspunkt").StandardNaa(sqlite);
+            e.HasOne<TjenesteEntitet>().WithMany().HasForeignKey(x => x.TjenesteId).OnDelete(DeleteBehavior.Cascade);
+            e.HasOne<StrukturkantEntitet>().WithMany().HasForeignKey(x => x.StrukturkantId).OnDelete(DeleteBehavior.Restrict);
+            e.HasIndex(x => new { x.TjenesteId, x.StrukturkantId, x.Rolle }).IsUnique().HasDatabaseName("ux_tjeneste_premisser");
+            e.HasIndex(x => x.StrukturkantId).HasDatabaseName("ix_tjeneste_premisser_kant");
+        });
+
+        // [Ny, barnehagedemoen PR 3b] Forslag om at et kommunalt skjema hører til en mastertjeneste.
+        b.Entity<HandlingMasterforslagEntitet>(e =>
+        {
+            e.ToTable("handling_masterforslag", t => t.HasCheckConstraint("ck_handling_masterforslag_status", "status IN ('Venter', 'Godkjent', 'Avvist')"));
+            e.HasKey(x => x.Id).HasName("handling_masterforslag_pkey");
+            e.Property(x => x.HandlingId).HasColumnName("handling_id");
+            e.Property(x => x.MasterTjenesteId).HasColumnName("master_tjeneste_id");
+            e.Property(x => x.Regel).HasColumnName("regel");
+            e.Property(x => x.Grunnlag).HasColumnName("grunnlag");
+            e.Property(x => x.Status).HasColumnName("status").HasDefaultValue("Venter");
+            e.Property(x => x.OpprettetAv).HasColumnName("opprettet_av");
+            e.Property(x => x.OpprettetTidspunkt).HasColumnName("opprettet_tidspunkt").StandardNaa(sqlite);
+            e.Property(x => x.BehandletAv).HasColumnName("behandlet_av");
+            e.Property(x => x.BehandletTidspunkt).HasColumnName("behandlet_tidspunkt");
+            e.HasOne<HandlingEntitet>().WithMany().HasForeignKey(x => x.HandlingId).OnDelete(DeleteBehavior.Cascade);
+            e.HasOne<TjenesteEntitet>().WithMany().HasForeignKey(x => x.MasterTjenesteId).OnDelete(DeleteBehavior.Cascade);
+            e.HasIndex(x => new { x.HandlingId, x.MasterTjenesteId }).IsUnique().HasDatabaseName("ux_handling_masterforslag");
+            e.HasIndex(x => x.MasterTjenesteId).HasDatabaseName("ix_handling_masterforslag_master");
         });
 
         b.Entity<KodelisteKodeEntitet>(e =>

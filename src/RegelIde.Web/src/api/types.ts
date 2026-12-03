@@ -1254,7 +1254,8 @@ export interface SettStatusRequest {
 
 export interface TjenesteDto {
   id: string;
-  virksomhetId: string;
+  /** NULL for en mastertjeneste (samlenivå, docs/17 §5.3 og §12, barnehagedemoen PR 2). */
+  virksomhetId: string | null;
   tittel: string;
   beskrivelse: string | null;
   kompetentMyndighet: string | null;
@@ -1284,6 +1285,15 @@ export interface TjenesteDto {
   /** Frie, egendefinerte innholdsseksjoner utover de faste Innhold-feltene (2026-08-27,
    * Tjenestedetalj-redesignrunden) — "+ Legg til eget innholdselement". */
   egneInnholdselementer: EgetInnholdselementInput[];
+  /** Barnehagedemoen PR 2 (docs/17 §12): 'master' (samlenivå, skrivebeskyttet) | 'instans'. */
+  tjenestenivaa: 'master' | 'instans';
+  /** Bare på master: koden i KL-FORVALTNINGSNIVA masteren gjelder for. */
+  gjelderForvaltningsniva: string | null;
+  /** Bare på instans: masteren instansen er knyttet til. */
+  masterTjenesteId: string | null;
+  /** Godkjenning, samme ordliste som strukturkantene (faglig_vurdert, godkjent, avvist …). NULL = ikke vurdert. */
+  godkjenning: string | null;
+  oppdagelsesKilde: string | null;
 }
 
 export interface TjenesteRequest {
@@ -3259,4 +3269,63 @@ export interface TilVurderingDto {
   kildefeil: { ny: number; perType: Record<string, number> };
   forslagskoTotalt: number;
   eldre: { begrepskandidater: number; relaterteDefinisjoner: number; virksomhetskandidater: number };
+}
+
+// ---------- [Ny, barnehagedemoen PR 4] Kjeden rettskilde → virksomhet → tjeneste (GET /api/kjeden, docs/17 §12, docs/09 §60) ----------
+
+export interface KjedeoversiktDto { rettskildeId: string; tittel: string; antallTjenester: number }
+
+export interface KjedeHjemmelDto { rettskildeId: string; rettskildeTittel: string; eid: string; nodeId: string | null }
+export interface KjedePremissDto { rolle: 'ansvarlig' | 'klageinstans' | 'deltaker'; strukturkantId: string; rekkefolge: number }
+export interface KjedeLostDto {
+  rolle: 'ansvarlig' | 'klageinstans' | 'deltaker';
+  premissKantId: string;
+  aktor: StrukturnodeDto | null;
+  premisser: string[];
+  kunnskapsstatus: Kunnskapsstatus | null;
+  forslag: boolean;
+  hull: string | null;
+}
+export interface KjedeSkjemaDto { handlingId: string; forslagId: string; navn: string; url: string | null; status: 'Venter' | 'Godkjent'; grunnlag: string }
+export interface KjedeTjenesteDto {
+  id: string;
+  tittel: string;
+  beskrivelse: string | null;
+  type: string | null;
+  tjenesteomrade: string | null;
+  malgruppe: string[];
+  godkjenning: Godkjenning | null;
+  oppdagelsesKilde: string | null;
+  gjelderForvaltningsniva: string | null;
+  hjemler: KjedeHjemmelDto[];
+  premisser: KjedePremissDto[];
+  kjenteHull: string[];
+  kunnskapsstatus: Kunnskapsstatus;
+  svakestePremissId: string | null;
+  forslag: boolean;
+  /** null når ingen virksomhet er valgt, eller virksomheten mangler forvaltningsnivå. */
+  yter: boolean | null;
+  lost: KjedeLostDto[];
+  instanser: string[];
+  lokaleSkjema: KjedeSkjemaDto[];
+}
+export interface KjedeVirksomhetDto {
+  id: string;
+  navn: string;
+  organisasjonsnummer: string | null;
+  forvaltningsniva: string | null;
+  klasseId: string | null;
+  klasseTerm: string | null;
+  klassePremissKantId: string | null;
+  klasseKunnskapsstatus: Kunnskapsstatus | null;
+  hull: string | null;
+}
+export interface KjedeDto {
+  rettskildeId: string;
+  rettskildeTittel: string;
+  forskrifter: { id: string; tittel: string }[];
+  virksomhet: KjedeVirksomhetDto | null;
+  tjenester: KjedeTjenesteDto[];
+  kanter: StrukturkantDto[];
+  hull: string[];
 }

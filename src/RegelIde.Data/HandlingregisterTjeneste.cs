@@ -80,9 +80,10 @@ public sealed class HandlingregisterTjeneste(RegelIdeDbContext db)
             // OrderBy-en bevares gjennom Join-en av EF/Postgres uten videre reordering-operasjoner.
             .OrderBy(h => h.Navn)
             .Join(
-                db.Tjenester.Where(t => t.Entitetsstatus == "gjeldende"),
+                // [ENDRET, barnehagedemoen PR 2] Bare instanser: en mastertjeneste har ingen eier og ingen handlinger.
+                db.Tjenester.Where(t => t.Entitetsstatus == "gjeldende" && t.Tjenestenivaa == Tjenestenivaer.Instans),
                 h => h.TjenesteId, t => t.Id,
-                (h, t) => new HandlingMedTjeneste(h, t.Tittel, t.VirksomhetId))
+                (h, t) => new HandlingMedTjeneste(h, t.Tittel, t.VirksomhetId!.Value))
             .ToListAsync(ct);
 
     /// <summary>Lesing er bevisst IKKE virksomhet-scopet her — samme "åpne data for lesing"-holdning

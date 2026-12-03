@@ -116,9 +116,11 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
 
     private static string? Serialiser<T>(T? verdi) => verdi is null ? null : JsonSerializer.Serialize(verdi, JsonSerialiseringHjelper.Innstillinger);
 
+    /// <summary>[ENDRET, barnehagedemoen PR 2, docs/17 §5.6 punkt 1] Bare instanser, eksplisitt: en mastertjeneste har ingen eier og skal aldri
+    /// vises i en virksomhets egen liste. Samme sluse står i hver skrivemetode under (ikke bare at VirksomhetId er NULL).</summary>
     public Task<List<TjenesteEntitet>> ListerForAsync(Guid virksomhetId, CancellationToken ct = default) =>
         db.Tjenester
-            .Where(t => t.VirksomhetId == virksomhetId && t.Entitetsstatus == "gjeldende")
+            .Where(t => t.VirksomhetId == virksomhetId && t.Tjenestenivaa == Tjenestenivaer.Instans && t.Entitetsstatus == "gjeldende")
             .OrderBy(t => t.Tittel)
             .ToListAsync(ct);
 
@@ -134,6 +136,42 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
             .Where(t => t.Entitetsstatus == "gjeldende")
             .OrderBy(t => t.Tittel)
             .ToListAsync(ct);
+
+    /// <summary>[Ny, barnehagedemoen PR 2, docs/17 §5.6 punkt 1] Mastertjenestene (samlenivå), eventuelt for ett forvaltningsnivå.</summary>
+    public Task<List<TjenesteEntitet>> ListerMastereAsync(string? forvaltningsniva = null, CancellationToken ct = default) =>
+        db.Tjenester
+            .Where(t => t.Tjenestenivaa == Tjenestenivaer.Master && t.Entitetsstatus == "gjeldende"
+                        && (forvaltningsniva == null || t.GjelderForvaltningsniva == forvaltningsniva))
+            .OrderBy(t => t.Tittel)
+            .ToListAsync(ct);
+
+    /// <summary>[Ny, barnehagedemoen PR 2, Johanns avgjørelse 2026-12-02] Mastertjenester er skrivebeskyttet: bare fasitimporten skriver
+    /// dem. Unntaket er godkjenningen (<see cref="SettGodkjenningAsync"/>), som er et menneskes vurdering, ikke en endring av innholdet.</summary>
+    public async Task SikreIkkeMasterAsync(Guid tjenesteId, CancellationToken ct = default)
+    {
+        if (await db.Tjenester.AnyAsync(t => t.Id == tjenesteId && t.Tjenestenivaa == Tjenestenivaer.Master, ct))
+        {
+            throw new MastertjenesteSkrivebeskyttetException(tjenesteId);
+        }
+    }
+
+    /// <summary>[Ny, barnehagedemoen PR 2] Godkjenn eller avvis en tjeneste (også en master). Bare «godkjent» og «avvist» kan settes her;
+    /// «faglig_vurdert» settes bare av fasitimporten.</summary>
+    public async Task<TjenesteEntitet?> SettGodkjenningAsync(Guid id, string godkjenning, string endretAv, CancellationToken ct = default)
+    {
+        if (godkjenning is not ("godkjent" or "avvist"))
+        {
+            throw new ArgumentException($"Ukjent godkjenning '{godkjenning}'. Gyldige verdier her: godkjent, avvist.");
+        }
+        var tjeneste = await db.Tjenester.FirstOrDefaultAsync(t => t.Id == id && t.Entitetsstatus == "gjeldende", ct);
+        if (tjeneste is null) return null;
+        tjeneste.Godkjenning = godkjenning;
+        tjeneste.SistEndretAv = endretAv;
+        tjeneste.SistEndretTidspunkt = DateTimeOffset.UtcNow;
+        db.Proveniens.Add(ProveniensHjelper.NyRad("tjeneste", tjeneste.Id, tjeneste.VirksomhetId, godkjenning, endretAv));
+        await db.SaveChangesAsync(ct);
+        return tjeneste;
+    }
 
     public Task<TjenesteEntitet?> FinnAsync(Guid id, CancellationToken ct = default) =>
         db.Tjenester.FirstOrDefaultAsync(t => t.Id == id && t.Entitetsstatus == "gjeldende", ct);
@@ -157,8 +195,8 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
         var rader = await db.Tjenester
             .Where(t => t.Entitetsstatus == "gjeldende" && t.Status == "publisert" &&
                 (t.Tittel.ToLower().Contains(lavSokestreng) || (t.Beskrivelse != null && t.Beskrivelse.ToLower().Contains(lavSokestreng))))
-            .Join(db.Virksomheter, t => t.VirksomhetId, v => v.Id,
-                (t, v) => new { t.Id, t.Tittel, t.Beskrivelse, t.VirksomhetId, VirksomhetNavn = v.Navn })
+            .Join(db.Virksomheter, t => t.VirksomhetId, v => (Guid?)v.Id,
+                (t, v) => new { t.Id, t.Tittel, t.Beskrivelse, VirksomhetId = v.Id, VirksomhetNavn = v.Navn })
             .OrderBy(x => x.Tittel)
             .Take(50)
             .ToListAsync(ct);
@@ -360,7 +398,7 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
         }
 
         var tjeneste = await db.Tjenester.FirstOrDefaultAsync(
-            t => t.Id == id && t.VirksomhetId == virksomhetId && t.Entitetsstatus == "gjeldende", ct);
+            t => t.Id == id && t.VirksomhetId == virksomhetId && t.Tjenestenivaa == Tjenestenivaer.Instans && t.Entitetsstatus == "gjeldende", ct);
         if (tjeneste is null) return null;
 
         tjeneste.Tittel = tittel;
@@ -397,6 +435,7 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
         {
             throw new ArgumentException($"Tjeneste '{tjenesteId}' finnes ikke.");
         }
+        await SikreIkkeMasterAsync(tjenesteId, ct);
         if (!await db.RettskildeNoder.AnyAsync(n => n.RettskildeId == tilRettskildeId && n.Eid == tilEid, ct))
         {
             throw new ArgumentException($"Målnoden '{tilEid}' finnes ikke i rettskilde '{tilRettskildeId}'.");
@@ -423,6 +462,7 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
     {
         var referanse = await db.TjenesteRegelverksreferanser.FirstOrDefaultAsync(r => r.Id == referanseId, ct);
         if (referanse is null) return false;
+        await SikreIkkeMasterAsync(referanse.TjenesteId, ct);
         db.TjenesteRegelverksreferanser.Remove(referanse);
         await db.SaveChangesAsync(ct);
         return true;
@@ -437,7 +477,7 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
         }
 
         var tjeneste = await db.Tjenester.FirstOrDefaultAsync(
-            t => t.Id == id && t.VirksomhetId == virksomhetId && t.Entitetsstatus == "gjeldende", ct);
+            t => t.Id == id && t.VirksomhetId == virksomhetId && t.Tjenestenivaa == Tjenestenivaer.Instans && t.Entitetsstatus == "gjeldende", ct);
         if (tjeneste is null) return null;
 
         tjeneste.Status = nyStatus;
@@ -568,7 +608,7 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
         }
 
         var tjeneste = await db.Tjenester.FirstOrDefaultAsync(
-            t => t.Id == tjenesteId && t.VirksomhetId == virksomhetId && t.Entitetsstatus == "gjeldende", ct);
+            t => t.Id == tjenesteId && t.VirksomhetId == virksomhetId && t.Tjenestenivaa == Tjenestenivaer.Instans && t.Entitetsstatus == "gjeldende", ct);
         if (tjeneste is null) return null;
 
         tjeneste.RotnodeId = regelnodeId;
@@ -585,7 +625,7 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
     public async Task<TjenesteEntitet?> FjernRotnodeAsync(Guid tjenesteId, Guid virksomhetId, CancellationToken ct = default)
     {
         var tjeneste = await db.Tjenester.FirstOrDefaultAsync(
-            t => t.Id == tjenesteId && t.VirksomhetId == virksomhetId && t.Entitetsstatus == "gjeldende", ct);
+            t => t.Id == tjenesteId && t.VirksomhetId == virksomhetId && t.Tjenestenivaa == Tjenestenivaer.Instans && t.Entitetsstatus == "gjeldende", ct);
         if (tjeneste is null) return null;
 
         tjeneste.RotnodeId = null;
@@ -593,3 +633,7 @@ public sealed class TjenesteregisterTjeneste(RegelIdeDbContext db)
         return tjeneste;
     }
 }
+
+/// <summary>[Ny, barnehagedemoen PR 2] Kastes når noe annet enn fasitimporten prøver å endre en mastertjeneste.</summary>
+public sealed class MastertjenesteSkrivebeskyttetException(Guid tjenesteId)
+    : ArgumentException($"Tjeneste '{tjenesteId}' er en mastertjeneste. Den er skrivebeskyttet; bare fasitimporten kan endre den.");

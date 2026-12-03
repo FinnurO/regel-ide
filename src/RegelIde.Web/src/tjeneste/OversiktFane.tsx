@@ -59,7 +59,10 @@ export function OversiktFane({
             <div>
               {eierNavn === null
                 ? <span style={{ color: 'var(--ds-color-neutral-text-subtle)' }}>Laster …</span>
-                : (
+                : tjeneste.tjenestenivaa === 'master'
+                  // Barnehagedemoen PR 2: en master har ingen eier å lenke til (docs/17 §5.6 punkt 3).
+                  ? <span>{eierNavn}</span>
+                  : (
                   <Link asChild>
                     <RouterLink to={`/virksomheter/${tjeneste.virksomhetId}`}>
                       {eierNavn} ↗

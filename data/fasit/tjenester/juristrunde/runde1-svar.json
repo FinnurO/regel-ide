@@ -1,0 +1,22 @@
+{
+  "runde": "svar paa runde 1",
+  "dato": "2026-12-02",
+  "svar": [
+    {"nr": [3, 4, 5], "svar": "aksepter", "retting": "klageinstans = kommunens klageorgan, fvl. (1967) § 28 andre ledd, kunnskapsstatus fortolkning, kilde Udir 17.02.2015 (ref. 2014/6412). Forskriften § 5 gjelder prisfastsettingen og blir egen tjeneste for statsforvalteren. Nr. 4 og 5: beslutningsgrunnlag delvis. Nr. 5: Stortinget tas ut som deltaker."},
+    {"nr": [8], "svar": "aksepter", "retting": "§ 19 forste ledd andre punktum og § 19 andre ledd med; finansieringsforskriften gjelder fra tilskuddsaaret 2027 (§ 25 forste ledd), tildelingsforskriften vises som historisk."},
+    {"nr": [16], "svar": "aksepter", "retting": "tas ut av tjenestelista; vises i strukturgrafen som styringslinje. Klage via Udir er et hull (hjemmel ikke funnet)."},
+    {"nr": [17], "svar": "aksepter", "retting": "klageinstans KD, fvl. § 28 forste ledd, fortolkning. KDs vedtak 5. mai 2026 er ikke kontrollert av modellereren og oppgis som juristens kilde. Mottaker avgrenses til private barnehager med tilskudd."},
+    {"nr": [11], "svar": "aksepter", "retting": "FOR-2017-06-22-1050 tas med; PPT som sakkyndig etter § 33 forste ledd. Skyss (nr. 12) blir deltjeneste."},
+    {"nr": [15], "svar": "aksepter retting, avvis demo-anbefalingen", "retting": "ansvarlig = klasse kommune, rollen som kontekst; mottaker utvides.", "uenighet": "Se uenighet_til_johann."},
+    {"nr": [2], "svar": "aksepter", "retting": "slaas sammen med nr. 1."},
+    {"nr": [1], "svar": "aksepter", "retting": "vises med hullet om hvem som tildeler plass i private barnehager."},
+    {"nr": [7, 10, 12], "svar": "aksepter", "retting": "§ 6 i nr. 7; § 26 fjerde ledd i nr. 10; mottaker i nr. 12."},
+    {"manglende": "pedagognorm (§ 2) og norskkrav (§ 3 andre ledd) tas med, norskkravet slaatt sammen med nr. 9; statsforvalterens klage over prisen (forskriften § 5) tas med. Bhl. § 55, Ukraina-forskriften, kompetansetilskudd og yrkeskvalifikasjoner holdes utenfor demoen."}
+  ],
+  "uenighet_til_johann": [
+    {"tema": "Skal kommunens tilsyn (bhl. § 53) vaere med i demoen?",
+     "jurist": "Tilsyn er myndighetsutovelse som ingen soker om, og ser ut som kontroll for ledelsen. Ta hoyst en av § 53 og § 56; § 56 (Udir) er best fordi den viser en navngitt statlig aktor og en klageinstans (KD) som ikke staar i barnehageloven.",
+     "modellerer": "Ta med begge under egen overskrift «Tilsyn». § 53 hviler paa utsagn som allerede er foreslaatt (tilsyn, paalegg, stenging, klage etter § 12) og viser at hver kommune har myndighet over private barnehager. § 56 krever at Utdanningsdirektoratet opprettes uten hjemmel for aktoren, og klageinstansen er en fortolkning. Med bare § 56 viser demoen et hull der den kunne vist et svar.",
+     "runde2": "ikke kjort (en runde, etter oppdraget)"}
+  ]
+}

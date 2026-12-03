@@ -56,6 +56,8 @@ const GRUPPER: Gruppe[] = [
   {
     heading: 'Tjenestemodellering',
     rader: [
+      // [Ny, barnehagedemoen PR 4] Kjeden rettskilde → virksomhet → tjeneste (docs/09 §60).
+      { kind: 'lenke', to: '/kjeden', label: 'Kjeden' },
       { kind: 'lenke', to: '/tjenester', label: 'Tjenester' },
       { kind: 'lenke', to: '/handlinger', label: 'Handlinger' },
       { kind: 'lenke', to: '/vilkarstre', label: 'Vilkårstre' },

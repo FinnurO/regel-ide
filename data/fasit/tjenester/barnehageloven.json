@@ -1,0 +1,233 @@
+{
+  "rettskilde": "Lov om barnehager (barnehageloven)",
+  "eli": "https://lovdata.no/eli/lov/2005/06/17/64/nor",
+  "annotert_av": "KI-agent (Claude) 2026-12-02/03, etter én juristrunde (runde 1, agenten jurist-utfordrer). Lista med 16 tjenester er Johanns avgjørelse 2026-12-02. Ikke uavhengig kontrollert av to menneskelige jurister: importeres som «faglig_vurdert», aldri som godkjent.",
+  "kilder": {
+    "bhl": "https://lovdata.no/eli/lov/2005/06/17/64/nor",
+    "opptak": "https://lovdata.no/eli/forskrift/2005/12/16/1477/nor",
+    "foreldrebetaling": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor",
+    "familiebarnehager": "https://lovdata.no/eli/forskrift/2005/12/16/1555/nor",
+    "finansiering": "https://lovdata.no/eli/forskrift/2026/03/23/454/nor",
+    "pedbem": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor",
+    "spesped": "https://lovdata.no/eli/forskrift/2017/06/22/1050/nor",
+    "fvl": "https://lovdata.no/eli/lov/1967/02/10/nor"
+  },
+  "format": {
+    "hjemler": "Regelverksreferanser på leddnivå: {kilde: nøkkel i 'kilder', eid: relativ eId}. Noden må finnes; ellers rapporteres den, og ingenting gjettes.",
+    "premisser": "Strukturkanter i rollene ansvarlig, klageinstans og deltaker. 'kant' er nøkkelen: kilde + eid (hjemmelen), kategori, type, fra og eventuelt til ('klasse:<term>', 'rolle:<term>', 'virksomhet:<orgnr>'; til: null betyr ingen motpart; utelatt til betyr at motparten ikke er en del av nøkkelen). Nøyaktig én gjeldende, ikke avvist kant gir kobling. Ingen: 'ny' (hvis oppgitt) opprettes som faglig_vurdert med oppdagelseskilden fasit:tjenester/barnehageloven.json:<id>; ellers hull. Flere: hull (flertydig).",
+    "eier": "Bare for en tjeneste én navngitt aktør yter (en instans, ikke en master): organisasjonsnummeret. Finnes ikke aktøren, importeres ikke tjenesten, og det rapporteres som hull.",
+    "gjelder_forvaltningsniva": "For en master: koden i KL-FORVALTNINGSNIVA (docs/17 §12)."
+  },
+  "tjenester": [
+    {
+      "id": "t01", "tittel": "Barnehageplass", "gruppe": "Til barn og foreldre", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Rett til plass i barnehage i kommunen der barnet bor, med prioritet for barn med nedsatt funksjonsevne og barn med visse vedtak etter barnevernsloven.",
+      "malgruppe": ["Barn under opplæringspliktig alder som er bosatt i kommunen (søker: foreldre)"],
+      "hjemler": [
+        {"kilde": "bhl", "eid": "§16/ledd-1"}, {"kilde": "bhl", "eid": "§16/ledd-2"}, {"kilde": "bhl", "eid": "§16/ledd-3"},
+        {"kilde": "bhl", "eid": "§10/ledd-2"}, {"kilde": "bhl", "eid": "§17/ledd-1"}, {"kilde": "bhl", "eid": "§18/ledd-1"},
+        {"kilde": "bhl", "eid": "§18/ledd-3"}, {"kilde": "opptak", "eid": "§2/ledd-1"}, {"kilde": "opptak", "eid": "§3/ledd-1"}
+      ],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§10/ledd-2", "kategori": "F", "type": "sorge_for", "fra": "klasse:kommune"},
+         "ny": {"objekt": "tilby plass i barnehage til barn under opplæringspliktig alder som er bosatt i kommunen", "modalitet": "skal", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§18/ledd-3", "kategori": "F", "type": "sorge_for", "fra": "klasse:kommune"},
+         "ny": {"objekt": "at barn med rett til prioritet får plass i barnehage", "modalitet": "skal", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "opptak", "eid": "§8/ledd-1", "kategori": "K", "type": "klage", "fra": "rolle:kommunens klageorgan", "til": "klasse:kommune"},
+         "ny": {"objekt": "avgjørelser om opptak i barnehage (opptaksforskriften § 6)", "kunnskapsstatus": "tekstfunn"}}
+      ],
+      "kjente_hull": [
+        "Loven sier ikke hvem som tildeler plass i en privat barnehage (§ 17 første ledd: barnehagene «skal samarbeide om opptak»). Juristrunden: vises som hull, gjettes ikke.",
+        "Klageretten gjelder bare avslag og når verken første eller andre ønske er oppfylt, og bare for søkere innen fristen (opptaksforskriften § 6)."
+      ]
+    },
+    {
+      "id": "t02", "tittel": "Søskenmoderasjon", "gruppe": "Til barn og foreldre", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Minst 30 prosent reduksjon for barn nummer to og 100 prosent for barn nummer tre eller flere, når søsknene bor fast sammen og går i barnehage i samme kommune.",
+      "malgruppe": ["Foreldre med flere barn i barnehage i samme kommune"],
+      "hjemler": [{"kilde": "foreldrebetaling", "eid": "§3/ledd-1"}, {"kilde": "foreldrebetaling", "eid": "§3a/ledd-1"}, {"kilde": "bhl", "eid": "§20/ledd-1"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "foreldrebetaling", "eid": "§3a/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "deltaker", "kant": {"kilde": "foreldrebetaling", "eid": "§3f/ledd-1", "kategori": "P", "type": "betaling", "fra": "klasse:kommune"},
+         "ny": {"objekt": "dekke barnehageeierens reduksjon i foreldrebetalingen knyttet til moderasjon", "modalitet": "skal", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "fvl", "eid": "§28/ledd-2", "kategori": "K", "type": "klage", "fra": "rolle:kommunens klageorgan", "til": "klasse:kommune"},
+         "ny": {"objekt": "kommunale enkeltvedtak, her vedtak om moderasjon i foreldrebetalingen", "kunnskapsstatus": "fortolkning",
+                "begrunnelse": "Forskrift om foreldrebetaling § 5 første ledd gjelder fastsetting av prisen, ikke vedtak om moderasjon. Vedtaket er et kommunalt enkeltvedtak, og klageinstansen følger av forvaltningsloven § 28 andre ledd. Kilde: Utdanningsdirektoratets tolkningsuttalelse 17.02.2015 (ref. 2014/6412).",
+                "tolkningsargumenter": ["ordlyd", "kontekst_system", "praksis"]}}
+      ],
+      "kjente_hull": ["Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert."]
+    },
+    {
+      "id": "t03", "tittel": "Redusert foreldrebetaling ved lav inntekt", "gruppe": "Til barn og foreldre", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Foreldrebetalingen per barn skal ikke overstige seks prosent av husholdningens samlede inntekter. Kommunen kan bruke automatisert saksbehandling når vilkårene ikke krever skjønn.",
+      "malgruppe": ["Husholdning (forskrift om foreldrebetaling § 3d andre ledd)"],
+      "hjemler": [{"kilde": "foreldrebetaling", "eid": "§3b/ledd-1"}, {"kilde": "foreldrebetaling", "eid": "§3d/ledd-1"}, {"kilde": "foreldrebetaling", "eid": "§3e/ledd-5"}, {"kilde": "bhl", "eid": "§20/ledd-1"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "foreldrebetaling", "eid": "§3b/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "fvl", "eid": "§28/ledd-2", "kategori": "K", "type": "klage", "fra": "rolle:kommunens klageorgan", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": [
+        "«Varig nedgang» i husholdningens inntekt krever skjønn. Beslutningsgrunnlaget er derfor bare delvis maskinlesbart.",
+        "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert."
+      ]
+    },
+    {
+      "id": "t04", "tittel": "Gratis kjernetid", "gruppe": "Til barn og foreldre", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Fritak for foreldrebetaling for 20 timer per uke fra 1. august det året barnet fyller to år, når husholdningens inntekt er under grensen Stortinget har fastsatt.",
+      "malgruppe": ["Husholdning med barn fra og med 1. august det året barnet fyller to år"],
+      "hjemler": [{"kilde": "foreldrebetaling", "eid": "§3c/ledd-1"}, {"kilde": "foreldrebetaling", "eid": "§3d/ledd-1"}, {"kilde": "bhl", "eid": "§20/ledd-1"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "foreldrebetaling", "eid": "§3c/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "fvl", "eid": "§28/ledd-2", "kategori": "K", "type": "klage", "fra": "rolle:kommunens klageorgan", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": [
+        "«Varig nedgang» i husholdningens inntekt krever skjønn. Beslutningsgrunnlaget er derfor bare delvis maskinlesbart.",
+        "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert."
+      ]
+    },
+    {
+      "id": "t05", "tittel": "Spesialpedagogisk hjelp", "gruppe": "Til barn og foreldre", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Rett til spesialpedagogisk hjelp for barn under opplæringspliktig alder med særlige behov, uavhengig av om barnet går i barnehage. Omfatter skyss, reisefølge, tilsyn og innlosjering når det er nødvendig (§ 36).",
+      "malgruppe": ["Barn under opplæringspliktig alder med særlige behov"],
+      "hjemler": [{"kilde": "bhl", "eid": "§31/ledd-1"}, {"kilde": "bhl", "eid": "§31/ledd-4"}, {"kilde": "bhl", "eid": "§33/ledd-1"}, {"kilde": "bhl", "eid": "§34/ledd-1"}, {"kilde": "bhl", "eid": "§35/ledd-1"}, {"kilde": "bhl", "eid": "§36/ledd-3"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§35/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§36/ledd-3", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "bhl", "eid": "§12/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": [
+        "Den pedagogisk-psykologiske tjenesten (PPT) er sakkyndig (§ 33 første ledd), men er ikke en aktør i katalogen ennå.",
+        "Forskrift om ansvar for spesialpedagogisk hjelp fordeler ansvaret mellom bostedskommune, omsorgskommune og fylkeskommunen der institusjonen ligger. Fordelingen er ikke modellert her."
+      ]
+    },
+    {
+      "id": "t06", "tittel": "Individuelt tilrettelagt barnehagetilbud", "gruppe": "Til barn og foreldre", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen skal sikre at barn med nedsatt funksjonsevne får et egnet individuelt tilrettelagt barnehagetilbud, så langt det ikke er en uforholdsmessig byrde.",
+      "malgruppe": ["Barn med nedsatt funksjonsevne"],
+      "hjemler": [{"kilde": "bhl", "eid": "§37/ledd-1"}, {"kilde": "bhl", "eid": "§37/ledd-2"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§37/ledd-2", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "bhl", "eid": "§12/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": []
+    },
+    {
+      "id": "t07", "tittel": "Tegnspråkopplæring", "gruppe": "Til barn og foreldre", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Rett til tegnspråkopplæring for barn under opplæringspliktig alder som har tegnspråk som førstespråk eller trenger det etter en sakkyndig vurdering.",
+      "malgruppe": ["Barn under opplæringspliktig alder med tegnspråk som førstespråk eller behov etter sakkyndig vurdering"],
+      "hjemler": [{"kilde": "bhl", "eid": "§38/ledd-1"}, {"kilde": "bhl", "eid": "§38/ledd-2"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§38/ledd-2", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "bhl", "eid": "§12/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": ["Den pedagogisk-psykologiske tjenesten (PPT) lager den sakkyndige vurderingen (§ 38 andre ledd), men er ikke en aktør i katalogen ennå."]
+    },
+    {
+      "id": "t08", "tittel": "Etableringsgodkjenning av privat barnehage", "gruppe": "Til barnehageeiere", "type": "myndighetsutovelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen kan godkjenne etablering av private barnehager og endringer i godkjenningen, og kan stille vilkår.",
+      "malgruppe": ["Privat barnehageeier (søker)"],
+      "hjemler": [{"kilde": "bhl", "eid": "§14/ledd-1"}, {"kilde": "bhl", "eid": "§14/ledd-2"}, {"kilde": "bhl", "eid": "§15/ledd-1"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§14/ledd-1", "kategori": "K", "type": "godkjenning", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "bhl", "eid": "§12/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": []
+    },
+    {
+      "id": "t09", "tittel": "Godkjenning av barnehagedriften", "gruppe": "Til barnehageeiere", "type": "myndighetsutovelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen avgjør søknader om godkjenning av barnehagedriften og endringer i driften, etter en vurdering av om barnehagen er egnet.",
+      "malgruppe": ["Barnehageeier (kommunal og privat)"],
+      "hjemler": [{"kilde": "bhl", "eid": "§6/ledd-1"}, {"kilde": "bhl", "eid": "§14a/ledd-1"}, {"kilde": "bhl", "eid": "§14a/ledd-2"}, {"kilde": "familiebarnehager", "eid": "§2/ledd-1"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§14a/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "bhl", "eid": "§12/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": []
+    },
+    {
+      "id": "t10", "tittel": "Tilskudd til private barnehager", "gruppe": "Til barnehageeiere", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen gir tilskudd til private barnehager med etableringsgodkjenning og driftsgodkjenning. Fra tilskuddsåret 2027 gjelder finansieringsforskriften (§ 25 første ledd); tildelingsforskriften oppheves 31.12.2026.",
+      "malgruppe": ["Private barnehager med etableringsgodkjenning (§ 14) og driftsgodkjenning (§ 14 a)"],
+      "hjemler": [{"kilde": "bhl", "eid": "§19/ledd-1"}, {"kilde": "bhl", "eid": "§19/ledd-2"}, {"kilde": "bhl", "eid": "§19a/ledd-1"}, {"kilde": "finansiering", "eid": "§3/ledd-1"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "finansiering", "eid": "§3/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "finansiering", "eid": "§22/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": []
+    },
+    {
+      "id": "t11", "tittel": "Dispensasjon fra utdannings- og norskkravet", "gruppe": "Til barnehageeiere", "type": "myndighetsutovelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen kan gi dispensasjon fra utdanningskravet for styrer og pedagogisk leder, og fra kravet om norskferdigheter, for inntil ett år om gangen.",
+      "malgruppe": ["Barnehageeier (søker)"],
+      "hjemler": [{"kilde": "pedbem", "eid": "§3/ledd-1"}, {"kilde": "pedbem", "eid": "§3/ledd-2"}, {"kilde": "bhl", "eid": "§24/ledd-3"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "pedbem", "eid": "§3/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"},
+         "ny": {"objekt": "dispensasjon fra utdanningskravet for styrer og pedagogisk leder", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "ansvarlig", "kant": {"kilde": "pedbem", "eid": "§3/ledd-2", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"},
+         "ny": {"objekt": "dispensasjon fra kravet om norskferdigheter for styrer eller pedagogisk leder", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "pedbem", "eid": "§5/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": []
+    },
+    {
+      "id": "t12", "tittel": "Dispensasjon fra pedagognormen", "gruppe": "Til barnehageeiere", "type": "myndighetsutovelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen kan gi dispensasjon fra normen for pedagogisk bemanning for inntil ett år om gangen når særlige hensyn tilsier det.",
+      "malgruppe": ["Barnehageeier (søker), med uttalelse fra samarbeidsutvalget"],
+      "hjemler": [{"kilde": "pedbem", "eid": "§2/ledd-1"}, {"kilde": "bhl", "eid": "§24/ledd-3"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "pedbem", "eid": "§2/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"},
+         "ny": {"objekt": "dispensasjon fra normen for pedagogisk bemanning (§ 1)", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "pedbem", "eid": "§5/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": ["Barnehagens samarbeidsutvalg skal uttale seg, men er ikke en aktør i katalogen ennå."]
+    },
+    {
+      "id": "t13", "tittel": "Dispensasjon fra grunnbemanningen", "gruppe": "Til barnehageeiere", "type": "myndighetsutovelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen kan gi dispensasjon fra kravet til grunnbemanning for inntil ett år om gangen når særlige hensyn tilsier det.",
+      "malgruppe": ["Barnehagen eller barnehageeieren (søker)"],
+      "hjemler": [{"kilde": "bhl", "eid": "§26/ledd-3"}, {"kilde": "bhl", "eid": "§26/ledd-4"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§26/ledd-3", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "bhl", "eid": "§26/ledd-4", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": ["Barnehagens samarbeidsutvalg skal uttale seg, men er ikke en aktør i katalogen ennå."]
+    },
+    {
+      "id": "t14", "tittel": "Kommunens tilsyn med barnehager", "gruppe": "Tilsyn", "type": "myndighetsutovelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen fører tilsyn med at barnehagene drives etter loven, og kan gi pålegg, stenge og holde tilbake, redusere eller kreve tilbake tilskudd. Kapittel V (økonomi i private barnehager) er unntatt.",
+      "malgruppe": ["Godkjente og godkjenningspliktige barnehager"],
+      "hjemler": [{"kilde": "bhl", "eid": "§53/ledd-1"}, {"kilde": "bhl", "eid": "§53/ledd-2"}, {"kilde": "bhl", "eid": "§53/ledd-3"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§53/ledd-1", "kategori": "K", "type": "tilsyn", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "bhl", "eid": "§12/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "kjente_hull": ["Foreldrerådet skal uttale seg før vedtak om stenging (§ 53 fjerde ledd), men er ikke en aktør i katalogen ennå."]
+    },
+    {
+      "id": "t15", "tittel": "Tilsyn med økonomien i private barnehager", "gruppe": "Tilsyn", "type": "myndighetsutovelse", "eier": "970018131",
+      "beskrivelse": "Utdanningsdirektoratet fører tilsyn med at private barnehager med tilskudd følger reglene om økonomi (kapittel V), og kan gi pålegg, stenge og holde tilbake, redusere eller kreve tilbake tilskudd.",
+      "malgruppe": ["Private barnehager som mottar tilskudd etter § 19 (§ 21 første ledd; § 14 c)"],
+      "hjemler": [{"kilde": "bhl", "eid": "§56/ledd-1"}, {"kilde": "bhl", "eid": "§56/ledd-2"}, {"kilde": "bhl", "eid": "§56/ledd-3"}, {"kilde": "bhl", "eid": "§56/ledd-4"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "bhl", "eid": "§56/ledd-1", "kategori": "K", "type": "tilsyn", "fra": "virksomhet:970018131"},
+         "ny": {"objekt": "at de private barnehagene drives i samsvar med § 20 andre ledd andre punktum, kapittel V med forskrifter og § 9 om internkontroll", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "fvl", "eid": "§28/ledd-1", "kategori": "K", "type": "klage", "fra": "virksomhet:872417842", "til": "virksomhet:970018131"},
+         "ny": {"objekt": "Utdanningsdirektoratets vedtak etter barnehageloven § 56", "kunnskapsstatus": "fortolkning",
+                "begrunnelse": "Barnehageloven sier ikke hvem som er klageinstans for vedtak etter § 56. Nærmest overordnede forvaltningsorgan er klageinstans etter forvaltningsloven § 28 første ledd. Kunnskapsdepartementet behandlet klagen i vedtak 5. mai 2026 (Glassverket barnehage); kilden er oppgitt av juristrunden og ikke kontrollert av modellereren.",
+                "tolkningsargumenter": ["kontekst_system", "praksis"]}}
+      ],
+      "kjente_hull": ["Utdanningsdirektoratet finnes ikke i virksomhetskatalogen ennå, og vedtaket som opprettet direktoratet, er ikke i korpuset."]
+    },
+    {
+      "id": "t16", "tittel": "Klage over foreldrebetalingen og pålegg om retting", "gruppe": "Tilsyn", "type": "myndighetsutovelse", "gjelder_forvaltningsniva": "statsforvalter",
+      "beskrivelse": "Statsforvalteren behandler klager på fastsetting av foreldrebetaling (betaling over maksimalgrensen eller feil pris for deltid) og kan gi pålegg om retting.",
+      "malgruppe": ["Foreldre; pålegg retter seg mot den som har fastsatt betalingen"],
+      "hjemler": [{"kilde": "foreldrebetaling", "eid": "§1/ledd-1"}, {"kilde": "foreldrebetaling", "eid": "§5/ledd-1"}, {"kilde": "foreldrebetaling", "eid": "§5/ledd-2"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "foreldrebetaling", "eid": "§5/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": null}},
+        {"rolle": "ansvarlig", "kant": {"kilde": "foreldrebetaling", "eid": "§5/ledd-2", "kategori": "K", "type": "palegg", "fra": "klasse:statsforvalter"}}
+      ],
+      "kjente_hull": []
+    }
+  ]
+}
