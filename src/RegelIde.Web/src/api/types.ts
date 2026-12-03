@@ -3243,6 +3243,18 @@ export interface GeneriskOmtaleRapport {
 // ---------------------------------------------------------------------- [Ny, issue #517] «Til vurdering»
 
 /** [Ny, #517] Svaret fra `GET /api/til-vurdering`: bare tall og id-er. Tekstene og rekkefølgen står i `tilvurdering/tilVurdering.ts`. */
+/** [Ny, barnehagedemoen PR 7] Ett steg i sjekklista. `gjenstar` er null når appen ikke kan telle det (ingen gjettet null). */
+export interface BarnehagedemoStegDto {
+  nr: number;
+  id: string;
+  tittel: string;
+  gjenstar: number | null;
+  lenke: string | null;
+  forklaring: string;
+  detaljer: string[];
+}
+export interface BarnehagedemoSjekklisteDto { ferdig: boolean; steg: BarnehagedemoStegDto[] }
+
 export interface TilVurderingDto {
   hentet: string;
   departementer: {

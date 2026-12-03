@@ -102,6 +102,7 @@ builder.Services.AddScoped<HjemmelValideringTjeneste>();
 builder.Services.AddScoped<KildefeilTjeneste>();
 // [Ny, issue #429] Funn til vurdering — se FunnTjeneste og FunnEndepunkter.
 builder.Services.AddScoped<FunnTjeneste>();
+builder.Services.AddScoped<BarnehagedemoTjeneste>(); // [Ny, barnehagedemoen PR 7] sjekklista på «Til vurdering»
 builder.Services.AddScoped<UtgattAktorFunnregel>(); // [Ny, #429 PR 2] maskinregelen for utgåtte aktører, tørrkjøring som standard
 // [Ny, #472 PR 1] Hjemmelsstatus per hjemmel. Ingen oppstartsjobb: regelen kjøres bare fra endepunktet, tørrkjøring som standard. Den
 // kunngjorte teksten hentes fra Lovtidend-arkivet bare når endepunktet ber om det (?lovtidend, standard true).

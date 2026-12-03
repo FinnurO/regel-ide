@@ -26,21 +26,28 @@ describe('forslagskøen for strukturkanter (#313)', () => {
 });
 
 describe('[#517 PR 3] filteret fra «Til vurdering»', () => {
-  const kant = (typekode: string, hjemmelRettskildeId: string | null) => ({ typekode, hjemmelRettskildeId });
+  const kant = (typekode: string, hjemmelRettskildeId: string | null, id = `${typekode}-${hjemmelRettskildeId}`) => ({ id, typekode, hjemmelRettskildeId });
   const kanter = [kant('etterfolger', 'a'), kant('etterfolger', null), kant('forvaltning', 'a'), kant('forvaltning', 'b')];
 
   it('type og hjemmel leses fra lenken; tomt filter gir alle', () => {
-    expect(forslagsfilterFra(new URLSearchParams('type=etterfolger&hjemmel=a,%20b,'))).toEqual({ type: 'etterfolger', hjemler: ['a', 'b'] });
+    expect(forslagsfilterFra(new URLSearchParams('type=etterfolger&hjemmel=a,%20b,'))).toEqual({ type: 'etterfolger', hjemler: ['a', 'b'], kanter: [] });
     expect(filtrerForslag(kanter, forslagsfilterFra(new URLSearchParams('')))).toHaveLength(4);
   });
 
   it('typefilteret tar med kanter uten hjemmel; hjemmelfilteret bare kanter med en av hjemlene', () => {
-    expect(filtrerForslag(kanter, { type: 'etterfolger', hjemler: [] })).toHaveLength(2);
-    expect(filtrerForslag(kanter, { type: null, hjemler: ['a'] })).toEqual([kant('etterfolger', 'a'), kant('forvaltning', 'a')]);
+    expect(filtrerForslag(kanter, { type: 'etterfolger', hjemler: [], kanter: [] })).toHaveLength(2);
+    expect(filtrerForslag(kanter, { type: null, hjemler: ['a'], kanter: [] })).toEqual([kant('etterfolger', 'a'), kant('forvaltning', 'a')]);
   });
 
   it('gruppeknappene står ikke med typefilter, fordi de virker på hele hjemmelen', () => {
-    expect(gruppehandlingerTillatt({ type: 'etterfolger', hjemler: [] })).toBe(false);
-    expect(gruppehandlingerTillatt({ type: null, hjemler: ['a'] })).toBe(true);
+    expect(gruppehandlingerTillatt({ type: 'etterfolger', hjemler: [], kanter: [] })).toBe(false);
+    expect(gruppehandlingerTillatt({ type: null, hjemler: ['a'], kanter: [] })).toBe(true);
+  });
+
+  it('[barnehagedemoen PR 7] utsagnsfilteret viser bare de oppgitte kantene, og gruppeknappene står ikke', () => {
+    const f = forslagsfilterFra(new URLSearchParams('kant=forvaltning-a,forvaltning-b'));
+    expect(f.kanter).toEqual(['forvaltning-a', 'forvaltning-b']);
+    expect(filtrerForslag(kanter, f)).toEqual([kant('forvaltning', 'a'), kant('forvaltning', 'b')]);
+    expect(gruppehandlingerTillatt(f)).toBe(false);
   });
 });
