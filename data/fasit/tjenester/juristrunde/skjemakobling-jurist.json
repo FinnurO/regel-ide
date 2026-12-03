@@ -1,0 +1,141 @@
+{
+  "runde": "Juristrunde om skjemakobling, barnehageloven (måling av presisjon, ikke modellvalg)",
+  "vurdert_av": "jurist-utfordrer (KI-agent), 2026-12-03",
+  "grunnlag": "Bare skjemanavnet (og kategorien for de ukoblede) er lest, mot tittel, beskrivelse og hjemler for t01–t16 i data/fasit/tjenester/barnehageloven.json og reglene i barnehageloven-skjemaregler.json. Ingen kilder utenfor disse er brukt; egne juridiske slutninger er merket [slutning].",
+  "forslag": [
+    {"nr": 1, "foreslatt": "t01", "dom": "riktig", "begrunnelse": "Søknad om barnehageplass, selv om plassen er i en mottaksavdeling."},
+    {"nr": 2, "foreslatt": "t01", "dom": "riktig", "begrunnelse": "Samleskjema der søknad om plass inngår (dekker også t03). Merk: «endre» og «si opp» treffer ikke utelat «endring»/«oppsigelse», så regelen behandler dette skjemaet annerledes enn ukoblet nr. 6, 17 og 18."},
+    {"nr": 3, "foreslatt": "t01", "dom": "riktig", "begrunnelse": "Navnet er tjenestens navn."},
+    {"nr": 4, "foreslatt": "t01", "dom": "riktig", "begrunnelse": "Søknad om plass for barn uten fødselsnummer."},
+    {"nr": 5, "foreslatt": "t01", "dom": "riktig", "begrunnelse": "Søknad om plass."},
+    {"nr": 6, "foreslatt": "t01", "dom": "riktig", "begrunnelse": "Valg eller prioritering av plass er en del av opptaket [slutning]."},
+    {"nr": 7, "foreslatt": "t13", "dom": "riktig", "begrunnelse": "Søknad om dispensasjon fra grunnbemanningen (bhl. § 26 tredje ledd)."},
+    {"nr": 8, "foreslatt": "t12", "dom": "riktig", "begrunnelse": "Dispensasjon fra normen for pedagogisk bemanning, med henvisning til forskriften."},
+    {"nr": 9, "foreslatt": "t12", "dom": "riktig", "begrunnelse": "Samme som nr. 8."},
+    {"nr": 10, "foreslatt": "t11", "dom": "riktig", "begrunnelse": "Dispensasjon fra utdanningskravet i barnehage."},
+    {"nr": 11, "foreslatt": "t11", "dom": "riktig", "begrunnelse": "Dispensasjon fra utdanningskravet for pedagogisk leder eller styrer."},
+    {"nr": 12, "foreslatt": "t11", "dom": "riktig", "begrunnelse": "Dispensasjon fra kravet om norskferdigheter for styrer eller pedagogisk leder."},
+    {"nr": 13, "foreslatt": "t11", "dom": "riktig", "begrunnelse": "Samme navn som nr. 12 (annen kommune)."},
+    {"nr": 14, "foreslatt": "t11", "dom": "riktig", "begrunnelse": "«Dispensasjon frå utdanningskravet» er barnehagens begrep (pedagogisk bemanningsforskrift § 3); navnet sier ikke «barnehage», så koblingen hviler på kategorien [slutning]."},
+    {"nr": 15, "foreslatt": "t08", "dom": "feil", "begrunnelse": "Gjelder tilskudd ved etablering og utvidelse, ikke etableringsgodkjenningen etter § 14. Ordet «etablering» treffer feil tjeneste. Hører ikke entydig til t10 heller: etableringstilskudd er ikke det ordinære tilskuddet etter § 19 [slutning]."},
+    {"nr": 16, "foreslatt": "t08", "dom": "riktig", "begrunnelse": "Godkjenning av etablering og utvidelse (bhl. § 14, også endring av godkjenningen)."},
+    {"nr": 17, "foreslatt": "t09", "dom": "riktig", "begrunnelse": "Godkjenning av barnehagedriften (bhl. § 14 a)."},
+    {"nr": 18, "foreslatt": "t04", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04 (tillatt par)."},
+    {"nr": 19, "foreslatt": "t04", "dom": "riktig", "begrunnelse": "Felles skjema for t04 og t03; «Lenke til et annet nettsted» er støy fra skrapingen."},
+    {"nr": 20, "foreslatt": "t04", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04."},
+    {"nr": 21, "foreslatt": "t04", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04."},
+    {"nr": 22, "foreslatt": "t04", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04."},
+    {"nr": 23, "foreslatt": "t04", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04."},
+    {"nr": 24, "foreslatt": "t06", "dom": "riktig", "begrunnelse": "Søknad etter bhl. § 37."},
+    {"nr": 25, "foreslatt": "t06", "dom": "riktig", "begrunnelse": "Melding fra barnehagen om behov etter § 37; en del av saksgangen."},
+    {"nr": 26, "foreslatt": "t06", "dom": "riktig", "begrunnelse": "Avtale om gjennomføring av § 37-vedtak; oppfølging av vedtaket i tjenesten, ikke en søknad [slutning]."},
+    {"nr": 27, "foreslatt": "t06", "dom": "riktig", "begrunnelse": "Kartlegging av behov etter § 37."},
+    {"nr": 28, "foreslatt": "t06", "dom": "riktig", "begrunnelse": "Søknad etter § 37."},
+    {"nr": 29, "foreslatt": "t06", "dom": "riktig", "begrunnelse": "Nynorsk variant av nr. 25."},
+    {"nr": 30, "foreslatt": "t14", "dom": "riktig", "begrunnelse": "Dokumenttilsyn er en vanlig tilsynsmetode for barnehagemyndigheten [slutning]. Kunne i teorien vært miljørettet helsevern, men navnet peker ikke dit."},
+    {"nr": 31, "foreslatt": "t14", "dom": "riktig", "begrunnelse": "Tilsyn i barnehage; naturlig lesning er kommunens tilsyn etter § 53 [slutning]."},
+    {"nr": 32, "foreslatt": "t03", "dom": "feil", "begrunnelse": "Redusert foreldrebetaling i SFO følger opplæringsloven, ikke barnehageloven. Utelat «^sfo» fanger bare SFO først i navnet."},
+    {"nr": 33, "foreslatt": "t03", "dom": "riktig", "begrunnelse": "Søknad om redusert foreldrebetaling i barnehage."},
+    {"nr": 34, "foreslatt": "t03", "dom": "tvilsom", "begrunnelse": "«Refusjon» kan være barnehageeierens krav på dekning fra kommunen (forskrift om foreldrebetaling § 3f, modellert som deltaker i t02, ikke i t03) eller foreldres krav om tilbakebetaling. Navnet avgjør det ikke. Regelen for t02 utelater «refusjon», regelen for t03 gjør det ikke; det er inkonsekvent."},
+    {"nr": 35, "foreslatt": "t03", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04."},
+    {"nr": 36, "foreslatt": "t03", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04."},
+    {"nr": 37, "foreslatt": "t03", "dom": "riktig", "begrunnelse": "Felles skjema for barnehage og SFO; barnehagedelen er t03."},
+    {"nr": 38, "foreslatt": "t03", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04."},
+    {"nr": 39, "foreslatt": "t03", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04."},
+    {"nr": 40, "foreslatt": "t03", "dom": "riktig", "begrunnelse": "Felles skjema for t03 og t04."},
+    {"nr": 41, "foreslatt": "t03", "dom": "riktig", "begrunnelse": "Redusert foreldrebetaling i barnehage."},
+    {"nr": 42, "foreslatt": "t05", "dom": "riktig", "begrunnelse": "Foreldrenes samtykke i saken om spesialpedagogisk hjelp."},
+    {"nr": 43, "foreslatt": "t05", "dom": "riktig", "begrunnelse": "Henvisning til sakkyndig vurdering av spesialpedagogisk hjelp."},
+    {"nr": 44, "foreslatt": "t05", "dom": "riktig", "begrunnelse": "Skyss er en del av t05 (bhl. § 36, se beskrivelsen av t05)."},
+    {"nr": 45, "foreslatt": "t02", "dom": "riktig", "begrunnelse": "Søskenmoderasjon for barnehage (SFO-delen ligger utenfor)."},
+    {"nr": 46, "foreslatt": "t10", "dom": "feil", "begrunnelse": "Høring om lokal forskrift om satser er normgivning, ikke et skjema i tilskuddssaken (enkeltvedtaket om tilskudd) [slutning]."},
+    {"nr": 47, "foreslatt": "t10", "dom": "feil", "begrunnelse": "Samme som nr. 46 (høyring om forskrift om satsar)."}
+  ],
+  "ukoblede": [
+    {"nr": 1, "dom": "riktig ukoblet", "begrunnelse": "Godkjenning av barnehager, skoler og SFO samlet er trolig miljørettet helsevern [slutning]; ikke entydig t08 eller t09."},
+    {"nr": 2, "dom": "riktig ukoblet", "begrunnelse": "Miljørettet helsevern, ikke en av tjenestene."},
+    {"nr": 3, "dom": "burde vært koblet til t11", "begrunnelse": "«Utdanningskrav, norskkrav» er entydig t11. «Minimumsnorm» gjør skjemaet felles med t12 (eventuelt t13); etter målestokken er kobling til én av dem riktig."},
+    {"nr": 4, "dom": "riktig ukoblet", "begrunnelse": "«Krav til personale» dekker t11, t12 og t13 uten å si hvilken; kan ikke kobles til én tjeneste."},
+    {"nr": 5, "dom": "riktig ukoblet", "begrunnelse": "Henvisning til PPT for barnehage og skole; kan være t05 eller opplæringsloven."},
+    {"nr": 6, "dom": "tvilsom", "begrunnelse": "Overføring (overflytting) behandles gjerne i opptaket (t01), mens permisjon og oppsigelse følger vedtektene og ikke er en del av retten til plass [slutning]."},
+    {"nr": 7, "dom": "riktig ukoblet", "begrunnelse": "«Godkjenning (barnehagelova)» kan være etablering (§ 14, t08) eller drift (§ 14 a, t09)."},
+    {"nr": 8, "dom": "riktig ukoblet", "begrunnelse": "Helseopplysninger ved oppstart er ikke en av t01–t16."},
+    {"nr": 9, "dom": "tvilsom", "begrunnelse": "«Kontroll av regeletterlevelse» ligner tilsyn (t14), men kan også være eierens internkontroll; navnet sier ikke hvem som kontrollerer."},
+    {"nr": 10, "dom": "riktig ukoblet", "begrunnelse": "Godkjenning etter forskrift om miljø og helse, skole."},
+    {"nr": 11, "dom": "riktig ukoblet", "begrunnelse": "Logopedhenvisning fra ansatte i skole/barnehage; ikke entydig t05."},
+    {"nr": 12, "dom": "burde vært koblet til t08", "begrunnelse": "Godkjenning etter barnehageloven § 14 er etableringsgodkjenningen (t08 har § 14 som hjemmel). Forbehold: eldre skjema kan bruke gammel paragrafnummerering [ikke kontrollert]."},
+    {"nr": 13, "dom": "riktig ukoblet", "begrunnelse": "Helseerklæring er ikke en av tjenestene."},
+    {"nr": 14, "dom": "riktig ukoblet", "begrunnelse": "Miljørettet helsevern."},
+    {"nr": 15, "dom": "riktig ukoblet", "begrunnelse": "Pedagogisk rapport brukes ved henvisning til PPT og ved overgang til skole; navnet avgjør det ikke."},
+    {"nr": 16, "dom": "riktig ukoblet", "begrunnelse": "«Godkjenning av barnehage» kan være t08, t09 eller miljørettet helsevern; kategorien hjelper ikke."},
+    {"nr": 17, "dom": "burde vært koblet til t01", "begrunnelse": "«Ny plass» er søknad om plass; endring og overflytting endrer ikke det."},
+    {"nr": 18, "dom": "burde vært koblet til t01", "begrunnelse": "«Søknad om plass» står i navnet; utelat «oppsigelse» slo den ut."},
+    {"nr": 19, "dom": "riktig ukoblet", "begrunnelse": "Godkjenning etter helse og miljø."},
+    {"nr": 20, "dom": "tvilsom", "begrunnelse": "Melding til barnehagemyndigheten om barnehagemiljøet kan føre til tilsyn (t14) [slutning], men er ikke selv en del av en av tjenestene etter navnet."},
+    {"nr": 21, "dom": "tvilsom", "begrunnelse": "Trolig ordinært tilskudd (t10), men det finnes flere tilskudd til private barnehager (jf. utelat-listen for t10); navnet sier ikke hvilket."},
+    {"nr": 22, "dom": "riktig ukoblet", "begrunnelse": "Miljørettet helsevern."},
+    {"nr": 23, "dom": "riktig ukoblet", "begrunnelse": "Helseerklæring."},
+    {"nr": 24, "dom": "riktig ukoblet", "begrunnelse": "Generell skyss til skole og barnehage; bare skyss knyttet til spesialpedagogisk hjelp er t05."},
+    {"nr": 25, "dom": "riktig ukoblet", "begrunnelse": "Medisinering er ikke en av tjenestene."}
+  ],
+  "tall": {
+    "forslag": {
+      "antall": 47, "riktig": 42, "feil": 4, "tvilsom": 1,
+      "presisjon": 0.913,
+      "merknad": "Utvalget er stratifisert per tjeneste, så tallet er ikke et vektet estimat for alle 393 forslag. Det krever antallet forslag per tjeneste i populasjonen."
+    },
+    "per_tjeneste": [
+      {"tjeneste": "t01", "riktig": 6, "feil": 0, "tvilsom": 0, "presisjon": 1.0},
+      {"tjeneste": "t02", "riktig": 1, "feil": 0, "tvilsom": 0, "presisjon": 1.0},
+      {"tjeneste": "t03", "riktig": 8, "feil": 1, "tvilsom": 1, "presisjon": 0.889},
+      {"tjeneste": "t04", "riktig": 6, "feil": 0, "tvilsom": 0, "presisjon": 1.0},
+      {"tjeneste": "t05", "riktig": 3, "feil": 0, "tvilsom": 0, "presisjon": 1.0},
+      {"tjeneste": "t06", "riktig": 6, "feil": 0, "tvilsom": 0, "presisjon": 1.0},
+      {"tjeneste": "t08", "riktig": 1, "feil": 1, "tvilsom": 0, "presisjon": 0.5},
+      {"tjeneste": "t09", "riktig": 1, "feil": 0, "tvilsom": 0, "presisjon": 1.0},
+      {"tjeneste": "t10", "riktig": 0, "feil": 2, "tvilsom": 0, "presisjon": 0.0},
+      {"tjeneste": "t11", "riktig": 5, "feil": 0, "tvilsom": 0, "presisjon": 1.0},
+      {"tjeneste": "t12", "riktig": 2, "feil": 0, "tvilsom": 0, "presisjon": 1.0},
+      {"tjeneste": "t13", "riktig": 1, "feil": 0, "tvilsom": 0, "presisjon": 1.0},
+      {"tjeneste": "t14", "riktig": 2, "feil": 0, "tvilsom": 0, "presisjon": 1.0}
+    ],
+    "ukoblede": {
+      "antall": 25, "burde_vaert_koblet": 4, "riktig_ukoblet": 17, "tvilsom": 4,
+      "andel_burde_vaert_koblet": 0.16,
+      "andel_burde_vaert_koblet_uten_tvilsomme": 0.19,
+      "burde_vaert_koblet_nr": {"t01": [17, 18], "t08": [12], "t11": [3]}
+    }
+  },
+  "regelforslag": [
+    {
+      "tjeneste": "t10",
+      "endring": "utelat: legg til \"h(ø|o)y?ring\"",
+      "skjema": ["forslag 46", "forslag 47"],
+      "begrunnelse": "Høringer om lokal forskrift om satser er normgivning, ikke skjema i tilskuddssaken. Begge t10-forslagene i utvalget var slike høringer."
+    },
+    {
+      "tjeneste": "t01",
+      "endring": "inkluder: legg til \"ny plass\"; utelat «endring», «oppsigelse», «overføring», «permisjon», «bytte» skal bare slå ut skjemaet når navnet ikke også har «søknad om plass» eller «ny plass».",
+      "skjema": ["ukoblet 17", "ukoblet 18", "forslag 2"],
+      "begrunnelse": "Samleskjema for ny plass og endring/oppsigelse er vanlige. I dag slås de ut av utelat (17, 18), mens forslag 2 slipper gjennom bare fordi verbformene «endre»/«si opp» ikke treffer. Skjema med bare endring/oppsigelse (ukoblet 6) blir fortsatt stående ukoblet."
+    },
+    {
+      "tjeneste": "t03",
+      "endring": "utelat: erstatt \"^sfo\" med \"\\bsfo\\b\", men bare når navnet ikke også inneholder «barnehag».",
+      "skjema": ["forslag 32 (feil)", "forslag 37 (riktig)", "forslag 45 (t02, riktig)"],
+      "begrunnelse": "SFO-skjema uten barnehage er opplæringsloven. Skjema for både barnehage og SFO hører til tjenesten. Samme vakt bør gjelde t02."
+    },
+    {
+      "tjeneste": "tillatte_par",
+      "endring": "Legg til [\"t11\",\"t12\"], [\"t11\",\"t13\"], [\"t12\",\"t13\"].",
+      "skjema": ["ukoblet 3", "ukoblet 4"],
+      "begrunnelse": "Kommunene samler dispensasjonene fra personalkravene i ett skjema. Ukoblet 3 ville da blitt koblet. Ukoblet 4 treffer ingen inkluder-regel og blir stående ukoblet, men viser at samleskjemaet er et mønster."
+    }
+  ],
+  "enkeltfunn_uten_regelforslag": [
+    {"skjema": "forslag 15", "funn": "«Etablering» treffer tilskudd ved etablering. En utelat «tilskudd|tilskot» for t08 er nærliggende, men utvalget har bare ett tilfelle."},
+    {"skjema": "ukoblet 12", "funn": "«§ 14» i navnet peker på t08, men bare ett tilfelle og usikkerhet om gammel nummerering."},
+    {"skjema": "forslag 34", "funn": "Refusjon behandles ulikt i t02 (utelatt) og t03 (ikke utelatt). Kontroller hva refusjonsskjemaene er før regelen samordnes."},
+    {"skjema": "ukoblet 9, 20", "funn": "Kontroll og bekymringsmeldinger til barnehagemyndigheten kan høre til t14; navnene avgjør det ikke."}
+  ]
+}

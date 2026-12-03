@@ -1,0 +1,345 @@
+{
+  "runde": 1,
+  "rolle": "jurist-utfordrer",
+  "dato": "2026-12-02",
+  "inndata": "tjenesteliste-forslag.json (17 tjenester)",
+  "metode": "Egen vurdering uten modellererens begrunnelser. Lovteksten er lest i databasen (rettskilde_noder, gjeldende, ikke opphevet) for barnehageloven og forskriftene opptak (2005/1477), foreldrebetaling (2005/1478), familiebarnehager (2005/1555), pedagogisk bemanning (2017/1049), tildeling (2015/1166), finansiering (2026/454), ansvar for spesialpedagogisk hjelp (2017/1050), overgangsregler Udir-tilsyn (2021/3079), Ukraina (2023/1136), videreutdanning (2026/24), kollektiv kompetanseutvikling (2026/23), yrkeskvalifikasjoner (2008/1071), samt kommuneloven kap. 30 og forvaltningsloven 1967 § 28. Klageinstansene er kontrollert mot Udir, KD og statsforvalteren der loven ikke avgjør spørsmålet. eId-er er relative til ELI-en til kilden. Egne slutninger er merket [slutning].",
+  "felt_i_vurderingene": {
+    "dom": "holder / innvending / kontroller / prinsipiell",
+    "alvor": "lav / middels / hoy, bare ved innvending",
+    "gjelder": "hvilke felt i forslaget vurderingen gjelder",
+    "retting": "{felt: ny verdi}, bare med feltnavn fra forslaget; null når ingenting rettes",
+    "merknad": "presiseringer som ikke er innvendinger"
+  },
+  "vurderinger": [
+    {
+      "nr": 1,
+      "tjeneste": "Barnehageplass (opptak og tildeling av plass)",
+      "dom": "kontroller",
+      "alvor": null,
+      "gjelder": ["ansvarlig", "deltaker", "hjemmel_for_tjenesten", "klageinstans"],
+      "innvending": "Retten til plass og plikten til å tilby plass ligger hos kommunen (§ 16, § 10 andre ledd), så ansvarlig = klasse kommune holder for tjenesten «rett til plass». Selve tildelingen er ikke lagt til kommunen i teksten. § 17 første ledd sier at «alle godkjente barnehager i kommunen skal samarbeide om opptak», og kommunen skal «legge til rette for» et samordnet opptak. Opptaksforskriften § 3 første ledd nevner ingen aktør. Udirs veiledning (merket utgått) sier at «den enkelte opptaksmyndighet» tar opp barn. [slutning] For private barnehager er opptaksmyndigheten barnehageeieren, med mindre kommunen har fått oppgaven ved avtale. Hvem som tildeler, varierer da per kommune. Det må vises som et hull og ikke gjettes. Klageinstansen holder: fvl. kap. IV–VI gjelder ikke (bhl. § 17 andre ledd), klagen fremsettes for kommunen (forskriften § 7 første ledd), og kommunens klageorgan er klageinstans (§ 8 første ledd). Klageretten er avgrenset i § 6: den gjelder bare avslag og tilfeller der verken første eller andre ønske er oppfylt, og bare for søkere som har søkt innen fristen.",
+      "retting": {
+        "hjemmel_for_tjenesten": ["bhl. § 16 første til tredje ledd (rett til plass)", "bhl. § 16 fjerde ledd (kommunen fastsetter søknadsfrist)", "bhl. § 10 andre ledd (plikt til å tilby plass)", "bhl. § 17 første ledd (samordnet opptak)", "bhl. § 8 første ledd bokstav c (opptakskriterier i vedtektene)", "opptaksforskriften § 2 og § 3 første ledd"],
+        "deltaker": "barnehageeier: opptaksmyndighet for egen barnehage etter vedtektene (bhl. § 8, opptaksforskriften § 2); HULL: om kommunen eller eieren tildeler plass i private barnehager, avhenger av lokal organisering [slutning]",
+        "klageinstans": "kommunens klageorgan (opptaksforskriften § 8 første ledd); klagen fremsettes for kommunen (§ 7 første ledd); klagerett bare ved avslag eller når verken første eller andre ønske er oppfylt, og bare for søkere innen fristen (§ 6); fvl. kap. IV–VI gjelder ikke (bhl. § 17 andre ledd)"
+      },
+      "merknad": "Sjekk mot pilotkommunens opptaksreglement hvem som tildeler plass i private barnehager. Barnehageloven avgjør det ikke.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §16/ledd-1..4", "funksjon": "direkte_hjemmel"},
+        {"ref": "LOV-2005-06-17-64 §10/ledd-2", "funksjon": "direkte_hjemmel"},
+        {"ref": "LOV-2005-06-17-64 §17/ledd-1, §17/ledd-2", "funksjon": "direkte_hjemmel"},
+        {"ref": "FOR-2005-12-16-1477 §2/ledd-1, §3/ledd-1, §6/ledd-1, §7/ledd-1, §8/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "https://udir.no/api/PdfApi/PrintPageAsPdfDocument/157951 (Udir-veiledning «Opptak i barnehage – gjennomgang av endringer», sist endra 18.02.2019, merket utgått)", "funksjon": "forutsatt_kilde"}
+      ]
+    },
+    {
+      "nr": 2,
+      "tjeneste": "Prioritet ved opptak",
+      "dom": "innvending",
+      "alvor": "lav",
+      "gjelder": ["klageinstans", "mottaker", "hjemmel_for_tjenesten"],
+      "innvending": "Hjemmelen og ansvarlig holder: § 18 tredje ledd legger ansvaret på kommunen. Teksten navngir ikke den sakkyndige (§ 18 første ledd andre punktum er passiv), og det er riktig å vise det som et hull. Tre mangler: (1) Opptaksforskriften har egne regler for prioriterte søkere. § 2 første ledd tredje punktum krever at opptakskriteriene gir dem første prioritet, og § 3a gir dem rett til underretning, begrunnelse og klage ved senere opptak i løpet av barnehageåret. Det må inn i hjemmel og klageinstans. (2) Mottakeren «barn med vedtak etter barnevernsloven» er for vid. § 18 andre ledd gjelder bare vedtak etter barnevernsloven § 5-1 første ledd bokstav a til d, § 3-1 og § 3-4 første ledd bokstav b. (3) [slutning] Prioritet er et vilkår i opptaket (nr. 1) og ikke en egen ytelse. For demoen bør den modelleres som en regel under nr. 1.",
+      "retting": {
+        "hjemmel_for_tjenesten": ["bhl. § 18 første, andre og tredje ledd", "opptaksforskriften § 2 første ledd tredje punktum", "opptaksforskriften § 3 tredje ledd tredje punktum og § 3a"],
+        "mottaker": "barn med nedsatt funksjonsevne (etter sakkyndig vurdering), og barn det er fattet vedtak om etter barnevernsloven § 5-1 første ledd bokstav a–d, § 3-1 eller § 3-4 første ledd bokstav b",
+        "klageinstans": "kommunens klageorgan (opptaksforskriften § 8 første ledd); egen klagerett for prioriterte søkere ved senere opptak (§ 3a andre ledd); fvl. kap. IV–VI gjelder ikke (bhl. § 17 andre ledd)"
+      },
+      "merknad": "Bør slås sammen med nr. 1 i demoen.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §18/ledd-1..3", "funksjon": "direkte_hjemmel"},
+        {"ref": "FOR-2005-12-16-1477 §2/ledd-1, §3/ledd-3, §3a/ledd-1, §3a/ledd-2", "funksjon": "direkte_hjemmel"}
+      ]
+    },
+    {
+      "nr": 3,
+      "tjeneste": "Søskenmoderasjon i foreldrebetalingen",
+      "dom": "innvending",
+      "alvor": "hoy",
+      "gjelder": ["klageinstans"],
+      "innvending": "Klageinstansen har feil rettsgrunnlag. Udirs tolkningsuttalelse 17.02.2015 (ref. 2014/6412), som står på udir.no under § 3 og § 5, sier at forskriften § 5 første ledd bare gir klagerett til statsforvalteren når foreldrebetalingen overstiger maksimalgrensen (§§ 1 og 4), og ved deltidspris (§ 2). Kommunens moderasjonsvedtak «omfattes ikke» av statsforvalterens klagebehandling. Klagen går til kommunens eget klageorgan etter fvl. § 28 andre ledd. Forarbeidene som uttalelsen siterer, nevner manglende søskenmoderasjon uttrykkelig. Uttalelsen er eldre enn dagens §§ 3a–3f, men ordlyden i § 5 er ikke endret [slutning: tolkningen gjelder fortsatt]. Resten holder: plikten ligger hos kommunen (§ 3 første ledd, § 3a), og barnehageeieren får reduksjonen dekket av kommunen (§ 3f første ledd). Mottakeren bør ha med vilkåret om at søsknene bor fast sammen (§ 3a første ledd bokstav a).",
+      "retting": {
+        "klageinstans": "kommunens klageorgan, forvaltningsloven § 28 andre ledd (Udir tolkningsuttalelse 17.02.2015); IKKE statsforvalteren etter foreldrebetalingsforskriften § 5 første ledd, som bare gjelder betaling over maksimalgrensen (§§ 1, 4) og deltidspris (§ 2)",
+        "mottaker": "foreldre med flere barn i barnehage i samme kommune, når søsknene bor fast sammen (§ 3a første ledd bokstav a og b)"
+      },
+      "merknad": "Sjekk om Udir eller KD har uttalt seg senere. Det fant jeg ikke. Forvaltningsloven 1967 er gjeldende i korpuset. Den nye forvaltningsloven (LOV-2025-06-20-81) trer i kraft når Kongen bestemmer (§ 99), og jeg har ikke kontrollert om den er satt i kraft.",
+      "kilder": [
+        {"ref": "FOR-2005-12-16-1478 §3/ledd-1, §3a/ledd-1, §3f/ledd-1, §5/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "LOV-1967-02-10 §28/ledd-2", "funksjon": "direkte_hjemmel"},
+        {"ref": "https://udir.no/api/PdfApi/PrintPageAsPdfDocument/157892 (Udir tolkningsuttalelse 17.02.2015, «Klageinstans ved klage på vedtak om moderasjonsordninger for familier med lavest betalingsevne»)", "funksjon": "forutsatt_kilde"}
+      ]
+    },
+    {
+      "nr": 4,
+      "tjeneste": "Redusert foreldrebetaling ved lav inntekt",
+      "dom": "innvending",
+      "alvor": "hoy",
+      "gjelder": ["klageinstans", "beslutningsgrunnlag", "hjemmel_for_tjenesten"],
+      "innvending": "Klageinstansen er feil, som i nr. 3: vedtak om redusert foreldrebetaling etter § 3 går ikke til statsforvalteren etter § 5. De går til kommunens klageorgan etter fvl. § 28 andre ledd (Udir 17.02.2015). Beslutningsgrunnlaget er ikke «ja». § 3b første ledd bokstav b («varig nedgang» i inntekten) krever skjønn. Merknaden sier at kommunen «foretar en konkret vurdering av om nedgangen er varig». § 3e femte ledd tillater bare automatisert vedtak når vilkåret ikke er skjønnsmessig eller avgjørelsen er utvilsom. Bokstav a (6 prosent av fjorårets inntekt) kan maskinleses, bokstav b kan ikke. Skattemyndighetene som deltaker kan godtas som informasjonskilde (§ 3e andre ledd). Folkeregisteret er også kilde (bhl. § 47, merknaden til § 3e).",
+      "retting": {
+        "klageinstans": "kommunens klageorgan, forvaltningsloven § 28 andre ledd (Udir tolkningsuttalelse 17.02.2015); ikke foreldrebetalingsforskriften § 5",
+        "beslutningsgrunnlag": "delvis (§ 3b bokstav a er presis: 6 prosent av husholdningens inntekt siste år; bokstav b «varig nedgang» er skjønn; § 3e femte ledd begrenser automatisering til ikke-skjønnsmessige eller utvilsomme avgjørelser)",
+        "hjemmel_for_tjenesten": ["forskrift om foreldrebetaling § 3 første ledd, § 3b, § 3d første til fjerde ledd, § 3e", "bhl. § 20 første ledd første punktum (forskriftshjemmel)", "bhl. § 47 (innhenting fra Folkeregisteret)"]
+      },
+      "merknad": null,
+      "kilder": [
+        {"ref": "FOR-2005-12-16-1478 §3b/ledd-1, §3d/ledd-1..4, §3e/ledd-2, §3e/ledd-5, merknad ledd-7", "funksjon": "direkte_hjemmel"},
+        {"ref": "LOV-1967-02-10 §28/ledd-2", "funksjon": "direkte_hjemmel"},
+        {"ref": "https://udir.no/api/PdfApi/PrintPageAsPdfDocument/157892", "funksjon": "forutsatt_kilde"}
+      ]
+    },
+    {
+      "nr": 5,
+      "tjeneste": "Gratis kjernetid",
+      "dom": "innvending",
+      "alvor": "hoy",
+      "gjelder": ["klageinstans", "deltaker", "mottaker", "beslutningsgrunnlag"],
+      "innvending": "Klageinstansen er feil, som i nr. 3 og 4: den er kommunens klageorgan etter fvl. § 28 andre ledd. Stortinget er ikke deltaker i tjenesten. Det fastsetter inntektsgrensen som en parameter i budsjettvedtaket (§ 3c første ledd bokstav a) og har ingen rolle i den enkelte saken. Det hører hjemme i regellaget som kilde for parameteren, ikke i cv:hasParticipation. Mottakeren er etter ordlyden barnet («alle barn fra og med 1. august i det kalenderåret de fyller to år og fram til skolestart»). Søkeren er husholdningen (§ 3d første ledd). Beslutningsgrunnlaget er «delvis» av samme grunn som i nr. 4 (§ 3c første ledd bokstav b, «varig nedgang»).",
+      "retting": {
+        "klageinstans": "kommunens klageorgan, forvaltningsloven § 28 andre ledd (Udir tolkningsuttalelse 17.02.2015); ikke foreldrebetalingsforskriften § 5",
+        "deltaker": null,
+        "mottaker": "barn fra og med 1. august i kalenderåret de fyller to år og fram til skolestart, i husholdning under inntektsgrensen (§ 3c); søker: husholdningen (§ 3d første og andre ledd)",
+        "beslutningsgrunnlag": "delvis (inntektsgrense er presis; «varig nedgang» i § 3c bokstav b er skjønn); inntektsgrensen er en parameter fra Stortingets budsjettvedtak"
+      },
+      "merknad": "Stortinget kan beholdes som kilde for parameteren i regellaget.",
+      "kilder": [
+        {"ref": "FOR-2005-12-16-1478 §3c/ledd-1, §3d/ledd-1, §3d/ledd-2", "funksjon": "direkte_hjemmel"},
+        {"ref": "LOV-1967-02-10 §28/ledd-2", "funksjon": "direkte_hjemmel"},
+        {"ref": "https://udir.no/api/PdfApi/PrintPageAsPdfDocument/157892", "funksjon": "forutsatt_kilde"}
+      ]
+    },
+    {
+      "nr": 6,
+      "tjeneste": "Etableringsgodkjenning av privat barnehage",
+      "dom": "holder",
+      "alvor": null,
+      "gjelder": [],
+      "innvending": null,
+      "retting": null,
+      "merknad": "Hjemmel, ansvarlig og klageinstans holder: § 12 nevner § 14 første og andre ledd og § 15 uttrykkelig. To presiseringer. (1) Teksten sier «Kommunen» og ikke rollen. Pilotbeslutningen etter #418 knyttet ingen kompetanse til rollen «lokal barnehagemyndighet», så tilføyelsen «(som lokal barnehagemyndighet)» er en slutning. (2) § 14 første ledd omfatter også søknad om endring i etableringsgodkjenningen. Ukraina-forskriften (FOR-2023-06-27-1136 §§ 1–2, klage § 4) gir en midlertidig variant, se manglende tjenester.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §14/ledd-1, §14/ledd-2, §15/ledd-1, §12/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "docs/profil/07-pilot-barnehageloven.md (beslutning #418, rollen er ikke kompetansebærer)", "funksjon": "forutsatt_kilde"}
+      ]
+    },
+    {
+      "nr": 7,
+      "tjeneste": "Godkjenning av barnehagedriften",
+      "dom": "innvending",
+      "alvor": "lav",
+      "gjelder": ["hjemmel_for_tjenesten", "mottaker", "klageinstans"],
+      "innvending": "Hovedinnholdet holder: § 14 a, § 15 andre ledd, familiebarnehageforskriften § 2 og klage etter § 12 og familiebarnehageforskriften § 7. Hjemmelen mangler godkjenningsplikten og søknadsplikten ved endringer (§ 6 første til tredje ledd). Det er § 6 som utløser søknaden. Mottakeren er «virksomheter» som har ansvar for barn under opplæringspliktig alder (§ 6 første ledd), ikke bare barnehageeier. [slutning] For kommunale barnehager godkjenner kommunen sin egen drift. Da finnes det ingen ekstern part og ingen reell klage til statsforvalteren, så klageinstansen gjelder i praksis private søkere.",
+      "retting": {
+        "hjemmel_for_tjenesten": ["bhl. § 6 første til tredje ledd (godkjenningsplikt, også ved endringer)", "bhl. § 14 a første og andre ledd", "bhl. § 15 andre ledd", "forskrift om familiebarnehager §§ 2–4"],
+        "mottaker": "virksomhet som har ansvar for barn under opplæringspliktig alder og er godkjenningspliktig etter § 6 (privat eier; for kommunale barnehager er kommunen både søker og myndighet)"
+      },
+      "merknad": "Samme merknad om rollen som i nr. 6.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §6/ledd-1..3, §14a/ledd-1..2, §15/ledd-2, §12/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "FOR-2005-12-16-1555 §2/ledd-1, §3, §4, §7/ledd-1", "funksjon": "direkte_hjemmel"}
+      ]
+    },
+    {
+      "nr": 8,
+      "tjeneste": "Tilskudd til private barnehager",
+      "dom": "innvending",
+      "alvor": "middels",
+      "gjelder": ["mottaker", "hjemmel_for_tjenesten"],
+      "innvending": "Mottakeren er feil avgrenset. Etter § 19 første ledd har barnehager med etableringsgodkjenning rett til tilskudd, men kommunens plikt til å gi tilskudd forutsetter i tillegg driftsgodkjenning etter § 14 a (andre punktum). § 19 andre ledd gir også rett til barnehager som hadde rett til tilskudd da § 14 trådte i kraft, en overgangsregel som faller bort 1. juni 2031. Forslaget tar med for mye (ingen driftsgodkjenning) og for lite (overgangsgruppen). Spørsmålet om tilskuddsåret 2027 kan avgjøres: finansieringsforskriften § 25 første ledd sier at den trer i kraft 1. august 2026 og «gjelder fra og med tilskuddsåret 2027». Tildelingsforskriften oppheves 31. desember 2026. § 25 andre ledd gjelder bare at § 26 oppheves 1. januar 2030. For 2027 er hjemmelen finansieringsforskriften § 3 første ledd, med § 1 andre ledd og § 15 for vedtak om pensjon og § 21 for tilbakebetaling. Klageinstansen statsforvalteren etter § 22 holder. For 2026 gjelder tildelingsforskriften § 1 og § 14. [slutning, ikke kontrollert] Overgangen for klager på 2026-vedtak etter 31.12.2026 er ikke undersøkt. Klagehjemmelen i § 12 dekker bare § 19 a første til fjerde ledd og § 19 b første og tredje ledd. Det er forskriftene som dekker resten.",
+      "retting": {
+        "mottaker": "private barnehager med rett til tilskudd etter § 19 første ledd (etableringsgodkjenning) OG driftsgodkjenning etter § 14 a, samt barnehager med rett etter overgangsregelen i § 19 andre ledd",
+        "hjemmel_for_tjenesten": ["bhl. § 19 første og andre ledd, § 19 a, § 19 b, § 19 c", "tilskuddsåret 2027 og senere: finansieringsforskriften (FOR-2026-03-23-454) § 3 første ledd, § 1 andre ledd, § 15, § 21; ikrafttredelse § 25 første ledd", "tilskuddsåret 2026: tildelingsforskriften (FOR-2015-10-09-1166) § 1 (opphevet fra 31.12.2026)"],
+        "klageinstans": "statsforvalteren: finansieringsforskriften § 22 (fra tilskuddsåret 2027) / tildelingsforskriften § 14 (til og med 2026); bhl. § 12 for § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd og § 19 c"
+      },
+      "merknad": "Kommunens forskrift om satser (finansieringsforskriften § 1 første ledd) er normgivning og ikke en del av vedtaket. «Satsene fastsettes lokalt» er riktig.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §19/ledd-1, §19/ledd-2, §12/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "FOR-2026-03-23-454 §3/ledd-1, §22/ledd-1, §25/ledd-1, §25/ledd-2", "funksjon": "direkte_hjemmel"},
+        {"ref": "FOR-2015-10-09-1166 §1/ledd-1, §14/ledd-1", "funksjon": "direkte_hjemmel"}
+      ]
+    },
+    {
+      "nr": 9,
+      "tjeneste": "Dispensasjon fra utdanningskravet for styrer og pedagogisk leder",
+      "dom": "holder",
+      "alvor": null,
+      "gjelder": [],
+      "innvending": null,
+      "retting": null,
+      "merknad": "Hjemmel (forskriften § 3 første ledd, forskriftshjemmel § 24 tredje ledd og § 25 andre ledd), ansvarlig (kommunen), søker (barnehageeier) og klageinstans (statsforvalteren, forskriften § 5) holder. Vilkårene er presise for utlysning og kvalifisert søker, men selve innvilgelsen er skjønn («kan»), så «delvis» er riktig. Samme forskrift har to dispensasjoner som ikke er med: fra pedagognormen (§ 2) og fra kravet om norskferdigheter (§ 3 andre ledd, jf. bhl. § 28 fjerde ledd). Se manglende tjenester. For familiebarnehager se også familiebarnehageforskriften § 6a.",
+      "kilder": [
+        {"ref": "FOR-2017-06-22-1049 §3/ledd-1, §5/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "LOV-2005-06-17-64 §24/ledd-3, §25/ledd-2", "funksjon": "forutsatt_kilde"}
+      ]
+    },
+    {
+      "nr": 10,
+      "tjeneste": "Dispensasjon fra kravet til grunnbemanning",
+      "dom": "innvending",
+      "alvor": "lav",
+      "gjelder": ["klageinstans"],
+      "innvending": "Statsforvalteren er riktig klageinstans, men den nærmeste hjemmelen er § 26 fjerde ledd («Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren»). § 12 sier det samme for §§ 24 til 26. Begge bør stå. Søkeren er «barnehagen» (§ 26 tredje ledd andre punktum). Hjemmel, ansvarlig, samarbeidsutvalget som deltaker og «nei» som beslutningsgrunnlag holder.",
+      "retting": {
+        "klageinstans": "statsforvalteren, bhl. § 26 fjerde ledd og § 12 første ledd"
+      },
+      "merknad": null,
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §26/ledd-3, §26/ledd-4, §12/ledd-1", "funksjon": "direkte_hjemmel"}
+      ]
+    },
+    {
+      "nr": 11,
+      "tjeneste": "Spesialpedagogisk hjelp",
+      "dom": "innvending",
+      "alvor": "lav",
+      "gjelder": ["ansvarlig", "deltaker", "hjemmel_for_tjenesten"],
+      "innvending": "Hovedfordelingen holder: kommunen for barn bosatt i kommunen (§ 31 fjerde ledd), fylkeskommunen for barn i barnevernsinstitusjon eller helseinstitusjon (§ 31 femte ledd), vedtak av «kommunen eller fylkeskommunen» (§ 35 første ledd) og klage til statsforvalteren etter § 12 (§§ 35–38). Forslaget mangler to ting. (1) Forskrift om ansvar for spesialpedagogisk hjelp (FOR-2017-06-22-1050), som er i korpuset, presiserer ansvaret. Bostedskommunen (der barnet er folkeregistrert) fatter vedtak også når en vertskommune gir hjelpen (§ 2 andre ledd). Omsorgskommunen fatter vedtak for barn i fosterhjem utenfor kommunen (§ 3). Fylkeskommunen der institusjonen ligger har ansvaret (§§ 5–6). Statsforvalteren avgjør uenighet (§ 4). (2) PPT som sakkyndig følger av § 33 første ledd («Kommunens pedagogisk-psykologiske tjeneste er sakkyndig instans»). § 34 sier bare at det skal foreligge en vurdering. Barnehageloven sier ikke hvem som er sakkyndig når fylkeskommunen har ansvaret, og forskriften § 2 andre ledd legger den sakkyndige vurderingen til vertskommunen. Det bør vises som et hull. Foreldre er også mottakere av foreldrerådgivning (§ 31 tredje ledd), og hjelpen omfatter opplæring i ASK (§ 39 andre ledd).",
+      "retting": {
+        "ansvarlig": "klasse kommune (bostedskommunen, § 31 fjerde ledd og FOR-2017-06-22-1050 § 2; omsorgskommunen ved fosterhjem utenfor kommunen, § 3); klasse fylkeskommune (der institusjonen ligger) for barn i barnevernsinstitusjon eller helseinstitusjon (§ 31 femte ledd, forskriften §§ 5–6)",
+        "deltaker": "PPT som sakkyndig instans (bhl. § 33 første ledd; vertskommunens PPT etter forskriften § 2 andre ledd); HULL: sakkyndig ved fylkeskommunalt ansvar er ikke angitt i bhl.; foreldre: samtykke og uttalerett (§ 32 første ledd)",
+        "hjemmel_for_tjenesten": ["bhl. § 31 første, tredje, fjerde og femte ledd", "bhl. § 33 første ledd", "bhl. § 34 første ledd", "bhl. § 35 første og andre ledd", "bhl. § 39 andre ledd", "forskrift om ansvar for spesialpedagogisk hjelp (FOR-2017-06-22-1050) §§ 2–6"]
+      },
+      "merknad": null,
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §31/ledd-1..5, §33/ledd-1, §34/ledd-1, §35/ledd-1, §12/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "FOR-2017-06-22-1050 §2/ledd-2, §3/ledd-2, §4/ledd-1, §5/ledd-1, §6/ledd-1", "funksjon": "direkte_hjemmel"}
+      ]
+    },
+    {
+      "nr": 12,
+      "tjeneste": "Skyss, reisefølge, tilsyn og innlosjering",
+      "dom": "innvending",
+      "alvor": "lav",
+      "gjelder": ["mottaker", "hjemmel_for_tjenesten"],
+      "innvending": "Mottakeren er for snever. § 38 sjette ledd gir den samme retten til barn med rett til tegnspråkopplæring. Hjemmel, ansvarlig (kommunen fatter vedtak og oppfyller retten, § 36 tredje ledd, også når fylkeskommunen gir den spesialpedagogiske hjelpen [slutning ut fra ordlyden]) og klageinstans (§ 12, §§ 35–38) holder.",
+      "retting": {
+        "mottaker": "barn som mottar spesialpedagogisk hjelp (§ 36) og barn med rett til tegnspråkopplæring (§ 38 sjette ledd)",
+        "hjemmel_for_tjenesten": ["bhl. § 36 første til tredje ledd", "bhl. § 38 sjette ledd"]
+      },
+      "merknad": "[slutning] Tjenesten er avledet av nr. 11 og 14. Den kan vises som en deltjeneste i demoen.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §36/ledd-1..3, §38/ledd-6, §12/ledd-1", "funksjon": "direkte_hjemmel"}
+      ]
+    },
+    {
+      "nr": 13,
+      "tjeneste": "Individuelt tilrettelagt barnehagetilbud",
+      "dom": "holder",
+      "alvor": null,
+      "gjelder": [],
+      "innvending": null,
+      "retting": null,
+      "merknad": "§ 37 første ledd legger plikten på kommunen, andre ledd sier at kommunen fatter vedtaket, og § 12 gir klage til statsforvalteren (§§ 35–38). «Nei» som beslutningsgrunnlag er riktig fordi vilkåret om uforholdsmessig byrde krever skjønn.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §37/ledd-1, §37/ledd-2, §12/ledd-1", "funksjon": "direkte_hjemmel"}
+      ]
+    },
+    {
+      "nr": 14,
+      "tjeneste": "Tegnspråkopplæring",
+      "dom": "holder",
+      "alvor": null,
+      "gjelder": [],
+      "innvending": null,
+      "retting": null,
+      "merknad": "§ 38 første ledd gir retten, andre ledd legger den på kommunen og PPT, og klagen går til statsforvalteren etter § 12. Foreldresamtykke (§ 38 tredje ledd) kan legges til som prosessvilkår.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §38/ledd-1..3, §12/ledd-1", "funksjon": "direkte_hjemmel"}
+      ]
+    },
+    {
+      "nr": 15,
+      "tjeneste": "Kommunens tilsyn med barnehager",
+      "dom": "innvending",
+      "alvor": "lav",
+      "gjelder": ["ansvarlig", "mottaker", "klageinstans"],
+      "innvending": "(1) § 53 legger kompetansen til «Kommunen». At den utøves som lokal barnehagemyndighet, følger av § 10 første ledd og § 11 [slutning], men pilotbeslutningen etter #418 flyttet ingen kompetanse til rollen fordi teksten knytter den til kommunen. Ansvarlig bør være klasse kommune, med rollen som kontekst. (2) Mottakeren omfatter også godkjenningspliktige virksomheter som ikke er godkjent (§ 53 andre ledd). Tilskuddsreaksjonene i § 53 tredje ledd treffer bare barnehager med tilskudd, det vil si private. Kapittel V er unntatt (§ 53 første ledd), fordi Udir har det tilsynet (nr. 17). (3) Klage til statsforvalteren etter § 12 holder, men [slutning] i praksis gjelder den private barnehager. Når kommunen gir pålegg til sin egen barnehage, finnes det ingen ekstern part.",
+      "retting": {
+        "ansvarlig": "klasse kommune (§ 53); rolle lokal barnehagemyndighet som kontekst (§ 10 første ledd, § 11) [slutning]",
+        "mottaker": "godkjente og godkjenningspliktige barnehager (§ 53 andre ledd); tilskuddsreaksjoner bare overfor barnehager med tilskudd (§ 53 tredje ledd); ikke kapittel V"
+      },
+      "merknad": "Grensetilfelle for demoen. Se svaret på spørsmål 5.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §53/ledd-1..4, §10/ledd-1, §11/ledd-1, §12/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "docs/profil/07-pilot-barnehageloven.md (#418)", "funksjon": "forutsatt_kilde"}
+      ]
+    },
+    {
+      "nr": 16,
+      "tjeneste": "Statsforvalterens tilsyn med kommunen som barnehagemyndighet",
+      "dom": "innvending",
+      "alvor": "middels",
+      "gjelder": ["mottaker", "klageinstans", "hjemmel_for_tjenesten"],
+      "innvending": "(1) Mottakeren skal også omfatte fylkeskommunen. § 54 gjelder kommunens og fylkeskommunens plikter, og fylkeskommunens ansvar etter kapittel VII (§ 31 femte ledd) er med. (2) «Ingen klage etter bhl.» gir et feil inntrykk. § 54 henviser til kommuneloven kapittel 30, og kommuneloven § 30-5 gir kommunen og fylkeskommunen klagerett etter forvaltningsloven kapittel VI. Pålegg om retting er hjemlet i kommuneloven § 30-4 første ledd. I praksis går klagen til Utdanningsdirektoratet. Statsforvalteren i Oslo og Viken skrev i tilsynsrapporten om Drammen 15.12.2021 at tilsynsrapporten er et enkeltvedtak, og at klagen sendes til Utdanningsdirektoratet «som avgjør saken». [ikke kontrollert] Jeg har ikke funnet hjemmelen for at Udir er klageinstans (delegering fra KD eller fvl. § 28 første ledd).",
+      "retting": {
+        "mottaker": "kommunen og fylkeskommunen (§ 54)",
+        "hjemmel_for_tjenesten": ["bhl. § 54", "kommuneloven § 30-2, § 30-3, § 30-4 første ledd (pålegg)"],
+        "klageinstans": "Utdanningsdirektoratet (praksis: Statsforvalteren i Oslo og Viken, tilsynsrapport Drammen 15.12.2021); klagerett etter kommuneloven § 30-5 jf. forvaltningsloven kap. VI; HULL: hjemmelen for at Udir er klageinstans (delegering eller fvl. § 28 første ledd) er ikke kontrollert"
+      },
+      "merknad": "Grensetilfelle for demoen: mottakeren er et offentlig organ og ikke en innbygger eller virksomhet.",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §54/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "LOV-2018-06-22-83 §30-4/ledd-1, §30-5/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "https://www.statsforvalteren.no/contentassets/209cf8f97b5c47d99bb5c0c446070bb8/tilsynsrapport---drammen-kommune.pdf (kap. 7 «Kommunen har rett til å klage»)", "funksjon": "forutsatt_kilde"}
+      ]
+    },
+    {
+      "nr": 17,
+      "tjeneste": "Utdanningsdirektoratets tilsyn med økonomiske forhold i private barnehager",
+      "dom": "innvending",
+      "alvor": "lav",
+      "gjelder": ["klageinstans", "mottaker"],
+      "innvending": "Klageinstansen er ikke ukjent. Kunnskapsdepartementet behandler klager over Udirs vedtak etter § 56. I vedtak 5. mai 2026 (Glassverket barnehage) skriver KD at det «er rett klageinstans, jf. forvaltningsloven § 29 og § 28», og stadfester et vedtak om tilbakebetaling etter § 56. Hjemmelen er altså fvl. § 28 første ledd (nærmest overordnet organ). Modellererens slutning stemmer, og den kan nå tas med som funn med kilde. Mottakeren bør avgrenses. Kapittel V gjelder private barnehager som mottar tilskudd etter § 19 (§ 21 første ledd), og § 56 gjelder ikke for barnehager uten tilskudd (§ 14 c). Tilbakebetalingen går til kommunen (§ 56 fjerde ledd).",
+      "retting": {
+        "klageinstans": "Kunnskapsdepartementet, forvaltningsloven § 28 første ledd (KD vedtak i klagesak 5. mai 2026, Glassverket barnehage)",
+        "mottaker": "private barnehager som mottar tilskudd etter § 19 (§ 21 første ledd; § 14 c unntar barnehager uten tilskudd)"
+      },
+      "merknad": "Det er riktig at Utdanningsdirektoratet ikke er opprettet som aktør. Opprettelsesvedtaket er ikke i korpuset (pilotdokumentet).",
+      "kilder": [
+        {"ref": "LOV-2005-06-17-64 §56/ledd-1..6, §21/ledd-1, §14c/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "LOV-1967-02-10 §28/ledd-1", "funksjon": "direkte_hjemmel"},
+        {"ref": "https://www.utdanningsnytt.no/files/2026/06/01/KD%20Vedtak%20i%20klagesak%20om%20tilbakebetaling%20av%20tilskudd%20-%20Norlandia%20Glassverket%20barnehage%20AS.pdf (KD, 5. mai 2026)", "funksjon": "forutsatt_kilde"}
+      ]
+    }
+  ],
+  "svar_paa_spoersmaal": {
+    "1_reelle_tjenester_og_hjemmel": "Alle 17 har hjemmel i barnehageloven eller forskriftene. Nr. 1–14 er tjenester som innbyggere eller eiere søker om. Nr. 15–17 er myndighetsutøvelse uten søknad (se 5). Nr. 2 og nr. 12 er avledet av andre tjenester. Hjemlene er i hovedsak riktige på ledd-nivå. Mangler: § 6 i nr. 7, finansieringsforskriften i nr. 8, FOR-2017-06-22-1050 i nr. 11 og opptaksforskriften § 3a i nr. 2.",
+    "2_ansvarlig": "Nr. 1: kommunen eier retten og plikten (§ 16, § 10 andre ledd), men loven sier ikke hvem som tildeler plass i private barnehager. Det skal vises som et hull, ikke gjettes (kontroller). Nr. 11: klasse kommune og klasse fylkeskommune er riktig, men skal presiseres til bostedskommune, omsorgskommune og fylkeskommunen der institusjonen ligger (FOR-2017-06-22-1050). Nr. 15: klasse kommune, med rollen som kontekst, i tråd med pilotbeslutningen #418.",
+    "3_klageinstans": "Nr. 3–5: forskrift om foreldrebetaling § 5 første ledd dekker IKKE moderasjonsvedtakene. Klagen går til kommunens klageorgan etter fvl. § 28 andre ledd (Udir 17.02.2015). § 5 gjelder betaling over maksimalgrensen og deltidspris. Nr. 1–2: opptaksforskriften § 8 holder, men klageretten er avgrenset i § 6 og § 3a. Nr. 16: Udir behandler klager i praksis (koml. § 30-5). Nr. 17: KD, fvl. § 28 første ledd.",
+    "4_manglende": "Se manglende_tjenester.",
+    "5_grensetilfeller": "Se grensetilfeller_demo."
+  },
+  "manglende_tjenester": [
+    {"tjeneste": "Dispensasjon fra normen for pedagogisk bemanning (pedagognormen)", "hjemmel": "FOR-2017-06-22-1049 § 2 (jf. § 1); forskriftshjemmel bhl. § 24 tredje ledd, § 25 andre ledd", "ansvarlig": "klasse kommune", "mottaker": "barnehageeier (søker), med uttalelse fra samarbeidsutvalget", "klageinstans": "statsforvalteren, samme forskrift § 5", "anbefaling": "ta med; tydelig hjemlet og parallell til nr. 10"},
+    {"tjeneste": "Dispensasjon fra kravet om norskferdigheter for styrer og pedagogisk leder", "hjemmel": "FOR-2017-06-22-1049 § 3 andre ledd; bhl. § 28 fjerde ledd", "ansvarlig": "klasse kommune", "mottaker": "barnehageeier (søker)", "klageinstans": "statsforvalteren, forskriften § 5", "anbefaling": "slå sammen med nr. 9 som én dispensasjonstjeneste med to varianter"},
+    {"tjeneste": "Klage over foreldrebetaling over maksimalgrensen eller feil deltidspris, og pålegg om retting", "hjemmel": "forskrift om foreldrebetaling § 1, § 2, § 4, § 5 første og andre ledd; bhl. § 12 («der det følger av forskrift»)", "ansvarlig": "klasse statsforvalter", "mottaker": "foreldre; pålegg retter seg mot den som har fastsatt betalingen", "klageinstans": "ikke relevant (statsforvalteren er selv klageinstans)", "anbefaling": "ta med; viser hva § 5 faktisk dekker og retter opp nr. 3–5"},
+    {"tjeneste": "Statsforvalterens tilsyn med barnehager i særlige tilfeller (pålegg, stenging)", "hjemmel": "bhl. § 55 første til tredje ledd", "ansvarlig": "klasse statsforvalter", "mottaker": "barnehagen", "klageinstans": "ikke angitt i bhl.; [slutning, ikke kontrollert] overordnet organ etter fvl. § 28 første ledd", "anbefaling": "grensetilfelle, som nr. 15"},
+    {"tjeneste": "Midlertidig godkjenning og midlertidig tilskudd ved bosetting av fordrevne og flyktninger", "hjemmel": "FOR-2023-06-27-1136 §§ 1–3; bhl. § 14 b, § 19 fjerde ledd", "ansvarlig": "klasse kommune", "mottaker": "barnehageeier (søker)", "klageinstans": "statsforvalteren, forskriften § 4", "anbefaling": "grensetilfelle: midlertidig ordning, varighet ikke kontrollert"},
+    {"tjeneste": "Tilskudd til kollektiv kompetanseutvikling", "hjemmel": "FOR-2026-01-12-23 § 3, § 7 bokstav f, § 13", "ansvarlig": "klasse statsforvalter (delegert fra Udir, § 6 andre ledd)", "mottaker": "kommuner, private barnehager godkjent etter § 14, m.fl. (§ 3)", "klageinstans": "Utdanningsdirektoratet, forskriften § 16", "anbefaling": "grensetilfelle: tverrsektoriell ordning, ikke hjemlet i barnehageloven alene"},
+    {"tjeneste": "Tilskudd til videreutdanning (videreformidlet til private barnehager)", "hjemmel": "FOR-2026-01-12-24 § 3, § 8, § 11", "ansvarlig": "Udir (til kommunene); klasse kommune (fordeling til barnehager, § 8)", "mottaker": "kommuner; private barnehager via kommunen", "klageinstans": "Udirs tildeling til kommunene er ikke enkeltvedtak (§ 11 første ledd); kommunens vedtak overfor private barnehager kan påklages til statsforvalteren (§ 11 andre ledd)", "anbefaling": "grensetilfelle"},
+    {"tjeneste": "Godkjenning av utenlandske yrkeskvalifikasjoner for styrer og pedagogisk leder", "hjemmel": "FOR-2008-09-12-1071 § 3 tredje ledd; bhl. § 24 tredje og fjerde ledd, § 25 andre og tredje ledd", "ansvarlig": "Direktoratet for høyere utdanning og kompetanse (navngitt)", "mottaker": "søker med utenlandske kvalifikasjoner", "klageinstans": "HULL: FOR-2008-09-12-1071 § 11 tredje ledd sier KD, FOR-2025-07-02-1462 § 6 andre ledd sier klagenemnd. Kontrollpunktet står allerede åpent i pilotdokumentet", "anbefaling": "grensetilfelle; bra eksempel på åpent hull, men det trenger Johanns avklaring"},
+    {"tjeneste": "Avgjørelse av uenighet om bosted eller kostnadsansvar for spesialpedagogisk hjelp", "hjemmel": "FOR-2017-06-22-1050 § 4", "ansvarlig": "klasse statsforvalter", "mottaker": "kommuner", "klageinstans": "ikke kontrollert", "anbefaling": "ikke med i demoen (mellom offentlige organer)"}
+  ],
+  "vurderte_men_ikke_egne_tjenester": [
+    {"tema": "Samiske barn (§ 10 tredje ledd)", "vurdering": "[slutning] Kommunen har en plikt til å utforme tilbudet (samisk språk og kultur i samiske distrikt, tilrettelegging ellers). Det finnes ingen søknad, ikke noe enkeltvedtak og ingen klageordning i teksten. Det bør modelleres som et krav til innholdet i nr. 1, ikke som egen tjeneste."},
+    {"tema": "Kommunal forskrift om lavere foreldrebetaling (§ 20 første ledd andre punktum)", "vurdering": "Dette er normgivning, ikke tjenesteyting. Det bør modelleres som en lokal regelvariant knyttet til nr. 3–5. Merknaden til foreldrebetalingsforskriften § 3 nevner friplass som eksempel på frivillige tilleggsordninger."},
+    {"tema": "Plass i åpen barnehage", "vurdering": "Loven nevner åpen barnehage som type (§ 7 a tredje ledd, § 14 første ledd), men gir ingen egen rett eller egen søknadsordning. Det bør være en variant av nr. 1 og nr. 6, ikke en egen tjeneste. [ikke kontrollert] Om plass i åpen barnehage oppfyller retten etter § 16, har jeg ikke undersøkt."},
+    {"tema": "Lokale forskrifter om åpningstid (§ 20 a) og høyere bemanning (§ 26 andre ledd tredje punktum)", "vurdering": "Dette er normgivning og ikke en tjeneste."},
+    {"tema": "Politiattest (§ 30), pålegg om ansiktsdekkende plagg (§ 29 tredje ledd), kontantstøtteregister (§ 10 fjerde ledd)", "vurdering": "Plikter og kontrolltiltak. Ingen av dem er en tjeneste til innbyggere eller eiere."}
+  ],
+  "grensetilfeller_demo": [
+    {"nr": [15, 17], "vurdering": "Tilsyn med pålegg og reaksjoner er myndighetsutøvelse som ingen søker om. [slutning] CPSV-AP kan beskrive det som PublicService, men for ledelsen ser det ut som kontroll og ikke som tjeneste. Ta med høyst ett av dem. Nr. 17 er best, fordi det viser en navngitt statlig aktør og en klageinstans (KD) som ikke står i barnehageloven."},
+    {"nr": [16], "vurdering": "Mottakeren er kommunen og fylkeskommunen. Ikke ta det med i en tjenestedemo. Det passer bedre i strukturgrafen som en styringslinje mellom stat og kommune."},
+    {"nr": [2, 12], "vurdering": "Avledede tjenester. Vis dem som regler eller deltjenester under nr. 1 og nr. 11/14 i stedet for egne kort."},
+    {"nr": [3, 4, 5], "vurdering": "Gode demokandidater, særlig nr. 4 (§ 3e femte ledd tillater automatisert vedtak). Klageinstansen må rettes først, ellers viser demoen et feil svar på «hvem kan overprøve»."},
+    {"nr": [1], "vurdering": "God demokandidat, men vis hullet om hvem som tildeler plass i private barnehager. Det illustrerer prinsippet om at hull vises og ikke gjettes."}
+  ],
+  "tellinger": {
+    "holder": 4,
+    "kontroller": 1,
+    "innvending": 12,
+    "prinsipiell": 0,
+    "innvending_alvor": {"hoy": 3, "middels": 2, "lav": 7},
+    "manglende_tjenester": 9
+  }
+}

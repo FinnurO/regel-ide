@@ -1,3 +1,4 @@
+import { Kjeden } from './pages/Kjeden';
 import { Navigate, Route, Routes, useSearchParams } from 'react-router';
 import { Sidebar } from './nav/Sidebar';
 import RettskilderListe from './pages/RettskilderListe';
@@ -69,6 +70,8 @@ function App() {
           <Route path="/importer/rettighetsmodell" element={<ImportWizard />} />
           <Route path="/tjenestereise" element={<Tjenestereise />} />
           <Route path="/handboker/ny" element={<HandbokOpprett />} />
+          <Route path="/kjeden" element={<Kjeden />} />
+          <Route path="/kjeden/:rettskildeId" element={<Kjeden />} />
           <Route path="/tjenester" element={<TjenesterListe />} />
           <Route path="/tjenester/forslag" element={<TjenesteforslagKo />} />
           <Route path="/tjenester/regelverksreferanse-forslag" element={<TjenesteRegelverksreferanseforslagKo />} />

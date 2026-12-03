@@ -67,7 +67,9 @@ builder.Services.AddScoped<NorgeStatenTjeneste>(); // [Ny, issue #463] Norge (ri
 builder.Services.AddScoped<RegelIde.Data.Strukturkonvertering.KiStrukturkonverterer>();
 // [Ny, issue #312 «områderegister»] «Gitt kommune X → fylke, tingrett, lagdømme, statsforvalter, RHF» (AC5).
 builder.Services.AddScoped<OmradeOppslagTjeneste>();
-builder.Services.AddScoped<KjedeTjeneste>(); // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
+builder.Services.AddScoped<KjedeTjeneste>();
+builder.Services.AddScoped<TjenestefasitImport>(); // [Ny, barnehagedemoen PR 3]
+builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
 builder.Services.AddScoped<OmradeTilhorighetTjeneste>(); // [Ny, issue #390] «Område og tilhørighet» sett fra aktøren
 builder.Services.AddScoped<KompetanseViaKlasseTjeneste>(); // [Ny, issue #418] kompetanse via klasse og rolle, avledet
 builder.Services.AddScoped<RegisterkantKunnskapsstatusTjeneste>(); // [Ny, issue #390 AK 4] registerkanter → eksternt dokumentert
@@ -1332,6 +1334,82 @@ rettskilder.MapPost("/{id:guid}/aktorsveip", async (Guid id, string? lag, bool? 
 // uendret, endret rad = revisjon, avvist = respektert, godkjent/faglig vurdert fra annen kilde = aldri overskrevet (konflikt listes).
 // ?torrkjoring=true skriver ingenting. ?fil= kan gjentas; uten fil kjøres alle fem. Mappen er RegelIde:Fasitmappe (samme mønster som
 // RegelIde:Kildemappe: containeren har ikke repoets mappestruktur).
+// [Ny, barnehagedemoen PR 3] Tjenestelista for en lov (data/fasit/tjenester/<fil>) som mastertjenester, faglig vurdert. Tørrkjøring er
+// standard: ?torrkjoring=false skriver. Idempotent; aktører opprettes aldri her (det som mangler, står som hull i rapporten).
+app.MapPost("/api/fasit/tjenester/import", async (string? fil, bool? torrkjoring, HttpRequest request, RegelIdeDbContext db,
+        TjenestefasitImport import, IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var filnavn = string.IsNullOrWhiteSpace(fil) ? "barnehageloven.json" : Path.GetFileName(fil);
+        var mappe = konfig["RegelIde:Tjenestefasitmappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", TjenestefasitImport.Mappe));
+        var sti = Path.Combine(mappe, filnavn);
+        if (!File.Exists(sti)) return Results.NotFound(new { feil = $"Fant ikke {sti}." });
+        var rapport = await import.ImporterAsync(filnavn, TjenestefasitImport.Les(sti), torrkjoring ?? true, bruker.Navn, ct);
+        return Results.Ok(rapport);
+    })
+    .WithName("ImporterTjenestefasit")
+    .WithSummary("Barnehagedemoen PR 3 — importerer tjenestelista for en lov som mastertjenester (faglig vurdert, aldri godkjent), med " +
+        "hjemler og premisser. Tørrkjøring er standard. Det som ikke finnes (node, aktør, kant), blir hull i rapporten.");
+
+// [Ny, barnehagedemoen PR 3b] Forslag om at kommunenes skjema hører til mastertjenestene, fra reglene i
+// data/fasit/tjenester/<lov>-skjemaregler.json. Tørrkjøring er standard. Tvetydige skjema får ikke forslag.
+app.MapPost("/api/fasit/tjenester/skjemakobling", async (string? fil, bool? torrkjoring, HttpRequest request, RegelIdeDbContext db,
+        SkjemakoblingTjeneste kobling, IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var filnavn = string.IsNullOrWhiteSpace(fil) ? "barnehageloven-skjemaregler.json" : Path.GetFileName(fil);
+        var mappe = konfig["RegelIde:Tjenestefasitmappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", TjenestefasitImport.Mappe));
+        var sti = Path.Combine(mappe, filnavn);
+        if (!File.Exists(sti)) return Results.NotFound(new { feil = $"Fant ikke {sti}." });
+        return Results.Ok(await kobling.KjorAsync(Skjemaregler.Les(sti), torrkjoring ?? true, bruker.Navn, ct));
+    })
+    .WithName("KjorSkjemakobling")
+    .WithSummary("Barnehagedemoen PR 3b — foreslår koblinger fra kommunenes skjema til mastertjenestene etter reglene. Tørrkjøring er standard.");
+
+app.MapGet("/api/tjenester-masterforslag", async (Guid? master, Guid? virksomhet, string? status, RegelIdeDbContext db, CancellationToken ct) =>
+    {
+        var rader = await db.HandlingMasterforslag
+            .Where(f => (master == null || f.MasterTjenesteId == master) && (status == null || f.Status == status))
+            .Join(db.Handlinger, f => f.HandlingId, h => h.Id, (f, h) => new { f, h })
+            .Join(db.Tjenester, x => x.h.TjenesteId, t => t.Id, (x, t) => new { x.f, x.h, t.VirksomhetId })
+            .Where(x => virksomhet == null || x.VirksomhetId == virksomhet)
+            .Join(db.Tjenester, x => x.f.MasterTjenesteId, m => m.Id, (x, m) => new
+            {
+                x.f.Id, x.f.HandlingId, Handling = x.h.Navn, x.VirksomhetId, x.f.MasterTjenesteId, Master = m.Tittel, x.f.Regel, x.f.Grunnlag, x.f.Status,
+            })
+            .OrderBy(x => x.Master).ThenBy(x => x.Handling).ToListAsync(ct);
+        return Results.Ok(rader);
+    })
+    .WithName("HentMasterforslag")
+    .WithSummary("Barnehagedemoen PR 3b — forslagene om skjema → mastertjeneste, filtrert på master, virksomhet og status.");
+
+app.MapPost("/api/tjenester-masterforslag/{id:guid}/{handling}", async (Guid id, string handling, HttpRequest request, RegelIdeDbContext db,
+        SkjemakoblingTjeneste kobling, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        try
+        {
+            var f = handling switch
+            {
+                "godkjenn" => await kobling.GodkjennAsync(id, bruker.Navn, ct),
+                "avvis" => await kobling.AvvisAsync(id, bruker.Navn, ct),
+                _ => throw new ArgumentException($"Ukjent handling «{handling}». Gyldige: godkjenn, avvis."),
+            };
+            return f is null ? Results.NotFound(new { feil = $"Ingen forslag med id '{id}'." }) : Results.Ok(new { f.Id, f.Status });
+        }
+        catch (ArgumentException ex)
+        {
+            return Results.BadRequest(new { feil = ex.Message });
+        }
+    })
+    .WithName("BehandleMasterforslag")
+    .WithSummary("Barnehagedemoen PR 3b — godkjenn (knytter skjemaet til kommunens instans av masteren) eller avvis et forslag.");
+
 app.MapPost("/api/fasit/strukturmodell/import", async (string[]? fil, bool? torrkjoring, bool? navnekandidater, HttpRequest request,
         RegelIdeDbContext db, RegelIde.Data.Strukturkonvertering.StrukturforslagTjeneste laster, IConfiguration konfig, IWebHostEnvironment miljo,
         CancellationToken ct) =>
@@ -4170,6 +4248,11 @@ omrader.MapGet("/kommuner/{kommunenummer}/plikter", async (string kommunenummer,
 // svakeste premisset. Ingenting lagres (#345).
 // [Ny, barnehagedemoen PR 2, docs/17 §12] Kjeden for en lov: mastertjenestene med hjemmel i loven eller forskriftene etter den, premissene
 // (ansvarlig, klageinstans, deltaker) og, med ?virksomhet=, svaret for den virksomheten. Bare lesing.
+app.MapGet("/api/kjeden", async (KjedeTjeneste kjede, CancellationToken ct) =>
+        Results.Ok((await kjede.OversiktAsync(ct)).Select(x => new { rettskildeId = x.RettskildeId, tittel = x.Tittel, antallTjenester = x.AntallTjenester })))
+    .WithName("HentKjedeoversikt")
+    .WithSummary("Barnehagedemoen PR 4 — lovene som har en kjede (mastertjenester med hjemmel i loven eller forskriftene etter den), med antall tjenester.");
+
 app.MapGet("/api/kjeden/{rettskildeId:guid}", async (Guid rettskildeId, Guid? virksomhet, KjedeTjeneste kjede, CancellationToken ct) =>
     {
         var svar = await kjede.ForRettskildeAsync(rettskildeId, virksomhet, ct);
