@@ -32,7 +32,9 @@
 [CmdletBinding()]
 param(
     [string]$BaseUrl = "https://localhost:7010",
-    [string]$BrukerId = "33c42690-e92c-4b09-b9ff-960963c13240"
+    [string]$BrukerId = "33c42690-e92c-4b09-b9ff-960963c13240",
+    # [Ny, barnehagedemoen PR 5] Bare kjeden (steg 8), uten å skrive de andre filene på nytt.
+    [switch]$BareKjeden
 )
 
 $ErrorActionPreference = "Stop"
@@ -100,6 +102,62 @@ function Nu {
 }
 
 Write-Host "Eksporterer fra $BaseUrl ..." -ForegroundColor Cyan
+
+# ---------------------------------------------------------------------------------------------
+# 8. [Ny, barnehagedemoen PR 5] Kjeden rettskilde → virksomhet → tjeneste for én lov og én kommune (nettside/kjeden/). Loven og kommunen
+#    identifiseres med ELI og organisasjonsnummer, ikke database-id. Lovteksten til hjemlene hentes node for node, og virksomhetene får
+#    visningsnavnet (navneformen), ikke registernavnet. Kjøres sist, eller alene med -BareKjeden.
+# ---------------------------------------------------------------------------------------------
+$KjedeLovEli = "https://lovdata.no/eli/lov/2005/06/17/64/nor"   # barnehageloven
+$KjedeOrgnr  = "964965226"                                        # Stavanger kommune
+$KjedeFil    = "kjeden/barnehageloven-stavanger.json"
+
+function Export-Kjeden {
+    Write-Host "`n[8/8] Kjeden ($KjedeFil)" -ForegroundColor Cyan
+    $alleRettskilder = Get-Api "/api/rettskilder"
+    $lov = @($alleRettskilder | Where-Object { $_.eli -eq $KjedeLovEli -and $_.entitetsstatus -ne "erstattet" })[0]
+    if (-not $lov) { throw "Fant ikke loven $KjedeLovEli i katalogen. Ingen fil er skrevet." }
+    $virksomheter = Get-Api "/api/virksomheter"
+    $kommune = @($virksomheter | Where-Object { $_.organisasjonsnummer -eq $KjedeOrgnr })
+    if ($kommune.Count -ne 1) { throw "Fant $($kommune.Count) virksomheter med organisasjonsnummer $KjedeOrgnr. Ingen fil er skrevet." }
+    $kjede = Get-Api "/api/kjeden/$($lov.id)?virksomhet=$($kommune[0].id)"
+    # Hvem som opprettet eller endret en kant, er en person i basen og hører ikke hjemme på nettsiden (personnavnsperren under).
+    foreach ($k in @($kjede.kanter)) {
+        foreach ($felt in "opprettetAv", "sistEndretAv", "sistEndretTidspunkt") { $k.PSObject.Properties.Remove($felt) }
+    }
+    $tekster = [ordered]@{}
+    foreach ($h in @($kjede.tjenester | ForEach-Object { $_.hjemler }) + @($kjede.kanter | Where-Object { $_.hjemmelEid } |
+            ForEach-Object { [pscustomobject]@{ rettskildeId = $_.hjemmelRettskildeId; eid = $_.hjemmelEid } })) {
+        if ($tekster.Contains($h.eid)) { continue }
+        $node = Get-Api "/api/rettskilder/$($h.rettskildeId)/noder/oppslag?eid=$([uri]::EscapeDataString($h.eid))"
+        $tekster[$h.eid] = $node.tekst
+    }
+    $navn = [ordered]@{}
+    foreach ($v in $virksomheter) { $navn[$v.id] = $v.visningsnavn }
+    $aktorIder = @($kjede.kanter | ForEach-Object { $_.fra.id; if ($_.til) { $_.til.id } }) + @($kjede.tjenester.lost | ForEach-Object { if ($_.aktor) { $_.aktor.id } }) + @($kommune[0].id)
+    $visningsnavn = [ordered]@{}
+    foreach ($id in ($aktorIder | Sort-Object -Unique)) { if ($navn.Contains($id)) { $visningsnavn[$id] = $navn[$id] } }
+    Write-JsonFile -RelPath $KjedeFil -Data ([ordered]@{
+        "_kilde"       = "GET /api/kjeden/{lov}?virksomhet={kommune} + /api/rettskilder/{id}/noder/oppslag per hjemmel — eksportert $(Nu) fra $BaseUrl"
+        "_merk"        = "Barnehagedemoen. Statusene er de som gjaldt ved eksporten: faglig vurdert og forslag er ikke godkjent. Hull er data, ikke feil."
+        "lov"          = [ordered]@{ "id" = $lov.id; "tittel" = $lov.tittel; "eli" = $lov.eli }
+        "kommune"      = [ordered]@{ "id" = $kommune[0].id; "visningsnavn" = $kommune[0].visningsnavn; "organisasjonsnummer" = $KjedeOrgnr }
+        "visningsnavn" = $visningsnavn
+        "tekster"      = $tekster
+        "kjede"        = $kjede
+    })
+}
+
+if ($BareKjeden) {
+    Export-Kjeden
+    $treff = Select-String -Path (Join-Path $DataRoot $KjedeFil) -Pattern "Johann", "Olafsson", "Ólafsson" -SimpleMatch -List
+    if ($treff) {
+        Remove-Item (Join-Path $DataRoot $KjedeFil)
+        throw "Personnavn stod igjen i $KjedeFil, og fila er slettet. Bytt til rollen før publisering."
+    }
+    Write-Host "`nFerdig (bare kjeden)." -ForegroundColor Cyan
+    return
+}
 
 # ---------------------------------------------------------------------------------------------
 # 1. Katalogfiler — hele resultatet, ingen filtrering
@@ -249,6 +307,8 @@ Write-JsonFile -RelPath "funn/register.json" -Data ([ordered]@{
     "antall" = @($publiserbare.funn).Count
     "funn"   = @($publiserbare.funn)
 })
+
+Export-Kjeden
 
 # Personnavnsperre: ingen fil under nettside/data skal inneholde prosjekteierens navn.
 $navnetreff = Get-ChildItem -Path $DataRoot -Recurse -Filter *.json |
