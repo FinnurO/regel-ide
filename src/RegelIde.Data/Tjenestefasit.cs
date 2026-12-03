@@ -229,7 +229,10 @@ public sealed class TjenestefasitImport(RegelIdeDbContext db, StrukturkantTjenes
             return v.Count == 1 ? (Kantnode.Virksomhet(v[0]!.Value), null)
                 : (null, $"Aktøren med organisasjonsnummer {deler[1]} finnes ikke i virksomhetskatalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå.");
         }
-        var b = await db.Begreper.Where(x => x.Begrepskategori == deler[0] && x.Term == deler[1] && x.Entitetsstatus == "gjeldende")
+        // Termen sammenlignes uten store og små bokstaver: aktørkøen kan ha opprettet «Kommunens klageorgan» der fasiten skriver
+        // «kommunens klageorgan». Kategorien (klasse/rolle) må stemme; to treff er fortsatt flertydig.
+        var term = deler[1].ToLower();
+        var b = await db.Begreper.Where(x => x.Begrepskategori == deler[0] && x.Term.ToLower() == term && x.Entitetsstatus == "gjeldende")
             .Select(x => x.Id).ToListAsync(ct);
         return b.Count switch
         {
