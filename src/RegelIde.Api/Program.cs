@@ -176,6 +176,7 @@ builder.Services.AddScoped<DisposisjonstypeTjeneste>(); // [Ny, issue #395]
 builder.Services.AddScoped<VedtaksformTjeneste>(); // [Ny, issue #446 PR 1]
 builder.Services.AddScoped<LovtidendImportTjeneste>(); // [Ny, issue #395]
 builder.Services.AddScoped<RettskildeKonverterPaaNyttTjeneste>(); // [Ny, issue #397]
+builder.Services.AddScoped<SamlekonverteringTjeneste>(); // [Ny, issue #508 PR 3]
 builder.Services.AddScoped<DepartementLivslopTjeneste>(); // [Ny, issue #395]
 builder.Services.AddScoped<LovdataImportstatusTjeneste>();
 // Full Lovdata-synkronisering ved oppstart (docs/13-backlog.md §6) — se klassekommentaren for
@@ -4703,6 +4704,21 @@ app.MapPost("/api/rettskilder/{id:guid}/konverter-paa-nytt", async (Guid id, boo
     .WithName("KonverterRettskildePaaNytt")
     .WithSummary("Issue #397 — konverterer den lagrede kilde-HTML-en med dagens parser. Tørrkjøring viser eId-er som kommer til, " +
         "forsvinner eller får ny tekst; ?skriv=true importerer som en resynk (ny versjon når AKN endres) og klassifiserer den nye versjonen.");
+
+// [Ny, issue #508 PR 3, prosjekteierens avgjørelse 2026-11-27] Samlekjøringen. Ikke en oppstartsjobb (CLAUDE.md §4): den kjører bare når
+// noen kaller endepunktet. Mot den delte basen bare etter pg_dump og prosjekteierens godkjenning (ikke før demoen, føring 2026-12-02).
+app.MapPost("/api/rettskilder/samlekonvertering", async (bool? skriv, int? antall, HttpRequest request, RegelIdeDbContext db,
+        SamlekonverteringTjeneste tjeneste, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        return Results.Ok(await tjeneste.KjorAsync(skriv ?? false, antall, null, ct));
+    })
+    .WithOpenApi()
+    .WithName("Samlekonvertering")
+    .WithSummary("Issue #508 — konverterer alle gjeldende Lovdata-kilder på nytt fra lagret HTML (lover før forskrifter), fyller inn trykt nummer der " +
+        "kilden ikke får ny versjon, peker hjemler og løpetekstreferanser om til gjeldende versjon når deltreet er likt, løser presiseringer via " +
+        "nummer og lager koblingsrapporten. Tørrkjøring som standard; ?skriv=true skriver og logger i konverteringslogg. ?antall=N for et utvalg.");
 
 app.MapPost("/api/lovdata/lovtidend-import", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, LovdataBulkHenter henter,
         LovtidendImportTjeneste tjeneste, CancellationToken ct) =>

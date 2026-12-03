@@ -71,7 +71,7 @@ Merk dobbeltnatur eksplisitt i kommentar (f.eks. «kommune» både rettssubjekt 
 
 {
   "id": "u1",
-  "eid": "<node-eid>",
+  "eid": "<node-eid>",   // [ENDRET, #508] noden sitatet står i: ledd, punkt, avslutning («…/avslutning») eller underledd («…/underledd-2»)
   "sitat": "<eksakt delstreng, maks ~30 ord>",
   "kategori": "relasjon" | "kompetanse" | "plikt" | "oppgave" | "medlemskap" | "sammensetning_omrade" | "ansvarsomrade" | "konstituerende" | "organsammensetning" | "annet:<x>",
   "type": "<se lister under>",
@@ -327,3 +327,12 @@ where nd.rettskilde_id='RID' and nd.entitetsstatus='gjeldende' and not nd.opphev
 order by nd.sorteringsrekkefolge;
 
 Store kilder: les i bolker (offset/limit), men les alt.
+
+## eId etter samlekjøringen (#508, 2026-12-02)
+
+- `eid` er noden sitatet står i. Etter #361 og #508 kan det være en avslutning (`{ledd}/avslutning`, teksten etter en punktliste) eller
+  et underledd (`{ledd}/underledd-N`, et nestet ledd i et nummerert ledd).
+- `konvertering-508-eid.py` retter eId-en når sitatet har flyttet til en annen node under samme paragraf (nøyaktig ett treff), og
+  lister resten. Kjørt mot kopien `regelide_508b` 2026-12-02: 1 910 rader uendret, 2 flyttet (helse-og-omsorgstjenesteloven u179 og
+  KI-utdata u122, § 12-4 fjerde ledd → `/avslutning`, #361 AK7), 0 ikke løst. Andre kjøring: 0 endringer.
+- Filene uten `eli` øverst (juristrundenes inndata, `regjeringen/`) er arbeidsfiler fra tidligere runder og er ikke rettet.

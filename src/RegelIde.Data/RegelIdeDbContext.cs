@@ -118,6 +118,7 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
     public DbSet<RegelnodeBarnEntitet> RegelnodeBarn => Set<RegelnodeBarnEntitet>();
     public DbSet<UnntakEntitet> Unntak => Set<UnntakEntitet>();
     public DbSet<VilkarstreKommentarEntitet> VilkarstreKommentarer => Set<VilkarstreKommentarEntitet>();
+    public DbSet<KonverteringsloggEntitet> Konverteringslogg => Set<KonverteringsloggEntitet>(); // [Ny, issue #508 PR 3]
 
     /// <summary>
     /// UTC-ticks-konverteringen gjelder alle <see cref="DateTimeOffset"/>-felter, og settes ett sted
@@ -2196,6 +2197,26 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
 
         // [Ny, issue #249, 2026-09-10] Varig register over feil funnet i selve KILDEN — se
         // KildefeilEntitet for hele resonnementet (Alternativ B, besluttet med Johann 2026-09-10).
+        // [Ny, issue #508 PR 3] Loggen over endringer samlekjøringen gjorde på stedet (KonverteringsloggEntitet).
+        b.Entity<KonverteringsloggEntitet>(e =>
+        {
+            e.ToTable("konverteringslogg", t => t.HasCheckConstraint("ck_konverteringslogg_art",
+                "art IN ('nummer', 'hjemmel_peker', 'referanse_peker', 'presisering')"));
+            e.HasKey(x => x.Id).HasName("konverteringslogg_pkey");
+            e.Property(x => x.KjoringId).HasColumnName("kjoring_id");
+            e.Property(x => x.Art).HasColumnName("art");
+            e.Property(x => x.Tabell).HasColumnName("tabell");
+            e.Property(x => x.RadId).HasColumnName("rad_id");
+            e.Property(x => x.RettskildeId).HasColumnName("rettskilde_id");
+            e.Property(x => x.Eid).HasColumnName("eid");
+            e.Property(x => x.Gammel).HasColumnName("gammel");
+            e.Property(x => x.Ny).HasColumnName("ny");
+            e.Property(x => x.Tidspunkt).HasColumnName("tidspunkt").HasDefaultValueSql("now()");
+            e.Property(x => x.Bruker).HasColumnName("bruker");
+            e.HasIndex(x => x.KjoringId).HasDatabaseName("ix_konverteringslogg_kjoring");
+            e.HasIndex(x => new { x.Tabell, x.RadId }).HasDatabaseName("ix_konverteringslogg_rad");
+        });
+
         b.Entity<KildefeilEntitet>(e =>
         {
             // [ENDRET, #429 PR 4] 'Avvist': et menneske har funnet at raden ikke er en kildefeil, og hvem, når og hvorfor er påkrevd.

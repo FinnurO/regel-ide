@@ -2219,6 +2219,72 @@ namespace RegelIde.Data.Migrasjoner
                     b.ToTable("kodeliste_koder", (string)null);
                 });
 
+            modelBuilder.Entity("RegelIde.Data.KonverteringsloggEntitet", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Art")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("art");
+
+                    b.Property<string>("Bruker")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("bruker");
+
+                    b.Property<string>("Eid")
+                        .HasColumnType("text")
+                        .HasColumnName("eid");
+
+                    b.Property<string>("Gammel")
+                        .HasColumnType("text")
+                        .HasColumnName("gammel");
+
+                    b.Property<Guid>("KjoringId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("kjoring_id");
+
+                    b.Property<string>("Ny")
+                        .HasColumnType("text")
+                        .HasColumnName("ny");
+
+                    b.Property<Guid>("RadId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("rad_id");
+
+                    b.Property<Guid?>("RettskildeId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("rettskilde_id");
+
+                    b.Property<string>("Tabell")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("tabell");
+
+                    b.Property<DateTimeOffset>("Tidspunkt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("tidspunkt")
+                        .HasDefaultValueSql("now()");
+
+                    b.HasKey("Id")
+                        .HasName("konverteringslogg_pkey");
+
+                    b.HasIndex("KjoringId")
+                        .HasDatabaseName("ix_konverteringslogg_kjoring");
+
+                    b.HasIndex("Tabell", "RadId")
+                        .HasDatabaseName("ix_konverteringslogg_rad");
+
+                    b.ToTable("konverteringslogg", null, t =>
+                        {
+                            t.HasCheckConstraint("ck_konverteringslogg_art", "art IN ('nummer', 'hjemmel_peker', 'referanse_peker', 'presisering')");
+                        });
+                });
+
             modelBuilder.Entity("RegelIde.Data.KunnskapsbibliotekFilEntitet", b =>
                 {
                     b.Property<Guid>("Id")
