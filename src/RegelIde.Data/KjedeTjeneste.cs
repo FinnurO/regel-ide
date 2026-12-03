@@ -63,8 +63,10 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
 
         var referanser = await db.TjenesteRegelverksreferanser.Where(r => kildeIder.Contains(r.TilRettskildeId)).ToListAsync(ct);
         var refTjenester = referanser.Select(r => r.TjenesteId).Distinct().ToList();
+        // Mastertjenestene, og instansene fra tjenestefasiten (en tjeneste én navngitt aktør yter, for eksempel Udirs tilsyn, PR 3).
         var mastere = await db.Tjenester
-            .Where(t => refTjenester.Contains(t.Id) && t.Tjenestenivaa == Tjenestenivaer.Master && t.Entitetsstatus == "gjeldende")
+            .Where(t => refTjenester.Contains(t.Id) && t.Entitetsstatus == "gjeldende"
+                        && (t.Tjenestenivaa == Tjenestenivaer.Master || (t.OppdagelsesKilde != null && t.OppdagelsesKilde.StartsWith("fasit:"))))
             .OrderBy(t => t.Tittel).ToListAsync(ct);
         var masterIder = mastere.Select(t => t.Id).ToList();
         var alleReferanser = await db.TjenesteRegelverksreferanser.Where(r => masterIder.Contains(r.TjenesteId)).ToListAsync(ct);
@@ -152,7 +154,9 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
                 .Concat(lost.SelectMany(l => l.Premisser)).Distinct().ToList();
             var svakest = SvakestePremiss.Finn(kjedeIder.Where(kanter.ContainsKey).Select(id => (id, kanter[id].Kunnskapsstatus)));
             var forslag = t.Godkjenning != Strukturkanter.Godkjent || kjedeIder.Where(kanter.ContainsKey).Any(id => kanter[id].Status != Strukturkanter.Godkjent);
-            bool? yter = valgt is null ? null : valgt.Forvaltningsniva is null ? null : valgt.Forvaltningsniva == t.GjelderForvaltningsniva;
+            bool? yter = valgt is null ? null
+                : t.Tjenestenivaa == Tjenestenivaer.Instans ? t.VirksomhetId == valgt.Id
+                : valgt.Forvaltningsniva is null ? null : valgt.Forvaltningsniva == t.GjelderForvaltningsniva;
             rader.Add(new KjedeTjenesteRad(t.Id, t.Tittel, t.Beskrivelse, t.Type, t.Tjenesteomrade, t.Malgruppe, t.Godkjenning, t.OppdagelsesKilde,
                 t.GjelderForvaltningsniva, hjemler, egne.Select(p => new KjedePremiss(p.Rolle, p.StrukturkantId, p.Rekkefolge)).ToList(),
                 t.KjenteHull, SvakestePremiss.SvarStatus(svakest?.Kunnskapsstatus), svakest?.Id, forslag, yter, lost,
