@@ -1118,6 +1118,17 @@ rettskilder.MapGet("/{id:guid}", async (Guid id, RettskildeRepository repo,
     .WithName("HentRettskilde")
     .WithSummary("Henter full metadata + kanonisk AKN-XML for én rettskilde.");
 
+// [Ny, barnehagedemoen PR 6] AKN-eksport av én rettskilde som XML-fil (også et kommunalt reglement, se KommunaltReglementParser).
+rettskilder.MapGet("/{id:guid}/akn", async (Guid id, RettskildeRepository repo) =>
+    {
+        var r = await repo.FinnAsync(id);
+        if (r is null) return Results.NotFound(new { feil = $"Ingen rettskilde med id '{id}'." });
+        if (string.IsNullOrEmpty(r.AknXml)) return Results.NotFound(new { feil = "Rettskilden har ingen AKN." });
+        return Results.Text(r.AknXml, "application/akn+xml", System.Text.Encoding.UTF8);
+    })
+    .WithName("HentRettskildeAkn")
+    .WithSummary("Barnehagedemoen PR 6 — AKN 3.0 (LegalDocML) for én rettskilde.");
+
 rettskilder.MapGet("/{id:guid}/kilde", async (Guid id, RettskildeRepository repo) =>
     {
         var r = await repo.FinnAsync(id);
