@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPRMV: et vokabular for regelsett — DigRett showcase</title>
+<meta name="description" content="Hva CPRMV er, hvordan det forholder seg til DigRett og forslaget til norsk profil, og hvordan vi bruker det for tjenester etter barnehageloven. Skrevet av DigRett, ikke av dem som lager CPRMV.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/cprmv/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<meta property="og:title" content="CPRMV: et vokabular for regelsett — DigRett showcase">
+<meta property="og:description" content="DigRetts vurdering av CPRMV 0.4.3 mot forslaget til norsk profil for maskinlesbar rett.">
+<meta property="og:type" content="article">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../">Forside</a>
+      <a href="../rettskilder/">Rettskilder</a>
+      <a href="../virksomheter/">Virksomheter</a>
+      <a href="../grupper/">Grupper</a>
+      <a href="../koblinger/">Koblinger</a>
+      <a href="../kjeden/">Kjeden</a>
+      <a href="../strukturmodell/">Strukturmodellen</a>
+      <a href="../funn/">Funn til vurdering</a>
+      <a href="../profil/">Profilforslag</a>
+      <a href="../pilot-barnehageloven/">Pilot</a>
+      <a href="../begreper/">Begreper</a>
+      <a href="../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- [NY, CPRMV, 2026-12-02] Artikkel om CPRMV. Innholdet er hentet fra docs/profil/11-cprmv-vurdering.md, der
+       hver påstand har kilde og merking (v / ikke verifisert / slutning). Siden er skrevet av DigRett og skal ikke
+       se ut som den kommer fra dem som lager CPRMV: ingen logo, ingen grafikk og ingen lange sitater (høyst ett, under 15 ord).
+       Ingen personnavn; rollen er «prosjekteieren». Prosjekteieren besluttet 2026-12-02 først «tatt inn som standard», men
+       endret samme dag til «følge med» etter vurderingen (docs/profil/11 §8). Demoen av barnehageloven bruker CPRMV bare
+       som illustrasjon; Digdir står som organ bak DigRetts analyser, merket som utprøving. Demoen er ikke bygget.
+       [ENDRET, prosjekteierens valg 2026-12-02] «Alle kommuner» beskrives med kodelisten over organisasjonstyper og
+       master-tjenesten i docs/17 (alternativ C), ikke med klassen kommune. Se docs/profil/11 §7.4. -->
+  <div class="wrap page-head">
+    <span class="eyebrow">Standardlandskapet · 2. desember 2026</span>
+    <h1>CPRMV: et vokabular for regelsett</h1>
+    <p class="lead">CPRMV er et nederlandsk forslag til en felles måte å beskrive regler som det offentlige lager, fra lovtekst til kjørbare regler. Her er hva det er, hvordan det passer med DigRett, og hvorfor vi følger med.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="purpose-box">
+      <span class="purpose-box__label">Om denne siden</span>
+      <div class="purpose-box__pills">
+        <span class="pill" data-tone="success">Besluttet: følge med</span><span class="pill" data-tone="neutral">Skrevet av DigRett</span>
+      </div>
+      <p>Siden er skrevet av DigRett-prosjektet. Den er ikke laget av eller sammen med dem som utvikler CPRMV, og vi har ikke noe samarbeid med dem. Alt vi skriver om CPRMV, er hentet fra deres offentlige spesifikasjon, vokabularfilene og repoet 2. desember 2026, med lenker under. Prosjekteieren besluttet 2. desember 2026 å følge med på CPRMV.</p>
+    </div>
+    <ul class="nytt-innhold" aria-label="Innhold på siden">
+      <li><a href="#hva-er-cprmv">Hva er CPRMV?</a></li>
+      <li><a href="#digrett">CPRMV og DigRett</a></li>
+      <li><a href="#tjenester">Tjenester etter barnehageloven</a></li>
+      <li><a href="#beslutning">Beslutningen</a></li>
+      <li><a href="#ikke-sjekket">Ikke sjekket</a></li>
+      <li><a href="#kilder">Kilder</a></li>
+    </ul>
+  </div>
+
+  <!-- ===================== 1. Hva er CPRMV ===================== -->
+  <section class="section" id="hva-er-cprmv">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hva er CPRMV?</span>
+        <h2>Regler som resultatet av en offentlig tjeneste</h2>
+        <p>CPRMV står for Core Public Rule Management Vocabulary. Versjon 0.4.3 er et første offentlige arbeidsutkast, datert 6. november 2026.</p>
+      </div>
+      <div class="prose">
+        <p>Grunntanken er at alle regler det offentlige lager, er resultatet av en tjeneste: en lov fra lovgivningen, en analyse av loven, en beslutningsmodell, et testsett. CPRMV kaller en slik samling et <em>regelsett</em>. Et regelsett har en versjon, en dato det gjelder fra, en metode det er laget med, og en tjeneste det kom fra. Regelsett kan bygge på hverandre, og det gjør at man kan følge en regel fra lovteksten til systemet som bruker den.</p>
+        <p>CPRMV deler dette arbeidet i lag, fra naturlig språk via begreper og informasjonsmodeller til logiske modeller og regler som faktisk følges i en tjeneste. Det har også en liste over kjente metoder, for eksempel DMN for beslutningsmodeller og nederlandske formater for lover og lokale forskrifter.</p>
+        <p>CPRMV bygger videre på EUs felles vokabular for offentlige tjenester (CPSV-AP).</p>
+      </div>
+      <div class="nytt-kort-grid">
+        <div class="nytt-kort">
+          <h3>Hvem står bak</h3>
+          <p>Det nederlandske innenriksdepartementet, med redaktører i det statlige IT-kontoret ICTU. Arbeidet skjer i portalen regels.overheid.nl og i et europeisk pilotprosjekt (GovTech4All) med partnere i Hellas, Frankrike og Spania.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Status</h3>
+          <p>Et arbeidsutkast, ikke en godkjent standard. En av forfatterne har selv kalt det uoffisielt og åpent for debatt. Neste versjon er varslet til 21. desember 2026 og endrer hvordan lag og metoder skrives.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Lisens</h3>
+          <p>Uklar. Spesifikasjonen er frigitt uten forbehold (CC0), vokabularfila oppgir CC BY 4.0, og programkoden er under EUPL-1.2.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Hvem bruker det</h3>
+          <p>Et nettbasert verktøy fra de samme miljøene henter nederlandske lover og EU-rett og leverer dem som CPRMV. En sak i Frankrikes register over offentlige algoritmer foreslår å bruke det. Ellers har vi funnet lite, og standarden er nesten ikke å finne i søkemotorer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. CPRMV og DigRett ===================== -->
+  <section class="section" id="digrett">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CPRMV og DigRett</span>
+        <h2>God konvolutt, ingen rettslige begreper</h2>
+        <p>Vi har sammenlignet 27 begreper i DigRett med CPRMV. CPRMV er sterkt der DigRett er svakt, og omvendt.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">I DigRett</th><th scope="col">I CPRMV</th><th scope="col">Kommentar</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">En lov eller forskrift i én versjon</th><td>Regelsett</td><td>Passer. Regelsett dekker mer enn rettskilder.</td></tr>
+            <tr><th scope="row">Paragraf, ledd og punkt</th><td>Regel</td><td>Passer. Adressen gjelder én versjon av teksten, som hos oss.</td></tr>
+            <tr><th scope="row">Hjemmel for et utsagn</th><td>«Bygger på»</td><td>Delvis. «Bygger på» betyr avledet, ikke hjemlet. Vi må si i tillegg om det er direkte hjemmel.</td></tr>
+            <tr><th scope="row">Analysen av en lov</th><td>Analyse</td><td>Passer. Strukturmodellen kan publiseres som en analyse som bygger på loven.</td></tr>
+            <tr><th scope="row">Kompetanse, plikter og oppgaver</th><td>Nei</td><td>CPRMV sier ingenting om hvem som kan eller skal gjøre hva.</td></tr>
+            <tr><th scope="row">Klasser, roller og områder</th><td>Nei</td><td>For eksempel «kommunene» eller «lokal barnehagemyndighet».</td></tr>
+            <tr><th scope="row">Hvor sikker en lesning er, og om den er godkjent</th><td>Nei</td><td>CPRMV antar at et regelsett er avtalt og vedtatt.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="nytt-kort-grid struktur-etter-tabell">
+        <div class="nytt-kort">
+          <h3>Det CPRMV gir oss</h3>
+          <ul>
+            <li>En standard måte å beskrive en rettskilde og våre egne analyser av den.</li>
+            <li>En kjede for hva som bygger på hva, fra lov til beslutningsmodell.</li>
+            <li>Et felles språk for lagene fra lovtekst til kjørbare regler.</li>
+            <li>Begreper for satser, forklaringer og testsett.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Det DigRett har i tillegg</h3>
+          <ul>
+            <li>Kompetanse, plikter og oppgaver mellom aktører.</li>
+            <li>Klasser, roller og områder, med hjemmel.</li>
+            <li>Hjemmel og avgrensning for hver kobling.</li>
+            <li>Hvor sikker lesningen er, og om et menneske har godkjent den.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 3. Tjenester ===================== -->
+  <section class="section" id="tjenester">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Tjenester etter barnehageloven</span>
+        <h2>Fra lov til kommune til tjeneste</h2>
+        <p>Slik kunne kjeden lov → organisasjon → tjeneste for barnehageloven uttrykkes med CPRMV sammen med den norske profilen for tjenestebeskrivelser (CPSV-AP-NO). Det er et forslag, ikke noe som er bygget. Analysene er merket som utprøving med Digdir som ansvarlig organ, og de er ikke offisielle tolkninger.</p>
+      </div>
+      <div class="prose">
+        <ol>
+          <li><strong>Loven</strong> blir et regelsett, og hver paragraf og hvert ledd en regel.</li>
+          <li><strong>Tjenesten</strong> beskrives som i Felles datakatalog: hvem som er ansvarlig, hvor, og hvilken lov den bygger på. Plass i barnehage har kommunen som ansvarlig etter barnehageloven § 10 annet ledd.</li>
+          <li><strong>Hjemmelen</strong> for hver kobling ligger i DigRetts analyse. Der er hvert utsagn, for eksempel «kommunen er ansvarlig for plass i barnehage», en regel som bygger på § 10 annet ledd, med sitat, hvor sikker lesningen er, og om den er godkjent.</li>
+        </ol>
+      </div>
+      <div class="nytt-kort-grid">
+        <div class="nytt-kort">
+          <h3>Alle kommuner</h3>
+          <p>Loven sier «kommunen», og det gjelder hver kommune for seg. DigRett beskriver tjenesten én gang, som en felles mal for organisasjonstypen kommune, med hjemmelen i loven. Hver kommune får sin egen tjeneste knyttet til malen. Ikke én tjeneste med alle kommunene som ansvarlige, for det ville bety felles ansvar.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>To ansvarlige</h3>
+          <p>Spesialpedagogisk hjelp er kommunens ansvar for barn som bor i kommunen, men fylkeskommunens for barn i barnevernsinstitusjon og visse helseinstitusjoner (§ 31). Det blir to tjenester, hver med sin hjemmel og sin avgrensning.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Ikke et offisielt stempel</h3>
+          <p>CPRMV har begreper for et offisielt register over anerkjente tjenester. DigRett er ikke et slikt register, så vi bruker dem ikke som data. Tjenestene vi lager, merkes som utledet fra lovteksten, ikke som kommunenes egne beskrivelser.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 4. Beslutning ===================== -->
+  <section class="section" id="beslutning">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Beslutningen <span class="pill" data-tone="success">Besluttet 2. desember 2026: følge med</span></span>
+        <h2>Vi følger med</h2>
+        <p>Vi følger med på CPRMV, men tar det ikke inn i forslaget til norsk profil nå. Prosjekteieren tok valget 2. desember 2026 etter vurderingen.</p>
+      </div>
+      <div class="nytt-kort-grid">
+        <div class="nytt-kort">
+          <h3>Hvorfor ikke ta det inn nå</h3>
+          <ul>
+            <li>Det er et første utkast, ikke en godkjent standard. En av forfatterne kaller det selv uoffisielt.</li>
+            <li>Lisensen er uklar: tre ulike lisenser for tekst, vokabular og kode.</li>
+            <li>Den norske profilen for tjenestebeskrivelser (CPSV-AP-NO) har fjernet begrepet for et konkret resultat av en tjeneste (<code>cv:Output</code>). Det er nettopp det CPRMV bygger et regelsett på.</li>
+            <li>Neste versjon, varslet til 21. desember 2026, endrer hvordan lag og metoder skrives.</li>
+            <li>Det har ingen begreper for kompetanse, plikter eller hjemmel per kobling.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Hvorfor ikke se bort fra det</h3>
+          <ul>
+            <li>Det er det eneste forslaget vi har funnet som beskriver regler som resultatet av offentlige tjenester, fra lovtekst til kjørbare regler.</li>
+            <li>Det bygger på EUs vokabular for offentlige tjenester og er tatt opp i arbeidet med det.</li>
+            <li>Det er nyttig som illustrasjon i demoen av barnehageloven.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Når vi ser på det igjen</h3>
+          <ul>
+            <li>Når CPRMV kommer i versjon 1.0, eller blir godkjent som standard i Nederland.</li>
+            <li>Når lisensen er avklart.</li>
+            <li>Når EU (SEMIC) tar det inn i vokabularet for offentlige tjenester.</li>
+            <li>Når den norske profilen for tjenestebeskrivelser får tilbake begrepet for et konkret resultat.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="prose struktur-etter-tabell">
+        <h3>Prøvd mot en jurist</h3>
+        <p>Koblingene og forslaget ble angrepet av en juristagent før de ble lagt fram. Den viste at CPRMVs begreper for anerkjente organisasjoner og tjenester handler om registrering, ikke om rettslig ansvar, og at de ikke skal kobles til aktørene våre. Den presiserte også hvem som har ansvaret etter barnehageloven, og fant en feil i en eldre kobling: folkevalgte organer som Stortinget er med i EUs vokabular for offentlige organisasjoner. Uenigheten som står igjen, er liten og endrer ikke utfallet.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 5. Ikke sjekket ===================== -->
+  <section class="section" id="ikke-sjekket">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Det vi ikke har sjekket</span>
+        <h2>Det vi ikke vet ennå</h2>
+      </div>
+      <div class="prose">
+        <ul>
+          <li>Om eksemplene i CPRMV validerer mot reglene i standarden. Vi har ikke kjørt dem gjennom et verktøy.</li>
+          <li>Beskrivelsen av hver enkelt metode i repoet. Bare listen i spesifikasjonen er lest.</li>
+          <li>Om partnerne i det europeiske pilotprosjektet bruker CPRMV.</li>
+          <li>Det tyske systemet for tjenestebeskrivelser (FIM), som ligner tjenesteleddet. Bare søketreff er lest.</li>
+          <li>Om de koblingene forslaget bygger på, finnes og er godkjent i DigRetts database.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. Kilder ===================== -->
+  <section class="section" id="kilder">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Kilder</span>
+        <h2>Primærkildene, lest 2. desember 2026</h2>
+      </div>
+      <ul class="source-list struktur-lenker">
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://cprmv.open-rules.eu/respec" target="_blank" rel="noopener">Spesifikasjonen for CPRMV 0.4.3</a><span class="desc">Begrepene, lagene og listen over metoder.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://git.open-regels.nl/standards/cprmv" target="_blank" rel="noopener">Repoet for CPRMV</a><span class="desc">Vokabularfilene, reglene for validering, veikartet og endringsloggen.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://regels.overheid.nl" target="_blank" rel="noopener">regels.overheid.nl</a><span class="desc">Den nederlandske portalen for regelforvaltning.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://github.com/SEMICeu/CPSV-AP/issues/139" target="_blank" rel="noopener">SEMIC: CPSV-AP, sak 139</a><span class="desc">Der CPRMV ble presentert for arbeidet med EUs tjenestevokabular.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://data.norge.no/specification/cpsv-ap-no" target="_blank" rel="noopener">CPSV-AP-NO</a><span class="desc">Den norske profilen for tjenestebeskrivelser i Felles datakatalog.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://lovdata.no/dokument/NL/lov/2005-06-17-64" target="_blank" rel="noopener">Barnehageloven</a><span class="desc">§§ 10, 12, 16, 17, 31 og 35.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/profil/11-cprmv-vurdering.md" target="_blank" rel="noopener">Hele vurderingen (docs/profil/11)</a><span class="desc">Koblingstabellen, forslaget til tjenesteleddet, juristrunden og alt som ikke er sjekket.</span></span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../">Forside</a></li>
+        <li><a href="../rettskilder/">Rettskilder</a></li>
+        <li><a href="../virksomheter/">Virksomheter</a></li>
+        <li><a href="../grupper/">Grupper</a></li>
+        <li><a href="../koblinger/">Koblinger</a></li>
+        <li><a href="../kjeden/">Kjeden</a></li>
+        <li><a href="../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../funn/">Funn til vurdering</a></li>
+        <li><a href="../profil/">Profilforslag</a></li>
+        <li><a href="../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../begreper/">Begreper</a></li>
+        <li><a href="../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/profil/README.md" target="_blank" rel="noopener">Profilmappen (docs/profil)</a></li>
+      </ul>
+    </div>
+    <p class="fine">CPRMV utvikles i Nederland, med det nederlandske innenriksdepartementet som avsender. Denne siden er skrevet av DigRett og er ikke tilknyttet eller godkjent av dem. Opplysningene er hentet fra offentlige kilder 2. desember 2026.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/feedback.js"></script>
+</body>
+</html>

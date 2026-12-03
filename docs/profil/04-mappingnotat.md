@@ -4,6 +4,8 @@ Skrevet 2026-10-09 mot FinnurO/regel-ide master `f066c98`. Repoet er ikke endret
 
 [ENDRET, #473, 2026-11-12] §7 er en egen, bred gjennomgang av standardlandskapet: LOMO, SEMIC-vokabularene (CPOV, CPSV-AP, Core Location, Core Person og Business, CCCEV), ELI-ontologien og ELI-DL, FLINT/eFLINT, ODRL, LegalRuleML-oppfølgingen, nyere forskning og norske og nordiske initiativer. Den har egne kortnøkler (§7, «Nye kortnøkler») og en egen verifiseringslogg til slutt. Kildene som skal sjekkes ved hver profilversjon, står i [08-standardlandskap-sjekkliste.md](08-standardlandskap-sjekkliste.md).
 
+[ENDRET, CPRMV-juristrunden, 2026-12-02] Juristrunden i vurderingen av CPRMV ([11-cprmv-vurdering.md](11-cprmv-vurdering.md)) fant en feil i §7.2 og §7.8 om folkevalgte organer i CPOV og en etikettfeil i §7.5. De er rettet og merket. Prosjekteieren valgte 2. desember 2026 å følge med på CPRMV, så notatet har ingen koblingsrader for CPRMV. Forslaget til koblinger står i 11 §4.
+
 **Om kildegrunnlaget for standardene (les dette først).** Alle repo-referanser er lest direkte. Standardbegrepene er kontrollert mot primærkildene 2026-10-09 (se «Verifiseringslogg» til slutt). Merkingen betyr:
 - **(v) [kilde]** er slått opp i primærkilden. Kortnøkkelen i klammen viser til listen under.
 - **(korrigert)** betyr at det første utkastet tok feil, og at teksten nå følger kilden.
@@ -287,12 +289,12 @@ Plikthaveren har ingen egen rolle. Den som utfører handlingen, er ADDRESSER: en
 
 Interoperable Europe-sidene viser fortsatt eldre versjoner (CPOV 2.1.1, CCCEV 2.1.0). Spesifikasjonene på semiceu.github.io er derfor kilden.
 
-**CPOV (v) [CPOV].** Beskriver offentlige organisasjoner: `cv:PublicOrganisation` («defined as being part of the public sector by a legal framework at any level»), `org:OrganizationalUnit`, `org:subOrganizationOf`, `org:memberOf`, `dct:spatial` («the Administrative Region(s) that it covers»), `org:purpose` («remit» eller «responsibility», helst COFOG), `org:classification` og `org:ChangeEvent` med `cv:hasFormalFramework` (regelverket som utløste endringen) og `prov:startedAtTime`. Vokabularet har ingen begreper for kompetanse eller plikt, og folkevalgte organer er uttrykkelig utenfor.
+**CPOV (v) [CPOV].** Beskriver offentlige organisasjoner: `cv:PublicOrganisation` («defined as being part of the public sector by a legal framework at any level»), `org:OrganizationalUnit`, `org:subOrganizationOf`, `org:memberOf`, `dct:spatial` («the Administrative Region(s) that it covers»), `org:purpose` («remit» eller «responsibility», helst COFOG), `org:classification` og `org:ChangeEvent` med `cv:hasFormalFramework` (regelverket som utløste endringen) og `prov:startedAtTime`. Vokabularet har ingen begreper for kompetanse eller plikt. [ENDRET, CPRMV-juristrunden, 2026-12-02: var «og folkevalgte organer er uttrykkelig utenfor». CPOV holder bare beskrivelsen av folkevalgte *representanter* utenfor (innledningen i [CPOV], kontrollert 2026-12-02). Folkevalgte organer er offentlige organisasjoner etter definisjonen.]
 
 | Vårt begrep | CPOV | Kobling | Merknad |
 |---|---|---|---|
 | rettssubjekt (offentlig) | `cv:PublicOrganisation` | snevrere | PublicOrganisation krever ikke rettssubjektivitet og omfatter også departementer og direktorater, som er organer for staten. At rettssubjektet bærer plikter og ansvar, går tapt ved eksport |
-| organ | `cv:PublicOrganisation` med `org:subOrganizationOf` til rettssubjektet | nært beslektet | Mengdene overlapper. Folkevalgte organer (kommunestyret, Stortinget) har ingen motpart i CPOV og skal ikke eksporteres uten en merknad om det |
+| organ | `cv:PublicOrganisation` med `org:subOrganizationOf` til rettssubjektet | nært beslektet | Mengdene overlapper. Folkevalgte organer (kommunestyret, Stortinget) er med i CPOV; bare beskrivelsen av de folkevalgte representantene er utenfor. [ENDRET, CPRMV-juristrunden, 2026-12-02: var «har ingen motpart i CPOV og skal ikke eksporteres uten en merknad om det».] |
 | organisatorisk_enhet | `org:OrganizationalUnit` (`org:unitOf`) | nært beslektet | |
 | R etterfolger og organiseringskildene (docs/33 §5.9) | `org:ChangeEvent`, `org:resultedFrom`/`changedBy`, `cv:hasFormalFramework`; `xhv:prev`/`next` | nært beslektet | Den beste eksportformen for departementenes livsløp: hendelsen har både tid og hjemmel |
 | A har_ansvarsomrade | `dct:spatial` | nært beslektet | CPOV har ingen hjemmel eller avgrensning på koblingen |
@@ -380,7 +382,7 @@ En W3C-workshop i juli 2026 anbefalte en ODRL 3.0-arbeidsgruppe og nevnte LegalR
 ### 7.5 Norge og Norden
 
 **Digdir og Felles datakatalog (v), kontrollert 2026-11-12:**
-- **CPSV-AP-NO 1.2.0** (gjeldende, 2026-05-05, CC BY 4.0) [CPSV-AP-NO] bygger på CPSV-AP 3.2 og CCCEV 2.1. `cv:hasCompetentAuthority` («har kompetent organ») er påkrevd. `cv:hasLegalResource` peker på Lovdatas ELI. Roller hentes fra vokabularet `data.norge.no/vocabulary/role-type` (tjenesteyter, tjenesteprodusent, tjenestemottaker m.fl.). Status i referansekatalogen er ikke funnet (ikke verifisert).
+- **CPSV-AP-NO 1.2.0** (gjeldende, 2026-05-05, CC BY 4.0) [CPSV-AP-NO] bygger på CPSV-AP 3.2 og CCCEV 2.1. `cv:hasCompetentAuthority` («har kompetent organ») er påkrevd. `cv:hasLegalResource` peker på Lovdatas ELI. Roller hentes fra vokabularet `data.norge.no/vocabulary/role-type` (tjenestetilbyder, tjenesteprodusent, tjenestemottaker, dataleverandør og datakonsument) [ENDRET, CPRMV-juristrunden, 2026-12-02: var «tjenesteyter … m.fl.»; etiketten er «tjenestetilbyder»]. Status i referansekatalogen er ikke funnet (ikke verifisert).
 - **Ingen norsk profil for organisasjoner** (ingen CPOV-AP-NO). Felles datakatalogs organisasjonskatalog bruker `rov:RegisteredOrganization`, `org:subOrganizationOf`, `rov:orgType` og `br:orgPath` (f.eks. `/STAT/932384469/991825827`).
 - **SKOS-AP-NO-Begrep 2.0.15** (gjeldende, CC BY 4.0, anbefalt i referansekatalogen) [SKOS-AP-NO]: en definisjon har `dct:source` (kan være en lovbestemmelse, eksempel med Lovdata-ELI) og `skosno:relationshipWithSource` med verdiene sitat fra kilde, basert på kilde og egendefinert.
 - **DCAT-AP-NO 3.0.7** [DCAT-AP-NO]: `dcatap:applicableLegislation` → `eli:LegalResource`, «For referanse til Lovdata bør ELI-URI brukes».
@@ -452,7 +454,7 @@ Det runden ikke kontrollerte: den norske definisjonsteksten i CPSV-AP-NO (data.n
 Dette er forslag. Ingen av dem er besluttet, og ingenting er bygget i #473.
 
 1. **Frist og frekvens på P og F.** LOMO viser en etablert form: en tidsspesifikasjon med funksjon (frist, gyldighet, startpunkt, utløsende hendelse) og verdi (tidspunkt, varighet, frekvens, antall gjentakelser, navngitt hendelse). #437 dekker bare gyldighet. Frist og frekvens er en ny evne og bør være en egen sak eller en utvidelse av #437. Det må avgjøres om det hører til strukturlaget (P-kanten) eller regellaget (rettsfølgen).
-2. **Aktører: ingen modellendring, men en eksportmapping til CPOV.** Rettssubjekt, organ og organisatorisk enhet har gode motparter i CPOV og W3C ORG. Departementenes livsløp (docs/33 §5.9) passer `org:ChangeEvent` med hjemmel. Folkevalgte organer må merkes ved eksport.
+2. **Aktører: ingen modellendring, men en eksportmapping til CPOV.** Rettssubjekt, organ og organisatorisk enhet har gode motparter i CPOV og W3C ORG. Departementenes livsløp (docs/33 §5.9) passer `org:ChangeEvent` med hjemmel. [ENDRET, CPRMV-juristrunden, 2026-12-02: setningen «Folkevalgte organer må merkes ved eksport» er fjernet; de er med i CPOV, se §7.2.]
 3. **Plikter: eksportmapping til LOMO.** P kan eksporteres som `PrescriptiveRule` med `Action` og `AgentRole`. «bør» har ingen plass, og K og F mister aktørene. Det er et argument for å beholde vår kantmodell og bruke LOMO som eksportformat for regellaget.
 4. **`har_jurisdiksjon`.** Navnet brukes i tre betydninger (§5). Core Person bruker «jurisdiction» om territoriet, ikke om relasjonen. Det styrker anbefalingen om et annet navn.
 5. **Kunnskapsstatus for begreper.** Kan eksporteres til SKOS-AP-NO-Begrep med verditabellen i §7.5, når begrepene publiseres i Begrepskatalogen.
