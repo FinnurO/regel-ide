@@ -58,6 +58,26 @@ public sealed record KjedeResultat(
 public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kanttjeneste, KlassemedlemskapTjeneste klassemedlemskap,
     OmradeTilhorighetTjeneste tilhorighet)
 {
+    /// <summary>[Ny, PR 4] Lovene som har en kjede: rettskildene mastertjenestene (og instansene fra fasiten) har hjemmel i, med en forskrift
+    /// regnet til loven den har hjemmel i. Antall tjenester per lov.</summary>
+    public async Task<IReadOnlyList<(Guid RettskildeId, string Tittel, int AntallTjenester)>> OversiktAsync(CancellationToken ct = default)
+    {
+        var refs = await db.TjenesteRegelverksreferanser
+            .Join(db.Tjenester.Where(t => t.Entitetsstatus == "gjeldende"
+                    && (t.Tjenestenivaa == Tjenestenivaer.Master || (t.OppdagelsesKilde != null && t.OppdagelsesKilde.StartsWith("fasit:")))),
+                r => r.TjenesteId, t => t.Id, (r, t) => new { r.TjenesteId, r.TilRettskildeId })
+            .Distinct().ToListAsync(ct);
+        var kilder = refs.Select(r => r.TilRettskildeId).Distinct().ToList();
+        var hjemmelPer = (await db.RettskildeHjemler.Where(h => kilder.Contains(h.RettskildeId)).Select(h => new { h.RettskildeId, h.HjemmelRettskildeId })
+            .ToListAsync(ct)).GroupBy(h => h.RettskildeId).ToDictionary(g => g.Key, g => g.Select(x => x.HjemmelRettskildeId).Distinct().ToList());
+        var perLov = refs.SelectMany(r => (hjemmelPer.GetValueOrDefault(r.TilRettskildeId) ?? [r.TilRettskildeId]).Select(l => (Lov: l, r.TjenesteId)))
+            .Distinct().GroupBy(x => x.Lov).ToDictionary(g => g.Key, g => g.Count());
+        var lovIder = perLov.Keys.ToList();
+        var titler = await db.Rettskilder.Where(r => lovIder.Contains(r.Id)).ToDictionaryAsync(r => r.Id, r => r.Tittel, ct);
+        return perLov.Where(p => titler.ContainsKey(p.Key)).Select(p => (p.Key, titler[p.Key], p.Value))
+            .OrderByDescending(x => x.Value).ThenBy(x => x.Item2).ToList();
+    }
+
     public async Task<KjedeResultat?> ForRettskildeAsync(Guid rettskildeId, Guid? virksomhetId, CancellationToken ct = default)
     {
         var rettskilde = await db.Rettskilder.Where(r => r.Id == rettskildeId).Select(r => new { r.Id, r.Tittel }).FirstOrDefaultAsync(ct);

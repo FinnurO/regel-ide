@@ -4248,6 +4248,11 @@ omrader.MapGet("/kommuner/{kommunenummer}/plikter", async (string kommunenummer,
 // svakeste premisset. Ingenting lagres (#345).
 // [Ny, barnehagedemoen PR 2, docs/17 §12] Kjeden for en lov: mastertjenestene med hjemmel i loven eller forskriftene etter den, premissene
 // (ansvarlig, klageinstans, deltaker) og, med ?virksomhet=, svaret for den virksomheten. Bare lesing.
+app.MapGet("/api/kjeden", async (KjedeTjeneste kjede, CancellationToken ct) =>
+        Results.Ok((await kjede.OversiktAsync(ct)).Select(x => new { rettskildeId = x.RettskildeId, tittel = x.Tittel, antallTjenester = x.AntallTjenester })))
+    .WithName("HentKjedeoversikt")
+    .WithSummary("Barnehagedemoen PR 4 — lovene som har en kjede (mastertjenester med hjemmel i loven eller forskriftene etter den), med antall tjenester.");
+
 app.MapGet("/api/kjeden/{rettskildeId:guid}", async (Guid rettskildeId, Guid? virksomhet, KjedeTjeneste kjede, CancellationToken ct) =>
     {
         var svar = await kjede.ForRettskildeAsync(rettskildeId, virksomhet, ct);
