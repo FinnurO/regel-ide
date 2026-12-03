@@ -32,6 +32,9 @@ public enum Kildetype
 {
     Lov,
     Forskrift,
+    /// <summary>[Ny, barnehagedemoen PR 6] Et kommunalt reglement (for eksempel et delegeringsreglement etter kommuneloven § 5-3), ikke
+    /// kunngjort i Lovdata. Brukes bare av <see cref="KommunaltReglementParser"/>; Lovdata-parseren gir aldri denne verdien.</summary>
+    Reglement,
 }
 
 /// <summary>En fotnote knyttet til en paragraf, modellert som AKN &lt;authorialNote&gt; (§3.2 i teknisk design), atskilt fra hovedteksten.</summary>
