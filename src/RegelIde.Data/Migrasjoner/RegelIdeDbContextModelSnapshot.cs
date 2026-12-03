@@ -1579,6 +1579,72 @@ namespace RegelIde.Data.Migrasjoner
                     b.ToTable("handlinger", (string)null);
                 });
 
+            modelBuilder.Entity("RegelIde.Data.HandlingMasterforslagEntitet", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("BehandletAv")
+                        .HasColumnType("text")
+                        .HasColumnName("behandlet_av");
+
+                    b.Property<DateTimeOffset?>("BehandletTidspunkt")
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("behandlet_tidspunkt");
+
+                    b.Property<string>("Grunnlag")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("grunnlag");
+
+                    b.Property<Guid>("HandlingId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("handling_id");
+
+                    b.Property<Guid>("MasterTjenesteId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("master_tjeneste_id");
+
+                    b.Property<string>("OpprettetAv")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("opprettet_av");
+
+                    b.Property<DateTimeOffset>("OpprettetTidspunkt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("opprettet_tidspunkt")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<string>("Regel")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("regel");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text")
+                        .HasDefaultValue("Venter")
+                        .HasColumnName("status");
+
+                    b.HasKey("Id")
+                        .HasName("handling_masterforslag_pkey");
+
+                    b.HasIndex("MasterTjenesteId")
+                        .HasDatabaseName("ix_handling_masterforslag_master");
+
+                    b.HasIndex("HandlingId", "MasterTjenesteId")
+                        .IsUnique()
+                        .HasDatabaseName("ux_handling_masterforslag");
+
+                    b.ToTable("handling_masterforslag", null, t =>
+                        {
+                            t.HasCheckConstraint("ck_handling_masterforslag_status", "status IN ('Venter', 'Godkjent', 'Avvist')");
+                        });
+                });
+
             modelBuilder.Entity("RegelIde.Data.HandlingRegelverksreferanseEntitet", b =>
                 {
                     b.Property<Guid>("Id")
@@ -5697,6 +5763,21 @@ namespace RegelIde.Data.Migrasjoner
                     b.HasOne("RegelIde.Data.TjenesteEntitet", null)
                         .WithMany()
                         .HasForeignKey("TjenesteId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("RegelIde.Data.HandlingMasterforslagEntitet", b =>
+                {
+                    b.HasOne("RegelIde.Data.HandlingEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("HandlingId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("RegelIde.Data.TjenesteEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("MasterTjenesteId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
                 });

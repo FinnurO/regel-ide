@@ -183,4 +183,32 @@ public class MastertjenesteKjedeTests
         Assert.Contains("ikke registrert", annenLost.Hull);
         Assert.Equal(Strukturkanter.Fortolkning, svar.Tjenester.Single(x => x.Id == annen.Id).Kunnskapsstatus);
     }
+
+    /// <summary>[Ny, PR 3b] Godkjent forslag: skjemaet knyttes til kommunens instans av masteren, som opprettes én gang (docs/17 §5.3).</summary>
+    [Fact]
+    public async Task Godkjent_skjemaforslag_knyttes_til_kommunens_instans_av_masteren()
+    {
+        await using var db = await DbAsync();
+        var v = new Virksomhet { Id = Guid.NewGuid(), Navn = "Testkommune " + Guid.NewGuid().ToString("N")[..6] };
+        var samle = new TjenesteEntitet { Id = Guid.NewGuid(), VirksomhetId = v.Id, Tittel = "Kommunale skjema", Status = "utkast", OpprettetAv = "test", Kanaler = [], Sprak = [] };
+        var master = Master("Testmaster skjema", "kommune");
+        db.Virksomheter.Add(v);
+        db.Tjenester.AddRange(samle, master);
+        var h1 = new HandlingEntitet { Id = Guid.NewGuid(), TjenesteId = samle.Id, Navn = "Skjema 1", Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        var h2 = new HandlingEntitet { Id = Guid.NewGuid(), TjenesteId = samle.Id, Navn = "Skjema 2", Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        db.Handlinger.AddRange(h1, h2);
+        var f1 = new HandlingMasterforslagEntitet { Id = Guid.NewGuid(), HandlingId = h1.Id, MasterTjenesteId = master.Id, Regel = "test", Grunnlag = "test", OpprettetAv = "test" };
+        var f2 = new HandlingMasterforslagEntitet { Id = Guid.NewGuid(), HandlingId = h2.Id, MasterTjenesteId = master.Id, Regel = "test", Grunnlag = "test", OpprettetAv = "test" };
+        db.HandlingMasterforslag.AddRange(f1, f2);
+        await db.SaveChangesAsync();
+        var kobling = new SkjemakoblingTjeneste(db);
+
+        await kobling.GodkjennAsync(f1.Id, "test");
+        await kobling.GodkjennAsync(f2.Id, "test");
+
+        var instans = await db.Tjenester.SingleAsync(t => t.MasterTjenesteId == master.Id);
+        Assert.Equal((v.Id, Tjenestenivaer.Instans, master.Tittel), (instans.VirksomhetId!.Value, instans.Tjenestenivaa, instans.Tittel));
+        Assert.Equal(2, await db.HandlingTjenester.CountAsync(x => x.TjenesteId == instans.Id));
+        Assert.All(await db.HandlingMasterforslag.Where(f => f.MasterTjenesteId == master.Id).ToListAsync(), f => Assert.Equal("Godkjent", f.Status));
+    }
 }

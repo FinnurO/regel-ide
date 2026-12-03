@@ -815,12 +815,12 @@ public sealed record KjedeTjenesteDto(
     Guid Id, string Tittel, string? Beskrivelse, string? Type, string? Tjenesteomrade, IReadOnlyList<string> Malgruppe, string? Godkjenning,
     string? OppdagelsesKilde, string? GjelderForvaltningsniva, IReadOnlyList<KjedeHjemmel> Hjemler, IReadOnlyList<KjedePremiss> Premisser,
     IReadOnlyList<string> KjenteHull, string Kunnskapsstatus, Guid? SvakestePremissId, bool Forslag, bool? Yter,
-    IReadOnlyList<KjedeLostDto> Lost, IReadOnlyList<Guid> Instanser)
+    IReadOnlyList<KjedeLostDto> Lost, IReadOnlyList<Guid> Instanser, IReadOnlyList<KjedeSkjema> LokaleSkjema)
 {
     public static KjedeTjenesteDto Fra(KjedeTjenesteRad t) => new(
         t.Id, t.Tittel, t.Beskrivelse, t.Type, t.Tjenesteomrade, t.Malgruppe, t.Godkjenning, t.OppdagelsesKilde, t.GjelderForvaltningsniva,
         t.Hjemler, t.Premisser, t.KjenteHull, t.Kunnskapsstatus, t.SvakestePremissId, t.Forslag, t.Yter, t.Lost.Select(KjedeLostDto.Fra).ToList(),
-        t.Instanser);
+        t.Instanser, t.LokaleSkjema);
 }
 
 public sealed record VirksomhetTilhorighetDto(
