@@ -121,7 +121,9 @@ public class OrganisasjonsregisterSeedTests
         // VirksomhetNavneformOverstyringer og VirksomhetRegisternavnSynkTjeneste.
         var statsforvalteren = await db.Virksomheter.SingleAsync(v => v.Navn == "Statsforvalteren i Agder");
         Assert.Equal("974762994", statsforvalteren.Organisasjonsnummer);
-        Assert.Null(statsforvalteren.Forvaltningsniva); // ikke gjettet, selv om "statsforvalter" ville vært opplagt riktig.
+        // [ENDRET, barnehagedemoen PR 1, Johanns avgjørelse 2026-12-02] Nivået kommer fra statsforvalterlista i Seed/ (godkjent av
+        // prosjekteieren), ikke fra navnet eller orgForm (ORGL). Uten lista hadde det fortsatt vært NULL.
+        Assert.Equal("statsforvalter", statsforvalteren.Forvaltningsniva);
         Assert.False(statsforvalteren.Aktiv);
 
         var mattilsynet = await db.Virksomheter.SingleAsync(v => v.Navn == "MATTILSYNET");

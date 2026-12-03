@@ -366,6 +366,10 @@ infrastruktur, gjenbruker det samme presisjonsnivået som `TjenesteRegelverksref
 
 ### 7.2 Default-forslag for `Forvaltningsniva` — start blankt, unntatt kommune/fylkeskommune
 
+**[ENDRET, barnehagedemoen PR 1, 2026-12-02]** Statsforvalter settes nå fra en liste som prosjekteieren har godkjent
+(`Seed/statsforvalter-embetsomrader.json`, ti embeter), ikke fra navnet eller orgForm. Det er fortsatt et menneskes valg, gjort én gang
+for alle ti. Se docs/17 §12.
+
 Bekreftet: ingen automatisk forslag basert på sektorkode ved berikelse. Feltet starter `NULL` for alt
 utenom `KOMM`/`FYLK` (som allerede er entydig, se §4) — Johann fyller inn resten manuelt. Samme
 prinsipp som §4s "ingen filtrering/gjetning fra navn", nå også anvendt på klassifiseringsfeltet.

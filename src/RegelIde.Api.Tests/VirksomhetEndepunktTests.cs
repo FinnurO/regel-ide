@@ -72,4 +72,33 @@ public class VirksomhetEndepunktTests
         var oslo = Assert.Single(virksomheter!, v => v.Navn == "OSLO KOMMUNE");
         Assert.Equal("OSLO KOMMUNE", oslo.Visningsnavn);
     }
+    /// <summary>[Ny, barnehagedemoen PR 1, Johanns avgjørelse 2026-12-02] Forvaltningsnivået valideres mot KL-FORVALTNINGSNIVA:
+    /// «regjering» er ikke en kode og avvises; «statsforvalter» godtas. Statsforvalteren i Agder har nivået fra statsforvalterlista.</summary>
+    [Fact]
+    public async Task Forvaltningsniva_avviser_ukjent_verdi_og_statsforvalterlista_er_brukt()
+    {
+        var virksomheter = await _client.GetFromJsonAsync<List<VirksomhetDto>>("/api/virksomheter", JsonInnstillinger);
+        var agder = Assert.Single(virksomheter!, v => v.Organisasjonsnummer == "974762994");
+        Assert.Equal("statsforvalter", agder.Forvaltningsniva);
+
+        var avvist = await _client.PutAsJsonAsync($"/api/virksomheter/{agder.Id}/forvaltningsniva", new { forvaltningsniva = "regjering" });
+        Assert.Equal(System.Net.HttpStatusCode.BadRequest, avvist.StatusCode);
+
+        var godtatt = await _client.PutAsJsonAsync($"/api/virksomheter/{agder.Id}/forvaltningsniva", new { forvaltningsniva = "statsforvalter" });
+        Assert.Equal(System.Net.HttpStatusCode.OK, godtatt.StatusCode);
+    }
+
+    /// <summary>[Ny, barnehagedemoen PR 1] Etter hele oppstartsseedingen er hvert forvaltningsnivå en kode i KL-FORVALTNINGSNIVA.</summary>
+    [Fact]
+    public async Task Alle_forvaltningsnivaer_er_koder_i_kodelista()
+    {
+        var virksomheter = await _client.GetFromJsonAsync<List<VirksomhetDto>>("/api/virksomheter", JsonInnstillinger);
+        var kodelister = await _client.GetFromJsonAsync<List<KodelisteDto>>("/api/kodelister", JsonInnstillinger);
+        var koder = kodelister!.Single(k => k.Kode == "KL-FORVALTNINGSNIVA").Koder.Select(k => k.Kode).ToHashSet();
+
+        var brukt = virksomheter!.Where(v => v.Forvaltningsniva is not null).Select(v => v.Forvaltningsniva!).ToHashSet();
+        Assert.NotEmpty(brukt);
+        Assert.Subset(koder, brukt);
+        Assert.Equal(10, virksomheter!.Count(v => v.Forvaltningsniva == "statsforvalter"));
+    }
 }

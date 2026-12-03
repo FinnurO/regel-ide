@@ -1801,6 +1801,9 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.Property(x => x.GyldigFra).HasColumnName("gyldig_fra");
             e.Property(x => x.GyldigTil).HasColumnName("gyldig_til");
             e.Property(x => x.ErstattesAvKodeId).HasColumnName("erstattes_av_kode_id");
+            e.Property(x => x.KlasseBegrepId).HasColumnName("klasse_begrep_id");
+            e.HasOne<BegrepEntitet>().WithMany().HasForeignKey(x => x.KlasseBegrepId).OnDelete(DeleteBehavior.SetNull);
+            e.HasIndex(x => x.KlasseBegrepId).HasDatabaseName("ix_kodeliste_koder_klasse");
 
             e.HasOne<KodelisteEntitet>().WithMany(k => k.Koder).HasForeignKey(x => x.KodelisteId).OnDelete(DeleteBehavior.Cascade);
             e.HasOne<KodelisteKodeEntitet>().WithMany().HasForeignKey(x => x.ErstattesAvKodeId);

@@ -829,15 +829,10 @@ app.MapPut("/api/virksomheter/{id:guid}/forvaltningsniva", async (Guid id, SettF
         // Validert mot KL-FORVALTNINGSNIVA (docs/20) i stedet for en hardkodet liste her — samme
         // "kodelisten ER sannheten, ikke en kopi av den i kode"-prinsipp som resten av appen. NULL
         // (tilbake til "ikke satt") er alltid gyldig — docs/20 §7.2: feltet skal kunne stå tomt.
+        // [ENDRET, barnehagedemoen PR 1] Sjekken er flyttet til Forvaltningsnivaer.ErGyldigAsync, så seed og test bruker samme regel.
         if (body.Forvaltningsniva is not null)
         {
-            var kodelisteId = await db.Kodelister
-                .Where(k => k.Kode == "KL-FORVALTNINGSNIVA")
-                .Select(k => k.Id)
-                .FirstOrDefaultAsync(ct);
-            var gyldig = kodelisteId != Guid.Empty && await db.KodelisteKoder
-                .AnyAsync(k => k.KodelisteId == kodelisteId && k.Kode == body.Forvaltningsniva, ct);
-            if (!gyldig)
+            if (!await Forvaltningsnivaer.ErGyldigAsync(db, body.Forvaltningsniva, ct))
             {
                 return Results.BadRequest(new { feil = $"'{body.Forvaltningsniva}' er ikke en gyldig kode i KL-FORVALTNINGSNIVA." });
             }

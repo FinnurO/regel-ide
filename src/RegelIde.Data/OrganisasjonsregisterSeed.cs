@@ -164,6 +164,13 @@ public static class OrganisasjonsregisterSeed
 
         await db.SaveChangesAsync(ct);
 
+        // [Ny, barnehagedemoen PR 1, Johanns avgjørelse 2026-12-02] De ti statsforvalterembetene får nivået «statsforvalter» fra lista
+        // i Seed/ (godkjent av prosjekteieren). Brreg-formen ORGL avgjør det ikke (docs/20 §7.2), så det er lista og ikke orgForm som
+        // setter det. Samme regel som migrasjonen ForvaltningsnivaStatsforvalterOgKlasse, for et ferskt miljø der migrasjonen kjørte mot
+        // en tom tabell. Bare NULL fylles; et annet nivå er et menneskes valg og røres ikke.
+        var statsforvaltere = Forvaltningsnivaer.LesStatsforvalterlista(Path.Combine(AppContext.BaseDirectory, "Seed"));
+        if (statsforvaltere is not null) await Forvaltningsnivaer.SettStatsforvalterAsync(db, statsforvaltere, ct);
+
         await SeedBergenBrukereAsync(db, bergen, ct);
         if (testkommunen is not null) await SeedForvaltningsnivaKodelisteAsync(db, testkommunen.Id, ct);
     }
@@ -175,7 +182,7 @@ public static class OrganisasjonsregisterSeed
     /// ServeringsbevillingModellSeed.cs — Type="teknisk", eid av Testkommunen (samme eier-konvensjon
     /// som de andre tekniske kodelistene, selv om verdisettet reelt er delt/nasjonalt).
     /// </summary>
-    private static async Task SeedForvaltningsnivaKodelisteAsync(RegelIdeDbContext db, Guid virksomhetId, CancellationToken ct)
+    internal static async Task SeedForvaltningsnivaKodelisteAsync(RegelIdeDbContext db, Guid virksomhetId, CancellationToken ct)
     {
         const string kode = "KL-FORVALTNINGSNIVA";
         if (await db.Kodelister.AnyAsync(k => k.Kode == kode, ct)) return;

@@ -1521,10 +1521,12 @@ public sealed record BegrepsforekomstBatchResultatDto(IReadOnlyList<Begrepsforek
 // ---------- Kodeliste / verdidomene (docs/03-domenemodell.md §1.4) — byggesteg 2 ----------
 
 public sealed record KodelisteKodeDto(
-    Guid Id, string Kode, string Term, string? Definisjon, DateOnly? GyldigFra, DateOnly? GyldigTil, Guid? ErstattesAvKodeId)
+    Guid Id, string Kode, string Term, string? Definisjon, DateOnly? GyldigFra, DateOnly? GyldigTil, Guid? ErstattesAvKodeId,
+    Guid? KlasseBegrepId = null)
 {
+    // [ENDRET, barnehagedemoen PR 1] KlasseBegrepId: klassen koden svarer til (bare KL-FORVALTNINGSNIVA), se KodelisteKodeEntitet.
     public static KodelisteKodeDto FraEntitet(KodelisteKodeEntitet k) =>
-        new(k.Id, k.Kode, k.Term, k.Definisjon, k.GyldigFra, k.GyldigTil, k.ErstattesAvKodeId);
+        new(k.Id, k.Kode, k.Term, k.Definisjon, k.GyldigFra, k.GyldigTil, k.ErstattesAvKodeId, k.KlasseBegrepId);
 }
 
 public sealed record KodelisteDto(
