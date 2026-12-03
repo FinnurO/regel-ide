@@ -5,7 +5,7 @@ import {
 } from '@digdir/designsystemet-react';
 import { ApiError, api } from '../api/client';
 import { rettskildeLenkeForId } from '../api/eidLenker';
-import type { KjedeDto, KjedeHjemmelDto, KjedeLostDto, KjedeTjenesteDto, KjedeoversiktDto, StrukturkantDto } from '../api/types';
+import type { KjedeDto, KjedeHjemmelDto, KjedeLostDto, KjedeTjenesteDto, KjedeoversiktDto, StrukturkantDto, StrukturnodeDto } from '../api/types';
 import { Metatekst } from '../entitet/Metatekst';
 import { eidEtikett } from '../kjede/eidEtikett';
 import { StrukturkantTabell, nodeHref } from '../strukturkant/StrukturkantTabell';
@@ -31,8 +31,11 @@ function Hjemmel({ h }: { h: KjedeHjemmelDto }) {
 
 /** Hjemlene gruppert per rettskilde: «bhl. § 16 første ledd, § 10 andre ledd». */
 function Hjemler({ hjemler, lov }: { hjemler: KjedeHjemmelDto[]; lov: string }) {
+  // Loven først, så forskriftene; innenfor hver kilde i naturlig rekkefølge (§ 3 før § 3 a før § 10, første ledd før andre).
+  const sortert = [...hjemler].sort((a, b) => (a.rettskildeId === lov ? 0 : 1) - (b.rettskildeId === lov ? 0 : 1)
+    || a.rettskildeTittel.localeCompare(b.rettskildeTittel, 'nb') || a.eid.localeCompare(b.eid, 'nb', { numeric: true }));
   const perKilde = new Map<string, KjedeHjemmelDto[]>();
-  for (const h of hjemler) perKilde.set(h.rettskildeId, [...(perKilde.get(h.rettskildeId) ?? []), h]);
+  for (const h of sortert) perKilde.set(h.rettskildeId, [...(perKilde.get(h.rettskildeId) ?? []), h]);
   return (
     <>
       {[...perKilde.values()].map((liste) => (
@@ -46,23 +49,28 @@ function Hjemler({ hjemler, lov }: { hjemler: KjedeHjemmelDto[]; lov: string }) 
 }
 
 /** Aktøren for en rolle: løst for virksomheten (navn, lenke), eller premissets aktør på samlenivå, eller hullet. */
-function Aktorer({ t, rolle, kanter }: { t: KjedeTjenesteDto; rolle: 'ansvarlig' | 'klageinstans'; kanter: Map<string, StrukturkantDto> }) {
+function Aktorer({ t, rolle, kanter, navn }: {
+  t: KjedeTjenesteDto; rolle: 'ansvarlig' | 'klageinstans'; kanter: Map<string, StrukturkantDto>; navn: (n: StrukturnodeDto) => string;
+}) {
   const lost = t.lost.filter((l) => l.rolle === rolle);
   const premisser = t.premisser.filter((p) => p.rolle === rolle).map((p) => kanter.get(p.strukturkantId)).filter((k): k is StrukturkantDto => !!k);
   const hull = t.kjenteHull.filter((h) => rolle === 'klageinstans' && h.startsWith('Premiss klageinstans'));
+  // Én linje per aktør, med alle hjemlene for rollen under (to premisser for samme aktør gir ikke to linjer).
+  const hjemmeltekst = (ks: (StrukturkantDto | undefined)[]) => ks.filter((k): k is StrukturkantDto => !!k?.hjemmelEid)
+    .map((k) => `${k.hjemmelRettskildeTittel}, ${eidEtikett(k.hjemmelEid!) ?? k.hjemmelEid}`).join('; ');
   if (lost.length > 0) {
-    const unike = new Map<string, KjedeLostDto>();
-    for (const l of lost) if (l.aktor) unike.set(l.aktor.id, l); else unike.set(l.premissKantId, l);
+    const perAktor = new Map<string, KjedeLostDto[]>();
+    for (const l of lost) { const n = l.aktor?.id ?? l.premissKantId; perAktor.set(n, [...(perAktor.get(n) ?? []), l]); }
     return (
       <>
-        {[...unike.values()].map((l) => {
-          const kant = kanter.get(l.premissKantId);
+        {[...perAktor.entries()].map(([nokkel, ls]) => {
+          const l = ls[0];
           return (
-            <div key={l.premissKantId}>
+            <div key={nokkel}>
               {l.aktor
-                ? <Link asChild><RouterLink to={nodeHref(l.aktor)}>{l.aktor.navn}</RouterLink></Link>
+                ? <Link asChild><RouterLink to={nodeHref(l.aktor)}>{navn(l.aktor)}</RouterLink></Link>
                 : <Tag data-size="sm" data-color="warning" title={l.hull ?? undefined}>Hull</Tag>}
-              {kant?.hjemmelEid && <Metatekst as="span" style={{ display: 'block' }}>{kant.hjemmelRettskildeTittel}, {eidEtikett(kant.hjemmelEid) ?? kant.hjemmelEid}</Metatekst>}
+              <Metatekst as="span" style={{ display: 'block' }}>{hjemmeltekst(ls.map((x) => kanter.get(x.premissKantId)))}</Metatekst>
               {l.hull && <Metatekst as="span" style={{ display: 'block' }}>{l.hull}</Metatekst>}
             </div>
           );
@@ -71,12 +79,14 @@ function Aktorer({ t, rolle, kanter }: { t: KjedeTjenesteDto; rolle: 'ansvarlig'
     );
   }
   if (premisser.length > 0) {
+    const perAktor = new Map<string, StrukturkantDto[]>();
+    for (const k of premisser) perAktor.set(k.fra.id, [...(perAktor.get(k.fra.id) ?? []), k]);
     return (
       <>
-        {[...new Map(premisser.map((k) => [k.fra.id, k])).values()].map((k) => (
-          <div key={k.id}>
-            <Link asChild><RouterLink to={nodeHref(k.fra)}>{k.fra.navn}</RouterLink></Link>
-            {k.hjemmelEid && <Metatekst as="span" style={{ display: 'block' }}>{k.hjemmelRettskildeTittel}, {eidEtikett(k.hjemmelEid) ?? k.hjemmelEid}</Metatekst>}
+        {[...perAktor.values()].map((ks) => (
+          <div key={ks[0].fra.id}>
+            <Link asChild><RouterLink to={nodeHref(ks[0].fra)}>{navn(ks[0].fra)}</RouterLink></Link>
+            <Metatekst as="span" style={{ display: 'block' }}>{hjemmeltekst(ks)}</Metatekst>
           </div>
         ))}
       </>
@@ -87,7 +97,9 @@ function Aktorer({ t, rolle, kanter }: { t: KjedeTjenesteDto; rolle: 'ansvarlig'
     : <Metatekst as="span">—</Metatekst>;
 }
 
-function Tjenesterad({ t, kjede, kanter }: { t: KjedeTjenesteDto; kjede: KjedeDto; kanter: Map<string, StrukturkantDto> }) {
+function Tjenesterad({ t, kjede, kanter, navn }: {
+  t: KjedeTjenesteDto; kjede: KjedeDto; kanter: Map<string, StrukturkantDto>; navn: (n: StrukturnodeDto) => string;
+}) {
   const premisskanter = [...new Set([...t.premisser.map((p) => p.strukturkantId), ...t.lost.flatMap((l) => l.premisser),
     ...(kjede.virksomhet?.klassePremissKantId ? [kjede.virksomhet.klassePremissKantId] : [])])]
     .map((id) => kanter.get(id)).filter((k): k is StrukturkantDto => !!k);
@@ -95,7 +107,7 @@ function Tjenesterad({ t, kjede, kanter }: { t: KjedeTjenesteDto; kjede: KjedeDt
     <Table.Row>
       <Table.Cell>
         <Link asChild><RouterLink to={`/tjenester/${t.id}`}>{t.tittel}</RouterLink></Link>
-        {kjede.virksomhet && t.yter === false && <Metatekst style={{ display: 'block' }}>Ytes ikke av {kjede.virksomhet.navn}.</Metatekst>}
+        {kjede.virksomhet && t.yter === false && <Metatekst style={{ display: 'block' }}>Ytes ikke av {navn({ type: 'virksomhet', id: kjede.virksomhet.id, navn: kjede.virksomhet.navn, nodetype: null })}.</Metatekst>}
         <Details data-size="sm">
           <Details.Summary>Kjeden ({premisskanter.length} {premisskanter.length === 1 ? 'premiss' : 'premisser'})</Details.Summary>
           <Details.Content>
@@ -129,8 +141,8 @@ function Tjenesterad({ t, kjede, kanter }: { t: KjedeTjenesteDto; kjede: KjedeDt
         </Details>
       </Table.Cell>
       <Metatekst as={Table.Cell}><Hjemler hjemler={t.hjemler} lov={kjede.rettskildeId} /></Metatekst>
-      <Table.Cell><Aktorer t={t} rolle="ansvarlig" kanter={kanter} /></Table.Cell>
-      <Table.Cell><Aktorer t={t} rolle="klageinstans" kanter={kanter} /></Table.Cell>
+      <Table.Cell><Aktorer t={t} rolle="ansvarlig" kanter={kanter} navn={navn} /></Table.Cell>
+      <Table.Cell><Aktorer t={t} rolle="klageinstans" kanter={kanter} navn={navn} /></Table.Cell>
       <Table.Cell>
         <span style={{ display: 'inline-flex', gap: '0.4rem', flexWrap: 'wrap' }}>
           <KunnskapsstatusTag status={t.kunnskapsstatus} />
@@ -179,7 +191,9 @@ export function Kjeden() {
   const { rettskildeId } = useParams();
   const [sok, setSok] = useSearchParams();
   const virksomhetId = sok.get('virksomhet') ?? '';
-  const { virksomheter } = useVirksomheter();
+  const { virksomheter, visEier } = useVirksomheter();
+  // Visningsnavnet (navneformen), ikke registernavnet i versaler (CLAUDE.md §0: registernavnet er avledet).
+  const navn = (n: StrukturnodeDto) => (n.type === 'virksomhet' ? visEier(n.id) : n.navn);
   const [kjede, setKjede] = useState<KjedeDto | null>(null);
   const [feil, setFeil] = useState<string | null>(null);
   const [fane, setFane] = useState('tjenester');
@@ -232,7 +246,7 @@ export function Kjeden() {
       </div>
       {kjede?.virksomhet && (
         <Metatekst style={{ display: 'block', marginBottom: '1rem' }}>
-          {kjede.virksomhet.navn} har forvaltningsnivået «{kjede.virksomhet.forvaltningsniva ?? 'ikke satt'}»
+          {navn({ type: 'virksomhet', id: kjede.virksomhet.id, navn: kjede.virksomhet.navn, nodetype: null })} har forvaltningsnivået «{kjede.virksomhet.forvaltningsniva ?? 'ikke satt'}»
           {kjede.virksomhet.klasseTerm && <> og er medlem av klassen <Link asChild><RouterLink to={`/begreper/${kjede.virksomhet.klasseId}`}>{kjede.virksomhet.klasseTerm}</RouterLink></Link></>}
           {kjede.virksomhet.klasseKunnskapsstatus && <> ({kjede.virksomhet.klasseKunnskapsstatus})</>}.
           {kjede.virksomhet.hull && <> {kjede.virksomhet.hull}</>}
@@ -268,7 +282,7 @@ export function Kjeden() {
                         <Table.Row key={`g-${g}`}>
                           <Table.HeaderCell colSpan={5} style={{ background: 'var(--ds-color-neutral-background-tinted)' }}>{g}</Table.HeaderCell>
                         </Table.Row>,
-                        ...rader.map((t) => <Tjenesterad key={t.id} t={t} kjede={kjede} kanter={kanter} />),
+                        ...rader.map((t) => <Tjenesterad key={t.id} t={t} kjede={kjede} kanter={kanter} navn={navn} />),
                       ];
                     })}
                   </Table.Body>

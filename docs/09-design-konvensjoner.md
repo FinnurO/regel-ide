@@ -1694,3 +1694,27 @@ fordi det registrerer at virksomheten ER medlem/innehaver.
   - funnene `?kategori=…&status=…&mangel=kunngjort` (`passerMangelfilter` i `funn/funnTekst.ts`);
   - aktørsiden `?fane=navneformer`.
   En ukjent verdi i lenken gir ingen filter (ingen gjettet verdi).
+
+## 60. Kjeden for en lov (barnehagedemoen PR 4, Johanns avgjørelser 2026-12-02)
+
+- **Sidene:** `/kjeden` lister lovene som har tjenester (`GET /api/kjeden`). `/kjeden/:rettskildeId` (`pages/Kjeden.tsx`) viser kjeden for én
+  lov, og `?virksomhet=` velger virksomheten. Valget står i URL-en, så en lenke viser samme svar. Menyen har «Kjeden» øverst under
+  «Tjenestemodellering».
+- **Oppsett etter detaljmalen (§28):** brødsmulesti, `Heading level={1}`, merkene på linje 2 (§6) i en `Paragraph`
+  (antall forskrifter og tjenester `neutral`, forslag `info`, hull `warning`), `Metatekst` som ingress, `VirksomhetVelger` (§9.2, «Vis for»,
+  tomt valg = samlenivå) og `Tabs` med «Tjenester» og «Hull».
+- **Tabellen** har en grupperingsrad per tjenesteområde (Til barn og foreldre, Til barnehageeiere, Tilsyn). Kolonnene er Tjeneste,
+  Hjemmel, Ytes av, Klageinstans og Status.
+  - **Hjemmel** er paragrafen, ikke eId-en (§18), og kommer fra `kjede/eidEtikett.ts`. Den leser §- og ledd-segmentene hver for seg, så
+    leddnummeret kan aldri bli paragrafnummer. Lovens egne hjemler står først, og forskriftenes har kildenavnet foran.
+  - **Ytes av / Klageinstans** viser én linje per aktør, med alle hjemlene for rollen under som `Metatekst`. Uten virksomhet vises
+    premissets aktør (klassen); med virksomhet vises aktøren klassen er løst til (kommunen, eller statsforvalteren via områdeoppslaget,
+    §47). Navnet er visningsnavnet (navneformen), aldri registernavnet i versaler. Det som ikke kan løses, er et `warning`-merke «Hull»
+    med forklaringen i `title` og `Metatekst`.
+  - **Status:** `KunnskapsstatusTag` etter svakeste premiss (§35/§47), «Forslag» (`info`) når tjenesten eller et premiss ikke er godkjent,
+    og «N hull» (`warning`).
+- **Kjeden per tjeneste** står i en lukket `Details` under tittelen: beskrivelsen, en `Metatekst` om CPSV-AP-NO-koblingen,
+  `GodkjenningTag` («Fra fasiten, faglig vurdert …», §46), premissene i den delte `StrukturkantTabell` (§31), lokale skjema (lenke ut,
+  «Forslag» `info` med grunnlaget) og hullene.
+- **Kaldsjekket 2026-12-03** i kopien `regelide_demo` (API 5387, web 5373): fra forsiden via menyen, barnehageloven, «Vis for» Stavanger
+  kommune. 15 tjenester; Statsforvaltaren i Rogaland som klageinstans der § 12 gjelder; hull for kommunens klageorgan.
