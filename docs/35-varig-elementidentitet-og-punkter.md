@@ -453,3 +453,8 @@ presiseringen; alle 13 går fra leddet til punktet (bokstav eller nummer), ingen
 
 **Etterkjøringene** i kopien: hjemmelsstatus skrev 30 358 rader og har 0 mål på erstattet versjon etterpå (9 218 før den ble kjørt).
 Tallet på rader er ikke isolert fra regelendringen i #514 (regelversjon 514-2026-11-27). Statsråd- og regjeringstaggingen la til 7 tagger.
+
+**Idempotens** (ny tørrkjøring etter skrivingen, 32 minutter): 0 nye versjoner, 0 noder å fylle inn, 0 pekere å flytte, 0 nye
+`lopenummer`. Men 39 kilder har fortsatt noder som avviker fra dagens parser (123 avslutninger mangler, 149 punkt har gammel tekst,
+1 punkt-eId er borte), fordi AKN ikke skriver punkter direkte under et kapittel og punkter i punkter uten avslutning. Da blir AKN lik og
+utfallet «Uendret». Hullet finnes også ved vanlig resynk og er meldt som egen sak (utkast, prosjekteieren oppretter).
