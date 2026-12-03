@@ -111,6 +111,7 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
     public DbSet<KodelisteEntitet> Kodelister => Set<KodelisteEntitet>();
     public DbSet<KodelisteKodeEntitet> KodelisteKoder => Set<KodelisteKodeEntitet>();
     public DbSet<TjenestePremissEntitet> TjenestePremisser => Set<TjenestePremissEntitet>();
+    public DbSet<HandlingMasterforslagEntitet> HandlingMasterforslag => Set<HandlingMasterforslagEntitet>();
     public DbSet<DatasettEntitet> Datasett => Set<DatasettEntitet>();
     public DbSet<DatasettVerdiEntitet> DatasettVerdier => Set<DatasettVerdiEntitet>();
     public DbSet<VilkarEntitet> Vilkar => Set<VilkarEntitet>();
@@ -1826,6 +1827,26 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.HasOne<StrukturkantEntitet>().WithMany().HasForeignKey(x => x.StrukturkantId).OnDelete(DeleteBehavior.Restrict);
             e.HasIndex(x => new { x.TjenesteId, x.StrukturkantId, x.Rolle }).IsUnique().HasDatabaseName("ux_tjeneste_premisser");
             e.HasIndex(x => x.StrukturkantId).HasDatabaseName("ix_tjeneste_premisser_kant");
+        });
+
+        // [Ny, barnehagedemoen PR 3b] Forslag om at et kommunalt skjema hører til en mastertjeneste.
+        b.Entity<HandlingMasterforslagEntitet>(e =>
+        {
+            e.ToTable("handling_masterforslag", t => t.HasCheckConstraint("ck_handling_masterforslag_status", "status IN ('Venter', 'Godkjent', 'Avvist')"));
+            e.HasKey(x => x.Id).HasName("handling_masterforslag_pkey");
+            e.Property(x => x.HandlingId).HasColumnName("handling_id");
+            e.Property(x => x.MasterTjenesteId).HasColumnName("master_tjeneste_id");
+            e.Property(x => x.Regel).HasColumnName("regel");
+            e.Property(x => x.Grunnlag).HasColumnName("grunnlag");
+            e.Property(x => x.Status).HasColumnName("status").HasDefaultValue("Venter");
+            e.Property(x => x.OpprettetAv).HasColumnName("opprettet_av");
+            e.Property(x => x.OpprettetTidspunkt).HasColumnName("opprettet_tidspunkt").StandardNaa(sqlite);
+            e.Property(x => x.BehandletAv).HasColumnName("behandlet_av");
+            e.Property(x => x.BehandletTidspunkt).HasColumnName("behandlet_tidspunkt");
+            e.HasOne<HandlingEntitet>().WithMany().HasForeignKey(x => x.HandlingId).OnDelete(DeleteBehavior.Cascade);
+            e.HasOne<TjenesteEntitet>().WithMany().HasForeignKey(x => x.MasterTjenesteId).OnDelete(DeleteBehavior.Cascade);
+            e.HasIndex(x => new { x.HandlingId, x.MasterTjenesteId }).IsUnique().HasDatabaseName("ux_handling_masterforslag");
+            e.HasIndex(x => x.MasterTjenesteId).HasDatabaseName("ix_handling_masterforslag_master");
         });
 
         b.Entity<KodelisteKodeEntitet>(e =>

@@ -1,0 +1,23 @@
+{
+  "fasit": "barnehageloven.json",
+  "beskrivelse": "Regler som foreslår å knytte kommunenes skjema (handlinger fra importen av kommunale tjenester, kildetype kommune_tjeneste) til mastertjenestene i barnehageloven.json. Bare navnet og kategorien leses. Et skjema som passer flere tjenester som ikke er et tillatt par, blir stående ukoblet (tvetydig) — ingen gjetting (CLAUDE.md §8). Alt skrives som forslag med grunnlag; et menneske godkjenner.",
+  "kontekst": "barnehag",
+  "utelat_alltid": ["helse og milj", "milj(ø|o)rett", "miljøretta"],
+  "tillatte_par": [["t03", "t04"]],
+  "regler": [
+    {"tjeneste": "t01", "inkluder": ["barnehageplass", "barnehagesøknad", "søk(e|je|nad)? (om )?(barnehage)?plass"], "utelat": ["oppsigelse", "permisjon", "overføring", "endring", "bytte"]},
+    {"tjeneste": "t02", "inkluder": ["søskenmoderasjon"], "utelat": ["refusjon"]},
+    {"tjeneste": "t03", "inkluder": ["redusert foreldrebetaling", "betalingsreduksjon", "lavere foreldrebetaling"], "utelat": ["^sfo"]},
+    {"tjeneste": "t04", "inkluder": ["gratis kjernetid"], "utelat": []},
+    {"tjeneste": "t05", "inkluder": ["spesialpedagogisk"], "utelat": []},
+    {"tjeneste": "t06", "inkluder": ["§ ?37", "nedsat+ funksjonsevne", "nedsett funksjonsevne", "individuel\\w* tilrettel", "tilrettelagt barnehagetilb", "tilrettelegging i barnehage", "tilrettelegging for barn"], "utelat": ["tilskudd", "tilskot", "årsrapport"]},
+    {"tjeneste": "t07", "inkluder": ["tegnspråk"], "utelat": []},
+    {"tjeneste": "t08", "inkluder": ["etablering"], "utelat": []},
+    {"tjeneste": "t09", "inkluder": ["driftsgodkjenning", "godkjenning av barnehagedrift"], "utelat": []},
+    {"tjeneste": "t10", "inkluder": ["tilskudd til private barnehager", "tilskot til private barnehagar", "kommunalt tilskudd til private"], "utelat": ["toppet bemanning", "tilretteleggingstilsk", "kompetanse", "videreutdanning", "feltbarnehage"]},
+    {"tjeneste": "t11", "inkluder": ["utdanningskrav", "kravet om norsk", "norskkrav", "norskferdighet"], "utelat": []},
+    {"tjeneste": "t12", "inkluder": ["pedagogisk bemanning", "pedagognorm", "norm for pedagogisk", "minimumsnorm"], "utelat": []},
+    {"tjeneste": "t13", "inkluder": ["grunnbemanning", "bemanningsnorm"], "utelat": []},
+    {"tjeneste": "t14", "inkluder": ["tilsyn"], "utelat": []}
+  ]
+}

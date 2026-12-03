@@ -15,12 +15,18 @@ public sealed record KjedePremiss(string Rolle, Guid StrukturkantId, int Rekkefo
 public sealed record KjedeLost(string Rolle, Guid PremissKantId, KantnodeVisning? Aktor, IReadOnlyList<Guid> Premisser, string? Kunnskapsstatus,
     bool Forslag, string? Hull);
 
+/// <summary>[Ny, PR 3b] Et lokalt skjema for den valgte virksomheten som er foreslått eller godkjent koblet til tjenesten.</summary>
+public sealed record KjedeSkjema(Guid HandlingId, Guid ForslagId, string Navn, string? Url, string Status, string Grunnlag);
+
 /// <summary>En mastertjeneste i kjeden.</summary>
 public sealed record KjedeTjenesteRad(
     Guid Id, string Tittel, string? Beskrivelse, string? Type, string? Tjenesteomrade, IReadOnlyList<string> Malgruppe, string? Godkjenning,
     string? OppdagelsesKilde, string? GjelderForvaltningsniva, IReadOnlyList<KjedeHjemmel> Hjemler, IReadOnlyList<KjedePremiss> Premisser,
     IReadOnlyList<string> KjenteHull, string Kunnskapsstatus, Guid? SvakestePremissId, bool Forslag, bool? Yter,
-    IReadOnlyList<KjedeLost> Lost, IReadOnlyList<Guid> Instanser);
+    IReadOnlyList<KjedeLost> Lost, IReadOnlyList<Guid> Instanser)
+{
+    public IReadOnlyList<KjedeSkjema> LokaleSkjema { get; init; } = [];
+}
 
 /// <summary>Virksomheten kjeden er vist for, og hvordan forvaltningsnivået henger sammen med klassen (docs/17 §12).</summary>
 public sealed record KjedeVirksomhet(
@@ -83,6 +89,15 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
             .Where(t => t.MasterTjenesteId != null && masterIder.Contains(t.MasterTjenesteId.Value) && t.Entitetsstatus == "gjeldende"
                         && (virksomhetId == null || t.VirksomhetId == virksomhetId))
             .Select(t => new { t.Id, Master = t.MasterTjenesteId!.Value }).ToListAsync(ct);
+
+        // [Ny, PR 3b] Lokale skjema for den valgte virksomheten: forslag og godkjente koblinger (ikke avviste).
+        var skjema = virksomhetId is null ? [] : await db.HandlingMasterforslag
+            .Where(f => masterIder.Contains(f.MasterTjenesteId) && f.Status != "Avvist")
+            .Join(db.Handlinger, f => f.HandlingId, h => h.Id, (f, h) => new { f, h })
+            .Join(db.Tjenester.Where(t => t.VirksomhetId == virksomhetId), x => x.h.TjenesteId, t => t.Id, (x, t) => x)
+            .GroupJoin(db.EksterneKilder, x => x.h.EksternKildeId, e => e.Id, (x, e) => new { x.f, x.h, e })
+            .SelectMany(x => x.e.DefaultIfEmpty(), (x, e) => new { x.f.MasterTjenesteId, x.f.Id, x.f.Status, x.f.Grunnlag, HandlingId = x.h.Id, x.h.Navn, Raa = e != null ? e.RaaJson : null })
+            .ToListAsync(ct);
 
         // Klassene kodene i KL-FORVALTNINGSNIVA peker på.
         var kodeKlasser = await db.KodelisteKoder
@@ -160,7 +175,11 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
             rader.Add(new KjedeTjenesteRad(t.Id, t.Tittel, t.Beskrivelse, t.Type, t.Tjenesteomrade, t.Malgruppe, t.Godkjenning, t.OppdagelsesKilde,
                 t.GjelderForvaltningsniva, hjemler, egne.Select(p => new KjedePremiss(p.Rolle, p.StrukturkantId, p.Rekkefolge)).ToList(),
                 t.KjenteHull, SvakestePremiss.SvarStatus(svakest?.Kunnskapsstatus), svakest?.Id, forslag, yter, lost,
-                instanser.Where(i => i.Master == t.Id).Select(i => i.Id).ToList()));
+                instanser.Where(i => i.Master == t.Id).Select(i => i.Id).ToList())
+            {
+                LokaleSkjema = skjema.Where(s => s.MasterTjenesteId == t.Id)
+                    .Select(s => new KjedeSkjema(s.HandlingId, s.Id, s.Navn, Url(s.Raa), s.Status, s.Grunnlag)).OrderBy(s => s.Navn).ToList(),
+            });
         }
 
         var hullListe = new List<string>();
@@ -168,6 +187,13 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
         if (statsforvalterKlasse is null) hullListe.Add("Koden «statsforvalter» i KL-FORVALTNINGSNIVA er ikke koblet til en klasse.");
         return new KjedeResultat(rettskilde.Id, rettskilde.Tittel, forskrifter.Select(f => (f.Id, f.Tittel)).ToList(), valgt, rader,
             visninger, hullListe);
+    }
+
+    private static string? Url(string? raa)
+    {
+        if (raa is null) return null;
+        using var d = System.Text.Json.JsonDocument.Parse(raa);
+        return d.RootElement.TryGetProperty("url", out var u) && u.ValueKind == System.Text.Json.JsonValueKind.String ? u.GetString() : null;
     }
 
     private static KjedeLost Los(TjenestePremissEntitet p, StrukturkantEntitet kant, KjedeVirksomhet valgt, Guid? statsforvalterKlasse,

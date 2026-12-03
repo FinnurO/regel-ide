@@ -1027,6 +1027,26 @@ public sealed class TjenestePremissEntitet
     public DateTimeOffset OpprettetTidspunkt { get; set; }
 }
 
+/// <summary>
+/// [Ny, barnehagedemoen PR 3b, Johanns avgjørelse 2026-12-02] Et forslag om at et kommunalt skjema (en handling fra importen av kommunale
+/// tjenester) hører til en mastertjeneste. Foreslått av en regel som leser navn og kategori (<c>data/fasit/tjenester/*-skjemaregler.json</c>),
+/// med grunnlaget i klartekst. Når et menneske godkjenner, knyttes handlingen til kommunens instans av masteren (docs/17 §5.3: instans med
+/// <see cref="TjenesteEntitet.MasterTjenesteId"/>), som opprettes ved behov. Et tvetydig skjema får ikke noe forslag (CLAUDE.md §8).
+/// </summary>
+public sealed class HandlingMasterforslagEntitet
+{
+    public Guid Id { get; set; }
+    public Guid HandlingId { get; set; }
+    public Guid MasterTjenesteId { get; set; }
+    public required string Regel { get; set; }
+    public required string Grunnlag { get; set; }
+    public string Status { get; set; } = "Venter"; // Venter | Godkjent | Avvist
+    public required string OpprettetAv { get; set; }
+    public DateTimeOffset OpprettetTidspunkt { get; set; }
+    public string? BehandletAv { get; set; }
+    public DateTimeOffset? BehandletTidspunkt { get; set; }
+}
+
 public sealed class HandlingEntitet
 {
     public Guid Id { get; set; }
