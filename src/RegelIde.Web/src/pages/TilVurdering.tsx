@@ -5,6 +5,7 @@ import { ApiError, api } from '../api/client';
 import { Metatekst } from '../entitet/Metatekst';
 import type { Navneformgrunn, TilVurderingDto } from '../api/types';
 import { NavneformgrunnTag } from '../virksomhet/Navneformgrunn';
+import { BarnehagedemoKort } from '../tilvurdering/BarnehagedemoKort';
 import {
   aktorLenke, byggTilVurdering, startHerDepartementer, tidPerElement, tidTotalt, type Blokkering, type EnkelRad, type KoRad,
 } from '../tilvurdering/tilVurdering';
@@ -200,6 +201,9 @@ export default function TilVurdering() {
         Det som venter på en menneskelig avgjørelse, i den rekkefølgen som gir mest per time. Tid per element er et anslag, ikke målt.
         {tv && <> Tallene er hentet {new Date(tv.hentet).toLocaleString('nb-NO', { dateStyle: 'short', timeStyle: 'short' })}.</>}
       </Metatekst>
+
+      {/* [Ny, barnehagedemoen PR 7] Sjekklista for demoen står øverst og skjules når alt er ferdig (docs/09 §59). */}
+      <BarnehagedemoKort />
 
       {feil && (
         <Alert data-color="warning" style={{ marginTop: '1rem' }}>

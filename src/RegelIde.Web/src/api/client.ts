@@ -50,6 +50,7 @@ import type {
   KodelisteDto,
   KodelisteKodeDto,
   KjedeDto,
+  BarnehagedemoSjekklisteDto,
   KjedeoversiktDto,
   KodelisteRequest,
   KjorForslagRequest,
@@ -873,6 +874,8 @@ export const api = {
   hentAktorkoFordeling: () => kall<AktorkoFordeling>('/api/aktorko/fordeling'),
   /** [Ny, issue #517] Tellingene til startsiden «Til vurdering». Bare lesing. */
   hentTilVurdering: () => kall<TilVurderingDto>('/api/til-vurdering'),
+  /** [Ny, barnehagedemoen PR 7] Sjekklista før demoen. */
+  hentBarnehagedemoSjekkliste: () => kall<BarnehagedemoSjekklisteDto>('/api/til-vurdering/barnehagedemoen'),
   hentAktorkoNavn: (nokkel: string) => kall<AktorkoDetalj>(`/api/aktorko/${encodeURIComponent(nokkel)}`),
   /** [Ny, issue #440 PR 2] Skrivingen i aktørkøen. Hver handling er én transaksjon; svaret er kvitteringen. */
   godkjennAktorkoNavn: (nokkel: string, body: AktorkoGodkjenningRequest) =>

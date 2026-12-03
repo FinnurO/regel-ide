@@ -69,7 +69,8 @@ builder.Services.AddScoped<RegelIde.Data.Strukturkonvertering.KiStrukturkonverte
 builder.Services.AddScoped<OmradeOppslagTjeneste>();
 builder.Services.AddScoped<KjedeTjeneste>();
 builder.Services.AddScoped<TjenestefasitImport>(); // [Ny, barnehagedemoen PR 3]
-builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
+builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b]
+builder.Services.AddScoped<BarnehagedemoTjeneste>(); // [Ny, barnehagedemoen PR 7] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
 builder.Services.AddScoped<OmradeTilhorighetTjeneste>(); // [Ny, issue #390] «Område og tilhørighet» sett fra aktøren
 builder.Services.AddScoped<KompetanseViaKlasseTjeneste>(); // [Ny, issue #418] kompetanse via klasse og rolle, avledet
 builder.Services.AddScoped<RegisterkantKunnskapsstatusTjeneste>(); // [Ny, issue #390 AK 4] registerkanter → eksternt dokumentert

@@ -1694,6 +1694,12 @@ fordi det registrerer at virksomheten ER medlem/innehaver.
   - funnene `?kategori=…&status=…&mangel=kunngjort` (`passerMangelfilter` i `funn/funnTekst.ts`);
   - aktørsiden `?fane=navneformer`.
   En ukjent verdi i lenken gir ingen filter (ingen gjettet verdi).
+- [Ny, barnehagedemoen PR 7, Johanns avgjørelse 2026-12-03] **Sjekklistekortet «Barnehagedemoen»** (`tilvurdering/BarnehagedemoKort.tsx`) står
+  øverst, rett etter ingressen. Det er et vanlig `Card` (padding 0, kompakt tabell, §6), ikke uthevet: «Start her» er fortsatt det eneste uthevede
+  kortet. Kolonnene er nummer, steg (lenke inn i køen eller kjeden), «Gjenstår» og «Hva du gjør» (`Metatekst`, med detaljene som liste). De fem
+  stegene står i fast rekkefølge (aktørene, tjenesteimporten, utsagnene, tjenestene, skjemaforslaget). Tallene kommer fra
+  `GET /api/til-vurdering/barnehagedemoen` (`BarnehagedemoTjeneste`). Et steg med 0 igjen får `Tag` `neutral` «Ferdig». Steg 2 har ingen lenke,
+  fordi importen kjøres utenfor appen. Kortet skjules når alle stegene er ferdige. Feiler kallet, står en `warning`-`Alert` og ingen tall.
 
 ## 60. Kjeden for en lov (barnehagedemoen PR 4, Johanns avgjørelser 2026-12-02)
 
