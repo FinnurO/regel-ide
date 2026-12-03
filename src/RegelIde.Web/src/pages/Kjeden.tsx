@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link as RouterLink, useParams, useSearchParams } from 'react-router';
 import {
-  Alert, Breadcrumbs, Card, Details, Heading, Link, Paragraph, Spinner, Table, Tabs, Tag,
+  Alert, Breadcrumbs, Button, Card, Details, Heading, Link, Paragraph, Spinner, Table, Tabs, Tag,
 } from '@digdir/designsystemet-react';
 import { ApiError, api } from '../api/client';
 import { rettskildeLenkeForId } from '../api/eidLenker';
@@ -97,9 +97,11 @@ function Aktorer({ t, rolle, kanter, navn }: {
     : <Metatekst as="span">—</Metatekst>;
 }
 
-function Tjenesterad({ t, kjede, kanter, navn }: {
-  t: KjedeTjenesteDto; kjede: KjedeDto; kanter: Map<string, StrukturkantDto>; navn: (n: StrukturnodeDto) => string;
+function Tjenesterad({ t, kjede, kanter, navn, oppdater }: {
+  t: KjedeTjenesteDto; kjede: KjedeDto; kanter: Map<string, StrukturkantDto>; navn: (n: StrukturnodeDto) => string; oppdater: () => void;
 }) {
+  const [feil, setFeil] = useState<string | null>(null);
+  const utfor = (kall: Promise<unknown>) => kall.then(oppdater).catch((e) => setFeil(e instanceof ApiError ? e.message : 'Kunne ikke lagre.'));
   const premisskanter = [...new Set([...t.premisser.map((p) => p.strukturkantId), ...t.lost.flatMap((l) => l.premisser),
     ...(kjede.virksomhet?.klassePremissKantId ? [kjede.virksomhet.klassePremissKantId] : [])])]
     .map((id) => kanter.get(id)).filter((k): k is StrukturkantDto => !!k);
@@ -118,6 +120,14 @@ function Tjenesterad({ t, kjede, kanter, navn }: {
               {t.malgruppe.length > 0 && <> Mottaker: {t.malgruppe.join('; ')}.</>}
             </Metatekst>
             {t.godkjenning && t.oppdagelsesKilde && <div style={{ marginBottom: '0.5rem' }}><GodkjenningTag status={t.godkjenning} oppdagelsesKilde={t.oppdagelsesKilde} /></div>}
+            {/* Godkjenningen gjelder tjenesten (tittel, hjemler, premissvalg). Premissene godkjennes hver for seg i forslagskøen (§36). */}
+            {t.godkjenning !== 'godkjent' && t.godkjenning !== 'avvist' && (
+              <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '0.75rem' }}>
+                <Button data-size="sm" variant="secondary" onClick={() => utfor(api.settTjenestegodkjenning(t.id, 'godkjent'))}>Godkjenn tjenesten</Button>
+                <Button data-size="sm" variant="tertiary" onClick={() => utfor(api.settTjenestegodkjenning(t.id, 'avvist'))}>Avvis</Button>
+              </div>
+            )}
+            {feil && <Alert data-color="danger" data-size="sm" style={{ marginBottom: '0.5rem' }}>{feil}</Alert>}
             <StrukturkantTabell kanter={premisskanter} tomTekst="Ingen premisser." />
             {t.lokaleSkjema.length > 0 && (
               <>
@@ -125,7 +135,13 @@ function Tjenesterad({ t, kjede, kanter, navn }: {
                 {t.lokaleSkjema.map((s) => (
                   <div key={s.forslagId}>
                     {s.url ? <Link href={s.url} target="_blank" rel="noopener noreferrer">{s.navn}</Link> : s.navn}{' '}
-                    {s.status === 'Venter' && <Tag data-size="sm" data-color="info" title={s.grunnlag}>Forslag</Tag>}
+                    {s.status === 'Venter' && (
+                      <>
+                        <Tag data-size="sm" data-color="info" title={s.grunnlag}>Forslag</Tag>{' '}
+                        <Button data-size="sm" variant="tertiary" onClick={() => utfor(api.behandleMasterforslag(s.forslagId, 'godkjenn'))}>Godkjenn</Button>
+                        <Button data-size="sm" variant="tertiary" onClick={() => utfor(api.behandleMasterforslag(s.forslagId, 'avvis'))}>Avvis</Button>
+                      </>
+                    )}
                     <Metatekst as="span" style={{ display: 'block' }}>{s.grunnlag}</Metatekst>
                   </div>
                 ))}
@@ -197,6 +213,7 @@ export function Kjeden() {
   const [kjede, setKjede] = useState<KjedeDto | null>(null);
   const [feil, setFeil] = useState<string | null>(null);
   const [fane, setFane] = useState('tjenester');
+  const [teller, setTeller] = useState(0); // hentes på nytt etter en godkjenning
 
   useEffect(() => {
     if (!rettskildeId) return;
@@ -207,7 +224,7 @@ export function Kjeden() {
       .then((k) => { if (!avbrutt) setKjede(k); })
       .catch((e) => { if (!avbrutt) setFeil(e instanceof ApiError ? e.message : 'Kunne ikke hente kjeden.'); });
     return () => { avbrutt = true; };
-  }, [rettskildeId, virksomhetId]);
+  }, [rettskildeId, virksomhetId, teller]);
 
   const kanter = useMemo(() => new Map((kjede?.kanter ?? []).map((k) => [k.id, k])), [kjede]);
   if (!rettskildeId) return <Oversikt />;
@@ -282,7 +299,7 @@ export function Kjeden() {
                         <Table.Row key={`g-${g}`}>
                           <Table.HeaderCell colSpan={5} style={{ background: 'var(--ds-color-neutral-background-tinted)' }}>{g}</Table.HeaderCell>
                         </Table.Row>,
-                        ...rader.map((t) => <Tjenesterad key={t.id} t={t} kjede={kjede} kanter={kanter} navn={navn} />),
+                        ...rader.map((t) => <Tjenesterad key={t.id} t={t} kjede={kjede} kanter={kanter} navn={navn} oppdater={() => setTeller((n) => n + 1)} />),
                       ];
                     })}
                   </Table.Body>

@@ -1716,5 +1716,9 @@ fordi det registrerer at virksomheten ER medlem/innehaver.
 - **Kjeden per tjeneste** står i en lukket `Details` under tittelen: beskrivelsen, en `Metatekst` om CPSV-AP-NO-koblingen,
   `GodkjenningTag` («Fra fasiten, faglig vurdert …», §46), premissene i den delte `StrukturkantTabell` (§31), lokale skjema (lenke ut,
   «Forslag» `info` med grunnlaget) og hullene.
+- **Godkjenning på siden:** «Godkjenn tjenesten» (`secondary`) og «Avvis» (`tertiary`), begge `data-size="sm"` (§27), står i Details så lenge
+  tjenesten ikke er godkjent eller avvist. Det er det eneste et menneske skriver på en master (docs/17 §12). Premissene godkjennes hver for seg
+  i forslagskøen (§36). Et skjemaforslag har «Godkjenn» og «Avvis» (`tertiary`) ved siden av «Forslag»; godkjenning knytter skjemaet til
+  kommunens instans av masteren.
 - **Kaldsjekket 2026-12-03** i kopien `regelide_demo` (API 5387, web 5373): fra forsiden via menyen, barnehageloven, «Vis for» Stavanger
   kommune. 15 tjenester; Statsforvaltaren i Rogaland som klageinstans der § 12 gjelder; hull for kommunens klageorgan.

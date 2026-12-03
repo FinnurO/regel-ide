@@ -1356,6 +1356,12 @@ export const api = {
   /** [Ny, issue #418] Kompetanse aktøren har (eller andre har overfor den) via klasser den er medlem av og roller, avledet. */
   /** [Ny, barnehagedemoen PR 4] Lovene som har en kjede, og kjeden for én lov (eventuelt for én virksomhet). */
   hentKjedeoversikt: () => kall<KjedeoversiktDto[]>('/api/kjeden'),
+  /** [Ny, PR 4] Godkjenn eller avvis en tjeneste (også en master) — det eneste et menneske skriver på en master. */
+  settTjenestegodkjenning: (id: string, godkjenning: 'godkjent' | 'avvist') =>
+    kall<TjenesteDto>(`/api/tjenester/${id}/godkjenning`, jsonPost({ godkjenning })),
+  /** [Ny, PR 4] Godkjenn (knytter skjemaet til kommunens instans av masteren) eller avvis et skjemaforslag. */
+  behandleMasterforslag: (id: string, handling: 'godkjenn' | 'avvis') =>
+    kall<{ id: string; status: string }>(`/api/tjenester-masterforslag/${id}/${handling}`, { method: 'POST' }),
   hentKjeden: (rettskildeId: string, virksomhetId?: string) =>
     kall<KjedeDto>(`/api/kjeden/${rettskildeId}${virksomhetId ? `?virksomhet=${encodeURIComponent(virksomhetId)}` : ''}`),
   hentKompetanseViaKlasse: (virksomhetId: string) =>
