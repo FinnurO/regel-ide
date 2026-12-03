@@ -1,3 +1,4 @@
+import { visTjenesteEier } from '../tjeneste/tjenesteEier';
 import { useEffect, useMemo, useState } from 'react';
 import { Link as RouterLink, useParams } from 'react-router';
 import { Alert, Button, Heading, Link, Spinner, Tabs, Tag } from '@digdir/designsystemet-react';
@@ -268,7 +269,7 @@ export default function TjenesteDetalj() {
           {section === 'oversikt' && (
             <OversiktFane
               tjeneste={tjeneste} rotnode={rotnode}
-              eierNavn={virksomheterLaster ? null : visEier(tjeneste.virksomhetId)}
+              eierNavn={virksomheterLaster ? null : visTjenesteEier(tjeneste, visEier)}
               antallReferanser={flateReferanser.length} antallHendelser={(hendelser ?? []).length}
               antallHandlinger={(handlinger ?? []).length} antallAvhengigheter={(avhengigheter ?? []).length}
               onGaTilFane={setSection}

@@ -3,6 +3,7 @@ import { Link as RouterLink, useNavigate } from 'react-router';
 import { Alert, Button, Card, Heading, Link, Paragraph, Spinner, Table, Tag, Textfield } from '@digdir/designsystemet-react';
 import { ApiError, api } from '../api/client';
 import type { TjenesteDto } from '../api/types';
+import { visTjenesteEier } from '../tjeneste/tjenesteEier';
 import { Pagineringskontroll } from '../tabell/Pagineringskontroll';
 import { usePaginering } from '../tabell/usePaginering';
 import { useVirksomheter } from '../virksomhet/useVirksomheter';
@@ -86,7 +87,7 @@ export default function TjenesterListe() {
             t.tittel.toLowerCase().includes(tekst) ||
             (t.tjenestetype?.toLowerCase().includes(tekst) ?? false) ||
             t.status.toLowerCase().includes(tekst) ||
-            visEier(t.virksomhetId).toLowerCase().includes(tekst),
+            visTjenesteEier(t, visEier).toLowerCase().includes(tekst),
         )
       : tjenester;
 
@@ -97,7 +98,7 @@ export default function TjenesterListe() {
           ? (t.tjenestetype ?? '')
           : sortKolonne === 'status'
             ? t.status
-            : visEier(t.virksomhetId);
+            : visTjenesteEier(t, visEier);
 
     return [...filtrert].sort((a, b) => {
       const cmp = sortnokkel(a).localeCompare(sortnokkel(b), 'nb');
@@ -192,7 +193,7 @@ export default function TjenesterListe() {
                     <Table.Cell>
                       <Tag data-color={status?.farge ?? 'neutral'} data-size="sm">{status?.tekst ?? t.status}</Tag>
                     </Table.Cell>
-                    <Table.Cell>{visEier(t.virksomhetId)}</Table.Cell>
+                    <Table.Cell>{visTjenesteEier(t, visEier)}</Table.Cell>
                   </Table.Row>
                 );
               })}

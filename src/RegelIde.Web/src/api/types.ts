@@ -1254,7 +1254,8 @@ export interface SettStatusRequest {
 
 export interface TjenesteDto {
   id: string;
-  virksomhetId: string;
+  /** NULL for en mastertjeneste (samlenivå, docs/17 §5.3 og §12, barnehagedemoen PR 2). */
+  virksomhetId: string | null;
   tittel: string;
   beskrivelse: string | null;
   kompetentMyndighet: string | null;
@@ -1284,6 +1285,15 @@ export interface TjenesteDto {
   /** Frie, egendefinerte innholdsseksjoner utover de faste Innhold-feltene (2026-08-27,
    * Tjenestedetalj-redesignrunden) — "+ Legg til eget innholdselement". */
   egneInnholdselementer: EgetInnholdselementInput[];
+  /** Barnehagedemoen PR 2 (docs/17 §12): 'master' (samlenivå, skrivebeskyttet) | 'instans'. */
+  tjenestenivaa: 'master' | 'instans';
+  /** Bare på master: koden i KL-FORVALTNINGSNIVA masteren gjelder for. */
+  gjelderForvaltningsniva: string | null;
+  /** Bare på instans: masteren instansen er knyttet til. */
+  masterTjenesteId: string | null;
+  /** Godkjenning, samme ordliste som strukturkantene (faglig_vurdert, godkjent, avvist …). NULL = ikke vurdert. */
+  godkjenning: string | null;
+  oppdagelsesKilde: string | null;
 }
 
 export interface TjenesteRequest {
