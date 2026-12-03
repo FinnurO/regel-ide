@@ -124,6 +124,13 @@ public sealed class KommunaltOrganImport(RegelIdeDbContext db, StrukturkantTjene
         if (referanse == "organ") return organId == Guid.Empty ? (null, "Organet er ikke opprettet (tørrkjøring).") : (Kantnode.Virksomhet(organId), null);
         var deler = referanse.Split(':', 2);
         if (deler.Length != 2) return (null, $"Ugyldig nodereferanse «{referanse}».");
+        if (deler[0] == "organnavn")
+        {
+            // Et organ uten organisasjonsnummer (for eksempel «Stavanger bystyre»), slått opp på navn og type organ.
+            var o = await db.Virksomheter.Where(x => x.Navn == deler[1] && x.Aktortype == "organ").Select(x => x.Id).ToListAsync(ct);
+            return o.Count == 1 ? (Kantnode.Virksomhet(o[0]), null)
+                : (null, o.Count == 0 ? $"Organet «{deler[1]}» finnes ikke. Det opprettes i aktørkøen; kjør importen på nytt etterpå." : $"«{deler[1]}» er flertydig.");
+        }
         if (deler[0] == "virksomhet")
         {
             var v = await db.Virksomheter.Where(x => x.Organisasjonsnummer == deler[1]).Select(x => x.Id).ToListAsync(ct);
