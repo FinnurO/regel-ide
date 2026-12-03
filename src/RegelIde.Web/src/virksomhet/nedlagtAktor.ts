@@ -3,7 +3,7 @@ import { norskDato } from '../rettskilde/hjemmelsstatusTekst';
 
 /**
  * [Ny, nedlagte aktører, Johanns avgjørelse 2026-12-03] Visningen av en nedlagt aktør, som en ren modul (docs/09 §17, §61) med vitest
- * (`nedlagtAktor.test.ts`). Én kilde for «Nedlagt <dato>» og for etiketten på navneformen av typen `gjeldende`, brukt av startsiden
+ * (`nedlagtAktor.test.ts`). Én kilde for «Nedlagt fra <dato>» og for etiketten på navneformen av typen `gjeldende`, brukt av startsiden
  * «Til vurdering», aktørsiden (toppen, Identitet, hjemmelkortet, fanen Navneformer), aktørlisten, aktørkøen, begrepssiden og taggene i
  * lovteksten.
  *
@@ -44,11 +44,12 @@ export function nedleggelsesdato(gyldigTil: string | null | undefined): string |
   return d.toISOString().slice(0, 10);
 }
 
-/** «Nedlagt 01.10.2004», eller bare «Nedlagt» når datoen mangler. Null for en aktør som ikke er nedlagt. */
+/** «Nedlagt fra 01.10.2004», eller bare «Nedlagt» når datoen mangler. Null for en aktør som ikke er nedlagt.
+ * [ENDRET, Johanns avgjørelse 2026-12-03] «fra»: datoen er første dag aktøren ikke fantes (dagen etter `gyldigTil`), ikke siste dag. */
 export function nedlagtEtikett(a: AktorLivslop | null | undefined): string | null {
   if (!erNedlagt(a)) return null;
   const dato = nedleggelsesdato(a!.gyldigTil);
-  return dato ? `Nedlagt ${norskDato(dato)}` : 'Nedlagt';
+  return dato ? `Nedlagt fra ${norskDato(dato)}` : 'Nedlagt';
 }
 
 /** Forklaringen i `title` på merket: perioden etter vedtakene, med siste dag. */

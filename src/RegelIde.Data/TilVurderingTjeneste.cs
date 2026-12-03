@@ -126,7 +126,7 @@ public sealed class TilVurderingTjeneste(RegelIdeDbContext db, AktorkoTjeneste a
         var iBruk = navneformmangler.Select(k => k.BegrepId!.Value).ToHashSet();
         var aktorIder = funnPerAktor.Select(g => g.Key).ToList();
         var visning = await new VirksomhetVisningsnavnTjeneste(db).AlleAsync(ct);
-        // [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] Livsløpet hentes med registernavnet, så lista kan vise «Nedlagt <dato>» og
+        // [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] Livsløpet hentes med registernavnet, så lista kan vise «Nedlagt fra <dato>» og
         // «Offisielt navn (fra–til)» i stedet for «Gjeldende navn» for et nedlagt departement (docs/09 §61). Bare lesing, ingen ny spørring.
         var aktorData = await db.Virksomheter.AsNoTracking().Where(v => aktorIder.Contains(v.Id))
             .Select(v => new { v.Id, v.Navn, v.Livsstatus, v.Aktiv, v.GyldigFra, v.GyldigTil }).ToDictionaryAsync(v => v.Id, ct);

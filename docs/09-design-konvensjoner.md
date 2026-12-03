@@ -1208,7 +1208,7 @@ fordi det registrerer at virksomheten ER medlem/innehaver.
 - **Filter:** to `Select` ved fritekstfilteret (Kildeform: Alle / Konsolidert / Kunngjort / Ukjent; Disposisjonstype: Alle / de ni / Uklassifisert),
   på fanene «Aktive rettskilder» og «Utenfor korpuset». «Ukjent» og «Uklassifisert» betyr at feltet mangler — ikke en gjettet verdi.
 - **[Ny, #395 M5] `NedlagtTag`** (`virksomhet/NedlagtTag.tsx`): «Nedlagt (til ÅÅÅÅ-MM-DD)» som `warning` på aktørsiden og i aktørlisten for
-  en aktør med `livsstatus = 'nedlagt'`, med perioden i `title`. [ENDRET 2026-12-03, se §61: «Nedlagt <dato>».] Samme rolle som en utgått navneform (§15): en nedlagt aktør skal aldri kunne
+  en aktør med `livsstatus = 'nedlagt'`, med perioden i `title`. [ENDRET 2026-12-03, se §61: «Nedlagt fra <dato>».] Samme rolle som en utgått navneform (§15): en nedlagt aktør skal aldri kunne
   leses som en som finnes i dag. Ikke forveksle med «sovende» (`aktiv = false` alene), som ikke sier at noe er nedlagt (CLAUDE.md §9).
 
 ## 43. Omfang på en etterfølger (issue #397, 2026-10-26)
@@ -1732,9 +1732,10 @@ egen variant.
 
 - **Nedlagt** = `livsstatus = 'nedlagt'`, eller `aktiv = false` med `gyldigTil` (`erNedlagt`). `aktiv = false` alene er «sovende» og
   merkes ikke (CLAUDE.md §9).
-- **«Nedlagt <dato>»** (`NedlagtTag`, `warning`) ved navnet på startsiden («Start her» og lista i rad 1), i toppen av aktørsiden og i
-  aktørlisten. Datoen er nedleggelsen, dagen etter `gyldigTil` (siste dag), som «Nedlagt 01.10.2004». Mangler datoen, står bare
-  «Nedlagt». Perioden og siste dag står i `title`.
+- **«Nedlagt fra <dato>»** (`NedlagtTag`, `warning`) ved navnet på startsiden («Start her» og lista i rad 1), i toppen av aktørsiden og i
+  aktørlisten. Datoen er nedleggelsen, dagen etter `gyldigTil` (siste dag), som «Nedlagt fra 01.10.2004». «fra» fordi datoen er første
+  dag aktøren ikke fantes, ikke siste dag (Johanns avgjørelse 2026-12-03). Mangler datoen, står bare «Nedlagt». Perioden og siste dag står
+  i `title`.
 - **«Offisielt navn (fra–til)»** i stedet for «Gjeldende navn» for navneformen `gjeldende` på en nedlagt aktør, og «Offisielt navn (til
   …)» når fra-datoen mangler. Perioden er aktørens `gyldigFra`/`gyldigTil`. Fargen er fortsatt `success` (§15). Alle steder går gjennom
   `navneformgrunnEtikett`, via `NavneformgrunnTag`/`NavneformgrunnVelger` med `aktor`: «Til vurdering», aktørsiden (Identitet, hjemmelkortet,

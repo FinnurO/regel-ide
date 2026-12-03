@@ -50,7 +50,7 @@ function Departementliste({ tv, antall }: { tv: TilVurderingDto; antall?: number
       <Table.Body>
         {aktorer.map((a) => (
           <Table.Row key={a.virksomhetId}>
-            {/* [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] «Nedlagt <dato>» ved navnet, og navneformen `gjeldende` på en nedlagt
+            {/* [ENDRET, nedlagte aktører, Johanns avgjørelse 2026-12-03] «Nedlagt fra <dato>» ved navnet, og navneformen `gjeldende` på en nedlagt
               * aktør som «Offisielt navn (fra–til)», ikke «Gjeldende navn» (docs/09 §61). To departementer med samme navn (Barne- og
               * familiedepartementet) skilles nå også i lista. */}
             <Table.Cell>

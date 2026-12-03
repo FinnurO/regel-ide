@@ -24,7 +24,7 @@ describe('erNedlagt', () => {
   });
 });
 
-describe('nedleggelsesdato og «Nedlagt <dato>»', () => {
+describe('nedleggelsesdato og «Nedlagt fra <dato>»', () => {
   it('er dagen etter siste dag, også over månedsskifte, årsskifte og skuddår', () => {
     expect(nedleggelsesdato('2004-09-30')).toBe('2004-10-01');
     expect(nedleggelsesdato('1987-12-31')).toBe('1988-01-01');
@@ -36,8 +36,8 @@ describe('nedleggelsesdato og «Nedlagt <dato>»', () => {
     expect(nedleggelsesdato('ukjent')).toBeNull();
   });
   it('merket', () => {
-    expect(nedlagtEtikett(sosialdepartementet)).toBe('Nedlagt 01.10.2004');
-    expect(nedlagtEtikett(industridepartementet)).toBe('Nedlagt 01.01.1988');
+    expect(nedlagtEtikett(sosialdepartementet)).toBe('Nedlagt fra 01.10.2004');
+    expect(nedlagtEtikett(industridepartementet)).toBe('Nedlagt fra 01.01.1988');
     expect(nedlagtEtikett({ livsstatus: 'nedlagt', gyldigTil: null })).toBe('Nedlagt');
     expect(nedlagtEtikett(sovende)).toBeNull();
     expect(nedlagtEtikett(levende)).toBeNull();

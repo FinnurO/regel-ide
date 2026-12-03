@@ -1315,7 +1315,7 @@ eldre vedtak (Lovdata oppdaterer dem); en slik identitet slås sammen ved navneb
   `gyldig_fra`/`gyldig_til` fra vedtakene, ingen orgnr, `aktiv = false`). Nøkkelen er (nedlagt, navn, gyldig til), fordi navn gjenbrukes.
   Det siste navnet er navneform `gjeldende` (gyldig til nedleggelsen), tidligere navn `utgatt`, alle som forslag med hjemmel i vedtaket.
   Navneoppslagene «for i dag» (`VirksomhetOppslagTjeneste`, livsløpets katalogoppslag) treffer aldri en nedlagt aktør.
-  Aktørsiden og aktørlisten viser merket «Nedlagt (til …)» (docs/09 §41). [ENDRET 2026-12-03] «Nedlagt <dato>», og navneformen
+  Aktørsiden og aktørlisten viser merket «Nedlagt (til …)» (docs/09 §41). [ENDRET 2026-12-03] «Nedlagt fra <dato>», og navneformen
   `gjeldende` vises som «Offisielt navn (fra–til)» (docs/09 §61).
 - **R avvikler** fra Kongen i statsråd til det nedlagte departementet (kgl.res.), hjemmel i nedleggelsesleddet, `normalisering`.
 - **[ENDRET, Johanns avgjørelse 2] R etterfolger bare når ansvar går over til et annet organ** (sammenslåing eller oppdeling), aldri ved et

@@ -322,7 +322,7 @@ export default function VirksomhetDetalj() {
           </Tag>
         )}
         {begrep?.some((b) => erForslag(b.godkjenning)) && <Tag data-size="sm" data-color="info">Navneforslag venter</Tag>}
-        {/* [ENDRET, nedlagte aktører, 2026-12-03] «Nedlagt <dato>»; `aktiv` med, se `erNedlagt` i nedlagtAktor.ts. */}
+        {/* [ENDRET, nedlagte aktører, 2026-12-03] «Nedlagt fra <dato>»; `aktiv` med, se `erNedlagt` i nedlagtAktor.ts. */}
         <NedlagtTag livsstatus={virksomhet.livsstatus} aktiv={virksomhet.aktiv} gyldigFra={virksomhet.gyldigFra} gyldigTil={virksomhet.gyldigTil} />
         <HovedetterfolgerUkjentTag ukjent={virksomhet.hovedetterfolgerUkjent} />
         <ErstattetTag erstattetAvId={virksomhet.erstattetAvId} />
