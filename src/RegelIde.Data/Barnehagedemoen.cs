@@ -69,7 +69,8 @@ public sealed class BarnehagedemoTjeneste(RegelIdeDbContext db)
         var steg = new List<BarnehagedemoSteg>
         {
             new(1, "aktorer", "Aktørene", manglerAktorer.Count,
-                opptak is null ? "/aktorko" : $"/aktorko?rettskildeId={opptak}",
+                // Køen filtrert på rettskilden der aktøren som mangler, står: opptaksforskriften for rollen, ellers barnehageloven (Udir).
+                (!rolleFinnes ? opptak : !udirFinnes ? lov : null) is { } filter ? $"/aktorko?rettskildeId={filter}" : "/aktorko",
                 "Opprett rollen «kommunens klageorgan» og Utdanningsdirektoratet i aktørkøen. Uten dem står klageinstansen for opptak og "
                 + "foreldrebetaling som hull, og Udirs tilsyn importeres ikke.", manglerAktorer),
             new(2, "import", "Tjenesteimporten kjøres på nytt", manglendeTjenester + premissHull, null,
