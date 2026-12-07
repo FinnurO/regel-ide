@@ -1783,6 +1783,17 @@ egen variant.
   ikke.
 - **Hvor:** `/kjeden/:id`. «Til vurdering» har en setning i kortet «Barnehagedemoen» om at det som venter, står i KI-sporet, og at det flytter seg
   ved godkjenning. Aktørsiden har ikke linsen ennå. Den viser fortsatt godkjenningsmerket per kant (§35).
+- **[Ny, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] Aktører som bare er maskinelt foreslått** (`virksomheter.godkjenning`, docs/33
+  §5.23):
+  - **Aktørlista** (`/virksomheter`) har banneret med bryteren (`SporBanner`, `useSpor`), rett under kortets overskrift. I «Kvalitetssikret» er
+    aktørene skjult (`aktorISporet`), og metateksten sier hvor mange og «Se KI-sporet». I KI-sporet sier den hvor mange som bare er maskinelt
+    foreslått.
+  - **Merket** er `LeddMerkeTag` med aktørens `merke` fra API-et: «KI-forslag, 0,xx (…), n=…, målt av KI-jurist …», eller «KI-forslag, ikke målt».
+    Det står etter navnet i lista og blant merkene under H1 på aktørsiden. Det vises bare for en aktør som ikke er kvalitetssikret
+    (`visAktorMerke`). 570 «Godkjent»-merker ville vært støy, ikke opplysning.
+  - **Aktørsiden** har fortsatt ikke linsen. En foreslått aktør kan åpnes fra KI-sporet og fra lenker, og merket sier hva den er.
+  - **I kjeden** er en kant til eller fra en aktør som bare er foreslått, et hull i «Kvalitetssikret» med grunnen «Går til «X», som bare er
+    foreslått». En tjeneste som eies av en slik aktør, står i fanen «Hull» (`Spor.ErNodeKvalitetssikret` gjelder også aktører).
 - **Kaldsjekket 2026-12-07** i kopien `regelide_kisporet` (API 5487, web 5473 med proxy). Siden ble åpnet fra forsiden via menyen «Kjeden», så
   barnehageloven og «Vis for» Stavanger kommune. Sjekken viste:
   - KI-sporet er standard, med banner og presisjon på leddene.
