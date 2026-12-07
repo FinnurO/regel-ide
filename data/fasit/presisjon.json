@@ -284,6 +284,48 @@
       "merknad": "Måler om navnet i lovteksten er enheten med orgnr. Navneformens hjemmel (der navnet står, ikke der aktøren opprettes) er ikke vurdert. Utvalget er hele klassen i korpuset 2026-12-07; en ny kjøring med nye navn er ikke målt."
     },
     {
+      "id": "ki-aktorsveip-b2-uten-orgnr",
+      "navn": "KI-aktørsveipet: aktør uten orgnr som lovteksten oppretter (b, regel B2)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "virksomheter.oppdagelses_kilde",
+          "prefiks": "ki-aktorsveip:lovtekst-opprettelse"
+        }
+      ],
+      "maling": {
+        "riktige": 12,
+        "n": 12,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.76,
+          1.0
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde2/svar.json",
+        "utvalg": "De 12 av 15 kortene i B2 som fortsatt er B2 etter E12 og E13 (samme utvalg som rettingen bygger på, så tallet er optimistisk)",
+        "sak": "KI-aktørsveipet 2",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 12,
+          "n": 15,
+          "presisjon": 0.8,
+          "wilson95": [
+            0.55,
+            0.93
+          ],
+          "dato": "2026-12-07",
+          "kilde": "strukturmodell/ki-aktorsveip/runde2/svar.json",
+          "utvalg": "Alle navn i klassen i tørrkjøringen 2026-12-07 (strukturmodell/ki-aktorsveip/inndata2.json, kopien regelide_aktorsveip2): alle 15 navn i B2",
+          "sak": "KI-aktørsveipet 2",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Før E12/E13: 12/15. Feilene var «Undersøkelsesmyndigheten» (rolle: «Statens havarikommisjon er undersøkelsesmyndighet», nå E13), «Arbeidsmiljøutvalget» og «Elevrådet» (ett organ per virksomhet eller skole, nå E12). Prosjekteierens avgjørelse 2026-12-07 på #542. Juristens tilleggsmerknader (hovednavn for Finansfondet og Polarutvalget, én forekomst av Godkjenningsnemnda) er ikke bygget."
+    },
+    {
       "id": "ki-aktorsveip-c-utgatt-navn",
       "navn": "KI-aktørsveipet: utgått navn etter historikken i Enhetsregisteret (c, regel C1)",
       "art": "maskinregel",
@@ -319,6 +361,75 @@
         }
       ],
       "merknad": "Før E8: Skattedirektoratet og Tolldirektoratet er gjeldende i lover vedtatt etter navnebyttet, og Pasientskadenemnda er en egen nemnd (pasientskadeloven §§ 15–16), ikke et tidligere navn på Helseklage. E8 tok de to første (og Forbrukerombudet og Riksarkivet, som juristen godtok). Pasientskadenemnda står igjen som feil. Utgåtte navneformer har oppdagelseskilden ki-aktorsveip:brreg-historikk på begreper, som ikke er et oppslagsfelt i registeret."
+    },
+    {
+      "id": "ki-aktorsveip-c2-sammenslaing",
+      "navn": "KI-aktørsveipet: sammenslåing som nedlagt aktør med R etterfolger (c, regel C2)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "virksomheter.oppdagelses_kilde",
+          "prefiks": "ki-aktorsveip:sammenslaing"
+        },
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:aktorsveip-endringsformel"
+        }
+      ],
+      "maling": null,
+      "tidligere": [
+        {
+          "riktige": 0,
+          "n": 1,
+          "presisjon": 0.0,
+          "wilson95": [
+            0.0,
+            0.79
+          ],
+          "dato": "2026-12-07",
+          "kilde": "strukturmodell/ki-aktorsveip/runde2/svar.json",
+          "utvalg": "Den ene som fortsatt er C2 etter regel E11 (Regionvegkontoret), samme utvalg som rettingen bygger på",
+          "sak": "KI-aktørsveipet 2",
+          "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 0,
+          "n": 2,
+          "presisjon": 0.0,
+          "wilson95": [
+            0.0,
+            0.66
+          ],
+          "dato": "2026-12-07",
+          "kilde": "strukturmodell/ki-aktorsveip/runde2/svar.json",
+          "utvalg": "Alle navn i klassen i tørrkjøringen 2026-12-07 (strukturmodell/ki-aktorsveip/inndata2.json, kopien regelide_aktorsveip2): begge navn i C2, før regel E11",
+          "sak": "KI-aktørsveipet 2",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Ikke målt etter E11 og C3: regelen gir ingen forslag i korpuset 2026-12-07 (Vegdirektoratet er E11, Regionvegkontoret er C3). Tidligere: 0/2 før E11 og 0/1 etter. Prosjekteierens avgjørelse 2026-12-07 (1) og på #542 (2)."
+    },
+    {
+      "id": "ki-aktorsveip-c3-utgatt-generisk",
+      "navn": "KI-aktørsveipet: utgått generisk navn på etterfølgeren når navnet står i flertall (c, regel C3)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 1,
+        "n": 1,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.21,
+          1.0
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde2/svar.json",
+        "utvalg": "Regionvegkontoret, det ene navnet i C3: juristens korrigering i runde 2 er det regelen gir (samme utvalg)",
+        "sak": "KI-aktørsveipet 2",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Utgått navneform med oppdagelseskilde ki-aktorsveip:sammenslaing på begreper, som ikke er et oppslagsfelt i registeret. Prosjekteierens avgjørelse 2026-12-07 på #542 (2): juristen fikk rett."
     },
     {
       "id": "ki-aktorsveip-d-register",
@@ -363,6 +474,77 @@
       },
       "tidligere": [],
       "merknad": "Riktig = navnet kan ikke knyttes maskinelt til én enhet. Feilen: «Polarinstituttet» er kortform for Norsk Polarinstitutt. Juristen påpekte at flere i e er organer uten orgnr (Forbrukerklageutvalget, Riksvalgstyret) eller ikke-aktører (områder, rettigheter); de er riktige som e, men burde ha vært en annen klasse."
+    },
+    {
+      "id": "ki-aktorsveip-e12-e13",
+      "navn": "KI-aktørsveipet: ett organ per virksomhet eller skole (E12) og rolle (E13) stopper B2",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 3,
+        "n": 3,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.44,
+          1.0
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde2/svar.json",
+        "utvalg": "De tre B2-feilene i runde 2 som nå er E12 (Arbeidsmiljøutvalget, Elevrådet) og E13 (Undersøkelsesmyndigheten), samme utvalg",
+        "sak": "KI-aktørsveipet 2",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Reglene gjelder bare et navn som ellers ville blitt B2. Prosjekteierens avgjørelse 2026-12-07 på #542 (1). Ikke målt på nye data."
+    },
+    {
+      "id": "ki-aktorsveip-e9-e10",
+      "navn": "KI-aktørsveipet: organ opprettet i flere kilder (E9) eller mulig kortform (E10), ingen aktør",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 5,
+        "n": 7,
+        "presisjon": 0.714,
+        "wilson95": [
+          0.36,
+          0.92
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde2/svar.json",
+        "utvalg": "Alle navn i klassen i tørrkjøringen 2026-12-07 (strukturmodell/ki-aktorsveip/inndata2.json, kopien regelide_aktorsveip2): alle 6 i E9 og 1 i E10",
+        "sak": "KI-aktørsveipet 2",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Riktig = det er riktig at ingen aktør opprettes. Feilene: Kulturrådet og Kystvaktrådet er ett organ som en lov og en forskrift eller instruks oppretter begge (E9 teller gjentakelsen som to organer)."
+    },
+    {
+      "id": "ki-aktorsveip-retting",
+      "navn": "KI-aktørsveipet: rettingene etter juristrunde 1 (G1, J1, J2)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "virksomheter.oppdagelses_kilde",
+          "prefiks": "ki-aktorsveip:retting"
+        }
+      ],
+      "maling": {
+        "riktige": 6,
+        "n": 6,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.61,
+          1.0
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde2/svar.json",
+        "utvalg": "Alle 6 rettinger (G1 «utdanningsdirektoratet», J1 Forsvarsombudet, J2 Norsk Polarinstitutt)",
+        "sak": "KI-aktørsveipet 2",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "En lukket liste fra juristrunde 1, ikke en generell regel (bortsett fra G1)."
     },
     {
       "id": "ki-juristrunde-368",

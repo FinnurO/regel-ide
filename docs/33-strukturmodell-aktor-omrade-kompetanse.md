@@ -3541,16 +3541,120 @@ til eller fra en foreslått aktør et hull i «Kvalitetssikret», og en tjeneste
 Merket på en ny aktør viser b-målingen. Regel E8 ble lagt til etter runde 1. Den tok også Forbrukerombudet og Riksarkivet ut av c, selv om
 juristen godtok dem. Prisen er lavere gjenfinning, ikke gjetning.
 
-**Åpent, til prosjekteieren:**
+**Åpent, til prosjekteieren:** [Avgjort 2026-12-07, se §5.23.1]
 - **Sammenslåinger (modellvalg).** Skal et navn som er gått over i en annen enhet (Vegdirektoratet → Statens vegvesen, Stiftelsestilsynet →
   Lotteri- og stiftelsestilsynet) bli en utgått navneform på den nye enheten, eller en nedlagt aktør med R etterfolger (§5.9)? Anbefaling: en
   nedlagt aktør med etterfølger, med endringsformelen eller overføringssetningen i korpuset som hjemmel, fordi det var et annet organ (som
-  departementene i §5.9). Ikke bygget.
+  departementene i §5.9).
 - **Den generiske navneformen «utdanningsdirektoratet»** står igjen uten tagger. Anbefaling: avvis den. Et egennavn er ikke en generisk omtale, og
   oppslaget er flertydig så lenge begge finnes (§5.7).
 - **Pasientskadenemnda** (c) bør avvises som utgått navn og opprettes som egen aktør uten orgnr. Det samme gjelder organer uten egen enhet i
   registeret, som Forbrukerklageutvalget og Riksvalgstyret (e, juristens merknad).
 - **Visningsnavnet** for en ny aktør er registernavnet med «Navneform mangler». Grunnen er at bare en godkjent navneform blir visningsnavn (§5.8).
+
+#### 5.23.1 Oppfølgeren: organer uten orgnr, sammenslåinger og rettingene (prosjekteierens avgjørelse 2026-12-07)
+
+**Avgjørelsene** etter #540:
+1. Etater som er slått sammen, modelleres som nedlagt aktør med etterfølgerkant, maskinelt foreslått, som departementene i §5.9. Det gjelder bare
+   når beviset er dokumentert; uten bevis står navnet i e.
+2. Pasientskadenemnda avvises som utgått navn og opprettes som egen aktør uten orgnr, med hjemmel fra lovteksten.
+3. Den generiske navneformen «utdanningsdirektoratet» avvises.
+4. Organer uten orgnr opprettes som maskinelt foreslåtte aktører med hjemmel fra lovteksten, når lovteksten oppretter dem entydig. Forsvarsombudet
+   (rolle) og Polarinstituttet (kortform) rettes etter juristrunde 1.
+
+**Nye regler i sveipet** (samme endepunkt, tørrkjøring er standard, idempotent):
+
+| Regel | Når | Skrives |
+|---|---|---|
+| B2 (b) | Ingen enhet i Enhetsregisteret har navnet, og lovteksten oppretter eller definerer organet i nøyaktig én rettskilde. Merknader er aldri med (§5.14). Opprettelsesreglene: **O1** «NAVN er/skal være et … organ/nemnd/utvalg/råd …» (høyst fire ord foran organordet); **O2** «Kongen/Stortinget/departementet (skal) oppnevne/opprette/nedsette et <navnet i ubestemt form>», ikke ved «kan» og ikke når andre oppretter (et organ per sak eller virksomhet); **O3** «<navnet i ubestemt form> (NAVN)». B2 går foran C1: et organ loven oppretter, er ikke et utgått navn | Aktøren uten orgnr (`ki-aktorsveip:lovtekst-opprettelse`), lovens skrivemåte som gjeldende navneform med hjemmel i bestemmelsen (`tekstfunn` ved O1/O3, `normalisering` ved O2). Sveipets eget utgåtte forslag med samme navn trekkes tilbake (avvist og arkivert) |
+| C2 (c) | Endringsformelen «X» endres til «Y» i korpuset, Y (også i genitiv) er en kjent aktør, og ingen enhet har navnet | Nedlagt aktør X (`livsstatus nedlagt`, `aktiv false`, ingen datoer: formelen sier når teksten ble endret, ikke når organet ble nedlagt), navnet som gjeldende navneform med hjemmel i formelen, og R etterfolger Y → X (`fortolkning`, ordlyd og kontekst_system, `monster:aktorsveip-endringsformel`) |
+| E9 | Lovteksten oppretter et organ med navnet i flere rettskilder | Ingenting |
+| E10 | Lovteksten oppretter organet, men registeret har en enhet i offentlig forvaltning med navnet i ubestemt form til slutt («NORGES FORSKNINGSRÅD» for «Forskningsrådet»): mulig kortform | Ingenting |
+| E11 | C2-beviset finnes, men navnet står i en kilde vedtatt etter endringsvedtaket (juristrunde 2, c2-01) | Ingenting |
+
+**Rettingene** (`KjorRettingerAsync`, idempotente, i rapporten under `rettinger`):
+- **G1:** en generisk navneform uten tagger med samme ord som en aktørs navneform avvises: «utdanningsdirektoratet».
+- **J1:** navneformen «Forsvarsombudet» på Ombudsnemnda (971527439) avvises. Rollen «forsvarsombudet» opprettes med hjemmel i forsvarsombudsloven § 7
+  første ledd («Stortingets forsvarsombud (forsvarsombudet)»), `tekstfunn`.
+- **J2:** Norsk Polarinstitutt (971022264) opprettes fra Enhetsregisteret, med «Norsk Polarinstitutt» som gjeldende navneform der navnet står, og
+  kortformen «Polarinstituttet». Kortformen står bare i merknader, som aldri er hjemmel (§5.14), og har derfor ingen hjemmel og ingen
+  kunnskapsstatus.
+- Sveipets egne utgåtte navneformer som ingen har vurdert, regnes ikke lenger som kjent, så reglene vurderer dem på nytt. Det er slik
+  Pasientskadenemnda blir trukket tilbake. Gir C1 det samme, skrives ingenting («finnes» telles ikke som skriving).
+
+**Kaldkjøringen 2026-12-07** ble gjort i kopien `regelide_aktorsveip3`, en pg_dump av delt `regelide` etter #540 (API 5387, rapportene i
+`ki-aktorsveip/kaldkjoring2.json`):
+- **Klassene:** a 303, b 15 (alle B2), c 7 (C1 6, C2 1), d 97, e 867 (E3 840, E9 6, E10 1, E11 1 og de andre som før).
+- **Skrevet:**
+  - 15 aktører uten orgnr med gjeldende navneform: Undersøkelsesmyndigheten, Forbrukerklageutvalget, Pasientskadenemnda, Fordelingsutvalget,
+    Tariffnemnda, Partilovnemnda, Godkjenningsnemnda, Finansfondet, Personvernnemnda, Arbeidsmiljøutvalget, Riksvalgstyret, Abortklagenemnda,
+    Polarutvalget, Elevrådet, Samordningsrådet;
+  - 1 utgått navneform trukket tilbake (Pasientskadenemnda på Helseklage);
+  - 1 nedlagt aktør med etterfølger (Regionvegkontoret ← Statens vegvesen);
+  - 6 rettinger (G1, J1 ×2, J2 ×3).
+- **Ny kjøring:** `skrivinger` er tom (a 320).
+- **Uendret:** tjenesteimporten gir fortsatt 16 tjenester.
+- **Ikke skrevet:**
+  - Vegdirektoratet er E11, fordi navnet står i kilder vedtatt etter endringsforskriften 2019.
+  - Rikstrygdeverket står i e, fordi «Arbeids- og velferdsdirektoratet» ikke er en kjent aktør og ikke er i registeret.
+  - Stiftelsestilsynet, Landbrukstilsynet og Luftfartsverket står i e, fordi korpuset ikke har en endringsformel for dem. Stiftelsesloven bruker
+    fortsatt «Stiftelsestilsynet».
+
+**Målt** av juristagenten (KI) på alle navn i de nye klassene, `ki-aktorsveip/inndata2.json` og `runde2/svar.json` (30 kort):
+
+| Regel | Presisjon (Wilson 95 %) | Feil |
+|---|---|---|
+| B2 | 0,80 (0,55–0,93), 12/15 | «Undersøkelsesmyndigheten» er et definert begrep (Statens havarikommisjon er undersøkelsesmyndighet); «Arbeidsmiljøutvalget» og «Elevrådet» er ett organ per virksomhet eller skole |
+| C2 | 0/2 før E11, 0/1 etter (samme utvalg) | Vegdirektoratet er ikke nedlagt (rettet med E11). «Regionvegkontoret» betegnet flere regionkontorer i samme etat |
+| E9 og E10 | 0,71 (0,36–0,92), 5/7 | Kulturrådet og Kystvaktrådet er ett organ som en lov og en forskrift eller instruks begge oppretter |
+| Rettingene | 1,00 (0,61–1,00), 6/6 | ingen |
+
+**Uenighet som står igjen** (juristen mot avgjørelsen, til prosjekteieren):
+- ~~**Regionvegkontoret.**~~ [Avgjort på #542: juristen fikk rett, se under (C3).]
+  - Juristen: navnet betegnet flere regionkontorer innenfor Statens vegvesen. Det bør være en utgått, generisk navneform under 971032081, ikke én
+    nedlagt aktør.
+  - Avgjørelsen (1): navnet er nevnt som en sammenslåing, og formelen er beviset.
+  - Bygget etter avgjørelsen. Kan avvises på aktørsiden.
+- **Vegdirektoratet.** Juristen mener det bør registreres som organisasjonsledd under Statens vegvesen, slik som Skatte- og Tolldirektoratet (E8).
+  Det er ikke bygget, fordi det er en ny modell for ledd i en etat.
+- ~~**B2-feilene**~~ [Avgjort på #542: rettet med E12 og E13, se under.] (Undersøkelsesmyndigheten, Arbeidsmiljøutvalget, Elevrådet) står som maskinelle forslag i KI-sporet. Merket viser 0,80, og de kan
+  avvises på aktørsiden. Ingen regel skiller «ett organ per virksomhet» fra «ett organ» uten å gjette.
+- **Juristens tilleggsrettinger, ikke bygget:**
+  - hovednavnet «Statens finansfond» og «Det interdepartementale polarutvalg» med kortformen;
+  - «Klagenemnden» i patentloven bundet til Klagenemnda for industrielle rettar;
+  - «Forskningsrådet» som kortform for Norges forskningsråd;
+  - E9 for Kulturrådet og Kystvaktrådet.
+
+**[Ny, prosjekteierens avgjørelse 2026-12-07 på #542] Rettet etter juristrunde 2:**
+1. **E12, ett organ per enhet.** Et organ som loven pålegger hver virksomhet, skole eller lignende å ha, er ikke én aktør. Sveipet ser etter
+   «hver/kvar/enhver/alle …» eller «I virksomhet …» foran «skal (det) ha/være (et) <ubestemt form>» i samme setning:
+   - opplæringslova: «Kvar grunnskole og vidaregåande skole skal ha eit elevråd»;
+   - arbeidsmiljøforskriftene: «I virksomhet hvor det jevnlig sysselsettes minst 30 arbeidstakere, skal det være arbeidsmiljøutvalg».
+2. **E13, en rolle.** «Statens havarikommisjon er undersøkelsesmyndighet» betyr at et navngitt organ ER ordet, uten artikkel og med et organord
+   til slutt. Da er ordet en rolle det organet har.
+3. **E12 og E13 stopper bare B2.** De avgjør ikke noe annet. Korpuset har også en setning med «hver … skal ha et regionvegkontor».
+4. **C3, utgått generisk navn.** C2-beviset finnes, men navnet står i flertall med liten forbokstav («regionvegkontorene»). Da betegnet navnet flere
+   enheter i etterfølgeren. Det blir en utgått navneform på etterfølgeren (grunn `utgatt`, hjemmel i endringsformelen), ikke en nedlagt aktør.
+   Juristen fikk rett for Regionvegkontoret.
+5. **Egne forslag trekkes tilbake.** Sveipets egne B2- og C2-aktører som ingen har vurdert, regnes ikke som kjent og vurderes på nytt hver gang. En
+   aktør reglene ikke lenger gir, settes til `avvist` med navneformene og etterfølgerkantene (`TrekkEgneAktorerAsync`). Et avvist forslag foreslås
+   ikke på nytt. Aktørlista viser aldri en avvist aktør, i noen av sporene.
+
+**Kaldsjekket 2026-12-07:**
+- **I kopien `regelide_aktorsveip3`**, som hadde skrivingen fra før rettingen:
+  - tørrkjøringen trakk tilbake Undersøkelsesmyndigheten, Arbeidsmiljøutvalget, Elevrådet og Regionvegkontoret (C2);
+  - skrivingen la til «Regionvegkontoret» som utgått navn på Statens vegvesen;
+  - en ny kjøring ga tom `skrivinger`, og tjenesteimporten gir 16.
+- **I en ny kopi `regelide_aktorsveip4`** av den delte basen, uten noe fra oppfølgeren:
+  - **Tørrkjøringen:** a 303, b 12 (alle B2), c 7 (C1 6, C3 1), d 97, e 870 (E3 840, E12 2, E13 1, E11 1, E9 6, E10 1, resten som før).
+  - **Skrivingen:** 12 aktører uten orgnr, 12 navneformer, 1 utgått navneform trukket tilbake (Pasientskadenemnda), 1 utgått navn
+    (Regionvegkontoret) og 6 rettinger.
+  - **Ny kjøring:** tom `skrivinger`. Tjenesteimporten gir 16.
+
+**Målingen** (presisjonsregisteret):
+- B2 er 12/12 etter E12/E13, mot 12/15 før. Det er samme utvalg, så tallet er optimistisk.
+- C3 er 1/1 og E12/E13 3/3. Begge er det juristen korrigerte til, på samme utvalg.
+- C2 er ikke målt. Regelen gir ingen forslag i korpuset nå.
 
 ### 5.6 Konvertering av eksisterende data
 

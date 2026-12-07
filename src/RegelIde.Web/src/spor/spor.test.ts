@@ -82,6 +82,8 @@ describe('aktør i sporet', () => {
     expect(aktorISporet(foreslatt, 'kvalitetssikret')).toBe(false);
     expect(aktorISporet(godkjent, 'kvalitetssikret')).toBe(true);
     expect(aktorISporet(undefined, 'kvalitetssikret')).toBe(true);
+    // [Ny, #542] En avvist aktør vises ikke, heller ikke i KI-sporet.
+    expect(aktorISporet(merke({ art: 'virksomhet', godkjenning: 'avvist', kvalitetssikret: false }), 'ki')).toBe(false);
   });
   it('merket vises bare for en aktør som ikke er kvalitetssikret, og sier «ikke målt» uten måling', () => {
     expect(visAktorMerke(foreslatt)).toBe(true);

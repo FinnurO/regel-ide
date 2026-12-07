@@ -90,7 +90,7 @@ export default function VirksomheterListe() {
       return sortStigende ? cmp : -cmp;
     });
   }, [virksomheter, filterTekst, sortKolonne, sortStigende, spor]);
-  const bareIKiSporet = virksomheter.filter((v) => !v.erstattetAvId && !aktorISporet(v.merke, 'kvalitetssikret')).length;
+  const bareIKiSporet = virksomheter.filter((v) => !v.erstattetAvId && aktorISporet(v.merke, 'ki') && !aktorISporet(v.merke, 'kvalitetssikret')).length;
 
   const paginering = usePaginering(viste);
 
