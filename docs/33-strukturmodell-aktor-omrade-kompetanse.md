@@ -3610,20 +3610,51 @@ juristen godtok dem. Prisen er lavere gjenfinning, ikke gjetning.
 | Rettingene | 1,00 (0,61–1,00), 6/6 | ingen |
 
 **Uenighet som står igjen** (juristen mot avgjørelsen, til prosjekteieren):
-- **Regionvegkontoret.**
+- ~~**Regionvegkontoret.**~~ [Avgjort på #542: juristen fikk rett, se under (C3).]
   - Juristen: navnet betegnet flere regionkontorer innenfor Statens vegvesen. Det bør være en utgått, generisk navneform under 971032081, ikke én
     nedlagt aktør.
   - Avgjørelsen (1): navnet er nevnt som en sammenslåing, og formelen er beviset.
   - Bygget etter avgjørelsen. Kan avvises på aktørsiden.
 - **Vegdirektoratet.** Juristen mener det bør registreres som organisasjonsledd under Statens vegvesen, slik som Skatte- og Tolldirektoratet (E8).
   Det er ikke bygget, fordi det er en ny modell for ledd i en etat.
-- **B2-feilene** (Undersøkelsesmyndigheten, Arbeidsmiljøutvalget, Elevrådet) står som maskinelle forslag i KI-sporet. Merket viser 0,80, og de kan
+- ~~**B2-feilene**~~ [Avgjort på #542: rettet med E12 og E13, se under.] (Undersøkelsesmyndigheten, Arbeidsmiljøutvalget, Elevrådet) står som maskinelle forslag i KI-sporet. Merket viser 0,80, og de kan
   avvises på aktørsiden. Ingen regel skiller «ett organ per virksomhet» fra «ett organ» uten å gjette.
 - **Juristens tilleggsrettinger, ikke bygget:**
   - hovednavnet «Statens finansfond» og «Det interdepartementale polarutvalg» med kortformen;
   - «Klagenemnden» i patentloven bundet til Klagenemnda for industrielle rettar;
   - «Forskningsrådet» som kortform for Norges forskningsråd;
   - E9 for Kulturrådet og Kystvaktrådet.
+
+**[Ny, prosjekteierens avgjørelse 2026-12-07 på #542] Rettet etter juristrunde 2:**
+1. **E12, ett organ per enhet.** Et organ som loven pålegger hver virksomhet, skole eller lignende å ha, er ikke én aktør. Sveipet ser etter
+   «hver/kvar/enhver/alle …» eller «I virksomhet …» foran «skal (det) ha/være (et) <ubestemt form>» i samme setning:
+   - opplæringslova: «Kvar grunnskole og vidaregåande skole skal ha eit elevråd»;
+   - arbeidsmiljøforskriftene: «I virksomhet hvor det jevnlig sysselsettes minst 30 arbeidstakere, skal det være arbeidsmiljøutvalg».
+2. **E13, en rolle.** «Statens havarikommisjon er undersøkelsesmyndighet» betyr at et navngitt organ ER ordet, uten artikkel og med et organord
+   til slutt. Da er ordet en rolle det organet har.
+3. **E12 og E13 stopper bare B2.** De avgjør ikke noe annet. Korpuset har også en setning med «hver … skal ha et regionvegkontor».
+4. **C3, utgått generisk navn.** C2-beviset finnes, men navnet står i flertall med liten forbokstav («regionvegkontorene»). Da betegnet navnet flere
+   enheter i etterfølgeren. Det blir en utgått navneform på etterfølgeren (grunn `utgatt`, hjemmel i endringsformelen), ikke en nedlagt aktør.
+   Juristen fikk rett for Regionvegkontoret.
+5. **Egne forslag trekkes tilbake.** Sveipets egne B2- og C2-aktører som ingen har vurdert, regnes ikke som kjent og vurderes på nytt hver gang. En
+   aktør reglene ikke lenger gir, settes til `avvist` med navneformene og etterfølgerkantene (`TrekkEgneAktorerAsync`). Et avvist forslag foreslås
+   ikke på nytt. Aktørlista viser aldri en avvist aktør, i noen av sporene.
+
+**Kaldsjekket 2026-12-07:**
+- **I kopien `regelide_aktorsveip3`**, som hadde skrivingen fra før rettingen:
+  - tørrkjøringen trakk tilbake Undersøkelsesmyndigheten, Arbeidsmiljøutvalget, Elevrådet og Regionvegkontoret (C2);
+  - skrivingen la til «Regionvegkontoret» som utgått navn på Statens vegvesen;
+  - en ny kjøring ga tom `skrivinger`, og tjenesteimporten gir 16.
+- **I en ny kopi `regelide_aktorsveip4`** av den delte basen, uten noe fra oppfølgeren:
+  - **Tørrkjøringen:** a 303, b 12 (alle B2), c 7 (C1 6, C3 1), d 97, e 870 (E3 840, E12 2, E13 1, E11 1, E9 6, E10 1, resten som før).
+  - **Skrivingen:** 12 aktører uten orgnr, 12 navneformer, 1 utgått navneform trukket tilbake (Pasientskadenemnda), 1 utgått navn
+    (Regionvegkontoret) og 6 rettinger.
+  - **Ny kjøring:** tom `skrivinger`. Tjenesteimporten gir 16.
+
+**Målingen** (presisjonsregisteret):
+- B2 er 12/12 etter E12/E13, mot 12/15 før. Det er samme utvalg, så tallet er optimistisk.
+- C3 er 1/1 og E12/E13 3/3. Begge er det juristen korrigerte til, på samme utvalg.
+- C2 er ikke målt. Regelen gir ingen forslag i korpuset nå.
 
 ### 5.6 Konvertering av eksisterende data
 
