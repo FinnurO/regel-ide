@@ -1,0 +1,615 @@
+{
+  "dokument": "docs/36-nasjonal-arkitektur-utvidelser.md",
+  "dato": "2026-12-07",
+  "instruks": ".claude/agents/jurist-utfordrer.md (CLAUDE.md §23)",
+  "runde_1": {
+    "kort": [
+      {
+        "id": "H1",
+        "tema": "Svaret på hypotesen",
+        "foreslatt": {
+          "tekst": "Hypotesen «alt rundt juridisk håndtering mangler helt i nasjonale arkitekturer» er delvis feil. Juss er med i NA som tema (kapabiliteten «Regelverk og rettslig grunnlag» med regelverksutvikling og regelverkstolkning), som prinsipp (P3 digitaliseringsvennlig regelverk; P7 kjennetegn: vedtak klart formulert, sporbare og etterprøvbare) og som vekt på EIFs juridiske lag i hver kapabilitet. Det som mangler, er en modell: elementer og relasjoner for hjemmel, myndighet/kompetanse, ansvar, roller og klage. Ordet «klage» forekommer ikke i NA-modellen. Det samme gjelder EIRA og de nordiske rammeverkene: prinsipper og prosesser, men ingen modell for myndighet."
+        },
+        "kilder": [
+          "docs/36 §3",
+          "https://digdir.github.io/nasjonal-arkitektur/"
+        ]
+      },
+      {
+        "id": "H2",
+        "tema": "Finlands forvaltningslov",
+        "foreslatt": {
+          "tekst": "Finlands forvaltningslov (hallintolaki) kap. 8 b, i kraft 2023-05-01, tillater automatisert avgjørelse bare uten skjønn og etter regler fastsatt av mennesker, og en anmodning om retting (oikaisuvaatimus) kan ikke avgjøres automatisk. Det er den nærmeste dekningen av vedtak, klage og ansvar vi fant, men som lov, ikke som arkitektur."
+        },
+        "kilder": [
+          "docs/36 §4"
+        ]
+      },
+      {
+        "id": "H3",
+        "tema": "KI-forordningen og regelbaserte systemer",
+        "foreslatt": {
+          "tekst": "Rent regelbaserte systemer faller i hovedsak utenfor KI-definisjonen i forordning (EU) 2024/1689 (betraktning 12). Klassisk regelautomatisering får dermed ikke kravene om logging (art. 12) og forklaring (art. 86). Vurdering av rett til offentlige ytelser er høyrisiko (vedlegg III pkt. 5(a)). Forordningen er ikke tatt inn i EØS-avtalen per 2026-12-07."
+        },
+        "kilder": [
+          "docs/36 §4"
+        ]
+      },
+      {
+        "id": "M1",
+        "tema": "Mappingrad: kompetanse",
+        "foreslatt": {
+          "tekst": "Vårt begrep kompetanse (K) med motpart, sakstype, avgrensning og delegeringsadgang hører hjemme i en ny kapabilitet «Oversikt over myndighet og ansvar». I NA brukes «myndighet» bare om fullmakt/representasjon, og «kompetanse» betyr fagkompetanse. Hull: ingen modell for forvaltningsrettslig kompetanse. CPSV-AP-NO har bare «kompetent organ» per tjeneste."
+        },
+        "kilder": [
+          "docs/36 §6",
+          "docs/33 §4.3"
+        ]
+      },
+      {
+        "id": "M2",
+        "tema": "Mappingrad: plikt og oppgave",
+        "foreslatt": {
+          "tekst": "Plikt overfor motpart (P) og oppgave/funksjon (F) hører hjemme i «Oversikt over myndighet og ansvar», med LOMO som eksportformat. NA har plikt og ansvar bare i fritekst. Hull: ingen skille mellom plikt, oppgave og kompetanse."
+        },
+        "kilder": [
+          "docs/36 §6",
+          "docs/33 §4.5, §4.7",
+          "docs/profil/02 §F",
+          "docs/profil/04 §7.1"
+        ]
+      },
+      {
+        "id": "M3",
+        "tema": "Mappingrad: klage",
+        "foreslatt": {
+          "tekst": "Klage og overprøving (K klage, omgjoring, overproving) hører hjemme i «Oversikt over tjenester» og i arkitekturbildet. NA: fraværende. Hull: ingen klageinstans per tjeneste eller vedtak."
+        },
+        "kilder": [
+          "docs/36 §6"
+        ]
+      },
+      {
+        "id": "M4",
+        "tema": "Mappingrad: hjemmel og hjemmelsstatus",
+        "foreslatt": {
+          "tekst": "Hjemmel per utsagn (rettskilde + eId, eller kilde utenfor korpus med art) og hjemmelsstatus per forskrift (aktiv, opphevet, videreført …, funnet «Hjemmel opphevet, videreføring ikke funnet») hører hjemme i et prinsipp og i en ny kapabilitet «Rettskildeforvaltning». NA har «rettslige grunnlag» i fritekst. Hull: hjemmel kan ikke festes til noe, fordi NA ikke har aktører, roller eller tjenester."
+        },
+        "kilder": [
+          "docs/36 §6",
+          "docs/33 §5.20–5.21"
+        ]
+      },
+      {
+        "id": "F1",
+        "tema": "Forslag 1: fyll det juridiske laget med EIRA",
+        "foreslatt": {
+          "tekst": "Grupperingen «Juridisk samhandlingsevne» i NA-visningen «05-EIF lagmodell» får EIRA Legal view-elementer Norge har: rettsakt (nasjonal og EØS), rettsaktrepresentasjon (Lovdata, ELI), lovsamling, juridisk samhandlingsavtale (databehandleravtaler, avtaler om deling), delegering av myndighet, digitaliseringsvennlig regelutvikling. Eksempel: Stavanger kommunes delegeringsreglement er et ikke-bindende instrument for EIRA, men bindende internt i kommunen."
+        },
+        "kilder": [
+          "docs/36 §7 F1"
+        ]
+      },
+      {
+        "id": "F2",
+        "tema": "Forslag 2: arkitekturbilde «Fra lov til tjeneste»",
+        "foreslatt": {
+          "tekst": "Sju lag: 1 rettskilde (lov, forskrift, delegeringsvedtak, med versjon/ELI); 2 bestemmelse (paragraf, ledd, punkt med varig ID); 3 hjemmel og myndighet (hvem har kompetanse, plikt eller oppgave etter bestemmelsen, overfor hvem, med avgrensning); 4 aktør, rolle, klasse, område; 5 tjeneste (felles for alle kommuner, og hver kommunes egen); 6 vedtak og klage (hvem avgjør, hvem er klageinstans); 7 spor (grunnlag, sikkerhet, godkjenning). Eksempel: barnehageloven § 20 og forskrift om foreldrebetaling §§ 3b, 3d, 3e → kommunen har ansvaret → klassen kommune og Stavanger kommune → «Redusert foreldrebetaling ved lav inntekt» → Stavanger kommunes særskilte klagenemnd (via fvl. § 28 andre ledd og delegeringsreglementet) → hvert ledd med kunnskapsstatus, godkjenning og målt presisjon."
+        },
+        "kilder": [
+          "docs/36 §7 F2",
+          "nettside/data/kjeden/barnehageloven-stavanger.json",
+          "https://lovdata.no/dokument/SF/forskrift/2005-12-16-1478",
+          "https://lovdata.no/dokument/NL/lov/1967-02-10 § 28"
+        ]
+      },
+      {
+        "id": "F3",
+        "tema": "Forslag 3: prinsipp P8",
+        "foreslatt": {
+          "tekst": "P8: Gjør hjemmel og ansvar sporbare fra lov til tjeneste. Utsagn: Den som yter en offentlig tjeneste, treffer et vedtak eller behandler en klage, skal kunne vise hvilken bestemmelse myndigheten bygger på, hvem som har den, og hvem som kan overprøve den. Begrunnelse: Legalitetsprinsippet krever hjemmel for inngrep, og forvaltningsloven krever at et vedtak viser til reglene det bygger på (fvl. § 25). Kjennetegn: hver tjeneste peker på bestemmelsene med ELI og adresse til ledd; ansvarlig organ og klageinstans er oppgitt med hjemmel for hver; når en hjemmel endres eller oppheves, kan tjenester og forskrifter som bygger på den, finnes; det går fram om en kobling står i teksten, er tolket eller avledet, og om et menneske har godkjent den; maskinelt laget kobling vises med regelen og målt feilrate. Bygger på legalitetsprinsippet og fvl. §§ 2, 25 og 28."
+        },
+        "kilder": [
+          "docs/36 §7 F3"
+        ]
+      },
+      {
+        "id": "F4",
+        "tema": "Forslag 4: kapabilitet «Oversikt over myndighet og ansvar»",
+        "foreslatt": {
+          "tekst": "Evne til å vite hvem som har myndighet, plikter og oppgaver etter regelverket, overfor hvem, innenfor hvilket område, og med hvilken hjemmel. Juridisk punkt: skille kompetanse (å kunne treffe bindende avgjørelser), plikt og oppgave; hver kobling har hjemmel og avgrensning; delegering og klage er egne typer. Eksempel: Stavanger kommune ansvarlig for 14 av 15 tjenester via forvaltningsnivået og klassen kommune; for ti tjenester er Statsforvaltaren i Rogaland klageinstans, funnet via klassen statsforvalter og området, alle uavklart."
+        },
+        "kilder": [
+          "docs/36 §7 F4",
+          "docs/33 §4.3"
+        ]
+      },
+      {
+        "id": "F5",
+        "tema": "Forslag 5: kapabilitet «Rettskildeforvaltning»",
+        "foreslatt": {
+          "tekst": "Evne til å identifisere hver bestemmelse varig på tvers av versjoner, og vite hvilke forskrifter som bygger på hvilken hjemmel, og om hjemmelen fortsatt gjelder. Lovdata viser forskrifter som gjeldende selv om hjemmelen er opphevet. Funnet «Hjemmel opphevet» er en lesning av premissene, aldri en statusendring, og må vurderes av en jurist."
+        },
+        "kilder": [
+          "docs/36 §7 F5",
+          "docs/33 §5.20–5.21",
+          "docs/35"
+        ]
+      },
+      {
+        "id": "F6",
+        "tema": "Forslag 6: tjenester med hjemmel, ansvar og klageinstans",
+        "foreslatt": {
+          "tekst": "Hver tjeneste skal vise hjemmel, ansvarlig organ og klageinstans, hver med hjemmel. En tjeneste loven gir alle kommuner, beskrives én gang som felles tjeneste og kobles til hver kommunes egen, ikke som én tjeneste med alle kommunene som ansvarlige. Nytt kjennetegn i P7: «Klageinstans og klageadgang går fram av tjenestebeskrivelsen.» Klage er fraværende i NA; CPSV-AP-NO har ansvarlig organ og rettsgrunnlag, men ingen klageinstans, og hjemmelen er en lenke til loven, ikke til kompetansen."
+        },
+        "kilder": [
+          "docs/36 §7 F6",
+          "docs/17 §12"
+        ]
+      },
+      {
+        "id": "F7",
+        "tema": "Forslag 7: begreper kunnskapsstatus, godkjenning, svakeste premiss, KI-spor, målt presisjon",
+        "foreslatt": {
+          "tekst": "Kunnskapsstatus: hva et utsagn om regelverket bygger på (står i teksten, normalisert, tolket med argumenter, avledet, dokumentert utenfor lovteksten, uavklart, omstridt, foreldet). Godkjenning: maskinelt foreslått, foreslått av menneske, faglig vurdert, godkjent, avvist. Svakeste premiss: et avledet utsagn er aldri sikrere enn det svakeste det bygger på. KI-spor: viser maskinelle forslag merket med regel og målt presisjon; kvalitetssikret spor viser bare det et menneske har godkjent. Målt presisjon: andel riktige i et utvalg med intervall, dato og hvem som målte. Nytt kjennetegn i P7: «Det går fram om grunnlaget for en avgjørelse er maskinelt laget, hvor sikkert det er, og om et menneske har godkjent det.» Begrunnelse: regelbaserte systemer faller i hovedsak utenfor KI-forordningen, så kravet må komme fra arkitekturen."
+        },
+        "kilder": [
+          "docs/36 §7 F7",
+          "docs/33 §4.6"
+        ]
+      },
+      {
+        "id": "F8",
+        "tema": "Forslag 8: nye ressurser i NA-kunnskap",
+        "foreslatt": {
+          "tekst": "Legg til ELI (Lovdata som nasjonal koordinator), CPSV-AP-NO, SKOS-AP-NO-Begrep, EIRA (Legal view) og LOMO som ressurser i kategorien standarder og veiledning. CPRMV, RUML, HTML4EU og DigRetts profilforslag tas ikke med."
+        },
+        "kilder": [
+          "docs/36 §7 F8"
+        ]
+      }
+    ],
+    "utfordringer": [
+      {
+        "id": "H1",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "lav",
+        "innvending": "Hovedsvaret holder: juss er med som tema og prinsipp, men det mangler en modell. Sluttsetningen sier for mye om EIRA. EIRA v7 Legal view har elementene «Delegation of Powers Provisioning Digital Public Services» og «Binding power» (og Binding/Non-binding Instrument). Det er grove myndighetselementer, men ingen relasjon mellom aktører med hjemmel, motpart og avgrensning. Skriv «ingen relasjonsmodell for myndighet», ikke «ingen modell for myndighet». Påstanden om de nordiske rammeverkene er et søkeresultat («ikke funnet»), ikke en konstatering.",
+        "retting": {
+          "tekst": "Hypotesen «alt rundt juridisk håndtering mangler helt i nasjonale arkitekturer» er delvis feil. Juss er med i NA som tema (kapabiliteten «Regelverk og rettslig grunnlag» med regelverksutvikling og regelverkstolkning), som prinsipp (P3 digitaliseringsvennlig regelverk; P7 kjennetegn: vedtak klart formulert, sporbare og etterprøvbare) og som vekt på EIFs juridiske lag i hver kapabilitet. Det som mangler, er en modell: elementer og relasjoner for hjemmel, kompetanse, plikt, roller og klage. Ordet «klage» forekommer ikke i NA-modellen. EIRA har enkeltelementer for myndighet (Delegation of Powers Provisioning Digital Public Services, Binding power), men ingen relasjon mellom aktører med hjemmel, motpart og avgrensning. I de nordiske rammeverkene fant vi prinsipper og prosesser, men ingen slik modell."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "EIRA v7 Legal view (eira-5da80a.pages.code.europa.eu, visningen Legal view, lest 2026-12-07): elementlisten med Delegation of Powers Provisioning Digital Public Services og Binding power",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "docs/36 §3 tabellen og §4",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "H2",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "middels",
+        "innvending": "Tre ting. (1) Den nærmeste dekningen er ikke finsk. Den nye norske forvaltningsloven (LOV-2025-06-20-81, i korpuset, ikke i kraft: § 99 «fra den tiden Kongen bestemmer») har §§ 11–13 om automatiserte avgjørelser. § 11 tredje ledd krever særlig hjemmel for avgjørelser etter personvernforordningen art. 22. § 12 andre ledd gir rett til forklaring og manuell kontroll. § 13 første ledd sier: «Forvaltningsorganet skal dokumentere det rettslige innholdet i automatiserte saksbehandlingssystemer». Det er nettopp sporbarhet fra regel til system. At søket ikke fant den, svekker «den nærmeste dekningen vi fant». (2) Hallintolaki 53 e tillater også automatisk avgjørelse når de skjønnsmessige forholdene er vurdert på forhånd av en tjenesteperson. «Bare uten skjønn» er for snevert. Reglene utarbeides av myndigheten på grunnlag av loven og forhåndsvurderingen. (3) Forbudet mot å avgjøre oikaisuvaatimus automatisk (53 e fjerde ledd) er hovedregelen. Særlover har unntak (verotusmenettelylaki 26 f). Oikaisuvaatimus er en anmodning om retting til samme myndighet, nærmere omgjøring enn klage til overordnet instans. Ikrafttredelsen 2023-05-01 er ikke kontrollert i primærkilden (Finlex svarte ikke).",
+        "retting": {
+          "tekst": "Finlands forvaltningslov (hallintolaki) kap. 8 b, i kraft 2023 (datoen ikke kontrollert i Finlex), tillater automatisert avgjørelse når saken ikke krever konkret skjønn, eller når skjønnsmomentene er vurdert på forhånd av en tjenesteperson, og etter regler myndigheten har utarbeidet på grunnlag av loven. En anmodning om retting (oikaisuvaatimus, en omgjøringsbegjæring til samme myndighet) kan som hovedregel ikke avgjøres automatisk, men særlover har unntak. I Norge har den nye forvaltningsloven (LOV-2025-06-20-81, ikke i kraft) §§ 11–13: særlig hjemmel for avgjørelser etter personvernforordningen art. 22, rett til forklaring og manuell kontroll, og plikt til å dokumentere og offentliggjøre det rettslige innholdet i automatiserte saksbehandlingssystemer (§ 13). Det er den nærmeste dekningen av sporbarhet fra regel til avgjørelse vi fant, men som lov, ikke som arkitektur."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "LOV-2025-06-20-81 (ny forvaltningslov) § 11 tredje ledd, § 12 andre ledd, § 13 første ledd, § 99 første ledd (lokal korpus, lest 2026-12-07)",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Hallintolaki 434/2003 kap. 8 b, 53 e § (sekundærgjengivelser: vero.fi, prh.fi käyttöönottopäätökset, HE 145/2022 vp); Finlex-teksten ble ikke hentet",
+            "funksjon": "forutsatt_kilde"
+          },
+          {
+            "ref": "Verotusmenettelylaki 26 f § (unntak fra 53 e § 4 mom.), via HE 325/2022",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "H3",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "lav",
+        "innvending": "Kjernen holder: betraktning 12 holder systemer som bare utfører regler fastsatt av fysiske personer, utenfor KI-definisjonen. EØS-statusen stemmer med EØS-notatbasen per november 2026, men bør kontrolleres på nytt mot EØS-komiteens møte 2026-12-10. Tre presiseringer. (1) Vedlegg III pkt. 5(a) gjelder KI-systemer som brukes av offentlige myndigheter for å vurdere om fysiske personer har rett til *vesentlige* offentlige stønadsytelser og tjenester, og til å tildele, redusere, trekke tilbake eller kreve tilbake slike ytelser. Det er ikke «rett til offentlige ytelser» generelt, og art. 6(3) har unntak. (2) Art. 86 gjelder bare avgjørelser basert på utdata fra høyrisikosystemer i vedlegg III. Kravene ville altså ikke truffet all KI-bruk heller. (3) «Får dermed ikke kravene» er riktig for KI-forordningen, men må ikke leses som at regelautomatisering er uregulert. Personvernforordningen art. 22 og art. 13–15 (informasjon om logikken) gjelder uansett teknikk, og det samme gjør ny forvaltningslov §§ 11–13 når den trer i kraft.",
+        "retting": {
+          "tekst": "Rent regelbaserte systemer, som bare utfører regler fastsatt av mennesker, faller i hovedsak utenfor KI-definisjonen i forordning (EU) 2024/1689 (betraktning 12). Klassisk regelautomatisering får dermed ikke forordningens krav om logging (art. 12) og forklaring (art. 86). Krav til automatiserte avgjørelser følger likevel av personvernforordningen art. 22 og, når den trer i kraft, ny forvaltningslov §§ 11–13. KI-systemer som myndigheter bruker for å vurdere om fysiske personer har rett til vesentlige offentlige stønadsytelser og tjenester, er høyrisiko (vedlegg III pkt. 5(a), med unntakene i art. 6(3)). Forordningen er ikke tatt inn i EØS-avtalen per 2026-12-07 (EØS-notatbasen, november 2026)."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "Forordning (EU) 2024/1689 betraktning 12, art. 6(3), art. 12, art. 86, vedlegg III pkt. 5(a)",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Forordning (EU) 2016/679 art. 22 og art. 13(2)(f), 14(2)(g), 15(1)(h)",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "regjeringen.no EØS-notatbasen, notat november 2026 om gjennomføringsforordning etter KI-forordningen («ikke innlemmet ennå»)",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "M1",
+        "dom": "holder",
+        "gjelder": "raden",
+        "alvor": null,
+        "innvending": "Holder. Plasseringen er et arkitekturvalg, og beskrivelsen av K stemmer med docs/33 §4.3 og §4.6 (motpart, sakstype, avgrensning, delegeringsadgang). At CPSV-AP-NO bare har kompetent organ per tjeneste, stemmer med mappingnotatet. Merk definisjonen av kompetanse i F4, som er snevrere enn K her (se F4).",
+        "retting": null,
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "docs/33 §4.3 (P1, typologien) og §4.6",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "lav",
+        "innvending": "«LOMO som eksportformat» for både P og F er for kort. Mappingnotatet (docs/profil/04 §7.1, etter juristrunden #473) sier at F uten modalitet aldri skal eksporteres som Obligation, men som InstitutionalRule, og at bare F med modalitet «skal» svarer til Obligation. Står det uten forbehold, blir oppgave gjort til plikt, nettopp det skillet raden sier NA mangler. LOMO kan heller ikke uttrykke kompetanse med motpart (K → InstitutionalRule uten AgentRole).",
+        "retting": {
+          "tekst": "Plikt overfor motpart (P) og oppgave/funksjon (F) hører hjemme i «Oversikt over myndighet og ansvar». LOMO kan brukes som eksportformat for P (Obligation, Permission, Prohibition) og for F med modalitet «skal». F uten modalitet eksporteres som InstitutionalRule, aldri som plikt (docs/profil/04 §7.1). NA har plikt og ansvar bare i fritekst. Hull: ingen skille mellom plikt, oppgave og kompetanse."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "docs/profil/04 §7.1 koblingstabellen (F uten modalitet → InstitutionalRule; K → InstitutionalRule uten motpart)",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "docs/33 §4.7 («F gir aldri K eller P i seg selv»)",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "lav",
+        "innvending": "To sammenblandinger. (1) Klage, omgjøring og overprøving er ulike ordninger. Klage (fvl. § 28) utløses av en part og avgjøres av en klageinstans. Omgjøring (fvl. § 35) er underinstansens eller det overordnede organets egen kompetanse uten klage. Overprøving omfatter også domstolskontroll, lovlighetskontroll (kommuneloven § 27-1) og sivilombudet. Bare klageinstansen hører naturlig hjemme i en tjenestebeskrivelse. Omgjøring og overprøving hører til «Oversikt over myndighet og ansvar». (2) Klageinstansen knyttes til vedtakstypen, ikke til tjenesten. Én tjeneste kan ha flere enkeltvedtak med ulike klageinstanser (barnehageplass: opptaksforskriften § 8, kommunens klageorgan), og en tjeneste uten enkeltvedtak har ingen klageinstans. Klageretten selv er en partsposisjon i regellaget (docs/33 #355 pkt. 5).",
+        "retting": {
+          "tekst": "Klageinstans (K klage) hører hjemme i «Oversikt over tjenester», knyttet til hvert enkeltvedtak tjenesten kan gi, og i arkitekturbildet. Omgjøring og annen overprøving (K omgjoring, overproving) hører hjemme i «Oversikt over myndighet og ansvar». NA: fraværende. Hull: ingen klageinstans per vedtakstype, og ingen oversikt over hvem som kan omgjøre eller overprøve."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "Forvaltningsloven (LOV-1967-02-10) § 28 første og andre ledd, § 35",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Forskrift om saksbehandling ved barnehageopptak (FOR-2005-12-16-1477) § 8, slik den er gjengitt i data/fasit/kommunal/stavanger-klagenemnd.json u3",
+            "funksjon": "forutsatt_kilde"
+          },
+          {
+            "ref": "docs/33 §4.3 #355 pkt. 5 (klage-/ankeadgang er partsposisjon i regellaget)",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "lav",
+        "innvending": "Terminologi rettet mot jurister i Digdir. I forvaltningsretten er «hjemmel» rettsgrunnlaget for en disposisjon, særlig kompetanse til å treffe vedtak eller gripe inn. I docs/33 betyr feltet «hjemmel» kildestedet for alle utsagn, også medlemskap (M), områdesammensetning (O) og organtilhørighet (G), der det ikke er noen disposisjon å hjemle. «Hjemmel per utsagn» vil leses som en påstand om at hvert utsagn trenger hjemmel. Skriv «kildested (rettskilde og eId, eller kilde utenfor korpus med art)», og bruk «hjemmel» om K og P. «Rettslige grunnlag» i NA er heller ikke det samme som hjemmel. Det kan også være rettsgrunnlag etter personvernforordningen art. 6.",
+        "retting": {
+          "tekst": "Kildested per utsagn (rettskilde og eId, eller kilde utenfor korpus med art), som for kompetanse og plikt er hjemmelen, og hjemmelsstatus per forskrift (aktiv, opphevet, videreført …, funnet «Hjemmel opphevet, videreføring ikke funnet») hører hjemme i et prinsipp og i en ny kapabilitet «Rettskildeforvaltning». NA har «rettslige grunnlag» i fritekst. Hull: kildested og hjemmel kan ikke festes til noe, fordi NA ikke har aktører, roller eller tjenester som elementer."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "docs/33 §4.3 (felles egenskaper: HjemmelRettskildeId + HjemmelEid på alle kanter; hjemmelssted vs. avgrensning)",
+            "funksjon": "forutsatt_kilde"
+          },
+          {
+            "ref": "Grunnloven § 113 (hjemmelskravet gjelder inngrep)",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "F1",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "middels",
+        "innvending": "Eksemplet om delegeringsreglementet er feil. Reglementet er ikke ikke-bindende, og det er ikke bare bindende internt. Kommunestyret fastsetter det selv (kommuneloven § 5-14 første ledd) som et vedtak om hvem som har vedtaksmyndighet (§ 5-3 tredje ledd). Det har virkning utad: (a) et vedtak truffet av et organ uten delegert myndighet har en kompetansemangel og kan være ugyldig; (b) i Stavanger peker reglementet (§ 2-4 e og § 4-9 a, ifølge fasiten) ut den særskilte klagenemnda som klageinstans etter fvl. § 28 andre ledd. Det avgjør hvor en part skal klage. I EIRA er Binding og Non-binding Instrument underarter av Legal Act. Et bindende vedtak av øverste organ er nærmest Binding Instrument. EIRA har også egne elementer for delegering (Delegation of Powers Provisioning Digital Public Services) og Binding power. Skillet passer altså bedre enn eksemplet sier. Det som ikke passer, er at EIRA ikke skiller lov og forskrift fra kommunale reglementer, og at kommunale reglementer ikke er i Lovdata. I tillegg: en EØS-rettsakt er ikke bindende i Norge før den er gjennomført i norsk rett (dualismen). Rettsakten med virkning i Norge er gjennomføringsakten, og EU-akten bør vises som kilde den gjennomfører.",
+        "retting": {
+          "tekst": "Grupperingen «Juridisk samhandlingsevne» i NA-visningen «05-EIF lagmodell» får EIRA Legal view-elementer Norge har: rettsakt (nasjonal, og EØS-rettsakt med den norske gjennomføringsakten), rettsaktrepresentasjon (Lovdata, ELI), lovsamling, juridisk samhandlingsavtale (databehandleravtaler, avtaler om deling), delegering av myndighet, digitaliseringsvennlig regelutvikling. Eksempel: Stavanger kommunes delegeringsreglement er et bindende vedtak av bystyret (kommuneloven § 5-14). Det fordeler vedtaksmyndigheten og peker ut klagenemnda som klageinstans etter forvaltningsloven § 28 andre ledd, og har dermed virkning for partene. I EIRA passer det best som Binding Instrument koblet til Delegation of Powers. Det EIRA ikke fanger, er forskjellen mellom lov, forskrift og kommunale reglementer, og at kommunale reglementer ikke ligger i Lovdata."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "Kommuneloven (LOV-2018-06-22-83) § 5-14 første ledd og § 5-3 tredje ledd",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Forvaltningsloven § 28 andre ledd første punktum («etter disses bestemmelse … særskilte klagenemnder oppnevnt av kommunestyret»)",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "data/fasit/kommunal/stavanger-klagenemnd.json (Delegeringsreglement for Stavanger kommune § 2-1 c nr. 9, § 2-4 e, § 4-9 a)",
+            "funksjon": "forutsatt_kilde"
+          },
+          {
+            "ref": "EIRA v7 Legal view: Legal Act → Binding Instrument / Non-binding Instrument; Delegation of Powers Provisioning Digital Public Services; Binding power",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "F2",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "middels",
+        "innvending": "Resultatet for klageinstansen er trolig riktig, men eksemplet skjuler at det er en fortolkning mot en nærliggende tekstlesning. Barnehageloven § 12 første ledd gjør statsforvalteren til klageinstans for kommunens vedtak etter nærmere oppregnede paragrafer (§§ 14, 14 a, 15, 19–19 c, 24–26, 35–38 og 53) «og der det følger av forskrift gitt i medhold av denne loven». Foreldrebetalingsforskriften er gitt med hjemmel i § 20, og § 5 første ledd sier: «Fastsetting av foreldrebetaling kan påklages til statsforvalteren». En leser av teksten alene vil konkludere med statsforvalteren. At kommunens klageorgan likevel er klageinstans for moderasjonsvedtak (§§ 3a–3c, vedtak etter § 3d), bygger på at § 5 leses snevert som fastsetting av prisen (Udirs tolkningsuttalelser 2015 og 2017). Først da gjelder hovedregelen i fvl. § 28 andre ledd. Det leddet må vises som fortolkning med begrunnelse, slik fasitraden gjør, ikke som en direkte vei. Kontroller om Udir-uttalelsene fortsatt gjelder etter at bhl. § 12 fikk sin nåværende ordlyd [slutning: § 12 med forskriftsreservasjonen kan være yngre enn uttalelsene; ikke kontrollert]. Videre: (a) fvl. § 28 andre ledd tredje punktum gjør departementet (delegert til statsforvalteren) til klageinstans når bystyret selv har truffet vedtaket. Klagenemnda gjelder bare vedtak fra andre kommunale organer. (b) Klagenemnda er klageinstans fordi bystyret har bestemt det (§ 28 andre ledd, reglementet § 2-4 e og § 4-9 a), ikke fordi myndighet er delegert. Unntak ii (et særskilt bystyrevedtak om barnehageklager) er uavklart. (c) Barnehageloven § 20 første ledd er forskriftshjemmelen for departementet (K normgivning), ikke kilden til kommunens ansvar. Kommunens plikt følger av forskriften § 3 og § 3b første ledd («skal gi reduksjon»), vedtakskompetansen av § 3d første ledd, og hjemmelen for automatisert vedtak av § 3e femte ledd. «Kommunen har ansvaret» blander plikt og kompetanse. (d) Lag 6 «hvem avgjør» dobler lag 3 (kompetanse). Lag 6 bør være vedtakstypen og klageordningen. Klageretten er en partsposisjon i regellaget.",
+        "retting": {
+          "tekst": "Sju lag: 1 rettskilde (lov, forskrift, delegeringsreglement og andre kommunale reglementer, med versjon/ELI der den finnes); 2 bestemmelse (paragraf, ledd, punkt med varig ID); 3 hjemmel og myndighet (hvem som har kompetanse, plikt eller oppgave etter bestemmelsen, overfor hvem, med avgrensning); 4 aktør, rolle, klasse, område; 5 tjeneste (felles for alle kommuner, og hver kommunes egen); 6 vedtak og klage (hvilke enkeltvedtak tjenesten gir, og klageinstansen for hvert); 7 spor (grunnlag, sikkerhet, godkjenning). Eksempel: barnehageloven § 20 første ledd (departementets forskriftshjemmel) → forskrift om foreldrebetaling § 3b første ledd (kommunen skal gi reduksjon), § 3d første ledd (kommunen treffer vedtak etter søknad) og § 3e femte ledd (vedtaket kan treffes automatisert) → klassen kommune og Stavanger kommune → «Redusert foreldrebetaling ved lav inntekt» → klageinstans: Stavanger kommunes særskilte klagenemnd. Dette er en fortolkning: forskriften § 5 første ledd (statsforvalteren, jf. barnehageloven § 12) leses som fastsetting av prisen, ikke som vedtak om moderasjon (Udir 2015 og 2017). Da gjelder forvaltningsloven § 28 andre ledd, og bystyret har lagt klagene til nemnda (delegeringsreglementet § 2-4 e og § 4-9 a). Har bystyret selv truffet vedtaket, er statsforvalteren klageinstans. Hvert ledd vises med kunnskapsstatus, godkjenning og målt presisjon."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "Barnehageloven (LOV-2005-06-17-64) § 12 første ledd og § 20 første ledd",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Forskrift om foreldrebetaling i barnehager (FOR-2005-12-16-1478) § 3 første ledd, § 3b første ledd, § 3d første ledd, § 3e femte ledd, § 5 første og andre ledd",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Forvaltningsloven § 28 andre ledd (første og tredje punktum)",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Utdanningsdirektoratets tolkningsuttalelser 17.02.2015 (ref. 2014/6412) og 2017 om klage på moderasjonsvedtak (via kantbegrunnelsen i nettside/data/kjeden/barnehageloven-stavanger.json og søk; ikke lest i fulltekst)",
+            "funksjon": "forutsatt_kilde"
+          },
+          {
+            "ref": "data/fasit/kommunal/stavanger-klagenemnd.json u3–u4 (unntak i–iii, unntak ii uavklart)",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "F3",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "middels",
+        "innvending": "Begrunnelsen sier mer enn kildene bærer, og den sterkeste kilden mangler. (1) Legalitetsprinsippet (Grl. § 113) krever hjemmel i lov for inngrep overfor private. Det krever ikke at noen «kan vise» hjemmelen, og det bærer ikke kravet for tjenester som ikke er inngrep. Eksempeltjenesten (redusert foreldrebetaling) er en ytelse, ikke et inngrep. Veiledning, informasjon og frivillige kommunale tilbud trenger ikke lovhjemmel (kommuneloven § 2-1 tredje ledd). Det som gjelder for alle enkeltvedtak, er kompetansekravet: organet må ha kompetanse til å treffe vedtaket, og den må kunne føres tilbake til lov eller delegering. (2) Fvl. § 25 første ledd stiller kravet til begrunnelsen for et enkeltvedtak (jf. § 24): den skal vise til reglene vedtaket bygger på, «med mindre parten kjenner reglene». Bestemmelsen gjelder ikke forskrifter eller tjenester som sådan. (3) For «hvem som kan overprøve» er fvl. § 27 tredje ledd hjemmelen: underretningen om vedtaket skal opplyse om klageadgang, klagefrist og klageinstans. Den mangler i «Bygger på». (4) Ny forvaltningslov (LOV-2025-06-20-81, ikke i kraft) § 13 krever at det rettslige innholdet i automatiserte saksbehandlingssystemer dokumenteres og offentliggjøres. Det er direkte støtte for kjennetegnene om sporbarhet og bør nevnes. (5) «… behandler en klage, skal kunne vise … hvem som kan overprøve den»: klageinstansens vedtak kan normalt ikke påklages (fvl. § 28 tredje ledd). Overprøving er da domstolene eller sivilombudet. Det bør sies, ellers ser det ut som en ny klageinstans.",
+        "retting": {
+          "tekst": "P8: Gjør hjemmel og ansvar sporbare fra lov til tjeneste. Utsagn: Den som yter en offentlig tjeneste eller treffer et vedtak, skal kunne vise hvilken bestemmelse kompetansen bygger på, hvem som har den, og hvem som er klageinstans. Begrunnelse: Forvaltningen må ha kompetanse til å treffe bindende vedtak, og inngrep overfor private krever hjemmel i lov (legalitetsprinsippet, Grl. § 113). Begrunnelsen for et enkeltvedtak skal vise til reglene vedtaket bygger på, med mindre parten kjenner dem (fvl. §§ 24 og 25), og underretningen skal opplyse om klageadgang, klagefrist og klageinstans (fvl. § 27 tredje ledd). Den nye forvaltningsloven (ikke i kraft) § 13 krever at det rettslige innholdet i automatiserte saksbehandlingssystemer dokumenteres og offentliggjøres. P8 gjør disse kravene, som i dag oppfylles vedtak for vedtak, til noe som kan slås opp på tvers av tjenester. Kjennetegn: hver tjeneste peker på bestemmelsene med ELI og adresse til ledd; ansvarlig organ og klageinstans er oppgitt med hjemmel eller kildested for hver; når en hjemmel endres eller oppheves, kan tjenester og forskrifter som bygger på den, finnes; det går fram om en kobling står i teksten, er tolket eller avledet, og om et menneske har godkjent den; maskinelt laget kobling vises med regelen og målt feilrate. Bygger på legalitetsprinsippet og kompetansekravet, fvl. §§ 2, 24, 25, 27 tredje ledd og 28, og ny forvaltningslov § 13."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "Grunnloven § 113",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Forvaltningsloven § 24 første ledd, § 25 første ledd, § 27 tredje ledd, § 28 tredje ledd",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Kommuneloven § 2-1 tredje ledd (kommunens negativt avgrensede kompetanse)",
+            "funksjon": "forutsatt_kilde"
+          },
+          {
+            "ref": "LOV-2025-06-20-81 § 13 første ledd (ikke i kraft, § 99)",
+            "funksjon": "direkte_hjemmel"
+          }
+        ]
+      },
+      {
+        "id": "F4",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "lav",
+        "innvending": "(1) «Kompetanse (å kunne treffe bindende avgjørelser)» er snevrere enn K i docs/33. K omfatter normgivning (forskrift), instruksjon, oppnevning, tilsyn med reaksjonsadgang, samtykke og overprøving. Mye av dette kalles ikke «avgjørelser». Bruk den alminnelige definisjonen: rettslig evne til å skape rettsvirkninger ved disposisjoner. (2) Eksemplet stemmer med barnehageloven § 12 første ledd for de ti tjenestene. Hjemlene (§§ 14, 14 a, 24, 26, 35–38, 53 og forskriftene om pedagogisk bemanning § 5 og finansiering § 22) gir statsforvalteren som klageinstans i teksten. Merk at «uavklart» gjelder områdeoppslaget (hvilken statsforvalter), ikke klageregelen, som er et tekstfunn. Det bør sies, ellers ser det ut som om klageinstansen er usikker rettslig. (3) For «Kommunens tilsyn med barnehager» er tilsynet i seg selv ikke et enkeltvedtak. Klageinstansen gjelder vedtak etter § 53 (pålegg, stenging), ikke tilsynet.",
+        "retting": {
+          "tekst": "Evne til å vite hvem som har myndighet, plikter og oppgaver etter regelverket, overfor hvem, innenfor hvilket område, og med hvilken hjemmel. Juridisk punkt: skille kompetanse (rettslig evne til å skape rettsvirkninger ved disposisjoner: vedtak, forskrift, instruks, oppnevning, overprøving), plikt og oppgave; hver kobling har hjemmel og avgrensning; delegering og klage er egne typer. Eksempel: Stavanger kommune ansvarlig for 14 av 15 tjenester via forvaltningsnivået og klassen kommune. For ti tjenester sier barnehageloven § 12 første ledd (eller forskrift etter loven) at statsforvalteren er klageinstans for kommunens vedtak. Hvilken statsforvalter, er funnet via klassen statsforvalter og området: Statsforvaltaren i Rogaland. Det oppslaget er uavklart, ikke klageregelen. For tilsynet gjelder klagen vedtak etter § 53, ikke tilsynet selv."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "Barnehageloven § 12 første ledd, § 53",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "nettside/data/kjeden/barnehageloven-stavanger.json (spor.ki: ti tjenester med K klage statsforvalter → kommune, hjemmel bhl. § 12 ledd 1, bemanningsforskriften § 5 ledd 1, finansieringsforskriften § 22 ledd 1)",
+            "funksjon": "forutsatt_kilde"
+          },
+          {
+            "ref": "docs/33 §4.3 (K-typologien)",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "F5",
+        "dom": "holder",
+        "gjelder": "raden",
+        "alvor": null,
+        "innvending": "Holder. Forbeholdet om at funnet «Hjemmel opphevet» er en lesning av premissene og må vurderes av en jurist, er riktig: en forskrift kan bestå gjennom overgangsregel eller ny hjemmel. Hovedregelen [slutning, alminnelig lovteknisk utgangspunkt] er at forskrifter gitt i medhold av en opphevet lov faller bort med mindre noe annet er bestemt. Det kan med fordel stå i begrunnelsen, fordi det forklarer hvorfor visningen «gjeldende» hos Lovdata ikke avgjør spørsmålet.",
+        "retting": null,
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "docs/33 §5.20–5.21",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "F6",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "middels",
+        "innvending": "(1) Klageinstans og klageadgang knyttes til enkeltvedtakene tjenesten kan gi, ikke til tjenesten. En tjeneste kan ha flere vedtakstyper med ulike klageinstanser, og en tjeneste uten enkeltvedtak har ingen klageadgang etter fvl. kap. VI. Opptak har egne regler: fvl. kap. IV–VI gjelder ikke (bhl. § 17 andre ledd), og klagen går til kommunens klageorgan etter opptaksforskriften § 8. (2) Det nye P7-kjennetegnet har allerede rettslig forankring som bør nevnes: fvl. § 27 tredje ledd krever at underretningen om enkeltvedtak opplyser om klageadgang, klagefrist og klageinstans, og fvl. § 11 gir veiledningsplikt. Forslaget gjør dette tilgjengelig før vedtak og på tvers av tjenester. Det er en arkitekturgevinst, ikke et nytt rettskrav. (3) Eksemplet har samme mangel som F2: at klagenemnda er klageinstans for moderasjonsvedtak, er en fortolkning (forskriften § 5 og barnehageloven § 12 leses snevert, jf. Udir), og det må stå. (4) «Hver med hjemmel»: for kommunale klageorganer er grunnlaget kommunestyrets bestemmelse etter fvl. § 28 andre ledd, et reglement utenfor Lovdata (kilde utenfor korpus), ikke en lovhjemmel for organet.",
+        "retting": {
+          "tekst": "Hver tjeneste skal vise hjemmel og ansvarlig organ, og for hvert enkeltvedtak tjenesten kan gi: klageadgang og klageinstans, med hjemmel eller kildested (for kommunale klageorganer kommunestyrets bestemmelse etter forvaltningsloven § 28 andre ledd). En tjeneste loven gir alle kommuner, beskrives én gang som felles tjeneste og kobles til hver kommunes egen, ikke som én tjeneste med alle kommunene som ansvarlige. Nytt kjennetegn i P7: «Klageadgang og klageinstans for hvert vedtak tjenesten gir, går fram av tjenestebeskrivelsen.» Kjennetegnet bygger på opplysningsplikten i forvaltningsloven § 27 tredje ledd og veiledningsplikten i § 11, og gjør opplysningene tilgjengelige før vedtaket og på tvers av tjenester. Klage er fraværende i NA; CPSV-AP-NO har ansvarlig organ og rettsgrunnlag, men ingen klageinstans, og hjemmelen er en lenke til loven, ikke til kompetansen. Eksempel: for vedtak om redusert foreldrebetaling er Stavanger kommunes særskilte klagenemnd klageinstans etter en fortolkning (forskrift om foreldrebetaling § 5 gjelder fastsetting av prisen, så forvaltningsloven § 28 andre ledd gjelder)."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "Forvaltningsloven § 11, § 27 tredje ledd, § 28 andre ledd",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Barnehageloven § 12 første ledd; forskrift om foreldrebetaling § 5 første ledd",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Barnehageloven § 17 andre ledd og opptaksforskriften (FOR-2005-12-16-1477) § 8 første ledd (lokal korpus, lest 2026-12-07)",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "docs/17 §12 (tjeneste_premisser)",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "F7",
+        "dom": "innvending",
+        "gjelder": "raden",
+        "alvor": "hoy",
+        "innvending": "Begrunnelsen bygger på feil rettslig premiss. At regelbaserte systemer faller utenfor KI-forordningen, betyr ikke at «kravet må komme fra arkitekturen». (1) Personvernforordningen art. 22 gjelder helautomatiserte avgjørelser uansett teknikk. Den krever særskilt rettsgrunnlag (art. 22(2)(b)) og egnede tiltak, og art. 13–15 gir rett til informasjon om logikken. Eksemplet selv har et slikt grunnlag: forskrift om foreldrebetaling § 3e femte ledd («Kommunen kan treffe vedtak … ved automatisert saksbehandling … Avgjørelsen kan ikke bygge på skjønnsmessige vilkår, med mindre avgjørelsen er utvilsom»). (2) Ny forvaltningslov (LOV-2025-06-20-81, vedtatt, ikke i kraft) § 11 tredje ledd, § 12 andre ledd (forklaring og manuell kontroll) og § 13 første ledd («Forvaltningsorganet skal dokumentere det rettslige innholdet i automatiserte saksbehandlingssystemer. Dokumentasjonen skal offentliggjøres …») er nettopp et lovkrav om sporbarhet fra regel til system. (3) Fvl. §§ 24–25 gjelder også automatiserte enkeltvedtak. Riktig begrunnelse: lovgivningen krever sporbarhet per system og per vedtak, men gir ikke et felles språk for hvor sikkert en lesning av regelverket er. Det er det arkitekturen kan gi. Mindre punkt: «godkjent» kan leses som en autoritativ tolkning. Definisjonen bør si at godkjenning betyr at en navngitt fagperson står inne for lesningen, ikke at tolkningen er bindende.",
+        "retting": {
+          "tekst": "Kunnskapsstatus: hva et utsagn om regelverket bygger på (står i teksten, normalisert, tolket med argumenter, avledet, dokumentert utenfor lovteksten, uavklart, omstridt, foreldet). Godkjenning: maskinelt foreslått, foreslått av menneske, faglig vurdert, godkjent (en navngitt fagperson står inne for lesningen; det gjør den ikke rettslig bindende), avvist. Svakeste premiss: et avledet utsagn er aldri sikrere enn det svakeste det bygger på. KI-spor: viser maskinelle forslag merket med regel og målt presisjon; kvalitetssikret spor viser bare det et menneske har godkjent. Målt presisjon: andel riktige i et utvalg med intervall, dato og hvem som målte. Nytt kjennetegn i P7: «Det går fram om grunnlaget for en avgjørelse er maskinelt laget, hvor sikkert det er, og om et menneske har godkjent det.» Begrunnelse: Lovgivningen krever allerede sporbarhet for automatiserte avgjørelser: personvernforordningen art. 22 og art. 13–15, forvaltningsloven §§ 24–25, særhjemler som forskrift om foreldrebetaling § 3e femte ledd, og, når den trer i kraft, ny forvaltningslov §§ 11–13 med plikt til å dokumentere og offentliggjøre det rettslige innholdet i automatiserte systemer. KI-forordningen gjelder i hovedsak ikke rent regelbaserte systemer. Ingen av reglene gir et felles språk for hvor sikkert en lesning av regelverket er, eller om den er maskinelt foreslått. Det må arkitekturen gi."
+        },
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "Forordning (EU) 2016/679 art. 22(1)–(3), art. 13(2)(f), 14(2)(g), 15(1)(h)",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Forskrift om foreldrebetaling i barnehager § 3e femte ledd",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "LOV-2025-06-20-81 § 11 tredje ledd, § 12 andre ledd, § 13 første ledd, § 99 (ikke i kraft)",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Forvaltningsloven §§ 24–25",
+            "funksjon": "direkte_hjemmel"
+          },
+          {
+            "ref": "Forordning (EU) 2024/1689 betraktning 12",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      },
+      {
+        "id": "F8",
+        "dom": "holder",
+        "gjelder": "raden",
+        "alvor": null,
+        "innvending": "Holder. Lista er en ressursliste, ikke en rettslig påstand. At LOMO ikke er en formell SEMIC-standard og at artikkelen ennå ikke er publisert (docs/profil/04 §7.1), bør stå i ressursbeskrivelsen. Ved gjennomgang av lista: vurder å ta med den nye forvaltningsloven §§ 11–13 og Digdirs veileder for digitaliseringsvennlig regelverk som ressurser for automatisering (se F7).",
+        "retting": null,
+        "ny_rad": null,
+        "implementeringsstatus": null,
+        "kilder": [
+          {
+            "ref": "docs/profil/04 §7.1 (LOMO-status)",
+            "funksjon": "forutsatt_kilde"
+          }
+        ]
+      }
+    ]
+  },
+  "svar": {
+    "H1": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "H2": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn. Ny forvaltningslov §§ 11–13 er lagt til i §3, §4 og F7, og som ressurs i F8."
+    },
+    "H3": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "M2": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "M3": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "M4": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "F1": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "F2": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "F3": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "F4": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "F6": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn i docs/36 slik juristen foreslo."
+    },
+    "F7": {
+      "svar": "aksepter",
+      "tekst": "Retting tatt inn. Ett ord er byttet: «en navngitt fagperson» ble «en identifisert fagperson», fordi nettstedet og dokumentene ikke bruker personnavn. Meningen er den samme."
+    },
+    "M1": {
+      "svar": "ingen_innvending",
+      "tekst": "Holder. Juristens merknad er tatt inn der den ga ny informasjon (F5 hovedregelen, F8 LOMO-status og ny forvaltningslov)."
+    },
+    "F5": {
+      "svar": "ingen_innvending",
+      "tekst": "Holder. Juristens merknad er tatt inn der den ga ny informasjon (F5 hovedregelen, F8 LOMO-status og ny forvaltningslov)."
+    },
+    "F8": {
+      "svar": "ingen_innvending",
+      "tekst": "Holder. Juristens merknad er tatt inn der den ga ny informasjon (F5 hovedregelen, F8 LOMO-status og ny forvaltningslov)."
+    }
+  },
+  "runde_2": "Ikke kjørt. Modellereren aksepterte alle innvendingene, så det var ingen delvis eller avvis å gi replikk på.",
+  "gjenstaende_uenighet": []
+}

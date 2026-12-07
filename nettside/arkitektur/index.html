@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regelverk og myndighet i nasjonal arkitektur — DigRett showcase</title>
+<meta name="description" content="Hva nasjonal arkitektur sier om lov, hjemmel, myndighet og klage, hvor hullene er, og åtte forslag til utvidelser. Forslag fra DigRett, ikke fra Digdir.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/arkitektur/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<meta property="og:title" content="Regelverk og myndighet i nasjonal arkitektur — DigRett showcase">
+<meta property="og:description" content="DigRetts forslag til utvidelser av nasjonal arkitektur for regelverk og myndighet, 7. desember 2026.">
+<meta property="og:type" content="article">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../">Forside</a>
+      <a href="../rettskilder/">Rettskilder</a>
+      <a href="../virksomheter/">Virksomheter</a>
+      <a href="../grupper/">Grupper</a>
+      <a href="../koblinger/">Koblinger</a>
+      <a href="../kjeden/">Kjeden</a>
+      <a href="../strukturmodell/">Strukturmodellen</a>
+      <a href="../funn/">Funn til vurdering</a>
+      <a href="../profil/">Profilforslag</a>
+      <a href="../pilot-barnehageloven/">Pilot</a>
+      <a href="../begreper/">Begreper</a>
+      <a href="../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- [NY, arkitektur, 2026-12-07] Artikkel om regelverk og myndighet i nasjonal arkitektur. Innholdet er hentet fra
+       docs/36-nasjonal-arkitektur-utvidelser.md, der hver påstand har kilde og dato, og juristrunden står i
+       docs/juristrunde-36-arkitektur.json. Siden er skrevet av DigRett og skal ikke se ut som den kommer fra Digdir eller fra dem
+       som forvalter nettstedene: ingen logo, ingen grafikk fra dem, og høyst ett kort sitat per kilde. Ingen personnavn; rollen er
+       «prosjekteieren». Ingenting er sendt til Digdir; om forslagene sendes, avgjør prosjekteieren (docs/36 §9). Tallene fra
+       barnehagedemoen er fra den lokale eksporten 7. desember 2026 (nettside/data/kjeden/barnehageloven-stavanger.json). -->
+  <div class="wrap page-head">
+    <span class="eyebrow">Arkitektur · 7. desember 2026</span>
+    <h1>Regelverk og myndighet i nasjonal arkitektur</h1>
+    <p class="lead">Nasjonal arkitektur skal hjelpe forvaltningen å lage tjenester som henger sammen. Men hvor står det hvem som har myndighet, med hvilken hjemmel, og hvem som er klageinstans? Her er hva som finnes i dag, hvor hullene er, og åtte forslag til hvordan de kan tettes.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="purpose-box">
+      <span class="purpose-box__label">Om denne siden</span>
+      <div class="purpose-box__pills">
+        <span class="pill" data-tone="warning">Forslag fra DigRett</span><span class="pill" data-tone="neutral">Ikke fra Digdir</span><span class="pill" data-tone="neutral">Ikke sendt</span>
+      </div>
+      <p>Forslagene på denne siden kommer fra DigRett-prosjektet. De kommer ikke fra Digdir, og ikke fra dem som forvalter nettstedene vi omtaler. Vi har ikke noe samarbeid med dem om dette, og vi har ikke sendt forslagene til noen. Om og hvordan de sendes, avgjør prosjekteieren. Alt vi skriver om nettstedene, er lest i deres offentlige sider og kildekode 7. desember 2026.</p>
+    </div>
+    <ul class="nytt-innhold" aria-label="Innhold på siden">
+      <li><a href="#kort">Kort fortalt</a></li>
+      <li><a href="#lagene">Fra lov til tjeneste</a></li>
+      <li><a href="#nettstedene">De to nettstedene</a></li>
+      <li><a href="#tema">Tema for tema</a></li>
+      <li><a href="#forslag">Åtte forslag</a></li>
+      <li><a href="#jurist">Prøvd mot en jurist</a></li>
+      <li><a href="#ikke-sjekket">Ikke sjekket</a></li>
+      <li><a href="#kilder">Kilder</a></li>
+    </ul>
+  </div>
+
+  <!-- ===================== 1. Kort fortalt ===================== -->
+  <section class="section" id="kort">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Kort fortalt</span>
+        <h2>Juss er med, men ikke som noe man kan slå opp</h2>
+        <p>Prosjekteieren hadde en hypotese: alt rundt juridisk håndtering mangler helt i nasjonale arkitekturer. Vi testet den 7. desember 2026. Den er delvis feil.</p>
+      </div>
+      <div class="nytt-kort-grid">
+        <div class="nytt-kort">
+          <h3>Det som finnes</h3>
+          <ul>
+            <li>Nasjonal arkitektur har en egen kapabilitet, «Regelverk og rettslig grunnlag», med regelverksutvikling og regelverkstolkning.</li>
+            <li>Prinsipp 3 handler om digitaliseringsvennlig regelverk. Prinsipp 7 har som kjennetegn at «Beslutninger og vedtak er klart formulert, sporbare og etterprøvbare.»</li>
+            <li>Hver kapabilitet vektes på det juridiske laget i EUs rammeverk for samhandling (EIF).</li>
+            <li>EUs referansearkitektur EIRA har et eget juridisk perspektiv med om lag 26 byggeklosser.</li>
+            <li>Tjenestekatalogen i Felles datakatalog kobler hver tjeneste til lov og til ansvarlig organ.</li>
+            <li>Den nye forvaltningsloven, som er vedtatt men ikke i kraft, krever at det rettslige innholdet i automatiserte saksbehandlingssystemer dokumenteres og offentliggjøres.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Det som mangler</h3>
+          <ul>
+            <li>En modell for hvem som har myndighet over hva: kompetanse, plikt og oppgave mellom aktører, med hjemmel og avgrensning.</li>
+            <li>Aktører, roller og tjenester. Modellen har ingen elementer av disse typene, så det finnes ingenting å feste hjemmelen til.</li>
+            <li>Klage. Ordet forekommer ikke i modellen.</li>
+            <li>En varig adresse til en paragraf eller et ledd, og oversikt over forskrifter som står på opphevet hjemmel.</li>
+            <li>Et felles språk for hvor sikker en lesning av regelverket er, og om en maskin har foreslått den.</li>
+            <li>Innhold i det juridiske laget. Boksen «Juridisk samhandlingsevne» finnes, men er tom.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. Lagene ===================== -->
+  <section class="section" id="lagene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Fra lov til tjeneste</span>
+        <h2>Sju lag, og tre av dem mangler</h2>
+        <p>For å vite hvem som skal yte en tjeneste og hvem som er klageinstans, må man kunne følge en kjede fra loven og helt ut. Figuren viser lagene i kjeden, og hva nasjonal arkitektur har for hvert lag i dag.</p>
+      </div>
+      <div class="nytt-to-kol">
+        <figure class="nytt-figur nytt-figur--bred">
+          <svg viewBox="0 0 340 664" role="img" aria-label="Sju lag fra lov til tjeneste, med hva nasjonal arkitektur har i dag. 1 Rettskilde: lov, forskrift og reglement. Finnes som tema. 2 Bestemmelse: paragraf og ledd med varig ID. Mangler. 3 Hjemmel og myndighet: kompetanse, plikt og oppgave. Mangler. 4 Aktør, rolle, klasse og område: for eksempel kommunen, Stavanger kommune og klagenemnda. Mangler. 5 Tjeneste: felles for alle kommuner, og hver kommunes egen. Finnes som kapabilitet. 6 Vedtak og klage: klageinstans for hvert vedtak. Vedtak er nevnt i prinsipp 7, klage mangler. 7 Spor: grunnlag, sikkerhet og godkjenning. Delvis, bare som logging.">
+            <defs>
+              <marker id="ark-pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="nf-pilspiss" d="M0,0 L10,5 L0,10 z"/></marker>
+            </defs>
+            <rect class="nf-boks" x="10" y="10" width="320" height="70" rx="6"/>
+            <text class="nf-navn" x="24" y="34">1. Rettskilde</text>
+            <text class="nf-dempet" x="24" y="53">barnehageloven, forskrift, reglement</text>
+            <text class="nf-merke" x="24" y="71">NA: finnes som tema</text>
+            <line class="nf-linje" x1="300" y1="80" x2="300" y2="95" marker-end="url(#ark-pil)"/>
+            <rect class="nf-boks nf-boks--hull" x="10" y="96" width="320" height="70" rx="6"/>
+            <text class="nf-navn" x="24" y="120">2. Bestemmelse</text>
+            <text class="nf-dempet" x="24" y="139">paragraf og ledd, med varig ID</text>
+            <text class="nf-merke nf-merke--hull" x="24" y="157">NA: mangler</text>
+            <line class="nf-linje" x1="300" y1="166" x2="300" y2="181" marker-end="url(#ark-pil)"/>
+            <rect class="nf-boks nf-boks--hull" x="10" y="182" width="320" height="70" rx="6"/>
+            <text class="nf-navn" x="24" y="206">3. Hjemmel og myndighet</text>
+            <text class="nf-dempet" x="24" y="225">kompetanse, plikt og oppgave</text>
+            <text class="nf-merke nf-merke--hull" x="24" y="243">NA: mangler</text>
+            <line class="nf-linje" x1="300" y1="252" x2="300" y2="267" marker-end="url(#ark-pil)"/>
+            <rect class="nf-boks nf-boks--hull" x="10" y="268" width="320" height="70" rx="6"/>
+            <text class="nf-navn" x="24" y="292">4. Aktør, rolle, klasse, område</text>
+            <text class="nf-dempet" x="24" y="311">kommunen, Stavanger, klagenemnda</text>
+            <text class="nf-merke nf-merke--hull" x="24" y="329">NA: mangler</text>
+            <line class="nf-linje" x1="300" y1="338" x2="300" y2="353" marker-end="url(#ark-pil)"/>
+            <rect class="nf-boks" x="10" y="354" width="320" height="70" rx="6"/>
+            <text class="nf-navn" x="24" y="378">5. Tjeneste</text>
+            <text class="nf-dempet" x="24" y="397">felles for alle kommuner, og hver sin</text>
+            <text class="nf-merke" x="24" y="415">NA: finnes som kapabilitet</text>
+            <line class="nf-linje" x1="300" y1="424" x2="300" y2="439" marker-end="url(#ark-pil)"/>
+            <rect class="nf-boks" x="10" y="440" width="320" height="70" rx="6"/>
+            <text class="nf-navn" x="24" y="464">6. Vedtak og klage</text>
+            <text class="nf-dempet" x="24" y="483">klageinstans for hvert vedtak</text>
+            <text class="nf-merke" x="24" y="501">NA: vedtak i P7, klage mangler</text>
+            <line class="nf-linje" x1="300" y1="510" x2="300" y2="525" marker-end="url(#ark-pil)"/>
+            <rect class="nf-boks" x="10" y="526" width="320" height="70" rx="6"/>
+            <text class="nf-navn" x="24" y="550">7. Spor</text>
+            <text class="nf-dempet" x="24" y="569">grunnlag, sikkerhet, godkjenning</text>
+            <text class="nf-merke" x="24" y="587">NA: delvis, bare logging</text>
+            <rect class="nf-boks nf-boks--hull" x="10" y="612" width="22" height="14" rx="3"/>
+            <text class="nf-dempet" x="40" y="624">mangler i nasjonal arkitektur i dag</text>
+            <rect class="nf-boks" x="10" y="636" width="22" height="14" rx="3"/>
+            <text class="nf-dempet" x="40" y="648">finnes helt eller delvis</text>
+          </svg>
+          <figcaption>Skisse av arkitekturbildet vi foreslår (forslag 2). De stiplede lagene har ingen motpart i nasjonal arkitektur i dag. Status lest i modellen 7. desember 2026.</figcaption>
+        </figure>
+
+        <div class="prose">
+          <h3>Eksemplet: redusert foreldrebetaling i Stavanger</h3>
+          <p>Har du lav inntekt, har du rett til lavere pris på barnehageplassen. Slik ser kjeden ut i DigRetts demo av barnehageloven:</p>
+          <ol>
+            <li><strong>Rettskilde og bestemmelse.</strong> Barnehageloven § 20 gir departementet hjemmel til å gi forskrift. I forskriften om foreldrebetaling står kommunens plikt til å gi reduksjon (§ 3b), kompetansen til å treffe vedtak (§ 3d) og at vedtaket kan treffes automatisk (§ 3e).</li>
+            <li><strong>Myndighet og aktør.</strong> Loven sier «kommunen». DigRett vet at Stavanger kommune er en kommune, og at plikten derfor gjelder den.</li>
+            <li><strong>Tjeneste.</strong> «Redusert foreldrebetaling ved lav inntekt» er beskrevet én gang for alle kommuner, og Stavanger kommune yter den.</li>
+            <li><strong>Vedtak og klage.</strong> Klageinstansen er Stavanger kommunes særskilte klagenemnd. Det er en tolkning, ikke noe som står rett i teksten: forskriften sier at fastsetting av foreldrebetaling kan påklages til statsforvalteren. Leses det som fastsetting av selve prisen, gjelder den vanlige regelen i forvaltningsloven § 28, og bystyret har lagt klagene til nemnda.</li>
+            <li><strong>Spor.</strong> Hvert ledd viser om det står i teksten, er tolket eller er avledet, og om et menneske har godkjent det. Her er ingen av leddene godkjent ennå. Regelen som fant klageinstansen, hadde 2 riktige av 3 da den ble målt, mot en fasit laget av KI.</li>
+          </ol>
+          <p>I nasjonal arkitektur i dag finnes det ingen plass for ledd 2, 3 og 4, og ingen plass for klageinstansen i ledd 5. <a href="../kjeden/">Se hele kjeden i demoen →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 3. Nettstedene ===================== -->
+  <section class="section" id="nettstedene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">De to nettstedene</span>
+        <h2>Hva vi har lest</h2>
+        <p>Begge nettstedene er lest 7. desember 2026, med kildekode og modellfiler.</p>
+      </div>
+      <div class="nytt-kort-grid">
+        <div class="nytt-kort">
+          <h3>Digdirs nasjonale arkitektur</h3>
+          <p>Digdirs nettsted for nasjonal arkitektur er bygget på en kapabilitetsmodell i ArchiMate, med 65 kapabiliteter i tre nivåer, sju arkitekturprinsipper og seks visninger. Modellen er også publisert som RDF. Den bruker bare elementer for strategi, motivasjon og gjennomføring. Det finnes ingen aktører, roller, tjenester eller prosesser i den. Sist endret 24. november 2026.</p>
+          <p><a href="https://digdir.github.io/nasjonal-arkitektur/" target="_blank" rel="noopener">digdir.github.io/nasjonal-arkitektur</a></p>
+        </div>
+        <div class="nytt-kort">
+          <h3>NA-kunnskap</h3>
+          <p>En prototype som beskriver om lag 190 ressurser («byggeklosser») og kobler dem til kapabilitetene. Den ligger på en enkeltpersons GitHub-konto, ikke hos Digdir, men har Digdir som rettighetshaver i lisensen og Digdirs kontaktadresse, og Digdirs nettsted lenker til den. Den sier selv at innholdet er arbeidsmateriale: «Utvalget er verken komplett eller offisielt.» Sist endret 13. november 2026.</p>
+          <p><a href="https://suphiro-arch.github.io/NA-kunnskap/" target="_blank" rel="noopener">suphiro-arch.github.io/NA-kunnskap</a></p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Resten av landskapet</h3>
+          <p>Vi så også på EUs rammeverk og referansearkitektur (EIF og EIRA), adressestandarden ELI, tjenestekatalogen i Felles datakatalog, EUs vokabularer (blant annet LOMO for plikter), KI-forordningen, og Danmark, Sverige og Finland. Ingen av dem har en modell for hvem som har myndighet over hva. Finland har regler om automatiserte avgjørelser i loven, og det har snart Norge også.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 4. Tema for tema ===================== -->
+  <section class="section" id="tema">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Tema for tema</span>
+        <h2>Hva nasjonal arkitektur har i dag</h2>
+        <p>«Fritekst» betyr at temaet er nevnt i en beskrivelse, men ikke er noe man kan slå opp eller koble til. Hele tabellen, med kilder, står i <a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/36-nasjonal-arkitektur-utvidelser.md" target="_blank" rel="noopener">docs/36</a>.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">Tema</th><th scope="col">I nasjonal arkitektur</th><th scope="col">Andre steder</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Lov og regelverk</th><td>Kapabilitet, men ingen lov er et element</td><td>EIRA har rettsakt og lovsamling</td></tr>
+            <tr><th scope="row">Hjemmel</th><td>Fritekst</td><td>Felles datakatalog lenker hver tjeneste til loven</td></tr>
+            <tr><th scope="row">Myndighet og kompetanse</th><td>Bare om fullmakt. «Kompetanse» betyr fagkompetanse</td><td>EIRA har grove elementer for delegering, men ingen relasjon mellom aktører</td></tr>
+            <tr><th scope="row">Plikter og roller</th><td>Fritekst</td><td>LOMO har plikter med roller</td></tr>
+            <tr><th scope="row">Tjenester</th><td>Kapabiliteter, ingen katalog</td><td>Felles datakatalog har ansvarlig organ, men ikke klageinstans</td></tr>
+            <tr><th scope="row">Klage</th><td>Finnes ikke</td><td>Står i forvaltningsloven, ikke i noen arkitektur</td></tr>
+            <tr><th scope="row">Sporbarhet</th><td>Bare logging og tillitstjenester</td><td>Ny forvaltningslov § 13 krever dokumentasjon av det rettslige innholdet</td></tr>
+            <tr><th scope="row">KI</th><td>Forklarbarhet i dataanalyse</td><td>KI-forordningen gjelder i hovedsak ikke rent regelbaserte systemer</td></tr>
+            <tr><th scope="row">Digitaliseringsvennlig regelverk</th><td>Prinsipp 3</td><td>Digdirs veileder, Danmarks sju prinsipper</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 5. Forslagene ===================== -->
+  <section class="section" id="forslag">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Åtte forslag <span class="pill" data-tone="warning">Forslag fra DigRett</span></span>
+        <h2>Hvordan hullene kan tettes</h2>
+        <p>Forslagene er skrevet i formatet nasjonal arkitektur selv bruker: prinsipp, kapabilitet, visning og ressurs. De bygger på standarder som finnes, ikke på DigRetts egen modell alene. Hvert forslag har en liste over det som ikke er avklart i <a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/36-nasjonal-arkitektur-utvidelser.md#7-forslagene" target="_blank" rel="noopener">docs/36 §7</a>.</p>
+      </div>
+      <div class="nytt-kort-grid">
+        <div class="nytt-kort">
+          <h3>1. Fyll det juridiske laget</h3>
+          <p>Den tomme boksen «Juridisk samhandlingsevne» får elementer fra EIRA som Norge faktisk har: rettsakter, Lovdata og ELI, avtaler om deling og delegering av myndighet. Et kommunalt delegeringsreglement er et bindende vedtak og passer der.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>2. Et arkitekturbilde fra lov til tjeneste</h3>
+          <p>En ny visning med de sju lagene i figuren over. Den gir modellen de første aktørene, rollene og tjenestene. Uavklart: ArchiMate har ingen type for kompetanse.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>3. Et prinsipp om sporbar hjemmel</h3>
+          <p>«Gjør hjemmel og ansvar sporbare fra lov til tjeneste.» Loven krever allerede at hvert vedtak viser reglene og klageinstansen. Prinsippet gjør det til noe som kan slås opp på tvers. Kan bli et nytt prinsipp 8, eller kjennetegn i prinsipp 3 og 7.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>4. Oversikt over myndighet og ansvar</h3>
+          <p>En ny kapabilitet: å vite hvem som har kompetanse, plikter og oppgaver, overfor hvem, i hvilket område og med hvilken hjemmel. I demoen er Statsforvaltaren i Rogaland klageinstans for ti av tjenestene.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>5. Rettskildeforvaltning</h3>
+          <p>En ny kapabilitet: varig adresse til hver paragraf og hvert ledd, og oversikt over forskrifter som står på en opphevet hjemmel. Lovdata viser slike forskrifter som gjeldende, så det må vurderes av en jurist.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>6. Klageinstans i tjenestebeskrivelsen</h3>
+          <p>Hver tjeneste viser klageadgang og klageinstans for hvert vedtak den kan gi. Klagen hører til vedtaket, ikke til tjenesten: barnehageplass og redusert foreldrebetaling har ulike klageordninger.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>7. Hvor sikker er lesningen?</h3>
+          <p>Nye begreper: kunnskapsstatus (står i teksten, tolket, avledet …), godkjenning, svakeste premiss, KI-spor og målt presisjon. Loven krever sporbarhet for hvert vedtak, men gir ikke et felles språk for hvor sikkert grunnlaget er.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>8. Nye ressurser</h3>
+          <p>NA-kunnskap får ELI, tjenestespesifikasjonen CPSV-AP-NO, begrepsspesifikasjonen SKOS-AP-NO, EIRA og LOMO, og omtalen av forvaltningsloven oppdateres med reglene om automatisering i den nye loven.</p>
+        </div>
+      </div>
+      <div class="prose struktur-etter-tabell">
+        <h3>Det vi ikke foreslår</h3>
+        <ul>
+          <li>At nasjonal arkitektur skal modellere hver lov. Det hører hjemme i kataloger og verktøy.</li>
+          <li>At DigRetts strukturmodell blir nasjonal standard. Den er et forslag til profil, og ingen menneskelig jurist har kontrollert fasiten.</li>
+          <li>At nasjonal arkitektur skal avgjøre hva som er gjeldende rett.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. Jurist ===================== -->
+  <section class="section" id="jurist">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Prøvd mot en jurist</span>
+        <h2>Tolv innvendinger, alle tatt inn</h2>
+      </div>
+      <div class="prose">
+        <p>Påstandene og forslagene ble angrepet av en juristagent (en KI) før de ble lagt fram, 7. desember 2026. Av 15 punkter holdt 3, og 12 fikk innvendinger. Alle er tatt inn, og ingen uenighet står igjen. Det viktigste den fant:</p>
+        <ul>
+          <li><strong>Loven har allerede regler om automatisering.</strong> Første utkast sa at kravet om sporbarhet måtte komme fra arkitekturen, fordi KI-forordningen ikke gjelder rent regelbaserte systemer. Men personvernforordningen, forvaltningsloven og den nye forvaltningsloven stiller slike krav. Det som mangler, er et felles språk for hvor sikker en lesning er.</li>
+          <li><strong>En tolkning sto som om den var lest rett ut av teksten.</strong> At klagenemnda er klageinstans for redusert foreldrebetaling, er en tolkning. Eksemplet sier det nå.</li>
+          <li><strong>Klage hører til vedtaket, ikke til tjenesten.</strong></li>
+          <li><strong>Legalitetsprinsippet gjelder inngrep</strong>, ikke ytelser som redusert foreldrebetaling. Begrunnelsen for prinsippet er rettet.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 7. Ikke sjekket ===================== -->
+  <section class="section" id="ikke-sjekket">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Det vi ikke har sjekket</span>
+        <h2>Det vi ikke vet ennå</h2>
+      </div>
+      <div class="prose">
+        <ul>
+          <li>Datoen for den siste versjonen av EIRA, og om det juridiske perspektivet er uendret fra forrige versjon.</li>
+          <li>Når KI-forordningens krav til høyrisikosystemer gjelder, og om forordningen tas inn i EØS-avtalen etter EØS-komiteens møte 10. desember 2026.</li>
+          <li>Den finske forvaltningsloven i originalkilden, og om Utdanningsdirektoratets tolkning av klage over foreldrebetaling fortsatt gjelder.</li>
+          <li>Om tallene fra barnehagedemoen gjelder i den delte databasen. De er fra en lokal eksport 7. desember 2026.</li>
+          <li>Arkitekturassistenten på Digdirs nettsted er ikke prøvd.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 8. Kilder ===================== -->
+  <section class="section" id="kilder">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Kilder</span>
+        <h2>Lest 7. desember 2026</h2>
+      </div>
+      <ul class="source-list struktur-lenker">
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://digdir.github.io/nasjonal-arkitektur/" target="_blank" rel="noopener">Nasjonal arkitektur (Digdir)</a><span class="desc">Kapabilitetsmodellen, prinsippene og visningene, med modellfilene i repoet.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://suphiro-arch.github.io/NA-kunnskap/" target="_blank" rel="noopener">NA-kunnskap</a><span class="desc">Prototypen med ressursoversikten og koblingene til kapabilitetene.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://interoperable-europe.ec.europa.eu/collection/european-interoperability-reference-architecture-eira" target="_blank" rel="noopener">EIRA</a><span class="desc">EUs referansearkitektur for samhandling, med det juridiske perspektivet.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://data.norge.no/specification/cpsv-ap-no" target="_blank" rel="noopener">CPSV-AP-NO</a><span class="desc">Den norske spesifikasjonen for tjenestebeskrivelser i Felles datakatalog.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://www.digdir.no/datadeling/veileder-digitaliseringsvennlig-regelverk/2856" target="_blank" rel="noopener">Veileder for digitaliseringsvennlig regelverk</a><span class="desc">Digdirs anbefalinger og sjekkliste.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://lovdata.no/dokument/SF/forskrift/2005-12-16-1478" target="_blank" rel="noopener">Forskrift om foreldrebetaling i barnehager</a><span class="desc">§§ 3b, 3d, 3e og 5, brukt i eksemplet.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/36-nasjonal-arkitektur-utvidelser.md" target="_blank" rel="noopener">Hele vurderingen (docs/36)</a><span class="desc">Tabellene, mappingen av DigRetts begreper, forslagene i fullt format, juristrunden og alt som ikke er sjekket.</span></span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../">Forside</a></li>
+        <li><a href="../rettskilder/">Rettskilder</a></li>
+        <li><a href="../virksomheter/">Virksomheter</a></li>
+        <li><a href="../grupper/">Grupper</a></li>
+        <li><a href="../koblinger/">Koblinger</a></li>
+        <li><a href="../kjeden/">Kjeden</a></li>
+        <li><a href="../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../funn/">Funn til vurdering</a></li>
+        <li><a href="../profil/">Profilforslag</a></li>
+        <li><a href="../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../begreper/">Begreper</a></li>
+        <li><a href="../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/36-nasjonal-arkitektur-utvidelser.md" target="_blank" rel="noopener">Vurderingen (docs/36)</a></li>
+      </ul>
+    </div>
+    <p class="fine">Nasjonal arkitektur forvaltes av Digdir. NA-kunnskap er en prototype med egne forvaltere. Denne siden er skrevet av DigRett, er ikke tilknyttet eller godkjent av dem, og forslagene er ikke sendt til dem. Opplysningene er hentet fra offentlige kilder 7. desember 2026.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/feedback.js"></script>
+</body>
+</html>
