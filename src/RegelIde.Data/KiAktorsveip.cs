@@ -581,7 +581,12 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
                     await AvvisVentendeAsync(d, k, rad, skriv, ct);
                     break;
             }
-            foreach (var s in rad.Skrevet) skrivinger[s.Split(' ')[0]] = skrivinger.GetValueOrDefault(s.Split(' ')[0]) + 1;
+            // [ENDRET, oppfølgeren] «finnes» og «flere-skrivemater» er ikke skrivinger: de står på raden, men ikke i tellingen, så en ny kjøring gir
+            // en tom `skrivinger` (C1 vurderes nå på nytt hver gang og gir «finnes» for det som alt er skrevet).
+            foreach (var s in rad.Skrevet.Where(s => s is not ("finnes" or "flere-skrivemater")))
+            {
+                skrivinger[s.Split(' ')[0]] = skrivinger.GetValueOrDefault(s.Split(' ')[0]) + 1;
+            }
             navnerader.Add(rad);
         }
         // [Ny, oppfølgeren] Rettingene etter juristrunde 1 (G1, J1, J2). Idempotente: det som alt er rettet, telles ikke.
