@@ -150,8 +150,9 @@ public static class KiAktorsveipRegler
     /// Ordet etter artikkelen er navnet i ubestemt form med liten forbokstav; det kobles til navnet av <see cref="UbestemteFormer"/>.
     /// [ENDRET etter tørrkjøringen 2026-12-07] Bare når den som oppretter, er Kongen, Stortinget eller departementet: «skal retten oppnevne en
     /// gjeldsnemnd», «skal Finanstilsynet oppnevne et administrasjonsstyre» og «Den dataansvarlige skal opprette et fagråd» oppretter ett organ per
-    /// sak eller per virksomhet, ikke ett bestemt organ (målt: 14 av 18 O2-treff i tørrkjøringen var slike).</summary>
-    private static readonly Regex O2 = new(@"(?:\b(?:Kongen|Stortinget|[Dd]epartementet)\s+(?:skal\s+|kan\s+)?|\bskal\s+(?:Kongen|Stortinget|[Dd]epartementet)\s+)"
+    /// sak eller per virksomhet, ikke ett bestemt organ (målt: 14 av 18 O2-treff i tørrkjøringen var slike). Heller ikke ved «kan»: «Stortinget kan
+    /// nedsette en granskingskommisjon» gir adgang til å opprette, ikke et organ (samme skille som T skal_ha, §5.16.3).</summary>
+    private static readonly Regex O2 = new(@"(?:\b(?:Kongen|Stortinget|[Dd]epartementet)\s+(?:skal\s+)?|\bskal\s+(?:Kongen|Stortinget|[Dd]epartementet)\s+)"
         + @"(?:oppnevne|opprette|nedsette|oppnevner|oppretter|nedsetter)\s+(?:et|en|ei)\s+(?<ord>\p{Ll}+(?:" + Organord + @"))(?![\p{L}])",
         RegexOptions.CultureInvariant);
 
