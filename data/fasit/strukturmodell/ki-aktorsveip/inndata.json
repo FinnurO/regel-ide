@@ -1,0 +1,2333 @@
+{
+ "beskrivelse": "KI-aktørsveipet, juristutvalg 2026-12-07 (stratifisert per klasse a–e; b og c alle, a/d/e utvalg sortert på md5 med seed aktorsveip-1207)",
+ "kort": [
+  {
+   "id": "a01",
+   "klasse": "a",
+   "navn": "Statens vegvesen",
+   "forekomster": 800,
+   "rettskilder": 98,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "STATENS VEGVESEN",
+     "orgnr": "971032081",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om avkjørsler fra offentlig veg",
+     "eid": "kap-I/punkt-1",
+     "utdrag": "Anlegg av avkjørsel må ikke foretas uten etter skriftlig tillatelse av vegmyndigheten. Når det gjelder riksveg eller fylkesveg som holdes ved like av kommunen, kan Statens vegvesen og fylkeskommunen for henholdsvis riksveg og fylkesveg overlate til kommunen å gi tillatelse til avkjørsel."
+    },
+    {
+     "rettskilde": "Trafikkopplæringsforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2004/10/01/1339/nor/§32-3/ledd-1",
+     "utdrag": "Statens vegvesen er behandlingsansvarlig for behandling av personopplysninger etter § 32-1 og § 32-2."
+    },
+    {
+     "rettskilde": "Bilforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2022/06/28/1233/nor/§2-3/ledd-5",
+     "utdrag": "(5) Dersom ikke annet er fastsatt i forordningen, kan Statens vegvesen forby person eller virksomhet å framstille bil og tilhenger til bil for godkjenning for en periode ved vesentlige brudd på reglene eller framlegging av feil opplysninger."
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "klasse": "a",
+   "navn": "Vadsø kommune",
+   "forekomster": 2,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "VADSØ KOMMUNE",
+     "orgnr": "964993602",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om trekningskretser for meddommere ved Indre og Østre Finnmark tingrett",
+     "eid": "https://lovdata.no/eli/forskrift/2021/03/15/849/nor/§1/ledd-3/punkt-6",
+     "utdrag": "Vadsø kommune"
+    },
+    {
+     "rettskilde": "Forskrift om kulturhistoriske eiendommer",
+     "eid": "https://lovdata.no/eli/forskrift/2011/11/09/1088/nor/§31-1/ledd-1",
+     "utdrag": "Fredningen omfatter følgende eiendommer: Langvasseid tjenestebolig | gnr./bnr. 22/54 | Sør-Varanger kommune | Vedlegg 31.1 Vegsletta verksted | gnr./bnr. 8/332 | Vadsø kommune | Vedlegg 31.2 Talvik vegstasjon | gnr./bnr. 12/78 | Alta kommune | Vedlegg 31.3 Hatteng tjenestebolig | gnr./bnr. 52/42 | Storfjord – Omasvuotna – Omasvuono kommune | Vedlegg 31.4 Sørelva oppsynsmannskapsbrakke | gnr./bnr. 76/5 | Saltdal kommune | Vedlegg 31.5 Grønnbakken smie | gnr./bnr. 62/2 | Oppdal kommune | Vedlegg 31.6 Blåfjellbrakka | gnr./bnr. 119/14 | Stranda kommune | Vedlegg 31.7 Skodje vegstasjon | gnr./bnr."
+    },
+    {
+     "rettskilde": "Forskrift om kulturhistoriske eiendommer",
+     "eid": "https://lovdata.no/eli/forskrift/2011/11/09/1088/nor/§28-1/ledd-1",
+     "utdrag": "Fredningen omfatter følgende eiendommer: Vadsø basis | Koordinater gnr./bnr. 8/1 | Vadsø kommune | Vedlegg 28.1 Seilandstuva varde | Koordinater gnr./bnr. 9/1 | Hammerfest kommune | Vedlegg 28.2 Tromsdalstinden varde | Koordinater gnr./bnr. 16/3, 28/3 | Tromsø kommune | Vedlegg 28.3 Store Blåmannen varde | Koordinater gnr./bnr. 0/0 | Tromsø kommune | Vedlegg 28.4 Blåtinden varde | Koordinater gnr./bnr. 0/0 | Balsfjord kommune | Vedlegg 28.5 Matmora varde | Koordinater gnr./bnr. 0/0 | Vågan kommune | Vedlegg 28.6 Lofotodden varde | Koordinater gnr./bnr. 0/0 | Moskenes kommune | Vedlegg 28.7 Krå"
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "klasse": "a",
+   "navn": "Kvinnherad kommune",
+   "forekomster": 5,
+   "rettskilder": 3,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "KVINNHERAD KOMMUNE",
+     "orgnr": "964967636",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om kulturhistoriske eiendommer",
+     "eid": "https://lovdata.no/eli/forskrift/2011/11/09/1088/nor/§16-1/ledd-1",
+     "utdrag": "Fredningen omfatter følgende eiendommer: Baroniet Rosendal | gnr./bnr. 85/43, 87/1, 87/4, 87/5, 87/59, 87/60, 88/1. | Kvinnherad kommune | Vedlegg 1"
+    },
+    {
+     "rettskilde": "Forskrift om trekningskretser for meddommere ved Haugaland og Sunnhordland tingrett",
+     "eid": "https://lovdata.no/eli/forskrift/2021/03/15/856/nor/§1/ledd-2/punkt-3",
+     "utdrag": "Kvinnherad kommune"
+    },
+    {
+     "rettskilde": "Forskrift om distriktsinndelinger mv. i politi- og lensmannsetaten",
+     "eid": "kap-I/rom-7/punkt-10",
+     "utdrag": "Kvinnherad politistasjonsdistrikt, med tjenestested Kvinnherad politistasjon. Politistasjonsdistriktet dekker politimessige gjøremål for Kvinnherad kommune."
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "klasse": "a",
+   "navn": "Sunndal kommune",
+   "forekomster": 2,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "SUNNDAL KOMMUNE",
+     "orgnr": "964981604",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om avlsfremmende tiltak på bier",
+     "eid": "kap-vedleggI/ledd-5",
+     "utdrag": "Øksendal, Møre og Romsdal – Restriksjonsbelagt område i Sunndal kommune er området som faller innenfor en linje trukket mellom Krokshamna, Vettahaugen, Ballsneset, Nonshaugen, Erstadbotnen, Slotet, Skrondalsnebba, Krokshamna."
+    },
+    {
+     "rettskilde": "Forskrift om kulturhistoriske eiendommer",
+     "eid": "https://lovdata.no/eli/forskrift/2011/11/09/1088/nor/§26-1/ledd-1",
+     "utdrag": "gnr./bnr. 115/31, 115/1, 115/2, 115/3 | Øvre Eiker kommune | Vedlegg 26.1 Tokke Kraftverk | gnr./bnr. 22/93 | Tokke kommune | Vedlegg 26.2 Sauda III kraftverk | gnr./bnr. 46/249 | Sauda kommune | Vedlegg 26.3 Aura kraftverk | gnr./bnr. 53/59, 54/5 | Sunndal kommune | Vedlegg 26.4 Nedre Røssåga kraftverk | gnr./bnr. 108/14 | Hemnes kommune | Vedlegg 26.5 Glomfjord kraftverk | gnr./bnr. 45/1, 45/2 | Meløy kommune | Vedlegg 26.6"
+    },
+    {
+     "rettskilde": "Forskrift om trekningskretser for meddommere ved Nordmøre og Romsdal tingrett",
+     "eid": "https://lovdata.no/eli/forskrift/2025/05/14/795/nor/§1/ledd-1/punkt-1/punkt-6",
+     "utdrag": "Sunndal kommune,"
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "klasse": "a",
+   "navn": "Medieklagenemnda",
+   "forekomster": 30,
+   "rettskilder": 12,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "Medieklagenemnda",
+     "orgnr": null,
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Bildeprogramloven",
+     "eid": "https://lovdata.no/eli/lov/2015/02/06/7/nor/§14/ledd-2",
+     "utdrag": "Bildeprogramdistributør plikter på forespørsel å utlevere bildeprogram etter første ledd til Medietilsynet og Klagenemnda for mediesaker (Medieklagenemnda)."
+    },
+    {
+     "rettskilde": "Kringkastingsloven – kringkl",
+     "eid": "https://lovdata.no/eli/lov/1992/12/04/127/nor/§2-15/ledd-4",
+     "utdrag": "I saker av prinsipiell eller stor samfunnsmessig betydning kan Kongen i statsråd omgjøre Medietilsynets eller Medieklagenemndas vedtak etter reglene i forvaltningsloven § 35 annet, tredje og femte ledd. Dette gjelder likevel ikke vedtak fattet med hjemmel i en lovbestemmelse eller forskrift som gjennomfører direktiv 2010/13/EU."
+    },
+    {
+     "rettskilde": "Bildeprogramloven",
+     "eid": "https://lovdata.no/eli/lov/2015/02/06/7/nor/§16/ledd-4",
+     "utdrag": "Eventuelle søksmål i anledning Medieklagenemndas vedtak skal rettes mot staten ved Klagenemnda for mediesaker."
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "klasse": "a",
+   "navn": "Forsvarsombudet",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "A2",
+    "grunn": "Samme ord som en navneform for en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "STORTINGETS OMBUDSNEMND FOR FORSVARET",
+     "orgnr": "971527439",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forsvarsombudsloven",
+     "eid": "https://lovdata.no/eli/lov/2021/06/18/115/nor/§9/ledd-1",
+     "utdrag": "Forsvarsombudet utgjør full stilling. Lønn til forsvarsombudet og godtgjørelse for nemndsmedlemmene fastsettes av Stortinget."
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "klasse": "a",
+   "navn": "Sogndal kommune",
+   "forekomster": 4,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "SOGNDAL KOMMUNE",
+     "orgnr": "922121893",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om fredningsområder for hummer",
+     "eid": "https://lovdata.no/eli/forskrift/2006/07/06/883/nor/§3/ledd-1",
+     "utdrag": "872′ N | 6° 32,544′ Ø Leikanger og Balestrand kommuner Kjerringelvi (Balestrand kommune) | Kvinnafossen 61° 14,059′ N | 6° 35,249′ Ø | 61° 12,477′ N | 6° 38.901′ Ø Grindselvi | Fosshagaelvi 61° 10,925′ N | 6° 44,668′ Ø | 61° 10,905′ N | 6° 45,729′ Ø Sogndal kommune Kommunegrense Leikanger | Fiksnes 61° 10,476′ N | 6° 53,227′ Ø | 61° 09,673′ N | 6° 54,802′ Ø Mannheller | Skarduri 61° 09,616′ N | 7° 20,199′ Ø | 61° 10.301′ N | 7° 22,383′ Ø Lærdal kommune Reinsåna | Ferjekaia på Revsnes 61° 07,878′ N | 7° 17,746′ Ø | 61° 08,823′ N | 7° 14,752′ Ø Buelvi i Buene | Luftspennet over Aurlandsfjorden v"
+    },
+    {
+     "rettskilde": "Stortingsvedtak om fastsetting av avgifter mv. til folketrygden for 2026",
+     "eid": "https://lovdata.no/eli/forskrift/2025/12/18/2748/nor/§2/ledd-3/punkt-8",
+     "utdrag": "området i Sogndal kommune i Vestland fylke som før 1. januar 2020 var kommunene Balestrand og Leikanger i Sogn og Fjordane fylke,"
+    },
+    {
+     "rettskilde": "Forskrift om distriktsinndelinger mv. i politi- og lensmannsetaten",
+     "eid": "kap-I/rom-7/punkt-3",
+     "utdrag": "ene Sogndal politistasjon, Vik politistasjon, Lærdal politistasjon, Årdal politistasjon og Aurland politistasjon. Politistasjonsdistriktet ivaretar politimessige gjøremål for områdene Sogndalsfjøra, Kaupanger, Fjærland, Leikanger, Slinde og Fardal i Sogndal kommune, og kommunene Vik, Lærdal, Årdal, Luster og Aurland."
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "klasse": "a",
+   "navn": "Midtre Gauldal kommune",
+   "forekomster": 4,
+   "rettskilder": 3,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "MIDTRE GAULDAL KOMMUNE",
+     "orgnr": "970187715",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om kulturhistoriske eiendommer",
+     "eid": "https://lovdata.no/eli/forskrift/2011/11/09/1088/nor/§22-1/ledd-1",
+     "utdrag": "mosjøen, Røros | gnr./bnr. 56/1 | Røros kommune | Vedlegg 12 Fløterbu ved Roasten, Røros | gnr./bnr. 132/307 | Røros kommune | Vedlegg 13 Furubakken, Røros | gnr./bnr. 132/307 | Røros kommune | Vedlegg 14 Stormoen, Midtre Gauldal | gnr./bnr. 405/1 | Midtre Gauldal kommune | Vedlegg 15 Granneset, Rana | gnr./bnr. 78/2 | Rana kommune | Vedlegg 16 Steinbu Krukki, Rana | gnr./bnr. 147/17 | Rana kommune | Vedlegg 17 Storjord, Saltdal | gnr./bnr. 71/1 | Saltdal kommune | Vedlegg 18 Storjord løe, Saltdal | gnr./bnr. 73/1 | Saltdal kommune | Vedlegg 19 Fossbua, Målselv | gnr./bnr. 95/1 | Målselv kommu"
+    },
+    {
+     "rettskilde": "Forskrift om beskyttelse av Skjørost fra Røros-traktene",
+     "eid": "kap-vedlegg2/ledd-1",
+     "utdrag": "Røros-traktene omfatter kommunene Alvdal, Engerdal, Folldal, Os, Rendalen, Tolga og Tynset og området Atndalen i Hedmark fylke, og kommunene Holtålen, Røros, Tydal, og de tidligere kommunene Singsås og Budal i nåværende Midtre Gauldal kommune og deler av gamle Kvikne kommune i nåværende Rennebu kommune i Sør-Trøndelag fylke."
+    },
+    {
+     "rettskilde": "Forskrift om Økologisk Tjukkmjølk fra Røros",
+     "eid": "https://lovdata.no/eli/forskrift/2004/02/10/581/nor/§3/punkt-2",
+     "utdrag": "n som brukes som råvare til produksjonen skal produseres i et område avgrenset til kommunene Rendalen, Folldal, Alvdal, Tynset, Tolga og Os i Hedmark fylke, samt kommunene Røros, Holtålen, Tydal og de tidligere kommunene Singsås og Budal i nåværende Midtre Gauldal kommune i Sør-Trøndelag fylke."
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "klasse": "a",
+   "navn": "Flakstad kommune",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "FLAKSTAD KOMMUNE",
+     "orgnr": "863320852",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om kulturhistoriske eiendommer",
+     "eid": "https://lovdata.no/eli/forskrift/2011/11/09/1088/nor/§20-1/ledd-1",
+     "utdrag": "erfest kommune | Vedlegg 8 Laagebarden varde | koordinater | Stad kommune | Vedlegg 9 Mærdø fyrlykt | gnr./bnr. 209/25 | Arendal kommune | Vedlegg 10 Merdø loshytte | gnr./bnr. 209/86 | Arendal kommune | Vedlegg 11 Nesland stø | gnr./bnr. 41/7, 19 | Flakstad kommune | Vedlegg 12 Nordøyan fiskerihavn | gnr./bnr. 55/6 | Nærøysund kommune | Vedlegg 13 Papperhavn fyrlykt | gnr./bnr. 48/135 | Hvaler kommune | Vedlegg 14 Ryvingen varde | gnr./bnr. 23/1, 3–6, 9–10, 35, 25 | Lindesnes kommune | Vedlegg 15 Sandøy båke | gnr./bnr. 78/151 | Tvedestrand kommune | Vedlegg 16 Silda fiskerihavn | gnr./bnr. 9"
+    },
+    {
+     "rettskilde": "Forskrift om trekningskretser for meddommere ved Salten og Lofoten tingrett",
+     "eid": "https://lovdata.no/eli/forskrift/2021/03/15/853/nor/§1/ledd-2/punkt-1",
+     "utdrag": "Flakstad kommune"
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "klasse": "a",
+   "navn": "Lund kommune",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "LUND KOMMUNE",
+     "orgnr": "964966486",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Meddelelse om ikrafttr. av lov 2018:83, kommuneloven",
+     "eid": "kap-vedlegg/ledd-1",
+     "utdrag": " | 29. oktober Bokn kommune | 15. oktober Eigersund kommune | 14. oktober Gjesdal kommune | 14. oktober Haugesund kommune | 16. oktober Hjelmeland kommune | 2. oktober Hå kommune | 17. oktober Klepp kommune | 3. oktober Kvitsøy kommune | 22. oktober Lund kommune | 17. oktober Randaberg kommune | 17. oktober Sandnes kommune | 21. oktober Sauda kommune | 9. oktober Sokndal kommune | 28. oktober Sola kommune | 17. oktober Stavanger kommune | 21. oktober Strand kommune | 2. oktober Suldal kommune | 1. oktober Time kommune | 15. oktober Tysvær kommune | 24. oktober Utsira kommune | 30. september Vi"
+    },
+    {
+     "rettskilde": "Forskrift om trekningskretser for meddommere ved Sør-Rogaland tingrett",
+     "eid": "https://lovdata.no/eli/forskrift/2021/03/15/857/nor/§1/ledd-4/punkt-3",
+     "utdrag": "Lund kommune"
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "klasse": "a",
+   "navn": "Fauske kommune",
+   "forekomster": 2,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "FAUSKE KOMMUNE",
+     "orgnr": "972418021",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om trekningskretser for meddommere ved Salten og Lofoten tingrett",
+     "eid": "https://lovdata.no/eli/forskrift/2021/03/15/853/nor/§1/ledd-3/punkt-3",
+     "utdrag": "Fuosko/Fauske kommune"
+    },
+    {
+     "rettskilde": "Forskrift om kulturhistoriske eiendommer",
+     "eid": "https://lovdata.no/eli/forskrift/2011/11/09/1088/nor/§7-1/ledd-1",
+     "utdrag": "/bnr. 56/1558 | Stavanger kommune | Vedlegg 5 Bergen barn- og foreldresenter avd. Bønes | gnr./bnr. 20/823 | Bergen kommune | Vedlegg 6 Helgeland ungdomssenter | gnr./bnr. 8/124 | Alstahaug kommune | Vedlegg 7 Røvika ungdomssenter | Gnr./bnr. 44/8 | Fauske kommune | Vedlegg 8"
+    }
+   ]
+  },
+  {
+   "id": "a12",
+   "klasse": "a",
+   "navn": "Flekkefjord kommune",
+   "forekomster": 3,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "A1",
+    "grunn": "Samme navn som registernavnet til en aktør i katalogen.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": {
+     "registernavn": "FLEKKEFJORD KOMMUNE",
+     "orgnr": "964967369",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om kulturhistoriske eiendommer",
+     "eid": "https://lovdata.no/eli/forskrift/2011/11/09/1088/nor/§29-1/ledd-1",
+     "utdrag": "nsvang kommune | Vedlegg 29.31 Bratlandsdalen hovedveg | Koordinater | Suldal kommune | Vedlegg 29.32 Vestlandske hovedveg – Tronåsen | Koordinater | Flekkefjord og Lund kommuner | Vedlegg 29.33 Vestlandske hovedveg – Lavoll–Flikkeid | Koordinater | Flekkefjord kommune | Vedlegg 29.34 Sørlandske hovedveg – Fosselandsheia | Koordinater | Kvinesdal og Flekkefjord kommuner | Vedlegg 29.35 Setesdalske postveg – Fånefjell | Koordinater | Bygland kommune | Vedlegg 29.36 Gamle Setesdalsveg – Fånefjell | Koordinater | Bygland kommune | Vedlegg 29.37 Fånefjelltunnelen | Koordinater | Bygland kommune | "
+    },
+    {
+     "rettskilde": "Forskrift om fredningsområder for hummer",
+     "eid": "https://lovdata.no/eli/forskrift/2006/07/06/883/nor/§1/ledd-9",
+     "utdrag": "Mellom det første og det fjerde punktet samt mellom det andre og det tredje følger grensen sjølinjen. Kjellenes – Krågeholman i Flekkefjord kommune 58° 12′ 56,72″ N | 6° 32′ 01,21″ Ø | 58° 12,945′ N | 6° 32,020′ Ø 58° 12′ 55,56″ N | 6° 31′ 44,76″ Ø | 58° 12,926′ N | 6° 31,746′ Ø 58° 12′ 46,02″ N | 6° 31′ 46,74″ Ø | 58° 12,767′ N | 6° 31,779′ Ø 58° 12′ 25,32″ N | 6° 32′ 20,34″ Ø | 58° 12,422′ N | 6° 32,339′ Ø 58° 12′ 30,54″ N | 6° 32′ 41,76″ Ø | 58° 12,509′ N | 6° 32,696′ Ø 58° 12′ 41,52″ N | 6° 32′ 39,54″ Ø | 58° 12,692′ N | 6° 32,659′ Ø"
+    },
+    {
+     "rettskilde": "Forskrift om fredningsområder for hummer",
+     "eid": "https://lovdata.no/eli/forskrift/2006/07/06/883/nor/§1/ledd-8",
+     "utdrag": "Mellom det første og det femte punktet følger grensen sjølinjen. Byfjorden/Grisefjorden i Flekkefjord kommune 58° 19′ 16,860″ N | 6° 39′ 40,260″ Ø | 58° 19,281′ N | 6° 39,671′ Ø 58° 19′ 16,680″ N | 6° 39′ 41,400″ Ø | 58° 19,278′ N | 6° 39,690′ Ø 58° 17′ 14,880″ N | 6° 39′ 31,260″ Ø | 58° 17,248′ N | 6° 39,521′ Ø 58° 17′ 08,120″ N | 6° 39′ 22,435″ Ø | 58° 17,135′ N | 6° 39,374′ Ø"
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "klasse": "b",
+   "navn": "Nord universitet",
+   "forekomster": 66,
+   "rettskilder": 7,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 970940243 NORD UNIVERSITET (ORGL, sektor 6100).",
+    "orgnr": "970940243",
+    "registernavn": "NORD UNIVERSITET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om opptak til høgare utdanning",
+     "eid": "https://lovdata.no/eli/forskrift/2017/01/06/13/nor/§4-10/ledd-11",
+     "utdrag": "(11) Høgskulekandidatutdanning for trafikklærar for tunge klassar ved Nord universitet har krav om at søkjarar oppfyller krava til førarkort for klassane BECEDE per 1. mars i opptaksåret, og dokumenterer 3 års yrkespraksis på heiltid per 1. mars i opptaksåret med køyretøy som har tillaten totalvekt over 16 tonn."
+    },
+    {
+     "rettskilde": "Forskrift om studier og eksamen ved Nord universitet",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/19/1643/nor/§12-1/ledd-8",
+     "utdrag": "(8) For grader som gis i samarbeid med andre norske eller utenlandske institusjoner (fellesgrader) må minst 30 studiepoeng være avlagt ved Nord universitet. Det skal fremgå av vitnemålet at utdanningen er gitt i samarbeid med andre institusjoner."
+    },
+    {
+     "rettskilde": "Forskrift for graden philosophiae doctor (ph.d.) ved Nord universitet",
+     "eid": "https://lovdata.no/eli/forskrift/2026/05/07/1167/nor/§2/ledd-1/punkt-2",
+     "utdrag": "Kandidat: En som er opptatt på doktorgradsutdanning ved Nord universitet uavhengig av ansettelsesforhold, og er den som omfattet av forskriftens bestemmelser. Også kalt doktorgradskandidat."
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "klasse": "b",
+   "navn": "Forbrukerrådet",
+   "forekomster": 23,
+   "rettskilder": 14,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 871033382 FORBRUKERRÅDET (ORGL, sektor 6100).",
+    "orgnr": "871033382",
+    "registernavn": "FORBRUKERRÅDET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Vedtak om vedtekter for inkassoklagenemda",
+     "eid": "kap-II/punkt-41",
+     "utdrag": "om har tiltrådt avtalen, dekker utgiftene til den daglige drift av sekretariatet. Partene dekker eventuell møtegodtgjørelse og andre utgifter for sine medlemmer i nemnda. Godtgjørelse til formannen deles likt mellom Norske Inkassobyråers Forening og Forbrukerrådet."
+    },
+    {
+     "rettskilde": "Forskrift om klageorganer for forbrukersaker",
+     "eid": "https://lovdata.no/eli/forskrift/2016/06/20/733/nor/§7/ledd-1",
+     "utdrag": "Forskriften trer i kraft 1. juli 2016. Fra samme tidspunkt oppheves forskrifter 22. desember 1978 nr. 4 om Markedsrådets og Forbrukerrådets behandling av forbrukertvister mv. § 1 til § 9."
+    },
+    {
+     "rettskilde": "Strålevernforskriften",
+     "eid": "kap-merknader-til-de-enkelte-bestemmelsene-i-forskrift-om-stralevern-og-bruk-av-straling-stralevernforskriften/rom-V/rom-til-38-andre-krav-til-virksomhet-som-tilbyr-soling-i-solarier/ledd-1",
+     "utdrag": "Virksomheten må informere den enkelte kunde om relevante risikofaktorer ved solariebruk. Strålevernet har utarbeidet informasjonsmateriell i samarbeid med Kreftforeningen, Forbrukerrådet og Norsk Solarieforening, som skal formidles til den enkelte kunde før første gangs bruk. Deretter skal informasjonsmateriellet formidles jevnlig og minst en gang i året. Formidlingsmåten av informasjonsmateriellet er opp til den enkelte virksomhet, men det må kunne dokumenteres at den enkelte kunde har mottatt og lest informasjonen, ved signering eller annen bekreftelse."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "klasse": "b",
+   "navn": "Skogtiltaksfondet",
+   "forekomster": 8,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 939582835 SKOGTILTAKSFONDET (ANNA, sektor 6100).",
+    "orgnr": "939582835",
+    "registernavn": "SKOGTILTAKSFONDET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om opph. av forskrift om avgift til fremme av fellestiltak for skogbruket mv.",
+     "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§3/ledd-2",
+     "utdrag": "Alle kostnader i forbindelse med den sentrale innkrevingen av avgiften, innhenting av opplysninger og kontroll med avgiftsordningen skal dekkes av Skogtiltaksfondet."
+    },
+    {
+     "rettskilde": "Forskrift om opph. av forskrift om avgift til fremme av fellestiltak for skogbruket mv.",
+     "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§2/ledd-2",
+     "utdrag": "Skogtiltaksfondets styre skal sørge for at det føres et oppdatert regnskap, som departementet når som helst kan be om å få kontrollere. Innen 1. juni hvert år skal Skogtiltaksfondets styre avgi en innberetning til Landbruks- og matdepartementet som gir en oversikt over de administrative kostnader det enkelte år."
+    },
+    {
+     "rettskilde": "Forskrift om opph. av forskrift om avgift til fremme av fellestiltak for skogbruket mv.",
+     "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§1/ledd-1",
+     "utdrag": "Denne forskrift har til formål å legge til rette for en styrt avvikling av Skogtiltaksfondet. Skogtiltaksfondets midler skal i avviklingsperioden brukes i samsvar med vedtektene for Skogtiltaksfondet. Hovedformålet med bruken av midlene er tiltak innen forskning og utvikling. Fondets midler skal også dekke administrasjonskostnadene forbundet med bruk av midlene."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "klasse": "b",
+   "navn": "Diskrimineringsnemnda",
+   "forekomster": 15,
+   "rettskilder": 8,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 988681954 DISKRIMINERINGSNEMNDA (ORGL, sektor 6100).",
+    "orgnr": "988681954",
+    "registernavn": "DISKRIMINERINGSNEMNDA",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Serveringsloven",
+     "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§11/ledd-1",
+     "utdrag": "Politiet, skatte- og avgiftsmyndighetene, tollmyndighetene, Mattilsynet, Arbeidstilsynet, Likestillings- og diskrimineringsombudet og Diskrimineringsnemnda plikter uten hinder av taushetsplikt å gi de opplysninger som kommunen anser nødvendige for behandling av saker etter denne lov."
+    },
+    {
+     "rettskilde": "Likestillings- og diskrimineringsloven – ldl",
+     "eid": "https://lovdata.no/eli/lov/2017/06/16/51/nor/§26b/ledd-1",
+     "utdrag": "Virksomhetens ansatte og deres representanter, Diskrimineringsnemnda, Likestillings- og diskrimineringsombudet og forskere har rett til innsyn i dokumentasjon om likestillingsarbeid. Dersom dokumentasjonen som det gis innsyn i innebærer opplysninger, som kan knyttes til enkeltansattes lønn, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet eller kjønnsuttrykk, skal den som mottar opplysninger pålegges taushetsplikt og underskrive en taushetserklæring. Dette gjelder ikke opplysninger som er offentlige etter offentleglova."
+    },
+    {
+     "rettskilde": "Endr. i departementsstrukturen og i ansvarsfordelingen mellom departementene",
+     "eid": "kap-vedlegg/rom-kulturdepartementet/ledd-1/punkt-27",
+     "utdrag": "Lov 16. juni 2017 nr. 50 om Likestillings- og diskrimineringsombudet og Diskrimineringsnemnda (diskrimineringsombudsloven)"
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "klasse": "b",
+   "navn": "Folketrygdfondet",
+   "forekomster": 287,
+   "rettskilder": 18,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 971525061 FOLKETRYGDFONDET (SÆR, sektor 6100).",
+    "orgnr": "971525061",
+    "registernavn": "FOLKETRYGDFONDET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Mandat for forvaltningen av Statens fond i Tromsø",
+     "eid": "https://lovdata.no/eli/forskrift/2024/08/12/2096/nor/§2-3/ledd-5",
+     "utdrag": "(5) Fondsmidlene skal ikke plasseres i verdipapirer som er utelukket i henhold til retningslinjer for observasjon og utelukkelse av selskaper fra Statens pensjonsfond utland. Folketrygdfondet skal ha retningslinjer for utelukkelse og gjeninkludering av slike verdipapirer i fondets investeringsunivers, jf. § 2-1 annet ledd og § 7-3."
+    },
+    {
+     "rettskilde": "Folketrygdfondloven",
+     "eid": "https://lovdata.no/eli/lov/2007/06/29/44/nor/§7/ledd-2",
+     "utdrag": "Staten hefter ikke for Folketrygdfondets forpliktelser."
+    },
+    {
+     "rettskilde": "Mandat for Statens pensjonsfond Norge – SPN",
+     "eid": "https://lovdata.no/eli/forskrift/2010/12/21/1790/nor/§8-1/ledd-1",
+     "utdrag": "Departementet kan i særlige tilfeller tillate Folketrygdfondet å fravike bestemmelsene i dette mandatet."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "klasse": "b",
+   "navn": "Finnmarkskommisjonen",
+   "forekomster": 38,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 926721836 FINNMARKSKOMMISJONEN (ORGL, sektor 6100).",
+    "orgnr": "926721836",
+    "registernavn": "FINNMARKSKOMMISJONEN",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om Finnmarkskomm. og Utmarksdomstolen",
+     "eid": "kap-merknader-til-forskriften/rom-til-10-ikrafttredelse/ledd-2",
+     "utdrag": "Finnmarkskommisjonen skal være i virksomhet til den har kartlagt rettighetsforholdene på alle deler av den grunnen som Finnmarkseiendommen overtok fra Statskog 1. juli 2006. Utmarksdomstolen må bestå inntil fristen for å bringe tvister fra det siste utredningsfeltet har løpt ut, og den dessuten har sluttført behandlingen av alle tvister som er brakt inn for den før den tid."
+    },
+    {
+     "rettskilde": "Finnmarksloven",
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/85/nor/§43/ledd-2",
+     "utdrag": "Staten dekker partenes nødvendige kostnader i saken i tilfeller der Finnmarkseiendommen har motsatt seg en konklusjon fra Finnmarkskommisjonen om at en privat part har rettigheter til grunnen, og den private part reiser sak mot Finnmarkseiendommen. For øvrig dekker staten den private parts nødvendige kostnader dersom Finnmarkseiendommen reiser sak, og Finnmarkseiendommens nødvendige kostnader dersom den private part reiser sak."
+    },
+    {
+     "rettskilde": "Finnmarksloven",
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/85/nor/§47/ledd-1",
+     "utdrag": "Kongen kan gi nærmere regler om Finnmarkskommisjonen og utmarksdomstolen for Finnmark, herunder om organisering og økonomiske forhold mv."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "klasse": "b",
+   "navn": "Nasjonalarkivet",
+   "forekomster": 126,
+   "rettskilder": 8,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 961181399 NASJONALARKIVET (ORGL, sektor 6100).",
+    "orgnr": "961181399",
+    "registernavn": "NASJONALARKIVET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Arkivlova",
+     "eid": "https://lovdata.no/eli/lov/2025/06/20/96/nor/§4/ledd-2",
+     "utdrag": "Nasjonalarkivet skal rettleie organ om pliktene deira etter lova her."
+    },
+    {
+     "rettskilde": "Arkivforskrifta",
+     "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2647/nor/§12/ledd-1/punkt-3",
+     "utdrag": "opplysningar om kva delar av organet sin dokumentasjon som skal takast vare på for ettertida etter forskrift fastsett av Nasjonalarkivet med heimel i arkivlova § 12 andre ledd andre punktum"
+    },
+    {
+     "rettskilde": "Arkivforskrifta",
+     "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2647/nor/§23/ledd-2",
+     "utdrag": "Nasjonalarkivet kan krevje å få opplysningar om"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "klasse": "b",
+   "navn": "Veterinærinstituttet",
+   "forekomster": 43,
+   "rettskilder": 20,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 970955623 VETERINÆRINSTITUTTET (ORGL, sektor 6100).",
+    "orgnr": "970955623",
+    "registernavn": "VETERINÆRINSTITUTTET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om salmonella hos levende dyr",
+     "eid": "https://lovdata.no/eli/forskrift/1995/01/31/107/nor/§5/ledd-2",
+     "utdrag": "Ved positive funn skal stammene oversendes Veterinærinstituttet. Ett isolat med tilhørende opplysninger skal samtidig også sendes til Folkehelseinstituttet."
+    },
+    {
+     "rettskilde": "Forskrift om varsel og melding om sjukdom hos dyr på Svalbard",
+     "eid": "https://lovdata.no/eli/forskrift/2014/12/19/1841/nor/§6a/ledd-1",
+     "utdrag": "Laboratorier skal på anmodning fra Mattilsynet sende bakterieisolater til Veterinærinstituttet."
+    },
+    {
+     "rettskilde": "Forskrift om desinfeksjon av vann, akvakultur",
+     "eid": "https://lovdata.no/eli/forskrift/1997/02/20/192/nor/§8/ledd-1",
+     "utdrag": "Veterinærinstituttet kan etter søknad godkjenne metoder og teknisk utstyr for desinfeksjon av inntaksvann og avløpsvann som oppfyller de krav som går frem av §§ 10 og 11 i denne forskrift."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "klasse": "b",
+   "navn": "Utlendingsnemnda",
+   "forekomster": 134,
+   "rettskilder": 14,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 982019095 UTLENDINGSNEMNDA (ORGL, sektor 6100).",
+    "orgnr": "982019095",
+    "registernavn": "UTLENDINGSNEMNDA",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Statsborgerforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2006/06/30/756/nor/§12-3/ledd-1",
+     "utdrag": "Utlendingsnemnda skal påse at saken er så godt opplyst som mulig før vedtak treffes eller uttalelse om sakens prinsipielle sider gis, jf. statsborgerloven § 27 femte ledd. Utlendingsnemnda kan pålegge Utlendingsdirektoratet å foreta nærmere undersøkelser m.m."
+    },
+    {
+     "rettskilde": "Utlendingsloven – utlendl",
+     "eid": "https://lovdata.no/eli/lov/2008/05/15/35/nor/§90c/ledd-3",
+     "utdrag": "ten er utløpt, eller Utlendingsdirektoratet har tatt stilling til begjæringen. Er søknaden nektet realitetsbehandlet etter § 32 første ledd bokstav b, jf. fjerde ledd, og utlendingen har begjært utsatt iverksetting, kan vedtaket ikke iverksettes før Utlendingsnemnda har tatt stilling til begjæringen eller behandlet klagen på vedtaket."
+    },
+    {
+     "rettskilde": "Utlendingsforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2009/10/15/1286/nor/§17-7g/ledd-1/punkt-3",
+     "utdrag": "s kapittel 3, fornyelse av oppholdstillatelse etter lovens § 61, permanent oppholdstillatelse etter lovens § 62 og tilbakekall av oppholdstillatelse etter lovens § 63, gi opplysninger til politiet, norsk utenriksstasjon, Utlendingsdirektoratet eller Utlendingsnemnda, om utlendingen har mottatt økonomisk stønad eller kvalifiseringsstønad etter lov om sosiale tjenester i arbeids- og velferdsforvaltningen, herunder beløpets størrelse, jf. lovens § 58 og forskriftens § 10-7,"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "klasse": "b",
+   "navn": "Forbrukertilsynet",
+   "forekomster": 186,
+   "rettskilder": 30,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 974761335 FORBRUKERTILSYNET (ORGL, sektor 6100).",
+    "orgnr": "974761335",
+    "registernavn": "FORBRUKERTILSYNET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Markedsføringsloven – mfl",
+     "eid": "https://lovdata.no/eli/lov/2009/01/09/2/nor/§36/ledd-2",
+     "utdrag": "Dersom Forbrukertilsynet finner at en næringsdrivende handler i strid med bestemmelsene nevnt i § 35, kan Forbrukertilsynet innhente skriftlig bekreftelse på at det ulovlige forholdet skal opphøre, eller fatte vedtak. Forbrukertilsynet kan også innhente skriftlig bekreftelse på at næringsdrivende skal tilby avhjelpende tiltak til berørte forbrukere."
+    },
+    {
+     "rettskilde": "Forbrukerklageloven",
+     "eid": "https://lovdata.no/eli/lov/2020/06/23/98/nor/§25/ledd-1",
+     "utdrag": "Forbrukertilsynet skal ha en nettside med oppdatert og lett tilgjengelig informasjon om Forbrukertilsynet og Forbrukerklageutvalget og klagebehandlingen i disse organene. Etter anmodning skal de samme opplysningene gis på varig medium, jf. § 12 annet ledd annet punktum."
+    },
+    {
+     "rettskilde": "Forbrukerklageloven",
+     "eid": "https://lovdata.no/eli/lov/2020/06/23/98/nor/§15/ledd-4",
+     "utdrag": "Departementet kan i forskrift gi nærmere bestemmelser om Forbrukertilsynets saksforberedelse for Forbrukerklageutvalget."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "klasse": "b",
+   "navn": "Arbeidsretten",
+   "forekomster": 56,
+   "rettskilder": 13,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 971525681 ARBEIDSRETTEN (ORGL, sektor 6100).",
+    "orgnr": "971525681",
+    "registernavn": "ARBEIDSRETTEN",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Fullmakt til å inngå felles innkjøpsavtaler i statsforvaltningen",
+     "eid": "kap-vedlegg-til-fullmaktenvirksomheter-som-er-omfattet-av-den-obligatoriske-ordningen-per-1-juli-2021/punkt-3",
+     "utdrag": "Arbeidsretten"
+    },
+    {
+     "rettskilde": "Tilleggslov om Statens pensjonskasse",
+     "eid": "https://lovdata.no/eli/lov/1956/11/09/1/nor/§1/ledd-1",
+     "utdrag": "Loven omfatter dem som er utnevnt til stilling som regjeringsadvokat eller leder i Arbeidsretten før 1. januar 2011."
+    },
+    {
+     "rettskilde": "Arbeidstvistloven – arbtvl",
+     "eid": "https://lovdata.no/eli/lov/2012/01/27/9/nor/§58/ledd-3",
+     "utdrag": "(3) Arbeidsretten kan i særlige tilfeller pålegge en av partene eller begge å dekke statens utgifter til en rettssak etter denne loven."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "klasse": "b",
+   "navn": "Artsdatabanken",
+   "forekomster": 15,
+   "rettskilder": 3,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 919666102 ARTSDATABANKEN (ORGL, sektor 6100).",
+    "orgnr": "919666102",
+    "registernavn": "ARTSDATABANKEN",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Fullmakt til å inngå felles innkjøpsavtaler i statsforvaltningen",
+     "eid": "kap-vedlegg-til-fullmaktenvirksomheter-som-er-omfattet-av-den-obligatoriske-ordningen-per-1-juli-2021/punkt-6",
+     "utdrag": "Artsdatabanken"
+    },
+    {
+     "rettskilde": "Forskrift om fremmede organismer",
+     "eid": "kap-merknader/ledd-69",
+     "utdrag": "øre utilsiktet spredning av fremmede organismer, følger av lovens forarbeider, jf. Ot.prp.nr.52 (2008–2009) side 398–399. Den generelle plikten i § 18 gjelder kunnskap som allerede er allment og lett tilgjengelig, for eksempel gjennom nettsidene til Artsdatabanken, informasjon fra Miljødirektoratet, bl.a. Naturbase, andre kartleggingsdatabaser, Mattilsynet, Fiskeridirektoratet og andre etater. Denne kunnskapsplikten innebærer ingen selvstendig plikt til å foreta ny forskning eller kartlegge risikoen forbundet med utsettingen eller aktiviteten. Myndighetene har en viktig oppgave med å informere"
+    },
+    {
+     "rettskilde": "Forskrift om tilskudd til å styrke kunnskapen om og formidlingen av naturmangfoldet",
+     "eid": "https://lovdata.no/eli/forskrift/2023/11/15/1887/nor/§10/ledd-1",
+     "utdrag": "Vedtak om tildeling av tilskudd kan påklages til Klima- og miljødepartementet på grunnlag av feil ved saksbehandlingen eller rettsanvendelsen. Det er ikke adgang til å klage over Artsdatabankens faglige skjønnsutøvelse ved tildeling av tilskudd."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "klasse": "b",
+   "navn": "Mesterbrevnemnda",
+   "forekomster": 23,
+   "rettskilder": 8,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 982786495 MESTERBREVNEMNDA (ORGL, sektor 6100).",
+    "orgnr": "982786495",
+    "registernavn": "MESTERBREVNEMNDA",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om godkjenning av annen utdanning, mesterutdanning",
+     "eid": "kap-III/ledd-1",
+     "utdrag": "Forskrift om godkjenning av annen utdanning i stedet for mesterutdanning ble vedtatt i Mesterbrevnemnda 9. april 2015, og trer i kraft med umiddelbar virkning. Samtidig oppheves forskrift 20. juni 2003 nr. 1160 om godkjenning av annen utdanning og arbeidspraksis (realkompetanse) i stedet for mestereksamener."
+    },
+    {
+     "rettskilde": "Mesterbrevloven",
+     "eid": "https://lovdata.no/eli/lov/1986/06/20/35/nor/§6/ledd-2",
+     "utdrag": "Mesterbrevnemnda skal bestå av 5 medlemmer, herav oppnevnes 1 medlem etter forslag fra Næringslivets Hovedorganisasjon, 1 medlem etter forslag fra Landsorganisasjonen i Norge, 2 medlemmer etter forslag fra Samarbeidsrådet for yrkesopplæring og 1 medlem etter forslag fra vedkommende departement."
+    },
+    {
+     "rettskilde": "Forskrift om søknad om mesterbrev, realkompetanse",
+     "eid": "https://lovdata.no/eli/forskrift/2015/04/09/419/nor/§1/ledd-1",
+     "utdrag": "Mesterbrevnemnda kan tildele mesterbrev til søker på grunnlag av dokumentert realkompetanse, jf. forskrift 12. desember 1986 nr. 2187 § 1 om fullmakt til oppstilling av kvalifikasjonskrav for tildeling av mesterbrev."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "klasse": "b",
+   "navn": "Bioteknologirådet",
+   "forekomster": 4,
+   "rettskilder": 3,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 980633446 BIOTEKNOLOGIRÅDET (ORGL, sektor 6100).",
+    "orgnr": "980633446",
+    "registernavn": "BIOTEKNOLOGIRÅDET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Endringslov til genteknologiloven og bioteknologiloven",
+     "eid": "kap-II/ledd-2",
+     "utdrag": "I følgende bestemmelser skal uttrykket «Bioteknologinemnda» erstattes med «Bioteknologirådet»:"
+    },
+    {
+     "rettskilde": "Bioteknologiloven – biotl",
+     "eid": "https://lovdata.no/eli/lov/2003/12/05/100/nor/§3-3/ledd-3",
+     "utdrag": "Før departementet avgjør om godkjenning etter annet ledd skal gis, skal søknaden forelegges Bioteknologirådet."
+    },
+    {
+     "rettskilde": "Bioteknologiloven – biotl",
+     "eid": "https://lovdata.no/eli/lov/2003/12/05/100/nor/§2-19/ledd-2",
+     "utdrag": "Før departementet avgjør om godkjenning skal gis, skal søknaden forelegges Bioteknologirådet."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "klasse": "b",
+   "navn": "Riksrevisjonen",
+   "forekomster": 337,
+   "rettskilder": 96,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 974760843 RIKSREVISJONEN (ORGL, sektor 6100).",
+    "orgnr": "974760843",
+    "registernavn": "RIKSREVISJONEN",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Riksrevisjonsloven",
+     "eid": "https://lovdata.no/eli/lov/2024/12/13/77/nor/§1-2/ledd-5",
+     "utdrag": "Riksrevisjonens revisjon omfatter ikke forhold som faller inn under kontrollområdet til Norges Banks representantskap, jf. sentralbankloven § 2-17."
+    },
+    {
+     "rettskilde": "Forskrift om insentivordning for film- og serieproduksjoner",
+     "eid": "https://lovdata.no/eli/forskrift/2015/12/16/1684/nor/§16/ledd-3",
+     "utdrag": "Hovedproduksjonsforetaket plikter å oppbevare regnskapet jf. § 8 femte ledd i fem år og skal i denne perioden kunne fremlegge regnskapet på anmodning fra Norsk filminstitutt, departementet eller Riksrevisjonen."
+    },
+    {
+     "rettskilde": "Riksrevisjonsloven",
+     "eid": "https://lovdata.no/eli/lov/2024/12/13/77/nor/§7-2/ledd-1",
+     "utdrag": "Sikkerhetsloven gjelder for Riksrevisjonen med de unntak og presiseringer som følger av denne loven."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "klasse": "b",
+   "navn": "Trygderetten",
+   "forekomster": 127,
+   "rettskilder": 38,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 974761084 TRYGDERETTEN (ORGL, sektor 6100).",
+    "orgnr": "974761084",
+    "registernavn": "TRYGDERETTEN",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Trygderettsloven – trrl",
+     "eid": "https://lovdata.no/eli/lov/1966/12/16/9/nor/§29/ledd-5",
+     "utdrag": "nkes særskilt. Tvisteloven §§ 20-9 og 20-10 gjelder for slik anke. Ankedomstol er den lagmannsrett som er nevnt i § 26 første ledd i loven her. Ankefristen er én måned fra den dag vedkommende mottok underretning om avgjørelsen. Anken settes fram for Trygderetten, som forkynner anken for motparten og setter frist for tilsvar. Fristen bør normalt være fire uker. Etter at tilsvar har innkommet eller tilsvarsfristen har løpt ut, sendes anken med et kort oversendelsesbrev og eventuelle ytterligere dokumenter omgående til lagmannsretten."
+    },
+    {
+     "rettskilde": "Trygderettsloven – trrl",
+     "eid": "https://lovdata.no/eli/lov/1966/12/16/9/nor/§9/ledd-3",
+     "utdrag": "(3) Trygderetten eller ankemotparten kan i særlige tilfeller forlenge ankefristen."
+    },
+    {
+     "rettskilde": "Trygderettsloven – trrl",
+     "eid": "https://lovdata.no/eli/lov/1966/12/16/9/nor/§26/ledd-6",
+     "utdrag": "(6) Fristen for søksmål er seks måneder fra det tidspunkt underretning om Trygderettens kjennelse er kommet fram til vedkommende part. Det kan gis oppfriskning mot oversitting av søksmålsfristen etter reglene i tvisteloven §§ 16-12 til 16-14."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "klasse": "b",
+   "navn": "Utdanningsdirektoratet",
+   "forekomster": 194,
+   "rettskilder": 24,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 970018131 UTDANNINGSDIREKTORATET (ORGL, sektor 6100).",
+    "orgnr": "970018131",
+    "registernavn": "UTDANNINGSDIREKTORATET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": true
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift til privatskolelova kapittel 6A",
+     "eid": "https://lovdata.no/eli/forskrift/2020/11/23/2476/nor/§3-3/ledd-1",
+     "utdrag": "Før en ny skole får utbetalt tilskudd etter § 5-5 og kan starte skoledriften, må Utdanningsdirektoratet godkjenne en søknad om driftstillatelse. Utdanningsdirektoratet kan sette vilkår for driftstillatelse."
+    },
+    {
+     "rettskilde": "Opplæringsforskrifta",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§3-3/ledd-1",
+     "utdrag": "Fristen for å behandle søknader om godkjenning av privat grunnskole etter opplæringslova § 22-1 er fire månader. Fristen blir rekna frå den dagen nødvendig dokumentasjon har komme inn til Utdanningsdirektoratet, jf. tjenesteloven § 11 første ledd første punktum."
+    },
+    {
+     "rettskilde": "Opplæringsforskrifta",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§19-6/ledd-4",
+     "utdrag": "Utdanningsdirektoratet kan på visse vilkår behandle personopplysningar om deltaking i kartleggingane og personopplysningar knytte til resultata av kartleggingane. Vilkåra er at opplysningane blir brukte til"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "klasse": "b",
+   "navn": "Barneombudet",
+   "forekomster": 11,
+   "rettskilder": 8,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 971527765 BARNEOMBUDET (ORGL, sektor 6100).",
+    "orgnr": "971527765",
+    "registernavn": "BARNEOMBUDET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Endr. i instruks for Barneombudet",
+     "eid": "kap-I/ledd-1",
+     "utdrag": "I instruks 11. september 1981 nr. 4877 for Barneombudet gjøres følgende endringer:"
+    },
+    {
+     "rettskilde": "Barneombudsloven",
+     "eid": "https://lovdata.no/eli/lov/1981/03/06/5/nor/§3/ledd-3",
+     "utdrag": "Ombudet kan virke av eget tiltak eller etter henvendelse fra andre. Barneombudet avgjør selv om en henvendelse gir tilstrekkelig grunn til behandling."
+    },
+    {
+     "rettskilde": "Forskrift om omorganisering av departementene",
+     "eid": "kap-vedlegg1/rom-II/rom-til-familie-og-forbrukerdepartementet-overfores-folgende/punkt-5/punkt-20",
+     "utdrag": "Barneombudets råd oppnevnt ved kgl.res. av 21. august 1981."
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "klasse": "b",
+   "navn": "Innkrevingsmyndigheten",
+   "forekomster": 333,
+   "rettskilder": 89,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 936295266 INNKREVINGSMYNDIGHETEN (ORGL, sektor 6100).",
+    "orgnr": "936295266",
+    "registernavn": "INNKREVINGSMYNDIGHETEN",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om overgangsregler for innkrevingsloven og endringer i andre lover",
+     "eid": "https://lovdata.no/eli/forskrift/2025/07/01/1418/nor/§3/ledd-3",
+     "utdrag": "(3) Innkrevingsmyndigheten kan beslutte at en bestemt gruppe løpende utleggstrekk skal følge nytt regelverk for utlegg mv. Dette gjelder ikke for utleggstrekk nedlagt av alminnelig namsmann eller kommunal namsmyndighet."
+    },
+    {
+     "rettskilde": "A-opplysningsloven",
+     "eid": "https://lovdata.no/eli/lov/2012/06/22/43/nor/§8/ledd-2",
+     "utdrag": "eret i forbindelse med fastsetting av skatt og trygdeavgift etter skattelovgivningen og arbeidsgivers beregning og oppgjør av skattetrekk, arbeidsgiveravgift og finansskatt på lønn etter skattebetalingsloven og folketrygdloven. Skattedirektoratet og Innkrevingsmyndigheten skal ha tilgang til opplysningene i registeret i forbindelse med etablering, beregning og gjennomføring av utleggstrekk."
+    },
+    {
+     "rettskilde": "Innkrevingsloven",
+     "eid": "https://lovdata.no/eli/lov/2025/04/25/12/nor/§39/ledd-1",
+     "utdrag": "(1) Med bot eller fengsel inntil to år straffes en skyldner og en opplysningspliktig tredjepart som gir uriktig eller ufullstendig opplysning til Innkrevingsmyndigheten, eller unnlater å gi pliktig opplysning."
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "klasse": "b",
+   "navn": "Valgdirektoratet",
+   "forekomster": 30,
+   "rettskilder": 7,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 916132727 VALGDIREKTORATET (ORGL, sektor 6100).",
+    "orgnr": "916132727",
+    "registernavn": "VALGDIREKTORATET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Delegering av myndighet til Valgdirektoratet etter valgloven, valgforskriften og forskrift om valg til Sametinget",
+     "eid": "kap-I/ledd-1",
+     "utdrag": "dre ledd, § 8-2 andre ledd, § 8-3 andre ledd og § 20-1 første ledd, valgforskriften § 5-1 første ledd, § 6-6 tredje ledd og § 12-1, og forskrift 19. desember 2008 nr. 1480 om valg til Sametinget § 67 fjerde ledd er lagt til departementet, legges til Valgdirektoratet."
+    },
+    {
+     "rettskilde": "Valgforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2024/11/05/2662/nor/§1-4/ledd-1",
+     "utdrag": "Valgdirektoratet er behandlingsansvarlig etter personvernforordningen artikkel 4 nr. 7 for manntallet etter valgloven § 2-3 første ledd."
+    },
+    {
+     "rettskilde": "Valgloven",
+     "eid": "https://lovdata.no/eli/lov/2023/06/16/62/nor/§11-8/ledd-1",
+     "utdrag": "(1) Hvert valgdistrikt skal ha ett utjevningsmandat. Valgdirektoratet skal beregne i hvilke valgdistrikter partiene får utjevningsmandater."
+    }
+   ]
+  },
+  {
+   "id": "b21",
+   "klasse": "b",
+   "navn": "Jernbanedirektoratet",
+   "forekomster": 97,
+   "rettskilder": 11,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 916810962 JERNBANEDIREKTORATET (ORGL, sektor 6100).",
+    "orgnr": "916810962",
+    "registernavn": "JERNBANEDIREKTORATET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Instruks for Jernbanedirektoratet",
+     "eid": "kap-3/rom-3.2/rom-3.2.3/ledd-4",
+     "utdrag": "Jernbanedirektoratet skal bidra til at den felles bransjeforeningen behandler aktuelle og relevante spørsmål av betydning for sikkerheten på jernbanen."
+    },
+    {
+     "rettskilde": "Jernbaneforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2021/06/30/2315/nor/§1-6/ledd-3",
+     "utdrag": "(3) Jernbanedirektoratet er klageinstans for vedtak truffet etter jernbaneloven § 10 og treffer vedtak om ekspropriasjon til jernbaneformål når det er hjemmel til det i lov."
+    },
+    {
+     "rettskilde": "Opprettelse av Jernbanedirektoratet",
+     "eid": "https://lovdata.no/eli/forskrift/2016/02/05/126/nor/punkt-1",
+     "utdrag": "Deler av virksomheten i dagens Jernbaneverk videreføres i et nytt forvaltningsorgan; Jernbanedirektoratet."
+    }
+   ]
+  },
+  {
+   "id": "b22",
+   "klasse": "b",
+   "navn": "Regelrådet",
+   "forekomster": 7,
+   "rettskilder": 4,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 916195613 REGELRÅDET (ORGL, sektor 6100).",
+    "orgnr": "916195613",
+    "registernavn": "REGELRÅDET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Endr. i utredningsinstruksen",
+     "eid": "kap-I/ledd-35",
+     "utdrag": "Ansvarlig forvaltningsorgan skal uten ugrunnet opphold gjøre Regelrådets uttalelse offentlig tilgjengelig."
+    },
+    {
+     "rettskilde": "Utredningsinstruksen",
+     "eid": "kap-4/rom-4-3/ledd-2",
+     "utdrag": "Ansvarlig forvaltningsorgan skal uten ugrunnet opphold gjøre Regelrådets uttalelse offentlig tilgjengelig."
+    },
+    {
+     "rettskilde": "Endr. i utredningsinstruksen",
+     "eid": "kap-I/ledd-34",
+     "utdrag": "Når forslag til lov og forskrift som er særlig relevante for næringslivet legges ut på høring, jf. punkt 3-3, skal Regelrådet for næringslivet informeres om høringen."
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "klasse": "b",
+   "navn": "Dagligvaretilsynet",
+   "forekomster": 2,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 925775908 DAGLIGVARETILSYNET (ORGL, sektor 6100).",
+    "orgnr": "925775908",
+    "registernavn": "DAGLIGVARETILSYNET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Fullmakt til å inngå felles innkjøpsavtaler i statsforvaltningen",
+     "eid": "kap-vedlegg-til-fullmaktenvirksomheter-som-er-omfattet-av-den-obligatoriske-ordningen-per-1-juli-2021/punkt-12",
+     "utdrag": "Dagligvaretilsynet"
+    },
+    {
+     "rettskilde": "Ikraftsetting av lov 22. desember 2025 nr. 129 om endringer i lov om god handelsskikk i dagligvarekjeden (tilsynsmyndighet) og avvikling av Dagligvaretilsynet",
+     "eid": "https://lovdata.no/eli/forskrift/2026/04/17/601/nor/punkt-2",
+     "utdrag": "Dagligvaretilsynet avvikles 30. april 2026."
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "klasse": "b",
+   "navn": "Vegtilsynet",
+   "forekomster": 43,
+   "rettskilder": 6,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 917928010 VEGTILSYNET (ORGL, sektor 6100).",
+    "orgnr": "917928010",
+    "registernavn": "VEGTILSYNET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Veglova – vegl",
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11d/ledd-1",
+     "utdrag": "Vegtilsynet kan pålegge retting innan ein fastsett frist dersom tilsynet viser avvik frå plikta til å ha og bruke styringssystem i medhald av § 11 b."
+    },
+    {
+     "rettskilde": "Instruks for Vegtilsynet",
+     "eid": "kap-5/ledd-2/punkt-1",
+     "utdrag": "orientera og rapportera til vegdirektøren om viktige saker som gjeld Vegtilsynet sitt ansvarsområde."
+    },
+    {
+     "rettskilde": "Instruks for Vegtilsynet",
+     "eid": "kap-2/ledd-2",
+     "utdrag": "Vegtilsynet skal arbeida for at Statens vegvesen si verksemd vert utøvd på ein sikker og føremålstenleg måte til det beste for trafikantane på vegen. Tilsynet skal vera ein aktiv pådrivar for eit sikkert og føremålstenleg vegnett i tråd med det overordna målet for transportpolitikken."
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "klasse": "b",
+   "navn": "Patentstyret",
+   "forekomster": 828,
+   "rettskilder": 29,
+   "forslag": {
+    "regel": "B1",
+    "grunn": "Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: 971526157 PATENTSTYRET (ORGL, sektor 6100).",
+    "orgnr": "971526157",
+    "registernavn": "PATENTSTYRET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Patentloven – patl",
+     "eid": "https://lovdata.no/eli/lov/1967/12/15/9/nor/§73/ledd-1/punkt-2",
+     "utdrag": "dokumentet, avgiften eller gebyret ble sendt til Patentstyret ved rekommandert brev senest fem dager før utløpet av fristen. Er brevet ikke sendt som flypost, skal dette likevel bare gjelde dersom avsenderen har hatt grunn til å tro at brevet ville komme frem innen to dager fra avsendingsdagen, eller dersom sending som flypost ikke var mulig."
+    },
+    {
+     "rettskilde": "Varemerkeloven – vml",
+     "eid": "https://lovdata.no/eli/lov/2010/03/26/8/nor/§30/ledd-1",
+     "utdrag": "Hvis det etter at en søknad om registrering av et varemerke er imøtekommet, viser seg at en annen søknad etter § 19 skal anses som innlevert før den førstnevnte søknaden, og Patentstyret antar at den andre søknaden helt eller delvis ville ha utgjort registreringshinder for den førstnevnte søknaden, skal Patentstyret gi merkehaveren melding om dette og anledning til å uttale seg innen en rimelig frist. Blir søknaden med best prioritet imøtekommet, skal Patentstyret etter utløpet av den nevnte fristen oppheve den første registreringen i den utstrekning den best prioriterte søknaden er til hinder"
+    },
+    {
+     "rettskilde": "Patentforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2007/12/14/1417/nor/§45/ledd-1",
+     "utdrag": "For europeiske søknader hvor søkeren har levert oversettelse av patentkravene til norsk etter patentloven § 66g første ledd, fører Patentstyret et særskilt register. Opplysningene i registeret er tilgjengelig for enhver. Følgende opplysninger skal føres i registeret:"
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "klasse": "c",
+   "navn": "Riksarkivet",
+   "forekomster": 3,
+   "rettskilder": 3,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 961181399 NASJONALARKIVET i Enhetsregisteret (1995-08-09–1998-01-07). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "961181399",
+    "registernavn": "NASJONALARKIVET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om forsøksprosjekt kartlegging av domfeltes behov",
+     "eid": "https://lovdata.no/eli/forskrift/2011/09/30/978/nor/§5/ledd-1/punkt-5",
+     "utdrag": "Kriminalomsorgens regler om sperring og sletting/kassasjon av informasjon gjelder. Etter de frister som er fastsatt i kriminalomsorgens bevarings- og kassasjonsregler, skal arkivverdig materiale overleveres Riksarkivet, jf. arkivloven § 9 og forvaltningsloven § 13d. Materiale som ikke er arkivverdig, skal slettes når det ikke lenger er bruk for det."
+    },
+    {
+     "rettskilde": "Økonomireglement for Det Kongelige Hoff",
+     "eid": "https://lovdata.no/eli/forskrift/2002/07/05/717/nor/§6/punkt-6",
+     "utdrag": "Hoffsjefen har ansvar for at det blir avklart med Riksarkivet arkivering av regnskapsmateriell utover bestemmelsene i regnskapsloven."
+    },
+    {
+     "rettskilde": "Vernepliktsforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2017/06/16/779/nor/§6/ledd-2",
+     "utdrag": "Forsvaret kan oppbevare opplysningene i Forsvarets verneplikts- og tjenesteregister inntil utgangen av det året personene fyller 70 år. Arkivverdige opplysninger skal da overføres til Riksarkivet."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "klasse": "c",
+   "navn": "Arkivverket",
+   "forekomster": 12,
+   "rettskilder": 10,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 961181399 NASJONALARKIVET i Enhetsregisteret (1998-01-07–2026-01-02). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "961181399",
+    "registernavn": "NASJONALARKIVET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Lov om informasjonstilgang (fornorskingspolitikk)",
+     "eid": "https://lovdata.no/eli/lov/2020/05/12/41/nor/§6/ledd-1",
+     "utdrag": "Materiale som ikke skal avleveres til Arkivverket, skal kasseres når kommisjonen har avsluttet sitt arbeid."
+    },
+    {
+     "rettskilde": "Forskrift om behandling av personopplysninger i programmet Sammen på vei",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/13/1053/nor/§3/ledd-1",
+     "utdrag": "Helsepersonelloven og pasientjournalloven gjelder tilsvarende for helsepersonell som utøver programmet Sammen på vei. Reglene om taushetsplikt gjelder også for ansatte i Arkivverket etter at arkivet er avlevert i tråd med arkivloven."
+    },
+    {
+     "rettskilde": "Lov om informasjonstilgang mv. for NAV-granskingsutvalget",
+     "eid": "https://lovdata.no/eli/lov/2019/12/20/85/nor/§6/ledd-1",
+     "utdrag": "Materiale som ikke skal avleveres til Arkivverket, skal kasseres når utvalget har avsluttet sitt arbeid."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "klasse": "c",
+   "navn": "Bioteknologinemnda",
+   "forekomster": 3,
+   "rettskilder": 3,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 980633446 BIOTEKNOLOGIRÅDET i Enhetsregisteret (2007-11-28–2014-06-02). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "980633446",
+    "registernavn": "BIOTEKNOLOGIRÅDET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Endringslov til genteknologiloven og bioteknologiloven",
+     "eid": "kap-II/ledd-2",
+     "utdrag": "I følgende bestemmelser skal uttrykket «Bioteknologinemnda» erstattes med «Bioteknologirådet»:"
+    },
+    {
+     "rettskilde": "Forskrift om konsekvensutredning etter genteknologiloven",
+     "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1495/nor/§11/ledd-1",
+     "utdrag": "Godkjenningsmyndigheten kan fremlegge konsekvensutredningen for Bioteknologinemnda til vurdering og uttalelse før vedtak treffes, jf. genteknologiloven § 26."
+    },
+    {
+     "rettskilde": "Forskrift om genmodifiserte mikroorganismer (GMO)",
+     "eid": "https://lovdata.no/eli/forskrift/2001/12/21/1600/nor/§12/ledd-5",
+     "utdrag": "Godkjenningsmyndigheten skal innhente uttalelse fra andre berørte myndigheter der den planlagte virksomhetens art krever det. Godkjenningsmyndigheten kan fremlegge godkjenningssøknaden for Bioteknologinemnda til vurdering og uttalelse før vedtak treffes. Dersom godkjenningsmyndigheten finner det hensiktsmessig, kan den bestemme at offentligheten skal rådspørres om sider ved den planlagte innesluttede bruken."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "klasse": "c",
+   "navn": "Petroleumstilsynet",
+   "forekomster": 64,
+   "rettskilder": 21,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 986174613 HAVINDUSTRITILSYNET i Enhetsregisteret (2003-10-22–2024-01-03). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "986174613",
+    "registernavn": "HAVINDUSTRITILSYNET",
+    "kjent_aktor": {
+     "registernavn": "HAVINDUSTRITILSYNET",
+     "orgnr": "986174613",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Vedtak om Arbeidstilsynet som HMS-koordinator",
+     "eid": "https://lovdata.no/eli/forskrift/2004/09/17/1271/nor/ledd-3",
+     "utdrag": " koordinering og innholdet i dette koordineringsarbeidet. Regjeringen legger således vekt på de berørte departementers og tilsynenes plikt til å støtte opp om Arbeidstilsynets koordineringsrolle. I tillegg skal andre tilsynetater, som Mattilsynet og Petroleumstilsynet delta i et samarbeid om metodeutvikling, opplæring og informasjon om tilsyn og regelverk i den grad og i det omfang det er relevant for disse etatene."
+    },
+    {
+     "rettskilde": "Forskrift om utstyr mv. i eksplosjonsfarlig område",
+     "eid": "https://lovdata.no/eli/forskrift/2017/11/29/1849/nor/§24/ledd-1",
+     "utdrag": "Arbeidstilsynet, Petroleumstilsynet og Direktoratet for samfunnssikkerhet og beredskap, eller den de bemyndiger, fører tilsyn etter forskriften og kan innen sine tilsynsområder fatte nødvendige vedtak og fastsette vilkår for å gjennomføre bestemmelsene i forskriften."
+    },
+    {
+     "rettskilde": "Instruks for redningstjenesten",
+     "eid": "kap-2/rom-2-8/ledd-1/punkt-7",
+     "utdrag": "Petroleumstilsynet;"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "klasse": "c",
+   "navn": "Kvam kommune",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 944233199 KVAM HERAD i Enhetsregisteret (1997-08-29–2022-09-22). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "944233199",
+    "registernavn": "KVAM HERAD",
+    "kjent_aktor": {
+     "registernavn": "KVAM HERAD",
+     "orgnr": "944233199",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om kulturhistoriske eiendommer",
+     "eid": "https://lovdata.no/eli/forskrift/2011/11/09/1088/nor/§29-1/ledd-1",
+     "utdrag": "ne | Vedlegg 29.24 Bergenske kongeveg | Koordinater | Lærdal kommune | Vedlegg 29.25 Lærdal omkjøringsveg | Koordinater | Lærdal kommune | Vedlegg 29.26 Stalheimskleiva | Koordinater | Voss kommune | Vedlegg 29.27 Tokagjelet hovedveg | Koordinater | Kvam kommune | Vedlegg 29.28 Måbødalen hovedveg | Koordinater | Eidfjord kommune | Vedlegg 29.29 Gamle Haukeliveg – Austmannalia | Koordinater | Ullensvang kommune | Vedlegg 29.30 Gamle Haukeliveg | Koordinater | Ullensvang kommune | Vedlegg 29.31 Bratlandsdalen hovedveg | Koordinater | Suldal kommune | Vedlegg 29.32 Vestlandske hovedveg – Tronåsen"
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "klasse": "c",
+   "navn": "Pasientskadenemnda",
+   "forekomster": 52,
+   "rettskilder": 11,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 984936966 NASJONALT KLAGEORGAN FOR HELSETJENESTEN i Enhetsregisteret (2002-10-23–2016-01-09). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "984936966",
+    "registernavn": "NASJONALT KLAGEORGAN FOR HELSETJENESTEN",
+    "kjent_aktor": {
+     "registernavn": "NASJONALT KLAGEORGAN FOR HELSETJENESTEN",
+     "orgnr": "984936966",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Pasientskadeloven – passkl",
+     "eid": "https://lovdata.no/eli/lov/2001/06/15/53/nor/§16/ledd-2",
+     "utdrag": "Pasientskadenemnda settes i den enkelte sak som hovedregel med tre medlemmer."
+    },
+    {
+     "rettskilde": "Forskrift om Norsk Pasientskadeerstatning m.m.",
+     "eid": "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§9/ledd-3",
+     "utdrag": "I saker av en slik art at en saksbehandlingstid over to år er nødvendig, skal ikke Pasientskadenemnda overta behandlingen av saken før avgjørelse i førsteinstansen er truffet med mindre særlige hensyn taler for det."
+    },
+    {
+     "rettskilde": "Forskrift om Norsk Pasientskadeerstatning m.m.",
+     "eid": "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§9/ledd-1",
+     "utdrag": "Pasientskadenemnda kan etter anmodning fra den som krever erstatning, beslutte å overta behandlingen av en sak som ikke er ferdigbehandlet av Norsk Pasientskadeerstatning. For at en anmodning om dette skal vurderes, kreves at det har gått minst to år siden kravet ble meldt til en av disse."
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "klasse": "c",
+   "navn": "Skattedirektoratet",
+   "forekomster": 599,
+   "rettskilder": 222,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 974761076 SKATTEETATEN i Enhetsregisteret (1995-08-09–2011-01-03). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "974761076",
+    "registernavn": "SKATTEETATEN",
+    "kjent_aktor": {
+     "registernavn": "SKATTEETATEN",
+     "orgnr": "974761076",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Delegering til SKD etter gol.",
+     "eid": "https://lovdata.no/eli/forskrift/1997/06/24/631/nor/ledd-1",
+     "utdrag": "Finansdepartementets myndighet etter forskrift om behandling av skatte- og avgiftskrav i forhold til gjeldsordninger etter gjeldsordningsloven fastsatt ved kgl.res. av 10. januar 1997 nr. 14 delegeres til Skattedirektoratet med virkning fra og med 1. juli 1997 for så vidt gjelder krav oppkreverne i skatteetaten har oppkreveransvar for."
+    },
+    {
+     "rettskilde": "A-opplysningsloven",
+     "eid": "https://lovdata.no/eli/lov/2012/06/22/43/nor/§8/ledd-2",
+     "utdrag": "Skattedirektoratet og skattekontoret skal ha tilgang til opplysningene i registeret i forbindelse med fastsetting av skatt og trygdeavgift etter skattelovgivningen og arbeidsgivers beregning og oppgjør av skattetrekk, arbeidsgiveravgift og finansskatt på lønn etter skattebetalingsloven og folketrygdloven. Skattedirektoratet og Innkrevingsmyndigheten skal ha tilgang til opplysningene i registeret i forbindelse med etablering, beregning og gjennomføring av utleggstrekk."
+    },
+    {
+     "rettskilde": "Skatteloven – sktl",
+     "eid": "https://lovdata.no/eli/lov/1999/03/26/14/nor/§4-10/ledd-4",
+     "utdrag": " til produktet av boligens areal og en kvadratmetersats. Kvadratmetersatsen settes til en beregnet omsetningsverdi per kvadratmeter, hvor det tas hensyn til boligtype, byggeår, areal og geografisk beliggenhet. Kvadratmetersatsene fastsettes årlig av Skattedirektoratet på grunnlag av beregninger fra Statistisk sentralbyrå."
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "klasse": "c",
+   "navn": "Tolldirektoratet",
+   "forekomster": 8,
+   "rettskilder": 5,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 974761343 TOLLETATEN i Enhetsregisteret (2016-05-09–2020-01-20). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "974761343",
+    "registernavn": "TOLLETATEN",
+    "kjent_aktor": {
+     "registernavn": "TOLLETATEN",
+     "orgnr": "974761343",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Deleg. av myndighet etter tolloven § 9-5 første ledd",
+     "eid": "kap-I/ledd-1",
+     "utdrag": "Departementets myndighet etter tolloven § 9-5 første ledd til å fatte vedtak om fritak for eller nedsettelse av tollkrav, herunder tilleggstoll og renter, delegeres til Tolldirektoratet."
+    },
+    {
+     "rettskilde": "Deleg. av myndighet til Tolldirektoratet",
+     "eid": "kap-I/ledd-1",
+     "utdrag": "atte vedtak om fritak for eller nedsettelse av avgiftskrav, herunder tilleggsavgift og renter, etter Stortingets årlige avgiftsvedtak, lov 19. mai 1933 nr. 11 om særavgifter § 4 tredje punktum og merverdiavgiftsloven § 19-3 første ledd delegeres til Tolldirektoratet."
+    },
+    {
+     "rettskilde": "Skattebetalingsforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2007/12/21/1766/nor/§11-7-2/ledd-1",
+     "utdrag": "Skattedirektoratet og Tolldirektoratet kan bestemme at beregning av renter etter skattebetalingsloven § 11-1, § 11-2 og § 11-5 i enkelte tilfeller skal utsettes eller bortfalle."
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "klasse": "c",
+   "navn": "Oljedirektoratet",
+   "forekomster": 65,
+   "rettskilder": 19,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 870917732 SOKKELDIREKTORATET i Enhetsregisteret (1995-03-12–2024-01-03). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "870917732",
+    "registernavn": "SOKKELDIREKTORATET",
+    "kjent_aktor": {
+     "registernavn": "SOKKELDIREKTORATET",
+     "orgnr": "870917732",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om oppankring på Åsgard-feltet",
+     "eid": "https://lovdata.no/eli/forskrift/1996/03/29/310/nor/§4/ledd-1",
+     "utdrag": "Forskriften trer i kraft fra den tid Oljedirektoratet bestemmer."
+    },
+    {
+     "rettskilde": "Forskrift til petroleumsloven",
+     "eid": "https://lovdata.no/eli/forskrift/1997/06/27/653/nor/§6/ledd-6",
+     "utdrag": "Fartøy som utfører geofysisk undersøkelse skal ha om bord og bruke utstyr som overvåker og rapporterer fartøyets posisjon og bevegelser så lenge undersøkelsesaktiviteten pågår. Oljedirektoratet fastsetter nærmere bestemmelser om sporingsutstyr, herunder tilgang til data."
+    },
+    {
+     "rettskilde": "Forskr. om el-anlegg, leteboreplattform",
+     "eid": "https://lovdata.no/eli/forskrift/1985/07/26/1565/nor/§1/ledd-1",
+     "utdrag": "I Oljedirektoratets tilsyn med elektriske anlegg og områdeklassifisering på flyttbare innretninger som anvendes til undersøkelse og leteboring i henhold til kgl.res. av 28. juni 1985 om forskrift om sikkerhet mv til lov om petroleumsvirksomhet §§ 8 og 9, jfr. §§ 37 og 38, gjelder de krav som til enhver tid følger av forskrift for elektriske anlegg om bord i skip og sjøredskaper utferdiget 11. november 1975 av Norges vassdrags- og elektrisitetsvesen med hjemmel i lov om tilsyn med elektriske anlegg av 24. mai 1929 nr. 4 med senere endringer."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "klasse": "c",
+   "navn": "Kredittilsynet",
+   "forekomster": 40,
+   "rettskilder": 23,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 840747972 FINANSTILSYNET i Enhetsregisteret (1995-08-09–2009-12-19). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "840747972",
+    "registernavn": "FINANSTILSYNET",
+    "kjent_aktor": {
+     "registernavn": "FINANSTILSYNET",
+     "orgnr": "840747972",
+     "livsstatus": null
+    },
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Endr. i forskr. om reorganisering, forsikring",
+     "eid": "kap-I/ledd-3",
+     "utdrag": "Når avviklingstiltak er innledet skal Kredittilsynet sørge for at administrasjonsstyret, avviklingsstyret eller bostyret straks underretter alle kjente kreditorer om vedtaket, herunder kreditorer med fast bosted eller hovedsete i EØS. Underretningen skal skje individuelt ved skriftlig henvendelse."
+    },
+    {
+     "rettskilde": "Deleg. til Kredittilsynet etter vphl.",
+     "eid": "https://lovdata.no/eli/forskrift/2006/12/06/1679/nor/ledd-1",
+     "utdrag": "Finansdepartementet delegerer herved, i tråd med de vanlige prinsipper for delegering til Kredittilsynet, departementets myndighet til å gi nærmere regler om konsolidering etter lov 19. juni 1997 nr. 79 om verdipapirhandel § 8-12 tredje ledd til Kredittilsynet."
+    },
+    {
+     "rettskilde": "Endr. i forskrift om reorg. forsikringsselskap.",
+     "eid": "kap-I/ledd-2",
+     "utdrag": "Kredittilsynet skal underrette tilsynsmyndighetene i de øvrige medlemsstatene i EØS så snart som mulig før, og senest straks det er fattet vedtak om reorganiseringstiltak eller avviklingstiltak for et forsikringsselskap. Underretningen skal også gjøre rede for vedtakets eventuelle konsekvenser."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "klasse": "c",
+   "navn": "Forbrukerombudet",
+   "forekomster": 14,
+   "rettskilder": 6,
+   "forslag": {
+    "regel": "C1",
+    "grunn": "Tidligere navn på 974761335 FORBRUKERTILSYNET i Enhetsregisteret (1995-08-09–2018-01-15). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+    "orgnr": "974761335",
+    "registernavn": "FORBRUKERTILSYNET",
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om registrering av alt. behandlere",
+     "eid": "kap-merknader-til-forskrift-av-11-desember-2003-nr-1500-om-frivillig-registerordning-for-utovere-av-alternativ-behandling/rom-merknader-til-8-utelukkelse-fra-registeret/ledd-2",
+     "utdrag": "å utelukke en utøver. Imidlertid vil disse kunne informere Helsedirektoratet om forhold de mener bør føre til utelukkelse, hvorpå direktoratet må vurdere om de ønsker å fremsette slik begjæring. Slik sett vil for eksempel Brønnøysundregistrene selv, Forbrukerombudet eller Statens helsetilsyn/Fylkesmannen kunne informere direktoratet om forhold som gjør at direktoratet må vurdere om en utøver skal begjæres utelukket fra registeret."
+    },
+    {
+     "rettskilde": "Forskrift om markedsføring av alternativ behandling",
+     "eid": "kap-merknader-til-forskrift-11-desember-2003-nr-1501-om-markedsforing-av-alternativ-behandling-av-sykdom/rom-merknader-til-3-former-for-markedsforing/ledd-6",
+     "utdrag": "Imidlertid vil Forbrukerombudet med hjemmel i markedsføringsloven kunne gripe inn overfor også slike publikasjoner eller internettsider dersom de anses for å være i strid med markedsføringsloven. Etter markedsføringsloven vil en utøverorganisasjons kunne rammes dersom den må antas å drive næringsvirksomhet på vegne av sine medlemmer gjennom markedsføringen. Begrepet «markedsføring» forstås etter loven i en utvidet betydning. Også det som isolert sett også kan betraktes som opplysnings- eller informasjonsvirksomhet kan ut fra en helhetsvurdering fremstå som markedsføring i henhold til loven. Og"
+    },
+    {
+     "rettskilde": "Forskrift om markedsføring av alternativ behandling",
+     "eid": "kap-merknader-til-forskrift-11-desember-2003-nr-1501-om-markedsforing-av-alternativ-behandling-av-sykdom/rom-merknader-til-6-tilsyn-med-markedsforingen/ledd-3",
+     "utdrag": "Av markedsføringsloven fremgår at Forbrukerombudet skal informere de næringsdrivende om regelverket, og rådgi eller forhandle med de næringsdrivende for å komme frem til løsninger som ikke er lovstridige. Dersom det ikke kommer til enighet, kan saken bringes inn for Markedsrådet til avgjørelse. Markedsrådet er et forvaltningsorgan som har kompetanse til å fatte forbuds- og/eller påbudsvedtak mot virksomheter og personer som bryter markedsføringsloven, jf. markedsføringslovens § 12 og § 14. Samtidig med at det vedtas forbuds- eller påbudsvedtak skal det også som hovedregel fastsettes vedtak om "
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "klasse": "d",
+   "navn": "Tuberkuloseregisteret",
+   "forekomster": 5,
+   "rettskilder": 4,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Tuberkuloseforskriften",
+     "eid": "kap-merknader-til-de-enkelte-kapitler-og-paragrafer-i-tuberkulosekontrollforskriften/rom-til-kapittel-4-oppgaver-for-kommunen-og-statlige-myndigheter-betalingsordninger-og-utgiftsfordeling-meldeplikt/rom-til-4-10-meldeplikt/ledd-2",
+     "utdrag": "atorene i behandlingsrettede helseregistre. Helseregisterloven § 8 gir hjemmel for etablering av Det sentrale tuberkuloseregister. Nasjonalt folkehelseinstitutt er databehandlingsansvarlig for innsamling og behandling av helseopplysninger i MSIS- og Tuberkuloseregisteret, jf. MSIS- og Tuberkuloseforskriften § 1-5."
+    },
+    {
+     "rettskilde": "Forskrift om helselovgivning for Svalbard og Jan Mayen",
+     "eid": "https://lovdata.no/eli/forskrift/2015/06/22/747/nor/§4/ledd-2/punkt-10",
+     "utdrag": "forskrift 20. juni 2003 nr. 740 om innsamling og behandling av helseopplysninger i Meldingssystem for smittsomme sykdommer og i Tuberkuloseregisteret og om varsling om smittsomme sykdommer kapittel 2"
+    },
+    {
+     "rettskilde": "Forskrift om helselovgivning for Svalbard og Jan Mayen",
+     "eid": "https://lovdata.no/eli/forskrift/2015/06/22/747/nor/§9/ledd-2/punkt-4",
+     "utdrag": "forskrift 20. juni 2003 nr. 740 om innsamling og behandling av helseopplysninger i Meldingssystem for smittsomme sykdommer og i Tuberkuloseregisteret og om varsling om smittsomme sykdommer kapittel 2 og 3"
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "klasse": "d",
+   "navn": "Barnediabetesregisteret",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Norsk pasientregisterforskriften, NPR",
+     "eid": "kap-merknader-til-de-enkelte-kapitler-og-paragrafer-i-forskriften/rom-til-3-7-behandling-av-opplysninger-fra-norsk-pasientregister-knyttet-til-sykdoms-og-kvalitetsregistre/ledd-1",
+     "utdrag": "Vi har i dag enkelte sykdoms- og kvalitetsregistre som gir informasjon om forekomst og behandling av avgrensede sykdommer. Kreftregisteret er det største sykdomsregisteret, andre eksempler på sykdomsregistre er Barnediabetesregisteret og MS-registeret. Nasjonale medisinske kvalitetsregistre er et viktig virkemiddel for å sikre god kvalitet på den medisinske behandlingen. De er nødvendige verktøy i en kunnskapsbasert oppfølging av behandlingsresultater og kvalitetsutvikling, både i den enkelte institusjon og nasjonalt. Eksempler på medisinske kvalitetsregistre er Leddproteseregisteret, Nyrebiop"
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "klasse": "d",
+   "navn": "Leddproteseregisteret",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Norsk pasientregisterforskriften, NPR",
+     "eid": "kap-merknader-til-de-enkelte-kapitler-og-paragrafer-i-forskriften/rom-til-3-7-behandling-av-opplysninger-fra-norsk-pasientregister-knyttet-til-sykdoms-og-kvalitetsregistre/ledd-1",
+     "utdrag": "r å sikre god kvalitet på den medisinske behandlingen. De er nødvendige verktøy i en kunnskapsbasert oppfølging av behandlingsresultater og kvalitetsutvikling, både i den enkelte institusjon og nasjonalt. Eksempler på medisinske kvalitetsregistre er Leddproteseregisteret, Nyrebiopsiregisteret og Hjerteinfarktregisteret."
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "klasse": "d",
+   "navn": "Særavgiftsregisteret",
+   "forekomster": 26,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Særavgiftsloven",
+     "eid": "https://lovdata.no/eli/lov/2026/06/19/41/nor/§1-6/ledd-1/punkt-7",
+     "utdrag": "plikt til og vilkår for registrering i Særavgiftsregisteret"
+    },
+    {
+     "rettskilde": "Særavgiftsloven",
+     "eid": "https://lovdata.no/eli/lov/2026/06/19/41/nor/§16-2/ledd-2",
+     "utdrag": "Operatører av avgiftspliktige enheter på kontinentalsokkelen skal registreres i Særavgiftsregisteret."
+    },
+    {
+     "rettskilde": "Særavgiftsloven",
+     "eid": "https://lovdata.no/eli/lov/2026/06/19/41/nor/§14-3/ledd-1",
+     "utdrag": "Avgiften skal beregnes av den som er eller skal være registrert i Særavgiftsregisteret."
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "klasse": "d",
+   "navn": "Aksjeeierregisteret",
+   "forekomster": 3,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Allmennaksjeloven – asal",
+     "eid": "https://lovdata.no/eli/lov/1997/06/13/45/nor/§4-5/ledd-1",
+     "utdrag": "(1) Aksjeeierregisteret skal være tilgjengelig for enhver. Dette gjelder likevel ikke opplysninger om digitale adresser."
+    },
+    {
+     "rettskilde": "Allmennaksjeloven – asal",
+     "eid": "https://lovdata.no/eli/lov/1997/06/13/45/nor/§4-10/ledd-2",
+     "utdrag": "(2) Aksjeeierregisteret skal inneholde opplysninger om forvalterens navn, organisasjonsnummer eller lignende identifikasjonsnummer, digitale adresse, forretningsadresse og eventuelt postadresse og at denne er forvalter av aksjene. Det skal også fremgå hvor mange aksjer forvalteroppdraget til enhver tid omfatter."
+    },
+    {
+     "rettskilde": "Allmennaksjeloven – asal",
+     "eid": "https://lovdata.no/eli/lov/1997/06/13/45/nor/§4-4/ledd-2",
+     "utdrag": "(2) Aksjeeierregisteret skal inneholde opplysning om:"
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "klasse": "d",
+   "navn": "Fartøyregisteret",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om registrering og merking av fartøyer i vassdrag som danner riksgrense mellom Norge og Russland",
+     "eid": "https://lovdata.no/eli/forskrift/2022/04/29/667/nor/§2/ledd-1",
+     "utdrag": "Fartøyregisteret føres av Norges grensekommissær for den norsk-russiske grense, nedenfor kalt Grensekommissæren."
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "klasse": "d",
+   "navn": "Dødsårsaksregisteret",
+   "forekomster": 34,
+   "rettskilder": 13,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Helsearkivforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2016/03/18/268/nor/§29/ledd-1",
+     "utdrag": "Norsk helsearkiv skal arbeide systematisk med å forbedre og komplettere bestandsopplysningene i Helsearkivregisteret. Som ledd i kvalitetskontrollen, kan det gjøres rutinemessige samkjøringer mot Folkeregisteret, Dødsårsaksregisteret og Norsk pasientregister."
+    },
+    {
+     "rettskilde": "Hjerte- og karregisterforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/16/1250/nor/§1-4/ledd-1",
+     "utdrag": "Basisregisteret kan, når det er relevant og nødvendig for å fremme registerets formål, uten samtykke fra den registrerte, inneholde opplysninger fra Folkeregisteret, Norsk pasientregister og Dødsårsaksregisteret, om:"
+    },
+    {
+     "rettskilde": "Norsk pasientregisterforskriften, NPR",
+     "eid": "kap-merknader-til-de-enkelte-kapitler-og-paragrafer-i-forskriften/rom-til-3-1-statistikk-fra-norsk-pasientregister/ledd-2",
+     "utdrag": "De registre § 3-1 og § 3-2 gir hjemmel for sammenstilling med er Dødsårsaksregisteret, Kreftregisteret, Medisinsk fødselsregister, Meldingssystem for smittsomme sykdommer, Det sentrale tuberkuloseregisteret og System for vaksinasjonskontroll som alle er personidentifiserbare sentrale helseregistre med hjemmel i helseregisterloven § 8 tredje ledd. Norsk pasientregister kan også sammenstilles med Reseptregisteret som er et pseudonymt register. I tillegg kan Norsk pasientregister sammenstilles med Folkeregisteret og sosioøkonomiske registre i Statistisk sentralbyrå. De opplysningene som vil være "
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "klasse": "d",
+   "navn": "Stiftelsesregistret",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Stiftelsesloven – stiftl",
+     "eid": "https://lovdata.no/eli/lov/2001/06/15/59/nor/§51/ledd-1",
+     "utdrag": "Når Stiftelsestilsynet har fått melding om omdanningsvedtak, jf. § 48 annet ledd tredje punktum, skal det prøve om vedtaket er i samsvar med denne lov og stiftelsens vedtekter før vedtaket registreres i Stiftelsesregistret. Dersom Stiftelsestilsynet finner at omdanningsvedtaket ikke er i samsvar med denne lov eller vedtektene, skal vedtaket nektes registrert."
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "klasse": "d",
+   "navn": "Virkesrettsregisteret",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Statsallmenningsloven – statsalml",
+     "eid": "https://lovdata.no/eli/lov/1992/06/19/60/nor/§2-5/ledd-2",
+     "utdrag": "Virkesrettsregisteret er grunnlaget for manntallet ved valg av allmenningsstyre, jfr. kapittel 3."
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "klasse": "d",
+   "navn": "Folkeregisteret",
+   "forekomster": 169,
+   "rettskilder": 97,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Barnebortføringsloven",
+     "eid": "https://lovdata.no/eli/lov/1988/07/08/72/nor/§5/ledd-2",
+     "utdrag": "(2) Sentralmyndigheten kan, uten hinder av taushetsplikt, innhente fra Folkeregisteret de opplysninger som er nødvendige for utførelsen av oppgaver etter denne loven. Sentralmyndigheten skal også ha tilgang til opplysninger i registeret til utredning og produksjon av statistikk."
+    },
+    {
+     "rettskilde": "Helsearkivforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2016/03/18/268/nor/§29/ledd-1",
+     "utdrag": "Norsk helsearkiv skal arbeide systematisk med å forbedre og komplettere bestandsopplysningene i Helsearkivregisteret. Som ledd i kvalitetskontrollen, kan det gjøres rutinemessige samkjøringer mot Folkeregisteret, Dødsårsaksregisteret og Norsk pasientregister."
+    },
+    {
+     "rettskilde": "Postloven",
+     "eid": "https://lovdata.no/eli/lov/2015/09/04/91/nor/§30/ledd-4",
+     "utdrag": "Adresseinformasjon, jf. § 37, som er gradert etter beskyttelsesinstruksen, er underlagt taushetsplikt. Adresseinformasjon som er gradert «strengt fortrolig», skal ikke utleveres til andre enn Folkeregisteret og skal ikke utleveres etter tredje ledd."
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "klasse": "d",
+   "navn": "Besøksregisteret",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om kryptosikkerhet",
+     "eid": "https://lovdata.no/eli/forskrift/2018/12/20/2055/nor/§37/ledd-1",
+     "utdrag": "e åpnes fra innsiden. Besøkende med tjenstlig behov kan få adgang dersom det er godkjent av virksomhetens leder og de ledsages av personell med permanent adgang. Besøkende skal legitimere seg og registreres i protokoll eller lignende besøksregister. Besøksregisteret skal bevares i minst ti år."
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "klasse": "d",
+   "navn": "Motorvognregisteret",
+   "forekomster": 2,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "D1",
+    "grunn": "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Kjøretøyforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor/§7-2/punkt-47",
+     "utdrag": "Når registrert kjøretøy etter ombygging er endret slik at det ikke lenger er i samsvar med det som er angitt på registreringskortet og i vognkortet, rettes registreringskortet, og det utstedes nytt vognkort, samtidig som Motorvognregisteret tilsendes melding på blankett nr. 227a. For avregistrert kjøretøy rettes registreringskortet."
+    },
+    {
+     "rettskilde": "Utstederforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2018/12/14/1917/nor/§20/ledd-1/punkt-6",
+     "utdrag": "registrert eier i Motorvognregisteret."
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "klasse": "e",
+   "navn": "Undersøkelsesområdet",
+   "forekomster": 2,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift til mineralloven",
+     "eid": "https://lovdata.no/eli/forskrift/2009/12/23/1842/nor/§1-2/ledd-2",
+     "utdrag": "nnet undersøkelses- eller utvinningsområde eller undersøkelsesområdene går over flere soner i UTM-systemet, kan Direktoratet for mineralforvaltning fravike kravet om undersøkelsesområdets form, størrelse og parallellitet så langt dette er nødvendig. Undersøkelsesområdet kan ikke ha flere enn fire hjørnepunkter."
+    },
+    {
+     "rettskilde": "Forskrift til mineralloven",
+     "eid": "https://lovdata.no/eli/forskrift/2009/12/23/1842/nor/§1-2/ledd-1",
+     "utdrag": "Undersøkelsesområdet skal være en rettvinklet firkant. Området skal ikke være større enn 10 km2 og den lengste siden ikke lenger enn 10 kilometer, regnet i horisontalplanet. Ingen side skal være kortere enn 1 kilometer. Sidene skal følge eller være parallelle med hovedaksesystemet UTM i kartdatum EUREF 89. Målestokken skal være 1:50 000."
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "klasse": "e",
+   "navn": "Polarinstituttet",
+   "forekomster": 2,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om miljøvern og sikkerhet i Antarktis",
+     "eid": "kap-kommentarer-til-forskrift-om-miljovern-og-sikkerhet-i-antarktis/rom-II/rom-9/rom-til-38-tilsyn/ledd-1",
+     "utdrag": "Polarinstituttet tillegges tilsynsmyndigheten etter forskriften. For at det skal kunne føres tilsyn med at forskriften følges, gis NP adgang til eksempelvis å bemyndige enkeltpersoner som er med på aktiviteter til å føre tilsyn. Bestemmelsen kan sees i sammenheng med § 6 om inspeksjoner. Sistnevnte er imidlertid fastsatt for å gi hjemmel til at observatører fra andre partsland skal kunne inspisere at Norge overholder Miljøprotokollen. Bestemmelsen her gjelder norske myndigheters mulighet til å sikre håndhevelse av de nasjonale forskriftene."
+    },
+    {
+     "rettskilde": "Forskrift om miljøvern og sikkerhet i Antarktis",
+     "eid": "kap-kommentarer-til-forskrift-om-miljovern-og-sikkerhet-i-antarktis/rom-II/rom-3/rom-til-14-overvaking-og-tiltak-ved-uforutsette-virkninger/ledd-3",
+     "utdrag": "l hindre at tid går til spille fra skaden oppdages og til NP har mottatt og behandlet varselet om skaden. Det kreves altså ikke noen tillatelse for å foreta en slik endring, men det forutsettes at endringen ikke medfører brudd på andre bestemmelser. Polarinstituttet kan i henhold til forskriftens § 13 tredje ledd kreve endringer i aktiviteten hvis uforutsette virkninger oppdages."
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "klasse": "e",
+   "navn": "Cybersikkerhetssertifiseringsmyndigheten",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om cybersikkerhetssertifisering",
+     "eid": "https://lovdata.no/eli/forskrift/2026/06/23/1250/nor/§9/ledd-3",
+     "utdrag": "Cybersikkerhetssertifiseringsmyndigheten kan i særlige tilfeller frafalle påløpt tvangsmulkt."
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "klasse": "e",
+   "navn": "Ansgar høyskole",
+   "forekomster": 20,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om opptak, studier og eksamen ved Ansgar høyskole",
+     "eid": "https://lovdata.no/eli/forskrift/2024/12/11/3175/nor/§3/ledd-3",
+     "utdrag": "(3) Minst 60 studiepoeng av en bachelorgrad utstedt fra Ansgar høyskole må være avlagt ved institusjonen."
+    },
+    {
+     "rettskilde": "Forskrift om opptak, studier og eksamen ved Ansgar høyskole",
+     "eid": "https://lovdata.no/eli/forskrift/2024/12/11/3175/nor/§3/ledd-2",
+     "utdrag": "(2) Bachelorgraden oppnår en på grunnlag av en studieplan godkjent av styret for Ansgar høyskole. Styret kan gi dispensasjon fra kravet om Examen philosophicum og/eller Examen facultatum, samt fra kravet om bacheloroppgave."
+    },
+    {
+     "rettskilde": "Forskrift om opptak, studier og eksamen ved Ansgar høyskole",
+     "eid": "https://lovdata.no/eli/forskrift/2024/12/11/3175/nor/§5/ledd-1",
+     "utdrag": "For opptak til alle studier ved Ansgar høyskole som omfattes av denne forskriften kreves generell studiekompetanse eller tilsvarende, fastsatt i forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning."
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "klasse": "e",
+   "navn": "Forbrukerklageutvalget",
+   "forekomster": 73,
+   "rettskilder": 4,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forbrukerklageloven",
+     "eid": "https://lovdata.no/eli/lov/2020/06/23/98/nor/§14/ledd-1/punkt-7",
+     "utdrag": "klagen ikke lar seg behandle uten at behandlingen i særlig grad går utover Forbrukerklageutvalgets effektivitet,"
+    },
+    {
+     "rettskilde": "Forbrukerklageloven",
+     "eid": "https://lovdata.no/eli/lov/2020/06/23/98/nor/§25/ledd-1",
+     "utdrag": "Forbrukertilsynet skal ha en nettside med oppdatert og lett tilgjengelig informasjon om Forbrukertilsynet og Forbrukerklageutvalget og klagebehandlingen i disse organene. Etter anmodning skal de samme opplysningene gis på varig medium, jf. § 12 annet ledd annet punktum."
+    },
+    {
+     "rettskilde": "Forbrukerklageloven",
+     "eid": "https://lovdata.no/eli/lov/2020/06/23/98/nor/§15/ledd-4",
+     "utdrag": "Departementet kan i forskrift gi nærmere bestemmelser om Forbrukertilsynets saksforberedelse for Forbrukerklageutvalget."
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "klasse": "e",
+   "navn": "Revisjonsretten",
+   "forekomster": 7,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Matlovsforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2008/12/22/1620/nor/a26/ledd-5/punkt-2",
+     "utdrag": "Europaparlamentet, Rådet, Kommisjonen og medlemsstatene og sørge for at de offentliggjøres. Den daglige lederen skal, etter godkjenning av styret og senest 15. juni, oversende myndighetens generelle rapport til Europaparlamentet, Rådet, Kommisjonen, Revisjonsretten, Den europeiske økonomiske og sosiale komité og Regionkomiteen og sørge for at de offentliggjøres."
+    },
+    {
+     "rettskilde": "Matlovsforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2008/12/22/1620/nor/a44/ledd-6",
+     "utdrag": "6. Den daglige lederen skal senest innen 1. juli i året som følger etter hvert regnskapsår oversende de endelige kontoene til Europaparlamentet, Rådet, Kommisjonen og Revisjonsretten, sammen med styrets uttalelse."
+    },
+    {
+     "rettskilde": "Matlovsforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2008/12/22/1620/nor/a44/ledd-3",
+     "utdrag": "3. Senest innen 31. mars i året etter hvert regnskapsår, skal Kommisjonens regnskapsfører oversende myndighetens foreløpige kontoer til Revisjonsretten, sammen med en rapport om budsjett- og økonomistyringen for det nevnte regnskapsåret. Rapporten om budsjett- og økonomistyringen for regnskapsåret skal også oversendes til Europaparlamentet og Rådet."
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "klasse": "e",
+   "navn": "Jordskifteretten",
+   "forekomster": 106,
+   "rettskilder": 11,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Jordskiftelova – jskl",
+     "eid": "https://lovdata.no/eli/lov/2013/06/21/100/nor/§8-2/ledd-3",
+     "utdrag": "Jordskifteretten kan gjere vedtak om at det kan ankast før heile saka er avgjord. Når dom gjeld eigedom eller bruksrett for ein som ikkje er godkjend som eigar eller bruksrettshavar i jordskifteområdet, skal slik avgjerd kunne ankast før heile saka er avgjord. Det same gjeld for nabo til jordskifteområdet. Tvisteloven § 29-3 tredje ledd gjeld for vedtak om å tillate anke før heile saka er avgjord."
+    },
+    {
+     "rettskilde": "Jordskiftelova – jskl",
+     "eid": "https://lovdata.no/eli/lov/2013/06/21/100/nor/§3-31/ledd-1",
+     "utdrag": "Jordskifteretten skal verdsetje samla planskapt netto verdiauke i området for fordeling. Jordskifteretten skal verdsetje dei delane som kvar part skal ha av verdiauken. Jordskifteretten skal verdsetje alle eigedommane ut frå eigenskapane dei har til utbyggingsformål og uavhengig av kva som går fram av reguleringsplanen."
+    },
+    {
+     "rettskilde": "Jordskiftelova – jskl",
+     "eid": "https://lovdata.no/eli/lov/2013/06/21/100/nor/§3-19/ledd-1",
+     "utdrag": "Jordskifteretten skal leggje ut grunn og bruksrettar etter §§ 3-20 til 3-26 på tenleg måte ut frå grunnlaget for jordskiftet."
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "klasse": "e",
+   "navn": "Antarktisområdet",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om miljømessig sikkerhet for skip mv.",
+     "eid": "https://lovdata.no/eli/forskrift/2012/05/30/488/nor/§11/ledd-2",
+     "utdrag": "Skip i Antarktisområdet sør for 60° S skal ha tilstrekkelig kapasitet til å kunne oppbevare søppel som produseres om bord mens skipet er i området, og ha innretninger for overføring av søppel til mottaksanlegg."
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "klasse": "e",
+   "navn": "Distriktsrådet",
+   "forekomster": 8,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Instruks for Heimevernet",
+     "eid": "kap-3/punkt-1",
+     "utdrag": "srådet. Landsrådet underretter heimevernsdistriktene og distriktsrådet. Hvert distriktsråd skal ha minimum fem og maksimum ti medlemmer fra heimevernsdistriktets områdeutvalg/innsatsstyrkeutvalg. Distriktssjefen innkaller til møte hvor valget skjer. Distriktsrådet kan bestemme at inntil fire andre organisasjoner innenfor heimevernsdistriktets grenser inviteres til å delta i oppnevningsperioden. Organisasjoner som bidrar til samvirke mellom Heimevernet og sivilbefolkningen lokalt, skal prioriteres. Heimevernsdistriktet i samråd med distriktsrådet kontakter organisasjonene. Omfatter et heimevern"
+    },
+    {
+     "rettskilde": "Instruks for råd, utvalg og nemnder i Heimevernet",
+     "eid": "kap-3/punkt-1",
+     "utdrag": "heimevernsdistriktene og distriktsrådet. Hvert distriktsråd skal ha minimum fem og maksimum ti medlemmer fra heimevernsdistriktets områdeutvalg/innsatsstyrkeutvalg, representert ved utvalgsleder. Distriktssjefen innkaller til møte hvor valget skjer. Distriktsrådet kan bestemme at inntil fire andre organisasjoner innenfor heimevernsdistriktets grenser inviteres til å delta i oppnevningsperioden. Organisasjoner som bidrar til samvirke mellom Heimevernet og sivilbefolkningen lokalt, skal prioriteres. Heimevernsdistriktet i samråd med distriktsrådet kontakter organisasjonene. Omfatter et heimevern"
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "klasse": "e",
+   "navn": "Ø Sogndal kommune",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om fredningsområder for hummer",
+     "eid": "https://lovdata.no/eli/forskrift/2006/07/06/883/nor/§3/ledd-1",
+     "utdrag": "8,872′ N | 6° 32,544′ Ø Leikanger og Balestrand kommuner Kjerringelvi (Balestrand kommune) | Kvinnafossen 61° 14,059′ N | 6° 35,249′ Ø | 61° 12,477′ N | 6° 38.901′ Ø Grindselvi | Fosshagaelvi 61° 10,925′ N | 6° 44,668′ Ø | 61° 10,905′ N | 6° 45,729′ Ø Sogndal kommune Kommunegrense Leikanger | Fiksnes 61° 10,476′ N | 6° 53,227′ Ø | 61° 09,673′ N | 6° 54,802′ Ø Mannheller | Skarduri 61° 09,616′ N | 7° 20,199′ Ø | 61° 10.301′ N | 7° 22,383′ Ø Lærdal kommune Reinsåna | Ferjekaia på Revsnes 61° 07,878′ N | 7° 17,746′ Ø | 61° 08,823′ N | 7° 14,752′ Ø Buelvi i Buene | Luftspennet over Aurlandsfjorden"
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "klasse": "e",
+   "navn": "Dekkområdet",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om lasteskip som skal føre industrielt personell",
+     "eid": "kap-resolusjon-msc-527-106/rom-resolusjon-msc-527-106-vedtatt-10-november-2022/rom-vedlegginternasjonalt-sikkerhetsregelverk-for-skip-som-forer-industrielt-personell-ip-koden/rom-delIII/rom-regel2/punkt-1/punkt-8",
+     "utdrag": "Dekkområdet der personelloverføring finner sted, skal være øremerket for dette og holdes fritt for hindringer."
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "klasse": "e",
+   "navn": "Fisketiendefondet",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om omorganisering av departementene",
+     "eid": "kap-vedlegg3/rom-II/rom-til-kultur-og-kirkedepartementet-overfores-folgende/punkt-7/punkt-28",
+     "utdrag": "Lov av 15. juni 1962 nr. 1 om opphevelse av Fisketiendefondet."
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "klasse": "e",
+   "navn": "Drivstofforsyningsrådet",
+   "forekomster": 3,
+   "rettskilder": 3,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Overføring av det overordnede ansvaret for drivstofforsyningen",
+     "eid": "kap-overforing-av-det-overordnede-ansvaret-for-drivstofforsyningen-fra-olje-og-energidepartementet-oed-til-naerings-og-fiskeridepartementet-nfd-1-januar-2017/ledd-2/punkt-2/punkt-2",
+     "utdrag": "Forskrift 10. desember 1982 nr. 4071 om sammenslåing av Drivstofforsyningsrådet og det Rådgivende utvalg for oljeforsyningskriser i fredstid til Oljeberedskapsrådet."
+    },
+    {
+     "rettskilde": "Opph. av kgl.res. om sammenslåing av Drivstofforsyningsrådet og det Rådgivende utvalg for oljeforsyningskriser i fredstid til Oljeberedskapsrådet",
+     "eid": "https://lovdata.no/eli/forskrift/2022/01/21/107/nor/ledd-1",
+     "utdrag": "Vedtak om sammenslåing av Drivstofforsyningsrådet og det Rådgivende utvalg for oljeforsyningskriser i fredstid til Oljeberedskapsrådet gitt i kongelig resolusjon 10. desember 1982 nr. 4071 oppheves."
+    },
+    {
+     "rettskilde": "Omorganisering av departementene – OED",
+     "eid": "kap-forskrifter-som-overfores-fra-naerings-og-energidepartementet-til-olje-og-energidepartementet-pr-1-januar-1997/punkt-12",
+     "utdrag": "Sammenslåing av Drivstofforsyningsrådet og det Rådgivende utvalg for oljeforsyningskriser i fredstid til Oljeberedskapsrådet av 10. desember 1982 nr. 4071."
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "klasse": "e",
+   "navn": "Vanntilsigsområdet",
+   "forekomster": 1,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Drikkevannsforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§3/ledd-1/punkt-11",
+     "utdrag": "vannforsyningssystem: system som ikke er enkeltvannforsyning, og som består av ett eller flere av følgende elementer: vanntilsigsområde, råvannskilde, vannbehandlingsanlegg og distribusjonssystem. Vanntilsigsområdet eller råvannskilden utgjør alene ikke et vannforsyningssystem"
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "klasse": "e",
+   "navn": "Riksvalgstyret",
+   "forekomster": 16,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Valgloven",
+     "eid": "https://lovdata.no/eli/lov/2023/06/16/62/nor/§4-1/ledd-2",
+     "utdrag": "(2) Riksvalgstyret skal ha fem medlemmer. Lederen og to andre medlemmer skal være dommere. Det skal oppnevnes tre felles varamedlemmer for medlemmene som er dommere, og to felles varamedlemmer for de andre medlemmene. Medlemmene og varamedlemmene kan gjenoppnevnes."
+    },
+    {
+     "rettskilde": "Valgloven",
+     "eid": "https://lovdata.no/eli/lov/2023/06/16/62/nor/§16-9/ledd-4",
+     "utdrag": "(4) Riksvalgstyret må være fulltallig for å kunne ta avgjørelse. Riksvalgstyrets avgjørelser er endelige og kan ikke bringes inn for domstolene. Avgjørelsene skal begrunnes etter reglene for enkeltvedtak i forvaltningsloven."
+    },
+    {
+     "rettskilde": "Valgloven",
+     "eid": "https://lovdata.no/eli/lov/2023/06/16/62/nor/§16-9/ledd-7",
+     "utdrag": "(7) Riksvalgstyrets avgjørelser skal kunngjøres. Når alle klager er ferdigbehandlet, skal riksvalgstyrets avgjørelser som gjelder stortingsvalget, meddeles Stortingets presidentskap."
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "klasse": "e",
+   "navn": "Fortrinnsretten",
+   "forekomster": 35,
+   "rettskilder": 9,
+   "forslag": {
+    "regel": "E3",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.",
+    "orgnr": null,
+    "registernavn": null,
+    "kjent_aktor": null,
+    "generisk_navneform_finnes": false
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Statsansatteloven",
+     "eid": "https://lovdata.no/eli/lov/2017/06/16/67/nor/§24/ledd-3",
+     "utdrag": "(3) Fortrinnsretten gjelder fra oppsigelsestidspunktet og inntil to år etter oppsigelsesfristens utløp."
+    },
+    {
+     "rettskilde": "Dekningsloven – deknl",
+     "eid": "https://lovdata.no/eli/lov/1984/06/08/59/nor/§9-3/ledd-1/punkt-1",
+     "utdrag": "ingen, jf. lønnsgarantiloven § 1 fjerde ledd nr. 1, eller krav som nevnt i lønnsgarantiloven § 1 fjerde ledd nr. 2, har statens regresskrav mot boet fortrinnsrett. Fordringens forfallstid må ikke ligge lenger tilbake enn fire måneder før fristdagen. Fortrinnsretten er begrenset til lønn i seks måneder. For fordring på annet vederlag enn fast lønn er fortrinnsretten begrenset til det seksdobbelte av det arbeidstakeren gjennomsnittlig har opptjent pr. måned i det siste året før fristdagen eller i den del av dette som arbeidstakeren har vært i skyldnerens tjeneste. Reglene i annet og tredje punkt"
+    },
+    {
+     "rettskilde": "Forskrift til petroleumsloven",
+     "eid": "kap-merknader/rom-merknader-til-den-enkelte-bestemmelse-i-forskriften/rom-til-61/ledd-11",
+     "utdrag": "yn til eierens behørig begrunnede rimelige behov for bruk av kapasiteten. Dersom eier selv har et «behørig begrunnet rimelig behov» for kapasiteten, vil andre naturgassforetak og kvalifisert kunder således ikke ha rett til bruk av denne kapasiteten. Fortrinnsretten for eier etter denne bestemmelsen skal i rimelig grad ivareta hensynet til beskyttelse av foretatte investeringer og sikre produksjon av naturgass fra tilknyttede felt som eier av oppstrøms gassrørledningsnett er rettighetshaver til. I tilfeller hvor et selskap som er rettighetshaver til utvinningstillatelser har organisert eierskap"
+    }
+   ]
+  }
+ ]
+}
