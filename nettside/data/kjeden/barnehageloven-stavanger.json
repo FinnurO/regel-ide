@@ -1,5 +1,5 @@
 {
-  "_kilde": "GET /api/kjeden/{lov}?virksomhet={kommune}&spor=ki|kvalitetssikret + /api/rettskilder/{id}/noder/oppslag per hjemmel — eksportert 2026-12-07T09:43:00Z fra http://localhost:5487",
+  "_kilde": "GET /api/kjeden/{lov}?virksomhet={kommune}&spor=ki|kvalitetssikret + /api/rettskilder/{id}/noder/oppslag per hjemmel — eksportert 2026-12-07T10:06:17Z fra http://localhost:5387",
   "_merk": "Barnehagedemoen. Statusene er de som gjaldt ved eksporten: faglig vurdert og forslag er ikke godkjent. Hull er data, ikke feil. spor.ki er KI-sporet (maskinelt laget, ikke kvalitetssikret, med målt presisjon per regel i merker), spor.kvalitetssikret bare det et menneske har godkjent eller vurdert faglig.",
   "lov": {
     "id": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
@@ -12,6 +12,7 @@
     "organisasjonsnummer": "964965226"
   },
   "visningsnavn": {
+    "0a116616-a3bd-41e0-99da-8fb5335c15fb": "Stavanger kommunes særskilte klagenemnd",
     "703898da-06b6-4ac0-a1aa-09e98c07f819": "Statsforvaltaren i Rogaland",
     "794faa3c-01d2-47a8-a49d-a156aa25e5a5": "Stavanger kommune"
   },
@@ -68,7 +69,11 @@
     "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, § 19 c, §§ 24 til 26, §§ 35 til 38, § 53 og der det følger av forskrift gitt i medhold av denne loven.",
     "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§5/ledd-1": "Kommunens vedtak etter § 2 og § 3 kan påklages til statsforvalteren.",
     "https://lovdata.no/eli/forskrift/2026/03/23/454/nor/§22/ledd-1": "Statsforvalteren er klageinstans for kommunens enkeltvedtak om valg av prosentsatser og om hva pensjonstilskuddet vil utgjøre per årsverk etter § 1 andre ledd, enkeltvedtak om tildeling av kommunalt tilskudd til private barnehager etter §§ 3, 15 og 16 og enkeltvedtak om tilbakebetaling av tilskudd etter § 21.",
-    "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3f/ledd-1": "Barnehageeier skal få dekket reduksjonen i foreldrebetalingen knyttet til moderasjon i forskriften her av kommunen."
+    "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3f/ledd-1": "Barnehageeier skal få dekket reduksjonen i foreldrebetalingen knyttet til moderasjon i forskriften her av kommunen.",
+    "https://lovdata.no/eli/forskrift/2005/12/16/1477/nor/§8/ledd-1": "Kommunens klageorgan er klageinstans.",
+    "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-2": "For enkeltvedtak som er truffet av forvaltningsorgan opprettet i medhold av lov om kommuner og fylkeskommuner, er klageinstansen kommunestyret eller fylkestinget, eller etter disses bestemmelse, formannskapet eller fylkesutvalget eller en eller flere særskilte klagenemnder oppnevnt av kommunestyret eller fylkestinget. For enkeltvedtak som er truffet av egne rettssubjekter som har fått overført myndighet fra kommunen eller fylkeskommunen, er klageinstansen én eller flere særskilte klagenemnder som er oppnevnt av det øverste organet i rettssubjektet. Departementet er likevel klageinstans når vedtak er truffet av kommunestyret eller fylkestinget eller av det øverste organet i et eget rettssubjekt som har fått overført myndighet fra kommunen eller fylkeskommunen. Vedkommende statlige organ er klageinstans når vedtak er truffet i henhold til myndighet delegert fra et statlig forvaltningsorgan.",
+    "§2-1/ledd-c/punkt-9": "Stavanger kommunes særskilte klagenemnd",
+    "§4-9/ledd-a": "Klagenemnda behandler klager på enkeltvedtak som er fattet av forvaltningsorgan i Stavanger kommune bortsett fra:"
   },
   "spor": {
     "ki": {
@@ -246,15 +251,19 @@
               "rolle": "ansvarlig",
               "strukturkantId": "fe1c6a6d-429c-4dc7-b5ac-c47493a78443",
               "rekkefolge": 1
+            },
+            {
+              "rolle": "klageinstans",
+              "strukturkantId": "0b6dba60-2f8a-44f4-84b6-801f060d4ea8",
+              "rekkefolge": 2
             }
           ],
           "kjenteHull": [
             "Loven sier ikke hvem som tildeler plass i en privat barnehage (§ 17 første ledd: barnehagene «skal samarbeide om opptak»). Juristrunden: vises som hull, gjettes ikke.",
-            "Klageretten gjelder bare avslag og når verken første eller andre ønske er oppfylt, og bare for søkere innen fristen (opptaksforskriften § 6).",
-            "Premiss klageinstans: K klage fra rolle:kommunens klageorgan til klasse:kommune (opptak §8/ledd-1): Aktøren «kommunens klageorgan» (rolle) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
+            "Klageretten gjelder bare avslag og når verken første eller andre ønske er oppfylt, og bare for søkere innen fristen (opptaksforskriften § 6)."
           ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "07ddb7f1-f3cc-4743-a1d0-1bd3fd2dd53b",
+          "kunnskapsstatus": "fortolkning",
+          "svakestePremissId": "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6",
           "forslag": true,
           "yter": true,
           "lost": [
@@ -291,6 +300,25 @@
                 "9b294bbe-4bc0-415a-92b6-aa47bc34fb99"
               ],
               "kunnskapsstatus": "avledet",
+              "forslag": true,
+              "hull": null
+            },
+            {
+              "rolle": "klageinstans",
+              "premissKantId": "0b6dba60-2f8a-44f4-84b6-801f060d4ea8",
+              "aktor": {
+                "type": "virksomhet",
+                "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+                "navn": "Stavanger kommunes særskilte klagenemnd",
+                "nodetype": "organ",
+                "omradetype": null
+              },
+              "premisser": [
+                "0b6dba60-2f8a-44f4-84b6-801f060d4ea8",
+                "d4af3c1a-50b8-432a-913b-a74a57393e4a",
+                "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6"
+              ],
+              "kunnskapsstatus": "fortolkning",
               "forslag": true,
               "hull": null
             }
@@ -822,12 +850,16 @@
               "rolle": "ansvarlig",
               "strukturkantId": "1b8a7c64-bd2c-4d36-ae41-c8522ce5db1d",
               "rekkefolge": 0
+            },
+            {
+              "rolle": "klageinstans",
+              "strukturkantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "rekkefolge": 1
             }
           ],
           "kjenteHull": [
             "«Varig nedgang» i husholdningens inntekt krever skjønn. Beslutningsgrunnlaget er derfor bare delvis maskinlesbart.",
-            "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert.",
-            "Premiss klageinstans: K klage fra rolle:kommunens klageorgan til klasse:kommune (fvl §28/ledd-2): Aktøren «kommunens klageorgan» (rolle) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
+            "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert."
           ],
           "kunnskapsstatus": "uavklart",
           "svakestePremissId": "1b8a7c64-bd2c-4d36-ae41-c8522ce5db1d",
@@ -849,6 +881,25 @@
                 "9b294bbe-4bc0-415a-92b6-aa47bc34fb99"
               ],
               "kunnskapsstatus": "uavklart",
+              "forslag": true,
+              "hull": null
+            },
+            {
+              "rolle": "klageinstans",
+              "premissKantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "aktor": {
+                "type": "virksomhet",
+                "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+                "navn": "Stavanger kommunes særskilte klagenemnd",
+                "nodetype": "organ",
+                "omradetype": null
+              },
+              "premisser": [
+                "8da1ec28-89e5-48af-899a-978f2dea4c14",
+                "d4af3c1a-50b8-432a-913b-a74a57393e4a",
+                "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6"
+              ],
+              "kunnskapsstatus": "fortolkning",
               "forslag": true,
               "hull": null
             }
@@ -1177,12 +1228,16 @@
               "rolle": "ansvarlig",
               "strukturkantId": "295c8290-d8d2-49d9-bd94-4b28f60a4d51",
               "rekkefolge": 0
+            },
+            {
+              "rolle": "klageinstans",
+              "strukturkantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "rekkefolge": 1
             }
           ],
           "kjenteHull": [
             "«Varig nedgang» i husholdningens inntekt krever skjønn. Beslutningsgrunnlaget er derfor bare delvis maskinlesbart.",
-            "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert.",
-            "Premiss klageinstans: K klage fra rolle:kommunens klageorgan til klasse:kommune (fvl §28/ledd-2): Aktøren «kommunens klageorgan» (rolle) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
+            "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert."
           ],
           "kunnskapsstatus": "uavklart",
           "svakestePremissId": "295c8290-d8d2-49d9-bd94-4b28f60a4d51",
@@ -1204,6 +1259,25 @@
                 "9b294bbe-4bc0-415a-92b6-aa47bc34fb99"
               ],
               "kunnskapsstatus": "uavklart",
+              "forslag": true,
+              "hull": null
+            },
+            {
+              "rolle": "klageinstans",
+              "premissKantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "aktor": {
+                "type": "virksomhet",
+                "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+                "navn": "Stavanger kommunes særskilte klagenemnd",
+                "nodetype": "organ",
+                "omradetype": null
+              },
+              "premisser": [
+                "8da1ec28-89e5-48af-899a-978f2dea4c14",
+                "d4af3c1a-50b8-432a-913b-a74a57393e4a",
+                "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6"
+              ],
+              "kunnskapsstatus": "fortolkning",
               "forslag": true,
               "hull": null
             }
@@ -1254,11 +1328,15 @@
               "rolle": "deltaker",
               "strukturkantId": "b7c57978-cf09-4172-944c-01ef9a0c1fc2",
               "rekkefolge": 1
+            },
+            {
+              "rolle": "klageinstans",
+              "strukturkantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "rekkefolge": 2
             }
           ],
           "kjenteHull": [
-            "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert.",
-            "Premiss klageinstans: K klage fra rolle:kommunens klageorgan til klasse:kommune (fvl §28/ledd-2): Aktøren «kommunens klageorgan» (rolle) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
+            "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert."
           ],
           "kunnskapsstatus": "uavklart",
           "svakestePremissId": "c440d4f2-8182-48a1-a36f-6efd7099de35",
@@ -1280,6 +1358,25 @@
                 "9b294bbe-4bc0-415a-92b6-aa47bc34fb99"
               ],
               "kunnskapsstatus": "uavklart",
+              "forslag": true,
+              "hull": null
+            },
+            {
+              "rolle": "klageinstans",
+              "premissKantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "aktor": {
+                "type": "virksomhet",
+                "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+                "navn": "Stavanger kommunes særskilte klagenemnd",
+                "nodetype": "organ",
+                "omradetype": null
+              },
+              "premisser": [
+                "8da1ec28-89e5-48af-899a-978f2dea4c14",
+                "d4af3c1a-50b8-432a-913b-a74a57393e4a",
+                "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6"
+              ],
+              "kunnskapsstatus": "fortolkning",
               "forslag": true,
               "hull": null
             }
@@ -2922,6 +3019,128 @@
           "omfang": null
         },
         {
+          "id": "0b6dba60-2f8a-44f4-84b6-801f060d4ea8",
+          "kategori": "K",
+          "typekode": "klage",
+          "retning": null,
+          "visningstekst": "kommunens klageorgan har klagekompetanse overfor kommune — avgjørelser om opptak i barnehage (opptaksforskriften § 6)",
+          "fra": {
+            "type": "begrep",
+            "id": "e558ca13-35a3-4616-a8d7-122f7ac1a0b6",
+            "navn": "kommunens klageorgan",
+            "nodetype": "rolle",
+            "omradetype": null
+          },
+          "til": {
+            "type": "begrep",
+            "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+            "navn": "kommune",
+            "nodetype": "klasse",
+            "omradetype": null
+          },
+          "objekt": "avgjørelser om opptak i barnehage (opptaksforskriften § 6)",
+          "paragrafspenn": [],
+          "avgrensningTekst": null,
+          "polaritet": "positiv",
+          "hjemmelRettskildeId": "7336cbdd-fe95-40cd-99af-5a087cd925ff",
+          "hjemmelRettskildeTittel": "Forskrift om saksbehandling ved barnehageopptak",
+          "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/12/16/1477/nor/§8/ledd-1",
+          "kildeUtenforKorpusTekst": null,
+          "kildeUtenforKorpusLenke": null,
+          "kildeUtenforKorpusType": null,
+          "kildeUtenforKorpusDokumentasjon": null,
+          "gyldigFra": null,
+          "gyldigTil": null,
+          "status": "faglig_vurdert",
+          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t01",
+          "kommentar": "Fra tjenestefasiten (Barnehageplass). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
+          "opprettetTidspunkt": "2026-12-07T11:02:18.171089+01:00",
+          "normform": null,
+          "grunnlag": null,
+          "delegeringsadgang": null,
+          "delegeringSlutning": null,
+          "selvregulering": false,
+          "familie": "klage_overproving",
+          "fvlKategori": null,
+          "undertype": null,
+          "modalitet": null,
+          "kunnskapsstatus": "tekstfunn",
+          "begrunnelse": null,
+          "tolkningsargumenter": null,
+          "premissIder": null,
+          "entitetsstatus": "gjeldende",
+          "erstatterKantId": null,
+          "profilversjon": "arbeidsutkast-2026-10-09",
+          "hjemmelNodeId": "b6137d95-ec70-497a-b658-f9e37b5fb9bb",
+          "hjemmelVersjonMerknad": null,
+          "hjemmelEndretTidspunkt": null,
+          "avvisningBegrunnelse": null,
+          "omfang": null
+        },
+        {
+          "id": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+          "kategori": "K",
+          "typekode": "klage",
+          "retning": null,
+          "visningstekst": "kommunens klageorgan har klagekompetanse overfor kommune — kommunale enkeltvedtak, her vedtak om moderasjon i foreldrebetalingen",
+          "fra": {
+            "type": "begrep",
+            "id": "e558ca13-35a3-4616-a8d7-122f7ac1a0b6",
+            "navn": "kommunens klageorgan",
+            "nodetype": "rolle",
+            "omradetype": null
+          },
+          "til": {
+            "type": "begrep",
+            "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+            "navn": "kommune",
+            "nodetype": "klasse",
+            "omradetype": null
+          },
+          "objekt": "kommunale enkeltvedtak, her vedtak om moderasjon i foreldrebetalingen",
+          "paragrafspenn": [],
+          "avgrensningTekst": null,
+          "polaritet": "positiv",
+          "hjemmelRettskildeId": "62cbf5b8-9c51-482c-b5dc-b40a8869991b",
+          "hjemmelRettskildeTittel": "Forvaltningsloven – fvl",
+          "hjemmelEid": "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-2",
+          "kildeUtenforKorpusTekst": null,
+          "kildeUtenforKorpusLenke": null,
+          "kildeUtenforKorpusType": null,
+          "kildeUtenforKorpusDokumentasjon": null,
+          "gyldigFra": null,
+          "gyldigTil": null,
+          "status": "faglig_vurdert",
+          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t02",
+          "kommentar": "Fra tjenestefasiten (Søskenmoderasjon). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
+          "opprettetTidspunkt": "2026-12-07T11:02:18.389577+01:00",
+          "normform": null,
+          "grunnlag": null,
+          "delegeringsadgang": null,
+          "delegeringSlutning": null,
+          "selvregulering": false,
+          "familie": "klage_overproving",
+          "fvlKategori": null,
+          "undertype": null,
+          "modalitet": null,
+          "kunnskapsstatus": "fortolkning",
+          "begrunnelse": "Forskrift om foreldrebetaling § 5 første ledd gjelder fastsetting av prisen, ikke vedtak om moderasjon. Vedtaket er et kommunalt enkeltvedtak, og klageinstansen følger av forvaltningsloven § 28 andre ledd. Kilde: Utdanningsdirektoratets tolkningsuttalelse 17.02.2015 (ref. 2014/6412).",
+          "tolkningsargumenter": [
+            "ordlyd",
+            "kontekst_system",
+            "praksis"
+          ],
+          "premissIder": null,
+          "entitetsstatus": "gjeldende",
+          "erstatterKantId": null,
+          "profilversjon": "arbeidsutkast-2026-10-09",
+          "hjemmelNodeId": "09055187-898b-41e5-ac78-aebe941c6de0",
+          "hjemmelVersjonMerknad": null,
+          "hjemmelEndretTidspunkt": null,
+          "avvisningBegrunnelse": null,
+          "omfang": null
+        },
+        {
           "id": "0caba00e-a98a-4e6a-9eb0-24241ce0b7d9",
           "kategori": "A",
           "typekode": "har_ansvarsomrade",
@@ -2975,6 +3194,65 @@
           "erstatterKantId": null,
           "profilversjon": null,
           "hjemmelNodeId": null,
+          "hjemmelVersjonMerknad": null,
+          "hjemmelEndretTidspunkt": null,
+          "avvisningBegrunnelse": null,
+          "omfang": null
+        },
+        {
+          "id": "d4af3c1a-50b8-432a-913b-a74a57393e4a",
+          "kategori": "G",
+          "typekode": "har_organ",
+          "retning": null,
+          "visningstekst": "Stavanger kommune er organ for Stavanger kommunes særskilte klagenemnd",
+          "fra": {
+            "type": "virksomhet",
+            "id": "794faa3c-01d2-47a8-a49d-a156aa25e5a5",
+            "navn": "Stavanger kommune",
+            "nodetype": "rettssubjekt",
+            "omradetype": null
+          },
+          "til": {
+            "type": "virksomhet",
+            "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+            "navn": "Stavanger kommunes særskilte klagenemnd",
+            "nodetype": "organ",
+            "omradetype": null
+          },
+          "objekt": null,
+          "paragrafspenn": [],
+          "avgrensningTekst": null,
+          "polaritet": "positiv",
+          "hjemmelRettskildeId": "edc1015e-f8cc-4d91-a7a9-10fe037f1744",
+          "hjemmelRettskildeTittel": "Delegeringsreglement for Stavanger kommune",
+          "hjemmelEid": "§2-1/ledd-c/punkt-9",
+          "kildeUtenforKorpusTekst": null,
+          "kildeUtenforKorpusLenke": null,
+          "kildeUtenforKorpusType": null,
+          "kildeUtenforKorpusDokumentasjon": null,
+          "gyldigFra": null,
+          "gyldigTil": null,
+          "status": "faglig_vurdert",
+          "oppdagelsesKilde": "fasit:kommunal/stavanger-klagenemnd.json:u2",
+          "kommentar": "Klagenemnda er et folkevalgt organ i Stavanger kommune (§ 2-1 c nr. 9).",
+          "opprettetTidspunkt": "2026-12-07T11:02:24.451818+01:00",
+          "normform": null,
+          "grunnlag": null,
+          "delegeringsadgang": null,
+          "delegeringSlutning": null,
+          "selvregulering": false,
+          "familie": null,
+          "fvlKategori": null,
+          "undertype": null,
+          "modalitet": null,
+          "kunnskapsstatus": "tekstfunn",
+          "begrunnelse": null,
+          "tolkningsargumenter": null,
+          "premissIder": null,
+          "entitetsstatus": "gjeldende",
+          "erstatterKantId": null,
+          "profilversjon": "arbeidsutkast-2026-10-09",
+          "hjemmelNodeId": "f08c10ff-b757-44eb-ad8c-e21a653f7888",
           "hjemmelVersjonMerknad": null,
           "hjemmelEndretTidspunkt": null,
           "avvisningBegrunnelse": null,
@@ -3097,6 +3375,69 @@
           "hjemmelEndretTidspunkt": null,
           "avvisningBegrunnelse": null,
           "omfang": null
+        },
+        {
+          "id": "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6",
+          "kategori": "I",
+          "typekode": "innehar",
+          "retning": null,
+          "visningstekst": "Stavanger kommunes særskilte klagenemnd innehar rollen kommunens klageorgan",
+          "fra": {
+            "type": "virksomhet",
+            "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+            "navn": "Stavanger kommunes særskilte klagenemnd",
+            "nodetype": "organ",
+            "omradetype": null
+          },
+          "til": {
+            "type": "begrep",
+            "id": "e558ca13-35a3-4616-a8d7-122f7ac1a0b6",
+            "navn": "kommunens klageorgan",
+            "nodetype": "rolle",
+            "omradetype": null
+          },
+          "objekt": null,
+          "paragrafspenn": [],
+          "avgrensningTekst": null,
+          "polaritet": "positiv",
+          "hjemmelRettskildeId": "edc1015e-f8cc-4d91-a7a9-10fe037f1744",
+          "hjemmelRettskildeTittel": "Delegeringsreglement for Stavanger kommune",
+          "hjemmelEid": "§4-9/ledd-a",
+          "kildeUtenforKorpusTekst": null,
+          "kildeUtenforKorpusLenke": null,
+          "kildeUtenforKorpusType": null,
+          "kildeUtenforKorpusDokumentasjon": null,
+          "gyldigFra": null,
+          "gyldigTil": null,
+          "status": "faglig_vurdert",
+          "oppdagelsesKilde": "fasit:kommunal/stavanger-klagenemnd.json:u3",
+          "kommentar": null,
+          "opprettetTidspunkt": "2026-12-07T11:02:24.488388+01:00",
+          "normform": null,
+          "grunnlag": null,
+          "delegeringsadgang": null,
+          "delegeringSlutning": null,
+          "selvregulering": false,
+          "familie": null,
+          "fvlKategori": null,
+          "undertype": null,
+          "modalitet": null,
+          "kunnskapsstatus": "fortolkning",
+          "begrunnelse": "§ 4-9 a sier at klagenemnda behandler klager på enkeltvedtak fattet av forvaltningsorgan i kommunen, med unntakene i–iii, og § 2-4 e oppretter den som «Kommunens særskilte klagenemnd, jf. forvaltningsloven § 28, andre ledd». At nemnda er «kommunens klageorgan» for barnehagevedtak, er en slutning, fordi reglementet ikke nevner barnehage: (1) For opptak gjelder ikke forvaltningsloven kap. IV–VI (barnehageloven § 17 andre ledd); grunnlaget er opptaksforskriften § 8 («Kommunens klageorgan er klageinstans»). § 4-9 a dekker bare vedtak fattet av kommunale organer, så for private barnehagers egne opptaksavgjørelser bærer dette utsagnet konklusjonen alene. (2) For moderasjon i foreldrebetalingen er forskriften § 5 (statsforvalteren) lest snevert, som fastsetting av prisen, og er derfor ikke unntak i. Rollen gjelder med de samme unntakene i–iii som § 4-9 a. Uavklart: om bystyret ved et eget vedtak (for eksempel barnehagevedtektene) har lagt klagene til en annen instans (unntak ii); vedtektene kunne ikke leses i juristrunden.",
+          "tolkningsargumenter": [
+            "ordlyd",
+            "kontekst_system",
+            "praksis"
+          ],
+          "premissIder": null,
+          "entitetsstatus": "gjeldende",
+          "erstatterKantId": null,
+          "profilversjon": "arbeidsutkast-2026-10-09",
+          "hjemmelNodeId": "02386d78-e0ef-487c-ad4b-48420868aed6",
+          "hjemmelVersjonMerknad": null,
+          "hjemmelEndretTidspunkt": null,
+          "avvisningBegrunnelse": null,
+          "omfang": null
         }
       ],
       "hull": [],
@@ -3121,7 +3462,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=3)."
           }
@@ -3145,7 +3487,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=5)."
           }
@@ -3169,7 +3512,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
           }
@@ -3193,7 +3537,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=7)."
           }
@@ -3217,7 +3562,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
           }
@@ -3241,7 +3587,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
           }
@@ -3265,7 +3612,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
           }
@@ -3289,7 +3637,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
           }
@@ -3313,7 +3662,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
           }
@@ -3337,7 +3687,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
           }
@@ -3361,7 +3712,8 @@
               "dato": "2026-10-16",
               "kilde": "data/fasit/strukturmodell/maling-monster.md",
               "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#307"
+              "sak": "#307",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
           }
@@ -3385,7 +3737,8 @@
               "dato": "2026-10-07",
               "kilde": "data/fasit/strukturmodell/maling-ki.md",
               "utvalg": "Alle KI-utsagn fra én live-kjøring over fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#308"
+              "sak": "#308",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
           }
@@ -3409,7 +3762,8 @@
               "dato": "2026-10-07",
               "kilde": "data/fasit/strukturmodell/maling-ki.md",
               "utvalg": "Alle KI-utsagn fra én live-kjøring over fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#308"
+              "sak": "#308",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
           }
@@ -3433,7 +3787,8 @@
               "dato": "2026-10-07",
               "kilde": "data/fasit/strukturmodell/maling-ki.md",
               "utvalg": "Alle KI-utsagn fra én live-kjøring over fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#308"
+              "sak": "#308",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
           }
@@ -3457,7 +3812,8 @@
               "dato": "2026-10-07",
               "kilde": "data/fasit/strukturmodell/maling-ki.md",
               "utvalg": "Alle KI-utsagn fra én live-kjøring over fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#308"
+              "sak": "#308",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
           }
@@ -3481,7 +3837,8 @@
               "dato": "2026-10-07",
               "kilde": "data/fasit/strukturmodell/maling-ki.md",
               "utvalg": "Alle KI-utsagn fra én live-kjøring over fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#308"
+              "sak": "#308",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
           }
@@ -3505,7 +3862,8 @@
               "dato": "2026-10-07",
               "kilde": "data/fasit/strukturmodell/maling-ki.md",
               "utvalg": "Alle KI-utsagn fra én live-kjøring over fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#308"
+              "sak": "#308",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
           }
@@ -3529,7 +3887,8 @@
               "dato": "2026-10-07",
               "kilde": "data/fasit/strukturmodell/maling-ki.md",
               "utvalg": "Alle KI-utsagn fra én live-kjøring over fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-              "sak": "#308"
+              "sak": "#308",
+              "maltAv": "ki-fasit"
             },
             "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
           }
@@ -3537,7 +3896,7 @@
         "07ddb7f1-f3cc-4743-a1d0-1bd3fd2dd53b": {
           "art": "kant",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t01",
           "maskinelt": true,
           "regel": {
@@ -3551,7 +3910,7 @@
         "fe1c6a6d-429c-4dc7-b5ac-c47493a78443": {
           "art": "kant",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t01",
           "maskinelt": true,
           "regel": {
@@ -3565,7 +3924,7 @@
         "f484fabc-4d52-48e4-8811-8073df2c6087": {
           "art": "kant",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t11",
           "maskinelt": true,
           "regel": {
@@ -3579,7 +3938,7 @@
         "182b13c5-f140-49cf-8b7c-7bee00e53f89": {
           "art": "kant",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t11",
           "maskinelt": true,
           "regel": {
@@ -3593,7 +3952,7 @@
         "b7c57978-cf09-4172-944c-01ef9a0c1fc2": {
           "art": "kant",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t02",
           "maskinelt": true,
           "regel": {
@@ -3607,8 +3966,36 @@
         "c89c6809-1fd7-4ba0-84dc-660f951438a7": {
           "art": "kant",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t12",
+          "maskinelt": true,
+          "regel": {
+            "id": "tjenestefasit",
+            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
+            "art": "fasit",
+            "maling": null,
+            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
+          }
+        },
+        "0b6dba60-2f8a-44f4-84b6-801f060d4ea8": {
+          "art": "kant",
+          "godkjenning": "faglig_vurdert",
+          "kvalitetssikret": false,
+          "kilde": "fasit:tjenester/barnehageloven.json:t01",
+          "maskinelt": true,
+          "regel": {
+            "id": "tjenestefasit",
+            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
+            "art": "fasit",
+            "maling": null,
+            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
+          }
+        },
+        "8da1ec28-89e5-48af-899a-978f2dea4c14": {
+          "art": "kant",
+          "godkjenning": "faglig_vurdert",
+          "kvalitetssikret": false,
+          "kilde": "fasit:tjenester/barnehageloven.json:t02",
           "maskinelt": true,
           "regel": {
             "id": "tjenestefasit",
@@ -3626,6 +4013,20 @@
           "maskinelt": false,
           "regel": null
         },
+        "d4af3c1a-50b8-432a-913b-a74a57393e4a": {
+          "art": "kant",
+          "godkjenning": "faglig_vurdert",
+          "kvalitetssikret": false,
+          "kilde": "fasit:kommunal/stavanger-klagenemnd.json:u2",
+          "maskinelt": true,
+          "regel": {
+            "id": "kommunal-fasit",
+            "navn": "Kommunale organer fra kommunale reglementer (data/fasit/kommunal)",
+            "art": "fasit",
+            "maling": null,
+            "merknad": "Ikke målt. Én juristrunde på stavanger-klagenemnd.json (4 utsagn): u2 holdt, u1, u3 og u4 er rettet etter innvendingene (data/fasit/kommunal/README.md). Det er en gjennomgang, ikke en presisjonsmåling."
+          }
+        },
         "9b294bbe-4bc0-415a-92b6-aa47bc34fb99": {
           "art": "kant",
           "godkjenning": "godkjent",
@@ -3642,10 +4043,24 @@
           "maskinelt": false,
           "regel": null
         },
+        "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6": {
+          "art": "kant",
+          "godkjenning": "faglig_vurdert",
+          "kvalitetssikret": false,
+          "kilde": "fasit:kommunal/stavanger-klagenemnd.json:u3",
+          "maskinelt": true,
+          "regel": {
+            "id": "kommunal-fasit",
+            "navn": "Kommunale organer fra kommunale reglementer (data/fasit/kommunal)",
+            "art": "fasit",
+            "maling": null,
+            "merknad": "Ikke målt. Én juristrunde på stavanger-klagenemnd.json (4 utsagn): u2 holdt, u1, u3 og u4 er rettet etter innvendingene (data/fasit/kommunal/README.md). Det er en gjennomgang, ikke en presisjonsmåling."
+          }
+        },
         "0b63f984-9e4f-4dd5-a5ac-ec13f70bf16c": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t01",
           "maskinelt": true,
           "regel": {
@@ -3659,7 +4074,7 @@
         "e40b79b8-5363-46b7-bed4-49fb10c65128": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t13",
           "maskinelt": true,
           "regel": {
@@ -3673,7 +4088,7 @@
         "2c3436db-d932-49ea-9ccf-92facb8132db": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t12",
           "maskinelt": true,
           "regel": {
@@ -3687,7 +4102,7 @@
         "8547300c-36f4-4803-b79e-231e1179129f": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t11",
           "maskinelt": true,
           "regel": {
@@ -3701,7 +4116,7 @@
         "4e09d193-9918-4bbc-ab8b-9d90cca3286a": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t08",
           "maskinelt": true,
           "regel": {
@@ -3715,7 +4130,7 @@
         "563852a6-8e3b-4930-8986-ecfdff758667": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t09",
           "maskinelt": true,
           "regel": {
@@ -3729,7 +4144,7 @@
         "e30f04af-9663-465e-b6b2-fe2ebf4ce71e": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t04",
           "maskinelt": true,
           "regel": {
@@ -3743,7 +4158,7 @@
         "16d535f4-7716-43d9-9359-5fb49e9a4dcb": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t06",
           "maskinelt": true,
           "regel": {
@@ -3757,7 +4172,7 @@
         "28c97f87-3d5e-45a7-a255-b08a5e210008": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t16",
           "maskinelt": true,
           "regel": {
@@ -3771,7 +4186,7 @@
         "eda37a47-6bfb-4162-b83a-f36e36eb4a99": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t14",
           "maskinelt": true,
           "regel": {
@@ -3785,7 +4200,7 @@
         "bd9f3ef6-41eb-45a2-9dda-78c220520c8c": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t03",
           "maskinelt": true,
           "regel": {
@@ -3799,7 +4214,7 @@
         "723b3ef2-88b6-4f48-aad8-d920db6b6bf8": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t02",
           "maskinelt": true,
           "regel": {
@@ -3813,7 +4228,7 @@
         "88fb65bb-16a0-4bce-afe1-fa27c544dd35": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t05",
           "maskinelt": true,
           "regel": {
@@ -3827,7 +4242,7 @@
         "b25c72bb-09ed-4f1f-85ff-b81cc2b9e56c": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t07",
           "maskinelt": true,
           "regel": {
@@ -3841,7 +4256,7 @@
         "d743e8f7-0c41-4869-92fe-a4ba75a45b5e": {
           "art": "tjeneste",
           "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
+          "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t10",
           "maskinelt": true,
           "regel": {
@@ -3871,7 +4286,8 @@
               "dato": "2026-12-03",
               "kilde": "data/fasit/tjenester/juristrunde/skjemakobling-jurist.json",
               "utvalg": "47 av 393 forslag, stratifisert per tjeneste (skjemakobling-utvalg.json); 1 tvilsom holdt utenfor nevneren (42 riktige, 4 feil)",
-              "sak": "#530"
+              "sak": "#530",
+              "maltAv": "ki-jurist"
             },
             "merknad": "Bare presisjon, ikke gjenfinning: av 25 ukoblede skjema burde 4 vært koblet (16 %, 4 tvilsomme). Målt på reglene FØR rettingene: regelfila ble rettet etter juristens fire regelforslag (t10 høring, t01 ny plass, SFO, t11–t13 som tillatt gruppe), og den rettede versjonen er ikke målt. Utvalget er stratifisert, så tallet er ikke vektet for alle 393 forslag. Per tjeneste (riktig/feil): t01 6/0, t02 1/0, t03 8/1 (+1 tvilsom), t04 6/0, t05 3/0, t06 6/0, t08 1/1, t09 1/0, t10 0/2, t11 5/0, t12 2/0, t13 1/0, t14 2/0. Vurdert av juristagenten (KI), ikke av et menneske."
           }
@@ -3975,1307 +4391,8 @@
         "klasseKunnskapsstatus": "avledet",
         "hull": null
       },
-      "tjenester": [
-        {
-          "id": "0b63f984-9e4f-4dd5-a5ac-ec13f70bf16c",
-          "tittel": "Barnehageplass",
-          "beskrivelse": "Rett til plass i barnehage i kommunen der barnet bor, med prioritet for barn med nedsatt funksjonsevne og barn med visse vedtak etter barnevernsloven.",
-          "type": "ytelse",
-          "tjenesteomrade": "Til barn og foreldre",
-          "malgruppe": [
-            "Barn under opplæringspliktig alder som er bosatt i kommunen (søker: foreldre)"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t01",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-3",
-              "nodeId": "bac6e3d1-66a3-46e0-8153-ef86dd064db2"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
-              "nodeId": "304c7b17-36ae-49d3-8406-7052cd1968ea"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-2",
-              "nodeId": "7b3c16e1-5659-4241-89be-ce0181845483"
-            },
-            {
-              "rettskildeId": "7336cbdd-fe95-40cd-99af-5a087cd925ff",
-              "rettskildeTittel": "Forskrift om saksbehandling ved barnehageopptak",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1477/nor/§3/ledd-1",
-              "nodeId": "051a6ecf-1f7b-4bbe-8666-98f0d56a2704"
-            },
-            {
-              "rettskildeId": "7336cbdd-fe95-40cd-99af-5a087cd925ff",
-              "rettskildeTittel": "Forskrift om saksbehandling ved barnehageopptak",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1477/nor/§2/ledd-1",
-              "nodeId": "c3f6d0e9-2c04-48c5-8681-67761e2e346a"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-2",
-              "nodeId": "1ecb428c-0312-4882-a8e4-143768de2715"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-1",
-              "nodeId": "8998fd1c-b78d-403c-aaf8-47661dc6edd1"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§18/ledd-3",
-              "nodeId": "7491dbe1-1bdd-49a8-bed7-f286d2706934"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§18/ledd-1",
-              "nodeId": "8119a7f0-0e6c-462c-bf1b-79c573a648fe"
-            }
-          ],
-          "premisser": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "07ddb7f1-f3cc-4743-a1d0-1bd3fd2dd53b",
-              "rekkefolge": 0
-            },
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "fe1c6a6d-429c-4dc7-b5ac-c47493a78443",
-              "rekkefolge": 1
-            }
-          ],
-          "kjenteHull": [
-            "Loven sier ikke hvem som tildeler plass i en privat barnehage (§ 17 første ledd: barnehagene «skal samarbeide om opptak»). Juristrunden: vises som hull, gjettes ikke.",
-            "Klageretten gjelder bare avslag og når verken første eller andre ønske er oppfylt, og bare for søkere innen fristen (opptaksforskriften § 6).",
-            "Premiss klageinstans: K klage fra rolle:kommunens klageorgan til klasse:kommune (opptak §8/ledd-1): Aktøren «kommunens klageorgan» (rolle) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
-          ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "07ddb7f1-f3cc-4743-a1d0-1bd3fd2dd53b",
-          "forslag": true,
-          "yter": true,
-          "lost": [
-            {
-              "rolle": "ansvarlig",
-              "premissKantId": "07ddb7f1-f3cc-4743-a1d0-1bd3fd2dd53b",
-              "aktor": {
-                "type": "virksomhet",
-                "id": "794faa3c-01d2-47a8-a49d-a156aa25e5a5",
-                "navn": "STAVANGER KOMMUNE",
-                "nodetype": null,
-                "omradetype": null
-              },
-              "premisser": [
-                "07ddb7f1-f3cc-4743-a1d0-1bd3fd2dd53b",
-                "9b294bbe-4bc0-415a-92b6-aa47bc34fb99"
-              ],
-              "kunnskapsstatus": "avledet",
-              "forslag": true,
-              "hull": null
-            },
-            {
-              "rolle": "ansvarlig",
-              "premissKantId": "fe1c6a6d-429c-4dc7-b5ac-c47493a78443",
-              "aktor": {
-                "type": "virksomhet",
-                "id": "794faa3c-01d2-47a8-a49d-a156aa25e5a5",
-                "navn": "STAVANGER KOMMUNE",
-                "nodetype": null,
-                "omradetype": null
-              },
-              "premisser": [
-                "fe1c6a6d-429c-4dc7-b5ac-c47493a78443",
-                "9b294bbe-4bc0-415a-92b6-aa47bc34fb99"
-              ],
-              "kunnskapsstatus": "avledet",
-              "forslag": true,
-              "hull": null
-            }
-          ],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": []
-        },
-        {
-          "id": "e40b79b8-5363-46b7-bed4-49fb10c65128",
-          "tittel": "Dispensasjon fra grunnbemanningen",
-          "beskrivelse": "Kommunen kan gi dispensasjon fra kravet til grunnbemanning for inntil ett år om gangen når særlige hensyn tilsier det.",
-          "type": "myndighetsutovelse",
-          "tjenesteomrade": "Til barnehageeiere",
-          "malgruppe": [
-            "Barnehagen eller barnehageeieren (søker)"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t13",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
-              "nodeId": "536050d4-c46b-4459-9589-4c168cba7364"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-3",
-              "nodeId": "9bf22473-00e3-4498-a5cb-311298175bb9"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [
-            "Barnehagens samarbeidsutvalg skal uttale seg, men er ikke en aktør i katalogen ennå."
-          ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "1aedb136-7d78-4ae9-9d07-8354e2038d85",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "9b950ca1-fa47-4d62-a028-3070af1abe18",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "2c3436db-d932-49ea-9ccf-92facb8132db",
-          "tittel": "Dispensasjon fra pedagognormen",
-          "beskrivelse": "Kommunen kan gi dispensasjon fra normen for pedagogisk bemanning for inntil ett år om gangen når særlige hensyn tilsier det.",
-          "type": "myndighetsutovelse",
-          "tjenesteomrade": "Til barnehageeiere",
-          "malgruppe": [
-            "Barnehageeier (søker), med uttalelse fra samarbeidsutvalget"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t12",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§24/ledd-3",
-              "nodeId": "9e8d0129-fa44-4981-a019-fff231d12a74"
-            },
-            {
-              "rettskildeId": "8d8680e2-fbc3-4d3c-9cd4-69ef591e15d9",
-              "rettskildeTittel": "Forskrift om pedagogisk bemanning og dispensasjon i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§2/ledd-1",
-              "nodeId": "c6efb8ce-97da-4b04-be6b-5ed64c725d07"
-            }
-          ],
-          "premisser": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "c89c6809-1fd7-4ba0-84dc-660f951438a7",
-              "rekkefolge": 0
-            }
-          ],
-          "kjenteHull": [
-            "Barnehagens samarbeidsutvalg skal uttale seg, men er ikke en aktør i katalogen ennå."
-          ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "c89c6809-1fd7-4ba0-84dc-660f951438a7",
-          "forslag": true,
-          "yter": true,
-          "lost": [
-            {
-              "rolle": "ansvarlig",
-              "premissKantId": "c89c6809-1fd7-4ba0-84dc-660f951438a7",
-              "aktor": {
-                "type": "virksomhet",
-                "id": "794faa3c-01d2-47a8-a49d-a156aa25e5a5",
-                "navn": "STAVANGER KOMMUNE",
-                "nodetype": null,
-                "omradetype": null
-              },
-              "premisser": [
-                "c89c6809-1fd7-4ba0-84dc-660f951438a7",
-                "9b294bbe-4bc0-415a-92b6-aa47bc34fb99"
-              ],
-              "kunnskapsstatus": "avledet",
-              "forslag": true,
-              "hull": null
-            }
-          ],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "20ad5ad1-ae88-4cd0-ba51-d8d17e6048d6",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "8547300c-36f4-4803-b79e-231e1179129f",
-          "tittel": "Dispensasjon fra utdannings- og norskkravet",
-          "beskrivelse": "Kommunen kan gi dispensasjon fra utdanningskravet for styrer og pedagogisk leder, og fra kravet om norskferdigheter, for inntil ett år om gangen.",
-          "type": "myndighetsutovelse",
-          "tjenesteomrade": "Til barnehageeiere",
-          "malgruppe": [
-            "Barnehageeier (søker)"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t11",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "8d8680e2-fbc3-4d3c-9cd4-69ef591e15d9",
-              "rettskildeTittel": "Forskrift om pedagogisk bemanning og dispensasjon i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§3/ledd-2",
-              "nodeId": "20ce756f-9530-40a8-82fb-740e722413ff"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§24/ledd-3",
-              "nodeId": "9e8d0129-fa44-4981-a019-fff231d12a74"
-            },
-            {
-              "rettskildeId": "8d8680e2-fbc3-4d3c-9cd4-69ef591e15d9",
-              "rettskildeTittel": "Forskrift om pedagogisk bemanning og dispensasjon i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§3/ledd-1",
-              "nodeId": "ef009568-8b2c-43a2-bb10-4109d3096f41"
-            }
-          ],
-          "premisser": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "f484fabc-4d52-48e4-8811-8073df2c6087",
-              "rekkefolge": 0
-            },
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "182b13c5-f140-49cf-8b7c-7bee00e53f89",
-              "rekkefolge": 1
-            }
-          ],
-          "kjenteHull": [],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "f484fabc-4d52-48e4-8811-8073df2c6087",
-          "forslag": true,
-          "yter": true,
-          "lost": [
-            {
-              "rolle": "ansvarlig",
-              "premissKantId": "f484fabc-4d52-48e4-8811-8073df2c6087",
-              "aktor": {
-                "type": "virksomhet",
-                "id": "794faa3c-01d2-47a8-a49d-a156aa25e5a5",
-                "navn": "STAVANGER KOMMUNE",
-                "nodetype": null,
-                "omradetype": null
-              },
-              "premisser": [
-                "f484fabc-4d52-48e4-8811-8073df2c6087",
-                "9b294bbe-4bc0-415a-92b6-aa47bc34fb99"
-              ],
-              "kunnskapsstatus": "avledet",
-              "forslag": true,
-              "hull": null
-            },
-            {
-              "rolle": "ansvarlig",
-              "premissKantId": "182b13c5-f140-49cf-8b7c-7bee00e53f89",
-              "aktor": {
-                "type": "virksomhet",
-                "id": "794faa3c-01d2-47a8-a49d-a156aa25e5a5",
-                "navn": "STAVANGER KOMMUNE",
-                "nodetype": null,
-                "omradetype": null
-              },
-              "premisser": [
-                "182b13c5-f140-49cf-8b7c-7bee00e53f89",
-                "9b294bbe-4bc0-415a-92b6-aa47bc34fb99"
-              ],
-              "kunnskapsstatus": "avledet",
-              "forslag": true,
-              "hull": null
-            }
-          ],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "20ad5ad1-ae88-4cd0-ba51-d8d17e6048d6",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "4e09d193-9918-4bbc-ab8b-9d90cca3286a",
-          "tittel": "Etableringsgodkjenning av privat barnehage",
-          "beskrivelse": "Kommunen kan godkjenne etablering av private barnehager og endringer i godkjenningen, og kan stille vilkår.",
-          "type": "myndighetsutovelse",
-          "tjenesteomrade": "Til barnehageeiere",
-          "malgruppe": [
-            "Privat barnehageeier (søker)"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t08",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-2",
-              "nodeId": "8fa22fac-a690-47a1-963f-492b1b3edd86"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1",
-              "nodeId": "7790ccca-9190-4a42-997f-175a90686dfa"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§15/ledd-1",
-              "nodeId": "53cc1a23-c9d2-4f7e-adff-7a0ac6d994b4"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "a3e4ffcc-ec56-4de6-9bc5-100d45b9953b",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "3f3ad28a-5b49-4790-a464-8c6e6fe22dbc",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "563852a6-8e3b-4930-8986-ecfdff758667",
-          "tittel": "Godkjenning av barnehagedriften",
-          "beskrivelse": "Kommunen avgjør søknader om godkjenning av barnehagedriften og endringer i driften, etter en vurdering av om barnehagen er egnet.",
-          "type": "myndighetsutovelse",
-          "tjenesteomrade": "Til barnehageeiere",
-          "malgruppe": [
-            "Barnehageeier (kommunal og privat)"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t09",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14a/ledd-1",
-              "nodeId": "dd489b36-aace-4454-a79c-0d3dff360305"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14a/ledd-2",
-              "nodeId": "b8ec499a-2167-40be-8f77-ddc8702e572b"
-            },
-            {
-              "rettskildeId": "144457fa-f123-4a1f-a513-8c159f4192ac",
-              "rettskildeTittel": "Forskrift om familiebarnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1555/nor/§2/ledd-1",
-              "nodeId": "a919932b-549a-4de5-8a10-556f8589fc2b"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§6/ledd-1",
-              "nodeId": "2112b8a1-6ffe-47d1-afe6-02aceccb347b"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "5a6e9413-92a7-4683-8410-49e8dc5639d1",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "3f3ad28a-5b49-4790-a464-8c6e6fe22dbc",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "e30f04af-9663-465e-b6b2-fe2ebf4ce71e",
-          "tittel": "Gratis kjernetid",
-          "beskrivelse": "Fritak for foreldrebetaling for 20 timer per uke fra 1. august det året barnet fyller to år, når husholdningens inntekt er under grensen Stortinget har fastsatt.",
-          "type": "ytelse",
-          "tjenesteomrade": "Til barn og foreldre",
-          "malgruppe": [
-            "Husholdning med barn fra og med 1. august det året barnet fyller to år"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t04",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20/ledd-1",
-              "nodeId": "5c9d9641-e40c-40c6-8a8d-cf14aee597a1"
-            },
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3d/ledd-1",
-              "nodeId": "85f411b7-77fc-4234-93ff-6c69ec6ee6f9"
-            },
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3c/ledd-1",
-              "nodeId": "89654a0a-a4c7-430d-acab-e75c9d430320"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [
-            "«Varig nedgang» i husholdningens inntekt krever skjønn. Beslutningsgrunnlaget er derfor bare delvis maskinlesbart.",
-            "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert.",
-            "Premiss klageinstans: K klage fra rolle:kommunens klageorgan til klasse:kommune (fvl §28/ledd-2): Aktøren «kommunens klageorgan» (rolle) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
-          ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "1b8a7c64-bd2c-4d36-ae41-c8522ce5db1d",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "16d535f4-7716-43d9-9359-5fb49e9a4dcb",
-          "tittel": "Individuelt tilrettelagt barnehagetilbud",
-          "beskrivelse": "Kommunen skal sikre at barn med nedsatt funksjonsevne får et egnet individuelt tilrettelagt barnehagetilbud, så langt det ikke er en uforholdsmessig byrde.",
-          "type": "ytelse",
-          "tjenesteomrade": "Til barn og foreldre",
-          "malgruppe": [
-            "Barn med nedsatt funksjonsevne"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t06",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-1",
-              "nodeId": "13ce3315-5220-4887-8273-98f8af4817b8"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-2",
-              "nodeId": "53d4edd9-e1ec-4f08-9410-9faf98054242"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "e7dfb11a-36fc-479e-8fc0-8357a61b0559",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "3f3ad28a-5b49-4790-a464-8c6e6fe22dbc",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "28c97f87-3d5e-45a7-a255-b08a5e210008",
-          "tittel": "Klage over foreldrebetalingen og pålegg om retting",
-          "beskrivelse": "Statsforvalteren behandler klager på fastsetting av foreldrebetaling (betaling over maksimalgrensen eller feil pris for deltid) og kan gi pålegg om retting.",
-          "type": "myndighetsutovelse",
-          "tjenesteomrade": "Tilsyn",
-          "malgruppe": [
-            "Foreldre; pålegg retter seg mot den som har fastsatt betalingen"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t16",
-          "gjelderForvaltningsniva": "statsforvalter",
-          "hjemler": [
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§1/ledd-1",
-              "nodeId": "79566929-abd3-498e-99e8-388eb4cca9b2"
-            },
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§5/ledd-2",
-              "nodeId": "7e8a718b-471b-4465-8108-69c249fffea7"
-            },
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§5/ledd-1",
-              "nodeId": "ef497613-ecf1-480d-85b2-ae2489e9c12d"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": false,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "fc694dfb-32b3-4acf-ba63-01b7ab08dee8",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "b6f90c98-036f-4622-b19f-791cd7b86631",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "eda37a47-6bfb-4162-b83a-f36e36eb4a99",
-          "tittel": "Kommunens tilsyn med barnehager",
-          "beskrivelse": "Kommunen fører tilsyn med at barnehagene drives etter loven, og kan gi pålegg, stenge og holde tilbake, redusere eller kreve tilbake tilskudd. Kapittel V (økonomi i private barnehager) er unntatt.",
-          "type": "myndighetsutovelse",
-          "tjenesteomrade": "Tilsyn",
-          "malgruppe": [
-            "Godkjente og godkjenningspliktige barnehager"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t14",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-1",
-              "nodeId": "60b4c396-351d-44fd-8c07-9aecd6d23f3c"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-3",
-              "nodeId": "b9bb55ff-79bc-4e68-885a-6472bb5b08db"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-2",
-              "nodeId": "7108d0e9-1d89-46bb-9d1f-ded9085dee54"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [
-            "Foreldrerådet skal uttale seg før vedtak om stenging (§ 53 fjerde ledd), men er ikke en aktør i katalogen ennå."
-          ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "1809c077-96e5-4f58-be5d-9d55c1159cad",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "3f3ad28a-5b49-4790-a464-8c6e6fe22dbc",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "bd9f3ef6-41eb-45a2-9dda-78c220520c8c",
-          "tittel": "Redusert foreldrebetaling ved lav inntekt",
-          "beskrivelse": "Foreldrebetalingen per barn skal ikke overstige seks prosent av husholdningens samlede inntekter. Kommunen kan bruke automatisert saksbehandling når vilkårene ikke krever skjønn.",
-          "type": "ytelse",
-          "tjenesteomrade": "Til barn og foreldre",
-          "malgruppe": [
-            "Husholdning (forskrift om foreldrebetaling § 3d andre ledd)"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t03",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3e/ledd-5",
-              "nodeId": "bc586ee8-de40-44ee-b7a5-f6167d9b00a9"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20/ledd-1",
-              "nodeId": "5c9d9641-e40c-40c6-8a8d-cf14aee597a1"
-            },
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3b/ledd-1",
-              "nodeId": "a040f02f-7751-4922-9097-a7e800e37b76"
-            },
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3d/ledd-1",
-              "nodeId": "85f411b7-77fc-4234-93ff-6c69ec6ee6f9"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [
-            "«Varig nedgang» i husholdningens inntekt krever skjønn. Beslutningsgrunnlaget er derfor bare delvis maskinlesbart.",
-            "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert.",
-            "Premiss klageinstans: K klage fra rolle:kommunens klageorgan til klasse:kommune (fvl §28/ledd-2): Aktøren «kommunens klageorgan» (rolle) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
-          ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "295c8290-d8d2-49d9-bd94-4b28f60a4d51",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "723b3ef2-88b6-4f48-aad8-d920db6b6bf8",
-          "tittel": "Søskenmoderasjon",
-          "beskrivelse": "Minst 30 prosent reduksjon for barn nummer to og 100 prosent for barn nummer tre eller flere, når søsknene bor fast sammen og går i barnehage i samme kommune.",
-          "type": "ytelse",
-          "tjenesteomrade": "Til barn og foreldre",
-          "malgruppe": [
-            "Foreldre med flere barn i barnehage i samme kommune"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t02",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20/ledd-1",
-              "nodeId": "5c9d9641-e40c-40c6-8a8d-cf14aee597a1"
-            },
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3a/ledd-1",
-              "nodeId": "e7d64626-1c7d-4a51-8fc6-913b8c0f0e21"
-            },
-            {
-              "rettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-              "rettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-              "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3/ledd-1",
-              "nodeId": "1567b4cb-3634-4545-8927-38430f767fda"
-            }
-          ],
-          "premisser": [
-            {
-              "rolle": "deltaker",
-              "strukturkantId": "b7c57978-cf09-4172-944c-01ef9a0c1fc2",
-              "rekkefolge": 1
-            }
-          ],
-          "kjenteHull": [
-            "Hvilket organ som er kommunens klageorgan, velger hver kommune selv (forvaltningsloven § 28 andre ledd). Det er ikke registrert.",
-            "Premiss klageinstans: K klage fra rolle:kommunens klageorgan til klasse:kommune (fvl §28/ledd-2): Aktøren «kommunens klageorgan» (rolle) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
-          ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "b7c57978-cf09-4172-944c-01ef9a0c1fc2",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "c440d4f2-8182-48a1-a36f-6efd7099de35",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "88fb65bb-16a0-4bce-afe1-fa27c544dd35",
-          "tittel": "Spesialpedagogisk hjelp",
-          "beskrivelse": "Rett til spesialpedagogisk hjelp for barn under opplæringspliktig alder med særlige behov, uavhengig av om barnet går i barnehage. Omfatter skyss, reisefølge, tilsyn og innlosjering når det er nødvendig (§ 36).",
-          "type": "ytelse",
-          "tjenesteomrade": "Til barn og foreldre",
-          "malgruppe": [
-            "Barn under opplæringspliktig alder med særlige behov"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t05",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§36/ledd-3",
-              "nodeId": "f5bbfe85-bb9d-48b5-91bb-69ca446b067b"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§33/ledd-1",
-              "nodeId": "9ab0f3b2-be3c-4ef4-b511-552cf5db83d8"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§35/ledd-1",
-              "nodeId": "9214862a-b07f-4d6c-a4ef-899a44829aa6"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§34/ledd-1",
-              "nodeId": "a5027c14-59e0-420a-ab93-4467c6844675"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-4",
-              "nodeId": "dc39134d-0ac4-41b6-999d-da871f8e9866"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-1",
-              "nodeId": "41f83357-e0c2-4c04-9ef1-436060a0fee1"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [
-            "Den pedagogisk-psykologiske tjenesten (PPT) er sakkyndig (§ 33 første ledd), men er ikke en aktør i katalogen ennå.",
-            "Forskrift om ansvar for spesialpedagogisk hjelp fordeler ansvaret mellom bostedskommune, omsorgskommune og fylkeskommunen der institusjonen ligger. Fordelingen er ikke modellert her."
-          ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "ac579737-5b3d-471f-bb06-83b3a8de1795",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "da4137d9-ef80-48c8-a46d-d15ca28f8845",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "3f3ad28a-5b49-4790-a464-8c6e6fe22dbc",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "b25c72bb-09ed-4f1f-85ff-b81cc2b9e56c",
-          "tittel": "Tegnspråkopplæring",
-          "beskrivelse": "Rett til tegnspråkopplæring for barn under opplæringspliktig alder som har tegnspråk som førstespråk eller trenger det etter en sakkyndig vurdering.",
-          "type": "ytelse",
-          "tjenesteomrade": "Til barn og foreldre",
-          "malgruppe": [
-            "Barn under opplæringspliktig alder med tegnspråk som førstespråk eller behov etter sakkyndig vurdering"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t07",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§38/ledd-1",
-              "nodeId": "88c769d8-6a51-4110-8893-bb8d6f581779"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§38/ledd-2",
-              "nodeId": "652c8da7-578b-4265-acee-a2bfc4ed1d76"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [
-            "Den pedagogisk-psykologiske tjenesten (PPT) lager den sakkyndige vurderingen (§ 38 andre ledd), men er ikke en aktør i katalogen ennå."
-          ],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "173c4147-a38c-46b6-84fb-0a1d6bc41252",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "3f3ad28a-5b49-4790-a464-8c6e6fe22dbc",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        },
-        {
-          "id": "d743e8f7-0c41-4869-92fe-a4ba75a45b5e",
-          "tittel": "Tilskudd til private barnehager",
-          "beskrivelse": "Kommunen gir tilskudd til private barnehager med etableringsgodkjenning og driftsgodkjenning. Fra tilskuddsåret 2027 gjelder finansieringsforskriften (§ 25 første ledd); tildelingsforskriften oppheves 31.12.2026.",
-          "type": "ytelse",
-          "tjenesteomrade": "Til barnehageeiere",
-          "malgruppe": [
-            "Private barnehager med etableringsgodkjenning (§ 14) og driftsgodkjenning (§ 14 a)"
-          ],
-          "godkjenning": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t10",
-          "gjelderForvaltningsniva": "kommune",
-          "hjemler": [
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-1",
-              "nodeId": "84a45390-f374-4ee3-a935-67f4f7ca03df"
-            },
-            {
-              "rettskildeId": "d12aff08-ef02-47b3-af7e-0899db992973",
-              "rettskildeTittel": "Finansieringsforskriften",
-              "eid": "https://lovdata.no/eli/forskrift/2026/03/23/454/nor/§3/ledd-1",
-              "nodeId": "c71e8993-6097-4979-8a6d-a91874cbcf2c"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-2",
-              "nodeId": "10bced78-a029-43c1-a463-8a1abd0ea100"
-            },
-            {
-              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-              "rettskildeTittel": "Barnehageloven – bhl",
-              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-1",
-              "nodeId": "569c34bc-66ff-4994-aff3-d2075dbd92fe"
-            }
-          ],
-          "premisser": [],
-          "kjenteHull": [],
-          "kunnskapsstatus": "avledet",
-          "svakestePremissId": "9b294bbe-4bc0-415a-92b6-aa47bc34fb99",
-          "forslag": true,
-          "yter": true,
-          "lost": [],
-          "instanser": [],
-          "lokaleSkjema": [],
-          "utelatt": [
-            {
-              "rolle": "ansvarlig",
-              "strukturkantId": "c5d792cb-9a51-46d3-a856-0ad915f575bd",
-              "godkjenning": "maskinelt_foreslatt"
-            },
-            {
-              "rolle": "klageinstans",
-              "strukturkantId": "b502babe-5003-4a00-94ee-d89cc744438e",
-              "godkjenning": "maskinelt_foreslatt"
-            }
-          ]
-        }
-      ],
+      "tjenester": [],
       "kanter": [
-        {
-          "id": "07ddb7f1-f3cc-4743-a1d0-1bd3fd2dd53b",
-          "kategori": "F",
-          "typekode": "sorge_for",
-          "retning": null,
-          "visningstekst": "kommune har sørge-for-ansvar (skal) tilby plass i barnehage til barn under opplæringspliktig alder som er bosatt i kommunen",
-          "fra": {
-            "type": "begrep",
-            "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
-            "navn": "kommune",
-            "nodetype": "klasse",
-            "omradetype": null
-          },
-          "til": null,
-          "objekt": "tilby plass i barnehage til barn under opplæringspliktig alder som er bosatt i kommunen",
-          "paragrafspenn": [],
-          "avgrensningTekst": null,
-          "polaritet": "positiv",
-          "hjemmelRettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-          "hjemmelRettskildeTittel": "Barnehageloven – bhl",
-          "hjemmelEid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-2",
-          "kildeUtenforKorpusTekst": null,
-          "kildeUtenforKorpusLenke": null,
-          "kildeUtenforKorpusType": null,
-          "kildeUtenforKorpusDokumentasjon": null,
-          "gyldigFra": null,
-          "gyldigTil": null,
-          "status": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t01",
-          "kommentar": "Fra tjenestefasiten (Barnehageplass). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
-          "opprettetTidspunkt": "2026-12-03T08:51:12.447772+01:00",
-          "normform": null,
-          "grunnlag": null,
-          "delegeringsadgang": null,
-          "delegeringSlutning": null,
-          "selvregulering": false,
-          "familie": null,
-          "fvlKategori": null,
-          "undertype": null,
-          "modalitet": "skal",
-          "kunnskapsstatus": "tekstfunn",
-          "begrunnelse": null,
-          "tolkningsargumenter": null,
-          "premissIder": null,
-          "entitetsstatus": "gjeldende",
-          "erstatterKantId": null,
-          "profilversjon": "arbeidsutkast-2026-10-09",
-          "hjemmelNodeId": "1ecb428c-0312-4882-a8e4-143768de2715",
-          "hjemmelVersjonMerknad": null,
-          "hjemmelEndretTidspunkt": null,
-          "avvisningBegrunnelse": null,
-          "omfang": null
-        },
-        {
-          "id": "fe1c6a6d-429c-4dc7-b5ac-c47493a78443",
-          "kategori": "F",
-          "typekode": "sorge_for",
-          "retning": null,
-          "visningstekst": "kommune har sørge-for-ansvar (skal) at barn med rett til prioritet får plass i barnehage",
-          "fra": {
-            "type": "begrep",
-            "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
-            "navn": "kommune",
-            "nodetype": "klasse",
-            "omradetype": null
-          },
-          "til": null,
-          "objekt": "at barn med rett til prioritet får plass i barnehage",
-          "paragrafspenn": [],
-          "avgrensningTekst": null,
-          "polaritet": "positiv",
-          "hjemmelRettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
-          "hjemmelRettskildeTittel": "Barnehageloven – bhl",
-          "hjemmelEid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§18/ledd-3",
-          "kildeUtenforKorpusTekst": null,
-          "kildeUtenforKorpusLenke": null,
-          "kildeUtenforKorpusType": null,
-          "kildeUtenforKorpusDokumentasjon": null,
-          "gyldigFra": null,
-          "gyldigTil": null,
-          "status": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t01",
-          "kommentar": "Fra tjenestefasiten (Barnehageplass). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
-          "opprettetTidspunkt": "2026-12-03T08:51:12.795064+01:00",
-          "normform": null,
-          "grunnlag": null,
-          "delegeringsadgang": null,
-          "delegeringSlutning": null,
-          "selvregulering": false,
-          "familie": null,
-          "fvlKategori": null,
-          "undertype": null,
-          "modalitet": "skal",
-          "kunnskapsstatus": "tekstfunn",
-          "begrunnelse": null,
-          "tolkningsargumenter": null,
-          "premissIder": null,
-          "entitetsstatus": "gjeldende",
-          "erstatterKantId": null,
-          "profilversjon": "arbeidsutkast-2026-10-09",
-          "hjemmelNodeId": "7491dbe1-1bdd-49a8-bed7-f286d2706934",
-          "hjemmelVersjonMerknad": null,
-          "hjemmelEndretTidspunkt": null,
-          "avvisningBegrunnelse": null,
-          "omfang": null
-        },
-        {
-          "id": "f484fabc-4d52-48e4-8811-8073df2c6087",
-          "kategori": "K",
-          "typekode": "vedtak",
-          "retning": null,
-          "visningstekst": "kommune har vedtakskompetanse dispensasjon fra utdanningskravet for styrer og pedagogisk leder",
-          "fra": {
-            "type": "begrep",
-            "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
-            "navn": "kommune",
-            "nodetype": "klasse",
-            "omradetype": null
-          },
-          "til": null,
-          "objekt": "dispensasjon fra utdanningskravet for styrer og pedagogisk leder",
-          "paragrafspenn": [],
-          "avgrensningTekst": null,
-          "polaritet": "positiv",
-          "hjemmelRettskildeId": "8d8680e2-fbc3-4d3c-9cd4-69ef591e15d9",
-          "hjemmelRettskildeTittel": "Forskrift om pedagogisk bemanning og dispensasjon i barnehager",
-          "hjemmelEid": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§3/ledd-1",
-          "kildeUtenforKorpusTekst": null,
-          "kildeUtenforKorpusLenke": null,
-          "kildeUtenforKorpusType": null,
-          "kildeUtenforKorpusDokumentasjon": null,
-          "gyldigFra": null,
-          "gyldigTil": null,
-          "status": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t11",
-          "kommentar": "Fra tjenestefasiten (Dispensasjon fra utdannings- og norskkravet). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
-          "opprettetTidspunkt": "2026-12-03T08:51:13.778816+01:00",
-          "normform": null,
-          "grunnlag": null,
-          "delegeringsadgang": null,
-          "delegeringSlutning": null,
-          "selvregulering": false,
-          "familie": "vedtak",
-          "fvlKategori": "enkeltvedtak",
-          "undertype": null,
-          "modalitet": null,
-          "kunnskapsstatus": "tekstfunn",
-          "begrunnelse": null,
-          "tolkningsargumenter": null,
-          "premissIder": null,
-          "entitetsstatus": "gjeldende",
-          "erstatterKantId": null,
-          "profilversjon": "arbeidsutkast-2026-10-09",
-          "hjemmelNodeId": "ef009568-8b2c-43a2-bb10-4109d3096f41",
-          "hjemmelVersjonMerknad": null,
-          "hjemmelEndretTidspunkt": null,
-          "avvisningBegrunnelse": null,
-          "omfang": null
-        },
-        {
-          "id": "182b13c5-f140-49cf-8b7c-7bee00e53f89",
-          "kategori": "K",
-          "typekode": "vedtak",
-          "retning": null,
-          "visningstekst": "kommune har vedtakskompetanse dispensasjon fra kravet om norskferdigheter for styrer eller pedagogisk leder",
-          "fra": {
-            "type": "begrep",
-            "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
-            "navn": "kommune",
-            "nodetype": "klasse",
-            "omradetype": null
-          },
-          "til": null,
-          "objekt": "dispensasjon fra kravet om norskferdigheter for styrer eller pedagogisk leder",
-          "paragrafspenn": [],
-          "avgrensningTekst": null,
-          "polaritet": "positiv",
-          "hjemmelRettskildeId": "8d8680e2-fbc3-4d3c-9cd4-69ef591e15d9",
-          "hjemmelRettskildeTittel": "Forskrift om pedagogisk bemanning og dispensasjon i barnehager",
-          "hjemmelEid": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§3/ledd-2",
-          "kildeUtenforKorpusTekst": null,
-          "kildeUtenforKorpusLenke": null,
-          "kildeUtenforKorpusType": null,
-          "kildeUtenforKorpusDokumentasjon": null,
-          "gyldigFra": null,
-          "gyldigTil": null,
-          "status": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t11",
-          "kommentar": "Fra tjenestefasiten (Dispensasjon fra utdannings- og norskkravet). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
-          "opprettetTidspunkt": "2026-12-03T08:51:13.818641+01:00",
-          "normform": null,
-          "grunnlag": null,
-          "delegeringsadgang": null,
-          "delegeringSlutning": null,
-          "selvregulering": false,
-          "familie": "vedtak",
-          "fvlKategori": "enkeltvedtak",
-          "undertype": null,
-          "modalitet": null,
-          "kunnskapsstatus": "tekstfunn",
-          "begrunnelse": null,
-          "tolkningsargumenter": null,
-          "premissIder": null,
-          "entitetsstatus": "gjeldende",
-          "erstatterKantId": null,
-          "profilversjon": "arbeidsutkast-2026-10-09",
-          "hjemmelNodeId": "20ce756f-9530-40a8-82fb-740e722413ff",
-          "hjemmelVersjonMerknad": null,
-          "hjemmelEndretTidspunkt": null,
-          "avvisningBegrunnelse": null,
-          "omfang": null
-        },
-        {
-          "id": "b7c57978-cf09-4172-944c-01ef9a0c1fc2",
-          "kategori": "P",
-          "typekode": "betaling",
-          "retning": null,
-          "visningstekst": "kommune har betalingsplikt (skal) dekke barnehageeierens reduksjon i foreldrebetalingen knyttet til moderasjon",
-          "fra": {
-            "type": "begrep",
-            "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
-            "navn": "kommune",
-            "nodetype": "klasse",
-            "omradetype": null
-          },
-          "til": null,
-          "objekt": "dekke barnehageeierens reduksjon i foreldrebetalingen knyttet til moderasjon",
-          "paragrafspenn": [],
-          "avgrensningTekst": null,
-          "polaritet": "positiv",
-          "hjemmelRettskildeId": "e10f216d-c5e3-4450-8cc6-7deb61089844",
-          "hjemmelRettskildeTittel": "Forskrift om foreldrebetaling i barnehager",
-          "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3f/ledd-1",
-          "kildeUtenforKorpusTekst": null,
-          "kildeUtenforKorpusLenke": null,
-          "kildeUtenforKorpusType": null,
-          "kildeUtenforKorpusDokumentasjon": null,
-          "gyldigFra": null,
-          "gyldigTil": null,
-          "status": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t02",
-          "kommentar": "Fra tjenestefasiten (Søskenmoderasjon). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
-          "opprettetTidspunkt": "2026-12-03T08:51:13.062438+01:00",
-          "normform": null,
-          "grunnlag": null,
-          "delegeringsadgang": null,
-          "delegeringSlutning": null,
-          "selvregulering": false,
-          "familie": null,
-          "fvlKategori": null,
-          "undertype": null,
-          "modalitet": "skal",
-          "kunnskapsstatus": "tekstfunn",
-          "begrunnelse": null,
-          "tolkningsargumenter": null,
-          "premissIder": null,
-          "entitetsstatus": "gjeldende",
-          "erstatterKantId": null,
-          "profilversjon": "arbeidsutkast-2026-10-09",
-          "hjemmelNodeId": "61967c30-1c25-4ec5-9d47-b237297a7bed",
-          "hjemmelVersjonMerknad": null,
-          "hjemmelEndretTidspunkt": null,
-          "avvisningBegrunnelse": null,
-          "omfang": null
-        },
-        {
-          "id": "c89c6809-1fd7-4ba0-84dc-660f951438a7",
-          "kategori": "K",
-          "typekode": "vedtak",
-          "retning": null,
-          "visningstekst": "kommune har vedtakskompetanse dispensasjon fra normen for pedagogisk bemanning (§ 1)",
-          "fra": {
-            "type": "begrep",
-            "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
-            "navn": "kommune",
-            "nodetype": "klasse",
-            "omradetype": null
-          },
-          "til": null,
-          "objekt": "dispensasjon fra normen for pedagogisk bemanning (§ 1)",
-          "paragrafspenn": [],
-          "avgrensningTekst": null,
-          "polaritet": "positiv",
-          "hjemmelRettskildeId": "8d8680e2-fbc3-4d3c-9cd4-69ef591e15d9",
-          "hjemmelRettskildeTittel": "Forskrift om pedagogisk bemanning og dispensasjon i barnehager",
-          "hjemmelEid": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§2/ledd-1",
-          "kildeUtenforKorpusTekst": null,
-          "kildeUtenforKorpusLenke": null,
-          "kildeUtenforKorpusType": null,
-          "kildeUtenforKorpusDokumentasjon": null,
-          "gyldigFra": null,
-          "gyldigTil": null,
-          "status": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t12",
-          "kommentar": "Fra tjenestefasiten (Dispensasjon fra pedagognormen). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
-          "opprettetTidspunkt": "2026-12-03T08:51:13.911143+01:00",
-          "normform": null,
-          "grunnlag": null,
-          "delegeringsadgang": null,
-          "delegeringSlutning": null,
-          "selvregulering": false,
-          "familie": "vedtak",
-          "fvlKategori": "enkeltvedtak",
-          "undertype": null,
-          "modalitet": null,
-          "kunnskapsstatus": "tekstfunn",
-          "begrunnelse": null,
-          "tolkningsargumenter": null,
-          "premissIder": null,
-          "entitetsstatus": "gjeldende",
-          "erstatterKantId": null,
-          "profilversjon": "arbeidsutkast-2026-10-09",
-          "hjemmelNodeId": "c6efb8ce-97da-4b04-be6b-5ed64c725d07",
-          "hjemmelVersjonMerknad": null,
-          "hjemmelEndretTidspunkt": null,
-          "avvisningBegrunnelse": null,
-          "omfang": null
-        },
         {
           "id": "0caba00e-a98a-4e6a-9eb0-24241ce0b7d9",
           "kategori": "A",
@@ -5457,90 +4574,6 @@
       "hull": [],
       "spor": "kvalitetssikret",
       "merker": {
-        "07ddb7f1-f3cc-4743-a1d0-1bd3fd2dd53b": {
-          "art": "kant",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t01",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "fe1c6a6d-429c-4dc7-b5ac-c47493a78443": {
-          "art": "kant",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t01",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "f484fabc-4d52-48e4-8811-8073df2c6087": {
-          "art": "kant",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t11",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "182b13c5-f140-49cf-8b7c-7bee00e53f89": {
-          "art": "kant",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t11",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "b7c57978-cf09-4172-944c-01ef9a0c1fc2": {
-          "art": "kant",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t02",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "c89c6809-1fd7-4ba0-84dc-660f951438a7": {
-          "art": "kant",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t12",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
         "0caba00e-a98a-4e6a-9eb0-24241ce0b7d9": {
           "art": "kant",
           "godkjenning": "godkjent",
@@ -5564,219 +4597,100 @@
           "kilde": "manuell",
           "maskinelt": false,
           "regel": null
-        },
-        "0b63f984-9e4f-4dd5-a5ac-ec13f70bf16c": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t01",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "e40b79b8-5363-46b7-bed4-49fb10c65128": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t13",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "2c3436db-d932-49ea-9ccf-92facb8132db": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t12",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "8547300c-36f4-4803-b79e-231e1179129f": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t11",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "4e09d193-9918-4bbc-ab8b-9d90cca3286a": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t08",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "563852a6-8e3b-4930-8986-ecfdff758667": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t09",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "e30f04af-9663-465e-b6b2-fe2ebf4ce71e": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t04",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "16d535f4-7716-43d9-9359-5fb49e9a4dcb": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t06",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "28c97f87-3d5e-45a7-a255-b08a5e210008": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t16",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "eda37a47-6bfb-4162-b83a-f36e36eb4a99": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t14",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "bd9f3ef6-41eb-45a2-9dda-78c220520c8c": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t03",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "723b3ef2-88b6-4f48-aad8-d920db6b6bf8": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t02",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "88fb65bb-16a0-4bce-afe1-fa27c544dd35": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t05",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "b25c72bb-09ed-4f1f-85ff-b81cc2b9e56c": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t07",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
-        },
-        "d743e8f7-0c41-4869-92fe-a4ba75a45b5e": {
-          "art": "tjeneste",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": true,
-          "kilde": "fasit:tjenester/barnehageloven.json:t10",
-          "maskinelt": true,
-          "regel": {
-            "id": "tjenestefasit",
-            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
-          }
         }
       },
-      "utelatteTjenester": []
+      "utelatteTjenester": [
+        {
+          "id": "0b63f984-9e4f-4dd5-a5ac-ec13f70bf16c",
+          "tittel": "Barnehageplass",
+          "tjenesteomrade": "Til barn og foreldre",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "e40b79b8-5363-46b7-bed4-49fb10c65128",
+          "tittel": "Dispensasjon fra grunnbemanningen",
+          "tjenesteomrade": "Til barnehageeiere",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "2c3436db-d932-49ea-9ccf-92facb8132db",
+          "tittel": "Dispensasjon fra pedagognormen",
+          "tjenesteomrade": "Til barnehageeiere",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "8547300c-36f4-4803-b79e-231e1179129f",
+          "tittel": "Dispensasjon fra utdannings- og norskkravet",
+          "tjenesteomrade": "Til barnehageeiere",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "4e09d193-9918-4bbc-ab8b-9d90cca3286a",
+          "tittel": "Etableringsgodkjenning av privat barnehage",
+          "tjenesteomrade": "Til barnehageeiere",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "563852a6-8e3b-4930-8986-ecfdff758667",
+          "tittel": "Godkjenning av barnehagedriften",
+          "tjenesteomrade": "Til barnehageeiere",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "e30f04af-9663-465e-b6b2-fe2ebf4ce71e",
+          "tittel": "Gratis kjernetid",
+          "tjenesteomrade": "Til barn og foreldre",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "16d535f4-7716-43d9-9359-5fb49e9a4dcb",
+          "tittel": "Individuelt tilrettelagt barnehagetilbud",
+          "tjenesteomrade": "Til barn og foreldre",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "28c97f87-3d5e-45a7-a255-b08a5e210008",
+          "tittel": "Klage over foreldrebetalingen og pålegg om retting",
+          "tjenesteomrade": "Tilsyn",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "eda37a47-6bfb-4162-b83a-f36e36eb4a99",
+          "tittel": "Kommunens tilsyn med barnehager",
+          "tjenesteomrade": "Tilsyn",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "bd9f3ef6-41eb-45a2-9dda-78c220520c8c",
+          "tittel": "Redusert foreldrebetaling ved lav inntekt",
+          "tjenesteomrade": "Til barn og foreldre",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "723b3ef2-88b6-4f48-aad8-d920db6b6bf8",
+          "tittel": "Søskenmoderasjon",
+          "tjenesteomrade": "Til barn og foreldre",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "88fb65bb-16a0-4bce-afe1-fa27c544dd35",
+          "tittel": "Spesialpedagogisk hjelp",
+          "tjenesteomrade": "Til barn og foreldre",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "b25c72bb-09ed-4f1f-85ff-b81cc2b9e56c",
+          "tittel": "Tegnspråkopplæring",
+          "tjenesteomrade": "Til barn og foreldre",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "d743e8f7-0c41-4869-92fe-a4ba75a45b5e",
+          "tittel": "Tilskudd til private barnehager",
+          "tjenesteomrade": "Til barnehageeiere",
+          "godkjenning": "faglig_vurdert"
+        }
+      ]
     }
   }
 }

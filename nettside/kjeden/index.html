@@ -396,11 +396,13 @@
   var SPOR_NAVN = { ki: 'KI-sporet', kvalitetssikret: 'Kvalitetssikret' };
   var BANNER = {
     ki: ['KI-sporet: maskinelt laget, ikke kvalitetssikret',
-      'Du ser også forslag som ingen har godkjent. Hvert ledd viser regelen som laget det og den målte presisjonen, eller «ikke målt».'],
+      'Du ser også forslag som ingen har godkjent. Hvert ledd viser regelen som laget det og den målte presisjonen, eller «ikke målt». ' +
+      'Målingene er gjort av KI (en KI-jurist eller mot en KI-laget fasit), ikke av jurister.'],
     kvalitetssikret: ['Kvalitetssikret: bare det et menneske har godkjent eller vurdert faglig',
-      'Maskinelle forslag er tatt ut. Det som mangler, står som hull. Slå over til KI-sporet for å se forslagene.']
+      'Maskinelle forslag og KI-laget fasit er tatt ut. Det som mangler, står som hull. Slå over til KI-sporet for å se forslagene.']
   };
-  var UTELATT = { maskinelt_foreslatt: 'Bare maskinelt foreslått, ikke kvalitetssikret.', manuelt_foreslatt: 'Bare manuelt foreslått, ikke godkjent ennå.' };
+  // [ENDRET, Johanns svar 2026-12-07] Grunnen til et hull kommer fra eksporten (utelatt[].grunn); hvem som har målt fra registeret (maltAv).
+  var MALT_AV = { 'ki-jurist': 'målt av KI-jurist', 'ki-fasit': 'målt mot KI-fasit' };
 
   function etikett(eid) {
     var m = /\/§([^/]+)(?:\/ledd-(\d+))?(?:\/punkt-(\d+))?$/.exec(eid);
@@ -421,9 +423,8 @@
   // Merket for ett ledd: samme regel som leddMerkeVisning i appen (spor/spor.ts).
   function tall(x) { return x.toFixed(2).replace('.', ','); }
   function presisjon(m) {
-    var motFasit = /maling-(monster|ki)\.md$/.test(m.kilde) || (m.utvalg || '').indexOf('strukturfasiten') >= 0;
     return tall(m.presisjon) + (m.wilsonLav != null && m.wilsonHoy != null ? ' (' + tall(m.wilsonLav) + '–' + tall(m.wilsonHoy) + ')' : '') +
-      ', n=' + m.n + ', ' + m.dato + (motFasit ? ', mot fasit' : '');
+      ', n=' + m.n + ', ' + (MALT_AV[m.maltAv] || 'målt') + ' ' + m.dato;
   }
   function merke(m) {
     if (!m) return '';
@@ -434,7 +435,7 @@
     if (!m.maskinelt) return pill(st, 'accent', 'Registrert av et menneske, ikke godkjent ennå. ' + kilde);
     var r = m.regel, ma = r && r.maling;
     var title = [r ? 'Regel: ' + r.navn + ' (' + r.id + ').' : 'Regelen har ingen post i presisjonsregisteret.',
-      ma ? 'Målt: ' + ma.riktige + ' av ' + ma.n + ' riktige, ' + presisjon(ma) + ' (Wilson 95 %). Utvalg: ' + (ma.utvalg || 'ikke oppgitt') + '. Kilde: ' + ma.kilde + (ma.sak ? ', ' + ma.sak : '') + '.'
+      ma ? 'Målt: ' + ma.riktige + ' av ' + ma.n + ' riktige, ' + presisjon(ma) + ' (Wilson 95 %). Ingen menneskelig jurist har målt. Utvalg: ' + (ma.utvalg || 'ikke oppgitt') + '. Kilde: ' + ma.kilde + (ma.sak ? ', ' + ma.sak : '') + '.'
         : 'Presisjonen er ikke målt. Det står ikke et anslag i stedet.', (r && r.merknad) || '', kilde].filter(Boolean).join('\n');
     return pill(st + ', ' + (ma ? presisjon(ma) : 'ikke målt'), ma ? 'accent' : 'warning', title);
   }
@@ -495,7 +496,7 @@
         if (deler.length) return deler.join('<br>');
         var ute = (t.utelatt || []).filter(function (u) { return u.rolle === rolle; });
         if (ute.length) {
-          var tekst = ute.map(function (u) { return UTELATT[u.godkjenning] || 'Ikke kvalitetssikret.'; }).filter(function (x, i, a) { return a.indexOf(x) === i; }).join(' ');
+          var tekst = ute.map(function (u) { return u.grunn || 'Ikke kvalitetssikret.'; }).filter(function (x, i, a) { return a.indexOf(x) === i; }).join(' ');
           return pill('Hull', 'warning', tekst) + ' <span class="meta">' + S.esc(tekst) + ' Se KI-sporet.</span>';
         }
         if (rolle === 'klageinstans') {
@@ -578,7 +579,8 @@
         });
       if ((k.utelatteTjenester || []).length) {
         rader += '<tr><th colspan="5">Ikke kvalitetssikret (hull i dette sporet)</th></tr>' + k.utelatteTjenester.map(function (x) {
-          return '<tr><td>' + S.esc(x.tittel) + '</td><td colspan="4">' + pill('Hull', 'warning') + ' <span class="meta">Tjenesten er bare foreslått. Slå over til KI-sporet for å se den.</span></td></tr>';
+          return '<tr><td>' + S.esc(x.tittel) + '</td><td colspan="4">' + pill('Hull', 'warning') + ' <span class="meta">' + (x.godkjenning === 'faglig_vurdert' ? 'Tjenesten er fra en KI-laget fasit, ikke kvalitetssikret av et menneske.' : 'Tjenesten er bare foreslått.') +
+            ' Slå over til KI-sporet for å se den.</span></td></tr>';
         }).join('');
       }
       document.getElementById('bh-tabell').innerHTML = rader + '</tbody>';
