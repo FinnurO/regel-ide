@@ -60,6 +60,7 @@ builder.Services.AddScoped<DepartementNavneformHjemmelTjeneste>(); // [Ny, issue
 builder.Services.AddScoped<AktoridentitetTjeneste>();
 // [Ny, KI-aktørsveipet 2026-12-07] Sveipet over hele korpuset (POST /api/ki-sporet/aktorsveip). Ingen oppstartsjobb: kjøres bare på kall.
 builder.Services.AddScoped<KiAktorsveipTjeneste>();
+KiAktorsveipTjeneste.Cachefil = builder.Configuration["RegelIde:KiAktorsveip:Cachefil"];
 builder.Services.AddScoped<OmgjoringTjeneste>(); // [Ny, issue #386]
 builder.Services.AddScoped<KlassemedlemskapTjeneste>(); // [Ny, issue #384] utledet medlemskap («kommune» fra områderegisteret)
 builder.Services.AddScoped<KlasseoppsettTjeneste>(); // [Ny, issue #442] klassene fylkeskommune og departement som forslag (skrives bare på kall)

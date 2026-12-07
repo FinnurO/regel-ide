@@ -198,6 +198,14 @@ public static class KiAktorsveipRegler
         {
             var (t, h) = historiske[0];
             if (!t.Aktiv) return Ute("E6", $"Navnet er et tidligere navn på {t.Orgnr}, som er slettet.");
+            // [Ny etter tørrkjøringen 2026-12-07] Er registernavnet i dag det gamle navnet med et tillegg («ETTERRETNINGSTJENESTEN E»,
+            // «BARENTSSEKRETARIATET IKS»), er det registreringen som er endret, ikke navnet loven bruker. Lovens navn kan godt være gjeldende, og det
+            // gjettes ikke at det er utgått.
+            if (Normaliser(t.Navn).StartsWith(norm + " ", StringComparison.Ordinal))
+            {
+                return Ute("E7", $"Registernavnet til {t.Orgnr} er i dag «{t.Navn}», altså det tidligere navnet med et tillegg. Det sier ikke at lovens "
+                    + "navn er utgått.");
+            }
             if (!OffentligSektor.Contains(t.Sektor)) return Ute("E2", $"Navnet er et tidligere navn på {t.Orgnr}, som ikke er i offentlig forvaltning.");
             return new KiAktorKlassifisering(KiAktorklasse.UtgattNavn, "C1",
                 $"Tidligere navn på {t.Orgnr} {t.Navn} i Enhetsregisteret ({Dato(h.FraDato)}–{Dato(h.TilDato)}). Samme enhet, så et navnebytte, "
@@ -327,6 +335,8 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
             }
         }
 
+        LesCachefil();
+
         // 2. Det kjente.
         var kjente = await ByggKjenteAsync(ct);
 
@@ -356,6 +366,7 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
             }
         }
 
+        SkrivCachefil();
         var klassifisert = new List<(Navnedata Data, KiAktorKlassifisering K)>();
         foreach (var d in utvalg)
         {
@@ -372,7 +383,10 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         var navnerader = new List<KiAktorNavn>();
         var koblet = new Dictionary<string, int>();
         await using var tx = skriv && db.Database.IsRelational() ? await db.Database.BeginTransactionAsync(ct) : null;
-        foreach (var (d, k) in klassifisert)
+        // b skrives før c, så en enhet som både er ny (b) og har et utgått navn (c), opprettes én gang og får den gjeldende navneformen.
+        var rekkefolge = new[] { KiAktorklasse.NyBrreg, KiAktorklasse.Kjent, KiAktorklasse.UtgattNavn, KiAktorklasse.IkkeAktor, KiAktorklasse.Tvetydig };
+        var nyeOrgnr = klassifisert.Where(x => x.K.Klasse == KiAktorklasse.NyBrreg).Select(x => x.K.Treff!.Orgnr).ToHashSet();
+        foreach (var (d, k) in klassifisert.OrderBy(x => Array.IndexOf(rekkefolge, x.K.Klasse)).ThenByDescending(x => x.Data.Forekomster.Count))
         {
             var rad = new KiAktorNavn(d.Navn, d.Forekomster.Count, d.Forekomster.Select(f => f.RettskildeId).Distinct().Count(), k.Klasse, k.Regel, k.Grunn)
             {
@@ -389,7 +403,7 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
                     await SkrivNavneformForKjentAsync(d, vid, rad, skriv, bruker, kilder.ToDictionary(x => x.Key, x => (x.Value.Tittel, x.Value.Kildetype, x.Value.Importrolle)), ct);
                     break;
                 case KiAktorklasse.UtgattNavn:
-                    await SkrivUtgattAsync(d, k, rad, skriv, bruker, ct);
+                    await SkrivUtgattAsync(d, k, rad, skriv, bruker, nyeOrgnr, ct);
                     break;
                 case KiAktorklasse.IkkeAktor:
                     await AvvisVentendeAsync(d, k, rad, skriv, ct);
@@ -495,6 +509,27 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
 
     /// <summary>Tømmer cachen (tester).</summary>
     public static void TomCache() { Sokecache.Clear(); Enhetcache.Clear(); }
+
+    /// <summary>[Ny, KI-aktørsveipet] Valgfri fil for cachen (konfig <c>RegelIde:KiAktorsveip:Cachefil</c>, ingen standard), så en omstart av API-et
+    /// ikke gir nye oppslag for de samme navnene. Bare ekte svar ligger i cachen (en feil caches aldri).</summary>
+    public static string? Cachefil { get; set; }
+
+    private sealed record CacheFil(Dictionary<string, List<KiBrregTreff>> Sok, Dictionary<string, KiBrregTreff?> Enheter);
+
+    private static void LesCachefil()
+    {
+        if (Cachefil is null || !File.Exists(Cachefil) || !Sokecache.IsEmpty) return;
+        var c = System.Text.Json.JsonSerializer.Deserialize<CacheFil>(File.ReadAllText(Cachefil));
+        foreach (var (k, v) in c?.Sok ?? []) Sokecache[k] = (v, DateTimeOffset.UtcNow);
+        foreach (var (k, v) in c?.Enheter ?? []) Enhetcache[k] = v;
+    }
+
+    private static void SkrivCachefil()
+    {
+        if (Cachefil is null) return;
+        File.WriteAllText(Cachefil, System.Text.Json.JsonSerializer.Serialize(new CacheFil(
+            Sokecache.ToDictionary(x => x.Key, x => x.Value.Treff.ToList()), Enhetcache.ToDictionary(x => x.Key, x => x.Value))));
+    }
 
     // ---------------------------------------------------------------- Skrivingen
 
@@ -617,7 +652,8 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
 
     /// <summary>c: det historiske navnet blir en utgått navneform på enheten, med registeret som kilde utenfor korpus. Er enheten ikke i
     /// katalogen, opprettes den først som maskinelt forslag (uten gjeldende navneform: registernavnet normaliseres aldri uten en tekst).</summary>
-    private async Task SkrivUtgattAsync(Navnedata d, KiAktorKlassifisering k, KiAktorNavn rad, bool skriv, string bruker, CancellationToken ct)
+    private async Task SkrivUtgattAsync(Navnedata d, KiAktorKlassifisering k, KiAktorNavn rad, bool skriv, string bruker,
+        IReadOnlySet<string> nyeOrgnr, CancellationToken ct)
     {
         var t = k.Treff!;
         var form = rad.Navneform ?? d.Navn;
@@ -627,7 +663,7 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
             rad.Skrevet.Add("finnes");
             return;
         }
-        if (vid is null) rad.Skrevet.Add("aktor");
+        if (vid is null && !nyeOrgnr.Contains(t.Orgnr)) rad.Skrevet.Add("aktor"); // en b i samme kjøring oppretter den
         rad.Skrevet.Add("utgatt");
         if (!skriv) return;
         if (vid is null)

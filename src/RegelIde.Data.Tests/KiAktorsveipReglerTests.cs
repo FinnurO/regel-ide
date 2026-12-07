@@ -114,6 +114,13 @@ public class KiAktorsveipReglerTests
     }
 
     [Fact]
+    public void Et_registernavn_med_bare_et_tillegg_gjor_ikke_lovens_navn_utgatt()
+    {
+        var e = Treff("974789221", "ETTERRETNINGSTJENESTEN E", historikk: "ETTERRETNINGSTJENESTEN");
+        Assert.Equal("E7", KiAktorsveipRegler.Klassifiser("Etterretningstjenesten", new KiAktorKjente(), [], null, [e]).Regel);
+    }
+
+    [Fact]
     public void Forvaltningsnivaa_bare_for_komm_og_fylk()
     {
         Assert.Equal("kommune", KiAktorsveipTjeneste.Forvaltningsnivaa("KOMM"));
