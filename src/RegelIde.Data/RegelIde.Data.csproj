@@ -71,4 +71,10 @@
                       LogicalName="RegelIde.Data.Aktorko.forhandsklassifisering.json" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- [Ny, KI-sporet PR 1, prosjekteierens avgjørelse 2026-12-07] Presisjonsregisteret: målt presisjon per maskinell regel. Fila i
+         data/fasit er kilden (kontrolleres av data/fasit/presisjon.py); den innebygges så API-et slår opp uten filsti. -->
+    <EmbeddedResource Include="..\..\data\fasit\presisjon.json" Link="Presisjon\presisjon.json" LogicalName="RegelIde.Data.Presisjon.presisjon.json" />
+  </ItemGroup>
+
 </Project>

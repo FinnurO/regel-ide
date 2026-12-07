@@ -110,6 +110,117 @@ public class MastertjenesteKjedeTests
     public async Task Kjeden_for_en_kommune_gir_hjemmel_yter_og_statsforvalteren_som_klageinstans()
     {
         await using var db = await DbAsync();
+        var (kjede, lov, r, master, annen, forskrift, embete, klage, _) = await KommunekjedeAsync(db);
+        var svar = await kjede.ForRettskildeAsync(lov, r.V);
+
+        Assert.NotNull(svar);
+        Assert.Equal([forskrift.Id], svar.Forskrifter.Select(f => f.Id));
+        Assert.Equal(2, svar.Tjenester.Count);
+        var t = svar.Tjenester.Single(x => x.Id == master.Id);
+        Assert.Equal(forskrift.Eid, Assert.Single(t.Hjemler).Eid);
+        Assert.True(t.Yter);
+        Assert.False(svar.Tjenester.Single(x => x.Id == annen.Id).Yter);
+
+        // Klassen har ingen medlemsregel: hull på virksomheten, ikke et gjettet medlemskap.
+        Assert.Contains("medlemsregel", svar.Virksomhet!.Hull);
+
+        // Klageinstansen: statsforvalteren for fylket, med klagekanten først og områdekjeden etter.
+        var klageinstans = t.Lost.Single(l => l.Rolle == Tjenestenivaer.Klageinstans);
+        Assert.Equal(embete, klageinstans.Aktor!.Id);
+        Assert.Equal(klage, klageinstans.Premisser[0]);
+        Assert.Contains(r.Territorie, klageinstans.Premisser);
+        Assert.True(klageinstans.Forslag); // klagekanten er et forslag
+        Assert.True(t.Forslag);
+
+        // Et klageorgan som ikke kan løses til en virksomhet, er et hull.
+        var annenLost = Assert.Single(svar.Tjenester.Single(x => x.Id == annen.Id).Lost);
+        Assert.Null(annenLost.Aktor);
+        Assert.Contains("ikke registrert", annenLost.Hull);
+        Assert.Equal(Strukturkanter.Fortolkning, svar.Tjenester.Single(x => x.Id == annen.Id).Kunnskapsstatus);
+    }
+
+    /// <summary>
+    /// [Ny, KI-sporet PR 1, prosjekteierens avgjørelser 2026-12-07] Samme kjede i to spor. Spørsmålene: viser KI-sporet hele kjeden, også det som
+    /// bare er maskinelt foreslått, med regel og målt presisjon (eller «ikke målt») på hvert ledd? Viser «Kvalitetssikret» bare det som er godkjent
+    /// eller faglig vurdert, og står resten som hull, uten at noe er kopiert?
+    /// </summary>
+    [Fact]
+    public async Task Kvalitetssikret_viser_bare_godkjent_og_faglig_vurdert_og_resten_som_hull()
+    {
+        await using var db = await DbAsync();
+        var (kjede, lov, r, master, _, forskrift, embete, klage, ansvarlig) = await KommunekjedeAsync(db);
+        // En tjeneste som bare er maskinelt foreslått, og et godkjent skjemaforslag ved siden av et som venter.
+        var maskinell = Master("Maskinelt foreslått tjeneste", "kommune");
+        maskinell.Godkjenning = Strukturkanter.MaskineltForeslatt;
+        maskinell.OppdagelsesKilde = "monster:test-ikke-i-registeret";
+        db.Tjenester.Add(maskinell);
+        db.TjenesteRegelverksreferanser.Add(new TjenesteRegelverksreferanseEntitet
+        {
+            Id = Guid.NewGuid(), TjenesteId = maskinell.Id, TilRettskildeId = forskrift.Id, TilEid = forskrift.Eid,
+        });
+        var samle = new TjenesteEntitet { Id = Guid.NewGuid(), VirksomhetId = r.V, Tittel = "Kommunale skjema", Status = "utkast", OpprettetAv = "test", Kanaler = [], Sprak = [] };
+        db.Tjenester.Add(samle);
+        var h1 = new HandlingEntitet { Id = Guid.NewGuid(), TjenesteId = samle.Id, Navn = "Godkjent skjema", Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        var h2 = new HandlingEntitet { Id = Guid.NewGuid(), TjenesteId = samle.Id, Navn = "Ventende skjema", Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        db.Handlinger.AddRange(h1, h2);
+        var f1 = new HandlingMasterforslagEntitet
+        {
+            Id = Guid.NewGuid(), HandlingId = h1.Id, MasterTjenesteId = master.Id, Regel = "skjemaregler:barnehageloven.json:t01", Grunnlag = "test",
+            OpprettetAv = "test", Status = "Godkjent",
+        };
+        var f2 = new HandlingMasterforslagEntitet
+        {
+            Id = Guid.NewGuid(), HandlingId = h2.Id, MasterTjenesteId = master.Id, Regel = "skjemaregler:barnehageloven.json:t01", Grunnlag = "test",
+            OpprettetAv = "test",
+        };
+        db.HandlingMasterforslag.AddRange(f1, f2);
+        await db.SaveChangesAsync();
+
+        var ki = await kjede.ForRettskildeAsync(lov, r.V, Spor.Ki);
+        var ks = await kjede.ForRettskildeAsync(lov, r.V, Spor.Kvalitetssikret);
+        Assert.NotNull(ki);
+        Assert.NotNull(ks);
+        Assert.Equal((Spor.Ki, Spor.Kvalitetssikret), (ki.Spor, ks.Spor));
+
+        // KI-sporet: alle tre tjenestene, klageinstansen løst via det maskinelle klagepremisset, og merker på hvert ledd.
+        Assert.Equal(3, ki.Tjenester.Count);
+        Assert.Empty(ki.UtelatteTjenester);
+        var kiT = ki.Tjenester.Single(x => x.Id == master.Id);
+        Assert.Equal(embete, kiT.Lost.Single(l => l.Rolle == Tjenestenivaer.Klageinstans).Aktor!.Id);
+        Assert.Empty(kiT.Utelatt);
+        Assert.Equal(2, kiT.LokaleSkjema.Count);
+        Assert.All(ki.Kanter, k => Assert.True(ki.Merker.ContainsKey(k.Id)));
+        var klagemerke = ki.Merker[klage];
+        Assert.Equal((Strukturkanter.MaskineltForeslatt, false, true), (klagemerke.Godkjenning, klagemerke.Kvalitetssikret, klagemerke.Maskinelt));
+        Assert.Null(klagemerke.Regel); // «ki:test» har ingen post i registeret: «ikke målt», ikke et lånt tall
+        var maskinellMerke = ki.Merker[maskinell.Id];
+        Assert.Equal((LeddMerke.ArtTjeneste, true), (maskinellMerke.Art, maskinellMerke.Maskinelt));
+        // Skjemaforslaget slås opp i registeret med regelen sin: skjemakoblingen er målt (42 av 46).
+        var skjemamerke = ki.Merker[f2.Id];
+        Assert.Equal("skjemakobling", skjemamerke.Regel!.Id);
+        Assert.Equal((42, 46), (skjemamerke.Regel.Maling!.Riktige, skjemamerke.Regel.Maling.N));
+
+        // Kvalitetssikret: den maskinelle tjenesten er et hull, ikke en rad; klagepremisset er utelatt; det godkjente skjemaet står, det ventende ikke.
+        Assert.Equal(2, ks.Tjenester.Count);
+        Assert.Equal(maskinell.Id, Assert.Single(ks.UtelatteTjenester).Id);
+        var ksT = ks.Tjenester.Single(x => x.Id == master.Id);
+        var ute = Assert.Single(ksT.Utelatt);
+        Assert.Equal((Tjenestenivaer.Klageinstans, klage, Strukturkanter.MaskineltForeslatt), (ute.Rolle, ute.StrukturkantId, ute.Godkjenning));
+        Assert.DoesNotContain(ksT.Lost, l => l.Rolle == Tjenestenivaer.Klageinstans);
+        Assert.DoesNotContain(ks.Kanter, k => k.Id == klage);
+        Assert.All(ks.Kanter, k => Assert.True(ks.Merker[k.Id].Kvalitetssikret));
+        Assert.Equal(f1.Id, Assert.Single(ksT.LokaleSkjema).ForslagId);
+        // Det godkjente ansvarlig-premisset står i begge spor.
+        Assert.Contains(ksT.Premisser, p => p.StrukturkantId == ansvarlig);
+
+        // Ingenting er kopiert: kantene i «Kvalitetssikret» er en delmengde av kantene i KI-sporet, med samme id-er.
+        Assert.Subset(ki.Kanter.Select(k => k.Id).ToHashSet(), ks.Kanter.Select(k => k.Id).ToHashSet());
+    }
+
+    /// <summary>Oppsettet for kjeden for én kommune: en lov med en forskrift, en master med et godkjent ansvarlig-premiss og et maskinelt
+    /// klagepremiss til statsforvalterklassen, og en master for et annet nivå med et klageorgan som ikke kan løses.</summary>
+    private static async Task<Kommunekjede> KommunekjedeAsync(RegelIdeDbContext db)
+    {
         var kanter = new StrukturkantTjeneste(db);
         var r = await KommuneTilhorighetTests.RegisterAsync(db, KommuneTilhorighetTests.Kode());
         var kommune = await db.Virksomheter.SingleAsync(x => x.Id == r.V);
@@ -156,33 +267,11 @@ public class MastertjenesteKjedeTests
         await db.SaveChangesAsync();
 
         var kjede = new KjedeTjeneste(db, kanter, new KlassemedlemskapTjeneste(db, kanter), new OmradeTilhorighetTjeneste(db, kanter));
-        var svar = await kjede.ForRettskildeAsync(lov.Id, r.V);
-
-        Assert.NotNull(svar);
-        Assert.Equal([forskrift.Id], svar.Forskrifter.Select(f => f.Id));
-        Assert.Equal(2, svar.Tjenester.Count);
-        var t = svar.Tjenester.Single(x => x.Id == master.Id);
-        Assert.Equal(forskrift.Eid, Assert.Single(t.Hjemler).Eid);
-        Assert.True(t.Yter);
-        Assert.False(svar.Tjenester.Single(x => x.Id == annen.Id).Yter);
-
-        // Klassen har ingen medlemsregel: hull på virksomheten, ikke et gjettet medlemskap.
-        Assert.Contains("medlemsregel", svar.Virksomhet!.Hull);
-
-        // Klageinstansen: statsforvalteren for fylket, med klagekanten først og områdekjeden etter.
-        var klageinstans = t.Lost.Single(l => l.Rolle == Tjenestenivaer.Klageinstans);
-        Assert.Equal(embete.Id, klageinstans.Aktor!.Id);
-        Assert.Equal(klage.Kant.Id, klageinstans.Premisser[0]);
-        Assert.Contains(r.Territorie, klageinstans.Premisser);
-        Assert.True(klageinstans.Forslag); // klagekanten er et forslag
-        Assert.True(t.Forslag);
-
-        // Et klageorgan som ikke kan løses til en virksomhet, er et hull.
-        var annenLost = Assert.Single(svar.Tjenester.Single(x => x.Id == annen.Id).Lost);
-        Assert.Null(annenLost.Aktor);
-        Assert.Contains("ikke registrert", annenLost.Hull);
-        Assert.Equal(Strukturkanter.Fortolkning, svar.Tjenester.Single(x => x.Id == annen.Id).Kunnskapsstatus);
+        return new Kommunekjede(kjede, lov.Id, r, master, annen, forskrift, embete.Id, klage.Kant.Id, ansvarlig.Kant.Id);
     }
+
+    private sealed record Kommunekjede(KjedeTjeneste Kjede, Guid Lov, KommuneTilhorighetTests.Register R, TjenesteEntitet Master,
+        TjenesteEntitet Annen, (Guid Id, string Eid) Forskrift, Guid Embete, Guid Klage, Guid Ansvarlig);
 
     /// <summary>[Ny, PR 3b] Godkjent forslag: skjemaet knyttes til kommunens instans av masteren, som opprettes én gang (docs/17 §5.3).</summary>
     [Fact]

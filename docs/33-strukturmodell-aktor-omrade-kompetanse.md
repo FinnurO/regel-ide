@@ -716,6 +716,19 @@ Den samme setningen står i metodenotatet (docs/profil/03 §5, «Statusen følge
   docs/profil/03 §5 til en generell kvalitetsskala.
 - **Målt 2026-10-27 (lokal base)** mot regelen: se §5.11 (#386). Bruddene er registrert i #411 og ikke rettet i #386.
 
+**[Ny, KI-sporet PR 1, prosjekteierens avgjørelser 2026-12-07] To spor på samme modell.** Godkjenningen er filteret, ingen data kopieres:
+- **KI-sporet** (standard) viser alt i sammenheng, også maskinelle forslag. Avvist vises aldri.
+- **Kvalitetssikret** viser bare `godkjent` og `faglig_vurdert` (`Spor.ErKvalitetssikret`). Skjemaforslag teller bare som `Godkjent`. Et ledd som
+  godkjennes, flytter seg fra det ene sporet til det andre. Et svar som går via et premiss utenfor sporet (områdekjeden, organet, medlemskapet),
+  blir et hull, ikke et svar.
+- **Tillit er målt presisjon per regel**, ikke en vurdering per forslag. Hvert ledd slår opp regelen sin i presisjonsregisteret
+  (`data/fasit/presisjon.json`, kontrollert av `presisjon.py`, beskrevet i `data/fasit/PRESISJON.md`) med lengste prefiks på oppdagelseskilden
+  (`strukturkanter`, `tjenester`) eller regelen (`handling_masterforslag`). En regel uten måling er «ikke målt», aldri et anslag.
+- **API:** `GET /api/kjeden/{id}?spor=ki|kvalitetssikret` (standard `ki`, ukjent verdi gir 400) har `spor`, `merker` per ledd og
+  `utelatteTjenester`. Hver tjeneste har `utelatt` (premissene utenfor sporet). `GET /api/presisjon` gir registeret.
+- **Åpent spørsmål (rapportert, ikke avgjort):** fasitimportene skriver `faglig_vurdert` også når fasiten er laget av en KI-agent og bare er
+  kontrollert av juristagenten (data/fasit/tjenester/README.md). Med regelen over står de 15 barnehagetjenestene derfor i «Kvalitetssikret».
+
 **Kategorier bundet til en lov** (docs/profil/03 §8): typekonfigurasjonen har `fvl_kategori_hjemmel` («forvaltningsloven (LOV-1967-02-10)
 § 2»), `fvl_kategori_gjelder_fra` (1970-01-01, lovens ikrafttredelse slik korpuset har den) og `fvl_kategori_gjelder_til` (tom: den nye
 forvaltningsloven er ikke i kraft).

@@ -1,0 +1,162 @@
+using System.Text.Json;
+using System.Text.Json.Serialization;
+
+namespace RegelIde.Data;
+
+// [Ny, KI-sporet PR 1, prosjekteierens avgjørelser 2026-12-07] Én modell, to linser. «KI-sporet» viser alt, også maskinelle forslag, med merke og
+// MÅLT presisjon per regel. «Kvalitetssikret» viser bare det et menneske har godkjent eller vurdert faglig. Ingen data kopieres: linsen er et
+// filter på godkjenningen (docs/33 §4.6), og et ledd flytter seg fra det ene sporet til det andre når godkjenningen endres. Tillit er målt
+// presisjon per regel, ikke en KI-jurist per forslag (avgjørelse 2). Regler uten måling vises «ikke målt», aldri med et gjettet tall (CLAUDE.md §8).
+
+/// <summary>De to linsene på samme modell. Avvist vises aldri, i noen av dem.</summary>
+public static class Spor
+{
+    /// <summary>Alt i sammenheng, også maskinelle forslag. Standard (avgjørelse 3).</summary>
+    public const string Ki = "ki";
+
+    /// <summary>Bare det et menneske har godkjent eller vurdert faglig.</summary>
+    public const string Kvalitetssikret = "kvalitetssikret";
+
+    public static readonly string[] Alle = [Ki, Kvalitetssikret];
+
+    /// <summary>Tolker <c>?spor=</c>. Tomt gir standard (KI-sporet); en ukjent verdi gir null, og endepunktet svarer 400 (ingen gjettet verdi).</summary>
+    public static string? Tolk(string? verdi) => string.IsNullOrWhiteSpace(verdi) ? Ki
+        : Alle.FirstOrDefault(s => string.Equals(s, verdi.Trim(), StringComparison.OrdinalIgnoreCase));
+
+    /// <summary>
+    /// [LÅST, prosjekteierens avgjørelse 2026-12-07] Hører en godkjenning (strukturkant, tjeneste) til «Kvalitetssikret»? Ja for
+    /// <c>godkjent</c> og <c>faglig_vurdert</c>; nei for <c>maskinelt_foreslatt</c>, <c>manuelt_foreslatt</c> og NULL. <c>avvist</c> vises aldri.
+    /// <para>Merk (rapportert, ikke avgjort her): fasitimportene skriver <c>faglig_vurdert</c> også når fasiten er laget av en KI-agent og
+    /// kontrollert av juristagenten (data/fasit/tjenester/README.md, docs/09 §46). Regelen her følger avgjørelsen ordrett; merket
+    /// «Fra fasiten, faglig vurdert, ikke uavhengig kontrollert» står i begge spor.</para>
+    /// </summary>
+    public static bool ErKvalitetssikret(string? godkjenning) => godkjenning is Strukturkanter.Godkjent or Strukturkanter.FagligVurdert;
+
+    /// <summary>Skjemaforslag har sin egen statusliste (Venter | Godkjent | Avvist). Bare et godkjent forslag er kvalitetssikret.</summary>
+    public static bool ErKvalitetssikretSkjema(string status) => status == "Godkjent";
+
+    /// <summary>Skal leddet vises i sporet? Avvist vises aldri.</summary>
+    public static bool Vises(string spor, string? godkjenning) => godkjenning != Strukturkanter.Avvist
+        && (spor == Ki || ErKvalitetssikret(godkjenning));
+}
+
+// ------------------------------------------------------------------------------------------------ Registeret slik fila står
+
+/// <summary>Én måling: k av n riktige i et juristutvalg (eller treff mot fasiten, se <see cref="Utvalg"/>), med Wilson 95 % regnet av
+/// <c>data/fasit/presisjon.py</c>.</summary>
+public sealed record PresisjonMaling
+{
+    [JsonPropertyName("riktige")] public int Riktige { get; init; }
+    [JsonPropertyName("n")] public int N { get; init; }
+    [JsonPropertyName("presisjon")] public double Presisjon { get; init; }
+    [JsonPropertyName("wilson95")] public double[] Wilson95 { get; init; } = [];
+    [JsonPropertyName("dato")] public string Dato { get; init; } = "";
+    [JsonPropertyName("kilde")] public string Kilde { get; init; } = "";
+    [JsonPropertyName("utvalg")] public string? Utvalg { get; init; }
+    [JsonPropertyName("sak")] public string? Sak { get; init; }
+}
+
+public sealed record PresisjonNokkel
+{
+    [JsonPropertyName("felt")] public string Felt { get; init; } = "";
+    [JsonPropertyName("prefiks")] public string Prefiks { get; init; } = "";
+}
+
+/// <summary>Én regel i registeret. <see cref="Maling"/> er null når regelen ikke er målt.</summary>
+public sealed record PresisjonRegel
+{
+    [JsonPropertyName("id")] public string Id { get; init; } = "";
+    [JsonPropertyName("navn")] public string Navn { get; init; } = "";
+    [JsonPropertyName("art")] public string Art { get; init; } = "";
+    [JsonPropertyName("nokler")] public List<PresisjonNokkel> Nokler { get; init; } = [];
+    [JsonPropertyName("maling")] public PresisjonMaling? Maling { get; init; }
+    [JsonPropertyName("tidligere")] public List<PresisjonMaling> Tidligere { get; init; } = [];
+    [JsonPropertyName("merknad")] public string? Merknad { get; init; }
+}
+
+public sealed record PresisjonFil
+{
+    [JsonPropertyName("versjon")] public string Versjon { get; init; } = "";
+    [JsonPropertyName("beskrivelse")] public string Beskrivelse { get; init; } = "";
+    [JsonPropertyName("metode")] public string Metode { get; init; } = "";
+    [JsonPropertyName("regler")] public List<PresisjonRegel> Regler { get; init; } = [];
+}
+
+/// <summary>Feltene et ledd slås opp med (<c>nokler[].felt</c> i fila).</summary>
+public static class Presisjonsfelt
+{
+    public const string Strukturkant = "strukturkanter.oppdagelses_kilde";
+    public const string Tjeneste = "tjenester.oppdagelses_kilde";
+    public const string Skjemaforslag = "handling_masterforslag.regel";
+}
+
+/// <summary>
+/// [Ny, KI-sporet PR 1] Presisjonsregisteret (<c>data/fasit/presisjon.json</c>, innebygd). Oppslaget er lengste prefiks per felt, så
+/// <c>monster:klage-paklages-til</c> treffer sin egen post før samleposten <c>monster:</c>. <c>manuell</c> og en tom kilde har ingen regel: det
+/// er ikke et maskinelt ledd. En kilde uten treff gir null, og visningen sier «ikke målt», aldri et tall fra en annen regel.
+/// </summary>
+public sealed class Presisjonsregister
+{
+    public const string Ressursnavn = "RegelIde.Data.Presisjon.presisjon.json";
+
+    private static readonly Lazy<Presisjonsregister> Innebygd = new(() => new Presisjonsregister(LesFil()));
+
+    /// <summary>Registeret slik det er bygget inn i assemblyen.</summary>
+    public static Presisjonsregister Standard => Innebygd.Value;
+
+    public PresisjonFil Fil { get; }
+
+    private readonly List<(string Felt, string Prefiks, PresisjonRegel Regel)> _nokler;
+
+    public Presisjonsregister(PresisjonFil fil)
+    {
+        Fil = fil;
+        _nokler = fil.Regler.SelectMany(r => r.Nokler.Where(n => n.Prefiks.Length > 0).Select(n => (n.Felt, n.Prefiks, r)))
+            .OrderByDescending(x => x.Prefiks.Length).ToList();
+    }
+
+    internal static PresisjonFil LesFil()
+    {
+        using var strom = typeof(Presisjonsregister).Assembly.GetManifestResourceStream(Ressursnavn)
+            ?? throw new InvalidOperationException($"Fant ikke den innebygde ressursen {Ressursnavn}.");
+        return JsonSerializer.Deserialize<PresisjonFil>(strom) ?? throw new InvalidOperationException($"{Ressursnavn} er tom.");
+    }
+
+    /// <summary>Regelen bak verdien i feltet (lengste prefiks), eller null. Skiller mellom store og små bokstaver: nøklene er koder.</summary>
+    public PresisjonRegel? SlaOpp(string felt, string? verdi)
+    {
+        if (string.IsNullOrWhiteSpace(verdi) || verdi == "manuell") return null;
+        foreach (var (f, prefiks, regel) in _nokler)
+        {
+            if (f == felt && verdi.StartsWith(prefiks, StringComparison.Ordinal)) return regel;
+        }
+        return null;
+    }
+}
+
+/// <summary>
+/// [Ny, KI-sporet PR 1] Merket for ett ledd (strukturkant, tjeneste eller skjemaforslag): godkjenningen, om det hører til «Kvalitetssikret», kilden
+/// (oppdagelseskilden eller regelen) og regelen fra registeret med målingen. <see cref="Regel"/> er null for et manuelt ledd og for en maskinell
+/// kilde uten post i registeret; da er <see cref="Maskinelt"/> avgjørende for om visningen sier «ikke målt».
+/// </summary>
+public sealed record LeddMerke(string Art, string? Godkjenning, bool Kvalitetssikret, string? Kilde, bool Maskinelt, PresisjonRegel? Regel)
+{
+    public const string ArtKant = "kant";
+    public const string ArtTjeneste = "tjeneste";
+    public const string ArtSkjema = "skjema";
+
+    /// <summary>Er leddet laget av en maskin? Alt med en kilde som ikke er <c>manuell</c>; en tom kilde regnes ikke som maskinell (ingen gjetting
+    /// om opphav), men har heller ingen regel.</summary>
+    public static bool ErMaskinelt(string? kilde) => !string.IsNullOrWhiteSpace(kilde) && kilde != "manuell";
+
+    public static LeddMerke ForKant(StrukturkantEntitet k, Presisjonsregister register) => new(ArtKant, k.Status,
+        Spor.ErKvalitetssikret(k.Status), k.OppdagelsesKilde, ErMaskinelt(k.OppdagelsesKilde), register.SlaOpp(Presisjonsfelt.Strukturkant, k.OppdagelsesKilde));
+
+    public static LeddMerke ForTjeneste(TjenesteEntitet t, Presisjonsregister register) => new(ArtTjeneste, t.Godkjenning,
+        Spor.ErKvalitetssikret(t.Godkjenning), t.OppdagelsesKilde, ErMaskinelt(t.OppdagelsesKilde), register.SlaOpp(Presisjonsfelt.Tjeneste, t.OppdagelsesKilde));
+
+    /// <summary>Et skjemaforslag er alltid maskinelt (skjemareglene). Godkjenningen oversettes til samme vokabular som kantene.</summary>
+    public static LeddMerke ForSkjema(string status, string regel, Presisjonsregister register) => new(ArtSkjema,
+        status switch { "Godkjent" => Strukturkanter.Godkjent, "Avvist" => Strukturkanter.Avvist, _ => Strukturkanter.MaskineltForeslatt },
+        Spor.ErKvalitetssikretSkjema(status), regel, true, register.SlaOpp(Presisjonsfelt.Skjemaforslag, regel));
+}

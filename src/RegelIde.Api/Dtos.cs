@@ -795,11 +795,35 @@ public sealed record KommuneTilhorighetDto(
 /// <summary>[Ny, barnehagedemoen PR 2] Svaret på GET /api/kjeden/{rettskildeId} — se <see cref="KjedeTjeneste"/>.</summary>
 public sealed record KjedeDto(
     Guid RettskildeId, string RettskildeTittel, IReadOnlyList<KjedeForskriftDto> Forskrifter, KjedeVirksomhet? Virksomhet,
-    IReadOnlyList<KjedeTjenesteDto> Tjenester, IReadOnlyList<StrukturkantDto> Kanter, IReadOnlyList<string> Hull)
+    IReadOnlyList<KjedeTjenesteDto> Tjenester, IReadOnlyList<StrukturkantDto> Kanter, IReadOnlyList<string> Hull,
+    string Spor, IReadOnlyDictionary<Guid, LeddMerkeDto> Merker, IReadOnlyList<KjedeUtelattTjeneste> UtelatteTjenester)
 {
+    // [ENDRET, KI-sporet PR 1] + spor, merker (per kant-, tjeneste- og skjemaforslag-id) og tjenestene som ikke er i sporet.
     public static KjedeDto Fra(KjedeResultat r) => new(
         r.RettskildeId, r.RettskildeTittel, r.Forskrifter.Select(f => new KjedeForskriftDto(f.Id, f.Tittel)).ToList(), r.Virksomhet,
-        r.Tjenester.Select(KjedeTjenesteDto.Fra).ToList(), r.Kanter.Select(StrukturkantDto.FraVisning).ToList(), r.Hull);
+        r.Tjenester.Select(KjedeTjenesteDto.Fra).ToList(), r.Kanter.Select(StrukturkantDto.FraVisning).ToList(), r.Hull,
+        r.Spor, r.Merker.ToDictionary(m => m.Key, m => LeddMerkeDto.Fra(m.Value)), r.UtelatteTjenester);
+}
+
+/// <summary>[Ny, KI-sporet PR 1] Målingen bak en regel (presisjonsregisteret, data/fasit/presisjon.json).</summary>
+public sealed record PresisjonMalingDto(int Riktige, int N, double Presisjon, double WilsonLav, double WilsonHoy, string Dato, string Kilde,
+    string? Utvalg, string? Sak)
+{
+    public static PresisjonMalingDto Fra(PresisjonMaling m) => new(m.Riktige, m.N, m.Presisjon,
+        m.Wilson95.Length == 2 ? m.Wilson95[0] : double.NaN, m.Wilson95.Length == 2 ? m.Wilson95[1] : double.NaN, m.Dato, m.Kilde, m.Utvalg, m.Sak);
+}
+
+/// <summary>[Ny, KI-sporet PR 1] En regel i presisjonsregisteret. <c>maling</c> er null når regelen ikke er målt.</summary>
+public sealed record PresisjonRegelDto(string Id, string Navn, string Art, PresisjonMalingDto? Maling, string? Merknad)
+{
+    public static PresisjonRegelDto Fra(PresisjonRegel r) => new(r.Id, r.Navn, r.Art, r.Maling is null ? null : PresisjonMalingDto.Fra(r.Maling), r.Merknad);
+}
+
+/// <summary>[Ny, KI-sporet PR 1] Merket for ett ledd: godkjenning, om det er kvalitetssikret, kilden, om det er maskinelt, og regelen.</summary>
+public sealed record LeddMerkeDto(string Art, string? Godkjenning, bool Kvalitetssikret, string? Kilde, bool Maskinelt, PresisjonRegelDto? Regel)
+{
+    public static LeddMerkeDto Fra(LeddMerke m) => new(m.Art, m.Godkjenning, m.Kvalitetssikret, m.Kilde, m.Maskinelt,
+        m.Regel is null ? null : PresisjonRegelDto.Fra(m.Regel));
 }
 
 public sealed record KjedeForskriftDto(Guid Id, string Tittel);
@@ -815,12 +839,12 @@ public sealed record KjedeTjenesteDto(
     Guid Id, string Tittel, string? Beskrivelse, string? Type, string? Tjenesteomrade, IReadOnlyList<string> Malgruppe, string? Godkjenning,
     string? OppdagelsesKilde, string? GjelderForvaltningsniva, IReadOnlyList<KjedeHjemmel> Hjemler, IReadOnlyList<KjedePremiss> Premisser,
     IReadOnlyList<string> KjenteHull, string Kunnskapsstatus, Guid? SvakestePremissId, bool Forslag, bool? Yter,
-    IReadOnlyList<KjedeLostDto> Lost, IReadOnlyList<Guid> Instanser, IReadOnlyList<KjedeSkjema> LokaleSkjema)
+    IReadOnlyList<KjedeLostDto> Lost, IReadOnlyList<Guid> Instanser, IReadOnlyList<KjedeSkjema> LokaleSkjema, IReadOnlyList<KjedeUtelatt> Utelatt)
 {
     public static KjedeTjenesteDto Fra(KjedeTjenesteRad t) => new(
         t.Id, t.Tittel, t.Beskrivelse, t.Type, t.Tjenesteomrade, t.Malgruppe, t.Godkjenning, t.OppdagelsesKilde, t.GjelderForvaltningsniva,
         t.Hjemler, t.Premisser, t.KjenteHull, t.Kunnskapsstatus, t.SvakestePremissId, t.Forslag, t.Yter, t.Lost.Select(KjedeLostDto.Fra).ToList(),
-        t.Instanser, t.LokaleSkjema);
+        t.Instanser, t.LokaleSkjema, t.Utelatt);
 }
 
 public sealed record VirksomhetTilhorighetDto(

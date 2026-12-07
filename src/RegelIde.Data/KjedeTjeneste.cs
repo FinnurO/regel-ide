@@ -16,7 +16,18 @@ public sealed record KjedeLost(string Rolle, Guid PremissKantId, KantnodeVisning
     bool Forslag, string? Hull);
 
 /// <summary>[Ny, PR 3b] Et lokalt skjema for den valgte virksomheten som er foreslått eller godkjent koblet til tjenesten.</summary>
-public sealed record KjedeSkjema(Guid HandlingId, Guid ForslagId, string Navn, string? Url, string Status, string Grunnlag);
+public sealed record KjedeSkjema(Guid HandlingId, Guid ForslagId, string Navn, string? Url, string Status, string Grunnlag)
+{
+    /// <summary>[Ny, KI-sporet PR 1] Skjemaregelen som laget forslaget (<c>handling_masterforslag.regel</c>), slått opp i presisjonsregisteret.</summary>
+    public string? Regel { get; init; }
+}
+
+/// <summary>[Ny, KI-sporet PR 1] Et premiss som finnes, men ikke hører til sporet (i «Kvalitetssikret»: ikke godkjent eller faglig vurdert). Innholdet
+/// vises ikke i det sporet; bare at det er et hull, og hvorfor.</summary>
+public sealed record KjedeUtelatt(string Rolle, Guid StrukturkantId, string Godkjenning);
+
+/// <summary>[Ny, KI-sporet PR 1] En mastertjeneste som finnes, men ikke hører til sporet.</summary>
+public sealed record KjedeUtelattTjeneste(Guid Id, string Tittel, string? Tjenesteomrade, string? Godkjenning);
 
 /// <summary>En mastertjeneste i kjeden.</summary>
 public sealed record KjedeTjenesteRad(
@@ -26,6 +37,9 @@ public sealed record KjedeTjenesteRad(
     IReadOnlyList<KjedeLost> Lost, IReadOnlyList<Guid> Instanser)
 {
     public IReadOnlyList<KjedeSkjema> LokaleSkjema { get; init; } = [];
+
+    /// <summary>[Ny, KI-sporet PR 1] Premissene som ikke hører til sporet (tom i KI-sporet).</summary>
+    public IReadOnlyList<KjedeUtelatt> Utelatt { get; init; } = [];
 }
 
 /// <summary>Virksomheten kjeden er vist for, og hvordan forvaltningsnivået henger sammen med klassen (docs/17 §12).</summary>
@@ -35,7 +49,17 @@ public sealed record KjedeVirksomhet(
 
 public sealed record KjedeResultat(
     Guid RettskildeId, string RettskildeTittel, IReadOnlyList<(Guid Id, string Tittel)> Forskrifter, KjedeVirksomhet? Virksomhet,
-    IReadOnlyList<KjedeTjenesteRad> Tjenester, IReadOnlyList<StrukturkantVisning> Kanter, IReadOnlyList<string> Hull);
+    IReadOnlyList<KjedeTjenesteRad> Tjenester, IReadOnlyList<StrukturkantVisning> Kanter, IReadOnlyList<string> Hull)
+{
+    /// <summary>[Ny, KI-sporet PR 1] Sporet svaret er laget i (<see cref="Data.Spor"/>).</summary>
+    public string Spor { get; init; } = Data.Spor.Ki;
+
+    /// <summary>[Ny, KI-sporet PR 1] Merket per ledd i svaret (kant-, tjeneste- og skjemaforslag-id): godkjenning, kilde og regelen med målingen.</summary>
+    public IReadOnlyDictionary<Guid, LeddMerke> Merker { get; init; } = new Dictionary<Guid, LeddMerke>();
+
+    /// <summary>[Ny, KI-sporet PR 1] Tjenestene som finnes, men ikke hører til sporet. De er hull i «Kvalitetssikret».</summary>
+    public IReadOnlyList<KjedeUtelattTjeneste> UtelatteTjenester { get; init; } = [];
+}
 
 /// <summary>
 /// [Ny, barnehagedemoen PR 2, docs/17 §12] Kjeden rettskilde → virksomhet → tjeneste for én lov: mastertjenestene med hjemmel i loven eller i
@@ -78,8 +102,20 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
             .OrderByDescending(x => x.Value).ThenBy(x => x.Item2).ToList();
     }
 
-    public async Task<KjedeResultat?> ForRettskildeAsync(Guid rettskildeId, Guid? virksomhetId, CancellationToken ct = default)
+    public Task<KjedeResultat?> ForRettskildeAsync(Guid rettskildeId, Guid? virksomhetId, CancellationToken ct = default) =>
+        ForRettskildeAsync(rettskildeId, virksomhetId, Spor.Ki, ct);
+
+    /// <summary>
+    /// [ENDRET, KI-sporet PR 1, prosjekteierens avgjørelser 2026-12-07] Kjeden i ett av de to sporene. I KI-sporet er alt med (unntatt avvist,
+    /// som den globale spørrefilteren skjuler). I «Kvalitetssikret» er bare ledd med godkjenning <c>godkjent</c> eller <c>faglig_vurdert</c> med
+    /// (<see cref="Spor.ErKvalitetssikret"/>): en tjeneste som ikke er det, står i <see cref="KjedeResultat.UtelatteTjenester"/>; et premiss som
+    /// ikke er det, står i <see cref="KjedeTjenesteRad.Utelatt"/>; et svar som går via et slikt premiss (områdekjeden, organet, medlemskapet),
+    /// blir et hull; og bare godkjente skjemaforslag vises. Ingenting kopieres; samme rader, et annet filter.
+    /// </summary>
+    public async Task<KjedeResultat?> ForRettskildeAsync(Guid rettskildeId, Guid? virksomhetId, string spor, CancellationToken ct = default)
     {
+        var kvalitetssikret = spor == Spor.Kvalitetssikret;
+        var register = Presisjonsregister.Standard;
         var rettskilde = await db.Rettskilder.Where(r => r.Id == rettskildeId).Select(r => new { r.Id, r.Tittel }).FirstOrDefaultAsync(ct);
         if (rettskilde is null) return null;
         var forskrifter = await db.RettskildeHjemler.Where(h => h.HjemmelRettskildeId == rettskildeId)
@@ -116,7 +152,7 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
             .Join(db.Handlinger, f => f.HandlingId, h => h.Id, (f, h) => new { f, h })
             .Join(db.Tjenester.Where(t => t.VirksomhetId == virksomhetId), x => x.h.TjenesteId, t => t.Id, (x, t) => x)
             .GroupJoin(db.EksterneKilder, x => x.h.EksternKildeId, e => e.Id, (x, e) => new { x.f, x.h, e })
-            .SelectMany(x => x.e.DefaultIfEmpty(), (x, e) => new { x.f.MasterTjenesteId, x.f.Id, x.f.Status, x.f.Grunnlag, HandlingId = x.h.Id, x.h.Navn, Raa = e != null ? e.RaaJson : null })
+            .SelectMany(x => x.e.DefaultIfEmpty(), (x, e) => new { x.f.MasterTjenesteId, x.f.Id, x.f.Status, x.f.Grunnlag, x.f.Regel, HandlingId = x.h.Id, x.h.Navn, Raa = e != null ? e.RaaJson : null })
             .ToListAsync(ct);
 
         // Klassene kodene i KL-FORVALTNINGSNIVA peker på.
@@ -189,20 +225,54 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
         var visninger = await kanttjeneste.ByggVisningerAsync(kanter.Values.ToList(), perspektiv: null, ct);
         var visningPerId = visninger.ToDictionary(v => v.Id);
 
+        // [Ny, KI-sporet PR 1] Hører kanten til sporet? En id uten rad (ikke lastet, avvist eller foreldet) kan ikke kontrolleres og teller ikke.
+        bool ISporet(Guid id) => kanter.TryGetValue(id, out var k) && (!kvalitetssikret || Spor.ErKvalitetssikret(k.Status));
+        if (kvalitetssikret && valgt?.KlassePremissKantId is { } medlemskant && !ISporet(medlemskant))
+        {
+            valgt = valgt with
+            {
+                KlassePremissKantId = null, KlasseKunnskapsstatus = null,
+                Hull = $"Medlemskapet i klassen «{valgt.KlasseTerm}» er ikke kvalitetssikret ({kanter.GetValueOrDefault(medlemskant)?.Status ?? "ukjent"}).",
+            };
+        }
+        var utelatteTjenester = new List<KjedeUtelattTjeneste>();
+
         var rader = new List<KjedeTjenesteRad>();
         foreach (var t in mastere)
         {
+            if (kvalitetssikret && !Spor.ErKvalitetssikret(t.Godkjenning))
+            {
+                utelatteTjenester.Add(new KjedeUtelattTjeneste(t.Id, t.Tittel, t.Tjenesteomrade, t.Godkjenning));
+                continue;
+            }
             var hjemler = alleReferanser.Where(r => r.TjenesteId == t.Id)
                 .Select(r => new KjedeHjemmel(r.TilRettskildeId, kildetitler.GetValueOrDefault(r.TilRettskildeId) ?? "", r.TilEid,
                     noder.FirstOrDefault(n => n.RettskildeId == r.TilRettskildeId && n.Eid == r.TilEid)?.Id))
                 .ToList();
-            var egne = premisser.Where(p => p.TjenesteId == t.Id && kanter.ContainsKey(p.StrukturkantId)).ToList();
+            var alleEgne = premisser.Where(p => p.TjenesteId == t.Id && kanter.ContainsKey(p.StrukturkantId)).ToList();
+            var egne = alleEgne.Where(p => ISporet(p.StrukturkantId)).ToList();
+            var utelatt = alleEgne.Where(p => !ISporet(p.StrukturkantId))
+                .Select(p => new KjedeUtelatt(p.Rolle, p.StrukturkantId, kanter[p.StrukturkantId].Status)).ToList();
             var lost = new List<KjedeLost>();
             if (valgt is not null)
             {
                 foreach (var p in egne.Where(p => p.Rolle is Tjenestenivaer.Klageinstans or Tjenestenivaer.Ansvarlig))
                 {
-                    lost.Add(Los(p, kanter[p.StrukturkantId], valgt, statsforvalterKlasse, statsforvalterSvar, visningPerId, organPerRolle, kanter));
+                    var l = Los(p, kanter[p.StrukturkantId], valgt, statsforvalterKlasse, statsforvalterSvar, visningPerId, organPerRolle, kanter);
+                    // [Ny, KI-sporet PR 1] Går svaret via et premiss som ikke er i sporet (for eksempel en maskinelt foreslått områdekant), er det et
+                    // hull i «Kvalitetssikret». Premissene som er i sporet, beholdes, så leseren ser hvor kjeden stopper.
+                    var ute = l.Premisser.Where(id => !ISporet(id)).ToList();
+                    if (ute.Count > 0)
+                    {
+                        var hvilke = string.Join("; ", ute.Select(id => visningPerId.TryGetValue(id, out var v)
+                            ? $"«{v.Visningstekst}» ({kanter[id].Status})" : "et premiss som ikke kan kontrolleres"));
+                        l = l with
+                        {
+                            Aktor = null, Premisser = l.Premisser.Where(ISporet).ToList(), Kunnskapsstatus = null,
+                            Hull = $"Svaret går via premisser som ikke er kvalitetssikret: {hvilke}.",
+                        };
+                    }
+                    lost.Add(l);
                 }
             }
             var kjedeIder = egne.Select(p => p.StrukturkantId)
@@ -218,16 +288,28 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
                 t.KjenteHull, SvakestePremiss.SvarStatus(svakest?.Kunnskapsstatus), svakest?.Id, forslag, yter, lost,
                 instanser.Where(i => i.Master == t.Id).Select(i => i.Id).ToList())
             {
-                LokaleSkjema = skjema.Where(s => s.MasterTjenesteId == t.Id)
-                    .Select(s => new KjedeSkjema(s.HandlingId, s.Id, s.Navn, Url(s.Raa), s.Status, s.Grunnlag)).OrderBy(s => s.Navn).ToList(),
+                LokaleSkjema = skjema.Where(s => s.MasterTjenesteId == t.Id && (!kvalitetssikret || Spor.ErKvalitetssikretSkjema(s.Status)))
+                    .Select(s => new KjedeSkjema(s.HandlingId, s.Id, s.Navn, Url(s.Raa), s.Status, s.Grunnlag) { Regel = s.Regel })
+                    .OrderBy(s => s.Navn).ToList(),
+                Utelatt = utelatt,
             });
         }
 
         var hullListe = new List<string>();
         if (valgt?.Hull is { } vh) hullListe.Add(vh);
         if (statsforvalterKlasse is null) hullListe.Add("Koden «statsforvalter» i KL-FORVALTNINGSNIVA er ikke koblet til en klasse.");
+
+        // [Ny, KI-sporet PR 1] Bare kantene som er i sporet, vises; et merke per ledd som vises.
+        var visteKanter = visninger.Where(v => ISporet(v.Id)).ToList();
+        var merker = new Dictionary<Guid, LeddMerke>();
+        foreach (var v in visteKanter) merker[v.Id] = LeddMerke.ForKant(kanter[v.Id], register);
+        foreach (var t in mastere.Where(m => rader.Any(r => r.Id == m.Id))) merker[t.Id] = LeddMerke.ForTjeneste(t, register);
+        foreach (var s in rader.SelectMany(r => r.LokaleSkjema)) merker[s.ForslagId] = LeddMerke.ForSkjema(s.Status, s.Regel ?? "", register);
         return new KjedeResultat(rettskilde.Id, rettskilde.Tittel, forskrifter.Select(f => (f.Id, f.Tittel)).ToList(), valgt, rader,
-            visninger, hullListe);
+            visteKanter, hullListe)
+        {
+            Spor = spor, Merker = merker, UtelatteTjenester = utelatteTjenester,
+        };
     }
 
     private static string? Url(string? raa)
