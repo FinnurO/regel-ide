@@ -121,6 +121,15 @@ public class KiAktorsveipReglerTests
     }
 
     [Fact]
+    public void Et_tidligere_registernavn_som_brukes_i_en_senere_lov_er_e8_ikke_utgatt()
+    {
+        var skatteetaten = Treff("974761076", "SKATTEETATEN", historikk: "SKATTEDIREKTORATET"); // til 2011-01-03
+        Assert.Equal("E8", KiAktorsveipRegler.Klassifiser("Skattedirektoratet", Kjente(), [], null, [skatteetaten], new DateOnly(2016, 5, 27)).Regel);
+        Assert.Equal("C1", KiAktorsveipRegler.Klassifiser("Skattedirektoratet", Kjente(), [], null, [skatteetaten], new DateOnly(2005, 6, 17)).Regel);
+        Assert.Equal(new DateOnly(2016, 5, 27), KiAktorsveipRegler.DatoFraEli("https://lovdata.no/eli/lov/2016/05/27/14/nor"));
+    }
+
+    [Fact]
     public void Forvaltningsnivaa_bare_for_komm_og_fylk()
     {
         Assert.Equal("kommune", KiAktorsveipTjeneste.Forvaltningsnivaa("KOMM"));

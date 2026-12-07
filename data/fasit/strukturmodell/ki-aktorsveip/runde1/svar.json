@@ -1,0 +1,403 @@
+{
+ "jurist": "ki-jurist (juristagenten)",
+ "dato": "2026-12-07",
+ "kort": [
+  {
+   "id": "a01",
+   "dom": "holder",
+   "begrunnelse": "Alle tre eksempler (avkjørselsforskriften, trafikkopplæringsforskriften § 32-3, bilforskriften § 2-3) bruker navnet om etaten Statens vegvesen (971032081)."
+  },
+  {
+   "id": "a02",
+   "dom": "holder",
+   "begrunnelse": "Eksemplene bruker navnet som stedsangivelse (trekningskrets, fredet eiendom), men navnet betegner kommunen Vadsø (964993602); det er ingen annen Vadsø kommune."
+  },
+  {
+   "id": "a03",
+   "dom": "holder",
+   "begrunnelse": "Kulturminneforskriften, trekningskretsforskriften og politidistriktforskriften viser alle til kommunen Kvinnherad (964967636)."
+  },
+  {
+   "id": "a04",
+   "dom": "holder",
+   "begrunnelse": "Stedsangivelser (bier, kulturhistoriske eiendommer, trekningskrets) for Sunndal kommune (964981604)."
+  },
+  {
+   "id": "a05",
+   "dom": "holder",
+   "begrunnelse": "Bildeprogramloven §§ 14 og 16 og kringkastingsloven § 2-15 bruker navnet om Klagenemnda for mediesaker (Medieklagenemnda), som er den kjente aktøren."
+  },
+  {
+   "id": "a06",
+   "dom": "holder_ikke",
+   "begrunnelse": "Forsvarsombudsloven § 7 første ledd: ett av nemndas medlemmer «oppnevnes til Stortingets forsvarsombud (forsvarsombudet) og er leder av nemnda». I eksempelet (§ 9: «Forsvarsombudet utgjør full stilling») betegner navnet lederstillingen i nemnda, ikke institusjonen Stortingets ombudsnemnd for Forsvaret (971527439), som loven kaller «Ombudsnemnda» (§ 1).",
+   "korrigering": "Forsvarsombudet bør registreres som rolle/organ (leder) innenfor Stortingets ombudsnemnd for Forsvaret, ikke som navneform for selve nemnda."
+  },
+  {
+   "id": "a07",
+   "dom": "holder",
+   "begrunnelse": "To av tre eksempler (folketrygdavgiftsvedtaket 2026, politidistriktforskriften) gjelder dagens Sogndal kommune (922121893, fra 2020).",
+   "korrigering": "Merk: hummerforskriften 2006 § 3 lister Leikanger og Balestrand som egne kommuner, så der viser «Sogndal kommune» historisk til gamle Sogndal kommune (før sammenslåingen i 2020, annet orgnr). Gjelder bare stedsangivelsen."
+  },
+  {
+   "id": "a08",
+   "dom": "holder",
+   "begrunnelse": "Kulturminneforskriften og de to produktforskriftene bruker «nåværende Midtre Gauldal kommune» om kommunen (970187715)."
+  },
+  {
+   "id": "a09",
+   "dom": "holder",
+   "begrunnelse": "Stedsangivelse og trekningskrets for Flakstad kommune (863320852)."
+  },
+  {
+   "id": "a10",
+   "dom": "holder",
+   "begrunnelse": "Ikrafttredelseslisten for kommuneloven og trekningskretsen for Sør-Rogaland tingrett viser til Lund kommune i Rogaland (964966486)."
+  },
+  {
+   "id": "a11",
+   "dom": "holder",
+   "begrunnelse": "«Fuosko/Fauske kommune» (trekningskrets) og stedsangivelse viser til Fauske kommune (972418021)."
+  },
+  {
+   "id": "a12",
+   "dom": "holder",
+   "begrunnelse": "Stedsangivelser (hovedveg, hummerfredningsområder) i Flekkefjord kommune (964967369)."
+  },
+  {
+   "id": "b01",
+   "dom": "holder",
+   "begrunnelse": "Opptaksforskriften og de to institusjonsforskriftene for Nord universitet viser til det statlige universitetet (970940243)."
+  },
+  {
+   "id": "b02",
+   "dom": "holder",
+   "begrunnelse": "Inkassoklagenemndas vedtekter, klageorganforskriften § 7 og strålevernforskriftens merknader bruker navnet om det statlige forvaltningsorganet Forbrukerrådet (871033382)."
+  },
+  {
+   "id": "b03",
+   "dom": "holder",
+   "begrunnelse": "Forskriften om avgift/fellestiltak i skogbruket §§ 1–3 omtaler fondet med eget styre som rapporterer til LMD; det er fondet som er registrert som 939582835 SKOGTILTAKSFONDET."
+  },
+  {
+   "id": "b04",
+   "dom": "holder",
+   "begrunnelse": "Serveringsloven § 11, likestillings- og diskrimineringsloven og departementsstruktur-vedlegget viser til nemnda etter diskrimineringsombudsloven (988681954)."
+  },
+  {
+   "id": "b05",
+   "dom": "holder",
+   "begrunnelse": "Folketrygdfondloven § 7 og mandatene for SPN og Statens fond i Tromsø viser til særlovsselskapet Folketrygdfondet (971525061)."
+  },
+  {
+   "id": "b06",
+   "dom": "holder",
+   "begrunnelse": "Finnmarksloven §§ 43 og 47 og forskriften om Finnmarkskommisjonen og Utmarksdomstolen viser til kommisjonen (926721836)."
+  },
+  {
+   "id": "b07",
+   "dom": "holder",
+   "begrunnelse": "Arkivlova 2025 § 4 og arkivforskrifta §§ 12, 23 bruker Nasjonalarkivet om den nasjonale arkivstyresmakta, som er 961181399 (tidligere Arkivverket)."
+  },
+  {
+   "id": "b08",
+   "dom": "holder",
+   "begrunnelse": "Dyrehelseforskriftene (salmonella, Svalbard, akvakultur) viser til det statlige forvaltningsorganet Veterinærinstituttet (970955623)."
+  },
+  {
+   "id": "b09",
+   "dom": "holder",
+   "begrunnelse": "Statsborgerforskriften § 12-3, utlendingsloven § 90c og utlendingsforskriften § 17-7g viser til klageinstansen UNE (982019095)."
+  },
+  {
+   "id": "b10",
+   "dom": "holder",
+   "begrunnelse": "Markedsføringsloven § 36 og forbrukerklageloven §§ 15 og 25 viser til Forbrukertilsynet (974761335)."
+  },
+  {
+   "id": "b11",
+   "dom": "holder",
+   "begrunnelse": "Arbeidstvistloven § 58 m.fl. viser til den særskilte domstolen Arbeidsretten (971525681); en domstol er aktør selv om avgjørelsene ikke er enkeltvedtak."
+  },
+  {
+   "id": "b12",
+   "dom": "holder",
+   "begrunnelse": "Tilskuddsforskriften § 10 og merknadene til forskrift om fremmede organismer viser til Artsdatabanken (919666102)."
+  },
+  {
+   "id": "b13",
+   "dom": "holder",
+   "begrunnelse": "Mesterbrevloven § 6 og mesterbrevforskriftene viser til nemnda (982786495)."
+  },
+  {
+   "id": "b14",
+   "dom": "holder",
+   "begrunnelse": "Bioteknologiloven §§ 2-19 og 3-3 og endringsloven («Bioteknologinemnda» erstattes med «Bioteknologirådet») viser til rådet (980633446)."
+  },
+  {
+   "id": "b15",
+   "dom": "holder",
+   "begrunnelse": "Riksrevisjonsloven §§ 1-2 og 7-2 og filminsentivforskriften § 16 viser til Riksrevisjonen (974760843)."
+  },
+  {
+   "id": "b16",
+   "dom": "holder",
+   "begrunnelse": "Trygderettsloven §§ 9, 26 og 29 viser til Trygderetten (974761084)."
+  },
+  {
+   "id": "b17",
+   "dom": "holder",
+   "begrunnelse": "Privatskoleforskriften § 3-3 og opplæringsforskrifta §§ 3-3, 19-6 viser til direktoratet (970018131)."
+  },
+  {
+   "id": "b18",
+   "dom": "holder",
+   "begrunnelse": "Barneombudsloven § 3, instruksen for Barneombudet og omorganiseringsforskriften viser til Barneombudet (971527765)."
+  },
+  {
+   "id": "b19",
+   "dom": "holder",
+   "begrunnelse": "Innkrevingsloven 2025 (§§ 10, 11, 39) og a-opplysningsloven § 8 bruker «Innkrevingsmyndigheten» med stor forbokstav som egennavn på etaten, registrert som 936295266."
+  },
+  {
+   "id": "b20",
+   "dom": "holder",
+   "begrunnelse": "Valgloven § 11-8, valgforskriften § 1-4 og delegeringsvedtaket viser til Valgdirektoratet (916132727)."
+  },
+  {
+   "id": "b21",
+   "dom": "holder",
+   "begrunnelse": "Instruksen, jernbaneforskriften § 1-6 og opprettelsesvedtaket viser til Jernbanedirektoratet (916810962)."
+  },
+  {
+   "id": "b22",
+   "dom": "holder",
+   "begrunnelse": "Utredningsinstruksen pkt. 4-3 og endringene viser til Regelrådet (916195613)."
+  },
+  {
+   "id": "b23",
+   "dom": "holder",
+   "begrunnelse": "Innkjøpsfullmakten og ikraftsettingsvedtaket om «avvikling av Dagligvaretilsynet» viser til tilsynet (925775908).",
+   "korrigering": "Merk: organet er under avvikling (forskrift 2026/601); bør få sluttdato i livsløpet når avviklingen er gjennomført."
+  },
+  {
+   "id": "b24",
+   "dom": "holder",
+   "begrunnelse": "Veglova § 11d og Instruks for Vegtilsynet viser til tilsynet (917928010)."
+  },
+  {
+   "id": "b25",
+   "dom": "holder",
+   "begrunnelse": "Patentloven, varemerkeloven § 30 og patentforskriften § 45 viser til Patentstyret (971526157)."
+  },
+  {
+   "id": "c01",
+   "dom": "holder",
+   "begrunnelse": "I eksemplene (avlevering av arkivverdig materiale, arkivering for Hoffet) er Riksarkivet mottaker/rådgiver i arkivsaker, i dag Nasjonalarkivet (arkivlova 2025 § 4). Enheten 961181399 het RIKSARKIVET 1995–1998, så knytningen til samme orgnr er riktig.",
+   "korrigering": "Presisering: etter arkivlova 1992 var Riksarkivet også navnet på en del av Arkivverket (Riksarkivet og statsarkivene) fram til 2026, altså i bruk parallelt med «Arkivverket»; det er utgått først med arkivlova 2025."
+  },
+  {
+   "id": "c02",
+   "dom": "holder",
+   "begrunnelse": "Arkivverket fikk nytt navn Nasjonalarkivet med arkivlova 2025 (samme orgnr 961181399). Eksemplene (avlevering til Arkivverket) gjelder samme organ."
+  },
+  {
+   "id": "c03",
+   "dom": "holder",
+   "begrunnelse": "Endringsloven sier uttrykkelig at «Bioteknologinemnda» erstattes med «Bioteknologirådet»: rent navnebytte, samme enhet 980633446."
+  },
+  {
+   "id": "c04",
+   "dom": "holder",
+   "begrunnelse": "Petroleumstilsynet skiftet navn til Havindustritilsynet 1.1.2024 (samme orgnr 986174613); eksemplene (tilsyn i eksplosjonsfarlige områder, HMS-koordinering, redningstjenesten) gjelder samme organ."
+  },
+  {
+   "id": "c05",
+   "dom": "holder",
+   "begrunnelse": "Kommunen heter offisielt Kvam herad; «Kvam kommune» i kulturminneforskriften er samme kommune (944233199), ingen sammenslåing."
+  },
+  {
+   "id": "c06",
+   "dom": "holder_ikke",
+   "begrunnelse": "Pasientskadenemnda er fortsatt et gjeldende, selvstendig klageorgan: pasientskadeloven § 15 første og annet ledd (gjeldende) sier at enkeltvedtak «kan påklages til Pasientskadenemnda», som også kan overta saker; § 16 regulerer nemndas sammensetning. Nasjonalt klageorgan for helsetjenesten (Helseklage, 984936966) er sekretariat for nemnda, ikke nemnda selv. Navnet er ikke utgått.",
+   "korrigering": "Pasientskadenemnda registreres som egen gjeldende aktør (nemnd uten eget orgnr, med Helseklage som sekretariat), ikke som utgått navneform på Helseklage."
+  },
+  {
+   "id": "c07",
+   "dom": "holder_ikke",
+   "begrunnelse": "Skattedirektoratet er et gjeldende lovbestemt organnavn: skatteforvaltningsloven § 2-1 første ledd nevner «Skattekontoret, Skattedirektoratet, Skatteklagenemnda» som skattemyndigheter, og eksemplene (a-opplysningsloven § 8, skatteloven § 4-10) er gjeldende tekst (547 forekomster i gjeldende korpus mot 60 for «Skatteetaten»). At enheten 974761076 heter SKATTEETATEN i registeret, gjør ikke direktoratsnavnet utgått.",
+   "korrigering": "Skattedirektoratet registreres som gjeldende navneform/organisasjonsledd (direktoratsnivået) under 974761076 Skatteetaten, ikke som utgått navn."
+  },
+  {
+   "id": "c08",
+   "dom": "holder_ikke",
+   "begrunnelse": "Tolldirektoratet brukes fortsatt i gjeldende lov vedtatt etter at enheten fikk navnet Tolletaten (2020): vareførselsloven 2022 § 8-15 «kan Tolldirektoratet eller den direktoratet gir fullmakt». Navnet betegner direktoratsnivået i Tolletaten og er ikke utgått; samme orgnr (974761343) er likevel riktig.",
+   "korrigering": "Tolldirektoratet registreres som gjeldende navneform/organisasjonsledd under 974761343 Tolletaten, ikke som utgått navn."
+  },
+  {
+   "id": "c09",
+   "dom": "holder",
+   "begrunnelse": "Oljedirektoratet skiftet navn til Sokkeldirektoratet 1.1.2024 (samme orgnr 870917732); eksemplene (petroleumsforskriften § 6, Åsgard, el-anlegg) gjelder samme organ."
+  },
+  {
+   "id": "c10",
+   "dom": "holder",
+   "begrunnelse": "Kredittilsynet skiftet navn til Finanstilsynet 1.1.2010 (samme orgnr 840747972); eksemplene (reorganisering av forsikringsselskap, delegering etter vphl.) gjelder samme organ."
+  },
+  {
+   "id": "c11",
+   "dom": "holder",
+   "begrunnelse": "Forbrukerombudet fikk navnet Forbrukertilsynet i 2018 (samme orgnr 974761335); merknadene om markedsføring av alternativ behandling gjelder samme organ."
+  },
+  {
+   "id": "d01",
+   "dom": "holder",
+   "begrunnelse": "«MSIS- og Tuberkuloseregisteret», «helseopplysninger i … Tuberkuloseregisteret»: et helseregister (datasett); databehandlingsansvarlig er FHI."
+  },
+  {
+   "id": "d02",
+   "dom": "holder",
+   "begrunnelse": "NPR-merknadene nevner Barnediabetesregisteret som eksempel på sykdomsregister, altså et datasett."
+  },
+  {
+   "id": "d03",
+   "dom": "holder",
+   "begrunnelse": "NPR-merknadene nevner Leddproteseregisteret som eksempel på medisinsk kvalitetsregister, altså et datasett."
+  },
+  {
+   "id": "d04",
+   "dom": "holder",
+   "begrunnelse": "Særavgiftsloven 2026 §§ 1-6, 14-3, 16-2: «registreres i Særavgiftsregisteret», et register."
+  },
+  {
+   "id": "d05",
+   "dom": "holder",
+   "begrunnelse": "Allmennaksjeloven §§ 4-4, 4-5, 4-10: Aksjeeierregisteret «skal inneholde opplysninger» og være tilgjengelig, et register (føres i verdipapirsentral)."
+  },
+  {
+   "id": "d06",
+   "dom": "holder",
+   "begrunnelse": "«Fartøyregisteret føres av Norges grensekommissær»: registeret er objektet, grensekommissæren er aktøren."
+  },
+  {
+   "id": "d07",
+   "dom": "holder",
+   "begrunnelse": "Helsearkivforskriften § 29, hjerte- og karregisterforskriften § 1-4 og NPR-merknadene omtaler Dødsårsaksregisteret som datakilde for samkjøring, et register."
+  },
+  {
+   "id": "d08",
+   "dom": "holder",
+   "begrunnelse": "Stiftelsesloven § 51: «vedtaket registreres i Stiftelsesregistret», et register (skrivemåten uten -e- er en variant)."
+  },
+  {
+   "id": "d09",
+   "dom": "holder",
+   "begrunnelse": "Statsallmenningsloven § 2-5: «Virkesrettsregisteret er grunnlaget for manntallet», et register."
+  },
+  {
+   "id": "d10",
+   "dom": "holder",
+   "begrunnelse": "Barnebortføringsloven § 5 og helsearkivforskriften § 29 bruker Folkeregisteret som register/datakilde.",
+   "korrigering": "Merk: i postloven § 30 fjerde ledd («ikke utleveres til andre enn Folkeregisteret») brukes navnet metonymisk om folkeregistermyndigheten (Skatteetaten). Det endrer ikke klassen, men slike mottakerposisjoner må ved behov knyttes til folkeregistermyndigheten, ikke til registeret."
+  },
+  {
+   "id": "d11",
+   "dom": "holder",
+   "begrunnelse": "Kryptosikkerhetsforskriften § 37: «registreres i protokoll eller lignende besøksregister. Besøksregisteret skal bevares»: et generisk register (bestemt form av fellesnavn), ikke en aktør."
+  },
+  {
+   "id": "d12",
+   "dom": "holder",
+   "begrunnelse": "Kjøretøyforskriften § 7-2 og utstederforskriften § 20: «registrert eier i Motorvognregisteret», et register; «Motorvognregisteret tilsendes melding» er metonymi for registerføreren (Statens vegvesen)."
+  },
+  {
+   "id": "e01",
+   "dom": "holder",
+   "begrunnelse": "Mineralforskriften § 1-2: «Undersøkelsesområdet skal være en rettvinklet firkant», et geografisk område, ikke et organ. Ingen enhet å knytte til.",
+   "korrigering": "Er ikke et aktørnavn i det hele tatt; kunne vært filtrert ut som ikke-aktør."
+  },
+  {
+   "id": "e02",
+   "dom": "holder_ikke",
+   "begrunnelse": "Merknadene til Antarktis-forskriften § 38 («Polarinstituttet tillegges tilsynsmyndigheten … gis NP adgang») bruker kortformen om ett bestemt organ, Norsk Polarinstitutt, som er aktivt i Enhetsregisteret (971022264, ORGL, sektor 6100). Det finnes ingen annen kandidat; knytningen er ikke gjetning.",
+   "korrigering": "Knyttes til 971022264 Norsk Polarinstitutt som navneform (kortform uten «Norsk»)."
+  },
+  {
+   "id": "e03",
+   "dom": "holder",
+   "begrunnelse": "Forskrift om cybersikkerhetssertifisering § 4 annet ledd: «Kongen kan utpeke en eller flere cybersikkerhetssertifiseringsmyndigheter»; § 6 taler om «den relevante» myndigheten. Navnet er en funksjonsbetegnelse, og referenten avhenger av utpekingsvedtak, ikke av navnet."
+  },
+  {
+   "id": "e04",
+   "dom": "holder",
+   "begrunnelse": "Ansgar høyskole er en privat høyskole (forskrift om opptak, studier og eksamen ved Ansgar høyskole); ingen enhet med navnet i offentlig forvaltning. Riktig at maskinen ikke knytter."
+  },
+  {
+   "id": "e05",
+   "dom": "holder",
+   "begrunnelse": "Forbrukerklageutvalget (forbrukerklageloven §§ 14, 15, 25) har ikke egen enhet i Enhetsregisteret (navnesøk gir ingen treff), så det kan ikke knyttes maskinelt til et orgnr.",
+   "korrigering": "Navnet er likevel ikke tvetydig: det er ett bestemt lovbestemt organ med Forbrukertilsynet som sekretariat. Bør opprettes manuelt som aktør uten orgnr (slik Medieklagenemnda er i katalogen), ikke bli stående som tvetydig."
+  },
+  {
+   "id": "e06",
+   "dom": "holder",
+   "begrunnelse": "Matlovsforskriften (inkorporert EU-forordning, art. 26 og 44): oversendelse til «Europaparlamentet, Rådet, Kommisjonen og Revisjonsretten», altså Den europeiske revisjonsrett, et EU-organ og ikke en norsk enhet."
+  },
+  {
+   "id": "e07",
+   "dom": "holder",
+   "begrunnelse": "Jordskiftelova §§ 3-19, 3-31, 8-2: «Jordskifteretten» er den jordskifteretten som behandler saken, generisk for flere domstoler, ikke ett organ."
+  },
+  {
+   "id": "e08",
+   "dom": "holder",
+   "begrunnelse": "Forskrift om miljømessig sikkerhet for skip § 11: «Skip i Antarktisområdet sør for 60° S», et geografisk område, ikke en aktør.",
+   "korrigering": "Ikke-aktør; kunne vært filtrert ut."
+  },
+  {
+   "id": "e09",
+   "dom": "holder",
+   "begrunnelse": "Instruksene for Heimevernet: «Hvert distriktsråd skal ha …», ett råd per heimevernsdistrikt; «Distriktsrådet» er generisk."
+  },
+  {
+   "id": "e10",
+   "dom": "holder",
+   "begrunnelse": "«Ø Sogndal kommune» er et tolkingsartefakt (koordinatbokstaven «Ø» fra tabellen i hummerforskriften § 3 klistret til kommunenavnet), ikke et navn.",
+   "korrigering": "Bør filtreres som støy; «Sogndal kommune» er allerede dekket av a07."
+  },
+  {
+   "id": "e11",
+   "dom": "holder",
+   "begrunnelse": "IP-koden del III regel 2: «Dekkområdet der personelloverføring finner sted», en del av et skip, ikke en aktør.",
+   "korrigering": "Ikke-aktør; kunne vært filtrert ut."
+  },
+  {
+   "id": "e12",
+   "dom": "holder",
+   "begrunnelse": "Eneste forekomst er tittelen «lov … om opphevelse av Fisketiendefondet» (1962): et opphevet fond uten registerenhet; kan ikke knyttes uten å gjette."
+  },
+  {
+   "id": "e13",
+   "dom": "holder",
+   "begrunnelse": "Drivstofforsyningsrådet ble slått sammen til Oljeberedskapsrådet i 1982 (kgl.res. 10.12.1982 nr. 4071); historisk organ uten registerenhet."
+  },
+  {
+   "id": "e14",
+   "dom": "holder",
+   "begrunnelse": "Drikkevannsforskriften § 3 nr. 11: «Vanntilsigsområdet eller råvannskilden», et geografisk/teknisk område, ikke en aktør.",
+   "korrigering": "Ikke-aktør; kunne vært filtrert ut."
+  },
+  {
+   "id": "e15",
+   "dom": "holder",
+   "begrunnelse": "Riksvalgstyret (valgloven §§ 4-1, 16-9) har ikke egen enhet i Enhetsregisteret (navnesøk gir ingen treff), så det kan ikke knyttes maskinelt til et orgnr.",
+   "korrigering": "Navnet er likevel ikke tvetydig: ett bestemt lovbestemt nasjonalt valgorgan. Bør opprettes manuelt som aktør uten orgnr, ikke bli stående som tvetydig."
+  },
+  {
+   "id": "e16",
+   "dom": "holder",
+   "begrunnelse": "Statsansatteloven § 24, dekningsloven § 9-3 og petroleumsforskriften: «Fortrinnsretten gjelder …», en rettighet, ikke en aktør.",
+   "korrigering": "Ikke-aktør; kunne vært filtrert ut."
+  }
+ ]
+}

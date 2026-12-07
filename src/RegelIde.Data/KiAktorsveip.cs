@@ -136,8 +136,9 @@ public static class KiAktorsveipRegler
     /// avgjort av katalogen eller regel D1); <paramref name="brregFeil"/> er satt når oppslaget feilet; <paramref name="historikk"/> er alle
     /// enheter sveipet kjenner historikken til (katalogens og søkenes).
     /// </summary>
+    /// <param name="sisteVedtaksdato">Den seneste vedtaksdatoen (fra ELI-en) blant kildene der navnet står. Brukes av regel E8.</param>
     public static KiAktorKlassifisering Klassifiser(string navn, KiAktorKjente kjente, IReadOnlyList<KiBrregTreff>? sok, string? brregFeil,
-        IReadOnlyCollection<KiBrregTreff> historikk)
+        IReadOnlyCollection<KiBrregTreff> historikk, DateOnly? sisteVedtaksdato = null)
     {
         var nokkel = Nokkel(navn);
         var generisk = kjente.Generiske.Contains(nokkel) ? nokkel : null;
@@ -207,6 +208,14 @@ public static class KiAktorsveipRegler
                     + "navn er utgått.");
             }
             if (!OffentligSektor.Contains(t.Sektor)) return Ute("E2", $"Navnet er et tidligere navn på {t.Orgnr}, som ikke er i offentlig forvaltning.");
+            // [Ny etter juristrunde 1, 2026-12-07 (c07, c08)] Står navnet i en kilde vedtatt ETTER at registeret byttet navn, bruker lovgiveren det
+            // fortsatt («Skattedirektoratet» i skatteforvaltningsloven 2016, «Tolldirektoratet» i vareførselsloven 2022). Da kan det være et gjeldende
+            // navn på et nivå i enheten, og det gjettes ikke at det er utgått.
+            if (sisteVedtaksdato is { } sist && DateOnly.TryParse(Dato(h.TilDato), out var byttet) && sist > byttet)
+            {
+                return Ute("E8", $"Navnet er et tidligere registernavn på {t.Orgnr} {t.Navn} (til {Dato(h.TilDato)}), men står i en kilde vedtatt "
+                    + $"{sist:yyyy-MM-dd}, etter navnebyttet. Det kan være gjeldende i loven.");
+            }
             return new KiAktorKlassifisering(KiAktorklasse.UtgattNavn, "C1",
                 $"Tidligere navn på {t.Orgnr} {t.Navn} i Enhetsregisteret ({Dato(h.FraDato)}–{Dato(h.TilDato)}). Samme enhet, så et navnebytte, "
                 + "ikke en etterfølger (docs/33 §5.9).")
@@ -219,6 +228,14 @@ public static class KiAktorsveipRegler
         return Ute("E3", "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.");
 
         KiAktorKlassifisering Ute(string regel, string grunn) => new(KiAktorklasse.Tvetydig, regel, grunn) { GeneriskNavneform = generisk };
+    }
+
+    /// <summary>Vedtaksdatoen i en Lovdata-ELI (<c>…/eli/lov/2016/05/27/14/nor</c> → 2016-05-27), ellers null.</summary>
+    public static DateOnly? DatoFraEli(string? eli)
+    {
+        if (eli is null) return null;
+        var m = Regex.Match(eli, @"/(?:lov|forskrift)/(\d{4})/(\d{2})/(\d{2})/");
+        return m.Success && DateOnly.TryParse($"{m.Groups[1].Value}-{m.Groups[2].Value}-{m.Groups[3].Value}", out var d) ? d : null;
     }
 
     private static string Dato(string? d) => string.IsNullOrEmpty(d) ? "?" : d.Length >= 10 ? d[..10] : d;
@@ -324,7 +341,7 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         // 1. Kandidatene i korpuset: gjeldende noder i gjeldende, delte rettskilder (samme utvalg som navnekandidatsveipet, men alle kildeformer).
         var kilder = await db.Rettskilder.Where(r => r.Entitetsstatus == "gjeldende" && r.VirksomhetId == null)
             .Where(r => bareRettskilder == null || bareRettskilder.Contains(r.Id))
-            .Select(r => new { r.Id, Tittel = r.Kortnavn ?? r.Tittel, r.Kildetype, r.Importrolle }).ToDictionaryAsync(r => r.Id, ct);
+            .Select(r => new { r.Id, Tittel = r.Kortnavn ?? r.Tittel, r.Kildetype, r.Importrolle, r.Eli }).ToDictionaryAsync(r => r.Id, ct);
         var kildeIder = kilder.Keys.ToList();
         var navn = new Dictionary<string, Navnedata>(StringComparer.Ordinal);
         var noder = 0;
@@ -384,7 +401,9 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         {
             var nokkel = KiAktorsveipRegler.Nokkel(d.Navn);
             var (treff, feil) = sok.TryGetValue(nokkel, out var s) ? s : (null, null);
-            klassifisert.Add((d, KiAktorsveipRegler.Klassifiser(d.Navn, kjente, treff, feil, historikk.Values)));
+            var sist = d.Forekomster.Select(f => f.RettskildeId).Distinct()
+                .Select(id => kilder.TryGetValue(id, out var k) ? KiAktorsveipRegler.DatoFraEli(k.Eli) : null).Max();
+            klassifisert.Add((d, KiAktorsveipRegler.Klassifiser(d.Navn, kjente, treff, feil, historikk.Values, sist)));
         }
 
         // 5. Sammenslåinger: bevis fra endringsformelen for navnene uten treff (rapporten, ikke skriving).
