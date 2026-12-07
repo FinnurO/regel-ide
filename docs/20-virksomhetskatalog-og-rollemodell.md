@@ -294,6 +294,23 @@ Datamodellen er uendret på dette punktet: `Virksomhet.Id` er fortsatt nøkkelen
 endret, er at en navneform og en aktørtype nå er modellutsagn med grunnlag og godkjenning, og at UI-et viser registerdata som attributter.
 Se docs/33 §5.8 og docs/09 §40. Veiviserens «Hvilken aktør?» (§2.8) er utvidet med «Hva bygger dette på?» og «Hvor sikkert er det?».
 
+### 2.10 Godkjenning og oppdagelseskilde på aktøren (KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07)
+
+Katalogen var ufullstendig: Utdanningsdirektoratet (970018131) sto i 175 ledd uten å være en aktør. Prosjekteieren avgjorde 2026-12-07 at hullet
+tettes med et maskinelt sveip over hele korpuset (docs/33 §5.23), og at resultatet er maskinelle forslag i KI-sporet. Ingen skal godkjenne
+hundrevis av aktører for hånd. To nye felt på `Virksomhet` (migrasjonen `VirksomhetGodkjenning`):
+
+| Felt | Verdier | Regel |
+|---|---|---|
+| `godkjenning` | samme ordliste som strukturkantene: `maskinelt_foreslatt` \| `manuelt_foreslatt` \| `faglig_vurdert` \| `godkjent` \| `avvist` (CHECK `ck_virksomheter_godkjenning`, NOT NULL, standard `godkjent`) | Alle rader som fantes, ble `godkjent`: de var i katalogen og i «Kvalitetssikret» før, og det endres ikke stille. De andre skriveveiene (seedene, veiviseren, fra-brreg, aktørkøen) beholder standarden. Sveipet skriver `maskinelt_foreslatt`. |
+| `oppdagelses_kilde` | `seed` \| `manuell` \| `monster:livslop` \| `ki-aktorsveip:brreg` \| NULL | Migrasjonen fylte `manuell` der proveniensen har en «opprettet»-rad skrevet av et menneske, `monster:livslop` for de nedlagte departementene (§5.9 i docs/33) og `seed` for resten (seedene og eldre importer uten proveniens). Ingenting er gjettet ut fra navnet. |
+
+En aktør som bare er foreslått, vises i KI-sporet med merket «KI-forslag» og regelens målte presisjon (presisjonsregisteret, feltet
+`virksomheter.oppdagelses_kilde`), og den holdes ute av «Kvalitetssikret» med kantene og tjenestene sine (`Spor.ErNodeKvalitetssikret`, docs/09 §62).
+
+**Forvaltningsnivå for nye aktører (§7.2 gjelder uendret).** Sveipet setter nivået bare der regelen er entydig: Brregs `KOMM` → `kommune` og `FYLK`
+→ `fylkeskommune`. Alt annet er NULL og settes av et menneske. Migrasjonen rører ikke nivået på rader som fantes.
+
 ## 3. Aggregerte visninger (beregnet, ikke lagret)
 
 Uendret fra kravspekens §3 — beregnes ved lesing, aldri lagret som egen fakta:
@@ -393,5 +410,6 @@ som forvaltningsnivå `kommune`/`fylkeskommune` (355 + 14) — så utledningen l
 
 Uendret fra den forkastede rundens §8, fortsatt gyldig avgrensning: full bakoverfylling av forekomster
 i alle importerte rettskilder, automatisk (regel- eller KI-basert) gjenkjenning av virksomhetsnavn i
-løpetekst, gyldighetsperioder per synonym-term, relokering av forekomster ved reimport, master-tjeneste-
+løpetekst ([ENDRET, prosjekteierens avgjørelse 2026-12-07] gjenkjenningen er nå bygget som KI-aktørsveipet, docs/33 §5.23, men den skriver
+bare maskinelle forslag og tagger ikke forekomstene), gyldighetsperioder per synonym-term, relokering av forekomster ved reimport, master-tjeneste-
 delen av `docs/17`, og en dedikert redigeringsflate utover det §6 spesifiserer.
