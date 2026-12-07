@@ -17,7 +17,10 @@ from pathlib import Path
 FIL = Path(__file__).with_name("presisjon.json")
 Z = 1.96
 ARTER = {"monster", "ki", "fasit", "maskinregel"}
-MALEFELT = {"riktige", "n", "presisjon", "wilson95", "dato", "kilde", "utvalg", "sak"}
+MALEFELT = {"riktige", "n", "presisjon", "wilson95", "dato", "kilde", "utvalg", "sak", "malt_av"}
+# [Ny, KI-sporet, prosjekteierens avgjørelse 2026-12-07] Hvem som har målt: juristagenten (en KI) på et utvalg, eller treff mot den
+# KI-annoterte strukturfasiten. Ingen måling i registeret er gjort av en menneskelig jurist.
+MALT_AV = {"ki-jurist", "ki-fasit"}
 DATO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
@@ -95,6 +98,10 @@ def kontroller(data: dict) -> list[str]:
             for felt in ("kilde", "utvalg", "sak"):
                 if not m[felt]:
                     feil.append(f"{rid} {hvor}: {felt} er tom")
+            if m["malt_av"] not in MALT_AV:
+                feil.append(f"{rid} {hvor}: malt_av «{m['malt_av']}» skal være en av {sorted(MALT_AV)}")
+            elif (m["malt_av"] == "ki-fasit") != bool(re.search(r"maling-(monster|ki)\.md$", m["kilde"])):
+                feil.append(f"{rid} {hvor}: malt_av «{m['malt_av']}» stemmer ikke med kilden {m['kilde']}")
     return feil
 
 
@@ -103,7 +110,7 @@ def skriv(data: dict) -> None:
         for _, m in malinger(r):
             p, w = regn(m)
             rekke = {"riktige": m["riktige"], "n": m["n"], "presisjon": p, "wilson95": w}
-            rekke.update({f: m[f] for f in ("dato", "kilde", "utvalg", "sak")})
+            rekke.update({f: m[f] for f in ("dato", "kilde", "utvalg", "sak", "malt_av")})
             m.clear()
             m.update(rekke)
     data["regler"].sort(key=lambda r: r["id"])

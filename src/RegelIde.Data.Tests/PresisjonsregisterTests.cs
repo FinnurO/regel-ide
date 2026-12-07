@@ -64,17 +64,40 @@ public class PresisjonsregisterTests
     }
 
     [Theory]
-    [InlineData("godkjent", true)]
-    [InlineData("faglig_vurdert", true)]
-    [InlineData("maskinelt_foreslatt", false)]
-    [InlineData("manuelt_foreslatt", false)]
-    [InlineData("avvist", false)]
-    [InlineData(null, false)]
-    public void Kvalitetssikret_er_godkjent_eller_faglig_vurdert(string? godkjenning, bool forventet)
+    [InlineData("godkjent", "manuell", true)]
+    [InlineData("godkjent", "fasit:tjenester/barnehageloven.json:t01", true)]
+    [InlineData("faglig_vurdert", "manuell", true)]
+    [InlineData("faglig_vurdert", null, true)]
+    // [Johanns svar 2026-12-07 (1)] Faglig vurdert fra en fasitimport er KI-laget og hører til KI-sporet.
+    [InlineData("faglig_vurdert", "fasit:tjenester/barnehageloven.json:t01", false)]
+    [InlineData("faglig_vurdert", "fasit:energiloven:u10", false)]
+    [InlineData("faglig_vurdert", "fasit:kommunal/stavanger-klagenemnd.json:u3", false)]
+    [InlineData("maskinelt_foreslatt", "monster:vedtak-treffe", false)]
+    [InlineData("manuelt_foreslatt", "manuell", false)]
+    [InlineData("avvist", "manuell", false)]
+    [InlineData(null, null, false)]
+    public void Kvalitetssikret_er_godkjent_eller_faglig_vurdert_utenom_fasiten(string? godkjenning, string? kilde, bool forventet)
     {
-        Assert.Equal(forventet, Spor.ErKvalitetssikret(godkjenning));
-        Assert.Equal(godkjenning != "avvist", Spor.Vises(Spor.Ki, godkjenning));
-        Assert.Equal(forventet, Spor.Vises(Spor.Kvalitetssikret, godkjenning));
+        Assert.Equal(forventet, Spor.ErKvalitetssikret(godkjenning, kilde));
+        Assert.Equal(godkjenning != "avvist", Spor.Vises(Spor.Ki, godkjenning, kilde));
+        Assert.Equal(forventet, Spor.Vises(Spor.Kvalitetssikret, godkjenning, kilde));
+    }
+
+    [Theory]
+    [InlineData(null, null, true)] // registrert før godkjenningen fantes (#385): gjeldende
+    [InlineData("godkjent", "aktorko", true)]
+    [InlineData("maskinelt_foreslatt", "forhandsklassifisering:n127", false)]
+    [InlineData("faglig_vurdert", "fasit:energiloven:u10", false)]
+    public void En_node_som_bare_er_foreslatt_er_ikke_kvalitetssikret(string? godkjenning, string? kilde, bool forventet) =>
+        Assert.Equal(forventet, Spor.ErNodeKvalitetssikret(godkjenning, kilde));
+
+    [Fact]
+    public void Hver_maling_sier_hvem_som_har_malt()
+    {
+        var alle = Register.Fil.Regler.SelectMany(r => (r.Maling is null ? [] : new[] { r.Maling }).Concat(r.Tidligere)).ToList();
+        Assert.All(alle, m => Assert.Contains(m.MaltAv, new[] { "ki-jurist", "ki-fasit" }));
+        Assert.Equal("ki-jurist", Register.SlaOpp(Presisjonsfelt.Skjemaforslag, "skjemaregler:barnehageloven.json:t03")!.Maling!.MaltAv);
+        Assert.Equal("ki-fasit", Register.SlaOpp(Presisjonsfelt.Strukturkant, "monster:vedtak-treffe")!.Maling!.MaltAv);
     }
 
     [Theory]

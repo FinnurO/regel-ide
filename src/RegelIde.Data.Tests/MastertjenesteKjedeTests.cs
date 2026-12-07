@@ -148,7 +148,7 @@ public class MastertjenesteKjedeTests
     public async Task Kvalitetssikret_viser_bare_godkjent_og_faglig_vurdert_og_resten_som_hull()
     {
         await using var db = await DbAsync();
-        var (kjede, lov, r, master, _, forskrift, embete, klage, ansvarlig) = await KommunekjedeAsync(db);
+        var (kjede, lov, r, master, annen, forskrift, embete, klage, ansvarlig) = await KommunekjedeAsync(db);
         // En tjeneste som bare er maskinelt foreslått, og et godkjent skjemaforslag ved siden av et som venter.
         var maskinell = Master("Maskinelt foreslått tjeneste", "kommune");
         maskinell.Godkjenning = Strukturkanter.MaskineltForeslatt;
@@ -174,6 +174,25 @@ public class MastertjenesteKjedeTests
             OpprettetAv = "test",
         };
         db.HandlingMasterforslag.AddRange(f1, f2);
+        // [Johanns svar 2026-12-07 (1)] Masteren er godkjent av et menneske; den andre masteren er faglig vurdert FRA FASITEN (fasit:test) og
+        // hører derfor til KI-sporet.
+        master.Godkjenning = Strukturkanter.Godkjent;
+        // [Johanns svar 2026-12-07 (2)] En godkjent kant til en rolle som bare er maskinelt foreslått: med i KI-sporet, ikke i «Kvalitetssikret».
+        var maskinellRolle = new BegrepEntitet
+        {
+            Id = Guid.NewGuid(), Begrepskategori = Nodetyper.Rolle, Term = "testrolle maskinell " + Guid.NewGuid().ToString("N")[..6], Status = "publisert",
+            OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow, Godkjenning = Strukturkanter.MaskineltForeslatt,
+            OppdagelsesKilde = "forhandsklassifisering:test",
+        };
+        db.Begreper.Add(maskinellRolle);
+        await db.SaveChangesAsync();
+        var tilRolle = await new StrukturkantTjeneste(db).OpprettAsync(new NyStrukturkant(Strukturkanter.Kompetanse, "vedtak",
+            Kantnode.Begrep(maskinellRolle.Id), null, HjemmelRettskildeId: forskrift.Id, HjemmelEid: forskrift.Eid, Objekt: "testtjenesten",
+            Kunnskapsstatus: Strukturkanter.Tekstfunn), "test");
+        db.TjenestePremisser.Add(new TjenestePremissEntitet
+        {
+            Id = Guid.NewGuid(), TjenesteId = master.Id, StrukturkantId = tilRolle.Kant.Id, Rolle = Tjenestenivaer.Deltaker, Rekkefolge = 2, OpprettetAv = "test",
+        });
         await db.SaveChangesAsync();
 
         var ki = await kjede.ForRettskildeAsync(lov, r.V, Spor.Ki);
@@ -200,12 +219,22 @@ public class MastertjenesteKjedeTests
         Assert.Equal("skjemakobling", skjemamerke.Regel!.Id);
         Assert.Equal((42, 46), (skjemamerke.Regel.Maling!.Riktige, skjemamerke.Regel.Maling.N));
 
-        // Kvalitetssikret: den maskinelle tjenesten er et hull, ikke en rad; klagepremisset er utelatt; det godkjente skjemaet står, det ventende ikke.
-        Assert.Equal(2, ks.Tjenester.Count);
-        Assert.Equal(maskinell.Id, Assert.Single(ks.UtelatteTjenester).Id);
-        var ksT = ks.Tjenester.Single(x => x.Id == master.Id);
-        var ute = Assert.Single(ksT.Utelatt);
-        Assert.Equal((Tjenestenivaer.Klageinstans, klage, Strukturkanter.MaskineltForeslatt), (ute.Rolle, ute.StrukturkantId, ute.Godkjenning));
+        // KI-sporet har premisset til den maskinelt foreslåtte rollen.
+        Assert.Contains(kiT.Premisser, p => p.StrukturkantId == tilRolle.Kant.Id);
+
+        // Kvalitetssikret: den maskinelle tjenesten og fasittjenesten er hull, ikke rader; klagepremisset og premisset til den maskinelle rollen
+        // er utelatt med grunnen; det godkjente skjemaet står, det ventende ikke.
+        var ksT = Assert.Single(ks.Tjenester);
+        Assert.Equal(master.Id, ksT.Id);
+        Assert.Equal(new[] { annen.Id, maskinell.Id }.Order(), ks.UtelatteTjenester.Select(t => t.Id).Order());
+        Assert.Equal(2, ksT.Utelatt.Count);
+        var ute = ksT.Utelatt.Single(u => u.StrukturkantId == klage);
+        Assert.Equal((Tjenestenivaer.Klageinstans, Strukturkanter.MaskineltForeslatt), (ute.Rolle, ute.Godkjenning));
+        Assert.Contains("maskinelt foreslått", ute.Grunn);
+        var uteRolle = ksT.Utelatt.Single(u => u.StrukturkantId == tilRolle.Kant.Id);
+        Assert.Equal(Strukturkanter.Godkjent, uteRolle.Godkjenning); // kanten selv er godkjent; det er noden som bare er foreslått
+        Assert.Contains(maskinellRolle.Term, uteRolle.Grunn);
+        Assert.DoesNotContain(ks.Kanter, k => k.Id == tilRolle.Kant.Id);
         Assert.DoesNotContain(ksT.Lost, l => l.Rolle == Tjenestenivaer.Klageinstans);
         Assert.DoesNotContain(ks.Kanter, k => k.Id == klage);
         Assert.All(ks.Kanter, k => Assert.True(ks.Merker[k.Id].Kvalitetssikret));

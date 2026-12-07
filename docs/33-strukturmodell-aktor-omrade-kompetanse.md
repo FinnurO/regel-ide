@@ -721,13 +721,20 @@ Den samme setningen står i metodenotatet (docs/profil/03 §5, «Statusen følge
 - **Kvalitetssikret** viser bare `godkjent` og `faglig_vurdert` (`Spor.ErKvalitetssikret`). Skjemaforslag teller bare som `Godkjent`. Et ledd som
   godkjennes, flytter seg fra det ene sporet til det andre. Et svar som går via et premiss utenfor sporet (områdekjeden, organet, medlemskapet),
   blir et hull, ikke et svar.
+- [ENDRET, Johanns svar 2026-12-07 (1)] **`faglig_vurdert` fra en fasitimport** (oppdagelseskilde `fasit:`) er KI-sporet. Fasitene er laget av en
+  KI-agent og kontrollert av juristagenten, ikke av et menneske. Dataene endres ikke; linsen avgjør.
+- [Ny, Johanns svar 2026-12-07 (2)] **En node som bare er foreslått** (begrep med godkjenning `maskinelt_foreslatt`, `manuelt_foreslatt` eller
+  fasit-`faglig_vurdert`; NULL regnes som gjeldende, §5.16) holder kantene og premissene som går til den, ute av «Kvalitetssikret»
+  (`Spor.ErNodeKvalitetssikret`). Rollen «kommunens klageorgan» opprettes som maskinelt forslag med `POST /api/ki-sporet/kommunens-klageorgan`
+  (tørrkjøring som standard, `?skriv=true`, idempotent; `KiSporRolleTjeneste`). Hjemmel og tolkning er forhåndsklassifiseringens (n127, fvl.
+  § 28 andre ledd, fortolkning), og navnet er «kommunens klageorgan», ordet importene slår opp. Utdanningsdirektoratet venter i aktørkøen.
+- **Hvem som har målt** står i registeret (`malt_av`): `ki-jurist` (juristagenten, en KI) eller `ki-fasit` (treff mot den KI-annoterte
+  strukturfasiten). Ingen måling er gjort av en menneskelig jurist.
 - **Tillit er målt presisjon per regel**, ikke en vurdering per forslag. Hvert ledd slår opp regelen sin i presisjonsregisteret
   (`data/fasit/presisjon.json`, kontrollert av `presisjon.py`, beskrevet i `data/fasit/PRESISJON.md`) med lengste prefiks på oppdagelseskilden
   (`strukturkanter`, `tjenester`) eller regelen (`handling_masterforslag`). En regel uten måling er «ikke målt», aldri et anslag.
 - **API:** `GET /api/kjeden/{id}?spor=ki|kvalitetssikret` (standard `ki`, ukjent verdi gir 400) har `spor`, `merker` per ledd og
   `utelatteTjenester`. Hver tjeneste har `utelatt` (premissene utenfor sporet). `GET /api/presisjon` gir registeret.
-- **Åpent spørsmål (rapportert, ikke avgjort):** fasitimportene skriver `faglig_vurdert` også når fasiten er laget av en KI-agent og bare er
-  kontrollert av juristagenten (data/fasit/tjenester/README.md). Med regelen over står de 15 barnehagetjenestene derfor i «Kvalitetssikret».
 
 **Kategorier bundet til en lov** (docs/profil/03 §8): typekonfigurasjonen har `fvl_kategori_hjemmel` («forvaltningsloven (LOV-1967-02-10)
 § 2»), `fvl_kategori_gjelder_fra` (1970-01-01, lovens ikrafttredelse slik korpuset har den) og `fvl_kategori_gjelder_til` (tom: den nye
