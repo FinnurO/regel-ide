@@ -11,6 +11,8 @@ import { NavneformgrunnVelger } from '../virksomhet/Navneformgrunn';
 import { useVirksomheter } from '../virksomhet/useVirksomheter';
 import { Metatekst } from '../entitet/Metatekst';
 import { AktoridentitetVerktoy } from '../virksomhet/AktoridentitetVerktoy';
+import { LeddMerkeTag, SporBanner, useSpor } from '../spor/SporVisning';
+import { aktorISporet, visAktorMerke } from '../spor/spor';
 
 type Sorteringskolonne = 'navn' | 'organisasjonsnummer' | 'forvaltningsniva' | 'aktiv';
 type LeggTilFane = 'brreg' | 'navn' | 'koble';
@@ -23,6 +25,8 @@ function forvaltningsnivaVisning(verdi: string | null): { farge: 'neutral' | 'in
 
 export default function VirksomheterListe() {
   const { virksomheter, laster, oppdater } = useVirksomheter();
+  // [Ny, KI-aktørsveipet, docs/09 §62] Linsen: i «Kvalitetssikret» vises ikke aktører som bare er maskinelt foreslått.
+  const [spor, settSpor] = useSpor();
   // [Ny, docs/13-backlog.md §9] ?forslagNavn=… (fra Navnekandidater-siden sin "virksomhet"-kategori,
   // "Finn/opprett virksomhet"-lenken) forhåndsutfyller BEGGE opprett-panelene under — et helt nytt
   // egennavn kan jo enten allerede finnes i Brreg (søk finner det) eller trenge "bare navn"-flyten
@@ -57,7 +61,7 @@ export default function VirksomheterListe() {
   const viste = useMemo(() => {
     const tekst = filterTekst.trim().toLowerCase();
     // [Ny, issue #397] En duplikat som er erstattet av en annen aktør, vises ikke i lista (den finnes fortsatt, se aktørsiden).
-    const utenDuplikater = virksomheter.filter((v) => !v.erstattetAvId);
+    const utenDuplikater = virksomheter.filter((v) => !v.erstattetAvId && aktorISporet(v.merke, spor));
     const filtrert = tekst
       ? utenDuplikater.filter(
           (v) =>
@@ -85,7 +89,8 @@ export default function VirksomheterListe() {
       const cmp = sortnokkel(a).localeCompare(sortnokkel(b), 'nb');
       return sortStigende ? cmp : -cmp;
     });
-  }, [virksomheter, filterTekst, sortKolonne, sortStigende]);
+  }, [virksomheter, filterTekst, sortKolonne, sortStigende, spor]);
+  const bareIKiSporet = virksomheter.filter((v) => !v.erstattetAvId && !aktorISporet(v.merke, 'kvalitetssikret')).length;
 
   const paginering = usePaginering(viste);
 
@@ -111,6 +116,15 @@ export default function VirksomheterListe() {
             </Metatekst>
           </div>
           <Button data-size="sm" onClick={() => setLeggTilApen(true)}>+ Legg til virksomhet</Button>
+        </div>
+
+        <div style={{ padding: '0.5rem 1rem 0' }}>
+          <SporBanner spor={spor} onChange={settSpor} />
+          <Metatekst style={{ margin: '0 0 0.5rem' }}>
+            {spor === 'ki'
+              ? `${bareIKiSporet} aktører er bare maskinelt foreslått (KI-aktørsveipet) og vises ikke i «Kvalitetssikret».`
+              : `${bareIKiSporet} aktører som bare er maskinelt foreslått, er skjult. Se KI-sporet.`}
+          </Metatekst>
         </div>
 
         {/* [Ny, issue #385] Forslag til gjeldende navneform og kilde/tagger fra lovteksten. Lukket som standard. */}
@@ -170,6 +184,8 @@ export default function VirksomheterListe() {
                       {v.navneformMangler && (
                         <Tag data-size="sm" data-color="neutral" variant="outline" style={{ marginLeft: '0.4rem' }}>Navneform mangler</Tag>
                       )}
+                      {/* [Ny, KI-aktørsveipet] En aktør som bare er maskinelt foreslått, har merket med regelen og presisjonen (docs/09 §62). */}
+                      {visAktorMerke(v.merke) && <span style={{ marginLeft: '0.4rem' }}><LeddMerkeTag merke={v.merke} /></span>}
                       {v.livsstatus === 'nedlagt' && (
                         <span style={{ marginLeft: '0.4rem' }}>
                           <NedlagtTag livsstatus={v.livsstatus} aktiv={v.aktiv} gyldigFra={v.gyldigFra} gyldigTil={v.gyldigTil} />

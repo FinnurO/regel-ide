@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { LeddMerkeDto, PresisjonMalingDto } from '../api/types';
-import { formaterPresisjon, leddMerkeVisning, medSpor, tolkSpor } from './spor';
+import { aktorISporet, formaterPresisjon, leddMerkeVisning, medSpor, tolkSpor, visAktorMerke } from './spor';
 
 // [Ny, KI-sporet PR 2] Spørsmålene: står presisjonen som «0,91 (0,80–0,97), n=46, 2026-12-03»? Får et maskinelt ledd uten måling «ikke målt»
 // og aldri et tall? Får et godkjent ledd bare «Godkjent»? Er KI-sporet standard?
@@ -69,5 +69,23 @@ describe('sporet i URL-en', () => {
     const sok = new URLSearchParams('virksomhet=abc');
     expect(medSpor(sok, 'kvalitetssikret').toString()).toBe('virksomhet=abc&spor=kvalitetssikret');
     expect(medSpor(new URLSearchParams('virksomhet=abc&spor=kvalitetssikret'), 'ki').toString()).toBe('virksomhet=abc');
+  });
+});
+
+// [Ny, KI-aktørsveipet 2026-12-07] Vises en aktør som bare er maskinelt foreslått, i KI-sporet og ikke i «Kvalitetssikret»? Får den merket, og
+// slipper en godkjent aktør det?
+describe('aktør i sporet', () => {
+  const foreslatt = merke({ art: 'virksomhet', godkjenning: 'maskinelt_foreslatt', kvalitetssikret: false, kilde: 'ki-aktorsveip:brreg', maskinelt: true });
+  const godkjent = merke({ art: 'virksomhet', godkjenning: 'godkjent', kvalitetssikret: true, kilde: 'seed', maskinelt: false });
+  it('KI-sporet viser alle, «Kvalitetssikret» skjuler den foreslåtte', () => {
+    expect(aktorISporet(foreslatt, 'ki')).toBe(true);
+    expect(aktorISporet(foreslatt, 'kvalitetssikret')).toBe(false);
+    expect(aktorISporet(godkjent, 'kvalitetssikret')).toBe(true);
+    expect(aktorISporet(undefined, 'kvalitetssikret')).toBe(true);
+  });
+  it('merket vises bare for en aktør som ikke er kvalitetssikret, og sier «ikke målt» uten måling', () => {
+    expect(visAktorMerke(foreslatt)).toBe(true);
+    expect(visAktorMerke(godkjent)).toBe(false);
+    expect(leddMerkeVisning(foreslatt).tekst).toBe('KI-forslag, ikke målt');
   });
 });
