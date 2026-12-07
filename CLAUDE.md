@@ -491,6 +491,12 @@ Funnet brukes til tre ting:
 Forvaltningsdatabasen er **aldri hjemmel**. Den har ikke de rettslige kildene, bare data om dem. Hjemmelen er vedtaket i korpuset (§0, docs/33
 §5.9 og §5.23). Finner du ikke navnet, eller databasen sier noe annet enn korpuset, rapporterer du det. Det rettes ikke etter databasen alene (§8).
 
+**Identiteten avgjøres av vedtaket** (prosjekteierens avgjørelse 2026-12-07, etter juristrunden). Om et organ er nedlagt og et nytt opprettet,
+eller om det har byttet navn, leses av vedtaket, ut fra ordlyd og sammenheng (docs/33 §5.9, P1/P2). Er vedtaket uklart, er identiteten uavklart.
+Den faller ikke tilbake på Forvaltningsdatabasen. Databasens syn vises som en ekstern merknad, og identiteter slås ikke sammen etter den. En enhet
+i databasen er heller ikke det samme som et rettslig organ: den kan være et sekretariat, en etatspost eller en avdeling. Et navn som mangler i
+databasen, beviser ingenting, og flere enheter med samme navn eller orgnr gir ingen kobling.
+
 ## Nyttige kommandoer
 
 Kjør appen (Browser-panelet, aldri `dotnet run` via Bash) — konfigurasjonene heter `regel-ide-api` og
