@@ -725,9 +725,9 @@ Den samme setningen står i metodenotatet (docs/profil/03 §5, «Statusen følge
   KI-agent og kontrollert av juristagenten, ikke av et menneske. Dataene endres ikke; linsen avgjør.
 - [Ny, Johanns svar 2026-12-07 (2)] **En node som bare er foreslått** (begrep med godkjenning `maskinelt_foreslatt`, `manuelt_foreslatt` eller
   fasit-`faglig_vurdert`; NULL regnes som gjeldende, §5.16) holder kantene og premissene som går til den, ute av «Kvalitetssikret»
-  (`Spor.ErNodeKvalitetssikret`). Rollen «kommunens klageorgan» opprettes som maskinelt forslag med `POST /api/ki-sporet/kommunens-klageorgan`
+  (`Spor.ErNodeKvalitetssikret`). [ENDRET, prosjekteierens avgjørelse 2026-12-07] Det gjelder også en aktør som bare er foreslått (§5.23). Rollen «kommunens klageorgan» opprettes som maskinelt forslag med `POST /api/ki-sporet/kommunens-klageorgan`
   (tørrkjøring som standard, `?skriv=true`, idempotent; `KiSporRolleTjeneste`). Hjemmel og tolkning er forhåndsklassifiseringens (n127, fvl.
-  § 28 andre ledd, fortolkning), og navnet er «kommunens klageorgan», ordet importene slår opp. Utdanningsdirektoratet venter i aktørkøen.
+  § 28 andre ledd, fortolkning), og navnet er «kommunens klageorgan», ordet importene slår opp. Utdanningsdirektoratet venter i aktørkøen. [ENDRET 2026-12-07] Det opprettes nå av KI-aktørsveipet som maskinelt forslag (§5.23).
 - **Hvem som har målt** står i registeret (`malt_av`): `ki-jurist` (juristagenten, en KI) eller `ki-fasit` (treff mot den KI-annoterte
   strukturfasiten). Ingen måling er gjort av en menneskelig jurist.
 - **Tillit er målt presisjon per regel**, ikke en vurdering per forslag. Hvert ledd slår opp regelen sin i presisjonsregisteret
@@ -3438,6 +3438,119 @@ Den nye påstanden er skrevet på 245 av #472-funnene (`oppfrisk`).
 - Påstanden i #429 sier fortsatt «Om den bare er et endringsvedtak, er ikke avklart». Den bruker ikke klassen.
 - LTI/forskrift/2005-02-18-167 («… gjøres det endringer …») er blandet etter regelen. Ett av de sju nye #429-funnene står der, og bør ses på i
   neste #429-måling.
+
+### 5.23 KI-aktørsveipet: hullet i aktørkatalogen (prosjekteierens avgjørelse 2026-12-07)
+
+**Hvorfor.** Utdanningsdirektoratet (970018131) sto i 175 ledd uten å være en aktør. Ni navnekandidater fra `strukturforslag` var «Godkjent»,
+men som generisk omtale (navneformen «utdanningsdirektoratet» uten aktør, Anne Systemforvalter 2026-12-03). Tjenesten «Tilsyn med økonomien i
+private barnehager» (t15) kunne derfor ikke importeres. Katalogen bygde på seedet fra august pluss kommunene, og navnesveipene hadde bare dekket en
+liten del av korpuset. Prosjekteieren avgjorde at hullet tettes med et maskinelt sveip over hele korpuset. Alt skrives som `maskinelt_foreslatt`,
+vises i KI-sporet og skjules i «Kvalitetssikret» (§4.6). Ingen skal godkjenne hundrevis av aktører for hånd. Spørsmålet det flytter er S1
+(docs/32 §3): hvem er aktøren bak navnet i loven?
+
+**Aktøren har godkjenning** (migrasjonen `VirksomhetGodkjenning`, docs/20 §2.10): `virksomheter.godkjenning` med strukturkantenes ordliste, og
+`virksomheter.oppdagelses_kilde`. Alle eksisterende rader er `godkjent`. `Spor.ErNodeKvalitetssikret` gjelder også aktører. I kjeden er en kant
+til eller fra en foreslått aktør et hull i «Kvalitetssikret», og en tjeneste den eier, står i «Hull» (docs/09 §62).
+
+**Sveipet** (`KiAktorsveipTjeneste`, reglene i `KiAktorsveipRegler`, `POST /api/ki-sporet/aktorsveip[?skriv=true]`, tørrkjøring er standard):
+- **Utvalget** er gjeldende noder i alle gjeldende, delte rettskilder med tekst: 6 671 kilder og 415 007 noder 2026-12-07. Det er de 10 412
+  gjeldende delte kildene minus referansene uten noder. Alle kildeformer er med, også rene endringsvedtak, fordi de har endringsformlene (se under).
+- **Kandidatene** kommer fra to mønstre:
+  - Ett ord med stor forbokstav som ender på et organord i bestemt entall (lukket liste `Organendelser`: -direktoratet, -tilsynet, -etaten,
+    -verket, -nemnda, -ombudet, -kontoret, -registeret, -rådet, -utvalget, -retten osv.). Det må være minst tre bokstaver foran endelsen, og
+    genitiv-s fjernes.
+  - Flerords- og forkortelsesmønstrene fra navnekandidatsveipet (`FinnKandidaterITekst`, kategorien virksomhet).
+
+  Det brede stor-bokstav-mønsteret er ikke brukt. Det ville sendt hvert egennavn i korpuset til Enhetsregisteret.
+- **Klassene**, prøvd i rekkefølge:
+
+| Klasse | Regel | Når | Skrives |
+|---|---|---|---|
+| a kjent | A1 registernavn, A2 navneform, A3 nodebegrep, A4 orgnr i katalogen, A5 generisk ord | Navnet finnes alt (uten skille på store og små bokstaver). En generisk navneform gir a bare når Enhetsregisteret ikke gir b eller c | Lovens skrivemåte som navneformforslag når treffet gikk via registernavnet eller orgnr (samme regel som #385 AC3) |
+| d ikke aktør | D1 | Navnet ender på «-registeret» eller «-registret»: et register, ikke en aktør | Ventende navnekandidater med navnet avvises av maskinen (`behandlet_av` NULL), med regelen som begrunnelse |
+| b ny aktør | B1 | Ett aktivt, eksakt navnetreff i Enhetsregisteret i offentlig forvaltning (sektor 6100 eller 6500) | Aktøren (registernavnet rått, #158) og lovens skrivemåte som gjeldende navneform med hjemmel der navnet står (`tekstfunn`), begge `maskinelt_foreslatt` |
+| c utgått navn | C1 | Eksakt tidligere navn på én aktiv enhet i Enhetsregisteret (`historiskeNavn`, samme orgnr) | Utgått navneform på enheten, med kilde utenfor korpus «register» (sekundær, lenke til Enhetsregisteret). Et navnebytte er samme aktør, så det skrives ingen etterfølgerkant (§5.9) |
+| e tvetydig | E1 flere treff, E2 utenfor offentlig forvaltning, E3 ingen treff, E4 registeret svarte ikke, E5 historisk navn på flere enheter, E6 slettet, E7 registernavnet er det gamle navnet med et tillegg, E8 navnet står i en kilde vedtatt etter navnebyttet | Alt annet | Ingenting. Navnet står i aktørkøen der det alt står |
+
+- **Forvaltningsnivå** settes bare for KOMM og FYLK (docs/20 §7.2). Alle 25 nye fikk «ikke satt».
+- **De godkjente kandidatene (punkt 3):** en navnekandidat med status Godkjent og navnet kobles til den nye navneformen, når spennet ikke er tagget
+  mot en aktør. En tagg mot en generisk navneform med samme ord flyttes, og den gamle referansen står i proveniensen. Ellers tagges spennet. Den
+  generiske navneformen slettes ikke (se «Åpent»).
+- **Enhetsregisteret:**
+  - Ett navnesøk per ukjent navn, og ett oppslag per aktør i katalogen med orgnr (utenom kommuner og fylkeskommuner) for historikken.
+  - Bare organisasjonsnavn sendes.
+  - Svarene caches i prosessen, og eventuelt i en fil (`RegelIde:KiAktorsveip:Cachefil`). Det går minst 200 ms mellom kallene, og en feil
+    caches aldri.
+  - 992 oppslag tok ca. 9 minutter.
+- **Idempotent:** en ny kjøring finner de nye aktørene og navneformene i katalogen (A1, A2) og skriver ingenting. b skrives før c, så en enhet
+  som både er ny og har et utgått navn, opprettes én gang.
+- **Sammenslåinger** (et navn som er gått over i en ANNEN enhet) skrives ikke. Rapporten viser bevisene fra endringsformelen «X» endres til «Y»
+  (`Sammenslaing`).
+
+**Kaldkjøringen 2026-12-07** ble gjort i kopien `regelide_aktorsveip` (pg_dump av delt `regelide` samme dag, API 5387). Rapportene står i
+`data/fasit/strukturmodell/ki-aktorsveip/kaldkjoring.json`.
+
+| Klasse | Navn | Forekomster |
+|---|---:|---:|
+| a kjent | 278 (A1 252, A2 26) | 21 497 |
+| b ny aktør | 25 | 3 033 |
+| c utgått navn | 7 | 237 |
+| d ikke aktør | 97 | 2 437 |
+| e tvetydig | 882 (E3 863, E2 9, E8 4, E7 3, E1 2, E5 1) | 11 298 |
+| Sum | 1 289 | 38 502 |
+
+- **Skrevet:**
+  - 25 aktører;
+  - 26 navneformer (25 gjeldende for de nye og 1 for en kjent aktør);
+  - 7 utgåtte navneformer;
+  - 2 navnekandidater avvist (registre);
+  - 9 tagger flyttet fra den generiske «utdanningsdirektoratet» til Utdanningsdirektoratet.
+- **Ny kjøring:** 0 skrivinger (a 310, b 0, c 0).
+- **De 25 nye** (forekomster): Patentstyret 828, Riksrevisjonen 337, Innkrevingsmyndigheten 333, Folketrygdfondet 287, Utdanningsdirektoratet 194,
+  Forbrukertilsynet 186, Utlendingsnemnda 134, Trygderetten 127, Nasjonalarkivet 126, Jernbanedirektoratet 97, Nord universitet 66,
+  Arbeidsretten 56, Veterinærinstituttet 43, Vegtilsynet 43, Finnmarkskommisjonen 38, Valgdirektoratet 30, Forbrukerrådet 23,
+  Mesterbrevnemnda 23, Artsdatabanken 15, Diskrimineringsnemnda 15, Barneombudet 11, Skogtiltaksfondet 8, Regelrådet 7, Bioteknologirådet 4,
+  Dagligvaretilsynet 2.
+- **De 7 utgåtte navnene** (enheten i parentes): Oljedirektoratet (Sokkeldirektoratet) 65, Petroleumstilsynet (Havindustritilsynet) 64,
+  Pasientskadenemnda (Nasjonalt klageorgan for helsetjenesten) 52, Kredittilsynet (Finanstilsynet) 40, Arkivverket (Nasjonalarkivet) 12,
+  Bioteknologinemnda (Bioteknologirådet) 3, Kvam kommune (Kvam herad) 1.
+- **Utdanningsdirektoratet:**
+  - opprettet som `maskinelt_foreslatt` med orgnr 970018131 og Kunnskapsdepartementet som overordnet;
+  - navneformen «Utdanningsdirektoratet» er gjeldende, `tekstfunn`, med hjemmel i forskrift 2024/900 § 19-4 første ledd (kilden der navnet står
+    flest ganger), og har de 9 taggene;
+  - `POST /api/fasit/tjenester/import?fil=barnehageloven.json&torrkjoring=false` ga deretter 16 tjenester (før 15);
+  - kjeden for barnehageloven viser 16 tjenester i KI-sporet og 0 i «Kvalitetssikret», fordi alle er fra en KI-laget fasit.
+- **Sammenslåinger med bevis i korpuset** (ikke skrevet): Vegdirektoratet → Statens vegvesen (350 forekomster), Rikstrygdeverket → Arbeids- og
+  velferdsdirektoratet (37, ikke i katalogen), Regionvegkontoret → Statens vegvesen (7).
+- **Kaldsjekket i nettleseren** (web 5373 mot API 5387), fra forsiden via menyen «Aktører»: KI-sporet viser 594 aktører og «25 aktører er bare
+  maskinelt foreslått»; ARBEIDSRETTEN har merket «KI-forslag, 1,00 (0,87–1,00), n=25, målt av KI-jurist 2026-12-07». Bryteren gir
+  `?spor=kvalitetssikret` og 569 aktører. Aktørsiden for Utdanningsdirektoratet har merket, med regelen og målingen i `title`.
+
+**Målt** av juristagenten (en KI, ikke en menneskelig jurist) på et stratifisert utvalg: `ki-aktorsveip/inndata.json` (76 kort, bygget av
+`utvalg.py`) og `runde1/svar.json`. Presisjon = holder / (holder + holder ikke), med Wilson 95 %. Tallene står i presisjonsregisteret med
+`malt_av` = `ki-jurist`.
+
+| Klasse | Utvalg | Presisjon | Feil |
+|---|---|---|---|
+| a | 12 av 278 | 0,92 (0,65–0,99), 11/12 | «Forsvarsombudet» er lederrollen i Ombudsnemnda (forsvarsombudsloven §§ 7 og 9) |
+| b | alle 25 | 1,00 (0,87–1,00), 25/25 | ingen |
+| c | alle 11 før E8 | 0,73, 8/11. Etter E8: 0,86 (0,49–0,97), 6/7 (samme utvalg, så tallet er optimistisk) | Skattedirektoratet og Tolldirektoratet er gjeldende i lover vedtatt etter navnebyttet (rettet med E8). Pasientskadenemnda er en egen nemnd, ikke et tidligere navn på Helseklage (står igjen) |
+| d | 12 av 97 | 1,00 (0,76–1,00), 12/12 | ingen |
+| e | 16 av 882 | 0,94 (0,72–0,99), 15/16 | «Polarinstituttet» er kortform for Norsk Polarinstitutt |
+
+Merket på en ny aktør viser b-målingen. Regel E8 ble lagt til etter runde 1. Den tok også Forbrukerombudet og Riksarkivet ut av c, selv om
+juristen godtok dem. Prisen er lavere gjenfinning, ikke gjetning.
+
+**Åpent, til prosjekteieren:**
+- **Sammenslåinger (modellvalg).** Skal et navn som er gått over i en annen enhet (Vegdirektoratet → Statens vegvesen, Stiftelsestilsynet →
+  Lotteri- og stiftelsestilsynet) bli en utgått navneform på den nye enheten, eller en nedlagt aktør med R etterfolger (§5.9)? Anbefaling: en
+  nedlagt aktør med etterfølger, med endringsformelen eller overføringssetningen i korpuset som hjemmel, fordi det var et annet organ (som
+  departementene i §5.9). Ikke bygget.
+- **Den generiske navneformen «utdanningsdirektoratet»** står igjen uten tagger. Anbefaling: avvis den. Et egennavn er ikke en generisk omtale, og
+  oppslaget er flertydig så lenge begge finnes (§5.7).
+- **Pasientskadenemnda** (c) bør avvises som utgått navn og opprettes som egen aktør uten orgnr. Det samme gjelder organer uten egen enhet i
+  registeret, som Forbrukerklageutvalget og Riksvalgstyret (e, juristens merknad).
+- **Visningsnavnet** for en ny aktør er registernavnet med «Navneform mangler». Grunnen er at bare en godkjent navneform blir visningsnavn (§5.8).
 
 ### 5.6 Konvertering av eksisterende data
 
