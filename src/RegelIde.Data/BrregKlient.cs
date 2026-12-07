@@ -30,6 +30,21 @@ public sealed class BrregKlient(HttpClient http)
     }
 
     /// <summary>
+    /// [Ny, KI-aktørsveipet 2026-12-07] Som <see cref="SokAsync"/>, men med feilen når kallet ikke fikk et ekte svar. Et tomt søkeresultat og en
+    /// nettverksfeil er to ulike ting: det første er «ingen treff», det andre er «ikke spurt» og skal aldri klassifiseres som fravær (docs/31 §3).
+    /// </summary>
+    public async Task<(IReadOnlyList<BrregEnhet> Enheter, string? Feil)> SokMedFeilAsync(string tekst, int antall = 100, CancellationToken ct = default)
+    {
+        var url = $"{BaseUrl}/enheter?size={antall}&{ByggSokeparameter(tekst)}";
+        var (resultat, feil) = await HentAsync<BrregSokeResultat>(url, ct);
+        return (resultat?.Embedded?.Enheter ?? [], feil);
+    }
+
+    /// <summary>[Ny, KI-aktørsveipet] Ett oppslag på en hovedenhet med feilen (se <see cref="SokMedFeilAsync"/>). Ingen underenhet-fallback.</summary>
+    public async Task<(BrregEnhet? Enhet, string? Feil)> HentHovedenhetMedFeilAsync(string orgnr, CancellationToken ct = default) =>
+        await HentAsync<BrregEnhet>($"{BaseUrl}/enheter/{orgnr.Replace(" ", "")}", ct);
+
+    /// <summary>
     /// Ett konkret oppslag på organisasjonsnummer — prøver hovedenhet først, deretter underenhet
     /// (driftsenhet/avdeling) som fallback, siden Brreg har to separate endepunkt for de to formene.
     /// </summary>
@@ -101,6 +116,18 @@ public sealed class BrregEnhet
     public BrregAdresse? Forretningsadresse { get; set; }
 
     public bool ErAktiv => Slettedato is null;
+
+    /// <summary>[Ny, KI-aktørsveipet 2026-12-07] Tidligere navn på SAMME enhet (samme organisasjonsnummer), med registreringsdatoene i
+    /// Enhetsregisteret. Verifisert live 2026-12-07: 974761076 SKATTEETATEN har SKATTEDIREKTORATET (1995–2011), 870917732 SOKKELDIREKTORATET har
+    /// OLJEDIREKTORATET (1995–2024). Et navnebytte er samme aktør (docs/33 §5.9), ikke en etterfølger.</summary>
+    public List<BrregHistoriskNavn> HistoriskeNavn { get; set; } = [];
+}
+
+public sealed class BrregHistoriskNavn
+{
+    public string Navn { get; set; } = "";
+    public string? FraDato { get; set; }
+    public string? TilDato { get; set; }
 }
 
 public sealed class BrregKode

@@ -1,0 +1,771 @@
+using System.Collections.Concurrent;
+using System.Text.RegularExpressions;
+using Microsoft.EntityFrameworkCore;
+
+namespace RegelIde.Data;
+
+// [Ny, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] Hullet i aktørkatalogen tettes med et maskinelt sveip over hele korpuset, og
+// resultatet er maskinelle forslag i KI-sporet, ikke en kø et menneske må godkjenne rad for rad. Bakgrunnen: Utdanningsdirektoratet (970018131)
+// sto i 175 ledd uten å være en aktør. Katalogen bygger på seedet fra august (447 rader) pluss kommunene, og navnesveipene har bare dekket en
+// liten del av korpuset. Reglene (docs/33 §5.23):
+//
+//   a  eksisterende aktør, navneform eller nodebegrep             → kobles (navneform som forslag når treffet gikk via registernavnet)
+//   b  ny aktør med ÉTT aktivt, eksakt treff i Enhetsregisteret   → aktør + gjeldende navneform, begge maskinelt_foreslatt
+//      i offentlig forvaltning (sektor 6100/6500)
+//   c  utgått navn: eksakt historisk navn på ÉN enhet i Enhetsregisteret → utgått navneform på den enheten (navnebytte = samme aktør, §5.9)
+//   d  register (navnet ender på «-registeret»/«-registret»)      → «ikke aktør»; ventende navnekandidater avvises av maskinen
+//   e  alt annet: flere treff, treff utenfor offentlig forvaltning, ingen treff → skrives ikke; står i aktørkøen der det alt står
+//
+// Ingenting gjettes (CLAUDE.md §8): et treff må være eksakt og entydig, ellers står navnet. En sammenslåing (et navn som er gått over i en
+// ANNEN enhet) er et modellvalg og skrives ikke (se KiAktorsveipRapport.Sammenslaing).
+
+/// <summary>Klassene i sveipet. Kodene står i rapporten og i begrunnelsene.</summary>
+public static class KiAktorklasse
+{
+    public const string Kjent = "a";
+    public const string NyBrreg = "b";
+    public const string UtgattNavn = "c";
+    public const string IkkeAktor = "d";
+    public const string Tvetydig = "e";
+    public static readonly string[] Alle = [Kjent, NyBrreg, UtgattNavn, IkkeAktor, Tvetydig];
+}
+
+/// <summary>Klassifiseringen av ett navn: klassen, regelen og grunnen i klart språk, og treffet regelen bygger på.</summary>
+public sealed record KiAktorKlassifisering(string Klasse, string Regel, string Grunn)
+{
+    /// <summary>Den kjente aktøren (a, eller målet for et utgått navn i c når den finnes i katalogen).</summary>
+    public Guid? VirksomhetId { get; init; }
+    /// <summary>Treffet i Enhetsregisteret (b, c, og a når orgnr alt står i katalogen).</summary>
+    public KiBrregTreff? Treff { get; init; }
+    /// <summary>For c: det historiske navnet slik registeret har det, med registreringsdatoene.</summary>
+    public BrregHistoriskNavn? HistorisktNavn { get; init; }
+    /// <summary>Det finnes en generisk navneform med samme ord (oppslaget er da flertydig, docs/33 §5.7).</summary>
+    public string? GeneriskNavneform { get; init; }
+}
+
+/// <summary>Et treff i Enhetsregisteret, bare feltene sveipet bruker (ingen persondata).</summary>
+public sealed record KiBrregTreff(string Orgnr, string Navn, string? Orgform, string? Sektor, bool Aktiv, string? Overordnet, string? Hjemmeside,
+    IReadOnlyList<BrregHistoriskNavn> Historikk)
+{
+    public static KiBrregTreff Fra(BrregEnhet e) => new(e.Organisasjonsnummer, e.Navn, e.Organisasjonsform?.Kode, e.InstitusjonellSektorkode?.Kode,
+        e.ErAktiv, e.OverordnetEnhet, e.Hjemmeside, e.HistoriskeNavn);
+
+    public string Url => $"https://data.brreg.no/enhetsregisteret/oppslag/enheter/{Orgnr}";
+}
+
+/// <summary>Det kjente: navn i små bokstaver → hva navnet er i basen. Bygget én gang per sveip.</summary>
+public sealed class KiAktorKjente
+{
+    /// <summary>Registernavn og navneformer (ikke avviste) for aktører som ikke er erstattet.</summary>
+    public Dictionary<string, (Guid VirksomhetId, string Hva)> Aktorer { get; } = new(StringComparer.Ordinal);
+    /// <summary>Gjeldende nodebegreper (klasse, rolle, område, gruppe).</summary>
+    public Dictionary<string, string> Nodebegreper { get; } = new(StringComparer.Ordinal);
+    /// <summary>Generiske navneformer (docs/33 §5.7): ord som «departementet», «kommunen».</summary>
+    public HashSet<string> Generiske { get; } = new(StringComparer.Ordinal);
+    /// <summary>Orgnr i katalogen → aktøren.</summary>
+    public Dictionary<string, Guid> Orgnr { get; } = new(StringComparer.Ordinal);
+}
+
+/// <summary>
+/// [Ny, KI-aktørsveipet] De rene reglene: kandidatene i en tekst og klassifiseringen av ett navn. Uten database og nettverk, så de kan testes
+/// (<c>KiAktorsveipReglerTests</c>).
+/// </summary>
+public static class KiAktorsveipRegler
+{
+    /// <summary>
+    /// Endelsene som gjør et sammensatt ord med stor forbokstav til en kandidat: organordet i bestemt entall (lukket liste). Lista er den
+    /// prosjekteieren nevnte (-direktoratet, -tilsynet, -etaten, -verket, -nemnda, -ombudet, -kontoret, -registeret) og organordene med samme
+    /// form i korpuset. Den sier bare hva som er verdt et oppslag; klassen avgjøres av katalogen og Enhetsregisteret, aldri av endelsen alene
+    /// (unntaket er registrene, regel D1).
+    /// </summary>
+    public static readonly string[] Organendelser =
+    [
+        "direktoratet", "tilsynet", "etaten", "verket", "nemnda", "nemnden", "ombudet", "kontoret", "registeret", "registret", "registrene",
+        "rådet", "utvalget", "senteret", "instituttet", "styret", "banken", "kassen", "fondet", "retten", "revisjonen", "forvaltningen",
+        "myndigheten", "tjenesten", "arkivet", "biblioteket", "akademiet", "departementet", "domstolen", "kommisjonen", "sekretariatet",
+    ];
+
+    /// <summary>Stor forbokstav, minst tre bokstaver foran endelsen (så «Området» og «Utstyret» ikke er «om-rådet» og «ut-styret»), og valgfri
+    /// genitiv-s. Ingen bokstav, siffer eller bindestrek rett foran (samme ordgrense som <see cref="AktoridentitetTjeneste.HeleOrd"/>).</summary>
+    private static readonly Regex Endelsesmonster = new(
+        @"(?<![\p{L}\p{N}-])(?<navn>\p{Lu}\p{Ll}{2,}?(?:" + string.Join('|', Organendelser.OrderByDescending(e => e.Length)) + @"))(?<gen>s)?(?![\p{L}\p{N}])",
+        RegexOptions.CultureInvariant);
+
+    /// <summary>Et funn i en tekst: posisjonen og lengden slik teksten står, og grunnformen (genitiv-s fjernet for endelsesmønsteret).</summary>
+    public sealed record Funn(int Start, int Lengde, string Tekst, string Grunnform, bool Genitiv, string Monster);
+
+    public const string MonsterEndelse = "endelse";
+    public const string MonsterFlerord = "flerord";
+
+    /// <summary>Kandidatene i én tekst: endelsesmønsteret og de eksisterende flerords- og forkortelsesmønstrene fra navnekandidatsveipet
+    /// (<see cref="NavnekandidatOppdagelseTjeneste.FinnKandidaterITekst"/>, bare kategorien virksomhet). Overlapp: det lengste vinner.</summary>
+    public static List<Funn> FinnKandidater(string tekst)
+    {
+        var alle = new List<Funn>();
+        foreach (var (start, lengde, kategori) in NavnekandidatOppdagelseTjeneste.FinnKandidaterITekst(tekst))
+        {
+            if (kategori != "virksomhet") continue;
+            var t = tekst.Substring(start, lengde);
+            alle.Add(new Funn(start, lengde, t, t, false, MonsterFlerord));
+        }
+        foreach (Match m in Endelsesmonster.Matches(tekst))
+        {
+            alle.Add(new Funn(m.Index, m.Length, m.Value, m.Groups["navn"].Value, m.Groups["gen"].Success, MonsterEndelse));
+        }
+        var valgt = new List<Funn>();
+        foreach (var f in alle.OrderByDescending(f => f.Lengde).ThenBy(f => f.Start))
+        {
+            if (valgt.Any(v => f.Start < v.Start + v.Lengde && v.Start < f.Start + f.Lengde)) continue;
+            valgt.Add(f);
+        }
+        return valgt.OrderBy(f => f.Start).ToList();
+    }
+
+    /// <summary>Navn slik de sammenlignes: store bokstaver, mellomrom slått sammen («LOTTERI-  OG STIFTELSESTILSYNET» i registeret).</summary>
+    public static string Normaliser(string s) => Regex.Replace(s.Trim(), @"\s+", " ").ToUpperInvariant();
+
+    /// <summary>Nøkkelen i <see cref="KiAktorKjente"/>: små bokstaver, mellomrom slått sammen.</summary>
+    public static string Nokkel(string s) => Regex.Replace(s.Trim(), @"\s+", " ").ToLowerInvariant();
+
+    /// <summary>Institusjonell sektor i offentlig forvaltning (SSB): statsforvaltningen og kommuneforvaltningen. Et treff utenfor er ikke
+    /// entydig nok til å bli en aktør maskinelt (en forening eller et selskap med samme navn som et organord), og står som e.</summary>
+    public static readonly string[] OffentligSektor = ["6100", "6500"];
+
+    /// <summary>
+    /// Klassifiserer ett navn. <paramref name="sok"/> er de eksakte og ikke-eksakte treffene for navnet (null = ikke slått opp: navnet er alt
+    /// avgjort av katalogen eller regel D1); <paramref name="brregFeil"/> er satt når oppslaget feilet; <paramref name="historikk"/> er alle
+    /// enheter sveipet kjenner historikken til (katalogens og søkenes).
+    /// </summary>
+    public static KiAktorKlassifisering Klassifiser(string navn, KiAktorKjente kjente, IReadOnlyList<KiBrregTreff>? sok, string? brregFeil,
+        IReadOnlyCollection<KiBrregTreff> historikk)
+    {
+        var nokkel = Nokkel(navn);
+        var generisk = kjente.Generiske.Contains(nokkel) ? nokkel : null;
+        if (kjente.Aktorer.TryGetValue(nokkel, out var aktor))
+        {
+            return new KiAktorKlassifisering(KiAktorklasse.Kjent, aktor.Hva == "registernavn" ? "A1" : "A2",
+                aktor.Hva == "registernavn" ? "Samme navn som registernavnet til en aktør i katalogen." : "Samme ord som en navneform for en aktør i katalogen.")
+            { VirksomhetId = aktor.VirksomhetId, GeneriskNavneform = generisk };
+        }
+        if (kjente.Nodebegreper.TryGetValue(nokkel, out var kategori))
+        {
+            return new KiAktorKlassifisering(KiAktorklasse.Kjent, "A3", $"Samme ord som et kjent begrep ({kategori}).") { GeneriskNavneform = generisk };
+        }
+        if (nokkel.EndsWith("registeret", StringComparison.Ordinal) || nokkel.EndsWith("registret", StringComparison.Ordinal))
+        {
+            return new KiAktorKlassifisering(KiAktorklasse.IkkeAktor, "D1",
+                "Navnet er et register (bestemt entall av «register»): et datasett som føres av en aktør, ikke en aktør selv.");
+        }
+        if (brregFeil is not null)
+        {
+            return new KiAktorKlassifisering(KiAktorklasse.Tvetydig, "E4", $"Enhetsregisteret svarte ikke: {brregFeil}") { GeneriskNavneform = generisk };
+        }
+        if (sok is null)
+        {
+            return new KiAktorKlassifisering(KiAktorklasse.Tvetydig, "E0", "Ikke slått opp i Enhetsregisteret.") { GeneriskNavneform = generisk };
+        }
+
+        var norm = Normaliser(navn);
+        var eksakte = sok.Where(t => Normaliser(t.Navn) == norm).GroupBy(t => t.Orgnr).Select(g => g.First()).ToList();
+        if (eksakte.Count > 1)
+        {
+            return Ute("E1", $"{eksakte.Count} enheter i Enhetsregisteret har navnet ({string.Join(", ", eksakte.Select(t => t.Orgnr))}).");
+        }
+        if (eksakte.Count == 1)
+        {
+            var t = eksakte[0];
+            if (!t.Aktiv) return Ute("E6", $"Treffet {t.Orgnr} er slettet i Enhetsregisteret.");
+            if (!OffentligSektor.Contains(t.Sektor)) return Ute("E2", $"Treffet {t.Orgnr} er ikke i offentlig forvaltning (sektor {t.Sektor ?? "ukjent"}).");
+            if (kjente.Orgnr.TryGetValue(t.Orgnr, out var finnes))
+            {
+                return new KiAktorKlassifisering(KiAktorklasse.Kjent, "A4", $"Enhetsregisteret gir {t.Orgnr}, som alt er i katalogen under et annet navn.")
+                { VirksomhetId = finnes, Treff = t, GeneriskNavneform = generisk };
+            }
+            return new KiAktorKlassifisering(KiAktorklasse.NyBrreg, "B1",
+                $"Ett aktivt, eksakt treff i Enhetsregisteret i offentlig forvaltning: {t.Orgnr} {t.Navn} ({t.Orgform}, sektor {t.Sektor}).")
+            { Treff = t, GeneriskNavneform = generisk };
+        }
+
+        // Ingen med navnet i dag: er det et tidligere navn på én enhet?
+        var historiske = historikk
+            .SelectMany(t => t.Historikk.Where(h => Normaliser(h.Navn) == norm).Select(h => (Treff: t, Navn: h)))
+            .GroupBy(x => x.Treff.Orgnr).Select(g => g.First()).ToList();
+        if (historiske.Count > 1)
+        {
+            return Ute("E5", $"Navnet er et tidligere navn på {historiske.Count} enheter ({string.Join(", ", historiske.Select(h => h.Treff.Orgnr))}).");
+        }
+        if (historiske.Count == 1)
+        {
+            var (t, h) = historiske[0];
+            if (!t.Aktiv) return Ute("E6", $"Navnet er et tidligere navn på {t.Orgnr}, som er slettet.");
+            if (!OffentligSektor.Contains(t.Sektor)) return Ute("E2", $"Navnet er et tidligere navn på {t.Orgnr}, som ikke er i offentlig forvaltning.");
+            return new KiAktorKlassifisering(KiAktorklasse.UtgattNavn, "C1",
+                $"Tidligere navn på {t.Orgnr} {t.Navn} i Enhetsregisteret ({Dato(h.FraDato)}–{Dato(h.TilDato)}). Samme enhet, så et navnebytte, "
+                + "ikke en etterfølger (docs/33 §5.9).")
+            { Treff = t, HistorisktNavn = h, VirksomhetId = kjente.Orgnr.TryGetValue(t.Orgnr, out var v) ? v : null, GeneriskNavneform = generisk };
+        }
+        if (generisk is not null)
+        {
+            return new KiAktorKlassifisering(KiAktorklasse.Kjent, "A5", "Samme ord som en generisk navneform (docs/33 §5.7).") { GeneriskNavneform = generisk };
+        }
+        return Ute("E3", "Ingen enhet i Enhetsregisteret har navnet, i dag eller tidligere.");
+
+        KiAktorKlassifisering Ute(string regel, string grunn) => new(KiAktorklasse.Tvetydig, regel, grunn) { GeneriskNavneform = generisk };
+    }
+
+    private static string Dato(string? d) => string.IsNullOrEmpty(d) ? "?" : d.Length >= 10 ? d[..10] : d;
+
+    /// <summary>
+    /// Bevis for en sammenslåing i korpuset: endringsformelen «X» endres til «Y» (eller «erstattes med»), der X er navnet. Lest bare som bevis
+    /// i rapporten. Om X skal bli en utgått navneform på Y eller en nedlagt aktør med Y som etterfølger, er et modellvalg (docs/33 §5.23).
+    /// </summary>
+    public static IEnumerable<(string Ny, int Start)> FinnEndringsformel(string tekst, string navn)
+    {
+        var r = new Regex(@"«" + Regex.Escape(navn) + @"s?»\s*(?:endres\s+til|erstattes\s+med|blir)\s*«(?<ny>[^»]{3,120})»",
+            RegexOptions.CultureInvariant);
+        foreach (Match m in r.Matches(tekst)) yield return (m.Groups["ny"].Value.Trim(), m.Index);
+    }
+}
+
+// ------------------------------------------------------------------------------------------------ Rapporten
+
+public sealed record KiAktorForekomst(Guid RettskildeId, string Eid, int Start, int Lengde, string Tekst, bool Genitiv);
+
+/// <summary>Ett navn i rapporten.</summary>
+public sealed record KiAktorNavn(string Navn, int Forekomster, int Rettskilder, string Klasse, string Regel, string Grunn)
+{
+    public string? Orgnr { get; init; }
+    public string? Registernavn { get; init; }
+    public string? Forvaltningsniva { get; init; }
+    public Guid? VirksomhetId { get; set; }
+    public string? Navneform { get; init; }
+    public string? GeneriskNavneform { get; init; }
+    /// <summary>Hva skrivingen gjorde (eller ville gjort) for navnet: «opprettet», «finnes», «navneform», «avvist N», tom = ingenting.</summary>
+    public List<string> Skrevet { get; init; } = [];
+}
+
+/// <summary>Et navn som korpuset sier er gått over i en annen aktør (endringsformelen). Skrives ikke: modellvalg.</summary>
+public sealed record KiAktorSammenslaing(string Navn, int Forekomster, string NyttNavn, Guid? NyVirksomhetId, Guid RettskildeId, string Eid, string Tittel);
+
+public sealed record KiAktorsveipRapport(bool Skrevet, int Rettskilder, int Noder, int Navn, int Forekomster)
+{
+    public Dictionary<string, int> NavnPerKlasse { get; init; } = [];
+    public Dictionary<string, int> ForekomsterPerKlasse { get; init; } = [];
+    public Dictionary<string, int> NavnPerRegel { get; init; } = [];
+    /// <summary>Nye aktører (b) per forvaltningsnivå etter docs/20 §7.2 (bare KOMM/FYLK gir et nivå; resten er «ikke satt»).</summary>
+    public Dictionary<string, int> NyePerForvaltningsniva { get; init; } = [];
+    public int BrregOppslag { get; init; }
+    public int BrregFraCache { get; init; }
+    public Dictionary<string, int> Skrivinger { get; init; } = [];
+    public List<KiAktorNavn> Nye { get; init; } = [];
+    public List<KiAktorNavn> Utgatte { get; init; } = [];
+    public List<KiAktorNavn> IkkeAktorer { get; init; } = [];
+    public List<KiAktorNavn> Tvetydige { get; init; } = [];
+    public List<KiAktorNavn> Kjente { get; init; } = [];
+    public List<KiAktorSammenslaing> Sammenslaing { get; init; } = [];
+    /// <summary>Navnekandidater med status Godkjent som er koblet til en ny aktør (punkt 3), per navn.</summary>
+    public Dictionary<string, int> GodkjenteKoblet { get; init; } = [];
+}
+
+// ------------------------------------------------------------------------------------------------ Tjenesten
+
+/// <summary>
+/// [Ny, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] Sveipet over alle gjeldende, delte rettskilder med tekst. Tørrkjøring er standard
+/// (bare lesing og oppslag i Enhetsregisteret); <c>skriv</c> skriver i én transaksjon. Idempotent: en ny kjøring finner de nye aktørene i
+/// katalogen (klasse a, regel A1/A4) og skriver ingenting.
+/// <para>Enhetsregisteret: ett navnesøk per ukjent navn og ett oppslag per aktør i katalogen med orgnr (utenom kommuner og fylkeskommuner),
+/// for historikken. Svarene caches i prosessen, og det går minst <see cref="Pause"/> mellom kallene. Bare organisasjonsnavn sendes.</para>
+/// </summary>
+public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg, TekstTaggTjeneste tekstTagger, VirksomhetOppslagTjeneste oppslag)
+{
+    public const string KildeNyAktor = "ki-aktorsveip:brreg";
+    public const string KildeNavneform = "ki-aktorsveip:lovtekst";
+    public const string KildeUtgatt = "ki-aktorsveip:brreg-historikk";
+    public const string KildeAvvisning = "ki-aktorsveip";
+
+    public static TimeSpan Pause { get; set; } = TimeSpan.FromMilliseconds(200);
+
+    private static readonly ConcurrentDictionary<string, (IReadOnlyList<KiBrregTreff> Treff, DateTimeOffset Hentet)> Sokecache = new();
+    private static readonly ConcurrentDictionary<string, KiBrregTreff?> Enhetcache = new();
+    private static readonly SemaphoreSlim Port = new(1, 1);
+    private static DateTimeOffset _sisteKall = DateTimeOffset.MinValue;
+
+    private int _oppslag;
+    private int _fraCache;
+
+    private sealed class Navnedata(string navn)
+    {
+        public string Navn { get; } = navn;
+        public List<KiAktorForekomst> Forekomster { get; } = [];
+        public Dictionary<string, int> Skrivemater { get; } = new(StringComparer.Ordinal);
+    }
+
+    public async Task<KiAktorsveipRapport> KjorAsync(bool skriv, string bruker, CancellationToken ct = default, int minForekomster = 1,
+        IReadOnlyCollection<Guid>? bareRettskilder = null)
+    {
+        // 1. Kandidatene i korpuset: gjeldende noder i gjeldende, delte rettskilder (samme utvalg som navnekandidatsveipet, men alle kildeformer).
+        var kilder = await db.Rettskilder.Where(r => r.Entitetsstatus == "gjeldende" && r.VirksomhetId == null)
+            .Where(r => bareRettskilder == null || bareRettskilder.Contains(r.Id))
+            .Select(r => new { r.Id, Tittel = r.Kortnavn ?? r.Tittel, r.Kildetype, r.Importrolle }).ToDictionaryAsync(r => r.Id, ct);
+        var kildeIder = kilder.Keys.ToList();
+        var navn = new Dictionary<string, Navnedata>(StringComparer.Ordinal);
+        var noder = 0;
+        var rettskilderMedTekst = new HashSet<Guid>();
+        var nodestrom = db.RettskildeNoder.AsNoTracking()
+            .Where(n => n.Entitetsstatus == "gjeldende" && !n.Opphevet && n.Tekst != null && kildeIder.Contains(n.RettskildeId))
+            .Select(n => new { n.RettskildeId, n.Eid, n.Tekst }).AsAsyncEnumerable();
+        await foreach (var n in nodestrom.WithCancellation(ct))
+        {
+            noder++;
+            rettskilderMedTekst.Add(n.RettskildeId);
+            foreach (var f in KiAktorsveipRegler.FinnKandidater(n.Tekst!))
+            {
+                var nokkel = KiAktorsveipRegler.Nokkel(f.Grunnform);
+                if (!navn.TryGetValue(nokkel, out var d)) navn[nokkel] = d = new Navnedata(f.Grunnform);
+                d.Forekomster.Add(new KiAktorForekomst(n.RettskildeId, n.Eid, f.Start, f.Lengde, f.Tekst, f.Genitiv));
+                if (!f.Genitiv) d.Skrivemater[f.Grunnform] = d.Skrivemater.GetValueOrDefault(f.Grunnform) + 1;
+            }
+        }
+
+        // 2. Det kjente.
+        var kjente = await ByggKjenteAsync(ct);
+
+        // 3. Historikken til katalogens enheter (navnebytter på samme orgnr).
+        var historikk = new Dictionary<string, KiBrregTreff>(StringComparer.Ordinal);
+        var katalogOrgnr = await db.Virksomheter
+            .Where(v => v.Organisasjonsnummer != null && v.ErstattetAvId == null && v.Livsstatus == null
+                        && (v.Forvaltningsniva == null || (v.Forvaltningsniva != "kommune" && v.Forvaltningsniva != "fylkeskommune")))
+            .Select(v => v.Organisasjonsnummer!).ToListAsync(ct);
+
+        // 4. Klassifiser hvert navn.
+        var utvalg = navn.Values.Where(d => d.Forekomster.Count >= minForekomster).OrderByDescending(d => d.Forekomster.Count).ToList();
+        var sok = new Dictionary<string, (IReadOnlyList<KiBrregTreff>? Treff, string? Feil)>(StringComparer.Ordinal);
+        foreach (var d in utvalg)
+        {
+            var nokkel = KiAktorsveipRegler.Nokkel(d.Navn);
+            var forelopig = KiAktorsveipRegler.Klassifiser(d.Navn, kjente, null, null, []);
+            if (forelopig.Klasse is KiAktorklasse.Kjent or KiAktorklasse.IkkeAktor) continue; // avgjort av katalogen eller D1: ikke slått opp
+            sok[nokkel] = await SokAsync(d.Navn, ct);
+            foreach (var t in sok[nokkel].Treff ?? []) historikk.TryAdd(t.Orgnr, t);
+        }
+        if (sok.Values.Any(s => s.Treff is { Count: > 0 } || s.Feil is null))
+        {
+            foreach (var orgnr in katalogOrgnr.Where(o => !historikk.ContainsKey(o)))
+            {
+                if (await HentEnhetAsync(orgnr, ct) is { } t) historikk[orgnr] = t;
+            }
+        }
+
+        var klassifisert = new List<(Navnedata Data, KiAktorKlassifisering K)>();
+        foreach (var d in utvalg)
+        {
+            var nokkel = KiAktorsveipRegler.Nokkel(d.Navn);
+            var (treff, feil) = sok.TryGetValue(nokkel, out var s) ? s : (null, null);
+            klassifisert.Add((d, KiAktorsveipRegler.Klassifiser(d.Navn, kjente, treff, feil, historikk.Values)));
+        }
+
+        // 5. Sammenslåinger: bevis fra endringsformelen for navnene uten treff (rapporten, ikke skriving).
+        var sammenslaing = await FinnSammenslaingAsync(klassifisert.Where(x => x.K.Regel == "E3").Select(x => x.Data).ToList(), kjente, kilder.ToDictionary(k => k.Key, k => k.Value.Tittel), ct);
+
+        // 6. Skriv.
+        var skrivinger = new Dictionary<string, int>();
+        var navnerader = new List<KiAktorNavn>();
+        var koblet = new Dictionary<string, int>();
+        await using var tx = skriv && db.Database.IsRelational() ? await db.Database.BeginTransactionAsync(ct) : null;
+        foreach (var (d, k) in klassifisert)
+        {
+            var rad = new KiAktorNavn(d.Navn, d.Forekomster.Count, d.Forekomster.Select(f => f.RettskildeId).Distinct().Count(), k.Klasse, k.Regel, k.Grunn)
+            {
+                Orgnr = k.Treff?.Orgnr, Registernavn = k.Treff?.Navn, VirksomhetId = k.VirksomhetId, GeneriskNavneform = k.GeneriskNavneform,
+                Forvaltningsniva = k.Klasse == KiAktorklasse.NyBrreg ? Forvaltningsnivaa(k.Treff!.Orgform) : null,
+                Navneform = EnSkrivemate(d),
+            };
+            switch (k.Klasse)
+            {
+                case KiAktorklasse.NyBrreg:
+                    await SkrivNyAsync(d, k, rad, skriv, bruker, kilder.ToDictionary(x => x.Key, x => (x.Value.Tittel, x.Value.Kildetype, x.Value.Importrolle)), koblet, ct);
+                    break;
+                case KiAktorklasse.Kjent when k.Regel is "A1" or "A4" && k.VirksomhetId is { } vid:
+                    await SkrivNavneformForKjentAsync(d, vid, rad, skriv, bruker, kilder.ToDictionary(x => x.Key, x => (x.Value.Tittel, x.Value.Kildetype, x.Value.Importrolle)), ct);
+                    break;
+                case KiAktorklasse.UtgattNavn:
+                    await SkrivUtgattAsync(d, k, rad, skriv, bruker, ct);
+                    break;
+                case KiAktorklasse.IkkeAktor:
+                    await AvvisVentendeAsync(d, k, rad, skriv, ct);
+                    break;
+            }
+            foreach (var s in rad.Skrevet) skrivinger[s.Split(' ')[0]] = skrivinger.GetValueOrDefault(s.Split(' ')[0]) + 1;
+            navnerader.Add(rad);
+        }
+        if (tx is not null) await tx.CommitAsync(ct);
+
+        var rapport = new KiAktorsveipRapport(skriv, rettskilderMedTekst.Count, noder, utvalg.Count, utvalg.Sum(d => d.Forekomster.Count))
+        {
+            NavnPerKlasse = KiAktorklasse.Alle.ToDictionary(c => c, c => navnerader.Count(r => r.Klasse == c)),
+            ForekomsterPerKlasse = KiAktorklasse.Alle.ToDictionary(c => c, c => navnerader.Where(r => r.Klasse == c).Sum(r => r.Forekomster)),
+            NavnPerRegel = navnerader.GroupBy(r => r.Regel).OrderBy(g => g.Key).ToDictionary(g => g.Key, g => g.Count()),
+            NyePerForvaltningsniva = navnerader.Where(r => r.Klasse == KiAktorklasse.NyBrreg)
+                .GroupBy(r => r.Forvaltningsniva ?? "ikke satt").ToDictionary(g => g.Key, g => g.Count()),
+            BrregOppslag = _oppslag,
+            BrregFraCache = _fraCache,
+            Skrivinger = skrivinger,
+            Nye = navnerader.Where(r => r.Klasse == KiAktorklasse.NyBrreg).ToList(),
+            Utgatte = navnerader.Where(r => r.Klasse == KiAktorklasse.UtgattNavn).ToList(),
+            IkkeAktorer = navnerader.Where(r => r.Klasse == KiAktorklasse.IkkeAktor).ToList(),
+            Tvetydige = navnerader.Where(r => r.Klasse == KiAktorklasse.Tvetydig).ToList(),
+            Kjente = navnerader.Where(r => r.Klasse == KiAktorklasse.Kjent).ToList(),
+            Sammenslaing = sammenslaing,
+            GodkjenteKoblet = koblet,
+        };
+        return rapport;
+    }
+
+    /// <summary>docs/20 §7.2: bare KOMM og FYLK gir et forvaltningsnivå. Alt annet er NULL og settes av et menneske.</summary>
+    public static string? Forvaltningsnivaa(string? orgform) => orgform switch { "KOMM" => "kommune", "FYLK" => "fylkeskommune", _ => null };
+
+    /// <summary>Skrivemåten loven bruker, når det bare er én (docs/33 §5.8: flere skrivemåter gir ingen navneform).</summary>
+    private static string? EnSkrivemate(Navnedata d) => d.Skrivemater.Count == 1 ? d.Skrivemater.Keys.First()
+        : d.Skrivemater.Count == 0 ? d.Navn : null;
+
+    private async Task<KiAktorKjente> ByggKjenteAsync(CancellationToken ct)
+    {
+        var k = new KiAktorKjente();
+        var aktorer = await db.Virksomheter.Where(v => v.ErstattetAvId == null)
+            .Select(v => new { v.Id, v.Navn, v.Organisasjonsnummer }).ToListAsync(ct);
+        foreach (var v in aktorer)
+        {
+            k.Aktorer.TryAdd(KiAktorsveipRegler.Nokkel(v.Navn), (v.Id, "registernavn"));
+            if (v.Organisasjonsnummer is { } o) k.Orgnr.TryAdd(o, v.Id);
+        }
+        var former = await db.Begreper.Where(b => b.Begrepskategori == "virksomhet" && b.Godkjenning != Strukturkanter.Avvist
+                && b.Entitetsstatus != "arkivert")
+            .Select(b => new { b.Term, b.VirksomhetReferanseId, b.Navneformgrunn }).ToListAsync(ct);
+        var levende = aktorer.Select(a => a.Id).ToHashSet();
+        foreach (var f in former)
+        {
+            if (f.Navneformgrunn == "generisk") k.Generiske.Add(KiAktorsveipRegler.Nokkel(f.Term));
+            else if (f.VirksomhetReferanseId is { } vid && levende.Contains(vid)) k.Aktorer.TryAdd(KiAktorsveipRegler.Nokkel(f.Term), (vid, "navneform"));
+        }
+        var nodebegreper = await db.Begreper.Where(b => b.Entitetsstatus == "gjeldende" && b.Godkjenning != Strukturkanter.Avvist
+                && (b.Begrepskategori == "klasse" || b.Begrepskategori == "rolle" || b.Begrepskategori == "omrade" || b.Begrepskategori == "gruppe"))
+            .Select(b => new { b.Term, b.Begrepskategori }).ToListAsync(ct);
+        foreach (var b in nodebegreper) k.Nodebegreper.TryAdd(KiAktorsveipRegler.Nokkel(b.Term), b.Begrepskategori!);
+        return k;
+    }
+
+    // ---------------------------------------------------------------- Enhetsregisteret (høflig: cache og pause)
+
+    private async Task<(IReadOnlyList<KiBrregTreff>? Treff, string? Feil)> SokAsync(string navn, CancellationToken ct)
+    {
+        var nokkel = KiAktorsveipRegler.Nokkel(navn);
+        if (Sokecache.TryGetValue(nokkel, out var c)) { _fraCache++; return (c.Treff, null); }
+        await VentAsync(ct);
+        var (enheter, feil) = await brreg.SokMedFeilAsync(navn, 100, ct);
+        _oppslag++;
+        if (feil is not null) return (null, feil); // en feil caches aldri (docs/31 §3)
+        var treff = enheter.Select(KiBrregTreff.Fra).ToList();
+        Sokecache[nokkel] = (treff, DateTimeOffset.UtcNow);
+        return (treff, null);
+    }
+
+    private async Task<KiBrregTreff?> HentEnhetAsync(string orgnr, CancellationToken ct)
+    {
+        if (Enhetcache.TryGetValue(orgnr, out var c)) { _fraCache++; return c; }
+        await VentAsync(ct);
+        var (enhet, feil) = await brreg.HentHovedenhetMedFeilAsync(orgnr, ct);
+        _oppslag++;
+        if (feil is not null && !feil.StartsWith("HTTP 404", StringComparison.Ordinal) && !feil.StartsWith("HTTP 410", StringComparison.Ordinal)) return null;
+        var t = enhet is null ? null : KiBrregTreff.Fra(enhet);
+        Enhetcache[orgnr] = t;
+        return t;
+    }
+
+    private static async Task VentAsync(CancellationToken ct)
+    {
+        await Port.WaitAsync(ct);
+        try
+        {
+            var vent = _sisteKall + Pause - DateTimeOffset.UtcNow;
+            if (vent > TimeSpan.Zero) await Task.Delay(vent, ct);
+            _sisteKall = DateTimeOffset.UtcNow;
+        }
+        finally { Port.Release(); }
+    }
+
+    /// <summary>Tømmer cachen (tester).</summary>
+    public static void TomCache() { Sokecache.Clear(); Enhetcache.Clear(); }
+
+    // ---------------------------------------------------------------- Skrivingen
+
+    /// <summary>Forekomsten som blir navneformens kilde: der skrivemåten står ordrett (ikke genitiv), i rettskilden med flest forekomster, en
+    /// primær lov foran en forskrift, første forekomst. Samme regel som navneformforslagene i #385.</summary>
+    private static KiAktorForekomst? VelgKilde(Navnedata d, string form, IReadOnlyDictionary<Guid, (string Tittel, string Kildetype, string Importrolle)> kilder) =>
+        d.Forekomster.Where(f => !f.Genitiv && f.Tekst == form)
+            .GroupBy(f => f.RettskildeId)
+            .OrderByDescending(g => g.Count())
+            .ThenBy(g => kilder.TryGetValue(g.Key, out var k) && k.Importrolle == "primaer" ? 0 : 1)
+            .ThenBy(g => kilder.TryGetValue(g.Key, out var k) && k.Kildetype == "Lov" ? 0 : 1)
+            .ThenBy(g => g.Key)
+            .Select(g => g.First()).FirstOrDefault();
+
+    private async Task SkrivNyAsync(Navnedata d, KiAktorKlassifisering k, KiAktorNavn rad, bool skriv, string bruker,
+        IReadOnlyDictionary<Guid, (string Tittel, string Kildetype, string Importrolle)> kilder, Dictionary<string, int> koblet, CancellationToken ct)
+    {
+        var t = k.Treff!;
+        if (await db.Virksomheter.AnyAsync(v => v.Organisasjonsnummer == t.Orgnr, ct)) { rad.Skrevet.Add("finnes"); return; }
+        rad.Skrevet.Add("aktor");
+        var form = rad.Navneform;
+        var kilde = form is null ? null : VelgKilde(d, form, kilder);
+        if (form is not null && kilde is not null) rad.Skrevet.Add("navneform");
+        var godkjente = await GodkjenteUtenAktorAsync(d, ct);
+        if (godkjente.Count > 0) rad.Skrevet.Add($"koblet {godkjente.Count}");
+        if (!skriv) return;
+
+        var v = new Virksomhet
+        {
+            Id = Guid.NewGuid(),
+            Navn = t.Navn, // [LÅST, #158] registernavnet rått
+            Organisasjonsnummer = t.Orgnr,
+            OrganisasjonsformKode = t.Orgform,
+            Sektorkode = t.Sektor,
+            Forvaltningsniva = Forvaltningsnivaa(t.Orgform), // docs/20 §7.2
+            Aktortype = Nodetyper.UtledAktortypeAutomatisk(t.Orgform, forvaltningsniva: null),
+            OverordnetEnhetId = t.Overordnet is { } mor
+                ? await db.Virksomheter.Where(x => x.Organisasjonsnummer == mor).Select(x => (Guid?)x.Id).FirstOrDefaultAsync(ct) : null,
+            SistBrregSynkronisert = DateOnly.FromDateTime(DateTime.UtcNow),
+            OpprettetTidspunkt = DateTimeOffset.UtcNow,
+            Aktiv = true,
+            Godkjenning = Strukturkanter.MaskineltForeslatt,
+            OppdagelsesKilde = KildeNyAktor,
+        };
+        db.Virksomheter.Add(v);
+        if (!string.IsNullOrWhiteSpace(t.Hjemmeside))
+        {
+            db.VirksomhetNettsider.Add(new VirksomhetNettsideEntitet { Id = Guid.NewGuid(), VirksomhetId = v.Id, Url = t.Hjemmeside, Type = "Hovedside" });
+        }
+        var p = ProveniensHjelper.NyRad("virksomhet", v.Id, virksomhetId: null, "opprettet", bruker);
+        db.Proveniens.Add(p);
+        await db.SaveChangesAsync(ct);
+        rad.Skrevet[0] = "opprettet";
+
+        BegrepEntitet? navneform = null;
+        if (form is not null && kilde is not null)
+        {
+            var tittel = kilder.TryGetValue(kilde.RettskildeId, out var kt) ? kt.Tittel : "rettskilden";
+            navneform = NyNavneform(v.Id, form, "gjeldende", kilde, Strukturkanter.Tekstfunn,
+                $"Maskinelt forslag fra KI-aktørsveipet (prosjekteierens avgjørelse 2026-12-07), ikke vurdert av et menneske. Navnet står ordrett i "
+                + $"{tittel} ({kilde.Eid}) og {d.Forekomster.Count} ganger i {rad.Rettskilder} rettskilder. Bestemmelsen er der navnet står, ikke "
+                + $"nødvendigvis der aktøren opprettes; den er ikke søkt. Aktøren er {t.Orgnr} {t.Navn} i Enhetsregisteret (regel {k.Regel}).",
+                KildeNavneform, bruker);
+            db.Begreper.Add(navneform);
+            db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", navneform.Id, virksomhetId: null, "foreslatt", bruker));
+            await db.SaveChangesAsync(ct);
+            rad.VirksomhetId = v.Id;
+        }
+        if (navneform is not null && godkjente.Count > 0)
+        {
+            koblet[d.Navn] = await KoblGodkjenteAsync(godkjente, navneform, bruker, ct);
+        }
+    }
+
+    private static BegrepEntitet NyNavneform(Guid virksomhetId, string term, string? grunn, KiAktorForekomst kilde, string kunnskapsstatus,
+        string begrunnelse, string oppdagelsesKilde, string bruker) => new()
+    {
+        Id = Guid.NewGuid(),
+        Begrepskategori = "virksomhet",
+        VirksomhetReferanseId = virksomhetId,
+        Navneformgrunn = grunn,
+        Term = term,
+        Status = "publisert",
+        LovkildeId = kilde.RettskildeId,
+        LovreferanseEid = kilde.Eid,
+        Kunnskapsstatus = kunnskapsstatus,
+        Begrunnelse = begrunnelse,
+        Godkjenning = Strukturkanter.MaskineltForeslatt,
+        OppdagelsesKilde = oppdagelsesKilde,
+        OpprettetAv = bruker,
+        OpprettetTidspunkt = DateTimeOffset.UtcNow,
+    };
+
+    /// <summary>a via registernavnet eller orgnr: aktøren finnes, men lovens skrivemåte er ikke en navneform. Den registreres som forslag (samme
+    /// regel som navnetreffene i #385, AC3): bare en egennavnform, ikke en skrivemåte et menneske har avvist, grunn «gjeldende» bare når aktøren
+    /// mangler en.</summary>
+    private async Task SkrivNavneformForKjentAsync(Navnedata d, Guid virksomhetId, KiAktorNavn rad, bool skriv, string bruker,
+        IReadOnlyDictionary<Guid, (string Tittel, string Kildetype, string Importrolle)> kilder, CancellationToken ct)
+    {
+        var form = rad.Navneform;
+        if (form is null || !AktoridentitetTjeneste.ErEgennavnform(form) || form.All(c => !char.IsLetter(c) || char.IsUpper(c))) return;
+        var former = await db.Begreper.Where(b => b.Begrepskategori == "virksomhet" && b.VirksomhetReferanseId == virksomhetId)
+            .Select(b => new { b.Term, b.Navneformgrunn, b.Godkjenning, b.Entitetsstatus }).ToListAsync(ct);
+        if (former.Any(f => f.Term == form)) return; // finnes (også avvist: maskinen gjentar ikke)
+        var kilde = VelgKilde(d, form, kilder);
+        if (kilde is null) return;
+        rad.Skrevet.Add("navneform");
+        if (!skriv) return;
+        var harGjeldende = former.Any(f => f.Navneformgrunn == "gjeldende" && f.Godkjenning != Strukturkanter.Avvist && f.Entitetsstatus == "gjeldende");
+        var v = await db.Virksomheter.FirstAsync(x => x.Id == virksomhetId, ct);
+        var tittel = kilder.TryGetValue(kilde.RettskildeId, out var kt) ? kt.Tittel : "rettskilden";
+        var nf = NyNavneform(virksomhetId, form, harGjeldende ? null : "gjeldende", kilde,
+            form.Equals(v.Navn, StringComparison.Ordinal) ? Strukturkanter.Tekstfunn : Strukturkanter.Normalisering,
+            $"Maskinelt forslag fra KI-aktørsveipet, ikke vurdert av et menneske. Aktøren ({v.Navn}) står som «{form}» i {tittel} ({kilde.Eid}). "
+            + $"Regel {rad.Regel}: samme ord uten skille på store og små bokstaver, hele ord.", KildeNavneform, bruker);
+        db.Begreper.Add(nf);
+        db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", nf.Id, virksomhetId: null, "foreslatt", bruker));
+        await db.SaveChangesAsync(ct);
+    }
+
+    /// <summary>c: det historiske navnet blir en utgått navneform på enheten, med registeret som kilde utenfor korpus. Er enheten ikke i
+    /// katalogen, opprettes den først som maskinelt forslag (uten gjeldende navneform: registernavnet normaliseres aldri uten en tekst).</summary>
+    private async Task SkrivUtgattAsync(Navnedata d, KiAktorKlassifisering k, KiAktorNavn rad, bool skriv, string bruker, CancellationToken ct)
+    {
+        var t = k.Treff!;
+        var form = rad.Navneform ?? d.Navn;
+        var vid = await db.Virksomheter.Where(v => v.Organisasjonsnummer == t.Orgnr).Select(v => (Guid?)v.Id).FirstOrDefaultAsync(ct);
+        if (vid is { } finnes && await db.Begreper.AnyAsync(b => b.Begrepskategori == "virksomhet" && b.VirksomhetReferanseId == finnes && b.Term == form, ct))
+        {
+            rad.Skrevet.Add("finnes");
+            return;
+        }
+        if (vid is null) rad.Skrevet.Add("aktor");
+        rad.Skrevet.Add("utgatt");
+        if (!skriv) return;
+        if (vid is null)
+        {
+            var v = new Virksomhet
+            {
+                Id = Guid.NewGuid(), Navn = t.Navn, Organisasjonsnummer = t.Orgnr, OrganisasjonsformKode = t.Orgform, Sektorkode = t.Sektor,
+                Forvaltningsniva = Forvaltningsnivaa(t.Orgform), Aktortype = Nodetyper.UtledAktortypeAutomatisk(t.Orgform, forvaltningsniva: null),
+                OverordnetEnhetId = t.Overordnet is { } mor
+                    ? await db.Virksomheter.Where(x => x.Organisasjonsnummer == mor).Select(x => (Guid?)x.Id).FirstOrDefaultAsync(ct) : null,
+                SistBrregSynkronisert = DateOnly.FromDateTime(DateTime.UtcNow), OpprettetTidspunkt = DateTimeOffset.UtcNow, Aktiv = true,
+                Godkjenning = Strukturkanter.MaskineltForeslatt, OppdagelsesKilde = KildeNyAktor,
+            };
+            db.Virksomheter.Add(v);
+            db.Proveniens.Add(ProveniensHjelper.NyRad("virksomhet", v.Id, virksomhetId: null, "opprettet", bruker));
+            vid = v.Id;
+        }
+        var h = k.HistorisktNavn!;
+        var nf = new BegrepEntitet
+        {
+            Id = Guid.NewGuid(),
+            Begrepskategori = "virksomhet",
+            VirksomhetReferanseId = vid,
+            Navneformgrunn = "utgatt",
+            Term = form,
+            Status = "publisert",
+            Kunnskapsstatus = Strukturkanter.EksterntDokumentert,
+            KildeUtenforKorpusType = "register",
+            KildeUtenforKorpusDokumentasjon = "sekundaer",
+            KildeUtenforKorpusTekst = $"Enhetsregisteret: «{h.Navn}» er et tidligere navn på {t.Orgnr} {t.Navn} (registrert {h.FraDato?[..10] ?? "?"} til "
+                + $"{h.TilDato?[..10] ?? "?"}).",
+            KildeUtenforKorpusLenker = [t.Url],
+            Begrunnelse = $"Maskinelt forslag fra KI-aktørsveipet, ikke vurdert av et menneske. «{form}» står {d.Forekomster.Count} ganger i "
+                + $"{rad.Rettskilder} rettskilder. Regel C1: eksakt tidligere navn på én enhet i Enhetsregisteret. Datoene er registreringsdatoene i "
+                + "registeret, ikke vedtaksdatoer, og er derfor ikke satt som gyldighet. Et navnebytte er samme aktør (docs/33 §5.9).",
+            Godkjenning = Strukturkanter.MaskineltForeslatt,
+            OppdagelsesKilde = KildeUtgatt,
+            OpprettetAv = bruker,
+            OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        };
+        db.Begreper.Add(nf);
+        db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", nf.Id, virksomhetId: null, "foreslatt", bruker));
+        await db.SaveChangesAsync(ct);
+        rad.VirksomhetId = vid.Value;
+    }
+
+    /// <summary>d: ventende navnekandidater med navnet (også genitiv) avvises av maskinen (<c>behandlet_av</c> NULL, CLAUDE.md §9) med regelen
+    /// som begrunnelse. Godkjente og avviste røres ikke.</summary>
+    private async Task AvvisVentendeAsync(Navnedata d, KiAktorKlassifisering k, KiAktorNavn rad, bool skriv, CancellationToken ct)
+    {
+        var former = new[] { d.Navn.ToLower(), d.Navn.ToLower() + "s" };
+        var ventende = await db.Navnekandidater.Where(n => n.Status == "Venter" && former.Contains(n.ForeslattTekst.ToLower())).ToListAsync(ct);
+        if (ventende.Count == 0) return;
+        rad.Skrevet.Add($"avvist {ventende.Count}");
+        if (!skriv) return;
+        foreach (var n in ventende)
+        {
+            n.Status = "Avvist";
+            n.BehandletAv = null;
+            n.BehandletTidspunkt = DateTimeOffset.UtcNow;
+            n.AvvisningBegrunnelse = $"Ikke en aktør (KI-aktørsveipet, regel {k.Regel}): {k.Grunn}";
+        }
+        await db.SaveChangesAsync(ct);
+    }
+
+    /// <summary>Punkt 3: navnekandidater med status Godkjent og navnet, der spennet ikke er tagget mot en aktørs navneform (ingen tagg, eller en
+    /// tagg mot en generisk navneform med samme ord).</summary>
+    private async Task<List<(NavnekandidatEntitet Kandidat, TekstTaggEntitet? Tagg)>> GodkjenteUtenAktorAsync(Navnedata d, CancellationToken ct)
+    {
+        var lower = d.Navn.ToLower();
+        var kandidater = await db.Navnekandidater.Where(n => n.Status == "Godkjent" && n.ForeslattTekst.ToLower() == lower).ToListAsync(ct);
+        var ut = new List<(NavnekandidatEntitet, TekstTaggEntitet?)>();
+        foreach (var n in kandidater)
+        {
+            var tagger = await db.TekstTagger.Where(t => t.RettskildeId == n.RettskildeId && t.NodeEid == n.NodeEid && t.StartOffset == n.StartOffset
+                && t.Entitetsstatus == "gjeldende").ToListAsync(ct);
+            var refIder = tagger.Where(t => t.RefId != null).Select(t => t.RefId!.Value).ToList();
+            var refs = await db.Begreper.Where(b => refIder.Contains(b.Id)).Select(b => new { b.Id, b.Navneformgrunn, b.VirksomhetReferanseId, b.Term })
+                .ToListAsync(ct);
+            if (refs.Any(r => r.VirksomhetReferanseId != null)) continue; // alt koblet til en aktør
+            var generisk = tagger.FirstOrDefault(t => refs.Any(r => r.Id == t.RefId && r.Navneformgrunn == "generisk" && r.Term.ToLower() == lower));
+            if (tagger.Any(t => t.RefId != null) && generisk is null) continue; // tagget mot noe annet: røres ikke
+            ut.Add((n, generisk));
+        }
+        return ut;
+    }
+
+    /// <summary>Kobler de godkjente kandidatene til den nye navneformen: en tagg mot den generiske navneformen med samme ord flyttes (den gamle
+    /// referansen står i proveniensen), ellers tagges spennet. Den generiske navneformen slettes ikke (et menneskes valg; se rapporten).</summary>
+    private async Task<int> KoblGodkjenteAsync(List<(NavnekandidatEntitet Kandidat, TekstTaggEntitet? Tagg)> godkjente, BegrepEntitet navneform, string bruker,
+        CancellationToken ct)
+    {
+        var antall = 0;
+        foreach (var (n, tagg) in godkjente)
+        {
+            if (tagg is not null)
+            {
+                var gammel = tagg.RefId;
+                tagg.RefId = navneform.Id;
+                var p = ProveniensHjelper.NyRad("tekst_tagg", tagg.Id, tagg.VirksomhetId, "endret", bruker);
+                p.KildeReferanserJson = System.Text.Json.JsonSerializer.Serialize(
+                    new { forrige_ref_id = gammel, grunn = "KI-aktørsveipet: koblet fra generisk navneform til ny aktør" });
+                db.Proveniens.Add(p);
+                antall++;
+                continue;
+            }
+            var tekst = await db.RettskildeNoder.Where(x => x.RettskildeId == n.RettskildeId && x.Eid == n.NodeEid && x.Entitetsstatus == "gjeldende")
+                .Select(x => x.Tekst).FirstOrDefaultAsync(ct);
+            if (tekst is null || n.EndOffset > tekst.Length) continue;
+            var ident = new AktoridentitetTjeneste(db, tekstTagger, oppslag);
+            var (utfall, _) = await ident.TaggForekomstAsync(n.RettskildeId, n.NodeEid, tekst, n.StartOffset, n.EndOffset, navneform.Id, bruker, ct);
+            if (utfall == AktoridentitetTjeneste.TaggUtfall.Opprettet) antall++;
+        }
+        await db.SaveChangesAsync(ct);
+        return antall;
+    }
+
+    private async Task<List<KiAktorSammenslaing>> FinnSammenslaingAsync(List<Navnedata> utenTreff, KiAktorKjente kjente,
+        Dictionary<Guid, string> titler, CancellationToken ct)
+    {
+        var ut = new List<KiAktorSammenslaing>();
+        foreach (var d in utenTreff)
+        {
+            var monster = "«" + d.Navn;
+            var noder = await db.RettskildeNoder.AsNoTracking()
+                .Where(n => n.Entitetsstatus == "gjeldende" && n.Tekst != null && n.Tekst.Contains(monster))
+                .Select(n => new { n.RettskildeId, n.Eid, n.Tekst }).Take(50).ToListAsync(ct);
+            foreach (var n in noder)
+            {
+                foreach (var (ny, _) in KiAktorsveipRegler.FinnEndringsformel(n.Tekst!, d.Navn))
+                {
+                    var vid = kjente.Aktorer.TryGetValue(KiAktorsveipRegler.Nokkel(ny), out var a) ? a.VirksomhetId : (Guid?)null;
+                    ut.Add(new KiAktorSammenslaing(d.Navn, d.Forekomster.Count, ny, vid, n.RettskildeId, n.Eid,
+                        titler.GetValueOrDefault(n.RettskildeId) ?? (await db.Rettskilder.Where(r => r.Id == n.RettskildeId)
+                            .Select(r => r.Kortnavn ?? r.Tittel).FirstOrDefaultAsync(ct) ?? "")));
+                }
+            }
+        }
+        return ut.GroupBy(s => (s.Navn, s.NyttNavn)).Select(g => g.First()).OrderByDescending(s => s.Forekomster).ToList();
+    }
+}

@@ -84,6 +84,7 @@ public sealed record VirksomhetDto(
         v.Sektorkode, v.OverordnetEnhetId, v.SistBrregSynkronisert, v.Navn, v.Aktortype, v.Ordningstype)
     {
         Livsstatus = v.Livsstatus, GyldigFra = v.GyldigFra, GyldigTil = v.GyldigTil, ErstattetAvId = v.ErstattetAvId,
+        Godkjenning = v.Godkjenning, OppdagelsesKilde = v.OppdagelsesKilde, Merke = LeddMerkeDto.Fra(LeddMerke.ForVirksomhet(v, Presisjonsregister.Standard)),
     };
 
     /// <summary>Med visningsnavn slått opp — brukes av katalogendepunktet, som henter alle
@@ -97,6 +98,7 @@ public sealed record VirksomhetDto(
     {
         NavneformMangler = !visningsnavn.ContainsKey(v.Id),
         Livsstatus = v.Livsstatus, GyldigFra = v.GyldigFra, GyldigTil = v.GyldigTil, ErstattetAvId = v.ErstattetAvId,
+        Godkjenning = v.Godkjenning, OppdagelsesKilde = v.OppdagelsesKilde, Merke = LeddMerkeDto.Fra(LeddMerke.ForVirksomhet(v, Presisjonsregister.Standard)),
     };
 
     /// <summary>[Ny, issue #385 AC2] Én rad med visningsnavnet slått opp — for endepunktene som returnerer en nyopprettet eller endret aktør.</summary>
@@ -120,6 +122,12 @@ public sealed record VirksomhetDto(
     /// <summary>[Ny, Johanns avgjørelse S3 på #397] Nedlagt uten kjent hovedetterfølger (regnet ut, se EtterfolgerHull). Null der det ikke
     /// er regnet ut.</summary>
     public bool? HovedetterfolgerUkjent { get; init; }
+    /// <summary>[Ny, KI-aktørsveipet 2026-12-07] Godkjenningen av aktøren (<c>maskinelt_foreslatt</c> for en aktør sveipet har opprettet,
+    /// <c>godkjent</c> for alle som fantes før) og hvor den kom fra.</summary>
+    public string? Godkjenning { get; init; }
+    public string? OppdagelsesKilde { get; init; }
+    /// <summary>[Ny, KI-aktørsveipet] Merket i KI-sporet: om aktøren er med i «Kvalitetssikret», og regelen med målt presisjon fra registeret.</summary>
+    public LeddMerkeDto? Merke { get; init; }
 }
 
 /// <summary>Brukerhåndteringssiden — se BrukerregisterTjeneste.GyldigeRoller for gyldige verdier.</summary>

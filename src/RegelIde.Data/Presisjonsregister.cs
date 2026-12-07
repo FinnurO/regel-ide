@@ -45,6 +45,9 @@ public static class Spor
     /// [Ny, Johanns svar 2026-12-07 (2)] Er en NODE (et begrep: klasse, rolle, område) med i «Kvalitetssikret»? En node som bare er foreslått (for
     /// eksempel rollen «kommunens klageorgan», opprettet som <c>maskinelt_foreslatt</c> for KI-sporet), er ikke det, og kanter og premisser som
     /// går til den, skjules i «Kvalitetssikret». NULL er registrert før godkjenningen fantes (#385) og regnes som gjeldende (docs/33 §5.16).
+    /// <para>[ENDRET, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] Gjelder også en AKTØR (<c>virksomheter.godkjenning</c>): en aktør
+    /// KI-aktørsveipet har opprettet som <c>maskinelt_foreslatt</c>, vises i KI-sporet med merke og holdes, med kantene og tjenestene sine, ute
+    /// av «Kvalitetssikret». Aktører som fantes før sveipet, er <c>godkjent</c> (migrasjonen <c>VirksomhetGodkjenning</c>).</para>
     /// </summary>
     public static bool ErNodeKvalitetssikret(string? godkjenning, string? oppdagelsesKilde) =>
         godkjenning is null || ErKvalitetssikret(godkjenning, oppdagelsesKilde);
@@ -109,6 +112,9 @@ public static class Presisjonsfelt
     public const string Strukturkant = "strukturkanter.oppdagelses_kilde";
     public const string Tjeneste = "tjenester.oppdagelses_kilde";
     public const string Skjemaforslag = "handling_masterforslag.regel";
+
+    /// <summary>[Ny, KI-aktørsveipet 2026-12-07] En aktør som maskinen har opprettet (<c>ki-aktorsveip:brreg</c>).</summary>
+    public const string Virksomhet = "virksomheter.oppdagelses_kilde";
 }
 
 /// <summary>
@@ -165,6 +171,7 @@ public sealed record LeddMerke(string Art, string? Godkjenning, bool Kvalitetssi
     public const string ArtKant = "kant";
     public const string ArtTjeneste = "tjeneste";
     public const string ArtSkjema = "skjema";
+    public const string ArtVirksomhet = "virksomhet";
 
     /// <summary>Er leddet laget av en maskin? Alt med en kilde som ikke er <c>manuell</c>; en tom kilde regnes ikke som maskinell (ingen gjetting
     /// om opphav), men har heller ingen regel.</summary>
@@ -177,6 +184,13 @@ public sealed record LeddMerke(string Art, string? Godkjenning, bool Kvalitetssi
     public static LeddMerke ForTjeneste(TjenesteEntitet t, Presisjonsregister register) => new(ArtTjeneste, t.Godkjenning,
         Spor.ErKvalitetssikret(t.Godkjenning, t.OppdagelsesKilde), t.OppdagelsesKilde, ErMaskinelt(t.OppdagelsesKilde),
         register.SlaOpp(Presisjonsfelt.Tjeneste, t.OppdagelsesKilde));
+
+    /// <summary>[Ny, KI-aktørsveipet 2026-12-07] Merket for en aktør: godkjenningen, om den er med i «Kvalitetssikret» (noderegelen) og regelen fra
+    /// registeret når den er maskinelt opprettet. Aktører fra seedene (<c>seed</c>) og livsløpet er godkjent og får bare «Godkjent».</summary>
+    public static LeddMerke ForVirksomhet(Virksomhet v, Presisjonsregister register) => new(ArtVirksomhet, v.Godkjenning,
+        Spor.ErNodeKvalitetssikret(v.Godkjenning, v.OppdagelsesKilde), v.OppdagelsesKilde,
+        v.Godkjenning != Strukturkanter.Godkjent && ErMaskinelt(v.OppdagelsesKilde) && v.OppdagelsesKilde != "seed",
+        register.SlaOpp(Presisjonsfelt.Virksomhet, v.OppdagelsesKilde));
 
     /// <summary>Et skjemaforslag er alltid maskinelt (skjemareglene). Godkjenningen oversettes til samme vokabular som kantene.</summary>
     public static LeddMerke ForSkjema(string status, string regel, Presisjonsregister register) => new(ArtSkjema,

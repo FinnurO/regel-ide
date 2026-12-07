@@ -58,6 +58,8 @@ builder.Services.AddScoped<DepartementNavneformHjemmelTjeneste>(); // [Ny, issue
 // [Ny, issue #385] Aktøridentitet: forslag til gjeldende navneform og aktørtype, navnetreff → kilde og tagg. Skriver bare via endepunkt
 // (ingen oppstartsjobb, CLAUDE.md §4).
 builder.Services.AddScoped<AktoridentitetTjeneste>();
+// [Ny, KI-aktørsveipet 2026-12-07] Sveipet over hele korpuset (POST /api/ki-sporet/aktorsveip). Ingen oppstartsjobb: kjøres bare på kall.
+builder.Services.AddScoped<KiAktorsveipTjeneste>();
 builder.Services.AddScoped<OmgjoringTjeneste>(); // [Ny, issue #386]
 builder.Services.AddScoped<KlassemedlemskapTjeneste>(); // [Ny, issue #384] utledet medlemskap («kommune» fra områderegisteret)
 builder.Services.AddScoped<KlasseoppsettTjeneste>(); // [Ny, issue #442] klassene fylkeskommune og departement som forslag (skrives bare på kall)
@@ -4340,6 +4342,22 @@ app.MapPost("/api/ki-sporet/kommunens-klageorgan", async (bool? skriv, HttpReque
     .WithName("KiSporetKommunensKlageorgan")
     .WithSummary("KI-sporet — rollen «kommunens klageorgan» som maskinelt forslag (forhåndsklassifiseringens hjemmel, fvl. § 28 andre ledd, " +
         "fortolkning), synlig bare i KI-sporet. Tørrkjøring er standard, ?skriv=true skriver; idempotent. 422 med hullet når hjemmelen mangler.");
+
+// [Ny, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] Sveipet over alle gjeldende, delte rettskilder: kandidatnavn på organer klassifisert
+// som a (kjent), b (ny, entydig i Enhetsregisteret), c (utgått navn i Enhetsregisteret), d (ikke aktør) eller e (tvetydig). Alt skrives som
+// maskinelt forslag og vises bare i KI-sporet. Tørrkjøring er standard; ?skriv=true skriver. Idempotent. Gjør oppslag i Enhetsregisteret
+// (bare organisasjonsnavn), med cache og pause, så kallet tar minutter.
+app.MapPost("/api/ki-sporet/aktorsveip", async (bool? skriv, int? minForekomster, HttpRequest request, RegelIdeDbContext db,
+        KiAktorsveipTjeneste tjeneste, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        if (minForekomster is < 1) return Results.BadRequest(new { feil = "minForekomster må være minst 1." });
+        return Results.Ok(await tjeneste.KjorAsync(skriv == true, bruker.Navn, ct, minForekomster ?? 1));
+    })
+    .WithName("KiSporetAktorsveip")
+    .WithSummary("KI-aktørsveipet — klassifiserer kandidatnavn på organer i hele korpuset (a–e) og skriver nye aktører, navneformer og utgåtte navn " +
+        "som maskinelle forslag (docs/33 §5.23). Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
 app.MapGet("/api/virksomheter/{id:guid}/omrade-tilhorighet", async (Guid id, OmradeTilhorighetTjeneste tjeneste, CancellationToken ct) =>
     {
