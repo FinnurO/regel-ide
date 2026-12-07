@@ -481,6 +481,12 @@ blockquote.quote-block.struktur-merk{ margin-inline:0; margin-bottom:0; }
 .nytt-figur .nf-pilspiss-anke{ fill: var(--ds-color-accent-text-default); }
 .nytt-figur .nf-anke-tekst{ fill: var(--ds-color-accent-text-default); font-weight:600; font-size:13.5px; }
 .nytt-figur .nf-uthevet{ fill: var(--ds-color-accent-text-default); font-weight:600; font-size:13.5px; }
+/* [Ny, arkitektur, 2026-12-07] Lagfiguren på nettside/arkitektur/: et lag som mangler i nasjonal arkitektur, tegnes stiplet med
+   varselfarge, og NA-statusen står som eget merke i hver boks. */
+.nytt-figur .nf-boks--hull{ fill: var(--ds-color-warning-surface-tinted); stroke: var(--ds-color-warning-border-default); stroke-dasharray: 6 4; }
+.nytt-figur .nf-merke{ fill: var(--ds-color-text-subtle); font-weight:600; font-size:11.5px; }
+.nytt-figur .nf-merke--hull{ fill: var(--ds-color-warning-text-default); }
+.nytt-figur--bred{ max-width: 26rem; }
 
 /* Et fasitkort slik det går gjennom debatten: lovtekst, forslag, innvending og utfall. */
 .debattkort{ border:1px solid var(--ds-color-border-default); border-radius: var(--ds-border-radius-lg); background: var(--ds-color-background-default); overflow:hidden; min-width:0; }
