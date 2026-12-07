@@ -3312,6 +3312,8 @@ export type Spor = 'ki' | 'kvalitetssikret';
 export interface PresisjonMalingDto {
   riktige: number; n: number; presisjon: number; wilsonLav: number | null; wilsonHoy: number | null; dato: string; kilde: string;
   utvalg: string | null; sak: string | null;
+  /** [Ny, Johanns svar 2026-12-07 (3)] Hvem som har målt: «ki-jurist» eller «ki-fasit» (registeret). */
+  maltAv: string;
 }
 export interface PresisjonRegelDto { id: string; navn: string; art: string; maling: PresisjonMalingDto | null; merknad: string | null }
 /** [Ny, KI-sporet PR 1] Merket for ett ledd (kant, tjeneste eller skjemaforslag). `regel` null = manuelt, eller maskinelt uten post («ikke målt»). */
@@ -3323,7 +3325,11 @@ export interface LeddMerkeDto {
   maskinelt: boolean;
   regel: PresisjonRegelDto | null;
 }
-export interface KjedeUtelattDto { rolle: 'ansvarlig' | 'klageinstans' | 'deltaker'; strukturkantId: string; godkjenning: Godkjenning }
+export interface KjedeUtelattDto {
+  rolle: 'ansvarlig' | 'klageinstans' | 'deltaker'; strukturkantId: string; godkjenning: Godkjenning;
+  /** [Ny, Johanns svar 2026-12-07] Hvorfor premisset er utenfor sporet, i klart språk. */
+  grunn: string;
+}
 export interface KjedeUtelattTjenesteDto { id: string; tittel: string; tjenesteomrade: string | null; godkjenning: Godkjenning | null }
 export interface KjedeTjenesteDto {
   id: string;

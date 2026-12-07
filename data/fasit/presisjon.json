@@ -1,7 +1,7 @@
 {
   "versjon": "2026-12-07",
   "beskrivelse": "Presisjonsregisteret: målt presisjon per maskinell regel i Regel-IDE. Appen slår opp regelen bak et ledd (oppdagelseskilde, regel-id eller regelversjon) med lengste prefiks per felt og viser målingen, eller «ikke målt».",
-  "metode": "Presisjon = riktige / vurderte i et juristutvalg (CLAUDE.md §23), eller treff / predikert mot strukturfasiten der art og kilde sier det. Intervall: Wilson 95 % (z = 1,96), regnet av k og n i presisjon.py. Bare målte tall; en regel uten måling har \"maling\": null.",
+  "metode": "Presisjon = riktige / vurderte i et juristutvalg (CLAUDE.md §23), eller treff / predikert mot strukturfasiten der art og kilde sier det. Intervall: Wilson 95 % (z = 1,96), regnet av k og n i presisjon.py. Bare målte tall; en regel uten måling har \"maling\": null. Hvem som har målt (malt_av): «ki-jurist» = juristagenten, en KI, på et utvalg (CLAUDE.md §23); «ki-fasit» = treff mot den KI-annoterte strukturfasiten. Ingen måling er gjort av en menneskelig jurist.",
   "regler": [
     {
       "id": "aktorko-forhandsklassifisering",
@@ -30,7 +30,8 @@
           "dato": "2026-11-02",
           "kilde": "data/fasit/strukturmodell/juristrunde-440/sammendrag.md",
           "utvalg": "Alle 24 forslag for de 18 navnene som fikk forslag 2026-10-31 (første versjon av regelen, erstattet i PR 2); dato er commit-datoen",
-          "sak": "#440"
+          "sak": "#440",
+          "malt_av": "ki-jurist"
         }
       ],
       "merknad": "Ikke målt på regelen som er bygget. Forslagene regnes ut ved lesing og lagres ikke, så ingen nøkkel finnes i basen. Juristen sa i runde 2 at den presiserte regelen ville gitt 8 forslag, 5 riktige, på de samme dataene (en gjennomgang på papiret, ikke en måling)."
@@ -60,7 +61,8 @@
         "dato": "2026-10-24",
         "kilde": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §5.9",
         "utvalg": "Juristutvalget på 40 kilder, 48 typerader (én type ikke vurdert), etter rettingene",
-        "sak": "#395"
+        "sak": "#395",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [
         {
@@ -74,7 +76,8 @@
           "dato": "2026-10-24",
           "kilde": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §5.9",
           "utvalg": "Samme utvalg, før juristrundens rettinger",
-          "sak": "#395"
+          "sak": "#395",
+          "malt_av": "ki-jurist"
         }
       ],
       "merknad": "Optimistisk: målt på det SAMME utvalget som rettingene bygger på (docs/33 §5.9). Dato er commit-datoen til linjen i docs/33 (git blame); utvalgsfila er ikke i repoet."
@@ -95,7 +98,8 @@
         "dato": "2026-11-27",
         "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-4/514/resultat.json",
         "utvalg": "Alle treffene i populasjonen (V01–V04 etter rettingen) i kopien regelide_502; to runder",
-        "sak": "#514"
+        "sak": "#514",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [
         {
@@ -109,7 +113,8 @@
           "dato": "2026-11-27",
           "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-4/514/resultat.json",
           "utvalg": "Alle 5 treff i første versjon av regelen",
-          "sak": "#514"
+          "sak": "#514",
+          "malt_av": "ki-jurist"
         }
       ],
       "merknad": "Ingen egen nøkkel: utfallet er dekningen i hjemmelsstatus (regelversjon 514-2026-11-27). Kontroll 13/13 (med TONO, V05). Før rettingen 4/5. «vedtak» alene som dekning er ikke prøvd."
@@ -135,7 +140,8 @@
         "dato": "2026-11-24",
         "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-2/resultat.json",
         "utvalg": "20 av 250 funn (de 264 i kopien uten måling 1-kortene H01–H20), stratifisert etter undertype og prefiks, frø 20261125, i kopien regelide_472pr4; to runder",
-        "sak": "#472"
+        "sak": "#472",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [
         {
@@ -149,7 +155,8 @@
           "dato": "2026-11-24",
           "kilde": "data/fasit/strukturmodell/juristrunde-472/resultat.json",
           "utvalg": "20 av 319 funn, stratifisert etter undertype og prefiks, frø 20261124; 1 usikker holdt utenfor; regelversjon 472-pr2-2026-11-24",
-          "sak": "#472"
+          "sak": "#472",
+          "malt_av": "ki-jurist"
         }
       ],
       "merknad": "Målt på regelversjon 472-pr4-2026-11-24. Koden er nå 472-pr5-2026-11-25 (HjemmelOpphevetFunnregel.Regelversjon) med hjemmelsstatus 514-2026-11-27; endringene etterpå er målt bare på de endrede utfallene (se hjemmelsstatus-kortnavn, hjemmel-opphevet-uavklart, r8-hel-oppheving, enkeltvedtak-dekning), ikke på hele populasjonen. Uten #446-kortene: 13/18. Vektet etter lagene om lag 0,73. Juristagenten er en KI-agent."
@@ -170,7 +177,8 @@
         "dato": "2026-11-25",
         "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-3/b/resultat.json",
         "utvalg": "16 av 163 nye funn, stratifisert etter prefiks (DEL 12, INS 2, LTI 1, SF 1), frø 20261127, i kopien regelide_501b; én runde",
-        "sak": "#472"
+        "sak": "#472",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [],
       "merknad": "Ingen egen nøkkel: funnene har samme oppdagelseskilde som hjemmel-opphevet. Gjelder bare de nye funnene etter alternativ (a). To av feilene (N14, N16) er senere rettet av #514. Vektet etter lagene om lag 0,80."
@@ -205,7 +213,8 @@
         "dato": "2026-11-25",
         "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-3/b/status-etter-avgjorelsen.json",
         "utvalg": "Måling 3-utvalget lest på nytt etter avgjørelsen 2026-11-25: 15 av 22 endrede funn (uten M13), frø 20261126",
-        "sak": "#501"
+        "sak": "#501",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [
         {
@@ -219,7 +228,8 @@
           "dato": "2026-11-25",
           "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-3/resultat.json",
           "utvalg": "15 av 22 endrede funn (uten M13), frø 20261126, i kopien regelide_501, før avgjørelsen",
-          "sak": "#501"
+          "sak": "#501",
+          "malt_av": "ki-jurist"
         }
       ],
       "merknad": "Ingen egen nøkkel: utfallet er hjemmelsstatus-rader (regel monster:hjemmelsstatus) og funn forklart bort med funn.forklart_bort_av = monster:hjemmel-opphevet, som også gjelder andre bortforklaringer. Tallet er presisjonen for de endrede utfallene; kontrollkortene ga 7/8. Uten #446-kortene 12/13. Datoen er fra 3b-målingen (resultat.json); status-etter-avgjorelsen.json har ingen dato."
@@ -259,7 +269,8 @@
         "dato": "2026-10-07",
         "kilde": "data/fasit/strukturmodell/maling-ki.md",
         "utvalg": "Alle KI-utsagn fra én live-kjøring over fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#308"
+        "sak": "#308",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
@@ -327,7 +338,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=1)."
@@ -353,7 +365,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
@@ -379,7 +392,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=9)."
@@ -419,7 +433,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -445,7 +460,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=7)."
@@ -471,7 +487,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -497,7 +514,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -551,7 +569,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=6)."
@@ -577,7 +596,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=1)."
@@ -603,7 +623,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
@@ -629,7 +650,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -655,7 +677,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -681,7 +704,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Samme nøkkel skrives også av OmraderegisterSeed (områderegisteret, #312) med egen kode; målingen gjelder katalogmønsteret, og det er ikke kontrollert at de to gir det samme."
@@ -707,7 +731,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Samme nøkkel skrives også av OmraderegisterSeed (områderegisteret, #312) med egen kode; målingen gjelder katalogmønsteret, og det er ikke kontrollert at de to gir det samme."
@@ -733,7 +758,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -773,7 +799,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Samme nøkkel skrives også av OmraderegisterSeed (områderegisteret, #312) med egen kode; målingen gjelder katalogmønsteret, og det er ikke kontrollert at de to gir det samme."
@@ -813,7 +840,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
@@ -839,7 +867,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=3)."
@@ -865,7 +894,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=2)."
@@ -891,7 +921,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
@@ -981,7 +1012,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=2)."
@@ -1007,7 +1039,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=1)."
@@ -1061,7 +1094,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=5)."
@@ -1087,7 +1121,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=5)."
@@ -1113,7 +1148,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=7)."
@@ -1139,7 +1175,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -1179,7 +1216,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=3)."
@@ -1219,7 +1257,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=9)."
@@ -1245,7 +1284,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=3)."
@@ -1271,7 +1311,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle mønsterutsagn i fem lover (domstolloven, energiloven, helse- og omsorgstjenesteloven, sameloven, spesialisthelsetjenesteloven) mot alle 1825 fasitutsagn; treff = samme eId + kategori + type + endepunkt, én-til-én",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Samlepost for ALLE mønsterreglene i Monsterkatalog samlet mot strukturfasiten, ikke en juristmåling. Dato er commit-datoen til den genererte rapporten (git log); laget var første gang målt 2026-10-07 (docs/33 §5.4). Bare presisjon; gjenfinningen er 47,5 %. Fasiten var KI-annotert og ikke menneskelig verifisert da rapporten ble laget. Mønstrene er endret etter rapporten (Monsterkatalog.cs har commits til 2026-10-29), og regenerert rapport finnes ikke i repoet. Gjelder bare de fem lovene; barnehagepiloten (#375/#418) er ikke målt mot noe godkjent resultat (pilot-375-maling.sql er ikke kjørt med lagret resultat, docs/profil/07 §6). FARE: prefikset «monster:» fanger alle mønsternøkler på strukturkanter som ikke har egen post; regler utenfor katalogen har derfor egne poster med maling null, og en ny slik regel må få sin egen post."
@@ -1297,7 +1338,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=5)."
@@ -1337,7 +1379,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=7)."
@@ -1363,7 +1406,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -1389,7 +1433,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -1415,7 +1460,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=7)."
@@ -1441,7 +1487,8 @@
         "dato": "2026-10-16",
         "kilde": "data/fasit/strukturmodell/maling-monster.md",
         "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
-        "sak": "#307"
+        "sak": "#307",
+        "malt_av": "ki-fasit"
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
@@ -1462,7 +1509,8 @@
         "dato": "2026-11-27",
         "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-4/502/resultat.json",
         "utvalg": "11 endrede utfall (E01–E11) og 11 kontrollsetninger (K01–K11) fra sveipet av 4 357 par; 1 usikker (E11) holdt utenfor; kopien regelide_502_jurist",
-        "sak": "#502"
+        "sak": "#502",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [],
       "merknad": "Ingen egen nøkkel: lesingen brukes både av hjemmelsstatusen/«Hjemmel opphevet» og av #429 (kildefeil fra monster:utgatt-aktor). Endret 10/10, kontroll 11/11. Kjøredato 2026-11-27 (datosjekken avhenger av den)."
@@ -1508,7 +1556,8 @@
         "dato": "2026-11-20",
         "kilde": "data/fasit/strukturmodell/regjeringen/maling-486/a/sammendrag.md",
         "utvalg": "20 av 98 regeltagger, stratifisert per regel, seed 486, i kopien regelide_regjeringen; riktig = lesning og referent",
-        "sak": "#486"
+        "sak": "#486",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [],
       "merknad": "Holder-dommen var 19/20: m1 hadde for svak kunnskapsstatus (lesningen riktig), og rekkefølgen for fremmed stat er endret etterpå. maling-486/b er fire kort om modellen, ikke en presisjonsmåling. Slutning er ikke målt (egen post)."
@@ -1548,7 +1597,8 @@
         "dato": "2026-12-03",
         "kilde": "data/fasit/tjenester/juristrunde/skjemakobling-jurist.json",
         "utvalg": "47 av 393 forslag, stratifisert per tjeneste (skjemakobling-utvalg.json); 1 tvilsom holdt utenfor nevneren (42 riktige, 4 feil)",
-        "sak": "#530"
+        "sak": "#530",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [],
       "merknad": "Bare presisjon, ikke gjenfinning: av 25 ukoblede skjema burde 4 vært koblet (16 %, 4 tvilsomme). Målt på reglene FØR rettingene: regelfila ble rettet etter juristens fire regelforslag (t10 høring, t01 ny plass, SFO, t11–t13 som tillatt gruppe), og den rettede versjonen er ikke målt. Utvalget er stratifisert, så tallet er ikke vektet for alle 393 forslag. Per tjeneste (riktig/feil): t01 6/0, t02 1/0, t03 8/1 (+1 tvilsom), t04 6/0, t05 3/0, t06 6/0, t08 1/1, t09 1/0, t10 0/2, t11 5/0, t12 2/0, t13 1/0, t14 2/0. Vurdert av juristagenten (KI), ikke av et menneske."
@@ -1590,7 +1640,8 @@
         "dato": "2026-11-26",
         "kilde": "data/fasit/strukturmodell/statsrad/maling-pr2/runde1.json",
         "utvalg": "20 av 285 forekomstbindinger, stratifisert per regel, frø 48602, i kopien regelide_statsrad; riktig = lesning og referent",
-        "sak": "#486"
+        "sak": "#486",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [],
       "merknad": "Holder-dommen var 17/20: tre innvendinger (lav) gjaldt begrunnelsen (Grl. § 30 annet ledd), ikke lesningen. Juristen leste i tillegg alle 285 og fant ingen feil lesning (ikke en formell måling). Utvalget hadde ingen slutning-kort; den har egen post. Dato er commit-datoen (PR #511); docs/33 §5.19.3 sier målt 2026-11-26."
@@ -1662,7 +1713,8 @@
         "dato": "2026-11-04",
         "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 3, kommentar 2026-11-04T19:02:13Z",
         "utvalg": "21 lastede funn, frø 4293, ingen fra måling 1 eller 2; to runder",
-        "sak": "#429"
+        "sak": "#429",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [
         {
@@ -1676,7 +1728,8 @@
           "dato": "2026-11-02",
           "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 2, kommentar 2026-11-02T08:31:28Z",
           "utvalg": "20 av 699 lastede funn, frø 4292, alle fire ikke-departementer med",
-          "sak": "#429"
+          "sak": "#429",
+          "malt_av": "ki-jurist"
         },
         {
           "riktige": 28,
@@ -1689,7 +1742,8 @@
           "dato": "2026-10-31",
           "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 1, kommentar 2026-10-31T13:47:18Z",
           "utvalg": "40 av 773 (rettskilde, aktør)-par fra tekstsøket FØR maskinregelen (PR 2), stratifisert, frø 429; n inkluderer 2 uavgjorte slik kilden regner (0,70)",
-          "sak": "#429"
+          "sak": "#429",
+          "malt_av": "ki-jurist"
         }
       ],
       "merknad": "Målt etter PR 3. PR 4 (små rettinger, 2026-11-04) og #502 (R8) er bygget etterpå og ikke målt på funnene. Per gruppe: A 5/10, B 2/4, C 1/4, D 0/3. Juristagenten er en KI-agent."
@@ -1715,7 +1769,8 @@
         "dato": "2026-11-04",
         "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 3, kommentar 2026-11-04T19:02:13Z",
         "utvalg": "8 bortforklaringer kontrollert i måling 3",
-        "sak": "#429"
+        "sak": "#429",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [],
       "merknad": "Målt før PR 4. Feilen (F06) skulle gjenåpnes etter avgjørelsen 2026-11-04."
@@ -1741,7 +1796,8 @@
         "dato": "2026-11-04",
         "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 3, kommentar 2026-11-04T19:02:13Z",
         "utvalg": "Alle 47 kildefeil; 1 usikker (1991-10-24-742) holdt utenfor",
-        "sak": "#429"
+        "sak": "#429",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [],
       "merknad": "Målt før PR 4 og #502, som endret lesingen av hele/delvise opphevinger (#502 målt for seg: r8-hel-oppheving). De to feilene (delvise opphevinger) skulle avvises av et menneske etter avgjørelsen 2026-11-04."
@@ -1762,7 +1818,8 @@
         "dato": "2026-11-26",
         "kilde": "data/fasit/strukturmodell/juristrunde-446/maling-2/sammendrag.md",
         "utvalg": "De 35 kortene med true i måling 2-utvalget",
-        "sak": "#446"
+        "sak": "#446",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [
         {
@@ -1776,7 +1833,8 @@
           "dato": "2026-11-26",
           "kilde": "data/fasit/strukturmodell/juristrunde-446/maling-1/sammendrag.md",
           "utvalg": "De 37 kortene med true i måling 1-utvalget (regel 446-pr1-2026-11-25)",
-          "sak": "#446"
+          "sak": "#446",
+          "malt_av": "ki-jurist"
         }
       ],
       "merknad": "Ingen egen nøkkel: samme regelversjon som vedtaksform (rettskilder.vedtaksform_regelversjon), og appen må velge hvilket utfall den viser. Målt på v2. De sju NULL-kortene i måling 2 skulle vært false; begge verdiene gir funn."
@@ -1802,7 +1860,8 @@
         "dato": "2026-11-26",
         "kilde": "data/fasit/strukturmodell/juristrunde-446/maling-2/sammendrag.md",
         "utvalg": "45 nye kilder som regel 446-pr1-v2-2026-11-25 kaller rene, uten kildene fra fase 1 og måling 1 (frø 20261127 etter docs/33 §5.22)",
-        "sak": "#446"
+        "sak": "#446",
+        "malt_av": "ki-jurist"
       },
       "tidligere": [
         {
@@ -1816,7 +1875,8 @@
           "dato": "2026-11-26",
           "kilde": "data/fasit/strukturmodell/juristrunde-446/maling-1/sammendrag.md",
           "utvalg": "45 rene etter regel 446-pr1-2026-11-25, stratifisert etter prefiks og tittelsignal, frø 20261126",
-          "sak": "#446"
+          "sak": "#446",
+          "malt_av": "ki-jurist"
         },
         {
           "riktige": 16,
@@ -1829,7 +1889,8 @@
           "dato": "2026-11-26",
           "kilde": "data/fasit/strukturmodell/juristrunde-446/fase1/sammendrag.md",
           "utvalg": "De 16 rene i fase 1-utvalget (30 kilder, stratifisert per klasse)",
-          "sak": "#446"
+          "sak": "#446",
+          "malt_av": "ki-jurist"
         }
       ],
       "merknad": "Gjelder bare de rene klassene (det som utelates fra funnreglene), ikke blandet, selvstendig og ukjent. Målt på v2; koden er nå 446-pr1-v3-2026-11-26 (Vedtaksform.Regelversjon), der feilen N40 er rettet. Per klasse: endring 34/34, ikrafttredelse 4/4, oppheving 6/7. Dato er commit-datoen til målefilene og PR #512 (flettet 2026-11-26); fila har ingen dato."

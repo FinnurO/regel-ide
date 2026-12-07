@@ -4328,6 +4328,19 @@ app.MapGet("/api/presisjon", () =>
     .WithName("HentPresisjonsregister")
     .WithSummary("KI-sporet PR 1 — målt presisjon per maskinell regel (Wilson 95 %), eller null når regelen ikke er målt. Kilde: data/fasit/presisjon.json.");
 
+// [Ny, Johanns svar 2026-12-07 (2)] Rollen «kommunens klageorgan» som maskinelt forslag, bare synlig i KI-sporet. Tørrkjøring er standard;
+// ?skriv=true skriver. Idempotent. Etterpå kjøres tjenesteimporten og organimporten på nytt (NesteSteg i svaret).
+app.MapPost("/api/ki-sporet/kommunens-klageorgan", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var r = await new KiSporRolleTjeneste(db).KommunensKlageorganAsync(skriv == true, bruker.Navn, ct);
+        return r.Hull is null ? Results.Ok(r) : Results.UnprocessableEntity(r);
+    })
+    .WithName("KiSporetKommunensKlageorgan")
+    .WithSummary("KI-sporet — rollen «kommunens klageorgan» som maskinelt forslag (forhåndsklassifiseringens hjemmel, fvl. § 28 andre ledd, " +
+        "fortolkning), synlig bare i KI-sporet. Tørrkjøring er standard, ?skriv=true skriver; idempotent. 422 med hullet når hjemmelen mangler.");
+
 app.MapGet("/api/virksomheter/{id:guid}/omrade-tilhorighet", async (Guid id, OmradeTilhorighetTjeneste tjeneste, CancellationToken ct) =>
     {
         var svar = await tjeneste.ForVirksomhetAsync(id, ct);

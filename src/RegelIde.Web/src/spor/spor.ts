@@ -22,25 +22,28 @@ export const SPOR_NAVN: Record<Spor, string> = { ki: 'KI-sporet', kvalitetssikre
 export const SPOR_BANNER: Record<Spor, { tittel: string; tekst: string }> = {
   ki: {
     tittel: 'KI-sporet: maskinelt laget, ikke kvalitetssikret',
-    tekst: 'Du ser også forslag som ingen har godkjent. Hvert ledd viser regelen som laget det og den målte presisjonen, eller «ikke målt».',
+    // [ENDRET, Johanns svar 2026-12-07 (3)] Banneret sier også hvem som har målt: KI, ikke jurister.
+    tekst: 'Du ser også forslag som ingen har godkjent. Hvert ledd viser regelen som laget det og den målte presisjonen, eller «ikke målt». '
+      + 'Målingene er gjort av KI (en KI-jurist eller mot en KI-laget fasit), ikke av jurister.',
   },
   kvalitetssikret: {
     tittel: 'Kvalitetssikret: bare det et menneske har godkjent eller vurdert faglig',
-    tekst: 'Maskinelle forslag er tatt ut. Det som mangler, står som hull. Slå over til KI-sporet for å se forslagene.',
+    tekst: 'Maskinelle forslag og KI-laget fasit er tatt ut. Det som mangler, står som hull. Slå over til KI-sporet for å se forslagene.',
   },
 };
 
 const tall = (x: number, desimaler = 2) => x.toFixed(desimaler).replace('.', ',');
 
-/** Er målingen gjort mot strukturfasiten (treff mot en KI-annotert fasit for andre lover), ikke av en jurist på et utvalg? */
-export function erMaltMotFasit(m: PresisjonMalingDto): boolean {
-  return /maling-(monster|ki)\.md$/.test(m.kilde) || (m.utvalg ?? '').includes('strukturfasiten');
-}
+/**
+ * [ENDRET, Johanns svar 2026-12-07 (3)] Hvem som har målt, etter `malt_av` i registeret: «målt av KI-jurist» (juristagenten på et utvalg) eller
+ * «målt mot KI-fasit» (treff mot den KI-annoterte strukturfasiten). Feltet settes i registeret, ikke gjettes ut fra kilden her.
+ */
+export const MALT_AV_TEKST: Record<string, string> = { 'ki-jurist': 'målt av KI-jurist', 'ki-fasit': 'målt mot KI-fasit' };
 
-/** «0,91 (0,80–0,97), n=46, 2026-12-03», med «, mot fasit» når målingen ikke er en juristmåling. */
+/** «0,91 (0,80–0,97), n=46, målt av KI-jurist 2026-12-03». En ukjent `maltAv` gir bare «målt» (ingen gjettet måler). */
 export function formaterPresisjon(m: PresisjonMalingDto): string {
   const intervall = m.wilsonLav != null && m.wilsonHoy != null ? ` (${tall(m.wilsonLav)}–${tall(m.wilsonHoy)})` : '';
-  return `${tall(m.presisjon)}${intervall}, n=${m.n}, ${m.dato}${erMaltMotFasit(m) ? ', mot fasit' : ''}`;
+  return `${tall(m.presisjon)}${intervall}, n=${m.n}, ${MALT_AV_TEKST[m.maltAv] ?? 'målt'} ${m.dato}`;
 }
 
 export interface MerkeVisning {
@@ -81,7 +84,7 @@ export function leddMerkeVisning(m: LeddMerkeDto): MerkeVisning {
   const linjer = [
     regel ? `Regel: ${regel.navn} (${regel.id}).` : 'Regelen har ingen post i presisjonsregisteret.',
     maling
-      ? `Målt: ${maling.riktige} av ${maling.n} riktige, ${formaterPresisjon(maling)} (Wilson 95 %). Utvalg: ${maling.utvalg ?? 'ikke oppgitt'}. Kilde: ${maling.kilde}${maling.sak ? `, ${maling.sak}` : ''}.`
+      ? `Målt: ${maling.riktige} av ${maling.n} riktige, ${formaterPresisjon(maling)} (Wilson 95 %). Ingen menneskelig jurist har målt. Utvalg: ${maling.utvalg ?? 'ikke oppgitt'}. Kilde: ${maling.kilde}${maling.sak ? `, ${maling.sak}` : ''}.`
       : 'Presisjonen er ikke målt. Det står ikke et anslag i stedet.',
     regel?.merknad ?? '',
     kilde,

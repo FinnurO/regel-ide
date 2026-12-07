@@ -24,7 +24,12 @@ public sealed record KjedeSkjema(Guid HandlingId, Guid ForslagId, string Navn, s
 
 /// <summary>[Ny, KI-sporet PR 1] Et premiss som finnes, men ikke hører til sporet (i «Kvalitetssikret»: ikke godkjent eller faglig vurdert). Innholdet
 /// vises ikke i det sporet; bare at det er et hull, og hvorfor.</summary>
-public sealed record KjedeUtelatt(string Rolle, Guid StrukturkantId, string Godkjenning);
+public sealed record KjedeUtelatt(string Rolle, Guid StrukturkantId, string Godkjenning)
+{
+    /// <summary>[Ny, Johanns svar 2026-12-07] Hvorfor premisset er utenfor sporet, i klart språk (forslag, KI-laget fasit, eller en node som
+    /// bare er foreslått).</summary>
+    public string Grunn { get; init; } = "";
+}
 
 /// <summary>[Ny, KI-sporet PR 1] En mastertjeneste som finnes, men ikke hører til sporet.</summary>
 public sealed record KjedeUtelattTjeneste(Guid Id, string Tittel, string? Tjenesteomrade, string? Godkjenning);
@@ -226,7 +231,32 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
         var visningPerId = visninger.ToDictionary(v => v.Id);
 
         // [Ny, KI-sporet PR 1] Hører kanten til sporet? En id uten rad (ikke lastet, avvist eller foreldet) kan ikke kontrolleres og teller ikke.
-        bool ISporet(Guid id) => kanter.TryGetValue(id, out var k) && (!kvalitetssikret || Spor.ErKvalitetssikret(k.Status));
+        // [ENDRET, Johanns svar 2026-12-07 (1) og (2)] Faglig vurdert fra en fasitimport er KI-sporet, og en kant til et begrep som bare er
+        // foreslått (for eksempel den maskinelt foreslåtte rollen «kommunens klageorgan»), er heller ikke med i «Kvalitetssikret».
+        var nodeIder = kanter.Values.SelectMany(k => new[] { k.FraBegrepId, k.TilBegrepId }).OfType<Guid>().Distinct().ToList();
+        var nodestatus = kvalitetssikret
+            ? await db.Begreper.Where(b => nodeIder.Contains(b.Id)).Select(b => new { b.Id, b.Term, b.Godkjenning, b.OppdagelsesKilde })
+                .ToDictionaryAsync(b => b.Id, b => (b.Term, Ok: Spor.ErNodeKvalitetssikret(b.Godkjenning, b.OppdagelsesKilde)), ct)
+            : [];
+        bool NodeOk(Guid? begrepId) => begrepId is not { } b || (nodestatus.TryGetValue(b, out var n) && n.Ok);
+        bool ISporet(Guid id) => kanter.TryGetValue(id, out var k)
+            && (!kvalitetssikret || (Spor.ErKvalitetssikret(k.Status, k.OppdagelsesKilde) && NodeOk(k.FraBegrepId) && NodeOk(k.TilBegrepId)));
+        // Hvorfor en kant er utenfor «Kvalitetssikret», i klart språk (vises som hull, innholdet vises ikke).
+        string Grunn(StrukturkantEntitet k)
+        {
+            if (!Spor.ErKvalitetssikret(k.Status, k.OppdagelsesKilde))
+            {
+                return k.Status switch
+                {
+                    Strukturkanter.MaskineltForeslatt => "Bare maskinelt foreslått, ikke kvalitetssikret.",
+                    Strukturkanter.ManueltForeslatt => "Bare manuelt foreslått, ikke godkjent ennå.",
+                    Strukturkanter.FagligVurdert => "Fra en KI-laget fasit, ikke kvalitetssikret av et menneske.",
+                    _ => $"Ikke kvalitetssikret ({k.Status}).",
+                };
+            }
+            var node = new[] { k.FraBegrepId, k.TilBegrepId }.OfType<Guid>().First(b => !NodeOk(b));
+            return $"Går til «{(nodestatus.TryGetValue(node, out var n) ? n.Term : "et begrep")}», som bare er foreslått.";
+        }
         if (kvalitetssikret && valgt?.KlassePremissKantId is { } medlemskant && !ISporet(medlemskant))
         {
             valgt = valgt with
@@ -240,7 +270,7 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
         var rader = new List<KjedeTjenesteRad>();
         foreach (var t in mastere)
         {
-            if (kvalitetssikret && !Spor.ErKvalitetssikret(t.Godkjenning))
+            if (kvalitetssikret && !Spor.ErKvalitetssikret(t.Godkjenning, t.OppdagelsesKilde))
             {
                 utelatteTjenester.Add(new KjedeUtelattTjeneste(t.Id, t.Tittel, t.Tjenesteomrade, t.Godkjenning));
                 continue;
@@ -252,7 +282,8 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
             var alleEgne = premisser.Where(p => p.TjenesteId == t.Id && kanter.ContainsKey(p.StrukturkantId)).ToList();
             var egne = alleEgne.Where(p => ISporet(p.StrukturkantId)).ToList();
             var utelatt = alleEgne.Where(p => !ISporet(p.StrukturkantId))
-                .Select(p => new KjedeUtelatt(p.Rolle, p.StrukturkantId, kanter[p.StrukturkantId].Status)).ToList();
+                .Select(p => new KjedeUtelatt(p.Rolle, p.StrukturkantId, kanter[p.StrukturkantId].Status) { Grunn = Grunn(kanter[p.StrukturkantId]) })
+                .ToList();
             var lost = new List<KjedeLost>();
             if (valgt is not null)
             {
@@ -265,7 +296,7 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
                     if (ute.Count > 0)
                     {
                         var hvilke = string.Join("; ", ute.Select(id => visningPerId.TryGetValue(id, out var v)
-                            ? $"«{v.Visningstekst}» ({kanter[id].Status})" : "et premiss som ikke kan kontrolleres"));
+                            ? $"«{v.Visningstekst}» ({Grunn(kanter[id]).TrimEnd('.')})" : "et premiss som ikke kan kontrolleres"));
                         l = l with
                         {
                             Aktor = null, Premisser = l.Premisser.Where(ISporet).ToList(), Kunnskapsstatus = null,

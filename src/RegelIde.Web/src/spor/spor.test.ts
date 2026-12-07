@@ -7,7 +7,7 @@ import { formaterPresisjon, leddMerkeVisning, medSpor, tolkSpor } from './spor';
 
 const skjemamaling: PresisjonMalingDto = {
   riktige: 42, n: 46, presisjon: 0.913, wilsonLav: 0.8, wilsonHoy: 0.97, dato: '2026-12-03',
-  kilde: 'data/fasit/tjenester/juristrunde/skjemakobling-jurist.json', utvalg: '47 av 393 forslag', sak: '#530',
+  kilde: 'data/fasit/tjenester/juristrunde/skjemakobling-jurist.json', utvalg: '47 av 393 forslag', sak: '#530', maltAv: 'ki-jurist',
 };
 
 const merke = (m: Partial<LeddMerkeDto>): LeddMerkeDto => ({
@@ -15,21 +15,25 @@ const merke = (m: Partial<LeddMerkeDto>): LeddMerkeDto => ({
 });
 
 describe('formaterPresisjon', () => {
-  it('skriver presisjon, intervall, n og dato', () => {
-    expect(formaterPresisjon(skjemamaling)).toBe('0,91 (0,80–0,97), n=46, 2026-12-03');
+  it('skriver presisjon, intervall, n, hvem som har målt og dato', () => {
+    expect(formaterPresisjon(skjemamaling)).toBe('0,91 (0,80–0,97), n=46, målt av KI-jurist 2026-12-03');
   });
-  it('sier «mot fasit» når målingen er mot strukturfasiten, ikke en juristmåling', () => {
-    expect(formaterPresisjon({ ...skjemamaling, kilde: 'data/fasit/strukturmodell/maling-monster.md' })).toMatch(/, mot fasit$/);
+  it('sier «målt mot KI-fasit» når registeret sier at målingen er mot fasiten', () => {
+    expect(formaterPresisjon({ ...skjemamaling, maltAv: 'ki-fasit', dato: '2026-10-16' })).toBe('0,91 (0,80–0,97), n=46, målt mot KI-fasit 2026-10-16');
+  });
+  it('gjetter ikke hvem som har målt når feltet er ukjent', () => {
+    expect(formaterPresisjon({ ...skjemamaling, maltAv: '' })).toBe('0,91 (0,80–0,97), n=46, målt 2026-12-03');
   });
   it('utelater intervallet når det mangler, uten å finne på et', () => {
-    expect(formaterPresisjon({ ...skjemamaling, wilsonLav: null, wilsonHoy: null })).toBe('0,91, n=46, 2026-12-03');
+    expect(formaterPresisjon({ ...skjemamaling, wilsonLav: null, wilsonHoy: null })).toBe('0,91, n=46, målt av KI-jurist 2026-12-03');
   });
 });
 
 describe('leddMerkeVisning', () => {
   it('KI-forslag med måling', () => {
     const v = leddMerkeVisning(merke({ art: 'skjema', regel: { id: 'skjemakobling', navn: 'Skjemakobling', art: 'monster', maling: skjemamaling, merknad: null } }));
-    expect(v.tekst).toBe('KI-forslag, 0,91 (0,80–0,97), n=46, 2026-12-03');
+    expect(v.tekst).toBe('KI-forslag, 0,91 (0,80–0,97), n=46, målt av KI-jurist 2026-12-03');
+    expect(v.title).toContain('Ingen menneskelig jurist har målt');
     expect(v.farge).toBe('info');
     expect(v.title).toContain('42 av 46');
   });

@@ -53,11 +53,12 @@ function Hjemler({ hjemler, lov }: { hjemler: KjedeHjemmelDto[]; lov: string }) 
 }
 
 /** Aktøren for en rolle: løst for virksomheten (navn, lenke), eller premissets aktør på samlenivå, eller hullet. */
-/** [Ny, KI-sporet PR 2] Teksten for et premiss som finnes, men ikke er i sporet (i «Kvalitetssikret»). */
-const UTELATT_TEKST: Record<string, string> = {
-  maskinelt_foreslatt: 'Bare maskinelt foreslått, ikke kvalitetssikret.',
-  manuelt_foreslatt: 'Bare manuelt foreslått, ikke godkjent ennå.',
-};
+/** [ENDRET, Johanns svar 2026-12-07] Hvorfor et premiss er utenfor sporet: grunnen kommer fra API-et (forslag, KI-laget fasit, eller en node
+ * som bare er foreslått). Mangler den, står en generell tekst, ikke en gjettet grunn. */
+const utelattTekst = (u: { grunn: string }) => u.grunn || 'Ikke kvalitetssikret.';
+/** En tjeneste utenfor «Kvalitetssikret»: fra en KI-laget fasit eller bare foreslått. */
+const utelattTjenesteTekst = (godkjenning: string | null) =>
+  godkjenning === 'faglig_vurdert' ? 'fra en KI-laget fasit, ikke kvalitetssikret av et menneske' : `ikke kvalitetssikret (${godkjenning ?? 'ikke vurdert'})`;
 
 function Aktorer({ t, rolle, kanter, navn, merker }: {
   t: KjedeTjenesteDto; rolle: 'ansvarlig' | 'klageinstans'; kanter: Map<string, StrukturkantDto>; navn: (n: StrukturnodeDto) => string;
@@ -109,7 +110,7 @@ function Aktorer({ t, rolle, kanter, navn, merker }: {
     );
   }
   if (utelatt.length > 0) {
-    const tekst = [...new Set(utelatt.map((u) => UTELATT_TEKST[u.godkjenning] ?? `Ikke kvalitetssikret (${u.godkjenning}).`))].join(' ');
+    const tekst = [...new Set(utelatt.map(utelattTekst))].join(' ');
     return (
       <div>
         <Tag data-size="sm" data-color="warning" title={tekst}>Hull</Tag>
@@ -158,7 +159,7 @@ function Tjenesterad({ t, kjede, kanter, navn, oppdater }: {
             {t.utelatt.length > 0 && (
               <Metatekst style={{ display: 'block', marginBottom: '0.5rem' }}>
                 {t.utelatt.length} {t.utelatt.length === 1 ? 'premiss er' : 'premisser er'} ikke kvalitetssikret og vises ikke i dette sporet
-                ({t.utelatt.map((u) => `${u.rolle}: ${UTELATT_TEKST[u.godkjenning] ?? u.godkjenning}`).join(' ')}).
+                ({t.utelatt.map((u) => `${u.rolle}: ${utelattTekst(u)}`).join(' ')}).
               </Metatekst>
             )}
             {t.lokaleSkjema.length > 0 && (
@@ -269,9 +270,9 @@ export function Kjeden() {
   // To premisser for samme rolle gir samme tekst; hullet telles én gang (og nøkkelen i lista er unik).
   const alleHull = [...new Set([
     ...(kjede?.hull ?? []),
-    ...(kjede?.utelatteTjenester ?? []).map((t) => `${t.tittel}: tjenesten er ikke kvalitetssikret (${t.godkjenning ?? 'ikke vurdert'}).`),
+    ...(kjede?.utelatteTjenester ?? []).map((t) => `${t.tittel}: tjenesten er ${utelattTjenesteTekst(t.godkjenning)}.`),
     ...(kjede?.tjenester ?? []).flatMap((t) => t.kjenteHull.map((h) => `${t.tittel}: ${h}`)),
-    ...(kjede?.tjenester ?? []).flatMap((t) => t.utelatt.map((u) => `${t.tittel}: premisset for ${u.rolle} er ikke kvalitetssikret. ${UTELATT_TEKST[u.godkjenning] ?? u.godkjenning}`)),
+    ...(kjede?.tjenester ?? []).flatMap((t) => t.utelatt.map((u) => `${t.tittel}: premisset for ${u.rolle} er ikke kvalitetssikret. ${utelattTekst(u)}`)),
   ])];
 
   return (
@@ -323,7 +324,14 @@ export function Kjeden() {
           </Tabs.List>
           <Tabs.Panel value="tjenester">
             <Card style={{ padding: kjede.tjenester.length > 0 ? 0 : '1rem', overflow: 'hidden', marginTop: '0.75rem' }}>
-              {kjede.tjenester.length === 0 ? <Paragraph style={{ margin: 0 }}>Ingen tjenester er importert for denne loven.</Paragraph> : (
+              {/* [ENDRET, KI-sporet] Tomt i «Kvalitetssikret» betyr ikke at ingen tjenester finnes: de står i KI-sporet og er hull her. */}
+              {kjede.tjenester.length === 0 ? (
+                <Paragraph style={{ margin: 0 }}>
+                  {kjede.utelatteTjenester.length > 0
+                    ? `Ingen av de ${kjede.utelatteTjenester.length} tjenestene er kvalitetssikret ennå. De står i KI-sporet og som hull i fanen «Hull».`
+                    : 'Ingen tjenester er importert for denne loven.'}
+                </Paragraph>
+              ) : (
                 <Table data-density="compact">
                   <Table.Head>
                     <Table.Row>
