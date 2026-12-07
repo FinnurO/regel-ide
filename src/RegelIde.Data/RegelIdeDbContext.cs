@@ -176,6 +176,12 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.HasOne<Virksomhet>().WithMany().HasForeignKey(x => x.ErstattetAvId).OnDelete(DeleteBehavior.Restrict);
             e.ToTable("virksomheter", t => t.HasCheckConstraint("ck_virksomheter_livsstatus", "livsstatus IS NULL OR livsstatus = 'nedlagt'"));
             e.HasOne<Virksomhet>().WithMany().HasForeignKey(x => x.OverordnetEnhetId);
+            // [Ny, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] Godkjenningen av aktøren (samme ordliste som strukturkantene) og hvor
+            // den kom fra. Se Virksomhet.Godkjenning.
+            e.Property(x => x.Godkjenning).HasColumnName("godkjenning").HasDefaultValue(RegelIde.Data.Strukturkanter.Godkjent);
+            e.Property(x => x.OppdagelsesKilde).HasColumnName("oppdagelses_kilde");
+            e.ToTable("virksomheter", t => t.HasCheckConstraint("ck_virksomheter_godkjenning",
+                "godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist')"));
             e.HasIndex(x => x.Organisasjonsnummer).IsUnique().HasDatabaseName("ux_virksomheter_organisasjonsnummer")
                 .HasFilter("organisasjonsnummer IS NOT NULL");
         });

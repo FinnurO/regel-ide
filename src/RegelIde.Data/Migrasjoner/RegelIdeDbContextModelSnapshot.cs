@@ -5357,6 +5357,13 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnType("text")
                         .HasColumnName("forvaltningsniva");
 
+                    b.Property<string>("Godkjenning")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text")
+                        .HasDefaultValue("godkjent")
+                        .HasColumnName("godkjenning");
+
                     b.Property<DateOnly?>("GyldigFra")
                         .HasColumnType("date")
                         .HasColumnName("gyldig_fra");
@@ -5377,6 +5384,10 @@ namespace RegelIde.Data.Migrasjoner
                         .IsRequired()
                         .HasColumnType("text")
                         .HasColumnName("navn");
+
+                    b.Property<string>("OppdagelsesKilde")
+                        .HasColumnType("text")
+                        .HasColumnName("oppdagelses_kilde");
 
                     b.Property<DateTimeOffset>("OpprettetTidspunkt")
                         .ValueGeneratedOnAdd()
@@ -5423,6 +5434,8 @@ namespace RegelIde.Data.Migrasjoner
                     b.ToTable("virksomheter", null, t =>
                         {
                             t.HasCheckConstraint("ck_virksomheter_aktortype", "aktortype IS NULL OR aktortype IN ('rettssubjekt', 'organ', 'organisatorisk_enhet', 'ordning')");
+
+                            t.HasCheckConstraint("ck_virksomheter_godkjenning", "godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist')");
 
                             t.HasCheckConstraint("ck_virksomheter_livsstatus", "livsstatus IS NULL OR livsstatus = 'nedlagt'");
 
