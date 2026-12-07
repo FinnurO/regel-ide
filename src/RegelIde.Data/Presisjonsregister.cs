@@ -23,21 +23,38 @@ public static class Spor
     public static string? Tolk(string? verdi) => string.IsNullOrWhiteSpace(verdi) ? Ki
         : Alle.FirstOrDefault(s => string.Equals(s, verdi.Trim(), StringComparison.OrdinalIgnoreCase));
 
+    /// <summary>Oppdagelseskilden fasitimportene skriver (<c>fasit:&lt;fil&gt;:&lt;id&gt;</c>, <c>fasit:tjenester/…</c>, <c>fasit:kommunal/…</c>).</summary>
+    public const string FasitPrefiks = "fasit:";
+
     /// <summary>
-    /// [LÅST, prosjekteierens avgjørelse 2026-12-07] Hører en godkjenning (strukturkant, tjeneste) til «Kvalitetssikret»? Ja for
-    /// <c>godkjent</c> og <c>faglig_vurdert</c>; nei for <c>maskinelt_foreslatt</c>, <c>manuelt_foreslatt</c> og NULL. <c>avvist</c> vises aldri.
-    /// <para>Merk (rapportert, ikke avgjort her): fasitimportene skriver <c>faglig_vurdert</c> også når fasiten er laget av en KI-agent og
-    /// kontrollert av juristagenten (data/fasit/tjenester/README.md, docs/09 §46). Regelen her følger avgjørelsen ordrett; merket
-    /// «Fra fasiten, faglig vurdert, ikke uavhengig kontrollert» står i begge spor.</para>
+    /// [LÅST, prosjekteierens avgjørelser 2026-12-07] Hører et ledd til «Kvalitetssikret»? Ja for <c>godkjent</c>, og for <c>faglig_vurdert</c>
+    /// når vurderingen ikke kommer fra en fasitimport. Nei for <c>maskinelt_foreslatt</c>, <c>manuelt_foreslatt</c> og NULL. <c>avvist</c> vises
+    /// aldri.
+    /// <para>[ENDRET, Johanns svar 2026-12-07 (1)] <c>faglig_vurdert</c> med oppdagelseskilde <c>fasit:</c> er KI-sporet: fasitene er laget av en
+    /// KI-agent og kontrollert av juristagenten, ikke av et menneske (data/fasit/tjenester/README.md, docs/09 §46). Importene skriver likevel
+    /// <c>faglig_vurdert</c>, og det endres ikke her: det er linsen som avgjør, ikke dataene.</para>
     /// </summary>
-    public static bool ErKvalitetssikret(string? godkjenning) => godkjenning is Strukturkanter.Godkjent or Strukturkanter.FagligVurdert;
+    public static bool ErKvalitetssikret(string? godkjenning, string? oppdagelsesKilde) => godkjenning switch
+    {
+        Strukturkanter.Godkjent => true,
+        Strukturkanter.FagligVurdert => oppdagelsesKilde is null || !oppdagelsesKilde.StartsWith(FasitPrefiks, StringComparison.Ordinal),
+        _ => false,
+    };
+
+    /// <summary>
+    /// [Ny, Johanns svar 2026-12-07 (2)] Er en NODE (et begrep: klasse, rolle, område) med i «Kvalitetssikret»? En node som bare er foreslått (for
+    /// eksempel rollen «kommunens klageorgan», opprettet som <c>maskinelt_foreslatt</c> for KI-sporet), er ikke det, og kanter og premisser som
+    /// går til den, skjules i «Kvalitetssikret». NULL er registrert før godkjenningen fantes (#385) og regnes som gjeldende (docs/33 §5.16).
+    /// </summary>
+    public static bool ErNodeKvalitetssikret(string? godkjenning, string? oppdagelsesKilde) =>
+        godkjenning is null || ErKvalitetssikret(godkjenning, oppdagelsesKilde);
 
     /// <summary>Skjemaforslag har sin egen statusliste (Venter | Godkjent | Avvist). Bare et godkjent forslag er kvalitetssikret.</summary>
     public static bool ErKvalitetssikretSkjema(string status) => status == "Godkjent";
 
     /// <summary>Skal leddet vises i sporet? Avvist vises aldri.</summary>
-    public static bool Vises(string spor, string? godkjenning) => godkjenning != Strukturkanter.Avvist
-        && (spor == Ki || ErKvalitetssikret(godkjenning));
+    public static bool Vises(string spor, string? godkjenning, string? oppdagelsesKilde) => godkjenning != Strukturkanter.Avvist
+        && (spor == Ki || ErKvalitetssikret(godkjenning, oppdagelsesKilde));
 }
 
 // ------------------------------------------------------------------------------------------------ Registeret slik fila står
@@ -54,6 +71,10 @@ public sealed record PresisjonMaling
     [JsonPropertyName("kilde")] public string Kilde { get; init; } = "";
     [JsonPropertyName("utvalg")] public string? Utvalg { get; init; }
     [JsonPropertyName("sak")] public string? Sak { get; init; }
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-07] Hvem som har målt: <c>ki-jurist</c> (juristagenten, en KI, på et utvalg) eller
+    /// <c>ki-fasit</c> (treff mot den KI-annoterte strukturfasiten). Ingen måling er gjort av en menneskelig jurist.</summary>
+    [JsonPropertyName("malt_av")] public string MaltAv { get; init; } = "";
 }
 
 public sealed record PresisjonNokkel
@@ -150,10 +171,12 @@ public sealed record LeddMerke(string Art, string? Godkjenning, bool Kvalitetssi
     public static bool ErMaskinelt(string? kilde) => !string.IsNullOrWhiteSpace(kilde) && kilde != "manuell";
 
     public static LeddMerke ForKant(StrukturkantEntitet k, Presisjonsregister register) => new(ArtKant, k.Status,
-        Spor.ErKvalitetssikret(k.Status), k.OppdagelsesKilde, ErMaskinelt(k.OppdagelsesKilde), register.SlaOpp(Presisjonsfelt.Strukturkant, k.OppdagelsesKilde));
+        Spor.ErKvalitetssikret(k.Status, k.OppdagelsesKilde), k.OppdagelsesKilde, ErMaskinelt(k.OppdagelsesKilde),
+        register.SlaOpp(Presisjonsfelt.Strukturkant, k.OppdagelsesKilde));
 
     public static LeddMerke ForTjeneste(TjenesteEntitet t, Presisjonsregister register) => new(ArtTjeneste, t.Godkjenning,
-        Spor.ErKvalitetssikret(t.Godkjenning), t.OppdagelsesKilde, ErMaskinelt(t.OppdagelsesKilde), register.SlaOpp(Presisjonsfelt.Tjeneste, t.OppdagelsesKilde));
+        Spor.ErKvalitetssikret(t.Godkjenning, t.OppdagelsesKilde), t.OppdagelsesKilde, ErMaskinelt(t.OppdagelsesKilde),
+        register.SlaOpp(Presisjonsfelt.Tjeneste, t.OppdagelsesKilde));
 
     /// <summary>Et skjemaforslag er alltid maskinelt (skjemareglene). Godkjenningen oversettes til samme vokabular som kantene.</summary>
     public static LeddMerke ForSkjema(string status, string regel, Presisjonsregister register) => new(ArtSkjema,
