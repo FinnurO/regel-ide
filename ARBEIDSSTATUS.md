@@ -98,8 +98,16 @@ Prosjekteierens avgjørelser 2026-12-07: én modell, to linser (filter på godkj
 | #537 bryter, banner og merker i /kjeden, setning på «Til vurdering», docs/09 §62 | `ki-sporet-side` | **Åpen, ikke flettet.** Aktørsiden har ikke linsen | tsc -b, vitest 215; kaldt i nettleseren (web 5473 med proxy til 5487) fra forsiden |
 | #538 nettsiden «Kjeden» med begge sporene, eksporten tar begge (erstatter #532) | `ki-sporet-nettside` | **Åpen, ikke flettet.** Fila er eksportert fra kopien; eksporter på nytt fra 5187 etter godkjenningene | Statisk forhåndsvisning (8423) fra forsiden, konsollen ren |
 
-**Venter på prosjekteieren:** (1) skal `faglig_vurdert` fra en KI-laget fasit regnes som kvalitetssikret? (2) maskinelt foreslåtte aktører i
-KI-sporet («kommunens klageorgan», Utdanningsdirektoratet). Kopien `regelide_kisporet` er beholdt for ny eksport og kaldsjekk.
+**Johanns svar 2026-12-07 (bygget):** (1) `faglig_vurdert` fra fasitimporter er KI-sporet; (2) bare rollen «kommunens klageorgan» som
+maskinelt forslag (`POST /api/ki-sporet/kommunens-klageorgan`), «Kvalitetssikret» skjuler kanter til noder som bare er foreslått, Udir venter
+i aktørkøen; (3) merkene sier «målt av KI-jurist» / «målt mot KI-fasit» (`malt_av` i registeret).
+
+**Mot delt base etter fletting av #536–#538 (alle POST med X-Bruker-Id, tørrkjøring først):** 1) start 5187 på nytt (ingen migrasjon);
+2) `POST /api/ki-sporet/kommunens-klageorgan`, så `?skriv=true`; 3) `POST /api/fasit/tjenester/import?fil=barnehageloven.json`, så
+`&torrkjoring=false`; 4) `POST /api/fasit/kommunal/import?fil=stavanger-klagenemnd.json`, så `&torrkjoring=false` (u1 bystyret blir hull);
+5) kontroller `/kjeden` for Stavanger; 6) `./nettside/tools/eksporter-data.ps1 -BaseUrl http://localhost:5187 -BareKjeden` og commit fila.
+Kaldsjekket i kopien `regelide_kisporet` (beholdt): klagenemnda klageinstans for 4 tjenester i KI-sporet; «Kvalitetssikret» 0 tjenester,
+15 utelatt, 3 kanter.
 
 ## «Til vurdering» som startside #517 (startet 2026-11-27)
 
