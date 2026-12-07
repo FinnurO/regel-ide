@@ -324,7 +324,14 @@ export function Kjeden() {
           </Tabs.List>
           <Tabs.Panel value="tjenester">
             <Card style={{ padding: kjede.tjenester.length > 0 ? 0 : '1rem', overflow: 'hidden', marginTop: '0.75rem' }}>
-              {kjede.tjenester.length === 0 ? <Paragraph style={{ margin: 0 }}>Ingen tjenester er importert for denne loven.</Paragraph> : (
+              {/* [ENDRET, KI-sporet] Tomt i «Kvalitetssikret» betyr ikke at ingen tjenester finnes: de står i KI-sporet og er hull her. */}
+              {kjede.tjenester.length === 0 ? (
+                <Paragraph style={{ margin: 0 }}>
+                  {kjede.utelatteTjenester.length > 0
+                    ? `Ingen av de ${kjede.utelatteTjenester.length} tjenestene er kvalitetssikret ennå. De står i KI-sporet og som hull i fanen «Hull».`
+                    : 'Ingen tjenester er importert for denne loven.'}
+                </Paragraph>
+              ) : (
                 <Table data-density="compact">
                   <Table.Head>
                     <Table.Row>
