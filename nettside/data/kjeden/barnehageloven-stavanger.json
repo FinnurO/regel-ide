@@ -1,5 +1,5 @@
 {
-  "_kilde": "GET /api/kjeden/{lov}?virksomhet={kommune}&spor=ki|kvalitetssikret + /api/rettskilder/{id}/noder/oppslag per hjemmel — eksportert 2026-12-07T10:06:17Z fra http://localhost:5387",
+  "_kilde": "GET /api/kjeden/{lov}?virksomhet={kommune}&spor=ki|kvalitetssikret + /api/rettskilder/{id}/noder/oppslag per hjemmel — eksportert 2026-12-07T10:22:14Z fra http://localhost:5187",
   "_merk": "Barnehagedemoen. Statusene er de som gjaldt ved eksporten: faglig vurdert og forslag er ikke godkjent. Hull er data, ikke feil. spor.ki er KI-sporet (maskinelt laget, ikke kvalitetssikret, med målt presisjon per regel i merker), spor.kvalitetssikret bare det et menneske har godkjent eller vurdert faglig.",
   "lov": {
     "id": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
@@ -12,9 +12,9 @@
     "organisasjonsnummer": "964965226"
   },
   "visningsnavn": {
-    "0a116616-a3bd-41e0-99da-8fb5335c15fb": "Stavanger kommunes særskilte klagenemnd",
     "703898da-06b6-4ac0-a1aa-09e98c07f819": "Statsforvaltaren i Rogaland",
-    "794faa3c-01d2-47a8-a49d-a156aa25e5a5": "Stavanger kommune"
+    "794faa3c-01d2-47a8-a49d-a156aa25e5a5": "Stavanger kommune",
+    "cc9f2323-c8cf-4d42-92e4-88019a77a1b1": "Stavanger kommunes særskilte klagenemnd"
   },
   "tekster": {
     "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-3": "Barnet har rett til plass i barnehage i den kommunen der det er bosatt.",
@@ -254,7 +254,7 @@
             },
             {
               "rolle": "klageinstans",
-              "strukturkantId": "0b6dba60-2f8a-44f4-84b6-801f060d4ea8",
+              "strukturkantId": "48a38024-05b8-467b-b78c-4495efa0a3ae",
               "rekkefolge": 2
             }
           ],
@@ -263,7 +263,7 @@
             "Klageretten gjelder bare avslag og når verken første eller andre ønske er oppfylt, og bare for søkere innen fristen (opptaksforskriften § 6)."
           ],
           "kunnskapsstatus": "fortolkning",
-          "svakestePremissId": "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6",
+          "svakestePremissId": "dc1a4e9f-e062-4285-8b70-4aa2d1d477fc",
           "forslag": true,
           "yter": true,
           "lost": [
@@ -305,18 +305,18 @@
             },
             {
               "rolle": "klageinstans",
-              "premissKantId": "0b6dba60-2f8a-44f4-84b6-801f060d4ea8",
+              "premissKantId": "48a38024-05b8-467b-b78c-4495efa0a3ae",
               "aktor": {
                 "type": "virksomhet",
-                "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+                "id": "cc9f2323-c8cf-4d42-92e4-88019a77a1b1",
                 "navn": "Stavanger kommunes særskilte klagenemnd",
                 "nodetype": "organ",
                 "omradetype": null
               },
               "premisser": [
-                "0b6dba60-2f8a-44f4-84b6-801f060d4ea8",
-                "d4af3c1a-50b8-432a-913b-a74a57393e4a",
-                "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6"
+                "48a38024-05b8-467b-b78c-4495efa0a3ae",
+                "3c505edf-2f95-4249-b0c5-1a26caa9671b",
+                "dc1a4e9f-e062-4285-8b70-4aa2d1d477fc"
               ],
               "kunnskapsstatus": "fortolkning",
               "forslag": true,
@@ -853,7 +853,7 @@
             },
             {
               "rolle": "klageinstans",
-              "strukturkantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "strukturkantId": "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
               "rekkefolge": 1
             }
           ],
@@ -886,18 +886,18 @@
             },
             {
               "rolle": "klageinstans",
-              "premissKantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "premissKantId": "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
               "aktor": {
                 "type": "virksomhet",
-                "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+                "id": "cc9f2323-c8cf-4d42-92e4-88019a77a1b1",
                 "navn": "Stavanger kommunes særskilte klagenemnd",
                 "nodetype": "organ",
                 "omradetype": null
               },
               "premisser": [
-                "8da1ec28-89e5-48af-899a-978f2dea4c14",
-                "d4af3c1a-50b8-432a-913b-a74a57393e4a",
-                "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6"
+                "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
+                "3c505edf-2f95-4249-b0c5-1a26caa9671b",
+                "dc1a4e9f-e062-4285-8b70-4aa2d1d477fc"
               ],
               "kunnskapsstatus": "fortolkning",
               "forslag": true,
@@ -1231,7 +1231,7 @@
             },
             {
               "rolle": "klageinstans",
-              "strukturkantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "strukturkantId": "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
               "rekkefolge": 1
             }
           ],
@@ -1264,18 +1264,18 @@
             },
             {
               "rolle": "klageinstans",
-              "premissKantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "premissKantId": "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
               "aktor": {
                 "type": "virksomhet",
-                "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+                "id": "cc9f2323-c8cf-4d42-92e4-88019a77a1b1",
                 "navn": "Stavanger kommunes særskilte klagenemnd",
                 "nodetype": "organ",
                 "omradetype": null
               },
               "premisser": [
-                "8da1ec28-89e5-48af-899a-978f2dea4c14",
-                "d4af3c1a-50b8-432a-913b-a74a57393e4a",
-                "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6"
+                "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
+                "3c505edf-2f95-4249-b0c5-1a26caa9671b",
+                "dc1a4e9f-e062-4285-8b70-4aa2d1d477fc"
               ],
               "kunnskapsstatus": "fortolkning",
               "forslag": true,
@@ -1331,7 +1331,7 @@
             },
             {
               "rolle": "klageinstans",
-              "strukturkantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "strukturkantId": "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
               "rekkefolge": 2
             }
           ],
@@ -1363,18 +1363,18 @@
             },
             {
               "rolle": "klageinstans",
-              "premissKantId": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+              "premissKantId": "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
               "aktor": {
                 "type": "virksomhet",
-                "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+                "id": "cc9f2323-c8cf-4d42-92e4-88019a77a1b1",
                 "navn": "Stavanger kommunes særskilte klagenemnd",
                 "nodetype": "organ",
                 "omradetype": null
               },
               "premisser": [
-                "8da1ec28-89e5-48af-899a-978f2dea4c14",
-                "d4af3c1a-50b8-432a-913b-a74a57393e4a",
-                "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6"
+                "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
+                "3c505edf-2f95-4249-b0c5-1a26caa9671b",
+                "dc1a4e9f-e062-4285-8b70-4aa2d1d477fc"
               ],
               "kunnskapsstatus": "fortolkning",
               "forslag": true,
@@ -3019,14 +3019,14 @@
           "omfang": null
         },
         {
-          "id": "0b6dba60-2f8a-44f4-84b6-801f060d4ea8",
+          "id": "48a38024-05b8-467b-b78c-4495efa0a3ae",
           "kategori": "K",
           "typekode": "klage",
           "retning": null,
           "visningstekst": "kommunens klageorgan har klagekompetanse overfor kommune — avgjørelser om opptak i barnehage (opptaksforskriften § 6)",
           "fra": {
             "type": "begrep",
-            "id": "e558ca13-35a3-4616-a8d7-122f7ac1a0b6",
+            "id": "7f57977e-5f5b-48f2-a0b0-7b879523cfcd",
             "navn": "kommunens klageorgan",
             "nodetype": "rolle",
             "omradetype": null
@@ -3054,7 +3054,7 @@
           "status": "faglig_vurdert",
           "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t01",
           "kommentar": "Fra tjenestefasiten (Barnehageplass). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
-          "opprettetTidspunkt": "2026-12-07T11:02:18.171089+01:00",
+          "opprettetTidspunkt": "2026-12-07T11:21:41.083167+01:00",
           "normform": null,
           "grunnlag": null,
           "delegeringsadgang": null,
@@ -3078,14 +3078,14 @@
           "omfang": null
         },
         {
-          "id": "8da1ec28-89e5-48af-899a-978f2dea4c14",
+          "id": "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb",
           "kategori": "K",
           "typekode": "klage",
           "retning": null,
           "visningstekst": "kommunens klageorgan har klagekompetanse overfor kommune — kommunale enkeltvedtak, her vedtak om moderasjon i foreldrebetalingen",
           "fra": {
             "type": "begrep",
-            "id": "e558ca13-35a3-4616-a8d7-122f7ac1a0b6",
+            "id": "7f57977e-5f5b-48f2-a0b0-7b879523cfcd",
             "navn": "kommunens klageorgan",
             "nodetype": "rolle",
             "omradetype": null
@@ -3113,7 +3113,7 @@
           "status": "faglig_vurdert",
           "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t02",
           "kommentar": "Fra tjenestefasiten (Søskenmoderasjon). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
-          "opprettetTidspunkt": "2026-12-07T11:02:18.389577+01:00",
+          "opprettetTidspunkt": "2026-12-07T11:21:41.62423+01:00",
           "normform": null,
           "grunnlag": null,
           "delegeringsadgang": null,
@@ -3200,7 +3200,7 @@
           "omfang": null
         },
         {
-          "id": "d4af3c1a-50b8-432a-913b-a74a57393e4a",
+          "id": "3c505edf-2f95-4249-b0c5-1a26caa9671b",
           "kategori": "G",
           "typekode": "har_organ",
           "retning": null,
@@ -3214,7 +3214,7 @@
           },
           "til": {
             "type": "virksomhet",
-            "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
+            "id": "cc9f2323-c8cf-4d42-92e4-88019a77a1b1",
             "navn": "Stavanger kommunes særskilte klagenemnd",
             "nodetype": "organ",
             "omradetype": null
@@ -3235,7 +3235,7 @@
           "status": "faglig_vurdert",
           "oppdagelsesKilde": "fasit:kommunal/stavanger-klagenemnd.json:u2",
           "kommentar": "Klagenemnda er et folkevalgt organ i Stavanger kommune (§ 2-1 c nr. 9).",
-          "opprettetTidspunkt": "2026-12-07T11:02:24.451818+01:00",
+          "opprettetTidspunkt": "2026-12-07T11:21:44.124651+01:00",
           "normform": null,
           "grunnlag": null,
           "delegeringsadgang": null,
@@ -3253,6 +3253,69 @@
           "erstatterKantId": null,
           "profilversjon": "arbeidsutkast-2026-10-09",
           "hjemmelNodeId": "f08c10ff-b757-44eb-ad8c-e21a653f7888",
+          "hjemmelVersjonMerknad": null,
+          "hjemmelEndretTidspunkt": null,
+          "avvisningBegrunnelse": null,
+          "omfang": null
+        },
+        {
+          "id": "dc1a4e9f-e062-4285-8b70-4aa2d1d477fc",
+          "kategori": "I",
+          "typekode": "innehar",
+          "retning": null,
+          "visningstekst": "Stavanger kommunes særskilte klagenemnd innehar rollen kommunens klageorgan",
+          "fra": {
+            "type": "virksomhet",
+            "id": "cc9f2323-c8cf-4d42-92e4-88019a77a1b1",
+            "navn": "Stavanger kommunes særskilte klagenemnd",
+            "nodetype": "organ",
+            "omradetype": null
+          },
+          "til": {
+            "type": "begrep",
+            "id": "7f57977e-5f5b-48f2-a0b0-7b879523cfcd",
+            "navn": "kommunens klageorgan",
+            "nodetype": "rolle",
+            "omradetype": null
+          },
+          "objekt": null,
+          "paragrafspenn": [],
+          "avgrensningTekst": null,
+          "polaritet": "positiv",
+          "hjemmelRettskildeId": "edc1015e-f8cc-4d91-a7a9-10fe037f1744",
+          "hjemmelRettskildeTittel": "Delegeringsreglement for Stavanger kommune",
+          "hjemmelEid": "§4-9/ledd-a",
+          "kildeUtenforKorpusTekst": null,
+          "kildeUtenforKorpusLenke": null,
+          "kildeUtenforKorpusType": null,
+          "kildeUtenforKorpusDokumentasjon": null,
+          "gyldigFra": null,
+          "gyldigTil": null,
+          "status": "faglig_vurdert",
+          "oppdagelsesKilde": "fasit:kommunal/stavanger-klagenemnd.json:u3",
+          "kommentar": null,
+          "opprettetTidspunkt": "2026-12-07T11:21:44.211381+01:00",
+          "normform": null,
+          "grunnlag": null,
+          "delegeringsadgang": null,
+          "delegeringSlutning": null,
+          "selvregulering": false,
+          "familie": null,
+          "fvlKategori": null,
+          "undertype": null,
+          "modalitet": null,
+          "kunnskapsstatus": "fortolkning",
+          "begrunnelse": "§ 4-9 a sier at klagenemnda behandler klager på enkeltvedtak fattet av forvaltningsorgan i kommunen, med unntakene i–iii, og § 2-4 e oppretter den som «Kommunens særskilte klagenemnd, jf. forvaltningsloven § 28, andre ledd». At nemnda er «kommunens klageorgan» for barnehagevedtak, er en slutning, fordi reglementet ikke nevner barnehage: (1) For opptak gjelder ikke forvaltningsloven kap. IV–VI (barnehageloven § 17 andre ledd); grunnlaget er opptaksforskriften § 8 («Kommunens klageorgan er klageinstans»). § 4-9 a dekker bare vedtak fattet av kommunale organer, så for private barnehagers egne opptaksavgjørelser bærer dette utsagnet konklusjonen alene. (2) For moderasjon i foreldrebetalingen er forskriften § 5 (statsforvalteren) lest snevert, som fastsetting av prisen, og er derfor ikke unntak i. Rollen gjelder med de samme unntakene i–iii som § 4-9 a. Uavklart: om bystyret ved et eget vedtak (for eksempel barnehagevedtektene) har lagt klagene til en annen instans (unntak ii); vedtektene kunne ikke leses i juristrunden.",
+          "tolkningsargumenter": [
+            "ordlyd",
+            "kontekst_system",
+            "praksis"
+          ],
+          "premissIder": null,
+          "entitetsstatus": "gjeldende",
+          "erstatterKantId": null,
+          "profilversjon": "arbeidsutkast-2026-10-09",
+          "hjemmelNodeId": "02386d78-e0ef-487c-ad4b-48420868aed6",
           "hjemmelVersjonMerknad": null,
           "hjemmelEndretTidspunkt": null,
           "avvisningBegrunnelse": null,
@@ -3371,69 +3434,6 @@
           "erstatterKantId": null,
           "profilversjon": "arbeidsutkast-2026-10-09",
           "hjemmelNodeId": null,
-          "hjemmelVersjonMerknad": null,
-          "hjemmelEndretTidspunkt": null,
-          "avvisningBegrunnelse": null,
-          "omfang": null
-        },
-        {
-          "id": "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6",
-          "kategori": "I",
-          "typekode": "innehar",
-          "retning": null,
-          "visningstekst": "Stavanger kommunes særskilte klagenemnd innehar rollen kommunens klageorgan",
-          "fra": {
-            "type": "virksomhet",
-            "id": "0a116616-a3bd-41e0-99da-8fb5335c15fb",
-            "navn": "Stavanger kommunes særskilte klagenemnd",
-            "nodetype": "organ",
-            "omradetype": null
-          },
-          "til": {
-            "type": "begrep",
-            "id": "e558ca13-35a3-4616-a8d7-122f7ac1a0b6",
-            "navn": "kommunens klageorgan",
-            "nodetype": "rolle",
-            "omradetype": null
-          },
-          "objekt": null,
-          "paragrafspenn": [],
-          "avgrensningTekst": null,
-          "polaritet": "positiv",
-          "hjemmelRettskildeId": "edc1015e-f8cc-4d91-a7a9-10fe037f1744",
-          "hjemmelRettskildeTittel": "Delegeringsreglement for Stavanger kommune",
-          "hjemmelEid": "§4-9/ledd-a",
-          "kildeUtenforKorpusTekst": null,
-          "kildeUtenforKorpusLenke": null,
-          "kildeUtenforKorpusType": null,
-          "kildeUtenforKorpusDokumentasjon": null,
-          "gyldigFra": null,
-          "gyldigTil": null,
-          "status": "faglig_vurdert",
-          "oppdagelsesKilde": "fasit:kommunal/stavanger-klagenemnd.json:u3",
-          "kommentar": null,
-          "opprettetTidspunkt": "2026-12-07T11:02:24.488388+01:00",
-          "normform": null,
-          "grunnlag": null,
-          "delegeringsadgang": null,
-          "delegeringSlutning": null,
-          "selvregulering": false,
-          "familie": null,
-          "fvlKategori": null,
-          "undertype": null,
-          "modalitet": null,
-          "kunnskapsstatus": "fortolkning",
-          "begrunnelse": "§ 4-9 a sier at klagenemnda behandler klager på enkeltvedtak fattet av forvaltningsorgan i kommunen, med unntakene i–iii, og § 2-4 e oppretter den som «Kommunens særskilte klagenemnd, jf. forvaltningsloven § 28, andre ledd». At nemnda er «kommunens klageorgan» for barnehagevedtak, er en slutning, fordi reglementet ikke nevner barnehage: (1) For opptak gjelder ikke forvaltningsloven kap. IV–VI (barnehageloven § 17 andre ledd); grunnlaget er opptaksforskriften § 8 («Kommunens klageorgan er klageinstans»). § 4-9 a dekker bare vedtak fattet av kommunale organer, så for private barnehagers egne opptaksavgjørelser bærer dette utsagnet konklusjonen alene. (2) For moderasjon i foreldrebetalingen er forskriften § 5 (statsforvalteren) lest snevert, som fastsetting av prisen, og er derfor ikke unntak i. Rollen gjelder med de samme unntakene i–iii som § 4-9 a. Uavklart: om bystyret ved et eget vedtak (for eksempel barnehagevedtektene) har lagt klagene til en annen instans (unntak ii); vedtektene kunne ikke leses i juristrunden.",
-          "tolkningsargumenter": [
-            "ordlyd",
-            "kontekst_system",
-            "praksis"
-          ],
-          "premissIder": null,
-          "entitetsstatus": "gjeldende",
-          "erstatterKantId": null,
-          "profilversjon": "arbeidsutkast-2026-10-09",
-          "hjemmelNodeId": "02386d78-e0ef-487c-ad4b-48420868aed6",
           "hjemmelVersjonMerknad": null,
           "hjemmelEndretTidspunkt": null,
           "avvisningBegrunnelse": null,
@@ -3977,7 +3977,7 @@
             "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
           }
         },
-        "0b6dba60-2f8a-44f4-84b6-801f060d4ea8": {
+        "48a38024-05b8-467b-b78c-4495efa0a3ae": {
           "art": "kant",
           "godkjenning": "faglig_vurdert",
           "kvalitetssikret": false,
@@ -3991,7 +3991,7 @@
             "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
           }
         },
-        "8da1ec28-89e5-48af-899a-978f2dea4c14": {
+        "ac0d3e78-3ac7-4c92-8cbb-07191a7197fb": {
           "art": "kant",
           "godkjenning": "faglig_vurdert",
           "kvalitetssikret": false,
@@ -4013,11 +4013,25 @@
           "maskinelt": false,
           "regel": null
         },
-        "d4af3c1a-50b8-432a-913b-a74a57393e4a": {
+        "3c505edf-2f95-4249-b0c5-1a26caa9671b": {
           "art": "kant",
           "godkjenning": "faglig_vurdert",
           "kvalitetssikret": false,
           "kilde": "fasit:kommunal/stavanger-klagenemnd.json:u2",
+          "maskinelt": true,
+          "regel": {
+            "id": "kommunal-fasit",
+            "navn": "Kommunale organer fra kommunale reglementer (data/fasit/kommunal)",
+            "art": "fasit",
+            "maling": null,
+            "merknad": "Ikke målt. Én juristrunde på stavanger-klagenemnd.json (4 utsagn): u2 holdt, u1, u3 og u4 er rettet etter innvendingene (data/fasit/kommunal/README.md). Det er en gjennomgang, ikke en presisjonsmåling."
+          }
+        },
+        "dc1a4e9f-e062-4285-8b70-4aa2d1d477fc": {
+          "art": "kant",
+          "godkjenning": "faglig_vurdert",
+          "kvalitetssikret": false,
+          "kilde": "fasit:kommunal/stavanger-klagenemnd.json:u3",
           "maskinelt": true,
           "regel": {
             "id": "kommunal-fasit",
@@ -4042,20 +4056,6 @@
           "kilde": "manuell",
           "maskinelt": false,
           "regel": null
-        },
-        "0cf3f0ee-76c6-4671-ad56-bfd1d04504b6": {
-          "art": "kant",
-          "godkjenning": "faglig_vurdert",
-          "kvalitetssikret": false,
-          "kilde": "fasit:kommunal/stavanger-klagenemnd.json:u3",
-          "maskinelt": true,
-          "regel": {
-            "id": "kommunal-fasit",
-            "navn": "Kommunale organer fra kommunale reglementer (data/fasit/kommunal)",
-            "art": "fasit",
-            "maling": null,
-            "merknad": "Ikke målt. Én juristrunde på stavanger-klagenemnd.json (4 utsagn): u2 holdt, u1, u3 og u4 er rettet etter innvendingene (data/fasit/kommunal/README.md). Det er en gjennomgang, ikke en presisjonsmåling."
-          }
         },
         "0b63f984-9e4f-4dd5-a5ac-ec13f70bf16c": {
           "art": "tjeneste",
