@@ -315,6 +315,13 @@ public static class KiAktorsveipRegler
         // [Ny, prosjekteierens avgjørelse 2026-12-07 (1)] Sammenslåing: korpuset sier «X» endres til «Y», og Y er en kjent aktør.
         if (sammenslaing?.NyVirksomhetId is not null)
         {
+            // [Ny etter juristrunde 2 (c2-01)] Står navnet i en kilde vedtatt ETTER endringsvedtaket, bruker lovgiveren det fortsatt («Vegdirektoratet er
+            // klageinstans» i oreigningsforskrifta 2026, mens endringsforskriften er fra 2019). Da er organet ikke nedlagt, og det gjettes ikke at det er.
+            if (sisteVedtaksdato is { } sist && sammenslaing.Dato is { } endret && sist > endret)
+            {
+                return Ute("E11", $"Endringsformelen i «{sammenslaing.Tittel}» ({endret:yyyy-MM-dd}) endrer «{navn}» til «{sammenslaing.NyttNavn}», men navnet står "
+                    + $"i en kilde vedtatt {sist:yyyy-MM-dd}. Organet er ikke vist nedlagt.");
+            }
             return new KiAktorKlassifisering(KiAktorklasse.UtgattNavn, "C2",
                 $"Endringsformelen i «{sammenslaing.Tittel}» ({sammenslaing.Eid}) sier at «{navn}» endres til «{sammenslaing.NyttNavn}». Navnet var et annet "
                 + "organ som er gått over i en kjent aktør: nedlagt aktør med etterfølger (§5.9).")
@@ -383,7 +390,8 @@ public sealed record KiAktorNavn(string Navn, int Forekomster, int Rettskilder, 
 }
 
 /// <summary>Et navn som korpuset sier er gått over i en annen aktør (endringsformelen). Skrives ikke: modellvalg.</summary>
-public sealed record KiAktorSammenslaing(string Navn, int Forekomster, string NyttNavn, Guid? NyVirksomhetId, Guid RettskildeId, string Eid, string Tittel);
+public sealed record KiAktorSammenslaing(string Navn, int Forekomster, string NyttNavn, Guid? NyVirksomhetId, Guid RettskildeId, string Eid, string Tittel,
+    DateOnly? Dato = null);
 
 public sealed record KiAktorsveipRapport(bool Skrevet, int Rettskilder, int Noder, int Navn, int Forekomster)
 {
@@ -529,7 +537,8 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         SkrivCachefil();
         // [Ny, oppfølgeren] Bevisene for sammenslåinger (endringsformelen) for alle navn; Klassifiser bruker dem bare når ingen enhet har navnet.
         var titler = kilder.ToDictionary(k => k.Key, k => k.Value.Tittel);
-        var sammenslaing = FinnSammenslaing(utvalg, kjente, endringer, titler);
+        var sammenslaing = FinnSammenslaing(utvalg, kjente, endringer, titler,
+            kilder.ToDictionary(k => k.Key, k => KiAktorsveipRegler.DatoFraEli(k.Value.Eli)));
         var klassifisert = new List<(Navnedata Data, KiAktorKlassifisering K)>();
         foreach (var d in utvalg)
         {
@@ -966,7 +975,7 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
     }
 
     private static List<KiAktorSammenslaing> FinnSammenslaing(List<Navnedata> utenTreff, KiAktorKjente kjente,
-        List<(string Gammel, string Ny, Guid RettskildeId, string Eid)> endringer, Dictionary<Guid, string> titler)
+        List<(string Gammel, string Ny, Guid RettskildeId, string Eid)> endringer, Dictionary<Guid, string> titler, Dictionary<Guid, DateOnly?> datoer)
     {
         // Nøkkelen er det gamle ordet, og uten genitiv-s («Stiftelsestilsynets» → «Stiftelsestilsynet»).
         var perGammel = endringer
@@ -981,7 +990,8 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
                 // Etterfølgeren må være en kjent aktør, også i genitiv («Statens vegvesens»). Ellers gjettes den ikke.
                 var vid = kjente.Aktorer.TryGetValue(KiAktorsveipRegler.Nokkel(e.Ny), out var a) ? a.VirksomhetId
                     : e.Ny.EndsWith('s') && kjente.Aktorer.TryGetValue(KiAktorsveipRegler.Nokkel(e.Ny[..^1]), out var ag) ? ag.VirksomhetId : (Guid?)null;
-                ut.Add(new KiAktorSammenslaing(d.Navn, d.Forekomster.Count, e.Ny, vid, e.RettskildeId, e.Eid, titler.GetValueOrDefault(e.RettskildeId) ?? ""));
+                ut.Add(new KiAktorSammenslaing(d.Navn, d.Forekomster.Count, e.Ny, vid, e.RettskildeId, e.Eid, titler.GetValueOrDefault(e.RettskildeId) ?? "",
+                    datoer.GetValueOrDefault(e.RettskildeId)));
             }
         }
         return ut.GroupBy(s => (s.Navn, s.NyttNavn)).Select(g => g.First()).OrderByDescending(s => s.Forekomster).ToList();

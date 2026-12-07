@@ -191,6 +191,16 @@ public class KiAktorsveipReglerTests
     }
 
     [Fact]
+    public void Et_navn_som_brukes_i_en_kilde_vedtatt_etter_endringen_er_e11_ikke_nedlagt()
+    {
+        // Juristrunde 2 (c2-01): endringsforskriften er fra 2019, og oreigningsforskrifta 2026 sier fortsatt «Vegdirektoratet er klageinstans».
+        var bevis = new KiAktorSammenslaing("Vegdirektoratet", 350, "Statens vegvesen", Guid.NewGuid(), Guid.NewGuid(), "kap-XV/ledd-1", "Endr.",
+            new DateOnly(2019, 12, 13));
+        Assert.Equal("E11", KiAktorsveipRegler.Klassifiser("Vegdirektoratet", new KiAktorKjente(), [], null, [], new DateOnly(2026, 1, 1), null, bevis).Regel);
+        Assert.Equal("C2", KiAktorsveipRegler.Klassifiser("Vegdirektoratet", new KiAktorKjente(), [], null, [], new DateOnly(2019, 12, 13), null, bevis).Regel);
+    }
+
+    [Fact]
     public void Forvaltningsnivaa_bare_for_komm_og_fylk()
     {
         Assert.Equal("kommune", KiAktorsveipTjeneste.Forvaltningsnivaa("KOMM"));
