@@ -200,6 +200,42 @@ public class KiAktorsveipReglerTests
         Assert.Equal("C2", KiAktorsveipRegler.Klassifiser("Vegdirektoratet", new KiAktorKjente(), [], null, [], new DateOnly(2019, 12, 13), null, bevis).Regel);
     }
 
+    // [Ny, prosjekteierens avgjørelse 2026-12-07 på #542] Ett organ per virksomhet eller skole (E12), et ord et navngitt organ «er» (E13), og et navn i
+    // flertall som er gått over i en annen enhet (C3). Tekstene er ordrett fra korpuset.
+
+    [Fact]
+    public void Et_organ_hver_skole_eller_virksomhet_skal_ha_er_e12()
+    {
+        Assert.Contains("elevråd", KiAktorsveipRegler.FinnPerEnhet("Kvar grunnskole og vidaregåande skole skal ha eit elevråd som er valt av elevane ved skolen."));
+        Assert.Contains("arbeidsmiljøutvalg", KiAktorsveipRegler.FinnPerEnhet(
+            "(1) I virksomhet hvor det jevnlig sysselsettes minst 30 arbeidstakere, skal det være arbeidsmiljøutvalg, der arbeidsgiveren er representert."));
+        // Riksvalgstyret er ett organ: «Etter hvert stortingsvalg skal Stortinget oppnevne …» sier ikke at hver enhet skal ha et.
+        Assert.Empty(KiAktorsveipRegler.FinnPerEnhet("(1) Etter hvert stortingsvalg skal Stortinget oppnevne et riksvalgstyre som fungerer i fire år."));
+        Assert.Equal("E12", KiAktorsveipRegler.Klassifiser("Elevrådet", new KiAktorKjente(), [], null, [], null, [Opp(Guid.NewGuid())], null, perEnhet: true).Regel);
+    }
+
+    [Fact]
+    public void Et_ord_et_navngitt_organ_er_er_en_rolle_e13()
+    {
+        Assert.Contains("undersøkelsesmyndighet", KiAktorsveipRegler.FinnRolleord("Statens havarikommisjon er undersøkelsesmyndighet."));
+        Assert.Contains("undersøkelsesmyndighet", KiAktorsveipRegler.FinnRolleord(
+            "Statens havarikommisjon er undersøkelsesmyndighet som nevnt i forsvarsundersøkelsesloven § 4 første ledd."));
+        // Med artikkel er det en definisjon av organet selv (O1), ikke en rolle.
+        Assert.Empty(KiAktorsveipRegler.FinnRolleord("Pasientskadenemnda er et uavhengig forvaltningsorgan opprettet med hjemmel i pasientskadeloven § 16."));
+        Assert.Equal("E13", KiAktorsveipRegler.Klassifiser("Undersøkelsesmyndigheten", new KiAktorKjente(), [], null, [], null, [Opp(Guid.NewGuid())], null,
+            rolle: true).Regel);
+    }
+
+    [Fact]
+    public void Et_navn_i_flertall_som_er_gaatt_over_i_en_annen_enhet_er_c3()
+    {
+        var bevis = new KiAktorSammenslaing("Regionvegkontoret", 7, "Statens vegvesens", Guid.NewGuid(), Guid.NewGuid(), "kap-XIII/ledd-1", "Endr.",
+            new DateOnly(2019, 12, 13)) { Flertall = true };
+        var k = KiAktorsveipRegler.Klassifiser("Regionvegkontoret", new KiAktorKjente(), [], null, [], new DateOnly(2019, 12, 13), null, bevis);
+        Assert.Equal(("c", "C3"), Klasse(k));
+        Assert.Equal(bevis.NyVirksomhetId, k.VirksomhetId);
+    }
+
     [Fact]
     public void Forvaltningsnivaa_bare_for_komm_og_fylk()
     {

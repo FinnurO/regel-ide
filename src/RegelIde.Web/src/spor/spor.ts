@@ -109,6 +109,9 @@ export function medSpor(sok: URLSearchParams, spor: Spor): URLSearchParams {
  * sier at den er utenfor (en aktør uten merke er registrert før godkjenningen fantes og regnes som gjeldende, samme regel som noder i docs/33 §4.6).
  */
 export function aktorISporet(merke: LeddMerkeDto | null | undefined, spor: Spor): boolean {
+  // [ENDRET, avgjørelsen på #542] En avvist aktør (et maskinelt forslag sveipet har trukket tilbake, eller et menneske har avvist) vises aldri,
+  // i noen av sporene (docs/33 §4.6: «Avvist vises aldri»).
+  if (merke?.godkjenning === 'avvist') return false;
   return spor === 'ki' || merke?.kvalitetssikret !== false;
 }
 

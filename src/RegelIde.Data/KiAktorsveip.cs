@@ -156,6 +156,33 @@ public static class KiAktorsveipRegler
         + @"(?:oppnevne|opprette|nedsette|oppnevner|oppretter|nedsetter)\s+(?:et|en|ei)\s+(?<ord>\p{Ll}+(?:" + Organord + @"))(?![\p{L}])",
         RegexOptions.CultureInvariant);
 
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-07 på #542] E12: et organ loven pålegger hver virksomhet, skole eller lignende å ha, er ett organ
+    /// per enhet og ikke én aktør. «Kvar grunnskole og vidaregåande skole skal ha eit elevråd» (opplæringslova), «I virksomhet hvor det jevnlig
+    /// sysselsettes minst 30 arbeidstakere, skal det være arbeidsmiljøutvalg». Fordelingsordet (hver, kvar, enhver, alle) eller «I virksomhet»
+    /// må stå i samme setning før «skal (det) ha/være».</summary>
+    private static readonly Regex PerEnhet = new(
+        @"(?:\b(?:[Hh]ver|[Hh]vert|[Kk]var|[Kk]vart|[Ee]nhver|[Ee]thvert|[Aa]lle)\b|(?:^|[.;:]\s+)(?:\(\d+\)\s*)?I\s+(?:en\s+|ei\s+|eit\s+)?"
+        + @"(?:virksomhet|virksomheter|verksemd|verksemder|bedrift|bedrifter|skole|skoler|skule|skular|foretak))"
+        + @"[^.]{0,200}?\bskal\s+(?:det\s+)?(?:ha|være|vere|velges|veljast|opprettes)\s+(?:(?:et|en|ei|eit|ein)\s+)?(?<ord>\p{Ll}+)",
+        RegexOptions.CultureInvariant);
+
+    /// <summary>[Ny, avgjørelsen på #542] E13: «Statens havarikommisjon er undersøkelsesmyndighet»: et organ med egennavn ER ordet, uten artikkel. Da er
+    /// ordet en rolle det organet har, ikke et eget organ. Ordet må ende på et organord.</summary>
+    private static readonly Regex Rollesetning = new(@"\p{Lu}[\p{L}-]*(?:\s+[\p{L}-]+){0,5}?\s+er\s+(?<ord>\p{Ll}+(?:" + Organord + @"))(?=\s*(?:[.,;]|som\b|etter\b|$))",
+        RegexOptions.CultureInvariant);
+
+    /// <summary>Ordene (ubestemt form) en tekst pålegger hver enhet å ha (E12).</summary>
+    public static IEnumerable<string> FinnPerEnhet(string tekst)
+    {
+        foreach (Match m in PerEnhet.Matches(tekst)) yield return m.Groups["ord"].Value;
+    }
+
+    /// <summary>Ordene (ubestemt form) en tekst bruker som rolle for et navngitt organ (E13).</summary>
+    public static IEnumerable<string> FinnRolleord(string tekst)
+    {
+        foreach (Match m in Rollesetning.Matches(tekst)) yield return m.Groups["ord"].Value;
+    }
+
     /// <summary>Opprettelsestreffene O1 og O3 for ett funn i en tekst.</summary>
     public static string? Opprettelsesregel(string tekst, Funn f)
     {
@@ -208,7 +235,7 @@ public static class KiAktorsveipRegler
     /// <param name="sammenslaing">[Ny, oppfølgeren] Bevis fra endringsformelen der det nye navnet er en kjent aktør (regel C2).</param>
     public static KiAktorKlassifisering Klassifiser(string navn, KiAktorKjente kjente, IReadOnlyList<KiBrregTreff>? sok, string? brregFeil,
         IReadOnlyCollection<KiBrregTreff> historikk, DateOnly? sisteVedtaksdato = null, IReadOnlyList<KiOpprettelse>? opprettelser = null,
-        KiAktorSammenslaing? sammenslaing = null)
+        KiAktorSammenslaing? sammenslaing = null, bool perEnhet = false, bool rolle = false)
     {
         var nokkel = Nokkel(navn);
         var generisk = kjente.Generiske.Contains(nokkel) ? nokkel : null;
@@ -265,6 +292,16 @@ public static class KiAktorsveipRegler
         var ubestemte = UbestemteFormer(navn).Select(u => " " + u.ToUpperInvariant()).ToList();
         var kortformFor = sok.Where(t => t.Aktiv && OffentligSektor.Contains(t.Sektor) && ubestemte.Any(u => Normaliser(t.Navn).EndsWith(u, StringComparison.Ordinal)))
             .Select(t => t.Orgnr + " " + t.Navn).Distinct().ToList();
+        // [Ny, avgjørelsen på #542] Et organ hver virksomhet eller skole skal ha (E12), og et ord et navngitt organ «er» (E13), er ikke én aktør.
+        if (perEnhet)
+        {
+            return Ute("E12", "Loven pålegger hver virksomhet, skole eller lignende å ha et slikt organ: det er ett organ per enhet, ikke én aktør.");
+        }
+        if (rolle)
+        {
+            return Ute("E13", "Korpuset sier at et navngitt organ «er» dette (for eksempel «Statens havarikommisjon er undersøkelsesmyndighet»): det er en rolle, "
+                + "ikke et eget organ.");
+        }
         if (oKilder >= 1 && kortformFor.Count > 0)
         {
             return Ute("E10", $"Lovteksten oppretter eller definerer organet, men registeret har {string.Join(", ", kortformFor)}: navnet kan være en kortform. "
@@ -317,6 +354,15 @@ public static class KiAktorsveipRegler
         {
             // [Ny etter juristrunde 2 (c2-01)] Står navnet i en kilde vedtatt ETTER endringsvedtaket, bruker lovgiveren det fortsatt («Vegdirektoratet er
             // klageinstans» i oreigningsforskrifta 2026, mens endringsforskriften er fra 2019). Da er organet ikke nedlagt, og det gjettes ikke at det er.
+            // [Ny, avgjørelsen på #542 (2)] Står navnet i flertall i korpuset («regionvegkontorene»), betegnet det flere enheter i etterfølgeren, ikke ett
+            // organ. Da er det et utgått, generisk navn på etterfølgeren (C3), ikke en nedlagt aktør (Regionvegkontoret, juristrunde 2).
+            if (sammenslaing.Flertall)
+            {
+                return new KiAktorKlassifisering(KiAktorklasse.UtgattNavn, "C3",
+                    $"Endringsformelen i «{sammenslaing.Tittel}» ({sammenslaing.Eid}) endrer «{navn}» til «{sammenslaing.NyttNavn}», og navnet står i flertall i "
+                    + "korpuset: det betegnet flere enheter i etterfølgeren. Utgått navn på etterfølgeren, ikke en nedlagt aktør.")
+                { VirksomhetId = sammenslaing.NyVirksomhetId, Sammenslaing = sammenslaing, GeneriskNavneform = generisk };
+            }
             if (sisteVedtaksdato is { } sist && sammenslaing.Dato is { } endret && sist > endret)
             {
                 return Ute("E11", $"Endringsformelen i «{sammenslaing.Tittel}» ({endret:yyyy-MM-dd}) endrer «{navn}» til «{sammenslaing.NyttNavn}», men navnet står "
@@ -391,7 +437,11 @@ public sealed record KiAktorNavn(string Navn, int Forekomster, int Rettskilder, 
 
 /// <summary>Et navn som korpuset sier er gått over i en annen aktør (endringsformelen). Skrives ikke: modellvalg.</summary>
 public sealed record KiAktorSammenslaing(string Navn, int Forekomster, string NyttNavn, Guid? NyVirksomhetId, Guid RettskildeId, string Eid, string Tittel,
-    DateOnly? Dato = null);
+    DateOnly? Dato = null)
+{
+    /// <summary>[Ny, avgjørelsen på #542] Navnet står i flertall i korpuset (ubestemt form + «-ene»/«-er»): det betegnet flere enheter (C3).</summary>
+    public bool Flertall { get; init; }
+}
 
 public sealed record KiAktorsveipRapport(bool Skrevet, int Rettskilder, int Noder, int Navn, int Forekomster)
 {
@@ -477,6 +527,9 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         var endringer = new List<(string Gammel, string Ny, Guid RettskildeId, string Eid)>();
         // [Ny, oppfølgeren] O2: ubestemt form → (rettskilde, eId, utdrag). Merknader er aldri hjemmel (§5.14), så de gir ingen opprettelse.
         var o2 = new Dictionary<string, List<KiOpprettelse>>(StringComparer.Ordinal);
+        // [Ny, avgjørelsen på #542] Ordene loven pålegger hver enhet å ha (E12), og ordene et navngitt organ «er» (E13).
+        var perEnhetOrd = new HashSet<string>(StringComparer.Ordinal);
+        var rolleord = new HashSet<string>(StringComparer.Ordinal);
         await foreach (var n in nodestrom.WithCancellation(ct))
         {
             noder++;
@@ -484,6 +537,8 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
             foreach (var (gammel, ny) in KiAktorsveipRegler.FinnEndringsformler(n.Tekst!)) endringer.Add((gammel, ny, n.RettskildeId, n.Eid));
             if (!n.ErMerknad)
             {
+                foreach (var ord in KiAktorsveipRegler.FinnPerEnhet(n.Tekst!)) perEnhetOrd.Add(ord);
+                foreach (var ord in KiAktorsveipRegler.FinnRolleord(n.Tekst!)) rolleord.Add(ord);
                 foreach (var (ord, start) in KiAktorsveipRegler.FinnO2(n.Tekst!))
                 {
                     if (!o2.TryGetValue(ord, out var l)) o2[ord] = l = [];
@@ -550,7 +605,11 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
                 .Concat(KiAktorsveipRegler.UbestemteFormer(d.Navn).SelectMany(u => o2.GetValueOrDefault(u) ?? []))
                 .GroupBy(o => o.RettskildeId).Select(g => g.First()).ToList();
             var bevis = sammenslaing.FirstOrDefault(x => x.Navn == d.Navn && x.NyVirksomhetId is not null);
-            klassifisert.Add((d, KiAktorsveipRegler.Klassifiser(d.Navn, kjente, treff, feil, historikk.Values, sist, opprettelser, bevis)));
+            if (bevis is not null) bevis = bevis with { Flertall = await StaarIFlertallAsync(d.Navn, ct) };
+            var ubestemte = KiAktorsveipRegler.UbestemteFormer(d.Navn).ToList();
+            var perEnhet = ubestemte.Any(perEnhetOrd.Contains);
+            var rolle = ubestemte.Any(rolleord.Contains);
+            klassifisert.Add((d, KiAktorsveipRegler.Klassifiser(d.Navn, kjente, treff, feil, historikk.Values, sist, opprettelser, bevis, perEnhet, rolle)));
         }
 
         // 6. Skriv.
@@ -573,6 +632,9 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
             {
                 case KiAktorklasse.NyBrreg when k.Regel == "B2":
                     await SkrivNyUtenOrgnrAsync(d, k, rad, skriv, bruker, titler, ct);
+                    break;
+                case KiAktorklasse.UtgattNavn when k.Regel == "C3":
+                    await SkrivUtgattGeneriskAsync(d, k, rad, skriv, bruker, ct);
                     break;
                 case KiAktorklasse.UtgattNavn when k.Regel == "C2":
                     await SkrivSammenslaingAsync(d, k, rad, skriv, bruker, ct);
@@ -600,6 +662,10 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         }
         // [Ny, oppfølgeren] Rettingene etter juristrunde 1 (G1, J1, J2). Idempotente: det som alt er rettet, telles ikke.
         var rettinger = await KjorRettingerAsync(skriv, bruker, ct);
+        // [Ny, avgjørelsen på #542] Sveipets egne aktører fra B2 og C2 som reglene ikke lenger gir, trekkes tilbake (avvist, ikke slettet).
+        rettinger.AddRange(await TrekkEgneAktorerAsync(
+            klassifisert.Where(x => x.K.Regel == "B2").Select(x => x.Data.Navn).ToHashSet(StringComparer.OrdinalIgnoreCase),
+            klassifisert.Where(x => x.K.Regel == "C2").Select(x => x.Data.Navn).ToHashSet(StringComparer.OrdinalIgnoreCase), skriv, bruker, ct));
         foreach (var r in rettinger) skrivinger["retting"] = skrivinger.GetValueOrDefault("retting") + 1;
         if (tx is not null) await tx.CommitAsync(ct);
 
@@ -635,7 +701,10 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
     private async Task<KiAktorKjente> ByggKjenteAsync(CancellationToken ct)
     {
         var k = new KiAktorKjente();
-        var aktorer = await db.Virksomheter.Where(v => v.ErstattetAvId == null)
+        // [ENDRET, avgjørelsen på #542] Avviste aktører er ikke kjent, og sveipets egne B2- og C2-aktører som ingen har vurdert, vurderes på nytt hver
+        // gang (samme grunn som de utgåtte navneformene under): da kan et forslag reglene ikke lenger gir, trekkes tilbake.
+        var aktorer = await db.Virksomheter.Where(v => v.ErstattetAvId == null && v.Godkjenning != Strukturkanter.Avvist
+                && !((v.OppdagelsesKilde == KildeOpprettelse || v.OppdagelsesKilde == KildeSammenslaing) && v.Godkjenning == Strukturkanter.MaskineltForeslatt))
             .Select(v => new { v.Id, v.Navn, v.Organisasjonsnummer }).ToListAsync(ct);
         foreach (var v in aktorer)
         {
@@ -1035,6 +1104,11 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         var o = k.Opprettelse!;
         var form = rad.Navneform;
         if (form is null) { rad.Skrevet.Add("flere-skrivemater"); return; }
+        if (await db.Virksomheter.AnyAsync(v => v.OppdagelsesKilde == KildeOpprettelse && v.Navn == form, ct))
+        {
+            rad.Skrevet.Add("finnes"); // også når den er avvist: maskinen gjentar ikke et forslag som er avvist
+            return;
+        }
         var trukket = await TrekkUtgattAsync(form, $"Trukket tilbake av KI-aktørsveipet (prosjekteierens avgjørelse 2026-12-07): lovteksten oppretter "
             + $"«{form}» som eget organ (regel B2, {o.Regel}), så det er ikke et utgått navn.", skriv, bruker, ct);
         if (trukket > 0) rad.Skrevet.Add($"trukket {trukket}");
@@ -1069,6 +1143,11 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
     {
         var b = k.Sammenslaing!;
         var form = rad.Navneform ?? d.Navn;
+        if (await db.Virksomheter.AnyAsync(v => v.OppdagelsesKilde == KildeSammenslaing && v.Navn == form, ct))
+        {
+            rad.Skrevet.Add("finnes");
+            return;
+        }
         rad.Skrevet.Add("nedlagt");
         rad.Skrevet.Add("etterfolger");
         if (!skriv) return;
@@ -1247,5 +1326,85 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
             b.SistEndretTidspunkt = na;
             db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", b.Id, virksomhetId: null, "avvist", bruker));
         }
+    }
+
+    /// <summary>[Ny, avgjørelsen på #542] Står navnet i flertall i korpuset, med liten forbokstav («regionvegkontorene», «regionvegkontorer»)?</summary>
+    private async Task<bool> StaarIFlertallAsync(string navn, CancellationToken ct)
+    {
+        foreach (var u in KiAktorsveipRegler.UbestemteFormer(navn).Where(u => u.Length > 3))
+        {
+            var monster = $"\\m{u}(ene|enes|er)\\M";
+            if (await db.RettskildeNoder.AnyAsync(n => n.Entitetsstatus == "gjeldende" && n.Tekst != null && n.Tekst.Contains(u)
+                    && System.Text.RegularExpressions.Regex.IsMatch(n.Tekst, monster), ct))
+            {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /// <summary>C3: navnet blir en utgått navneform på etterfølgeren (grunn <c>utgatt</c>), med hjemmel i endringsformelen og begrunnelsen at det var
+    /// en generisk betegnelse for flere enheter. Ingen nedlagt aktør, ingen etterfølgerkant. Sveipets egen C2-aktør med navnet trekkes tilbake
+    /// av <see cref="TrekkEgneAktorerAsync"/>.</summary>
+    private async Task SkrivUtgattGeneriskAsync(Navnedata d, KiAktorKlassifisering k, KiAktorNavn rad, bool skriv, string bruker, CancellationToken ct)
+    {
+        var b = k.Sammenslaing!;
+        var form = rad.Navneform ?? d.Navn;
+        var y = k.VirksomhetId!.Value;
+        if (await db.Begreper.AnyAsync(x => x.Begrepskategori == "virksomhet" && x.VirksomhetReferanseId == y && x.Term == form, ct))
+        {
+            rad.Skrevet.Add("finnes");
+            return;
+        }
+        rad.Skrevet.Add("utgatt");
+        if (!skriv) return;
+        var nf = NyNavneform(y, form, "utgatt", new KiAktorForekomst(b.RettskildeId, b.Eid, 0, 0, form, false), Strukturkanter.Tekstfunn,
+            $"Maskinelt forslag fra KI-aktørsveipet (prosjekteierens avgjørelse 2026-12-07 på #542), ikke vurdert av et menneske. Regel C3: "
+            + $"endringsformelen i «{b.Tittel}» ({b.Eid}) endrer «{form}» til «{b.NyttNavn}», og navnet står i flertall i korpuset. Det var en generisk "
+            + "betegnelse for flere enheter i etterfølgeren, ikke ett organ, og er et utgått navn.", KildeSammenslaing, bruker);
+        db.Begreper.Add(nf);
+        db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", nf.Id, virksomhetId: null, "foreslatt", bruker));
+        await db.SaveChangesAsync(ct);
+        rad.VirksomhetId = y;
+    }
+
+    /// <summary>
+    /// [Ny, avgjørelsen på #542] Trekker tilbake sveipets egne aktører fra B2 og C2 som reglene ikke lenger gir (for eksempel Elevrådet etter E12, og
+    /// Regionvegkontoret etter C3). Bare <c>maskinelt_foreslatt</c>: et menneskes vurdering røres ikke. Aktøren settes til <c>avvist</c> (slettes ikke),
+    /// navneformene avvises og arkiveres, og etterfølgerkantene sveipet skrev, avvises. Ingenting skjer med det reglene fortsatt gir.
+    /// </summary>
+    private async Task<List<string>> TrekkEgneAktorerAsync(IReadOnlySet<string> b2, IReadOnlySet<string> c2, bool skriv, string bruker, CancellationToken ct)
+    {
+        var ut = new List<string>();
+        var egne = await db.Virksomheter.Where(v => (v.OppdagelsesKilde == KildeOpprettelse || v.OppdagelsesKilde == KildeSammenslaing)
+            && v.Godkjenning == Strukturkanter.MaskineltForeslatt).ToListAsync(ct);
+        var na = DateTimeOffset.UtcNow;
+        foreach (var v in egne)
+        {
+            var gyldig = v.OppdagelsesKilde == KildeOpprettelse ? b2 : c2;
+            if (gyldig.Contains(v.Navn)) continue;
+            ut.Add($"Trukket: {v.Navn} ({(v.OppdagelsesKilde == KildeOpprettelse ? "B2" : "C2")} gjelder ikke lenger)");
+            if (!skriv) continue;
+            var grunn = "Trukket tilbake av KI-aktørsveipet (prosjekteierens avgjørelse 2026-12-07 på #542): regelen som laget forslaget, gjelder ikke lenger.";
+            v.Godkjenning = Strukturkanter.Avvist;
+            v.Aktiv = false;
+            db.Proveniens.Add(ProveniensHjelper.NyRad("virksomhet", v.Id, virksomhetId: null, "avvist", bruker));
+            foreach (var nf in await db.Begreper.Where(x => x.VirksomhetReferanseId == v.Id && x.Godkjenning == Strukturkanter.MaskineltForeslatt).ToListAsync(ct))
+            {
+                nf.Godkjenning = Strukturkanter.Avvist;
+                nf.Entitetsstatus = "arkivert";
+                nf.AvvisningBegrunnelse = grunn;
+                nf.SistEndretAv = bruker;
+                nf.SistEndretTidspunkt = na;
+                db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", nf.Id, virksomhetId: null, "avvist", bruker));
+            }
+            await db.SaveChangesAsync(ct);
+            foreach (var kantId in await db.Strukturkanter.Where(x => x.OppdagelsesKilde == KantkildeSammenslaing && x.TilVirksomhetId == v.Id
+                         && x.Status == Strukturkanter.MaskineltForeslatt).Select(x => x.Id).ToListAsync(ct))
+            {
+                await strukturkanter.AvvisAsync(kantId, bruker, grunn, ct);
+            }
+        }
+        return ut;
     }
 }
