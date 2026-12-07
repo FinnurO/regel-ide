@@ -505,6 +505,7 @@ Utdanningsdirektoratets tolkning av foreldrebetalingsforskriften § 5 er funnet 
 
 1. Om forslagene skal sendes til Digdir, og i så fall hvordan: som issue i `digdir/nasjonal-arkitektur` (der sak #2 allerede tar opp det
    juridiske laget), som e-post til nasjonalarkitektur@digdir.no, eller ikke nå. Ingenting er sendt.
+   **Besluttet 2026-12-07:** prosjekteieren sender selv. DigRett sender ingenting, og artikkelen publiseres på DigRetts nettside.
 2. Om F3 skal foreslås som P8 eller som kjennetegn i P3 og P7.
 3. Om F8 skal tilbys som ferdige ressursbeskrivelser, eller bare som en liste.
 
