@@ -1765,12 +1765,17 @@ egen variant.
 - **Banneret med bryteren** (`SporBanner`) står rett under H1 og er klistret øverst i innholdspanelet (`position: sticky`), så det er synlig
   hele tiden mens siden rulles (AK 4). KI-sporet er `Alert` `warning` med «KI-sporet: maskinelt laget, ikke kvalitetssikret».
   «Kvalitetssikret» er `info`, fordi det er en avgrensning og ikke en advarsel. Bryteren er en `ToggleGroup` med to valg, ikke en `Switch`.
-  Grunnen er at begge tilstandene har et navn.
+  Grunnen er at begge tilstandene har et navn. [ENDRET, Johanns svar 2026-12-07 (3)] Banneret i KI-sporet sier også at målingene er gjort av
+  KI, ikke av jurister.
 - **Merket per ledd** (`LeddMerkeTag`, regelen i `leddMerkeVisning`) erstatter godkjenningsmerket der kjeden har merker. Det samme gjelder
   `StrukturkantTabell` med `merker`-propen.
-  - Et maskinelt ledd som ikke er godkjent: «KI-forslag, 0,91 (0,80–0,97), n=46, 2026-12-03» `info`, eller «KI-forslag, ikke målt» `warning`.
-    En manglende måling er et synlig hull (§59). Står det «mot fasit» på slutten, er tallet treff mot strukturfasiten og ikke en juristmåling.
-  - Faglig vurdert fra fasiten har den låste teksten fra §46 og «, ikke målt» etter.
+  - Et maskinelt ledd som ikke er godkjent: «KI-forslag, 0,91 (0,80–0,97), n=46, målt av KI-jurist 2026-12-03» `info`, eller «KI-forslag,
+    ikke målt» `warning`. En manglende måling er et synlig hull (§59). [ENDRET, Johanns svar 2026-12-07 (3)] Hvem som har målt, står i
+    merket etter `malt_av` i registeret: «målt av KI-jurist» (juristagenten på et utvalg) eller «målt mot KI-fasit» (treff mot den
+    KI-annoterte strukturfasiten). Er feltet ukjent, står bare «målt».
+  - Faglig vurdert fra fasiten har den låste teksten fra §46 og «, ikke målt» etter. [ENDRET, Johanns svar 2026-12-07 (1)] Det hører til
+    KI-sporet, og i «Kvalitetssikret» er det et hull med grunnen «Fra en KI-laget fasit».
+  - I «Kvalitetssikret» kommer grunnen til et hull fra API-et (`utelatt[].grunn`): forslag, KI-laget fasit, eller en node som bare er foreslått.
   - Godkjent er «Godkjent» `neutral`. Et menneske har kontrollert leddet, så regelens presisjon legger ikke til noe.
   - `title` har regelnavnet, k av n, utvalget, kilden og merknaden. Tallet kommer bare fra presisjonsregisteret, aldri fra et anslag.
 - **I «Kvalitetssikret»** er et premiss utenfor sporet et hull i cellen («Hull» `warning` med «Bare maskinelt foreslått, ikke
