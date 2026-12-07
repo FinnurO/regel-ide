@@ -1,0 +1,1645 @@
+{
+ "beskrivelse": "Kaldkjøringen av oppfølgeren 2026-12-07 i kopien regelide_aktorsveip3 (pg_dump av delt regelide etter #540), API 5387. t3-torr = tørrkjøring, t3-skriv1 = skriving, t3-skriv2 = ny kjøring. Lister over kjente, registre og E3 er utelatt.",
+ "kjoringer": {
+  "t3-torr": {
+   "skrevet": false,
+   "rettskilder": 6671,
+   "noder": 415007,
+   "navn": 1289,
+   "forekomster": 38502,
+   "navnPerKlasse": {
+    "a": 303,
+    "b": 15,
+    "c": 7,
+    "d": 97,
+    "e": 867
+   },
+   "forekomsterPerKlasse": {
+    "a": 24530,
+    "b": 516,
+    "c": 192,
+    "d": 2437,
+    "e": 10827
+   },
+   "navnPerRegel": {
+    "A1": 277,
+    "A2": 26,
+    "B2": 15,
+    "C1": 6,
+    "C2": 1,
+    "D1": 97,
+    "E1": 2,
+    "E10": 1,
+    "E11": 1,
+    "E2": 9,
+    "E3": 840,
+    "E5": 1,
+    "E7": 3,
+    "E8": 4,
+    "E9": 6
+   },
+   "nyePerForvaltningsniva": {
+    "ikke satt": 15
+   },
+   "brregOppslag": 0,
+   "brregFraCache": 992,
+   "skrivinger": {
+    "aktor": 15,
+    "navneform": 15,
+    "trukket": 1,
+    "nedlagt": 1,
+    "etterfolger": 1,
+    "retting": 6
+   },
+   "sammenslaing": [
+    {
+     "navn": "Helsedirektoratet",
+     "forekomster": 1012,
+     "nyttNavn": "Nasjonalt klageorgan for helsetjenesten",
+     "nyVirksomhetId": "599cc186-1c7e-4c7a-b714-512b6a6bf5d5",
+     "rettskildeId": "c3ccfce3-087f-48be-9de1-44ea98b08417",
+     "eid": "kap-II/ledd-1",
+     "tittel": "Endr. i forskrifter på helseområdet",
+     "dato": "2015-12-18"
+    },
+    {
+     "navn": "Helsedirektoratet",
+     "forekomster": 1012,
+     "nyttNavn": "databehandlingsansvarlig",
+     "nyVirksomhetId": null,
+     "rettskildeId": "c3ccfce3-087f-48be-9de1-44ea98b08417",
+     "eid": "kap-VII/ledd-1",
+     "tittel": "Endr. i forskrifter på helseområdet",
+     "dato": "2015-12-18"
+    },
+    {
+     "navn": "Helsedirektoratet",
+     "forekomster": 1012,
+     "nyttNavn": "Direktoratet for e-helse",
+     "nyVirksomhetId": null,
+     "rettskildeId": "c3ccfce3-087f-48be-9de1-44ea98b08417",
+     "eid": "kap-VI/ledd-1",
+     "tittel": "Endr. i forskrifter på helseområdet",
+     "dato": "2015-12-18"
+    },
+    {
+     "navn": "Vegdirektoratet",
+     "forekomster": 350,
+     "nyttNavn": "Statens vegvesen",
+     "nyVirksomhetId": "932bdde4-49f8-4e1d-b1d6-a7b352e6f616",
+     "rettskildeId": "c75164cc-71e4-4984-bbda-d83a8451c974",
+     "eid": "kap-XV/ledd-1",
+     "tittel": "Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen",
+     "dato": "2019-12-19"
+    },
+    {
+     "navn": "Rikstrygdeverket",
+     "forekomster": 37,
+     "nyttNavn": "Arbeids- og velferdsdirektoratet",
+     "nyVirksomhetId": null,
+     "rettskildeId": "81da8fd7-24e8-4f0b-af90-940475c2ba40",
+     "eid": "kap-VII/ledd-1",
+     "tittel": "Endr. ifm lov om NAV",
+     "dato": "2006-06-30"
+    },
+    {
+     "navn": "Regionvegkontoret",
+     "forekomster": 7,
+     "nyttNavn": "Statens vegvesens",
+     "nyVirksomhetId": "932bdde4-49f8-4e1d-b1d6-a7b352e6f616",
+     "rettskildeId": "c75164cc-71e4-4984-bbda-d83a8451c974",
+     "eid": "kap-XIII/ledd-1",
+     "tittel": "Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen",
+     "dato": "2019-12-19"
+    },
+    {
+     "navn": "Bioteknologinemnda",
+     "forekomster": 3,
+     "nyttNavn": "Bioteknologirådet",
+     "nyVirksomhetId": "ab6ccca0-bc74-4856-8eba-4d826405bc26",
+     "rettskildeId": "5708456a-15e0-461e-89ed-bcafc29fec88",
+     "eid": "kap-II/ledd-2",
+     "tittel": "Endringslov til genteknologiloven og bioteknologiloven",
+     "dato": "2014-05-09"
+    }
+   ],
+   "godkjenteKoblet": {},
+   "rettinger": [
+    "G1: generisk navneform «utdanningsdirektoratet» avvist (ingen tagger; ordet er navneform for en aktør)",
+    "J1: navneformen «Forsvarsombudet» på Ombudsnemnda avvist (det er lederrollen)",
+    "J1: rollen «forsvarsombudet» opprettet (forsvarsombudsloven § 7 første ledd)",
+    "J2: aktøren 971022264 NORSK POLARINSTITUTT opprettet fra Enhetsregisteret",
+    "J2: gjeldende navneform «Norsk Polarinstitutt»",
+    "J2: kortformen «Polarinstituttet»"
+   ],
+   "nye": [
+    {
+     "navn": "Undersøkelsesmyndigheten",
+     "forekomster": 149,
+     "rettskilder": 12,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Undersøkelsesmyndigheten skal være et faglig uavhengig organ. Den skal utføre sine oppgaver uavhengig og selvstendig, og kan ikke instrueres i faglige spørsmål.…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Undersøkelsesmyndigheten",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Forbrukerklageutvalget",
+     "forekomster": 73,
+     "rettskilder": 4,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Forbrukerklageutvalget er et faglig uavhengig forvaltningsorgan som ikke kan instrueres om behandlingen av den enkelte klagesaken eller om den faglige virksomhe…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Forbrukerklageutvalget",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Pasientskadenemnda",
+     "forekomster": 52,
+     "rettskilder": 11,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Pasientskadenemnda er et uavhengig forvaltningsorgan opprettet med hjemmel i pasientskadeloven § 16. Nasjonalt klageorgan for helsetjenesten er sekretariat for …».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Pasientskadenemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "trukket 1",
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Fordelingsutvalget",
+     "forekomster": 36,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Fordelingsutvalget er et eget forvaltningsorgan. Fordelingsutvalget har et eget sekretariat og er direkte underlagt departementet.».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Fordelingsutvalget",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Tariffnemnda",
+     "forekomster": 33,
+     "rettskilder": 10,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O2): «Kongen oppnevner en tariffnemnd. Tariffnemnda skal ha en leder og 4 andre faste medlemmer. Medlemmene, med personlige varamedlemmer, blir oppnevnt for tre år. E…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Tariffnemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Partilovnemnda",
+     "forekomster": 31,
+     "rettskilder": 2,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «(1) Partilovnemnda er et uavhengig forvaltningsorgan administrativt underordnet Kongen og departementet. Kongen og departementet kan ikke gi instruks om eller omgjø…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Partilovnemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Godkjenningsnemnda",
+     "forekomster": 28,
+     "rettskilder": 3,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O2): «Departementet oppnevner en godkjenningsnemnd til å behandle søknader om godkjenning av organisert kampaktivitet som tillater knockout, jf. lov 15. juni 2001 nr.…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Godkjenningsnemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Finansfondet",
+     "forekomster": 28,
+     "rettskilder": 2,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O3): «Statens finansfond (Finansfondet) har til formål å bidra midlertidig med kjernekapital til norske banker for å styrke bankene og sette bankene bedre i stand til å opprettholde norm…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Finansfondet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Personvernnemnda",
+     "forekomster": 27,
+     "rettskilder": 9,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Personvernnemnda er et uavhengig forvaltningsorgan administrativt underordnet Kongen og departementet. Nemnda kan ikke instrueres om behandlingen av enkeltsaker…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Personvernnemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Arbeidsmiljøutvalget",
+     "forekomster": 18,
+     "rettskilder": 3,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Arbeidsmiljøutvalget er et besluttende og rådgivende organ som skal virke for gjennomføringen av arbeidsmiljølovgivningen i virksomheten.».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Arbeidsmiljøutvalget",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Riksvalgstyret",
+     "forekomster": 16,
+     "rettskilder": 2,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O2): «(1) Etter hvert stortingsvalg skal Stortinget oppnevne et riksvalgstyre som fungerer i fire år fra 1. januar det andre årsskiftet etter stortingsvalget. Riksvalgstyret skal behandle klager p…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Riksvalgstyret",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Abortklagenemnda",
+     "forekomster": 11,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Abortklagenemnda er et uavhengig organ.».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Abortklagenemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Polarutvalget",
+     "forekomster": 9,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O3): «…algets navn endret til Det interdepartementale polarutvalg (Polarutvalget). I 1979 fastsatte regjeringen detaljerte rutiner for utvalgets arbeid. Disse danner et utgangspunkt for og er delvis innarbeidet i foreliggende r…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Polarutvalget",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Elevrådet",
+     "forekomster": 3,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Elevrådet er et rådgivende organ som har rett til å uttale seg om alle saker som gjelder elevene på skolen, inkludert høringsforslag som skolen mottar.».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Elevrådet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Samordningsrådet",
+     "forekomster": 2,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Samordningsrådet skal være et rådgivende organ for Nærings- og handelsdepartementet i enkeltsaker, jf §§ 19 og 20. Samordningsrådet skal ha følgende sammensetni…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Samordningsrådet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    }
+   ],
+   "utgatte": [
+    {
+     "navn": "Oljedirektoratet",
+     "forekomster": 65,
+     "rettskilder": 19,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 870917732 SOKKELDIREKTORATET i Enhetsregisteret (1995-03-12–2024-01-03). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "870917732",
+     "registernavn": "SOKKELDIREKTORATET",
+     "forvaltningsniva": null,
+     "virksomhetId": "bb6f8bbf-c377-4751-8bde-caa8ef80291c",
+     "navneform": "Oljedirektoratet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Petroleumstilsynet",
+     "forekomster": 64,
+     "rettskilder": 21,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 986174613 HAVINDUSTRITILSYNET i Enhetsregisteret (2003-10-22–2024-01-03). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "986174613",
+     "registernavn": "HAVINDUSTRITILSYNET",
+     "forvaltningsniva": null,
+     "virksomhetId": "7cd7c134-814e-4c50-bfe9-6f5500395d28",
+     "navneform": "Petroleumstilsynet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Kredittilsynet",
+     "forekomster": 40,
+     "rettskilder": 23,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 840747972 FINANSTILSYNET i Enhetsregisteret (1995-08-09–2009-12-19). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "840747972",
+     "registernavn": "FINANSTILSYNET",
+     "forvaltningsniva": null,
+     "virksomhetId": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
+     "navneform": "Kredittilsynet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Arkivverket",
+     "forekomster": 12,
+     "rettskilder": 10,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 961181399 NASJONALARKIVET i Enhetsregisteret (1998-01-07–2026-01-02). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "961181399",
+     "registernavn": "NASJONALARKIVET",
+     "forvaltningsniva": null,
+     "virksomhetId": "d619c986-79d8-45bb-a9f6-9700d01db279",
+     "navneform": "Arkivverket",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Regionvegkontoret",
+     "forekomster": 7,
+     "rettskilder": 5,
+     "klasse": "c",
+     "regel": "C2",
+     "grunn": "Endringsformelen i «Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen» (kap-XIII/ledd-1) sier at «Regionvegkontoret» endres til «Statens vegvesens». Navnet var et annet organ som er gått over i en kjent aktør: nedlagt aktør med etterfølger (§5.9).",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "932bdde4-49f8-4e1d-b1d6-a7b352e6f616",
+     "navneform": "Regionvegkontoret",
+     "generiskNavneform": null,
+     "skrevet": [
+      "nedlagt",
+      "etterfolger"
+     ]
+    },
+    {
+     "navn": "Bioteknologinemnda",
+     "forekomster": 3,
+     "rettskilder": 3,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 980633446 BIOTEKNOLOGIRÅDET i Enhetsregisteret (2007-11-28–2014-06-02). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "980633446",
+     "registernavn": "BIOTEKNOLOGIRÅDET",
+     "forvaltningsniva": null,
+     "virksomhetId": "ab6ccca0-bc74-4856-8eba-4d826405bc26",
+     "navneform": "Bioteknologinemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Kvam kommune",
+     "forekomster": 1,
+     "rettskilder": 1,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 944233199 KVAM HERAD i Enhetsregisteret (1997-08-29–2022-09-22). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "944233199",
+     "registernavn": "KVAM HERAD",
+     "forvaltningsniva": null,
+     "virksomhetId": "e6814514-9193-4c9f-8d37-5e80912952c4",
+     "navneform": "Kvam kommune",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    }
+   ],
+   "tvetydigeE9E10E11": [
+    {
+     "navn": "Klagenemnda",
+     "forekomster": 467,
+     "rettskilder": 155,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 5 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Klagenemnda",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Vegdirektoratet",
+     "forekomster": 350,
+     "rettskilder": 90,
+     "klasse": "e",
+     "regel": "E11",
+     "grunn": "Endringsformelen i «Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen» (2019-12-19) endrer «Vegdirektoratet» til «Statens vegvesen», men navnet står i en kilde vedtatt 2026-05-22. Organet er ikke vist nedlagt.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Vegdirektoratet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Klagenemnden",
+     "forekomster": 175,
+     "rettskilder": 30,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 3 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Klagenemnden",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Forskningsrådet",
+     "forekomster": 61,
+     "rettskilder": 9,
+     "klasse": "e",
+     "regel": "E10",
+     "grunn": "Lovteksten oppretter eller definerer organet, men registeret har 970141669 NORGES FORSKNINGSRÅD: navnet kan være en kortform. Ingen aktør opprettes.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Forskningsrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Studentrådet",
+     "forekomster": 30,
+     "rettskilder": 10,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Studentrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Kulturrådet",
+     "forekomster": 28,
+     "rettskilder": 6,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Kulturrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Kystvaktrådet",
+     "forekomster": 15,
+     "rettskilder": 2,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Kystvaktrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Revisjonsutvalget",
+     "forekomster": 13,
+     "rettskilder": 4,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 3 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Revisjonsutvalget",
+     "generiskNavneform": null,
+     "skrevet": []
+    }
+   ]
+  },
+  "t3-skriv1": {
+   "skrevet": true,
+   "rettskilder": 6671,
+   "noder": 415007,
+   "navn": 1289,
+   "forekomster": 38502,
+   "navnPerKlasse": {
+    "a": 303,
+    "b": 15,
+    "c": 7,
+    "d": 97,
+    "e": 867
+   },
+   "forekomsterPerKlasse": {
+    "a": 24530,
+    "b": 516,
+    "c": 192,
+    "d": 2437,
+    "e": 10827
+   },
+   "navnPerRegel": {
+    "A1": 277,
+    "A2": 26,
+    "B2": 15,
+    "C1": 6,
+    "C2": 1,
+    "D1": 97,
+    "E1": 2,
+    "E10": 1,
+    "E11": 1,
+    "E2": 9,
+    "E3": 840,
+    "E5": 1,
+    "E7": 3,
+    "E8": 4,
+    "E9": 6
+   },
+   "nyePerForvaltningsniva": {
+    "ikke satt": 15
+   },
+   "brregOppslag": 0,
+   "brregFraCache": 992,
+   "skrivinger": {
+    "aktor": 15,
+    "navneform": 15,
+    "trukket": 1,
+    "nedlagt": 1,
+    "etterfolger": 1,
+    "retting": 6
+   },
+   "sammenslaing": [
+    {
+     "navn": "Helsedirektoratet",
+     "forekomster": 1012,
+     "nyttNavn": "Nasjonalt klageorgan for helsetjenesten",
+     "nyVirksomhetId": "599cc186-1c7e-4c7a-b714-512b6a6bf5d5",
+     "rettskildeId": "c3ccfce3-087f-48be-9de1-44ea98b08417",
+     "eid": "kap-II/ledd-1",
+     "tittel": "Endr. i forskrifter på helseområdet",
+     "dato": "2015-12-18"
+    },
+    {
+     "navn": "Helsedirektoratet",
+     "forekomster": 1012,
+     "nyttNavn": "databehandlingsansvarlig",
+     "nyVirksomhetId": null,
+     "rettskildeId": "c3ccfce3-087f-48be-9de1-44ea98b08417",
+     "eid": "kap-VII/ledd-1",
+     "tittel": "Endr. i forskrifter på helseområdet",
+     "dato": "2015-12-18"
+    },
+    {
+     "navn": "Helsedirektoratet",
+     "forekomster": 1012,
+     "nyttNavn": "Direktoratet for e-helse",
+     "nyVirksomhetId": null,
+     "rettskildeId": "c3ccfce3-087f-48be-9de1-44ea98b08417",
+     "eid": "kap-VI/ledd-1",
+     "tittel": "Endr. i forskrifter på helseområdet",
+     "dato": "2015-12-18"
+    },
+    {
+     "navn": "Vegdirektoratet",
+     "forekomster": 350,
+     "nyttNavn": "Statens vegvesen",
+     "nyVirksomhetId": "932bdde4-49f8-4e1d-b1d6-a7b352e6f616",
+     "rettskildeId": "c75164cc-71e4-4984-bbda-d83a8451c974",
+     "eid": "kap-XV/ledd-1",
+     "tittel": "Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen",
+     "dato": "2019-12-19"
+    },
+    {
+     "navn": "Rikstrygdeverket",
+     "forekomster": 37,
+     "nyttNavn": "Arbeids- og velferdsdirektoratet",
+     "nyVirksomhetId": null,
+     "rettskildeId": "81da8fd7-24e8-4f0b-af90-940475c2ba40",
+     "eid": "kap-VII/ledd-1",
+     "tittel": "Endr. ifm lov om NAV",
+     "dato": "2006-06-30"
+    },
+    {
+     "navn": "Regionvegkontoret",
+     "forekomster": 7,
+     "nyttNavn": "Statens vegvesens",
+     "nyVirksomhetId": "932bdde4-49f8-4e1d-b1d6-a7b352e6f616",
+     "rettskildeId": "c75164cc-71e4-4984-bbda-d83a8451c974",
+     "eid": "kap-XIII/ledd-1",
+     "tittel": "Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen",
+     "dato": "2019-12-19"
+    },
+    {
+     "navn": "Bioteknologinemnda",
+     "forekomster": 3,
+     "nyttNavn": "Bioteknologirådet",
+     "nyVirksomhetId": "ab6ccca0-bc74-4856-8eba-4d826405bc26",
+     "rettskildeId": "5708456a-15e0-461e-89ed-bcafc29fec88",
+     "eid": "kap-II/ledd-2",
+     "tittel": "Endringslov til genteknologiloven og bioteknologiloven",
+     "dato": "2014-05-09"
+    }
+   ],
+   "godkjenteKoblet": {},
+   "rettinger": [
+    "G1: generisk navneform «utdanningsdirektoratet» avvist (ingen tagger; ordet er navneform for en aktør)",
+    "J1: navneformen «Forsvarsombudet» på Ombudsnemnda avvist (det er lederrollen)",
+    "J1: rollen «forsvarsombudet» opprettet (forsvarsombudsloven § 7 første ledd)",
+    "J2: aktøren 971022264 NORSK POLARINSTITUTT opprettet fra Enhetsregisteret",
+    "J2: gjeldende navneform «Norsk Polarinstitutt»",
+    "J2: kortformen «Polarinstituttet»"
+   ],
+   "nye": [
+    {
+     "navn": "Undersøkelsesmyndigheten",
+     "forekomster": 149,
+     "rettskilder": 12,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Undersøkelsesmyndigheten skal være et faglig uavhengig organ. Den skal utføre sine oppgaver uavhengig og selvstendig, og kan ikke instrueres i faglige spørsmål.…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "3665cbf0-aa33-4e1d-81fd-45c38e3d13d0",
+     "navneform": "Undersøkelsesmyndigheten",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Forbrukerklageutvalget",
+     "forekomster": 73,
+     "rettskilder": 4,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Forbrukerklageutvalget er et faglig uavhengig forvaltningsorgan som ikke kan instrueres om behandlingen av den enkelte klagesaken eller om den faglige virksomhe…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "95e8215f-0175-4dd2-bafd-cf976ed0d165",
+     "navneform": "Forbrukerklageutvalget",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Pasientskadenemnda",
+     "forekomster": 52,
+     "rettskilder": 11,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Pasientskadenemnda er et uavhengig forvaltningsorgan opprettet med hjemmel i pasientskadeloven § 16. Nasjonalt klageorgan for helsetjenesten er sekretariat for …».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "d6f619dc-1646-4e93-96a3-81236e148fca",
+     "navneform": "Pasientskadenemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "trukket 1",
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Fordelingsutvalget",
+     "forekomster": 36,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Fordelingsutvalget er et eget forvaltningsorgan. Fordelingsutvalget har et eget sekretariat og er direkte underlagt departementet.».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "b2b79f15-f54c-44f4-b320-af3e640197a6",
+     "navneform": "Fordelingsutvalget",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Tariffnemnda",
+     "forekomster": 33,
+     "rettskilder": 10,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O2): «Kongen oppnevner en tariffnemnd. Tariffnemnda skal ha en leder og 4 andre faste medlemmer. Medlemmene, med personlige varamedlemmer, blir oppnevnt for tre år. E…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "73d88357-47e2-4ac8-964d-0f28279bad8d",
+     "navneform": "Tariffnemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Partilovnemnda",
+     "forekomster": 31,
+     "rettskilder": 2,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «(1) Partilovnemnda er et uavhengig forvaltningsorgan administrativt underordnet Kongen og departementet. Kongen og departementet kan ikke gi instruks om eller omgjø…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "6c8bba88-fd79-4552-8b18-7d7c0f04bf9b",
+     "navneform": "Partilovnemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Godkjenningsnemnda",
+     "forekomster": 28,
+     "rettskilder": 3,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O2): «Departementet oppnevner en godkjenningsnemnd til å behandle søknader om godkjenning av organisert kampaktivitet som tillater knockout, jf. lov 15. juni 2001 nr.…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "0af90d63-96ee-4edd-ae21-8311d3f68a49",
+     "navneform": "Godkjenningsnemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Finansfondet",
+     "forekomster": 28,
+     "rettskilder": 2,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O3): «Statens finansfond (Finansfondet) har til formål å bidra midlertidig med kjernekapital til norske banker for å styrke bankene og sette bankene bedre i stand til å opprettholde norm…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "b5899249-ebf0-4cad-8aca-62542b5330a0",
+     "navneform": "Finansfondet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Personvernnemnda",
+     "forekomster": 27,
+     "rettskilder": 9,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Personvernnemnda er et uavhengig forvaltningsorgan administrativt underordnet Kongen og departementet. Nemnda kan ikke instrueres om behandlingen av enkeltsaker…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "44dd9b76-bda1-4d81-8388-c30c341fbc88",
+     "navneform": "Personvernnemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Arbeidsmiljøutvalget",
+     "forekomster": 18,
+     "rettskilder": 3,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Arbeidsmiljøutvalget er et besluttende og rådgivende organ som skal virke for gjennomføringen av arbeidsmiljølovgivningen i virksomheten.».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "facab3ad-9bf9-4aea-b510-deeea4cc4fb0",
+     "navneform": "Arbeidsmiljøutvalget",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Riksvalgstyret",
+     "forekomster": 16,
+     "rettskilder": 2,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O2): «(1) Etter hvert stortingsvalg skal Stortinget oppnevne et riksvalgstyre som fungerer i fire år fra 1. januar det andre årsskiftet etter stortingsvalget. Riksvalgstyret skal behandle klager p…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "97acacf6-d384-433d-b644-2c22ca87a044",
+     "navneform": "Riksvalgstyret",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Abortklagenemnda",
+     "forekomster": 11,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Abortklagenemnda er et uavhengig organ.».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "0a5fd2c9-d2db-4c5f-b07e-f9a34c28fdf0",
+     "navneform": "Abortklagenemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Polarutvalget",
+     "forekomster": 9,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O3): «…algets navn endret til Det interdepartementale polarutvalg (Polarutvalget). I 1979 fastsatte regjeringen detaljerte rutiner for utvalgets arbeid. Disse danner et utgangspunkt for og er delvis innarbeidet i foreliggende r…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "c0916c91-370b-4416-a722-632c5310a6c7",
+     "navneform": "Polarutvalget",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Elevrådet",
+     "forekomster": 3,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Elevrådet er et rådgivende organ som har rett til å uttale seg om alle saker som gjelder elevene på skolen, inkludert høringsforslag som skolen mottar.».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "5a06af6c-6ba6-470f-a7c8-efadadf3c5bb",
+     "navneform": "Elevrådet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    },
+    {
+     "navn": "Samordningsrådet",
+     "forekomster": 2,
+     "rettskilder": 1,
+     "klasse": "b",
+     "regel": "B2",
+     "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Samordningsrådet skal være et rådgivende organ for Nærings- og handelsdepartementet i enkeltsaker, jf §§ 19 og 20. Samordningsrådet skal ha følgende sammensetni…».",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "2cdbe290-ad6b-4323-835f-a29fe16db7b4",
+     "navneform": "Samordningsrådet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "aktor",
+      "navneform"
+     ]
+    }
+   ],
+   "utgatte": [
+    {
+     "navn": "Oljedirektoratet",
+     "forekomster": 65,
+     "rettskilder": 19,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 870917732 SOKKELDIREKTORATET i Enhetsregisteret (1995-03-12–2024-01-03). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "870917732",
+     "registernavn": "SOKKELDIREKTORATET",
+     "forvaltningsniva": null,
+     "virksomhetId": "bb6f8bbf-c377-4751-8bde-caa8ef80291c",
+     "navneform": "Oljedirektoratet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Petroleumstilsynet",
+     "forekomster": 64,
+     "rettskilder": 21,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 986174613 HAVINDUSTRITILSYNET i Enhetsregisteret (2003-10-22–2024-01-03). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "986174613",
+     "registernavn": "HAVINDUSTRITILSYNET",
+     "forvaltningsniva": null,
+     "virksomhetId": "7cd7c134-814e-4c50-bfe9-6f5500395d28",
+     "navneform": "Petroleumstilsynet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Kredittilsynet",
+     "forekomster": 40,
+     "rettskilder": 23,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 840747972 FINANSTILSYNET i Enhetsregisteret (1995-08-09–2009-12-19). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "840747972",
+     "registernavn": "FINANSTILSYNET",
+     "forvaltningsniva": null,
+     "virksomhetId": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
+     "navneform": "Kredittilsynet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Arkivverket",
+     "forekomster": 12,
+     "rettskilder": 10,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 961181399 NASJONALARKIVET i Enhetsregisteret (1998-01-07–2026-01-02). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "961181399",
+     "registernavn": "NASJONALARKIVET",
+     "forvaltningsniva": null,
+     "virksomhetId": "d619c986-79d8-45bb-a9f6-9700d01db279",
+     "navneform": "Arkivverket",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Regionvegkontoret",
+     "forekomster": 7,
+     "rettskilder": 5,
+     "klasse": "c",
+     "regel": "C2",
+     "grunn": "Endringsformelen i «Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen» (kap-XIII/ledd-1) sier at «Regionvegkontoret» endres til «Statens vegvesens». Navnet var et annet organ som er gått over i en kjent aktør: nedlagt aktør med etterfølger (§5.9).",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": "dc510fd8-be6f-494a-bb24-5833e75da0d5",
+     "navneform": "Regionvegkontoret",
+     "generiskNavneform": null,
+     "skrevet": [
+      "nedlagt",
+      "etterfolger"
+     ]
+    },
+    {
+     "navn": "Bioteknologinemnda",
+     "forekomster": 3,
+     "rettskilder": 3,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 980633446 BIOTEKNOLOGIRÅDET i Enhetsregisteret (2007-11-28–2014-06-02). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "980633446",
+     "registernavn": "BIOTEKNOLOGIRÅDET",
+     "forvaltningsniva": null,
+     "virksomhetId": "ab6ccca0-bc74-4856-8eba-4d826405bc26",
+     "navneform": "Bioteknologinemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Kvam kommune",
+     "forekomster": 1,
+     "rettskilder": 1,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 944233199 KVAM HERAD i Enhetsregisteret (1997-08-29–2022-09-22). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "944233199",
+     "registernavn": "KVAM HERAD",
+     "forvaltningsniva": null,
+     "virksomhetId": "e6814514-9193-4c9f-8d37-5e80912952c4",
+     "navneform": "Kvam kommune",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    }
+   ],
+   "tvetydigeE9E10E11": [
+    {
+     "navn": "Klagenemnda",
+     "forekomster": 467,
+     "rettskilder": 155,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 5 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Klagenemnda",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Vegdirektoratet",
+     "forekomster": 350,
+     "rettskilder": 90,
+     "klasse": "e",
+     "regel": "E11",
+     "grunn": "Endringsformelen i «Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen» (2019-12-19) endrer «Vegdirektoratet» til «Statens vegvesen», men navnet står i en kilde vedtatt 2026-05-22. Organet er ikke vist nedlagt.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Vegdirektoratet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Klagenemnden",
+     "forekomster": 175,
+     "rettskilder": 30,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 3 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Klagenemnden",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Forskningsrådet",
+     "forekomster": 61,
+     "rettskilder": 9,
+     "klasse": "e",
+     "regel": "E10",
+     "grunn": "Lovteksten oppretter eller definerer organet, men registeret har 970141669 NORGES FORSKNINGSRÅD: navnet kan være en kortform. Ingen aktør opprettes.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Forskningsrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Studentrådet",
+     "forekomster": 30,
+     "rettskilder": 10,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Studentrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Kulturrådet",
+     "forekomster": 28,
+     "rettskilder": 6,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Kulturrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Kystvaktrådet",
+     "forekomster": 15,
+     "rettskilder": 2,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Kystvaktrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Revisjonsutvalget",
+     "forekomster": 13,
+     "rettskilder": 4,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 3 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Revisjonsutvalget",
+     "generiskNavneform": null,
+     "skrevet": []
+    }
+   ]
+  },
+  "t3-skriv2": {
+   "skrevet": true,
+   "rettskilder": 6671,
+   "noder": 415007,
+   "navn": 1289,
+   "forekomster": 38502,
+   "navnPerKlasse": {
+    "a": 320,
+    "b": 0,
+    "c": 6,
+    "d": 97,
+    "e": 866
+   },
+   "forekomsterPerKlasse": {
+    "a": 25055,
+    "b": 0,
+    "c": 185,
+    "d": 2437,
+    "e": 10825
+   },
+   "navnPerRegel": {
+    "A1": 293,
+    "A2": 26,
+    "A3": 1,
+    "C1": 6,
+    "D1": 97,
+    "E1": 2,
+    "E10": 1,
+    "E11": 1,
+    "E2": 9,
+    "E3": 839,
+    "E5": 1,
+    "E7": 3,
+    "E8": 4,
+    "E9": 6
+   },
+   "nyePerForvaltningsniva": {},
+   "brregOppslag": 0,
+   "brregFraCache": 975,
+   "skrivinger": {},
+   "sammenslaing": [
+    {
+     "navn": "Helsedirektoratet",
+     "forekomster": 1012,
+     "nyttNavn": "Nasjonalt klageorgan for helsetjenesten",
+     "nyVirksomhetId": "599cc186-1c7e-4c7a-b714-512b6a6bf5d5",
+     "rettskildeId": "c3ccfce3-087f-48be-9de1-44ea98b08417",
+     "eid": "kap-II/ledd-1",
+     "tittel": "Endr. i forskrifter på helseområdet",
+     "dato": "2015-12-18"
+    },
+    {
+     "navn": "Helsedirektoratet",
+     "forekomster": 1012,
+     "nyttNavn": "databehandlingsansvarlig",
+     "nyVirksomhetId": null,
+     "rettskildeId": "c3ccfce3-087f-48be-9de1-44ea98b08417",
+     "eid": "kap-VII/ledd-1",
+     "tittel": "Endr. i forskrifter på helseområdet",
+     "dato": "2015-12-18"
+    },
+    {
+     "navn": "Helsedirektoratet",
+     "forekomster": 1012,
+     "nyttNavn": "Direktoratet for e-helse",
+     "nyVirksomhetId": null,
+     "rettskildeId": "c3ccfce3-087f-48be-9de1-44ea98b08417",
+     "eid": "kap-VI/ledd-1",
+     "tittel": "Endr. i forskrifter på helseområdet",
+     "dato": "2015-12-18"
+    },
+    {
+     "navn": "Vegdirektoratet",
+     "forekomster": 350,
+     "nyttNavn": "Statens vegvesen",
+     "nyVirksomhetId": "932bdde4-49f8-4e1d-b1d6-a7b352e6f616",
+     "rettskildeId": "c75164cc-71e4-4984-bbda-d83a8451c974",
+     "eid": "kap-XV/ledd-1",
+     "tittel": "Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen",
+     "dato": "2019-12-19"
+    },
+    {
+     "navn": "Rikstrygdeverket",
+     "forekomster": 37,
+     "nyttNavn": "Arbeids- og velferdsdirektoratet",
+     "nyVirksomhetId": null,
+     "rettskildeId": "81da8fd7-24e8-4f0b-af90-940475c2ba40",
+     "eid": "kap-VII/ledd-1",
+     "tittel": "Endr. ifm lov om NAV",
+     "dato": "2006-06-30"
+    },
+    {
+     "navn": "Regionvegkontoret",
+     "forekomster": 7,
+     "nyttNavn": "Statens vegvesens",
+     "nyVirksomhetId": "932bdde4-49f8-4e1d-b1d6-a7b352e6f616",
+     "rettskildeId": "c75164cc-71e4-4984-bbda-d83a8451c974",
+     "eid": "kap-XIII/ledd-1",
+     "tittel": "Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen",
+     "dato": "2019-12-19"
+    },
+    {
+     "navn": "Bioteknologinemnda",
+     "forekomster": 3,
+     "nyttNavn": "Bioteknologirådet",
+     "nyVirksomhetId": "ab6ccca0-bc74-4856-8eba-4d826405bc26",
+     "rettskildeId": "5708456a-15e0-461e-89ed-bcafc29fec88",
+     "eid": "kap-II/ledd-2",
+     "tittel": "Endringslov til genteknologiloven og bioteknologiloven",
+     "dato": "2014-05-09"
+    }
+   ],
+   "godkjenteKoblet": {},
+   "rettinger": [],
+   "nye": [],
+   "utgatte": [
+    {
+     "navn": "Oljedirektoratet",
+     "forekomster": 65,
+     "rettskilder": 19,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 870917732 SOKKELDIREKTORATET i Enhetsregisteret (1995-03-12–2024-01-03). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "870917732",
+     "registernavn": "SOKKELDIREKTORATET",
+     "forvaltningsniva": null,
+     "virksomhetId": "bb6f8bbf-c377-4751-8bde-caa8ef80291c",
+     "navneform": "Oljedirektoratet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Petroleumstilsynet",
+     "forekomster": 64,
+     "rettskilder": 21,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 986174613 HAVINDUSTRITILSYNET i Enhetsregisteret (2003-10-22–2024-01-03). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "986174613",
+     "registernavn": "HAVINDUSTRITILSYNET",
+     "forvaltningsniva": null,
+     "virksomhetId": "7cd7c134-814e-4c50-bfe9-6f5500395d28",
+     "navneform": "Petroleumstilsynet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Kredittilsynet",
+     "forekomster": 40,
+     "rettskilder": 23,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 840747972 FINANSTILSYNET i Enhetsregisteret (1995-08-09–2009-12-19). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "840747972",
+     "registernavn": "FINANSTILSYNET",
+     "forvaltningsniva": null,
+     "virksomhetId": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
+     "navneform": "Kredittilsynet",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Arkivverket",
+     "forekomster": 12,
+     "rettskilder": 10,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 961181399 NASJONALARKIVET i Enhetsregisteret (1998-01-07–2026-01-02). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "961181399",
+     "registernavn": "NASJONALARKIVET",
+     "forvaltningsniva": null,
+     "virksomhetId": "d619c986-79d8-45bb-a9f6-9700d01db279",
+     "navneform": "Arkivverket",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Bioteknologinemnda",
+     "forekomster": 3,
+     "rettskilder": 3,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 980633446 BIOTEKNOLOGIRÅDET i Enhetsregisteret (2007-11-28–2014-06-02). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "980633446",
+     "registernavn": "BIOTEKNOLOGIRÅDET",
+     "forvaltningsniva": null,
+     "virksomhetId": "ab6ccca0-bc74-4856-8eba-4d826405bc26",
+     "navneform": "Bioteknologinemnda",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    },
+    {
+     "navn": "Kvam kommune",
+     "forekomster": 1,
+     "rettskilder": 1,
+     "klasse": "c",
+     "regel": "C1",
+     "grunn": "Tidligere navn på 944233199 KVAM HERAD i Enhetsregisteret (1997-08-29–2022-09-22). Samme enhet, så et navnebytte, ikke en etterfølger (docs/33 §5.9).",
+     "orgnr": "944233199",
+     "registernavn": "KVAM HERAD",
+     "forvaltningsniva": null,
+     "virksomhetId": "e6814514-9193-4c9f-8d37-5e80912952c4",
+     "navneform": "Kvam kommune",
+     "generiskNavneform": null,
+     "skrevet": [
+      "finnes"
+     ]
+    }
+   ],
+   "tvetydigeE9E10E11": [
+    {
+     "navn": "Klagenemnda",
+     "forekomster": 467,
+     "rettskilder": 155,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 5 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Klagenemnda",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Vegdirektoratet",
+     "forekomster": 350,
+     "rettskilder": 90,
+     "klasse": "e",
+     "regel": "E11",
+     "grunn": "Endringsformelen i «Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen» (2019-12-19) endrer «Vegdirektoratet» til «Statens vegvesen», men navnet står i en kilde vedtatt 2026-05-22. Organet er ikke vist nedlagt.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Vegdirektoratet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Klagenemnden",
+     "forekomster": 175,
+     "rettskilder": 30,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 3 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Klagenemnden",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Forskningsrådet",
+     "forekomster": 61,
+     "rettskilder": 9,
+     "klasse": "e",
+     "regel": "E10",
+     "grunn": "Lovteksten oppretter eller definerer organet, men registeret har 970141669 NORGES FORSKNINGSRÅD: navnet kan være en kortform. Ingen aktør opprettes.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Forskningsrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Studentrådet",
+     "forekomster": 30,
+     "rettskilder": 10,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Studentrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Kulturrådet",
+     "forekomster": 28,
+     "rettskilder": 6,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Kulturrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Kystvaktrådet",
+     "forekomster": 15,
+     "rettskilder": 2,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Kystvaktrådet",
+     "generiskNavneform": null,
+     "skrevet": []
+    },
+    {
+     "navn": "Revisjonsutvalget",
+     "forekomster": 13,
+     "rettskilder": 4,
+     "klasse": "e",
+     "regel": "E9",
+     "grunn": "Lovteksten oppretter et organ med dette navnet i 3 rettskilder: navnet er ikke ett bestemt organ.",
+     "orgnr": null,
+     "registernavn": null,
+     "forvaltningsniva": null,
+     "virksomhetId": null,
+     "navneform": "Revisjonsutvalget",
+     "generiskNavneform": null,
+     "skrevet": []
+    }
+   ]
+  }
+ }
+}
