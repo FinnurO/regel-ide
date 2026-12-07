@@ -1,0 +1,727 @@
+{
+ "beskrivelse": "KI-aktørsveipet, oppfølgeren 2026-12-07: alle navn i B2, C2, E9 og E10 og rettingene (G1, J1, J2). Ikke et utvalg.",
+ "kort": [
+  {
+   "id": "b2-01",
+   "klasse": "b2",
+   "navn": "Undersøkelsesmyndigheten",
+   "forekomster": 149,
+   "rettskilder": 12,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Undersøkelsesmyndigheten skal være et faglig uavhengig organ. Den skal utføre sine oppgaver uavhengig og selvstendig, og kan ikke instrueres i faglige spørsmål.…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om undersøkelser av ulykker og hendelser i Forsvaret",
+     "eid": "https://lovdata.no/eli/forskrift/2017/08/21/1331/nor/§10/ledd-1",
+     "utdrag": "Forsvaret og andre etater i forsvarssektoren skal overlevere informasjon av betydning for undersøkelsen uoppfordret til undersøkelsesmyndigheten. Undersøkelsesmyndigheten skal gjøres kjent med om informasjonen er sikkerhetsgradert etter sikkerhetsloven eller underlagt annen lovbestemt taushetsplikt."
+    },
+    {
+     "rettskilde": "Taubaneloven",
+     "eid": "https://lovdata.no/eli/lov/2017/05/22/29/nor/§23o/ledd-1",
+     "utdrag": "Undersøkelsesmyndighetens utkast til rapport er ikke offentlig etter offentleglova."
+    },
+    {
+     "rettskilde": "Forskrift om undersøkelser av ulykker og hendelser i Forsvaret",
+     "eid": "https://lovdata.no/eli/forskrift/2017/08/21/1331/nor/§9/ledd-3",
+     "utdrag": "Undersøkelsesmyndighetens tiltak for å fremskaffe opplysninger kan bare utføres i den utstrekning det er nødvendig for å gjennomføre undersøkelsen og for så lang tid som undersøkelsen krever."
+    }
+   ]
+  },
+  {
+   "id": "b2-02",
+   "klasse": "b2",
+   "navn": "Forbrukerklageutvalget",
+   "forekomster": 73,
+   "rettskilder": 4,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Forbrukerklageutvalget er et faglig uavhengig forvaltningsorgan som ikke kan instrueres om behandlingen av den enkelte klagesaken eller om den faglige virksomhe…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forbrukerklageloven",
+     "eid": "https://lovdata.no/eli/lov/2020/06/23/98/nor/§24/ledd-1",
+     "utdrag": "Avtale om at en sak som omfattes av denne loven, skal avgjøres ved voldgift er ikke til hinder for at saken bringes inn for Forbrukertilsynet og Forbrukerklageutvalget."
+    },
+    {
+     "rettskilde": "Forbrukerklageforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3084/nor/§8/ledd-2",
+     "utdrag": "Årsrapporten skal inneholde følgende opplysninger om Forbrukertilsynets mekling og Forbrukerklageutvalgets klagebehandling:"
+    },
+    {
+     "rettskilde": "Forbrukerklageloven",
+     "eid": "https://lovdata.no/eli/lov/2020/06/23/98/nor/§20/ledd-1",
+     "utdrag": "Forbrukerklageutvalgets rettskraftige vedtak kan gjenåpnes etter begjæring fra en part. Begjæringen skal sendes til Forbrukertilsynet. Gjenåpning kan begjæres dersom"
+    }
+   ]
+  },
+  {
+   "id": "b2-03",
+   "klasse": "b2",
+   "navn": "Pasientskadenemnda",
+   "forekomster": 52,
+   "rettskilder": 11,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Pasientskadenemnda er et uavhengig forvaltningsorgan opprettet med hjemmel i pasientskadeloven § 16. Nasjonalt klageorgan for helsetjenesten er sekretariat for …»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Pasientskadeloven – passkl",
+     "eid": "https://lovdata.no/eli/lov/2001/06/15/53/nor/§16/ledd-7",
+     "utdrag": "Pasientskadenemndas leder kan bestemme at sekretariatet kan treffe avgjørelser på vegne av nemnda."
+    },
+    {
+     "rettskilde": "Pasientskadeloven – passkl",
+     "eid": "https://lovdata.no/eli/lov/2001/06/15/53/nor/§16/ledd-9",
+     "utdrag": "Utgiftene til Pasientskadenemndas virksomhet dekkes i samsvar med forskrift gitt av Kongen."
+    },
+    {
+     "rettskilde": "Forskrift om Norsk Pasientskadeerstatning m.m.",
+     "eid": "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§8/ledd-1",
+     "utdrag": "Pasientskadenemnda behandler klager over enkeltvedtak i Norsk Pasientskadeerstatning som nevnt i pasientskadeloven § 14 annet punktum, jf. § 15 første ledd."
+    }
+   ]
+  },
+  {
+   "id": "b2-04",
+   "klasse": "b2",
+   "navn": "Fordelingsutvalget",
+   "forekomster": 36,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Fordelingsutvalget er et eget forvaltningsorgan. Fordelingsutvalget har et eget sekretariat og er direkte underlagt departementet.»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om tilskudd til frivillige barne- og ungdomsorganisasjoner",
+     "eid": "https://lovdata.no/eli/forskrift/2022/01/18/90/nor/§1-5/ledd-2",
+     "utdrag": "Dersom Fordelingsutvalget gir dispensasjon skal det klart fremgå av vedtaket hvorfor den er gitt og fristen organisasjonen har fått for å rette opp vilkåret."
+    },
+    {
+     "rettskilde": "Forskrift om tilskudd til frivillige barne- og ungdomsorganisasjoner",
+     "eid": "https://lovdata.no/eli/forskrift/2022/01/18/90/nor/§3-3/ledd-1/punkt-4",
+     "utdrag": "lokallagets vedtekter, dersom beskrivelse av formål, graden av selvstendighet, organisasjonsform og oppbygning av lokalleddet ikke allerede er dekket i sentralleddets vedtekter. Vedtekter som oppbevares lokalt må kunne fremskaffes dersom Fordelingsutvalget ber om det."
+    },
+    {
+     "rettskilde": "Forskrift om tilskudd til frivillige barne- og ungdomsorganisasjoner",
+     "eid": "https://lovdata.no/eli/forskrift/2022/01/18/90/nor/§11-2/ledd-4/punkt-4",
+     "utdrag": "treffe øvrige avgjørelser som er lagt til Fordelingsutvalget etter forskriften"
+    }
+   ]
+  },
+  {
+   "id": "b2-05",
+   "klasse": "b2",
+   "navn": "Tariffnemnda",
+   "forekomster": 33,
+   "rettskilder": 10,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O2): «Kongen oppnevner en tariffnemnd. Tariffnemnda skal ha en leder og 4 andre faste medlemmer. Medlemmene, med personlige varamedlemmer, blir oppnevnt for tre år. E…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Allmenngjøringsloven",
+     "eid": "https://lovdata.no/eli/lov/1993/06/04/58/nor/§6/ledd-2",
+     "utdrag": "Dersom Tariffnemnda finner det nødvendig å fastsette lønns- og arbeidsvilkår på områder som også er regulert i annen lovgivning, skal dette begrunnes særskilt."
+    },
+    {
+     "rettskilde": "Allmenngjøringsloven",
+     "eid": "https://lovdata.no/eli/lov/1993/06/04/58/nor/§3/ledd-1",
+     "utdrag": "Kongen oppnevner en tariffnemnd. Tariffnemnda skal ha en leder og 4 andre faste medlemmer. Medlemmene, med personlige varamedlemmer, blir oppnevnt for tre år. Ett av medlemmene skal representere arbeidstakerinteresser, og ett arbeidsgiverinteresser."
+    },
+    {
+     "rettskilde": "Forskrift om delvis allmenngjøring av tariffavtale for fiskeindustribedrifter",
+     "eid": "https://lovdata.no/eli/forskrift/2024/10/21/2542/nor/§4/ledd-1",
+     "utdrag": "Tariffnemnda kan endre satsene i § 3 som følge av tariffrevisjoner."
+    }
+   ]
+  },
+  {
+   "id": "b2-06",
+   "klasse": "b2",
+   "navn": "Partilovnemnda",
+   "forekomster": 31,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «(1) Partilovnemnda er et uavhengig forvaltningsorgan administrativt underordnet Kongen og departementet. Kongen og departementet kan ikke gi instruks om eller omgjø…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Partiloven",
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/102/nor/§29/ledd-1",
+     "utdrag": "(1) Partilovnemnda skal ved brudd på bestemmelsene i § 17 a første til fjerde ledd treffe vedtak om inndragning inntil den fulle verdien av det ulovlig mottatte bidraget."
+    },
+    {
+     "rettskilde": "Partilovforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2014/02/05/107/nor/§6-1/ledd-2",
+     "utdrag": "(2) Vedtak om avkorting av statlig partistøtte gjelder for inntil ett år av gangen. Vedtaket kan omfatte hele eller deler av den støtten partiet eller partileddet uten lovovertredelsen ville hatt krav på. Partilovnemnda skal ved fastsettelsen av avkortingens størrelse i det enkelte tilfelle ta hensyn til likebehandling, forholdsmessighet og effektiv allmennprevensjon."
+    },
+    {
+     "rettskilde": "Partiloven",
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/102/nor/§24/ledd-2",
+     "utdrag": "(2) Partilovnemnda gis myndighet til å:"
+    }
+   ]
+  },
+  {
+   "id": "b2-07",
+   "klasse": "b2",
+   "navn": "Godkjenningsnemnda",
+   "forekomster": 28,
+   "rettskilder": 3,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O2): «Departementet oppnevner en godkjenningsnemnd til å behandle søknader om godkjenning av organisert kampaktivitet som tillater knockout, jf. lov 15. juni 2001 nr.…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om sikkerhetsbestemmelser til lov om organisert kampaktivitet som tillater knockout",
+     "eid": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§3-9/ledd-1",
+     "utdrag": "Utøvere skal benytte individuelt tilpasset beskyttelsesutstyr som reduserer risikoen for hodeskade. Godkjenningsnemnda kan fastsette krav til beskyttelsesutstyret som skal benyttes for den enkelte kampaktivitet. Hjelm er ikke obligatorisk beskyttelsesutstyr."
+    },
+    {
+     "rettskilde": "Forskrift om sikkerhetsbestemmelser til lov om organisert kampaktivitet som tillater knockout",
+     "eid": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§3-8/ledd-1",
+     "utdrag": "Utøvere skal deles inn i vektklasser med maksimal vektdifferanse mellom utøvere i samme kamp på 10 kg. Godkjenningsnemnda kan gi samtykke til unntak fra denne bestemmelsen."
+    },
+    {
+     "rettskilde": "Kampaktivitetslisten",
+     "eid": "kap-I/ledd-1/punkt-3",
+     "utdrag": "er basert på Norges Kampsportforbunds stevnereglement for wushu sanshou og felles bestemmelser for alle Norges Kampsportforbunds grener vedlagt søknad av 7. mai 2025. Godkjenningen gjelder inntil videre, jf. vedtak i godkjenningsnemnda 5. juni 2025. Godkjenningsnemnda har stilt vilkår for godkjenning."
+    }
+   ]
+  },
+  {
+   "id": "b2-08",
+   "klasse": "b2",
+   "navn": "Finansfondet",
+   "forekomster": 28,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O3): «Statens finansfond (Finansfondet) har til formål å bidra midlertidig med kjernekapital til norske banker for å styrke bankene og sette bankene bedre i stand til å opprettholde norm…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Statens finansfond-loven",
+     "eid": "https://lovdata.no/eli/lov/2009/03/06/12/nor/§4/ledd-1",
+     "utdrag": "Styret forestår forvaltningen av Finansfondets midler. Styret representerer Finansfondet utad og tegner dets firma. Styret kan gi fullmakt til å tegne fondets firma. Slik fullmakt kan også fastsettes i vedtektene."
+    },
+    {
+     "rettskilde": "Statens finansfond-loven",
+     "eid": "https://lovdata.no/eli/lov/2009/03/06/12/nor/§6/ledd-1",
+     "utdrag": "Finansfondet skal hvert år utarbeide årsregnskap og årsberetning som skal sendes departementet innen utgangen av mars måned."
+    },
+    {
+     "rettskilde": "Statens finansfond-loven",
+     "eid": "https://lovdata.no/eli/lov/2009/03/06/12/nor/§2/ledd-2",
+     "utdrag": "Statens ansvar for Finansfondet er begrenset til den kapital fondet har til enhver tid."
+    }
+   ]
+  },
+  {
+   "id": "b2-09",
+   "klasse": "b2",
+   "navn": "Personvernnemnda",
+   "forekomster": 27,
+   "rettskilder": 9,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Personvernnemnda er et uavhengig forvaltningsorgan administrativt underordnet Kongen og departementet. Nemnda kan ikke instrueres om behandlingen av enkeltsaker…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Politiregisterforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2013/09/20/1097/nor/§42-5/ledd-3",
+     "utdrag": "Dersom Personvernnemnda kommer til at Datatilsynet har fattet vedtak om anmerkning i sak hvor Datatilsynet skulle ha fattet vedtak om pålegg, kan Datatilsynets anmerkning likevel klagebehandles."
+    },
+    {
+     "rettskilde": "Politiregisterloven",
+     "eid": "https://lovdata.no/eli/lov/2010/05/28/16/nor/§60/ledd-3",
+     "utdrag": "Datatilsynets vedtak etter første ledd kan påklages til Personvernnemnda. Kongen gir nærmere regler i forskrift."
+    },
+    {
+     "rettskilde": "Norsk pasientregisterforskriften, NPR",
+     "eid": "kap-merknader-til-de-enkelte-kapitler-og-paragrafer-i-forskriften/rom-til-3-4-utlevering-av-avidentifiserte-opplysninger/ledd-12",
+     "utdrag": "gave av allmenn interesse» og 9h at «behandlingen er nødvendig for historiske, statistiske eller vitenskapelige formål, og samfunnets interesse i at behandlingen finner sted klart overstiger ulempene den kan medføre for den enkelte». Datatilsynet og Personvernnemndas praksis vil være relevante for forståelsen av disse vilkårene."
+    }
+   ]
+  },
+  {
+   "id": "b2-10",
+   "klasse": "b2",
+   "navn": "Arbeidsmiljøutvalget",
+   "forekomster": 18,
+   "rettskilder": 3,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Arbeidsmiljøutvalget er et besluttende og rådgivende organ som skal virke for gjennomføringen av arbeidsmiljølovgivningen i virksomheten.»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Arbeidsmiljøloven – aml",
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/62/nor/§7-2/ledd-2",
+     "utdrag": "(2) Arbeidsmiljøutvalget skal behandle:"
+    },
+    {
+     "rettskilde": "Forskrift om organisering, ledelse og medvirkning",
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/06/1355/nor/§3-16/ledd-1",
+     "utdrag": "Arbeidsmiljøutvalget fastsetter selv hvor ofte det skal holdes møter. Det skal normalt holdes 4 møter pr. år. Dersom minst to utvalgsmedlemmer krever det, skal arbeidsmiljøutvalget holde møte."
+    },
+    {
+     "rettskilde": "Forskrift om organisering, ledelse og medvirkning",
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/06/1355/nor/§3-1/ledd-1",
+     "utdrag": "Arbeidsmiljøutvalget deler inn arbeidsplassen i verneområder. I virksomheter som ikke har arbeidsmiljøutvalg, gjøres dette av lokal fagforening etter at arbeidsgiveren har uttalt seg."
+    }
+   ]
+  },
+  {
+   "id": "b2-11",
+   "klasse": "b2",
+   "navn": "Riksvalgstyret",
+   "forekomster": 16,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O2): «(1) Etter hvert stortingsvalg skal Stortinget oppnevne et riksvalgstyre som fungerer i fire år fra 1. januar det andre årsskiftet etter stortingsvalget. Riksvalgstyret skal behandle klager p…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Valgloven",
+     "eid": "https://lovdata.no/eli/lov/2023/06/16/62/nor/§16-9/ledd-4",
+     "utdrag": "(4) Riksvalgstyret må være fulltallig for å kunne ta avgjørelse. Riksvalgstyrets avgjørelser er endelige og kan ikke bringes inn for domstolene. Avgjørelsene skal begrunnes etter reglene for enkeltvedtak i forvaltningsloven."
+    },
+    {
+     "rettskilde": "Valgloven",
+     "eid": "https://lovdata.no/eli/lov/2023/06/16/62/nor/§16-9/ledd-3",
+     "utdrag": "(3) Klager skal behandles uten ugrunnet opphold. Riksvalgstyret kan prøve alle sider av saken og ta hensyn til nye omstendigheter."
+    },
+    {
+     "rettskilde": "Valgloven",
+     "eid": "https://lovdata.no/eli/lov/2023/06/16/62/nor/§4-1/ledd-2",
+     "utdrag": "(2) Riksvalgstyret skal ha fem medlemmer. Lederen og to andre medlemmer skal være dommere. Det skal oppnevnes tre felles varamedlemmer for medlemmene som er dommere, og to felles varamedlemmer for de andre medlemmene. Medlemmene og varamedlemmene kan gjenoppnevnes."
+    }
+   ]
+  },
+  {
+   "id": "b2-12",
+   "klasse": "b2",
+   "navn": "Abortklagenemnda",
+   "forekomster": 11,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Abortklagenemnda er et uavhengig organ.»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Abortloven",
+     "eid": "https://lovdata.no/eli/lov/2024/12/20/96/nor/§19/ledd-3",
+     "utdrag": "Abortklagenemnda skal bestå av fem medlemmer. Minst to av medlemmene skal være leger, og ett medlem skal være jurist. Minst én av legene skal ha relevant spesialistutdanning. Leder skal være lege. For hvert medlem kan det oppnevnes inntil to varamedlemmer."
+    },
+    {
+     "rettskilde": "Abortloven",
+     "eid": "https://lovdata.no/eli/lov/2024/12/20/96/nor/§25/ledd-1",
+     "utdrag": "Medlemmer i abortnemndene og Abortklagenemnda har taushetsplikt etter helsepersonelloven §§ 21 til 23, med mindre noe annet fremgår av loven her."
+    },
+    {
+     "rettskilde": "Abortloven",
+     "eid": "https://lovdata.no/eli/lov/2024/12/20/96/nor/§26/ledd-1",
+     "utdrag": "Dersom ikke annet er bestemt, gjelder forvaltningsloven for virksomheten i abortnemndene og Abortklagenemnda."
+    }
+   ]
+  },
+  {
+   "id": "b2-13",
+   "klasse": "b2",
+   "navn": "Polarutvalget",
+   "forekomster": 9,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O3): «…algets navn endret til Det interdepartementale polarutvalg (Polarutvalget). I 1979 fastsatte regjeringen detaljerte rutiner for utvalgets arbeid. Disse danner et utgangspunkt for og er delvis innarbeidet i foreliggende r…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Polarutvalgsinstruksen",
+     "eid": "kap-III/punkt-5",
+     "utdrag": "Justisdepartementets polaravdeling underretter og forelegger saken for Polarutvalget."
+    },
+    {
+     "rettskilde": "Polarutvalgsinstruksen",
+     "eid": "kap-III/punkt-2",
+     "utdrag": "Polarutvalget og Polaravdelingen i Justisdepartementet har følgende oppgaver i forhold til andre departementer i saker som gjelder polarområdene:"
+    },
+    {
+     "rettskilde": "Polarutvalgsinstruksen",
+     "eid": "kap-III/punkt-3",
+     "utdrag": "tinemessig karakter på et så tidlig tidspunkt som mulig under saksbehandlingen. Spesielt fremheves at det skal gis underretning om planlagte disponeringer av budsjettmidler til tiltak og virksomhet i polarområdene. På tidspunkter nærmere fastsatt av Polarutvalget skal de ulike departementer orientere om arbeidet med det årlige budsjettfremlegg."
+    }
+   ]
+  },
+  {
+   "id": "b2-14",
+   "klasse": "b2",
+   "navn": "Elevrådet",
+   "forekomster": 3,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Elevrådet er et rådgivende organ som har rett til å uttale seg om alle saker som gjelder elevene på skolen, inkludert høringsforslag som skolen mottar.»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om skoleregler for Samisk videregående skole, Karasjok og Samisk videregående skole og reindriftsskole, Kautokeino",
+     "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1156/nor/§3-3/ledd-1",
+     "utdrag": "Skoleutvalget består av representanter for ansatte, elever og rektor ved skolen som representant for Utdanningsdirektoratet. Elevrådet velger to representanter til skoleutvalget. Skoleutvalget fungerer som et rådgivende organ for rektor, og har rett til å uttale seg i alle saker som gjelder skolen."
+    },
+    {
+     "rettskilde": "Forskrift om skoleregler for Samisk videregående skole, Karasjok og Samisk videregående skole og reindriftsskole, Kautokeino",
+     "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1156/nor/§3-2/ledd-2",
+     "utdrag": "Elevrådet er et rådgivende organ som har rett til å uttale seg om alle saker som gjelder elevene på skolen, inkludert høringsforslag som skolen mottar."
+    },
+    {
+     "rettskilde": "Forskrift om skoleregler for Samisk videregående skole, Karasjok og Samisk videregående skole og reindriftsskole, Kautokeino",
+     "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1156/nor/§3-2/ledd-1",
+     "utdrag": "Innen utgangen av september hvert kalenderår skal skolen legge til rette for valg av elevråd. Elevrådet bør gjenspeile alderssammensetningen til elevene på skolen. Rektor, eller den som rektor delegerer til, har møte- og talerett på elevrådsmøtene."
+    }
+   ]
+  },
+  {
+   "id": "b2-15",
+   "klasse": "b2",
+   "navn": "Samordningsrådet",
+   "forekomster": 2,
+   "rettskilder": 1,
+   "forslag": {
+    "regel": "B2",
+    "grunn": "Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel O1): «Samordningsrådet skal være et rådgivende organ for Nærings- og handelsdepartementet i enkeltsaker, jf §§ 19 og 20. Samordningsrådet skal ha følgende sammensetni…»."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift til lov om Oppgaveregisteret",
+     "eid": "https://lovdata.no/eli/forskrift/1997/10/10/1090/nor/§5/ledd-1",
+     "utdrag": "Samordningsrådet skal være et rådgivende organ for Nærings- og handelsdepartementet i enkeltsaker, jf §§ 19 og 20. Samordningsrådet skal ha følgende sammensetning: Nærings- og handelsdepartementet, leder, Finans- og tolldepartementet, Planleggings- og samordningsdepartementet og fagansvarlig departement for oppgaveinnhenter. Registerenheten i Brønnøysund gis observatørstatus i samordningsrådet. Ved behov kan Datatilsynets og brukergruppens synspunkter innhentes."
+    }
+   ]
+  },
+  {
+   "id": "c2-01",
+   "klasse": "c2",
+   "navn": "Vegdirektoratet",
+   "forekomster": 350,
+   "rettskilder": 90,
+   "forslag": {
+    "regel": "C2",
+    "grunn": "Endringsformelen i «Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen» (kap-XV/ledd-1) sier at «Vegdirektoratet» endres til «Statens vegvesen». Navnet var et annet organ som er gått over i en kjent aktør: nedlagt aktør med etterfølger (§5.9)."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Kjøretøyforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor/§3-10/ledd-6",
+     "utdrag": "e) er blitt tilpasset til den tekniske utvikling, således at de kjøretøy, deler, eller tekniske enheter, som det er utstedt typegodkjenning til i henhold til bestemmelsene i denne paragraf, tilfredsstiller kravene i det/de endrede direktiv(er), skal Vegdirektoratet konvertere slike typegodkjenninger til normale typegodkjenninger, hvor det gis en rimelig frist, så f.eks. produsenter får tid til å endre typegodkjenningsmerker på deler. Dette omfatter opphør av enhver begrensning og unntak samt erstatning av særlige typegodkjenningsnumre med normale typegodkjenningsnumre."
+    },
+    {
+     "rettskilde": "Forskrift om bruk av kjøretøy",
+     "eid": "https://lovdata.no/eli/forskrift/1990/01/25/92/nor/§5-2/ledd-1/punkt-15/punkt-1",
+     "utdrag": "Vegliste: Forskrift fastsatt av Vegdirektoratet som angir tillatte vekter og dimensjoner for kjøretøy og vogntog på hver enkelt riksveg, fylkesveg og kommunale veg."
+    },
+    {
+     "rettskilde": "Delegering av myndighet til Vegdirektoratet etter vegtrafikkloven § 23 tredje ledd",
+     "eid": "kap-I/ledd-1",
+     "utdrag": "Samferdselsdepartementets myndighet etter lov 18. juni 1965 nr. 4 om vegtrafikk § 23 tredje ledd delegeres til Vegdirektoratet."
+    }
+   ]
+  },
+  {
+   "id": "c2-02",
+   "klasse": "c2",
+   "navn": "Regionvegkontoret",
+   "forekomster": 7,
+   "rettskilder": 5,
+   "forslag": {
+    "regel": "C2",
+    "grunn": "Endringsformelen i «Endr. i en rekke forskrifter som følge av omorganiseringen av Statens vegvesen» (kap-XIII/ledd-1) sier at «Regionvegkontoret» endres til «Statens vegvesens». Navnet var et annet organ som er gått over i en kjent aktør: nedlagt aktør med etterfølger (§5.9)."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om årsavgift for motorvogn",
+     "eid": "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§2/ledd-2",
+     "utdrag": "en ansvarlig for avgiften. Med eier forstås i denne forskrift den som står registrert som eier av kjøretøyet i motorvognregisteret, eller er ny eier i henhold til gyldig salgsmelding. Det er et vilkår at slik salgsmelding er registrert innkommet til Regionvegkontoret. Registreringsdato for salgsmelding anses avgiftsmessig som dato for eierskifte. For årsprøvekjennemerker anses den som er tildelt kjennemerke som eier."
+    },
+    {
+     "rettskilde": "Endr. i forskrift om bruk av kjøretøy",
+     "eid": "kap-I/ledd-2",
+     "utdrag": "Bil og tilhenger til bil som hver har tillatt totalvekt over 3500 kg, skal ha vinterdekk på alle aksler under kjøring på offentlig veg fra og med den 15. november til og med den 31. mars. Regionvegkontoret kan gjøre unntak fra dette kravet dersom særlig tungtveiende grunner gjør seg gjeldende."
+    },
+    {
+     "rettskilde": "Endringslov til veglova mv.",
+     "eid": "kap-II/ledd-4",
+     "utdrag": "Politiets vedtak etter tredje, fjerde og femte ledd i denne paragraf kan påklages til departementet. Regionvegkontorets og politiets vedtak om bruksnekting etter § 36 nr. 1 og § 36 nr. 2 bokstavene a og b kan påklages til Vegdirektoratet. Politiets bruksnekting etter § 36 nr. 2 bokstavene c og d, § 36 nr. 4 og § 36 nr. 5 kan påklages til departementet."
+    }
+   ]
+  },
+  {
+   "id": "e9-01",
+   "klasse": "e9",
+   "navn": "Klagenemnda",
+   "forekomster": 467,
+   "rettskilder": 155,
+   "forslag": {
+    "regel": "E9",
+    "grunn": "Lovteksten oppretter et organ med dette navnet i 5 rettskilder: navnet er ikke ett bestemt organ."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om eksamen ved fengselsbetjentutdanningen",
+     "eid": "https://lovdata.no/eli/forskrift/2011/06/23/854/nor/§13/ledd-3",
+     "utdrag": "Klagenemnda er vedtaksfør når lederen eller varamedlem for leder og to andre medlemmer er til stede."
+    },
+    {
+     "rettskilde": "Forskrift om opptak, skikkethet, eksamen og klagebehandling ved Sjøforsvarets fagskole",
+     "eid": "https://lovdata.no/eli/forskrift/2022/08/01/1410/nor/§6-4/ledd-2",
+     "utdrag": "Klagenemnda ved Sjøforsvaret fagskole er klageinstans for vedtak etter denne paragrafen."
+    },
+    {
+     "rettskilde": "Forskrift for studier ved Tone Lise Akademiet",
+     "eid": "https://lovdata.no/eli/forskrift/2017/09/01/1416/nor/§5-5/ledd-3",
+     "utdrag": "Klagenemnda ved Fagskolen TLA AS har fem medlemmer med personlige varamedlemmer:"
+    }
+   ]
+  },
+  {
+   "id": "e9-02",
+   "klasse": "e9",
+   "navn": "Klagenemnden",
+   "forekomster": 175,
+   "rettskilder": 30,
+   "forslag": {
+    "regel": "E9",
+    "grunn": "Lovteksten oppretter et organ med dette navnet i 3 rettskilder: navnet er ikke ett bestemt organ."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Patentforskriften",
+     "eid": "https://lovdata.no/eli/forskrift/2007/12/14/1417/nor/§43/ledd-2/punkt-31",
+     "utdrag": "at en avgjørelse er påklaget til Klagenemnden for industrielle rettigheter etter patentloven § 26, § 39d eller § 52e"
+    },
+    {
+     "rettskilde": "Patentloven – patl",
+     "eid": "https://lovdata.no/eli/lov/1967/12/15/9/nor/§26/ledd-3",
+     "utdrag": "Blir en begjæring om gjenopptakelse etter § 15 tredje ledd eller § 20 første ledd avslått, eller en begjæring om overføring etter § 18 imøtekommet, kan avgjørelsen påklages av søkeren til Klagenemnden. Blir en begjæring om overføring etter § 18 avslått, kan avgjørelsen påklages av den som har fremsatt begjæringen."
+    },
+    {
+     "rettskilde": "Forskrift om høyere yrkesfaglig utdanning ved Fagskolen Vestfold og Telemark",
+     "eid": "https://lovdata.no/eli/forskrift/2025/06/26/1539/nor/§7-5/ledd-1",
+     "utdrag": "(1) Klagenemnden oppnevnes av styret og har fem medlemmer med personlige varamedlemmer. Nemnden består av:"
+    }
+   ]
+  },
+  {
+   "id": "e9-03",
+   "klasse": "e9",
+   "navn": "Studentrådet",
+   "forekomster": 30,
+   "rettskilder": 10,
+   "forslag": {
+    "regel": "E9",
+    "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Forskrift om opptak, studier og eksamen ved Fagskolen Viken",
+     "eid": "https://lovdata.no/eli/forskrift/2021/06/14/1978/nor/§8-4/ledd-4",
+     "utdrag": "(4) Studentrådets formål er å representere, og arbeide for alle studentene ved Fagskolen Viken i saker som angår fagskolen, eller samskipnadene tilknyttet studiestedene. Studentrådet skal ellers ta opp saker som er av interesse for studenter i samarbeid med hensiktsmessige samarbeidspartnere."
+    },
+    {
+     "rettskilde": "Forskrift om høyere yrkesfaglig utdanning ved Trøndelag høyere yrkesfagskole",
+     "eid": "https://lovdata.no/eli/forskrift/2025/06/24/1643/nor/§8-4/ledd-5",
+     "utdrag": "(5) Studentrådet skal være et partipolitisk uavhengig organ."
+    },
+    {
+     "rettskilde": "Forskrift om opptak, gjennomføring av studier, sluttvurdering, klageregler og skikkethetsvurdering for Fagskolen Essens",
+     "eid": "https://lovdata.no/eli/forskrift/2023/09/05/2500/nor/§3-2/punkt-2",
+     "utdrag": "Studentrådets leder er studentrepresentant til styret for Fagskolen Essens AS, og nestleder er personlig vararepresentant. Representanten har stemmerett i styret."
+    }
+   ]
+  },
+  {
+   "id": "e9-04",
+   "klasse": "e9",
+   "navn": "Kulturrådet",
+   "forekomster": 28,
+   "rettskilder": 6,
+   "forslag": {
+    "regel": "E9",
+    "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Kulturrådsloven",
+     "eid": "https://lovdata.no/eli/lov/2013/06/07/31/nor/§2/ledd-4",
+     "utdrag": "Kulturrådet skal ha ti medlemmer og numeriske varamedlemmer etter behov. Kulturrådets medlemmer, inkludert lederen, og varamedlemmer oppnevnes av Kongen etter tilråding fra departementet, og de kan gjenoppnevnes én gang. Medlemmene skal oppnevnes på grunnlag av kunst- og kulturfaglig kompetanse."
+    },
+    {
+     "rettskilde": "Forskrift om tilskudd fra Norsk kulturfond",
+     "eid": "https://lovdata.no/eli/forskrift/2014/10/31/1387/nor/§10/ledd-3",
+     "utdrag": "Dersom mottakeren ikke nytter tilskuddet etter forutsetningene, kan Kulturrådet kreve at utbetalte tilskudd betales tilbake."
+    },
+    {
+     "rettskilde": "Forskrift om tilskudd fra Norsk kulturfond",
+     "eid": "https://lovdata.no/eli/forskrift/2014/10/31/1387/nor/§8/ledd-1",
+     "utdrag": "Kulturrådet skal informere søkere skriftlig om avslag på søknad om tilskudd. Avslag skal begrunnes i samsvar med forvaltningslovens bestemmelser."
+    }
+   ]
+  },
+  {
+   "id": "e9-05",
+   "klasse": "e9",
+   "navn": "Kystvaktrådet",
+   "forekomster": 15,
+   "rettskilder": 2,
+   "forslag": {
+    "regel": "E9",
+    "grunn": "Lovteksten oppretter et organ med dette navnet i 2 rettskilder: navnet er ikke ett bestemt organ."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Instruks om Kystvaktrådet",
+     "eid": "https://lovdata.no/eli/forskrift/1999/11/05/1146/nor/§1/ledd-1",
+     "utdrag": "Kystvaktrådet er et samarbeids- og kontaktorgan som skal behandle og gi råd om spørsmål vedrørende Kystvaktens virksomhet i medhold av lov om Kystvakten."
+    },
+    {
+     "rettskilde": "Instruks om Kystvaktrådet",
+     "eid": "https://lovdata.no/eli/forskrift/1999/11/05/1146/nor/§3/ledd-1",
+     "utdrag": "Kystvaktrådet kan avgi uttalelse om ethvert spørsmål vedrørende kystvaktens tjeneste enten etter anmodning fra vedkommende myndighet, eller når rådet selv finner det formålstjenlig."
+    },
+    {
+     "rettskilde": "Instruks om Kystvaktrådet",
+     "eid": "https://lovdata.no/eli/forskrift/1999/11/05/1146/nor/§6/ledd-1",
+     "utdrag": "Når Kystvaktrådet behandler en sak som hører under et departement som ikke er representert i utvalget, kan representanter for vedkommende departement eller underliggende etat i allminnelighet inviteres av rådets leder."
+    }
+   ]
+  },
+  {
+   "id": "e9-06",
+   "klasse": "e9",
+   "navn": "Revisjonsutvalget",
+   "forekomster": 13,
+   "rettskilder": 4,
+   "forslag": {
+    "regel": "E9",
+    "grunn": "Lovteksten oppretter et organ med dette navnet i 3 rettskilder: navnet er ikke ett bestemt organ."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Finansforetaksloven",
+     "eid": "https://lovdata.no/eli/lov/2015/04/10/17/nor/§8-19/ledd-2/punkt-5",
+     "utdrag": "vurdere og overvåke revisors uavhengighet etter revisorloven og revisjonsforordningen, særlig at tjenester er levert i samsvar med revisjonsforordningen artikkel 5 og revisorloven § 12-4 a. Revisjonsutvalget skal vurdere revisors bekreftelse av uavhengighet og gjennomføre drøfting, som angitt i revisjonsforordningen artikkel 6 nr. 2,"
+    },
+    {
+     "rettskilde": "Instruks om risikostyring og internkontroll i Norges Bank",
+     "eid": "https://lovdata.no/eli/forskrift/2022/06/28/1223/nor/§11/ledd-2",
+     "utdrag": "(2) Hovedstyret kan fastsette prinsipper for revisjonsutvalgets arbeid. Revisjonsutvalget skal kunne undersøke alle aktiviteter og forhold knyttet til bankens virksomhet, og innhente nødvendig informasjon."
+    },
+    {
+     "rettskilde": "Allmennaksjeloven – asal",
+     "eid": "https://lovdata.no/eli/lov/1997/06/13/45/nor/§6-41/ledd-1",
+     "utdrag": "(1) I selskaper som er foretak av allmenn interesse etter revisorloven § 1-2 sjette ledd, skal det velges et revisjonsutvalg. Revisjonsutvalget er et forberedende og rådgivende arbeidsutvalg for styret."
+    }
+   ]
+  },
+  {
+   "id": "e10-01",
+   "klasse": "e10",
+   "navn": "Forskningsrådet",
+   "forekomster": 61,
+   "rettskilder": 9,
+   "forslag": {
+    "regel": "E10",
+    "grunn": "Lovteksten oppretter eller definerer organet, men registeret har 970141669 NORGES FORSKNINGSRÅD: navnet kan være en kortform. Ingen aktør opprettes."
+   },
+   "eksempler": [
+    {
+     "rettskilde": "Retningslinjer for statlig grunnbevilgning mv.",
+     "eid": "kap-5/rom-5.2/ledd-2",
+     "utdrag": "I Forskningsrådets utregning av resultatbasert grunnbevilgning til de enkelte instituttene samles alle instituttene på en felles konkurransearena. Instituttenes skår på indikatorer i den felles konkurransearenaen avgjør hvor stor andel av resultatbasert grunnbevilgning på vedkommende fordelingsarena hvert institutt skal tildeles."
+    },
+    {
+     "rettskilde": "Retningslinjer for statlig grunnbevilgning mv.",
+     "eid": "kap-4/rom-4.1/ledd-1",
+     "utdrag": "Forskningsrådet kan i samråd med Kunnskapsdepartementet fastsette utfyllende regler som konkretiserer kravene i punktene ovenfor."
+    },
+    {
+     "rettskilde": "Samfunnssikkerhetsinstruksen",
+     "eid": "kap-kommentarer-til-samfunnssikkerhetsinstruksen/rom-2/rom-VI/ledd-6",
+     "utdrag": "JD deltar i Forskningsrådets programmer om samfunnssikkerhet og i EUs forskningsprogram om sikkerhetsforskning og bidrar på ulike måter til at forskning om samfunnssikkerhet på tvers av sektorer og kritiske samfunnsfunksjoner blir utført."
+    }
+   ]
+  },
+  {
+   "id": "r-01",
+   "klasse": "retting",
+   "navn": "G1",
+   "forslag": {
+    "regel": "G1",
+    "grunn": "G1: generisk navneform «utdanningsdirektoratet» avvist (ingen tagger; ordet er navneform for en aktør)"
+   },
+   "eksempler": []
+  },
+  {
+   "id": "r-02",
+   "klasse": "retting",
+   "navn": "J1",
+   "forslag": {
+    "regel": "J1",
+    "grunn": "J1: navneformen «Forsvarsombudet» på Ombudsnemnda avvist (det er lederrollen)"
+   },
+   "eksempler": []
+  },
+  {
+   "id": "r-03",
+   "klasse": "retting",
+   "navn": "J1",
+   "forslag": {
+    "regel": "J1",
+    "grunn": "J1: rollen «forsvarsombudet» opprettet (forsvarsombudsloven § 7 første ledd)"
+   },
+   "eksempler": []
+  },
+  {
+   "id": "r-04",
+   "klasse": "retting",
+   "navn": "J2",
+   "forslag": {
+    "regel": "J2",
+    "grunn": "J2: aktøren 971022264 NORSK POLARINSTITUTT opprettet fra Enhetsregisteret"
+   },
+   "eksempler": []
+  },
+  {
+   "id": "r-05",
+   "klasse": "retting",
+   "navn": "J2",
+   "forslag": {
+    "regel": "J2",
+    "grunn": "J2: gjeldende navneform «Norsk Polarinstitutt»"
+   },
+   "eksempler": []
+  },
+  {
+   "id": "r-06",
+   "klasse": "retting",
+   "navn": "J2",
+   "forslag": {
+    "regel": "J2",
+    "grunn": "J2: kortformen «Polarinstituttet»"
+   },
+   "eksempler": []
+  }
+ ]
+}
