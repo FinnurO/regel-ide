@@ -235,6 +235,136 @@
       "merknad": "Ingen egen nøkkel: utfallet er hjemmelsstatus-rader (regel monster:hjemmelsstatus) og funn forklart bort med funn.forklart_bort_av = monster:hjemmel-opphevet, som også gjelder andre bortforklaringer. Tallet er presisjonen for de endrede utfallene; kontrollkortene ga 7/8. Uten #446-kortene 12/13. Datoen er fra 3b-målingen (resultat.json); status-etter-avgjorelsen.json har ingen dato."
     },
     {
+      "id": "ki-aktorsveip-a-kjent",
+      "navn": "KI-aktørsveipet: navnet er en kjent aktør (a, regel A1–A5)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 11,
+        "n": 12,
+        "presisjon": 0.917,
+        "wilson95": [
+          0.65,
+          0.99
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde1/svar.json",
+        "utvalg": "Juristutvalget 2026-12-07 (strukturmodell/ki-aktorsveip/inndata.json): stratifisert per klasse, b og c alle, a/d/e sortert på md5 med seed: 12 av 278 navn i a.",
+        "sak": "KI-aktørsveipet",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Klassen skriver bare navneformforslag (ki-aktorsveip:lovtekst) og har ingen egen nøkkel. Den ene feilen: «Forsvarsombudet» er lederrollen i Ombudsnemnda (forsvarsombudsloven §§ 7 og 9), ikke nemnda."
+    },
+    {
+      "id": "ki-aktorsveip-b-ny-aktor",
+      "navn": "KI-aktørsveipet: ny aktør med ett eksakt treff i Enhetsregisteret (b, regel B1)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "virksomheter.oppdagelses_kilde",
+          "prefiks": "ki-aktorsveip:brreg"
+        }
+      ],
+      "maling": {
+        "riktige": 25,
+        "n": 25,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.87,
+          1.0
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde1/svar.json",
+        "utvalg": "Juristutvalget 2026-12-07 (strukturmodell/ki-aktorsveip/inndata.json): stratifisert per klasse, b og c alle, a/d/e sortert på md5 med seed: alle 25 navn i b.",
+        "sak": "KI-aktørsveipet",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Måler om navnet i lovteksten er enheten med orgnr. Navneformens hjemmel (der navnet står, ikke der aktøren opprettes) er ikke vurdert. Utvalget er hele klassen i korpuset 2026-12-07; en ny kjøring med nye navn er ikke målt."
+    },
+    {
+      "id": "ki-aktorsveip-c-utgatt-navn",
+      "navn": "KI-aktørsveipet: utgått navn etter historikken i Enhetsregisteret (c, regel C1)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 6,
+        "n": 7,
+        "presisjon": 0.857,
+        "wilson95": [
+          0.49,
+          0.97
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde1/svar.json",
+        "utvalg": "De 7 av 11 kortene i c som fortsatt er C1 etter regel E8 (samme utvalg som rettingen bygger på, så tallet er optimistisk).",
+        "sak": "KI-aktørsveipet",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 8,
+          "n": 11,
+          "presisjon": 0.727,
+          "wilson95": [
+            0.43,
+            0.9
+          ],
+          "dato": "2026-12-07",
+          "kilde": "strukturmodell/ki-aktorsveip/runde1/svar.json",
+          "utvalg": "Juristutvalget 2026-12-07 (strukturmodell/ki-aktorsveip/inndata.json): stratifisert per klasse, b og c alle, a/d/e sortert på md5 med seed: alle 11 navn i c, før regel E8.",
+          "sak": "KI-aktørsveipet",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Før E8: Skattedirektoratet og Tolldirektoratet er gjeldende i lover vedtatt etter navnebyttet, og Pasientskadenemnda er en egen nemnd (pasientskadeloven §§ 15–16), ikke et tidligere navn på Helseklage. E8 tok de to første (og Forbrukerombudet og Riksarkivet, som juristen godtok). Pasientskadenemnda står igjen som feil. Utgåtte navneformer har oppdagelseskilden ki-aktorsveip:brreg-historikk på begreper, som ikke er et oppslagsfelt i registeret."
+    },
+    {
+      "id": "ki-aktorsveip-d-register",
+      "navn": "KI-aktørsveipet: et register er ikke en aktør (d, regel D1)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 12,
+        "n": 12,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.76,
+          1.0
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde1/svar.json",
+        "utvalg": "Juristutvalget 2026-12-07 (strukturmodell/ki-aktorsveip/inndata.json): stratifisert per klasse, b og c alle, a/d/e sortert på md5 med seed: 12 av 97 navn i d.",
+        "sak": "KI-aktørsveipet",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Maskinen avviser ventende navnekandidater med navnet (behandlet_av NULL). Merknad fra juristen: postloven § 30 bruker «Folkeregisteret» om myndigheten som fører registeret."
+    },
+    {
+      "id": "ki-aktorsveip-e-tvetydig",
+      "navn": "KI-aktørsveipet: kan ikke knyttes uten å gjette (e, regel E1–E8)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 15,
+        "n": 16,
+        "presisjon": 0.938,
+        "wilson95": [
+          0.72,
+          0.99
+        ],
+        "dato": "2026-12-07",
+        "kilde": "strukturmodell/ki-aktorsveip/runde1/svar.json",
+        "utvalg": "Juristutvalget 2026-12-07 (strukturmodell/ki-aktorsveip/inndata.json): stratifisert per klasse, b og c alle, a/d/e sortert på md5 med seed: 16 av 878 navn i e.",
+        "sak": "KI-aktørsveipet",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Riktig = navnet kan ikke knyttes maskinelt til én enhet. Feilen: «Polarinstituttet» er kortform for Norsk Polarinstitutt. Juristen påpekte at flere i e er organer uten orgnr (Forbrukerklageutvalget, Riksvalgstyret) eller ikke-aktører (områder, rettigheter); de er riktige som e, men burde ha vært en annen klasse."
+    },
+    {
       "id": "ki-juristrunde-368",
       "navn": "Oppgavekanter (kategori F) fra KI-juristrunden i #368",
       "art": "ki",

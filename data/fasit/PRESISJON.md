@@ -20,7 +20,7 @@ rettet (holder/innvending), er ikke en måling av det appen viser. En simulert e
 `merknad`. Dato er målingens dato fra fila eller saken, ellers commit-datoen (`git log -1 --format=%cs`), og da står det i `merknad`.
 
 **Kontroll.** `python data/fasit/presisjon.py` feiler (exit 1) hvis et tall avviker fra k og n, ids ikke er sortert og unike, eller samme
-nøkkel står på to regler. `--skriv` regner tallene og sorterer, `--tabell` gir hele tabellen (76 regler), og `--slaa-opp <felt> <verdi>`
+nøkkel står på to regler. `--skriv` regner tallene og sorterer, `--tabell` gir hele tabellen (81 regler), og `--slaa-opp <felt> <verdi>`
 viser hvilken regel oppslaget gir.
 
 ## Tabellen (per 2026-12-07)
@@ -45,6 +45,9 @@ viser hvilken regel oppslaget gir.
 | monster-strukturfasit (samlepost `monster:`) | 0,93 (0,91–0,94) | 867/937 | 2026-10-16 | strukturmodell/maling-monster.md |
 | monster-&lt;id&gt; (41 katalogmønstre) | 0,00–1,00 | 0/1 … 357/357 | 2026-10-16 | maling-monster.md; 6 mønstre ga 0 utsagn og er ikke målt |
 | ki-strukturkonvertering | 0,38 (0,35–0,41) | 398/1051 | 2026-10-07 | strukturmodell/maling-ki.md |
+| ki-aktorsveip-b-ny-aktor | 1,00 (0,87–1,00) | 25/25 | 2026-12-07 | strukturmodell/ki-aktorsveip/runde1/svar.json (alle i klassen) |
+| ki-aktorsveip-a-kjent, -d-register, -e-tvetydig | 0,92 / 1,00 / 0,94 | 11/12, 12/12, 15/16 | 2026-12-07 | samme fil (utvalg per klasse) |
+| ki-aktorsveip-c-utgatt-navn | 0,86 (0,49–0,97) | 6/7 | 2026-12-07 | samme fil, etter regel E8 (før: 8/11; samme utvalg, optimistisk) |
 | aktorko-hjemmelforslag | ikke målt | | | første versjon 6/24 (juristrunde-440), regelen er erstattet |
 | aktorko-forhandsklassifisering, ki-juristrunde-368, kommune-kortform, hjemmelsstatus, statsrad-slutning, regjeringen-slutning, monster-livslop og åtte andre mønsterregler utenfor katalogen | ikke målt | | | se `merknad` |
 
