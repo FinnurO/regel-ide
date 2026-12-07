@@ -19,6 +19,12 @@ Feil i tidligere runder kom av manglende kontekst, ikke av metode. Les derfor de
 - **Hele fasiten for bestemmelsen:** `data/fasit/strukturmodell/<kilde>.json`. Finn alle rader med samme paragraf eller eId som kortet, ikke bare kortet selv. Mange forhold står som egne rader.
 - **Korpuset:** før du kaller noe «utenfor korpus», sjekk at det ikke er lastet. Bruk `podman exec regel-ide-postgres-1 psql -U postgres -d regelide -t -c "select tittel from rettskilder where tittel ilike '%<ord>%'"` med `MSYS_NO_PATHCONV=1`. Kan du ikke sjekke, skriv «ikke kontrollert».
 
+- **Organisasjonsendringer** (prosjekteierens avgjørelse 2026-12-07, CLAUDE.md §24): gjelder kortet en aktør som er opprettet, nedlagt, slått
+  sammen, delt, har byttet navn eller er flyttet mellom departementer, sjekker du navnet i Forvaltningsdatabasen (Sikt,
+  `forvaltningsdatabasen.sikt.no`). Bruk den til å verifisere forslaget og til å finne vedtaket i korpuset ut fra dato og endringstype. Den kan
+  gi `eksternt_dokumentert` med kilde utenfor korpus, men den er **aldri hjemmel**, og i `kilder` får den aldri funksjonen `direkte_hjemmel`.
+  Kan du ikke sjekke, skriv «ikke kontrollert».
+
 **Kortvisning er ikke fasit.** `tekstform` er lovens ordform («sameting»), mens `referent` er aktøren. En relativ eId («kap-I/ledd-N») er nodens egen eId i et dokument som står i `rettskilde`. Les aldri ordformen som aktør, og les aldri en relativ eId som feil.
 
 **Feltene i `foreslatt`:**
