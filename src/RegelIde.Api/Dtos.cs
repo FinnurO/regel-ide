@@ -806,11 +806,11 @@ public sealed record KjedeDto(
 }
 
 /// <summary>[Ny, KI-sporet PR 1] Målingen bak en regel (presisjonsregisteret, data/fasit/presisjon.json).</summary>
-public sealed record PresisjonMalingDto(int Riktige, int N, double Presisjon, double WilsonLav, double WilsonHoy, string Dato, string Kilde,
+public sealed record PresisjonMalingDto(int Riktige, int N, double Presisjon, double? WilsonLav, double? WilsonHoy, string Dato, string Kilde,
     string? Utvalg, string? Sak)
 {
     public static PresisjonMalingDto Fra(PresisjonMaling m) => new(m.Riktige, m.N, m.Presisjon,
-        m.Wilson95.Length == 2 ? m.Wilson95[0] : double.NaN, m.Wilson95.Length == 2 ? m.Wilson95[1] : double.NaN, m.Dato, m.Kilde, m.Utvalg, m.Sak);
+        m.Wilson95.Length == 2 ? m.Wilson95[0] : null, m.Wilson95.Length == 2 ? m.Wilson95[1] : null, m.Dato, m.Kilde, m.Utvalg, m.Sak);
 }
 
 /// <summary>[Ny, KI-sporet PR 1] En regel i presisjonsregisteret. <c>maling</c> er null når regelen ikke er målt.</summary>
