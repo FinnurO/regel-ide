@@ -68,6 +68,29 @@
     </div>
   </div>
 
+  <div id="spor-omrade">
+  <!-- [Ny, KI-sporet PR 3, prosjekteierens avgjørelser 2026-12-07] Hvilket spor eksempel 1 og tabellen viser. KI-sporet er standard. Banneret er
+       klistret under toppen, så det står synlig mens man ruller gjennom kjeden. Teksten og bryteren fylles av skriptet nederst. -->
+  <div class="wrap spor-banner" id="spor-banner" hidden data-spor="ki" role="status" aria-live="polite">
+    <div class="spor-banner__tekst">
+      <strong id="spor-tittel">KI-sporet: maskinelt laget, ikke kvalitetssikret</strong>
+      <span id="spor-tekst" class="meta"></span>
+    </div>
+    <div class="spor-banner__bryter" role="group" aria-label="Velg spor">
+      <button type="button" class="ds-button" data-size="sm" data-color="neutral" data-variant="primary" data-spor="ki" aria-pressed="true">KI-sporet</button>
+      <button type="button" class="ds-button" data-size="sm" data-color="neutral" data-variant="secondary" data-spor="kvalitetssikret" aria-pressed="false">Kvalitetssikret</button>
+    </div>
+  </div>
+  <style>
+    /* [Ny, KI-sporet PR 3] Banneret for sporet: warning i KI-sporet (ikke kvalitetssikret), info-aktig (accent) i «Kvalitetssikret». */
+    .spor-banner{ position: sticky; z-index: 30; display:flex; gap: var(--ds-size-4); align-items:center; justify-content:space-between; flex-wrap:wrap;
+      padding: var(--ds-size-3) var(--ds-size-4); margin-block: var(--ds-size-4); border-radius: var(--ds-border-radius-md); }
+    .spor-banner[data-spor="ki"]{ background: var(--ds-color-warning-surface-tinted); border:1px solid var(--ds-color-warning-border-default); }
+    .spor-banner[data-spor="kvalitetssikret"]{ background: var(--ds-color-accent-surface-tinted); border:1px solid var(--ds-color-accent-border-subtle); }
+    .spor-banner__tekst{ display:flex; flex-direction:column; gap: var(--ds-size-1); min-width: 16rem; flex:1; }
+    .spor-banner__bryter{ display:flex; gap: var(--ds-size-2); }
+  </style>
+
   <!-- [Ny, barnehagedemoen PR 5] Eksempel 1 med ekte data fra appen: data/kjeden/barnehageloven-stavanger.json (eksporter-data.ps1 steg 8). -->
   <section class="section" id="barnehage">
     <div class="wrap">
@@ -91,6 +114,7 @@
       <div class="table-scroll"><table class="data-table" id="bh-tabell"><tbody><tr><td class="loading-note">Laster …</td></tr></tbody></table></div>
     </div>
   </section>
+  </div>
 
   <section class="section">
     <div class="wrap">
@@ -358,13 +382,25 @@
 <script>
 /* [Ny, barnehagedemoen PR 5] Eksempel 1 og tabellen over tjenestene, fra data/kjeden/barnehageloven-stavanger.json. Ingenting er skrevet for
    hånd her utenom eksempelvalget og forklaringstekstene: aktører, hjemler, lovtekst, status og hull kommer fra eksporten. Det eksporten ikke
-   har, vises som hull. */
+   har, vises som hull.
+   [ENDRET, KI-sporet PR 3, prosjekteierens avgjørelser 2026-12-07] To spor fra samme eksport: KI-sporet (standard, maskinelt laget, ikke
+   kvalitetssikret, med målt presisjon per regel) og «Kvalitetssikret» (bare det et menneske har godkjent eller vurdert faglig). Bryteren i
+   banneret bytter mellom dem, og ?spor=kvalitetssikret i adressen åpner det sporet. Merketekstene er de samme som i appen (spor/spor.ts,
+   docs/09 §62). En eldre eksport uten «spor» har bare KI-sporet; da er «Kvalitetssikret» et hull, ikke en kopi. */
 (function () {
   var S = DigRettSite;
   var EKSEMPEL = 'Redusert foreldrebetaling ved lav inntekt';
   var ORDENSTALL = ['', 'første', 'andre', 'tredje', 'fjerde', 'femte', 'sjette', 'sjuende', 'åttende', 'niende', 'tiende'];
   var KUNNSKAP = { tekstfunn: 'Tekstfunn', normalisering: 'Normalisering', fortolkning: 'Fortolkning', avledet: 'Avledet',
     eksternt_dokumentert: 'Eksternt dokumentert', uavklart: 'Uavklart', omstridt: 'Omstridt', foreldet: 'Foreldet' };
+  var SPOR_NAVN = { ki: 'KI-sporet', kvalitetssikret: 'Kvalitetssikret' };
+  var BANNER = {
+    ki: ['KI-sporet: maskinelt laget, ikke kvalitetssikret',
+      'Du ser også forslag som ingen har godkjent. Hvert ledd viser regelen som laget det og den målte presisjonen, eller «ikke målt».'],
+    kvalitetssikret: ['Kvalitetssikret: bare det et menneske har godkjent eller vurdert faglig',
+      'Maskinelle forslag er tatt ut. Det som mangler, står som hull. Slå over til KI-sporet for å se forslagene.']
+  };
+  var UTELATT = { maskinelt_foreslatt: 'Bare maskinelt foreslått, ikke kvalitetssikret.', manuelt_foreslatt: 'Bare manuelt foreslått, ikke godkjent ennå.' };
 
   function etikett(eid) {
     var m = /\/§([^/]+)(?:\/ledd-(\d+))?(?:\/punkt-(\d+))?$/.exec(eid);
@@ -382,112 +418,183 @@
       (t.kjenteHull.length ? ' ' + pill(t.kjenteHull.length + ' hull', 'warning', t.kjenteHull.join(' ')) : '');
   }
 
+  // Merket for ett ledd: samme regel som leddMerkeVisning i appen (spor/spor.ts).
+  function tall(x) { return x.toFixed(2).replace('.', ','); }
+  function presisjon(m) {
+    var motFasit = /maling-(monster|ki)\.md$/.test(m.kilde) || (m.utvalg || '').indexOf('strukturfasiten') >= 0;
+    return tall(m.presisjon) + (m.wilsonLav != null && m.wilsonHoy != null ? ' (' + tall(m.wilsonLav) + '–' + tall(m.wilsonHoy) + ')' : '') +
+      ', n=' + m.n + ', ' + m.dato + (motFasit ? ', mot fasit' : '');
+  }
+  function merke(m) {
+    if (!m) return '';
+    var st = { godkjent: 'Godkjent', manuelt_foreslatt: 'Manuelt forslag', maskinelt_foreslatt: 'KI-forslag', avvist: 'Avvist',
+      faglig_vurdert: m.kilde && m.kilde.indexOf('fasit:') === 0 ? 'Fra fasiten, faglig vurdert, ikke uavhengig kontrollert' : 'Faglig vurdert' }[m.godkjenning] || 'Ikke vurdert';
+    var kilde = m.kilde ? 'Kilde: ' + m.kilde + '.' : 'Kilden er ikke registrert.';
+    if (m.godkjenning === 'godkjent') return pill(st, 'neutral', 'Godkjent av et menneske. ' + kilde);
+    if (!m.maskinelt) return pill(st, 'accent', 'Registrert av et menneske, ikke godkjent ennå. ' + kilde);
+    var r = m.regel, ma = r && r.maling;
+    var title = [r ? 'Regel: ' + r.navn + ' (' + r.id + ').' : 'Regelen har ingen post i presisjonsregisteret.',
+      ma ? 'Målt: ' + ma.riktige + ' av ' + ma.n + ' riktige, ' + presisjon(ma) + ' (Wilson 95 %). Utvalg: ' + (ma.utvalg || 'ikke oppgitt') + '. Kilde: ' + ma.kilde + (ma.sak ? ', ' + ma.sak : '') + '.'
+        : 'Presisjonen er ikke målt. Det står ikke et anslag i stedet.', (r && r.merknad) || '', kilde].filter(Boolean).join('\n');
+    return pill(st + ', ' + (ma ? presisjon(ma) : 'ikke målt'), ma ? 'accent' : 'warning', title);
+  }
+
   S.fetchData('kjeden/barnehageloven-stavanger.json').then(function (d) {
     if (S.isSkeleton(d)) {
       document.getElementById('bh-chain').innerHTML = S.skeletonBanner(d);
       return;
     }
-    var k = d.kjede, kanter = {}, navn = d.visningsnavn || {};
-    (k.kanter || []).forEach(function (x) { kanter[x.id] = x; });
-    function aktornavn(a) { return a ? (a.type === 'virksomhet' && navn[a.id] ? navn[a.id] : a.navn) : null; }
-    function kilde(kant) { return kant && kant.hjemmelEid ? S.esc(kant.hjemmelRettskildeTittel) + ' ' + S.esc(etikett(kant.hjemmelEid)) : ''; }
-    function sitat(eid, tittel) {
-      var t = d.tekster[eid];
-      return t ? '<blockquote class="quote-block">' + S.esc(t) + '<cite>' + S.esc(tittel) + ', ' + S.esc(etikett(eid)) + '</cite></blockquote>'
-        : '<p>' + pill('Hull', 'warning') + ' Lovteksten til ' + S.esc(etikett(eid)) + ' er ikke med i eksporten.</p>';
-    }
-    function lost(t, rolle) {
-      var ls = t.lost.filter(function (l) { return l.rolle === rolle; });
-      var unike = {};
-      ls.forEach(function (l) { var n = l.aktor ? l.aktor.id : l.premissKantId; (unike[n] = unike[n] || []).push(l); });
-      var deler = Object.keys(unike).map(function (n) {
-        var l = unike[n][0];
-        var hj = unike[n].map(function (x) { return kilde(kanter[x.premissKantId]); }).filter(Boolean).join('; ');
-        return l.aktor ? '<strong>' + S.esc(aktornavn(l.aktor)) + '</strong><br><span class="meta">' + hj + '</span>'
-          : pill('Hull', 'warning') + (l.hull ? ' <span class="meta">' + S.esc(l.hull) + '</span>' : '');
-      });
-      if (deler.length) return deler.join('<br>');
-      if (rolle === 'klageinstans') {
-        var h = t.kjenteHull.filter(function (x) { return x.indexOf('Premiss klageinstans') === 0; });
-        return pill('Hull', 'warning', h.join(' ') || 'Ingen klageinstans er registrert.');
-      }
-      return '—';
-    }
-
-    // Loven først, så forskriftene; naturlig rekkefølge (§ 3 før § 3 a før § 10).
-    function sorter(hs) {
-      return hs.slice().sort(function (a, b) { return (a.rettskildeId === k.rettskildeId ? 0 : 1) - (b.rettskildeId === k.rettskildeId ? 0 : 1)
-        || a.rettskildeTittel.localeCompare(b.rettskildeTittel, 'nb') || a.eid.localeCompare(b.eid, 'nb', { numeric: true }); });
-    }
+    var sporene = d.spor || { ki: d.kjede };
+    var navn = d.visningsnavn || {};
     var kommune = d.kommune.visningsnavn;
     document.getElementById('bh-kommune').textContent = kommune;
     document.getElementById('bh-kommune-2').textContent = kommune;
     document.getElementById('bh-eksportert').textContent = d._kilde;
 
-    var t = k.tjenester.filter(function (x) { return x.tittel === EKSEMPEL; })[0];
-    if (!t) {
-      document.getElementById('bh-chain').innerHTML = '<li>' + pill('Hull', 'warning') + ' Tjenesten «' + S.esc(EKSEMPEL) + '» er ikke i eksporten.</li>';
-    } else {
-      var lovHjemmel = t.hjemler.filter(function (h) { return h.rettskildeId === k.rettskildeId; })[0];
-      var forskriftHjemmel = t.hjemler.filter(function (h) { return h.rettskildeId !== k.rettskildeId && /§3b\/ledd-1$/.test(h.eid); })[0]
-        || t.hjemler.filter(function (h) { return h.rettskildeId !== k.rettskildeId; })[0];
-      var ansvarlig = t.lost.filter(function (l) { return l.rolle === 'ansvarlig'; })[0];
-      var ansvarligKant = ansvarlig ? kanter[ansvarlig.premissKantId] : null;
-      var klage = t.lost.filter(function (l) { return l.rolle === 'klageinstans' && l.aktor; })[0];
-      var klageKant = klage ? kanter[klage.premissKantId] : null;
-      var v = k.virksomhet;
-      function steg(nr, label, ekte, tittel, innhold) {
-        return '<li class="story-step" data-real="' + ekte + '"><div class="story-step__rail"><span class="story-step__dot">' + nr +
-          '</span><span class="story-step__line" aria-hidden="true"></span></div><div class="story-step__body"><div class="story-step__label">' + label + ' ' +
-          (ekte ? pill('Ekte data', 'success') : pill('Illustrasjon', 'warning')) + '</div><h3 class="story-step__title">' + tittel + '</h3>' + innhold + '</div></li>';
+    // Banneret står under den klistrede toppen og følger med ved rulling (AK 4).
+    var banner = document.getElementById('spor-banner');
+    var topp = document.querySelector('.site-header');
+    banner.style.top = (topp ? topp.offsetHeight : 0) + 'px';
+    banner.hidden = false;
+
+    function tegn(sporNavn) {
+      var k = sporene[sporNavn];
+      banner.setAttribute('data-spor', sporNavn);
+      document.getElementById('spor-tittel').textContent = BANNER[sporNavn][0];
+      document.getElementById('spor-tekst').textContent = BANNER[sporNavn][1];
+      Array.prototype.forEach.call(banner.querySelectorAll('button[data-spor]'), function (b) {
+        var valgt = b.getAttribute('data-spor') === sporNavn;
+        b.setAttribute('aria-pressed', valgt ? 'true' : 'false');
+        b.setAttribute('data-variant', valgt ? 'primary' : 'secondary');
+      });
+      if (!k) {
+        var hull = '<li>' + pill('Hull', 'warning') + ' Eksporten har ikke sporet «' + S.esc(SPOR_NAVN[sporNavn]) + '». Kjør eksporten på nytt (eksporter-data.ps1 -BareKjeden).</li>';
+        document.getElementById('bh-chain').innerHTML = hull;
+        document.getElementById('bh-tabell').innerHTML = '<tbody><tr><td>' + hull.replace(/<\/?li>/g, '') + '</td></tr></tbody>';
+        return;
       }
-      var html = '';
-      html += steg(1, 'Ledd 1 · Rettskilde', true, 'Loven gir departementet rett til å gi regler om foreldrebetaling',
-        lovHjemmel ? sitat(lovHjemmel.eid, lovHjemmel.rettskildeTittel) : '<p>' + pill('Hull', 'warning') + ' Lovhjemmelen er ikke med.</p>');
-      html += steg(2, 'Ledd 2 · Forskrift', true, 'Forskriften pålegger «kommunen» å redusere prisen',
-        (forskriftHjemmel ? sitat(forskriftHjemmel.eid, forskriftHjemmel.rettskildeTittel) : '') +
-        (ansvarligKant ? '<p class="meta">Utsagnet «' + S.esc(ansvarligKant.visningstekst) + '»: ' +
-          (ansvarligKant.status === 'godkjent' ? 'godkjent av et menneske.' : (ansvarligKant.status === 'faglig_vurdert' ? 'faglig vurdert (fra fasiten), ikke godkjent ennå.' : 'maskinelt forslag, ikke godkjent ennå.')) + '</p>' : ''));
-      html += steg(3, 'Ledd 3 · Klasse og virksomhet', true, '«Kommunen» betyr hver kommune, også ' + S.esc(kommune),
-        '<ul class="kv-list">' +
-          '<li><span class="k">Virksomhet</span><span class="v">' + S.esc(kommune) + ' (org.nr ' + S.esc(d.kommune.organisasjonsnummer) + ')</span></li>' +
-          '<li><span class="k">Forvaltningsnivå</span><span class="v">' + S.esc(v.forvaltningsniva || 'ikke satt') + '</span></li>' +
-          '<li><span class="k">Klasse</span><span class="v">' + (v.klasseTerm ? S.esc(v.klasseTerm) + ' — ' + S.esc(KUNNSKAP[v.klasseKunnskapsstatus] || v.klasseKunnskapsstatus || 'ikke vurdert') +
-            ', utledet av områderegisteret' : pill('Hull', 'warning') + ' ' + S.esc(v.hull || '')) + '</span></li>' +
-        '</ul><p>Forskriften navngir ingen kommune. Den gjelder klassen kommune, og hvert medlem for seg.</p>');
-      html += steg(4, 'Ledd 4 · Tjeneste', true, 'Tjenesten, beskrevet etter CPSV-AP-NO',
-        '<ul class="kv-list">' +
-          '<li><span class="k">Tjeneste</span><span class="v">' + S.esc(t.tittel) + '</span></li>' +
-          '<li><span class="k">Ansvarlig myndighet</span><span class="v">' + lost(t, 'ansvarlig') + '</span></li>' +
-          '<li><span class="k">Følger regelen</span><span class="v">' + sorter(t.hjemler).map(function (h) { return S.esc(h.rettskildeTittel) + ' ' + S.esc(etikett(h.eid)); }).join('; ') + '</span></li>' +
-          '<li><span class="k">Mottaker</span><span class="v">' + S.esc(t.malgruppe.join('; ')) + '</span></li>' +
-          '<li><span class="k">Lokale skjema</span><span class="v">' + (t.lokaleSkjema.length ? t.lokaleSkjema.map(function (s) {
-            return (s.url ? '<a href="' + S.esc(s.url) + '" target="_blank" rel="noopener">' + S.esc(s.navn) + '</a>' : S.esc(s.navn)) + (s.status === 'Venter' ? ' ' + pill('Forslag', 'accent', s.grunnlag) : '');
-          }).join('<br>') : 'Ingen skjema er koblet til tjenesten for ' + S.esc(kommune) + '. Et skjema som kan gjelde flere tjenester, kobles ikke.') + '</span></li>' +
-        '</ul>' + t.kjenteHull.filter(function (h) { return h.indexOf('Premiss') !== 0; }).map(function (h) { return '<p class="meta">' + pill('Hull', 'warning') + ' ' + S.esc(h) + '</p>'; }).join(''));
-      html += steg(5, 'Ledd 5 · Klage', true, klage ? 'Klageinstansen er ' + S.esc(aktornavn(klage.aktor)) : 'Hvem er klageinstans?',
-        klage ? '<p>' + kilde(klageKant) + (klageKant && klageKant.kunnskapsstatus ? ' — ' + S.esc(KUNNSKAP[klageKant.kunnskapsstatus]) : '') + '.</p>' +
-          (klageKant && klageKant.begrunnelse ? '<p class="meta">' + S.esc(klageKant.begrunnelse) + '</p>' : '')
-          : '<p>' + lost(t, 'klageinstans') + '</p><p>Klagen går ikke til statsforvalteren etter forskriften § 5, som gjelder fastsettingen av prisen. Vedtaket er et kommunalt enkeltvedtak, og klageinstansen er kommunens klageorgan etter forvaltningsloven § 28 andre ledd (fortolkning, Utdanningsdirektoratet 17.02.2015). Aktøren «kommunens klageorgan» er ikke opprettet i appen ennå, så leddet står som hull.</p>');
-      html += steg(6, 'Ledd 6 · Vedtak', false, 'Svaret i postkassen', '<p>Vedtak med ekte saksdata vises aldri her, av hensyn til personvernet.</p>');
-      document.getElementById('bh-chain').innerHTML = html;
+      var kanter = {}, merker = k.merker || {};
+      (k.kanter || []).forEach(function (x) { kanter[x.id] = x; });
+      function aktornavn(a) { return a ? (a.type === 'virksomhet' && navn[a.id] ? navn[a.id] : a.navn) : null; }
+      function kilde(kant) { return kant && kant.hjemmelEid ? S.esc(kant.hjemmelRettskildeTittel) + ' ' + S.esc(etikett(kant.hjemmelEid)) : ''; }
+      function sitat(eid, tittel) {
+        var t = d.tekster[eid];
+        return t ? '<blockquote class="quote-block">' + S.esc(t) + '<cite>' + S.esc(tittel) + ', ' + S.esc(etikett(eid)) + '</cite></blockquote>'
+          : '<p>' + pill('Hull', 'warning') + ' Lovteksten til ' + S.esc(etikett(eid)) + ' er ikke med i eksporten.</p>';
+      }
+      function lost(t, rolle) {
+        var ls = t.lost.filter(function (l) { return l.rolle === rolle; });
+        var unike = {};
+        ls.forEach(function (l) { var n = l.aktor ? l.aktor.id : l.premissKantId; (unike[n] = unike[n] || []).push(l); });
+        var deler = Object.keys(unike).map(function (n) {
+          var l = unike[n][0];
+          var hj = unike[n].map(function (x) { return kilde(kanter[x.premissKantId]); }).filter(Boolean).join('; ');
+          return (l.aktor ? '<strong>' + S.esc(aktornavn(l.aktor)) + '</strong><br><span class="meta">' + hj + '</span>'
+            : pill('Hull', 'warning') + (l.hull ? ' <span class="meta">' + S.esc(l.hull) + '</span>' : '')) + '<br>' + merke(merker[l.premissKantId]);
+        });
+        if (deler.length) return deler.join('<br>');
+        var ute = (t.utelatt || []).filter(function (u) { return u.rolle === rolle; });
+        if (ute.length) {
+          var tekst = ute.map(function (u) { return UTELATT[u.godkjenning] || 'Ikke kvalitetssikret.'; }).filter(function (x, i, a) { return a.indexOf(x) === i; }).join(' ');
+          return pill('Hull', 'warning', tekst) + ' <span class="meta">' + S.esc(tekst) + ' Se KI-sporet.</span>';
+        }
+        if (rolle === 'klageinstans') {
+          var h = t.kjenteHull.filter(function (x) { return x.indexOf('Premiss klageinstans') === 0; });
+          return pill('Hull', 'warning', h.join(' ') || 'Ingen klageinstans er registrert.');
+        }
+        return '—';
+      }
+
+      // Loven først, så forskriftene; naturlig rekkefølge (§ 3 før § 3 a før § 10).
+      function sorter(hs) {
+        return hs.slice().sort(function (a, b) { return (a.rettskildeId === k.rettskildeId ? 0 : 1) - (b.rettskildeId === k.rettskildeId ? 0 : 1)
+          || a.rettskildeTittel.localeCompare(b.rettskildeTittel, 'nb') || a.eid.localeCompare(b.eid, 'nb', { numeric: true }); });
+      }
+
+      var t = k.tjenester.filter(function (x) { return x.tittel === EKSEMPEL; })[0];
+      if (!t) {
+        var ute = (k.utelatteTjenester || []).some(function (x) { return x.tittel === EKSEMPEL; });
+        document.getElementById('bh-chain').innerHTML = '<li>' + pill('Hull', 'warning') + ' Tjenesten «' + S.esc(EKSEMPEL) + '» ' +
+          (ute ? 'er ikke kvalitetssikret. Slå over til KI-sporet for å se den.' : 'er ikke i eksporten.') + '</li>';
+      } else {
+        var lovHjemmel = t.hjemler.filter(function (h) { return h.rettskildeId === k.rettskildeId; })[0];
+        var forskriftHjemmel = t.hjemler.filter(function (h) { return h.rettskildeId !== k.rettskildeId && /§3b\/ledd-1$/.test(h.eid); })[0]
+          || t.hjemler.filter(function (h) { return h.rettskildeId !== k.rettskildeId; })[0];
+        var ansvarlig = t.lost.filter(function (l) { return l.rolle === 'ansvarlig'; })[0];
+        var ansvarligKant = ansvarlig ? kanter[ansvarlig.premissKantId] : null;
+        var klage = t.lost.filter(function (l) { return l.rolle === 'klageinstans' && l.aktor; })[0];
+        var klageKant = klage ? kanter[klage.premissKantId] : null;
+        var v = k.virksomhet;
+        var steg = function (nr, label, ekte, tittel, innhold) {
+          return '<li class="story-step" data-real="' + ekte + '"><div class="story-step__rail"><span class="story-step__dot">' + nr +
+            '</span><span class="story-step__line" aria-hidden="true"></span></div><div class="story-step__body"><div class="story-step__label">' + label + ' ' +
+            (ekte ? pill('Ekte data', 'success') : pill('Illustrasjon', 'warning')) + '</div><h3 class="story-step__title">' + tittel + '</h3>' + innhold + '</div></li>';
+        };
+        var html = '';
+        html += steg(1, 'Ledd 1 · Rettskilde', true, 'Loven gir departementet rett til å gi regler om foreldrebetaling',
+          lovHjemmel ? sitat(lovHjemmel.eid, lovHjemmel.rettskildeTittel) : '<p>' + pill('Hull', 'warning') + ' Lovhjemmelen er ikke med.</p>');
+        html += steg(2, 'Ledd 2 · Forskrift', true, 'Forskriften pålegger «kommunen» å redusere prisen',
+          (forskriftHjemmel ? sitat(forskriftHjemmel.eid, forskriftHjemmel.rettskildeTittel) : '') +
+          (ansvarligKant ? '<p class="meta">Utsagnet «' + S.esc(ansvarligKant.visningstekst) + '»: ' + merke(merker[ansvarligKant.id]) + '</p>'
+            : '<p>' + lost(t, 'ansvarlig') + '</p>'));
+        html += steg(3, 'Ledd 3 · Klasse og virksomhet', true, '«Kommunen» betyr hver kommune, også ' + S.esc(kommune),
+          '<ul class="kv-list">' +
+            '<li><span class="k">Virksomhet</span><span class="v">' + S.esc(kommune) + ' (org.nr ' + S.esc(d.kommune.organisasjonsnummer) + ')</span></li>' +
+            '<li><span class="k">Forvaltningsnivå</span><span class="v">' + S.esc(v.forvaltningsniva || 'ikke satt') + '</span></li>' +
+            '<li><span class="k">Klasse</span><span class="v">' + (v.klasseTerm ? S.esc(v.klasseTerm) + ' — ' + S.esc(KUNNSKAP[v.klasseKunnskapsstatus] || v.klasseKunnskapsstatus || 'ikke vurdert') +
+              ', utledet av områderegisteret' + (v.klassePremissKantId ? ' ' + merke(merker[v.klassePremissKantId]) : '') : pill('Hull', 'warning') + ' ' + S.esc(v.hull || '')) + '</span></li>' +
+          '</ul><p>Forskriften navngir ingen kommune. Den gjelder klassen kommune, og hvert medlem for seg.</p>');
+        html += steg(4, 'Ledd 4 · Tjeneste', true, 'Tjenesten, beskrevet etter CPSV-AP-NO',
+          '<ul class="kv-list">' +
+            '<li><span class="k">Tjeneste</span><span class="v">' + S.esc(t.tittel) + '<br>' + merke(merker[t.id]) + '</span></li>' +
+            '<li><span class="k">Ansvarlig myndighet</span><span class="v">' + lost(t, 'ansvarlig') + '</span></li>' +
+            '<li><span class="k">Følger regelen</span><span class="v">' + sorter(t.hjemler).map(function (h) { return S.esc(h.rettskildeTittel) + ' ' + S.esc(etikett(h.eid)); }).join('; ') + '</span></li>' +
+            '<li><span class="k">Mottaker</span><span class="v">' + S.esc(t.malgruppe.join('; ')) + '</span></li>' +
+            '<li><span class="k">Lokale skjema</span><span class="v">' + (t.lokaleSkjema.length ? t.lokaleSkjema.map(function (s) {
+              return (s.url ? '<a href="' + S.esc(s.url) + '" target="_blank" rel="noopener">' + S.esc(s.navn) + '</a>' : S.esc(s.navn)) + ' ' + merke(merker[s.forslagId]);
+            }).join('<br>') : 'Ingen skjema er koblet til tjenesten for ' + S.esc(kommune) + ' i dette sporet. Et skjema som kan gjelde flere tjenester, kobles ikke.') + '</span></li>' +
+          '</ul>' + t.kjenteHull.filter(function (h) { return h.indexOf('Premiss') !== 0; }).map(function (h) { return '<p class="meta">' + pill('Hull', 'warning') + ' ' + S.esc(h) + '</p>'; }).join(''));
+        html += steg(5, 'Ledd 5 · Klage', true, klage ? 'Klageinstansen er ' + S.esc(aktornavn(klage.aktor)) : 'Hvem er klageinstans?',
+          klage ? '<p>' + kilde(klageKant) + (klageKant && klageKant.kunnskapsstatus ? ' — ' + S.esc(KUNNSKAP[klageKant.kunnskapsstatus]) : '') + '. ' + merke(merker[klage.premissKantId]) + '</p>' +
+            (klageKant && klageKant.begrunnelse ? '<p class="meta">' + S.esc(klageKant.begrunnelse) + '</p>' : '')
+            : '<p>' + lost(t, 'klageinstans') + '</p><p>Klagen går ikke til statsforvalteren etter forskriften § 5, som gjelder fastsettingen av prisen. Vedtaket er et kommunalt enkeltvedtak, og klageinstansen er kommunens klageorgan etter forvaltningsloven § 28 andre ledd (fortolkning, Utdanningsdirektoratet 17.02.2015). Står det hull her, er klageorganet ikke registrert i appen i dette sporet.</p>');
+        html += steg(6, 'Ledd 6 · Vedtak', false, 'Svaret i postkassen', '<p>Vedtak med ekte saksdata vises aldri her, av hensyn til personvernet.</p>');
+        document.getElementById('bh-chain').innerHTML = html;
+      }
+
+      var grupper = ['Til barn og foreldre', 'Til barnehageeiere', 'Tilsyn'];
+      var rader = '<thead><tr><th>Tjeneste</th><th>Hjemmel</th><th>Ytes av</th><th>Klageinstans</th><th>Status</th></tr></thead><tbody>';
+      grupper.concat(k.tjenester.map(function (x) { return x.tjenesteomrade || 'Andre'; }).filter(function (g, i, a) { return grupper.indexOf(g) < 0 && a.indexOf(g) === i; }))
+        .forEach(function (g) {
+          var ts = k.tjenester.filter(function (x) { return (x.tjenesteomrade || 'Andre') === g; });
+          if (!ts.length) return;
+          rader += '<tr><th colspan="5">' + S.esc(g) + '</th></tr>';
+          ts.forEach(function (x) {
+            var hj = sorter(x.hjemler);
+            rader += '<tr><td>' + S.esc(x.tittel) + '<br>' + merke(merker[x.id]) + (x.yter === false ? '<br><span class="meta">Ytes ikke av ' + S.esc(kommune) + '</span>' : '') + '</td>' +
+              '<td class="meta">' + hj.map(function (h) { return (h.rettskildeId === k.rettskildeId ? '' : S.esc(h.rettskildeTittel) + ' ') + S.esc(etikett(h.eid)); }).join(', ') + '</td>' +
+              '<td>' + lost(x, 'ansvarlig') + '</td><td>' + lost(x, 'klageinstans') + '</td><td>' + status(x) + '</td></tr>';
+          });
+        });
+      if ((k.utelatteTjenester || []).length) {
+        rader += '<tr><th colspan="5">Ikke kvalitetssikret (hull i dette sporet)</th></tr>' + k.utelatteTjenester.map(function (x) {
+          return '<tr><td>' + S.esc(x.tittel) + '</td><td colspan="4">' + pill('Hull', 'warning') + ' <span class="meta">Tjenesten er bare foreslått. Slå over til KI-sporet for å se den.</span></td></tr>';
+        }).join('');
+      }
+      document.getElementById('bh-tabell').innerHTML = rader + '</tbody>';
     }
 
-    var grupper = ['Til barn og foreldre', 'Til barnehageeiere', 'Tilsyn'];
-    var rader = '<thead><tr><th>Tjeneste</th><th>Hjemmel</th><th>Ytes av</th><th>Klageinstans</th><th>Status</th></tr></thead><tbody>';
-    grupper.concat(k.tjenester.map(function (x) { return x.tjenesteomrade || 'Andre'; }).filter(function (g, i, a) { return grupper.indexOf(g) < 0 && a.indexOf(g) === i; }))
-      .forEach(function (g) {
-        var ts = k.tjenester.filter(function (x) { return (x.tjenesteomrade || 'Andre') === g; });
-        if (!ts.length) return;
-        rader += '<tr><th colspan="5">' + S.esc(g) + '</th></tr>';
-        ts.forEach(function (x) {
-          var hj = sorter(x.hjemler);
-          rader += '<tr><td>' + S.esc(x.tittel) + (x.yter === false ? '<br><span class="meta">Ytes ikke av ' + S.esc(kommune) + '</span>' : '') + '</td>' +
-            '<td class="meta">' + hj.map(function (h) { return (h.rettskildeId === k.rettskildeId ? '' : S.esc(h.rettskildeTittel) + ' ') + S.esc(etikett(h.eid)); }).join(', ') + '</td>' +
-            '<td>' + lost(x, 'ansvarlig') + '</td><td>' + lost(x, 'klageinstans') + '</td><td>' + status(x) + '</td></tr>';
-        });
+    var fraAdresse = new URLSearchParams(location.search).get('spor') === 'kvalitetssikret' ? 'kvalitetssikret' : 'ki';
+    Array.prototype.forEach.call(banner.querySelectorAll('button[data-spor]'), function (b) {
+      b.addEventListener('click', function () {
+        var s = b.getAttribute('data-spor');
+        var u = new URL(location.href);
+        if (s === 'ki') u.searchParams.delete('spor'); else u.searchParams.set('spor', s);
+        history.replaceState(null, '', u);
+        tegn(s);
       });
-    document.getElementById('bh-tabell').innerHTML = rader + '</tbody>';
+    });
+    tegn(fraAdresse);
   }).catch(function (err) {
     S.renderError(document.getElementById('bh-chain'), err);
   });

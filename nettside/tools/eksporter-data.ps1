@@ -120,9 +120,16 @@ function Export-Kjeden {
     $virksomheter = Get-Api "/api/virksomheter"
     $kommune = @($virksomheter | Where-Object { $_.organisasjonsnummer -eq $KjedeOrgnr })
     if ($kommune.Count -ne 1) { throw "Fant $($kommune.Count) virksomheter med organisasjonsnummer $KjedeOrgnr. Ingen fil er skrevet." }
-    $kjede = Get-Api "/api/kjeden/$($lov.id)?virksomhet=$($kommune[0].id)"
+    # [ENDRET, KI-sporet PR 3, prosjekteierens avgjørelser 2026-12-07] Begge sporene: KI-sporet (standard på nettsiden, også maskinelle forslag
+    # med målt presisjon) og «Kvalitetssikret» (bare godkjent eller faglig vurdert). Samme kall, to filtre i API-et; ingenting kopieres der.
+    $spor = [ordered]@{}
+    foreach ($s in "ki", "kvalitetssikret") {
+        $spor[$s] = Get-Api "/api/kjeden/$($lov.id)?virksomhet=$($kommune[0].id)&spor=$s"
+        if ($spor[$s].spor -ne $s) { throw "API-et svarte med sporet '$($spor[$s].spor)' for spor=$s. Er API-et eldre enn KI-sporet PR 1? Ingen fil er skrevet." }
+    }
+    $kjede = $spor["ki"]
     # Hvem som opprettet eller endret en kant, er en person i basen og hører ikke hjemme på nettsiden (personnavnsperren under).
-    foreach ($k in @($kjede.kanter)) {
+    foreach ($k in @($spor["ki"].kanter) + @($spor["kvalitetssikret"].kanter)) {
         foreach ($felt in "opprettetAv", "sistEndretAv", "sistEndretTidspunkt") { $k.PSObject.Properties.Remove($felt) }
     }
     $tekster = [ordered]@{}
@@ -138,13 +145,13 @@ function Export-Kjeden {
     $visningsnavn = [ordered]@{}
     foreach ($id in ($aktorIder | Sort-Object -Unique)) { if ($navn.Contains($id)) { $visningsnavn[$id] = $navn[$id] } }
     Write-JsonFile -RelPath $KjedeFil -Data ([ordered]@{
-        "_kilde"       = "GET /api/kjeden/{lov}?virksomhet={kommune} + /api/rettskilder/{id}/noder/oppslag per hjemmel — eksportert $(Nu) fra $BaseUrl"
-        "_merk"        = "Barnehagedemoen. Statusene er de som gjaldt ved eksporten: faglig vurdert og forslag er ikke godkjent. Hull er data, ikke feil."
+        "_kilde"       = "GET /api/kjeden/{lov}?virksomhet={kommune}&spor=ki|kvalitetssikret + /api/rettskilder/{id}/noder/oppslag per hjemmel — eksportert $(Nu) fra $BaseUrl"
+        "_merk"        = "Barnehagedemoen. Statusene er de som gjaldt ved eksporten: faglig vurdert og forslag er ikke godkjent. Hull er data, ikke feil. spor.ki er KI-sporet (maskinelt laget, ikke kvalitetssikret, med målt presisjon per regel i merker), spor.kvalitetssikret bare det et menneske har godkjent eller vurdert faglig."
         "lov"          = [ordered]@{ "id" = $lov.id; "tittel" = $lov.tittel; "eli" = $lov.eli }
         "kommune"      = [ordered]@{ "id" = $kommune[0].id; "visningsnavn" = $kommune[0].visningsnavn; "organisasjonsnummer" = $KjedeOrgnr }
         "visningsnavn" = $visningsnavn
         "tekster"      = $tekster
-        "kjede"        = $kjede
+        "spor"         = $spor
     })
 }
 
