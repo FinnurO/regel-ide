@@ -60,6 +60,7 @@ entitetens id (unntatt `begreper/oversikt.json`, som er en liten, kuratert overs
 | `begreper/a7fbcd03-96c4-4216-82c6-60d602bf0543.json` | samme to kall | «styrer og stedfortreder» (alkoholloven § 1-7c). |
 | `begreper/e9c77642-1c56-4152-bf60-477ea598d7b1.json` | samme to kall | «uklanderlig vandel» (alkoholloven § 1-7b). |
 | `rettskilder/<id>.json` | `GET /api/rettskilder/{id}/statistikk` | [Ny, issue #286] «Denne loven forvaltes av X virksomheter, har Y begrep, har Z tjenester» for én rettskilde (i dag: alkoholloven). Kun DATA-en — selve visningssiden er en egen sak, se issue #286. |
+| `kjeden/barnehageloven-stavanger.json` | `GET /api/kjeden/{lov}?virksomhet={kommune}&spor=ki` og `&spor=kvalitetssikret` + `/api/rettskilder/{id}/noder/oppslag` per hjemmel (steg 8, eller `-BareKjeden`) | [Ny, barnehagedemoen PR 5] Kjeden for barnehageloven og Stavanger kommune: tjenestene, hjemlene med lovtekst, premissene, statusene og hullene. Loven og kommunen er valgt med ELI og organisasjonsnummer. `opprettetAv`/`sistEndretAv` fjernes (personvern). [ENDRET, KI-sporet PR 3] `spor.ki` (KI-sporet, standard på nettsiden: også maskinelle forslag, med `merker` per ledd og målt presisjon fra `data/fasit/presisjon.json`) og `spor.kvalitetssikret` (bare godkjent eller faglig vurdert). Erstatter feltet `kjede`. |
 
 Til forskjell fra de tre andre detaljlistene identifiseres rettskilder i
 `$RettskilderEliForDetalj` (i scriptet) ved sin **ELI** (en stabil, offentlig URI), ikke en
@@ -106,7 +107,7 @@ enkeltpersoners kontaktinformasjon. Konkret sjekket før eksport:
   tjenester) pluss id/tittel/eli — ingen navn, ingen liste over hvilke konkrete virksomheter/
   tjenester det gjelder.
 
-- **Personnavn byttes med rollen** (2026-11-24): begrunnelser i basen skriver «Johanns avgjørelse …». Eksportscriptet bytter det til
+- **Personnavn byttes med rollen** (2026-11-24): begrunnelser i basen kan skrive prosjekteierens fornavn («‹navn›s avgjørelse …»). Eksportscriptet bytter det til
   «Prosjekteierens avgjørelse …» i alle filer unntatt `funn/register.json` (frosset, godkjent tekst), og stopper hvis prosjekteierens navn
   likevel står igjen i en fil under `nettside/data/`.
 - **Forslag** (godkjenning `maskinelt_foreslatt` eller `manuelt_foreslatt`) er med i `grupper/register.json` og vises med merket «forslag» på
