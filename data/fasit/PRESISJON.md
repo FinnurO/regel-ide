@@ -1,0 +1,51 @@
+# Presisjonsregisteret (`presisjon.json`)
+
+Prosjekteierens beslutning 2026-12-07: «Tillit = målt presisjon per regel.» Hvert maskinelle ledd i appen viser regelen som laget det og den
+målte presisjonen, for eksempel «0,91 (0,80–0,97), n=46, 2026-12-03». En regel uten måling vises «ikke målt». Registeret er oppslagstabellen.
+
+**Format.** `regler` er sortert etter `id`. Hver regel har `navn`, `art` (`monster` = tekstmønster, `ki` = KI-forslag, `fasit` = importert
+fasit, `maskinregel` = deterministisk regel over data i basen), `nokler` (`felt` + `prefiks`), `maling`, `tidligere` og `merknad`.
+`maling` er `{riktige, n, presisjon, wilson95, dato, kilde, utvalg, sak}` eller `null`. `presisjon` (3 desimaler) og `wilson95`
+(Wilson 95 %, z = 1,96, 2 desimaler, halv opp) regnes alltid av `riktige` og `n`. `merknad` sier hva tallet ikke dekker.
+
+**Oppslag.** For et ledd med verdien `v` i kolonnen `felt`: ta regelen med det lengste `prefiks` blant nøklene med samme `felt` som `v`
+begynner med. Ingen treff gir «ikke målt». `monster:klage-paklages-til` slår altså samlepostens `monster:` på `strukturkanter`. En regel med
+`"nokler": []` er målt, men leddene har ingen nøkkel som skiller den ut; den vises bare der appen vet hvilken regel som ga utfallet.
+**Fare:** samleposten `monster:` gjelder hver mønsternøkkel på `strukturkanter` uten egen post. Regler utenfor Monsterkatalog har derfor egne
+poster med `maling: null`, og en ny slik regel må få sin egen post.
+
+**Hva som regnes som måling.** Tallet må komme fra kilden som k av n: et juristutvalg (CLAUDE.md §23, riktig / (riktig + feil), usikre
+utenfor nevneren når kilden gjør det) eller treff / predikert mot strukturfasiten. En juristrunde som bare gjennomgikk forslag som så ble
+rettet (holder/innvending), er ikke en måling av det appen viser. En simulert effekt er ikke en måling. Har kilden bare en prosent, står den i
+`merknad`. Dato er målingens dato fra fila eller saken, ellers commit-datoen (`git log -1 --format=%cs`), og da står det i `merknad`.
+
+**Kontroll.** `python data/fasit/presisjon.py` feiler (exit 1) hvis et tall avviker fra k og n, ids ikke er sortert og unike, eller samme
+nøkkel står på to regler. `--skriv` regner tallene og sorterer, `--tabell` gir hele tabellen (76 regler), og `--slaa-opp <felt> <verdi>`
+viser hvilken regel oppslaget gir.
+
+## Tabellen (per 2026-12-07)
+
+| Regel | Presisjon (Wilson 95 %) | k/n | Dato | Kilde |
+|---|---|---|---|---|
+| skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
+| tjenestefasit, kommunal-fasit, strukturfasit | ikke målt | | | gjennomgang i juristrunde, ikke måling |
+| hjemmel-opphevet | 0,75 (0,53–0,89) | 15/20 | 2026-11-24 | juristrunde-472/maling-2 (før: 0,58, 11/19) |
+| hjemmel-opphevet-uavklart | 0,69 (0,44–0,86) | 11/16 | 2026-11-25 | juristrunde-472/maling-3/b |
+| hjemmelsstatus-kortnavn | 0,80 (0,55–0,93) | 12/15 | 2026-11-25 | juristrunde-472/maling-3/b (før: 0,53, 8/15) |
+| r8-hel-oppheving | 1,00 (0,85–1,00) | 21/21 | 2026-11-27 | juristrunde-472/maling-4/502 |
+| enkeltvedtak-dekning | 1,00 (0,51–1,00) | 4/4 | 2026-11-27 | juristrunde-472/maling-4/514 |
+| utgatt-aktor | 0,38 (0,21–0,59) | 8/21 | 2026-11-04 | sak #429, måling 3 (før: 0,25 og 0,70) |
+| utgatt-aktor-kildefeil | 0,96 (0,85–0,99) | 44/46 | 2026-11-04 | sak #429, måling 3 |
+| utgatt-aktor-bortforklaring | 0,88 (0,53–0,98) | 7/8 | 2026-11-04 | sak #429, måling 3 |
+| vedtaksform | 0,98 (0,88–1,00) | 44/45 | 2026-11-26 | juristrunde-446/maling-2 (før: 0,87, 39/45) |
+| uttomt-virkning | 0,97 (0,85–0,99) | 34/35 | 2026-11-26 | juristrunde-446/maling-2 |
+| statsrad-ordlydsregler | 1,00 (0,84–1,00) | 20/20 | 2026-11-26 | statsrad/maling-pr2 |
+| regjeringen-ordlydsregler | 1,00 (0,84–1,00) | 20/20 | 2026-11-20 | regjeringen/maling-486/a |
+| disposisjonstype | 0,96 (0,86–0,99) | 46/48 | 2026-10-24 | docs/33 §5.9 (samme utvalg som rettingene) |
+| monster-strukturfasit (samlepost `monster:`) | 0,93 (0,91–0,94) | 867/937 | 2026-10-16 | strukturmodell/maling-monster.md |
+| monster-&lt;id&gt; (41 katalogmønstre) | 0,00–1,00 | 0/1 … 357/357 | 2026-10-16 | maling-monster.md; 6 mønstre ga 0 utsagn og er ikke målt |
+| ki-strukturkonvertering | 0,38 (0,35–0,41) | 398/1051 | 2026-10-07 | strukturmodell/maling-ki.md |
+| aktorko-hjemmelforslag | ikke målt | | | første versjon 6/24 (juristrunde-440), regelen er erstattet |
+| aktorko-forhandsklassifisering, ki-juristrunde-368, kommune-kortform, hjemmelsstatus, statsrad-slutning, regjeringen-slutning, monster-livslop og åtte andre mønsterregler utenfor katalogen | ikke målt | | | se `merknad` |
+
+Kildene står relativt til `data/fasit/` der ikke annet er sagt. Alle juristmålinger er gjort av juristagenten (KI), ikke av et menneske.

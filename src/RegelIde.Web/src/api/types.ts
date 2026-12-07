@@ -3301,7 +3301,36 @@ export interface KjedeLostDto {
   forslag: boolean;
   hull: string | null;
 }
-export interface KjedeSkjemaDto { handlingId: string; forslagId: string; navn: string; url: string | null; status: 'Venter' | 'Godkjent'; grunnlag: string }
+export interface KjedeSkjemaDto {
+  handlingId: string; forslagId: string; navn: string; url: string | null; status: 'Venter' | 'Godkjent'; grunnlag: string;
+  /** [Ny, KI-sporet PR 1] Skjemaregelen bak forslaget (`handling_masterforslag.regel`). */
+  regel: string | null;
+}
+/** [Ny, KI-sporet PR 1] De to linsene på samme modell (docs/33 §4.6, docs/09 §62). */
+export type Spor = 'ki' | 'kvalitetssikret';
+/** [Ny, KI-sporet PR 1] Én måling i presisjonsregisteret (data/fasit/presisjon.json). */
+export interface PresisjonMalingDto {
+  riktige: number; n: number; presisjon: number; wilsonLav: number | null; wilsonHoy: number | null; dato: string; kilde: string;
+  utvalg: string | null; sak: string | null;
+  /** [Ny, Johanns svar 2026-12-07 (3)] Hvem som har målt: «ki-jurist» eller «ki-fasit» (registeret). */
+  maltAv: string;
+}
+export interface PresisjonRegelDto { id: string; navn: string; art: string; maling: PresisjonMalingDto | null; merknad: string | null }
+/** [Ny, KI-sporet PR 1] Merket for ett ledd (kant, tjeneste eller skjemaforslag). `regel` null = manuelt, eller maskinelt uten post («ikke målt»). */
+export interface LeddMerkeDto {
+  art: 'kant' | 'tjeneste' | 'skjema';
+  godkjenning: Godkjenning | null;
+  kvalitetssikret: boolean;
+  kilde: string | null;
+  maskinelt: boolean;
+  regel: PresisjonRegelDto | null;
+}
+export interface KjedeUtelattDto {
+  rolle: 'ansvarlig' | 'klageinstans' | 'deltaker'; strukturkantId: string; godkjenning: Godkjenning;
+  /** [Ny, Johanns svar 2026-12-07] Hvorfor premisset er utenfor sporet, i klart språk. */
+  grunn: string;
+}
+export interface KjedeUtelattTjenesteDto { id: string; tittel: string; tjenesteomrade: string | null; godkjenning: Godkjenning | null }
 export interface KjedeTjenesteDto {
   id: string;
   tittel: string;
@@ -3323,6 +3352,8 @@ export interface KjedeTjenesteDto {
   lost: KjedeLostDto[];
   instanser: string[];
   lokaleSkjema: KjedeSkjemaDto[];
+  /** [Ny, KI-sporet PR 1] Premissene som finnes, men ikke er i sporet (tom i KI-sporet). */
+  utelatt: KjedeUtelattDto[];
 }
 export interface KjedeVirksomhetDto {
   id: string;
@@ -3343,4 +3374,8 @@ export interface KjedeDto {
   tjenester: KjedeTjenesteDto[];
   kanter: StrukturkantDto[];
   hull: string[];
+  /** [Ny, KI-sporet PR 1] */
+  spor: Spor;
+  merker: Record<string, LeddMerkeDto>;
+  utelatteTjenester: KjedeUtelattTjenesteDto[];
 }

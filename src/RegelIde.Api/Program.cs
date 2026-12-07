@@ -4303,16 +4303,43 @@ app.MapGet("/api/kjeden", async (KjedeTjeneste kjede, CancellationToken ct) =>
     .WithName("HentKjedeoversikt")
     .WithSummary("Barnehagedemoen PR 4 — lovene som har en kjede (mastertjenester med hjemmel i loven eller forskriftene etter den), med antall tjenester.");
 
-app.MapGet("/api/kjeden/{rettskildeId:guid}", async (Guid rettskildeId, Guid? virksomhet, KjedeTjeneste kjede, CancellationToken ct) =>
+// [ENDRET, KI-sporet PR 1, prosjekteierens avgjørelser 2026-12-07] ?spor=ki|kvalitetssikret, standard ki. Samme rader, to filtre (Spor).
+app.MapGet("/api/kjeden/{rettskildeId:guid}", async (Guid rettskildeId, Guid? virksomhet, string? spor, KjedeTjeneste kjede, CancellationToken ct) =>
     {
-        var svar = await kjede.ForRettskildeAsync(rettskildeId, virksomhet, ct);
+        var sporet = Spor.Tolk(spor);
+        if (sporet is null) return Results.BadRequest(new { feil = $"Ukjent spor '{spor}'. Gyldige: {string.Join(", ", Spor.Alle)}." });
+        var svar = await kjede.ForRettskildeAsync(rettskildeId, virksomhet, sporet, ct);
         return svar is null
             ? Results.NotFound(new { feil = $"Ingen rettskilde med id '{rettskildeId}', eller ingen virksomhet med id '{virksomhet}'." })
             : Results.Ok(KjedeDto.Fra(svar));
     })
     .WithName("HentKjeden")
     .WithSummary("Barnehagedemoen PR 2 — kjeden rettskilde → virksomhet → tjeneste: mastertjenester med hjemler, premisser og status etter " +
-        "svakeste premiss; med ?virksomhet= også om virksomheten yter dem og hvem som er klageinstans for den. Hull vises, gjettes ikke.");
+        "svakeste premiss; med ?virksomhet= også om virksomheten yter dem og hvem som er klageinstans for den. Hull vises, gjettes ikke. " +
+        "KI-sporet PR 1: ?spor=ki (standard, også maskinelle forslag) eller ?spor=kvalitetssikret (bare godkjent eller faglig vurdert); " +
+        "merker per ledd med regelen og den målte presisjonen fra data/fasit/presisjon.json.");
+
+// [Ny, KI-sporet PR 1] Presisjonsregisteret slik API-et har det innebygd: regel → måling (eller null = ikke målt). Bare lesing.
+app.MapGet("/api/presisjon", () =>
+    {
+        var fil = Presisjonsregister.Standard.Fil;
+        return Results.Ok(new { versjon = fil.Versjon, metode = fil.Metode, regler = fil.Regler.Select(PresisjonRegelDto.Fra).ToList() });
+    })
+    .WithName("HentPresisjonsregister")
+    .WithSummary("KI-sporet PR 1 — målt presisjon per maskinell regel (Wilson 95 %), eller null når regelen ikke er målt. Kilde: data/fasit/presisjon.json.");
+
+// [Ny, Johanns svar 2026-12-07 (2)] Rollen «kommunens klageorgan» som maskinelt forslag, bare synlig i KI-sporet. Tørrkjøring er standard;
+// ?skriv=true skriver. Idempotent. Etterpå kjøres tjenesteimporten og organimporten på nytt (NesteSteg i svaret).
+app.MapPost("/api/ki-sporet/kommunens-klageorgan", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var r = await new KiSporRolleTjeneste(db).KommunensKlageorganAsync(skriv == true, bruker.Navn, ct);
+        return r.Hull is null ? Results.Ok(r) : Results.UnprocessableEntity(r);
+    })
+    .WithName("KiSporetKommunensKlageorgan")
+    .WithSummary("KI-sporet — rollen «kommunens klageorgan» som maskinelt forslag (forhåndsklassifiseringens hjemmel, fvl. § 28 andre ledd, " +
+        "fortolkning), synlig bare i KI-sporet. Tørrkjøring er standard, ?skriv=true skriver; idempotent. 422 med hullet når hjemmelen mangler.");
 
 app.MapGet("/api/virksomheter/{id:guid}/omrade-tilhorighet", async (Guid id, OmradeTilhorighetTjeneste tjeneste, CancellationToken ct) =>
     {

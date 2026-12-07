@@ -1,0 +1,1899 @@
+{
+  "versjon": "2026-12-07",
+  "beskrivelse": "Presisjonsregisteret: målt presisjon per maskinell regel i Regel-IDE. Appen slår opp regelen bak et ledd (oppdagelseskilde, regel-id eller regelversjon) med lengste prefiks per felt og viser målingen, eller «ikke målt».",
+  "metode": "Presisjon = riktige / vurderte i et juristutvalg (CLAUDE.md §23), eller treff / predikert mot strukturfasiten der art og kilde sier det. Intervall: Wilson 95 % (z = 1,96), regnet av k og n i presisjon.py. Bare målte tall; en regel uten måling har \"maling\": null. Hvem som har målt (malt_av): «ki-jurist» = juristagenten, en KI, på et utvalg (CLAUDE.md §23); «ki-fasit» = treff mot den KI-annoterte strukturfasiten. Ingen måling er gjort av en menneskelig jurist.",
+  "regler": [
+    {
+      "id": "aktorko-forhandsklassifisering",
+      "navn": "Aktørkøen: forhåndsklassifiseringen av de 193 navnene (#440)",
+      "art": "ki",
+      "nokler": [],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt som presisjon. Klassifiseringen er laget av modellereren (KI-agent) og ligger som innebygd fil (RegelIde.Data.Aktorko.forhandsklassifisering.json), aldri i basen, så den har ingen nøkkel. Juristens runde 1 på forslagene FØR rettingene: del a 63 holder av 92, del b 58 holder av 97 (aktorko-forhand/a og b, 2026-11-05). Fila ble rettet etter runde 2, og den rettede fila er ikke målt."
+    },
+    {
+      "id": "aktorko-hjemmelforslag",
+      "navn": "Aktørkøen: forslag til hjemmel for et nytt navn (#440)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": null,
+      "tidligere": [
+        {
+          "riktige": 6,
+          "n": 24,
+          "presisjon": 0.25,
+          "wilson95": [
+            0.12,
+            0.45
+          ],
+          "dato": "2026-11-02",
+          "kilde": "data/fasit/strukturmodell/juristrunde-440/sammendrag.md",
+          "utvalg": "Alle 24 forslag for de 18 navnene som fikk forslag 2026-10-31 (første versjon av regelen, erstattet i PR 2); dato er commit-datoen",
+          "sak": "#440",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Ikke målt på regelen som er bygget. Forslagene regnes ut ved lesing og lagres ikke, så ingen nøkkel finnes i basen. Juristen sa i runde 2 at den presiserte regelen ville gitt 8 forslag, 5 riktige, på de samme dataene (en gjennomgang på papiret, ikke en måling)."
+    },
+    {
+      "id": "disposisjonstype",
+      "navn": "Disposisjonstype for rettskilden (oppretting, nedleggelse, delegering …) (#395)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "rettskilde_disposisjonstyper.regel",
+          "prefiks": "tittel:"
+        },
+        {
+          "felt": "rettskilde_disposisjonstyper.regel",
+          "prefiks": "monster:"
+        }
+      ],
+      "maling": {
+        "riktige": 46,
+        "n": 48,
+        "presisjon": 0.958,
+        "wilson95": [
+          0.86,
+          0.99
+        ],
+        "dato": "2026-10-24",
+        "kilde": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §5.9",
+        "utvalg": "Juristutvalget på 40 kilder, 48 typerader (én type ikke vurdert), etter rettingene",
+        "sak": "#395",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 42,
+          "n": 53,
+          "presisjon": 0.792,
+          "wilson95": [
+            0.67,
+            0.88
+          ],
+          "dato": "2026-10-24",
+          "kilde": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §5.9",
+          "utvalg": "Samme utvalg, før juristrundens rettinger",
+          "sak": "#395",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Optimistisk: målt på det SAMME utvalget som rettingene bygger på (docs/33 §5.9). Dato er commit-datoen til linjen i docs/33 (git blame); utvalgsfila er ikke i repoet."
+    },
+    {
+      "id": "enkeltvedtak-dekning",
+      "navn": "Enkeltvedtak dekket av overgangsregelen (#514)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 4,
+        "n": 4,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.51,
+          1.0
+        ],
+        "dato": "2026-11-27",
+        "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-4/514/resultat.json",
+        "utvalg": "Alle treffene i populasjonen (V01–V04 etter rettingen) i kopien regelide_502; to runder",
+        "sak": "#514",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 4,
+          "n": 5,
+          "presisjon": 0.8,
+          "wilson95": [
+            0.38,
+            0.96
+          ],
+          "dato": "2026-11-27",
+          "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-4/514/resultat.json",
+          "utvalg": "Alle 5 treff i første versjon av regelen",
+          "sak": "#514",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Ingen egen nøkkel: utfallet er dekningen i hjemmelsstatus (regelversjon 514-2026-11-27). Kontroll 13/13 (med TONO, V05). Før rettingen 4/5. «vedtak» alene som dekning er ikke prøvd."
+    },
+    {
+      "id": "hjemmel-opphevet",
+      "navn": "Funnet «Hjemmel opphevet» (maskinregelen for opphevede hjemler)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "funn.oppdagelses_kilde",
+          "prefiks": "monster:hjemmel-opphevet"
+        }
+      ],
+      "maling": {
+        "riktige": 15,
+        "n": 20,
+        "presisjon": 0.75,
+        "wilson95": [
+          0.53,
+          0.89
+        ],
+        "dato": "2026-11-24",
+        "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-2/resultat.json",
+        "utvalg": "20 av 250 funn (de 264 i kopien uten måling 1-kortene H01–H20), stratifisert etter undertype og prefiks, frø 20261125, i kopien regelide_472pr4; to runder",
+        "sak": "#472",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 11,
+          "n": 19,
+          "presisjon": 0.579,
+          "wilson95": [
+            0.36,
+            0.77
+          ],
+          "dato": "2026-11-24",
+          "kilde": "data/fasit/strukturmodell/juristrunde-472/resultat.json",
+          "utvalg": "20 av 319 funn, stratifisert etter undertype og prefiks, frø 20261124; 1 usikker holdt utenfor; regelversjon 472-pr2-2026-11-24",
+          "sak": "#472",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Målt på regelversjon 472-pr4-2026-11-24. Koden er nå 472-pr5-2026-11-25 (HjemmelOpphevetFunnregel.Regelversjon) med hjemmelsstatus 514-2026-11-27; endringene etterpå er målt bare på de endrede utfallene (se hjemmelsstatus-kortnavn, hjemmel-opphevet-uavklart, r8-hel-oppheving, enkeltvedtak-dekning), ikke på hele populasjonen. Uten #446-kortene: 13/18. Vektet etter lagene om lag 0,73. Juristagenten er en KI-agent."
+    },
+    {
+      "id": "hjemmel-opphevet-uavklart",
+      "navn": "«Hjemmel opphevet», de 163 nye funnene med undertype uavklart (avgjørelsen 2026-11-25)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 11,
+        "n": 16,
+        "presisjon": 0.688,
+        "wilson95": [
+          0.44,
+          0.86
+        ],
+        "dato": "2026-11-25",
+        "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-3/b/resultat.json",
+        "utvalg": "16 av 163 nye funn, stratifisert etter prefiks (DEL 12, INS 2, LTI 1, SF 1), frø 20261127, i kopien regelide_501b; én runde",
+        "sak": "#472",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ingen egen nøkkel: funnene har samme oppdagelseskilde som hjemmel-opphevet. Gjelder bare de nye funnene etter alternativ (a). To av feilene (N14, N16) er senere rettet av #514. Vektet etter lagene om lag 0,80."
+    },
+    {
+      "id": "hjemmelsstatus",
+      "navn": "Hjemmelsstatus per hjemmel (maskinregelen)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "hjemmelsstatus.regel",
+          "prefiks": "monster:hjemmelsstatus"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt som helhet. Bare endringene er målt: hjemmelsstatus-kortnavn, r8-hel-oppheving og enkeltvedtak-dekning. Funnene som bygger på statusen, er målt under hjemmel-opphevet."
+    },
+    {
+      "id": "hjemmelsstatus-kortnavn",
+      "navn": "Hjemmelsstatus: videreført via lovens kortnavn i tittelen (#501, #472 PR 5)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 12,
+        "n": 15,
+        "presisjon": 0.8,
+        "wilson95": [
+          0.55,
+          0.93
+        ],
+        "dato": "2026-11-25",
+        "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-3/b/status-etter-avgjorelsen.json",
+        "utvalg": "Måling 3-utvalget lest på nytt etter avgjørelsen 2026-11-25: 15 av 22 endrede funn (uten M13), frø 20261126",
+        "sak": "#501",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 8,
+          "n": 15,
+          "presisjon": 0.533,
+          "wilson95": [
+            0.3,
+            0.75
+          ],
+          "dato": "2026-11-25",
+          "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-3/resultat.json",
+          "utvalg": "15 av 22 endrede funn (uten M13), frø 20261126, i kopien regelide_501, før avgjørelsen",
+          "sak": "#501",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Ingen egen nøkkel: utfallet er hjemmelsstatus-rader (regel monster:hjemmelsstatus) og funn forklart bort med funn.forklart_bort_av = monster:hjemmel-opphevet, som også gjelder andre bortforklaringer. Tallet er presisjonen for de endrede utfallene; kontrollkortene ga 7/8. Uten #446-kortene 12/13. Datoen er fra 3b-målingen (resultat.json); status-etter-avgjorelsen.json har ingen dato."
+    },
+    {
+      "id": "ki-juristrunde-368",
+      "navn": "Oppgavekanter (kategori F) fra KI-juristrunden i #368",
+      "art": "ki",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "ki:juristrunde-368"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt. Kantene er lagt til av migrasjonen OppgaveFunksjon etter juristrundens utfall «begge» (OppgaveMigrering.cs; ett av fire lokale kort), som maskinelt_foreslatt. data/fasit/strukturmodell/juristrunde-368-oppgave.json er utfallet av runden (193 kort), ikke en presisjonsmåling."
+    },
+    {
+      "id": "ki-strukturkonvertering",
+      "navn": "KI-forslag til strukturkanter (DeepSeek-V4-Flash), målt mot strukturfasiten",
+      "art": "ki",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "ki:deepseek-ai/DeepSeek-V4-Flash"
+        }
+      ],
+      "maling": {
+        "riktige": 398,
+        "n": 1051,
+        "presisjon": 0.379,
+        "wilson95": [
+          0.35,
+          0.41
+        ],
+        "dato": "2026-10-07",
+        "kilde": "data/fasit/strukturmodell/maling-ki.md",
+        "utvalg": "Alle KI-utsagn fra én live-kjøring over fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#308",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
+    },
+    {
+      "id": "kommunal-fasit",
+      "navn": "Kommunale organer fra kommunale reglementer (data/fasit/kommunal)",
+      "art": "fasit",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "fasit:kommunal/"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt. Én juristrunde på stavanger-klagenemnd.json (4 utsagn): u2 holdt, u1, u3 og u4 er rettet etter innvendingene (data/fasit/kommunal/README.md). Det er en gjennomgang, ikke en presisjonsmåling."
+    },
+    {
+      "id": "kommune-kortform",
+      "navn": "Kortform for kommunenavn fra Kartverket («Alta» for Alta kommune) (#390)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "begreper.oppdagelses_kilde",
+          "prefiks": "register:kartverket-kommunenavn"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt. Juristrunde-390 vurderte fire kort om modellen (1 holder, 3 innvendinger), ikke et utvalg av utfall."
+    },
+    {
+      "id": "monster-administrativt-underordnet",
+      "navn": "Tekstmønster «administrativt-underordnet» → administrativt underordnet",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:administrativt-underordnet"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt: mønsteret ga 0 utsagn i de fem fasitlovene (maling-monster.md, 2026-10-16), så presisjonen er udefinert."
+    },
+    {
+      "id": "monster-beslutning-beslutningsmyndighet",
+      "navn": "Tekstmønster «beslutning-beslutningsmyndighet» → beslutningskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:beslutning-beslutningsmyndighet"
+        }
+      ],
+      "maling": {
+        "riktige": 1,
+        "n": 1,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.21,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=1)."
+    },
+    {
+      "id": "monster-delegerer-delegeres-til",
+      "navn": "Tekstmønster «delegerer-delegeres-til» → har delegert til",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:delegerer-delegeres-til"
+        }
+      ],
+      "maling": {
+        "riktige": 3,
+        "n": 4,
+        "presisjon": 0.75,
+        "wilson95": [
+          0.3,
+          0.95
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
+    },
+    {
+      "id": "monster-delegerer-kan-delegere",
+      "navn": "Tekstmønster «delegerer-kan-delegere» → delegeringskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:delegerer-kan-delegere"
+        }
+      ],
+      "maling": {
+        "riktige": 8,
+        "n": 9,
+        "presisjon": 0.889,
+        "wilson95": [
+          0.56,
+          0.98
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=9)."
+    },
+    {
+      "id": "monster-departement-organ-for-staten",
+      "navn": "Departementene som organer for staten (#463)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:departement-organ-for-staten"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt (ingen presisjonsmåling funnet; docs/33 §5.19 har bare tellinger)."
+    },
+    {
+      "id": "monster-forskrift-gi",
+      "navn": "Tekstmønster «forskrift-gi» → forskriftskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:forskrift-gi"
+        }
+      ],
+      "maling": {
+        "riktige": 97,
+        "n": 105,
+        "presisjon": 0.924,
+        "wilson95": [
+          0.86,
+          0.96
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "monster-forskrift-gitt-av",
+      "navn": "Tekstmønster «forskrift-gitt-av» → forskriftskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:forskrift-gitt-av"
+        }
+      ],
+      "maling": {
+        "riktige": 5,
+        "n": 7,
+        "presisjon": 0.714,
+        "wilson95": [
+          0.36,
+          0.92
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=7)."
+    },
+    {
+      "id": "monster-forskrift-i-ved",
+      "navn": "Tekstmønster «forskrift-i-ved» → forskriftskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:forskrift-i-ved"
+        }
+      ],
+      "maling": {
+        "riktige": 61,
+        "n": 64,
+        "presisjon": 0.953,
+        "wilson95": [
+          0.87,
+          0.98
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "monster-forskrift-naermere-regler",
+      "navn": "Tekstmønster «forskrift-naermere-regler» → forskriftskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:forskrift-naermere-regler"
+        }
+      ],
+      "maling": {
+        "riktige": 20,
+        "n": 22,
+        "presisjon": 0.909,
+        "wilson95": [
+          0.72,
+          0.97
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "monster-fylkeskommune-navneregel",
+      "navn": "Fylkeskommunen for hvert fylke etter navneregelen (#442)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:fylkeskommune-navneregel"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt som presisjon. docs/33 §5.18 (målt 2026-11-05) er en telling (14 av 14 fylker med nøyaktig ett treff), ikke en juristvurdering av utfallene."
+    },
+    {
+      "id": "monster-fylkeskommunen-navngitt",
+      "navn": "Binding av «fylkeskommunen» til den navngitte fylkeskommunen (#470)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:fylkeskommunen-navngitt"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt (ingen presisjonsmåling funnet)."
+    },
+    {
+      "id": "monster-har-medlemmer",
+      "navn": "Tekstmønster «har-medlemmer» → organets medlemmer",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:har-medlemmer"
+        }
+      ],
+      "maling": {
+        "riktige": 4,
+        "n": 6,
+        "presisjon": 0.667,
+        "wilson95": [
+          0.3,
+          0.9
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=6)."
+    },
+    {
+      "id": "monster-har-sete-i",
+      "navn": "Tekstmønster «har-sete-i» → sete",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:har-sete-i"
+        }
+      ],
+      "maling": {
+        "riktige": 1,
+        "n": 1,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.21,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=1)."
+    },
+    {
+      "id": "monster-inndeling-bestar-av-liste",
+      "navn": "Tekstmønster «inndeling-bestar-av-liste» → område består av",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:inndeling-bestar-av-liste"
+        }
+      ],
+      "maling": {
+        "riktige": 4,
+        "n": 4,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.51,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
+    },
+    {
+      "id": "monster-inndeling-kommune-i-fylke",
+      "navn": "Tekstmønster «inndeling-kommune-i-fylke» → område består av",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:inndeling-kommune-i-fylke"
+        }
+      ],
+      "maling": {
+        "riktige": 39,
+        "n": 47,
+        "presisjon": 0.83,
+        "wilson95": [
+          0.7,
+          0.91
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "monster-inndeling-kommuneliste",
+      "navn": "Tekstmønster «inndeling-kommuneliste» → område består av",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:inndeling-kommuneliste"
+        }
+      ],
+      "maling": {
+        "riktige": 56,
+        "n": 56,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.94,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "monster-inndeling-rettskrets",
+      "navn": "Tekstmønster «inndeling-rettskrets» → ansvarsområde",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:inndeling-rettskrets"
+        }
+      ],
+      "maling": {
+        "riktige": 357,
+        "n": 357,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.99,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Samme nøkkel skrives også av OmraderegisterSeed (områderegisteret, #312) med egen kode; målingen gjelder katalogmønsteret, og det er ikke kontrollert at de to gir det samme."
+    },
+    {
+      "id": "monster-inndeling-rettssted",
+      "navn": "Tekstmønster «inndeling-rettssted» → sete",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:inndeling-rettssted"
+        }
+      ],
+      "maling": {
+        "riktige": 61,
+        "n": 61,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.94,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Samme nøkkel skrives også av OmraderegisterSeed (områderegisteret, #312) med egen kode; målingen gjelder katalogmønsteret, og det er ikke kontrollert at de to gir det samme."
+    },
+    {
+      "id": "monster-inndeling-sogner",
+      "navn": "Tekstmønster «inndeling-sogner» → sogner til",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:inndeling-sogner"
+        }
+      ],
+      "maling": {
+        "riktige": 28,
+        "n": 28,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.88,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "monster-inndeling-sogner-til",
+      "navn": "Områderegisteret: sogner til (OmraderegisterSeed)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:inndeling-sogner-til"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt. Egen post fordi nøkkelen ellers ville arvet målingen til katalogmønsteret «inndeling-sogner» (lengste prefiks). Skrives av OmraderegisterSeed, ikke av Monsterkatalog."
+    },
+    {
+      "id": "monster-inndeling-utgjor",
+      "navn": "Tekstmønster «inndeling-utgjor» → område består av",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:inndeling-utgjor"
+        }
+      ],
+      "maling": {
+        "riktige": 10,
+        "n": 15,
+        "presisjon": 0.667,
+        "wilson95": [
+          0.42,
+          0.85
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Samme nøkkel skrives også av OmraderegisterSeed (områderegisteret, #312) med egen kode; målingen gjelder katalogmønsteret, og det er ikke kontrollert at de to gir det samme."
+    },
+    {
+      "id": "monster-instruksjon-kan-ikke-instruere",
+      "navn": "Tekstmønster «instruksjon-kan-ikke-instruere» → instruksjonskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:instruksjon-kan-ikke-instruere"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt: mønsteret ga 0 utsagn i de fem fasitlovene (maling-monster.md, 2026-10-16), så presisjonen er udefinert."
+    },
+    {
+      "id": "monster-instruksjon-kan-ikke-instrueres",
+      "navn": "Tekstmønster «instruksjon-kan-ikke-instrueres» → instruksjonskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:instruksjon-kan-ikke-instrueres"
+        }
+      ],
+      "maling": {
+        "riktige": 4,
+        "n": 4,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.51,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
+    },
+    {
+      "id": "monster-klage-er-klageinstans",
+      "navn": "Tekstmønster «klage-er-klageinstans» → klagekompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:klage-er-klageinstans"
+        }
+      ],
+      "maling": {
+        "riktige": 2,
+        "n": 3,
+        "presisjon": 0.667,
+        "wilson95": [
+          0.21,
+          0.94
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=3)."
+    },
+    {
+      "id": "monster-klage-ikke-paklages",
+      "navn": "Tekstmønster «klage-ikke-paklages» → klagekompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:klage-ikke-paklages"
+        }
+      ],
+      "maling": {
+        "riktige": 2,
+        "n": 2,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.34,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=2)."
+    },
+    {
+      "id": "monster-klage-paklages-til",
+      "navn": "Tekstmønster «klage-paklages-til» → klagekompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:klage-paklages-til"
+        }
+      ],
+      "maling": {
+        "riktige": 3,
+        "n": 4,
+        "presisjon": 0.75,
+        "wilson95": [
+          0.3,
+          0.95
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=4)."
+    },
+    {
+      "id": "monster-klasse-departement-navnevedtak",
+      "navn": "Departement som medlem av klassen etter navnevedtaket (#442)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:klasse-departement-navnevedtak"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt (ingen presisjonsmåling funnet)."
+    },
+    {
+      "id": "monster-lagdomme-lagmannsrett-navneregel",
+      "navn": "Lagdømme → lagmannsrett etter navneregelen (OmraderegisterSeed)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:lagdomme-lagmannsrett-navneregel"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt (ingen juristmåling funnet i data/fasit eller docs/33)."
+    },
+    {
+      "id": "monster-livslop",
+      "navn": "Departementenes livsløp (oppretting, nedleggelse, navnebytte, etterfølger, ressort)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:livslop"
+        },
+        {
+          "felt": "begreper.oppdagelses_kilde",
+          "prefiks": "monster:livslop"
+        },
+        {
+          "felt": "strukturkant_bekreftelser.oppdagelses_kilde",
+          "prefiks": "monster:livslop"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt som presisjon. docs/33 §5.9 (målt 2026-10-23): juristrunden fant at «R oppretter og R avvikler holder alle», og at 5 etterfølgere bygde på ELI alene; regelen ble rettet. Kilden gir ikke utvalg og n per regel, så ingen tall er ført. Gjelder alle nøklene som begynner med monster:livslop (bl.a. -etterfolger, -etterfolger-tekst, -navnevedtak, -bekreftelse)."
+    },
+    {
+      "id": "monster-norge-fylkene",
+      "navn": "Norge består av fylkene (#463)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:norge-fylkene"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt (ingen presisjonsmåling funnet; docs/33 §5.19 har bare tellinger fra kjøringen)."
+    },
+    {
+      "id": "monster-oppgave-fore-oversikt",
+      "navn": "Tekstmønster «oppgave-fore-oversikt» → oversiktsoppgave",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:oppgave-fore-oversikt"
+        }
+      ],
+      "maling": {
+        "riktige": 2,
+        "n": 2,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.34,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=2)."
+    },
+    {
+      "id": "monster-oppgave-forvalte",
+      "navn": "Tekstmønster «oppgave-forvalte» → forvaltningsoppgave",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:oppgave-forvalte"
+        }
+      ],
+      "maling": {
+        "riktige": 0,
+        "n": 1,
+        "presisjon": 0.0,
+        "wilson95": [
+          0.0,
+          0.79
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=1)."
+    },
+    {
+      "id": "monster-oppgave-pase",
+      "navn": "Tekstmønster «oppgave-pase» → kontrolloppgave",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:oppgave-pase"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt: mønsteret ga 0 utsagn i de fem fasitlovene (maling-monster.md, 2026-10-16), så presisjonen er udefinert."
+    },
+    {
+      "id": "monster-oppgave-veilede",
+      "navn": "Tekstmønster «oppgave-veilede» → veiledningsoppgave",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:oppgave-veilede"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt: mønsteret ga 0 utsagn i de fem fasitlovene (maling-monster.md, 2026-10-16), så presisjonen er udefinert."
+    },
+    {
+      "id": "monster-oppnevner-aktivt",
+      "navn": "Tekstmønster «oppnevner-aktivt» → oppnevningskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:oppnevner-aktivt"
+        }
+      ],
+      "maling": {
+        "riktige": 5,
+        "n": 5,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.57,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=5)."
+    },
+    {
+      "id": "monster-oppnevnt-av",
+      "navn": "Tekstmønster «oppnevnt-av» → oppnevningskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:oppnevnt-av"
+        }
+      ],
+      "maling": {
+        "riktige": 2,
+        "n": 5,
+        "presisjon": 0.4,
+        "wilson95": [
+          0.12,
+          0.77
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=5)."
+    },
+    {
+      "id": "monster-plikt-dekke-utgifter",
+      "navn": "Tekstmønster «plikt-dekke-utgifter» → betalingsplikt",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:plikt-dekke-utgifter"
+        }
+      ],
+      "maling": {
+        "riktige": 4,
+        "n": 7,
+        "presisjon": 0.571,
+        "wilson95": [
+          0.25,
+          0.84
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=7)."
+    },
+    {
+      "id": "monster-plikt-dekkes-av",
+      "navn": "Tekstmønster «plikt-dekkes-av» → betalingsplikt",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:plikt-dekkes-av"
+        }
+      ],
+      "maling": {
+        "riktige": 5,
+        "n": 12,
+        "presisjon": 0.417,
+        "wilson95": [
+          0.19,
+          0.68
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "monster-plikt-gi-opplysninger",
+      "navn": "Tekstmønster «plikt-gi-opplysninger» → informasjonsplikt",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:plikt-gi-opplysninger"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt: mønsteret ga 0 utsagn i de fem fasitlovene (maling-monster.md, 2026-10-16), så presisjonen er udefinert."
+    },
+    {
+      "id": "monster-plikt-inngaa-avtale",
+      "navn": "Tekstmønster «plikt-inngaa-avtale» → avtaleplikt",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:plikt-inngaa-avtale"
+        }
+      ],
+      "maling": {
+        "riktige": 2,
+        "n": 3,
+        "presisjon": 0.667,
+        "wilson95": [
+          0.21,
+          0.94
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=3)."
+    },
+    {
+      "id": "monster-plikt-innhente-uttalelse",
+      "navn": "Tekstmønster «plikt-innhente-uttalelse» → konsultasjonsplikt",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:plikt-innhente-uttalelse"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt: mønsteret ga 0 utsagn i de fem fasitlovene (maling-monster.md, 2026-10-16), så presisjonen er udefinert."
+    },
+    {
+      "id": "monster-plikt-samarbeide",
+      "navn": "Tekstmønster «plikt-samarbeide» → samarbeidsplikt",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:plikt-samarbeide"
+        }
+      ],
+      "maling": {
+        "riktige": 7,
+        "n": 9,
+        "presisjon": 0.778,
+        "wilson95": [
+          0.45,
+          0.94
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=9)."
+    },
+    {
+      "id": "monster-samordning-samordne",
+      "navn": "Tekstmønster «samordning-samordne» → samordningsoppgave",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:samordning-samordne"
+        }
+      ],
+      "maling": {
+        "riktige": 2,
+        "n": 3,
+        "presisjon": 0.667,
+        "wilson95": [
+          0.21,
+          0.94
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=3)."
+    },
+    {
+      "id": "monster-strukturfasit",
+      "navn": "Mønsterlaget samlet: tekstmønstre for strukturkanter, målt mot strukturfasiten",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:"
+        }
+      ],
+      "maling": {
+        "riktige": 867,
+        "n": 937,
+        "presisjon": 0.925,
+        "wilson95": [
+          0.91,
+          0.94
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle mønsterutsagn i fem lover (domstolloven, energiloven, helse- og omsorgstjenesteloven, sameloven, spesialisthelsetjenesteloven) mot alle 1825 fasitutsagn; treff = samme eId + kategori + type + endepunkt, én-til-én",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Samlepost for ALLE mønsterreglene i Monsterkatalog samlet mot strukturfasiten, ikke en juristmåling. Dato er commit-datoen til den genererte rapporten (git log); laget var første gang målt 2026-10-07 (docs/33 §5.4). Bare presisjon; gjenfinningen er 47,5 %. Fasiten var KI-annotert og ikke menneskelig verifisert da rapporten ble laget. Mønstrene er endret etter rapporten (Monsterkatalog.cs har commits til 2026-10-29), og regenerert rapport finnes ikke i repoet. Gjelder bare de fem lovene; barnehagepiloten (#375/#418) er ikke målt mot noe godkjent resultat (pilot-375-maling.sql er ikke kjørt med lagret resultat, docs/profil/07 §6). FARE: prefikset «monster:» fanger alle mønsternøkler på strukturkanter som ikke har egen post; regler utenfor katalogen har derfor egne poster med maling null, og en ny slik regel må få sin egen post."
+    },
+    {
+      "id": "monster-tilsyn-forer-tilsyn",
+      "navn": "Tekstmønster «tilsyn-forer-tilsyn» → tilsynskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:tilsyn-forer-tilsyn"
+        }
+      ],
+      "maling": {
+        "riktige": 5,
+        "n": 5,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.57,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=5)."
+    },
+    {
+      "id": "monster-ukjent",
+      "navn": "Lasting der oppdagelseskilden ikke er kjent (monster:ukjent)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:ukjent"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt. Fallback-nøkkel i Program.cs (laster med «monster:ukjent»); egen post så den ikke arver mønsterlagets samlede måling."
+    },
+    {
+      "id": "monster-vedtak-avgjor",
+      "navn": "Tekstmønster «vedtak-avgjor» → vedtakskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:vedtak-avgjor"
+        }
+      ],
+      "maling": {
+        "riktige": 4,
+        "n": 7,
+        "presisjon": 0.571,
+        "wilson95": [
+          0.25,
+          0.84
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=7)."
+    },
+    {
+      "id": "monster-vedtak-avgjores-av",
+      "navn": "Tekstmønster «vedtak-avgjores-av» → vedtakskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:vedtak-avgjores-av"
+        }
+      ],
+      "maling": {
+        "riktige": 12,
+        "n": 21,
+        "presisjon": 0.571,
+        "wilson95": [
+          0.37,
+          0.76
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "monster-vedtak-forvaltningsverb",
+      "navn": "Tekstmønster «vedtak-forvaltningsverb» → vedtakskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:vedtak-forvaltningsverb"
+        }
+      ],
+      "maling": {
+        "riktige": 26,
+        "n": 26,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.87,
+          1.0
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "monster-vedtak-godkjennes-av",
+      "navn": "Tekstmønster «vedtak-godkjennes-av» → godkjenningskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:vedtak-godkjennes-av"
+        }
+      ],
+      "maling": {
+        "riktige": 6,
+        "n": 7,
+        "presisjon": 0.857,
+        "wilson95": [
+          0.49,
+          0.97
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=7)."
+    },
+    {
+      "id": "monster-vedtak-treffe",
+      "navn": "Tekstmønster «vedtak-treffe» → vedtakskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:vedtak-treffe"
+        }
+      ],
+      "maling": {
+        "riktige": 19,
+        "n": 24,
+        "presisjon": 0.792,
+        "wilson95": [
+          0.6,
+          0.91
+        ],
+        "dato": "2026-10-16",
+        "kilde": "data/fasit/strukturmodell/maling-monster.md",
+        "utvalg": "Alle utsagn mønsteret ga i fem fasitlover, mot strukturfasiten (treff/predikert, med endepunktkrav)",
+        "sak": "#307",
+        "malt_av": "ki-fasit"
+      },
+      "tidligere": [],
+      "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning."
+    },
+    {
+      "id": "r8-hel-oppheving",
+      "navn": "R8: forskriften selv er opphevet i sin helhet (lesingen av opphevingssetninger, #502)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 21,
+        "n": 21,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.85,
+          1.0
+        ],
+        "dato": "2026-11-27",
+        "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-4/502/resultat.json",
+        "utvalg": "11 endrede utfall (E01–E11) og 11 kontrollsetninger (K01–K11) fra sveipet av 4 357 par; 1 usikker (E11) holdt utenfor; kopien regelide_502_jurist",
+        "sak": "#502",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ingen egen nøkkel: lesingen brukes både av hjemmelsstatusen/«Hjemmel opphevet» og av #429 (kildefeil fra monster:utgatt-aktor). Endret 10/10, kontroll 11/11. Kjøredato 2026-11-27 (datosjekken avhenger av den)."
+    },
+    {
+      "id": "regjeringen-ordlydsregler",
+      "navn": "Ordlydsreglene for «regjeringen»: lesning per forekomst",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:regjeringen-fremmed-stat"
+        },
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:regjeringen-generisk-konvensjonsstat"
+        },
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:regjeringen-ikke-aktor"
+        },
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:regjeringen-rolle-statsrad"
+        },
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:regjeringen-funksjon"
+        },
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:regjeringen-regjeringens-resolusjon"
+        }
+      ],
+      "maling": {
+        "riktige": 20,
+        "n": 20,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.84,
+          1.0
+        ],
+        "dato": "2026-11-20",
+        "kilde": "data/fasit/strukturmodell/regjeringen/maling-486/a/sammendrag.md",
+        "utvalg": "20 av 98 regeltagger, stratifisert per regel, seed 486, i kopien regelide_regjeringen; riktig = lesning og referent",
+        "sak": "#486",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Holder-dommen var 19/20: m1 hadde for svak kunnskapsstatus (lesningen riktig), og rekkefølgen for fremmed stat er endret etterpå. maling-486/b er fire kort om modellen, ikke en presisjonsmåling. Slutning er ikke målt (egen post)."
+    },
+    {
+      "id": "regjeringen-slutning",
+      "navn": "«regjeringen»: slutning (ingen ordlydsregel traff)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:regjeringen-slutning"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt (beslutningen i maling-486/inndata.json: «resten er slutning (ikke målt her)»)."
+    },
+    {
+      "id": "skjemakobling",
+      "navn": "Skjemakobling: kommunens skjema → mastertjeneste (barnehageloven)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "handling_masterforslag.regel",
+          "prefiks": "skjemaregler:barnehageloven.json:"
+        }
+      ],
+      "maling": {
+        "riktige": 42,
+        "n": 46,
+        "presisjon": 0.913,
+        "wilson95": [
+          0.8,
+          0.97
+        ],
+        "dato": "2026-12-03",
+        "kilde": "data/fasit/tjenester/juristrunde/skjemakobling-jurist.json",
+        "utvalg": "47 av 393 forslag, stratifisert per tjeneste (skjemakobling-utvalg.json); 1 tvilsom holdt utenfor nevneren (42 riktige, 4 feil)",
+        "sak": "#530",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Bare presisjon, ikke gjenfinning: av 25 ukoblede skjema burde 4 vært koblet (16 %, 4 tvilsomme). Målt på reglene FØR rettingene: regelfila ble rettet etter juristens fire regelforslag (t10 høring, t01 ny plass, SFO, t11–t13 som tillatt gruppe), og den rettede versjonen er ikke målt. Utvalget er stratifisert, så tallet er ikke vektet for alle 393 forslag. Per tjeneste (riktig/feil): t01 6/0, t02 1/0, t03 8/1 (+1 tvilsom), t04 6/0, t05 3/0, t06 6/0, t08 1/1, t09 1/0, t10 0/2, t11 5/0, t12 2/0, t13 1/0, t14 2/0. Vurdert av juristagenten (KI), ikke av et menneske."
+    },
+    {
+      "id": "statsrad-ordlydsregler",
+      "navn": "Ordlydsreglene for «statsråd»: lesning per forekomst",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:statsrad-kongen-i-statsrad"
+        },
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:statsrad-statsradet"
+        },
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:statsrad-rolle-statsrad"
+        },
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:statsrad-ikke-aktor"
+        },
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:statsrad-generisk-konvensjonsstat"
+        }
+      ],
+      "maling": {
+        "riktige": 20,
+        "n": 20,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.84,
+          1.0
+        ],
+        "dato": "2026-11-26",
+        "kilde": "data/fasit/strukturmodell/statsrad/maling-pr2/runde1.json",
+        "utvalg": "20 av 285 forekomstbindinger, stratifisert per regel, frø 48602, i kopien regelide_statsrad; riktig = lesning og referent",
+        "sak": "#486",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Holder-dommen var 17/20: tre innvendinger (lav) gjaldt begrunnelsen (Grl. § 30 annet ledd), ikke lesningen. Juristen leste i tillegg alle 285 og fant ingen feil lesning (ikke en formell måling). Utvalget hadde ingen slutning-kort; den har egen post. Dato er commit-datoen (PR #511); docs/33 §5.19.3 sier målt 2026-11-26."
+    },
+    {
+      "id": "statsrad-slutning",
+      "navn": "«statsråd»: slutning (ingen ordlydsregel traff)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:statsrad-slutning"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt: 23 slutninger sto utenom utvalget i maling-pr2. Slutning har ingen referent og skal avgjøres av et menneske."
+    },
+    {
+      "id": "strukturfasit",
+      "navn": "Strukturfasiten (fasitutsagn importert fra data/fasit/strukturmodell)",
+      "art": "fasit",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "fasit:"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt: fasiten er målestokken de andre målingene regnes mot, ikke målt selv. Den er KI-annotert og «ikke menneskelig verifisert» (data/fasit/strukturmodell/README.md); deler er rettet etter juristrunder og Johanns fasitkontroll (#309, #312, #356, #368). Prefikset «fasit:» er samlepost; tjenestefasiten og den kommunale fasiten har egne poster med lengre prefiks."
+    },
+    {
+      "id": "tjenestefasit",
+      "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
+      "art": "fasit",
+      "nokler": [
+        {
+          "felt": "tjenester.oppdagelses_kilde",
+          "prefiks": "fasit:tjenester/"
+        },
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "fasit:tjenester/"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
+    },
+    {
+      "id": "utgatt-aktor",
+      "navn": "Funnet «utgått aktør» (navn på nedlagt eller omdøpt aktør i gjeldende tekst)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "funn.oppdagelses_kilde",
+          "prefiks": "monster:utgatt-aktor"
+        }
+      ],
+      "maling": {
+        "riktige": 8,
+        "n": 21,
+        "presisjon": 0.381,
+        "wilson95": [
+          0.21,
+          0.59
+        ],
+        "dato": "2026-11-04",
+        "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 3, kommentar 2026-11-04T19:02:13Z",
+        "utvalg": "21 lastede funn, frø 4293, ingen fra måling 1 eller 2; to runder",
+        "sak": "#429",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 5,
+          "n": 20,
+          "presisjon": 0.25,
+          "wilson95": [
+            0.11,
+            0.47
+          ],
+          "dato": "2026-11-02",
+          "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 2, kommentar 2026-11-02T08:31:28Z",
+          "utvalg": "20 av 699 lastede funn, frø 4292, alle fire ikke-departementer med",
+          "sak": "#429",
+          "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 28,
+          "n": 40,
+          "presisjon": 0.7,
+          "wilson95": [
+            0.55,
+            0.82
+          ],
+          "dato": "2026-10-31",
+          "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 1, kommentar 2026-10-31T13:47:18Z",
+          "utvalg": "40 av 773 (rettskilde, aktør)-par fra tekstsøket FØR maskinregelen (PR 2), stratifisert, frø 429; n inkluderer 2 uavgjorte slik kilden regner (0,70)",
+          "sak": "#429",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Målt etter PR 3. PR 4 (små rettinger, 2026-11-04) og #502 (R8) er bygget etterpå og ikke målt på funnene. Per gruppe: A 5/10, B 2/4, C 1/4, D 0/3. Juristagenten er en KI-agent."
+    },
+    {
+      "id": "utgatt-aktor-bortforklaring",
+      "navn": "Funn om utgått aktør forklart bort av maskinregelen",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "funn.forklart_bort_av",
+          "prefiks": "monster:utgatt-aktor"
+        }
+      ],
+      "maling": {
+        "riktige": 7,
+        "n": 8,
+        "presisjon": 0.875,
+        "wilson95": [
+          0.53,
+          0.98
+        ],
+        "dato": "2026-11-04",
+        "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 3, kommentar 2026-11-04T19:02:13Z",
+        "utvalg": "8 bortforklaringer kontrollert i måling 3",
+        "sak": "#429",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Målt før PR 4. Feilen (F06) skulle gjenåpnes etter avgjørelsen 2026-11-04."
+    },
+    {
+      "id": "utgatt-aktor-kildefeil",
+      "navn": "Kildefeil: kilden er opphevet av en annen gjeldende kilde (R8 i #429)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "kildefeil.funnet_av_mekanisme",
+          "prefiks": "monster:utgatt-aktor"
+        }
+      ],
+      "maling": {
+        "riktige": 44,
+        "n": 46,
+        "presisjon": 0.957,
+        "wilson95": [
+          0.85,
+          0.99
+        ],
+        "dato": "2026-11-04",
+        "kilde": "GitHub-sak #429, kommentarene fra juristrundene (filene lå i økt-scratchpad, ikke i repoet); måling 3, kommentar 2026-11-04T19:02:13Z",
+        "utvalg": "Alle 47 kildefeil; 1 usikker (1991-10-24-742) holdt utenfor",
+        "sak": "#429",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Målt før PR 4 og #502, som endret lesingen av hele/delvise opphevinger (#502 målt for seg: r8-hel-oppheving). De to feilene (delvise opphevinger) skulle avvises av et menneske etter avgjørelsen 2026-11-04."
+    },
+    {
+      "id": "uttomt-virkning",
+      "navn": "Uttømt virkning (rent_endringsvedtak = true) (#446)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 34,
+        "n": 35,
+        "presisjon": 0.971,
+        "wilson95": [
+          0.85,
+          0.99
+        ],
+        "dato": "2026-11-26",
+        "kilde": "data/fasit/strukturmodell/juristrunde-446/maling-2/sammendrag.md",
+        "utvalg": "De 35 kortene med true i måling 2-utvalget",
+        "sak": "#446",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 31,
+          "n": 37,
+          "presisjon": 0.838,
+          "wilson95": [
+            0.69,
+            0.92
+          ],
+          "dato": "2026-11-26",
+          "kilde": "data/fasit/strukturmodell/juristrunde-446/maling-1/sammendrag.md",
+          "utvalg": "De 37 kortene med true i måling 1-utvalget (regel 446-pr1-2026-11-25)",
+          "sak": "#446",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Ingen egen nøkkel: samme regelversjon som vedtaksform (rettskilder.vedtaksform_regelversjon), og appen må velge hvilket utfall den viser. Målt på v2. De sju NULL-kortene i måling 2 skulle vært false; begge verdiene gir funn."
+    },
+    {
+      "id": "vedtaksform",
+      "navn": "Vedtaksform: rene endrings-, ikrafttredelses- og opphevingsvedtak (#446)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "rettskilder.vedtaksform_regelversjon",
+          "prefiks": "446-"
+        }
+      ],
+      "maling": {
+        "riktige": 44,
+        "n": 45,
+        "presisjon": 0.978,
+        "wilson95": [
+          0.88,
+          1.0
+        ],
+        "dato": "2026-11-26",
+        "kilde": "data/fasit/strukturmodell/juristrunde-446/maling-2/sammendrag.md",
+        "utvalg": "45 nye kilder som regel 446-pr1-v2-2026-11-25 kaller rene, uten kildene fra fase 1 og måling 1 (frø 20261127 etter docs/33 §5.22)",
+        "sak": "#446",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 39,
+          "n": 45,
+          "presisjon": 0.867,
+          "wilson95": [
+            0.74,
+            0.94
+          ],
+          "dato": "2026-11-26",
+          "kilde": "data/fasit/strukturmodell/juristrunde-446/maling-1/sammendrag.md",
+          "utvalg": "45 rene etter regel 446-pr1-2026-11-25, stratifisert etter prefiks og tittelsignal, frø 20261126",
+          "sak": "#446",
+          "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 16,
+          "n": 16,
+          "presisjon": 1.0,
+          "wilson95": [
+            0.81,
+            1.0
+          ],
+          "dato": "2026-11-26",
+          "kilde": "data/fasit/strukturmodell/juristrunde-446/fase1/sammendrag.md",
+          "utvalg": "De 16 rene i fase 1-utvalget (30 kilder, stratifisert per klasse)",
+          "sak": "#446",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Gjelder bare de rene klassene (det som utelates fra funnreglene), ikke blandet, selvstendig og ukjent. Målt på v2; koden er nå 446-pr1-v3-2026-11-26 (Vedtaksform.Regelversjon), der feilen N40 er rettet. Per klasse: endring 34/34, ikrafttredelse 4/4, oppheving 6/7. Dato er commit-datoen til målefilene og PR #512 (flettet 2026-11-26); fila har ingen dato."
+    }
+  ]
+}
