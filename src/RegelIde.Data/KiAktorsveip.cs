@@ -227,6 +227,16 @@ public static class KiAktorsveipRegler
     /// Bevis for en sammenslåing i korpuset: endringsformelen «X» endres til «Y» (eller «erstattes med»), der X er navnet. Lest bare som bevis
     /// i rapporten. Om X skal bli en utgått navneform på Y eller en nedlagt aktør med Y som etterfølger, er et modellvalg (docs/33 §5.23).
     /// </summary>
+    private static readonly Regex Endringsformel = new(
+        @"«(?<gammel>[^«»]{3,80}?)»\s*(?:endres\s+til|erstattes\s+med|blir)\s*«(?<ny>[^«»]{3,120})»", RegexOptions.CultureInvariant);
+
+    /// <summary>Alle endringsformler i en tekst: (gammelt ord, nytt ord). Brukes i strømmen over nodene, så bevisene ikke krever egne spørringer.</summary>
+    public static IEnumerable<(string Gammel, string Ny)> FinnEndringsformler(string tekst)
+    {
+        if (!tekst.Contains('«')) yield break;
+        foreach (Match m in Endringsformel.Matches(tekst)) yield return (m.Groups["gammel"].Value.Trim(), m.Groups["ny"].Value.Trim());
+    }
+
     public static IEnumerable<(string Ny, int Start)> FinnEndringsformel(string tekst, string navn)
     {
         var r = new Regex(@"«" + Regex.Escape(navn) + @"s?»\s*(?:endres\s+til|erstattes\s+med|blir)\s*«(?<ny>[^»]{3,120})»",
@@ -322,10 +332,12 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         var nodestrom = db.RettskildeNoder.AsNoTracking()
             .Where(n => n.Entitetsstatus == "gjeldende" && !n.Opphevet && n.Tekst != null && kildeIder.Contains(n.RettskildeId))
             .Select(n => new { n.RettskildeId, n.Eid, n.Tekst }).AsAsyncEnumerable();
+        var endringer = new List<(string Gammel, string Ny, Guid RettskildeId, string Eid)>();
         await foreach (var n in nodestrom.WithCancellation(ct))
         {
             noder++;
             rettskilderMedTekst.Add(n.RettskildeId);
+            foreach (var (gammel, ny) in KiAktorsveipRegler.FinnEndringsformler(n.Tekst!)) endringer.Add((gammel, ny, n.RettskildeId, n.Eid));
             foreach (var f in KiAktorsveipRegler.FinnKandidater(n.Tekst!))
             {
                 var nokkel = KiAktorsveipRegler.Nokkel(f.Grunnform);
@@ -376,7 +388,8 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         }
 
         // 5. Sammenslåinger: bevis fra endringsformelen for navnene uten treff (rapporten, ikke skriving).
-        var sammenslaing = await FinnSammenslaingAsync(klassifisert.Where(x => x.K.Regel == "E3").Select(x => x.Data).ToList(), kjente, kilder.ToDictionary(k => k.Key, k => k.Value.Tittel), ct);
+        var sammenslaing = FinnSammenslaing(klassifisert.Where(x => x.K.Regel == "E3").Select(x => x.Data).ToList(), kjente, endringer,
+            kilder.ToDictionary(k => k.Key, k => k.Value.Tittel));
 
         // 6. Skriv.
         var skrivinger = new Dictionary<string, int>();
@@ -781,25 +794,21 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         return antall;
     }
 
-    private async Task<List<KiAktorSammenslaing>> FinnSammenslaingAsync(List<Navnedata> utenTreff, KiAktorKjente kjente,
-        Dictionary<Guid, string> titler, CancellationToken ct)
+    private static List<KiAktorSammenslaing> FinnSammenslaing(List<Navnedata> utenTreff, KiAktorKjente kjente,
+        List<(string Gammel, string Ny, Guid RettskildeId, string Eid)> endringer, Dictionary<Guid, string> titler)
     {
+        // Nøkkelen er det gamle ordet, og uten genitiv-s («Stiftelsestilsynets» → «Stiftelsestilsynet»).
+        var perGammel = endringer
+            .SelectMany(e => (e.Gammel.EndsWith('s') ? new[] { e.Gammel, e.Gammel[..^1] } : [e.Gammel]).Select(g => (Nokkel: KiAktorsveipRegler.Nokkel(g), E: e)))
+            .GroupBy(x => x.Nokkel).ToDictionary(g => g.Key, g => g.Select(x => x.E).ToList());
         var ut = new List<KiAktorSammenslaing>();
         foreach (var d in utenTreff)
         {
-            var monster = "«" + d.Navn;
-            var noder = await db.RettskildeNoder.AsNoTracking()
-                .Where(n => n.Entitetsstatus == "gjeldende" && n.Tekst != null && n.Tekst.Contains(monster))
-                .Select(n => new { n.RettskildeId, n.Eid, n.Tekst }).Take(50).ToListAsync(ct);
-            foreach (var n in noder)
+            if (!perGammel.TryGetValue(KiAktorsveipRegler.Nokkel(d.Navn), out var liste)) continue;
+            foreach (var e in liste)
             {
-                foreach (var (ny, _) in KiAktorsveipRegler.FinnEndringsformel(n.Tekst!, d.Navn))
-                {
-                    var vid = kjente.Aktorer.TryGetValue(KiAktorsveipRegler.Nokkel(ny), out var a) ? a.VirksomhetId : (Guid?)null;
-                    ut.Add(new KiAktorSammenslaing(d.Navn, d.Forekomster.Count, ny, vid, n.RettskildeId, n.Eid,
-                        titler.GetValueOrDefault(n.RettskildeId) ?? (await db.Rettskilder.Where(r => r.Id == n.RettskildeId)
-                            .Select(r => r.Kortnavn ?? r.Tittel).FirstOrDefaultAsync(ct) ?? "")));
-                }
+                var vid = kjente.Aktorer.TryGetValue(KiAktorsveipRegler.Nokkel(e.Ny), out var a) ? a.VirksomhetId : (Guid?)null;
+                ut.Add(new KiAktorSammenslaing(d.Navn, d.Forekomster.Count, e.Ny, vid, e.RettskildeId, e.Eid, titler.GetValueOrDefault(e.RettskildeId) ?? ""));
             }
         }
         return ut.GroupBy(s => (s.Navn, s.NyttNavn)).Select(g => g.First()).OrderByDescending(s => s.Forekomster).ToList();
