@@ -1,5 +1,5 @@
 {
-  "_kilde": "GET /api/kjeden/{lov}?virksomhet={kommune}&spor=ki|kvalitetssikret + /api/rettskilder/{id}/noder/oppslag per hjemmel — eksportert 2026-12-07T10:22:14Z fra http://localhost:5187",
+  "_kilde": "GET /api/kjeden/{lov}?virksomhet={kommune}&spor=ki|kvalitetssikret + /api/rettskilder/{id}/noder/oppslag per hjemmel — eksportert 2026-12-07T16:38:56Z fra http://localhost:5187",
   "_merk": "Barnehagedemoen. Statusene er de som gjaldt ved eksporten: faglig vurdert og forslag er ikke godkjent. Hull er data, ikke feil. spor.ki er KI-sporet (maskinelt laget, ikke kvalitetssikret, med målt presisjon per regel i merker), spor.kvalitetssikret bare det et menneske har godkjent eller vurdert faglig.",
   "lov": {
     "id": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
@@ -12,6 +12,8 @@
     "organisasjonsnummer": "964965226"
   },
   "visningsnavn": {
+    "0f8f79ee-f1b0-47ae-8f4d-e17789986d06": "UTDANNINGSDIREKTORATET",
+    "61b9a4f8-b938-4a97-903e-b993b0134fc8": "Kunnskapsdepartementet",
     "703898da-06b6-4ac0-a1aa-09e98c07f819": "Statsforvaltaren i Rogaland",
     "794faa3c-01d2-47a8-a49d-a156aa25e5a5": "Stavanger kommune",
     "cc9f2323-c8cf-4d42-92e4-88019a77a1b1": "Stavanger kommunes særskilte klagenemnd"
@@ -66,12 +68,17 @@
     "https://lovdata.no/eli/forskrift/2026/03/23/454/nor/§3/ledd-1": "Kommunen skal fatte enkeltvedtak om tilskudd til private barnehager minst én gang i året. Kommunen skal fatte nytt enkeltvedtak om tilskudd til private barnehager hvis det følger av forskrift etter § 5 fjerde ledd eller det foreligger endringer etter § 5 femte ledd.",
     "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-2": "Kommunen skal gi tilskudd til private barnehager som hadde rett til tilskudd da § 14 om etableringsgodkjenning trådte i kraft. Retten til tilskudd etter første punktum faller bort dersom barnehagedriften ikke er startet opp innen 1. juni 2031 eller barnehagedriften legges ned.",
     "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-1": "Kommunen skal gi grunntilskudd til private barnehager som har rett til tilskudd etter § 19 første eller andre ledd. Grunntilskuddet skal beregnes ut fra ordinære driftsutgifter i kommunale barnehager, fratrukket administrasjonsutgifter, pensjonsutgifter, arbeidsgiveravgift på pensjonsutgifter og utgifter som dekkes av andre tilskudd enn rammetilskuddet til kommunen og pålagte kommunale egenandeler knyttet til slike tilskudd. Grunnlaget for beregningen er det siste tilgjengelige kommuneregnskapet.",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-1": "Utdanningsdirektoratet fører tilsyn med at de private barnehagene drives i samsvar med bestemmelsene i § 20 andre ledd andre punktum, kapittel V med forskrifter og § 9 om internkontroll for å sikre at disse kravene følges.",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-2": "Utdanningsdirektoratet kan gi pålegg til barnehagen om å rette ulovlige forhold. Hvis fristen for å etterkomme pålegget ikke overholdes eller forholdet ikke lar seg rette, kan Utdanningsdirektoratet fatte vedtak om tidsbegrenset eller varig stenging av barnehagen.",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-4": "Utdanningsdirektoratet kan fatte vedtak om at barnehagen skal betale tilskudd tilbake til kommunen dersom barnehagen har brutt bestemmelser i § 20 andre ledd andre punktum eller kapittel V med forskrifter.",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-3": "Utdanningsdirektoratet kan fatte vedtak om at tilskudd til barnehagen skal holdes tilbake eller reduseres dersom barnehagen har brutt bestemmelser i § 20 andre ledd andre punktum, kapittel V med forskrifter eller § 9 om internkontroll for å sikre at disse kravene følges.",
     "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, § 19 c, §§ 24 til 26, §§ 35 til 38, § 53 og der det følger av forskrift gitt i medhold av denne loven.",
     "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§5/ledd-1": "Kommunens vedtak etter § 2 og § 3 kan påklages til statsforvalteren.",
     "https://lovdata.no/eli/forskrift/2026/03/23/454/nor/§22/ledd-1": "Statsforvalteren er klageinstans for kommunens enkeltvedtak om valg av prosentsatser og om hva pensjonstilskuddet vil utgjøre per årsverk etter § 1 andre ledd, enkeltvedtak om tildeling av kommunalt tilskudd til private barnehager etter §§ 3, 15 og 16 og enkeltvedtak om tilbakebetaling av tilskudd etter § 21.",
     "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3f/ledd-1": "Barnehageeier skal få dekket reduksjonen i foreldrebetalingen knyttet til moderasjon i forskriften her av kommunen.",
     "https://lovdata.no/eli/forskrift/2005/12/16/1477/nor/§8/ledd-1": "Kommunens klageorgan er klageinstans.",
     "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-2": "For enkeltvedtak som er truffet av forvaltningsorgan opprettet i medhold av lov om kommuner og fylkeskommuner, er klageinstansen kommunestyret eller fylkestinget, eller etter disses bestemmelse, formannskapet eller fylkesutvalget eller en eller flere særskilte klagenemnder oppnevnt av kommunestyret eller fylkestinget. For enkeltvedtak som er truffet av egne rettssubjekter som har fått overført myndighet fra kommunen eller fylkeskommunen, er klageinstansen én eller flere særskilte klagenemnder som er oppnevnt av det øverste organet i rettssubjektet. Departementet er likevel klageinstans når vedtak er truffet av kommunestyret eller fylkestinget eller av det øverste organet i et eget rettssubjekt som har fått overført myndighet fra kommunen eller fylkeskommunen. Vedkommende statlige organ er klageinstans når vedtak er truffet i henhold til myndighet delegert fra et statlig forvaltningsorgan.",
+    "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-1": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen).",
     "§2-1/ledd-c/punkt-9": "Stavanger kommunes særskilte klagenemnd",
     "§4-9/ledd-a": "Klagenemnda behandler klager på enkeltvedtak som er fattet av forvaltningsorgan i Stavanger kommune bortsett fra:"
   },
@@ -1719,6 +1726,103 @@
           "instanser": [],
           "lokaleSkjema": [],
           "utelatt": []
+        },
+        {
+          "id": "89c85d26-5f28-4971-8422-79a6a7673677",
+          "tittel": "Tilsyn med økonomien i private barnehager",
+          "beskrivelse": "Utdanningsdirektoratet fører tilsyn med at private barnehager med tilskudd følger reglene om økonomi (kapittel V), og kan gi pålegg, stenge og holde tilbake, redusere eller kreve tilbake tilskudd.",
+          "type": "myndighetsutovelse",
+          "tjenesteomrade": "Tilsyn",
+          "malgruppe": [
+            "Private barnehager som mottar tilskudd etter § 19 (§ 21 første ledd; § 14 c)"
+          ],
+          "godkjenning": "faglig_vurdert",
+          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t15",
+          "gjelderForvaltningsniva": null,
+          "hjemler": [
+            {
+              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
+              "rettskildeTittel": "Barnehageloven – bhl",
+              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-1",
+              "nodeId": "0b17162e-ffca-4e0e-8cf7-5a537e6a1005"
+            },
+            {
+              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
+              "rettskildeTittel": "Barnehageloven – bhl",
+              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-2",
+              "nodeId": "9b5db51b-96a2-4495-ba56-6e3742d0c574"
+            },
+            {
+              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
+              "rettskildeTittel": "Barnehageloven – bhl",
+              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-4",
+              "nodeId": "0f38f9db-8dd0-47b1-8af1-1239b5f20d5b"
+            },
+            {
+              "rettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
+              "rettskildeTittel": "Barnehageloven – bhl",
+              "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-3",
+              "nodeId": "d0468220-c475-45c3-a0d6-15141a7cdd02"
+            }
+          ],
+          "premisser": [
+            {
+              "rolle": "ansvarlig",
+              "strukturkantId": "2f9ebe5d-3494-486b-9180-9256254969d2",
+              "rekkefolge": 0
+            },
+            {
+              "rolle": "klageinstans",
+              "strukturkantId": "0b55fe3e-c06e-42b9-b64c-22dda47a4165",
+              "rekkefolge": 1
+            }
+          ],
+          "kjenteHull": [
+            "Utdanningsdirektoratet finnes ikke i virksomhetskatalogen ennå, og vedtaket som opprettet direktoratet, er ikke i korpuset."
+          ],
+          "kunnskapsstatus": "fortolkning",
+          "svakestePremissId": "0b55fe3e-c06e-42b9-b64c-22dda47a4165",
+          "forslag": true,
+          "yter": false,
+          "lost": [
+            {
+              "rolle": "ansvarlig",
+              "premissKantId": "2f9ebe5d-3494-486b-9180-9256254969d2",
+              "aktor": {
+                "type": "virksomhet",
+                "id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
+                "navn": "UTDANNINGSDIREKTORATET",
+                "nodetype": null,
+                "omradetype": null
+              },
+              "premisser": [
+                "2f9ebe5d-3494-486b-9180-9256254969d2"
+              ],
+              "kunnskapsstatus": "avledet",
+              "forslag": true,
+              "hull": null
+            },
+            {
+              "rolle": "klageinstans",
+              "premissKantId": "0b55fe3e-c06e-42b9-b64c-22dda47a4165",
+              "aktor": {
+                "type": "virksomhet",
+                "id": "61b9a4f8-b938-4a97-903e-b993b0134fc8",
+                "navn": "Kunnskapsdepartementet",
+                "nodetype": null,
+                "omradetype": null
+              },
+              "premisser": [
+                "0b55fe3e-c06e-42b9-b64c-22dda47a4165"
+              ],
+              "kunnskapsstatus": "fortolkning",
+              "forslag": true,
+              "hull": null
+            }
+          ],
+          "instanser": [],
+          "lokaleSkjema": [],
+          "utelatt": []
         }
       ],
       "kanter": [
@@ -3141,6 +3245,121 @@
           "omfang": null
         },
         {
+          "id": "2f9ebe5d-3494-486b-9180-9256254969d2",
+          "kategori": "K",
+          "typekode": "tilsyn",
+          "retning": null,
+          "visningstekst": "UTDANNINGSDIREKTORATET har tilsynskompetanse at de private barnehagene drives i samsvar med § 20 andre ledd andre punktum, kapittel V med forskrifter og § 9 om internkontroll",
+          "fra": {
+            "type": "virksomhet",
+            "id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
+            "navn": "UTDANNINGSDIREKTORATET",
+            "nodetype": null,
+            "omradetype": null
+          },
+          "til": null,
+          "objekt": "at de private barnehagene drives i samsvar med § 20 andre ledd andre punktum, kapittel V med forskrifter og § 9 om internkontroll",
+          "paragrafspenn": [],
+          "avgrensningTekst": null,
+          "polaritet": "positiv",
+          "hjemmelRettskildeId": "cc249ccf-642c-46e5-b600-ad5e6536d85f",
+          "hjemmelRettskildeTittel": "Barnehageloven – bhl",
+          "hjemmelEid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-1",
+          "kildeUtenforKorpusTekst": null,
+          "kildeUtenforKorpusLenke": null,
+          "kildeUtenforKorpusType": null,
+          "kildeUtenforKorpusDokumentasjon": null,
+          "gyldigFra": null,
+          "gyldigTil": null,
+          "status": "faglig_vurdert",
+          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t15",
+          "kommentar": "Fra tjenestefasiten (Tilsyn med økonomien i private barnehager). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
+          "opprettetTidspunkt": "2026-12-07T17:38:33.119374+01:00",
+          "normform": null,
+          "grunnlag": null,
+          "delegeringsadgang": null,
+          "delegeringSlutning": null,
+          "selvregulering": false,
+          "familie": "kontroll",
+          "fvlKategori": "ikke_vedtak",
+          "undertype": null,
+          "modalitet": null,
+          "kunnskapsstatus": "tekstfunn",
+          "begrunnelse": null,
+          "tolkningsargumenter": null,
+          "premissIder": null,
+          "entitetsstatus": "gjeldende",
+          "erstatterKantId": null,
+          "profilversjon": "arbeidsutkast-2026-10-09",
+          "hjemmelNodeId": "0b17162e-ffca-4e0e-8cf7-5a537e6a1005",
+          "hjemmelVersjonMerknad": null,
+          "hjemmelEndretTidspunkt": null,
+          "avvisningBegrunnelse": null,
+          "omfang": null
+        },
+        {
+          "id": "0b55fe3e-c06e-42b9-b64c-22dda47a4165",
+          "kategori": "K",
+          "typekode": "klage",
+          "retning": null,
+          "visningstekst": "Kunnskapsdepartementet har klagekompetanse overfor UTDANNINGSDIREKTORATET — Utdanningsdirektoratets vedtak etter barnehageloven § 56",
+          "fra": {
+            "type": "virksomhet",
+            "id": "61b9a4f8-b938-4a97-903e-b993b0134fc8",
+            "navn": "Kunnskapsdepartementet",
+            "nodetype": null,
+            "omradetype": null
+          },
+          "til": {
+            "type": "virksomhet",
+            "id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
+            "navn": "UTDANNINGSDIREKTORATET",
+            "nodetype": null,
+            "omradetype": null
+          },
+          "objekt": "Utdanningsdirektoratets vedtak etter barnehageloven § 56",
+          "paragrafspenn": [],
+          "avgrensningTekst": null,
+          "polaritet": "positiv",
+          "hjemmelRettskildeId": "62cbf5b8-9c51-482c-b5dc-b40a8869991b",
+          "hjemmelRettskildeTittel": "Forvaltningsloven – fvl",
+          "hjemmelEid": "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-1",
+          "kildeUtenforKorpusTekst": null,
+          "kildeUtenforKorpusLenke": null,
+          "kildeUtenforKorpusType": null,
+          "kildeUtenforKorpusDokumentasjon": null,
+          "gyldigFra": null,
+          "gyldigTil": null,
+          "status": "faglig_vurdert",
+          "oppdagelsesKilde": "fasit:tjenester/barnehageloven.json:t15",
+          "kommentar": "Fra tjenestefasiten (Tilsyn med økonomien i private barnehager). Faglig vurdert i juristrunden, ikke uavhengig kontrollert.",
+          "opprettetTidspunkt": "2026-12-07T17:38:33.187291+01:00",
+          "normform": null,
+          "grunnlag": null,
+          "delegeringsadgang": null,
+          "delegeringSlutning": null,
+          "selvregulering": false,
+          "familie": "klage_overproving",
+          "fvlKategori": null,
+          "undertype": null,
+          "modalitet": null,
+          "kunnskapsstatus": "fortolkning",
+          "begrunnelse": "Barnehageloven sier ikke hvem som er klageinstans for vedtak etter § 56. Nærmest overordnede forvaltningsorgan er klageinstans etter forvaltningsloven § 28 første ledd. Kunnskapsdepartementet behandlet klagen i vedtak 5. mai 2026 (Glassverket barnehage); kilden er oppgitt av juristrunden og ikke kontrollert av modellereren.",
+          "tolkningsargumenter": [
+            "kontekst_system",
+            "praksis"
+          ],
+          "premissIder": null,
+          "entitetsstatus": "gjeldende",
+          "erstatterKantId": null,
+          "profilversjon": "arbeidsutkast-2026-10-09",
+          "hjemmelNodeId": "90d26ed2-e114-4544-a5cd-f40545ab871d",
+          "hjemmelVersjonMerknad": null,
+          "hjemmelEndretTidspunkt": null,
+          "avvisningBegrunnelse": null,
+          "omfang": null
+        },
+        {
           "id": "0caba00e-a98a-4e6a-9eb0-24241ce0b7d9",
           "kategori": "A",
           "typekode": "har_ansvarsomrade",
@@ -4005,6 +4224,34 @@
             "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
           }
         },
+        "2f9ebe5d-3494-486b-9180-9256254969d2": {
+          "art": "kant",
+          "godkjenning": "faglig_vurdert",
+          "kvalitetssikret": false,
+          "kilde": "fasit:tjenester/barnehageloven.json:t15",
+          "maskinelt": true,
+          "regel": {
+            "id": "tjenestefasit",
+            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
+            "art": "fasit",
+            "maling": null,
+            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
+          }
+        },
+        "0b55fe3e-c06e-42b9-b64c-22dda47a4165": {
+          "art": "kant",
+          "godkjenning": "faglig_vurdert",
+          "kvalitetssikret": false,
+          "kilde": "fasit:tjenester/barnehageloven.json:t15",
+          "maskinelt": true,
+          "regel": {
+            "id": "tjenestefasit",
+            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
+            "art": "fasit",
+            "maling": null,
+            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
+          }
+        },
         "0caba00e-a98a-4e6a-9eb0-24241ce0b7d9": {
           "art": "kant",
           "godkjenning": "godkjent",
@@ -4258,6 +4505,20 @@
           "godkjenning": "faglig_vurdert",
           "kvalitetssikret": false,
           "kilde": "fasit:tjenester/barnehageloven.json:t10",
+          "maskinelt": true,
+          "regel": {
+            "id": "tjenestefasit",
+            "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
+            "art": "fasit",
+            "maling": null,
+            "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
+          }
+        },
+        "89c85d26-5f28-4971-8422-79a6a7673677": {
+          "art": "tjeneste",
+          "godkjenning": "faglig_vurdert",
+          "kvalitetssikret": false,
+          "kilde": "fasit:tjenester/barnehageloven.json:t15",
           "maskinelt": true,
           "regel": {
             "id": "tjenestefasit",
@@ -4688,6 +4949,12 @@
           "id": "d743e8f7-0c41-4869-92fe-a4ba75a45b5e",
           "tittel": "Tilskudd til private barnehager",
           "tjenesteomrade": "Til barnehageeiere",
+          "godkjenning": "faglig_vurdert"
+        },
+        {
+          "id": "89c85d26-5f28-4971-8422-79a6a7673677",
+          "tittel": "Tilsyn med økonomien i private barnehager",
+          "tjenesteomrade": "Tilsyn",
           "godkjenning": "faglig_vurdert"
         }
       ]
