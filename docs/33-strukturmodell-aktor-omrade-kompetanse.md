@@ -1348,6 +1348,10 @@ eldre vedtak (Lovdata oppdaterer dem); en slik identitet slås sammen ved navneb
   som hjemmel og kunnskapsstatus `fortolkning` (ordlyd, praksis): vedtakene oppgir selv Grl. § 12 og Instruks for Regjeringen
   (LOV-1909-03-23) som hjemmel.
 - **Sekundær kontroll:** siste ressortvedtak for hele loven mot Lovdatas «Ansvarlig departement»; avvik listes, ingenting rettes.
+- **[Ny, prosjekteierens avgjørelse 2026-12-07] Forvaltningsdatabasen (Sikt)** brukes som kontroll ved opprettelse, nedlegging, sammenslåing,
+  deling, navnebytte og flytting mellom departementer (CLAUDE.md §24). Navnet sjekkes der for å verifisere identiteten, datoene og
+  etterfølgeren, og datoen og endringstypen brukes til å finne vedtaket i korpuset. Et treff kan gi `eksternt_dokumentert` med kilde utenfor
+  korpus, men er aldri hjemmel: hjemmelen er vedtaket. Avvik mellom databasen og korpuset rapporteres og rettes ikke av seg selv.
 
 **Målt 2026-10-23 (lokal base):** 45 vedtak, 34 identiteter (16 lever og er i katalogen, 16 nedlagt), 829 ressorttildelinger. Skrevet:
 7 R oppretter, 11 navneformer `utgatt`, 503 F forvaltning. Mot Lovdata: 221 samsvar, 9 avvik, 4 der siste ressortvedtak gjelder et nedlagt
@@ -3486,6 +3490,10 @@ til eller fra en foreslått aktør et hull i «Kvalitetssikret», og en tjeneste
   som både er ny og har et utgått navn, opprettes én gang.
 - **Sammenslåinger** (et navn som er gått over i en ANNEN enhet) skrives ikke. Rapporten viser bevisene fra endringsformelen «X» endres til «Y»
   (`Sammenslaing`).
+- **[Ny, prosjekteierens avgjørelse 2026-12-07] Forvaltningsdatabasen (Sikt).** Ved opprettelse, nedlegging, sammenslåing, deling, navnebytte og
+  flytting mellom departementer sjekkes navnet i Forvaltningsdatabasen (CLAUDE.md §24). Det gjelder særlig klassene c og e og reglene B2, C1–C3
+  og E7–E11. Treffet verifiserer funnet fra Enhetsregisteret og endringsformelen, kan gi `eksternt_dokumentert` med kilde utenfor korpus, og
+  datoen og endringstypen brukes til å finne vedtaket i korpuset. Det er aldri hjemmel. Sveipet gjør ikke dette maskinelt ennå.
 
 **Kaldkjøringen 2026-12-07** ble gjort i kopien `regelide_aktorsveip` (pg_dump av delt `regelide` samme dag, API 5387). Rapportene står i
 `data/fasit/strukturmodell/ki-aktorsveip/kaldkjoring.json`.

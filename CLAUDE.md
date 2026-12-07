@@ -477,6 +477,20 @@ Fasitkort, konverteringsresultat og modellvalg går gjennom agenten `jurist-utfo
 
 Juristen skal ha samme kontekst som modellereren: hele fasiten for bestemmelsen, en liste over hva som er i korpuset, og beslutningene. Feilene i første runde kom av manglende kontekst, ikke av metode. Endringer i instruksen gjøres via PR.
 
+## 24. Organisasjonsendringer: sjekk navnet i Forvaltningsdatabasen
+
+Prosjekteierens avgjørelse 2026-12-07. Når en aktør er opprettet, nedlagt, slått sammen (fusjon), delt (fisjon), har byttet navn, er flyttet
+mellom departementer eller lignende, skal navnet sjekkes i Forvaltningsdatabasen (Sikt, `forvaltningsdatabasen.sikt.no`). Det gjelder både når
+du modellerer selv, og når du skriver oppdraget til en agent: ta instruksen med i prompten.
+
+Funnet brukes til tre ting:
+- å verifisere det du har funnet om aktøren i korpuset og i andre kilder (Enhetsregisteret, Lovdata);
+- som ekstern dokumentasjon, med kilde utenfor korpus og kunnskapsstatus `eksternt_dokumentert`;
+- til å finne vedtaket i korpuset ut fra datoen og endringstypen (kongelig resolusjon, delegeringsvedtak, endringsforskrift).
+
+Forvaltningsdatabasen er **aldri hjemmel**. Den har ikke de rettslige kildene, bare data om dem. Hjemmelen er vedtaket i korpuset (§0, docs/33
+§5.9 og §5.23). Finner du ikke navnet, eller databasen sier noe annet enn korpuset, rapporterer du det. Det rettes ikke etter databasen alene (§8).
+
 ## Nyttige kommandoer
 
 Kjør appen (Browser-panelet, aldri `dotnet run` via Bash) — konfigurasjonene heter `regel-ide-api` og
