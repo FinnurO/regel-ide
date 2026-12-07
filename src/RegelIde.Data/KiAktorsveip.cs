@@ -146,16 +146,27 @@ public static class KiAktorsveipRegler
     private static readonly Regex O1 = new(@"^\s+(?:er|skal\s+være)\s+(?:et|en|ei)\s+(?:[\p{L}-]+\s+){0,4}?[\p{Ll}]*(?:" + Organord + @")(?![\p{L}])",
         RegexOptions.CultureInvariant);
 
-    /// <summary>O2: «skal Stortinget oppnevne et riksvalgstyre», «Kongen oppretter en nemnd …». Ordet etter artikkelen er navnet i ubestemt form med
-    /// liten forbokstav; det kobles til navnet av <see cref="UbestemteFormer"/>.</summary>
-    private static readonly Regex O2 = new(@"(?:oppnevne|opprette|nedsette|oppnevnes|opprettes|nedsettes|oppnevner|oppretter|nedsetter)\s+(?:et|en|ei)\s+(?<ord>\p{Ll}+(?:"
-        + Organord + @"))(?![\p{L}])", RegexOptions.CultureInvariant);
+    /// <summary>O2: «skal Stortinget oppnevne et riksvalgstyre», «Kongen oppnevner en tariffnemnd», «Departementet oppnevner en godkjenningsnemnd».
+    /// Ordet etter artikkelen er navnet i ubestemt form med liten forbokstav; det kobles til navnet av <see cref="UbestemteFormer"/>.
+    /// [ENDRET etter tørrkjøringen 2026-12-07] Bare når den som oppretter, er Kongen, Stortinget eller departementet: «skal retten oppnevne en
+    /// gjeldsnemnd», «skal Finanstilsynet oppnevne et administrasjonsstyre» og «Den dataansvarlige skal opprette et fagråd» oppretter ett organ per
+    /// sak eller per virksomhet, ikke ett bestemt organ (målt: 14 av 18 O2-treff i tørrkjøringen var slike).</summary>
+    private static readonly Regex O2 = new(@"(?:\b(?:Kongen|Stortinget|[Dd]epartementet)\s+(?:skal\s+|kan\s+)?|\bskal\s+(?:Kongen|Stortinget|[Dd]epartementet)\s+)"
+        + @"(?:oppnevne|opprette|nedsette|oppnevner|oppretter|nedsetter)\s+(?:et|en|ei)\s+(?<ord>\p{Ll}+(?:" + Organord + @"))(?![\p{L}])",
+        RegexOptions.CultureInvariant);
 
     /// <summary>Opprettelsestreffene O1 og O3 for ett funn i en tekst.</summary>
     public static string? Opprettelsesregel(string tekst, Funn f)
     {
         if (f.Genitiv) return null;
-        if (f.Start > 0 && tekst[f.Start - 1] == '(' && f.Start + f.Lengde < tekst.Length && tekst[f.Start + f.Lengde] == ')') return "O3";
+        // O3: navnet i parentes, og ordet rett foran parentesen er navnet i ubestemt form («Det interdepartementale polarutvalg (Polarutvalget)»,
+        // «Statens finansfond (Finansfondet)»). [ENDRET etter tørrkjøringen] Uten det kravet traff parentesen kildehenvisninger («Trafikkskilt
+        // (Vegdirektoratet)»), forkortelser for utenlandske rettsakter («… verdipapirhandel m.v. (Kredittilsynet)») og koordinatlister.
+        if (f.Start > 1 && tekst[f.Start - 1] == '(' && f.Start + f.Lengde < tekst.Length && tekst[f.Start + f.Lengde] == ')')
+        {
+            var foran = Regex.Match(tekst[..(f.Start - 1)], @"(\p{L}+)\s*$");
+            return foran.Success && UbestemteFormer(f.Grunnform).Contains(foran.Groups[1].Value) ? "O3" : null;
+        }
         return O1.IsMatch(tekst[(f.Start + f.Lengde)..]) ? "O1" : null;
     }
 
@@ -248,6 +259,16 @@ public static class KiAktorsveipRegler
         // [Ny, prosjekteierens avgjørelse 2026-12-07 (4 og 2)] Ingen enhet har navnet i dag. Oppretter lovteksten organet entydig (i én rettskilde),
         // er det en aktør uten orgnr. Det går foran historikken: et organ loven oppretter, er ikke et utgått navn (Pasientskadenemnda, juristrunde 1).
         var oKilder = (opprettelser ?? []).Select(o => o.RettskildeId).Distinct().Count();
+        // [Ny etter tørrkjøringen] Har registeret en enhet i offentlig forvaltning med navnet i ubestemt form til slutt («NORGES FORSKNINGSRÅD» for
+        // «Forskningsrådet»), kan navnet være en kortform for den. Det gjettes ikke, og det opprettes heller ikke en aktør uten orgnr ved siden av.
+        var ubestemte = UbestemteFormer(navn).Select(u => " " + u.ToUpperInvariant()).ToList();
+        var kortformFor = sok.Where(t => t.Aktiv && OffentligSektor.Contains(t.Sektor) && ubestemte.Any(u => Normaliser(t.Navn).EndsWith(u, StringComparison.Ordinal)))
+            .Select(t => t.Orgnr + " " + t.Navn).Distinct().ToList();
+        if (oKilder >= 1 && kortformFor.Count > 0)
+        {
+            return Ute("E10", $"Lovteksten oppretter eller definerer organet, men registeret har {string.Join(", ", kortformFor)}: navnet kan være en kortform. "
+                + "Ingen aktør opprettes.");
+        }
         if (oKilder == 1)
         {
             var o = opprettelser![0];

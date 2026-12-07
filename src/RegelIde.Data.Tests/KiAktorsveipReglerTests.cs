@@ -137,10 +137,13 @@ public class KiAktorsveipReglerTests
     {
         var t1 = "Forbrukerklageutvalget er et faglig uavhengig forvaltningsorgan som ikke kan instrueres.";
         Assert.Equal("O1", KiAktorsveipRegler.Opprettelsesregel(t1, KiAktorsveipRegler.FinnKandidater(t1)[0]));
-        var t3 = "Kongen oppnevner en nemnd (Prøvenemnda) for saker etter loven.";
+        var t3 = "Det oppnevnes en prøvenemnd (Prøvenemnda) for saker etter loven.";
         Assert.Equal("O3", KiAktorsveipRegler.Opprettelsesregel(t3, KiAktorsveipRegler.FinnKandidater(t3).Single(f => f.Grunnform == "Prøvenemnda")));
         var t0 = "Saken kan påklages til Pasientskadenemnda av den som krever erstatning.";
         Assert.Null(KiAktorsveipRegler.Opprettelsesregel(t0, KiAktorsveipRegler.FinnKandidater(t0)[0]));
+        var kilde = "Håndbok – Del 1 Trafikkskilt (Vegdirektoratet).";
+        Assert.Null(KiAktorsveipRegler.Opprettelsesregel(kilde, KiAktorsveipRegler.FinnKandidater(kilde).Single(f => f.Grunnform == "Vegdirektoratet")));
+        Assert.Empty(KiAktorsveipRegler.FinnO2("Når åpning av gjeldsforhandling er avsagt, skal retten straks oppnevne en gjeldsnemnd."));
         var o2 = KiAktorsveipRegler.FinnO2("(1) Etter hvert stortingsvalg skal Stortinget oppnevne et riksvalgstyre som fungerer i fire år.").Single();
         Assert.Equal("riksvalgstyre", o2.Ord);
         Assert.Contains("riksvalgstyre", KiAktorsveipRegler.UbestemteFormer("Riksvalgstyret"));
@@ -157,6 +160,13 @@ public class KiAktorsveipReglerTests
         var helseklage = Treff("984936966", "NASJONALT KLAGEORGAN FOR HELSETJENESTEN", historikk: "PASIENTSKADENEMNDA");
         Assert.Equal("C1", KiAktorsveipRegler.Klassifiser("Pasientskadenemnda", new KiAktorKjente(), [], null, [helseklage]).Regel);
         Assert.Equal("B2", KiAktorsveipRegler.Klassifiser("Pasientskadenemnda", new KiAktorKjente(), [], null, [helseklage], null, [Opp(kilde)]).Regel);
+    }
+
+    [Fact]
+    public void En_mulig_kortform_for_en_enhet_i_registeret_er_e10()
+    {
+        var nfr = Treff("970141669", "NORGES FORSKNINGSRÅD");
+        Assert.Equal("E10", KiAktorsveipRegler.Klassifiser("Forskningsrådet", new KiAktorKjente(), [nfr], null, [], null, [Opp(Guid.NewGuid())]).Regel);
     }
 
     [Fact]
