@@ -1,0 +1,144 @@
+namespace RegelIde.Data.Tests;
+
+/// <summary>
+/// [Ny, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] De rene reglene uten database og nettverk. Spørsmålene: hvilke navn i en tekst er
+/// kandidater, og hvilken klasse (a–e) gir katalogen og Enhetsregisteret? Treffene er bygget som registeret svarte 2026-12-07 (verifisert live
+/// for Utdanningsdirektoratet, Skatteetaten, Klagenemnda og Patentstyret), ikke hentet i testen.
+/// </summary>
+public class KiAktorsveipReglerTests
+{
+    private static KiBrregTreff Treff(string orgnr, string navn, string sektor = "6100", bool aktiv = true, params string[] historikk) =>
+        new(orgnr, navn, "ORGL", sektor, aktiv, null, null, historikk.Select(h => new BrregHistoriskNavn { Navn = h, FraDato = "1995-01-01", TilDato = "2011-01-03" }).ToList());
+
+    [Fact]
+    public void Kandidatene_er_organord_med_stor_forbokstav_og_genitiv_gir_grunnformen()
+    {
+        var funn = KiAktorsveipRegler.FinnKandidater(
+            "Utdanningsdirektoratet fører tilsyn. Saken sendes Utdanningsdirektoratets klagenemnd, jf. Foretaksregisteret og Området.");
+        Assert.Equal(["Utdanningsdirektoratet", "Utdanningsdirektoratet", "Foretaksregisteret"], funn.Select(f => f.Grunnform));
+        Assert.True(funn[1].Genitiv);
+        Assert.Equal("Utdanningsdirektoratets", funn[1].Tekst);
+    }
+
+    [Fact]
+    public void Smaa_bokstaver_og_ord_etter_bindestrek_er_ikke_kandidater()
+    {
+        Assert.Empty(KiAktorsveipRegler.FinnKandidater("direktoratet kan be Arbeids- og velferdsetaten om opplysninger, jf. EØS-Tilsynet"));
+    }
+
+    [Fact]
+    public void Flerordsmonsteret_fra_navnekandidatsveipet_er_med()
+    {
+        var funn = KiAktorsveipRegler.FinnKandidater("Saken avgjøres av Statens vegvesen og EOS-utvalget.");
+        Assert.Contains(funn, f => f.Grunnform == "Statens vegvesen");
+        Assert.Contains(funn, f => f.Grunnform == "EOS-utvalget");
+    }
+
+    private static KiAktorKjente Kjente()
+    {
+        var k = new KiAktorKjente();
+        k.Aktorer["mattilsynet"] = (Guid.NewGuid(), "navneform");
+        k.Aktorer["skatteetaten"] = (Guid.NewGuid(), "registernavn");
+        k.Orgnr["974761076"] = k.Aktorer["skatteetaten"].VirksomhetId;
+        k.Nodebegreper["kommunestyret"] = "klasse";
+        k.Generiske.Add("utdanningsdirektoratet");
+        k.Generiske.Add("departementet");
+        return k;
+    }
+
+    [Fact]
+    public void Kjent_navneform_og_nodebegrep_er_a_uten_oppslag()
+    {
+        Assert.Equal(("a", "A2"), Klasse(KiAktorsveipRegler.Klassifiser("Mattilsynet", Kjente(), null, null, [])));
+        Assert.Equal(("a", "A3"), Klasse(KiAktorsveipRegler.Klassifiser("Kommunestyret", Kjente(), null, null, [])));
+    }
+
+    [Fact]
+    public void Et_register_er_ikke_en_aktor()
+    {
+        Assert.Equal(("d", "D1"), Klasse(KiAktorsveipRegler.Klassifiser("Foretaksregisteret", Kjente(), null, null, [])));
+        // Brønnøysundregistrene er flertall og en etat, ikke regel D1.
+        Assert.NotEqual("D1", KiAktorsveipRegler.Klassifiser("Brønnøysundregistrene", Kjente(), [], null, []).Regel);
+    }
+
+    [Fact]
+    public void Ett_eksakt_aktivt_treff_i_offentlig_forvaltning_er_b_ogsaa_naar_ordet_er_tagget_generisk()
+    {
+        var udir = Treff("970018131", "UTDANNINGSDIREKTORATET");
+        var k = KiAktorsveipRegler.Klassifiser("Utdanningsdirektoratet", Kjente(), [udir, Treff("1", "NTL UTDANNINGSDIREKTORATET", "7000")], null, []);
+        Assert.Equal(("b", "B1"), Klasse(k));
+        Assert.Equal("970018131", k.Treff!.Orgnr);
+        Assert.Equal("utdanningsdirektoratet", k.GeneriskNavneform);
+    }
+
+    [Fact]
+    public void Mellomrom_i_registernavnet_slaas_sammen()
+    {
+        var k = KiAktorsveipRegler.Klassifiser("Lotteri- og stiftelsestilsynet", new KiAktorKjente(), [Treff("982391490", "LOTTERI-  OG STIFTELSESTILSYNET")], null, []);
+        Assert.Equal("B1", k.Regel);
+    }
+
+    [Fact]
+    public void Ingen_gjetting_flere_treff_utenfor_sektor_slettet_og_ingen_treff_er_e()
+    {
+        Assert.Equal("E1", KiAktorsveipRegler.Klassifiser("Klagenemnda", new KiAktorKjente(), [Treff("1", "KLAGENEMNDA"), Treff("2", "KLAGENEMNDA")], null, []).Regel);
+        Assert.Equal("E2", KiAktorsveipRegler.Klassifiser("Utstyret", new KiAktorKjente(), [Treff("3", "UTSTYRET", "2100")], null, []).Regel);
+        Assert.Equal("E6", KiAktorsveipRegler.Klassifiser("Vegtilsynet", new KiAktorKjente(), [Treff("4", "VEGTILSYNET", aktiv: false)], null, []).Regel);
+        Assert.Equal("E3", KiAktorsveipRegler.Klassifiser("Studentombudet", new KiAktorKjente(), [Treff("5", "STUDENTOMBUDET VED UIO")], null, []).Regel);
+        Assert.Equal("E4", KiAktorsveipRegler.Klassifiser("Valgdirektoratet", new KiAktorKjente(), null, "Tidsavbrudd", []).Regel);
+    }
+
+    [Fact]
+    public void Et_generisk_ord_uten_treff_er_a5_ikke_e()
+    {
+        Assert.Equal(("a", "A5"), Klasse(KiAktorsveipRegler.Klassifiser("Departementet", Kjente(), [], null, [])));
+    }
+
+    [Fact]
+    public void Treff_med_orgnr_som_alt_er_i_katalogen_er_a4()
+    {
+        var k = KiAktorsveipRegler.Klassifiser("Skatteetaten", new KiAktorKjente { Orgnr = { ["974761076"] = Guid.Empty } }, [Treff("974761076", "SKATTEETATEN")], null, []);
+        Assert.Equal(("a", "A4"), Klasse(k));
+    }
+
+    [Fact]
+    public void Et_historisk_navn_paa_en_enhet_er_c_med_enheten_og_flere_er_e5()
+    {
+        var skatteetaten = Treff("974761076", "SKATTEETATEN", historikk: "SKATTEDIREKTORATET");
+        var k = KiAktorsveipRegler.Klassifiser("Skattedirektoratet", Kjente(), [], null, [skatteetaten]);
+        Assert.Equal(("c", "C1"), Klasse(k));
+        Assert.Equal("974761076", k.Treff!.Orgnr);
+        Assert.NotNull(k.VirksomhetId); // målet er i katalogen
+        var annen = Treff("999", "ANNEN ETAT", historikk: "SKATTEDIREKTORATET");
+        Assert.Equal("E5", KiAktorsveipRegler.Klassifiser("Skattedirektoratet", Kjente(), [], null, [skatteetaten, annen]).Regel);
+    }
+
+    [Fact]
+    public void Forvaltningsnivaa_bare_for_komm_og_fylk()
+    {
+        Assert.Equal("kommune", KiAktorsveipTjeneste.Forvaltningsnivaa("KOMM"));
+        Assert.Equal("fylkeskommune", KiAktorsveipTjeneste.Forvaltningsnivaa("FYLK"));
+        Assert.Null(KiAktorsveipTjeneste.Forvaltningsnivaa("ORGL"));
+    }
+
+    [Fact]
+    public void Endringsformelen_gir_bevis_for_en_sammenslaing()
+    {
+        var bevis = KiAktorsveipRegler.FinnEndringsformel("I § 3 skal «Stiftelsestilsynet» endres til «Lotteri- og stiftelsestilsynet».", "Stiftelsestilsynet").ToList();
+        Assert.Equal("Lotteri- og stiftelsestilsynet", Assert.Single(bevis).Ny);
+    }
+
+    [Fact]
+    public void Spor_en_maskinelt_foreslatt_aktor_er_ikke_kvalitetssikret()
+    {
+        Assert.False(Spor.ErNodeKvalitetssikret(Strukturkanter.MaskineltForeslatt, KiAktorsveipTjeneste.KildeNyAktor));
+        Assert.True(Spor.ErNodeKvalitetssikret(Strukturkanter.Godkjent, "seed"));
+        var merke = LeddMerke.ForVirksomhet(new Virksomhet { Navn = "UTDANNINGSDIREKTORATET", Godkjenning = Strukturkanter.MaskineltForeslatt,
+            OppdagelsesKilde = KiAktorsveipTjeneste.KildeNyAktor }, Presisjonsregister.Standard);
+        Assert.True(merke.Maskinelt);
+        Assert.False(merke.Kvalitetssikret);
+        Assert.False(LeddMerke.ForVirksomhet(new Virksomhet { Navn = "X", OppdagelsesKilde = "seed" }, Presisjonsregister.Standard).Maskinelt);
+    }
+
+    private static (string, string) Klasse(KiAktorKlassifisering k) => (k.Klasse, k.Regel);
+}
