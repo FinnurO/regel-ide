@@ -1,0 +1,146 @@
+using System.Collections.Concurrent;
+using System.Globalization;
+using System.Net;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+
+namespace RegelIde.Data;
+
+/// <summary>Et søketreff i Forvaltningsdatabasen. <paramref name="Eksakt"/> = navnet eller kortnavnet er lik søketeksten (uten skille på store og
+/// små bokstaver). Søket i databasen er et delstrengsøk, også i tidligere navn, så et treff som ikke er eksakt, kan likevel være riktig enhet.</summary>
+public sealed record FdbSoketreff(int Id, string Navn, string? Kortnavn, string? Etablert, string? Nedlagt, bool Aktiv, bool Eksakt, string Lenke);
+
+/// <summary>En hendelse i endringshistorien, slik databasen har den. <paramref name="Dato"/> betyr ulike ting per kode (siste dag, virkningsdag
+/// eller første dag med nytt navn) og er ikke regnet om. <paramref name="BekreftetDato"/> = false betyr at databasen selv ikke har bekreftet den.</summary>
+public sealed record FdbHendelse(int? Id, int? Endringskode, string? Endringstype, string? Dato, bool? BekreftetDato, string? Navn, string? Kortnavn,
+    string? Overordnet, IReadOnlyList<FdbRelasjon> Relasjoner, string? Dokumentasjon, IReadOnlyList<string> Stortingssaker);
+
+public sealed record FdbRelasjon(int Id, string Navn);
+
+/// <summary>En enhet med endringshistorie. Feltene er databasens; ingenting er tolket inn i vår modell.</summary>
+public sealed record FdbEnhet(int Id, string Navn, string? Kortnavn, string? Tilknytningsform, string? Overordnet, string? Etablert, string? Etableringstype,
+    string? Nedlagt, string? Nedleggelsestype, bool Aktiv, IReadOnlyList<long> Organisasjonsnumre, IReadOnlyList<FdbRelasjon> OpprettetFra,
+    IReadOnlyList<FdbRelasjon> NedlagtTil, IReadOnlyList<FdbHendelse> Endringshistorie, string Lenke);
+
+/// <summary>Svaret med kildeangivelsen og forbeholdet som alltid følger med.</summary>
+public sealed record FdbSvar<T>(T Data, string Sitering, string Forbehold, DateTimeOffset Hentet, bool FraCache);
+
+/// <summary>Databasen svarte ikke, eller svarte med en feil. Meldingen sier hva som skjedde; ingenting gjettes.</summary>
+public sealed class FdbUtilgjengeligException(string melding) : Exception(melding);
+
+/// <summary>
+/// [Ny, prosjekteierens avgjørelse 2026-12-07] Oppslag i Forvaltningsdatabasen (Sikt) for modellerere og agenter (CLAUDE.md §24). Bare de åpne
+/// endepunktene i API-et (søk, enhet, endringshistorie), uten token. Ingenting lagres i basen: svarene caches i prosessen i
+/// <see cref="CacheVarighet"/>, og en feil caches aldri. Det går minst <see cref="Pause"/> mellom kallene til Sikt.
+/// <para>
+/// Databasen er aldri hjemmel. Hvert svar har siteringen i Sikts faste form («All bruk av data må siteres», forsiden) og forbeholdet. Lisensen er
+/// ikke avklart; bulkimport (forslag C) venter på svar fra Sikt.
+/// </para>
+/// </summary>
+public sealed class ForvaltningsdatabaseKlient(HttpClient http)
+{
+    public const string ApiBase = "https://forvaltningsdatabasen-api.sikt.no";
+    public const string Nettsted = "https://forvaltningsdatabasen.sikt.no/";
+    public static TimeSpan CacheVarighet { get; set; } = TimeSpan.FromHours(24);
+    public static TimeSpan Pause { get; set; } = TimeSpan.FromMilliseconds(300);
+
+    public const string Forbehold = "Ekstern kilde utenfor korpus, aldri hjemmel (CLAUDE.md §24). Brukes til å verifisere aktørfunn, som ekstern "
+        + "dokumentasjon og til å finne vedtaket i korpuset. En enhet i databasen er ikke nødvendigvis et rettslig organ (sekretariat, etatspost, "
+        + "avdeling), og identiteten avgjøres av vedtaket. Datoene er ikke regnet om til vår konvensjon. Lisensen er ikke avklart med Sikt.";
+
+    /// <summary>Sikts faste siteringsform (forsiden av forvaltningsdatabasen.sikt.no), med hentedatoen.</summary>
+    public static string Sitering(DateTimeOffset hentet) =>
+        "Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet "
+        + hentet.UtcDateTime.ToString("d. MMMM yyyy", CultureInfo.GetCultureInfo("nb-NO")) + ", "
+        + $"fra {Nettsted}";
+
+    private static readonly ConcurrentDictionary<string, (DateTimeOffset Hentet, string Json)> Cache = new();
+    private static readonly SemaphoreSlim Laas = new(1, 1);
+    private static DateTimeOffset _sisteKall = DateTimeOffset.MinValue;
+
+    /// <summary>For tester.</summary>
+    public static void TomCache() => Cache.Clear();
+
+    private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web) { NumberHandling = JsonNumberHandling.AllowReadingFromString };
+
+    public async Task<FdbSvar<IReadOnlyList<FdbSoketreff>>> SokAsync(string navn, CancellationToken ct = default)
+    {
+        var (json, hentet, fraCache) = await HentAsync("/api/v1/enheter?q=" + Uri.EscapeDataString(navn.Trim()), ct);
+        var rader = JsonSerializer.Deserialize<List<Soketreff>>(json, Json) ?? [];
+        var s = navn.Trim();
+        var treff = rader.Select(r => new FdbSoketreff(r.Id, r.Name ?? "", r.ShortName, r.Established, r.Dissolved, r.Active ?? r.Dissolved is null,
+                string.Equals(r.Name?.Trim(), s, StringComparison.OrdinalIgnoreCase) || string.Equals(r.ShortName?.Trim(), s, StringComparison.OrdinalIgnoreCase),
+                Lenke(r.Id)))
+            .OrderByDescending(t => t.Eksakt).ToList();
+        return new FdbSvar<IReadOnlyList<FdbSoketreff>>(treff, Sitering(hentet), Forbehold, hentet, fraCache);
+    }
+
+    /// <returns>Null når databasen ikke har enheten (404).</returns>
+    public async Task<FdbSvar<FdbEnhet>?> EnhetAsync(int id, CancellationToken ct = default)
+    {
+        var e = await HentAsync($"/api/v1/enheter/{id}", ct, tillat404: true);
+        if (e.Json is null) return null;
+        var h = await HentAsync($"/api/v1/enheter/{id}/endringshistorie", ct, tillat404: true);
+        var r = JsonSerializer.Deserialize<Enhetsrad>(e.Json, Json)!;
+        var hist = h.Json is null ? [] : JsonSerializer.Deserialize<List<Hendelsesrad>>(h.Json, Json) ?? [];
+        var enhet = new FdbEnhet(r.Id, r.Name ?? "", r.ShortName, r.AffiliationTypeName, r.ParentName, r.Established, r.EstablishmentType, r.Dissolved,
+            r.DissolutionType, r.Active ?? r.Dissolved is null, r.OrganizationNumbers ?? [], Rel(r.CreationRelations), Rel(r.DissolutionRelations),
+            hist.OrderBy(x => x.Tidspunkt, StringComparer.Ordinal).Select(x => new FdbHendelse(x.Id, x.Endringskode, x.EndringskodeNavn, x.Tidspunkt,
+                x.BekreftetDato, x.LangtNavn, x.KortNavn, x.OverordnetNavn, Rel(x.Relasjoner), x.Dok, x.Stortingetsaksnummer?.Select(s => s.ToString()).ToList() ?? []))
+                .ToList(),
+            Lenke(r.Id));
+        var hentet = e.Hentet < h.Hentet ? e.Hentet : h.Hentet;
+        return new FdbSvar<FdbEnhet>(enhet, Sitering(hentet), Forbehold, hentet, e.FraCache && h.FraCache);
+    }
+
+    public static string Lenke(int id) => $"{Nettsted}enheter/{id}";
+
+    private static List<FdbRelasjon> Rel(List<Relasjonsrad>? r) => r?.Select(x => new FdbRelasjon(x.Id, x.Name ?? "")).ToList() ?? [];
+
+    private async Task<(string? Json, DateTimeOffset Hentet, bool FraCache)> HentAsync(string sti, CancellationToken ct, bool tillat404 = false)
+    {
+        if (Cache.TryGetValue(sti, out var c) && DateTimeOffset.UtcNow - c.Hentet < CacheVarighet) return (c.Json, c.Hentet, true);
+        await Laas.WaitAsync(ct);
+        try
+        {
+            if (Cache.TryGetValue(sti, out c) && DateTimeOffset.UtcNow - c.Hentet < CacheVarighet) return (c.Json, c.Hentet, true);
+            var vent = Pause - (DateTimeOffset.UtcNow - _sisteKall);
+            if (vent > TimeSpan.Zero) await Task.Delay(vent, ct);
+            HttpResponseMessage svar;
+            try
+            {
+                svar = await http.GetAsync(ApiBase + sti, ct);
+            }
+            catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException && !ct.IsCancellationRequested)
+            {
+                throw new FdbUtilgjengeligException($"Forvaltningsdatabasen svarte ikke ({ex.Message}).");
+            }
+            finally
+            {
+                _sisteKall = DateTimeOffset.UtcNow;
+            }
+            using (svar)
+            {
+                if (svar.StatusCode == HttpStatusCode.NotFound && tillat404) return (null, DateTimeOffset.UtcNow, false);
+                if (!svar.IsSuccessStatusCode) throw new FdbUtilgjengeligException($"Forvaltningsdatabasen svarte {(int)svar.StatusCode} på {sti}.");
+                var json = await svar.Content.ReadAsStringAsync(ct);
+                var na = DateTimeOffset.UtcNow;
+                Cache[sti] = (na, json);
+                return (json, na, false);
+            }
+        }
+        finally
+        {
+            Laas.Release();
+        }
+    }
+
+    // ---- Databasens JSON (bare feltene vi viser) ----
+    private sealed record Soketreff(int Id, string? Name, string? ShortName, string? Established, string? Dissolved, bool? Active);
+    private sealed record Relasjonsrad(int Id, string? Name);
+    private sealed record Enhetsrad(int Id, string? Name, string? ShortName, string? AffiliationTypeName, string? ParentName, string? Established,
+        string? EstablishmentType, string? Dissolved, string? DissolutionType, bool? Active, List<long>? OrganizationNumbers,
+        List<Relasjonsrad>? CreationRelations, List<Relasjonsrad>? DissolutionRelations);
+    private sealed record Hendelsesrad(int? Id, int? Endringskode, string? EndringskodeNavn, string? Tidspunkt, bool? BekreftetDato, string? LangtNavn,
+        string? KortNavn, string? OverordnetNavn, List<Relasjonsrad>? Relasjoner, string? Dok, List<JsonElement>? Stortingetsaksnummer);
+}

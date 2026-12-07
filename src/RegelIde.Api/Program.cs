@@ -202,6 +202,8 @@ builder.Services.AddScoped<LovdataResynkPlanleggerTjeneste>();
 builder.Services.AddHostedService<LovdataResynkPlanleggerBakgrunnstjeneste>();
 builder.Services.AddHttpClient<OppgaveregisterHenter>();
 builder.Services.AddHttpClient<BrregKlient>();
+// [Ny, prosjekteierens avgjørelse 2026-12-07] Oppslag i Forvaltningsdatabasen (Sikt), åpne endepunkter, cache i prosessen, ingen lagring.
+builder.Services.AddHttpClient<ForvaltningsdatabaseKlient>();
 // [Ny, registernavn-runden, 2026-09-08] Setter Virksomhet.Navn til Brregs egen form for alle rader i
 // katalogfila, og oppretter navneformene visningen bruker (SSR for kommuner, SNL/godkjent liste for
 // resten). BackgroundService og ikke et steg i oppstartsblokken: første kjøring gjør inntil 447
@@ -1909,6 +1911,7 @@ kildefeil.MapPost("/{id:guid}/avvis", async (Guid id, AvvisKildefeilRequest body
 
 // [Ny, issue #429] Funn til vurdering — endepunktene står i FunnEndepunkter.cs.
 app.MapFunnEndepunkter();
+app.MapForvaltningsdatabaseEndepunkter(); // [Ny, 2026-12-07] oppslag i Forvaltningsdatabasen (Sikt), aldri hjemmel
 app.MapHjemmelsstatusEndepunkter(); // [Ny, issue #472 PR 1]
 // [Ny, issue #440] Aktørkøen — endepunktene står i AktorkoEndepunkter.cs.
 app.MapAktorkoEndepunkter();
