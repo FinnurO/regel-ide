@@ -292,16 +292,6 @@ public static class KiAktorsveipRegler
         var ubestemte = UbestemteFormer(navn).Select(u => " " + u.ToUpperInvariant()).ToList();
         var kortformFor = sok.Where(t => t.Aktiv && OffentligSektor.Contains(t.Sektor) && ubestemte.Any(u => Normaliser(t.Navn).EndsWith(u, StringComparison.Ordinal)))
             .Select(t => t.Orgnr + " " + t.Navn).Distinct().ToList();
-        // [Ny, avgjørelsen på #542] Et organ hver virksomhet eller skole skal ha (E12), og et ord et navngitt organ «er» (E13), er ikke én aktør.
-        if (perEnhet)
-        {
-            return Ute("E12", "Loven pålegger hver virksomhet, skole eller lignende å ha et slikt organ: det er ett organ per enhet, ikke én aktør.");
-        }
-        if (rolle)
-        {
-            return Ute("E13", "Korpuset sier at et navngitt organ «er» dette (for eksempel «Statens havarikommisjon er undersøkelsesmyndighet»): det er en rolle, "
-                + "ikke et eget organ.");
-        }
         if (oKilder >= 1 && kortformFor.Count > 0)
         {
             return Ute("E10", $"Lovteksten oppretter eller definerer organet, men registeret har {string.Join(", ", kortformFor)}: navnet kan være en kortform. "
@@ -309,6 +299,17 @@ public static class KiAktorsveipRegler
         }
         if (oKilder == 1)
         {
+            // [Ny, avgjørelsen på #542] Et organ hver virksomhet eller skole skal ha (E12), og et ord et navngitt organ «er» (E13), er ikke én aktør.
+            // Reglene stopper bare B2: de avgjør ikke noe annet (et navn i flertall som er gått over i en annen enhet, er fortsatt C3).
+            if (perEnhet)
+            {
+                return Ute("E12", "Loven pålegger hver virksomhet, skole eller lignende å ha et slikt organ: det er ett organ per enhet, ikke én aktør.");
+            }
+            if (rolle)
+            {
+                return Ute("E13", "Korpuset sier at et navngitt organ «er» dette (for eksempel «Statens havarikommisjon er undersøkelsesmyndighet»): det er "
+                    + "en rolle, ikke et eget organ.");
+            }
             var o = opprettelser![0];
             return new KiAktorKlassifisering(KiAktorklasse.NyBrreg, "B2",
                 $"Ingen enhet i Enhetsregisteret har navnet, men lovteksten oppretter organet (regel {o.Regel}): «{o.Utdrag}».")

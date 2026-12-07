@@ -234,6 +234,9 @@ public class KiAktorsveipReglerTests
         var k = KiAktorsveipRegler.Klassifiser("Regionvegkontoret", new KiAktorKjente(), [], null, [], new DateOnly(2019, 12, 13), null, bevis);
         Assert.Equal(("c", "C3"), Klasse(k));
         Assert.Equal(bevis.NyVirksomhetId, k.VirksomhetId);
+        // E12 stopper bare B2: korpuset har også «hver … skal ha et regionvegkontor», men navnet er fortsatt C3.
+        Assert.Equal("C3", KiAktorsveipRegler.Klassifiser("Regionvegkontoret", new KiAktorKjente(), [], null, [], new DateOnly(2019, 12, 13), null, bevis,
+            perEnhet: true).Regel);
     }
 
     [Fact]
