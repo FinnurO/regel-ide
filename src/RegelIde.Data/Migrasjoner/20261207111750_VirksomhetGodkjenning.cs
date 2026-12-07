@@ -20,31 +20,27 @@ namespace RegelIde.Data.Migrasjoner
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.AddColumn<string>(
-                name: "godkjenning",
-                table: "virksomheter",
-                type: "text",
-                nullable: false,
-                defaultValue: "godkjent");
-
-            migrationBuilder.AddColumn<string>(
-                name: "oppdagelses_kilde",
-                table: "virksomheter",
-                type: "text",
-                nullable: true);
+            // ADD COLUMN IF NOT EXISTS (samme mønster som NedlagteAktorerOgEndringsmarkor): testene som migrerer til et historisk punkt, legger
+            // senere kolonner til med HistoriskSkjema og migrerer videre etterpå.
+            migrationBuilder.Sql("""
+                ALTER TABLE virksomheter ADD COLUMN IF NOT EXISTS godkjenning text NOT NULL DEFAULT 'godkjent';
+                ALTER TABLE virksomheter ADD COLUMN IF NOT EXISTS oppdagelses_kilde text;
+                """);
 
             migrationBuilder.Sql("""
                 UPDATE virksomheter v SET oppdagelses_kilde = CASE
                     WHEN v.livsstatus = 'nedlagt' THEN 'monster:livslop'
                     WHEN EXISTS (SELECT 1 FROM proveniens p WHERE p.entitet_type = 'virksomhet' AND p.entitet_id = v."Id" AND p.handling = 'opprettet'
                                  AND p.endret_av NOT LIKE 'seed%' AND p.endret_av NOT LIKE 'migrasjon%') THEN 'manuell'
-                    ELSE 'seed' END;
+                    ELSE 'seed' END
+                WHERE v.oppdagelses_kilde IS NULL;
                 """);
 
-            migrationBuilder.AddCheckConstraint(
-                name: "ck_virksomheter_godkjenning",
-                table: "virksomheter",
-                sql: "godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist')");
+            migrationBuilder.Sql("""
+                ALTER TABLE virksomheter DROP CONSTRAINT IF EXISTS ck_virksomheter_godkjenning;
+                ALTER TABLE virksomheter ADD CONSTRAINT ck_virksomheter_godkjenning
+                    CHECK (godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist'));
+                """);
         }
 
         /// <inheritdoc />
