@@ -1754,3 +1754,37 @@ egen variant.
   ikke registrert». Kanten går fra etterfølgeren til den nedlagte (docs/33 §5.9). Mens kantene lastes, eller når kallet feiler, står ingen
   påstand om etterfølgeren.
 - **«Start her»** sier «7 av N departementer» og har lenken «Se alle N», som åpner lista over alle aktørene i rad 1 og ruller dit.
+
+## 62. KI-sporet og «Kvalitetssikret» (prosjekteierens avgjørelser 2026-12-07)
+
+Én modell, to linser. Godkjenningen er filteret (docs/33 §4.6), og ingenting kopieres. Reglene og tekstene står i den rene modulen
+`spor/spor.ts` (vitest), komponentene i `spor/SporVisning.tsx`. Ingen side lager sin egen variant.
+
+- **Sporet står i URL-en.** `?spor=kvalitetssikret` er «Kvalitetssikret». Uten parameter, eller med en ukjent verdi, er det KI-sporet. Det er
+  den avgjorte standarden, ikke en gjetning. `useSpor()` leser og bytter sporet og beholder resten av spørringen (`medSpor`).
+- **Banneret med bryteren** (`SporBanner`) står rett under H1 og er klistret øverst i innholdspanelet (`position: sticky`), så det er synlig
+  hele tiden mens siden rulles (AK 4). KI-sporet er `Alert` `warning` med «KI-sporet: maskinelt laget, ikke kvalitetssikret».
+  «Kvalitetssikret» er `info`, fordi det er en avgrensning og ikke en advarsel. Bryteren er en `ToggleGroup` med to valg, ikke en `Switch`.
+  Grunnen er at begge tilstandene har et navn. [ENDRET, Johanns svar 2026-12-07 (3)] Banneret i KI-sporet sier også at målingene er gjort av
+  KI, ikke av jurister.
+- **Merket per ledd** (`LeddMerkeTag`, regelen i `leddMerkeVisning`) erstatter godkjenningsmerket der kjeden har merker. Det samme gjelder
+  `StrukturkantTabell` med `merker`-propen.
+  - Et maskinelt ledd som ikke er godkjent: «KI-forslag, 0,91 (0,80–0,97), n=46, målt av KI-jurist 2026-12-03» `info`, eller «KI-forslag,
+    ikke målt» `warning`. En manglende måling er et synlig hull (§59). [ENDRET, Johanns svar 2026-12-07 (3)] Hvem som har målt, står i
+    merket etter `malt_av` i registeret: «målt av KI-jurist» (juristagenten på et utvalg) eller «målt mot KI-fasit» (treff mot den
+    KI-annoterte strukturfasiten). Er feltet ukjent, står bare «målt».
+  - Faglig vurdert fra fasiten har den låste teksten fra §46 og «, ikke målt» etter. [ENDRET, Johanns svar 2026-12-07 (1)] Det hører til
+    KI-sporet, og i «Kvalitetssikret» er det et hull med grunnen «Fra en KI-laget fasit».
+  - I «Kvalitetssikret» kommer grunnen til et hull fra API-et (`utelatt[].grunn`): forslag, KI-laget fasit, eller en node som bare er foreslått.
+  - Godkjent er «Godkjent» `neutral`. Et menneske har kontrollert leddet, så regelens presisjon legger ikke til noe.
+  - `title` har regelnavnet, k av n, utvalget, kilden og merknaden. Tallet kommer bare fra presisjonsregisteret, aldri fra et anslag.
+- **I «Kvalitetssikret»** er et premiss utenfor sporet et hull i cellen («Hull» `warning` med «Bare maskinelt foreslått, ikke
+  kvalitetssikret. Se KI-sporet.»). En tjeneste utenfor sporet er ingen rad. Den står i fanen «Hull». Innholdet i et ledd utenfor sporet vises
+  ikke.
+- **Hvor:** `/kjeden/:id`. «Til vurdering» har en setning i kortet «Barnehagedemoen» om at det som venter, står i KI-sporet, og at det flytter seg
+  ved godkjenning. Aktørsiden har ikke linsen ennå. Den viser fortsatt godkjenningsmerket per kant (§35).
+- **Kaldsjekket 2026-12-07** i kopien `regelide_kisporet` (API 5487, web 5473 med proxy). Siden ble åpnet fra forsiden via menyen «Kjeden», så
+  barnehageloven og «Vis for» Stavanger kommune. Sjekken viste:
+  - KI-sporet er standard, med banner og presisjon på leddene.
+  - Bryteren gir `?spor=kvalitetssikret`, og hullene står i cellene.
+  - Banneret står klistret ved rulling.
