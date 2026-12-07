@@ -3,11 +3,12 @@ import { Link as RouterLink } from 'react-router';
 import { Card, Link, Paragraph, Spinner, Table, Tag } from '@digdir/designsystemet-react';
 import { api } from '../api/client';
 import { rettskildeLenkeForId } from '../api/eidLenker';
-import type { Kompetansefamilie, RettskildeNodeDto, StrukturkantDto, Strukturkantkategori, StrukturnodeDto } from '../api/types';
+import type { Kompetansefamilie, LeddMerkeDto, RettskildeNodeDto, StrukturkantDto, Strukturkantkategori, StrukturnodeDto } from '../api/types';
 import { paragrafEtikett } from '../rettskilde/paragrafEtikett';
 import { Metatekst } from '../entitet/Metatekst';
 import { KILDETYPE_VISNING } from './KildeUtenforKorpus';
 import { DelegeringTag, GodkjenningTag, KunnskapsstatusTag } from './Utsagnsstatus';
+import { LeddMerkeTag } from '../spor/SporVisning';
 
 /**
  * [Ny, issue #311 «Strukturmodell 6», 2026-10-07] ÉN delt visning av strukturkanter (docs/33 §4.3) — brukt av
@@ -122,6 +123,8 @@ export interface StrukturkantTabellProps {
   utsagn?: (kant: StrukturkantDto) => ReactNode;
   /** [Ny, issue #390 AK 3] Overskriften på første kolonne (standard «Utsagn»). */
   utsagnOverskrift?: string;
+  /** [Ny, KI-sporet PR 2, docs/09 §62] Merkene per kant fra kjeden: erstatter godkjenningsmerket med status, regel og målt presisjon. */
+  merker?: Record<string, LeddMerkeDto>;
 }
 
 /**
@@ -129,7 +132,7 @@ export interface StrukturkantTabellProps {
  * og hjemmelen/kilden. `Card` ALLTID rendret med tom-tilstand inni (docs/09 §14/§28).
  */
 export function StrukturkantTabell({ kanter, tomTekst, visKategori = false, visHjemmelKilde = true, handlinger, visFamilie = false, utsagn,
-  utsagnOverskrift = 'Utsagn' }: StrukturkantTabellProps) {
+  utsagnOverskrift = 'Utsagn', merker }: StrukturkantTabellProps) {
   // Nodene per rettskilde, for «§ 36 sjette ledd» i stedet for rå eId (docs/09 §18) — lazy, samme mønster
   // som VirksomhetDetalj hadde for tildelingene.
   const [noder, setNoder] = useState<Map<string, RettskildeNodeDto[]>>(new Map());
@@ -200,7 +203,9 @@ export function StrukturkantTabell({ kanter, tomTekst, visKategori = false, visH
                       )}
                       {/* [Ny, issue #367] Kunnskapsstatus (metoden) og godkjenning (hvem) — to egne merker. */}
                       <KunnskapsstatusTag status={k.kunnskapsstatus} premisser={k.premissIder} />
-                      <GodkjenningTag status={k.status} oppdagelsesKilde={k.oppdagelsesKilde} />
+                      {merker?.[k.id]
+                        ? <LeddMerkeTag merke={merker[k.id]} />
+                        : <GodkjenningTag status={k.status} oppdagelsesKilde={k.oppdagelsesKilde} />}
                       {k.hjemmelEndretTidspunkt && (
                         <Tag data-size="sm" data-color="warning"
                           title={`Hjemmelens tekst er endret i en ny versjon (${k.hjemmelEndretTidspunkt.slice(0, 10)}). Ingenting annet er endret.`}>

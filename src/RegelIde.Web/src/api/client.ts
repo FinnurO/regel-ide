@@ -50,6 +50,7 @@ import type {
   KodelisteDto,
   KodelisteKodeDto,
   KjedeDto,
+  Spor,
   BarnehagedemoSjekklisteDto,
   KjedeoversiktDto,
   KodelisteRequest,
@@ -1365,8 +1366,12 @@ export const api = {
   /** [Ny, PR 4] Godkjenn (knytter skjemaet til kommunens instans av masteren) eller avvis et skjemaforslag. */
   behandleMasterforslag: (id: string, handling: 'godkjenn' | 'avvis') =>
     kall<{ id: string; status: string }>(`/api/tjenester-masterforslag/${id}/${handling}`, { method: 'POST' }),
-  hentKjeden: (rettskildeId: string, virksomhetId?: string) =>
-    kall<KjedeDto>(`/api/kjeden/${rettskildeId}${virksomhetId ? `?virksomhet=${encodeURIComponent(virksomhetId)}` : ''}`),
+  // [ENDRET, KI-sporet PR 2] + spor (standard ki i API-et; sendes alltid, så svaret aldri hviler på en standardverdi på serveren).
+  hentKjeden: (rettskildeId: string, virksomhetId: string | undefined, spor: Spor) => {
+    const q = new URLSearchParams({ spor });
+    if (virksomhetId) q.set('virksomhet', virksomhetId);
+    return kall<KjedeDto>(`/api/kjeden/${rettskildeId}?${q}`);
+  },
   hentKompetanseViaKlasse: (virksomhetId: string) =>
     kall<KompetanseViaKlasseDto>(`/api/virksomheter/${virksomhetId}/kompetanse-via-klasse`),
   /** [Ny, issue #441] Hjemmelen for at aktøren finnes (eller hullet, med «mest omtalt i» og «det som finnes»). */

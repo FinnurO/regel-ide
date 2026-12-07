@@ -33,6 +33,11 @@ export function BarnehagedemoKort() {
         <Metatekst>
           De fem stegene før demoen, i rekkefølge. {igjen} av {liste.steg.length} steg har noe igjen. Kortet forsvinner når alt er ferdig.
         </Metatekst>
+        {/* [Ny, KI-sporet PR 2, docs/09 §62] Det som venter her, er KI-sporet. En godkjenning flytter leddet til «Kvalitetssikret» uten kopi. */}
+        <Metatekst style={{ display: 'block' }}>
+          Alt som venter her, vises allerede i <Link asChild><RouterLink to="/kjeden">kjeden</RouterLink></Link> i KI-sporet, merket «maskinelt laget, ikke
+          kvalitetssikret». Det du godkjenner, flytter seg til sporet «Kvalitetssikret». Ingenting kopieres.
+        </Metatekst>
       </div>
       <Table data-size="sm" data-density="compact" style={{ width: '100%' }}>
         <Table.Head>

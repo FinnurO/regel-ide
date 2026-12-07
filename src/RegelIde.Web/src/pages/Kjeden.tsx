@@ -5,11 +5,15 @@ import {
 } from '@digdir/designsystemet-react';
 import { ApiError, api } from '../api/client';
 import { rettskildeLenkeForId } from '../api/eidLenker';
-import type { KjedeDto, KjedeHjemmelDto, KjedeLostDto, KjedeTjenesteDto, KjedeoversiktDto, StrukturkantDto, StrukturnodeDto } from '../api/types';
+import type {
+  KjedeDto, KjedeHjemmelDto, KjedeLostDto, KjedeTjenesteDto, KjedeoversiktDto, LeddMerkeDto, StrukturkantDto, StrukturnodeDto,
+} from '../api/types';
 import { Metatekst } from '../entitet/Metatekst';
 import { eidEtikett } from '../kjede/eidEtikett';
+import { LeddMerkeTag, SporBanner, useSpor } from '../spor/SporVisning';
+import { SPOR_NAVN, medSpor } from '../spor/spor';
 import { StrukturkantTabell, nodeHref } from '../strukturkant/StrukturkantTabell';
-import { GodkjenningTag, KunnskapsstatusTag } from '../strukturkant/Utsagnsstatus';
+import { KunnskapsstatusTag } from '../strukturkant/Utsagnsstatus';
 import { VirksomhetVelger } from '../virksomhet/VirksomhetVelger';
 import { useVirksomheter } from '../virksomhet/useVirksomheter';
 
@@ -49,9 +53,19 @@ function Hjemler({ hjemler, lov }: { hjemler: KjedeHjemmelDto[]; lov: string }) 
 }
 
 /** Aktøren for en rolle: løst for virksomheten (navn, lenke), eller premissets aktør på samlenivå, eller hullet. */
-function Aktorer({ t, rolle, kanter, navn }: {
+/** [Ny, KI-sporet PR 2] Teksten for et premiss som finnes, men ikke er i sporet (i «Kvalitetssikret»). */
+const UTELATT_TEKST: Record<string, string> = {
+  maskinelt_foreslatt: 'Bare maskinelt foreslått, ikke kvalitetssikret.',
+  manuelt_foreslatt: 'Bare manuelt foreslått, ikke godkjent ennå.',
+};
+
+function Aktorer({ t, rolle, kanter, navn, merker }: {
   t: KjedeTjenesteDto; rolle: 'ansvarlig' | 'klageinstans'; kanter: Map<string, StrukturkantDto>; navn: (n: StrukturnodeDto) => string;
+  merker: Record<string, LeddMerkeDto>;
 }) {
+  // [Ny, KI-sporet PR 2, AK 2/3] Merket for premisset (status, regel, presisjon) under aktøren; i «Kvalitetssikret» er et premiss utenfor
+  // sporet et hull med forklaringen, ikke en tom celle.
+  const utelatt = t.utelatt.filter((u) => u.rolle === rolle);
   const lost = t.lost.filter((l) => l.rolle === rolle);
   const premisser = t.premisser.filter((p) => p.rolle === rolle).map((p) => kanter.get(p.strukturkantId)).filter((k): k is StrukturkantDto => !!k);
   const hull = t.kjenteHull.filter((h) => rolle === 'klageinstans' && h.startsWith('Premiss klageinstans'));
@@ -71,6 +85,7 @@ function Aktorer({ t, rolle, kanter, navn }: {
                 ? <Link asChild><RouterLink to={nodeHref(l.aktor)}>{navn(l.aktor)}</RouterLink></Link>
                 : <Tag data-size="sm" data-color="warning" title={l.hull ?? undefined}>Hull</Tag>}
               <Metatekst as="span" style={{ display: 'block' }}>{hjemmeltekst(ls.map((x) => kanter.get(x.premissKantId)))}</Metatekst>
+              <LeddMerkeTag merke={merker[l.premissKantId]} />
               {l.hull && <Metatekst as="span" style={{ display: 'block' }}>{l.hull}</Metatekst>}
             </div>
           );
@@ -87,9 +102,19 @@ function Aktorer({ t, rolle, kanter, navn }: {
           <div key={ks[0].fra.id}>
             <Link asChild><RouterLink to={nodeHref(ks[0].fra)}>{navn(ks[0].fra)}</RouterLink></Link>
             <Metatekst as="span" style={{ display: 'block' }}>{hjemmeltekst(ks)}</Metatekst>
+            <LeddMerkeTag merke={merker[ks[0].id]} />
           </div>
         ))}
       </>
+    );
+  }
+  if (utelatt.length > 0) {
+    const tekst = [...new Set(utelatt.map((u) => UTELATT_TEKST[u.godkjenning] ?? `Ikke kvalitetssikret (${u.godkjenning}).`))].join(' ');
+    return (
+      <div>
+        <Tag data-size="sm" data-color="warning" title={tekst}>Hull</Tag>
+        <Metatekst as="span" style={{ display: 'block' }}>{tekst} Se KI-sporet.</Metatekst>
+      </div>
     );
   }
   return hull.length > 0 || rolle === 'klageinstans'
@@ -109,6 +134,7 @@ function Tjenesterad({ t, kjede, kanter, navn, oppdater }: {
     <Table.Row>
       <Table.Cell>
         <Link asChild><RouterLink to={`/tjenester/${t.id}`}>{t.tittel}</RouterLink></Link>
+        <div><LeddMerkeTag merke={kjede.merker[t.id]} /></div>
         {kjede.virksomhet && t.yter === false && <Metatekst style={{ display: 'block' }}>Ytes ikke av {navn({ type: 'virksomhet', id: kjede.virksomhet.id, navn: kjede.virksomhet.navn, nodetype: null })}.</Metatekst>}
         <Details data-size="sm">
           <Details.Summary>Kjeden ({premisskanter.length} {premisskanter.length === 1 ? 'premiss' : 'premisser'})</Details.Summary>
@@ -119,7 +145,7 @@ function Tjenesterad({ t, kjede, kanter, navn, oppdater }: {
               klageinstans og deltaker som cv:hasParticipation (rollen «klageinstans» finnes ikke i role-type-vokabularet).
               {t.malgruppe.length > 0 && <> Mottaker: {t.malgruppe.join('; ')}.</>}
             </Metatekst>
-            {t.godkjenning && t.oppdagelsesKilde && <div style={{ marginBottom: '0.5rem' }}><GodkjenningTag status={t.godkjenning} oppdagelsesKilde={t.oppdagelsesKilde} /></div>}
+            {/* [ENDRET, KI-sporet PR 2] Tjenestens merke står nå under tittelen (status, regel, presisjon), ikke her. */}
             {/* Godkjenningen gjelder tjenesten (tittel, hjemler, premissvalg). Premissene godkjennes hver for seg i forslagskøen (§36). */}
             {t.godkjenning !== 'godkjent' && t.godkjenning !== 'avvist' && (
               <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '0.75rem' }}>
@@ -128,16 +154,22 @@ function Tjenesterad({ t, kjede, kanter, navn, oppdater }: {
               </div>
             )}
             {feil && <Alert data-color="danger" data-size="sm" style={{ marginBottom: '0.5rem' }}>{feil}</Alert>}
-            <StrukturkantTabell kanter={premisskanter} tomTekst="Ingen premisser." />
+            <StrukturkantTabell kanter={premisskanter} tomTekst="Ingen premisser." merker={kjede.merker} />
+            {t.utelatt.length > 0 && (
+              <Metatekst style={{ display: 'block', marginBottom: '0.5rem' }}>
+                {t.utelatt.length} {t.utelatt.length === 1 ? 'premiss er' : 'premisser er'} ikke kvalitetssikret og vises ikke i dette sporet
+                ({t.utelatt.map((u) => `${u.rolle}: ${UTELATT_TEKST[u.godkjenning] ?? u.godkjenning}`).join(' ')}).
+              </Metatekst>
+            )}
             {t.lokaleSkjema.length > 0 && (
               <>
                 <Heading level={4} data-size="2xs" style={{ margin: '0.75rem 0 0.35rem' }}>Lokale skjema</Heading>
                 {t.lokaleSkjema.map((s) => (
                   <div key={s.forslagId}>
                     {s.url ? <Link href={s.url} target="_blank" rel="noopener noreferrer">{s.navn}</Link> : s.navn}{' '}
+                    <LeddMerkeTag merke={kjede.merker[s.forslagId]} />{' '}
                     {s.status === 'Venter' && (
                       <>
-                        <Tag data-size="sm" data-color="info" title={s.grunnlag}>Forslag</Tag>{' '}
                         <Button data-size="sm" variant="tertiary" onClick={() => utfor(api.behandleMasterforslag(s.forslagId, 'godkjenn'))}>Godkjenn</Button>
                         <Button data-size="sm" variant="tertiary" onClick={() => utfor(api.behandleMasterforslag(s.forslagId, 'avvis'))}>Avvis</Button>
                       </>
@@ -157,8 +189,8 @@ function Tjenesterad({ t, kjede, kanter, navn, oppdater }: {
         </Details>
       </Table.Cell>
       <Metatekst as={Table.Cell}><Hjemler hjemler={t.hjemler} lov={kjede.rettskildeId} /></Metatekst>
-      <Table.Cell><Aktorer t={t} rolle="ansvarlig" kanter={kanter} navn={navn} /></Table.Cell>
-      <Table.Cell><Aktorer t={t} rolle="klageinstans" kanter={kanter} navn={navn} /></Table.Cell>
+      <Table.Cell><Aktorer t={t} rolle="ansvarlig" kanter={kanter} navn={navn} merker={kjede.merker} /></Table.Cell>
+      <Table.Cell><Aktorer t={t} rolle="klageinstans" kanter={kanter} navn={navn} merker={kjede.merker} /></Table.Cell>
       <Table.Cell>
         <span style={{ display: 'inline-flex', gap: '0.4rem', flexWrap: 'wrap' }}>
           <KunnskapsstatusTag status={t.kunnskapsstatus} />
@@ -207,6 +239,8 @@ export function Kjeden() {
   const { rettskildeId } = useParams();
   const [sok, setSok] = useSearchParams();
   const virksomhetId = sok.get('virksomhet') ?? '';
+  // [Ny, KI-sporet PR 2, docs/09 §62] Sporet står i URL-en; uten parameter er det KI-sporet (avgjørelse 3).
+  const [spor, settSpor] = useSpor();
   const { virksomheter, visEier } = useVirksomheter();
   // Visningsnavnet (navneformen), ikke registernavnet i versaler (CLAUDE.md §0: registernavnet er avledet).
   const navn = (n: StrukturnodeDto) => (n.type === 'virksomhet' ? visEier(n.id) : n.navn);
@@ -220,18 +254,25 @@ export function Kjeden() {
     let avbrutt = false;
     setKjede(null);
     setFeil(null);
-    api.hentKjeden(rettskildeId, virksomhetId || undefined)
+    api.hentKjeden(rettskildeId, virksomhetId || undefined, spor)
       .then((k) => { if (!avbrutt) setKjede(k); })
       .catch((e) => { if (!avbrutt) setFeil(e instanceof ApiError ? e.message : 'Kunne ikke hente kjeden.'); });
     return () => { avbrutt = true; };
-  }, [rettskildeId, virksomhetId, teller]);
+  }, [rettskildeId, virksomhetId, spor, teller]);
 
   const kanter = useMemo(() => new Map((kjede?.kanter ?? []).map((k) => [k.id, k])), [kjede]);
   if (!rettskildeId) return <Oversikt />;
 
   const grupper = [...new Set([...GRUPPER, ...(kjede?.tjenester ?? []).map((t) => t.tjenesteomrade ?? 'Andre')])];
   const antallForslag = kjede?.tjenester.filter((t) => t.forslag).length ?? 0;
-  const alleHull = [...(kjede?.hull ?? []), ...(kjede?.tjenester ?? []).flatMap((t) => t.kjenteHull.map((h) => `${t.tittel}: ${h}`))];
+  // [ENDRET, KI-sporet PR 2] + det som ikke er i sporet (i «Kvalitetssikret»): tjenester og premisser som bare er foreslått, er hull der.
+  // To premisser for samme rolle gir samme tekst; hullet telles én gang (og nøkkelen i lista er unik).
+  const alleHull = [...new Set([
+    ...(kjede?.hull ?? []),
+    ...(kjede?.utelatteTjenester ?? []).map((t) => `${t.tittel}: tjenesten er ikke kvalitetssikret (${t.godkjenning ?? 'ikke vurdert'}).`),
+    ...(kjede?.tjenester ?? []).flatMap((t) => t.kjenteHull.map((h) => `${t.tittel}: ${h}`)),
+    ...(kjede?.tjenester ?? []).flatMap((t) => t.utelatt.map((u) => `${t.tittel}: premisset for ${u.rolle} er ikke kvalitetssikret. ${UTELATT_TEKST[u.godkjenning] ?? u.godkjenning}`)),
+  ])];
 
   return (
     <>
@@ -244,8 +285,10 @@ export function Kjeden() {
         </Breadcrumbs.List>
       </Breadcrumbs>
       <Heading level={1} data-size="lg" style={{ marginBottom: '0.2rem' }}>Kjeden for {kjede?.rettskildeTittel ?? '…'}</Heading>
+      <SporBanner spor={spor} onChange={settSpor} />
       {kjede && (
         <Paragraph style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
+          <Tag data-size="sm" data-color={kjede.spor === 'ki' ? 'warning' : 'info'} title="Sporet tallene og radene under gjelder.">{SPOR_NAVN[kjede.spor]}</Tag>
           <Tag data-size="sm" data-color="neutral">{kjede.forskrifter.length} forskrifter</Tag>
           <Tag data-size="sm" data-color="neutral">{kjede.tjenester.length} tjenester</Tag>
           {antallForslag > 0 && <Tag data-size="sm" data-color="info">{antallForslag} forslag</Tag>}
@@ -259,7 +302,7 @@ export function Kjeden() {
 
       <div style={{ maxWidth: '36rem', marginBottom: '0.5rem' }}>
         <VirksomhetVelger virksomheter={virksomheter} value={virksomhetId} label="Vis for" tomValgTekst="Alle (samlenivå)"
-          onChange={(id) => setSok(id ? { virksomhet: id } : {})} />
+          onChange={(id) => setSok(medSpor(new URLSearchParams(id ? { virksomhet: id } : {}), spor))} />
       </div>
       {kjede?.virksomhet && (
         <Metatekst style={{ display: 'block', marginBottom: '1rem' }}>
