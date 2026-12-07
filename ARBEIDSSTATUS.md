@@ -87,6 +87,20 @@ dokumentasjon (primaer|sekundaer), begge påkrevd uten hjemmel og NULL med.
 | PR 2, skriving (godkjenning i én transaksjon) | — | Juristrunden ligger i PR-en over; regelen presiseres etter Johanns svar på uenigheten | — |
 | Forhåndsklassifiseringen i køen med «Godta forslaget», og `/godkjenn` utvidet med filas hjemmel og navn (Johann 2026-11-05) (docs/33 §5.16.2, docs/09 §54) | `aktorko-forhandsvisning` | **PR #466 åpen, venter på Johann (§19). Ikke merget.** Master (#467) flettet inn. Ingen migrasjon, ingenting skrevet til delt `regelide` | Data-filtrert (AktorkoForhand*, AktorkoSkrivTjeneste, Aktorkoregler), tsc -b, vitest, kaldsjekk i kopien `regelide_forhand2` (slettet): «bostedskommune» med hjemmel, Udir, «den kommunen»; 28 av 62 én knapp + godkjenningsnivå |
 
+## KI-sporet og «Kvalitetssikret» (startet 2026-12-07, demo 16.12)
+
+Prosjekteierens avgjørelser 2026-12-07: én modell, to linser (filter på godkjenning, ingen kopi); tillit = målt presisjon per regel
+(`data/fasit/presisjon.json`); KI-sporet er standard i appen og på nettsiden. PR-ene er stablet: flett #536 → #537 → #538.
+
+| PR | Gren | Status | Verifisert hvordan |
+|---|---|---|---|
+| #536 API `?spor=`, merker, `GET /api/presisjon`, presisjonsregisteret (76 regler, 51 målt) | `ki-sporet` | **Åpen, ikke flettet.** Ingen migrasjon, ingenting skrevet til delt `regelide` | `presisjon.py` grønn; Data-filtrert 22 (PresisjonsregisterTests, MastertjenesteKjedeTests, KommunaltReglementImportTests); Api SporEndepunktTests + Helsesjekk 7; CI grønn. Kaldsjekk via API mot kopien `regelide_kisporet` (5487) |
+| #537 bryter, banner og merker i /kjeden, setning på «Til vurdering», docs/09 §62 | `ki-sporet-side` | **Åpen, ikke flettet.** Aktørsiden har ikke linsen | tsc -b, vitest 215; kaldt i nettleseren (web 5473 med proxy til 5487) fra forsiden |
+| #538 nettsiden «Kjeden» med begge sporene, eksporten tar begge (erstatter #532) | `ki-sporet-nettside` | **Åpen, ikke flettet.** Fila er eksportert fra kopien; eksporter på nytt fra 5187 etter godkjenningene | Statisk forhåndsvisning (8423) fra forsiden, konsollen ren |
+
+**Venter på prosjekteieren:** (1) skal `faglig_vurdert` fra en KI-laget fasit regnes som kvalitetssikret? (2) maskinelt foreslåtte aktører i
+KI-sporet («kommunens klageorgan», Utdanningsdirektoratet). Kopien `regelide_kisporet` er beholdt for ny eksport og kaldsjekk.
+
 ## «Til vurdering» som startside #517 (startet 2026-11-27)
 
 Johanns avgjørelser 2026-11-27: startside «/», fast og begrunnet rekkefølge, departementene som «Start her», teller på menylenken for det som er klart, eldre køer lukket. AK er de ni spørsmålene i #517.
