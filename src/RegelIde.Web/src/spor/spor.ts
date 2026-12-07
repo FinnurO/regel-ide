@@ -103,3 +103,16 @@ export function medSpor(sok: URLSearchParams, spor: Spor): URLSearchParams {
   else ny.set('spor', spor);
   return ny;
 }
+
+/**
+ * [Ny, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] Hører aktøren til sporet? I KI-sporet alltid. I «Kvalitetssikret» bare når merket ikke
+ * sier at den er utenfor (en aktør uten merke er registrert før godkjenningen fantes og regnes som gjeldende, samme regel som noder i docs/33 §4.6).
+ */
+export function aktorISporet(merke: LeddMerkeDto | null | undefined, spor: Spor): boolean {
+  return spor === 'ki' || merke?.kvalitetssikret !== false;
+}
+
+/** Skal aktørens merke vises? Bare når aktøren ikke er kvalitetssikret: 570 «Godkjent»-merker i lista ville vært støy uten opplysning. */
+export function visAktorMerke(merke: LeddMerkeDto | null | undefined): merke is LeddMerkeDto {
+  return !!merke && !merke.kvalitetssikret;
+}

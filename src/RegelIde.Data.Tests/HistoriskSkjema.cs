@@ -175,7 +175,10 @@ internal static class HistoriskSkjema
                 + "ALTER TABLE rettskilder ADD COLUMN IF NOT EXISTS vedtaksform_regelversjon text; "
                 + "ALTER TABLE rettskilder ADD COLUMN IF NOT EXISTS ikraft_status text; "
                 + "ALTER TABLE rettskilder ADD COLUMN IF NOT EXISTS ikraft_status_grunnlag text; "
-                + "ALTER TABLE rettskilde_noder ADD COLUMN IF NOT EXISTS endringsrolle text;");
+                + "ALTER TABLE rettskilde_noder ADD COLUMN IF NOT EXISTS endringsrolle text; "
+                // [Ny, KI-aktørsveipet 2026-12-07] VirksomhetGodkjenning (samme IF NOT EXISTS-mønster).
+                + "ALTER TABLE virksomheter ADD COLUMN IF NOT EXISTS godkjenning text NOT NULL DEFAULT 'godkjent'; "
+                + "ALTER TABLE virksomheter ADD COLUMN IF NOT EXISTS oppdagelses_kilde text;");
         }
     }
 

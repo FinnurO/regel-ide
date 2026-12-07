@@ -111,6 +111,24 @@ public sealed class Virksomhet
     /// <summary>[Ny, issue #397, 2026-10-27] Aktøren er en duplikat og ERSTATTET av denne (Industridepartementet med feil sluttdato). Ingenting
     /// slettes; raden står, men oppslag og lister bruker den erstattende. Settes tilbake til NULL for å angre.</summary>
     public Guid? ErstattetAvId { get; set; }
+
+    /// <summary>
+    /// [Ny, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] Godkjenningen av at aktøren finnes, med samme ordliste som strukturkantene
+    /// (<see cref="Strukturkanter.Statuser"/>, CHECK <c>ck_virksomheter_godkjenning</c>). Migrasjonen <c>VirksomhetGodkjenning</c> satte
+    /// alle rader som fantes, til <c>godkjent</c>: de var i katalogen og i «Kvalitetssikret» før, og det endres ikke stille. Standardverdien er
+    /// <c>godkjent</c>, fordi de andre skriveveiene (seedene, veiviseren, fra-brreg, aktørkøen) er et menneskes eller en kontrollert seeds valg.
+    /// KI-aktørsveipet (<see cref="KiAktorsveipTjeneste"/>) skriver <c>maskinelt_foreslatt</c>. En aktør som bare er foreslått, vises i
+    /// KI-sporet med merke og holdes ute av «Kvalitetssikret» (<see cref="Spor.ErNodeKvalitetssikret"/>).
+    /// </summary>
+    public string Godkjenning { get; set; } = Strukturkanter.Godkjent;
+
+    /// <summary>
+    /// [Ny, KI-aktørsveipet 2026-12-07] Hvor aktøren kom fra: <c>seed</c> (registrert før sveipet uten et menneske i proveniensen: seedene og
+    /// eldre importer), <c>manuell</c> (proveniensen viser et menneske), <c>monster:livslop</c> (nedlagte departementer fra livsløpet, §5.9),
+    /// <c>ki-aktorsveip:brreg</c> (sveipet, entydig treff i Enhetsregisteret). NULL = ikke registrert. Presisjonsregisteret slår opp regelen
+    /// på dette feltet (<see cref="Presisjonsfelt.Virksomhet"/>).
+    /// </summary>
+    public string? OppdagelsesKilde { get; set; }
 }
 
 /// <summary>

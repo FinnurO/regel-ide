@@ -393,6 +393,14 @@ export interface VirksomhetDto {
   /** [Ny, Johanns avgjørelse S3 på #397] Nedlagt uten kjent hovedetterfølger (regnet ut). */
   hovedetterfolgerUkjent?: boolean | null;
   /**
+   * [Ny, KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07] Godkjenningen av aktøren: `maskinelt_foreslatt` for en aktør KI-aktørsveipet
+   * har opprettet, `godkjent` for alle som fantes før. `merke` har regelen og presisjonen; `merke.kvalitetssikret` er false for en aktør som bare
+   * er foreslått (vises i KI-sporet, ikke i «Kvalitetssikret»).
+   */
+  godkjenning?: string | null;
+  oppdagelsesKilde?: string | null;
+  merke?: LeddMerkeDto | null;
+  /**
    * REGISTERETS egen form av navnet (issue #158) — for Brreg-synkroniserte rader betyr det VERSALER,
    * og for tospråklige kommuner en konkatenering uten skilletegn:
    * «GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI».
@@ -3318,7 +3326,8 @@ export interface PresisjonMalingDto {
 export interface PresisjonRegelDto { id: string; navn: string; art: string; maling: PresisjonMalingDto | null; merknad: string | null }
 /** [Ny, KI-sporet PR 1] Merket for ett ledd (kant, tjeneste eller skjemaforslag). `regel` null = manuelt, eller maskinelt uten post («ikke målt»). */
 export interface LeddMerkeDto {
-  art: 'kant' | 'tjeneste' | 'skjema';
+  /** [ENDRET, KI-aktørsveipet] + 'virksomhet': merket for en aktør (VirksomhetDto.merke). */
+  art: 'kant' | 'tjeneste' | 'skjema' | 'virksomhet';
   godkjenning: Godkjenning | null;
   kvalitetssikret: boolean;
   kilde: string | null;

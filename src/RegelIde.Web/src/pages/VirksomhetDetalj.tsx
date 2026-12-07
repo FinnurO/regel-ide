@@ -1,5 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { ErstattetTag, HovedetterfolgerUkjentTag, NedlagtTag } from '../virksomhet/NedlagtTag';
+import { LeddMerkeTag } from '../spor/SporVisning';
+import { visAktorMerke } from '../spor/spor';
 import { Link as RouterLink, useNavigate, useParams, useSearchParams } from 'react-router';
 import { Alert, Button, Card, Dialog, Field, Heading, Label, Link, Paragraph, Select, Spinner, Table, Tabs, Tag, Textfield } from '@digdir/designsystemet-react';
 import { ApiError, api } from '../api/client';
@@ -326,6 +328,8 @@ export default function VirksomhetDetalj() {
         <NedlagtTag livsstatus={virksomhet.livsstatus} aktiv={virksomhet.aktiv} gyldigFra={virksomhet.gyldigFra} gyldigTil={virksomhet.gyldigTil} />
         <HovedetterfolgerUkjentTag ukjent={virksomhet.hovedetterfolgerUkjent} />
         <ErstattetTag erstattetAvId={virksomhet.erstattetAvId} />
+        {/* [Ny, KI-aktørsveipet, docs/09 §62] Aktøren er bare maskinelt foreslått: merket har regelen og presisjonen, eller «ikke målt». */}
+        {visAktorMerke(virksomhet.merke) && <LeddMerkeTag merke={virksomhet.merke} />}
       </Paragraph>
       {/* [Ny, nedlagte aktører, Johanns avgjørelse 2026-12-03] Hvem som tok over: erstattet av, etterfølger, forslag, eller «ikke registrert». */}
       <Etterfolgerlinje aktor={virksomhet} virksomheterPerId={virksomheterPerId} />

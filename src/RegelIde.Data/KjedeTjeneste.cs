@@ -238,9 +238,19 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
             ? await db.Begreper.Where(b => nodeIder.Contains(b.Id)).Select(b => new { b.Id, b.Term, b.Godkjenning, b.OppdagelsesKilde })
                 .ToDictionaryAsync(b => b.Id, b => (b.Term, Ok: Spor.ErNodeKvalitetssikret(b.Godkjenning, b.OppdagelsesKilde)), ct)
             : [];
-        bool NodeOk(Guid? begrepId) => begrepId is not { } b || (nodestatus.TryGetValue(b, out var n) && n.Ok);
+        // [Ny, KI-aktørsveipet 2026-12-07] Det samme gjelder en AKTØR som bare er foreslått (virksomheter.godkjenning, for eksempel
+        // Utdanningsdirektoratet fra sveipet): kanter til og fra den, og tjenester den eier, er ikke med i «Kvalitetssikret».
+        var aktorIder = kanter.Values.SelectMany(k => new[] { k.FraVirksomhetId, k.TilVirksomhetId })
+            .Concat(mastere.Select(t => (Guid?)t.VirksomhetId)).OfType<Guid>().Distinct().ToList();
+        var aktorstatus = kvalitetssikret
+            ? await db.Virksomheter.Where(v => aktorIder.Contains(v.Id)).Select(v => new { v.Id, v.Navn, v.Godkjenning, v.OppdagelsesKilde })
+                .ToDictionaryAsync(v => v.Id, v => (Term: v.Navn, Ok: Spor.ErNodeKvalitetssikret(v.Godkjenning, v.OppdagelsesKilde)), ct)
+            : [];
+        foreach (var (id, a) in aktorstatus) nodestatus[id] = a;
+        bool NodeOk(Guid? nodeId) => nodeId is not { } b || (nodestatus.TryGetValue(b, out var n) && n.Ok);
         bool ISporet(Guid id) => kanter.TryGetValue(id, out var k)
-            && (!kvalitetssikret || (Spor.ErKvalitetssikret(k.Status, k.OppdagelsesKilde) && NodeOk(k.FraBegrepId) && NodeOk(k.TilBegrepId)));
+            && (!kvalitetssikret || (Spor.ErKvalitetssikret(k.Status, k.OppdagelsesKilde) && NodeOk(k.FraBegrepId) && NodeOk(k.TilBegrepId)
+                && NodeOk(k.FraVirksomhetId) && NodeOk(k.TilVirksomhetId)));
         // Hvorfor en kant er utenfor «Kvalitetssikret», i klart språk (vises som hull, innholdet vises ikke).
         string Grunn(StrukturkantEntitet k)
         {
@@ -254,8 +264,8 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
                     _ => $"Ikke kvalitetssikret ({k.Status}).",
                 };
             }
-            var node = new[] { k.FraBegrepId, k.TilBegrepId }.OfType<Guid>().First(b => !NodeOk(b));
-            return $"Går til «{(nodestatus.TryGetValue(node, out var n) ? n.Term : "et begrep")}», som bare er foreslått.";
+            var node = new[] { k.FraBegrepId, k.TilBegrepId, k.FraVirksomhetId, k.TilVirksomhetId }.OfType<Guid>().First(b => !NodeOk(b));
+            return $"Går til «{(nodestatus.TryGetValue(node, out var n) ? n.Term : "en node")}», som bare er foreslått.";
         }
         if (kvalitetssikret && valgt?.KlassePremissKantId is { } medlemskant && !ISporet(medlemskant))
         {
@@ -270,7 +280,8 @@ public sealed class KjedeTjeneste(RegelIdeDbContext db, StrukturkantTjeneste kan
         var rader = new List<KjedeTjenesteRad>();
         foreach (var t in mastere)
         {
-            if (kvalitetssikret && !Spor.ErKvalitetssikret(t.Godkjenning, t.OppdagelsesKilde))
+            // [ENDRET, KI-aktørsveipet] Også en tjeneste som eies av en aktør som bare er foreslått, er utenfor «Kvalitetssikret».
+            if (kvalitetssikret && (!Spor.ErKvalitetssikret(t.Godkjenning, t.OppdagelsesKilde) || !NodeOk(t.VirksomhetId)))
             {
                 utelatteTjenester.Add(new KjedeUtelattTjeneste(t.Id, t.Tittel, t.Tjenesteomrade, t.Godkjenning));
                 continue;
