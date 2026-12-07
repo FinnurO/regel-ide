@@ -113,7 +113,8 @@ public class KiAktorsveipTjenesteTests
         Assert.Equal(("Avvist", (string?)null), (avvist.Status, avvist.BehandletAv));
 
         var andre = await tjeneste.KjorAsync(skriv: true, "test", bareRettskilder: [kilde.Id]);
-        Assert.Empty(andre.Nye);
+        // [ENDRET, #542] Sveipets egne B2-aktører vurderes på nytt hver gang og står som «finnes»; ingenting skrives.
+        Assert.All(andre.Nye, r => Assert.Contains("finnes", r.Skrevet));
         Assert.Empty(andre.Skrivinger);
         Assert.Contains(andre.Kjente, k => k.Navn == "Prøvedirektoratet" && k.VirksomhetId == v.Id);
         Assert.Equal(1, await db.Virksomheter.CountAsync(x => x.Organisasjonsnummer == orgnr));
