@@ -67,6 +67,14 @@ public class KiAktorsveipTjenesteTests
             Id = Guid.NewGuid(), RettskildeId = kilde.Id, Eid = "§2/ledd-1", KildeId = "ledd-1", NodeType = "ledd", Sorteringsrekkefolge = 1,
             Tekst = "Vedtak etter § 1 kan påklages til departementet. Prøvedirektoratets vedtak er bindende.",
         });
+        // [Ny, oppfølgeren 2026-12-07] B2 og C2: et organ loven oppretter, og en sammenslåing med en kjent etterfølger.
+        var etterfolger = new Virksomhet { Id = Guid.NewGuid(), Navn = "Prøveetaten" + orgnr, Organisasjonsnummer = "9" + orgnr[1..] };
+        db.Virksomheter.Add(etterfolger);
+        db.RettskildeNoder.Add(new RettskildeNodeEntitet
+        {
+            Id = Guid.NewGuid(), RettskildeId = kilde.Id, Eid = "§3/ledd-1", KildeId = "ledd-1", NodeType = "ledd", Sorteringsrekkefolge = 2,
+            Tekst = $"Prøveklageutvalget er et faglig uavhengig forvaltningsorgan. I forskriften skal «Prøvekontoret» endres til «{etterfolger.Navn}».",
+        });
         var ventende = new NavnekandidatEntitet
         {
             Id = Guid.NewGuid(), ForeslattTekst = "Prøveregisteret", Kategori = "virksomhet", RettskildeId = kilde.Id, NodeEid = "§1/ledd-1",
@@ -79,14 +87,14 @@ public class KiAktorsveipTjenesteTests
             new TekstTaggTjeneste(db, new VirksomhetOppslagTjeneste(db)), new VirksomhetOppslagTjeneste(db), new StrukturkantTjeneste(db));
 
         var torr = await tjeneste.KjorAsync(skriv: false, "test", bareRettskilder: [kilde.Id]);
-        var ny = Assert.Single(torr.Nye);
+        var ny = torr.Nye.Single(r => r.Regel == "B1");
         Assert.Equal(("b", "B1", orgnr, 2), (ny.Klasse, ny.Regel, ny.Orgnr, ny.Forekomster));
         Assert.Equal("D1", Assert.Single(torr.IkkeAktorer).Regel);
         Assert.False(await db.Virksomheter.AnyAsync(v => v.Organisasjonsnummer == orgnr));
         Assert.Equal("Venter", (await db.Navnekandidater.AsNoTracking().SingleAsync(n => n.Id == ventende.Id)).Status);
 
         var forste = await tjeneste.KjorAsync(skriv: true, "test", bareRettskilder: [kilde.Id]);
-        Assert.Contains("opprettet", forste.Nye[0].Skrevet);
+        Assert.Contains("opprettet", forste.Nye.Single(r => r.Regel == "B1").Skrevet);
         var v = await db.Virksomheter.AsNoTracking().SingleAsync(x => x.Organisasjonsnummer == orgnr);
         Assert.Equal(("PRØVEDIREKTORATET", Strukturkanter.MaskineltForeslatt, KiAktorsveipTjeneste.KildeNyAktor), (v.Navn, v.Godkjenning, v.OppdagelsesKilde));
         Assert.Null(v.Forvaltningsniva); // docs/20 §7.2: ORGL gir ikke et nivå
@@ -94,6 +102,13 @@ public class KiAktorsveipTjenesteTests
         var nf = await db.Begreper.AsNoTracking().SingleAsync(b => b.VirksomhetReferanseId == v.Id);
         Assert.Equal(("Prøvedirektoratet", "gjeldende", Strukturkanter.Tekstfunn, Strukturkanter.MaskineltForeslatt, "§1/ledd-1"),
             (nf.Term, nf.Navneformgrunn, nf.Kunnskapsstatus, nf.Godkjenning, nf.LovreferanseEid));
+        var utvalg = await db.Virksomheter.AsNoTracking().SingleAsync(x => x.Navn == "Prøveklageutvalget");
+        Assert.Equal(((string?)null, Strukturkanter.MaskineltForeslatt, KiAktorsveipTjeneste.KildeOpprettelse),
+            (utvalg.Organisasjonsnummer, utvalg.Godkjenning, utvalg.OppdagelsesKilde));
+        var kontoret = await db.Virksomheter.AsNoTracking().SingleAsync(x => x.Navn == "Prøvekontoret");
+        Assert.Equal(("nedlagt", false), (kontoret.Livsstatus, kontoret.Aktiv));
+        var kant = await db.Strukturkanter.AsNoTracking().SingleAsync(k => k.TilVirksomhetId == kontoret.Id && k.Typekode == "etterfolger");
+        Assert.Equal((etterfolger.Id, Strukturkanter.MaskineltForeslatt, Strukturkanter.Fortolkning), (kant.FraVirksomhetId!.Value, kant.Status, kant.Kunnskapsstatus));
         var avvist = await db.Navnekandidater.AsNoTracking().SingleAsync(n => n.Id == ventende.Id);
         Assert.Equal(("Avvist", (string?)null), (avvist.Status, avvist.BehandletAv));
 

@@ -402,6 +402,9 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
     public const string KildeOpprettelse = "ki-aktorsveip:lovtekst-opprettelse";
     /// <summary>[Ny, oppfølgeren] C2: nedlagt aktør og R etterfolger fra endringsformelen.</summary>
     public const string KildeSammenslaing = "ki-aktorsveip:sammenslaing";
+    /// <summary>[Ny, oppfølgeren] Oppdagelseskilden på R etterfolger fra C2. Strukturkantene har et lukket vokabular (monster:&lt;id&gt;), og
+    /// presisjonsregisteret har en egen post for den, så samleposten «monster:» ikke slår til.</summary>
+    public const string KantkildeSammenslaing = "monster:aktorsveip-endringsformel";
     /// <summary>[Ny, oppfølgeren] Rettingene etter juristrunde 1 (G1, J1, J2).</summary>
     public const string KildeRetting = "ki-aktorsveip:retting";
     public const string KildeNavneform = "ki-aktorsveip:lovtekst";
@@ -526,13 +529,13 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         await using var tx = skriv && db.Database.IsRelational() ? await db.Database.BeginTransactionAsync(ct) : null;
         // b skrives før c, så en enhet som både er ny (b) og har et utgått navn (c), opprettes én gang og får den gjeldende navneformen.
         var rekkefolge = new[] { KiAktorklasse.NyBrreg, KiAktorklasse.Kjent, KiAktorklasse.UtgattNavn, KiAktorklasse.IkkeAktor, KiAktorklasse.Tvetydig };
-        var nyeOrgnr = klassifisert.Where(x => x.K.Klasse == KiAktorklasse.NyBrreg).Select(x => x.K.Treff!.Orgnr).ToHashSet();
+        var nyeOrgnr = klassifisert.Where(x => x.K.Treff is not null && x.K.Regel == "B1").Select(x => x.K.Treff!.Orgnr).ToHashSet();
         foreach (var (d, k) in klassifisert.OrderBy(x => Array.IndexOf(rekkefolge, x.K.Klasse)).ThenByDescending(x => x.Data.Forekomster.Count))
         {
             var rad = new KiAktorNavn(d.Navn, d.Forekomster.Count, d.Forekomster.Select(f => f.RettskildeId).Distinct().Count(), k.Klasse, k.Regel, k.Grunn)
             {
                 Orgnr = k.Treff?.Orgnr, Registernavn = k.Treff?.Navn, VirksomhetId = k.VirksomhetId, GeneriskNavneform = k.GeneriskNavneform,
-                Forvaltningsniva = k.Klasse == KiAktorklasse.NyBrreg ? Forvaltningsnivaa(k.Treff!.Orgform) : null,
+                Forvaltningsniva = k.Regel == "B1" ? Forvaltningsnivaa(k.Treff!.Orgform) : null,
                 Navneform = EnSkrivemate(d),
             };
             switch (k.Klasse)
@@ -1048,7 +1051,7 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         await strukturkanter.OpprettAsync(new NyStrukturkant(Strukturkanter.Relasjon, "etterfolger", Kantnode.Virksomhet(k.VirksomhetId!.Value),
             Kantnode.Virksomhet(v.Id), HjemmelRettskildeId: b.RettskildeId, HjemmelEid: b.Eid,
             Kommentar: $"Omfang: det endringsformelen sier («{form}» endres til «{b.NyttNavn}»), ikke talt i lovdeler.",
-            Status: Strukturkanter.MaskineltForeslatt, OppdagelsesKilde: KildeSammenslaing,
+            Status: Strukturkanter.MaskineltForeslatt, OppdagelsesKilde: KantkildeSammenslaing,
             Kunnskapsstatus: Strukturkanter.Fortolkning, Tolkningsargumenter: ["ordlyd", "kontekst_system"],
             Begrunnelse: $"Regel C2 (KI-aktørsveipet, prosjekteierens avgjørelse 2026-12-07): «{b.Tittel}» endrer «{form}» til «{b.NyttNavn}» i regelverket. "
                 + "At oppgavene gikk over til etterfølgeren, er lest av endringsformelen og sammenhengen (fortolkning); datoen for nedleggelsen står ikke der."),
@@ -1131,11 +1134,13 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
         // J2
         const string polar = "971022264";
         var np = await db.Virksomheter.FirstOrDefaultAsync(v => v.Organisasjonsnummer == polar, ct);
+        var npKommer = np is not null; // finnes, eller opprettes i denne kjøringen; ellers gjøres ingenting for J2
         if (np is null)
         {
             var t = await HentEnhetAsync(polar, ct);
             if (t is { Aktiv: true })
             {
+                npKommer = true;
                 ut.Add($"J2: aktøren {polar} {t.Navn} opprettet fra Enhetsregisteret");
                 if (skriv)
                 {
@@ -1154,7 +1159,7 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
                 }
             }
         }
-        var npFormer = np is null ? [] : await db.Begreper.Where(b => b.Begrepskategori == "virksomhet" && b.VirksomhetReferanseId == np.Id)
+        var npFormer = !npKommer ? ["Norsk Polarinstitutt", "Polarinstituttet"] : np is null ? [] : await db.Begreper.Where(b => b.Begrepskategori == "virksomhet" && b.VirksomhetReferanseId == np.Id)
             .Select(b => b.Term).ToListAsync(ct);
         if (!npFormer.Contains("Norsk Polarinstitutt"))
         {
