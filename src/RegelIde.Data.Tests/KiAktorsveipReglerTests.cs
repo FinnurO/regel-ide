@@ -129,6 +129,57 @@ public class KiAktorsveipReglerTests
         Assert.Equal(new DateOnly(2016, 5, 27), KiAktorsveipRegler.DatoFraEli("https://lovdata.no/eli/lov/2016/05/27/14/nor"));
     }
 
+    // [Ny, prosjekteierens avgjørelse 2026-12-07, oppfølgeren] Oppretter lovteksten organet (B2)? Er et navn gått over i en kjent aktør (C2)? Teksten er
+    // ordrett fra korpuset (forbrukerklageloven § 3 andre ledd, valgloven § 4-1 første ledd, forskrift om Norsk Pasientskadeerstatning § 1 andre ledd).
+
+    [Fact]
+    public void Opprettelsesreglene_O1_O2_O3()
+    {
+        var t1 = "Forbrukerklageutvalget er et faglig uavhengig forvaltningsorgan som ikke kan instrueres.";
+        Assert.Equal("O1", KiAktorsveipRegler.Opprettelsesregel(t1, KiAktorsveipRegler.FinnKandidater(t1)[0]));
+        var t3 = "Kongen oppnevner en nemnd (Prøvenemnda) for saker etter loven.";
+        Assert.Equal("O3", KiAktorsveipRegler.Opprettelsesregel(t3, KiAktorsveipRegler.FinnKandidater(t3).Single(f => f.Grunnform == "Prøvenemnda")));
+        var t0 = "Saken kan påklages til Pasientskadenemnda av den som krever erstatning.";
+        Assert.Null(KiAktorsveipRegler.Opprettelsesregel(t0, KiAktorsveipRegler.FinnKandidater(t0)[0]));
+        var o2 = KiAktorsveipRegler.FinnO2("(1) Etter hvert stortingsvalg skal Stortinget oppnevne et riksvalgstyre som fungerer i fire år.").Single();
+        Assert.Equal("riksvalgstyre", o2.Ord);
+        Assert.Contains("riksvalgstyre", KiAktorsveipRegler.UbestemteFormer("Riksvalgstyret"));
+        Assert.Contains("klagenemnd", KiAktorsveipRegler.UbestemteFormer("Klagenemnda"));
+    }
+
+    private static KiOpprettelse Opp(Guid kilde) => new(kilde, "§1/ledd-1", "O1", "…");
+
+    [Fact]
+    public void Opprettet_i_en_rettskilde_og_uten_treff_er_b2_og_gaar_foran_et_historisk_navn()
+    {
+        var kilde = Guid.NewGuid();
+        Assert.Equal(("b", "B2"), Klasse(KiAktorsveipRegler.Klassifiser("Forbrukerklageutvalget", new KiAktorKjente(), [], null, [], null, [Opp(kilde)])));
+        var helseklage = Treff("984936966", "NASJONALT KLAGEORGAN FOR HELSETJENESTEN", historikk: "PASIENTSKADENEMNDA");
+        Assert.Equal("C1", KiAktorsveipRegler.Klassifiser("Pasientskadenemnda", new KiAktorKjente(), [], null, [helseklage]).Regel);
+        Assert.Equal("B2", KiAktorsveipRegler.Klassifiser("Pasientskadenemnda", new KiAktorKjente(), [], null, [helseklage], null, [Opp(kilde)]).Regel);
+    }
+
+    [Fact]
+    public void Opprettet_i_flere_rettskilder_er_e9_og_et_treff_i_registeret_gaar_foran()
+    {
+        Assert.Equal("E9", KiAktorsveipRegler.Klassifiser("Klagenemnda", new KiAktorKjente(), [], null, [], null,
+            [Opp(Guid.NewGuid()), Opp(Guid.NewGuid())]).Regel);
+        Assert.Equal("B1", KiAktorsveipRegler.Klassifiser("Valgdirektoratet", new KiAktorKjente(), [Treff("916132727", "VALGDIREKTORATET")], null, [], null,
+            [Opp(Guid.NewGuid())]).Regel);
+    }
+
+    [Fact]
+    public void Sammenslaing_med_kjent_etterfolger_er_c2_og_uten_kjent_etterfolger_e3()
+    {
+        var vegvesen = Guid.NewGuid();
+        var bevis = new KiAktorSammenslaing("Vegdirektoratet", 350, "Statens vegvesen", vegvesen, Guid.NewGuid(), "kap-XV/ledd-1", "Endr. i en rekke forskrifter");
+        var k = KiAktorsveipRegler.Klassifiser("Vegdirektoratet", new KiAktorKjente(), [], null, [], null, null, bevis);
+        Assert.Equal(("c", "C2"), Klasse(k));
+        Assert.Equal(vegvesen, k.VirksomhetId);
+        Assert.Equal("E3", KiAktorsveipRegler.Klassifiser("Rikstrygdeverket", new KiAktorKjente(), [], null, [], null, null,
+            bevis with { NyVirksomhetId = null }).Regel);
+    }
+
     [Fact]
     public void Forvaltningsnivaa_bare_for_komm_og_fylk()
     {

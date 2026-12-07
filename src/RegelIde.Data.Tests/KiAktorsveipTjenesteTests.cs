@@ -76,7 +76,7 @@ public class KiAktorsveipTjenesteTests
         await db.SaveChangesAsync();
 
         var tjeneste = new KiAktorsveipTjeneste(db, new BrregKlient(new HttpClient(new StubHandler(orgnr))),
-            new TekstTaggTjeneste(db, new VirksomhetOppslagTjeneste(db)), new VirksomhetOppslagTjeneste(db));
+            new TekstTaggTjeneste(db, new VirksomhetOppslagTjeneste(db)), new VirksomhetOppslagTjeneste(db), new StrukturkantTjeneste(db));
 
         var torr = await tjeneste.KjorAsync(skriv: false, "test", bareRettskilder: [kilde.Id]);
         var ny = Assert.Single(torr.Nye);
