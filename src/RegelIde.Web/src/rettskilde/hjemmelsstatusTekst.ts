@@ -71,6 +71,11 @@ export const ROLLE: Record<string, { tekst: string; forklaring: string }> = {
   },
   overgangsgrunnlag: { tekst: 'Overgangsgrunnlag', forklaring: 'En overgangsbestemmelse som bærer forskriften videre.' },
   gjenstand: { tekst: 'Gjenstand', forklaring: 'Loven vedtaket handler om, ikke hjemmelen for det.' },
+  // [Ny, #504 (a)] Lovdatas hjemmelsliste har loven, men hjemmelsteksten nevner den ikke. Teller ikke som premiss.
+  ikke_nevnt: {
+    tekst: 'Ikke nevnt i hjemmelsteksten',
+    forklaring: 'Lovdatas hjemmelsliste har loven, men hjemmelsteksten i forskriften nevner den ikke. Den teller ikke i den samlede statusen.',
+  },
 };
 
 export const ROLLEREGEL: Record<string, string> = {
@@ -80,6 +85,9 @@ export const ROLLEREGEL: Record<string, string> = {
   overgangsparagraf: 'bestemmelsen står i en overgangsparagraf',
   grl_12: 'Grunnloven § 12 er ressortfordeling',
   ressortvedtak_gjenstand: 'ressortvedtak etter Grl. § 12, og hjemmelsteksten nevner ikke loven',
+  // [Ny, #504] Regelen fra #472 PR 4 manglet tekst.
+  forskrift_som_hjemmel: 'hjemmelen er selv en forskrift eller et vedtak',
+  ikke_nevnt_i_hjemmelsteksten: 'loven står i Lovdatas hjemmelsliste, men hjemmelsteksten nevner den ikke',
 };
 
 export const BEVISTRINN: Record<string, string> = {

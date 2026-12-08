@@ -56,7 +56,11 @@ public sealed record HjemmelOpphevetRapport(
     int Oppfriskes = 0, int Oppfrisket = 0, IReadOnlyDictionary<string, int>? ForeslattPerPrefiks = null, int RentMenMalUtenforKorpus = 0,
     // [Ny, #503] Kandidater med samlet status «opphevet for nye tilfeller», bryteren, og hvor mange bryteren holder tilbake (ingen nye funn, lagrede
     // funn røres ikke og telles i UtenGrunnlag).
-    int OpphevetForNyeTilfeller = 0, bool OpphevetForNyeTilfellerGirFunn = true, int NyeTilfellerHoldtTilbake = 0);
+    int OpphevetForNyeTilfeller = 0, bool OpphevetForNyeTilfellerGirFunn = true, int NyeTilfellerHoldtTilbake = 0,
+    // [Ny, #504 (b)] Forskriftene som selv er opphevet og står i kildefeilkøen etter kjøringen (eller ville gjort det, i en tørrkjøring), hvor mange
+    // av dem som får en ny kildefeil fra denne regelen, og hvor mange som alt står der fra R8 i #429. R8OverstyrtAvAvvistKildefeil: forskrifter der
+    // lesingen slår til, men et menneske har avvist kildefeilen.
+    int TilKildefeil = 0, int KildefeilNye = 0, int KildefeilFinnesFraR8 = 0, int R8OverstyrtAvAvvistKildefeil = 0);
 
 /// <summary>
 /// [Ny, #472 PR 2, Johanns avgjørelser 2026-11-18 og 2026-11-20] <b>Maskinregelen for «Hjemmel opphevet»</b> (<c>monster:hjemmel-opphevet</c>):
@@ -92,8 +96,8 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
     public const string OppdagelsesKilde = "monster:hjemmel-opphevet";
     public const string NokkelPrefiks = "hjemmel-opphevet:";
     /// <summary>[ENDRET, #472 PR 4, prosjekteierens avgjørelse 2026-11-24 etter måling 1] Forskriften selv opphevet (R8), kunngjorte versjoner,
-    /// forklart bort og oppfrisket. [ENDRET, #503] Opphevet for nye tilfeller, bak egen bryter.</summary>
-    public const string Regelversjon = "503-2026-12-08";
+    /// forklart bort og oppfrisket. [ENDRET, #503] Opphevet for nye tilfeller, bak egen bryter. [ENDRET, #504 (b)] Forskriften selv opphevet går til kildefeilkøen.</summary>
+    public const string Regelversjon = "504-2026-12-08";
 
     /// <summary>[Bryter] Om en forskrift der #446-kolonnen <c>rent_endringsvedtak</c> er NULL, gir funn. Standard <see cref="StandardIkkeKlassifisertGirFunn"/>.
     /// Se klassekommentaren.</summary>
@@ -186,6 +190,27 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
         // opphevet (alle LTI); for tre av dem står opphevingen i korpus.
         var opphevetSelv = await Opphevingskontroll.OpphevetAvAnnenKildeAsync(db,
             kandidatIder.Select(id => (id, kilder[id].Eli!)).ToList(), ct);
+        // [Ny, #504 (b), prosjekteierens klarsignal 2026-12-08] En kildefeil av samme type som et menneske har avvist («ikke opphevet i sin helhet»),
+        // overstyrer lesingen, som i R8 (#429 PR 4, avgjørelse 2026-11-04 (4)): forskriften behandles da som andre forskrifter. Avvisningen gjelder
+        // uansett hvilken regel som sendte kildefeilen, og den matches på ELI, så den også gjelder en ny versjon fra Lovdata-resynken.
+        var avvistEli = (await db.Kildefeil.AsNoTracking()
+                .Where(k => k.Type == UtgattAktorFunnregel.KildefeiltypeOpphevetAvAnnenKilde && k.Status == KildefeilTjeneste.Avvist)
+                .Join(db.Rettskilder.IgnoreQueryFilters(), k => k.RettskildeId, r => r.Id, (k, r) => r.Eli)
+                .ToListAsync(ct))
+            .Where(e => e != null).Select(e => e!).ToHashSet(StringComparer.Ordinal);
+        var r8Overstyrt = 0;
+        foreach (var id in opphevetSelv.Keys.Where(id => avvistEli.Contains(kilder[id].Eli!)).ToList())
+        {
+            opphevetSelv.Remove(id);
+            r8Overstyrt++;
+        }
+        // Kildefeilene som alt står for forskriftene (fra R8 i #429 eller fra denne regelen), så en kilde står der én gang.
+        var opphevetIder = opphevetSelv.Keys.ToList();
+        var kildefeilFinnes = (await db.Kildefeil.AsNoTracking()
+                .Where(k => opphevetIder.Contains(k.RettskildeId) && k.RettskildeEid == null && k.Type == UtgattAktorFunnregel.KildefeiltypeOpphevetAvAnnenKilde)
+                .Select(k => new { k.RettskildeId, k.Id, k.FunnetAvMekanisme }).ToListAsync(ct))
+            .GroupBy(k => k.RettskildeId).ToDictionary(g => g.Key, g => g.OrderBy(k => k.FunnetAvMekanisme == OppdagelsesKilde ? 1 : 0).First());
+        int tilKildefeil = 0, kildefeilNye = 0, kildefeilFraR8 = 0;
 
         // [Ny, #446 PR 2, AK 7] Et rent vedtak der et mål i «Endrer» ikke er i korpus, utelates ikke stille: funnet står med premissmangelen
         // «Mål utenfor korpus» (FunnTjeneste), fordi teksten i målet ikke kan kontrolleres.
@@ -238,6 +263,26 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
                     utfall = UtfallForskriftenOpphevet;
                     opphevetPrefiks.Add(prefiks);
                     bevis = $"Forskriften er selv opphevet av {o.Etikett} (eId {o.Eid}): «{Opphevingskontroll.Kort(o.Sitat)}». Samme lesing som R8 i #429.";
+                    // [Ny, #504 (b)] Kildefeilen blir synlig i kildefeilkøen, som for R8. Står kilden der alt (fra R8 i #429), brukes den raden.
+                    tilKildefeil++;
+                    if (kildefeilFinnes.TryGetValue(id, out var kf))
+                    {
+                        if (kf.FunnetAvMekanisme != OppdagelsesKilde) kildefeilFraR8++;
+                        bevis += $" Står i kildefeilkøen (kildefeil {kf.Id}).";
+                    }
+                    else
+                    {
+                        kildefeilNye++;
+                        if (skriv)
+                        {
+                            var ny = await new KildefeilTjeneste(db).OpprettEllerFinnAsync(id, null, UtgattAktorFunnregel.KildefeiltypeOpphevetAvAnnenKilde,
+                                $"«{f.Tittel}» ({Referanse(f)}) står som gjeldende, men {o.Etikett} opphever den: «{Opphevingskontroll.Kort(o.Sitat)}». "
+                                + "Lovdata-statusen er ikke vedlikeholdt for denne kilden (#472 PR 4, samme lesing som R8 i #429). Maskinregelen for "
+                                + "«Hjemmel opphevet» lager ingen funn i kilden.",
+                                OppdagelsesKilde, bruker, ct);
+                            bevis += $" Sendt til kildefeilkøen (kildefeil {ny.Id}).";
+                        }
+                    }
                 }
                 else if (f.RentEndringsvedtak == true && malUtenfor.ContainsKey(id))
                 {
@@ -371,7 +416,7 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
             medRader ? radliste : null,
             opphevetPrefiks.Count, Tell(opphevetPrefiks), kunngjort, forklaresBort, Tell(bortGrunner), forklartBortSatt, vurdertIkkeRort,
             oppfriskes, oppfrisket, Tell(foreslattPrefiks), rentMalUtenfor,
-            kandidatUndertyper.Count(u => u == UndertypeOpphevetForNyeTilfeller), nyeTilfellerGirFunn, nyeHoldt);
+            kandidatUndertyper.Count(u => u == UndertypeOpphevetForNyeTilfeller), nyeTilfellerGirFunn, nyeHoldt, tilKildefeil, kildefeilNye, kildefeilFraR8, r8Overstyrt);
     }
 
     /// <summary>Undertypen for en samlet status, eller null når forskriften ikke gir funn (aktiv, videreført, ukjent uten gjenstandsløs).</summary>

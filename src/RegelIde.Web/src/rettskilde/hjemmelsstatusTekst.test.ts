@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { kildetekst, norskDato, samletTekst, SAMLET_STATUS, STATUS } from './hjemmelsstatusTekst';
+import { kildetekst, norskDato, ROLLE, ROLLEREGEL, samletTekst, SAMLET_STATUS, STATUS } from './hjemmelsstatusTekst';
 
 describe('hjemmelsstatus (#472)', () => {
   it('har tekst for alle statusene API-et kan gi', () => {
@@ -17,6 +17,14 @@ describe('hjemmelsstatus (#472)', () => {
     expect(samletTekst('hjemmel_opphevet', undefined).forklaring).toMatch(/ny hjemmel/);
     expect(samletTekst('aktiv', true).tekst).toBe('Hjemlene er aktive');
     for (const v of Object.values(SAMLET_STATUS)) expect(v.tekst.toLowerCase()).not.toMatch(/sovende|ugyldig|er bortfalt/);
+  });
+
+  it('har tekst for alle rollene og rolleregelene (#504)', () => {
+    for (const r of ['materiell', 'kompetanseledd', 'overgangsgrunnlag', 'gjenstand', 'ikke_nevnt']) expect(ROLLE[r]?.tekst).toBeTruthy();
+    for (const r of ['med_hjemmel_i', 'jf_vedtak', 'delegeringsvedtak', 'overgangsparagraf', 'grl_12', 'ressortvedtak_gjenstand',
+      'forskrift_som_hjemmel', 'ikke_nevnt_i_hjemmelsteksten']) {
+      expect(ROLLEREGEL[r]).toBeTruthy();
+    }
   });
 
   it('setter sammen kilden uten tomrom', () => {

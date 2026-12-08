@@ -2451,7 +2451,9 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
         {
             e.ToTable("hjemmelsstatus", t =>
             {
-                t.HasCheckConstraint("ck_hjemmelsstatus_rolle", "rolle IS NULL OR rolle IN ('materiell', 'kompetanseledd', 'overgangsgrunnlag', 'gjenstand')");
+                // [ENDRET, #504 (a)] ikke_nevnt: en lov i basedOn som hjemmelsteksten ikke nevner.
+                t.HasCheckConstraint("ck_hjemmelsstatus_rolle",
+                    "rolle IS NULL OR rolle IN ('materiell', 'kompetanseledd', 'overgangsgrunnlag', 'gjenstand', 'ikke_nevnt')");
                 // [ENDRET, #503] opphevet_for_nye_tilfeller, med samme krav til bevis som opphevet.
                 t.HasCheckConstraint("ck_hjemmelsstatus_status",
                     "status IN ('aktiv', 'opphevet', 'opphevet_bestemmelse', 'viderefort', 'videreforing_utlopt', 'erstattet', 'gjenstandslos', 'ukjent', "

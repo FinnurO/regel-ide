@@ -764,4 +764,10 @@ public sealed class Kortnavnregister
 
     /// <summary>Kortnavnet til loven med denne ELI-en når det er entydig, ellers null.</summary>
     public string? Entydig(string? eli) => Les(eli).Kortnavn;
+
+    /// <summary>[Ny, #504] Alle kortnavnene kildene gir loven, også når de ikke er entydige. Brukes bare til å avgjøre om en tekst KAN nevne loven
+    /// (<see cref="HjemmelsstatusRegel"/>, rollen <see cref="Hjemmelsstatus.IkkeNevnt"/>): et tvetydig kortnavn i teksten gjør at regelen ikke slår
+    /// til.</summary>
+    public IReadOnlyCollection<string> Alle(string? eli) =>
+        Hjemmelstekstlesing.Mal(eli) is { Type: "lov" } lov && perLov.TryGetValue(lov, out var navn) ? navn : [];
 }
