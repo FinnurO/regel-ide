@@ -132,7 +132,10 @@ public class OpphevetForNyeTilfellerTests(EmbeddedPostgresFixture fixture)
         var a = await ByggAsync(new Korpus(db));
         await new HjemmelsstatusRegel(db).KjorAsync(skriv: true, "Test", lesLovtidend: false, forskriftIder: [a.F.Id]);
 
-        // Bryteren av (standard til prosjekteieren har valgt): ingen funn, og forskriften telles som holdt tilbake.
+        // Standard er på (prosjekteierens avgjørelse 2026-12-08, #503 (a)).
+        Assert.True(HjemmelOpphevetFunnregel.StandardOpphevetForNyeTilfellerGirFunn);
+
+        // Bryteren av: ingen funn, og forskriften telles som holdt tilbake.
         var av = await FunnregelAsync(db, a.F, skriv: true, nyeGirFunn: false);
         Assert.Equal((0, 1, 1, false), (av.Nye, av.OpphevetForNyeTilfeller, av.NyeTilfellerHoldtTilbake, av.OpphevetForNyeTilfellerGirFunn));
         Assert.Equal(HjemmelOpphevetFunnregel.UtfallNyeTilfellerIkkeAvgjort, Assert.Single(av.Rader!).Utfall);

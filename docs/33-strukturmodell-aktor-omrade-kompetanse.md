@@ -3308,10 +3308,12 @@ handler om den nye lovens egne regler («Kapitlet gjelder likevel for …»), ik
   - Faller en annen hjemmel: den teller som en som bærer de eldre tilfellene, altså blandede hjemler (uavklart når rollen ikke er vurdert).
   - Ukjent går foran. Rekursjonen arver statusen.
   - Kunnskapsstatus er aldri sterkere enn fortolkning: at forskriften gjelder for de eldre tilfellene, er en slutning fra ordlyden.
-- **Funn er et modellvalg, ikke avgjort.** Bryteren `RegelIde:Hjemmelsstatus:OpphevetForNyeTilfellerGirFunn` står av til prosjekteieren har valgt.
-  Da holder den forskriftene tilbake, som bryteren for #446: ingen nye funn, og lagrede funn røres ikke (`utelatt_nye_tilfeller_ikke_avgjort`,
-  telt i `nyeTilfellerHoldtTilbake` og `utenGrunnlag`). På: egen undertype `opphevet_for_nye_tilfeller` («Hjemmel opphevet for nye tilfeller»),
-  aldri «mulig bortfalt», uten punktet «Ny hjemmel» og uten setningen om at forskriften «i utgangspunktet [er] uten rettslig virkning».
+- **Funn med egen undertype** [LÅST, prosjekteierens avgjørelse 2026-12-08, alternativ (a)]: undertypen `opphevet_for_nye_tilfeller` («Hjemmel
+  opphevet for nye tilfeller»). Funnet kalles aldri «mulig bortfalt», krever ikke punktet «Ny hjemmel» og har ikke setningen om at forskriften
+  «i utgangspunktet [er] uten rettslig virkning». Funnet ber juristen vurdere om det fortsatt finnes eldre tilfeller som ikke er avsluttet.
+  - Bryteren `RegelIde:Hjemmelsstatus:OpphevetForNyeTilfellerGirFunn` står **på** som standard. Den står, så den kan slås av med `false`.
+  - Av holder den forskriftene tilbake, som bryteren for #446: ingen nye funn, og lagrede funn røres ikke (`utelatt_nye_tilfeller_ikke_avgjort`,
+    telt i `nyeTilfellerHoldtTilbake` og `utenGrunnlag`).
 - Migrasjonen `OpphevetForNyeTilfeller` endrer bare CHECK-ene. Regelversjonene er `503-2026-12-08`. Testene står i `OpphevetForNyeTilfellerTests`.
 
 **Kaldkjørt i kopien `regelide_503`** (klone av den delte basen 2026-12-08, API på 5487): hjemmelsstatus, «Hjemmel opphevet» og «Utgått aktør» med
@@ -3326,14 +3328,9 @@ handler om den nye lovens egne regler («Kapitlet gjelder likevel for …»), ik
 | #429 | 592 oppdaget | Ingen endring fra #503. Kjøringen ga likevel 65 nye og 111 oppfrisket, og 3 nye kildefeil. Det er drift fra aktørsveipet 2026-12-07 (Petroleumstilsynet, Kredittilsynet, Oljedirektoratet og andre utgåtte navn), ikke fra #503: koden for #429 er ikke endret |
 | Ny kjøring | — | 0 endrede statuser, 0 nye, 0 forklart bort, 0 oppfrisket |
 
-**Spørsmålet til prosjekteieren:** skal «opphevet for nye tilfeller» gi funn?
-- (a) **Funn med egen undertype** (bryteren på). Juristens anbefaling i måling 2: markeringen viser begge sidene. Funnet ber juristen vurdere om det
-  fortsatt finnes eldre tilfeller som ikke er avsluttet. Juristen pekte på at retting og omgjøring etter arveavgiftsloven §§ 34–35 kan skje i inntil
-  ti år. De 5 lagrede funnene oppfriskes da til den nye undertypen.
-- (b) **Ikke funn.** Forskriften har hjemmel for de eldre tilfellene, og nye tilfeller oppstår ikke etter den gamle loven. De 5 lagrede funnene
-  forklares bort maskinelt.
-- **Anbefalt: (a).** Det er det juristen anbefalte. «Ikke funn» skjuler at forskriften har en sluttdato i praksis (når de siste eldre sakene er
-  avsluttet), og den kan bare finnes ved å lese funnet.
+**Avgjort 2026-12-08: (a), funn med egen undertype.** Det var juristens anbefaling i måling 2. «Ikke funn» (b) ville skjult at forskriften har en
+sluttdato i praksis (når de siste eldre sakene er avsluttet). Juristen pekte på at retting og omgjøring etter arveavgiftsloven §§ 34–35 kan skje i
+inntil ti år.
 
 ### 5.22 Vedtaksformen: rene endrings-, ikrafttredelses- og opphevingsvedtak (#446 PR 1, bygget 2026-11-26)
 

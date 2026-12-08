@@ -56,7 +56,7 @@ public sealed record HjemmelOpphevetRapport(
     int Oppfriskes = 0, int Oppfrisket = 0, IReadOnlyDictionary<string, int>? ForeslattPerPrefiks = null, int RentMenMalUtenforKorpus = 0,
     // [Ny, #503] Kandidater med samlet status «opphevet for nye tilfeller», bryteren, og hvor mange bryteren holder tilbake (ingen nye funn, lagrede
     // funn røres ikke og telles i UtenGrunnlag).
-    int OpphevetForNyeTilfeller = 0, bool OpphevetForNyeTilfellerGirFunn = false, int NyeTilfellerHoldtTilbake = 0);
+    int OpphevetForNyeTilfeller = 0, bool OpphevetForNyeTilfellerGirFunn = true, int NyeTilfellerHoldtTilbake = 0);
 
 /// <summary>
 /// [Ny, #472 PR 2, Johanns avgjørelser 2026-11-18 og 2026-11-20] <b>Maskinregelen for «Hjemmel opphevet»</b> (<c>monster:hjemmel-opphevet</c>):
@@ -105,14 +105,15 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
 
     /// <summary>
     /// [Ny, #503, bryter] Om en forskrift med samlet status «opphevet for nye tilfeller» gir funn (undertype
-    /// <see cref="UndertypeOpphevetForNyeTilfeller"/>). Det er et modellvalg for prosjekteieren, og det er ikke avgjort. Til det er avgjort
-    /// (<see cref="StandardOpphevetForNyeTilfellerGirFunn"/> = false) holder bryteren forskriftene tilbake, som bryteren for #446 gjør: ingen nye funn,
-    /// og lagrede funn røres ikke (heller ikke forklares de bort). Rapporten teller dem i <c>NyeTilfellerHoldtTilbake</c>.
+    /// <see cref="UndertypeOpphevetForNyeTilfeller"/>). [LÅST, prosjekteierens avgjørelse 2026-12-08 i #503 (a)] Den gir funn med egen undertype
+    /// (<see cref="StandardOpphevetForNyeTilfellerGirFunn"/> = true). Bryteren står, så den kan slås av med <c>false</c> i konfigurasjonen. Av holder
+    /// den forskriftene tilbake, som bryteren for #446 gjør: ingen nye funn, og lagrede funn røres ikke (heller ikke forklares de bort). Rapporten
+    /// teller dem i <c>NyeTilfellerHoldtTilbake</c>.
     /// </summary>
     public const string KonfignokkelOpphevetForNyeTilfellerGirFunn = "RegelIde:Hjemmelsstatus:OpphevetForNyeTilfellerGirFunn";
 
-    /// <summary>[#503] Av til prosjekteieren har valgt. Se <see cref="KonfignokkelOpphevetForNyeTilfellerGirFunn"/>.</summary>
-    public const bool StandardOpphevetForNyeTilfellerGirFunn = false;
+    /// <summary>[LÅST, prosjekteierens avgjørelse 2026-12-08 i #503 (a)] På. Se <see cref="KonfignokkelOpphevetForNyeTilfellerGirFunn"/>.</summary>
+    public const bool StandardOpphevetForNyeTilfellerGirFunn = true;
 
     public const string UndertypeHjemmelOpphevet = Hjemmelsstatus.SamletHjemmelOpphevet;
     public const string UndertypeBlandede = Hjemmelsstatus.SamletBlandede;

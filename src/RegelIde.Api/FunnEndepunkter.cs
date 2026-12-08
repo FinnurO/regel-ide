@@ -87,7 +87,7 @@ public static class FunnEndepunkter
                 if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
                 var nullGirFunn = konfig.GetValue(HjemmelOpphevetFunnregel.KonfignokkelIkkeKlassifisertGirFunn,
                     HjemmelOpphevetFunnregel.StandardIkkeKlassifisertGirFunn);
-                // [Ny, #503] Bryteren for «opphevet for nye tilfeller», standard av til prosjekteieren har valgt.
+                // [Ny, #503] Bryteren for «opphevet for nye tilfeller», standard på (prosjekteierens avgjørelse 2026-12-08).
                 var nyeGirFunn = konfig.GetValue(HjemmelOpphevetFunnregel.KonfignokkelOpphevetForNyeTilfellerGirFunn,
                     HjemmelOpphevetFunnregel.StandardOpphevetForNyeTilfellerGirFunn);
                 return Results.Ok(await regel.KjorAsync(skriv ?? false, bruker.Navn, nullGirFunn, rettskildeId is { } rid ? [rid] : null,
@@ -103,8 +103,8 @@ public static class FunnEndepunkter
                          + "[#472 PR 4] En forskrift som selv er opphevet i korpus (R8), gir ikke funn; et lagret funn som står som oppdaget og ikke lenger "
                          + "gir funn, forklares bort maskinelt (slettes aldri). ?oppfrisk=true (med skriv) skriver påstanden og undertypen på nytt for "
                          + "lagrede funn ingen har rørt. [#503] Samlet status «opphevet for nye tilfeller» gir funn (undertype "
-                         + "opphevet_for_nye_tilfeller) bare når RegelIde:Hjemmelsstatus:OpphevetForNyeTilfellerGirFunn er true. Standard er false til "
-                         + "prosjekteieren har valgt: da lages ingen nye funn, og lagrede funn røres ikke.");
+                         + "opphevet_for_nye_tilfeller) når RegelIde:Hjemmelsstatus:OpphevetForNyeTilfellerGirFunn er true (standard true, prosjekteierens "
+                         + "avgjørelse 2026-12-08). Med false lages ingen nye funn, og lagrede funn røres ikke.");
 
         funn.MapGet("/tilgang", async (HttpRequest request, RegelIdeDbContext db, IConfiguration konfig, CancellationToken ct) =>
             {
