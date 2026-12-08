@@ -181,12 +181,12 @@ under andre navn eller generiske betegnelser. Kortene og svarene ligger i `docs/
   («tilsynsmyndigheten», «skattemyndighetene», «Føretaksregisteret») avgjorde.
 - **En enhet er ikke et organ:** Kriminalomsorgsetaten er ikke direktoratet, og Skatteetaten er ikke Skattedirektoratet.
 - **Statsforvaltere:** kompetansen hører hjemme på klassen. Klassen har 36 kanter, men ingen av de ti embetene har en M-kant til den. Denne
-  analysen har lagt dem i klassen ut fra forvaltningsnivået.
+  analysen har lagt dem i klassen ut fra forvaltningsnivået. [Bygget, §9 punkt 2]
 - **Mange roller er perifere,** som å informere eller bli konsultert. Forslaget bør si kanttype og om aktøren er avsender eller motpart.
 
 **Svar fra modellereren:** alle punktene er akseptert. **Ingen uenighet står igjen**, så det ble ingen runde 2.
 
-**Forslag til prosjekteieren (ikke bygget):**
+**Forslag til prosjekteieren** (punkt 1 er bygget etter prosjekteierens avgjørelse 2026-12-08, se §9; resten er ikke bygget):
 1. Bruk lovlisten som et **prioriteringssignal** i køen for konvertering, ikke som et forslag i seg selv: «etaten X har lov Y i
    Forvaltningsdatabasen, og vi har ingen kanter i loven». 237 gjeldende lover har slike par.
 2. Lag KI-forslag bare når korpuset har en tekst der aktøren, eller en betegnelse som er løst til aktøren, har en rolle. Filtre:
@@ -208,7 +208,8 @@ Etter CLAUDE.md §24 (prosjekteierens avgjørelse 2026-12-07, utdypet 2026-12-08
 - **Å finne vedtaket:** dato og endringstype brukes til å finne vedtaket i korpuset.
 - **Aldri hjemmel:** databasen har ikke de rettslige kildene, bare data om dem. Vedtaket avgjør identiteten.
 - **Sitering:** alle svar har Sikts faste sitering.
-- **Forslag:** lovlisten som prioriteringssignal og som grunnlag for filtrerte KI-forslag (§6). Ikke bygget.
+- **Prioritering:** lovlisten rangerer lovene KI-sveipene bør analysere først (§9 punkt 1, vedlegget). Den lager ingen forslag.
+- **Forslag:** lovlisten som grunnlag for filtrerte KI-forslag (§6 punkt 2). Ikke bygget.
 
 ## 8. Det som ikke er sjekket
 
@@ -216,5 +217,81 @@ Etter CLAUDE.md §24 (prosjekteierens avgjørelse 2026-12-07, utdypet 2026-12-08
 - Lovlistene for de 79 aktørene som ikke finnes, og for de 13 tvetydige.
 - Om lister for nedlagte enheter (for eksempel 34599) har andre lover enn den aktive enheten.
 - De 766 kandidatene. Bare 24 er vurdert, av en juristagent og ikke av en menneskelig jurist.
-- Juristen fant at to delegeringer etter oreigningslova (kgl.res. 2003 nr. 348 og 794) står som gjeldende i korpuset, men er opphevet fra
-  1. juni 2026. Det er en egen feil i hjemmelsstatusen og er ikke undersøkt videre her.
+- ~~Juristen fant at to delegeringer etter oreigningslova (kgl.res. 2003 nr. 348 og 794) står som gjeldende i korpuset, men er opphevet fra
+  1. juni 2026. Det er en egen feil i hjemmelsstatusen og er ikke undersøkt videre her.~~ [Undersøkt og rettet, §9 punkt 3]
+
+## 9. Prosjekteierens avgjørelse 2026-12-08: tre oppfølgere
+
+Bygget i PR-en «Forvaltningsdatabasen: prioritering, statsforvalterne i klassen og oreigningslova». Kaldsjekket i kopien `regelide_fdbopp`
+(pg_dump av delt `regelide` 2026-12-08, API på 5387). Ingenting er skrevet til den delte basen.
+
+**1. Lovlisten som prioritering, ikke som forslag.** `GET /api/ki-sporet/prioritering[?topp=N]` (`KiPrioriteringTjeneste`) rangerer gjeldende
+lover i korpuset der en koblet statlig aktør står i lovlisten i Forvaltningsdatabasen, navnet står i loven, og DigRett ikke har noen kobling
+(de fem kanalene i §2). Rangert etter antall slike aktører, så antall ledd navnene står i.
+- **Lager ingenting:** ingen forslag, kanter eller tagger. Ingenting fra Sikt lagres; svarene caches i prosessen i 24 timer. Første kall gjør
+  om lag 1 000 åpne oppslag med minst 300 ms mellomrom og tar ca. 5 minutter. Svaret har Sikts faste sitering.
+- **Bare der navnet står i loven** (gruppe A i §6, 12 av 12). Navneformene er aktørens egne (også utgåtte), registernavnet og, for et medlem av
+  en klasse, de generiske navneformene som begynner med klassens term («statsforvalteren»). Søket er en delstreng i gjeldende ledd som ikke er
+  opphevet eller merknad. Nynorske former som ikke er registrert («statsforvaltaren»), finnes ikke, og en delstreng kan treffe et vanlig ord
+  («arbeidsretten» i rettshjelploven). Lista er et signal for rekkefølgen, ikke et funn.
+- **Tallene i kopien** stemmer med §3: 237 aktører prøvd, 145 koblet, 1 172 par i lovlistene, 766 gjeldende uten kobling. Av dem har **425 par**
+  navnet i loven (§3 sa 509; forskjellen er de nynorske statsforvalterformene som analysen søkte i tillegg). De gir **129 lover**.
+- **Statsforvalterne dominerer:** 271 av de 425 parene er statsforvaltere, og 11 lover har bare dem. De ti embetene teller som ti aktører, selv
+  om kompetansen hører hjemme på klassen (§6). Om de skal telle som én, er et spørsmål til prosjekteieren.
+
+**2. Statsforvalterne i klassen.** `POST /api/ki-sporet/statsforvalter-klasse[?skriv=true]` (`StatsforvalterKlasseTjeneste`) skriver M `medlem_av`
+fra hvert embete med forvaltningsnivået «statsforvalter» til klassen koden peker på (`kodeliste_koder.klasse_begrep_id`). Klassen har ingen
+medlemsregel, så kanten manglet ikke bare i en visning: `KompetanseViaKlasseTjeneste` leser bare registrerte M-kanter, og ingen embete fikk
+klassens kompetanse. Se docs/33 §5.23.3. I kopien: tørrkjøring 10 nye, skriving 10, ny kjøring 0 (10 «finnes»). Statsforvalteren i Vestfold
+og Telemark får 28 kompetanser via klassen (15 fortolkning, 13 uavklart), før 0.
+
+**3. Oreigningslova.** Kgl.res. 21. mars 2003 nr. 348 og 27. juni 2003 nr. 794 står som gjeldende i korpuset, men oreigningsforskrifta
+(FOR-2026-05-22-870) § 10 andre ledd opphever dem fra 1. juni 2026: «Frå same tid blir desse forskriftene og delegeringane oppheva:» med
+vedtakene i punkt 19 og 20. Begge står i forskriftens «Endrer»-felt. Opphevingen er altså dokumentert i korpuset, i en forskrift kunngjort i
+Lovtidend; Lovdatas data for de to LTI-vedtakene sa fortsatt «Gjeldende» da de ble hentet 2026-10-23. **Hvorfor R8 ikke så det:**
+- R8 kjøres bare på kilder med et funn i maskinregelen for utgåtte aktører, og de to vedtakene har ingen;
+- formelen i noden over var passiv nynorsk («blir … oppheva:»). Ingen regel leste den, så heller ikke R8, R3, R9 eller hjemmelsstatusen.
+
+Rettet i docs/33 §5.15 (formelen) og med `POST /api/kildefeil/opphevet-av-annen-kilde?dokumentId=…[&skriv=true]` (R8 for oppgitte kilder,
+`OpphevetKildeTjeneste`). I kopien gikk begge til kildefeilkøen med beviset; en ny kjøring ga 0 nye. Samme paragraf opphever også
+**LTI/forskrift/2001-04-06-389** (punkt 18) og **LTI/forskrift/2012-06-15-524** (punkt 21), som også står som gjeldende. Tørrkjøringen gir
+bevis for dem, men de er ikke skrevet, fordi avgjørelsen gjaldt de to.
+
+## Vedlegg: prioriteringslista 2026-12-08
+
+Toppen av `GET /api/ki-sporet/prioritering` i kopien `regelide_fdbopp` 2026-12-08, 30 av 129 lover. «Ledd» er antall ledd navnene står i, summert
+over aktørene. Kilde for lovlistene: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 8. desember 2026, fra
+https://forvaltningsdatabasen.sikt.no/. Lovlistene er aldri hjemmel.
+
+| Rang | Lov | Aktører | Ledd | Aktørene (ledd med navnet) |
+|---:|---|---:|---:|---|
+| 1 | Smittevernloven – smvl (LOV-1994-08-05-55) | 14 | 127 | Helsedirektoratet (16); Folkehelseinstituttet (5); STATENS HELSETILSYN (4); Mattilsynet (2); 10 statsforvaltere (10 hver) |
+| 2 | Konkursloven – kkl (LOV-1984-06-08-58) | 13 | 24 | Registerenheten i Brønnøysund (8); Finanstilsynet (4); NORGES BANK (2); 10 statsforvaltere (1 hver) |
+| 3 | Serveringsloven (LOV-1997-06-13-55) | 13 | 16 | Arbeidstilsynet (2); DISKRIMINERINGSNEMNDA (2); Mattilsynet (2); 10 statsforvaltere (1 hver) |
+| 4 | Forurensningsloven – forurl (LOV-1981-03-13-6) | 12 | 44 | Miljødirektoratet (3); Registerenheten i Brønnøysund (1); 10 statsforvaltere (4 hver) |
+| 5 | Stiftelsesloven – stiftl (LOV-2001-06-15-59) | 12 | 13 | Registerenheten i Brønnøysund (2); NORGES BANK (1); 10 statsforvaltere (1 hver) |
+| 6 | Ekteskapsloven – el (LOV-1991-07-04-47) | 11 | 251 | Registerenheten i Brønnøysund (1); 10 statsforvaltere (25 hver) |
+| 7 | Friluftsloven – fril (LOV-1957-06-28-16) | 11 | 61 | Miljødirektoratet (1); 10 statsforvaltere (6 hver) |
+| 8 | Alkoholloven – alkhl (LOV-1989-06-02-27) | 11 | 43 | Helsedirektoratet (13); 10 statsforvaltere (3 hver) |
+| 9 | Domstolloven – dl (LOV-1915-08-13-5) | 11 | 42 | Advokattilsynet (2); 10 statsforvaltere (4 hver) |
+| 10 | Tannhelsetjenesteloven – tannhl (LOV-1983-06-03-54) | 11 | 35 | STATENS HELSETILSYN (5); 10 statsforvaltere (3 hver) |
+| 11 | Lakse- og innlandsfiskloven – laksfl (LOV-1992-05-15-47) | 11 | 22 | Miljødirektoratet (2); 10 statsforvaltere (2 hver) |
+| 12 | Straffeprosessloven – strpl (LOV-1981-05-22-25) | 11 | 22 | Kommisjonen for gjenopptakelse av straffesaker (2); 10 statsforvaltere (2 hver) |
+| 13 | Skatteloven – sktl (LOV-1999-03-26-14) | 11 | 12 | NORGES BANK (2); 10 statsforvaltere (1 hver) |
+| 14 | Rekvisisjonsloven (LOV-1951-06-29-19) | 11 | 11 | Forsvaret (1); 10 statsforvaltere (1 hver) |
+| 15 | Rettshjelploven – rhjl (LOV-1980-06-13-35) | 11 | 11 | ARBEIDSRETTEN (1); 10 statsforvaltere (1 hver) |
+| 16 | Skjønnsprosessloven – skjl (LOV-1917-06-01-1) | 11 | 11 | NORGES BANK (1); 10 statsforvaltere (1 hver) |
+| 17 | Helse- og omsorgstjenesteloven – hol (LOV-2011-06-24-30) | 10 | 130 | 10 statsforvaltere (13 hver) |
+| 18 | Gravplassloven (LOV-1996-06-07-32) | 10 | 110 | 10 statsforvaltere (11 hver) |
+| 19 | Partiloven (LOV-2005-06-17-102) | 10 | 40 | 10 statsforvaltere (4 hver) |
+| 20 | Familievernkontorloven (LOV-1997-06-19-62) | 10 | 30 | 10 statsforvaltere (3 hver) |
+| 21 | Helligdagsfredloven (LOV-1995-02-24-12) | 10 | 30 | 10 statsforvaltere (3 hver) |
+| 22 | Motorferdselloven (LOV-1977-06-10-82) | 10 | 30 | 10 statsforvaltere (3 hver) |
+| 23 | Steriliseringsloven – sterill (LOV-1977-06-03-57) | 10 | 30 | 10 statsforvaltere (3 hver) |
+| 24 | Beredskapsloven – beredskl (LOV-1950-12-15-7) | 10 | 20 | 10 statsforvaltere (2 hver) |
+| 25 | Forvaltningsloven – fvl (LOV-1967-02-10) | 10 | 20 | 10 statsforvaltere (2 hver) |
+| 26 | Navneloven (LOV-2002-06-07-19) | 10 | 10 | 10 statsforvaltere (1 hver) |
+| 27 | Vannressursloven – vrl (LOV-2000-11-24-82) | 10 | 10 | 10 statsforvaltere (1 hver) |
+| 28 | Folketrygdloven – ftrl (LOV-1997-02-28-19) | 3 | 108 | Arbeids- og velferdsetaten (103); TRYGDERETTEN (4); Garantikassen for fiskere (1) |
+| 29 | Tobakksskadeloven – tobskl (LOV-1973-03-09-14) | 3 | 32 | Helsedirektoratet (29); Arbeidstilsynet (2); Havindustritilsynet (1) |
+| 30 | Helseforskningsloven – hforsknl (LOV-2008-06-20-44) | 3 | 13 | STATENS HELSETILSYN (7); Datatilsynet (5); NORSK PASIENTSKADEERSTATNING (1) |
