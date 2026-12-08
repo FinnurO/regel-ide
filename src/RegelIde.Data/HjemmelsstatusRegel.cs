@@ -820,8 +820,13 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
     /// [LÅST, CLAUDE.md §8] Regelen slår bare til når teksten beviselig er en liste over hjemler som ikke nevner denne. Alle vilkårene må holde:
     /// <list type="number">
     /// <item>hjemmelen er en lov, ikke Grunnloven (Grl. § 12 har sin egen regel og nevnes uten dato);</item>
-    /// <item>hjemmelsteksten finnes og nevner minst én ANNEN hjemmel for samme forskrift med dato (og nummer);</item>
-    /// <item>teksten nevner ikke loven med dato (og nummer), heller ikke uten punktum («17 juli 1992 nr 100»);</item>
+    /// <item>hjemmelsteksten finnes, og hoveddelen (teksten foran «Tilføyd hjemmel», «Endret ved» og «Endret hjemmel») har et hjemmelsuttrykk
+    /// («med hjemmel i», «i medhold av») og nevner minst én ANNEN hjemmel for samme forskrift med dato (og nummer). [ENDRET, kaldkjøringen
+    /// 2026-12-08] «Hjemmel: Fastsatt ved kgl.res. 11. desember 1992. … Tilføyd hjemmel: Omorganiseringsvedtak …» (DEL/forskrift/1992-12-11-1050)
+    /// nevner ikke den opprinnelige hjemmelen i det hele tatt, og da er det ikke en liste over hjemler;</item>
+    /// <item>teksten nevner ikke loven med dato (og nummer), heller ikke uten punktum («17 juli 1992 nr 100»). [ENDRET, kaldkjøringen 2026-12-08]
+    /// Heller ikke med datoen alene: «lov om luftfart av 16. desember 1960 § 9 b)» (SF/forskrift/1991-05-31-349) har ikke nummer. En annen lov med
+    /// samme dato stopper også regelen; det er bevisst (ett tall feil i teksten skal ikke gi «ikke nevnt»);</item>
     /// <item>teksten nevner ingen av kortnavnene kildene gir loven (<see cref="Kortnavnregister.Alle"/>, også de tvetydige, bokmål og nynorsk), og
     /// ikke tittelen når loven er i korpus («lov om barneverntjenester»).</item>
     /// </list>
@@ -833,10 +838,12 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
         if (!eli.Contains("/eli/lov/", StringComparison.Ordinal) || eli == Grunnloven) return false;
         var tekst = Hjemmelstekstlesing.Normaliser(f?.AnnetOmDokumentet);
         if (tekst.Length == 0 || Hjemmelstekstlesing.Mal(eli) is not { } mal) return false;
-        if (Regex.IsMatch(tekst, Hjemmelstekstlesing.MalRegexLos(mal))) return false;
+        if (Regex.IsMatch(tekst, Hjemmelstekstlesing.MalRegexLos(mal)) || Regex.IsMatch(tekst, DatoLos(mal), RegexOptions.IgnoreCase)) return false;
+        var hoved = Regex.Split(tekst, @"Tilføyd\s+hjemmel|Endret\s+ved|Endret\s+hjemmel", RegexOptions.IgnoreCase)[0];
+        if (!Regex.IsMatch(hoved, @"\b(med\s+(hjemmel|heimel)(\s+i)?|i\s+medh[oa]ld\s+av)\b", RegexOptions.IgnoreCase)) return false;
         var andreNevnt = alle.Where(a => a.RettskildeId == h.RettskildeId && a.Id != h.Id)
             .Select(a => DokumentEli(a, data.Kilder)).Where(e => e is not null && e != eli).Distinct(StringComparer.Ordinal)
-            .Any(e => Hjemmelstekstlesing.Mal(e) is { } m && Regex.IsMatch(tekst, Hjemmelstekstlesing.MalRegexLos(m)));
+            .Any(e => Hjemmelstekstlesing.Mal(e) is { } m && Regex.IsMatch(hoved, Hjemmelstekstlesing.MalRegexLos(m)));
         if (!andreNevnt) return false;
         var smaa = tekst.ToLowerInvariant();
         foreach (var k in data.Kortnavn.Alle(eli))
@@ -853,6 +860,12 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
         }
         return true;
     }
+
+    private static readonly string[] Maaneder =
+        ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"];
+
+    /// <summary>[Ny, #504 (a)] Datoen alene, med eller uten punktum etter dagen («16. desember 1960», «16 desember 1960»).</summary>
+    private static string DatoLos(Dokumentmal m) => $@"\b{m.Dag}\.?\s*{Maaneder[m.Mnd - 1]}\s+{m.Aar}\b";
 
     private static (string? Rolle, string? Regel) RolleFraHjemmelsteksten(Hjemmelsrad h, string eli, Kilde? f, List<Hjemmelsrad> alle, Data data)
     {

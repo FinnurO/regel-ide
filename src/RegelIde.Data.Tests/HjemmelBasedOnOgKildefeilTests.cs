@@ -64,6 +64,8 @@ public class HjemmelBasedOnOgKildefeilTests(EmbeddedPostgresFixture fixture)
     [InlineData("kortnavn")]
     [InlineData("ingen annen hjemmel nevnt")]
     [InlineData("ingen hjemmelstekst")]
+    [InlineData("dato uten nummer")]
+    [InlineData("hjemmelen står bare som tilføyd")]
     public async Task Gir_regelen_ikke_nevnt_nar_teksten_kan_nevne_loven_eller_ikke_er_en_liste_over_hjemler_Nei(string variant)
     {
         await using var db = fixture.NyDbContext();
@@ -75,6 +77,10 @@ public class HjemmelBasedOnOgKildefeilTests(EmbeddedPostgresFixture fixture)
             "dato uten punktum" => (d92, n92, d95, n95) => $"Fastsatt med hjemmel i forskrift {d95.Day}. september {d95.Year} nr. {n95} § 3, jf. lov {d92.Day} juli {d92.Year} nr {n92} § 1-2.",
             "kortnavn" => (d92, n92, d95, n95) => $"Fastsatt med hjemmel i forskrift {d95.Day}. september {d95.Year} nr. {n95} § 3, jf. barnevernloven § 1-2.",
             "ingen annen hjemmel nevnt" => (_, _, _, _) => "Fastsatt av Barne- og familiedepartementet.",
+            // SF/forskrift/1991-05-31-349: «lov om luftfart av 16. desember 1960 § 9 b)».
+            "dato uten nummer" => (d92, _, d95, n95) => $"Fastsatt med hjemmel i forskrift {d95.Day}. september {d95.Year} nr. {n95} § 3 og lov om barnevern av {d92.Day}. juli {d92.Year} § 1-2.",
+            // DEL/forskrift/1992-12-11-1050: hoveddelen nevner ingen hjemmel, bare «Tilføyd hjemmel».
+            "hjemmelen står bare som tilføyd" => (_, _, d95, n95) => $"Hjemmel: Fastsatt ved kgl.res. 21. desember 2001. | Tilføyd hjemmel: forskrift {d95.Day}. september {d95.Year} nr. {n95} § 3.",
             _ => (_, _, _, _) => "",
         });
         if (variant == "kortnavn")
