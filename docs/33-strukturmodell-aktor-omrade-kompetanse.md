@@ -3282,6 +3282,59 @@ kunnskapsstatusen (fortolkning), TONO, og «vedtaksmyndighet». Ingen uenighet s
 fanger ikke en generell regel som ikke står under en overskrift; rettingen for TONO ser bare på tittelen. Rettingen kan bare fjerne treff. En ny
 kaldkjøring med rettingene ga de samme fire treffene og funnene, og 0 i andre kjøring. Filene står i `data/fasit/strukturmodell/juristrunde-472/maling-4/514/`.
 
+#### 5.21.1 Opphevet for nye tilfeller (#503, prosjekteierens avgjørelse 2026-12-08)
+
+[Ny, prosjekteierens avgjørelse 2026-12-08: klarsignal til #503] Fra #472 måling 2 (M04, M06). Lov 13. desember 2013 nr. 110 kap. I første ledd
+opphever arveavgiftsloven 1964, men «Opphevelsen gis virkning for gaver som ytes 1. januar 2014 eller senere og arv etter dødsfall som skjer
+1. januar 2014 eller senere». For de eldre tilfellene gjelder loven etter ordlyden fortsatt. Ingen undertype passet, og juristen anbefalte en egen
+markering framfor «ukjent»: den viser begge sidene og gjetter ikke.
+
+**Formuleringene, målt i kopien `regelide_503` (2026-12-08).** Søkt i alle noder i de opphevende kildene for hjemmelsrader med bevis: i noden med
+opphevingssetningen, i søsken-leddene og i hele dokumentet («gis virkning for», «gjelder fortsatt/likevel/framleis for», «skal fortsatt gjelde for»,
+«opphevelsen gjelder» og nynorskformene). Bare én lov har formen: arveavgiftsloven 1964, i **18 hjemmelsrader** (10 forskrifter). Treffene ellers
+handler om den nye lovens egne regler («Kapitlet gjelder likevel for …»), ikke om at den opphevede loven gjelder videre.
+- Leses: setningen **rett etter** opphevingssetningen i samme tekst, som begynner med «Opphevelsen/Opphevingen/Opphevinga» og «gis/får/blir gitt/vert
+  gitt (bare) virkning/verknad (bare) for» (`Hjemmelstekstlesing.VirkningBareForNyeTilfeller`).
+- Leses ikke: «Opphevelsen gis likevel virkning for» og «Opphevingen gis også virkning for» (andre og tredje ledd i samme lov). De utvider
+  opphevingen. «Delegeringen oppheves for saker der …» (#502, `Begrenset`) er en annen form som R8 også bruker, og den er ikke endret.
+
+**Markeringen:**
+- **Per hjemmel:** status `opphevet_for_nye_tilfeller`, med bevistrinn og opphevende bestemmelse som for `opphevet`. Sitatet er begge setningene
+  ordrett. Kunnskapsstatus tekstfunn (EN_LTI eksternt dokumentert). En videreføring eller et erstattet kompetanseledd går foran, fordi de bærer
+  fullt ut. En gjenstand som er opphevet for nye tilfeller, er ikke gjenstandsløs.
+- **Samlet, etter svakeste premiss:** hjemmelen hverken bærer fullt ut eller faller.
+  - Faller ingenting, og minst én er opphevet for nye tilfeller: samlet status **`opphevet_for_nye_tilfeller`**, også når andre hjemler bærer. Om de
+    bærer de nye tilfellene, kan ikke leses (som R6).
+  - Faller en annen hjemmel: den teller som en som bærer de eldre tilfellene, altså blandede hjemler (uavklart når rollen ikke er vurdert).
+  - Ukjent går foran. Rekursjonen arver statusen.
+  - Kunnskapsstatus er aldri sterkere enn fortolkning: at forskriften gjelder for de eldre tilfellene, er en slutning fra ordlyden.
+- **Funn er et modellvalg, ikke avgjort.** Bryteren `RegelIde:Hjemmelsstatus:OpphevetForNyeTilfellerGirFunn` står av til prosjekteieren har valgt.
+  Da holder den forskriftene tilbake, som bryteren for #446: ingen nye funn, og lagrede funn røres ikke (`utelatt_nye_tilfeller_ikke_avgjort`,
+  telt i `nyeTilfellerHoldtTilbake` og `utenGrunnlag`). På: egen undertype `opphevet_for_nye_tilfeller` («Hjemmel opphevet for nye tilfeller»),
+  aldri «mulig bortfalt», uten punktet «Ny hjemmel» og uten setningen om at forskriften «i utgangspunktet [er] uten rettslig virkning».
+- Migrasjonen `OpphevetForNyeTilfeller` endrer bare CHECK-ene. Regelversjonene er `503-2026-12-08`. Testene står i `OpphevetForNyeTilfellerTests`.
+
+**Kaldkjørt i kopien `regelide_503`** (klone av den delte basen 2026-12-08, API på 5487): hjemmelsstatus, «Hjemmel opphevet» og «Utgått aktør» med
+`?skriv=true&oppfrisk=true`, så en ny kjøring.
+
+| | Før (delt base) | Etter #503 |
+|---|---|---|
+| Hjemmelsrader med endret status | — | 18, alle til arveavgiftsloven: opphevet → opphevet for nye tilfeller. (Én rad til fikk status for første gang: basen har 25 012 hjemmelsrader, 25 011 med status) |
+| Samlet: opphevet for nye tilfeller | — | 5 (DEL/forskrift/1993-08-06-801, 1997-06-23-629, 2007-03-02-1264, 2011-07-06-746 og -747). De fem andre er blandede, uavklart eller ukjent som før |
+| Samlet: hjemmel opphevet | (ikke regnet i den delte basen) | 197. De 5 forskriftene over var hjemmel opphevet før |
+| #472, oppdaget | 393 | 393. 0 nye, 0 forklart bort. De 5 funnene står med undertypen hjemmel opphevet og røres ikke (bryteren). 1 oppfrisket: LTI/forskrift/2007-12-19-1562 (uavklart) fikk linjen om arveavgiftsloven |
+| #429 | 592 oppdaget | Ingen endring fra #503. Kjøringen ga likevel 65 nye og 111 oppfrisket, og 3 nye kildefeil. Det er drift fra aktørsveipet 2026-12-07 (Petroleumstilsynet, Kredittilsynet, Oljedirektoratet og andre utgåtte navn), ikke fra #503: koden for #429 er ikke endret |
+| Ny kjøring | — | 0 endrede statuser, 0 nye, 0 forklart bort, 0 oppfrisket |
+
+**Spørsmålet til prosjekteieren:** skal «opphevet for nye tilfeller» gi funn?
+- (a) **Funn med egen undertype** (bryteren på). Juristens anbefaling i måling 2: markeringen viser begge sidene. Funnet ber juristen vurdere om det
+  fortsatt finnes eldre tilfeller som ikke er avsluttet. Juristen pekte på at retting og omgjøring etter arveavgiftsloven §§ 34–35 kan skje i inntil
+  ti år. De 5 lagrede funnene oppfriskes da til den nye undertypen.
+- (b) **Ikke funn.** Forskriften har hjemmel for de eldre tilfellene, og nye tilfeller oppstår ikke etter den gamle loven. De 5 lagrede funnene
+  forklares bort maskinelt.
+- **Anbefalt: (a).** Det er det juristen anbefalte. «Ikke funn» skjuler at forskriften har en sluttdato i praksis (når de siste eldre sakene er
+  avsluttet), og den kan bare finnes ved å lese funnet.
+
 ### 5.22 Vedtaksformen: rene endrings-, ikrafttredelses- og opphevingsvedtak (#446 PR 1, bygget 2026-11-26)
 
 [Ny, prosjekteierens avgjørelse 2026-11-25 i #446] Et vedtak som bare endrer, setter i kraft eller opphever andre dokumenter, har uttømt
