@@ -1352,6 +1352,13 @@ eldre vedtak (Lovdata oppdaterer dem); en slik identitet slås sammen ved navneb
   deling, navnebytte og flytting mellom departementer (CLAUDE.md §24). Navnet sjekkes der for å verifisere identiteten, datoene og
   etterfølgeren, og datoen og endringstypen brukes til å finne vedtaket i korpuset. Et treff kan gi `eksternt_dokumentert` med kilde utenfor
   korpus, men er aldri hjemmel: hjemmelen er vedtaket. Avvik mellom databasen og korpuset rapporteres og rettes ikke av seg selv.
+- **[Ny, prosjekteierens avgjørelse 2026-12-07] Identiteten avgjøres av vedtaket**, ut fra ordlyd og sammenheng (P1/P2). Er vedtaket uklart, er
+  identiteten uavklart; den faller ikke tilbake på Forvaltningsdatabasen. Databasens syn vises som en ekstern merknad, og identiteter slås ikke
+  sammen. Verifiseringen 2026-12-07 fant 10 av 28 nedlagte departementer der databasen har et navnebytte og vedtaket sier «nedlegges» (blant
+  andre Industridepartementet → Næringsdepartementet 1988, Utdannings- og forskningsdepartementet → Kunnskapsdepartementet og Arbeids- og
+  sosialdepartementet → Arbeids- og inkluderingsdepartementet 2006, Kultur- og kirkedepartementet → Kulturdepartementet 2010). Juristen kontrollerte
+  vedtakene (FOR-1987-12-18-971, FOR-2005-12-16-1479, FOR-2009-12-18-1582): de sier «nedlegges», så livsløpet står. Alle 28 sluttdatoene stemmer
+  med databasen. En enhet i databasen er ikke et rettslig organ (sekretariat, etatspost, avdeling), og et navn som mangler der, beviser ingenting.
 
 **Målt 2026-10-23 (lokal base):** 45 vedtak, 34 identiteter (16 lever og er i katalogen, 16 nedlagt), 829 ressorttildelinger. Skrevet:
 7 R oppretter, 11 navneformer `utgatt`, 503 F forvaltning. Mot Lovdata: 221 samsvar, 9 avvik, 4 der siste ressortvedtak gjelder et nedlagt
@@ -3663,6 +3670,39 @@ juristen godtok dem. Prisen er lavere gjenfinning, ikke gjetning.
 - B2 er 12/12 etter E12/E13, mot 12/15 før. Det er samme utvalg, så tallet er optimistisk.
 - C3 er 1/1 og E12/E13 3/3. Begge er det juristen korrigerte til, på samme utvalg.
 - C2 er ikke målt. Regelen gir ingen forslag i korpuset nå.
+
+#### 5.23.2 Rettinger etter verifiseringen mot Forvaltningsdatabasen (prosjekteierens avgjørelse 2026-12-07)
+
+**Hvorfor.** Verifiseringen mot Forvaltningsdatabasen (CLAUDE.md §24) viste at to av de 25 nye aktørene fra §5.23 er nedlagt etter vedtak i
+korpuset, og at to etterfølgerkanter har en forgjenger som lever. Databasen pekte på feilene. Hjemmelen er vedtakene; databasen leses ikke av
+rettingen. Spørsmålet det flytter er S1: hvem var aktøren bak navnet på datoen?
+
+**Rettingene** (`ForvaltningsdatabaseRettinger`, `POST /api/ki-sporet/fdb-rettinger[?skriv=true]`, tørrkjøring er standard, idempotent,
+`oppdagelses_kilde = monster:fdb-retting`):
+- **Regelrådet** (916195613) blir nedlagt aktør: `livsstatus nedlagt`, `aktiv false`, gyldig til 2026-02-28, og den gjeldende navneformen får samme
+  gyldig til. R avvikler fra Kongen i statsråd som `tekstfunn`, gyldig fra 2026-03-01, hjemmel FOR-2025-08-15-1659 første ledd («Regelrådet
+  avvikles fra 1. mars 2026»). Ingen etterfølger følger av teksten, så aktøren viser «Hovedetterfølger ukjent» (§5.9.3 S3).
+- **Dagligvaretilsynet** (925775908) blir nedlagt aktør med R avvikler som `tekstfunn`, gyldig fra 2026-04-30, hjemmel FOR-2026-04-17-601
+  punkt 2 («Dagligvaretilsynet avvikles 30. april 2026»). Gyldig til settes ikke: vedtaket sier ikke entydig om 30. april er siste dag.
+  R etterfolger Konkurransetilsynet → Dagligvaretilsynet er bare en fortolkning (ordlyd, kontekst_system) og et maskinelt forslag. Vedtaket sier
+  ikke hvem som overtar; hjemmelen er dagligvareloven § 11 første ledd («Konkurransetilsynet fører tilsyn …») slik ikraftsettingen gjør den
+  gjeldende. Et maskinelt forslag teller ikke for S3, så aktøren viser fortsatt «Hovedetterfølger ukjent» til et menneske har vurdert kanten.
+- **Avvist med begrunnelse** (kanten slettes ikke): R etterfolger Kommunal- og distriktsdepartementet → Digitaliserings- og
+  forvaltningsdepartementet (2024, utskilling) og fasitkanten u252 i energiloven (Klima- og miljødepartementet → Energidepartementet,
+  ressortoverføring av en lovdel). Forgjengeren lever i begge, så de bryter avgjørelse 2 i §5.9. Fasitimporten lager ikke u252 på nytt
+  (`tidligere_avvist`); fasitfila er uendret.
+- Et forslag et menneske har avvist, foreslås ikke på nytt. Godkjenningen på aktørene endres ikke (de er fortsatt `maskinelt_foreslatt`).
+
+**Funnet i utredningsinstruksen** kommer fra maskinregelen for utgåtte aktører (§5.15), ikke fra rettingen: når Regelrådet er nedlagt, gir
+`POST /api/funn/maskinregel/utgatt-aktor?rettskildeId=<utredningsinstruksen>&skriv=true` ett funn (gruppe D) med forekomstene i punkt 4-3 første og
+andre ledd («Regelrådet», «Regelrådets»). Regelen kjøres avgrenset til den ene rettskilden: en kjøring over hele korpuset ville også skrevet
+andre ventende funn (65 nye i kopien), blant dem to treff i vedlegget til fullmakten om felles innkjøpsavtaler (lista per 1. juli 2021), som
+ikke er vurdert.
+
+**Kaldkjøringen 2026-12-07** i kopien `regelide_fdb` (pg_dump av delt `regelide`, API 5387): tørrkjøringen ga 7 endringer og 0 «ikke gjort»;
+skrivingen ga de samme 7; en ny kjøring ga 0. Maskinregelen avgrenset til utredningsinstruksen ga 0 par før rettingen og 1 nytt funn etter, og 0
+nye ved ny kjøring. Kaldsjekket i nettleseren (web 5373 mot API 5387, fra forsiden via «Aktører»): Regelrådet viser «Nedlagt fra 01.03.2026» og
+«Hovedetterfølger ukjent», Dagligvaretilsynet «Nedlagt» og «Hovedetterfølger ukjent».
 
 ### 5.6 Konvertering av eksisterende data
 

@@ -60,6 +60,9 @@ builder.Services.AddScoped<DepartementNavneformHjemmelTjeneste>(); // [Ny, issue
 builder.Services.AddScoped<AktoridentitetTjeneste>();
 // [Ny, KI-aktørsveipet 2026-12-07] Sveipet over hele korpuset (POST /api/ki-sporet/aktorsveip). Ingen oppstartsjobb: kjøres bare på kall.
 builder.Services.AddScoped<KiAktorsveipTjeneste>();
+// [Ny, prosjekteierens avgjørelse 2026-12-07] Rettingene etter verifiseringen mot Forvaltningsdatabasen (POST /api/ki-sporet/fdb-rettinger).
+// Ingen oppstartsjobb og ingen nettverkskall: kjøres bare på kall, tørrkjøring er standard.
+builder.Services.AddScoped<ForvaltningsdatabaseRettinger>();
 KiAktorsveipTjeneste.Cachefil = builder.Configuration["RegelIde:KiAktorsveip:Cachefil"];
 builder.Services.AddScoped<OmgjoringTjeneste>(); // [Ny, issue #386]
 builder.Services.AddScoped<KlassemedlemskapTjeneste>(); // [Ny, issue #384] utledet medlemskap («kommune» fra områderegisteret)
@@ -4359,6 +4362,20 @@ app.MapPost("/api/ki-sporet/aktorsveip", async (bool? skriv, int? minForekomster
     .WithName("KiSporetAktorsveip")
     .WithSummary("KI-aktørsveipet — klassifiserer kandidatnavn på organer i hele korpuset (a–e) og skriver nye aktører, navneformer og utgåtte navn " +
         "som maskinelle forslag (docs/33 §5.23). Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
+
+// [Ny, prosjekteierens avgjørelse 2026-12-07] Rettinger som verifiseringen mot Forvaltningsdatabasen (Sikt) pekte på, med hjemmel i vedtakene i
+// korpuset: Regelrådet og Dagligvaretilsynet blir nedlagte aktører med R avvikler (tekstfunn), Konkurransetilsynet blir etterfølger som fortolkning,
+// og to etterfølgerkanter der forgjengeren lever, avvises. Databasen leses ikke og er ikke hjemmel (CLAUDE.md §24). Idempotent.
+app.MapPost("/api/ki-sporet/fdb-rettinger", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, ForvaltningsdatabaseRettinger tjeneste,
+        CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        return Results.Ok(await tjeneste.KjorAsync(skriv == true, bruker.Navn, ct));
+    })
+    .WithName("KiSporetFdbRettinger")
+    .WithSummary("Rettingene etter verifiseringen mot Forvaltningsdatabasen (docs/33 §5.23.2): nedlagte aktører med R avvikler som tekstfunn, en " +
+        "etterfølger som fortolkning, og avvisning av to etterfølgerkanter der forgjengeren lever. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
 app.MapGet("/api/virksomheter/{id:guid}/omrade-tilhorighet", async (Guid id, OmradeTilhorighetTjeneste tjeneste, CancellationToken ct) =>
     {
