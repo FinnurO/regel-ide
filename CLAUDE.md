@@ -504,6 +504,19 @@ Den faller ikke tilbake på Forvaltningsdatabasen. Databasens syn vises som en e
 i databasen er heller ikke det samme som et rettslig organ: den kan være et sekretariat, en etatspost eller en avdeling. Et navn som mangler i
 databasen, beviser ingenting, og flere enheter med samme navn eller orgnr gir ingen kobling.
 
+## 25. Testkopier av databasen: maks én, sjekk disken, slett etterpå
+
+[Ny, prosjekteierens avgjørelse 2026-12-08] 8. desember ble C: full. Agentene hadde laget 12 kopier av den delte basen
+(1–2 GB hver) i podman-disken (ext4.vhdx), og Postgres, appen og alle agentene stoppet. Derfor:
+
+- **Sjekk disken før `pg_dump`.** Det skal være minst 15 GB ledig på C:. Er det mindre, stopp og meld fra. Lag ikke kopien.
+- **Maks én testkopi om gangen**, med navnet `regelide_test`. Er den der fra før, gjenbruk den eller slett den og lag den på nytt. Lag aldri
+  én kopi per oppgave.
+- **Slett kopien når oppgaven er ferdig** (`DROP DATABASE regelide_test WITH (FORCE)`), også når oppgaven stopper på en feil.
+- **Rør aldri andres kopier eller den delte basen** uten at prosjekteieren har sagt ja.
+- **Rydd etter fletting:** worktree, `bin/`/`obj/` og `node_modules` i worktrees som er ferdige.
+- Den virtuelle disken krymper ikke av seg selv. Hvordan den krympes, står i `komprimer-podman-disk.md` i Claude-sesjonsmappa.
+
 ## Nyttige kommandoer
 
 Kjør appen (Browser-panelet, aldri `dotnet run` via Bash) — konfigurasjonene heter `regel-ide-api` og
