@@ -5,7 +5,7 @@
 namespace RegelIde.Data.Migrasjoner
 {
     /// <summary>[Ny, #504 (a), prosjekteierens klarsignal 2026-12-08] Bare CHECK-en for rollen: «ikke_nevnt» (en lov i basedOn som hjemmelsteksten
-    /// ikke nevner). Ingen data endres.</summary>
+    /// ikke nevner). Ingen data endres. Laget på nytt oppå #503 (OpphevetForNyeTilfeller).</summary>
     public partial class RolleIkkeNevnt : Migration
     {
         /// <inheritdoc />
