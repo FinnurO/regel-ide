@@ -29,6 +29,13 @@ export const SAMLET_STATUS: Record<string, { tekst: string; forklaring: string }
     forklaring: 'Noen hjemler er opphevet uten funnet videreføring, og det eneste som bærer, er hjemler der rollen ikke er vurdert.',
   },
   ukjent: { tekst: 'Ukjent', forklaring: 'Statusen til minst én hjemmel kan ikke avgjøres med kildene i korpuset.' },
+  // [Ny, #503] Opphevingen gis virkning bare for nye tilfeller (arveavgiftsloven 1964). Sier ikke at forskriften er uten virkning.
+  opphevet_for_nye_tilfeller: {
+    tekst: 'Hjemmel opphevet for nye tilfeller',
+    forklaring:
+      'Minst én hjemmel er opphevet bare for nye tilfeller, og for de eldre gjelder loven etter ordlyden fortsatt. Forskriften kan ha virkning '
+      + 'for de eldre tilfellene. Om en annen hjemmel bærer de nye, er ikke avgjort.',
+  },
 };
 
 /**
@@ -52,6 +59,8 @@ export const STATUS: Record<string, string> = {
   erstattet: 'Opphevet og erstattet',
   gjenstandslos: 'Gjenstandsløs',
   ukjent: 'Ukjent',
+  // [Ny, #503]
+  opphevet_for_nye_tilfeller: 'Opphevet for nye tilfeller',
 };
 
 export const ROLLE: Record<string, { tekst: string; forklaring: string }> = {

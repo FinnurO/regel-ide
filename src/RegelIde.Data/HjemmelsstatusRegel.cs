@@ -146,13 +146,15 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
     /// <summary>En tekst å lese: nodens egen tekst, eller barnets tekst med opphevingsformelen i forelderen foran (#429 PR 4 (1c)).</summary>
     private sealed record Lesning(Guid KildeId, Guid? NodeId, string Eid, string Tekst, int Rekkefolge, bool FraKunngjort);
 
-    private sealed record Bevis(string Trinn, Guid KildeId, Guid? NodeId, string Eid, string Sitat, bool FraKunngjort);
+    /// <param name="Tekst">[Ny, #503] Teksten sitatet er lest i (med formelen i foreldrenoden foran når den er brukt), for setningen etter.</param>
+    private sealed record Bevis(string Trinn, Guid KildeId, Guid? NodeId, string Eid, string Sitat, bool FraKunngjort, string? Tekst = null);
 
     private sealed record Videreforingskandidat(string Form, Guid KildeId, Guid? NodeId, string Eid, string Sitat, bool FraKunngjort);
 
     /// <summary>Utfallet for ett hjemmelsdokument som ikke er gjeldende primærkilde.</summary>
+    /// <param name="NyeTilfeller">[Ny, #503] Setningen rett etter opphevingssetningen som gir opphevingen virkning bare for nye tilfeller.</param>
     private sealed record Dokumentutfall(Bevis? Bevis, string? UkjentGrunn, IReadOnlyList<Videreforingskandidat> Videreforing, string? Premissmangel,
-        bool IkkeIKraft, (Guid KildeId, Guid NodeId, string Eid)? Tildeling);
+        bool IkkeIKraft, (Guid KildeId, Guid NodeId, string Eid)? Tildeling, string? NyeTilfeller = null);
 
     private sealed class Data
     {
@@ -401,12 +403,12 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
             {
                 if (endrer.Contains(n.KildeId))
                 {
-                    if (utvidet) e1u ??= new Bevis(Hjemmelsstatus.E1u, n.KildeId, n.NodeId, n.Eid, s, false);
-                    else e1 ??= new Bevis(Hjemmelsstatus.E1, n.KildeId, n.NodeId, n.Eid, s, false);
+                    if (utvidet) e1u ??= new Bevis(Hjemmelsstatus.E1u, n.KildeId, n.NodeId, n.Eid, s, false, n.Tekst);
+                    else e1 ??= new Bevis(Hjemmelsstatus.E1, n.KildeId, n.NodeId, n.Eid, s, false, n.Tekst);
                 }
                 else if (Hjemmelstekstlesing.E2Vilkar(s, mal))
                 {
-                    e2 ??= new Bevis(Hjemmelsstatus.E2, n.KildeId, n.NodeId, n.Eid, s, false);
+                    e2 ??= new Bevis(Hjemmelsstatus.E2, n.KildeId, n.NodeId, n.Eid, s, false, n.Tekst);
                 }
             }
             else if (Hjemmelstekstlesing.HarOpphevingsord(n.Tekst))
@@ -453,7 +455,7 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
             {
                 if (!Hjemmelstekstlesing.Nevner(l.Tekst, mal)) continue;
                 var (s, _) = LesOppheving(l.Tekst, mal, data);
-                if (s is not null) return new Bevis(Hjemmelsstatus.EnLovtidend, k.Id, null, l.Eid, s, true);
+                if (s is not null) return new Bevis(Hjemmelsstatus.EnLovtidend, k.Id, null, l.Eid, s, true, l.Tekst);
             }
         }
         return null;
@@ -494,7 +496,8 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
         var kunngjorte = o.Eli is not null && bevis.FraKunngjort ? data.Kunngjort.GetValueOrDefault(o.Eli) : null;
         var tildeling = noder.FirstOrDefault(n => n.Id != bevis.NodeId && n.Eid != bevis.Eid && Hjemmelstekstlesing.TildelerKompetanse(n.Tekst));
         return new Dokumentutfall(bevis, null, Videreforinger(eli, mal, o.Id, kunngjorte, data).ToList(), premissmangel,
-            o.Ikrafttredelse is { } d && d > idag, tildeling is null ? null : (o.Id, tildeling.Id, tildeling.Eid));
+            o.Ikrafttredelse is { } d && d > idag, tildeling is null ? null : (o.Id, tildeling.Id, tildeling.Eid),
+            Hjemmelstekstlesing.VirkningBareForNyeTilfeller(bevis.Tekst, bevis.Sitat));
     }
 
     /// <summary>Videreføringskandidatene i fase 1-rekkefølgen: V1, V2 og V4 i den opphevende loven, V2a i andre lover og overgangsforskrifter,
@@ -628,6 +631,19 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
             r.Kunnskapsstatus = Strukturkanter.Uavklart;
             return;
         }
+        // [Ny, #503, prosjekteierens klarsignal 2026-12-08] Opphevingen gis virkning bare for nye tilfeller. Sitatet blir opphevingssetningen og
+        // setningen som begrenser den, ordrett og etter hverandre i samme tekst. En gjenstand som gjelder for de eldre tilfellene, er ikke
+        // gjenstandsløs. Et erstattet kompetanseledd og en videreføring bærer fullt ut og går foran (under).
+        if (u.NyeTilfeller is { } nye)
+        {
+            r.OpphevetAvSitat = $"{b.Sitat} {nye}";
+            if (r.Rolle == Hjemmelsstatus.Gjenstand)
+            {
+                r.Status = Hjemmelsstatus.OpphevetForNyeTilfeller;
+                r.Kunnskapsstatus = bevisstatus;
+                return;
+            }
+        }
         if (r.Rolle == Hjemmelsstatus.Gjenstand)
         {
             r.Status = Hjemmelsstatus.Gjenstandslos;
@@ -651,7 +667,7 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
             r.Kunnskapsstatus = SvakestePremiss.Rang(ks) > SvakestePremiss.Rang(bevisstatus) ? ks : bevisstatus;
             return;
         }
-        r.Status = Hjemmelsstatus.Opphevet;
+        r.Status = u.NyeTilfeller is null ? Hjemmelsstatus.Opphevet : Hjemmelsstatus.OpphevetForNyeTilfeller;
         r.Kunnskapsstatus = bevisstatus;
     }
 

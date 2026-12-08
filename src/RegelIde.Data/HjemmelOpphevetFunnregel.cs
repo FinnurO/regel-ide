@@ -53,7 +53,10 @@ public sealed record HjemmelOpphevetRapport(
     int HoldtAvPremissporten, int MuligBortfaltVises, int UtenGrunnlag, IReadOnlyList<HjemmelOpphevetRad>? Rader,
     int ForskriftenOpphevet = 0, IReadOnlyDictionary<string, int>? ForskriftenOpphevetPerPrefiks = null, int KunngjortIkkeKontrollert = 0,
     int ForklaresBort = 0, IReadOnlyDictionary<string, int>? ForklaresBortPerGrunn = null, int ForklartBortSatt = 0, int VurdertIkkeRort = 0,
-    int Oppfriskes = 0, int Oppfrisket = 0, IReadOnlyDictionary<string, int>? ForeslattPerPrefiks = null, int RentMenMalUtenforKorpus = 0);
+    int Oppfriskes = 0, int Oppfrisket = 0, IReadOnlyDictionary<string, int>? ForeslattPerPrefiks = null, int RentMenMalUtenforKorpus = 0,
+    // [Ny, #503] Kandidater med samlet status «opphevet for nye tilfeller», bryteren, og hvor mange bryteren holder tilbake (ingen nye funn, lagrede
+    // funn røres ikke og telles i UtenGrunnlag).
+    int OpphevetForNyeTilfeller = 0, bool OpphevetForNyeTilfellerGirFunn = false, int NyeTilfellerHoldtTilbake = 0);
 
 /// <summary>
 /// [Ny, #472 PR 2, Johanns avgjørelser 2026-11-18 og 2026-11-20] <b>Maskinregelen for «Hjemmel opphevet»</b> (<c>monster:hjemmel-opphevet</c>):
@@ -89,8 +92,8 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
     public const string OppdagelsesKilde = "monster:hjemmel-opphevet";
     public const string NokkelPrefiks = "hjemmel-opphevet:";
     /// <summary>[ENDRET, #472 PR 4, prosjekteierens avgjørelse 2026-11-24 etter måling 1] Forskriften selv opphevet (R8), kunngjorte versjoner,
-    /// forklart bort og oppfrisket.</summary>
-    public const string Regelversjon = "472-pr5-2026-11-25";
+    /// forklart bort og oppfrisket. [ENDRET, #503] Opphevet for nye tilfeller, bak egen bryter.</summary>
+    public const string Regelversjon = "503-2026-12-08";
 
     /// <summary>[Bryter] Om en forskrift der #446-kolonnen <c>rent_endringsvedtak</c> er NULL, gir funn. Standard <see cref="StandardIkkeKlassifisertGirFunn"/>.
     /// Se klassekommentaren.</summary>
@@ -100,13 +103,26 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
     /// (tolkning B). Bryteren står, så den kan slås av med <c>false</c> i konfigurasjonen.</summary>
     public const bool StandardIkkeKlassifisertGirFunn = true;
 
+    /// <summary>
+    /// [Ny, #503, bryter] Om en forskrift med samlet status «opphevet for nye tilfeller» gir funn (undertype
+    /// <see cref="UndertypeOpphevetForNyeTilfeller"/>). Det er et modellvalg for prosjekteieren, og det er ikke avgjort. Til det er avgjort
+    /// (<see cref="StandardOpphevetForNyeTilfellerGirFunn"/> = false) holder bryteren forskriftene tilbake, som bryteren for #446 gjør: ingen nye funn,
+    /// og lagrede funn røres ikke (heller ikke forklares de bort). Rapporten teller dem i <c>NyeTilfellerHoldtTilbake</c>.
+    /// </summary>
+    public const string KonfignokkelOpphevetForNyeTilfellerGirFunn = "RegelIde:Hjemmelsstatus:OpphevetForNyeTilfellerGirFunn";
+
+    /// <summary>[#503] Av til prosjekteieren har valgt. Se <see cref="KonfignokkelOpphevetForNyeTilfellerGirFunn"/>.</summary>
+    public const bool StandardOpphevetForNyeTilfellerGirFunn = false;
+
     public const string UndertypeHjemmelOpphevet = Hjemmelsstatus.SamletHjemmelOpphevet;
     public const string UndertypeBlandede = Hjemmelsstatus.SamletBlandede;
     public const string UndertypeUavklart = Hjemmelsstatus.SamletUavklart;
     public const string UndertypeVidereforingUtlopt = Hjemmelsstatus.SamletVidereforingUtlopt;
     public const string UndertypeGjenstandslos = Hjemmelsstatus.Gjenstandslos;
+    /// <summary>[Ny, #503] Samme ord som den samlede statusen. Kalles aldri «mulig bortfalt», og trenger ikke punktet «Ny hjemmel».</summary>
+    public const string UndertypeOpphevetForNyeTilfeller = Hjemmelsstatus.SamletOpphevetForNyeTilfeller;
     public static readonly string[] Undertyper =
-        [UndertypeHjemmelOpphevet, UndertypeBlandede, UndertypeUavklart, UndertypeVidereforingUtlopt, UndertypeGjenstandslos];
+        [UndertypeHjemmelOpphevet, UndertypeBlandede, UndertypeUavklart, UndertypeVidereforingUtlopt, UndertypeGjenstandslos, UndertypeOpphevetForNyeTilfeller];
 
     public const string UtfallForeslatt = "foreslatt";
     public const string UtfallRentEndringsvedtak = "utelatt_rent_endringsvedtak";
@@ -115,6 +131,8 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
     public const string UtfallForskriftenOpphevet = "utelatt_forskriften_opphevet";
     /// <summary>[Ny, #472 PR 4] Forskriften har ingen undertype (aktiv, videreført eller ukjent), men et lagret funn står.</summary>
     public const string UtfallIngenUndertype = "ingen_undertype";
+    /// <summary>[Ny, #503] Bryteren for «opphevet for nye tilfeller» er av: modellvalget er ikke avgjort.</summary>
+    public const string UtfallNyeTilfellerIkkeAvgjort = "utelatt_nye_tilfeller_ikke_avgjort";
 
     /// <summary>[Ny, #472 PR 4] Kildeformen for vedtak slik de ble kunngjort i Norsk Lovtidend avd. I (<see cref="RettskildeEntitet.Kildeform"/>).</summary>
     public const string KildeformKunngjort = "kunngjort";
@@ -124,8 +142,10 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
 
     /// <param name="oppfrisk">[Ny, #472 PR 4] Med <paramref name="skriv"/>: skriv tittel, påstand, undertype og koblinger på nytt for lagrede funn
     /// som står som oppdaget og som ingen har rørt (sist endret av ingen eller av regelen), som <c>?oppfrisk=true</c> i #429.</param>
+    /// <param name="nyeTilfellerGirFunn">[Ny, #503] Bryteren <see cref="KonfignokkelOpphevetForNyeTilfellerGirFunn"/>.</param>
     public async Task<HjemmelOpphevetRapport> KjorAsync(bool skriv, string bruker, bool ikkeKlassifisertGirFunn,
-        IReadOnlyCollection<Guid>? forskriftIder = null, bool medRader = false, CancellationToken ct = default, bool oppfrisk = false)
+        IReadOnlyCollection<Guid>? forskriftIder = null, bool medRader = false, CancellationToken ct = default, bool oppfrisk = false,
+        bool nyeTilfellerGirFunn = StandardOpphevetForNyeTilfellerGirFunn)
     {
         var kilder = await db.Rettskilder.AsNoTracking()
             .Select(r => new Kilde(r.Id, r.Eli, r.DokumentId, r.Kortnavn ?? r.Tittel, r.Kildetype, r.Entitetsstatus, r.Importrolle, r.RentEndringsvedtak,
@@ -186,7 +206,7 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
         var opphevetPrefiks = new List<string>();
         var bortGrunner = new List<string>();
         int rent = 0, rentMalUtenfor = 0, ikraft = 0, ikkeKlassifisert = 0, nye = 0, finnes = 0, finnesBort = 0, undertypeEndret = 0, holdt = 0, vises = 0;
-        int kunngjort = 0, forklaresBort = 0, forklartBortSatt = 0, vurdertIkkeRort = 0, oppfriskes = 0, oppfrisket = 0;
+        int kunngjort = 0, forklaresBort = 0, forklartBortSatt = 0, vurdertIkkeRort = 0, oppfriskes = 0, oppfrisket = 0, nyeHoldt = 0;
         var behandledeNokler = new HashSet<string>(StringComparer.Ordinal);
         var radliste = new List<HjemmelOpphevetRad>();
 
@@ -232,6 +252,14 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
                     rent++;
                     // [ENDRET, #446 PR 2] «Uttømt virkning» er nå avledet av vedtaksformen og ikraftstatusen.
                     bevis = $"Forskriften har uttømt virkningen (#446): {rentGrunnlag.GetValueOrDefault(id) ?? "ren vedtaksform og i kraft"}";
+                }
+                else if (undertype == UndertypeOpphevetForNyeTilfeller && !nyeTilfellerGirFunn)
+                {
+                    // [Ny, #503] Modellvalget er ikke avgjort: bryteren holder forskriften tilbake, som bryteren for #446.
+                    nyeHoldt++;
+                    utfall = UtfallNyeTilfellerIkkeAvgjort;
+                    bevis = "Samlet status er «opphevet for nye tilfeller». Om den gir funn, er ikke avgjort (bryteren "
+                        + $"{KonfignokkelOpphevetForNyeTilfellerGirFunn} er av).";
                 }
                 else if (f.RentEndringsvedtak is null)
                 {
@@ -287,7 +315,7 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
                     }
                 }
             }
-            else if (utfall == UtfallIkkeKlassifisert)
+            else if (utfall is UtfallIkkeKlassifisert or UtfallNyeTilfellerIkkeAvgjort)
             {
                 // Bryteren holder funnet tilbake; det er ikke regelen som sier at forskriften ikke gir funn. Lagrede funn røres ikke (telles i
                 // utenGrunnlag, som før).
@@ -341,7 +369,8 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
             foreslattUndertyper.Count, Tell(foreslattUndertyper), nye, finnes, finnesBort, undertypeEndret, holdt, vises, utenGrunnlag,
             medRader ? radliste : null,
             opphevetPrefiks.Count, Tell(opphevetPrefiks), kunngjort, forklaresBort, Tell(bortGrunner), forklartBortSatt, vurdertIkkeRort,
-            oppfriskes, oppfrisket, Tell(foreslattPrefiks), rentMalUtenfor);
+            oppfriskes, oppfrisket, Tell(foreslattPrefiks), rentMalUtenfor,
+            kandidatUndertyper.Count(u => u == UndertypeOpphevetForNyeTilfeller), nyeTilfellerGirFunn, nyeHoldt);
     }
 
     /// <summary>Undertypen for en samlet status, eller null når forskriften ikke gir funn (aktiv, videreført, ukjent uten gjenstandsløs).</summary>
@@ -351,6 +380,7 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
         Hjemmelsstatus.SamletBlandede => UndertypeBlandede,
         Hjemmelsstatus.SamletUavklart => UndertypeUavklart,
         Hjemmelsstatus.SamletVidereforingUtlopt => UndertypeVidereforingUtlopt,
+        Hjemmelsstatus.SamletOpphevetForNyeTilfeller => UndertypeOpphevetForNyeTilfeller,
         _ => s.Gjenstandslos ? UndertypeGjenstandslos : null,
     };
 
@@ -405,6 +435,18 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
             if (p.Arvet is { } a && Hjemmelsstatus.Faller(p.Status))
             {
                 deler.Add((dok, best, $"er selv en forskrift der {(a.Status == Hjemmelsstatus.SamletVidereforingUtlopt ? "videreføringen er utløpt" : "hjemmelen er opphevet uten funnet videreføring")}. Statusen arves (svakeste premiss)."));
+                continue;
+            }
+            // [Ny, #503] Opphevet for nye tilfeller: begge setningene ordrett (de står i OpphevetAvSitat).
+            if (Hjemmelsstatus.BaererBareEldre(p.Status))
+            {
+                deler.Add((dok, best, p.Arvet is not null
+                    ? "er selv en forskrift der en hjemmel er opphevet bare for nye tilfeller. Statusen arves (svakeste premiss)."
+                    : $"er opphevet bare for nye tilfeller av {Kildetekst(r.OpphevetAvRettskildeId, r.OpphevetAvEid, kilder)}"
+                      + (r.OpphevetFraKunngjort ? " (lest i den kunngjorte teksten i Norsk Lovtidend)" : "")
+                      + (r.OpphevetAvSitat is null ? "." : $": {Sitat(r.OpphevetAvSitat)}")
+                      + (p.Rad.Rolle is null ? " Rollen er ikke vurdert." : "")));
+                if (p.Arvet is null && r.Premissmangel is { } pm2) deler.Add(("", "", $"Ikke kontrollert: {pm2}"));
                 continue;
             }
             if (Hjemmelsstatus.Faller(p.Status))
@@ -462,6 +504,7 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
             UndertypeUavklart when ingenFaller => "Hjemmel opphevet, videreføringen nevner ikke vedtakstypen",
             UndertypeUavklart => "Hjemmel opphevet, de andre hjemlene ikke vurdert",
             UndertypeVidereforingUtlopt => "Videreføringen av hjemmelen er utløpt",
+            UndertypeOpphevetForNyeTilfeller => "Hjemmel opphevet for nye tilfeller",
             _ => "Gjenstandsløs: loven vedtaket handler om, er opphevet",
         };
         var kjerne = undertype switch
@@ -476,6 +519,10 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
             UndertypeUavklart => "Minst én hjemmel som teller, er opphevet uten funnet videreføring. De andre hjemlene kan bære forskriften, men det er "
                 + "ikke vurdert: rollen deres er ikke avklart, eller videreføringen nevner ikke denne typen vedtak.",
             UndertypeVidereforingUtlopt => "Hjemmelen er opphevet, og overgangsregelen viderefører forskriften bare fram til en dato som er passert.",
+            // [Ny, #503] Juristens anbefaling i måling 2 (M04): vis begge sidene.
+            UndertypeOpphevetForNyeTilfeller => "Minst én hjemmel som teller, er opphevet bare for nye tilfeller: opphevingen gis virkning for tilfeller "
+                + "fra en viss dato, og for de eldre tilfellene gjelder loven etter ordlyden fortsatt. Forskriften kan derfor ha virkning for de eldre "
+                + "tilfellene. Om det finnes slike tilfeller som ikke er avsluttet, og om en annen hjemmel bærer de nye, er ikke kontrollert.",
             _ => "Loven vedtaket handler om (gjenstanden), er opphevet. Hjemmelen for vedtaket er ikke berørt.",
         };
         // [ENDRET, #472 PR 4, prosjekteierens avgjørelse 2026-11-24 etter måling 1] For en kunngjort versjon (LTI) viser ikke korpuset Lovdatas
@@ -487,7 +534,7 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
         var linjer = new List<string>
         {
             $"{forste} {kjerne}"
-                + (undertype == UndertypeGjenstandslos ? "" : " Om forskriften fortsatt har virkning, er en tolkning: uten en overgangsregel er den i "
+                + (undertype is UndertypeGjenstandslos or UndertypeOpphevetForNyeTilfeller ? "" : " Om forskriften fortsatt har virkning, er en tolkning: uten en overgangsregel er den i "
                     + "utgangspunktet uten rettslig virkning, men den kan gjelde så langt den kunne vært gitt etter den nye loven (Lovteknikk og "
                     + "lovforberedelse pkt. 7.3.5)."),
         };
@@ -505,7 +552,7 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
         {
             var r = lagret[p.Rad.HjemmelId];
             var hjemmel = Dokumenttekst(r, kilder);
-            var opphevet = Hjemmelsstatus.Faller(p.Status) || p.Status == Hjemmelsstatus.Gjenstandslos;
+            var opphevet = Hjemmelsstatus.Faller(p.Status) || p.Status == Hjemmelsstatus.Gjenstandslos || Hjemmelsstatus.BaererBareEldre(p.Status);
             if (opphevet && r.OpphevetAvRettskildeId is { } o && kilder.GetValueOrDefault(o) is { Eli: { } oEli } ok
                 && sett.Add((Funn.OpphevendeBestemmelse, r.OpphevetAvEid, oEli)))
             {

@@ -513,7 +513,10 @@ public sealed class FunnTjeneste(RegelIdeDbContext db)
         foreach (var f in aktuelle)
         {
             var mangler = ut[f.Id];
-            if (f.Undertype != HjemmelOpphevetFunnregel.UndertypeGjenstandslos && !NyHjemmelVurdert(f))
+            // [ENDRET, #503] Heller ikke for «opphevet for nye tilfeller»: for de eldre tilfellene står den gamle hjemmelen, og nye tilfeller oppstår ikke
+            // etter den gamle loven. Spørsmålet om en ny hjemmel hører ikke hjemme der.
+            if (f.Undertype is not (HjemmelOpphevetFunnregel.UndertypeGjenstandslos or HjemmelOpphevetFunnregel.UndertypeOpphevetForNyeTilfeller)
+                && !NyHjemmelVurdert(f))
             {
                 mangler.Add($"{NyHjemmelMangelStart}: vurderingen har ikke noe punkt «{Funn.NyHjemmelOverskrift}» som sier om forskriften kan stå på en "
                     + "ny hjemmel som gir samme kompetanse. Funnet vises ikke som «mulig bortfalt» før punktet er vurdert eller merket «ikke vurdert».");
