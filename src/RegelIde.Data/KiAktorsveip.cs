@@ -662,9 +662,12 @@ public sealed class KiAktorsveipTjeneste(RegelIdeDbContext db, BrregKlient brreg
             navnerader.Add(rad);
         }
         // [Ny, oppfølgeren] Rettingene etter juristrunde 1 (G1, J1, J2). Idempotente: det som alt er rettet, telles ikke.
-        var rettinger = await KjorRettingerAsync(skriv, bruker, ct);
+        // [ENDRET, KI-sveip på de prioriterte lovene, prosjekteierens avgjørelse 2026-12-08] Rettingene og tilbaketrekkingen gjelder hele korpuset, og
+        // tilbaketrekkingen ser bare navnene i utvalget. Et avgrenset sveip (bareRettskilder) ville derfor trukket tilbake B2- og C2-aktører fra
+        // andre lover. Avgrenset gjør sveipet ingen av delene; de kjøres i det fulle sveipet.
+        var rettinger = bareRettskilder is null ? await KjorRettingerAsync(skriv, bruker, ct) : [];
         // [Ny, avgjørelsen på #542] Sveipets egne aktører fra B2 og C2 som reglene ikke lenger gir, trekkes tilbake (avvist, ikke slettet).
-        rettinger.AddRange(await TrekkEgneAktorerAsync(
+        if (bareRettskilder is null) rettinger.AddRange(await TrekkEgneAktorerAsync(
             klassifisert.Where(x => x.K.Regel == "B2").Select(x => x.Data.Navn).ToHashSet(StringComparer.OrdinalIgnoreCase),
             klassifisert.Where(x => x.K.Regel == "C2").Select(x => x.Data.Navn).ToHashSet(StringComparer.OrdinalIgnoreCase), skriv, bruker, ct));
         foreach (var r in rettinger) skrivinger["retting"] = skrivinger.GetValueOrDefault("retting") + 1;
