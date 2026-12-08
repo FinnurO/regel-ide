@@ -3505,8 +3505,12 @@ til eller fra en foreslått aktør et hull i «Kvalitetssikret», og en tjeneste
   navn; eksakte treff først) og `GET /api/eksterne/forvaltningsdatabasen/enheter/{id}` (enheten med endringshistorien: kode, dato, bekreftet dato,
   navn, relasjoner, dokumentasjon). `ForvaltningsdatabaseKlient` bruker bare de åpne endepunktene i Sikts API, med cache i prosessen (24 timer,
   feil caches ikke) og minst 300 ms mellom kallene. Ingenting lagres i basen. Hvert svar har Sikts faste sitering og forbeholdet (aldri hjemmel,
-  en enhet er ikke nødvendigvis et rettslig organ, datoene er ikke regnet om, lisensen er ikke avklart). Svarer Sikt ikke, gir endepunktet 502.
-  Import av endringshendelser (forslag C) venter på svar fra Sikt om lisens og token.
+  en enhet er ikke nødvendigvis et rettslig organ, datoene er ikke regnet om). Svarer Sikt ikke, gir endepunktet 502.
+  ~~Import av endringshendelser (forslag C) venter på svar fra Sikt om lisens og token.~~ [ENDRET 2026-12-08, lest i Sikts API-dokumentasjon og
+  på forsiden] Token trengs bare til bulkuttrekkene, og dem trenger vi ikke: oppslag på enkeltenheter er åpne, og en import kan gå enhet for
+  enhet for aktørene i katalogen (prosjekteierens avgjørelse 2026-12-08). Sikt oppgir ingen lisens; det eneste vilkåret som står, er sitering i
+  fast form. Om forslag C skal bygges, avgjør prosjekteieren; det venter ikke på Sikt. Lovkoblingene per enhet er sammenlignet med DigRett i
+  docs/37.
 
 **Kaldkjøringen 2026-12-07** ble gjort i kopien `regelide_aktorsveip` (pg_dump av delt `regelide` samme dag, API 5387). Rapportene står i
 `data/fasit/strukturmodell/ki-aktorsveip/kaldkjoring.json`.

@@ -33,8 +33,12 @@ public sealed class FdbUtilgjengeligException(string melding) : Exception(meldin
 /// endepunktene i API-et (søk, enhet, endringshistorie), uten token. Ingenting lagres i basen: svarene caches i prosessen i
 /// <see cref="CacheVarighet"/>, og en feil caches aldri. Det går minst <see cref="Pause"/> mellom kallene til Sikt.
 /// <para>
-/// Databasen er aldri hjemmel. Hvert svar har siteringen i Sikts faste form («All bruk av data må siteres», forsiden) og forbeholdet. Lisensen er
-/// ikke avklart; bulkimport (forslag C) venter på svar fra Sikt.
+/// Databasen er aldri hjemmel. Hvert svar har siteringen i Sikts faste form («All bruk av data må siteres», forsiden) og forbeholdet.
+/// </para>
+/// <para>
+/// [ENDRET 2026-12-08, lest i API-dokumentasjonen og på forsiden] Oppslag på enkeltenheter er åpne uten token; bare bulkuttrekkene
+/// (<c>/api/v1/enheter/eval/enheterkomplett</c>, <c>endringsrader</c>, <c>enheteraar</c>) krever token, og vi trenger dem ikke (prosjekteierens
+/// avgjørelse 2026-12-08). Sikt oppgir ingen lisens; det eneste vilkåret som står, er siteringen. Se docs/37 §1.
 /// </para>
 /// </summary>
 public sealed class ForvaltningsdatabaseKlient(HttpClient http)
@@ -46,7 +50,7 @@ public sealed class ForvaltningsdatabaseKlient(HttpClient http)
 
     public const string Forbehold = "Ekstern kilde utenfor korpus, aldri hjemmel (CLAUDE.md §24). Brukes til å verifisere aktørfunn, som ekstern "
         + "dokumentasjon og til å finne vedtaket i korpuset. En enhet i databasen er ikke nødvendigvis et rettslig organ (sekretariat, etatspost, "
-        + "avdeling), og identiteten avgjøres av vedtaket. Datoene er ikke regnet om til vår konvensjon. Lisensen er ikke avklart med Sikt.";
+        + "avdeling), og identiteten avgjøres av vedtaket. Datoene er ikke regnet om til vår konvensjon. All bruk skal siteres i Sikts faste form.";
 
     /// <summary>Sikts faste siteringsform (forsiden av forvaltningsdatabasen.sikt.no), med hentedatoen.</summary>
     public static string Sitering(DateTimeOffset hentet) =>
