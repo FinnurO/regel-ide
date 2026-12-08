@@ -257,6 +257,92 @@ Rettet i docs/33 §5.15 (formelen) og med `POST /api/kildefeil/opphevet-av-annen
 **LTI/forskrift/2001-04-06-389** (punkt 18) og **LTI/forskrift/2012-06-15-524** (punkt 21), som også står som gjeldende. Tørrkjøringen gir
 bevis for dem, men de er ikke skrevet, fordi avgjørelsen gjaldt de to.
 
+## 10. Prosjekteierens avgjørelse 2026-12-08: KI-sveip på de prioriterte lovene
+
+**Avgjørelsen.** KI-sveipene kjøres på lovene som lovlisten (§6, forslag 1) peker ut som viktigst: gruppen «navnet står i loven, men DigRett har
+ingen kobling», der juristen målte 12 av 12. Alt skrives som `maskinelt_foreslatt` og vises i KI-sporet med målt presisjon. Ingen skal godkjenne
+for hånd. Lovlisten er bare prioriteringen, aldri hjemmel.
+
+### 10.1 Utvalget
+
+Rangert som `KiPrioriteringTjeneste` (grenen fdb-oppfolging): flest koblede aktører med navnet i loven og uten kobling hos oss, så flest ledd
+med navnet. Barnehageloven og de fem fasitlovene er tatt ut (godt dekket). Lista og aktørene står i
+`data/fasit/strukturmodell/ki-sveip-prioriterte/utvalg.json`, med Sikts sitering.
+
+| Valgt | Rang | Aktører i lovlisten | Med navnet i loven | Ledd med navnet | Kanter før |
+|---|---:|---:|---:|---:|---:|
+| Smittevernloven | 1 | 16 | 14 | 127 | 0 |
+| Serveringsloven | 2 | 14 | 13 | 16 | 0 |
+| Konkursloven | 4 | 14 | 12 | 16 | 0 |
+| Ekteskapsloven | 5 | 12 | 11 | 251 | 1 |
+| Barnelova | 6 | 13 | 11 | 99 | 0 |
+
+Rang 3 er domstolloven (fasitlov). Ti av aktørene i hver lov er statsforvaltere.
+
+### 10.2 Hva som kjøres
+
+`POST /api/ki-sporet/prioriterte-lover` (`KiSveipPrioriterteTjeneste`). Tørrkjøring er standard: alt kjøres i én transaksjon som rulles tilbake.
+`?skriv=true` skriver. Idempotent. For loven og hver gjeldende forskrift med loven som **eneste** hjemmelslov:
+- strukturforslag fra mønsterlaget og KI-laget med lasteren fra pilotene (docs/33 §5.3), med aktørklassifiseringen, de generiske navneformene
+  med standardregler og bindinger, ordsperrene og taggingen lasteren gjør (§5.7, §5.10, §5.19, #385 AC3);
+- hjemmelsstatus (#472) og funnreglene «hjemmel opphevet» og «utgått aktør», avgrenset til de samme kildene; tjenestene er kalt uendret;
+- KI-aktørsveipet (docs/33 §5.23) avgrenset til kildene, **alltid som tørrkjøring**.
+
+**Tilpasninger** (der et sveip manglet noe):
+- **Forskrifter med flere hjemmelslover er ikke med** (§6: de teller bare for den delen som bygger på loven, og den delen kan ikke avgjøres uten
+  å gjette). 47 er utelatt, blant dem petroleumsforskriftene under smittevernloven. `?flereHjemmelslover=true` tar dem med.
+- **KI-utdataene er lagret** (`ki-sveip-prioriterte/ki-utdata/`, 51 kilder). KI er ikke deterministisk, så kjøringen leser det som ble målt.
+  Et lagret utsagn lastes bare når eId-en finnes og sitatet står ordrett i den gjeldende noden. `?kiKall=true` kaller KI for kilder uten fil.
+- **Egen oppdagelseskilde for KI:** `ki:<modell>:prioriterte-lover`, så KI-sporet viser målingen av akkurat disse forslagene (lengste prefiks).
+- **Avgrenset KI-aktørsveip skriver aldri, og kjører ikke rettingene og tilbaketrekkingen.** Et avgrenset sveip ser ikke alle kildene reglene
+  bygger på: avgrenset til barnelova ga det C1 for «Skattedirektoratet», mens hele korpuset gir E8 (docs/33 §5.23). Tilbaketrekkingen ville
+  dessuten trukket B2-aktører fra andre lover. Nye aktører kommer bare fra sveipet over hele korpuset.
+
+### 10.3 Kaldkjøringen (kopien `regelide_kisveip2`, 2026-12-08)
+
+pg_dump av delt `regelide`. API-et kjørte på 5397, fordi 5387 var i bruk av en annen agent. KI-utdataene ble laget i en første kopi
+(`regelide_kisveip`) og lest fra fil. Tørrkjøringen ga de samme tallene som skrivingen, og en ny kjøring skrev ingenting. Rapportene står i
+`ki-sveip-prioriterte/kaldkjoring.json` og målingen i `maling-etter.txt` (`maling.sql`, bare lesing).
+
+| Lov | Kilder (utelatt) | Nye aktører | K | P | R | F | T | Sum (mønster/KI) | Nye tagger | Hull: utsagn ikke lastet | Koblet i lovlisten før → etter |
+|---|---|---:|---:|---:|---:|---:|---:|---|---:|---|---|
+| Smittevernloven | 17 (28) | 0 | 91 | 4 | 3 | 8 | 0 | 106 (44/62) | 67 | 99 (95 aktøren ikke i katalogen) | 0/16 → 4/16 (0,25) |
+| Serveringsloven | 2 (0) | 0 | 21 | 1 | 0 | 0 | 0 | 22 (8/14) | 0 | 11 (10) | 0/14 → 0/14 |
+| Konkursloven | 4 (4) | 0 | 22 | 2 | 0 | 0 | 0 | 24 (19/5) | 17 | 240 (219) | 0/14 → 3/14 (0,21) |
+| Ekteskapsloven | 12 (10) | 0 | 17 | 1 | 2 | 2 | 1 | 23 (4/19) | 10 | 110 (77, og 21 «departementet» uten binding) | 0/12 → 0/12 |
+| Barnelova | 16 (5) | 0 | 34 | 2 | 2 | 3 | 0 | 41 (18/23) | 16 | 211 (185) | 0/13 → 1/13 (0,08) |
+| **Sum** | 51 (47) | **0** | 185 | 10 | 7 | 13 | 1 | **216 (93/123)** | **110** | 671 | **0/69 → 8/69 (0,12)** |
+
+- **Nye aktører: 0.** KI-aktørsveipet over hele korpuset er alt kjørt i delt base (docs/33 §5.23). Avgrenset til lovene gir det b = 0 i alle fem.
+- **Koblingene som kom:** Folkehelseinstituttet, Helsedirektoratet, Mattilsynet og Statens helsetilsyn (smittevernloven, kant og tagg),
+  Finanstilsynet, Norges Bank og Registerenheten i Brønnøysund (konkursloven, bare tagg) og Arbeids- og velferdsetaten (barnelova, kant og tagg).
+  Ingen av dem er kvalitetssikret.
+- **Statsforvalterne (50 av de 69) fikk ingen kobling.** Ingen av de lastede kantene har klassen statsforvalter som fra eller til. Årsaken er
+  ikke undersøkt (se 10.5).
+- **Hullene** er mest aktører KI finner, men katalogen ikke har: «retten», «tingretten», «bostyreren», «bidragsfogden», «folkeregistermyndigheten»,
+  og eldre navn («Justisdepartementet», «fylkesmannens», «Nærings- og handelsdepartementet»). I ekteskapsloven gir standardregelen ikke svar for
+  «departementet», så 21 utsagn står uten binding. Lasteren la 208 navnekandidater i køen.
+- **Generiske navneformer og ordsperrer:** statsråd-, regjeringen- og staten-sveipene er alt kjørt i delt base; tørrkjøringen over korpuset
+  ga bare `finnes`. Ordsperren stoppet 0 forekomster i lovene.
+- **Hjemmelsstatus og funn:** 83 hjemmelsrader (80 aktiv, 2 opphevet i ekteskapsloven, 1 ukjent), 0 nye funn (de 2 utgått aktør-funnene fantes).
+
+### 10.4 Måling
+
+**Ikke målt.** Juristrunden på et stratifisert utvalg (`utvalg_jurist.py`, 14 kort per lov fordelt på kategori og lag) ble ikke kjørt: disken på
+maskinen ble full under kaldkjøringen, og Postgres-containeren stoppet (10.5). Til den er kjørt, viser KI-sporet «ikke målt» for
+`ki:<modell>:prioriterte-lover`, og mønsterforslagene viser målingen per mønster fra strukturfasiten.
+
+### 10.5 Kjøreplan mot delt base etter fletting
+
+1. Flett etter #503/#504 (hjemmelsstatusen), så statusen regnes med den nye regelen.
+2. `POST /api/ki-sporet/aktorsveip` (hele korpuset, tørr, så `?skriv=true`). Forventet: tom `skrivinger`.
+3. `POST /api/ki-sporet/prioriterte-lover` (tørr). Sammenlign med `kaldkjoring.json` (`torr`). Avvik betyr at basen eller teksten er endret.
+4. `POST /api/ki-sporet/prioriterte-lover?skriv=true`, og så én gang til: den andre skal gi 0 nye.
+5. `maling.sql` mot delt base for tallene, og juristrunden (10.4) før tallene legges i presisjonsregisteret.
+
+**Åpent:** hvorfor statsforvalterne ikke får kanter via klassen i disse lovene, og om «retten»/«tingretten» og «departementet» i ekteskapsloven
+skal løses med standardregler eller bindinger.
+
 ## Vedlegg: prioriteringslista 2026-12-08
 
 Toppen av `GET /api/ki-sporet/prioritering` i kopien `regelide_fdbopp` 2026-12-08, 30 av 129 lover. «Ledd» er antall ledd navnene står i, summert
