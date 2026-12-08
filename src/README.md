@@ -60,6 +60,12 @@ testes samlet (`dotnet test` uten prosjektfilter) — løst med eksplisitt, fors
 fixture (`15432`, overstyrbar med `REGELIDE_TEST_PG_PORT`) og unik `instanceId`, se kommentarer i
 `EmbeddedPostgresFixture.cs`/`EmbeddedPostgresApiFixture.cs`.
 
+**Mappe for binærene og nye forsøk (2026-12-08):** Er `REGELIDE_TEST_PG_DIR` satt, legger begge fiksturene
+Postgres-binærene og instansene under `<mappe>/pg_embed` i stedet for i testprosjektets bin-mappe. CI setter
+den og mellomlagrer `pg_embed/binaries` med `actions/cache`. Oppstarten prøves opptil tre ganger ved
+nedlastings- eller nettverksfeil (`EmbeddedPostgresHjelper.StartMedNyeForsokAsync`). Bakgrunn: run 47923164865
+feilet med «Failed to download PgBinary».
+
 **Design-time-migrasjoner:** `RegelIdeDbContextFactory.cs` brukes kun av `dotnet ef migrations
 add …` (peker på en placeholder-connection-string, ikke en ekte database).
 

@@ -39,6 +39,28 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: "10.0.x"
+      # [Ny, CI-mellomlagring, 2026-12-08] Run 47923164865 (commit 9f6c42a) feilet med «Failed to download PgBinary»
+      # i RegelIde.Api.Tests: hver jobb lastet ned Postgres-binærene fra Maven Central på nytt. Fiksturene leser nå
+      # REGELIDE_TEST_PG_DIR som PgServers dbDir (se EmbeddedPostgresHjelper.PgMappeFraMiljo). PgServer legger
+      # nedlastingen i <dbDir>/pg_embed/binaries og instansene i <dbDir>/pg_embed/<instanceId>, og bare binaries
+      # mellomlagres. REGELIDE_TEST_PG_DIR settes her og ikke under jobbens env, fordi runner-konteksten ikke er
+      # tilgjengelig der. Nøkkelen bygges av OS, arkitektur, Postgres-versjonen (EmbeddedPostgresHjelper.PgVersjon)
+      # og pakkeversjonen i prosjektets csproj, så en versjonsendring gir ny nøkkel uten at noen må huske det her.
+      # Prosjekter uten MysticMind.PostgresEmbed (Kildekonvertering) får tom nøkkel og hopper over cachen.
+      - name: Finn mappe og cache-nøkkel for Postgres-binærene
+        id: pg
+        run: |
+          echo "REGELIDE_TEST_PG_DIR=${{ runner.temp }}/regelide-pg" >> "$GITHUB_ENV"
+          pakke=$(grep -oP 'MysticMind\.PostgresEmbed" Version="\K[^"]+' "src/${{ matrix.prosjekt }}/${{ matrix.prosjekt }}.csproj" || true)
+          if [ -z "$pakke" ]; then echo "Bruker ikke embedded Postgres."; exit 0; fi
+          pg=$(grep -oP 'const string PgVersjon = "\K[^"]+' src/RegelIde.TestInfrastruktur/EmbeddedPostgresHjelper.cs)
+          echo "nokkel=pg-binaerer-${{ runner.os }}-${{ runner.arch }}-pg$pg-postgresembed$pakke" >> "$GITHUB_OUTPUT"
+      - name: Mellomlagre Postgres-binærene
+        if: steps.pg.outputs.nokkel != ''
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/regelide-pg/pg_embed/binaries
+          key: ${{ steps.pg.outputs.nokkel }}
       - name: Test
         run: >
           dotnet test src/${{ matrix.prosjekt }} --nologo

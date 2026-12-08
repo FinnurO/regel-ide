@@ -27,8 +27,12 @@ public sealed class EmbeddedPostgresFixture : IAsyncLifetime
         // portområdet 55431–55530, så Data-testene startet ikke lokalt. Porten kan overstyres med
         // REGELIDE_TEST_PG_PORT. CI (Linux) bruker standardverdien.
         var port = int.TryParse(Environment.GetEnvironmentVariable("REGELIDE_TEST_PG_PORT"), out var p) ? p : 15432;
-        _server = new PgServer("15.4.0", instanceId: Guid.NewGuid(), port: port, clearInstanceDirOnStop: true);
-        await Task.Run(() => _server.Start());
+        // [ENDRET, CI-mellomlagring, 2026-12-08] dbDir fra REGELIDE_TEST_PG_DIR (null = PgServers standard, som før), og
+        // oppstarten prøves på nytt ved nedlastings- eller nettverksfeil. Bakgrunn: run 47923164865 (RegelIde.Api.Tests)
+        // feilet med «Failed to download PgBinary». Se EmbeddedPostgresHjelper og .github/workflows/tester.yml.
+        _server = new PgServer(EmbeddedPostgresHjelper.PgVersjon, dbDir: EmbeddedPostgresHjelper.PgMappeFraMiljo(),
+            instanceId: Guid.NewGuid(), port: port, clearInstanceDirOnStop: true);
+        await EmbeddedPostgresHjelper.StartMedNyeForsokAsync(_server.Start);
         ConnectionString = $"Host=localhost;Port={_server.PgPort};Username=postgres;Password=postgres;Database=regelide_test";
 
         // PgServer.Start() returnerer før Postgres faktisk tar imot tilkoblinger — under samtidig
