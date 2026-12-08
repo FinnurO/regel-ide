@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forvaltningsdatabasen og DigRett — DigRett showcase</title>
+<meta name="description" content="Hvor Forvaltningsdatabasen (Sikt) og DigRett sammenfaller om lovene per virksomhet, hvor de ikke gjør det, og hvorfor DigRett går ned på paragraf, forskrift og kommune. Skrevet av DigRett, ikke av Sikt.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/forvaltningsdatabasen/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<meta property="og:title" content="Forvaltningsdatabasen og DigRett — DigRett showcase">
+<meta property="og:description" content="Lovkoblingene i Forvaltningsdatabasen sammenlignet med DigRett, 8. desember 2026.">
+<meta property="og:type" content="article">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../">Forside</a>
+      <a href="../rettskilder/">Rettskilder</a>
+      <a href="../virksomheter/">Virksomheter</a>
+      <a href="../grupper/">Grupper</a>
+      <a href="../koblinger/">Koblinger</a>
+      <a href="../kjeden/">Kjeden</a>
+      <a href="../strukturmodell/">Strukturmodellen</a>
+      <a href="../funn/">Funn til vurdering</a>
+      <a href="../profil/">Profilforslag</a>
+      <a href="../pilot-barnehageloven/">Pilot</a>
+      <a href="../begreper/">Begreper</a>
+      <a href="../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- [NY, forvaltningsdatabasen, 2026-12-08] Artikkel om Forvaltningsdatabasen (Sikt) og DigRett. Innholdet er hentet fra
+       docs/37-forvaltningsdatabasen-lovkoblinger.md, der tallene, metoden og juristrunden står (docs/juristrunde-37-forvaltningsdatabasen.json).
+       Tallene er målt 8. desember 2026: åpne oppslag i Forvaltningsdatabasen og SELECT mot den delte basen. Siden er skrevet av DigRett og skal
+       ikke se ut som den kommer fra Sikt: ingen logo, ingen grafikk fra dem, høyst ett kort sitat, og Sikts faste sitering. Ingen personnavn;
+       rollen er «prosjekteieren». Ingenting fra Forvaltningsdatabasen er lagret i DigRett. Forslaget i «Lovlisten som forslag» er ikke bygget. -->
+  <div class="wrap page-head">
+    <span class="eyebrow">Kilder · 8. desember 2026</span>
+    <h1>Forvaltningsdatabasen og DigRett</h1>
+    <p class="lead">Forvaltningsdatabasen viser hvordan staten har vært organisert siden 1947, og hvilke lover som hører til hver virksomhet. DigRett går ned i lovteksten og viser hvem som har myndighet etter hvilken paragraf. Her er hvor de to sammenfaller, hvor de ikke gjør det, og hvorfor DigRett går lenger.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="purpose-box">
+      <span class="purpose-box__label">Om denne siden</span>
+      <div class="purpose-box__pills">
+        <span class="pill" data-tone="neutral">Skrevet av DigRett</span><span class="pill" data-tone="neutral">Ikke fra Sikt</span>
+      </div>
+      <p>Siden er skrevet av DigRett-prosjektet. Den er ikke laget av eller sammen med Sikt, som eier Forvaltningsdatabasen, og vi har ikke noe samarbeid med dem. Alt vi skriver om databasen, er lest på deres offentlige sider og hentet fra de åpne oppslagene i API-et 8. desember 2026. Dataene er sitert i Sikts faste form under <a href="#kilder">Kilder</a>.</p>
+    </div>
+    <ul class="nytt-innhold" aria-label="Innhold på siden">
+      <li><a href="#hva-er-det">Hva er Forvaltningsdatabasen?</a></li>
+      <li><a href="#lagene">Hvem dekker hva</a></li>
+      <li><a href="#sammenfaller">Hvor vi sammenfaller</a></li>
+      <li><a href="#utvider">Hvorfor DigRett går lenger</a></li>
+      <li><a href="#eksempler">Fem eksempler</a></li>
+      <li><a href="#forslag">Lovlisten som forslag</a></li>
+      <li><a href="#bruk">Slik bruker vi den</a></li>
+      <li><a href="#ikke-sjekket">Ikke sjekket</a></li>
+      <li><a href="#kilder">Kilder</a></li>
+    </ul>
+  </div>
+
+  <!-- ===================== 1. Hva er det ===================== -->
+  <section class="section" id="hva-er-det">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hva er Forvaltningsdatabasen?</span>
+        <h2>Statens organisasjonshistorie, enhet for enhet</h2>
+        <p>Forvaltningsdatabasen er Sikts kartlegging av den norske statsforvaltningen fra 1947 til i dag. Arbeidet startet i 1992–93 og har vært hos Sikt siden 2006.</p>
+      </div>
+      <div class="nytt-kort-grid">
+        <div class="nytt-kort">
+          <h3>Hva den har</h3>
+          <ul>
+            <li>Om lag 5 000 enheter: departementene og de interne enhetene deres, direktorater og andre forvaltningsorganer, statlige selskaper og stiftelser.</li>
+            <li>Om lag 13 500 endringer: opprettelser, navnebytter, sammenslåinger, delinger og nedleggelser, med dato.</li>
+            <li>Per enhet: overordnet departement, orgnr, ansatte, årsmeldinger, instrukser, tildelingsbrev og en liste over lover.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Hvorfor den er verdifull for oss</h3>
+          <ul>
+            <li>Den er den beste kilden vi har for <em>når</em> en virksomhet ble opprettet, endret eller lagt ned.</li>
+            <li>Den har fanget feil hos oss: to nye aktører var lagt ned, og to etterfølgerkanter var gale (rettet 7. desember 2026).</li>
+            <li>Datoene hjelper oss å finne vedtaket i lovsamlingen.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Tilgang og vilkår</h3>
+          <ul>
+            <li>Oppslag på enkeltenheter er åpne og krever ingen nøkkel. Bare de store uttrekkene av hele databasen krever det, og dem trenger vi ikke.</li>
+            <li>Sikt oppgir ingen lisens. Vilkåret som står, er at «All bruk av data må siteres», i en fast form.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. Lagene ===================== -->
+  <section class="section" id="lagene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hvem dekker hva</span>
+        <h2>Bred og grov, smal og dyp</h2>
+        <p>Forvaltningsdatabasen knytter en statlig enhet til en lov. DigRett knytter en aktør til et ledd i en lov eller forskrift, og sier hva slags myndighet det er. Figuren viser lagene og hvor hver kilde dekker.</p>
+      </div>
+      <div class="nytt-to-kol">
+        <figure class="nytt-figur nytt-figur--bred">
+          <svg viewBox="0 0 340 690" role="img" aria-label="Sju lag, med hva Forvaltningsdatabasen og DigRett dekker. 1 Organisasjonshistorie: Forvaltningsdatabasen ja, bred, fra 1947. DigRett bare der vedtaket står i lovsamlingen. 2 Statlig aktør: begge. 3 Kommune og fylkeskommune: Forvaltningsdatabasen nei. DigRett ja. 4 Lov: Forvaltningsdatabasen ja, som liste per enhet. DigRett ja. 5 Forskrift og reglement: Forvaltningsdatabasen nei. DigRett ja. 6 Paragraf og ledd: Forvaltningsdatabasen nei. DigRett ja. 7 Myndighet med hjemmel: kompetanse, plikt og oppgave, med type og status. Forvaltningsdatabasen nei. DigRett ja.">
+            <rect class="nf-boks" x="10" y="10" width="320" height="72" rx="6"/>
+            <text class="nf-navn" x="24" y="34">1. Organisasjonshistorie</text>
+            <text class="nf-merke" x="24" y="54">Forvaltningsdatabasen: ja, bred, fra 1947</text>
+            <text class="nf-merke nf-merke--hull" x="24" y="72">DigRett: bare der vedtaket står i teksten</text>
+
+            <rect class="nf-boks" x="10" y="94" width="320" height="72" rx="6"/>
+            <text class="nf-navn" x="24" y="118">2. Statlig aktør</text>
+            <text class="nf-merke" x="24" y="138">Forvaltningsdatabasen: ja</text>
+            <text class="nf-merke" x="24" y="156">DigRett: ja, kontrollert mot databasen</text>
+
+            <rect class="nf-boks nf-boks--hull" x="10" y="178" width="320" height="72" rx="6"/>
+            <text class="nf-navn" x="24" y="202">3. Kommune og fylkeskommune</text>
+            <text class="nf-merke nf-merke--hull" x="24" y="222">Forvaltningsdatabasen: nei</text>
+            <text class="nf-merke" x="24" y="240">DigRett: ja, 371 og klassene deres</text>
+
+            <rect class="nf-boks" x="10" y="262" width="320" height="72" rx="6"/>
+            <text class="nf-navn" x="24" y="286">4. Lov</text>
+            <text class="nf-merke" x="24" y="306">Forvaltningsdatabasen: ja, liste per enhet</text>
+            <text class="nf-merke" x="24" y="324">DigRett: ja, hele teksten</text>
+
+            <rect class="nf-boks nf-boks--hull" x="10" y="346" width="320" height="72" rx="6"/>
+            <text class="nf-navn" x="24" y="370">5. Forskrift og reglement</text>
+            <text class="nf-merke nf-merke--hull" x="24" y="390">Forvaltningsdatabasen: nei</text>
+            <text class="nf-merke" x="24" y="408">DigRett: ja, 60 % av kantene</text>
+
+            <rect class="nf-boks nf-boks--hull" x="10" y="430" width="320" height="72" rx="6"/>
+            <text class="nf-navn" x="24" y="454">6. Paragraf og ledd</text>
+            <text class="nf-merke nf-merke--hull" x="24" y="474">Forvaltningsdatabasen: nei</text>
+            <text class="nf-merke" x="24" y="492">DigRett: ja, for hver kobling</text>
+
+            <rect class="nf-boks nf-boks--hull" x="10" y="514" width="320" height="90" rx="6"/>
+            <text class="nf-navn" x="24" y="538">7. Myndighet med hjemmel</text>
+            <text class="nf-dempet" x="24" y="557">kompetanse, plikt, oppgave; type og status</text>
+            <text class="nf-merke nf-merke--hull" x="24" y="576">Forvaltningsdatabasen: nei</text>
+            <text class="nf-merke" x="24" y="594">DigRett: ja</text>
+
+            <rect class="nf-boks nf-boks--hull" x="10" y="626" width="22" height="14" rx="3"/>
+            <text class="nf-dempet" x="40" y="638">Forvaltningsdatabasen dekker ikke laget</text>
+            <rect class="nf-boks" x="10" y="652" width="22" height="14" rx="3"/>
+            <text class="nf-dempet" x="40" y="664">begge dekker laget, helt eller delvis</text>
+          </svg>
+          <figcaption>Lagene fra organisasjon til myndighet. Status lest 8. desember 2026. Tallene for DigRett gjelder den delte databasen samme dag.</figcaption>
+        </figure>
+
+        <div class="prose">
+          <h3>To kilder som utfyller hverandre</h3>
+          <p>Forvaltningsdatabasen er sterkest øverst: hvilke statlige virksomheter som har eksistert, når de endret seg, og hvem de lå under. Den har også en liste over lover per virksomhet, men listen sier ikke hvor i loven virksomheten er nevnt, eller hva den skal gjøre.</p>
+          <p>DigRett er sterkest nederst. Hver kobling mellom en aktør og en rettskilde er en kant med hjemmel i et bestemt ledd, en type (for eksempel klage, tilsyn eller vedtak), en kunnskapsstatus (står i teksten, tolket eller avledet) og en vurdering (forslag fra maskinen eller godkjent av et menneske).</p>
+          <p>Til gjengjeld dekker DigRett i dag langt færre lover. Strukturkantene har hjemmel i 97 rettskilder. Det er derfor koblingene sjelden finnes i begge.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 3. Sammenfaller ===================== -->
+  <section class="section" id="sammenfaller">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hvor vi sammenfaller</span>
+        <h2>Enige der begge har noe, men det er sjelden</h2>
+        <p>Vi koblet de statlige aktørene i DigRett til enheter i Forvaltningsdatabasen og sammenlignet lovene. En aktør ble bare koblet når koblingen var entydig, på orgnr eller eksakt navn. Målt 8. desember 2026.</p>
+      </div>
+      <div class="stat-row">
+        <div class="stat-tile"><span class="n">145</span><span class="l">av 237 statlige aktører koblet entydig</span></div>
+        <div class="stat-tile"><span class="n">13</span><span class="l">par aktør–lov finnes i begge</span></div>
+        <div class="stat-tile"><span class="n">1 159</span><span class="l">par bare i Forvaltningsdatabasen</span></div>
+        <div class="stat-tile"><span class="n">743</span><span class="l">par bare i DigRett</span></div>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">Hva</th><th scope="col">Par</th><th scope="col">Hva det betyr</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">I begge</th><td>13</td><td>Samme lov for samme aktør. Hos oss med paragraf og type. 9 står direkte i loven, 4 i en forskrift etter loven.</td></tr>
+            <tr><th scope="row">Bare der: loven gjelder ikke lenger</th><td>363</td><td>117 opphevede lover, for eksempel viltloven fra 1981 og opplæringslova fra 1998.</td></tr>
+            <tr><th scope="row">Bare der: endringslov</th><td>30</td><td>Lover som bare endrer andre lover.</td></tr>
+            <tr><th scope="row">Bare der: gjeldende lov</th><td>766</td><td>237 lover vi har i korpuset, men ikke har koblet til aktøren. Kandidater til hull hos oss. I 509 av parene står navnet i loven.</td></tr>
+            <tr><th scope="row">Bare hos oss: departementets lover</th><td>645</td><td>Hvilket departement som forvalter loven, fra ressortvedtakene. Lovlisten i Forvaltningsdatabasen er tom for alle de 34 departementene.</td></tr>
+            <tr><th scope="row">Bare hos oss: andre</th><td>98</td><td>Kanter i loven eller i forskrifter etter den, også kanter på klassen statsforvalter.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="prose struktur-etter-tabell">
+        <p>Overlappet er lite fordi kildene dekker ulike ting, ikke fordi de er uenige. Vi fant ingen kobling hos oss som lovlisten motsier. Av aktørene ble 79 ikke funnet, og 13 ble ikke koblet fordi flere enheter har samme orgnr eller navn. Et navn som mangler i databasen, beviser ingenting.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 4. Utvider ===================== -->
+  <section class="section" id="utvider">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hvorfor DigRett går lenger</span>
+        <h2>Kjeden fra lov til tjeneste trenger mer enn en lovliste</h2>
+        <p>For å vite hvem som skal yte en tjeneste, hvem som fatter vedtaket og hvem som er klageinstans, må vi vite mer enn at en lov hører til en virksomhet.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">DigRett har</th><th scope="col">Hvorfor</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Forskrifter</th><td>60 % av kantene og 68 % av taggene på aktører har hjemmel i en forskrift. Mye myndighet er delegert eller presisert der. Lovene i lovlistene har 3 439 forskrifter i korpuset.</td></tr>
+            <tr><th scope="row">Kommunal sektor</th><td>Kommunene yter de fleste tjenestene til innbyggerne. Uten dem stopper kjeden før den kommer fram.</td></tr>
+            <tr><th scope="row">Andre rettskilder</th><td>Delegeringsreglementer, kongelige resolusjoner og vedtekter avgjør hvem som faktisk har myndigheten.</td></tr>
+            <tr><th scope="row">Plassen i teksten</th><td>2 366 av 3 177 kanter har paragraf og 1 683 har ledd. Da kan koblingen kontrolleres og finnes igjen når loven endres.</td></tr>
+            <tr><th scope="row">Kompetansetype</th><td>«Registrert på enheten» skiller ikke klageinstansen fra tilsynsorganet eller fra den som bare skal informeres.</td></tr>
+            <tr><th scope="row">Hjemmel per kobling</th><td>Hver kant har sin egen hjemmel. Forvaltningsdatabasen er aldri hjemmel.</td></tr>
+            <tr><th scope="row">KI-sporet med målt presisjon</th><td>Det maskinen har foreslått, er merket, og presisjonen er målt for hver regel. 1 556 kanter er forslag, 1 621 er vurdert av et menneske.</td></tr>
+            <tr><th scope="row">Tid</th><td>Opphevede lover og nedlagte aktører er skilt fra det som gjelder i dag.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 5. Eksempler ===================== -->
+  <section class="section" id="eksempler">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Fem eksempler</span>
+        <h2>Fra Utdanningsdirektoratet til Stavanger</h2>
+      </div>
+      <div class="nytt-kort-grid">
+        <div class="nytt-kort">
+          <h3>Barnehageloven og Utdanningsdirektoratet</h3>
+          <p>Forvaltningsdatabasen har to lover på direktoratet: opplæringslova fra 1998, som er opphevet, og privatskolelova. Barnehageloven står ikke der. Hos oss fører direktoratet tilsyn med private barnehager etter barnehageloven § 56 første ledd. Det står i teksten, og et menneske har vurdert det.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Stavanger kommune</h3>
+          <p>Finnes ikke i Forvaltningsdatabasen, som ikke har kommuner. Hos oss har Stavanger kommune en særskilt klagenemnd etter delegeringsreglementet, og som kommune får den pliktene og kompetansen etter barnehageloven. <a href="../kjeden/">Se kjeden i demoen</a>.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Helsedirektoratet</h3>
+          <p>Her sammenfaller vi: begge har folketrygdloven, spesialisthelsetjenesteloven og helse- og omsorgstjenesteloven. Hos oss med paragraf og type. 23 lover står bare i lovlisten, blant dem smittevernloven, som vi ikke har koblet, og fire lover som er opphevet, blant dem abortloven fra 1975.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Lotteri- og stiftelsestilsynet</h3>
+          <p>Lovlisten har 11 lover. Fem er opphevet og to er endringslover. Pengespilloven fra 2022 står ikke der. Databasen har to enheter med samme navn og orgnr, en aktiv og en nedlagt, så vi kobler ikke aktøren til noen av dem.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Kunnskapsdepartementet og statsforvalterne</h3>
+          <p>Lovlisten er tom for departementet. Hos oss forvalter det 20 lover etter ressortvedtakene, blant dem barnehageloven. Hver statsforvalter har 58 eller 59 lover i databasen, men ikke barnehageloven, der statsforvalteren er klageinstans og fører tilsyn.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. Forslag ===================== -->
+  <section class="section" id="forslag">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Lovlisten som forslag <span class="pill" data-tone="warning">Forslag, ikke bygget</span></span>
+        <h2>Et signal om hvor vi bør se, ikke et svar</h2>
+        <p>Kan de 766 parene der vi ikke har noen kobling, bli forslag til vurdering i KI-sporet? Vi lot en juristagent prøve 24 av dem, trukket tilfeldig. Juristagenten er en KI, ikke en menneskelig jurist.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">Gruppe</th><th scope="col">Holder</th><th scope="col">Presisjon (usikkerhet)</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Navnet står i loven</th><td>12 av 12</td><td>1,00 (0,76–1,00)</td></tr>
+            <tr><th scope="row">Navnet står ikke i loven</th><td>4 av 12</td><td>0,33 (0,14–0,61)</td></tr>
+            <tr><th scope="row">Alle</th><td>16 av 24</td><td>0,67 (0,47–0,82)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="nytt-kort-grid struktur-etter-tabell">
+        <div class="nytt-kort">
+          <h3>Det juristen fant</h3>
+          <ul>
+            <li>Der navnet står i loven, finner et vanlig søk i lovteksten de samme rollene. Hullet er at lovene ikke er analysert ennå.</li>
+            <li>Der navnet ikke står i loven, var treffene i forskriftene ofte feil: forskrifter som bygger på flere lover, endringsforskrifter og delegeringer som er opphevet.</li>
+            <li>En enhet i databasen er ikke alltid et rettslig organ. Skatteetaten er ikke Skattedirektoratet.</li>
+            <li>Statsforvalterens myndighet hører til alle statsforvalterne som klasse, ikke til ett embete.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Det vi foreslår</h3>
+          <ul>
+            <li>Bruk lovlisten til å velge hvilke lover vi analyserer først.</li>
+            <li>Lag et forslag bare når en tekst i lovsamlingen gir aktøren en rolle, med filtre for opphevede kilder, endringsvedtak og flere navneformer.</li>
+            <li>Merk forslaget med Forvaltningsdatabasen som ekstern kilde, aldri som hjemmel.</li>
+          </ul>
+          <p>Alle innvendingene er tatt inn, og ingen uenighet står igjen. Prosjekteieren avgjør om forslaget skal bygges.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 7. Bruk ===================== -->
+  <section class="section" id="bruk">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Slik bruker vi den</span>
+        <h2>Til kontroll og dokumentasjon, aldri som hjemmel</h2>
+        <p>Prosjekteieren bestemte 7. desember 2026 hvordan DigRett skal bruke Forvaltningsdatabasen. Når en virksomhet er opprettet, lagt ned, slått sammen, delt eller har byttet navn, slår vi opp navnet der.</p>
+      </div>
+      <div class="nytt-kort-grid">
+        <div class="nytt-kort">
+          <h3>Kontroll</h3>
+          <p>Vi sammenligner det vi har funnet i lovsamlingen og i Enhetsregisteret, med databasen. Er de uenige, rapporterer vi det. Vi retter ikke etter databasen alene.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Ekstern dokumentasjon</h3>
+          <p>Et funn kan merkes som dokumentert utenfor lovsamlingen, med Sikts sitering. Datoen og typen endring hjelper oss å finne vedtaket.</p>
+        </div>
+        <div class="nytt-kort">
+          <h3>Aldri hjemmel</h3>
+          <p>Databasen har data om kildene, ikke kildene selv. Hjemmelen er vedtaket, og det er vedtaket som avgjør om et organ er nytt eller har byttet navn.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 8. Ikke sjekket ===================== -->
+  <section class="section" id="ikke-sjekket">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Det vi ikke har sjekket</span>
+        <h2>Det vi ikke vet ennå</h2>
+      </div>
+      <div class="prose">
+        <ul>
+          <li>Hvordan Sikt velger lovene på en enhet, og når listene sist ble oppdatert. Sidene sier det ikke.</li>
+          <li>Lovlistene for de 79 aktørene som ikke ble funnet, og de 13 som ikke kunne kobles entydig.</li>
+          <li>De fleste av de 766 parene. Bare 24 er vurdert, og bare av en juristagent.</li>
+          <li>Om Sikt mener at siteringen også dekker lagring og ny visning av dataene. Vi lagrer ingenting fra databasen i dag.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 9. Kilder ===================== -->
+  <section class="section" id="kilder">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Kilder</span>
+        <h2>Lest 8. desember 2026</h2>
+        <p>Data fra Forvaltningsdatabasen er sitert slik Sikt ber om: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). <em>Forvaltningsdatabasen</em>. Hentet 8. desember 2026, fra <a href="https://forvaltningsdatabasen.sikt.no/" target="_blank" rel="noopener">https://forvaltningsdatabasen.sikt.no/</a></p>
+      </div>
+      <ul class="source-list struktur-lenker">
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://forvaltningsdatabasen.sikt.no/dokumentasjon/om" target="_blank" rel="noopener">Om Forvaltningsdatabasen</a><span class="desc">Formål, omfang og kilder.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://forvaltningsdatabasen.sikt.no/dokumentasjon/api" target="_blank" rel="noopener">API-dokumentasjonen</a><span class="desc">Hvilke oppslag som er åpne, og hvilke uttrekk som krever nøkkel.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://forvaltningsdatabasen.sikt.no/enhet/26611/lovdata" target="_blank" rel="noopener">Lovlisten for Lotteri- og stiftelsestilsynet</a><span class="desc">Eksempel på lovene per enhet.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://lovdata.no/dokument/NL/lov/2005-06-17-64" target="_blank" rel="noopener">Barnehageloven</a><span class="desc">§ 56, brukt i eksemplet.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/37-forvaltningsdatabasen-lovkoblinger.md" target="_blank" rel="noopener">Hele analysen (docs/37)</a><span class="desc">Metoden, alle tallene, eksemplene, juristrunden og det som ikke er sjekket.</span></span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../">Forside</a></li>
+        <li><a href="../rettskilder/">Rettskilder</a></li>
+        <li><a href="../virksomheter/">Virksomheter</a></li>
+        <li><a href="../grupper/">Grupper</a></li>
+        <li><a href="../koblinger/">Koblinger</a></li>
+        <li><a href="../kjeden/">Kjeden</a></li>
+        <li><a href="../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../funn/">Funn til vurdering</a></li>
+        <li><a href="../profil/">Profilforslag</a></li>
+        <li><a href="../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../begreper/">Begreper</a></li>
+        <li><a href="../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/37-forvaltningsdatabasen-lovkoblinger.md" target="_blank" rel="noopener">Analysen (docs/37)</a></li>
+      </ul>
+    </div>
+    <p class="fine">Forvaltningsdatabasen eies og driftes av Sikt – Kunnskapssektorens tjenesteleverandør. Denne siden er skrevet av DigRett og er ikke tilknyttet eller godkjent av Sikt. Opplysningene er hentet fra Sikts offentlige sider og åpne oppslag 8. desember 2026.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/feedback.js"></script>
+</body>
+</html>
