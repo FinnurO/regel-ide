@@ -182,18 +182,57 @@ public class FdbOppfolgingTests(EmbeddedPostgresFixture fixture)
     public void Lovene_rangeres_etter_antall_aktorer_og_sa_forekomster()
     {
         PrioritertAktor A(string navn, int n) => new(Guid.NewGuid(), navn, 1, ForvaltningsdatabaseKlient.Lenke(1), n, "e", ["x"]);
-        var par = new List<(string, string, Guid, string, PrioritertAktor)>
+        var par = new List<PrioriteringPar>
         {
-            ("lov/2000-01-01-1", "eli1", Guid.NewGuid(), "B-loven", A("a", 1)),
-            ("lov/2000-01-01-2", "eli2", Guid.NewGuid(), "A-loven", A("a", 9)),
-            ("lov/2000-01-01-3", "eli3", Guid.NewGuid(), "C-loven", A("a", 1)),
-            ("lov/2000-01-01-3", "eli3", Guid.NewGuid(), "C-loven", A("b", 2)),
+            new("lov/2000-01-01-1", "eli1", Guid.NewGuid(), "B-loven", A("a", 1), ["e"]),
+            new("lov/2000-01-01-2", "eli2", Guid.NewGuid(), "A-loven", A("a", 9), ["e"]),
+            new("lov/2000-01-01-3", "eli3", Guid.NewGuid(), "C-loven", A("a", 1), ["e"]),
+            new("lov/2000-01-01-3", "eli3", Guid.NewGuid(), "C-loven", A("b", 2), ["e"]),
         };
         var r = KiPrioriteringTjeneste.Ranger(par);
         Assert.Equal(new[] { "C-loven", "A-loven", "B-loven" }, r.Select(x => x.Tittel));
         Assert.Equal(new[] { 1, 2, 3 }, r.Select(x => x.Rang));
         Assert.Equal(3, r[0].Forekomster);
         Assert.Equal("b", r[0].AktorListe[0].Navn);
+    }
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-08] Statsforvalterembetene teller som ÉN aktør, klassen «statsforvalter». Forekomstene er
+    /// leddene der minst ett embete er nevnt, ikke summen. En lov der bare embetene er nevnt, faller fra ti aktører til én og havner under en lov med
+    /// to andre aktører. Med like mange aktører avgjør forekomstene (Smittevernloven 1 + 3 mot Folketrygdloven 1 + 1).</summary>
+    [Fact]
+    public void Statsforvalterembetene_teller_som_en_aktor()
+    {
+        var klasse = Guid.NewGuid();
+        var embeter = Enumerable.Range(1, 10).Select(i => new PrioritertAktor(Guid.NewGuid(), $"Statsforvalteren {i:00}", i, ForvaltningsdatabaseKlient.Lenke(i), 2,
+            "e1", ["statsforvalteren", $"statsforvalteren {i:00}"])).ToList();
+        PrioritertAktor A(string navn) => new(Guid.NewGuid(), navn, 99, ForvaltningsdatabaseKlient.Lenke(99), 1, "e3", [navn.ToLowerInvariant()]);
+        var lovSf = Guid.NewGuid();
+        var par = new List<PrioriteringPar>();
+        // Smittevernloven: Helsedirektoratet og alle ti embetene. Embete 01 er også nevnt ved navn i e3.
+        var smvl = Guid.NewGuid();
+        par.Add(new("lov/1994-08-05-55", "eli-smvl", smvl, "Smittevernloven", A("Helsedirektoratet"), ["e3"]));
+        par.AddRange(embeter.Select((e, i) => new PrioriteringPar("lov/1994-08-05-55", "eli-smvl", smvl, "Smittevernloven", e, i == 0 ? ["e1", "e2", "e3"] : ["e1", "e2"])));
+        // Gravplassloven: bare embetene.
+        par.AddRange(embeter.Select(e => new PrioriteringPar("lov/1996-06-07-32", "eli-gpl", lovSf, "Gravplassloven", e, ["e1", "e2"])));
+        // Folketrygdloven: to andre aktører.
+        par.Add(new("lov/1997-02-28-19", "eli-ftrl", Guid.NewGuid(), "Folketrygdloven", A("Arbeids- og velferdsetaten"), ["e3"]));
+        par.Add(new("lov/1997-02-28-19", "eli-ftrl", Guid.NewGuid(), "Folketrygdloven", A("Trygderetten"), ["e3"]));
+
+        var sammen = KiPrioriteringTjeneste.SlaSammenKlasse(par, embeter.Select(e => e.VirksomhetId).ToHashSet(), klasse, "statsforvalter");
+        Assert.Equal(5, sammen.Count); // Helsedirektoratet, klassen i to lover og de to i folketrygdloven
+        var r = KiPrioriteringTjeneste.Ranger(sammen);
+        Assert.Equal(new[] { "Smittevernloven", "Folketrygdloven", "Gravplassloven" }, r.Select(x => x.Tittel));
+        var smittevern = r.Single(x => x.Tittel == "Smittevernloven");
+        Assert.Equal(2, smittevern.Aktorer);
+        var k = smittevern.AktorListe.Single(a => a.VirksomhetId == klasse);
+        Assert.Equal("klassen «statsforvalter» (10 embeter)", k.Navn);
+        Assert.Equal(3, k.Forekomster); // e1, e2 og e3, ikke 21
+        Assert.Equal("e1", k.ForsteEid);
+        Assert.Null(k.FdbId);
+        Assert.Equal(10, k.Medlemmer.Count);
+        Assert.Equal(1, r.Single(x => x.Tittel == "Gravplassloven").Aktorer);
+        // Uten medlemmer er parene uendret.
+        Assert.Equal(par.Count, KiPrioriteringTjeneste.SlaSammenKlasse(par, new HashSet<Guid>(), klasse, "statsforvalter").Count);
     }
 
     [Theory]
