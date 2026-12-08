@@ -3501,6 +3501,12 @@ til eller fra en foreslått aktør et hull i «Kvalitetssikret», og en tjeneste
   flytting mellom departementer sjekkes navnet i Forvaltningsdatabasen (CLAUDE.md §24). Det gjelder særlig klassene c og e og reglene B2, C1–C3
   og E7–E11. Treffet verifiserer funnet fra Enhetsregisteret og endringsformelen, kan gi `eksternt_dokumentert` med kilde utenfor korpus, og
   datoen og endringstypen brukes til å finne vedtaket i korpuset. Det er aldri hjemmel. Sveipet gjør ikke dette maskinelt ennå.
+  [Ny, prosjekteierens avgjørelse 2026-12-07, forslag B] Oppslaget: `GET /api/eksterne/forvaltningsdatabasen/sok?navn=` (delstreng, også tidligere
+  navn; eksakte treff først) og `GET /api/eksterne/forvaltningsdatabasen/enheter/{id}` (enheten med endringshistorien: kode, dato, bekreftet dato,
+  navn, relasjoner, dokumentasjon). `ForvaltningsdatabaseKlient` bruker bare de åpne endepunktene i Sikts API, med cache i prosessen (24 timer,
+  feil caches ikke) og minst 300 ms mellom kallene. Ingenting lagres i basen. Hvert svar har Sikts faste sitering og forbeholdet (aldri hjemmel,
+  en enhet er ikke nødvendigvis et rettslig organ, datoene er ikke regnet om, lisensen er ikke avklart). Svarer Sikt ikke, gir endepunktet 502.
+  Import av endringshendelser (forslag C) venter på svar fra Sikt om lisens og token.
 
 **Kaldkjøringen 2026-12-07** ble gjort i kopien `regelide_aktorsveip` (pg_dump av delt `regelide` samme dag, API 5387). Rapportene står i
 `data/fasit/strukturmodell/ki-aktorsveip/kaldkjoring.json`.

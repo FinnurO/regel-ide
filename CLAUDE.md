@@ -481,7 +481,9 @@ Juristen skal ha samme kontekst som modellereren: hele fasiten for bestemmelsen,
 
 Prosjekteierens avgjørelse 2026-12-07. Når en aktør er opprettet, nedlagt, slått sammen (fusjon), delt (fisjon), har byttet navn, er flyttet
 mellom departementer eller lignende, skal navnet sjekkes i Forvaltningsdatabasen (Sikt, `forvaltningsdatabasen.sikt.no`). Det gjelder både når
-du modellerer selv, og når du skriver oppdraget til en agent: ta instruksen med i prompten.
+du modellerer selv, og når du skriver oppdraget til en agent: ta instruksen med i prompten. Slå opp med
+`GET /api/eksterne/forvaltningsdatabasen/sok?navn=<navn>` og `GET /api/eksterne/forvaltningsdatabasen/enheter/<id>` (endringshistorien). Svarene har
+Sikts sitering, som skal følge med når funnet brukes, og caches i prosessen; ingenting lagres.
 
 Funnet brukes til tre ting:
 - å verifisere det du har funnet om aktøren i korpuset og i andre kilder (Enhetsregisteret, Lovdata);

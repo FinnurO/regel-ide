@@ -23,7 +23,9 @@ Feil i tidligere runder kom av manglende kontekst, ikke av metode. Les derfor de
   sammen, delt, har byttet navn eller er flyttet mellom departementer, sjekker du navnet i Forvaltningsdatabasen (Sikt,
   `forvaltningsdatabasen.sikt.no`). Bruk den til å verifisere forslaget og til å finne vedtaket i korpuset ut fra dato og endringstype. Den kan
   gi `eksternt_dokumentert` med kilde utenfor korpus, men den er **aldri hjemmel**, og i `kilder` får den aldri funksjonen `direkte_hjemmel`.
-  Kan du ikke sjekke, skriv «ikke kontrollert».
+  Slå opp med `GET /api/eksterne/forvaltningsdatabasen/sok?navn=<navn>` og `.../enheter/<id>` i API-et når det kjører, ellers mot Sikts åpne API
+  (`https://forvaltningsdatabasen-api.sikt.no/api/v1/enheter?q=`, høyst ett kall per 300 ms). Et navn som mangler, beviser ingenting, og en enhet der
+  kan være et sekretariat eller en avdeling. Kan du ikke sjekke, skriv «ikke kontrollert».
 
 **Kortvisning er ikke fasit.** `tekstform` er lovens ordform («sameting»), mens `referent` er aktøren. En relativ eId («kap-I/ledd-N») er nodens egen eId i et dokument som står i `rettskilde`. Les aldri ordformen som aktør, og les aldri en relativ eId som feil.
 
