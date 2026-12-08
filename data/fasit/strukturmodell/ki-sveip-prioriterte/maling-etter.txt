@@ -1,0 +1,121 @@
+BEGIN
+CREATE TABLE
+INSERT 0 5
+CREATE TABLE
+INSERT 0 69
+SELECT 104
+SELECT 217
+1. Kanter per lov og kategori (alle / maskinelle forslag fra mønster / fra KI)
+k|kategori|alle|monster|ki
+barnelova|F|3|0|3
+barnelova|K|34|17|17
+barnelova|P|2|0|2
+barnelova|R|2|1|1
+barnelova||41|18|23
+ekteskapsloven|F|3|1|2
+ekteskapsloven|K|17|3|14
+ekteskapsloven|P|1|0|1
+ekteskapsloven|R|2|1|1
+ekteskapsloven|T|1|0|1
+ekteskapsloven||24|5|19
+konkursloven|K|22|19|3
+konkursloven|P|2|0|2
+konkursloven||24|19|5
+serveringsloven|K|21|8|13
+serveringsloven|P|1|0|1
+serveringsloven||22|8|14
+smittevernloven|F|8|0|8
+smittevernloven|K|91|40|51
+smittevernloven|P|4|1|3
+smittevernloven|R|3|3|0
+smittevernloven||106|44|62
+||217|94|123
+2. Tagger og navnekandidater per lov
+k|tagger|navnekandidater_venter
+barnelova|17|73
+ekteskapsloven|10|39
+konkursloven|18|55
+serveringsloven|1|4
+smittevernloven|73|45
+SELECT 22
+SELECT 69
+3. Forvaltningsdatabasens aktører for loven med en kobling i DigRett (andel), per kanal
+k|fdb_aktorer|koblet|andel|kant|klasse|tagg|binding|ressort|kant_kvalitetssikret
+barnelova|13|1|0.08|1|0|1|0|0|0
+ekteskapsloven|12|0|0.00|0|0|0|0|0|0
+konkursloven|14|3|0.21|0|0|3|0|0|0
+serveringsloven|14|0|0.00|0|0|0|0|0|0
+smittevernloven|16|4|0.25|4|0|4|0|0|0
+|69|8|0.12|5|0|8|0|0|0
+4. Aktørene per lov
+k|navn|kant|klasse|tagg|binding|ressort
+barnelova|ARBEIDS- OG VELFERDSETATEN|t|f|t|f|f
+barnelova|BARNE-, UNGDOMS- OG FAMILIEDIREKTORATET|f|f|f|f|f
+barnelova|STATENS HELSETILSYN|f|f|f|f|f
+barnelova|STATSFORVALTAREN I MØRE OG ROMSDAL|f|f|f|f|f
+barnelova|STATSFORVALTAREN I ROGALAND|f|f|f|f|f
+barnelova|STATSFORVALTAREN I VESTLAND|f|f|f|f|f
+barnelova|STATSFORVALTEREN I AGDER|f|f|f|f|f
+barnelova|STATSFORVALTEREN I INNLANDET|f|f|f|f|f
+barnelova|STATSFORVALTEREN I NORDLAND|f|f|f|f|f
+barnelova|STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS|f|f|f|f|f
+barnelova|STATSFORVALTEREN I TROMS OG FINNMARK|f|f|f|f|f
+barnelova|STATSFORVALTEREN I TRØNDELAG|f|f|f|f|f
+barnelova|STATSFORVALTEREN I VESTFOLD OG TELEMARK|f|f|f|f|f
+ekteskapsloven|ARBEIDS- OG VELFERDSETATEN|f|f|f|f|f
+ekteskapsloven|REGISTERENHETEN I BRØNNØYSUND|f|f|f|f|f
+ekteskapsloven|STATSFORVALTAREN I MØRE OG ROMSDAL|f|f|f|f|f
+ekteskapsloven|STATSFORVALTAREN I ROGALAND|f|f|f|f|f
+ekteskapsloven|STATSFORVALTAREN I VESTLAND|f|f|f|f|f
+ekteskapsloven|STATSFORVALTEREN I AGDER|f|f|f|f|f
+ekteskapsloven|STATSFORVALTEREN I INNLANDET|f|f|f|f|f
+ekteskapsloven|STATSFORVALTEREN I NORDLAND|f|f|f|f|f
+ekteskapsloven|STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS|f|f|f|f|f
+ekteskapsloven|STATSFORVALTEREN I TROMS OG FINNMARK|f|f|f|f|f
+ekteskapsloven|STATSFORVALTEREN I TRØNDELAG|f|f|f|f|f
+ekteskapsloven|STATSFORVALTEREN I VESTFOLD OG TELEMARK|f|f|f|f|f
+konkursloven|FINANSTILSYNET|f|f|t|f|f
+konkursloven|NORGES BANK|f|f|t|f|f
+konkursloven|REGISTERENHETEN I BRØNNØYSUND|f|f|t|f|f
+konkursloven|SKATTEETATEN|f|f|f|f|f
+konkursloven|STATSFORVALTAREN I MØRE OG ROMSDAL|f|f|f|f|f
+konkursloven|STATSFORVALTAREN I ROGALAND|f|f|f|f|f
+konkursloven|STATSFORVALTAREN I VESTLAND|f|f|f|f|f
+konkursloven|STATSFORVALTEREN I AGDER|f|f|f|f|f
+konkursloven|STATSFORVALTEREN I INNLANDET|f|f|f|f|f
+konkursloven|STATSFORVALTEREN I NORDLAND|f|f|f|f|f
+konkursloven|STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS|f|f|f|f|f
+konkursloven|STATSFORVALTEREN I TROMS OG FINNMARK|f|f|f|f|f
+konkursloven|STATSFORVALTEREN I TRØNDELAG|f|f|f|f|f
+konkursloven|STATSFORVALTEREN I VESTFOLD OG TELEMARK|f|f|f|f|f
+serveringsloven|ARBEIDSTILSYNET|f|f|f|f|f
+serveringsloven|DISKRIMINERINGSNEMNDA|f|f|f|f|f
+serveringsloven|MATTILSYNET|f|f|f|f|f
+serveringsloven|SKATTEETATEN|f|f|f|f|f
+serveringsloven|STATSFORVALTAREN I MØRE OG ROMSDAL|f|f|f|f|f
+serveringsloven|STATSFORVALTAREN I ROGALAND|f|f|f|f|f
+serveringsloven|STATSFORVALTAREN I VESTLAND|f|f|f|f|f
+serveringsloven|STATSFORVALTEREN I AGDER|f|f|f|f|f
+serveringsloven|STATSFORVALTEREN I INNLANDET|f|f|f|f|f
+serveringsloven|STATSFORVALTEREN I NORDLAND|f|f|f|f|f
+serveringsloven|STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS|f|f|f|f|f
+serveringsloven|STATSFORVALTEREN I TROMS OG FINNMARK|f|f|f|f|f
+serveringsloven|STATSFORVALTEREN I TRØNDELAG|f|f|f|f|f
+serveringsloven|STATSFORVALTEREN I VESTFOLD OG TELEMARK|f|f|f|f|f
+smittevernloven|BARNEVERNS- OG HELSENEMNDA|f|f|f|f|f
+smittevernloven|FOLKEHELSEINSTITUTTET|t|f|t|f|f
+smittevernloven|HELSEDIREKTORATET|t|f|t|f|f
+smittevernloven|MATTILSYNET|t|f|t|f|f
+smittevernloven|SOKKELDIREKTORATET|f|f|f|f|f
+smittevernloven|STATENS HELSETILSYN|t|f|t|f|f
+smittevernloven|STATSFORVALTAREN I MØRE OG ROMSDAL|f|f|f|f|f
+smittevernloven|STATSFORVALTAREN I ROGALAND|f|f|f|f|f
+smittevernloven|STATSFORVALTAREN I VESTLAND|f|f|f|f|f
+smittevernloven|STATSFORVALTEREN I AGDER|f|f|f|f|f
+smittevernloven|STATSFORVALTEREN I INNLANDET|f|f|f|f|f
+smittevernloven|STATSFORVALTEREN I NORDLAND|f|f|f|f|f
+smittevernloven|STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS|f|f|f|f|f
+smittevernloven|STATSFORVALTEREN I TROMS OG FINNMARK|f|f|f|f|f
+smittevernloven|STATSFORVALTEREN I TRØNDELAG|f|f|f|f|f
+smittevernloven|STATSFORVALTEREN I VESTFOLD OG TELEMARK|f|f|f|f|f
+ROLLBACK
