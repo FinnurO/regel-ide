@@ -1,0 +1,737 @@
+{
+ "beskrivelse": "Utvalget for KI-sveipet på de prioriterte lovene (prosjekteierens avgjørelse 2026-12-08, docs/37 §9). Per lov: aktørene i katalogen som er koblet entydig til en enhet i Forvaltningsdatabasen (CLAUDE.md §24, docs/37 §2) og har loven i lovlisten. Lovlisten er aldri hjemmel; den brukes bare til prioritering og til å måle andelen som har en kobling i DigRett.",
+ "sitering": "Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 8. desember 2026, fra https://forvaltningsdatabasen.sikt.no",
+ "rangering": "Gjeldende lover i korpuset der minst én koblet aktør har loven i lovlisten, navnet står i loven og DigRett ikke har noen kobling (docs/37 §3: 509 par). Rangert etter antall slike aktører, så antall ledd navnene står i (samme regel som KiPrioriteringTjeneste i grenen fdb-oppfolging). Bortvalgt: barnehageloven og de fem fasitlovene.",
+ "topp": [
+  {
+   "rang": 1,
+   "lov": "lov/1994-08-05-55",
+   "tittel": "Lov om vern mot smittsomme sykdommer [smittevernloven].",
+   "aktorer": 14,
+   "forekomster": 127,
+   "valgt": "smittevernloven",
+   "bortvalgt": null
+  },
+  {
+   "rang": 2,
+   "lov": "lov/1997-06-13-55",
+   "tittel": "Lov om serveringsvirksomhet (serveringsloven).",
+   "aktorer": 13,
+   "forekomster": 16,
+   "valgt": "serveringsloven",
+   "bortvalgt": null
+  },
+  {
+   "rang": 3,
+   "lov": "lov/1915-08-13-5",
+   "tittel": "Lov om domstolene (domstolloven)",
+   "aktorer": 12,
+   "forekomster": 84,
+   "valgt": null,
+   "bortvalgt": "fasitlov"
+  },
+  {
+   "rang": 4,
+   "lov": "lov/1984-06-08-58",
+   "tittel": "Lov om gjeldsforhandling og konkurs (konkursloven)",
+   "aktorer": 12,
+   "forekomster": 16,
+   "valgt": "konkursloven",
+   "bortvalgt": null
+  },
+  {
+   "rang": 5,
+   "lov": "lov/1991-07-04-47",
+   "tittel": "Lov om ekteskap [ekteskapsloven].",
+   "aktorer": 11,
+   "forekomster": 251,
+   "valgt": "ekteskapsloven",
+   "bortvalgt": null
+  },
+  {
+   "rang": 6,
+   "lov": "lov/1981-04-08-7",
+   "tittel": "Lov om barn og foreldre (barnelova)",
+   "aktorer": 11,
+   "forekomster": 99,
+   "valgt": "barnelova",
+   "bortvalgt": null
+  },
+  {
+   "rang": 7,
+   "lov": "lov/1957-06-28-16",
+   "tittel": "Lov om friluftslivet [friluftsloven].",
+   "aktorer": 11,
+   "forekomster": 61,
+   "valgt": null,
+   "bortvalgt": null
+  },
+  {
+   "rang": 8,
+   "lov": "lov/1981-03-13-6",
+   "tittel": "Lov om vern mot forurensninger og om avfall (Forurensningsloven).",
+   "aktorer": 11,
+   "forekomster": 43,
+   "valgt": null,
+   "bortvalgt": null
+  }
+ ],
+ "lover": [
+  {
+   "lov": "lov/1994-08-05-55",
+   "kortnavn": "smittevernloven",
+   "eli": "https://lovdata.no/eli/lov/1994/08/05/55/nor",
+   "fdb_aktorer": [
+    {
+     "virksomhet_id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
+     "navn": "MATTILSYNET",
+     "fdb_id": 19690,
+     "fdb_navn": "Mattilsynet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 2,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+     "navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+     "fdb_id": 57633,
+     "fdb_navn": "Statsforvalteren i Vestfold og Telemark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+     "navn": "STATSFORVALTEREN I AGDER",
+     "fdb_id": 57430,
+     "fdb_navn": "Statsforvalteren i Agder",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+     "navn": "STATSFORVALTAREN I ROGALAND",
+     "fdb_id": 13760,
+     "fdb_navn": "Statsforvaltaren i Rogaland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+     "navn": "STATSFORVALTAREN I VESTLAND",
+     "fdb_id": 57630,
+     "fdb_navn": "Statsforvaltaren i Vestland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+     "navn": "STATSFORVALTEREN I NORDLAND",
+     "fdb_id": 13756,
+     "fdb_navn": "Statsforvalteren i Nordland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "96d9bb64-17ea-4bdd-b2a4-bd79e197ee62",
+     "navn": "STATENS HELSETILSYN",
+     "fdb_id": 7012,
+     "fdb_navn": "Statens helsetilsyn",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 4,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "bb6f8bbf-c377-4751-8bde-caa8ef80291c",
+     "navn": "SOKKELDIREKTORATET",
+     "fdb_id": 2813,
+     "fdb_navn": "Sokkeldirektoratet",
+     "navnet_i_loven": false,
+     "ledd_med_navnet": 0,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
+     "navn": "HELSEDIREKTORATET",
+     "fdb_id": 37800,
+     "fdb_navn": "Helsedirektoratet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 16,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "9cab8a09-b1b5-4103-9c73-201691d6922c",
+     "navn": "FOLKEHELSEINSTITUTTET",
+     "fdb_id": 7673,
+     "fdb_navn": "Folkehelseinstituttet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 5,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "d1aabe5f-3e6d-4016-b6e9-244d5b00fd64",
+     "navn": "BARNEVERNS- OG HELSENEMNDA",
+     "fdb_id": 56669,
+     "fdb_navn": " Barneverns- og helsenemnda",
+     "navnet_i_loven": false,
+     "ledd_med_navnet": 0,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+     "navn": "STATSFORVALTEREN I TRØNDELAG",
+     "fdb_id": 57518,
+     "fdb_navn": "Statsforvalteren i Trøndelag",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+     "navn": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+     "fdb_id": 57631,
+     "fdb_navn": "Statsforvaltaren i Østfold, Buskerud, Oslo og Akershus",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+     "navn": "STATSFORVALTEREN I INNLANDET",
+     "fdb_id": 57632,
+     "fdb_navn": "Statsforvalteren i Innlandet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+     "navn": "STATSFORVALTEREN I TROMS OG FINNMARK",
+     "fdb_id": 57634,
+     "fdb_navn": "Statsforvalteren i Troms og Finnmark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+     "navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+     "fdb_id": 13755,
+     "fdb_navn": "Statsforvaltaren i Møre og Romsdal",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 10,
+     "kobling_i_digrett_2026_12_08": false
+    }
+   ]
+  },
+  {
+   "lov": "lov/1997-06-13-55",
+   "kortnavn": "serveringsloven",
+   "eli": "https://lovdata.no/eli/lov/1997/06/13/55/nor",
+   "fdb_aktorer": [
+    {
+     "virksomhet_id": "3fc379e1-a4cc-4a39-8bdf-5ee38e505733",
+     "navn": "DISKRIMINERINGSNEMNDA",
+     "fdb_id": 18615,
+     "fdb_navn": "Sekretariatet for Diskrimineringsnemnda",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 2,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "5e69bca7-fd4a-4c6c-9d2e-3dcaf9cca1bb",
+     "navn": "SKATTEETATEN",
+     "fdb_id": 55100,
+     "fdb_navn": "Skatteetaten",
+     "navnet_i_loven": false,
+     "ledd_med_navnet": 0,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
+     "navn": "MATTILSYNET",
+     "fdb_id": 19690,
+     "fdb_navn": "Mattilsynet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 2,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+     "navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+     "fdb_id": 57633,
+     "fdb_navn": "Statsforvalteren i Vestfold og Telemark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+     "navn": "STATSFORVALTEREN I AGDER",
+     "fdb_id": 57430,
+     "fdb_navn": "Statsforvalteren i Agder",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+     "navn": "STATSFORVALTAREN I ROGALAND",
+     "fdb_id": 13760,
+     "fdb_navn": "Statsforvaltaren i Rogaland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+     "navn": "STATSFORVALTAREN I VESTLAND",
+     "fdb_id": 57630,
+     "fdb_navn": "Statsforvaltaren i Vestland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+     "navn": "STATSFORVALTEREN I NORDLAND",
+     "fdb_id": 13756,
+     "fdb_navn": "Statsforvalteren i Nordland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
+     "navn": "ARBEIDSTILSYNET",
+     "fdb_id": 55500,
+     "fdb_navn": "Arbeidstilsynet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 2,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+     "navn": "STATSFORVALTEREN I TRØNDELAG",
+     "fdb_id": 57518,
+     "fdb_navn": "Statsforvalteren i Trøndelag",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+     "navn": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+     "fdb_id": 57631,
+     "fdb_navn": "Statsforvaltaren i Østfold, Buskerud, Oslo og Akershus",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+     "navn": "STATSFORVALTEREN I INNLANDET",
+     "fdb_id": 57632,
+     "fdb_navn": "Statsforvalteren i Innlandet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+     "navn": "STATSFORVALTEREN I TROMS OG FINNMARK",
+     "fdb_id": 57634,
+     "fdb_navn": "Statsforvalteren i Troms og Finnmark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+     "navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+     "fdb_id": 13755,
+     "fdb_navn": "Statsforvaltaren i Møre og Romsdal",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    }
+   ]
+  },
+  {
+   "lov": "lov/1984-06-08-58",
+   "kortnavn": "konkursloven",
+   "eli": "https://lovdata.no/eli/lov/1984/06/08/58/nor",
+   "fdb_aktorer": [
+    {
+     "virksomhet_id": "5e69bca7-fd4a-4c6c-9d2e-3dcaf9cca1bb",
+     "navn": "SKATTEETATEN",
+     "fdb_id": 55100,
+     "fdb_navn": "Skatteetaten",
+     "navnet_i_loven": false,
+     "ledd_med_navnet": 0,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+     "navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+     "fdb_id": 57633,
+     "fdb_navn": "Statsforvalteren i Vestfold og Telemark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+     "navn": "STATSFORVALTEREN I AGDER",
+     "fdb_id": 57430,
+     "fdb_navn": "Statsforvalteren i Agder",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+     "navn": "STATSFORVALTAREN I ROGALAND",
+     "fdb_id": 13760,
+     "fdb_navn": "Statsforvaltaren i Rogaland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+     "navn": "STATSFORVALTAREN I VESTLAND",
+     "fdb_id": 57630,
+     "fdb_navn": "Statsforvaltaren i Vestland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+     "navn": "STATSFORVALTEREN I NORDLAND",
+     "fdb_id": 13756,
+     "fdb_navn": "Statsforvalteren i Nordland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
+     "navn": "NORGES BANK",
+     "fdb_id": 1614,
+     "fdb_navn": "Norges Bank",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 2,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
+     "navn": "REGISTERENHETEN I BRØNNØYSUND",
+     "fdb_id": 13514,
+     "fdb_navn": "Registerenheten i Brønnøysund",
+     "navnet_i_loven": false,
+     "ledd_med_navnet": 0,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+     "navn": "STATSFORVALTEREN I TRØNDELAG",
+     "fdb_id": 57518,
+     "fdb_navn": "Statsforvalteren i Trøndelag",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+     "navn": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+     "fdb_id": 57631,
+     "fdb_navn": "Statsforvaltaren i Østfold, Buskerud, Oslo og Akershus",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+     "navn": "STATSFORVALTEREN I INNLANDET",
+     "fdb_id": 57632,
+     "fdb_navn": "Statsforvalteren i Innlandet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+     "navn": "STATSFORVALTEREN I TROMS OG FINNMARK",
+     "fdb_id": 57634,
+     "fdb_navn": "Statsforvalteren i Troms og Finnmark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+     "navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+     "fdb_id": 13755,
+     "fdb_navn": "Statsforvaltaren i Møre og Romsdal",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
+     "navn": "FINANSTILSYNET",
+     "fdb_id": 1535,
+     "fdb_navn": "Finanstilsynet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 4,
+     "kobling_i_digrett_2026_12_08": false
+    }
+   ]
+  },
+  {
+   "lov": "lov/1991-07-04-47",
+   "kortnavn": "ekteskapsloven",
+   "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+   "fdb_aktorer": [
+    {
+     "virksomhet_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+     "navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+     "fdb_id": 57633,
+     "fdb_navn": "Statsforvalteren i Vestfold og Telemark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+     "navn": "STATSFORVALTEREN I AGDER",
+     "fdb_id": 57430,
+     "fdb_navn": "Statsforvalteren i Agder",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+     "navn": "STATSFORVALTAREN I ROGALAND",
+     "fdb_id": 13760,
+     "fdb_navn": "Statsforvaltaren i Rogaland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+     "navn": "STATSFORVALTAREN I VESTLAND",
+     "fdb_id": 57630,
+     "fdb_navn": "Statsforvaltaren i Vestland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+     "navn": "STATSFORVALTEREN I NORDLAND",
+     "fdb_id": 13756,
+     "fdb_navn": "Statsforvalteren i Nordland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "b3bdec90-3c3a-4f8a-8f3c-519e47e93054",
+     "navn": "ARBEIDS- OG VELFERDSETATEN",
+     "fdb_id": 38611,
+     "fdb_navn": "Arbeids- og velferdsetaten",
+     "navnet_i_loven": false,
+     "ledd_med_navnet": 0,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
+     "navn": "REGISTERENHETEN I BRØNNØYSUND",
+     "fdb_id": 13514,
+     "fdb_navn": "Registerenheten i Brønnøysund",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 1,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+     "navn": "STATSFORVALTEREN I TRØNDELAG",
+     "fdb_id": 57518,
+     "fdb_navn": "Statsforvalteren i Trøndelag",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+     "navn": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+     "fdb_id": 57631,
+     "fdb_navn": "Statsforvaltaren i Østfold, Buskerud, Oslo og Akershus",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+     "navn": "STATSFORVALTEREN I INNLANDET",
+     "fdb_id": 57632,
+     "fdb_navn": "Statsforvalteren i Innlandet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+     "navn": "STATSFORVALTEREN I TROMS OG FINNMARK",
+     "fdb_id": 57634,
+     "fdb_navn": "Statsforvalteren i Troms og Finnmark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+     "navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+     "fdb_id": 13755,
+     "fdb_navn": "Statsforvaltaren i Møre og Romsdal",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 25,
+     "kobling_i_digrett_2026_12_08": false
+    }
+   ]
+  },
+  {
+   "lov": "lov/1981-04-08-7",
+   "kortnavn": "barnelova",
+   "eli": "https://lovdata.no/eli/lov/1981/04/08/7/nor",
+   "fdb_aktorer": [
+    {
+     "virksomhet_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+     "navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+     "fdb_id": 57633,
+     "fdb_navn": "Statsforvalteren i Vestfold og Telemark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+     "navn": "STATSFORVALTEREN I AGDER",
+     "fdb_id": 57430,
+     "fdb_navn": "Statsforvalteren i Agder",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+     "navn": "STATSFORVALTAREN I ROGALAND",
+     "fdb_id": 13760,
+     "fdb_navn": "Statsforvaltaren i Rogaland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+     "navn": "STATSFORVALTAREN I VESTLAND",
+     "fdb_id": 57630,
+     "fdb_navn": "Statsforvaltaren i Vestland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+     "navn": "STATSFORVALTEREN I NORDLAND",
+     "fdb_id": 13756,
+     "fdb_navn": "Statsforvalteren i Nordland",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "96d9bb64-17ea-4bdd-b2a4-bd79e197ee62",
+     "navn": "STATENS HELSETILSYN",
+     "fdb_id": 7012,
+     "fdb_navn": "Statens helsetilsyn",
+     "navnet_i_loven": false,
+     "ledd_med_navnet": 0,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "aaf4157f-99d1-42f3-9e6c-d53e553db090",
+     "navn": "BARNE-, UNGDOMS- OG FAMILIEDIREKTORATET",
+     "fdb_id": 18602,
+     "fdb_navn": "Barne-, ungdoms- og familieetaten",
+     "navnet_i_loven": false,
+     "ledd_med_navnet": 0,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "b3bdec90-3c3a-4f8a-8f3c-519e47e93054",
+     "navn": "ARBEIDS- OG VELFERDSETATEN",
+     "fdb_id": 38611,
+     "fdb_navn": "Arbeids- og velferdsetaten",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+     "navn": "STATSFORVALTEREN I TRØNDELAG",
+     "fdb_id": 57518,
+     "fdb_navn": "Statsforvalteren i Trøndelag",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+     "navn": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+     "fdb_id": 57631,
+     "fdb_navn": "Statsforvaltaren i Østfold, Buskerud, Oslo og Akershus",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+     "navn": "STATSFORVALTEREN I INNLANDET",
+     "fdb_id": 57632,
+     "fdb_navn": "Statsforvalteren i Innlandet",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+     "navn": "STATSFORVALTEREN I TROMS OG FINNMARK",
+     "fdb_id": 57634,
+     "fdb_navn": "Statsforvalteren i Troms og Finnmark",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    },
+    {
+     "virksomhet_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+     "navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+     "fdb_id": 13755,
+     "fdb_navn": "Statsforvaltaren i Møre og Romsdal",
+     "navnet_i_loven": true,
+     "ledd_med_navnet": 9,
+     "kobling_i_digrett_2026_12_08": false
+    }
+   ]
+  }
+ ]
+}
