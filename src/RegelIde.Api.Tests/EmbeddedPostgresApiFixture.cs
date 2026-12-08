@@ -41,8 +41,12 @@ public sealed class EmbeddedPostgresApiFixture : IAsyncLifetime
         // uansett pga. SharpCompress/Windows sin porttildeling-timing. Auto-portvalg unngår dette,
         // og er trygt mot RegelIde.Data.Tests (egen prosess, fast port 15432, overstyrbar med REGELIDE_TEST_PG_PORT) siden OS-en uansett
         // ikke gir ut en port som allerede er bundet av en annen prosess.
-        _server = new PgServer("15.4.0", instanceId: Guid.NewGuid(), clearInstanceDirOnStop: true);
-        await Task.Run(() => _server.Start());
+        // [ENDRET, CI-mellomlagring, 2026-12-08] dbDir fra REGELIDE_TEST_PG_DIR (null = PgServers standard, som før), og
+        // oppstarten prøves på nytt ved nedlastings- eller nettverksfeil. Run 47923164865 feilet nettopp her med
+        // «Failed to download PgBinary». Se EmbeddedPostgresHjelper og .github/workflows/tester.yml.
+        _server = new PgServer(EmbeddedPostgresHjelper.PgVersjon, dbDir: EmbeddedPostgresHjelper.PgMappeFraMiljo(),
+            instanceId: Guid.NewGuid(), clearInstanceDirOnStop: true);
+        await EmbeddedPostgresHjelper.StartMedNyeForsokAsync(_server.Start);
 
         var masterConnString = $"Host=localhost;Port={_server.PgPort};Username=postgres;Password=postgres;Database=postgres";
         await EmbeddedPostgresHjelper.VentTilKlarAsync(masterConnString);
