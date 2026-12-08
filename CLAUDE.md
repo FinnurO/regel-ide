@@ -485,6 +485,11 @@ du modellerer selv, og når du skriver oppdraget til en agent: ta instruksen med
 `GET /api/eksterne/forvaltningsdatabasen/sok?navn=<navn>` og `GET /api/eksterne/forvaltningsdatabasen/enheter/<id>` (endringshistorien). Svarene har
 Sikts sitering, som skal følge med når funnet brukes, og caches i prosessen; ingenting lagres.
 
+[ENDRET 2026-12-08] Oppslag på enkeltenheter er åpne uten token, også lovene per enhet (`/api/v1/enheter/<id>/lovdata` i Sikts API). Bare
+bulkuttrekkene krever token, og dem trenger vi ikke (prosjekteierens avgjørelse 2026-12-08). Sikt oppgir ingen lisens. Det eneste vilkåret som
+står, er at all bruk av data skal siteres i Sikts faste form (forsiden, lest 2026-12-08). Lovene per enhet er en kobling fra enhet til lov, uten
+paragraf, dato eller type. De kan gi forslag til vurdering, aldri hjemmel (docs/37).
+
 Funnet brukes til tre ting:
 - å verifisere det du har funnet om aktøren i korpuset og i andre kilder (Enhetsregisteret, Lovdata);
 - som ekstern dokumentasjon, med kilde utenfor korpus og kunnskapsstatus `eksternt_dokumentert`;

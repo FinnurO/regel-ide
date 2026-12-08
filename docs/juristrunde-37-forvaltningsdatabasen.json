@@ -1,0 +1,1203 @@
+{
+  "dokument": "docs/37-forvaltningsdatabasen-lovkoblinger.md",
+  "dato": "2026-12-08",
+  "instruks": ".claude/agents/jurist-utfordrer.md (CLAUDE.md §23), kjørt som underagent; juristen er en KI, ikke en menneskelig jurist",
+  "forslag": "KI-forslag til vurdering: Aktøren har en rettslig rolle etter denne loven, direkte i loven eller i en forskrift med hjemmel i den, som DigRett skal modellere (docs/33 §4.3). DigRett mangler den i dag. Grunnlaget er lovlisten per enhet i Forvaltningsdatabasen (Sikt), som aldri er hjemmel.",
+  "sitering_kilde": "Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 8. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+  "utvalg": {
+    "populasjon": "766 par (aktør, lov) der loven er gjeldende og i korpuset, men DigRett ikke har noen kobling",
+    "trekning": "tilfeldig, stratifisert: 12 med navnet i loven (A), 12 uten (B), 2 statsforvaltere med ulike lover i hver gruppe; frø 20261208",
+    "kort": [
+      {
+        "id": "A1",
+        "gruppe": "A",
+        "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+        "fdb_enhet": "Statsforvalteren i Vestfold og Telemark (Forvaltningsdatabasen-id 57633)",
+        "lov": "lov/1995-02-24-12",
+        "lov_eli": "https://lovdata.no/eli/lov/1995/02/24/12/nor",
+        "lovtittel": "Lov om helligdager og helligdagsfred",
+        "navneformer_sokt": [
+          "statsforvaltaren",
+          "statsforvalteren",
+          "statsforvalteren i vestfold og telemark"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1995/02/24/12/nor/§5/ledd-2/punkt-4",
+            "tekst": "utsalgssteder på områder som etter vedtak av statsforvalteren regnes som typiske turiststeder, se sjette ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1995/02/24/12/nor/§5/ledd-6",
+            "tekst": "Statsforvalteren kan etter søknad fra kommunen ved forskrift bestemme at et område skal regnes som typisk turiststed, se annet ledd nr. 4, for hele året eller deler av året. Som typisk turiststed kan bare regnes område der salget i de aktuelle periodene hovedsakelig skjer til turister."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1995/02/24/12/nor/§5/ledd-7",
+            "tekst": "Statsforvalteren kan etter søknad gi dispensasjon fra paragrafen her når det foreligger særlige grunner. Avgjørelsen kan påklages til departementet."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": []
+      },
+      {
+        "id": "A2",
+        "gruppe": "A",
+        "aktor": "STATSFORVALTEREN I TRØNDELAG",
+        "fdb_enhet": "Statsforvalteren i Trøndelag (Forvaltningsdatabasen-id 57518)",
+        "lov": "lov/1994-08-05-55",
+        "lov_eli": "https://lovdata.no/eli/lov/1994/08/05/55/nor",
+        "lovtittel": "Lov om vern mot smittsomme sykdommer [smittevernloven].",
+        "navneformer_sokt": [
+          "statsforvaltaren",
+          "statsforvalteren",
+          "statsforvalteren i trøndelag"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§2-2/ledd-4",
+            "tekst": "Er legen i tvil om opplysninger bør gis etter andre ledd, kan legen forelegge spørsmålet for kommunelegen til uttalelse. Nekter legen å gi opplysninger, kan den som ønsker opplysninger etter andre ledd, eller kommunelegen forelegge spørsmålet for statsforvalteren, som kan bestemme at opplysningene skal gis."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§2-2/ledd-8",
+            "tekst": "Når det er nødvendig for iverksetting av tiltak eller for oversikt og kontroll i forbindelse med smittsomme sykdommer, kan kommunelegen, statsforvalteren, Helsedirektoratet, Statens helsetilsyn og Folkehelseinstituttet kreve opplysninger fra offentlige kilder eller privat helse- og omsorgstjeneste uten hinder av lovbestemt taushetsplikt. Helsedirektoratet og Folkehelseinstituttet kan i en smittesituasjon behandle opplysninger samlet inn etter dette ledd i samsvar med helseberedskapsloven § 2-4."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§3-3/ledd-4",
+            "tekst": "Vedtak om forhåndsundersøkelse kan påklages til statsforvalteren."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§4-2/ledd-3",
+            "tekst": "Statsforvalteren avgjør klage over vedtak. Når legene som skal gjøre vedtak etter andre ledd er uenige, skal statsforvalteren delta i avgjørelsen. Helsedirektoratet avgjør klagen når statsforvalteren har vært med i første instans. En klage har ikke utsettende virkning på iverksetting av vedtak etter denne paragrafen."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om anvendelse av helselover og -forskrifter for Svalbard og Jan Mayen",
+            "eid": "https://lovdata.no/eli/forskrift/2015/06/22/747/nor/§4/ledd-4",
+            "tekst": "Statsforvalteren etter loven og forskriftene er for Svalbard Statsforvalteren i Troms og Finnmark."
+          },
+          {
+            "tittel": "Forskrift om anvendelse av helselover og -forskrifter for Svalbard og Jan Mayen",
+            "eid": "https://lovdata.no/eli/forskrift/2015/06/22/747/nor/§4/ledd-5",
+            "tekst": "Meldinger etter helsepersonelloven § 18 skal gis til Statsforvalteren i Troms og Finnmark."
+          },
+          {
+            "tittel": "Forskrift om anvendelse av helselover og -forskrifter for Svalbard og Jan Mayen",
+            "eid": "https://lovdata.no/eli/forskrift/2015/06/22/747/nor/§6/ledd-3",
+            "tekst": "Statsforvalteren etter loven og forskriftene er for Svalbard Statsforvalteren i Troms og Finnmark. Tilsynet for Svalbard skal gjennomføres i samråd med Sysselmesteren."
+          },
+          {
+            "tittel": "Forskrift om anvendelse av helselover og -forskrifter for Svalbard og Jan Mayen",
+            "eid": "https://lovdata.no/eli/forskrift/2015/06/22/747/nor/§7/ledd-2",
+            "tekst": "Kommunelegen etter lovens § 3-1 er for Svalbard lege tilsatt i den offentlige helsetjenesten for Svalbard. For Svalbard kan det å hente og undersøke innebære å bringe en pasient til fastlandet for å undersøkes eller følges opp videre i det psykiske helsevernet der. Statsforvalteren er Statsforvalteren i Troms og Finnmark."
+          }
+        ]
+      },
+      {
+        "id": "A3",
+        "gruppe": "A",
+        "aktor": "SOKKELDIREKTORATET",
+        "fdb_enhet": "Sokkeldirektoratet (Forvaltningsdatabasen-id 2813)",
+        "lov": "lov/1990-12-21-72",
+        "lov_eli": "https://lovdata.no/eli/lov/1990/12/21/72/nor",
+        "lovtittel": "Lov om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen.",
+        "navneformer_sokt": [
+          "sokkeldirektoratet"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1990/12/21/72/nor/§4/ledd-1",
+            "tekst": "Plikten til å svare CO2-avgift påhviler i fellesskap rettighetshaverne etter utvinningstillatelsen eller tillatelsen til anlegg og drift av innretninger for transport og utnyttelse av petroleum som gjelder for den innretning der petroleum brennes eller naturgass slippes ut. Operatøren har det direkte ansvar for beregning, innrapportering og betaling av samlet avgiftsbeløp til Sokkeldirektoratet på vegne av samtlige rettighetshavere."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1990/12/21/72/nor/§4/ledd-2",
+            "tekst": "Avgift for perioden 1. januar til 30. juni skal betales innen 1. oktober og for perioden 1. juli til 31. desember innen 1. april i det påfølgende år. Dokumentasjon for petroleumsmåling og beregning av avgiften skal sendes Sokkeldirektoratet senest en måned etter utløpet av hver termin. Dersom avgiften ikke betales innen forfall, skal det beregnes renter av avgiftsbeløpet i samsvar med lov av 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m. Avgiftskrav er tvangsgrunnlag for utlegg."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om fiskal måling i petroleumsvirksomheten (måleforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2023/04/21/532/nor/§9/ledd-1",
+            "tekst": "Målinger av mengder produsert petroleum, petroleum som brennes, og gass som slippes ut til luft, skal oppfylle kravene i dette kapittelet. Ved målinger av andre målestørrelser enn de som er spesifisert i § 10, skal rettighetshaver avklare kravene til målinger med Sokkeldirektoratet."
+          },
+          {
+            "tittel": "Forskrift om fiskal måling i petroleumsvirksomheten (måleforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2023/04/21/532/nor/§10/ledd-3",
+            "tekst": "(2) Målinger av mengder petroleum som brennes, naturgass som slippes til luft og CO2 som utskilles fra petroleum og slippes til luft, skal oppfylle kravene til målestørrelser og usikkerhetsgrenser i tabell 2. Når særlige grunner tilsier det, kan Sokkeldirektoratet etter søknad dispensere fra kravet til usikkerhetsgrense i tabell 2 for faklet petroleum og naturgass sluppet til luft."
+          },
+          {
+            "tittel": "Forskrift om fiskal måling i petroleumsvirksomheten (måleforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2023/04/21/532/nor/§63/ledd-2",
+            "tekst": "(2) Sokkeldirektoratet skal gis anledning til å være til stede ved gjennomføring av verifiseringer og kalibreringer."
+          },
+          {
+            "tittel": "Forskrift om fiskal måling i petroleumsvirksomheten (måleforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2023/04/21/532/nor/§91/ledd-2",
+            "tekst": "(2) Sokkeldirektoratet kan kreve overlevert materiale og opplysninger som nevnt i første ledd."
+          }
+        ]
+      },
+      {
+        "id": "A4",
+        "gruppe": "A",
+        "aktor": "ARBEIDSTILSYNET",
+        "fdb_enhet": "Arbeidstilsynet (Forvaltningsdatabasen-id 55500)",
+        "lov": "lov/1997-06-13-55",
+        "lov_eli": "https://lovdata.no/eli/lov/1997/06/13/55/nor",
+        "lovtittel": "Lov om serveringsvirksomhet (serveringsloven).",
+        "navneformer_sokt": [
+          "arbeidstilsynet"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§11/ledd-1",
+            "tekst": "Politiet, skatte- og avgiftsmyndighetene, tollmyndighetene, Mattilsynet, Arbeidstilsynet, Likestillings- og diskrimineringsombudet og Diskrimineringsnemnda plikter uten hinder av taushetsplikt å gi de opplysninger som kommunen anser nødvendige for behandling av saker etter denne lov."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§11/ledd-2",
+            "tekst": "Dersom politiet, skatte- og avgiftsmyndighetene, tollmyndighetene, Mattilsynet, Arbeidstilsynet, Likestillings- og diskrimineringsombudet eller Diskrimineringsnemnda avdekker forhold som de har grunn til å anta har vesentlig betydning for bevillingsspørsmålet eller i vurderingen av om stedet bør stenges etter §§ 18 eller 19, plikter de av eget tiltak og uten hinder av taushetsplikt, å informere kommunen om dette."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": []
+      },
+      {
+        "id": "A5",
+        "gruppe": "A",
+        "aktor": "FINANSTILSYNET",
+        "fdb_enhet": "Finanstilsynet (Forvaltningsdatabasen-id 1535)",
+        "lov": "lov/1989-06-16-69",
+        "lov_eli": "https://lovdata.no/eli/lov/1989/06/16/69/nor",
+        "lovtittel": "Lov om forsikringsavtaler (forsikringsavtaleloven).",
+        "navneformer_sokt": [
+          "finanstilsynet"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1989/06/16/69/nor/§22-3/ledd-5",
+            "tekst": "Reglene i denne paragrafen medfører ingen begrensninger for Finanstilsynets tilsyn etter ellers gjeldende regler."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om forsikringsavtaler (forsikringsavtaleforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2022/03/04/323/nor/§7/ledd-1",
+            "tekst": "Finanstilsynet kan, når særlige grunner foreligger, bestemme eller etter søknad samtykke i at bestemmelsene i § 6 helt eller delvis ikke skal gjelde for gruppelivsforsikringer."
+          },
+          {
+            "tittel": "Forskrift om forsikringsavtaler (forsikringsavtaleforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2022/03/04/323/nor/§7/ledd-1",
+            "tekst": "Finanstilsynet kan, når særlige grunner foreligger, bestemme eller etter søknad samtykke i at bestemmelsene i § 6 helt eller delvis ikke skal gjelde for gruppelivsforsikringer."
+          },
+          {
+            "tittel": "Forskrift om forsikringsavtaler (forsikringsavtaleforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2022/03/04/323/nor/§7/ledd-1",
+            "tekst": "Finanstilsynet kan, når særlige grunner foreligger, bestemme eller etter søknad samtykke i at bestemmelsene i § 6 helt eller delvis ikke skal gjelde for gruppelivsforsikringer."
+          },
+          {
+            "tittel": "Forskrift om forsikringsavtaler (forsikringsavtaleforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2022/03/04/323/nor/§7/ledd-1",
+            "tekst": "Finanstilsynet kan, når særlige grunner foreligger, bestemme eller etter søknad samtykke i at bestemmelsene i § 6 helt eller delvis ikke skal gjelde for gruppelivsforsikringer."
+          }
+        ]
+      },
+      {
+        "id": "A6",
+        "gruppe": "A",
+        "aktor": "NASJONALARKIVET",
+        "fdb_enhet": "Nasjonalarkivet (Forvaltningsdatabasen-id 55009)",
+        "lov": "lov/2025-06-20-96",
+        "lov_eli": "https://lovdata.no/eli/lov/2025/06/20/96/nor",
+        "lovtittel": "Lov om dokumentasjon og arkiv (arkivlova)",
+        "navneformer_sokt": [
+          "nasjonalarkivet"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2025/06/20/96/nor/§4/ledd-1",
+            "tekst": "Nasjonalarkivet er den nasjonale arkivstyresmakta og bevaringsinstitusjon for statlege arkiv. Samisk arkiv og Norsk helsearkiv er òg delar av Nasjonalarkivet."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/2025/06/20/96/nor/§4/ledd-2",
+            "tekst": "Nasjonalarkivet skal rettleie organ om pliktene deira etter lova her."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/2025/06/20/96/nor/§4/ledd-3",
+            "tekst": "Når Nasjonalarkivet ber om det, skal organa uhindra av teieplikt gi opplysningar som gjeld oppfyllinga av plikter etter lova her."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/2025/06/20/96/nor/§4/ledd-4",
+            "tekst": "Nasjonalarkivet kan uhindra av teieplikt hente inn opplysningar frå Folkeregisteret som er naudsynte for å løyse oppgåver etter lova her."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om dokumentasjon og arkiv (arkivforskrifta)",
+            "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2647/nor/§2/ledd-1",
+            "tekst": "Når Nasjonalarkivet gir forskrift med heimel i arkivlova § 12 andre ledd andre punktum om kva dokumentasjon som organa skal ta vare på for ettertida, skal Nasjonalarkivet leggje desse kriteria til grunn:"
+          },
+          {
+            "tittel": "Forskrift om dokumentasjon og arkiv (arkivforskrifta)",
+            "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2647/nor/§2/ledd-1",
+            "tekst": "Når Nasjonalarkivet gir forskrift med heimel i arkivlova § 12 andre ledd andre punktum om kva dokumentasjon som organa skal ta vare på for ettertida, skal Nasjonalarkivet leggje desse kriteria til grunn:"
+          },
+          {
+            "tittel": "Forskrift om dokumentasjon og arkiv (arkivforskrifta)",
+            "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2647/nor/§2/ledd-1",
+            "tekst": "Når Nasjonalarkivet gir forskrift med heimel i arkivlova § 12 andre ledd andre punktum om kva dokumentasjon som organa skal ta vare på for ettertida, skal Nasjonalarkivet leggje desse kriteria til grunn:"
+          },
+          {
+            "tittel": "Forskrift om dokumentasjon og arkiv (arkivforskrifta)",
+            "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2647/nor/§2/ledd-1",
+            "tekst": "Når Nasjonalarkivet gir forskrift med heimel i arkivlova § 12 andre ledd andre punktum om kva dokumentasjon som organa skal ta vare på for ettertida, skal Nasjonalarkivet leggje desse kriteria til grunn:"
+          }
+        ]
+      },
+      {
+        "id": "A7",
+        "gruppe": "A",
+        "aktor": "STATENS HELSETILSYN",
+        "fdb_enhet": "Statens helsetilsyn (Forvaltningsdatabasen-id 7012)",
+        "lov": "lov/1994-08-05-55",
+        "lov_eli": "https://lovdata.no/eli/lov/1994/08/05/55/nor",
+        "lovtittel": "Lov om vern mot smittsomme sykdommer [smittevernloven].",
+        "navneformer_sokt": [
+          "statens helsetilsyn"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§2-2/ledd-8",
+            "tekst": "Når det er nødvendig for iverksetting av tiltak eller for oversikt og kontroll i forbindelse med smittsomme sykdommer, kan kommunelegen, statsforvalteren, Helsedirektoratet, Statens helsetilsyn og Folkehelseinstituttet kreve opplysninger fra offentlige kilder eller privat helse- og omsorgstjeneste uten hinder av lovbestemt taushetsplikt. Helsedirektoratet og Folkehelseinstituttet kan i en smittesituasjon behandle opplysninger samlet inn etter dette ledd i samsvar med helseberedskapsloven § 2-4."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§5-9/ledd-3",
+            "tekst": "Søksmål kan reises av den vedtaket retter seg mot eller vedkommendes nærmeste, av statsforvalteren eller Statens helsetilsyn. En mindreårig kan opptre som part og gjøre partsrettigheter gjeldende dersom vedkommende er fylt 12 år og forstår hva saken gjelder."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§7-10a/ledd-1",
+            "tekst": "Statens helsetilsyn skal ha det overordnede tilsynet med at den kommunale, fylkeskommunale og statlige virksomheten er i samsvar med loven og med forskrift eller enkeltvedtak med hjemmel i loven."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§7-10a/ledd-2",
+            "tekst": "Statens helsetilsyn kan gi pålegg om retting eller stenging i samsvar med helsetilsynsloven."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om endring i forskrifter fastsatt i medhold av smittevernloven, tobakkskadeloven, kommunehelsetjenesteloven og spesialisthelsetjenesteloven som følge av omorganiseringen av den sentrale helseforvaltning og spesialisthelsetjenestereformen mv.",
+            "eid": "kap-I/ledd-10",
+            "tekst": "Nasjonalt folkehelseinstitutt skal umiddelbart muntlig varsle Statens helsetilsyn, Sosial- og helsedirektoratet og Fylkeslegen."
+          },
+          {
+            "tittel": "Forskrift om endring i forskrifter fastsatt i medhold av smittevernloven, tobakkskadeloven, kommunehelsetjenesteloven og spesialisthelsetjenesteloven som følge av omorganiseringen av den sentrale helseforvaltning og spesialisthelsetjenestereformen mv.",
+            "eid": "kap-I/ledd-10",
+            "tekst": "Nasjonalt folkehelseinstitutt skal umiddelbart muntlig varsle Statens helsetilsyn, Sosial- og helsedirektoratet og Fylkeslegen."
+          },
+          {
+            "tittel": "Forskrift om endring i forskrifter fastsatt i medhold av smittevernloven, tobakkskadeloven, kommunehelsetjenesteloven og spesialisthelsetjenesteloven som følge av omorganiseringen av den sentrale helseforvaltning og spesialisthelsetjenestereformen mv.",
+            "eid": "kap-I/ledd-10",
+            "tekst": "Nasjonalt folkehelseinstitutt skal umiddelbart muntlig varsle Statens helsetilsyn, Sosial- og helsedirektoratet og Fylkeslegen."
+          },
+          {
+            "tittel": "Forskrift om endring i forskrifter fastsatt i medhold av smittevernloven, tobakkskadeloven, kommunehelsetjenesteloven og spesialisthelsetjenesteloven som følge av omorganiseringen av den sentrale helseforvaltning og spesialisthelsetjenestereformen mv.",
+            "eid": "kap-I/ledd-10",
+            "tekst": "Nasjonalt folkehelseinstitutt skal umiddelbart muntlig varsle Statens helsetilsyn, Sosial- og helsedirektoratet og Fylkeslegen."
+          }
+        ]
+      },
+      {
+        "id": "A8",
+        "gruppe": "A",
+        "aktor": "HAVINDUSTRITILSYNET",
+        "fdb_enhet": "Havindustritilsynet (Forvaltningsdatabasen-id 29603)",
+        "lov": "lov/1993-06-04-58",
+        "lov_eli": "https://lovdata.no/eli/lov/1993/06/04/58/nor",
+        "lovtittel": "Lov om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven).",
+        "navneformer_sokt": [
+          "havindustritilsynet"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1993/06/04/58/nor/§11/ledd-5",
+            "tekst": "Havindustritilsynet har innenfor sitt myndighetsområde tilsvarende tilsynsansvar og myndighet som nevnt i første til fjerde ledd."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om informasjons- og påseplikt og innsynsrett",
+            "eid": "https://lovdata.no/eli/forskrift/2008/02/22/166/nor/§11/ledd-2",
+            "tekst": "Taushetsplikten gjelder ikke overfor Arbeidstilsynet eller Havindustritilsynet. Taushetsplikten gjelder heller ikke overfor rådgivere som er nødvendige for å få språklig, økonomisk, juridisk eller annen faglig bistand. Dersom opplysninger drøftes med rådgivere, gjelder taushetsplikten også for dem."
+          },
+          {
+            "tittel": "Forskrift om informasjons- og påseplikt og innsynsrett",
+            "eid": "https://lovdata.no/eli/forskrift/2008/02/22/166/nor/§11/ledd-2",
+            "tekst": "Taushetsplikten gjelder ikke overfor Arbeidstilsynet eller Havindustritilsynet. Taushetsplikten gjelder heller ikke overfor rådgivere som er nødvendige for å få språklig, økonomisk, juridisk eller annen faglig bistand. Dersom opplysninger drøftes med rådgivere, gjelder taushetsplikten også for dem."
+          },
+          {
+            "tittel": "Forskrift om informasjons- og påseplikt og innsynsrett",
+            "eid": "kap-veiledning-til-forskrift-om-informasjons-og-paseplikt-og-innsynsrett1/rom-til-6/ledd-9",
+            "tekst": "En nærliggende konsekvens av at oppdragstaker ikke oppfyller sine forpliktelser i henhold til allmenngjøringsforskrifter, kan være at oppdragsgiver ikke vil ønske å inngå ytterligere avtaler med den aktuelle virksomheten. Selv om det ikke er innført noen varslingsplikt, bør oppdragsgivere dessuten melde fra til Arbeidstilsynet eller Havindustritilsynet dersom det oppdages brudd på allmenngjøringsf"
+          },
+          {
+            "tittel": "Forskrift om informasjons- og påseplikt og innsynsrett",
+            "eid": "kap-veiledning-til-forskrift-om-informasjons-og-paseplikt-og-innsynsrett1/rom-til-6/ledd-9",
+            "tekst": "En nærliggende konsekvens av at oppdragstaker ikke oppfyller sine forpliktelser i henhold til allmenngjøringsforskrifter, kan være at oppdragsgiver ikke vil ønske å inngå ytterligere avtaler med den aktuelle virksomheten. Selv om det ikke er innført noen varslingsplikt, bør oppdragsgivere dessuten melde fra til Arbeidstilsynet eller Havindustritilsynet dersom det oppdages brudd på allmenngjøringsf"
+          }
+        ]
+      },
+      {
+        "id": "A9",
+        "gruppe": "A",
+        "aktor": "ARBEIDS- OG VELFERDSETATEN",
+        "fdb_enhet": "Arbeids- og velferdsetaten (Forvaltningsdatabasen-id 38611)",
+        "lov": "lov/2006-06-16-20",
+        "lov_eli": "https://lovdata.no/eli/lov/2006/06/16/20/nor",
+        "lovtittel": "Lov om arbeids- og velferdsforvaltningen (arbeids- og velferdsforvaltningsloven) [NAV-loven]",
+        "navneformer_sokt": [
+          "arbeids- og velferdsetaten"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2006/06/16/20/nor/§2/ledd-1",
+            "tekst": "Arbeids- og velferdsforvaltningen består av Arbeids- og velferdsetaten og de delene av kommunens tjenester som inngår i de felles lokale kontorene, se § 13."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/2006/06/16/20/nor/§3/ledd-1",
+            "tekst": "Arbeids- og velferdsdirektoratet leder Arbeids- og velferdsetatens virksomhet. Arbeids- og velferdsdirektøren har den daglige ledelsen av direktoratet."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/2006/06/16/20/nor/§4/ledd-1",
+            "tekst": "Arbeids- og velferdsetaten har ansvaret for gjennomføringen av arbeidsmarkeds-, trygde- og pensjonspolitikken."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/2006/06/16/20/nor/§4a/ledd-1",
+            "tekst": "Arbeids- og velferdsetaten kan behandle personopplysninger, herunder personopplysninger som nevnt i personvernforordningen artikkel 9 og 10, når dette er nødvendig for å utøve myndighet eller utføre andre oppgaver etter de lovene som etaten administrerer."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om dispensasjon fra taushetsplikten i arbeids- og velferdsforvaltningsloven § 7.",
+            "eid": "https://lovdata.no/eli/forskrift/2007/04/30/460/nor/§1/ledd-1",
+            "tekst": "Opplysninger om hvilke ytelser en person mottar fra Arbeids- og velferdsetaten, og størrelsen på disse ytelsene, kan uten hinder av taushetsplikten i arbeids- og velferdsforvaltningsloven § 7 første ledd gis til de alminnelige namsmyndighetene og til særnamsmyndigheter til bruk under tvangsfullbyrdelse mot vedkommende."
+          },
+          {
+            "tittel": "Forskrift om faglig utvalg for førerhundspørsmål.",
+            "eid": "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§1/ledd-1",
+            "tekst": "Det faglige utvalget for førerhundspørsmål (førerhundutvalget) har til formål å sikre de synshemmede førerhunder av god kvalitet. Utvalget skal bistå førerhundskolene i opplæring av førerhunder og skal være et rådgivende organ for Arbeids- og velferdsetaten i forbindelse med anskaffelse og formidling av førerhund og krav om stønad til kjøp av førerhund."
+          },
+          {
+            "tittel": "Forskrift om faglig utvalg for førerhundspørsmål.",
+            "eid": "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§6/ledd-1",
+            "tekst": "Førerhundutvalgets medlemmer kan benyttes som rådgivere for Arbeids- og velferdsetaten bl.a. i forbindelse med anskaffelse og formidling av førerhunder."
+          },
+          {
+            "tittel": "Forskrift om faglig utvalg for førerhundspørsmål.",
+            "eid": "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§8/ledd-5",
+            "tekst": "Førerhundutvalget skal snarest mulig underrette Arbeids- og velferdsetaten om sin innstilling i den enkelte sak."
+          }
+        ]
+      },
+      {
+        "id": "A10",
+        "gruppe": "A",
+        "aktor": "STATENS JERNBANETILSYN",
+        "fdb_enhet": "Statens jernbanetilsyn (Forvaltningsdatabasen-id 8807)",
+        "lov": "lov/2005-06-03-34",
+        "lov_eli": "https://lovdata.no/eli/lov/2005/06/03/34/nor",
+        "lovtittel": "Lov om varsling, rapportering og undersøkelse av jernbaneulykker og jernbanehendelser m.m. (jernbaneundersøkelsesloven).",
+        "navneformer_sokt": [
+          "statens jernbanetilsyn"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2005/06/03/34/nor/§20/ledd-1",
+            "tekst": "Før undersøkelsesmyndigheten sluttbehandler rapporten, skal et utkast til rapport etter anmodning forelegges for personer som nevnt i § 16 første ledd, med en rimelig frist for vedkommende til å gi uttalelse, med mindre særlige forhold tilsier at dette ikke gjøres. Statens jernbanetilsyn skal forelegges utkastet til rapport, med rimelig frist til å uttale seg. Retten etter første punktum gjelder bare de delene av utkastet til rapport som vedkommende på grunn av sin tilknytning til saken eller undersøkelsen har særlige forutsetninger for å uttale seg om."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om offentlige undersøkelser av jernbaneulykker og alvorlige jernbanehendelser m.m. (jernbaneundersøkelsesforskriften).",
+            "eid": "https://lovdata.no/eli/forskrift/2006/03/31/378/nor/§2/ledd-1/punkt-2",
+            "tekst": "Statens jernbanetilsyn er tilsynsmyndigheten."
+          },
+          {
+            "tittel": "Forskrift om offentlige undersøkelser av jernbaneulykker og alvorlige jernbanehendelser m.m. (jernbaneundersøkelsesforskriften).",
+            "eid": "https://lovdata.no/eli/forskrift/2006/03/31/378/nor/§2/ledd-1/punkt-2",
+            "tekst": "Statens jernbanetilsyn er tilsynsmyndigheten."
+          },
+          {
+            "tittel": "Forskrift om offentlige undersøkelser av jernbaneulykker og alvorlige jernbanehendelser m.m. (jernbaneundersøkelsesforskriften).",
+            "eid": "https://lovdata.no/eli/forskrift/2006/03/31/378/nor/§2/ledd-1/punkt-2",
+            "tekst": "Statens jernbanetilsyn er tilsynsmyndigheten."
+          },
+          {
+            "tittel": "Forskrift om offentlige undersøkelser av jernbaneulykker og alvorlige jernbanehendelser m.m. (jernbaneundersøkelsesforskriften).",
+            "eid": "https://lovdata.no/eli/forskrift/2006/03/31/378/nor/§2/ledd-1/punkt-2",
+            "tekst": "Statens jernbanetilsyn er tilsynsmyndigheten."
+          }
+        ]
+      },
+      {
+        "id": "A11",
+        "gruppe": "A",
+        "aktor": "KRIMINALOMSORGSDIREKTORATET",
+        "fdb_enhet": "Kriminalomsorgsetaten (Forvaltningsdatabasen-id 57156)",
+        "lov": "lov/1963-11-15",
+        "lov_eli": "https://lovdata.no/eli/lov/1963/11/15/nor",
+        "lovtittel": "Lov om fullbyrding av nordiske dommer på straff m.v.",
+        "navneformer_sokt": [
+          "kriminalomsorgsdirektoratet",
+          "kriminalomsorgsetaten"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1963/11/15/nor/§24/ledd-2",
+            "tekst": "Det kan overlates til Kriminalomsorgsdirektoratet eller påtalemyndigheten å sette fram begjæring eller gjøre vedtak som etter denne lov er lagt til departementet."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": []
+      },
+      {
+        "id": "A12",
+        "gruppe": "A",
+        "aktor": "FINANSTILSYNET",
+        "fdb_enhet": "Finanstilsynet (Forvaltningsdatabasen-id 1535)",
+        "lov": "lov/1999-12-17-95",
+        "lov_eli": "https://lovdata.no/eli/lov/1999/12/17/95/nor",
+        "lovtittel": "Lov om betalingssystemer m.v.",
+        "navneformer_sokt": [
+          "finanstilsynet"
+        ],
+        "ledd_i_loven_med_navnet": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1999/12/17/95/nor/§3-2/ledd-1",
+            "tekst": "Det skal uten unødig opphold gis melding til Finanstilsynet om etablering og drift av system for betalingstjenester."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1999/12/17/95/nor/§3-3/ledd-1",
+            "tekst": "Systemer for betalingstjenester skal innrettes og drives i samsvar med formålet i § 3-1. Finanstilsynet kan gi nærmere regler om standardisering av avtaler, vilkår, tekniske forhold m.v. for systemer for betalingstjenester."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1999/12/17/95/nor/§3-3/ledd-2",
+            "tekst": "Finner Finanstilsynet at et system ikke innrettes eller drives i samsvar med bestemmelser fastsatt i eller i medhold av lov, kan Finanstilsynet gi den institusjonen som driver systemet de pålegg som er nødvendige for å rette på forholdet."
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1999/12/17/95/nor/§4-1/ledd-1",
+            "tekst": "Bestemmelse i dette kapitlet gjelder for interbanksystemer med tillatelse etter § 2-3, Norges Bank, og for verdipapiroppgjørssystemer etter særskilt godkjenning av Finanstilsynet."
+          }
+        ],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Delegering av kompetanse til Finanstilsynet til å gjennomføre kommisjonsdelegerte rettsakter (nivå 2-regelverk) inntatt i, eller forventet inntatt i, EØS-avtalen vedlegg IX",
+            "eid": "https://lovdata.no/eli/forskrift/2019/10/31/1447/nor/ledd-1",
+            "tekst": "Finansdepartementet viser til brev fra departementet 25. oktober 2018 med anmodning om innspill til kompetanse som kan delegeres til Finanstilsynet, samt Finanstilsynets svarbrev 30. januar 2019."
+          },
+          {
+            "tittel": "Delegering av kompetanse til Finanstilsynet til å gjennomføre kommisjonsdelegerte rettsakter (nivå 2-regelverk) inntatt i, eller forventet inntatt i, EØS-avtalen vedlegg IX",
+            "eid": "https://lovdata.no/eli/forskrift/2019/10/31/1447/nor/ledd-2",
+            "tekst": "Finansdepartementet delegerer til Finanstilsynet kompetanse etter følgende lover til å gjennomføre kommisjonsdelegerte rettsakter (nivå 2-regelverk) inntatt i, eller forventet inntatt i, EØS-avtalen vedlegg IX:"
+          },
+          {
+            "tittel": "Delegering av kompetanse til Finanstilsynet til å gjennomføre kommisjonsdelegerte rettsakter (nivå 2-regelverk) inntatt i, eller forventet inntatt i, EØS-avtalen vedlegg IX",
+            "eid": "https://lovdata.no/eli/forskrift/2019/10/31/1447/nor/ledd-7",
+            "tekst": "Departementet delegerer også til Finanstilsynet kompetanse etter verdipapirhandelloven § 11-3 første ledd til å behandle søknader fra regulert marked og børs om endring av konsesjonsvilkår."
+          },
+          {
+            "tittel": "Forskrift om systemer for betalingstjenester",
+            "eid": "https://lovdata.no/eli/forskrift/2019/02/15/152/nor/§2/ledd-3",
+            "tekst": "Betalingstjenestetilbydere skal minst årlig gi Finanstilsynet en samlet vurdering av operasjonell risiko og sikkerhetsrisiko knyttet til tilbyderens betalingstjenester, samt om tilbyderens tiltak er tilstrekkelige."
+          }
+        ]
+      },
+      {
+        "id": "B13",
+        "gruppe": "B",
+        "aktor": "STATSFORVALTEREN I TROMS OG FINNMARK",
+        "fdb_enhet": "Statsforvalteren i Troms og Finnmark (Forvaltningsdatabasen-id 57634)",
+        "lov": "lov/1917-12-14-16",
+        "lov_eli": "https://lovdata.no/eli/lov/1917/12/14/16/nor",
+        "lovtittel": "Lov om erverv av vannfall mv. [industrikonsesjonsloven]",
+        "navneformer_sokt": [
+          "statsforvaltaren",
+          "statsforvalteren",
+          "statsforvalteren i troms og finnmark"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Delegering av Kongens myndighet etter vassdragsreguleringsloven, vannfallrettighetsloven og vannressursloven",
+            "eid": "kap-II/ledd-1/punkt-1",
+            "tekst": "Statsforvalteren skal være vassdragsmyndighet etter §§ 11 og 15 tredje ledd."
+          },
+          {
+            "tittel": "Delegering av Kongens myndighet etter vassdragsreguleringsloven, vannfallrettighetsloven og vannressursloven",
+            "eid": "kap-II/ledd-1/punkt-1",
+            "tekst": "Statsforvalteren skal være vassdragsmyndighet etter §§ 11 og 15 tredje ledd."
+          },
+          {
+            "tittel": "Delegering av Kongens myndighet etter vassdragsreguleringsloven, vannfallrettighetsloven og vannressursloven",
+            "eid": "kap-II/ledd-1/punkt-1",
+            "tekst": "Statsforvalteren skal være vassdragsmyndighet etter §§ 11 og 15 tredje ledd."
+          },
+          {
+            "tittel": "Delegering av Kongens myndighet etter vassdragsreguleringsloven, vannfallrettighetsloven og vannressursloven",
+            "eid": "kap-II/ledd-1/punkt-1",
+            "tekst": "Statsforvalteren skal være vassdragsmyndighet etter §§ 11 og 15 tredje ledd."
+          }
+        ]
+      },
+      {
+        "id": "B14",
+        "gruppe": "B",
+        "aktor": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+        "fdb_enhet": "Statsforvaltaren i Møre og Romsdal (Forvaltningsdatabasen-id 13755)",
+        "lov": "lov/1996-06-21-38",
+        "lov_eli": "https://lovdata.no/eli/lov/1996/06/21/38/nor",
+        "lovtittel": "Lov om statlig naturoppsyn [naturoppsynsloven].",
+        "navneformer_sokt": [
+          "statsforvaltaren",
+          "statsforvaltaren i møre og romsdal",
+          "statsforvalteren"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": []
+      },
+      {
+        "id": "B15",
+        "gruppe": "B",
+        "aktor": "STATENS HELSETILSYN",
+        "fdb_enhet": "Statens helsetilsyn (Forvaltningsdatabasen-id 7012)",
+        "lov": "lov/1993-04-02-38",
+        "lov_eli": "https://lovdata.no/eli/lov/1993/04/02/38/nor",
+        "lovtittel": "Lov om framstilling og bruk av genmodifiserte organismer m.m. (genteknologiloven)",
+        "navneformer_sokt": [
+          "statens helsetilsyn"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": []
+      },
+      {
+        "id": "B16",
+        "gruppe": "B",
+        "aktor": "STATENS HELSETILSYN",
+        "fdb_enhet": "Statens helsetilsyn (Forvaltningsdatabasen-id 7012)",
+        "lov": "lov/2001-06-15-93",
+        "lov_eli": "https://lovdata.no/eli/lov/2001/06/15/93/nor",
+        "lovtittel": "Lov om helseforetak m.m. (helseforetaksloven)",
+        "navneformer_sokt": [
+          "statens helsetilsyn"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Delegering av myndighet til Sosialdepartementet etter lov om spesialisthelsetjenesten m.m. § 7-1 og lov om statlig tilsyn med helsetjenesten § 5.",
+            "eid": "https://lovdata.no/eli/forskrift/2001/12/21/1482/nor/ledd-1",
+            "tekst": "Sosialdepartementet gis, med virkning fra 1. januar 2002, myndighet til å behandle klager over eller omgjøre uten klage vedtak fattet av Statens helsetilsyn i medhold av lov av 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. § 7-1 og lov av 30. mars 1984 nr. 15 om statlig tilsyn med helsetjenesten § 5 på spesialisthelsetjenestens område, jf. lov av 15. juni 2001 nr. 93 om helseforetak m.m. § "
+          },
+          {
+            "tittel": "Forskrift om endring i forskrifter fastsatt i medhold av smittevernloven, tobakkskadeloven, kommunehelsetjenesteloven og spesialisthelsetjenesteloven som følge av omorganiseringen av den sentrale helseforvaltning og spesialisthelsetjenestereformen mv.",
+            "eid": "kap-I/ledd-10",
+            "tekst": "Nasjonalt folkehelseinstitutt skal umiddelbart muntlig varsle Statens helsetilsyn, Sosial- og helsedirektoratet og Fylkeslegen."
+          },
+          {
+            "tittel": "Forskrift om endring i forskrifter fastsatt i medhold av smittevernloven, tobakkskadeloven, kommunehelsetjenesteloven og spesialisthelsetjenesteloven som følge av omorganiseringen av den sentrale helseforvaltning og spesialisthelsetjenestereformen mv.",
+            "eid": "kap-I/ledd-12",
+            "tekst": "Nasjonalt folkehelseinstitutt skal ved mistenkt eller påvist epidemi umiddelbart muntlig varsle Statens helsetilsyn og Sosial- og helsedirektoratet."
+          },
+          {
+            "tittel": "Forskrift om endring i forskrifter fastsatt i medhold av smittevernloven, tobakkskadeloven, kommunehelsetjenesteloven og spesialisthelsetjenesteloven som følge av omorganiseringen av den sentrale helseforvaltning og spesialisthelsetjenestereformen mv.",
+            "eid": "kap-II/ledd-17/punkt-6",
+            "tekst": "holde departementet, Sosial- og helsedirektoratet og Statens helsetilsyn orientert om sykehushygieniske problemstillinger og gi råd om eventuelle tiltak."
+          }
+        ]
+      },
+      {
+        "id": "B17",
+        "gruppe": "B",
+        "aktor": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE)",
+        "fdb_enhet": "Norges vassdrags- og energiverk  (Forvaltningsdatabasen-id 56001)",
+        "lov": "lov/1959-10-23-3",
+        "lov_eli": "https://lovdata.no/eli/lov/1959/10/23/3/nor",
+        "lovtittel": "Lov om oreigning av fast eigedom [oreigningslova].",
+        "navneformer_sokt": [
+          "norges vassdrags- og energidirektorat",
+          "norges vassdrags- og energiverk"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Delegering av myndighet til Norges vassdrags- og energidirektorat etter lov om oreigning av fast eigedom § 2 nr. 45.",
+            "eid": "https://lovdata.no/eli/forskrift/2003/03/21/348/nor/ledd-1",
+            "tekst": "Norges vassdrags- og energidirektorat bemyndiges til å treffe vedtak om eller samtykke i ekspropriasjonsinngrep etter lov av 23. oktober 1959 nr. 3 om oreigning av fast eigedom § 2 nr. 45 for så vidt gjelder etablering av rørledninger for overføring og distribusjon av naturgass samt tilknyttede anlegg, herunder anlegg for forsyning og lagring av naturgass, samt sikringsfelt for slike, som omfattes"
+          },
+          {
+            "tittel": "Delegering av myndighet til Olje- og energidepartementet og Norges vassdrags- og energidirektorat etter lov om oreigning av fast eigedom § 2 nr. 48.",
+            "eid": "https://lovdata.no/eli/forskrift/2003/06/27/794/nor/ledd-1",
+            "tekst": "Olje- og energidepartementet og Norges vassdrags- og energidirektorat bemyndiges til å treffe vedtak om eller samtykke i ekspropriasjonsinngrep etter lov av 23. oktober 1959 nr. 3 om oreigning av fast eigedom § 2 nr. 48."
+          },
+          {
+            "tittel": "Forskrift til oreigningslova (oreigningsforskrifta)",
+            "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§10/ledd-2/punkt-19",
+            "tekst": "kongelig resolusjon 21. mars 2003 nr. 348 om delegering av myndighet til Norges vassdrags- og energidirektorat etter lov om oreigning av fast eigedom § 2 nr. 45"
+          },
+          {
+            "tittel": "Forskrift til oreigningslova (oreigningsforskrifta)",
+            "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§10/ledd-2/punkt-19",
+            "tekst": "kongelig resolusjon 21. mars 2003 nr. 348 om delegering av myndighet til Norges vassdrags- og energidirektorat etter lov om oreigning av fast eigedom § 2 nr. 45"
+          }
+        ]
+      },
+      {
+        "id": "B18",
+        "gruppe": "B",
+        "aktor": "STATENS HELSETILSYN",
+        "fdb_enhet": "Statens helsetilsyn (Forvaltningsdatabasen-id 7012)",
+        "lov": "lov/1981-04-08-7",
+        "lov_eli": "https://lovdata.no/eli/lov/1981/04/08/7/nor",
+        "lovtittel": "Lov om barn og foreldre (barnelova)",
+        "navneformer_sokt": [
+          "statens helsetilsyn"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": []
+      },
+      {
+        "id": "B19",
+        "gruppe": "B",
+        "aktor": "STATENS KARTVERK",
+        "fdb_enhet": "Statens kartverk (Forvaltningsdatabasen-id 55820)",
+        "lov": "lov/2010-09-03-56",
+        "lov_eli": "https://lovdata.no/eli/lov/2010/09/03/56/nor",
+        "lovtittel": "Lov om infrastruktur for geografisk informasjon (geodataloven)",
+        "navneformer_sokt": [
+          "statens kartverk"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om infrastruktur for geografisk informasjon (geodataforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2012/08/08/797/nor/§4/ledd-1",
+            "tekst": "Statens kartverk er nasjonal geodatakoordinator."
+          },
+          {
+            "tittel": "Forskrift om infrastruktur for geografisk informasjon (geodataforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2012/08/08/797/nor/§4/ledd-1",
+            "tekst": "Statens kartverk er nasjonal geodatakoordinator."
+          },
+          {
+            "tittel": "Forskrift om infrastruktur for geografisk informasjon (geodataforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2012/08/08/797/nor/§4/ledd-1",
+            "tekst": "Statens kartverk er nasjonal geodatakoordinator."
+          },
+          {
+            "tittel": "Forskrift om infrastruktur for geografisk informasjon (geodataforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2012/08/08/797/nor/§4/ledd-1",
+            "tekst": "Statens kartverk er nasjonal geodatakoordinator."
+          }
+        ]
+      },
+      {
+        "id": "B20",
+        "gruppe": "B",
+        "aktor": "SKATTEETATEN",
+        "fdb_enhet": "Skatteetaten (Forvaltningsdatabasen-id 55100)",
+        "lov": "lov/1975-06-13-35",
+        "lov_eli": "https://lovdata.no/eli/lov/1975/06/13/35/nor",
+        "lovtittel": "Lov om skattlegging av undersjøiske petroleumsforekomster m.v. [petroleumsskatteloven].",
+        "navneformer_sokt": [
+          "skatteetaten"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": []
+      },
+      {
+        "id": "B21",
+        "gruppe": "B",
+        "aktor": "HAVINDUSTRITILSYNET",
+        "fdb_enhet": "Havindustritilsynet (Forvaltningsdatabasen-id 29603)",
+        "lov": "lov/2005-06-17-62",
+        "lov_eli": "https://lovdata.no/eli/lov/2005/06/17/62/nor",
+        "lovtittel": "Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven).",
+        "navneformer_sokt": [
+          "havindustritilsynet"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om adgang til å kreve gebyr og sektoravgift for tilsyn og annen oppfølging med arbeidsmiljø og sikkerhet i petroleumsvirksomheten",
+            "eid": "https://lovdata.no/eli/forskrift/2013/01/08/16/nor/§7/ledd-1",
+            "tekst": "Sektoravgift skal fordeles mellom virksomhetene på grunnlag av en fordelingsnøkkel som fastsettes av Havindustritilsynet."
+          },
+          {
+            "tittel": "Forskrift om adgang til å kreve gebyr og sektoravgift for tilsyn og annen oppfølging med arbeidsmiljø og sikkerhet i petroleumsvirksomheten",
+            "eid": "https://lovdata.no/eli/forskrift/2013/01/08/16/nor/§8/ledd-1",
+            "tekst": "Tilsyn og annen oppfølging etter denne forskrift, skal faktureres på grunnlag av gjeldende timesats. Timesatsen for 2013 skal være 870,- kroner. Havindustritilsynet kan indeksregulere timesatsene årlig i samsvar med justeringene i statsbudsjettet for lønns- og prisvekst."
+          },
+          {
+            "tittel": "Forskrift om deklarering av kjemikalier til produktregisteret (deklareringsforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2015/05/19/541/nor/§9/ledd-1",
+            "tekst": "Miljødirektoratet kan i samråd med Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap og Havindustritilsynet fastsette nærmere regler om gjennomføring av deklareringsplikten etter § 4."
+          },
+          {
+            "tittel": "Forskrift om deklarering av kjemikalier til produktregisteret (deklareringsforskriften)",
+            "eid": "https://lovdata.no/eli/forskrift/2015/05/19/541/nor/§9/ledd-1",
+            "tekst": "Miljødirektoratet kan i samråd med Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap og Havindustritilsynet fastsette nærmere regler om gjennomføring av deklareringsplikten etter § 4."
+          }
+        ]
+      },
+      {
+        "id": "B22",
+        "gruppe": "B",
+        "aktor": "VETERINÆRINSTITUTTET",
+        "fdb_enhet": "Veterinærinstituttet (Forvaltningsdatabasen-id 55790)",
+        "lov": "lov/2009-06-19-97",
+        "lov_eli": "https://lovdata.no/eli/lov/2009/06/19/97/nor",
+        "lovtittel": "Lov om dyrevelferd",
+        "navneformer_sokt": [
+          "veterinærinstituttet"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": [
+          {
+            "tittel": "Forskrift om varsel og melding om sjukdom hos dyr på Svalbard",
+            "eid": "https://lovdata.no/eli/forskrift/2014/12/19/1841/nor/§6a/ledd-1",
+            "tekst": "Laboratorier skal på anmodning fra Mattilsynet sende bakterieisolater til Veterinærinstituttet."
+          }
+        ]
+      },
+      {
+        "id": "B23",
+        "gruppe": "B",
+        "aktor": "REGISTERENHETEN I BRØNNØYSUND",
+        "fdb_enhet": "Registerenheten i Brønnøysund (Forvaltningsdatabasen-id 13514)",
+        "lov": "lov/2003-06-06-39",
+        "lov_eli": "https://lovdata.no/eli/lov/2003/06/06/39/nor",
+        "lovtittel": "Lov om burettslag (burettslagslova)",
+        "navneformer_sokt": [
+          "registerenheten i brønnøysund"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": []
+      },
+      {
+        "id": "B24",
+        "gruppe": "B",
+        "aktor": "REGISTERENHETEN I BRØNNØYSUND",
+        "fdb_enhet": "Registerenheten i Brønnøysund (Forvaltningsdatabasen-id 13514)",
+        "lov": "lov/1980-02-08-2",
+        "lov_eli": "https://lovdata.no/eli/lov/1980/02/08/2/nor",
+        "lovtittel": "Lov om pant [panteloven].",
+        "navneformer_sokt": [
+          "registerenheten i brønnøysund"
+        ],
+        "ledd_i_loven_med_navnet": [],
+        "ledd_i_forskrifter_etter_loven_med_navnet": []
+      }
+    ]
+  },
+  "runde_1": {
+    "runde": 1,
+    "dato": "2026-12-08",
+    "kort": [
+      {
+        "id": "A1",
+        "dom": "holder",
+        "bestemmelse": "helligdagsfredloven § 5 sjette ledd og § 5 sjuende ledd første punktum",
+        "kategori_type": "K normgivning (normform forskrift: typisk turiststed, etter søknad fra kommunen); K vedtak (dispensasjon fra § 5); motsatt side: K klage hos departementet (§ 5 sjuende ledd annet punktum)",
+        "via": "navngitt i loven",
+        "pa_klassen": true,
+        "begrunnelse": "«Statsforvalteren kan ... ved forskrift bestemme» og «kan etter søknad gi dispensasjon» er kompetanse til klassen statsforvalter, lest distributivt (#418). Kanten hører på klassen, ikke på Statsforvalteren i Vestfold og Telemark. Det som mangler for embetet, er M medlem_av klassen. Klassen har 35 kanter, men ingen M-kanter i basen (målt 2026-12-08), så embetet når ikke kompetansen. Loven har ingen strukturkanter i DigRett i det hele tatt. Hullet gjelder altså hele loven, ikke bare paret.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1995/02/24/12/nor/§5/ledd-6",
+          "https://lovdata.no/eli/lov/1995/02/24/12/nor/§5/ledd-7"
+        ]
+      },
+      {
+        "id": "A2",
+        "dom": "holder",
+        "bestemmelse": "smittevernloven § 4-2 tredje ledd, § 3-3 fjerde ledd, § 8-3 første ledd, § 2-2 fjerde ledd; § 7-4 første ledd",
+        "kategori_type": "K klage (klageinstans for vedtak etter §§ 3-3 og 4-2 og for kommunale vedtak, § 8-3); K vedtak (bestemme at opplysninger skal gis, § 2-2 fjerde ledd: bindende svar, ikke P); F oversikt og F bistand (§ 7-4)",
+        "via": "navngitt i loven",
+        "pa_klassen": true,
+        "begrunnelse": "Rollene ligger på klassen statsforvalter. Søksmålsadgangen i § 5-9 tredje ledd er en partsposisjon i regellaget, ikke struktur. Forskriftstreffene på kortet (Svalbard-forskriften §§ 4, 6 og 7) gjelder Statsforvalteren i Troms og Finnmark. De er en egen A- eller I-kant for det embetet på Svalbard og må ikke føres på Trøndelag. Kortets forskriftsbevis er derfor feil aktør, og det viser at navneformen «statsforvalteren» gir falske treff for andre embeter.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1994/08/05/55/nor/§4-2/ledd-3",
+          "https://lovdata.no/eli/lov/1994/08/05/55/nor/§8-3/ledd-1",
+          "https://lovdata.no/eli/lov/1994/08/05/55/nor/§2-2/ledd-4",
+          "https://lovdata.no/eli/lov/1994/08/05/55/nor/§7-4/ledd-1",
+          "https://lovdata.no/eli/forskrift/2015/06/22/747/nor/§4/ledd-4"
+        ]
+      },
+      {
+        "id": "A3",
+        "dom": "holder",
+        "bestemmelse": "Delegeringsvedtak FOR-1990-12-27-1229 (CO2-avgiftsloven § 5 første ledd); måleforskriften (FOR-2023-04-21-532) § 100 første ledd og § 10 tredje ledd",
+        "kategori_type": "R har_delegert_til (Olje- og energidepartementet → Oljedirektoratet/Sokkeldirektoratet, normgivning om måleutstyr, målemetoder og dokumentasjon); K tilsyn (måleforskriften § 100); K vedtak/dispensasjon (§ 10 tredje ledd, CO2-målinger)",
+        "via": "generisk betegnelse eller delegering",
+        "pa_klassen": false,
+        "begrunnelse": "Lovens egne ledd på kortet (§ 4) gir ingen strukturrolle. Det er operatørens betalings- og dokumentasjonsplikt overfor Sokkeldirektoratet, og private parters plikter annoteres ikke (FORMAT). Rollen følger av delegeringen av departementets kompetanse etter § 5 første ledd. Delegeringsvedtaket sier «Oljedirektoratet» og ble ikke funnet, fordi bare «sokkeldirektoratet» ble søkt. Identiteten må avgjøres av navnevedtaket i korpuset (FOR-2023-12-18-2278 er kandidaten, ikke kontrollert om den omfatter 1990-vedtaket), ikke av Forvaltningsdatabasen (ikke kontrollert der). Måleforskriften har hjemmel i bl.a. § 5. Tilsynet etter § 100 er en navngitt K-kant, og den hører hjemme i en forskrift med flere hjemmelslover.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/1990/12/27/1229/nor/ledd-1",
+          "https://lovdata.no/eli/forskrift/2023/04/21/532/nor/§100/ledd-1",
+          "https://lovdata.no/eli/forskrift/2023/04/21/532/nor/§10/ledd-3",
+          "https://lovdata.no/eli/lov/1990/12/21/72/nor/§5/ledd-1"
+        ]
+      },
+      {
+        "id": "A4",
+        "dom": "holder",
+        "bestemmelse": "serveringsloven § 11 første og annet ledd",
+        "kategori_type": "P informasjon (skal), Arbeidstilsynet → kommunen (klasse): opplysningsplikt på forespørsel (første ledd) og av eget tiltak (annet ledd)",
+        "via": "navngitt i loven",
+        "pa_klassen": false,
+        "begrunnelse": "Det er en plikt overfor en offentlig motpart. Det er struktur etter §4.5, ikke en privat plikt. Én rad per pliktsubjekt (L13): Arbeidstilsynet er ett av sju. Rollen er perifer. Arbeidstilsynet har ingen kompetanse etter loven, og kanten sier bare at det skal gi informasjon. Tilsyn og kompetanse etter serveringsloven ligger hos kommunen.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1997/06/13/55/nor/§11/ledd-1",
+          "https://lovdata.no/eli/lov/1997/06/13/55/nor/§11/ledd-2"
+        ]
+      },
+      {
+        "id": "A5",
+        "dom": "holder",
+        "bestemmelse": "forsikringsavtaleforskriften (FOR-2022-03-04-323) § 7 første og annet ledd; subsidiært FAL § 15-10 første ledd («tilsynsmyndigheten»)",
+        "kategori_type": "K samtykke og K vedtak (dispensasjon fra informasjonsreglene i forskriften § 6 for gruppelivsforsikring og EØS-foretak)",
+        "via": "navngitt i forskrift",
+        "pa_klassen": false,
+        "begrunnelse": "Lovleddet på kortet (§ 22-3 femte ledd) gir ingen rolle. Det er en forbeholdsregel om at Finanstilsynets tilsyn «etter ellers gjeldende regler» ikke begrenses, og tilsynshjemmelen ligger i finanstilsynsloven. Forskriften § 7 gir derimot en navngitt kompetanse, og forskriften har hjemmel i FAL. FAL § 15-10 («samtykke fra tilsynsmyndigheten») er en generisk betegnelse som må løses til Finanstilsynet ved en standardregel [slutning]. Kortet har samme forskriftsledd fire ganger, som er en feil i uttrekket.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/2022/03/04/323/nor/§7/ledd-1",
+          "https://lovdata.no/eli/forskrift/2022/03/04/323/nor/§7/ledd-2",
+          "https://lovdata.no/eli/lov/1989/06/16/69/nor/§15-10/ledd-1",
+          "https://lovdata.no/eli/lov/1989/06/16/69/nor/§22-3/ledd-5"
+        ]
+      },
+      {
+        "id": "A6",
+        "dom": "holder",
+        "bestemmelse": "arkivlova § 4 første og andre ledd, § 12 andre ledd andre punktum, § 13 tredje ledd, § 14 tredje, fjerde og sjette ledd",
+        "kategori_type": "I innehar (nasjonal arkivstyresmakt, § 4 første ledd); F veiledning (§ 4 andre ledd); K normgivning, normform forskrift (§ 12 andre ledd); K vedtak (kassasjon § 13, avleveringsstad § 14); K samtykke (§ 14 sjette ledd); G del_av (Samisk arkiv, Norsk helsearkiv → Nasjonalarkivet)",
+        "via": "navngitt i loven",
+        "pa_klassen": false,
+        "begrunnelse": "Dette er det tydeligste kortet. Loven er det sentrale regelverket for aktøren, men har null strukturkanter i DigRett, så hullet er at loven ikke er konvertert. Organenes opplysningsplikt i § 4 tredje ledd er P informasjon fra organa til Nasjonalarkivet, og den hører på pliktsubjektet.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/2025/06/20/96/nor/§4/ledd-1",
+          "https://lovdata.no/eli/lov/2025/06/20/96/nor/§4/ledd-2",
+          "https://lovdata.no/eli/lov/2025/06/20/96/nor/§12/ledd-2",
+          "https://lovdata.no/eli/lov/2025/06/20/96/nor/§14/ledd-6"
+        ]
+      },
+      {
+        "id": "A7",
+        "dom": "holder",
+        "bestemmelse": "smittevernloven § 7-10a første og annet ledd",
+        "kategori_type": "K tilsyn (overordnet tilsyn med kommunal, fylkeskommunal og statlig virksomhet); K pålegg (retting eller stenging)",
+        "via": "navngitt i loven",
+        "pa_klassen": false,
+        "begrunnelse": "Kompetansen er navngitt. Søksmålsadgangen i § 5-9 tredje ledd er partsposisjon (regellaget), og § 2-2 åttende ledd er en innhentingsadgang uten hinder av taushetsplikt. Forskriftstreffet på kortet er en endringsforskrift fra 2002 (rent endringsvedtak, §5.22) med varslingsregler som er endret siden. Det er ikke en kilde for rollen.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1994/08/05/55/nor/§7-10a/ledd-1",
+          "https://lovdata.no/eli/lov/1994/08/05/55/nor/§7-10a/ledd-2"
+        ]
+      },
+      {
+        "id": "A8",
+        "dom": "holder",
+        "bestemmelse": "allmenngjøringsloven § 11 femte ledd, jf. første til fjerde ledd",
+        "kategori_type": "K tilsyn; K pålegg og K vedtak (enkeltvedtak) via henvisningen til annet ledd; avgrensning «innenfor sitt myndighetsområde»",
+        "via": "navngitt i loven",
+        "pa_klassen": false,
+        "begrunnelse": "Innholdet kommer gjennom en intern henvisning («tilsvarende tilsynsansvar og myndighet som nevnt i første til fjerde ledd»). Det er tekstfunn via henvisning, ikke slutning. Kortet har to treff fra veiledningskapitlet til forskriften om informasjons- og påseplikt («kap-veiledning-...»). Veiledning er aldri hjemmel (§5.14), og uttrekket må filtrere den bort.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1993/06/04/58/nor/§11/ledd-5",
+          "https://lovdata.no/eli/lov/1993/06/04/58/nor/§11/ledd-1",
+          "https://lovdata.no/eli/lov/1993/06/04/58/nor/§11/ledd-2"
+        ]
+      },
+      {
+        "id": "A9",
+        "dom": "holder",
+        "bestemmelse": "Nav-loven § 2 første ledd, § 3 første ledd, § 4 første ledd",
+        "kategori_type": "F forvaltning (gjennomføring av arbeidsmarkeds-, trygde- og pensjonspolitikken, § 4); R ledes_av (etaten ledes av Arbeids- og velferdsdirektoratet, § 3); G del_av arbeids- og velferdsforvaltningen (§ 2)",
+        "via": "navngitt i loven",
+        "pa_klassen": false,
+        "begrunnelse": "Det er organisasjonsloven for etaten, og den har null kanter i DigRett. § 4a om behandling av personopplysninger er en behandlingshjemmel i regellaget. Forskriftstreffene om førerhundutvalget og dispensasjon fra taushetsplikt er svake (rådgivende organ for etaten, P konsultasjon) og trengs ikke.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/2006/06/16/20/nor/§4/ledd-1",
+          "https://lovdata.no/eli/lov/2006/06/16/20/nor/§3/ledd-1",
+          "https://lovdata.no/eli/lov/2006/06/16/20/nor/§2/ledd-1"
+        ]
+      },
+      {
+        "id": "A10",
+        "dom": "holder",
+        "bestemmelse": "jernbaneundersøkelsesloven § 4 første ledd («tilsynsmyndigheten»), jf. jernbaneundersøkelsesforskriften § 2 første ledd nr. 2; § 20 første ledd annet punktum",
+        "kategori_type": "I innehar (rollen tilsynsmyndigheten, forskriften § 2); K pålegg (oppfølging av sikkerhetstilrådinger, § 4 første ledd annet punktum); P konsultasjon (skal) fra undersøkelsesmyndigheten med Statens jernbanetilsyn som motpart (§ 20)",
+        "via": "generisk betegnelse eller delegering",
+        "pa_klassen": false,
+        "begrunnelse": "Det navngitte leddet på kortet (§ 20) gir bare en P-kant der jernbanetilsynet er motpart. Tilsynet uttaler seg, men har ingen kompetanse. Den viktigste rollen (påleggskompetanse) ligger på den generiske «tilsynsmyndigheten» og knyttes til aktøren gjennom forskriften § 2. Det er en annen forslagstype enn en navngitt rolle. Rollekanten I innehar har hjemmel i forskriften, og K-kanten bør stå på rollen.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/2006/03/31/378/nor/§2/ledd-1/punkt-2",
+          "https://lovdata.no/eli/lov/2005/06/03/34/nor/§4/ledd-1",
+          "https://lovdata.no/eli/lov/2005/06/03/34/nor/§20/ledd-1"
+        ]
+      },
+      {
+        "id": "A11",
+        "dom": "holder",
+        "bestemmelse": "lov om fullbyrding av nordiske dommer på straff § 24 annet ledd",
+        "kategori_type": "K delegering (passiv «Det kan overlates», fra = null; til = Kriminalomsorgsdirektoratet; objekt: begjæringer og vedtak som er lagt til departementet)",
+        "via": "navngitt i loven",
+        "pa_klassen": false,
+        "begrunnelse": "Svakeste holder i utvalget. Loven gir bare adgang til å delegere til direktoratet, og direktoratet har ingen kompetanse før det er delegert. En gjennomført delegering til Kriminalomsorgsdirektoratet finnes ikke i korpuset. Delegeringen fra 2004 gjelder «Kriminalomsorgens sentrale forvaltning» videre til regionalt nivå. At den sentrale forvaltningen og direktoratet (opprettet 2013) er samme organ, er ikke avgjort og må leses av vedtaket, ikke av Forvaltningsdatabasen [slutning; ikke kontrollert]. Enheten i Forvaltningsdatabasen er Kriminalomsorgsetaten, ikke direktoratet: enheten er ikke organet.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1963/11/15/nor/§24/ledd-2",
+          "https://lovdata.no/eli/forskrift/2004/07/21/1132/nor/ledd-1"
+        ]
+      },
+      {
+        "id": "A12",
+        "dom": "holder",
+        "bestemmelse": "betalingssystemloven § 3-3 første og annet ledd, § 4-1 første ledd",
+        "kategori_type": "K normgivning (normform forskrift, standardisering for systemer for betalingstjenester); K pålegg (overfor institusjonen som driver systemet); K godkjenning (verdipapiroppgjørssystemer, § 4-1)",
+        "via": "navngitt i loven",
+        "pa_klassen": false,
+        "begrunnelse": "Kompetansen er navngitt. Meldeplikten i § 3-2 er en privat plikt og ikke struktur. Delegeringsbrevet om nivå 2-regelverk på kortet trengs ikke, og det er ikke vist at det gjelder denne loven.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1999/12/17/95/nor/§3-3/ledd-1",
+          "https://lovdata.no/eli/lov/1999/12/17/95/nor/§3-3/ledd-2",
+          "https://lovdata.no/eli/lov/1999/12/17/95/nor/§4-1/ledd-1"
+        ]
+      },
+      {
+        "id": "B13",
+        "dom": "holder_ikke",
+        "bestemmelse": "ingen; treffet er FOR-2025-08-29-1739 kap. II første ledd nr. 1, som gjelder vannressursloven § 64",
+        "kategori_type": "ingen",
+        "via": "ingen",
+        "pa_klassen": false,
+        "begrunnelse": "Treffet er et falskt positivt. Delegeringsvedtaket har hjemmel i tre lover, og kap. II («I medhold av vannressursloven § 64 første ledd») gjør statsforvalteren til vassdragsmyndighet etter vannressursloven §§ 11 og 15, ikke etter vannfallrettighetsloven. Etter vannfallrettighetsloven er Kongens myndighet delegert til Energidepartementet (kap. I annet ledd). Den gamle delegeringen til «fylkesmannen» (FOR-2001-01-18-46, Landbruksdepartementets område, §§ 26 og 27) viser til bestemmelser som i dag har annet innhold (erverv av eierandeler, mellommannsregler). Den er trolig uttømt, men står som Gjeldende i korpuset (kontroller hjemmelsstatus). Lovlisten i Forvaltningsdatabasen speiler trolig den historiske rollen. Hadde det vært en kant, ville den hørt på klassen.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/2025/08/29/1739/nor",
+          "https://lovdata.no/eli/forskrift/2001/01/18/46/nor/§1/ledd-1",
+          "https://lovdata.no/eli/lov/1917/12/14/16/nor/§26/ledd-1"
+        ]
+      },
+      {
+        "id": "B14",
+        "dom": "holder_ikke",
+        "bestemmelse": "ingen",
+        "kategori_type": "ingen",
+        "via": "ingen",
+        "pa_klassen": false,
+        "begrunnelse": "Naturoppsynsloven gir oppgaver og myndighet til «oppsynet» (Statens naturoppsyn), departementet og Miljødirektoratet (FOR-2017-10-18-2560). Ingen av forskriftene med hjemmel i loven nevner statsforvalteren. Statsforvalterens rolle i verneområdeforvaltningen følger av naturmangfoldloven og vernevedtakene, ikke av denne loven. En samarbeidsordning med oppsynet kan stå i instrukser utenfor korpuset (ikke kontrollert), men den gir ikke en kant med hjemmel i teksten.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1996/06/21/38/nor/§2/ledd-1",
+          "https://lovdata.no/eli/forskrift/2017/10/18/2560/nor/ledd-2"
+        ]
+      },
+      {
+        "id": "B15",
+        "dom": "holder_ikke",
+        "bestemmelse": "ingen; rollen ligger hos andre: FOR-2002-03-01-218 (HOD), FOR-2010-03-18-425 (Helsedirektoratet), genteknologiloven § 17",
+        "kategori_type": "ingen",
+        "via": "ingen",
+        "pa_klassen": false,
+        "begrunnelse": "Genteknologiloven legger myndigheten til Kongen. Den er delegert til HOD for innesluttet bruk og videre til Helsedirektoratet, og til klima- og miljøsiden for utsetting. Forskriften om innesluttet bruk § 17 sier «departementet eller den departementet bemyndiger». Statens helsetilsyn nevnes ikke i loven eller i noen forskrift med hjemmel i den. Lovlisten speiler trolig tiden før reorganiseringen i 2002 [slutning]. Rollen ligger hos en annen enhet.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/2002/03/01/218/nor",
+          "https://lovdata.no/eli/forskrift/2010/03/18/425/nor",
+          "https://lovdata.no/eli/forskrift/2001/12/21/1600/nor/§17/ledd-1"
+        ]
+      },
+      {
+        "id": "B16",
+        "dom": "holder_ikke",
+        "bestemmelse": "ingen; treffene er FOR-2001-12-21-1482 og en endringsforskrift fra 2002",
+        "kategori_type": "ingen",
+        "via": "ingen",
+        "pa_klassen": false,
+        "begrunnelse": "Delegeringen fra 2001 gir departementet klagekompetanse over Statens helsetilsyns vedtak etter spesialisthelsetjenesteloven § 7-1 og den opphevede tilsynsloven fra 1984. Koblingen til helseforetaksloven er bare «jf. § 53 nr. 12», som er en endringsbestemmelse og er uttømt. Det andre treffet er en endringsforskrift (rent endringsvedtak, §5.22) under smittevernloven og andre lover. Helseforetaksloven selv nevner ikke Helsetilsynet. Tilsynet med foretakene følger av helsetilsynsloven.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/2001/12/21/1482/nor/ledd-1"
+        ]
+      },
+      {
+        "id": "B17",
+        "dom": "holder",
+        "bestemmelse": "oreigningsforskrifta (FOR-2026-05-22-870) § 1 første ledd nr. 9, 21, 22, 23 og 24; § 3 første ledd nr. 3 og tredje ledd nr. 2",
+        "kategori_type": "R har_delegert_til (Kongen → NVE); K vedtak (vedtak om eller samtykke til oreigningsinngrep etter oreigningslova § 2 nr. 19, 45, 47, 48 og 50–54); K vedtak (forundersøkelse § 4, allmannastemning § 20, førehandstiltreding § 25)",
+        "via": "generisk betegnelse eller delegering",
+        "pa_klassen": false,
+        "begrunnelse": "Rollen holder, men kortets bevis holder ikke. Begge delegeringene på kortet (kgl.res. 2003 nr. 348 og nr. 794) er opphevet av oreigningsforskrifta § 10 annet ledd fra 1. juni 2026, men står som Gjeldende i korpuset. Den gjeldende delegeringen står i oreigningsforskrifta med nynorsk navneform «Noregs vassdrags- og energidirektorat», som ikke var blant de søkte formene. Rollen følger bare av delegering. Departementet er overordnet organ (§ 1 annet ledd, § 3 femte ledd). Enheten i Forvaltningsdatabasen heter «Norges vassdrags- og energiverk», og koblingen til direktoratet avgjøres ikke av den.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-1",
+          "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§3/ledd-1",
+          "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§3/ledd-3",
+          "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§10/ledd-2"
+        ]
+      },
+      {
+        "id": "B18",
+        "dom": "holder_ikke",
+        "bestemmelse": "ingen",
+        "kategori_type": "ingen",
+        "via": "ingen",
+        "pa_klassen": false,
+        "begrunnelse": "Barnelova gir roller til Arbeids- og velferdsdirektoratet, departementet, retten og Barnesakkunnig kommisjon (§ 61 c). Ingen generisk betegnelse løses til Statens helsetilsyn, og ingen forskrift med hjemmel i loven nevner det. Helsetilsynets eventuelle befatning med sakkyndige følger av helsepersonelloven, ikke av barnelova [slutning].",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1981/04/08/7/nor/§61c/ledd-1"
+        ]
+      },
+      {
+        "id": "B19",
+        "dom": "holder",
+        "bestemmelse": "geodataforskriften (FOR-2012-08-08-797) § 4 første ledd, jf. geodataloven § 3 første ledd og § 7 første ledd; forskriften § 12 sjuende ledd, § 13 første ledd og § 14 første ledd",
+        "kategori_type": "I innehar (nasjonal geodatakoordinator); F samordning (koordinere infrastrukturen, loven § 3); K avtale/beslutning (loven § 7: inngå avtale om deling); K pålegg (forskriften § 12 sjuende ledd); F kontroll (forskriften § 14)",
+        "via": "navngitt i forskrift",
+        "pa_klassen": false,
+        "begrunnelse": "Loven navngir rollen, og forskriften navngir innehaveren. Samordningsoppgaven og avtalekompetansen bør stå på rollen. Kortet har samme ledd fire ganger, som er en feil i uttrekket.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/2012/08/08/797/nor/§4/ledd-1",
+          "https://lovdata.no/eli/lov/2010/09/03/56/nor/§3/ledd-1",
+          "https://lovdata.no/eli/lov/2010/09/03/56/nor/§7/ledd-1",
+          "https://lovdata.no/eli/forskrift/2012/08/08/797/nor/§12/ledd-7"
+        ]
+      },
+      {
+        "id": "B20",
+        "dom": "holder",
+        "bestemmelse": "petroleumsskatteloven § 5 sjette ledd tredje punktum og § 11 sjuende og åttende ledd («skattemyndighetene»); FOR-2007-12-21-1613 (terminskatt, delegert til Skattedirektoratet)",
+        "kategori_type": "K vedtak (fastsette skatteverdien av underskudd og ubenyttet friinntekt som utbetales); R har_delegert_til (departementet → Skattedirektoratet, terminskattforskriften § 8 nr. 1)",
+        "via": "generisk betegnelse eller delegering",
+        "pa_klassen": false,
+        "begrunnelse": "Rollen holder, men ikke på Skatteetaten som enhet. «Skattemyndighetene» er Skattedirektoratet og skattekontoret, i praksis Oljeskattekontoret, etter skatteforvaltningsloven [slutning; § 2-1 er ikke slått opp i korpuset]. Kanten hører på organet, ikke på etaten. Kanten er en generisk betegnelse løst ved en annen lov og kan ikke foreslås som om aktøren var navngitt. Departementets omfattende kompetanse er i hovedsak ikke delegert til etaten i korpuset (1987-, 1992- og 1999-vedtakene delegerer til departementet).",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1975/06/13/35/nor/§5/ledd-6",
+          "https://lovdata.no/eli/lov/1975/06/13/35/nor/§11/ledd-7",
+          "https://lovdata.no/eli/forskrift/2007/12/21/1613/nor/ledd-1"
+        ]
+      },
+      {
+        "id": "B21",
+        "dom": "holder",
+        "bestemmelse": "rammeforskriften (FOR-2010-02-12-158) § 67 annet ledd; CO2-sikkerhetsforskriften (FOR-2020-02-25-186) § 21; deklareringsforskriften (FOR-2015-05-19-541) § 15",
+        "kategori_type": "K tilsyn; K vedtak (vedtak som trengs for å gjennomføre kravene til styringssystemet, rammeforskriften § 67)",
+        "via": "navngitt i forskrift",
+        "pa_klassen": false,
+        "begrunnelse": "Arbeidsmiljøloven nevner ikke Havindustritilsynet. Rollen i petroleumsvirksomheten følger av forskrifter med hjemmel i bl.a. arbeidsmiljøloven. De fire treffene på kortet er de svakeste: gebyr og timesats er F eller regellag, og «i samråd med» er P konsultasjon fra Miljødirektoratet. Tilsynshjemmelen i § 67 kom ikke med fordi uttrekket stopper etter fire treff. Forskriftene har flere hjemmelslover, så avgrensningen må si hvilke deler som bygger på arbeidsmiljøloven.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/2010/02/12/158/nor/§67/ledd-2",
+          "https://lovdata.no/eli/forskrift/2020/02/25/186/nor/§21/ledd-1",
+          "https://lovdata.no/eli/forskrift/2015/05/19/541/nor/§15/ledd-1"
+        ]
+      },
+      {
+        "id": "B22",
+        "dom": "holder_ikke",
+        "bestemmelse": "ingen; treffet er FOR-2014-12-19-1841 § 6a",
+        "kategori_type": "ingen",
+        "via": "ingen",
+        "pa_klassen": false,
+        "begrunnelse": "Treffet gir en plikt for laboratorier, som er private, til å sende isolater til Veterinærinstituttet på anmodning fra Mattilsynet. Instituttet er bare mottaker, og private parters plikter annoteres ikke (FORMAT). Isolatplikten gjelder dyrehelse og hører under matloven, ikke dyrevelferd. Dyrevelferdsloven og forskriftene etter den gir instituttet ingen kompetanse, plikt eller oppgave.",
+        "kilder": [
+          "https://lovdata.no/eli/forskrift/2014/12/19/1841/nor/§6a/ledd-1"
+        ]
+      },
+      {
+        "id": "B23",
+        "dom": "holder_ikke",
+        "bestemmelse": "ingen strukturkant; nærmest er burettslagslova § 10-3 annet ledd og § 11-4 første ledd («Føretaksregisteret skal kunngjere»)",
+        "kategori_type": "ingen (kunngjøringsplikten er en saksbehandlingsregel)",
+        "via": "generisk betegnelse eller delegering",
+        "pa_klassen": false,
+        "begrunnelse": "Loven gir oppgaver til et register, Føretaksregisteret, ikke til en navngitt aktør. Koblingen fra registeret til Registerenheten følger av foretaksregisterloven [slutning]. Oppgavene er kunngjøring og varsling av kreditorer i saker om sammenslåing og oppløsning. Det er saksbehandlingsregler som FORMAT holder utenfor. Registerførerens kompetanse til å nekte registrering følger av foretaksregisterloven. Grensetilfelle: vil DigRett modellere registerførerens oppgaver som F, hører de hjemme i foretaksregisterloven.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/2003/06/06/39/nor/§10-3/ledd-2",
+          "https://lovdata.no/eli/lov/2003/06/06/39/nor/§11-4/ledd-1"
+        ]
+      },
+      {
+        "id": "B24",
+        "dom": "holder_ikke",
+        "bestemmelse": "ingen; panteloven § 1-1 femte ledd definerer bare Løsøreregisteret",
+        "kategori_type": "ingen",
+        "via": "ingen",
+        "pa_klassen": false,
+        "begrunnelse": "Panteloven definerer Løsøreregisteret og knytter rettsvern til tinglysing der. Det er privatrett, og registeret er objekt, ikke aktør. Hvem som fører registeret og avgjør tinglysing, følger av tinglysingsloven og forskrifter etter den, ikke av panteloven. Ingen forskrift med hjemmel i panteloven nevner Registerenheten.",
+        "kilder": [
+          "https://lovdata.no/eli/lov/1980/02/08/2/nor/§1-1/ledd-5"
+        ]
+      }
+    ],
+    "oppsummering": "16 holder, 8 holder_ikke, 0 kontroller, 0 prinsipiell. Gruppe A: 12 holder. Gruppe B: 4 holder (B17, B19, B20, B21) og 8 holder_ikke. 1) Lovlisten i Forvaltningsdatabasen tilfører lite i gruppe A. Navnet står i loven, og et navnesøk i korpuset finner det samme uten Forvaltningsdatabasen. Bare 1 av de 23 lovene har noen strukturkant med hjemmel i loven i DigRett (helseforetaksloven, 10 kanter). Hullet er altså at lovene ikke er konvertert, ikke at akkurat dette paret mangler. Riktig tiltak er vanlig mønster- og KI-konvertering av lovene, ikke koblinger fra lovlisten. 2) I gruppe B holdt 4 av 12 (33 %). Kortets eget bevis var riktig og tilstrekkelig bare i B19. I B21 var bevisene de svakeste, i B17 var de opphevet og i B20 manglet de. Feilkildene var: forskrift med flere hjemmelslover der treffet gjelder en annen lov (B13), endringsbestemmelse eller endringsforskrift (B16, A7), opphevede delegeringer som står som Gjeldende i korpuset (B17: kgl.res. 2003 nr. 348 og 794; også FOR-2017-12-15-2035 og trolig FOR-2001-01-18-46), aktøren som mottaker av en privat plikt (B22, A3 i loven) og veiledningstekst (A8). 3) Navneformene var for smale. Nynorsk form (Noregs, B17), tidligere navn (Oljedirektoratet, A3; fylkesmannen, B13) og generiske betegnelser («tilsynsmyndigheten» A10, «skattemyndighetene» B20, «Føretaksregisteret» B23) ga eller ville gitt utslaget. 4) En enhet i Forvaltningsdatabasen er ikke et organ: Kriminalomsorgsetaten mot direktoratet (A11), Skatteetaten mot Skattedirektoratet og skattekontoret (B20), Norges vassdrags- og energiverk mot direktoratet (B17). 5) For statsforvaltere hører K-kantene på klassen (A1, A2). Det som mangler for embetet, er M medlem_av klassen (0 M-kanter i basen). Et embetsnavn i en forskrift (Troms og Finnmark for Svalbard) må aldri føres på et annet embete (A2). 6) Rollene som holder, er ofte perifere. A4 og A10 (§ 20) er P-kanter der aktøren skal informere eller blir konsultert, og A11 er bare en delegeringsadgang. Forslagsteksten «har en rettslig rolle» bør derfor si hvilken kanttype som foreslås, og om aktøren er fra eller til. Vurdering av metoden: lovlisten kan brukes som et svakt forhåndssignal til prioritering i køen, aldri som et forslag i seg selv og aldri som hjemmel. Et KI-forslag bør bare lages når korpuset har en tekst der aktøren eller en løst betegnelse er subjekt for kan/skal/fører tilsyn/er …myndighet, eller er motpart i en kant mellom to offentlige parter. Filtre: (a) hjemmelsstatus og oppheving, også for delegeringsvedtak; (b) bort med rene endrings- og ikrafttredelsesvedtak, merknader og veiledning; (c) en forskrift med flere hjemmelslover teller bare når treffets del bygger på loven; (d) bort med treff der aktøren bare er mottaker av en privat parts plikt eller nevnt i et forbehold; (e) utvid navneformene med nynorsk, tidligere navn fra navnevedtakene og standardreglene for generiske omtaler (#394); (f) statsforvaltere rutes til klassen og M-medlemskap; (g) still identiteten mellom enhet og organ før forslaget; (h) fjern dubletter i uttrekket (A5, A6, A7, A10, B13, B19 og B21 har samme ledd flere ganger). Observasjon: Sokkeldirektoratet, Skatteetaten, Statens kartverk og Registerenheten i Brønnøysund har aktiv = false i virksomheter (årsak ikke kontrollert).",
+    "metode": "Rolleinstruksen jurist-utfordrer.md, docs/33 §4.3, §4.5 og §4.7, FORMAT.md og CLAUDE.md §24 er lest. Issue #309 er ikke lest (etter oppdraget). For hvert kort: SELECT mot lokal regelide (podman, bare lesing) på gjeldende noder i loven (navn, generiske betegnelser, departementet/Kongen), forskriftene med hjemmel i loven (rettskilde_hjemler) og delegeringsvedtakene blant dem, og antall strukturkanter med hjemmel i loven. Bevisrekkefølge: sitatet → leddet → bestemmelsen → henvisninger → andre kilder i korpuset. Lovdata er ikke åpnet. Korpusets konsoliderte tekst er brukt, og det er derfor ikke kontrollert mot Lovdata om korpuset har riktig opphevingsstatus. Forvaltningsdatabasen er ikke slått opp (ikke kontrollert) og er ikke brukt som kilde. Egne slutninger er merket [slutning]. En dom «holder» krever minst én kant med hjemmel i teksten. Rollen kan stå et annet sted enn i kortets eget bevis, og der kortets bevis er feil, står det i begrunnelsen."
+  },
+  "svar_modellerer": {
+    "dato": "2026-12-08",
+    "svar": [
+      {
+        "punkt": "Gruppe A tilfører lite utover navnesøk; hullet er manglende konvertering",
+        "svar": "aksepter"
+      },
+      {
+        "punkt": "Feil bevis i gruppe B (flere hjemmelslover, endringsforskrifter, opphevede delegeringer, privat plikt, veiledning)",
+        "svar": "aksepter"
+      },
+      {
+        "punkt": "For smale navneformer",
+        "svar": "aksepter"
+      },
+      {
+        "punkt": "Enhet er ikke organ",
+        "svar": "aksepter"
+      },
+      {
+        "punkt": "Statsforvaltere til klassen; medlemskap mangler",
+        "svar": "aksepter"
+      },
+      {
+        "punkt": "Perifere roller: forslaget skal si kanttype og retning",
+        "svar": "aksepter"
+      },
+      {
+        "punkt": "Filtrene (a)–(h), lovlisten bare som prioriteringssignal",
+        "svar": "aksepter"
+      }
+    ]
+  },
+  "presisjon": {
+    "A": {
+      "holder": 12,
+      "holder_ikke": 0,
+      "presisjon": 1.0,
+      "wilson95": [
+        0.76,
+        1.0
+      ]
+    },
+    "B": {
+      "holder": 4,
+      "holder_ikke": 8,
+      "presisjon": 0.33,
+      "wilson95": [
+        0.14,
+        0.61
+      ]
+    },
+    "alle": {
+      "holder": 16,
+      "holder_ikke": 8,
+      "presisjon": 0.67,
+      "wilson95": [
+        0.47,
+        0.82
+      ]
+    },
+    "B_kortets_eget_bevis_riktig": {
+      "antall": 1,
+      "av": 12,
+      "wilson95": [
+        0.01,
+        0.35
+      ]
+    }
+  },
+  "gjenstaende_uenighet": []
+}
