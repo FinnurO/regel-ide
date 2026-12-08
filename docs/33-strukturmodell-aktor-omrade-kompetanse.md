@@ -2923,6 +2923,55 @@ Vakten avviste 34 setninger. Kjøretid 2 minutter med nedlasting.
 #429-koden (PR 3), og flagget ved Lovdata-resynk (`HjemmelEndretFlagg`). En resynk som lager nye hjemmelsrader, gir rader uten status til regelen
 kjøres igjen. Funnene står som «oppdaget» til #446 er klassifisert og juristen har målt presisjonen (Johanns avgjørelse (4)). [Merknad, PR 2] Funnundertypen og premissporten er bygget, se §5.21.
 
+#### 5.20.1 basedOn-rader som hjemmelsteksten ikke nevner, og kildefeilkøen (#504, prosjekteierens avgjørelse 2026-12-08)
+
+[Ny, prosjekteierens avgjørelse 2026-12-08: klarsignal til #504] To punkter fra #472 PR 4.
+
+**(a) En lov i basedOn som hjemmelsteksten ikke nevner, teller ikke som premiss** (juristens forslag). Lovdatas hjemmelsliste tar også med
+hjemmelen bak en hjemmel. LTI/forskrift/2001-12-21-1552 (H16 i måling 1) og LTI/forskrift/2021-10-11-3043 er fastsatt «med hjemmel i forskrift … 1995
+nr. 772 … § 3 første ledd», men basedOn har også barnevernloven 1992 § 1-2. Uten regelen var den opphevede loven den eneste premissen som telte.
+- **Rollen `ikke_nevnt`** (regel `ikke_nevnt_i_hjemmelsteksten`) teller aldri, som gjenstand. Den settes bare når ingen annen regel har gitt rollen,
+  og alle vilkårene holder (CLAUDE.md §8):
+  1. hjemmelen er en lov, ikke Grunnloven;
+  2. hoveddelen av hjemmelsteksten (foran «Tilføyd hjemmel», «Endret ved» og «Endret hjemmel») har et hjemmelsuttrykk og nevner en annen hjemmel
+     for samme forskrift med dato;
+  3. teksten nevner ikke loven med dato og nummer, ikke uten punktum, og ikke med datoen alene;
+  4. teksten nevner ingen av kortnavnene kildene gir loven (også de tvetydige) og ikke tittelen.
+- Ellers står rollen som NULL (ikke vurdert), og hjemmelen teller som før.
+- **Rettet etter første kaldkjøring:** vilkår 2 og datoen alene i vilkår 3 kom til etter to falske treff.
+  - «lov om luftfart av 16. desember 1960 § 9 b)» (SF/forskrift/1991-05-31-349) har ikke nummer.
+  - «Hjemmel: Fastsatt ved kgl.res. 11. desember 1992. … Tilføyd hjemmel: Omorganiseringsvedtak …» (DEL/forskrift/1992-12-11-1050) nevner ikke
+    den opprinnelige hjemmelen i det hele tatt.
+  - Rettingen tok 47 av 770 rader ut. En annen lov med samme dato stopper også regelen, bevisst.
+- Migrasjonen `RolleIkkeNevnt` endrer bare CHECK-en. Regelversjonen er `504-2026-12-08`. Testene står i `HjemmelBasedOnOgKildefeilTests`.
+
+**(b) En forskrift som selv er opphevet, går til kildefeilkøen**, som R8 gjør (avsnitt 1 under «Rettingene» i §5.21).
+- `HjemmelOpphevetFunnregel` oppretter kildefeilen med type `opphevet_av_annen_kilde` og mekanisme `monster:hjemmel-opphevet`.
+- Står kilden der alt fra R8 i #429, brukes den raden, så kilden står der én gang.
+- En kildefeil av samme type som et menneske har avvist, overstyrer lesingen, som i R8 (#429 PR 4, avgjørelse (4)). Det gjelder uansett hvilken
+  regel som sendte den.
+- Rapporten teller `tilKildefeil`, `kildefeilNye`, `kildefeilFinnesFraR8` og `r8OverstyrtAvAvvistKildefeil`.
+
+**Kaldkjørt i kopien `regelide_503`** (API på 5487, 2026-12-08), etter #503 (§5.21.1). Det er rekkefølgen for den delte basen. Kjørt med
+`?skriv=true&oppfrisk=true`, så en ny kjøring.
+
+| | Etter #503 | Etter #504 |
+|---|---|---|
+| Rolle `ikke_nevnt` | — | **723 rader**. Ingen status per hjemmel endres. Fordelingen er telt før rettingen (770 rader: aktiv 614, videreført 77, ukjent 48, opphevet 21, opphevet bestemmelse 8, opphevet for nye tilfeller 2; SF 347, LTI 226, DEL 173, INS 24). Den er ikke telt på nytt etter rettingen, fordi basen ble utilgjengelig (se merknaden) |
+| Samlet: aktiv / ukjent / videreført | 4 136 / 696 / 321 | 4 091 / 751 / 315. Når den eneste aktive premissen faller ut, er premissen som står igjen, ofte ukjent (svakeste premiss) |
+| Samlet: hjemmel opphevet / uavklart / blandede | 197 / 185 / 45 | 204 / 176 / 43. Utløpt 10 og opphevet for nye tilfeller 5 er uendret |
+| #472, oppdaget | 393 | **383**: 11 forklart bort (samlet ukjent 9, aktiv 1, videreført 1), 1 nytt (LTI/forskrift/2000-11-01-1701, hjemmel opphevet), 5 oppfrisket (2 uavklart → hjemmel opphevet) |
+| Kildefeil fra «Hjemmel opphevet» | 0 | **25 nye**. 7 av de 32 forskriftene som selv er opphevet, sto der alt fra R8 i #429. Ingen avvist |
+| #429 | 657 (etter driften, se §5.21.1) | Uendret |
+| Ny kjøring | — | 0 endrede statuser, 0 nye, 0 forklart bort, 0 oppfrisket, 0 nye kildefeil |
+
+[Merknad] Telleren `undertypeEndret` står på 9 i hver kjøring (4 før). Den teller lagrede funn som er forklart bort, men som regelen ville gitt en
+annen undertype. De gjenåpnes aldri (§5.21).
+
+[Merknad, 2026-12-08] **Ikke gjort ennå:** juristmålingen (måling 5) og tellingen av de 723 radene. Disken på maskinen ble full under arbeidet, og
+Postgres-containeren svarte ikke etterpå. Kortgeneratoren står i `data/fasit/strukturmodell/juristrunde-472/maling-5/inndata.py`. Kopien
+`regelide_503` er ikke slettet ennå.
+
 ### 5.21 Funnet «Hjemmel opphevet»: undertyper og premissporten (#472 PR 2, bygget 2026-11-24)
 
 [Ny, Johanns avgjørelser 2026-11-18 og 2026-11-20 i #472] Hjemmelsstatusen fra §5.20 blir funn til vurdering i registeret fra §5.15. Lovdata viser
@@ -3032,7 +3081,8 @@ etter CLAUDE.md §23. Mot den delte basen er det bare gjort lesing. Filene ligge
 1. **Forskriften er selv opphevet** (H08, H13, H16). En kandidat som er opphevet i sin helhet av en annen gjeldende kilde i korpus, gir ikke funn.
    Lesingen er R8 i #429 (`Opphevingskontroll.OpphevetAvAnnenKildeAsync`): kilden har forskriften i «Endrer», hel setning eller den utvidede
    formen gjennom vakten, og formelen i foreldrenoden. SF og NL holdes utenfor som i R8. Utfallet er `utelatt_forskriften_opphevet`, med
-   opphevingen ordrett som bevis. Treffet går ikke til kildefeilkøen (åpent spørsmål).
+   opphevingen ordrett som bevis. Treffet går ikke til kildefeilkøen (åpent spørsmål). [LØST, #504, prosjekteierens avgjørelse 2026-12-08]
+   Det går dit nå, se §5.20.1.
 2. **Kunngjort versjon** (H07, H09). Har korpuset bare den kunngjorte versjonen (`kildeform = kunngjort`), står det ikke «Lovdata viser … som
    gjeldende» i påstanden, men at korpuset har vedtaket bare slik det ble kunngjort. Funnet får premissmangelen «Kunngjort versjon, gjeldende
    status ikke kontrollert» (`FunnTjeneste.KunngjortMangelStart`). Den forsvinner når juristen har et vurderingspunkt «Gjeldende status».
