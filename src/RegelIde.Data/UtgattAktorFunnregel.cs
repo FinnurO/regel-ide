@@ -146,9 +146,20 @@ public static class UtgattAktorRegler
     /// i nodene under: «oppheves:», «Følgende delegeringsbeslutninger oppheves:», «Fra 1. januar 2004 oppheves følgende delegeringer:» (M20),
     /// «Fra samme tid oppheves følgende lover:» (M16). Brukt av R3 (forelderen til noden med termen) og R9
     /// (<see cref="Opphevingskontroll.HjemmelOpphevetAsync"/>). Formelen må stå til slutt i noden; «oppheves følgende» uten kolon midt i en
-    /// setning er ikke en liste.</summary>
+    /// setning er ikke en liste.
+    /// <para>[ENDRET, prosjekteierens avgjørelse 2026-12-08, oreigningslova] Også passiv form med «blir» eller «vert», på bokmål og nynorsk:
+    /// «Frå same tid blir desse forskriftene og delegeringane oppheva:» (oreigningsforskrifta § 10 andre ledd, SF/forskrift/2026-05-22-870),
+    /// «Samtidig blir følgende forskrifter opphevet:». Uten den leste ingen regel listen under, og to delegeringsvedtak fra 2003 som forskriften
+    /// opphever, sto som gjeldende uten at R8 så det. «er opphevet:» og «ble opphevet:» er ikke med: de forteller hva som har skjedd, og
+    /// opphever ikke noe selv. Sju noder i korpuset har formen (2026-12-08).</para></summary>
     public static bool Opphevingsformel(string? tekst) =>
-        Regex.IsMatch((tekst ?? "").Trim(), @"\boppheves(\s+(følgende|disse)\b[^.:;]{0,80})?\s*:\s*$");
+        Regex.IsMatch((tekst ?? "").Trim(), @"\boppheves(\s+(følgende|disse)\b[^.:;]{0,80})?\s*:\s*$")
+        || PassivOpphevingsformel.IsMatch((tekst ?? "").Trim());
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-08] Den passive formen av <see cref="Opphevingsformel"/>: «blir/vert … opphevet/oppheva/opphevd:»
+    /// til slutt i teksten. <see cref="Hjemmelstekstlesing.UtvidetOpphevingssetning"/> skriver den om til «oppheves …:» for vakten.</summary>
+    internal static readonly Regex PassivOpphevingsformel =
+        new(@"\b(blir|vert)\b(?<mellom>[^.:;]{0,80}?)\s*\b(opphevet|oppheva|opphevd)\s*:\s*$", RegexOptions.CultureInvariant);
 
     /// <summary>
     /// [Ny, #429 PR 4, Johanns avgjørelse 2026-11-04 (2)] <b>Avgiverformelen:</b> termen er den som delegerer eller treffer vedtaket, ikke den

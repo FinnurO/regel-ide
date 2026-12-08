@@ -100,6 +100,21 @@ public static class Hjemmelstekstlesing
     /// «Vedtak 12. november 1993 nr. 1022 om … (konkurranseloven). Delegering av myndighet, oppheves.» (LTI/forskrift/2004-04-16-631 kap. III).
     /// Ellers samme delvis-kontroll. Returnerer (sitatet ordrett, setningen omskrevet til aktiv form for vakten), eller null.
     /// </summary>
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-08] «blir/vert … opphevet/oppheva/opphevd:» foran en liste, som
+    /// <see cref="UtgattAktorRegler.PassivOpphevingsformel"/>, men midt i teksten (barnet står etter kolonet).</summary>
+    private static readonly Regex PassivListeformel =
+        new(@"\b(blir|vert)\b(?<mellom>[^.:;]{0,80}?)\s*\b(opphevet|oppheva|opphevd)\s*:", RegexOptions.CultureInvariant);
+
+    private const string Dokumentord =
+        @"(lover|lovene|lovane|forskrifter|forskriftene|forskriftane|vedtak|vedtaka|vedtakene|delegeringer|delegeringene|delegeringar|delegeringane"
+        + @"|delegeringsvedtak|delegeringsvedtaka|delegeringsvedtakene|instrukser|instruksene|instruksane|kongelige\s+resolusjoner|kongelege\s+resolusjonar)";
+
+    /// <summary>[Ny, 2026-12-08] Det som står mellom «blir» og «oppheva:», når det er en liste av hele dokumenter: «desse forskriftene og
+    /// delegeringane», «følgjande vedtak», «følgende lover». Bokmål og nynorsk.</summary>
+    private static readonly Regex PassivDokumentliste = new(
+        @"^\s*((følgende|følgjande|disse|desse)\s+)?(andre\s+)?" + Dokumentord + @"(\s*(,|\bog\b)\s*" + Dokumentord + @")*\s*$",
+        RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
     public static (string Sitat, string Vaktsetning)? UtvidetOpphevingssetning(string? tekst, Dokumentmal m)
     {
         string drx = DatoRegex(m), mrx = MalRegex(m);
@@ -117,6 +132,11 @@ public static class Hjemmelstekstlesing
             var passiv = Regex.IsMatch(s, @"\b(blir|ble|er|vert|vart)\b[^.;]{0,160}?\b(opphevet|oppheva|opphevd)\b");
             if (!passiv && !Regex.IsMatch(s, Opphevingsverb)) continue;
             var s2 = Regex.Replace(s, @"\b(blir|ble|er|vert|vart)\s+(opphevet|oppheva|opphevd)\b", "oppheves");
+            // [Ny, prosjekteierens avgjørelse 2026-12-08] Den passive formelen foran en liste («Frå same tid blir desse forskriftene og
+            // delegeringane oppheva: kongelig resolusjon 21. mars 2003 nr. 348 …», oreigningsforskrifta § 10 andre ledd, lest med forelderen
+            // foran barnet). Skrives om til «oppheves:» bare når det mellom verbene er en liste av hele dokumenter («desse forskriftene og
+            // delegeringane», «følgjande vedtak»); «desse føresegnene» og annet som kan være en del av et dokument, leses ikke.
+            s2 = PassivListeformel.Replace(s2, x => PassivDokumentliste.IsMatch(x.Groups["mellom"].Value) ? "oppheves:" : x.Value);
             s2 = Regex.Replace(s2, @"(nr\.?\s*" + (m.Nr.Length > 0 ? m.Nr : "x") + @")\s+til\s+[^.;]*", "$1");
             if (passiv && !Regex.IsMatch(s2, @"\boppheves\b"))
             {

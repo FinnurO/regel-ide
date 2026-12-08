@@ -2033,6 +2033,20 @@ De åtte er nøyaktig de åtte fra §5.21: LTI/forskrift/2001-06-29-721, 2003-06
 datosjekken bør gi «ikke i kraft ennå» og også gjelde «fra ‹dato›», og kjøredatoen må oppgis i målinger; beviset for «erstattet» (E11); passiv form
 med tittel gir ikke E1; dokumenter uten nummer i lister. Filene står i `data/fasit/strukturmodell/juristrunde-472/maling-4/502/`.
 
+**[ENDRET, prosjekteierens avgjørelse 2026-12-08] Den passive formelen i noden over.** `UtgattAktorRegler.Opphevingsformel` leser også «blir/vert …
+opphevet/oppheva/opphevd:» til slutt i noden: «Frå same tid blir desse forskriftene og delegeringane oppheva:» (oreigningsforskrifta § 10 andre
+ledd), «Samtidig blir følgende forskrifter opphevet:». «er opphevet:» og «ble opphevet:» er ikke med; de forteller, men opphever ikke. Den delte
+lesingen (`Hjemmelstekstlesing.UtvidetOpphevingssetning`) skriver formelen om til «oppheves:» bare når det mellom verbene er en liste av hele
+dokumenter («desse forskriftene og delegeringane», «følgjande vedtak»). Sju noder i korpuset har formen. Uten rettingen sto kgl.res. 2003 nr. 348 og
+794 etter oreigningslova som gjeldende uten at R8 så det (§5.23.3, docs/37 §9). Testene står i `FdbOppfolgingTests`.
+- **Virkning, målt i kopien `regelide_fdbopp`** (tørrkjøring med koden på master og på grenen, samme kopi, rad for rad):
+  - hjemmelsstatus (`lovtidend=false`): 5 rader går fra ukjent til opphevet (E2), ingen andre. Fire har hjemmel i folketrygdloven 1966, som
+    folketrygdloven 1997 § 26-1 andre ledd opphever («Fra samme dato blir følgende lover opphevet:»), og én i sykehusloven 1969, som
+    spesialisthelsetjenesteloven § 8-2 andre ledd opphever;
+  - «Utgått aktør» (#429): 4 par går fra foreslått til holdt tilbake (R3, navnet står i et vedtak lista opphever): DEL/forskrift/2011-02-11-137,
+    SF/forskrift/2006-07-03-881, SF/forskrift/2013-03-01-246 og oreigningsforskrifta (Nærings- og handelsdepartementet i punkt 17). De fire lastede
+    funnene forklares bort ved neste skrivekjøring. R8 i #429 er uendret (52 kilder), fordi de to vedtakene ikke har funn.
+
 **Ikke i PR 1:** statsrådsembeter og organiseringsvedtak som har uttømt virkningen (#438).
 
 ### 5.16 Aktørkøen: ruting, gruppering og hjemmelforslag (#440 PR 1, bygget 2026-10-31)
@@ -3713,6 +3727,39 @@ ikke er vurdert.
 skrivingen ga de samme 7; en ny kjøring ga 0. Maskinregelen avgrenset til utredningsinstruksen ga 0 par før rettingen og 1 nytt funn etter, og 0
 nye ved ny kjøring. Kaldsjekket i nettleseren (web 5373 mot API 5387, fra forsiden via «Aktører»): Regelrådet viser «Nedlagt fra 01.03.2026» og
 «Hovedetterfølger ukjent», Dagligvaretilsynet «Nedlagt» og «Hovedetterfølger ukjent».
+
+#### 5.23.3 Oppfølgerne etter docs/37 (prosjekteierens avgjørelse 2026-12-08)
+
+Tre oppfølgere etter sammenligningen av lovkoblingene (docs/37 §9). Kaldsjekket i kopien `regelide_fdbopp` (pg_dump av delt `regelide`
+2026-12-08, API på 5387).
+
+**1. Prioriteringen** (`KiPrioriteringTjeneste`, `GET /api/ki-sporet/prioritering[?topp=N]`): gjeldende lover i korpuset der en statlig aktør
+som er koblet entydig til en enhet i Forvaltningsdatabasen, står i enhetens lovliste, navnet står i loven, og DigRett ikke har noen kobling.
+Rangert etter antall aktører, så ledd med navnet. Den lager ingen forslag og ingen kanter; den sier bare hvilke lover KI-sveipene bør analysere
+først. Bare gruppen der navnet står i loven er med (juristen: 12 av 12, mot 4 av 12 uten). Bruker oppslaget fra #545 (`ForvaltningsdatabaseKlient`,
+utvidet med orgnr, grunndata og lovlisten), åpne endepunkter, cache i prosessen og Sikts sitering i svaret. I kopien: 129 lover og 425 par. Toppen
+står i docs/37, vedlegget.
+
+**2. Statsforvalterne i klassen** (`StatsforvalterKlasseTjeneste`, `POST /api/ki-sporet/statsforvalter-klasse[?skriv=true]`, tørrkjøring er
+standard, idempotent):
+- **Hvorfor en kant:** klassen «statsforvalter» har ingen medlemsregel (`medlemskapsregel` NULL). `KlassemedlemskapTjeneste.UtledAsync` gir derfor
+  ikke noe svar, og `KompetanseViaKlasseTjeneste` leser bare registrerte M-kanter. Kanten manglet altså ikke bare i en visning. For kommunene
+  utledes medlemskapet av områderegisteret, og der skrives ingen kant (#384); for statsforvalterne finnes ingen slik regel.
+- **Kanten:** M `medlem_av` fra hvert levende embete med forvaltningsnivået «statsforvalter» til klassen koden peker på
+  (`kodeliste_koder.klasse_begrep_id`). Hjemmelen er klassens egen (FOR-2020-12-18-2867 punkt 1, navnet Statsforvalteren på fylkesmannsembetene),
+  `fortolkning` (ordlyd, kontekst_system), `maskinelt_foreslatt`, `oppdagelses_kilde = monster:forvaltningsniva-klasse`. Begrunnelsen sier at
+  grunnlaget er forvaltningsnivået, satt fra den håndleste lista over de ti embetene (#312).
+- **Ikke gjort:** finnes det en M-kant fra embetet til klassen, avvist eller ikke, skrives ingen ny. Har klassen fått en medlemsregel, skrives ingenting.
+- **I kopien:** tørrkjøring 10 nye, skriving 10, ny kjøring 10 «finnes». Statsforvalteren i Vestfold og Telemark får 28 kompetanser via klassen
+  (15 fortolkning, 13 uavklart), før 0.
+- **Ikke endret:** kjeden (`KjedeTjeneste`) for et valgt embete sier fortsatt at klassen ikke har en medlemsregel. Den spør bare regelen, ikke
+  M-kantene.
+
+**3. Oreigningslova** (§5.15, merknaden om den passive formelen): kgl.res. 2003 nr. 348 og 794 sto som gjeldende, men oreigningsforskrifta § 10
+andre ledd opphever dem. `OpphevetKildeTjeneste` (`POST /api/kildefeil/opphevet-av-annen-kilde?dokumentId=…[&skriv=true]`) kjører R8 for oppgitte
+kilder og sender dem med bevis til kildefeilkøen (type `opphevet_av_annen_kilde`, mekanisme `monster:r8-oppgitte-kilder`). Uten bevis skrives
+ingenting, og kilden legges fram som funn til vurdering. En kildefeil av samme type fra en annen mekanisme gir ingen ny, og en avvist kildefeil
+overstyrer beviset. I kopien: 2 nye, ny kjøring 0.
 
 ### 5.6 Konvertering av eksisterende data
 

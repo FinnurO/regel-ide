@@ -22,6 +22,25 @@ public sealed record FdbEnhet(int Id, string Navn, string? Kortnavn, string? Til
     string? Nedlagt, string? Nedleggelsestype, bool Aktiv, IReadOnlyList<long> Organisasjonsnumre, IReadOnlyList<FdbRelasjon> OpprettetFra,
     IReadOnlyList<FdbRelasjon> NedlagtTil, IReadOnlyList<FdbHendelse> Endringshistorie, string Lenke);
 
+/// <summary>[Ny, 2026-12-08] Det som trengs for å koble en aktør til en enhet: navn, kortnavn, om den er aktiv og organisasjonsnumrene.</summary>
+public sealed record FdbGrunndata(int Id, string Navn, string? Kortnavn, bool Aktiv, IReadOnlyList<long> Organisasjonsnumre);
+
+/// <summary>[Ny, 2026-12-08] En lov registrert på en enhet. <paramref name="Nummer"/> er lovens dato og nummer som tall (20010615059 = lov
+/// 15. juni 2001 nr. 59); nummer 0 betyr en lov uten nummer.</summary>
+public sealed record FdbLov(long Nummer, string Navn, string? Url)
+{
+    /// <summary>«lov/2001-06-15-59», eller «lov/1925-07-15» uten nummer. Null når tallet ikke har formen.</summary>
+    public string? Nokkel
+    {
+        get
+        {
+            var s = Nummer.ToString(CultureInfo.InvariantCulture);
+            if (s.Length < 9 || !int.TryParse(s[8..], out var n)) return null;
+            return $"lov/{s[..4]}-{s[4..6]}-{s[6..8]}" + (n > 0 ? $"-{n}" : "");
+        }
+    }
+}
+
 /// <summary>Svaret med kildeangivelsen og forbeholdet som alltid følger med.</summary>
 public sealed record FdbSvar<T>(T Data, string Sitering, string Forbehold, DateTimeOffset Hentet, bool FraCache);
 
@@ -99,6 +118,45 @@ public sealed class ForvaltningsdatabaseKlient(HttpClient http)
 
     public static string Lenke(int id) => $"{Nettsted}enheter/{id}";
 
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-08, docs/37 oppfølger 1] Enheten i Forvaltningsdatabasen som organisasjonsnummeret er
+    /// registrert på (<c>/api/v1/enheter/enhetsregisteret/organisasjon/{orgnr}</c>, feltet <c>forvaltningsidnum</c>). Null når databasen ikke har
+    /// nummeret, eller ikke knytter det til en enhet. Flere enheter kan ha samme nummer; det avgjøres av den som kaller (CLAUDE.md §24).</summary>
+    public async Task<FdbSvar<int?>> EnhetForOrgnrAsync(string orgnr, CancellationToken ct = default)
+    {
+        var (json, hentet, fraCache) = await HentAsync($"/api/v1/enheter/enhetsregisteret/organisasjon/{Uri.EscapeDataString(orgnr.Trim())}", ct, tillat404: true);
+        int? id = null;
+        if (!string.IsNullOrWhiteSpace(json))
+        {
+            using var d = JsonDocument.Parse(json);
+            if (d.RootElement.ValueKind == JsonValueKind.Object && d.RootElement.TryGetProperty("enhet", out var e) && e.ValueKind == JsonValueKind.Object
+                && e.TryGetProperty("forvaltningsidnum", out var f) && f.TryGetInt32(out var n))
+            {
+                id = n;
+            }
+        }
+        return new FdbSvar<int?>(id, Sitering(hentet), Forbehold, hentet, fraCache);
+    }
+
+    /// <summary>[Ny, 2026-12-08] Grunndataene for én enhet uten endringshistorien (ett kall, samme cache som <see cref="EnhetAsync"/>). Null ved 404.</summary>
+    public async Task<FdbSvar<FdbGrunndata>?> GrunndataAsync(int id, CancellationToken ct = default)
+    {
+        var (json, hentet, fraCache) = await HentAsync($"/api/v1/enheter/{id}", ct, tillat404: true);
+        if (json is null) return null;
+        var r = JsonSerializer.Deserialize<Enhetsrad>(json, Json)!;
+        return new FdbSvar<FdbGrunndata>(new FdbGrunndata(r.Id, r.Name ?? "", r.ShortName, r.Active ?? r.Dissolved is null, r.OrganizationNumbers ?? []),
+            Sitering(hentet), Forbehold, hentet, fraCache);
+    }
+
+    /// <summary>[Ny, 2026-12-08] Lovene registrert på enheten (<c>/api/v1/enheter/{id}/lovdata</c>, åpent, docs/37 §1): nummer, navn og lenke. Ingen
+    /// paragraf, dato eller type. Tom liste ved 404. Lovlisten er aldri hjemmel, og den lagres ikke (docs/37 §6 punkt 4).</summary>
+    public async Task<FdbSvar<IReadOnlyList<FdbLov>>> LoverAsync(int id, CancellationToken ct = default)
+    {
+        var (json, hentet, fraCache) = await HentAsync($"/api/v1/enheter/{id}/lovdata", ct, tillat404: true);
+        var rader = string.IsNullOrWhiteSpace(json) ? [] : JsonSerializer.Deserialize<List<Lovrad>>(json, Json) ?? [];
+        return new FdbSvar<IReadOnlyList<FdbLov>>(rader.Where(l => l.Nummer is not null).Select(l => new FdbLov(l.Nummer!.Value, l.Navn?.Trim() ?? "", l.Url)).ToList(),
+            Sitering(hentet), Forbehold, hentet, fraCache);
+    }
+
     private static List<FdbRelasjon> Rel(List<Relasjonsrad>? r) => r?.Select(x => new FdbRelasjon(x.Id, x.Name ?? "")).ToList() ?? [];
 
     private async Task<(string? Json, DateTimeOffset Hentet, bool FraCache)> HentAsync(string sti, CancellationToken ct, bool tillat404 = false)
@@ -140,6 +198,7 @@ public sealed class ForvaltningsdatabaseKlient(HttpClient http)
     }
 
     // ---- Databasens JSON (bare feltene vi viser) ----
+    private sealed record Lovrad(long? Nummer, string? Navn, string? Url);
     private sealed record Soketreff(int Id, string? Name, string? ShortName, string? Established, string? Dissolved, bool? Active);
     private sealed record Relasjonsrad(int Id, string? Name);
     private sealed record Enhetsrad(int Id, string? Name, string? ShortName, string? AffiliationTypeName, string? ParentName, string? Established,

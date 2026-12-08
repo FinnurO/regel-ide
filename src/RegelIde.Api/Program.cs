@@ -63,6 +63,9 @@ builder.Services.AddScoped<KiAktorsveipTjeneste>();
 // [Ny, prosjekteierens avgjørelse 2026-12-07] Rettingene etter verifiseringen mot Forvaltningsdatabasen (POST /api/ki-sporet/fdb-rettinger).
 // Ingen oppstartsjobb og ingen nettverkskall: kjøres bare på kall, tørrkjøring er standard.
 builder.Services.AddScoped<ForvaltningsdatabaseRettinger>();
+builder.Services.AddScoped<KiPrioriteringTjeneste>();
+builder.Services.AddScoped<StatsforvalterKlasseTjeneste>();
+builder.Services.AddScoped<OpphevetKildeTjeneste>();
 KiAktorsveipTjeneste.Cachefil = builder.Configuration["RegelIde:KiAktorsveip:Cachefil"];
 builder.Services.AddScoped<OmgjoringTjeneste>(); // [Ny, issue #386]
 builder.Services.AddScoped<KlassemedlemskapTjeneste>(); // [Ny, issue #384] utledet medlemskap («kommune» fra områderegisteret)
@@ -4379,6 +4382,54 @@ app.MapPost("/api/ki-sporet/fdb-rettinger", async (bool? skriv, HttpRequest requ
     .WithName("KiSporetFdbRettinger")
     .WithSummary("Rettingene etter verifiseringen mot Forvaltningsdatabasen (docs/33 §5.23.2): nedlagte aktører med R avvikler som tekstfunn, en " +
         "etterfølger som fortolkning, og avvisning av to etterfølgerkanter der forgjengeren lever. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
+
+// [Ny, prosjekteierens avgjørelse 2026-12-08, docs/37 oppfølger 1] Lovlisten i Forvaltningsdatabasen som prioritering for KI-sveipene: gjeldende lover
+// i korpuset der en koblet statlig aktør står i lovlisten og navnet står i loven, men DigRett ikke har noen kobling. Lager ingenting; bare lesing og
+// åpne oppslag hos Sikt med cache i prosessen (første kall tar minutter). Svaret har Sikts sitering.
+app.MapGet("/api/ki-sporet/prioritering", async (int? topp, KiPrioriteringTjeneste tjeneste, CancellationToken ct) =>
+    {
+        if (topp is < 1) return Results.BadRequest(new { feil = "topp må være minst 1." });
+        try
+        {
+            return Results.Ok(await tjeneste.BeregnAsync(topp, ct));
+        }
+        catch (FdbUtilgjengeligException ex)
+        {
+            return Results.Json(new { feil = ex.Message }, statusCode: StatusCodes.Status502BadGateway);
+        }
+    })
+    .WithName("KiSporetPrioritering")
+    .WithSummary("Prioritering for KI-sveipene (docs/37 vedlegg): gjeldende lover i korpuset rangert etter antall statlige aktører som står i lovlisten i " +
+        "Forvaltningsdatabasen (Sikt) og nevnes i loven, men ikke er koblet til loven hos oss, så etter forekomster. Lager ingen forslag eller kanter. " +
+        "Med Sikts sitering. Første kall gjør oppslag hos Sikt og tar minutter; deretter cache i prosessen.");
+
+// [Ny, prosjekteierens avgjørelse 2026-12-08, docs/37 oppfølger 2] M medlem_av fra de ti statsforvalterembetene til klassen «statsforvalter», med
+// forvaltningsnivået som grunnlag og klassens hjemmel, som maskinelt forslag. Klassen har ingen medlemsregel. Tørrkjøring er standard; idempotent.
+app.MapPost("/api/ki-sporet/statsforvalter-klasse", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, StatsforvalterKlasseTjeneste tjeneste,
+        CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        return Results.Ok(await tjeneste.KjorAsync(skriv == true, bruker.Navn, ct));
+    })
+    .WithName("KiSporetStatsforvalterKlasse")
+    .WithSummary("M medlem_av fra hvert embete med forvaltningsnivået statsforvalter til klassen koden peker på, som maskinelt forslag (fortolkning, " +
+        "klassens hjemmel). Tørrkjøring er standard, ?skriv=true skriver; idempotent (docs/33 §5.23.3).");
+
+// [Ny, prosjekteierens avgjørelse 2026-12-08, docs/37 oppfølger 3] R8 for oppgitte kilder: er kilden opphevet i sin helhet av en annen gjeldende
+// primærkilde i korpus? Med bevis går den til kildefeilkøen (opphevet_av_annen_kilde). Uten bevis skrives ingenting. Tørrkjøring er standard.
+app.MapPost("/api/kildefeil/opphevet-av-annen-kilde", async ([Microsoft.AspNetCore.Mvc.FromQuery] string[]? dokumentId, bool? skriv, HttpRequest request, RegelIdeDbContext db,
+        OpphevetKildeTjeneste tjeneste, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        if (dokumentId is null || dokumentId.Length == 0) return Results.BadRequest(new { feil = "Oppgi minst én dokumentId (for eksempel LTI/forskrift/2003-03-21-348)." });
+        return Results.Ok(await tjeneste.KjorAsync(dokumentId, skriv == true, bruker.Navn, ct));
+    })
+    .WithName("KildefeilOpphevetAvAnnenKilde")
+    .WithSummary("R8 for oppgitte kilder (docs/33 §5.15): kilden står som gjeldende, men en annen gjeldende primærkilde opphever den i sin helhet " +
+        "(«Endrer» og teksten, også formelen i noden over). Med bevis til kildefeilkøen; uten bevis skrives ingenting. ?dokumentId= kan gjentas. " +
+        "Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
 app.MapGet("/api/virksomheter/{id:guid}/omrade-tilhorighet", async (Guid id, OmradeTilhorighetTjeneste tjeneste, CancellationToken ct) =>
     {
