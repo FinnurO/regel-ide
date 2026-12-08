@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Overføring av forvaltningsansvaret for lov om ekteskap del II, IV og V fra Barne- og likestillingsdepartementet til Justis- og politidepartementet",
+  "eli": "https://lovdata.no/eli/forskrift/2007/08/10/957/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justis- og politidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/08/10/957/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Barne- og likestillingsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/08/10/957/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/08/10/957/nor/ledd-1",
+      "sitat": "Overføring av forvaltningsansvaret for lov 4. juli 1991 nr. 47 om ekteskap del II om formuesforholdet mellom ektefeller, del IV om midlertidige avgjørelser mv. og del V om overgangsbestemmelser og endringer i andre lover, fra Barne- og likestillingsdepartementet til Justis- og politidepartementet.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "lov 4. juli 1991 nr. 47 om ekteskap del II, IV og V",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Overføringen innebærer at Justis- og politidepartementet overtar forvaltningsansvaret for de angitte delene av ekteskapsloven; relasjonen er at ansvaret er overført fra Barne- og likestillingsdepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/08/10/957/nor/ledd-1",
+      "sitat": "Overføring av forvaltningsansvaret for lov 4. juli 1991 nr. 47 om ekteskap del II om formuesforholdet mellom ektefeller, del IV om midlertidige avgjørelser mv. og del V om overgangsbestemmelser og endringer i andre lover, fra Barne- og likestillingsdepartementet til Justis- og politidepartementet.",
+      "kategori": "relasjon",
+      "type": "etterfolger",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Justis- og politidepartementet etterfølger Barne- og likestillingsdepartementet i forvaltningsansvaret for de angitte delene av ekteskapsloven.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "rettskilde": "Forskrifter om indeksregulering av underholdsbidrag til barn.",
+  "eli": "https://lovdata.no/eli/forskrift/1981/11/20/8986/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 17,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "bidragsfogd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1981/11/20/8986/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/1981/11/20/8986/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "bidragspliktige",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1981/11/20/8986/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1981/11/20/8986/nor/§4/ledd-1",
+      "sitat": "Den bidragsfogden som innkrevingen hører under, skal gi melding om indeksregulering til bidragspliktige som bor i utlandet.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "melding om indeksregulering",
+      "polaritet": "positiv",
+      "avgrensning": "bidragspliktige som bor i utlandet",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1981/11/20/8986/nor/§4/ledd-2",
+      "sitat": "den enkelte bidragsfogd sende melding til de berørte i den grad det anses nødvendig",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "melding til de berørte",
+      "polaritet": "positiv",
+      "avgrensning": "i den grad det anses nødvendig på grunn av sakens karakter",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1981/11/20/8986/nor/§5/ledd-2",
+      "sitat": "Fra samme tid oppheves forskrifter gitt av Justisdepartementet 20. februar 1975",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "forskrifter gitt av Justisdepartementet 20. februar 1975",
+      "polaritet": "negativ",
+      "avgrensning": "fra 1. januar 1982",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "lav",
+      "kommentar": "Teksten sier at forskrifter oppheves fra samme tid, men angir ikke hvem som har kompetanse til å oppheve dem; det er en konstatering av oppheving.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

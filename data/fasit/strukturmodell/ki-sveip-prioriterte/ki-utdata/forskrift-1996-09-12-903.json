@@ -1,0 +1,126 @@
+{
+  "rettskilde": "Forskrift om innførsel, transport og annen håndtering av materiale som er smittefarlig for mennesker.",
+  "eli": "https://lovdata.no/eli/forskrift/1996/09/12/903/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 25,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Helsedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/09/12/903/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/1996/09/12/903/nor/§6/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kommunestyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/09/12/903/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "kommunelegen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/09/12/903/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1996/09/12/903/nor/§6/ledd-1",
+      "sitat": "Helsedirektoratet kan gi dispensasjon for innførsel",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dispensasjon for innførsel av materiale forbudt etter § 5",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1996/09/12/903/nor/§6/ledd-3",
+      "sitat": "Dispensasjonen kan tilbakekalles",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dispensasjon gitt etter § 6",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilbakekallskompetanse underforstått: Helsedirektoratet som gav dispensasjonen kan tilbakekalle den.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1996/09/12/903/nor/§7/ledd-1",
+      "sitat": "Kommunestyret kan bestemme at smittefarlig materiale som ikke er forsvarlig pakket og merket, eller hvor pakken er beskadiget, eller som innføres i strid med bestemmelsene i denne forskrift kan returneres, beslaglegges eller destrueres",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "returnering, beslagleggelse eller destruering av smittefarlig materiale",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1996/09/12/903/nor/§7/ledd-1",
+      "sitat": "I hastesaker kan kommunelegen utøve den myndighet kommunestyret har etter denne paragraf",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "myndighet etter § 7 (returnering, beslagleggelse eller destruering)",
+      "polaritet": "positiv",
+      "avgrensning": "hastesaker",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

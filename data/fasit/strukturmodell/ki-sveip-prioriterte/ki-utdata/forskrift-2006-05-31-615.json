@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Delegering av myndighet til Arbeids- og velferdsdirektoratet etter barnelova § 85 andre ledd.",
+  "eli": "https://lovdata.no/eli/forskrift/2006/05/31/615/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Barne- og likestillingsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/05/31/615/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/2006/05/31/615/nor/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/05/31/615/nor/ledd-1",
+      "sitat": "Barne- og likestillingsdepartementet er klageinstans.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak etter barnelova § 85 andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klageinstans for vedtak truffet av Arbeids- og velferdsdirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2006/05/31/615/nor/ledd-2",
+      "sitat": "Fra samme tid oppheves vedtak 11. november 2004 nr. 1696 om delegering av myndighet til Rikstrygdeverket etter barnelova § 85 andre ledd.",
+      "kategori": "annet:opphever",
+      "type": "annet:opphever",
+      "fra": "a1",
+      "til": null,
+      "objekt": "delegering av myndighet til Rikstrygdeverket",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelse av tidligere delegeringsvedtak, noe som indirekte avslutter Rikstrygdeverkets kompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

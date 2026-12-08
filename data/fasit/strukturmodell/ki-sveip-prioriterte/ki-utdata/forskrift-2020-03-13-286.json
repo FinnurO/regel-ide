@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Delegering av Kongens myndighet etter lov 5. august 1994 nr. 55 om vern mot smittsomme sykdommer § 7-12 til Helse- og omsorgsdepartementet",
+  "eli": "https://lovdata.no/eli/forskrift/2020/03/13/286/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Helse- og omsorgsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Helse- og omsorgsdepartementet kan, innenfor rammene av smittevernloven § 7-12, ved fare for forsyningssvikt som følge av utbruddet av koronaviruset, gi forskrift for å ivareta tilgangen til personlig verneutstyr og medisinsk utstyr, herunder gi bestemmelser som midlertidig fraviker andre bestemmelser i lov og forskrift.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forskrift for å ivareta tilgangen til personlig verneutstyr og medisinsk utstyr",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor rammene av smittevernloven § 7-12, ved fare for forsyningssvikt som følge av utbruddet av koronaviruset",
+      "betinget": true,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

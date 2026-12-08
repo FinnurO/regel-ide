@@ -1,0 +1,91 @@
+{
+  "rettskilde": "Delegering av Kongens myndighet etter lov 5. august 1994 nr. 55 om vern mot smittsomme sykdommer § 7-12 til Helse- og omsorgsdepartementet",
+  "eli": "https://lovdata.no/eli/forskrift/2020/02/28/196/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Helse- og omsorgsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1/punkt-1",
+        "kap-I/ledd-1/punkt-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "grossister og andre som driver engrosomsetning",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "apotek og detaljister",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1/punkt-1",
+      "sitat": "pålegge grossister og andre som driver engrosomsetning rapporteringsplikt på lagerbeholdning og restriksjoner på salg, utlevering og eksport av legemidler og utstyr",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "pålegg om rapporteringsplikt og restriksjoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1/punkt-2",
+      "sitat": "pålegge apotek og detaljister restriksjoner på salg og utlevering av legemidler og utstyr.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "restriksjoner på salg og utlevering",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

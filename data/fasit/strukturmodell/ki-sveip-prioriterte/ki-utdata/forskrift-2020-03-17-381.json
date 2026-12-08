@@ -1,0 +1,207 @@
+{
+  "rettskilde": "Delegering av myndighet til å tildele vedtakskompetanse",
+  "eli": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Utlendingsdirektoratet",
+      "varianter": [
+        "UDI"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-2",
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4",
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-6"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "politiet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Politidirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Tolletaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Forsvarets personell",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-2",
+      "sitat": "Etter forskriften § 1 treffes vedtak om bortvisning av utlending uten oppholdstillatelse etter utlendingsloven av Utlendingsdirektoratet eller politiet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak om bortvisning av utlending uten oppholdstillatelse etter utlendingsloven",
+      "polaritet": "positiv",
+      "avgrensning": "forskriften § 1",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-2",
+      "sitat": "Etter forskriften § 1 treffes vedtak om bortvisning av utlending uten oppholdstillatelse etter utlendingsloven av Utlendingsdirektoratet eller politiet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "vedtak om bortvisning av utlending uten oppholdstillatelse etter utlendingsloven",
+      "polaritet": "positiv",
+      "avgrensning": "forskriften § 1",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4",
+      "sitat": "delegerer Justis- og beredskapsdepartementet med dette myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell til Utlendingsdirektoratet og Politidirektoratet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "myndighet til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4",
+      "sitat": "delegerer Justis- og beredskapsdepartementet med dette myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell til Utlendingsdirektoratet og Politidirektoratet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "myndighet til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-6",
+      "sitat": "UDIs instruksjonsadgang også gjelder overfor disse myndighetenes utøvelse av tildelt vedtakskompetanse etter forskriften",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a5",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "utøvelse av tildelt vedtakskompetanse etter forskriften",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-6",
+      "sitat": "UDIs instruksjonsadgang også gjelder overfor disse myndighetenes utøvelse av tildelt vedtakskompetanse etter forskriften",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a6",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "utøvelse av tildelt vedtakskompetanse etter forskriften",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Delegering av myndighet til Rikstrygdeverket etter barnelova § 85 andre ledd.",
+  "eli": "https://lovdata.no/eli/forskrift/2004/11/11/1696/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Barne- og familiedepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2004/11/11/1696/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Rikstrygdeverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2004/11/11/1696/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2004/11/11/1696/nor/ledd-1",
+      "sitat": "Barne- og familiedepartementets myndighet etter lov 8. april 1981 nr. 7 om barn og foreldre (barnelova) § 85 andre ledd, jf. kgl.res. 12. april 1985 nr. 842, til å anerkjenne utenlandske farskapsavgjørelser i enkelttilfeller delegeres til Rikstrygdeverket fra 1. januar 2005.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "myndighet etter barnelova § 85 andre ledd, til å anerkjenne utenlandske farskapsavgjørelser i enkelttilfeller",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Gjennomført delegering fra departementet til Rikstrygdeverket.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2004/11/11/1696/nor/ledd-1",
+      "sitat": "Barne- og familiedepartementet er fra samme tidspunkt klageinstans.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "klager over Rikstrygdeverkets vedtak etter barnelova § 85 andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": "fra 1. januar 2005",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Departementet er klageinstans for de delegerte vedtakene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

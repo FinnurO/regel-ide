@@ -120,6 +120,14 @@ public sealed class KiSveipPrioriterteTjeneste(RegelIdeDbContext db, Strukturfor
                + (m.Groups[5].Success ? "-" + m.Groups[5].Value : "") + ".json";
     }
 
+    /// <summary>
+    /// [Ny, prosjekteierens avgjørelse 2026-12-08] Tillegget til oppdagelseskilden for KI-forslagene fra dette sveipet: «ki:&lt;modell&gt;:prioriterte-lover».
+    /// Presisjonsregisteret slår opp lengste prefiks (<see cref="Presisjonsregister.SlaOpp"/>), så KI-sporet viser juristmålingen av akkurat disse
+    /// forslagene, ikke fasitmålingen fra #308 (samme modell, andre lover og en eldre instruks). Formen er innenfor «ki:&lt;modell&gt;» (docs/33 §4.3).
+    /// Mønsterlaget beholder «monster:&lt;id&gt;»: vokabularet er lukket, og hver regel har sin egen måling.
+    /// </summary>
+    public const string KiKildeSuffiks = ":prioriterte-lover";
+
     private static readonly JsonSerializerOptions Json = new() { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping };
 
     /// <summary>Et lagret utsagn lastes bare når eId-en finnes i grunnlaget og sitatet står ordrett i noden (CLAUDE.md §8). Ren funksjon.</summary>
@@ -211,7 +219,8 @@ public sealed class KiSveipPrioriterteTjeneste(RegelIdeDbContext db, Strukturfor
             if (dok is not null)
             {
                 (dok, foreldet) = FiltrerMotNoder(dok, grunnlag);
-                var standard = dok.Utsagn.Select(u => u.Oppdagelseskilde).FirstOrDefault(o => o is not null) ?? "ki:ukjent";
+                var standard = (dok.Utsagn.Select(u => u.Oppdagelseskilde).FirstOrDefault(o => o is not null) ?? "ki:ukjent") + KiKildeSuffiks;
+                dok = dok with { Utsagn = dok.Utsagn.Select(u => u with { Oppdagelseskilde = u.Oppdagelseskilde is { } o ? o + KiKildeSuffiks : standard }).ToList() };
                 var r = await laster.LastAsync(id, dok, "ki", standard, bruker, ct);
                 if (kjort is not null) r = r with { KiInputTokens = kjort.InputTokens, KiOutputTokens = kjort.OutputTokens, KiKastedeRader = kjort.Kastet.Count };
                 kiLag = KiSveipLag.Fra(r);
