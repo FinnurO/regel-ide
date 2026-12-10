@@ -5443,6 +5443,85 @@ namespace RegelIde.Data.Migrasjoner
                         });
                 });
 
+            modelBuilder.Entity("RegelIde.Data.VirksomhetEksternReferanseEntitet", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid")
+                        .HasColumnName("id");
+
+                    b.Property<string>("EksternId")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("ekstern_id");
+
+                    b.Property<string>("EksterntNavn")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("eksternt_navn");
+
+                    b.Property<string>("Godkjenning")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("godkjenning");
+
+                    b.Property<string>("Kilde")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("kilde");
+
+                    b.Property<string>("Koblingsregel")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("koblingsregel");
+
+                    b.Property<string>("Lenke")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("lenke");
+
+                    b.Property<string>("OppdagelsesKilde")
+                        .HasColumnType("text")
+                        .HasColumnName("oppdagelses_kilde");
+
+                    b.Property<string>("OpprettetAv")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("opprettet_av");
+
+                    b.Property<DateTimeOffset>("OpprettetTidspunkt")
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("opprettet_tidspunkt");
+
+                    b.Property<string>("Sitering")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("sitering");
+
+                    b.Property<Guid>("VirksomhetId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("virksomhet_id");
+
+                    b.HasKey("Id")
+                        .HasName("virksomhet_eksterne_referanser_pkey");
+
+                    b.HasIndex("VirksomhetId")
+                        .HasDatabaseName("ix_virksomhet_eksterne_referanser_virksomhet");
+
+                    b.HasIndex("Kilde", "EksternId")
+                        .IsUnique()
+                        .HasDatabaseName("ux_virksomhet_eksterne_referanser_kilde_id");
+
+                    b.ToTable("virksomhet_eksterne_referanser", null, t =>
+                        {
+                            t.HasCheckConstraint("ck_virksomhet_eksterne_referanser_godkjenning", "godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist')");
+
+                            t.HasCheckConstraint("ck_virksomhet_eksterne_referanser_kilde", "kilde IN ('forvaltningsdatabasen')");
+
+                            t.HasCheckConstraint("ck_virksomhet_eksterne_referanser_koblingsregel", "koblingsregel IN ('orgnr', 'navn', 'ny')");
+                        });
+                });
+
             modelBuilder.Entity("RegelIde.Data.VirksomhetKandidatEntitet", b =>
                 {
                     b.Property<Guid>("Id")
@@ -6444,6 +6523,15 @@ namespace RegelIde.Data.Migrasjoner
                     b.HasOne("RegelIde.Data.Virksomhet", null)
                         .WithMany()
                         .HasForeignKey("OverordnetEnhetId");
+                });
+
+            modelBuilder.Entity("RegelIde.Data.VirksomhetEksternReferanseEntitet", b =>
+                {
+                    b.HasOne("RegelIde.Data.Virksomhet", null)
+                        .WithMany()
+                        .HasForeignKey("VirksomhetId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
                 });
 
             modelBuilder.Entity("RegelIde.Data.VirksomhetKandidatEntitet", b =>
