@@ -22,6 +22,26 @@ public static class Forslagsutfall
     public const string IkkeLastet = "ikke_lastet";
 }
 
+/// <summary>
+/// [Ny, prosjekteierens avgjørelse 2026-12-10, #355] Kjenner igjen en setning som gir aktøren en partsadgang til å anke (ikke en kompetanse til å
+/// behandle anken): «Statsforvalteren kan erklære anke», «rett til … å anke eller krevje gjenopning», «for å ivareta offentlige interesser».
+/// En ankeinstans omtales annerledes («anke over … går til», «behandler anke», «avgjør anken»), og de formene treffes ikke. Bare de sterke
+/// tegnene er med: «Partene kan anke til lagmannsretten» kan være riktig lest som at lagmannsretten er ankeinstans, så «kan anke» alene er ikke
+/// med.
+/// </summary>
+public static class Partsadgang
+{
+    private static readonly Regex Monster = new(
+        @"\b(?:erklære|erklæra)\s+anke\b"
+        + @"|\brett\s+til\s+(?:[^.;]{0,60}\s)?å\s+anke\b"
+        + @"|\b(?:begjære|krevje|kreve|krevja)\s+gjen(?:åpning|opning)\b"
+        + @"|\b(?:ivareta|vareta|ivaretake)\s+(?:de\s+|dei\s+)?offentl(?:ig|eg)e\s+interesser\b",
+        RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+    /// <summary>True når sitatet gir aktøren en partsadgang til anke eller gjenåpning.</summary>
+    public static bool Gjelder(string? sitat) => sitat is not null && Monster.IsMatch(sitat);
+}
+
 /// <summary>Årsakene til at et utsagn ikke ble lastet. Lukket liste, så tallene kan sammenlignes mellom kjøringer.</summary>
 public static class Forslagsarsak
 {
@@ -41,6 +61,10 @@ public static class Forslagsarsak
     /// <summary>[Ny, issue #486] En vurdert tagg per forekomst sier at ordet her ikke er en aktør (fremmed stat, generisk konvensjonsstat, ikke
     /// aktør, funksjon). Ingen kobling.</summary>
     public const string AktorIkkeAktor = "aktor_ikke_aktor";
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10, juristrunde 1 på KI-sveipet p52/p67, i tråd med #355] KI-forslag om K overprøving
+    /// der setningen gir aktøren en partsadgang (anke for å ivareta offentlige interesser, «kan erklære anke», «rett til å … anke»). Det gjør
+    /// ikke aktøren til ankeinstans; ankeadgangen hører til regellaget (docs/33 §4.4 og #355). Se <see cref="Partsadgang"/>.</summary>
+    public const string KiPartsadgangErIkkeAnkeinstans = "ki_partsadgang_er_ikke_ankeinstans";
 
     public static string Tekst(string arsak) => arsak switch
     {
@@ -55,6 +79,8 @@ public static class Forslagsarsak
         AktorOrdsperre => "Ordet betyr ikke aktøren her: ordsperren stopper alle forekomstene i noden («den anmodede staten», «staten der …», konvensjonstekst; "
                           + "«Kongen i statsråd» er ikke rollen statsråd, «i statsrådet» er møtet) (#463, Refs #486)",
         AktorIkkeAktor => "En vurdert tagg per forekomst sier at ordet ikke er en aktør her (fremmed stat, generisk konvensjonsstat, ikke aktør, funksjon) (#486)",
+        KiPartsadgangErIkkeAnkeinstans => "KI-forslag om overprøving der setningen gir aktøren adgang til å anke som part (for eksempel for å ivareta "
+                                          + "offentlige interesser). Det er ikke ankeinstans; ankeadgangen hører til regellaget (#355, avgjørelsen 2026-12-10)",
         _ => arsak,
     };
 }
@@ -394,6 +420,13 @@ public sealed partial class StrukturforslagTjeneste(
             if (lag == "ki" && kat == Strukturkanter.Medlemskap)
             {
                 Rad(kat, kode, Forslagsutfall.IkkeLastet, Forslagsarsak.KiMedlemskapSendesIkke, null, null);
+                continue;
+            }
+            // [Ny, prosjekteierens avgjørelse 2026-12-10] KI-laget leste partsadgang som «er ankeinstans for» (juristrunde 1 på KI-sveipet: p52
+            // ekteskapsloven § 30 a, p67 barnelova § 29 b). Bare KI-laget; mønsterlaget har ingen slik feil i målingen.
+            if (lag == "ki" && kat == Strukturkanter.Kompetanse && kode == Strukturkanter.Overproving && Partsadgang.Gjelder(u.Sitat))
+            {
+                Rad(kat, kode, Forslagsutfall.IkkeLastet, Forslagsarsak.KiPartsadgangErIkkeAnkeinstans, null, null);
                 continue;
             }
             if (u.Fra is null)
