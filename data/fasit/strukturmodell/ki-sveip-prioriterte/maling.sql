@@ -120,7 +120,7 @@ from ks_lov l order by 1;
 create temp table ks_klasse as
 select v."Id" as vid, kk.klasse_begrep_id as bid from virksomheter v
   join kodeliste_koder kk on kk.kode = v.forvaltningsniva and kk.klasse_begrep_id is not null
-  join kodelister kl on kl."Id" = kk.kodeliste_id and kl.kode = 'forvaltningsniva'
+  join kodelister kl on kl."Id" = kk.kodeliste_id and kl.kode = 'KL-FORVALTNINGSNIVA'
 union
 select s.fra_virksomhet_id, s.til_begrep_id from strukturkanter s
 where s.kategori = 'M' and s.entitetsstatus = 'gjeldende' and s.status <> 'avvist' and s.fra_virksomhet_id is not null and s.til_begrep_id is not null;

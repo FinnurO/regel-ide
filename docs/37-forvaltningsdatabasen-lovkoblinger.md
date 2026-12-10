@@ -298,50 +298,95 @@ Rang 3 er domstolloven (fasitlov). Ti av aktørene i hver lov er statsforvaltere
   bygger på: avgrenset til barnelova ga det C1 for «Skattedirektoratet», mens hele korpuset gir E8 (docs/33 §5.23). Tilbaketrekkingen ville
   dessuten trukket B2-aktører fra andre lover. Nye aktører kommer bare fra sveipet over hele korpuset.
 
-### 10.3 Kaldkjøringen (kopien `regelide_kisveip2`, 2026-12-08)
+### 10.3 Kjøringen i testkopien (`regelide_test`, 2026-12-10)
 
-pg_dump av delt `regelide`. API-et kjørte på 5397, fordi 5387 var i bruk av en annen agent. KI-utdataene ble laget i en første kopi
-(`regelide_kisveip`) og lest fra fil. Tørrkjøringen ga de samme tallene som skrivingen, og en ny kjøring skrev ingenting. Rapportene står i
-`ki-sveip-prioriterte/kaldkjoring.json` og målingen i `maling-etter.txt` (`maling.sql`, bare lesing).
+Kaldkjørt først 2026-12-08 i kopien `regelide_kisveip2`, der KI-utdataene ble laget. Den kopien forsvant da disken ble full (CLAUDE.md §25).
+Kjørt på nytt 2026-12-10 i `regelide_test` (pg_dump av delt `regelide` etter #549/#550, API på 5387):
+- KI-aktørsveipet over hele korpuset, tørt: tom `skrivinger`.
+- `prioriterte-lover` tørt: **de samme tallene som 2026-12-08**, lov for lov og lag for lag.
+- `?skriv=true`: de samme tallene som tørrkjøringen. Én gang til: 0 nye kanter, 0 nye tagger, 0 nye funn.
+
+Rapportene står i `ki-sveip-prioriterte/kaldkjoring.json` og målingen i `maling-etter.txt` (`maling.sql`, bare lesing).
+
 
 | Lov | Kilder (utelatt) | Nye aktører | K | P | R | F | T | Sum (mønster/KI) | Nye tagger | Hull: utsagn ikke lastet | Koblet i lovlisten før → etter |
 |---|---|---:|---:|---:|---:|---:|---:|---|---:|---|---|
-| Smittevernloven | 17 (28) | 0 | 91 | 4 | 3 | 8 | 0 | 106 (44/62) | 67 | 99 (95 aktøren ikke i katalogen) | 0/16 → 4/16 (0,25) |
-| Serveringsloven | 2 (0) | 0 | 21 | 1 | 0 | 0 | 0 | 22 (8/14) | 0 | 11 (10) | 0/14 → 0/14 |
+| Smittevernloven | 17 (28) | 0 | 91 | 4 | 3 | 8 | 0 | 106 (44/62) | 67 | 99 (95 aktøren ikke i katalogen) | 0/16 → 14/16 (0,88) |
+| Serveringsloven | 2 (0) | 0 | 21 | 1 | 0 | 0 | 0 | 22 (8/14) | 0 | 11 (10) | 0/14 → 10/14 (0,71) |
 | Konkursloven | 4 (4) | 0 | 22 | 2 | 0 | 0 | 0 | 24 (19/5) | 17 | 240 (219) | 0/14 → 3/14 (0,21) |
-| Ekteskapsloven | 12 (10) | 0 | 17 | 1 | 2 | 2 | 1 | 23 (4/19) | 10 | 110 (77, og 21 «departementet» uten binding) | 0/12 → 0/12 |
+| Ekteskapsloven | 12 (10) | 0 | 17 | 1 | 2 | 2 | 1 | 23 (4/19) | 10 | 110 (77, og 21 «departementet» uten binding) | 0/12 → 10/12 (0,83) |
 | Barnelova | 16 (5) | 0 | 34 | 2 | 2 | 3 | 0 | 41 (18/23) | 16 | 211 (185) | 0/13 → 1/13 (0,08) |
-| **Sum** | 51 (47) | **0** | 185 | 10 | 7 | 13 | 1 | **216 (93/123)** | **110** | 671 | **0/69 → 8/69 (0,12)** |
+| **Sum** | 51 (47) | **0** | 185 | 10 | 7 | 13 | 1 | **216 (93/123)** | **110** | 671 | **0/69 → 38/69 (0,55)** |
+
 
 - **Nye aktører: 0.** KI-aktørsveipet over hele korpuset er alt kjørt i delt base (docs/33 §5.23). Avgrenset til lovene gir det b = 0 i alle fem.
-- **Koblingene som kom:** Folkehelseinstituttet, Helsedirektoratet, Mattilsynet og Statens helsetilsyn (smittevernloven, kant og tagg),
-  Finanstilsynet, Norges Bank og Registerenheten i Brønnøysund (konkursloven, bare tagg) og Arbeids- og velferdsetaten (barnelova, kant og tagg).
+- **Koblingene som kom (38 av 69):**
+  - Smittevernloven: Folkehelseinstituttet, Helsedirektoratet, Mattilsynet og Statens helsetilsyn (kant og tagg).
+  - Konkursloven: Finanstilsynet, Norges Bank og Registerenheten i Brønnøysund (bare tagg).
+  - Barnelova: Arbeids- og velferdsetaten (kant og tagg).
+  - De ti statsforvalterne i smittevernloven, serveringsloven og ekteskapsloven, via klassen (10.6).
+
   Ingen av dem er kvalitetssikret.
-- **Statsforvalterne (50 av de 69) fikk ingen kobling.** Ingen av de lastede kantene har klassen statsforvalter som fra eller til. Årsaken er
-  ikke undersøkt (se 10.5).
-- **Hullene** er mest aktører KI finner, men katalogen ikke har: «retten», «tingretten», «bostyreren», «bidragsfogden», «folkeregistermyndigheten»,
-  og eldre navn («Justisdepartementet», «fylkesmannens», «Nærings- og handelsdepartementet»). I ekteskapsloven gir standardregelen ikke svar for
-  «departementet», så 21 utsagn står uten binding. Lasteren la 208 navnekandidater i køen.
+- **Hullene** er mest aktører KI finner, men katalogen ikke har:
+  - «retten», «tingretten», «bostyreren», «bidragsfogden» og «folkeregistermyndigheten»;
+  - eldre navn: «Justisdepartementet», «fylkesmannens» og «Nærings- og handelsdepartementet».
+
+  I ekteskapsloven gir standardregelen ikke svar for «departementet», så 21 utsagn står uten binding. Lasteren la 208 navnekandidater i køen.
 - **Generiske navneformer og ordsperrer:** statsråd-, regjeringen- og staten-sveipene er alt kjørt i delt base; tørrkjøringen over korpuset
   ga bare `finnes`. Ordsperren stoppet 0 forekomster i lovene.
 - **Hjemmelsstatus og funn:** 83 hjemmelsrader (80 aktiv, 2 opphevet i ekteskapsloven, 1 ukjent), 0 nye funn (de 2 utgått aktør-funnene fantes).
 
-### 10.4 Måling
+### 10.4 Måling (juristrunde 1, 2026-12-10)
 
-**Ikke målt.** Juristrunden på et stratifisert utvalg (`utvalg_jurist.py`, 14 kort per lov fordelt på kategori og lag) ble ikke kjørt: disken på
-maskinen ble full under kaldkjøringen, og Postgres-containeren stoppet (10.5). Til den er kjørt, viser KI-sporet «ikke målt» for
-`ki:<modell>:prioriterte-lover`, og mønsterforslagene viser målingen per mønster fra strukturfasiten.
+Juristagenten (en KI, CLAUDE.md §23) vurderte 70 kort, 14 per lov, stratifisert på kategori og lag (`utvalg_jurist.py`). Resultatet står i
+`ki-sveip-prioriterte/runde1/` (`utfordringer.json`, `sammendrag.md`). Utvalget er ikke vektet mot populasjonen.
 
-### 10.5 Kjøreplan mot delt base etter fletting
+| Lag | Riktig | Feil | Usikker | Presisjon (Wilson 95 %) |
+|---|---:|---:|---:|---|
+| KI (`ki:<modell>:prioriterte-lover`) | 20 | 14 | 0 | **0,59** (0,42–0,74) |
+| Mønster | 35 | 1 | 0 | 0,97 (mest normgivningshjemler) |
+| Sum | 55 | 15 | 0 | 0,79 |
 
-1. Flett etter #503/#504 (hjemmelsstatusen), så statusen regnes med den nye regelen.
-2. `POST /api/ki-sporet/aktorsveip` (hele korpuset, tørr, så `?skriv=true`). Forventet: tom `skrivinger`.
-3. `POST /api/ki-sporet/prioriterte-lover` (tørr). Sammenlign med `kaldkjoring.json` (`torr`). Avvik betyr at basen eller teksten er endret.
-4. `POST /api/ki-sporet/prioriterte-lover?skriv=true`, og så én gang til: den andre skal gi 0 nye.
-5. `maling.sql` mot delt base for tallene, og juristrunden (10.4) før tallene legges i presisjonsregisteret.
+**Registeret:** KI-målingen står i `data/fasit/presisjon.json` som `ki-sveip-prioriterte-lover`. Mønstertallet står bare her, fordi mønstrene
+har sine målinger per mønster.
 
-**Åpent:** hvorfor statsforvalterne ikke får kanter via klassen i disse lovene, og om «retten»/«tingretten» og «departementet» i ekteskapsloven
-skal løses med standardregler eller bindinger.
+**Feilene i KI-laget** gjelder type eller kategori, ikke aktøren:
+- K vedtak der det er innhenting, normgivning eller beslutning: 6 av 10 K vedtak er feil.
+- Partsadgang lest som ankeinstans (ekteskapsloven § 30 a, barnelova § 29 b). Se #355.
+- Gjennomført delegering lest som K delegering.
+- Ett feil pliktsubjekt: mottakeren av rapporten.
+
+**Uenigheten** (juristen sier feil, forslaget står som maskinelt forslag) står med begge argumentene i `runde1/utfordringer.json` (`argument` og
+`motargument`). De fire med høy alvorsgrad er p10, p52, p54 og p67.
+
+### 10.5 Kjøreplan mot delt base
+
+#549/#550 er flettet og kjørt. Rekkefølgen er prøvd i `regelide_test` 2026-12-10:
+1. `POST /api/ki-sporet/aktorsveip` (tørr). Forventet: tom `skrivinger`. Skriv ikke hvis den ikke er tom.
+2. `POST /api/ki-sporet/prioriterte-lover` (tørr). Sammenlign med `kaldkjoring.json` (`torr`). Avvik betyr at basen eller teksten er endret.
+3. `POST /api/ki-sporet/prioriterte-lover?skriv=true`, og så én gang til: den andre skal gi 0 nye.
+4. `maling.sql` mot delt base. Forventet 38 av 69.
+
+### 10.6 Hvorfor statsforvalterne ikke fikk kobling 2026-12-08
+
+**Det var målingen, ikke sveipet.** Kantene til klassen ble skrevet begge gangene (tallene er de samme lag for lag). I `regelide_test` er det 23 kanter på klassen statsforvalter i lovene og forskriftene,
+med «statsforvalteren» løst med standardregelen (docs/33 §5.10). `maling.sql` regner et embete som koblet via klassen når det er medlem av
+klassen. To feil gjorde at medlemskapet ikke ble funnet 2026-12-08:
+1. **Feil kode i `maling.sql`.** Spørringen så etter kodelisten `forvaltningsniva`, men den heter `KL-FORVALTNINGSNIVA`, så veien via
+   forvaltningsnivået ga aldri treff. Rettet.
+2. **Medlemskapet manglet i basen.** Klassen har ingen medlemsregel, og M-kantene fra embetene til klassen kom først med #547 (§9 punkt 2).
+   Kopien fra 2026-12-08 hadde dem ikke.
+
+Etter rettingen gir den gamle tellingen og den nye det samme (38 av 69).
+
+**Det som gjenstår:**
+- **Barnelova og konkursloven får fortsatt ingen statsforvalter.** Barnelova bruker den nynorske formen «statsforvaltaren», som ikke er en
+  registrert generisk navneform. KI-utsagnene ble derfor «aktøren ikke i katalogen». Konkursloven har bare ett utsagn med statsforvalteren
+  (§ 85 nr. 8, statsforvalteren som mottaker av en plikt), og det ble ikke lastet.
+- **«fylkesmannens» og «statsforvalterens»** (genitiv) i ekteskapsloven og forskriftene er heller ikke løst.
+
+**Åpent:** om «retten»/«tingretten» og «departementet» i ekteskapsloven skal løses med standardregler eller bindinger, og om
+«statsforvaltaren» skal registreres som generisk navneform.
 
 ## Vedlegg: prioriteringslista 2026-12-08
 

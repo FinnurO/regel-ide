@@ -1,0 +1,1761 @@
+[
+ {
+  "id": "p1",
+  "kant_id": "bbe08c2d-0f41-4820-87ae-af2d40d631c5",
+  "lov": "smittevernloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "smittevernloven § 7-1 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunen skal også utføre de oppgaver … herunder … sørge for at individuelt forebyggende tiltak blir satt i verk». «Sørge for at» er F sorge_for (#368); modaliteten «skal» følger av innledningen; ingen motpart i teksten.",
+  "motargument": null
+ },
+ {
+  "id": "p2",
+  "kant_id": "ba530f4c-661b-48ce-b062-74177d5613b9",
+  "lov": "smittevernloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "smittevernloven § 7-1 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunen skal også utføre de oppgaver innen smittevernet som pålegges i loven her». Et generelt arbeidsfelt uten egen myndighet er F forvaltning; de konkrete oppgavene i herunder-listen er egne rader (p1).",
+  "motargument": null
+ },
+ {
+  "id": "p3",
+  "kant_id": "c32075b5-891f-4e5d-b512-a8de171ad8a6",
+  "lov": "smittevernloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "smittevernloven § 8-4 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan gi forskrifter til gjennomføring og utfylling av denne loven.» Lovens departement er HOD (standardregelen). K normgivning, normform forskrift.",
+  "motargument": null
+ },
+ {
+  "id": "p4",
+  "kant_id": "eeaa4bed-60de-4fb7-a2d7-bf5d2c7c032d",
+  "lov": "smittevernloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Leddet er en gjennomført delegering i et delegeringsvedtak («Delegering av Kongens myndighet etter smittevernloven § 4-3 … til Helse- og omsorgsdepartementet»), ikke en kompetanse til å delegere. Etter FORMAT (#341/#356 R0/R7) er det R har_delegert_til, slik mønsterlaget har det for samme ordning i FOR-2021-02-19-472 (p14). Formålet og tiltakene (virusvarianten fra Storbritannia, registrering, testing m.m.) hører i avgrensningen.",
+  "retting": {
+   "kategori": "R",
+   "type": "har_delegert_til"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-12-21-2890 ledd 1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2021-02-19-472 ledd 1",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "Teksten sier at myndigheten ER delegert («Delegering av Kongens myndighet … til Helse- og omsorgsdepartementet»). K delegering sier at Kongen KAN delegere, som er en annen disposisjon (FORMAT: «Kompetansen til å delegere … er delegeringskompetanse», gjennomført delegering er R).",
+  "motargument": "Leddet er formulert som en substantivfrase (tittelform) uten verbet «delegeres», og regelen R7 slår bare til på «delegerer/delegeres». Fra, til og polaritet er riktige, så kanten peker på rett aktørpar."
+ },
+ {
+  "id": "p5",
+  "kant_id": "b4c8ea77-ba72-48c3-aa54-a7d8c74d6a03",
+  "lov": "smittevernloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "smittevernloven § 3-8 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«… kan departementet i forskrift fastsette at befolkningen eller deler av den skal ha plikt til å la seg vaksinere.» K normgivning HOD, forskrift. Vilkåret («Når det er avgjørende …») hører i avgrensningen.",
+  "motargument": null
+ },
+ {
+  "id": "p6",
+  "kant_id": "1d7759af-8892-44be-8288-1a2fe9d1b2b4",
+  "lov": "smittevernloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Beslutning er den generelle typen. Angivelsene er generelle og bindende for en ubestemt krets («Legen som skriver legeerklæring om dødsfall skal forholde seg til disse angivelser»), så normgivning (uten normform, teksten sier ikke forskrift) er mer presist [slutning]. Fra og kategori er riktige.",
+  "retting": {
+   "type": "normgivning"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-1998-04-03-327 § 2-1 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Helsedirektoratet angir hvilke sykdommer/tilstander som medfører særlig smittefare … og hvilke forholdsregler som må tas». Myndighet til å fastsette bindende angivelser er K; beslutning står over alle familiene og er ikke galt, bare upresist.",
+  "motargument": null
+ },
+ {
+  "id": "p7",
+  "kant_id": "d3a07194-ff6c-4c1d-ae14-177e29f9db74",
+  "lov": "smittevernloven",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet er avkortet ved leddets innledning («personer som ikke er vaksinert»). Innholdet står i punktene: må oppholde seg innenfor bestemte områder, nektes deltakelse i organisert samvær, ta forholdsregler etter kommunelegens bestemmelse.",
+  "retting": {
+   "objekt": "forskrift om tiltak overfor personer som ikke er vaksinert (oppholdsbegrensning, nektet deltakelse i organisert samvær, forholdsregler etter kommunelegens bestemmelse)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "smittevernloven § 3-8 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "Leddet åpner med «kan departementet i forskrift bestemme at personer som ikke er vaksinert» og fortsetter i punktene 1–3 (sjekket i korpuset). Kompetansen og subjektet er riktige.",
+  "motargument": null
+ },
+ {
+  "id": "p8",
+  "kant_id": "54e4578a-1498-4a47-8537-96d52a441683",
+  "lov": "smittevernloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Å «kreve opplysninger … uten hinder av lovbestemt taushetsplikt» er ikke kompetanse til å treffe enkeltvedtak (fvl. § 2). Fasiten har samme form som K annet:innhentingskompetanse (spesialisthelsetjenesteloven u229: «kan uten hinder av taushetsplikt kreve opplysninger»). Fra = Helsedirektoratet er riktig som én av fem rader (L13).",
+  "retting": {
+   "type": "annet:innhentingskompetanse"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "ikke_bygget",
+  "kilder": [
+   {
+    "ref": "smittevernloven § 2-2 åttende ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "forvaltningsloven §§ 2 og 14",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "fasit spesialisthelsetjenesteloven u229",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«kan kommunelegen, statsforvalteren, Helsedirektoratet, Statens helsetilsyn og Folkehelseinstituttet kreve opplysninger fra offentlige kilder eller privat helse- og omsorgstjeneste». Kravet er et prosessledende pålegg om å gi opplysninger, ikke en avgjørelse om rettigheter eller plikter i en sak etter fvl. § 2 første ledd bokstav b.",
+  "motargument": "Et krav om opplysninger rettet mot en bestemt privat helsetjeneste er bindende og kan etter fvl. § 14 påklages som et pålegg; man kan hevde at det er en individuell avgjørelse om en plikt og derfor vedtak. Kategori, subjekt og polaritet er uansett riktige."
+ },
+ {
+  "id": "p9",
+  "kant_id": "2f571b60-68b4-41f4-8496-781494e1afc2",
+  "lov": "smittevernloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "smittevernloven § 7-2 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift bestemme at kommunelegen også skal ha andre oppgaver». K normgivning HOD, forskrift.",
+  "motargument": null
+ },
+ {
+  "id": "p10",
+  "kant_id": "1b3881a9-dd85-4a53-9761-5221d4f0dab7",
+  "lov": "smittevernloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "Leddet er premissene i departementets eget dispensasjonsvedtak, ikke en bestemmelse som gir kompetanse. Grunnlaget er uttrykkelig samfunnssikkerhetsinstruksen kap. V («Med henvisning til samfunnssikkerhetsinstruksen er derfor …»), en instruks utenfor korpus, så kanten får feil rettsgrunnlag hvis den hjemles i dette leddet. Typen er også feil: å avgjøre hvem som hører til en personellgruppe, er ikke enkeltvedtak etter fvl. § 2; uten det er det beslutning. Aktøren: KMD og KDD er samme enhet i Forvaltningsdatabasen (id 9000), så navneløsningen holder, men ekom-ansvaret ligger nå hos Digitaliserings- og forvaltningsdepartementet [slutning, ikke kontrollert i FDB].",
+  "retting": {
+   "type": "beslutning"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-03-13-362 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Instruks for departementenes arbeid med samfunnssikkerhet kap. V",
+    "funksjon": "ikke_funnet"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 9000 (Sikt, hentet 10.12.2026)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "Ordlyden: «Kommunal- og moderniseringsdepartementet er hovedansvarlig departement for elektroniske kommunikasjonsnett … Med henvisning til samfunnssikkerhetsinstruksen er derfor Kommunal- og moderniseringsdepartementet som beslutter hvem som faller innenfor gruppen «personell i kritiske samfunnsfunksjoner»». Teksten beskriver hvor kompetansen kommer fra (instruksen); den tildeler den ikke. Vedtaket fra 2020 gjaldt en tidsbegrenset koronasituasjon.",
+  "motargument": "Vedtaket står i Lovdata som forskrift og sier rett ut at KMD beslutter hvem som hører til gruppen. En kant med kilde utenfor korpus (instruks) og kunnskapsstatus eksternt_dokumentert ville dokumentere et reelt forhold, og «beslutter» i et vedtak om dispensasjon kan sees som et ledd i enkeltvedtakene om karanteneunntak."
+ },
+ {
+  "id": "p11",
+  "kant_id": "884ca20e-c72f-44ef-8a6b-114496f146ca",
+  "lov": "smittevernloven",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet er kuttet midt i setningen («… varer og»). Kanten er ellers riktig.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "smittevernloven § 4-3 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongen kan gi forskrifter for å motvirke at smittsomme sykdommer føres inn i landet …». K normgivning, Kongen i statsråd, forskrift.",
+  "motargument": null
+ },
+ {
+  "id": "p12",
+  "kant_id": "d4162b0e-6578-4778-a97b-da1f4b8fa1c5",
+  "lov": "smittevernloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2009-02-13-205 § 4-9 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunen har plikt til å dekke alle utgifter knyttet til gjennomføringen av tiltak …». P betaling, modalitet skal. Utgiftene er angitt ved formål, så til = null etter betalingsmottakerregelen.",
+  "motargument": null
+ },
+ {
+  "id": "p13",
+  "kant_id": "91a7aae4-8c58-44df-b8eb-5bf745a07ecb",
+  "lov": "smittevernloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "smittevernloven § 4-5 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Ved alvorlig utbrudd av allmennfarlig smittsom sykdom bærer staten utgiftene for rekvirerte obduksjoner.» Normativ presens = skal; formålsangivelse, til = null. Vilkåret hører i avgrensningen.",
+  "motargument": null
+ },
+ {
+  "id": "p14",
+  "kant_id": "082a3159-22c9-4c30-a3fd-7f544ed3bf19",
+  "lov": "smittevernloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2021-02-19-472 ledd 1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongens myndighet etter smittevernloven § 4-3 delegeres til Helse- og omsorgsdepartementet.» Gjennomført delegering = R har_delegert_til, Kongen i statsråd → HOD.",
+  "motargument": null
+ },
+ {
+  "id": "p15",
+  "kant_id": "091eda7c-4535-4d8a-9dac-7896f8e6964a",
+  "lov": "serveringsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 2 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift bestemme at loven helt eller delvis skal gjelde for Svalbard og Jan Mayen.» Serveringslovens departement er NFD.",
+  "motargument": null
+ },
+ {
+  "id": "p16",
+  "kant_id": "81bd3cdd-c56c-4f7b-9660-6965899be964",
+  "lov": "serveringsloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 13 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "serveringsloven § 19",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunen kan foreta den inspeksjon ved serveringsstedet som er nødvendig for å kontrollere at lovens krav er oppfylt». Kommunen kan følge opp med tilbakekall (§ 19), så det er kontroll med reaksjon: K tilsyn, motparten (bevillingshaver) er privat og ikke en aktør.",
+  "motargument": null
+ },
+ {
+  "id": "p17",
+  "kant_id": "944d1881-c4bf-409a-8b50-59eb7ad9dc35",
+  "lov": "serveringsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 13 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift gi nærmere regler om utøvelse av kontroll ved serveringssteder.»",
+  "motargument": null
+ },
+ {
+  "id": "p18",
+  "kant_id": "7572ab9c-61ca-4945-b686-fade3b198c8a",
+  "lov": "serveringsloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 3 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunen kan sette som vilkår for bevillingen at krav i §§ 3 og 5 oppfylles innen en nærmere fastsatt tidsfrist.» Vilkår er en del av bevillingsvedtaket, som er et enkeltvedtak. K vedtak.",
+  "motargument": null
+ },
+ {
+  "id": "p19",
+  "kant_id": "089db17c-cb38-4970-aca1-4ff68bf75ac8",
+  "lov": "serveringsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 11 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift gi nærmere bestemmelser om opplysnings- og meldeplikten.»",
+  "motargument": null
+ },
+ {
+  "id": "p20",
+  "kant_id": "ad9d11d0-c3c0-4c08-8c76-47d6b21c99ea",
+  "lov": "serveringsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "«med mindre departementet bestemmer noe annet» knytter seg til den generelle fristen («senest seks måneder etter ikrafttredelsestidspunktet»), ikke til unntak for den enkelte. Det er en generell bestemmelse om overgangsfristen, ikke enkeltvedtak; uten fvl. § 2 er det beslutning (eller normgivning). Objektet er feillest: unntaket for styrere i første punktum gjelder direkte etter loven. Overgangsregelen fra 1997 er dessuten uttømt [slutning].",
+  "retting": {
+   "type": "beslutning",
+   "objekt": "annen frist for oppfyllelse av kravet om etablererprøve (overgangsregel)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "serveringsloven § 29 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "forvaltningsloven § 2",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "Annet punktum: «For øvrig må lovens krav om gjennomført etablererprøve i § 5 være oppfylt senest seks måneder etter ikrafttredelsestidspunktet, med mindre departementet bestemmer noe annet.» Verbet «bestemmer» avgjør ikke at det er enkeltvedtak (klassifikasjonsregelen om vedtak).",
+  "motargument": "Departementet kunne ha brukt kompetansen til å gi utsatt frist for enkeltstående serveringssteder, og en slik dispensasjon ville være et enkeltvedtak. Subjektet (NFD) og kategorien K er riktige."
+ },
+ {
+  "id": "p21",
+  "kant_id": "7c4c91c2-dd46-4cd3-8e35-44192173ce3c",
+  "lov": "serveringsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 27 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunens vedtak etter denne lov kan påklages til statsforvalteren.» K klage fra klassen statsforvalter til klassen kommune.",
+  "motargument": null
+ },
+ {
+  "id": "p22",
+  "kant_id": "e87cf66d-d2c6-4271-8c0a-1875b52951b4",
+  "lov": "serveringsloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 3 første og annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "Sitatet er passivt («Bevilling skal gis …»), men bestemmelsen sier hvem: § 3 første ledd «serveringsbevilling gitt av kommunen» (oppløsning foregående ledd). Bevillingsvedtaket er et enkeltvedtak. K vedtak kommune.",
+  "motargument": null
+ },
+ {
+  "id": "p23",
+  "kant_id": "f66f274f-c6f6-49de-8b4d-96d74107411b",
+  "lov": "serveringsloven",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Varselsvilkåret («etter at det er gitt varsel med rimelig frist …») står i objektet; det hører i avgrensningen sammen med tilbakekallsgrunnene.",
+  "retting": {
+   "objekt": "tilbakekall av serveringsbevilling"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 19 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«… kan kommunen tilbakekalle bevillingen». Tilbakekall av tillatelse = K vedtak med undertype tilbakekall (#355).",
+  "motargument": null
+ },
+ {
+  "id": "p24",
+  "kant_id": "dd2bfef0-aa82-40d3-9d98-63dc979305af",
+  "lov": "serveringsloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 13 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunen kan til enhver tid kreve dokumentasjon for at kravene … er oppfylt.» Ledd i kommunens kontroll med bevillingshaver, med tilbakekall som reaksjon (§ 19). K tilsyn er forsvarlig.",
+  "motargument": null
+ },
+ {
+  "id": "p25",
+  "kant_id": "aa39db74-0ba3-46b9-8ef6-3d8d7ec6b6e9",
+  "lov": "serveringsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 5 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift gi nærmere regler om innholdet i og gjennomføringen av etablererprøven …».",
+  "motargument": null
+ },
+ {
+  "id": "p26",
+  "kant_id": "6cce45f3-f452-4238-9e75-e3abd5874ff8",
+  "lov": "serveringsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "«er ansvarlig for å avholde og rette etablererprøven» er et ansvar eller arbeidsfelt, ikke myndighet: F (oppgave), objekt avholdelse og retting av etablererprøven. Attributiv form, så modalitet null (#368). Et eventuelt enkeltvedtak om bestått/ikke bestått er ikke det leddet sier.",
+  "retting": {
+   "kategori": "F",
+   "type": "forvaltning"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2000-01-18-46 § 3 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "Ordlyden «Kommunen er ansvarlig for å avholde og rette etablererprøven for daglig leder» er nettopp «forvaltningsansvaret for»-formen som #368 legger i F. Den sier ikke at kommunen treffer vedtak.",
+  "motargument": "Retting av prøven ender i en bindende avgjørelse om bestått/ikke bestått, som er en forutsetning for bevillingen (§ 5). Man kan se det som en avgjørelse om rettigheter for den enkelte og dermed enkeltvedtak."
+ },
+ {
+  "id": "p27",
+  "kant_id": "0daf41e5-6802-4cac-bb89-96af357fee85",
+  "lov": "serveringsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 15 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunen kan i forskrift fastsette åpningstider for de serveringsstedene som ligger i kommunen.»",
+  "motargument": null
+ },
+ {
+  "id": "p28",
+  "kant_id": "81de00f6-9ee5-4609-b62c-d314d5645968",
+  "lov": "serveringsloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "serveringsloven § 9 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunen kan også innhente uttalelser fra andre offentlige myndigheter i sakens anledning.» Rådgivende uttalelse innhentet av organet som avgjør = P konsultasjon, modalitet kan (#355). Motparten er ubestemt, til = null.",
+  "motargument": null
+ },
+ {
+  "id": "p29",
+  "kant_id": "94d75c52-4126-4dac-abc4-ecbb9eb9bc41",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet er kuttet («… regler som»).",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 156 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongen kan i forskrift gi nærmere regler om elektronisk kommunikasjon etter loven her og om de elektroniske bosidene».",
+  "motargument": null
+ },
+ {
+  "id": "p30",
+  "kant_id": "4bf74b71-c10c-47f9-87b1-a718a1298bc8",
+  "lov": "konkursloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 73 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Ansvaret kan likevel begrenses ved forskrifter som Kongen fastsetter.» K normgivning, Kongen i statsråd, forskrift. Begjærerens ansvar i første punktum er privat og skal ikke annoteres.",
+  "motargument": null
+ },
+ {
+  "id": "p31",
+  "kant_id": "3c5b1208-5b29-41e7-8a09-72b3cbfa2e32",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 144 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-1993-08-23-824",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet gir nærmere bestemmelse om registerets innhold.» Normgivning; formen forskrift støttes av forskrift om konkursregisteret (FOR-1993-08-23-824, i korpuset). Konkurslovens departement er JD.",
+  "motargument": null
+ },
+ {
+  "id": "p32",
+  "kant_id": "d810d04b-0b63-437e-b401-46b44ff2e62f",
+  "lov": "konkursloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Å bestemme hvilke opplysninger som skal med i utskrifter fra registeret og å fastsette gebyret er generelle regler for alle som ber om utskrift, ikke enkeltvedtak. Riktig type er normgivning (forskrift, jf. FOR-1993-08-23-824).",
+  "retting": {
+   "type": "normgivning",
+   "normform": "forskrift"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "konkursloven § 144 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "forvaltningsloven § 2",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Departementet bestemmer hvilke opplysninger som skal medtas i utskrift fra registeret, samt fastsetter gebyr for dette.» Gjelder en ubestemt krets (fvl. § 2 første ledd bokstav c), ikke bestemte personer.",
+  "motargument": "«Bestemmer» kan også leses som intern administrativ styring av registerføreren (Brønnøysund) og gebyret som en administrativ prisfastsetting. Da ville beslutning være riktigere enn normgivning, og vedtak er bare ett av flere upresise valg; subjektet og kategorien K er riktige."
+ },
+ {
+  "id": "p33",
+  "kant_id": "fac102b5-a567-49a8-973e-54c680509fd5",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet er kuttet («… elektronisk lagrede»).",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 156 sjette ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongen kan gi forskrift med nærmere bestemmelser om gjennomføring av kunngjøring».",
+  "motargument": null
+ },
+ {
+  "id": "p34",
+  "kant_id": "1450cceb-546e-492b-8558-fb16c1ae850a",
+  "lov": "konkursloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 87 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«… sikret gjennom en forsikringsordning godkjent av departementet». «Godkjent av X» = K godkjenning (#352/#355-regelen). JD.",
+  "motargument": null
+ },
+ {
+  "id": "p35",
+  "kant_id": "c87568bd-95c4-4a23-af65-98245a1b892a",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 86 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan gi nærmere regler om regnskapsføringen.» K normgivning, JD.",
+  "motargument": null
+ },
+ {
+  "id": "p36",
+  "kant_id": "161383ec-e3a6-4260-91d5-4f61dfc51762",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "utenfor_raden",
+  "alvor": "lav",
+  "innvending": "Normgivningskanten holder. Leddet gir også Kongen kompetanse til «vedtak i det enkelte tilfelle» om unntak fra § 8. Det er en egen K vedtak-rad (L13) som ikke står her.",
+  "retting": null,
+  "ny_rad": {
+   "kategori": "K",
+   "type": "vedtak",
+   "fra": "Kongen i statsråd",
+   "fra_art": "aktør",
+   "objekt": "unntak i det enkelte tilfelle fra regelen i konkursloven § 8 (ansattes representant i gjeldsnemnda)",
+   "polaritet": "positiv"
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 8 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongen kan ved forskrift eller vedtak i det enkelte tilfelle gjøre unntak fra regelen i denne paragraf og gi utfyllende forskrifter».",
+  "motargument": null
+ },
+ {
+  "id": "p37",
+  "kant_id": "e4771a4d-246f-4f8a-813d-ff1704db029f",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 79 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift gi nærmere regler om hvem det kan eller skal sendes meldinger til etter første punktum.» K normgivning, forskrift; aktøren er riktig løst.",
+  "motargument": null
+ },
+ {
+  "id": "p38",
+  "kant_id": "341b0a65-3c18-4517-bb0a-a14ee25df87b",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 156 a første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongen kan i forskrift også gi regler om at fordringshavere og offentlige myndigheter skal kunne abonnere …» K normgivning, forskrift; aktøren er riktig løst.",
+  "motargument": null
+ },
+ {
+  "id": "p39",
+  "kant_id": "5623d93d-b0da-4ea0-8150-62db77c07331",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 163 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift gi regler om unntak for utenlandsk insolvensbehandling …» K normgivning, forskrift; aktøren er riktig løst.",
+  "motargument": null
+ },
+ {
+  "id": "p40",
+  "kant_id": "a35ad269-f3c8-465f-9bc8-465ade5308a8",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 177 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongen kan gi forskrifter til gjennomføring og utfylling av bestemmelsene i denne lov …» K normgivning, forskrift; aktøren er riktig løst.",
+  "motargument": null
+ },
+ {
+  "id": "p41",
+  "kant_id": "33cae7a3-a005-492d-9ea7-daaf8f658053",
+  "lov": "konkursloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "konkursloven § 128 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan gi forskrifter med nærmere bestemmelser om praktiseringen av denne bestemmelse.» K normgivning, forskrift; aktøren er riktig løst.",
+  "motargument": null
+ },
+ {
+  "id": "p42",
+  "kant_id": "746b14fb-2e26-494c-829c-7bbb441c2446",
+  "lov": "konkursloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Statens plikt er subsidiær: den gjelder omkostninger som begjæreren «ikke hefter for eller ikke kan betale», og etter annet punktum omkostninger som «ikke kan dekkes av boets midler». Det er tapsfordeling, ikke en betalingsplikt overfor en motpart (FORMAT #353: annet:tapsfordeling, som spesialisthelsetjenesteloven § 5-3).",
+  "retting": {
+   "kategori": "annet:tapsfordeling",
+   "type": "annet:tapsfordeling"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "ikke_bygget",
+  "kilder": [
+   {
+    "ref": "konkursloven § 73 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Omkostninger som den som har begjært konkurs åpnet, ikke hefter for eller ikke kan betale, plikter staten å dekke.» Samme form som fasitens eksempel «Dersom pasienten ikke kan dekke utgiftene selv, skal de dekkes av vedkommende helseinstitusjon».",
+  "motargument": "Ordlyden er en uttrykkelig plikt («plikter staten å dekke») med et offentlig pliktsubjekt, og for konkurser åpnet etter §§ 57 og 65 er staten i praksis den som bærer omkostningene. Man kan hevde at P betaling med til = null treffer det som er strukturelt interessant: at staten er betalingsansvarlig."
+ },
+ {
+  "id": "p43",
+  "kant_id": "2c0bc5cd-c71b-4cae-8927-23c74e114445",
+  "lov": "ekteskapsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2007-08-10-957",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13000 (Sikt, hentet 10.12.2026)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Overføring av forvaltningsansvaret for lov … om ekteskap del II …, del IV … og del V … fra Barne- og likestillingsdepartementet til Justis- og politidepartementet.» Forvaltningsansvar = F forvaltning (#368). Justis- og politidepartementet og Justis- og beredskapsdepartementet er samme enhet i Forvaltningsdatabasen (id 13000), så navneløsningen holder.",
+  "motargument": null
+ },
+ {
+  "id": "p44",
+  "kant_id": "93327849-19eb-42bf-aaa8-d63d8e4aa5e2",
+  "lov": "ekteskapsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "ekteskapsloven § 15 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongen kan gi nærmere regler om formen for inngåelse av ekteskap.» K normgivning, Kongen i statsråd.",
+  "motargument": null
+ },
+ {
+  "id": "p45",
+  "kant_id": "f504481e-d1fb-447f-bbab-9865fa7241b9",
+  "lov": "ekteskapsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "«gi tillatelse» til at en person under vergemål inngår ekteskap er en avgjørelse om en bestemt persons rettigheter, altså enkeltvedtak: K vedtak. Godkjenning (styring) gjelder godkjenning av en annens beslutning eller ordning; her overprøves ikke vergens nektelse, den erstattes. Fasiten gir «tillatelse» og «dispensasjon» til private K vedtak (energiloven u125, hotl. u110).",
+  "retting": {
+   "type": "vedtak",
+   "objekt": "tillatelse til å inngå ekteskap for person under vergemål når vergen nekter"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "ekteskapsloven § 2 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "fasit energiloven u125, helse-og-omsorgstjenesteloven u110",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Nekter vergen, kan statsforvalteren likevel gi tillatelse hvis det ikke er rimelig grunn for nektelsen.»",
+  "motargument": "Tillatelsen trer i stedet for vergens samtykke og fungerer som en godkjenning av ekteskapsinngåelsen; fasiten bruker også godkjenning om private forhold (domstolloven u192 sidegjøremål). Statsforvalteren og kategorien K er riktige."
+ },
+ {
+  "id": "p46",
+  "kant_id": "451d301d-39a2-41d9-b784-b5f9916a5b13",
+  "lov": "ekteskapsloven",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Motparten mangler. § 10 første ledd sier hvem som treffer vedtaket om prøvingsattest: «folkeregistermyndigheten eller norsk utenrikstjenesteansatt». Klagekanten skal ha motparten, én rad per motpart (L13). Folkeregistermyndigheten står som hull i katalogen (docs/37 §10.3), så raden kan ikke fullføres før aktøren finnes.",
+  "retting": {
+   "til": "folkeregistermyndigheten",
+   "til_art": "rolle"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "ekteskapsloven § 10 første og annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Vedtak om å ikke utstede prøvingsattest kan påklages til statsforvalteren.» Første ledd: «Har folkeregistermyndigheten eller norsk utenrikstjenesteansatt funnet at brudefolkene fyller ekteskapsvilkårene …, skal brudefolkene få en attest».",
+  "motargument": "Leddet kanten er hjemlet i, nevner ikke motparten, og mønsteret leser bare sitatet; til = null betyr «ikke angitt» og er ærlig. Utsagnet «statsforvalteren er klageinstans for avslag på prøvingsattest» er riktig."
+ },
+ {
+  "id": "p47",
+  "kant_id": "cfae230b-59cb-4949-83f5-5b8cb14a4282",
+  "lov": "ekteskapsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Normform forskrift er ikke tekstfunn: en blankett er ikke en forskrift. Normform bør være null.",
+  "retting": {
+   "normform": null
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-1992-11-18-981 § 1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 18000 (Sikt, hentet 10.12.2026)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Ved søknad om separasjon og skilsmisse skal benyttes blankett fastsatt av departementet.» Departementet har myndighet til å fastsette en bindende blankett; BFD er riktig (forskriften fra 1992, BFD og BLD er samme enhet i Forvaltningsdatabasen, id 18000).",
+  "motargument": null
+ },
+ {
+  "id": "p48",
+  "kant_id": "d3295c7a-42a5-461e-b291-59c1b686861f",
+  "lov": "ekteskapsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "ekteskapsloven § 17 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongen gir regler om registrering og melding av vigsler.» Normgivning; delegert til BFD (FOR-2004-09-10-1254, p55), som er en egen R-kant.",
+  "motargument": null
+ },
+ {
+  "id": "p49",
+  "kant_id": "69d21e04-0cb7-4886-bf58-c0c465edb552",
+  "lov": "ekteskapsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Avgrensningen «når ikke annet følger av andre eller tredje ledd» mangler. Domstolen avgjør oppløsning etter §§ 23–24, omstridt skilsmisse etter § 22 og saker reist av verge.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "ekteskapsloven § 27 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Separasjon og skilsmisse gis av statsforvalteren når ikke annet følger av andre eller tredje ledd.» Bevilling av separasjon/skilsmisse er enkeltvedtak.",
+  "motargument": null
+ },
+ {
+  "id": "p50",
+  "kant_id": "ae18f503-eb83-4d18-8307-c84dd72919d1",
+  "lov": "ekteskapsloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "ekteskapsloven § 12 første ledd nr. 1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2002-04-01-1090 annet ledd nr. 6",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«… når Kongen har godkjent formen for inngåelse av ekteskap.» K godkjenning av trossamfunnets vigselsform. Myndigheten er delegert (FOR-2002-04-01-1090 annet ledd nr. 6), men det er en egen kant.",
+  "motargument": null
+ },
+ {
+  "id": "p51",
+  "kant_id": "eaab0d6c-85b0-47ff-a26a-2a9c8277ef81",
+  "lov": "ekteskapsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Dette er en gjennomført delegering, ikke en kompetanse til å delegere: R har_delegert_til fra BFD til Statens ungdoms- og adopsjonskontor (annet ledd: «Følgende oppgaver … delegeres til Statens ungdoms- og adopsjonskontor»). Mottakeren mangler. Organisasjonsendring: SUAK (1998) fikk navnet BUFA i 2002 og ble innlemmet i Barne-, ungdoms- og familiedirektoratet 30.06.2004 (Forvaltningsdatabasen enhet 7827). Mottakeren er altså en utgått aktør, og saken bør til funnet «utgått aktør». Oppgavene (klager over fylkesmannens vedtak etter §§ 1, 2, 3, 20–22, anerkjennelse og godkjenning av vigselsform etter § 12) hører i avgrensningen.",
+  "retting": {
+   "kategori": "R",
+   "type": "har_delegert_til",
+   "til": "Statens ungdoms- og adopsjonskontor",
+   "til_art": "aktør"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2002-04-01-1090 første og annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 7827 (Sikt, hentet 10.12.2026)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "Første ledd: «Fra og med 1. april 2002 gjør Barne- og familiedepartementet følgende delegeringsbeslutning:». Annet ledd: «Følgende oppgaver etter lov av 4. juli 1991 nr. 47 om ekteskap delegeres til Statens ungdoms- og adopsjonskontor» (sjekket i korpuset).",
+  "motargument": "Sitatet i første ledd nevner ikke mottakeren, og mottakeren er nedlagt. En kant uten til er da det eneste lasteren kunne lage uten å peke på en utgått aktør, og K delegering med fra = BFD sier i det minste at BFD har disponert over myndigheten."
+ },
+ {
+  "id": "p52",
+  "kant_id": "3d3e5f9d-3055-436e-9998-8bec1dd136ad",
+  "lov": "ekteskapsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "Statsforvalterens rett til å «erklære anke og begjære gjenåpning» er partsadgang i en sivil sak, ikke kompetanse til å overprøve. Overproving/anke betyr at fra er ankeinstansen (lagmannsretten). Kanten gjør statsforvalteren til ankeinstans for domstolens dom. #355 avgjorde samme spørsmål for domstolloven §§ 37 og 46 («departementet kan anke»): annet:partsposisjon/annet:ankeadgang, regellaget.",
+  "retting": {
+   "kategori": "annet:partsposisjon",
+   "type": "annet:ankeadgang",
+   "undertype": null
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "ikke_bygget",
+  "kilder": [
+   {
+    "ref": "ekteskapsloven § 30 a første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "fasit domstolloven u102, u108",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«… kan statsforvalteren opptre for å ivareta offentlige interesser. Retten skal gi ham melding om saken. Statsforvalteren kan erklære anke og begjære gjenåpning.» Det er en adgang til å bringe saken inn for en høyere domstol, ikke til å avgjøre den.",
+  "motargument": "Statsforvalteren handler for det offentlige, ikke som privat part, og adgangen er offentligrettslig. Modellen har ingen strukturtype for offentlig partsadgang, og en K-kant gjør at adgangen blir synlig i aktørens kompetanseoversikt. Ankestammen i kompetanseleksikonet leder dit."
+ },
+ {
+  "id": "p53",
+  "kant_id": "7d0797fd-8ec8-4650-95a9-723f7391103a",
+  "lov": "ekteskapsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Som p47: normform forskrift er ikke tekstfunn for en blankett. Normform bør være null.",
+  "retting": {
+   "normform": null
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-1992-11-18-981 § 5",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Ved slik erklæring nyttes blankett fastsatt av departementet.»",
+  "motargument": null
+ },
+ {
+  "id": "p54",
+  "kant_id": "96f7eaaf-ba3b-413c-80ea-2df19d763631",
+  "lov": "ekteskapsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "Feil subjekt. Rapporten settes opp av kontoret som holdt møtet (passiv, fra = null) og «sendes statsforvalteren»: statsforvalteren er mottaker, ikke pliktsubjekt. Leddet er dessuten saksforberedelse (FORMAT #353: «Står utenfor: møteplikt og saksforberedelse»), og «kan … be … sosialkontoret eller familievernkontoret … om å innkalle» er en anmodning om bistand uten plikt for mottakeren (FORMAT, «A kan be B om å …»).",
+  "retting": {
+   "kategori": "annet:saksforberedelse",
+   "type": "informasjon",
+   "fra": null,
+   "fra_art": null,
+   "til": "statsforvalter",
+   "til_art": "klasse",
+   "objekt": "rapport fra møte med part eller vitne"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "ikke_bygget",
+  "kilder": [
+   {
+    "ref": "FOR-1992-11-18-981 § 7",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Fra slikt møte skal det settes opp rapport som sendes statsforvalteren.» Statsforvalteren er adressaten.",
+  "motargument": "Statsforvalteren styrer saken og bestemmer om møtet skal holdes, så man kan hevde at statsforvalteren har ansvaret for at rapport blir laget. Det er likevel ikke det setningen sier."
+ },
+ {
+  "id": "p55",
+  "kant_id": "f3d50741-1a5c-4b21-9ae5-20cd601a4569",
+  "lov": "ekteskapsloven",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2004-09-10-1254",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongens myndighet etter lov 4. juli 1991 nr. 47 om ekteskap § 17 delegeres til Barne- og familiedepartementet.» R har_delegert_til.",
+  "motargument": null
+ },
+ {
+  "id": "p56",
+  "kant_id": "cff673d1-ed19-4523-a61a-7ddb847340a3",
+  "lov": "ekteskapsloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "T skal_ha er klassenivå til en rolle eller organtype («hver kommune skal ha et kommunestyre»). Et vigselstilbud er en tjeneste, ikke et organ eller en rolle. Det er en oppgave: F sorge_for, modalitet skal, objekt vigselstilbud (med kravene i annet punktum).",
+  "retting": {
+   "kategori": "F",
+   "type": "sorge_for",
+   "modalitet": "skal"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2017-09-18-1421 § 1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Kommunen skal ha et tilgjengelig vigselstilbud til personer som nevnt i § 2 første ledd. Tilbudet skal dekke etterspørselen …»",
+  "motargument": "Ordformen «Kommunen skal ha et …» er nettopp T-formen i fasiten («skal_finnes»), og avgjørelsen 2026-11-17 knytter T til «skal». En lesing der tilbudet er en ordning hver kommune skal ha, passer formelt."
+ },
+ {
+  "id": "p57",
+  "kant_id": "d3a8fef1-3b23-4ddd-98d0-7cb8a8e42438",
+  "lov": "barnelova",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Kontrollen er en del av godkjenningssaken (p63) og ligger nær saksbehandling. Som F kontroll gir den ingen myndighet i seg selv og kan stå, men den gir lite strukturelt utover godkjenningskanten.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 83 b første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Arbeids- og velferdsetaten skal kontrollere at vilkåra for innkrevjing av avtala etter norske reglar er oppfylte.» «Skal kontrollere» er oppgaveformen (F kontroll, #368), modalitet skal.",
+  "motargument": null
+ },
+ {
+  "id": "p58",
+  "kant_id": "2113305c-4bb3-49d9-9c7c-be20372e14ef",
+  "lov": "barnelova",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 74 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift gje utfyllande reglar om ettergjeving av slik gjeld.» K normgivning, BFD (barnelovas departement).",
+  "motargument": null
+ },
+ {
+  "id": "p59",
+  "kant_id": "1d0bb0d1-5a90-470b-af04-b3a4af7af7b3",
+  "lov": "barnelova",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 43 a åttende ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan gje forskrifter med nærare føresegner om mellom anna oppnemning av personar som skal føre tilsynet …» K normgivning, BFD (barnelovas departement).",
+  "motargument": null
+ },
+ {
+  "id": "p60",
+  "kant_id": "025ccd41-f34e-48ed-8eab-5805b222ddc3",
+  "lov": "barnelova",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 4 a fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan ved forskrift gje utfyllande reglar om fastsetjing av medmorskap …» K normgivning, BFD (barnelovas departement).",
+  "motargument": null
+ },
+ {
+  "id": "p61",
+  "kant_id": "9f963455-3f33-4080-827d-5e8ad52d1fab",
+  "lov": "barnelova",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Vilkårene mangler i avgrensningen (foreldrene er enige, eller barnet har fylt 15 år). Det er siste punktum som viser at det er vedtak; sitatet er bare saksadgangen.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 44 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Er foreldra samde om det, kan sak om reisekostnadene i staden gå til arbeids- og velferdsetaten. … Arbeids- og velferdsetaten sitt vedtak er tvangsgrunnlag for utlegg.» K vedtak NAV.",
+  "motargument": null
+ },
+ {
+  "id": "p62",
+  "kant_id": "681c0e45-429f-4c4b-b405-ce06c479338b",
+  "lov": "barnelova",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 74 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift gje utfyllande reglar om slik endring.»",
+  "motargument": null
+ },
+ {
+  "id": "p63",
+  "kant_id": "2ad66acc-0180-4c75-941d-eac53298c1a4",
+  "lov": "barnelova",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 83 b første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«… skal avtala sendast Arbeids- og velferdsetaten for godkjenning.» «… for godkjenning» til X = K godkjenning (ordformregelen).",
+  "motargument": null
+ },
+ {
+  "id": "p64",
+  "kant_id": "fbd21d75-8878-4d3a-8b12-a125ecbb9caa",
+  "lov": "barnelova",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 53 a annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan i forskrift gje nærare reglar om kravet om politiattest.»",
+  "motargument": null
+ },
+ {
+  "id": "p65",
+  "kant_id": "8afb1d27-cbd2-4f73-ab49-e3767fcfa961",
+  "lov": "barnelova",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Stortinget treffer ikke enkeltvedtak etter fvl. § 2 (forvaltningsloven gjelder ikke for Stortinget). Et plenarvedtak om beløpet etter forskotteringsloven § 5 (budsjettvedtak) er beslutning. Det kan også diskuteres om dette er forvaltningsstruktur, siden det er Stortingets egen budsjettmyndighet [slutning].",
+  "retting": {
+   "type": "beslutning"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "barnelova § 73 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "forvaltningsloven §§ 1 og 2",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Indeksreguleringa gjeld også for beløpet som er fastsett etter forskotteringsloven § 5 første stykket, med mindre Stortinget gjer vedtak om noko anna.»",
+  "motargument": "Teksten bruker ordet «vedtak», og stortingsvedtak er en egen, etablert vedtaksform. Subjektet, kategorien og polariteten er riktige."
+ },
+ {
+  "id": "p66",
+  "kant_id": "2c590566-6fc1-421a-b505-fbfbecc2c5da",
+  "lov": "barnelova",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 5 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan ved forskrift gje utfyllande reglar om gjennomføring av reglane i paragrafen her.»",
+  "motargument": null
+ },
+ {
+  "id": "p67",
+  "kant_id": "4bd05246-b319-49a7-a15f-e3704a79fcab",
+  "lov": "barnelova",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "Som p52: NAVs «rett til å møte i ei slektskapssak og til å anke eller krevje gjenopning» er partsadgang for å ivareta offentlige interesser, ikke overprøvingskompetanse. Kanten gjør NAV til ankeinstans for domstolen. Etter #355 er det annet:partsposisjon/annet:ankeadgang (regellaget).",
+  "retting": {
+   "kategori": "annet:partsposisjon",
+   "type": "annet:ankeadgang",
+   "undertype": null
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "ikke_bygget",
+  "kilder": [
+   {
+    "ref": "barnelova § 29 b annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "fasit domstolloven u102, u108",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«For å vareta offentlege interesser har Arbeids- og velferdsetaten rett til å møte i ei slektskapssak og til å anke eller krevje gjenopning av saka.»",
+  "motargument": "Adgangen er offentligrettslig og knyttet til NAVs oppgaver etter § 5; en K-kant gjør den synlig på aktøren, og modellen mangler en strukturtype for offentlig partsadgang."
+ },
+ {
+  "id": "p68",
+  "kant_id": "6b71f6c1-2834-4dcb-aa02-9d7a57d2b8cb",
+  "lov": "barnelova",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 75 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan ved forskrift gje utfyllande reglar om samla forholdsmessig fastsetjing av tilskot.»",
+  "motargument": null
+ },
+ {
+  "id": "p69",
+  "kant_id": "8b1821f6-09d0-4b8f-ad3f-0ac53be42c10",
+  "lov": "barnelova",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Modalitet mangler. Normativ presens uten modalverb («Staten ber kostnadene») = skal (#353).",
+  "retting": {
+   "modalitet": "skal"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "barnelova § 61 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Staten ber kostnadene til dei tiltaka som er nemnde i første stykket nr. 1, 2, 3, 4, 5 og 7.» P betaling, formålsangivelse, til = null.",
+  "motargument": null
+ },
+ {
+  "id": "p70",
+  "kant_id": "25abad00-2863-4c47-b5e3-41d8a25af9e1",
+  "lov": "barnelova",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2004-11-26-1525",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kongens myndighet til å gi forskrift etter … barnelova § 85 andre ledd delegeres til Barne- og familiedepartementet.» R har_delegert_til.",
+  "motargument": null
+ }
+]

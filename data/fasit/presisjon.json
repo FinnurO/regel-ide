@@ -679,6 +679,33 @@
       "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
     },
     {
+      "id": "ki-sveip-prioriterte-lover",
+      "navn": "KI-sveipet på de prioriterte lovene: KI-forslag til strukturkanter (DeepSeek-V4-Flash, lagrede utdata) (docs/37 §10)",
+      "art": "ki",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "ki:deepseek-ai/DeepSeek-V4-Flash:prioriterte-lover"
+        }
+      ],
+      "maling": {
+        "riktige": 20,
+        "n": 34,
+        "presisjon": 0.588,
+        "wilson95": [
+          0.42,
+          0.74
+        ],
+        "dato": "2026-12-10",
+        "kilde": "data/fasit/strukturmodell/ki-sveip-prioriterte/runde1/sammendrag.md",
+        "utvalg": "Stratifisert utvalg (lov × kategori × lag, utvalg_jurist.py, seed ki-sveip-prioriterte-2026-12-08) av KI-kantene sveipet skrev i regelide_test 2026-12-10: 34 av 123 KI-kanter i fem lover med forskrifter. Ikke vektet mot populasjonen.",
+        "sak": "#548",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "14 av de 15 feilene gjelder type eller kategori, ikke aktøren: K vedtak der det er innhenting, normgivning eller beslutning (6 av 10 K vedtak feil), partsadgang lest som ankeinstans (#355), gjennomført delegering lest som K delegering, og ett feil pliktsubjekt (mottakeren). K: 14 av 25. Mønsterlaget på de samme lovene i samme runde: 35 av 36 (mest normgivningshjemler); det står ikke som egen måling her, fordi mønstrene har sine målinger per mønster."
+    },
+    {
       "id": "kommunal-fasit",
       "navn": "Kommunale organer fra kommunale reglementer (data/fasit/kommunal)",
       "art": "fasit",
