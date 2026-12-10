@@ -52,6 +52,8 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
     public DbSet<NavneformBindingEntitet> NavneformBindinger => Set<NavneformBindingEntitet>();
     /// <summary>[Ny, issue #385] Aktørtype som modellutsagn (forslag, grunnlag, godkjenning).</summary>
     public DbSet<AktortypeUtsagnEntitet> AktortypeUtsagn => Set<AktortypeUtsagnEntitet>();
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-08] Aktør koblet til en enhet i Forvaltningsdatabasen som ekstern dokumentasjon.</summary>
+    public DbSet<VirksomhetEksternReferanseEntitet> VirksomhetEksterneReferanser => Set<VirksomhetEksternReferanseEntitet>();
     public DbSet<VirksomhetKandidatEntitet> VirksomhetKandidater => Set<VirksomhetKandidatEntitet>();
     public DbSet<NavnekandidatEntitet> Navnekandidater => Set<NavnekandidatEntitet>();
     // [Ny, issue #203 pkt. 4] Korreksjonsregler (RettskildeId, opprinnelig tekst) → korrigert tekst.
@@ -197,6 +199,35 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.Property(x => x.Merknad).HasColumnName("merknad");
             e.HasOne<Virksomhet>().WithMany().HasForeignKey(x => x.VirksomhetId).OnDelete(DeleteBehavior.Cascade);
             e.HasIndex(x => x.VirksomhetId).HasDatabaseName("ix_virksomhet_nettsider_virksomhet");
+        });
+
+        // [Ny, prosjekteierens avgjørelse 2026-12-08] Aktør → enhet i Forvaltningsdatabasen som ekstern dokumentasjon (aldri hjemmel,
+        // CLAUDE.md §24). Én enhet kobles til høyst én aktør; en aktør kan ha flere enheter (etaten og hovedkontoret).
+        b.Entity<VirksomhetEksternReferanseEntitet>(e =>
+        {
+            e.ToTable("virksomhet_eksterne_referanser", t =>
+            {
+                t.HasCheckConstraint("ck_virksomhet_eksterne_referanser_kilde", "kilde IN ('forvaltningsdatabasen')");
+                t.HasCheckConstraint("ck_virksomhet_eksterne_referanser_koblingsregel", "koblingsregel IN ('orgnr', 'navn', 'ny')");
+                t.HasCheckConstraint("ck_virksomhet_eksterne_referanser_godkjenning",
+                    "godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist')");
+            });
+            e.HasKey(x => x.Id).HasName("virksomhet_eksterne_referanser_pkey");
+            e.Property(x => x.Id).HasColumnName("id");
+            e.Property(x => x.VirksomhetId).HasColumnName("virksomhet_id");
+            e.Property(x => x.Kilde).HasColumnName("kilde");
+            e.Property(x => x.EksternId).HasColumnName("ekstern_id");
+            e.Property(x => x.EksterntNavn).HasColumnName("eksternt_navn");
+            e.Property(x => x.Lenke).HasColumnName("lenke");
+            e.Property(x => x.Koblingsregel).HasColumnName("koblingsregel");
+            e.Property(x => x.Sitering).HasColumnName("sitering");
+            e.Property(x => x.Godkjenning).HasColumnName("godkjenning");
+            e.Property(x => x.OppdagelsesKilde).HasColumnName("oppdagelses_kilde");
+            e.Property(x => x.OpprettetAv).HasColumnName("opprettet_av");
+            e.Property(x => x.OpprettetTidspunkt).HasColumnName("opprettet_tidspunkt");
+            e.HasOne<Virksomhet>().WithMany().HasForeignKey(x => x.VirksomhetId).OnDelete(DeleteBehavior.Cascade);
+            e.HasIndex(x => new { x.Kilde, x.EksternId }).IsUnique().HasDatabaseName("ux_virksomhet_eksterne_referanser_kilde_id");
+            e.HasIndex(x => x.VirksomhetId).HasDatabaseName("ix_virksomhet_eksterne_referanser_virksomhet");
         });
 
         // [FJERNET, issue #311 «Strukturmodell 6», 2026-10-07] myndighetstildelinger og gruppe_medlemskap

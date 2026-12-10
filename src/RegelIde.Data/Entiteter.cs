@@ -3561,3 +3561,44 @@ public sealed class AktortypeUtsagnEntitet
     public string? SistEndretAv { get; set; }
     public DateTimeOffset? SistEndretTidspunkt { get; set; }
 }
+
+/// <summary>
+/// [Ny, prosjekteierens avgjørelse 2026-12-08] En aktør koblet til en enhet i et eksternt register som ekstern dokumentasjon, i dag bare
+/// Forvaltningsdatabasen (Sikt). Raden sier «denne aktøren er enhet <see cref="EksternId"/> i registeret», med regelen som koblet dem, navnet
+/// der og Sikts sitering. Den er aldri hjemmel (CLAUDE.md §24), og den endrer ikke aktørens navn, orgnr eller nivå. Se docs/37 §9.
+/// <para>
+/// Hvorfor egen tabell og ikke et felt på <see cref="Virksomhet"/>: én aktør kan være flere enheter (etaten og hovedkontoret), koblingen er et
+/// maskinelt forslag med egen godkjenning, og den må kunne avvises uten at aktøren endres. <c>(kilde, ekstern_id)</c> er unik: én enhet kobles
+/// til høyst én aktør.
+/// </para>
+/// </summary>
+public sealed class VirksomhetEksternReferanseEntitet
+{
+    public Guid Id { get; set; }
+    public required Guid VirksomhetId { get; set; }
+
+    /// <summary><c>forvaltningsdatabasen</c> (CHECK <c>ck_virksomhet_eksterne_referanser_kilde</c>).</summary>
+    public required string Kilde { get; set; }
+
+    /// <summary>Enhetens id i registeret (Forvaltningsdatabasens <c>idnum</c>).</summary>
+    public required string EksternId { get; set; }
+
+    /// <summary>Navnet i registeret da koblingen ble laget. Bare til visning; aktørens navn endres ikke.</summary>
+    public required string EksterntNavn { get; set; }
+
+    public required string Lenke { get; set; }
+
+    /// <summary>Hvordan koblingen ble funnet: <c>orgnr</c>, <c>navn</c> (eksakt navn, ingen orgnr hos oss) eller <c>ny</c> (aktøren ble opprettet
+    /// fra registeret).</summary>
+    public required string Koblingsregel { get; set; }
+
+    /// <summary>Sikts faste sitering med hentedatoen, og hva enheten er der (grunnenhet, tilknytningsform, departement).</summary>
+    public required string Sitering { get; set; }
+
+    /// <summary><see cref="Strukturkanter.Statuser"/>.</summary>
+    public string Godkjenning { get; set; } = Strukturkanter.MaskineltForeslatt;
+    public string? OppdagelsesKilde { get; set; }
+
+    public required string OpprettetAv { get; set; }
+    public DateTimeOffset OpprettetTidspunkt { get; set; }
+}

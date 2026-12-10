@@ -22,9 +22,6 @@ public sealed record FdbEnhet(int Id, string Navn, string? Kortnavn, string? Til
     string? Nedlagt, string? Nedleggelsestype, bool Aktiv, IReadOnlyList<long> Organisasjonsnumre, IReadOnlyList<FdbRelasjon> OpprettetFra,
     IReadOnlyList<FdbRelasjon> NedlagtTil, IReadOnlyList<FdbHendelse> Endringshistorie, string Lenke);
 
-/// <summary>[Ny, 2026-12-08] Det som trengs for å koble en aktør til en enhet: navn, kortnavn, om den er aktiv og organisasjonsnumrene.</summary>
-public sealed record FdbGrunndata(int Id, string Navn, string? Kortnavn, bool Aktiv, IReadOnlyList<long> Organisasjonsnumre);
-
 /// <summary>[Ny, 2026-12-08] En lov registrert på en enhet. <paramref name="Nummer"/> er lovens dato og nummer som tall (20010615059 = lov
 /// 15. juni 2001 nr. 59); nummer 0 betyr en lov uten nummer.</summary>
 public sealed record FdbLov(long Nummer, string Navn, string? Url)
@@ -40,6 +37,17 @@ public sealed record FdbLov(long Nummer, string Navn, string? Url)
         }
     }
 }
+
+/// <summary>[Ny, prosjekteierens avgjørelse 2026-12-08] Én rad i uttaket «Lag tabell» (<c>/api/v1/tabell</c>, siden
+/// forvaltningsdatabasen.sikt.no/tabell): en enhet som er aktiv på datoen, med tilknytningsform, grunnenhet, organisasjonsnummer og
+/// overordnet departement. Feltene er databasens; ingenting er tolket.</summary>
+public sealed record FdbTabellrad(int Id, string Navn, string? Kortnavn, int? Tilknytningsform, string? Grunnenhet, int? DepartementId,
+    string? Departement, string? Orgnr);
+
+/// <summary>[Ny, 2026-12-08] Enhetens plass i hierarkiet: grunnenheten og den nærmeste overordnede enheten (<paramref name="OverordnetId"/>),
+/// som kan være et departement, en etat eller en annen enhet.</summary>
+public sealed record FdbGrunndata(int Id, string Navn, string? Kortnavn, int? Grunnenhet, int? Tilknytningsform, int? OverordnetId,
+    string? Overordnet, bool Aktiv, IReadOnlyList<long> Organisasjonsnumre);
 
 /// <summary>Svaret med kildeangivelsen og forbeholdet som alltid følger med.</summary>
 public sealed record FdbSvar<T>(T Data, string Sitering, string Forbehold, DateTimeOffset Hentet, bool FraCache);
@@ -64,6 +72,8 @@ public sealed class ForvaltningsdatabaseKlient(HttpClient http)
 {
     public const string ApiBase = "https://forvaltningsdatabasen-api.sikt.no";
     public const string Nettsted = "https://forvaltningsdatabasen.sikt.no/";
+    /// <summary>[Ny, 2026-12-08] Kildenavnet i <see cref="VirksomhetEksternReferanseEntitet.Kilde"/>.</summary>
+    public const string KildeFdb = "forvaltningsdatabasen";
     public static TimeSpan CacheVarighet { get; set; } = TimeSpan.FromHours(24);
     public static TimeSpan Pause { get; set; } = TimeSpan.FromMilliseconds(300);
 
@@ -116,6 +126,38 @@ public sealed class ForvaltningsdatabaseKlient(HttpClient http)
         return new FdbSvar<FdbEnhet>(enhet, Sitering(hentet), Forbehold, hentet, e.FraCache && h.FraCache);
     }
 
+    /// <summary>
+    /// [Ny, prosjekteierens avgjørelse 2026-12-08] Alle enheter som er aktive på <paramref name="dato"/>, med tilknytningsformene og
+    /// grunnenhetene i <paramref name="tilknytningsformer"/> og <paramref name="grunnenheter"/>. Det er det samme uttaket som siden «Lag tabell»
+    /// (forvaltningsdatabasen.sikt.no/tabell) gir, og det er åpent uten token. Variablene er langt og kort navn, tilknytningsform, grunnenhet,
+    /// organisasjonsnummer og overordnet departement (id og navn). Ett kall.
+    /// </summary>
+    public async Task<FdbSvar<IReadOnlyList<FdbTabellrad>>> TabellAsync(DateOnly dato, IEnumerable<int> tilknytningsformer, IEnumerable<string> grunnenheter,
+        CancellationToken ct = default)
+    {
+        var q = $"/api/v1/tabell?y={dato.Year}&m={dato.Month}&d={dato.Day}&"
+            + string.Join("&", tilknytningsformer.Select(t => $"t={t}")) + "&" + string.Join("&", grunnenheter.Select(g => $"g={Uri.EscapeDataString(g)}"))
+            + "&v=1&v=2&v=3&v=4&v=41&v=7&v=8";
+        var (json, hentet, fraCache) = await HentAsync(q, ct);
+        var t = JsonSerializer.Deserialize<Tabellsvar>(json!, Json);
+        static string? V(Dictionary<string, string?>? d, string k) => d is not null && d.TryGetValue(k, out var v) && !string.IsNullOrWhiteSpace(v) ? v.Trim() : null;
+        static int? I(string? v) => int.TryParse(v, NumberStyles.Integer, CultureInfo.InvariantCulture, out var i) ? i : null;
+        var rader = (t?.Rader ?? []).Select(r => new FdbTabellrad(r.Idnum, V(r.Verdier, "1") ?? "", V(r.Verdier, "2"), I(V(r.Verdier, "3")), V(r.Verdier, "4"),
+            I(V(r.Verdier, "7")), V(r.Verdier, "8"), V(r.Verdier, "41"))).ToList();
+        return new FdbSvar<IReadOnlyList<FdbTabellrad>>(rader, Sitering(hentet), Forbehold, hentet, fraCache);
+    }
+
+    /// <summary>[Ny, 2026-12-08] Grunnenhet og nærmeste overordnede enhet for én enhet (bare <c>/api/v1/enheter/{id}</c>, uten endringshistorien).
+    /// Null når databasen ikke har enheten.</summary>
+    public async Task<FdbSvar<FdbGrunndata>?> GrunndataAsync(int id, CancellationToken ct = default)
+    {
+        var e = await HentAsync($"/api/v1/enheter/{id}", ct, tillat404: true);
+        if (e.Json is null) return null;
+        var r = JsonSerializer.Deserialize<Enhetsrad>(e.Json, Json)!;
+        return new FdbSvar<FdbGrunndata>(new FdbGrunndata(r.Id, r.Name ?? "", r.ShortName, r.Grunnenhet, r.AffiliationType, r.ParentId, r.ParentName,
+            r.Active ?? r.Dissolved is null, r.OrganizationNumbers ?? []), Sitering(e.Hentet), Forbehold, e.Hentet, e.FraCache);
+    }
+
     public static string Lenke(int id) => $"{Nettsted}enheter/{id}";
 
     /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-08, docs/37 oppfølger 1] Enheten i Forvaltningsdatabasen som organisasjonsnummeret er
@@ -135,16 +177,6 @@ public sealed class ForvaltningsdatabaseKlient(HttpClient http)
             }
         }
         return new FdbSvar<int?>(id, Sitering(hentet), Forbehold, hentet, fraCache);
-    }
-
-    /// <summary>[Ny, 2026-12-08] Grunndataene for én enhet uten endringshistorien (ett kall, samme cache som <see cref="EnhetAsync"/>). Null ved 404.</summary>
-    public async Task<FdbSvar<FdbGrunndata>?> GrunndataAsync(int id, CancellationToken ct = default)
-    {
-        var (json, hentet, fraCache) = await HentAsync($"/api/v1/enheter/{id}", ct, tillat404: true);
-        if (json is null) return null;
-        var r = JsonSerializer.Deserialize<Enhetsrad>(json, Json)!;
-        return new FdbSvar<FdbGrunndata>(new FdbGrunndata(r.Id, r.Name ?? "", r.ShortName, r.Active ?? r.Dissolved is null, r.OrganizationNumbers ?? []),
-            Sitering(hentet), Forbehold, hentet, fraCache);
     }
 
     /// <summary>[Ny, 2026-12-08] Lovene registrert på enheten (<c>/api/v1/enheter/{id}/lovdata</c>, åpent, docs/37 §1): nummer, navn og lenke. Ingen
@@ -203,7 +235,10 @@ public sealed class ForvaltningsdatabaseKlient(HttpClient http)
     private sealed record Relasjonsrad(int Id, string? Name);
     private sealed record Enhetsrad(int Id, string? Name, string? ShortName, string? AffiliationTypeName, string? ParentName, string? Established,
         string? EstablishmentType, string? Dissolved, string? DissolutionType, bool? Active, List<long>? OrganizationNumbers,
-        List<Relasjonsrad>? CreationRelations, List<Relasjonsrad>? DissolutionRelations);
+        List<Relasjonsrad>? CreationRelations, List<Relasjonsrad>? DissolutionRelations, int? AffiliationType = null, int? Grunnenhet = null,
+        int? ParentId = null);
+    private sealed record Tabellsvar(string? Dato, int? Antall, List<Tabellrad>? Rader);
+    private sealed record Tabellrad(int Idnum, Dictionary<string, string?>? Verdier);
     private sealed record Hendelsesrad(int? Id, int? Endringskode, string? EndringskodeNavn, string? Tidspunkt, bool? BekreftetDato, string? LangtNavn,
         string? KortNavn, string? OverordnetNavn, List<Relasjonsrad>? Relasjoner, string? Dok, List<JsonElement>? Stortingetsaksnummer);
 }
