@@ -1,0 +1,118 @@
+{
+ "runde": 1,
+ "rolle": "modellerer",
+ "dato": "2026-12-10",
+ "merknad": "Modellererens svar på juristens utfordringer i runde 1. Ingenting er skrevet til den delte basen. Rettingene i basen er forslag til prosjekteieren (resultat.json, «rettinger»). Én retting i kortene: funngruppene ble skilt på tittelen, ikke på rettskilden, så H02 g3 slo sammen to instrukser med samme tittel (FOR-2013-12-13-1498 og FOR-2020-01-31-101). inndata.py skiller nå på rettskildens id, og H02 har fått g4 = FOR-2020-01-31-101. Kortene fra runde 1 står i runde1/inndata-runde1.json. Juristens vurdering er ikke endret.",
+ "kort": [
+  {
+   "id": "H01",
+   "svar": "aksepter",
+   "retting": "Utenfor raden. Mekanismen skriver ingen utgått navneform. Forslag (ikke bygget): når et H3-funn er selve navnevedtaket, skrives det gamle navnet («Norsk Romsenter») som utgått navneform med hjemmel i vedtaket."
+  },
+  {
+   "id": "H02",
+   "svar": "aksepter",
+   "retting": "Kortet er rettet: g3 i runde 1 var to rettskilder med samme tittel. Den gjeldende instruksen FOR-2020-01-31-101 VAR funnet (som H1), men kortet viste den bare som en del av g3. Nå er g3 = FOR-2013-12-13-1498 og g4 = FOR-2020-01-31-101. Vurder g4. At 2004- og 2013-instruksen står som Gjeldende i korpuset, er en kildefeil som hører hjemme i korpuset, ikke i denne mekanismen. Målingen bruker likevel din klasse (grunnlaget er ikke gjeldende = feil), og typen (riktig_type) rapporteres for seg. Navneformens hjemmel og R med hjemmel i § 1 første ledd (tekstfunn) er akseptert som rettingsforslag."
+  },
+  {
+   "id": "H03",
+   "svar": "delvis",
+   "retting": "Aksepter at Instruks for redningstjenesten 2013 er opphevet og at hjemmelen bør flyttes til organisasjonsplanen FOR-2019-12-06-1740 punkt 1-3 annet ledd. Men grunnen til at H2 ikke slo til der, er ikke organordet: «virksomhet» står i organordlista. Regelen krever artikkelen et/en/ei/eit etter «er», og planen sier «er den sentrale offentlige virksomhet». Det endrer ikke klassen din, bare forslaget til regelendring (tillat «den» foran organordet)."
+  },
+  {
+   "id": "H04",
+   "svar": "aksepter",
+   "retting": "Navneformen af655ea7-a2a7-43d3-b1b4-34a0da8f45de bør være «Norsk kulturminnefond» med hjemmel i FOR-2003-06-27-801 § 5 første ledd (tekstfunn). Søket i korpuset bruker allerede navnet uten tillegget etter komma (Sokenavn), men navnekilden ble valgt på hele navnet. Regelforslaget er akseptert (ikke bygget)."
+  },
+  {
+   "id": "H05",
+   "svar": "aksepter",
+   "retting": "Navneformen 215a62bd-c1bf-418c-bb03-389d451cfeec bør få hjemmel i FOR-2021-06-04-2544 § 1 første ledd. R kan få hjemmel samme sted (tekstfunn). Statusen til 2018-instruksen er en kildefeil i korpuset. Utgått navn (Det norske fredskorpset) er utenfor raden."
+  },
+  {
+   "id": "H06",
+   "svar": "aksepter",
+   "retting": "H1 strammes inn (ikke bygget): tittelen skal være «Instruks for NAVN», eventuelt endringsvedtak i den, ikke samarbeids- eller oppgaveinstrukser. Registernavnet «… DEN SENTRALE ENHET» er rått etter #158; navneformen «Politiets sikkerhetstjeneste» bærer navnet, slik du sier."
+  },
+  {
+   "id": "H08",
+   "svar": "aksepter",
+   "retting": "Ny type for «lov om NAVN» i tittelen (ikke bygget), og H2 krever at aktøren er objekt for «opprette»."
+  },
+  {
+   "id": "H09",
+   "svar": "aksepter",
+   "retting": "R kan få hjemmel i FOR-1953-03-20-3454 med departementets livsløp som premiss. Navnevedtaket er ikke funnet; følgeendringene står som usikre. Utgått navneform «Sysselmannen på Svalbard» er utenfor raden."
+  },
+  {
+   "id": "C01",
+   "svar": "aksepter",
+   "retting": "Regelforslaget A3 (underenhet med hovedenhet = orgnr hos nøyaktig én aktør med samme navn → koble) er akseptert, ikke bygget. Forslaget om å koble 37a3d407 til enhet 7824 går til prosjekteieren."
+  },
+  {
+   "id": "C02",
+   "svar": "aksepter",
+   "retting": "Som C01: koble bd70cc5b til enhet 38602."
+  },
+  {
+   "id": "C03",
+   "svar": "aksepter",
+   "retting": "Som C01: koble fbd69b93 til enhet 7810, uten ny R før tilknytningsformen er avklart."
+  },
+  {
+   "id": "C04",
+   "svar": "aksepter",
+   "retting": "Som C01: koble 2331338e til enhet 57043."
+  },
+  {
+   "id": "C05",
+   "svar": "delvis",
+   "retting": "Aksepter: Domstoladministrasjonen (34e89712) kobles til enhet 13658, det skal ikke være noen «ledes av» fra Domstoladministrasjonen til domstolene, og ingen R administrativt_underordnet fra domstolene til Justis- og beredskapsdepartementet. Avvis at etaten ikke skal bli aktør: prosjekteierens avgjørelse i docs/37 §11.6 punkt 3 nevner Domstolsetaten og Domstoladministrasjonen ved navn og sier at begge blir aktører. Det er bindende her. Det avgjørelsen ikke låser, er typen på koblingen. Forslaget er derfor: opprett DOMSTOLENE I NORGE (984195796, STAT) som aktør koblet til enhet 13657, uten R til departementet, og med en kobling som sier at Domstoladministrasjonen har den sentrale administrasjonen av domstolene (domstolloven § 33), ikke at den leder dem. At dette strider mot «direktoratet leder etaten» i teksten, legges fram for prosjekteieren som et unntak fra ordlyden, ikke som et avslag på avgjørelsen."
+  },
+  {
+   "id": "C06",
+   "svar": "aksepter",
+   "retting": "Koble 6b38d6a7 til enhet 13655, opprett POLITIET (915429785) koblet til enhet 55340 med navneform «Politiet» (politiloven § 15 første ledd) og R ledes_av departementet, og la koblingen direktorat → etat vise at ledelsen er delegert."
+  },
+  {
+   "id": "C07",
+   "svar": "aksepter",
+   "retting": "Første alternativ, fordi §11.6 punkt 3 sier at både etat og leder blir aktører: opprett RIKSADVOKATEN (971524758) koblet til enhet 13618 med navneform etter strpl. § 56, og DEN HØYERE PÅTALEMYNDIGHET (979529805) koblet til enhet 55310 med ledes_av Riksadvokaten og R administrativt_underordnet JD avgrenset etter strpl. § 55 første ledd."
+  },
+  {
+   "id": "C08",
+   "svar": "aksepter",
+   "retting": "Opprett Husleietvistutvalget uten orgnr, navneform etter husleieloven § 12-5, koblet til enhet 9631. Ingen R før omorganiseringsvedtaket (LOV-2025-12-22-127) er lest; endringsteksten mangler i korpuset."
+  },
+  {
+   "id": "C09",
+   "svar": "aksepter",
+   "retting": "To aktører uten orgnr. Presisering: aktøren har bare ett orgnr-felt, og det er hovedenheten (#158). Underenhetens orgnr legges derfor ikke i det feltet; det er dokumentert gjennom koblingen til enhet 21822 i Forvaltningsdatabasen. Fellesaktøren for 971578807 er et valg for prosjekteieren."
+  },
+  {
+   "id": "C10",
+   "svar": "aksepter",
+   "retting": "Som C09, med enhet 21765."
+  },
+  {
+   "id": "S04",
+   "svar": "aksepter",
+   "retting": "Typene «lov om NAVN» og kortformer definert i parentes (ikke bygget); R kan få hjemmel i diskrimineringsombudsloven § 4 annet ledd."
+  },
+  {
+   "id": "S05",
+   "svar": "aksepter",
+   "retting": "Typen «vedtekter for NAVN» (ikke bygget); R kan få hjemmel i vedtektene § 5 første ledd."
+  },
+  {
+   "id": "S11",
+   "svar": "aksepter",
+   "retting": "Som S04: «lov om NAVN», og nynorsk «skipast» i H2 (ikke bygget)."
+  },
+  {
+   "id": "S15",
+   "svar": "aksepter",
+   "retting": "Navneformen 5511a743-61c7-4890-b771-22730a8a739f bør være «Universitetet i Tromsø – Norges arktiske universitet» (tankestrek) med hjemmel i korpuset. Søket normaliserer strekene (ikke bygget)."
+  }
+ ]
+}

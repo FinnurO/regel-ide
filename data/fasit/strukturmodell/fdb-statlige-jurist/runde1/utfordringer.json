@@ -1,0 +1,1342 @@
+[
+ {
+  "id": "H01",
+  "dom": "innvending",
+  "gjelder": "utenfor_raden",
+  "alvor": "lav",
+  "innvending": "Aktøren, orgnr 886028482, navneformen og R administrativt_underordnet til Nærings- og fiskeridepartementet holder. H3-funnet er selve navnevedtaket (kgl.res. FOR-2025-03-28-573: «Norsk Romsenters navn endres til Direktoratet for romvirksomhet …»). Vedtaket sier navnebytte, ikke nedleggelse og oppretting, så det er samme identitet (CLAUDE.md §24). Det som mangler: det tidligere navnet «Norsk Romsenter» står i 38 ledd i 9 gjeldende kilder (blant dem FOR-2025-06-20-1136 §§ 7, 8 og 12) og er ikke lagt inn som utgått navneform. De leddene blir ikke koblet til aktøren.",
+  "retting": null,
+  "ny_rad": {
+   "navneform": "Norsk Romsenter",
+   "navneformgrunn": "utgatt",
+   "gyldig_til": "2025-08-31",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2025/03/28/573/nor/ledd-1",
+   "kunnskapsstatus": "tekstfunn"
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2025-03-28-573 ledd 1 (Endring av navn på Norsk Romsenter)",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Enhetsregisteret 886028482 (https://data.brreg.no/enhetsregisteret/api/enheter/886028482)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 52972 (https://forvaltningsdatabasen.sikt.no/enheter/52972). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "riktig",
+    "riktig_type": "H3 navnevedtak",
+    "merknad": "Selve navnevedtaket (kgl.res. 28.3.2025), i kraft 1.9.2025."
+   }
+  ],
+  "argument": "Navnevedtaket står i korpuset, og ordlyden «navn endres til» gir samme identitet (docs/33 §5.9). Enhetsregisteret har 886028482 som aktiv hovedenhet (ORGL, 6100) med NFD som overordnet, og Forvaltningsdatabasen har samme departement og en navneendring 1.9.2025. En omdanning fra senter til direktorat endrer tilknytningsform, ikke identitet. Etter mønsteret i docs/33 §5.9 (navneform utgått med hjemmel i navnevedtaket) bør det gamle navnet legges inn, ellers blir 38 ledd stående uten aktør. [slutning] Ingen kilde i korpuset sier hvilket departement direktoratet hører under; R er eksternt dokumentert, og det er riktig status.",
+  "motargument": null
+ },
+ {
+  "id": "H02",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Aktøren og R til Utenriksdepartementet holder, men to av tre funngrupper peker på opphevede instrukser, og den gjeldende instruksen er ikke funnet. FOR-2004-03-26-576 (g2) ble opphevet ved FOR-2013-12-13-1498 § 7 annet ledd, og FOR-2013-12-13-1498 (g3) ble opphevet ved FOR-2020-01-31-101 (Lovdata). Korpuset har alle tre med status Gjeldende. Den gjeldende hovedinstruksen FOR-2020-01-31-101 ligger i korpuset og sier i § 1 første ledd at Norad er «administrativt underlagt Utenriksdepartementet», men den kom ikke med i funnene. g1 (FOR-2024-08-19-1982) er et rent endringsvedtak i 2020-instruksen og holder som H1, men hjemmelen bør være hovedinstruksen. Navneformens hjemmel er et merverdiavgiftsvedtak fra 2010; hovedinstruksen er et bedre grunnlag.",
+  "retting": {
+   "hjemmelstype[2]": "ingen: opphevet ved FOR-2013-12-13-1498 § 7 annet ledd",
+   "hjemmelstype[3]": "ingen: opphevet ved FOR-2020-01-31-101",
+   "navneform": "Direktoratet for utviklingssamarbeid, hjemmel FOR-2020-01-31-101 § 1 første ledd (tekstfunn)",
+   "tiltak": "Legg til FOR-2020-01-31-101 som H1-funn, og gi R administrativt_underordnet hjemmel i § 1 første ledd (tekstfunn) i stedet for eksternt dokumentert. Rett statusen til de to opphevede instruksene i korpuset."
+  },
+  "ny_rad": {
+   "type": "K eller R (avgrenset)",
+   "fra": "Klima- og miljødepartementet",
+   "til": "Direktoratet for utviklingssamarbeid",
+   "avgrensning": "saker som gjelder klima- og skogsatsingen",
+   "hjemmel": "FOR-2020-01-31-101 § 1 første ledd annet punktum",
+   "merknad": "Norad er her underlagt KLD faglig, ikke administrativt. Typen må vurderes; den er ikke administrativt_underordnet."
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2020-01-31-101 § 1 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2013-12-13-1498 § 7 annet ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Lovdata, FOR-2013-12-13-1498: «Opphevet ved vedtak 31 jan 2020 nr. 101», lest 2026-12-10",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2024-08-19-1982",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 971277882 (https://data.brreg.no/enhetsregisteret/api/enheter/971277882)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 4802 (https://forvaltningsdatabasen.sikt.no/enheter/4802). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "riktig",
+    "riktig_type": "H1 instruks",
+    "merknad": "Rent endringsvedtak i gjeldende hovedinstruks FOR-2020-01-31-101; hjemmelen bør være hovedinstruksen."
+   },
+   {
+    "g": 2,
+    "maling": "feil",
+    "riktig_type": "H1 instruks",
+    "merknad": "Instruks for aktøren, men opphevet ved FOR-2013-12-13-1498 § 7 annet ledd."
+   },
+   {
+    "g": 3,
+    "maling": "feil",
+    "riktig_type": "H1 instruks",
+    "merknad": "Instruks for aktøren, men opphevet ved FOR-2020-01-31-101 (Lovdata). Korpuset sier Gjeldende."
+   }
+  ],
+  "argument": "Trinn 1–3: 2013-instruksen opphever selv 2004-instruksen (§ 7 annet ledd), og Lovdata oppgir at 2013-instruksen er opphevet ved FOR-2020-01-31-101. En opphevet instruks er ikke grunnlag for aktøren i dag. 2020-instruksen har både navnet og underordningen ordrett, så R kan få kunnskapsstatus tekstfunn med hjemmel i korpuset. Annet punktum («I saker som gjelder klima- og skogsatsingen, er Norad underlagt Klima- og miljødepartementet») er en avgrenset faglig underordning til et annet departement som ikke fanges av én R til UD. Forvaltningsdatabasen bekrefter instruksbyttet 1.2.2020, men er ikke hjemmel. Orgnr 971277882 er aktiv hovedenhet med UD som overordnet.",
+  "motargument": null
+ },
+ {
+  "id": "H03",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Aktøren og R til Justis- og beredskapsdepartementet holder, men både H2-funnet og navneformens hjemmel står i Instruks for redningstjenesten FOR-2013-09-13-1102, som er opphevet (Lovdata: opphevet ved FOR-2015-06-19-677, som igjen er opphevet ved FOR-2019-12-06-1740 fra 1.2.2020). Korpuset har 2013-instruksen som Gjeldende. Den gjeldende Organisasjonsplan for redningstjenesten FOR-2019-12-06-1740 ligger i korpuset og sier i punkt 1-3 annet ledd at Hovedredningssentralen «er den sentrale offentlige virksomhet for ledelse og koordinering av redningsaksjoner» og «er underlagt Justis- og beredskapsdepartementet». Regelen fanget den ikke fordi «virksomhet» ikke er et organord.",
+  "retting": {
+   "hjemmelstype[1]": "ingen: kilden er opphevet",
+   "navneform": "Hovedredningssentralen, hjemmel FOR-2019-12-06-1740 kap-1/rom-1-3/ledd-2 (tekstfunn)",
+   "tiltak": "Flytt navneformens hjemmel til organisasjonsplanen 2019, bruk punkt 1-3 annet ledd som H2-funn og som hjemmel for R (tekstfunn). Rett statusen til FOR-2013-09-13-1102 i korpuset."
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2019-12-06-1740 kap. 1 punkt 1-3 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdata, FOR-2013-09-13-1102 (opphevet ved FOR-2015-06-19-677) og FOR-2015-06-19-677 (opphevet ved FOR-2019-12-06-1740), lest 2026-12-10",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 971390425 (https://data.brreg.no/enhetsregisteret/api/enheter/971390425)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13654 (https://forvaltningsdatabasen.sikt.no/enheter/13654). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 58068 (https://forvaltningsdatabasen.sikt.no/enheter/58068). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "feil",
+    "riktig_type": "H2 oppretting",
+    "merknad": "Status- og organiseringsbestemmelse i opphevet instruks (FOR-2013-09-13-1102). Det gjeldende grunnlaget er FOR-2019-12-06-1740 punkt 1-3 annet ledd."
+   }
+  ],
+  "argument": "Trinn 1 og 7: ordlyden i 2013-instruksen passer, men instruksen gjelder ikke. Organisasjonsplanen 2019 er gjeldende og har både navnet og underordningen. Det er én virksomhet med én administrativ ledelse siden 2020 (Forvaltningsdatabasen, ekstern merknad), og planen sier at den består av to avdelinger, så det er riktig med én aktør og begge enhetene i Forvaltningsdatabasen koblet. Orgnr 971390425 er aktiv hovedenhet med JD som overordnet.",
+  "motargument": null
+ },
+ {
+  "id": "H04",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Gjeldende navneform er «Norsk kulturminnefond, Sekretariatet», Forvaltningsdatabasens navn på sekretariatsenheten. Det er ikke aktørens navn. Vedtektene (FOR-2003-06-27-801, gjeldende, sist endret 2022) bruker «Norsk kulturminnefond» (§ 5 første ledd: «Norsk kulturminnefond er et statlig forvaltningsorgan, og består av styre og administrasjon») og «Kulturminnefondets administrasjon». CLAUDE.md §24 advarer mot dette: en enhet i Forvaltningsdatabasen kan være et sekretariat. Aktøren (orgnr 985980101, NORSK KULTURMINNEFOND), R til Klima- og miljødepartementet og H2-funnet holder.",
+  "retting": {
+   "navneform": "Norsk kulturminnefond, hjemmel FOR-2003-06-27-801 § 5 første ledd (tekstfunn)",
+   "tiltak": "Erstatt navneformen. Regel: når navnet fra Forvaltningsdatabasen har et tillegg etter komma («, Sekretariatet», «, Styret»), søk korpuset også på navnet uten tillegget før navnet blir eksternt dokumentert."
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2003-06-27-801 § 5 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2003-06-27-801 §§ 6 og 8 (departementet oppnevner styret og direktøren)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Lovdata, FOR-2003-06-27-801, lest 2026-12-10",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 985980101 (https://data.brreg.no/enhetsregisteret/api/enheter/985980101)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 20603 (https://forvaltningsdatabasen.sikt.no/enheter/20603). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "riktig",
+    "riktig_type": "H2 oppretting",
+    "merknad": "Status- og organiseringsbestemmelse («er et statlig forvaltningsorgan»), ikke et opprettingsvedtak. Den faller innenfor H2 slik regelen er definert."
+   }
+  ],
+  "argument": "Trinn 1–3: § 5 gir både navnet og statusen som statlig forvaltningsorgan, og KLD er den som tildeler midler og oppnevner styret og direktøren (§§ 5, 6 og 8). Det støtter R til KLD [slutning: vedtektene sier ikke «administrativt underlagt»]. Navnet «Norsk kulturminnefond, Sekretariatet» står ikke i korpuset og ikke i vedtektene. Det er et registernavn for sekretariatet i Forvaltningsdatabasen, og et sekretariat er ikke aktøren. Enhetsregisteret har «NORSK KULTURMINNEFOND» som hovedenhet. Aktørtypen er organ, ikke ordning (fond): fondet ble omdannet til forvaltningsorgan i 2013 (Forvaltningsdatabasen, ekstern merknad), og vedtektene § 5 sier det samme.",
+  "motargument": null
+ },
+ {
+  "id": "H05",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Aktøren og R til Utenriksdepartementet holder, men g1 og navneformens hjemmel er Instruks for NOREC FOR-2018-08-10-1242, som er opphevet (Lovdata: opphevet ved vedtak 4. juni 2021, i kraft 10. juni 2021). Den gjeldende instruksen FOR-2021-06-04-2544 (g2) har navnet og underordningen i § 1 første ledd: «Norsk senter for utvekslingssamarbeid (Norec) er et forvaltningsorgan som er administrativt underlagt Utenriksdepartementet.» Korpuset har 2018-instruksen som Gjeldende. Det tidligere navnet (Det norske fredskorpset, jf. 2018-instruksen § 11) mangler som utgått navneform.",
+  "retting": {
+   "hjemmelstype[1]": "ingen: opphevet",
+   "navneform": "Norsk senter for utvekslingssamarbeid, hjemmel FOR-2021-06-04-2544 § 1 første ledd (tekstfunn)",
+   "tiltak": "Flytt navneformens hjemmel til 2021-instruksen, gi R hjemmel i § 1 første ledd (tekstfunn), og rett statusen til 2018-instruksen."
+  },
+  "ny_rad": {
+   "navneform": "Det norske fredskorpset",
+   "navneformgrunn": "utgatt",
+   "merknad": "navnebyttet 2018 (Forvaltningsdatabasen); vedtaket som byttet navnet må finnes før identiteten slås fast (CLAUDE.md §24). 2018-instruksen § 11 sier at den erstatter instruksen for Det norske fredskorpset."
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2021-06-04-2544 § 1 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdata, FOR-2018-08-10-1242: opphevet ved vedtak 4. juni 2021 (i kraft 10. juni 2021), lest 2026-12-10",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2018-08-10-1242 § 11",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 981965132 (https://data.brreg.no/enhetsregisteret/api/enheter/981965132)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 4603 (https://forvaltningsdatabasen.sikt.no/enheter/4603). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "feil",
+    "riktig_type": "H1 instruks",
+    "merknad": "Instruks for aktøren, men opphevet 10.6.2021."
+   },
+   {
+    "g": 2,
+    "maling": "riktig",
+    "riktig_type": "H1 instruks",
+    "merknad": "Gjeldende instruks; § 1 første ledd er også H2 etter regelens definisjon og hjemmel for R."
+   }
+  ],
+  "argument": "Trinn 1 og 7: begge instruksene er instrukser for aktøren, men bare 2021-instruksen gjelder. Lovdata oppgir at 2018-instruksen er opphevet ved et vedtak 4. juni 2021 (Lovdata viser nr. 2545, korpuset har den nye instruksen som nr. 2544; ikke kontrollert om det er to vedtak). Orgnr 981965132 er aktiv hovedenhet med UD som overordnet.",
+  "motargument": null
+ },
+ {
+  "id": "H06",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Aktøren og R til Justis- og beredskapsdepartementet holder. g1 og g2 holder: PST-instruksen FOR-2005-08-19-920 er gjeldende (Lovdata, sist endret 2021) og sier i § 2 at PST er «politifaglig og administrativt direkte underlagt Justisdepartementet». R kan altså få hjemmel i korpuset. g3–g5 holder ikke: Instruks om samarbeidet mellom Etterretningstjenesten og PST (FOR-2006-10-13-1151) og endringene i den er en oppgaveinstruks for to organer. Den forutsetter PST, men er ikke instruksen for PST og ikke et grunnlag for aktøren. Merk også at orgnr 974769484 er «DEN SENTRALE ENHET», mens det rettslige organet PST etter instruksen § 2 består av den sentrale enheten og underordnede enheter. Det er godt nok som registerattributt (#385), men registernavnet er ikke aktørens navn.",
+  "retting": {
+   "hjemmelstype[3]": "nevnt (oppgaveinstruks, ikke grunnlag)",
+   "hjemmelstype[4]": "nevnt (oppgaveinstruks, ikke grunnlag)",
+   "hjemmelstype[5]": "nevnt (oppgaveinstruks, ikke grunnlag)",
+   "tiltak": "Stram inn H1: tittelen skal være «Instruks for NAVN» (eventuelt med parentes), uten et tillegg som «om samarbeidet mellom», «sitt arbeid med» eller «om endringer i instruks … om samarbeid». Gi R hjemmel i FOR-2005-08-19-920 § 2 (tekstfunn)."
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2005-08-19-920 § 2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdata, FOR-2005-08-19-920, lest 2026-12-10",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2006-10-13-1151",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 974769484 (https://data.brreg.no/enhetsregisteret/api/enheter/974769484)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13510 (https://forvaltningsdatabasen.sikt.no/enheter/13510). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "riktig",
+    "riktig_type": "H1 instruks",
+    "merknad": "Endringsvedtak i gjeldende PST-instruks."
+   },
+   {
+    "g": 2,
+    "maling": "riktig",
+    "riktig_type": "H1 instruks",
+    "merknad": "Gjeldende hovedinstruks; § 2 er hjemmel for R."
+   },
+   {
+    "g": 3,
+    "maling": "feil",
+    "riktig_type": "nevnt",
+    "merknad": "Endring i samarbeidsinstruks E-tjenesten/PST: oppgaveinstruks, ikke instruks for aktøren."
+   },
+   {
+    "g": 4,
+    "maling": "feil",
+    "riktig_type": "nevnt",
+    "merknad": "Som g3."
+   },
+   {
+    "g": 5,
+    "maling": "feil",
+    "riktig_type": "nevnt",
+    "merknad": "Samarbeidsinstruks for to organer; forutsetter PST, er ikke grunnlag for aktøren."
+   }
+  ],
+  "argument": "Trinn 1–3: instruksen for PST er grunnlaget for organiseringen, og § 2 har underordningen ordrett. Samarbeidsinstruksen regulerer hvordan to tjenester samarbeider. Den sier ingenting om at PST finnes, hvordan PST er organisert eller hvem PST er underlagt. Enhetsregisteret har 974769484 som eneste hovedenhet for PST og bare én underenhet (979531966, også den sentrale enheten). De lokale PST-enhetene i politidistriktene er altså ikke registrert under dette orgnr (kontrollert 2026-12-10).",
+  "motargument": null
+ },
+ {
+  "id": "H07",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Instruks for Regjeringsadvokaten (FOR-1962-05-09-1) er gjeldende (Lovdata, sist endret ved FOR-2001-09-28-1130), og g2 er det rene endringsvedtaket. Statsministerens kontor er riktig: det administrative ansvaret ble overført fra Justisdepartementet ved kgl.res. FOR-2000-12-15-1263, som ligger i korpuset. R kan få hjemmel der i stedet for eksternt dokumentert (ordlyden er ikke kontrollert).",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-1962-05-09-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2001-09-28-1130",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2000-12-15-1263 (ikke lest ordrett)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Lovdata, FOR-1962-05-09-1, lest 2026-12-10",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 974761378 (https://data.brreg.no/enhetsregisteret/api/enheter/974761378)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13503 (https://forvaltningsdatabasen.sikt.no/enheter/13503). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "riktig",
+    "riktig_type": "H1 instruks",
+    "merknad": "Gjeldende hovedinstruks."
+   },
+   {
+    "g": 2,
+    "maling": "riktig",
+    "riktig_type": "H1 instruks",
+    "merknad": "Rent endringsvedtak i gjeldende instruks; hjemmelen bør være hovedinstruksen."
+   }
+  ],
+  "argument": "Trinn 1 og 7: instruksen er for aktøren og gjelder. Lovdata viser SMK som ansvarlig departement og en note om at det administrative ansvaret ble flyttet fra Justisdepartementet ved kgl.res. 15.12.2000 nr. 1263. Enhetsregisteret og Forvaltningsdatabasen har også SMK.",
+  "motargument": null
+ },
+ {
+  "id": "H08",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Aktøren og R til Arbeids- og inkluderingsdepartementet holder, men ingen av funnene er et godt grunnlag, og det som er grunnlaget, er ikke typet. g2 er feil: «opprette og føre en konto» gjelder en konto for medlemsvirksomheten, ikke oppretting av aktøren. g1 er et endringsvedtak fra 2007 i «instruks 2. april 1976 nr. 3587 for Statens pensjonskasse», som Lovdata oppgir opphevet 1.7.2002. Grunnlaget er lov om Statens pensjonskasse (LOV-1949-07-28-26) § 1 første ledd og § 2 første ledd: «Pensjonskassen hører administrativt under det departement som Kongen bestemmer.» Regelen har ingen type for en lov om aktøren.",
+  "retting": {
+   "hjemmelstype[1]": "usikker: endring i instruks Lovdata oppgir opphevet 2002",
+   "hjemmelstype[2]": "nevnt",
+   "tiltak": "Legg til LOV-1949-07-28-26 §§ 1–2 som grunnlag (ny type «lov om aktøren», eller H2). R kan få hjemmel i § 2 første ledd sammen med ressortvedtaket (avledet). Krev at H2-ordet «opprette» står med aktøren som objekt, ikke en konto eller et område."
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "LOV-1949-07-28-26 § 1 første ledd og § 2 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2007-10-26-1184",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Lovdata, FOR-1976-04-02-3587: «opphevet 1 juli 2002», lest 2026-12-10",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Ressortvedtaket som legger SPK under AID (ikke kontrollert i korpuset)",
+    "funksjon": "ikke_funnet"
+   },
+   {
+    "ref": "Enhetsregisteret 982583462 (https://data.brreg.no/enhetsregisteret/api/enheter/982583462)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 7802 (https://forvaltningsdatabasen.sikt.no/enheter/7802). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "usikker",
+    "riktig_type": "H1 instruks",
+    "merknad": "Endringsvedtak 2007 i instruksen fra 1976, som Lovdata oppgir opphevet 1.7.2002."
+   },
+   {
+    "g": 2,
+    "maling": "feil",
+    "riktig_type": "nevnt",
+    "merknad": "«opprette … en konto»: falskt H2-treff."
+   }
+  ],
+  "argument": "Trinn 1–3: g2-setningen handler om medlemsvirksomhetenes konto. 2007-vedtaket endrer én bokstav i en instruks Lovdata oppgir opphevet. Det er motstrid i Lovdatas opplysninger, så g1 er usikker, ikke feil. Loven om Statens pensjonskasse bruker navnet og sier at kassen hører administrativt under et departement. Det er grunnlaget. [slutning] § 1 beskriver SPK som en «kasse», men § 2 behandler den som en administrativ enhet under et departement, så det er riktig å modellere den som organ. Departementet: Enhetsregisteret og Forvaltningsdatabasen har AID.",
+  "motargument": null
+ },
+ {
+  "id": "H09",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Aktøren og R til Justis- og beredskapsdepartementet holder, men to av fire funngrupper er falske treff, og to er følgeendringer, ikke selve navnevedtaket. g1 (samfunnssikkerhetsinstruksen FOR-2015-06-19-703) er en oppgaveinstruks for statsforvalteren og Sysselmesteren, ikke instruksen for aktøren. g2 (svalbardmiljøloven § 21) er feil: «opprettet» gjelder verneområder, og setningen gir Sysselmesteren kompetanse til skjøtsel. g3 og g4 endrer «Sysselmannen» til «Sysselmesteren» i andre forskrifter «som følge av at Sysselmannen endrer navn». De forutsetter navnebyttet, men vedtar det ikke. Korpuset har også kgl.res. FOR-1953-03-20-3454: sysselmannen «overføres fra 1. juli 1953 til Justisdepartementet». Det er hjemmel for R. Det tidligere navnet «Sysselmannen på Svalbard» (17 ledd i 12 gjeldende kilder) mangler som utgått navneform.",
+  "retting": {
+   "hjemmelstype[1]": "nevnt (oppgaveinstruks)",
+   "hjemmelstype[2]": "nevnt (kompetanse i verneområder)",
+   "hjemmelstype[3]": "usikker: følgeendring etter navnebyttet",
+   "hjemmelstype[4]": "usikker: følgeendring etter navnebyttet",
+   "tiltak": "Gi R hjemmel i FOR-1953-03-20-3454 (tekstfunn, med departementets livsløp som premiss for at Justisdepartementet = JD). Finn navnevedtaket (endringen i svalbardloven 2021, ikke kontrollert); bruk følgeendringene som hjemmel for den utgåtte navneformen bare hvis vedtaket ikke er i korpuset."
+  },
+  "ny_rad": {
+   "navneform": "Sysselmannen på Svalbard",
+   "navneformgrunn": "utgatt",
+   "gyldig_til": "2021-06-30",
+   "hjemmel": "navnevedtaket (lovendringen 2021, ikke funnet i korpuset); ellers FOR-2021-06-22-2122 kap-II/ledd-1 som følgeendring"
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-1953-03-20-3454 ledd 1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2021-06-22-2122 og FOR-2021-07-09-2394",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "LOV-2001-06-15-79 § 21 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Navnevedtaket for Sysselmesteren (lovendring 2021)",
+    "funksjon": "ikke_funnet"
+   },
+   {
+    "ref": "Enhetsregisteret 971456523 (https://data.brreg.no/enhetsregisteret/api/enheter/971456523)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 2609 (https://forvaltningsdatabasen.sikt.no/enheter/2609). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "feil",
+    "riktig_type": "nevnt",
+    "merknad": "Oppgaveinstruks (samfunnssikkerhet og beredskap) for statsforvalteren og Sysselmesteren; ikke grunnlag for aktøren."
+   },
+   {
+    "g": 2,
+    "maling": "feil",
+    "riktig_type": "nevnt",
+    "merknad": "«verneområder opprettet»: falskt H2-treff; setningen gir kompetanse til skjøtsel."
+   },
+   {
+    "g": 3,
+    "maling": "usikker",
+    "riktig_type": "H3 navnevedtak",
+    "merknad": "Følgeendring i delegeringsvedtak etter navnebyttet; ikke selve navnevedtaket."
+   },
+   {
+    "g": 4,
+    "maling": "usikker",
+    "riktig_type": "H3 navnevedtak",
+    "merknad": "Følgeendring i forskrifter etter navnebyttet; ikke selve navnevedtaket."
+   }
+  ],
+  "argument": "Trinn 1: g2-setningen har «opprettet» om verneområder, ikke om aktøren. g1-tittelen begynner med «Instruks for», men gjelder et arbeidsfelt for to organer. Trinn 7: følgeendringene viser at navnet er byttet, men titlene sier at byttet er vedtatt et annet sted («som følge av at Sysselmannen endrer navn»). Forvaltningsdatabasen har navneendring 1.7.2021 (ekstern merknad). Kgl.res. 1953 ligger i korpuset og gir underordningen under Justisdepartementet. Navnekjeden til JD går via departementets livsløp (docs/33 §5.9).",
+  "motargument": null
+ },
+ {
+  "id": "C01",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Det var unødvendig å holde Forbrukerrådet tilbake. Forvaltningsdatabasens orgnr er en underenhet (BEDR) i Enhetsregisteret, og hovedenheten er nettopp orgnr til aktøren hos oss. Aktøren har riktig orgnr. Det er ikke to virksomheter. 974705834 er underenhet av 871033382 FORBRUKERRÅDET (ORGL, 6100, overordnet Barne- og familiedepartementet), og det er orgnr til aktøren 37a3d407. C3 slo til fordi regelen sammenligner orgnr uten å slå opp hovedenheten. Regelforslag (A3): når orgnr i Forvaltningsdatabasen er en aktiv underenhet med hovedenhet = orgnr til nøyaktig én aktør hos oss, og navnet er likt, kobles aktøren med koblingsregel «orgnr_hovedenhet». Orgnr hos oss endres ikke.",
+  "retting": {
+   "tiltak": "koble_til_eksisterende"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 871033382 (https://data.brreg.no/enhetsregisteret/api/enheter/871033382)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret, underenhet 974705834 (https://data.brreg.no/enhetsregisteret/api/underenheter/974705834)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 7824 (https://forvaltningsdatabasen.sikt.no/enheter/7824). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "LOV-2016-06-17-29 § 21 første ledd (navneformens hjemmel hos oss)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "koble_til_eksisterende",
+   "konkret": "Koble aktør 37a3d407-548e-4c8e-b247-e07d891599f3 (orgnr 871033382 beholdes) til enhet 7824 i Forvaltningsdatabasen. Kan få R administrativt_underordnet til Barne- og familiedepartementet som eksternt dokumentert, som de nye."
+  },
+  "maling_c": "feil",
+  "argument": "Enhetsregisteret i kortet: 974705834 er BEDR med hovedenhet 871033382. Begge heter FORBRUKERRÅDET. Aktøren hos oss har hovedenheten, en navneform med hjemmel i lov og ingen kanter. Det er samme virksomhet. Forvaltningsdatabasen har tatt underenheten (driftsenheten). Et menneske trengs ikke for å se dette.",
+  "motargument": null
+ },
+ {
+  "id": "C02",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Samme mønster som C01. Forvaltningsdatabasens orgnr er en underenhet (BEDR) i Enhetsregisteret, og hovedenheten er nettopp orgnr til aktøren hos oss. Aktøren har riktig orgnr. Det er ikke to virksomheter. 987880562 er «INTEGRERINGS- OG MANGFOLDSDIREKTORATET HOVEDKONTOR», underenhet av 987879696, som er orgnr til aktøren bd70cc5b. Regelforslag (A3): når orgnr i Forvaltningsdatabasen er en aktiv underenhet med hovedenhet = orgnr til nøyaktig én aktør hos oss, og navnet er likt, kobles aktøren med koblingsregel «orgnr_hovedenhet». Orgnr hos oss endres ikke.",
+  "retting": {
+   "tiltak": "koble_til_eksisterende"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 987879696 (https://data.brreg.no/enhetsregisteret/api/enheter/987879696)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret, underenhet 987880562",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 38602 (https://forvaltningsdatabasen.sikt.no/enheter/38602). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "koble_til_eksisterende",
+   "konkret": "Koble aktør bd70cc5b-274d-4b71-ad9e-364587cbf3e3 (orgnr 987879696 beholdes) til enhet 38602. R til Arbeids- og inkluderingsdepartementet kan legges til som eksternt dokumentert."
+  },
+  "maling_c": "feil",
+  "argument": "Forvaltningsdatabasen sier selv i endringshistorien (2021) at direktoratet står i Enhetsregisteret som 987879696 med hovedkontoret som 987880562. Aktøren hos oss er godkjent (seed) og har riktig hovedenhet.",
+  "motargument": null
+ },
+ {
+  "id": "C03",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Samme mønster som C01. Forvaltningsdatabasens orgnr er en underenhet (BEDR) i Enhetsregisteret, og hovedenheten er nettopp orgnr til aktøren hos oss. Aktøren har riktig orgnr. Det er ikke to virksomheter. 974707055 er underenhet av 940415683 MARITIM PENSJONSKASSE, som er orgnr til aktøren fbd69b93. Regelforslag (A3): når orgnr i Forvaltningsdatabasen er en aktiv underenhet med hovedenhet = orgnr til nøyaktig én aktør hos oss, og navnet er likt, kobles aktøren med koblingsregel «orgnr_hovedenhet». Orgnr hos oss endres ikke. Merk at Forvaltningsdatabasen 2026 har en merknad om at regjeringen vurderer tilknytningsformen. Det endrer ikke koblingen, men R til departementet bør vente til den er avklart.",
+  "retting": {
+   "tiltak": "koble_til_eksisterende"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 940415683 (https://data.brreg.no/enhetsregisteret/api/enheter/940415683)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret, underenhet 974707055",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 7810 (https://forvaltningsdatabasen.sikt.no/enheter/7810). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "koble_til_eksisterende",
+   "konkret": "Koble aktør fbd69b93-6dd6-4127-be06-aab903c0711b (orgnr 940415683 beholdes) til enhet 7810. Ingen ny R før tilknytningsformen er avklart."
+  },
+  "maling_c": "feil",
+  "argument": "Enhetsregisteret: 974707055 er BEDR med hovedenhet 940415683, og navnene er like. Navnebyttet fra Pensjonstrygden for sjømenn i 2023 (Forvaltningsdatabasen) gjelder samme orgnr.",
+  "motargument": null
+ },
+ {
+  "id": "C04",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Samme mønster som C01. Forvaltningsdatabasens orgnr er en underenhet (BEDR) i Enhetsregisteret, og hovedenheten er nettopp orgnr til aktøren hos oss. Aktøren har riktig orgnr. Det er ikke to virksomheter. 997871588 er underenhet av 917928010 VEGTILSYNET, som er orgnr til aktøren 2331338e. Underenheten er fra 2012, da Vegtilsynet lå i Statens vegvesen, og hovedenheten fra 2016, da det ble et eget organ under Samferdselsdepartementet. Regelforslag (A3): når orgnr i Forvaltningsdatabasen er en aktiv underenhet med hovedenhet = orgnr til nøyaktig én aktør hos oss, og navnet er likt, kobles aktøren med koblingsregel «orgnr_hovedenhet». Orgnr hos oss endres ikke.",
+  "retting": {
+   "tiltak": "koble_til_eksisterende"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 917928010 (https://data.brreg.no/enhetsregisteret/api/enheter/917928010)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret, underenhet 997871588",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 57043 (https://forvaltningsdatabasen.sikt.no/enheter/57043). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "koble_til_eksisterende",
+   "konkret": "Koble aktør 2331338e-34c0-4820-99cf-2b22997e7263 (orgnr 917928010 beholdes) til enhet 57043. R til Samferdselsdepartementet kan legges til som eksternt dokumentert."
+  },
+  "maling_c": "feil",
+  "argument": "Forvaltningsdatabasen: fristilt fra Statens vegvesen og opprettet som eget organ under Samferdselsdepartementet 1.1.2017 (ekstern merknad). Det forklarer de to orgnr: driftsenheten fra 2012 og hovedenheten fra 2016. Aktøren hos oss har den aktive hovedenheten.",
+  "motargument": null
+ },
+ {
+  "id": "C05",
+  "dom": "prinsipiell",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Det var riktig å holde enheten tilbake. Domstoladministrasjonen hos oss (34e89712, 926721720) er riktig: Forvaltningsdatabasens hovedkontor 984359489 er underenheten «DOMSTOLADMINISTRASJONEN TRONDHEIM» med 926721720 som hovedenhet. Etaten 984195796 «DOMSTOLENE I NORGE» (STAT) er derimot ikke et rettslig organ. Domstolene er hver for seg uavhengige organer, og Domstoladministrasjonen har etter domstolloven § 33 ansvaret for «den sentrale administrasjonen av domstolene». Den leder dem ikke. Prosjekteierens avgjørelse i docs/37 §11.6 punkt 3 nevner Domstolsetaten og Domstoladministrasjonen og gir en kobling «der direktoratet leder etaten». For domstolene ville det gi en styringslinje som ikke finnes. Hvis «Domstolsetaten» i tillegg får R administrativt_underordnet til JD slik de nye aktørene har fått, sier modellen at domstolene er underordnet departementet. Det strider mot domstolenes uavhengighet. Etter domstolloven § 33 kan bare Kongen i statsråd treffe vedtak om Domstoladministrasjonens virksomhet, og Stortinget skal underrettes. Regelen i §11.6 punkt 3 bør ha et unntak for domstolene.",
+  "retting": {
+   "tiltak": "annet"
+  },
+  "ny_rad": {
+   "merknad": "Hvis «domstolene» skal være en aktør, bør den være en klasse med medlemmene (domstolene), jf. docs/37 §11.6 punkt 2, med R sentraladministreres_av eller lignende til Domstoladministrasjonen (ny type, må besluttes) og uten R administrativt_underordnet til JD."
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Domstolloven (LOV-1915-08-13-5) § 33 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdata, domstolloven § 33, lest 2026-12-10",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Grunnloven § 95 (domstolenes uavhengighet; ikke åpnet)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 984195796 (https://data.brreg.no/enhetsregisteret/api/enheter/984195796)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 926721720 (https://data.brreg.no/enhetsregisteret/api/enheter/926721720)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13657 (https://forvaltningsdatabasen.sikt.no/enheter/13657). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13658 (https://forvaltningsdatabasen.sikt.no/enheter/13658). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "annet",
+   "konkret": "Koble aktør 34e89712-fac3-403b-8eab-e80e7e175c9b (DOMSTOLADMINISTRASJONEN, 926721720) til enhet 13658 (hovedkontoret). Ikke opprett «Domstolsetaten»/«DOMSTOLENE I NORGE» (984195796) som aktør med R til JD eller med «ledes av» Domstoladministrasjonen. Enheten 13657 står ukoblet, eller kobles senere til en klasse for domstolene når den er bygget (§11.6 punkt 2)."
+  },
+  "maling_c": "riktig",
+  "argument": "Trinn 1–3 og 7: domstolloven § 33 første ledd («Domstoladministrasjonen ledes av et styre som sørger for at den sentrale administrasjonen av domstolene skjer på en forsvarlig og hensiktsmessig måte»). Lovdata: Stortinget gir retningslinjer gjennom budsjettet, og Kongen i statsråd kan treffe vedtak om virksomheten etter at Domstoladministrasjonen har uttalt seg, og Stortinget skal underrettes. Det er ingen alminnelig instruksjonsmyndighet for departementet. «Domstolsetaten» står ikke i gjeldende tekst i korpuset, og «Domstolene i Norge» står bare én gang, i virksomhetslisten i vedlegget til fullmakten om felles innkjøpsavtaler (FOR-2021-09-03-2661 punkt 30). Det er en liste over innkjøpere, ikke en bestemmelse om organisering. Aktøren hos oss har ingen R til JD, og det er riktig. [slutning] Et etatsbegrep for domstolene er en registerkonstruksjon for lønn, regnskap og arbeidsgiveransvar, ikke en rettslig aktør.",
+  "motargument": null
+ },
+ {
+  "id": "C06",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Det var riktig å holde enheten tilbake. Politidirektoratet hos oss (6b38d6a7, 982531950) er riktig: hovedkontorets orgnr 982533767 er en underenhet av 982531950. Etaten er 915429785 «POLITIET» (ORGL), og den mangler hos oss. «Politi- og lensmannsetaten» er Forvaltningsdatabasens gamle navn. Loven bruker «politiet»: politiloven § 15 første ledd sier «Politiet er et rikspoliti som ledes av det departement Kongen bestemmer», og at departementets myndighet kan legges til Politidirektoratet. Koblingen mellom direktorat og etat er altså delegert, ikke lovfestet ledelse.",
+  "retting": null,
+  "ny_rad": {
+   "aktor": "POLITIET",
+   "orgnr": "915429785",
+   "navneform": "Politiet (politiloven § 15 første ledd, tekstfunn)",
+   "R": "ledes_av Justis- og beredskapsdepartementet (politiloven § 15 første ledd + ressortvedtaket)",
+   "kobling_til_direktoratet": "har_delegert_til fra JD til Politidirektoratet bare der et delegeringsvedtak finnes i korpuset; ellers bare den interne koblingen etter docs/37 §11.6 punkt 3, merket som slutning"
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Politiloven (LOV-1995-08-04-53) § 15 første og annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Enhetsregisteret 915429785 (https://data.brreg.no/enhetsregisteret/api/enheter/915429785)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 982531950 (https://data.brreg.no/enhetsregisteret/api/enheter/982531950)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 55340 (https://forvaltningsdatabasen.sikt.no/enheter/55340). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13655 (https://forvaltningsdatabasen.sikt.no/enheter/13655). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "etat_og_direktorat_med_kobling",
+   "konkret": "Koble aktør 6b38d6a7-19c1-4dc8-98e8-6ab2afd3f422 (POLITIDIREKTORATET, 982531950 beholdes) til enhet 13655. Opprett POLITIET (915429785) som ny aktør koblet til enhet 55340, med navneform «Politiet» med hjemmel i politiloven § 15 første ledd og R ledes_av JD. Koblingen mellom direktoratet og etaten etter §11.6 punkt 3 skal vise at ledelsen er delegert (§ 15 første ledd annet og tredje punktum)."
+  },
+  "maling_c": "riktig",
+  "argument": "Trinn 1: § 15 gjør «politiet» til en rettslig enhet (rikspoliti) som ledes av departementet. Politidirektoratet ledes av politidirektøren (§ 15 annet ledd) og har den myndigheten departementet legger dit. Enhetsregisteret har POLITIET som hovedenhet under JD og POLITIDIREKTORATET med POLITIET som overordnet. Ordet «politiet» er også en generisk omtale i mange lover, og navnekandidaten «politiet» står med status Venter (4). Det må et menneske avgjøre før den bindes til den nye aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "C07",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Det var riktig å holde enheten tilbake (C8: to aktive hovedenheter). Viktigere: Riksadvokaten finnes ikke som aktør hos oss, verken som registernavn eller navneform, selv om «Riksadvokaten» står i 88 ledd i 32 gjeldende kilder og straffeprosessloven § 56 annet ledd sier at «Riksadvokaten har den overordnede ledelse av påtalemyndigheten». «Den høyere påtalemyndighet» står ikke i gjeldende tekst i korpuset (0 treff). Det er en etatsbetegnelse for riksadvokaten og statsadvokatembetene. Påtalemyndigheten er uavhengig i den enkelte sak (strpl. § 55 første ledd), så en R administrativt_underordnet til JD må gjelde det administrative og ha den avgrensningen.",
+  "retting": null,
+  "ny_rad": {
+   "aktor": "RIKSADVOKATEN",
+   "orgnr": "971524758",
+   "navneform": "Riksadvokaten (straffeprosessloven § 56, tekstfunn)",
+   "R": "administrativt_underordnet Justis- og beredskapsdepartementet, eksternt dokumentert, med avgrensning: ikke i enkeltsaker (strpl. § 55 første ledd)"
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Straffeprosessloven (LOV-1981-05-22-25) § 56 første og annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Straffeprosessloven § 55 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Enhetsregisteret 971524758 (https://data.brreg.no/enhetsregisteret/api/enheter/971524758)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 979529805 (https://data.brreg.no/enhetsregisteret/api/enheter/979529805)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 55310 (https://forvaltningsdatabasen.sikt.no/enheter/55310). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13618 (https://forvaltningsdatabasen.sikt.no/enheter/13618). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "etat_og_direktorat_med_kobling",
+   "konkret": "Opprett RIKSADVOKATEN (971524758) som aktør koblet til enhet 13618, med navneform «Riksadvokaten» med hjemmel i strpl. § 56. Opprett DEN HØYERE PÅTALEMYNDIGHET (979529805) som etat koblet til enhet 55310, med kobling ledes_av Riksadvokaten (strpl. § 56 annet ledd, [slutning] for etaten) og R administrativt_underordnet JD med avgrensning etter strpl. § 55 første ledd. Alternativt: bare Riksadvokaten, og etaten står ukoblet, siden ingen lov i korpuset nevner den."
+  },
+  "maling_c": "riktig",
+  "argument": "Trinn 1 og 7: strpl. § 56 gjør Riksadvokaten til et lovbestemt embete med ledelsen av påtalemyndigheten. Enhetsregisteret har RIKSADVOKATEN (971524758) med DEN HØYERE PÅTALEMYNDIGHET (979529805) som overordnet, og den har JD som overordnet. Forvaltningsdatabasen har samme oppbygning og opplyser at Justisdepartementet delegerte det administrative etatslederansvaret til riksadvokaten fra 2004 (ekstern merknad). Begge hovedenhetene er aktive. Hvilken som skal være «aktøren», er et modellvalg. Lovens aktør er Riksadvokaten.",
+  "motargument": null
+ },
+ {
+  "id": "C08",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Det var riktig å holde enheten tilbake: orgnr 982965691 er slettet (2026-01-19). Men Husleietvistutvalget finnes fortsatt som organ etter loven og mangler hos oss. Husleieloven § 12-5 (sist endret ved LOV-2025-12-22-127 om omorganisering av Husleietvistutvalget, i kraft 1.1.2026) sier at utvalget behandler tvister og er «faglig uavhengig og kan ikke instrueres om behandlingen av enkeltsaker». Etter Forvaltningsdatabasen er utvalget nå en del av Husbanken. Det er derfor ikke noe eget orgnr.",
+  "retting": null,
+  "ny_rad": {
+   "aktor": "Husleietvistutvalget",
+   "orgnr": null,
+   "navneform": "Husleietvistutvalget (husleieloven § 12-5 første ledd, tekstfunn)",
+   "R": "til Husbanken (3dc1c0a5-d369-4298-8411-7a202455acb2): type og hjemmel må avklares fra LOV-2025-12-22-127 og forarbeidene, ikke kontrollert. Inntil da eksternt dokumentert (Forvaltningsdatabasen: overordnet Husbanken fra 2026)."
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Husleieloven (LOV-1999-03-26-17) § 12-5 første og annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "LOV-2025-12-22-127 (endringsteksten mangler i korpuset; Lovdata viser bare ny ordlyd)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2016-06-21-765 (forskrift om Husleietvistutvalget)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 982965691 (slettet 2026-01-19)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 9631 (https://forvaltningsdatabasen.sikt.no/enheter/9631). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "opprette_ny_aktor",
+   "konkret": "Opprett «Husleietvistutvalget» uten orgnr (aktørtype organ), med navneform med hjemmel i husleieloven § 12-5 første ledd, og koble den til enhet 9631. Ingen R administrativt_underordnet til et departement før omorganiseringen er lest. R til Husbanken (3dc1c0a5) som forslag med type etter vedtaket."
+  },
+  "maling_c": "riktig",
+  "argument": "Trinn 1 og 7: § 12-5 gjelder, og utvalget er et organ med egne oppgaver og faglig uavhengighet. At orgnr er slettet, betyr bare at utvalget ikke lenger er registrert for seg. Maskinen kan ikke opprette en aktør med registernavn fra Enhetsregisteret når orgnr er slettet (docs/37 §11.4 b), og R til Husbanken er ikke klar. Derfor trengs et menneske. Navnet står også i tvisteloven § 163a annet ledd og i forskriften om Husleietvistutvalget.",
+  "motargument": null
+ },
+ {
+  "id": "C09",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Det var riktig å holde enheten tilbake: 974759896 er en underenhet, og hovedenheten 971578807 «DE SAMISKE VIDEREGÅENDE SKOLER, KARASJOK OG KAUTOKEINO» dekker begge skolene (C09 og C10). Korpuset bruker skolenes egne navn: opplæringsforskrifta § 4-15 nevner «Samisk videregående skole og reindriftsskole i Kautokeino» og «Samisk videregående skole i Karasjok», og hver skole fastsetter egen forskrift om skoleruta (FOR-2026-06-09-1072 og FOR-2026-06-09-1029). De opptrer altså som to organer. Lovens navn er primært (#385), så det bør være to aktører. Ett orgnr kan bare stå på én aktør (unik indeks), og hovedenheten hører ikke til en av skolene alene.",
+  "retting": null,
+  "ny_rad": {
+   "aktor": "Samisk videregående skole og reindriftsskole, Kautokeino",
+   "orgnr": null,
+   "orgnr_merknad": "underenhet 974759896 som attributt eller referanse, ikke som organisasjonsnummer på aktøren",
+   "navneform": "Samisk videregående skole og reindriftsskole, Kautokeino (tittelen på FOR-2026-06-09-1072, tekstfunn)",
+   "R": "administrativt_underordnet Kunnskapsdepartementet, eksternt dokumentert (direkte etatsstyrt fra 2020, Forvaltningsdatabasen)"
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Opplæringsforskrifta (FOR-2024-06-03-900) § 4-15",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2026-06-09-1072 (skoleruta, Kautokeino)",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Enhetsregisteret, underenhet 974759896 (https://data.brreg.no/enhetsregisteret/api/underenheter/974759896)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 971578807 (https://data.brreg.no/enhetsregisteret/api/enheter/971578807)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 21822 (https://forvaltningsdatabasen.sikt.no/enheter/21822). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "opprette_ny_aktor",
+   "konkret": "Opprett aktøren «Samisk videregående skole og reindriftsskole, Kautokeino» uten orgnr (974759896 som attributt), koblet til enhet 21822, R til Kunnskapsdepartementet. Eventuelt en fellesaktør med 971578807 og R del_av fra begge skolene (se C10)."
+  },
+  "maling_c": "riktig",
+  "argument": "Trinn 7: forskriftene viser at skolene er egne forskriftsgivere og har egne navn. Enhetsregisteret samler dem under én hovedenhet (kontrollert 2026-12-10: 971578807, ORGL, KD overordnet). Om fellesenheten også skal være en aktør («De samiske videregående skoler, Karasjok og Kautokeino» står i fullmakten om innkjøpsavtaler, FOR-2021-09-03-2661), er et modellvalg. Den bør i så fall ha hovedenhetens orgnr og to kanter del_av fra skolene.",
+  "motargument": null
+ },
+ {
+  "id": "C10",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Det var riktig å holde enheten tilbake, av samme grunn som C09: 974760061 er en underenhet av den felles hovedenheten 971578807. Skolen har eget navn i korpuset (opplæringsforskrifta § 4-15: «Samisk videregående skole i Karasjok») og fastsetter egen forskrift om skoleruta (FOR-2026-06-09-1029).",
+  "retting": null,
+  "ny_rad": {
+   "aktor": "Samisk videregående skole, Karasjok",
+   "orgnr": null,
+   "orgnr_merknad": "underenhet 974760061 som attributt eller referanse",
+   "navneform": "Samisk videregående skole, Karasjok (tittelen på FOR-2026-06-09-1029, tekstfunn)",
+   "R": "administrativt_underordnet Kunnskapsdepartementet, eksternt dokumentert"
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Opplæringsforskrifta (FOR-2024-06-03-900) § 4-15",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2026-06-09-1029 (skoleruta, Karasjok)",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Enhetsregisteret, underenhet 974760061",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 971578807 (https://data.brreg.no/enhetsregisteret/api/enheter/971578807)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 21765 (https://forvaltningsdatabasen.sikt.no/enheter/21765). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "forslag": {
+   "tiltak": "opprette_ny_aktor",
+   "konkret": "Opprett aktøren «Samisk videregående skole, Karasjok» uten orgnr (974760061 som attributt), koblet til enhet 21765, R til Kunnskapsdepartementet. Samme valg om fellesaktøren som i C09."
+  },
+  "maling_c": "riktig",
+  "argument": "Som C09. Automatisk oppretting med hovedenhetens registernavn ville gitt én aktør for to skoler, eller C6 (samme aktør truffet av to enheter).",
+  "motargument": null
+ },
+ {
+  "id": "S01",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Departementenes sikkerhets- og serviceorganisasjon (DSS) er en aktiv statlig virksomhet, orgnr 974761424 er en aktiv hovedenhet (ORGL, 6100) med Digitaliserings- og forvaltningsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navneformen er et tekstfunn i gjeldende kilde.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 974761424 (https://data.brreg.no/enhetsregisteret/api/enheter/974761424)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 16800 (https://forvaltningsdatabasen.sikt.no/enheter/16800). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S02",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Forsvarsmateriell er en aktiv statlig virksomhet, orgnr 916075855 er en aktiv hovedenhet (ORGL, 6100) med Forsvarsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navneformen er et tekstfunn i gjeldende kilde. De to enhetene i Forvaltningsdatabasen (57423 etat, 57424 med underenheten 988567027) er koblet til samme aktør, og det er riktig.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 916075855 (https://data.brreg.no/enhetsregisteret/api/enheter/916075855)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 57423 (https://forvaltningsdatabasen.sikt.no/enheter/57423). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S03",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Kunst i offentlige rom (KORO) er en aktiv statlig virksomhet, orgnr 974778998 er en aktiv hovedenhet (ORGL, 6100) med Kultur- og likestillingsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navneformen er et tekstfunn i gjeldende kilde. Navneformens hjemmel er en linje i virksomhetslisten til innkjøpsfullmakten (FOR-2021-09-03-2661). Det er svakt, men holder for en navneform.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 974778998 (https://data.brreg.no/enhetsregisteret/api/enheter/974778998)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 22608 (https://forvaltningsdatabasen.sikt.no/enheter/22608). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S04",
+  "dom": "innvending",
+  "gjelder": "utenfor_raden",
+  "alvor": "lav",
+  "innvending": "Aktøren og R til Kultur- og likestillingsdepartementet holder, men aktøren har et lovgrunnlag som ikke ble typet. Diskrimineringsombudsloven (LOV-2017-06-16-50) er en lov om aktøren. § 1 første ledd sier at loven «gir regler om organiseringen av og virksomheten til Likestillings- og diskrimineringsombudet», og § 4 annet ledd at «Ombudet er et uavhengig forvaltningsorgan administrativt underordnet Kongen og departementet». R kan få hjemmel der (tekstfunn, med ressortfordelingen for loven som premiss for hvilket departement), og avgrensningen at departementet ikke kan instruere den faglige virksomheten. H-reglene fanger ikke «lov om NAVN», og H2 fanger ikke «Ombudet er …» fordi kortformen er definert i § 1.",
+  "retting": {
+   "tiltak": "Legg til LOV-2017-06-16-50 § 1 første ledd og § 4 annet ledd som grunnlag, og gi R hjemmel i § 4 annet ledd. Utvid H-reglene med «lov om NAVN» i tittelen og med kortformer definert i parentes («(ombudet)»)."
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "LOV-2017-06-16-50 § 1 første ledd og § 4 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Enhetsregisteret 988681873 (https://data.brreg.no/enhetsregisteret/api/enheter/988681873)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 18614 (https://forvaltningsdatabasen.sikt.no/enheter/18614). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Trinn 1–5: § 1 bruker navnet og definerer kortformen «ombudet», og § 4 annet ledd har status og underordning. Det er et klarere grunnlag enn noe instruksfunn. Departementet er «departementet» i loven; hvilket det er, følger av ressortfordelingen (Kultur- og likestillingsdepartementet etter Enhetsregisteret og Forvaltningsdatabasen).",
+  "motargument": null
+ },
+ {
+  "id": "S05",
+  "dom": "innvending",
+  "gjelder": "utenfor_raden",
+  "alvor": "lav",
+  "innvending": "Aktøren og R til Klima- og miljødepartementet holder. Navneformen har hjemmel i Forskrift om vedtekter for Meteorologisk institutt (FOR-2025-02-28-393) § 1, men vedtektene er selve organiseringsgrunnlaget, og de ble ikke typet. § 5 første ledd sier at instituttet «er et statlig forvaltningsorgan med særskilte fullmakter, administrativt underlagt Klima- og miljødepartementet». R kan få hjemmel der (tekstfunn).",
+  "retting": {
+   "tiltak": "Legg til FOR-2025-02-28-393 § 5 første ledd som grunnlag og som hjemmel for R. Utvid H-reglene med «vedtekter for NAVN» i tittelen."
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2025-02-28-393 § 5 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Enhetsregisteret 971274042 (https://data.brreg.no/enhetsregisteret/api/enheter/971274042)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 55410 (https://forvaltningsdatabasen.sikt.no/enheter/55410). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 21618 (https://forvaltningsdatabasen.sikt.no/enheter/21618). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Trinn 1–3: vedtektene er fastsatt for aktøren og har både status og underordning ordrett. «Instituttet» i § 5 viser tilbake til Meteorologisk institutt i § 1. De to enhetene i Forvaltningsdatabasen er koblet til samme aktør, og det er riktig.",
+  "motargument": null
+ },
+ {
+  "id": "S06",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Nidaros Domkirkes Restaureringsarbeider er en aktiv statlig virksomhet, orgnr 938966397 er en aktiv hovedenhet (ORGL, 6100) med Kultur- og likestillingsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navnet står ikke i korpuset, så navneformen er eksternt dokumentert. Det er riktig.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 938966397 (https://data.brreg.no/enhetsregisteret/api/enheter/938966397)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 21611 (https://forvaltningsdatabasen.sikt.no/enheter/21611). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S07",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Norges idrettshøgskole er en aktiv statlig virksomhet, orgnr 971526033 er en aktiv hovedenhet (ORGL, 6100) med Kunnskapsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navneformen er et tekstfunn i gjeldende kilde.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 971526033 (https://data.brreg.no/enhetsregisteret/api/enheter/971526033)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 21805 (https://forvaltningsdatabasen.sikt.no/enheter/21805). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S08",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Norsk akkreditering er en aktiv statlig virksomhet, orgnr 986028307 er en aktiv hovedenhet (ORGL, 6100) med Nærings- og fiskeridepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navneformen er et tekstfunn i gjeldende kilde.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 986028307 (https://data.brreg.no/enhetsregisteret/api/enheter/986028307)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 28805 (https://forvaltningsdatabasen.sikt.no/enheter/28805). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S09",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Norsk filminstitutt er en aktiv statlig virksomhet, orgnr 892211442 er en aktiv hovedenhet (ORGL, 6100) med Kultur- og likestillingsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navneformen er et tekstfunn i gjeldende kilde.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 892211442 (https://data.brreg.no/enhetsregisteret/api/enheter/892211442)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 34606 (https://forvaltningsdatabasen.sikt.no/enheter/34606). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S10",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Norsk utenrikspolitisk institutt er en aktiv statlig virksomhet, orgnr 970955992 er en aktiv hovedenhet (ORGL, 6100) med Kunnskapsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navnet står ikke i korpuset, så navneformen er eksternt dokumentert. Det er riktig.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 970955992 (https://data.brreg.no/enhetsregisteret/api/enheter/970955992)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 25601 (https://forvaltningsdatabasen.sikt.no/enheter/25601). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S11",
+  "dom": "innvending",
+  "gjelder": "utenfor_raden",
+  "alvor": "lav",
+  "innvending": "Aktøren og R til Kultur- og likestillingsdepartementet holder. Navneformen har riktig hjemmel i Lov om Riksteatret (riksteaterlova, LOV-1948-12-13-5) § 1, men loven er selve grunnlaget for aktøren, og den ble ikke typet («lov om NAVN» er ingen H-type, og nynorsk «skipast» er ikke med i H2). Loven sier ikke hvilket departement Riksteatret hører under (§ 3: Kongen oppnevner styret), så R er riktig som eksternt dokumentert.",
+  "retting": {
+   "tiltak": "Legg til LOV-1948-12-13-5 som grunnlag (ny type «lov om aktøren» eller H2)."
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "LOV-1948-12-13-5 §§ 1 og 3",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Enhetsregisteret 974907550 (https://data.brreg.no/enhetsregisteret/api/enheter/974907550)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 21703 (https://forvaltningsdatabasen.sikt.no/enheter/21703). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Trinn 1–3: loven har navnet i tittelen, gir formålet (§ 1), finansieringen (§ 2) og styret (§ 3). Det er en lov om aktøren. Den kom bare med som navneformens hjemmel, ikke som hjemmelsfunn.",
+  "motargument": null
+ },
+ {
+  "id": "S12",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Statens arbeidsmiljøinstitutt er en aktiv statlig virksomhet, orgnr 874761222 er en aktiv hovedenhet (ORGL, 6100) med Arbeids- og inkluderingsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navneformen er et tekstfunn i gjeldende kilde.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 874761222 (https://data.brreg.no/enhetsregisteret/api/enheter/874761222)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 9620 (https://forvaltningsdatabasen.sikt.no/enheter/9620). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S13",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Statens sivilrettsforvaltning er en aktiv statlig virksomhet, orgnr 986186999 er en aktiv hovedenhet (ORGL, 6100) med Justis- og beredskapsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navneformen er et tekstfunn i gjeldende kilde.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 986186999 (https://data.brreg.no/enhetsregisteret/api/enheter/986186999)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13671 (https://forvaltningsdatabasen.sikt.no/enheter/13671). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S14",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Holder. Universitetet i Oslo er en aktiv statlig virksomhet, orgnr 971035854 er en aktiv hovedenhet (ORGL, 6100) med Kunnskapsdepartementet som overordnet, og Forvaltningsdatabasen har samme departement. Navneformen er et tekstfunn i gjeldende kilde.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "Enhetsregisteret 971035854 (https://data.brreg.no/enhetsregisteret/api/enheter/971035854)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 21612 (https://forvaltningsdatabasen.sikt.no/enheter/21612). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Enhetsregisteret og Forvaltningsdatabasen stemmer overens om enheten og departementet. Ingen kilde i korpuset som er sett, sier noe annet. R er eksternt dokumentert, og det er riktig status når korpuset ikke har underordningen. Typet hjemmelsfunn ble ikke funnet, og ingen av de viste eksemplene er et grunnlag for aktøren.",
+  "motargument": null
+ },
+ {
+  "id": "S15",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Aktøren og R til Kunnskapsdepartementet holder, men navneformen er feil skrevet og står som eksternt dokumentert. Korpuset skriver navnet med tankestrek, «Universitetet i Tromsø – Norges arktiske universitet», i 20 ledd i 11 gjeldende kilder. Forvaltningsdatabasen bruker bindestrek, og derfor traff ikke det eksakte søket. Korpuset har også to organiseringsvedtak som gir navnet: FOR-2013-02-15-186 (Høgskolen i Finnmark og Universitetet i Tromsø «organiseres … som én institusjon under navnet» …) og FOR-2015-06-19-696 (sammenslåingen med Høgskolen i Narvik og Høgskolen i Harstad). De burde vært typet som oppretting eller navnevedtak. Om 2013-vedtaket er et navnebytte eller en ny institusjon, avgjøres av vedtaket, ikke av Forvaltningsdatabasens etableringsår 1968 (CLAUDE.md §24).",
+  "retting": {
+   "navneform": "Universitetet i Tromsø – Norges arktiske universitet, hjemmel FOR-2013-02-15-186 ledd 1 (tekstfunn)",
+   "tiltak": "Normaliser bindestrek og tankestrek før søket i korpuset. Legg til FOR-2013-02-15-186 og FOR-2015-06-19-696 som funn til vurdering (H2/H3: «organiseres … under navnet»). La et menneske lese 2013-vedtaket for å avgjøre identiteten."
+  },
+  "ny_rad": {
+   "navneform": "Universitetet i Tromsø",
+   "navneformgrunn": "utgatt",
+   "merknad": "bare hvis 2013-vedtaket leses som navnebytte for samme identitet"
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2013-02-15-186 ledd 1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2015-06-19-696 ledd 1",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 970422528 (https://data.brreg.no/enhetsregisteret/api/enheter/970422528)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 21744 (https://forvaltningsdatabasen.sikt.no/enheter/21744). Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_aktor": "riktig",
+  "maling_departement": "riktig",
+  "argument": "Trinn 1 og 7: navnet står ordrett, med tankestrek, i organiseringsvedtakene og i UiTs egne forskrifter, for eksempel FOR-2020-06-26-1617 § 1. «Organiseres … som én institusjon under navnet» er en organiserings- og navneformel som H-reglene ikke fanger. Enhetsregisteret har 970422528 med samme navn, men med bindestrek.",
+  "motargument": null
+ }
+]

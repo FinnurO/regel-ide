@@ -426,8 +426,8 @@ offentlige interesser er en partsadgang, og den gjør ikke aktøren til ankeinst
 
 ## 11. Aktive statlige virksomheter: komplett aktørbilde (prosjekteierens avgjørelse 2026-12-08)
 
-*Status: bygget på grenen `fdb-statlige-aktorer`. Kaldkjørt 2026-12-10 gjennom endepunktet i testkopien `regelide_test` (pg_dump av delt
-`regelide`, API på 5387, CLAUDE.md §25), og kopien er slettet. Ingenting er skrevet til den delte basen. Juristrunden gjenstår (§11.7).*
+*Status: flettet (#557). Kaldkjørt 2026-12-10 gjennom endepunktet i testkopien `regelide_test` (pg_dump av delt `regelide`, API på 5387,
+CLAUDE.md §25), og kopien er slettet. Kjørt mot den delte basen 2026-12-10 (§11.6). Juristrunden er gjort 2026-12-10 (§11.8).*
 
 **Avgjørelsen.** Prosjekteieren besluttet 2026-12-08 å bruke Forvaltningsdatabasen til å gjøre aktørbildet komplett for aktive statlige
 virksomheter: forvaltningsorganer, direktorater, tilsyn og etater under departementene. Interne avdelinger og seksjoner i departementene og
@@ -570,7 +570,7 @@ katalogen. Ingenting skrives for den.
 3. **Etat og hovedkontor** (Skatteetaten og Skattedirektoratet, Domstolsetaten og Domstoladministrasjonen, politiet og Politidirektoratet):
    **begge blir aktører, med en kobling** der direktoratet leder etaten. Hvilken av dem en lov kobles til, avgjøres av vedtaket (§6). Dette er
    ikke bygget ennå.
-4. **De ti c-ene** (§11.3) er ikke avgjort. De går til juristrunden.
+4. **De ti c-ene** (§11.3) er ikke avgjort. De går til juristrunden. [Juristrunden 2026-12-10 har forslag for hver, §11.8.]
 
 Kjørt mot den delte basen 2026-12-10: 63 nye aktører, 63 navneformer, 63 R-kanter (`administrativt_underordnet`) og 179 koblinger i
 `virksomhet_eksterne_referanser`, alle som `maskinelt_foreslatt`. Ingen eksisterende aktør er endret. En ny kjøring skrev 0.
@@ -578,13 +578,49 @@ Kjørt mot den delte basen 2026-12-10: 63 nye aktører, 63 navneformer, 63 R-kan
 ### 11.7 Det som gjenstår
 
 - **Klasser for enheter i gruppe** og **koblingen mellom etat og direktorat** (§11.6 punkt 2 og 3).
-- **Juristrunden** på b-ene med hjemmelsfunn og på c-ene.
+- ~~**Juristrunden** på b-ene med hjemmelsfunn og på c-ene.~~ Gjort 2026-12-10, §11.8. Rettingene i den delte basen venter på prosjekteieren.
 - **Visning i appen** av koblingene i `virksomhet_eksterne_referanser`. Den er ikke bygget.
 
 **Kode.** `src/RegelIde.Data/ForvaltningsdatabaseStatlige.cs` (reglene og tjenesten), `ForvaltningsdatabaseKlient.TabellAsync` og
 `GrunndataAsync`, tabellen `virksomhet_eksterne_referanser` (migrasjonen `VirksomhetEksterneReferanser`), endepunktet i `Program.cs`. Testene:
 `FdbStatligeReglerTests` (reglene, uten base) og `ForvaltningsdatabaseStatligeTjenesteTests` (tørrkjøring, skriving og ny kjøring mot embedded
 Postgres med falskt Sikt og falskt Enhetsregister).
+
+### 11.8 Juristrunden (2026-12-10)
+
+Juristagenten (ki-jurist, CLAUDE.md §23) vurderte i to runder det som ble skrevet til den delte basen: alle 9 nye aktører med typet hjemmelsfunn
+(H), de 10 c-ene (C) og 15 av de 54 nye aktørene uten typet funn (S, tilfeldig trukket). Basen ble bare lest. Kortene, svarene og tallene ligger i
+`data/fasit/strukturmodell/fdb-statlige-jurist/` (`sammendrag.md` har alt i klart språk, med ID-ene for rettingene).
+
+| Del | Riktig / n | Presisjon (Wilson 95 %) |
+|---|---|---|
+| Aktøren og R-kanten til departementet (H og S, to ledd per aktør) | 48/48 | 1,00 (0,93–1,00) |
+| Hjemmelsfunnene (funngruppe er et gjeldende grunnlag av oppgitt type) | 9/19, 3 usikre | 0,47 (0,27–0,68) |
+| c-ene som var riktig holdt tilbake | 6/10 | 0,60 (0,31–0,83) |
+
+Presisjonsregisteret har tallet for aktøren og R-kanten under `fdb-statlige` (nøklene `monster:fdb-statlige` på `virksomheter` og
+`strukturkanter`). Navneformene er ikke med i tallet: to av 24 var feil (Norsk kulturminnefond fikk sekretariatets navn, og UiT fikk bindestrek
+for tankestrek), og to har hjemmel i en opphevet instruks.
+
+**Det juristen fant:**
+- **Ingen av de 24 nye aktørene i utvalget er feil identifisert eller lagt under feil departement.**
+- **Hjemmelsfunnene er svake.** Fire er opphevede instrukser som korpuset har som Gjeldende (Norad 2004 og 2013, Instruks for
+  redningstjenesten 2013, Norec 2018). Seks har feil type: samarbeids- og oppgaveinstrukser tatt som instruks for aktøren, og «opprette» om en
+  konto eller verneområder. Typene mangler «lov om NAVN», «vedtekter for NAVN» og «organiseres … under navnet».
+- **C01–C04 kunne vært koblet.** Orgnr i Forvaltningsdatabasen er en underenhet, og hovedenheten er orgnr til aktøren hos oss. Orgnr hos oss er
+  riktig alle fire steder, og det samme gjelder Domstoladministrasjonen og Politidirektoratet. Regelforslag A3: koble når underenhetens
+  hovedenhet er orgnr til nøyaktig én aktør med samme navn (ikke bygget).
+- **Fire aktører mangler i katalogen:** Riksadvokaten (88 ledd), Husleietvistutvalget (husleieloven § 12-5, nå uten eget orgnr) og de to samiske
+  videregående skolene (opplæringsforskrifta § 4-15). Politiet (etaten) mangler også.
+- **R-kanten kan ofte få hjemmel i korpuset** i stedet for eksternt dokumentert, for minst åtte aktører.
+
+**Forslag for de ti c-ene:** koble til eksisterende aktør (Forbrukerrådet, IMDi, Maritim pensjonskasse, Vegtilsynet); etat og direktorat med
+kobling (Politiet og Politidirektoratet; Den høyere påtalemyndighet og Riksadvokaten); domstolene som aktør uten R til departementet og med en
+kobling «administreres av» Domstoladministrasjonen; og nye aktører uten orgnr for Husleietvistutvalget og de to samiske skolene.
+
+**Til prosjekteieren.** Juristen og modellereren er enige om alt. Ett punkt er et unntak fra ordlyden i §11.6 punkt 3: for domstolene skal
+koblingen si at Domstoladministrasjonen *administrerer* domstolene (domstolloven § 33), ikke at den *leder* dem, og domstolene får ingen R til
+departementet. Det trengs en ny R-type (for eksempel `administreres_av`), som ikke er bygget. Rettingene i den delte basen er ikke gjort.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 

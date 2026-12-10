@@ -1,0 +1,11 @@
+{
+ "runde": 2,
+ "rolle": "modellerer",
+ "dato": "2026-12-10",
+ "merknad": "Modellererens svar på juristens nye presiseringer i runde 2. Ingen uenighet står igjen mellom juristen og modellereren.",
+ "kort": [
+  {"id": "H02", "svar": "aksepter", "retting": "Forslaget om å foretrekke den nyeste hovedinstruksen med samme tittel og merke de eldre «trolig erstattet» er akseptert, ikke bygget."},
+  {"id": "H03", "svar": "aksepter", "retting": "Utvidelsen av H2 med bestemt artikkel og adjektiv bare når organordet avslutter frasen med aktøren som subjekt, er akseptert, ikke bygget."},
+  {"id": "C05", "svar": "aksepter", "retting": "Presisering 1 (aktørtype organisatorisk_enhet, settes av et menneske etter docs/20 §7.2), 2 (ordet «domstolene» bindes ikke til aktøren; navneformen blir eksternt dokumentert med registernavnet) og 3 (ny R-type administreres_av, ikke bygget) er akseptert. Unntaket fra ordlyden i docs/37 §11.6 punkt 3 går til prosjekteieren."}
+ ]
+}
