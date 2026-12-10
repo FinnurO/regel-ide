@@ -261,7 +261,8 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
                 utfall = UtfallIngenUndertype;
                 bevis = $"Den samlede hjemmelsstatusen er nå «{s.Status}» (hjemmelsstatus {string.Join(", ", perF[id].Select(r => r.Regelversjon).Distinct())}), "
                     + "og den gir ikke funn.";
-                if (s.Status == Hjemmelsstatus.SamletUkjent && perF[id].Any(r => r.Rolle == Hjemmelsstatus.Kompetanseledd
+                // [ENDRET, måling 5 runde 2, I11] Ikke for et rent endringsvedtak: virkningen er uttømt (#446), og den går foran.
+                if (s.Status == Hjemmelsstatus.SamletUkjent && f.RentEndringsvedtak != true && perF[id].Any(r => r.Rolle == Hjemmelsstatus.Kompetanseledd
                         && r.Status == Hjemmelsstatus.Ukjent && r.MalRettskildeId is null && r.HjemmelEid.Contains("/forskrift/", StringComparison.Ordinal)))
                 {
                     utfall = UtfallKompetanseleddIkkeFunnet;

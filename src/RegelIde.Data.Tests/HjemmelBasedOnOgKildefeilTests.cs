@@ -127,6 +127,11 @@ public class HjemmelBasedOnOgKildefeilTests(EmbeddedPostgresFixture fixture)
         Assert.Equal((0, 1), (etter.ForklaresBort, etter.KompetanseleddIkkeFunnetBeholdt));
         Assert.Equal(Funn.Oppdaget, (await db.Funn.SingleAsync(f => f.OppdagelsesKilde == HjemmelOpphevetFunnregel.OppdagelsesKilde
             && f.EksternNokkel == rad.EksternNokkel)).Status);
+
+        // Et rent endringsvedtak (#446) går foran: funnet forklares bort (I11 i måling 5).
+        await db.Rettskilder.Where(r => r.Id == vedtak.Id).ExecuteUpdateAsync(u => u.SetProperty(r => r.RentEndringsvedtak, true));
+        var rent = await KjorAsync(db, vedtak, skriv: true);
+        Assert.Equal((1, 0), (rent.ForklaresBort, rent.KompetanseleddIkkeFunnetBeholdt));
     }
 
     private static async Task<(RettskildeEntitet Vedtak, RettskildeEntitet Opphever)> ByggOpphevetVedtakAsync(Korpus k)
