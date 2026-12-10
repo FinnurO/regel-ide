@@ -2952,25 +2952,36 @@ nr. 772 … § 3 første ledd», men basedOn har også barnevernloven 1992 § 1-
   regel som sendte den.
 - Rapporten teller `tilKildefeil`, `kildefeilNye`, `kildefeilFinnesFraR8` og `r8OverstyrtAvAvvistKildefeil`.
 
-**Kaldkjørt i kopien `regelide_503`** (API på 5487, 2026-12-08), etter #503 (§5.21.1). Det er rekkefølgen for den delte basen. Kjørt med
-`?skriv=true&oppfrisk=true`, så en ny kjøring.
+**Vakten for kompetanseledd utenfor korpus** [Ny, måling 5, juristen og modellereren enige]. Når samlet status blir ukjent fordi et kompetanseledd
+som teller, er en forskrift som ikke finnes blant de gjeldende (status ukjent, uten mål), forklares et lagret funn ikke bort
+(`beholdt_kompetanseledd_ikke_funnet`, telt i `kompetanseleddIkkeFunnetBeholdt`).
+- At forskriften mangler blant de gjeldende, er et tegn på at grunnlaget er falt, ikke på at funnet er feil. I05, I06, I14 og I17: forskriftene er
+  opphevet, avløst eller utløpt.
+- Vakten gjelder ikke rene endringsvedtak, fordi #446 går foran (I11).
+- Funnet røres ikke, så teksten er den gamle. Den begrunner med lover som nå har rollen `ikke_nevnt` (åpent forslag).
+
+**Kaldkjørt i kopien `regelide_test`** (CLAUDE.md §25, API på 5387, 2026-12-10), etter #503 (§5.21.1). Det er rekkefølgen for den delte basen.
+Kjørt med `?skriv=true&oppfrisk=true`, så en ny kjøring. (Første kaldkjøring 2026-12-08 i `regelide_503` var uten vakten.)
 
 | | Etter #503 | Etter #504 |
 |---|---|---|
-| Rolle `ikke_nevnt` | — | **723 rader**. Ingen status per hjemmel endres. Fordelingen er telt før rettingen (770 rader: aktiv 614, videreført 77, ukjent 48, opphevet 21, opphevet bestemmelse 8, opphevet for nye tilfeller 2; SF 347, LTI 226, DEL 173, INS 24). Den er ikke telt på nytt etter rettingen, fordi basen ble utilgjengelig (se merknaden) |
-| Samlet: aktiv / ukjent / videreført | 4 136 / 696 / 321 | 4 091 / 751 / 315. Når den eneste aktive premissen faller ut, er premissen som står igjen, ofte ukjent (svakeste premiss) |
-| Samlet: hjemmel opphevet / uavklart / blandede | 197 / 185 / 45 | 204 / 176 / 43. Utløpt 10 og opphevet for nye tilfeller 5 er uendret |
-| #472, oppdaget | 393 | **383**: 11 forklart bort (samlet ukjent 9, aktiv 1, videreført 1), 1 nytt (LTI/forskrift/2000-11-01-1701, hjemmel opphevet), 5 oppfrisket (2 uavklart → hjemmel opphevet) |
-| Kildefeil fra «Hjemmel opphevet» | 0 | **25 nye**. 7 av de 32 forskriftene som selv er opphevet, sto der alt fra R8 i #429. Ingen avvist |
-| #429 | 657 (etter driften, se §5.21.1) | Uendret |
+| Rolle `ikke_nevnt` | — | **723 rader** i 249 forskrifter (SF 320 rader, LTI 225, DEL 154, INS 24). Status: aktiv 582, videreført 67, ukjent 44, opphevet 20, opphevet bestemmelse 8, opphevet for nye tilfeller 2. Ingen status per hjemmel endres |
+| Samlet: aktiv / ukjent / videreført | 4 136 / 693 / 321 | 4 091 / 748 / 315. Når den eneste aktive premissen faller ut, er premissen som står igjen, ofte ukjent (svakeste premiss) |
+| Samlet: hjemmel opphevet / uavklart / blandede | 200 / 185 / 45 | 207 / 176 / 43. Utløpt 10 og opphevet for nye tilfeller 5 er uendret |
+| #472, oppdaget | 396 | **391**: 6 forklart bort (samlet ukjent 4, aktiv 1, videreført 1), 5 beholdt av vakten, 1 nytt (LTI/forskrift/2000-11-01-1701, hjemmel opphevet), oppfrisket (2 uavklart → hjemmel opphevet) |
+| Kildefeil fra «Hjemmel opphevet» | 0 | **26 nye**. 6 av de 32 forskriftene som selv er opphevet, sto der alt fra R8 i #429. Ingen avvist |
 | Ny kjøring | — | 0 endrede statuser, 0 nye, 0 forklart bort, 0 oppfrisket, 0 nye kildefeil |
 
-[Merknad] Telleren `undertypeEndret` står på 9 i hver kjøring (4 før). Den teller lagrede funn som er forklart bort, men som regelen ville gitt en
-annen undertype. De gjenåpnes aldri (§5.21).
+**Målt (måling 5, to juristrunder, `data/fasit/strukturmodell/juristrunde-472/maling-5/`):**
+- (a) 26/29 (0,90, Wilson 0,74–0,96). Tallet gjelder både rollen og utfallet for funnet. Kontrollen (regelen slo ikke til) er 5/5, med 1 usikker.
+  Feilene er to mønstre, og ingen av dem er bygget:
+  - **B:** tittelen på en opphevet lov som ikke er i korpus, ses ikke av vilkår 4 (I07, I28). Anslått 2 av 723 rader.
+  - **C:** loven er gjenstand for vedtakets eget innhold, men får `ikke_nevnt` (I09, I28).
+- (b) 6/6 (Wilson 0,61–1).
+- I runde 1, før vakten, var (a) 21/28. Ingen uenighet står igjen.
 
-[Merknad, 2026-12-08] **Ikke gjort ennå:** juristmålingen (måling 5) og tellingen av de 723 radene. Disken på maskinen ble full under arbeidet, og
-Postgres-containeren svarte ikke etterpå. Kortgeneratoren står i `data/fasit/strukturmodell/juristrunde-472/maling-5/inndata.py`. Kopien
-`regelide_503` er ikke slettet ennå.
+[Merknad] Telleren `undertypeEndret` teller lagrede funn som er forklart bort, men som regelen ville gitt en annen undertype. De gjenåpnes aldri
+(§5.21).
 
 ### 5.21 Funnet «Hjemmel opphevet»: undertyper og premissporten (#472 PR 2, bygget 2026-11-24)
 
