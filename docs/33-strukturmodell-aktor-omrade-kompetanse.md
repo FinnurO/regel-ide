@@ -1539,6 +1539,10 @@ klassen fylkeskommune som den fjerde, se §5.7; liste:
   § 35 navngir et embete). Regelen kan treffe der ordet betyr søkeren (klimatiltaksforskriften § 3 nr. 2 og 4) eller kommunen som område;
   der binder et menneske paragrafen. Sperre (a) fanger bare «med X menes/forstås». Ordformene «statsforvaltaren» (200 noder i 43 kilder),
   «fylkesmannen» (187 noder i 88 kilder, også eldre versjoner av samme verk) og «kommuna» har ingen regel — det er Johanns valg.
+  [ENDRET, prosjekteierens avgjørelse 2026-12-10, docs/37 §10.7] «statsforvaltaren», «statsforvalterens» og «statsforvaltarens» har nå
+  regelen «Klassen statsforvalter», og «fylkesmannens» har regelen «Den historiske klassen fylkesmann» (klassen gjelder til og med 2020,
+  kgl.res. 18. desember 2020 nr. 2867 punkt 1 og 4). Sperre (b) gjelder også «Statsforvaltaren i …» og «Fylkesmannen i …».
+  «fylkesmannen» og «kommuna» har fortsatt ingen regel.
 
 **Målt 2026-10-24, «departementet» på nytt 2026-10-26 etter regelen om utgått navn (lokal base, regelen alene, gjeldende
 primærrettskilder der ordet står som eget ord; `GET /api/navneformer/generiske/standardregel-dekning?term=`):**

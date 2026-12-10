@@ -395,8 +395,34 @@ Etter rettingen gir den gamle tellingen og den nye det samme (38 av 69).
   (§ 85 nr. 8, statsforvalteren som mottaker av en plikt), og det ble ikke lastet.
 - **«fylkesmannens» og «statsforvalterens»** (genitiv) i ekteskapsloven og forskriftene er heller ikke løst.
 
-**Åpent:** om «retten»/«tingretten» og «departementet» i ekteskapsloven skal løses med standardregler eller bindinger, og om
-«statsforvaltaren» skal registreres som generisk navneform.
+**Åpent:** om «retten»/«tingretten» og «departementet» i ekteskapsloven skal løses med standardregler eller bindinger. Navneformene er avgjort
+i 10.7.
+
+### 10.7 Prosjekteierens avgjørelse 2026-12-10
+
+**1. Partsadgang: juristen har rett** (p52 ekteskapsloven § 30 a og p67 barnelova § 29 b, i tråd med #355). En rett til å anke for å ivareta
+offentlige interesser er en partsadgang, og den gjør ikke aktøren til ankeinstans. Ankeadgangen hører til regellaget.
+- **De to kantene i delt base** avvises med `POST /api/strukturkanter/{id}/avvis`. Hovedøkta kjører det.
+  - p52: `39f7788c-6b21-4b7e-9ba6-227abcbace41`
+  - p67: `39e35080-07a0-41d3-959e-8e538f58c021`
+
+  En avvist kant foreslås ikke på nytt (#374).
+- **Lasteren** laster ikke lenger et KI-forslag om K overprøving når sitatet gir aktøren en partsadgang. Årsaken er
+  `ki_partsadgang_er_ikke_ankeinstans`, og regelen er `Partsadgang.Gjelder` i PR-en «KI-laget gjør ikke partsadgang om til ankeinstans».
+  - Den treffer bare sterke tegn: «erklære anke», «rett til … å anke», «begjære/krevje gjenåpning» og «(i)vareta offentlige interesser».
+  - «Partene kan anke til lagmannsretten» treffes ikke, fordi lagmannsretten der kan være riktig lest som ankeinstans.
+  - Mønsterlaget berøres ikke.
+
+**2. Navneformene for statsforvalteren.**
+- «statsforvaltaren», «statsforvalterens» og «statsforvaltarens» er generiske navneformer med standardregelen «Klassen statsforvalter».
+- «fylkesmannens» peker til **den historiske klassen fylkesmann**.
+  - Klassen fantes ikke i basen. Den skrives som forslag, gyldig til og med 31. desember 2020.
+  - Hjemmelen er kgl.res. 18. desember 2020 nr. 2867 punkt 1 (navnebyttet, også den nynorske formen) og punkt 4 (fra 1. januar 2021).
+  - Svaret får en merknad om navnebyttet.
+- Sperren for et navngitt embete gjelder nå også «Statsforvaltaren i …» og, for «fylkesmannens», «Fylkesmannen i …».
+- Endepunktet er `POST /api/navneformer/generiske/statsforvalter-former[?skriv=true]`. Tørrkjøring er standard, og alt nytt er
+  `manuelt_foreslatt`, som «fylkeskommunen» (#470).
+- **Ikke med:** «fylkesmannen» (187 noder i 88 kilder, docs/33 §5.10) var ikke med i avgjørelsen og har fortsatt ingen regel.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 
