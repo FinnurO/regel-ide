@@ -4434,7 +4434,7 @@ app.MapPost("/api/kildefeil/opphevet-av-annen-kilde", async ([Microsoft.AspNetCo
         "(«Endrer» og teksten, også formelen i noden over). Med bevis til kildefeilkøen; uten bevis skrives ingenting. ?dokumentId= kan gjentas. " +
         "Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
-// [Ny, prosjekteierens avgjørelse 2026-12-08] KI-sveipene på de fem lovene Forvaltningsdatabasens lovliste peker ut som viktigst (docs/37 §9):
+// [Ny, prosjekteierens avgjørelse 2026-12-08] KI-sveipene på de fem lovene Forvaltningsdatabasens lovliste peker ut som viktigst (docs/37 §10):
 // strukturforslag fra mønsterlaget og KI-laget for loven og forskriftene, med aktørklassifiseringen og taggingen lasteren gjør, og deretter
 // hjemmelsstatus og funnreglene avgrenset til de samme kildene. Alt er maskinelle forslag. Tørrkjøring er standard (én transaksjon som rulles
 // tilbake); ?skriv=true skriver. KI-laget leser de lagrede utdataene fra kaldkjøringen, så det som skrives, er det som er målt; ?kiKall=true kaller

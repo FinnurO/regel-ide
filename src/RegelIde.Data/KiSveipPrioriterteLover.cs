@@ -89,11 +89,11 @@ public sealed record KiSveipRapport(bool Skrevet, bool KiKall, string Utdatamapp
 public sealed class KiSveipPrioriterteTjeneste(RegelIdeDbContext db, StrukturforslagTjeneste laster, HjemmelsstatusRegel hjemmelsstatus,
     UtgattAktorFunnregel utgattAktor, HjemmelOpphevetFunnregel hjemmelOpphevet, KiAktorsveipTjeneste aktorsveip)
 {
-    public const string Bruk = "KI-sveipene på de prioriterte lovene (prosjekteierens avgjørelse 2026-12-08, docs/37 §9). Skriver bare maskinelle "
+    public const string Bruk = "KI-sveipene på de prioriterte lovene (prosjekteierens avgjørelse 2026-12-08, docs/37 §10). Skriver bare maskinelle "
         + "forslag (maskinelt_foreslatt), som vises i KI-sporet med målt presisjon. Forvaltningsdatabasens lovliste er bare prioriteringen, aldri hjemmel.";
 
     /// <summary>
-    /// [LÅST, prosjekteierens avgjørelse 2026-12-08] De fem øverste lovene i prioriteringen (docs/37 §9.1), etter at lovene som alt er godt dekket
+    /// [LÅST, prosjekteierens avgjørelse 2026-12-08] De fem øverste lovene i prioriteringen (docs/37 §10.1), etter at lovene som alt er godt dekket
     /// er tatt ut: barnehageloven og de fem fasitlovene. Domstolloven (rang 3) er en fasitlov. Tallene er fra lovlistene lest 2026-12-08 (Sikt,
     /// Forvaltningsdatabasen) og navnesøket i korpuset. 0 av de koblede aktørene hadde en kobling i DigRett til noen av dem.
     /// </summary>
