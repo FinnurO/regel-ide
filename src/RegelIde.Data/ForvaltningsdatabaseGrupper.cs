@@ -276,7 +276,7 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
                     + $"({g.OverordnetId}). {sitering}", rad.Id,
                 $"Maskinelt forslag ({Avgjorelse}; organiseringen i Forvaltningsdatabasen, prosjekteierens føring 2026-12-10): enheten inngår i "
                     + $"{g.Overordnet ?? "den overordnede"} (docs/33 §4.3: enhet_i er G del_av). Det er ikke hjemmel.",
-                OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct);
+                OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct, kommentar: FdbSkriving.DomstolsmerknadFor(rad.Id, g.OverordnetId));
         }
         return ut;
     }
@@ -340,13 +340,15 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
             }
         }
         var visning = m.Aktor ?? rad.Navn;
+        // [Prosjekteierens avgjørelse 2026-12-11] En gruppe under Domstolsetaten (lagmannsrettene): kantene får merknaden om domstolenes uavhengighet.
+        var merknad = FdbSkriving.DomstolsmerknadFor(rad.Id, g.Rad.Id, g.OverordnetId);
         if (overordnet is { } o)
         {
             await FdbSkriving.KantAsync(db, strukturkanter, Strukturkanter.Relasjon, "administrativt_underordnet", aktorId, visning, o.Id, o.Navn,
                 $"Forvaltningsdatabasen: enhet {rad.Id} «{rad.Navn}» er i gruppen {g.Rad.Id} «{g.Rad.Navn}», og gruppens nærmeste overordnede er "
                     + $"{g.Overordnet ?? "?"}. {sitering}", rad.Id,
                 $"Maskinelt forslag ({Avgjorelse}; organiseringen i Forvaltningsdatabasen, prosjekteierens føring 2026-12-10). Det er ikke hjemmel.",
-                OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct, ettOverordnet: true);
+                OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct, ettOverordnet: true, kommentar: merknad);
         }
         if (aktorId is { } aid)
         {
@@ -358,13 +360,13 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
                 return;
             }
         }
-        skrivinger.Add($"M medlem_av: {visning} → «{term}»");
+        skrivinger.Add($"M medlem_av: {visning} → «{term}»" + (merknad is null ? "" : " (med merknad)"));
         if (!skriv || aktorId is null || klasseId is null) return;
         await strukturkanter.OpprettAsync(new NyStrukturkant(Strukturkanter.Medlemskap, Strukturkanter.MedlemAv, Kantnode.Virksomhet(aktorId.Value),
             Kantnode.Begrep(klasseId.Value), KildeUtenforKorpusTekst: fdbTekst, KildeUtenforKorpusLenke: ForvaltningsdatabaseKlient.Lenke(rad.Id),
             Status: Strukturkanter.MaskineltForeslatt, OppdagelsesKilde: OppdagelsesKilde, KildeUtenforKorpusType: Strukturkanter.Register,
             KildeUtenforKorpusDokumentasjon: Strukturkanter.Sekundaer, Kunnskapsstatus: Strukturkanter.EksterntDokumentert,
             Begrunnelse: $"Maskinelt forslag ({Avgjorelse}). Forvaltningsdatabasen har enheten i gruppen «{g.Rad.Navn}» ({m.Regel}: {m.Grunn}). Det er ikke "
-                + "hjemmel; vedtaket som gjør enheten til en av dem, er ikke søkt."), bruker, ct);
+                + "hjemmel; vedtaket som gjør enheten til en av dem, er ikke søkt.", Kommentar: merknad), bruker, ct);
     }
 }

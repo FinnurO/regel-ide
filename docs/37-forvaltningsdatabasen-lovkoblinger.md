@@ -776,11 +776,13 @@ Kjøres etter flettingen, i denne rekkefølgen, først tørt og så med `?skriv=
 2. `fdb-statlige`
 3. `fdb-etat-hovedkontor`
 4. `fdb-grupper`
+5. `POST /api/navneformer/generiske/politidistrikt-former` (§11.13 punkt 3)
 
-Gruppene går sist, fordi R-kanten til gruppens overordnede krever at Domstoladministrasjonen og Politidirektoratet er koblet (det gjør steg 3).
-Så kjøres alle fire en gang til som kontroll. Da skal de skrive 0.
+Gruppene går etter steg 3, fordi R-kanten til gruppens overordnede krever at Domstoladministrasjonen og Politidirektoratet er koblet (det gjør
+steg 3). Steg 5 går sist, fordi det krever klassen fra gruppen «Politi- og lensmannsdistrikter». Så kjøres alle fem en gang til som kontroll.
+Da skal de skrive 0.
 
-**Der loven og Forvaltningsdatabasen spriker** (prosjekteieren avgjør):
+**Der loven og Forvaltningsdatabasen spriker.** Prosjekteieren avgjorde de tre punktene 2026-12-11 (§11.13):
 
 - **Domstolene.** *Forvaltningsdatabasen:* Domstolsetaten er en etat under Justis- og beredskapsdepartementet, Domstoladministrasjonen er
   hovedkontoret i den, og lagmannsrettene står under Domstoladministrasjonen. Det gir `administrativt_underordnet` departementet, `ledes_av`
@@ -793,6 +795,30 @@ Så kjøres alle fire en gang til som kontroll. Da skal de skrive 0.
   høyskolene. NHH, Politihøgskolen og Forsvarets høgskole gjør det ikke.
 - **Termen «Politi- og lensmannsdistrikter».** *Forvaltningsdatabasen:* gruppen heter så. *Loven:* politiloven § 16 sier «politidistrikt».
   Standardreglene for generiske omtaler (docs/33 §5.10) treffer klassetermen, så lovens ord treffer ikke klassen.
+
+### 11.13 Prosjekteierens avgjørelse 2026-12-11: domstolene, høgskolene og politidistriktene
+
+Prosjekteieren sa ja til å flette og kjøre (#560), med tre avgjørelser om punktene i §11.12. Organiseringen i Forvaltningsdatabasen står.
+Myndighet kommer bare fra loven.
+
+1. **Domstolene følger Forvaltningsdatabasen**: R `administrativt_underordnet` Justis- og beredskapsdepartementet, `ledes_av`
+   Domstoladministrasjonen og G `del_av` Domstolsetaten, og lagmannsrettene R `administrativt_underordnet` Domstoladministrasjonen og M
+   `medlem_av` klassen «Lagmannsrettene». Kantene til og i Domstolsetaten og lagmannsrettene får en merknad i kantens felt `kommentar`
+   (`FdbSkriving.Domstolsmerknad`). Merknaden sier at kanten ikke gir departementet eller Domstoladministrasjonen instruksjonsmyndighet over
+   domstolene, og viser til Grunnloven § 91 («Statens myndigheter skal sikre en uavhengig administrasjon av domstolene»), § 95 andre ledd og
+   domstolloven § 33. Ingen ny kanttype. Det gjelder enhetene i Domstolsetaten (13657) og hovedkontoret Domstoladministrasjonen (13658), og
+   gruppene og enhetene under dem (`FdbSkriving.DomstolsmerknadFor`).
+2. **Statlige høgskoler**: klassen beholdes som gruppen i Forvaltningsdatabasen. Lovens ord «høyskole», «høyskolene» og «statlige høyskoler» skal
+   ikke treffe den. Sjekket 2026-12-11: ingen standardregel har ordene, og den delte basen har ingen navneform med dem. Klassetermen har
+   «høgskoler», så lovens «høyskoler» er heller ikke en form som begynner med klassens term (lovlisteprioriteringen,
+   `KiPrioriteringTjeneste`). Testen `FdbAvgjorelse20261211Tests` sperrer det: en ny standardregel med «skol» eller «skul» bryter den.
+3. **Politiet**: klassen «Politi- og lensmannsdistrikter» får lovens ord som generiske navneformer med standardregelen «Klassen politidistrikt», slik
+   statsforvalteren fikk sine (§10.6). Formene er politidistrikt, politidistriktet, politidistrikter, politidistriktene og politidistrikta, og
+   genitivene politidistrikts, politidistriktets, politidistrikters, politidistriktenes og politidistriktas. Hjemmelen for ordet er politiloven § 16
+   første ledd («Riket inndeles i politidistrikter …»). Klassen finnes på lenken til gruppen 13621, ikke på termen. Navngir kilden et distrikt
+   («Oslo politidistrikt», «Sør-Øst politidistrikts»), gir regelen ikke svar, og ordet bindes manuelt. Ord som «Hvert» og «Det» foran
+   «politidistrikt» er ikke navn (en lukket liste). Formene skrives av `POST /api/navneformer/generiske/politidistrikt-former`, som forslag
+   (`manuelt_foreslatt`), og bare når klassen og § 16 første ledd finnes.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 

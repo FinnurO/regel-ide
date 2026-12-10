@@ -5467,6 +5467,27 @@ app.MapPost("/api/navneformer/generiske/statsforvalter-former", async (bool? skr
         "18. desember 2020 nr. 2867 punkt 1 og 4) som forslag. Skriver den historiske klassen hvis den mangler. ?skriv=true skriver; uten er det " +
         "en tørrkjøring.");
 
+// [Ny, prosjekteierens avgjørelse 2026-12-11, docs/37 §11.13] «politidistrikt» med bøyningsformene som generiske navneformer for klassen fra gruppen
+// «Politi- og lensmannsdistrikter» i Forvaltningsdatabasen, som forslag. Kjøres etter fdb-grupper. Tørrkjøring er standard; idempotent.
+app.MapPost("/api/navneformer/generiske/politidistrikt-former", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        try
+        {
+            return Results.Ok(await new PolitidistriktNavneformerOppsettTjeneste(db).KjorAsync(skriv ?? false, bruker.Navn, ct));
+        }
+        catch (InvalidOperationException ex)
+        {
+            return Results.Conflict(new { feil = ex.Message });
+        }
+    })
+    .WithOpenApi()
+    .WithName("GeneriskePolitidistriktformer")
+    .WithSummary("Prosjekteierens avgjørelse 2026-12-11 — «politidistrikt» med bøyningsformene (standardregelen «Klassen politidistrikt», " +
+        "politiloven § 16 første ledd) som generiske navneformer for klassen «Politi- og lensmannsdistrikter» fra Forvaltningsdatabasen, som forslag. " +
+        "Navngitte distrikter sperrer regelen. ?skriv=true skriver; uten er det en tørrkjøring.");
+
 navneformBindinger.MapGet("/", async (Guid? navneformId, Guid? rettskildeId, bool? visAvviste, bool? hjemmelEndret, GeneriskNavneformTjeneste generiske,
         CancellationToken ct) => Results.Ok(await generiske.HentBindingerAsync(navneformId, rettskildeId, visAvviste ?? false, ct,
             bareHjemmelEndret: hjemmelEndret ?? false)))

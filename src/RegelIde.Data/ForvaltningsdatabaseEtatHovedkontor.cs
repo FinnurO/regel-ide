@@ -175,6 +175,8 @@ public sealed class ForvaltningsdatabaseEtatHovedkontorTjeneste(RegelIdeDbContex
                 if (hkId is { } hi) await KoblAsync(hi, hkRad, "hovedkontor", h, p.Departement, sitering, skriv, bruker, skrivinger, ikkeGjort, etatId, ct);
                 var etatNavn = e.Aktor ?? etatRad.Navn;
                 var hkNavn = h.Aktor ?? hkRad.Navn;
+                // [Prosjekteierens avgjørelse 2026-12-11] Domstolsetaten følger organiseringen, men kantene får merknaden om domstolenes uavhengighet.
+                var merknad = FdbSkriving.DomstolsmerknadFor(etatRad.Id, hkRad.Id);
                 // [Prosjekteierens føring 2026-12-10] Organiseringen i Forvaltningsdatabasen: etaten står under departementet, og hovedkontoret er en enhet i
                 // etaten. En ny etat får R administrativt_underordnet til departementet, og hovedkontoret får G del_av etaten.
                 if (e.Utfall == "b")
@@ -185,14 +187,14 @@ public sealed class ForvaltningsdatabaseEtatHovedkontorTjeneste(RegelIdeDbContex
                         dep.Value.Navn, $"Forvaltningsdatabasen: etaten {etatRad.Id} «{etatRad.Navn}» (grunnenhet 10, tilknytningsform {etatRad.Tilknytningsform}) har "
                             + $"departementet {p.Departement} som nærmeste overordnede. {sitering}", etatRad.Id,
                         $"Maskinelt forslag ({Avgjorelse}; organiseringen i Forvaltningsdatabasen, prosjekteierens føring 2026-12-10). Det er ikke hjemmel.",
-                        OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct, ettOverordnet: true);
+                        OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct, ettOverordnet: true, kommentar: merknad);
                 }
                 await FdbSkriving.KantAsync(db, strukturkanter, Strukturkanter.Organtilhorighet, "del_av", hkId, hkNavn, etatId, etatNavn,
                     $"Forvaltningsdatabasen: enhet {hkRad.Id} «{hkRad.Navn}» er hovedkontor (grunnenhet 11) med etaten {etatRad.Id} «{etatRad.Navn}» som nærmeste "
                         + $"overordnede. {sitering}", hkRad.Id,
                     $"Maskinelt forslag ({Avgjorelse}; organiseringen i Forvaltningsdatabasen, prosjekteierens føring 2026-12-10): hovedkontoret er en enhet i "
                         + "etaten (docs/33 §4.3: enhet_i er G del_av). Det er ikke hjemmel.",
-                    OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct);
+                    OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct, kommentar: merknad);
                 var tidligere = etatId is { } a1 && hkId is { } a2
                     ? await strukturkanter.GjeldendeInklAvviste.Where(k => k.Kategori == Strukturkanter.Relasjon && k.Typekode == LedesAv
                         && k.FraVirksomhetId == a1 && k.TilVirksomhetId == a2).OrderBy(k => k.Status == Strukturkanter.Avvist ? 1 : 0).FirstOrDefaultAsync(ct)
@@ -201,7 +203,7 @@ public sealed class ForvaltningsdatabaseEtatHovedkontorTjeneste(RegelIdeDbContex
                 else if (tidligere is not null) kantId = tidligere.Id;
                 else
                 {
-                    skrivinger.Add($"R ledes_av: {etatNavn} → {hkNavn}");
+                    skrivinger.Add($"R ledes_av: {etatNavn} → {hkNavn}" + (merknad is null ? "" : " (med merknad)"));
                     if (skriv && etatId is not null && hkId is not null)
                     {
                         var tekst = $"Forvaltningsdatabasen: enhet {hkRad.Id} «{hkRad.Navn}» er hovedkontor (grunnenhet 11) for etaten {etatRad.Id} «{etatRad.Navn}» "
@@ -213,7 +215,7 @@ public sealed class ForvaltningsdatabaseEtatHovedkontorTjeneste(RegelIdeDbContex
                             Begrunnelse: $"Maskinelt forslag ({Avgjorelse}): etaten og hovedkontoret er to aktører, og direktoratet leder etaten. "
                                 + "Forvaltningsdatabasen oppgir hovedkontoret som enhet i etaten. Det er ikke hjemmel; vedtaket som legger ledelsen av etaten "
                                 + "til direktoratet, er ikke søkt. Lovkoblingene til de to aktørene er ikke flyttet: hvilken av dem en lov gjelder, avgjøres av "
-                                + "vedtaket (docs/37 §6)."), bruker, ct)).Kant.Id;
+                                + "vedtaket (docs/37 §6).", Kommentar: merknad), bruker, ct)).Kant.Id;
                     }
                 }
             }

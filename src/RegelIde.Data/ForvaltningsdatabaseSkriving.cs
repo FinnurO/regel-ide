@@ -13,6 +13,22 @@ public static class FdbSkriving
 {
     public const string Kilde = ForvaltningsdatabaseKlient.KildeFdb;
 
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Domstolsetaten (13657) og hovedkontoret Domstoladministrasjonen (13658) i
+    /// Forvaltningsdatabasen. Kantene til og i Domstolsetaten og gruppene under den følger organiseringen der, men får <see cref="Domstolsmerknad"/>.</summary>
+    public static readonly IReadOnlySet<int> Domstolsetaten = new HashSet<int> { 13657, 13658 };
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Merknaden (kantens <c>kommentar</c>) på kantene til og i Domstolsetaten og lagmannsrettene.</summary>
+    public const string Domstolsmerknad =
+        "Kanten følger organiseringen i Forvaltningsdatabasen. Den gir ikke departementet eller Domstoladministrasjonen instruksjonsmyndighet over "
+        + "domstolene. Statens myndigheter skal sikre en uavhengig administrasjon av domstolene og domstolenes og dommernes uavhengighet "
+        + "(Grunnloven §§ 91 og 95), og Domstoladministrasjonen sørger for den sentrale administrasjonen av domstolene (domstolloven § 33). "
+        + "Myndighet kommer bare fra loven (prosjekteierens avgjørelse 2026-12-11).";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] <see cref="Domstolsmerknad"/> når ett av leddene (enheten, gruppen eller den
+    /// overordnede i Forvaltningsdatabasen) er i <see cref="Domstolsetaten"/>, ellers null.</summary>
+    public static string? DomstolsmerknadFor(params int?[] ledd) =>
+        ledd.Any(l => l is { } x && Domstolsetaten.Contains(x)) ? Domstolsmerknad : null;
+
     /// <summary>Aktørene det avstemmes mot: ikke kommuner, fylkeskommuner, avviste eller erstattede, med registernavnet og navneformene (ikke utgåtte,
     /// generiske eller avviste).</summary>
     public static async Task<List<FdbKatalogaktor>> LesKatalogAsync(RegelIdeDbContext db, CancellationToken ct)
@@ -189,9 +205,9 @@ public static class FdbSkriving
     /// </summary>
     public static async Task<Guid?> KantAsync(RegelIdeDbContext db, StrukturkantTjeneste strukturkanter, string kategori, string typekode,
         Guid? fra, string fraNavn, Guid? til, string tilNavn, string tekst, int fdbId, string begrunnelse, string oppdagelsesKilde, bool skriv,
-        string bruker, List<string> skrivinger, List<string> ikkeGjort, CancellationToken ct, bool ettOverordnet = false)
+        string bruker, List<string> skrivinger, List<string> ikkeGjort, CancellationToken ct, bool ettOverordnet = false, string? kommentar = null)
     {
-        var visning = $"{kategori} {typekode}: {fraNavn} → {tilNavn}";
+        var visning = $"{kategori} {typekode}: {fraNavn} → {tilNavn}" + (kommentar is null ? "" : " (med merknad)");
         if (fra is { } f && til is { } t)
         {
             if (f == t) return null;
@@ -217,6 +233,6 @@ public static class FdbSkriving
         return (await strukturkanter.OpprettAsync(new NyStrukturkant(kategori, typekode, Kantnode.Virksomhet(fra.Value), Kantnode.Virksomhet(til.Value),
             KildeUtenforKorpusTekst: tekst, KildeUtenforKorpusLenke: ForvaltningsdatabaseKlient.Lenke(fdbId), Status: Strukturkanter.MaskineltForeslatt,
             OppdagelsesKilde: oppdagelsesKilde, KildeUtenforKorpusType: Strukturkanter.Register, KildeUtenforKorpusDokumentasjon: Strukturkanter.Sekundaer,
-            Kunnskapsstatus: Strukturkanter.EksterntDokumentert, Begrunnelse: begrunnelse), bruker, ct)).Kant.Id;
+            Kunnskapsstatus: Strukturkanter.EksterntDokumentert, Begrunnelse: begrunnelse, Kommentar: kommentar), bruker, ct)).Kant.Id;
     }
 }
