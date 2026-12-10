@@ -523,7 +523,10 @@ public sealed class HjemmelOpphevetFunnregel(RegelIdeDbContext db, FunnTjeneste 
             // [Ny, #503] Juristens anbefaling i måling 2 (M04): vis begge sidene.
             UndertypeOpphevetForNyeTilfeller => "Minst én hjemmel som teller, er opphevet bare for nye tilfeller: opphevingen gis virkning for tilfeller "
                 + "fra en viss dato, og for de eldre tilfellene gjelder loven etter ordlyden fortsatt. Forskriften kan derfor ha virkning for de eldre "
-                + "tilfellene. Om det finnes slike tilfeller som ikke er avsluttet, og om en annen hjemmel bærer de nye, er ikke kontrollert.",
+                + "tilfellene. Den opphevende bestemmelsen kan likevel gi opphevingen virkning også for noen eldre tilfeller (for eksempel «Opphevelsen gis "
+                // [ENDRET, #503, måling 5, juristens merknad] Lov 2013 nr. 110 kap. I andre og tredje ledd utvider opphevingen; de leses ikke.
+                + "likevel virkning for …»); det er ikke lest. Om det finnes slike tilfeller som ikke er avsluttet, og om en annen hjemmel bærer de nye, "
+                + "er ikke kontrollert.",
             _ => "Loven vedtaket handler om (gjenstanden), er opphevet. Hjemmelen for vedtaket er ikke berørt.",
         };
         // [ENDRET, #472 PR 4, prosjekteierens avgjørelse 2026-11-24 etter måling 1] For en kunngjort versjon (LTI) viser ikke korpuset Lovdatas

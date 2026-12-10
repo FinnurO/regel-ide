@@ -148,6 +148,7 @@ public class OpphevetForNyeTilfellerTests(EmbeddedPostgresFixture fixture)
         Assert.Equal(HjemmelOpphevetFunnregel.UndertypeOpphevetForNyeTilfeller, funn.Undertype);
         Assert.StartsWith("Hjemmel opphevet for nye tilfeller:", funn.Tittel);
         Assert.Contains("gjelder loven etter ordlyden fortsatt", funn.Beskrivelse);
+        Assert.Contains("virkning også for noen eldre tilfeller", funn.Beskrivelse);
         Assert.Contains(NyeTilfeller, funn.Beskrivelse);
         Assert.DoesNotContain("i utgangspunktet uten rettslig virkning", funn.Beskrivelse);
         Assert.Contains(funn.Koblinger, k => k.Rolle == Funn.OpphevendeBestemmelse && k.RettskildeEli == a.L2013.Eli);
