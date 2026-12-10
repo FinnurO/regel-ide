@@ -560,20 +560,24 @@ uttaket i det hele tatt (nedlagt, organ uten egen enhet eller med et annet navn)
 30 utenfor utvalget, 30 nedlagt hos oss, 17 departementer og 6 tvetydige. Lista er grunnlaget for å rydde
 katalogen. Ingenting skrives for den.
 
-### 11.6 Til prosjekteieren
+### 11.6 Prosjekteierens avgjørelse 2026-12-10
 
-1. **Selskaper, stiftelser og finansieringsinstitusjoner** (P1–P3, 129 enheter): Statkraft AS, Equinor ASA, Norfund, Norsk Tipping, Kommunalbanken,
-   Norges Bank og stiftelser som Sykehjelps- og pensjonsordningen for leger. De er statlige, men ikke forvaltningsorganer. Skal de med?
-2. **Enheter i gruppe** (grunnenhet 21) som er egne virksomheter: statsforvalterne, lagmannsrettene, Høgskulen på Vestlandet og Forsvarets
-   høgskole. Regelen utelater dem. Statsforvalterne finnes alt hos oss (docs/20).
-3. **Etat eller hovedkontor:** skal en aktør hos oss stå for etaten (Skatteetaten) eller direktoratet (Skattedirektoratet)? Koblingen tar begge,
-   men identiteten avgjøres av vedtaket (§6, juristens merknad).
-4. **De ti c-ene** (§11.3).
+1. **Selskaper, stiftelser og finansieringsinstitusjoner** (P1–P3, 129 enheter, blant dem Statkraft, Equinor og Norges Bank): **bare de en lov
+   nevner** blir med. De legges ikke inn i bulk. En enhet blir aktør når korpuset nevner den med navn. Det skjer via aktørsveipet, og
+   Forvaltningsdatabasen brukes da til å verifisere.
+2. **Enheter i gruppe** (grunnenhet 21), som statsforvalterne, lagmannsrettene, Høgskulen på Vestlandet og Forsvarets høgskole: **klasse med
+   medlemmer**, slik statsforvalterne er modellert (docs/20). Dette er ikke bygget ennå.
+3. **Etat og hovedkontor** (Skatteetaten og Skattedirektoratet, Domstolsetaten og Domstoladministrasjonen, politiet og Politidirektoratet):
+   **begge blir aktører, med en kobling** der direktoratet leder etaten. Hvilken av dem en lov kobles til, avgjøres av vedtaket (§6). Dette er
+   ikke bygget ennå.
+4. **De ti c-ene** (§11.3) er ikke avgjort. De går til juristrunden.
+
+Kjørt mot den delte basen 2026-12-10: 63 nye aktører, 63 navneformer, 63 R-kanter (`administrativt_underordnet`) og 179 koblinger i
+`virksomhet_eksterne_referanser`, alle som `maskinelt_foreslatt`. Ingen eksisterende aktør er endret. En ny kjøring skrev 0.
 
 ### 11.7 Det som gjenstår
 
-- **Kjøringen mot den delte basen** etter fletting: `POST /api/ki-sporet/fdb-statlige` uten og så med `?skriv=true`. Migrasjonen
-  `VirksomhetEksterneReferanser` må være kjørt først.
+- **Klasser for enheter i gruppe** og **koblingen mellom etat og direktorat** (§11.6 punkt 2 og 3).
 - **Juristrunden** på b-ene med hjemmelsfunn og på c-ene.
 - **Visning i appen** av koblingene i `virksomhet_eksterne_referanser`. Den er ikke bygget.
 
