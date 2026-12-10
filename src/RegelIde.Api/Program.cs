@@ -69,6 +69,9 @@ builder.Services.AddScoped<OpphevetKildeTjeneste>();
 // [Ny, prosjekteierens avgjørelse 2026-12-08] KI-sveipene på de prioriterte lovene (POST /api/ki-sporet/prioriterte-lover). Ingen oppstartsjobb:
 // kjøres bare på kall, tørrkjøring er standard, og KI kalles bare med ?kiKall=true.
 builder.Services.AddScoped<KiSveipPrioriterteTjeneste>();
+// [Ny, prosjekteierens avgjørelse 2026-12-08] Aktive statlige virksomheter fra Forvaltningsdatabasen (POST /api/ki-sporet/fdb-statlige).
+// Ingen oppstartsjobb: kjøres bare på kall, tørrkjøring er standard.
+builder.Services.AddScoped<ForvaltningsdatabaseStatligeTjeneste>();
 KiAktorsveipTjeneste.Cachefil = builder.Configuration["RegelIde:KiAktorsveip:Cachefil"];
 builder.Services.AddScoped<OmgjoringTjeneste>(); // [Ny, issue #386]
 builder.Services.AddScoped<KlassemedlemskapTjeneste>(); // [Ny, issue #384] utledet medlemskap («kommune» fra områderegisteret)
@@ -4462,6 +4465,28 @@ app.MapPost("/api/ki-sporet/prioriterte-lover", async (bool? skriv, bool? kiKall
         "og tagger, hjemmelsstatus og funnreglene for loven og forskriftene. Bare maskinelle forslag. Tørrkjøring er standard, ?skriv=true skriver; " +
         "idempotent. ?kiKall=true kaller KI for kilder uten lagrede utdata. ?lovtidend=false hopper over Lovtidend-arkivet i hjemmelsstatusen. " +
         "?flereHjemmelslover=true tar med forskrifter som også har hjemmel i andre lover (standard: bare loven som eneste hjemmelslov, docs/37 §6).");
+
+// [Ny, prosjekteierens avgjørelse 2026-12-08] Komplett aktørbilde for aktive statlige virksomheter fra Forvaltningsdatabasen (Sikt): utvalget fra
+// uttaket bak «Lag tabell» (åpent), avstemming mot katalogen (a finnes, b mangler, c tvetydig), nye aktører og koblinger som maskinelle forslag i
+// KI-sporet. Databasen er aldri hjemmel (CLAUDE.md §24). Tørrkjøring er standard; ?skriv=true skriver. Idempotent. Svarer Sikt ikke: 502.
+app.MapPost("/api/ki-sporet/fdb-statlige", async (bool? skriv, DateOnly? dato, HttpRequest request, RegelIdeDbContext db,
+        ForvaltningsdatabaseStatligeTjeneste tjeneste, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        try
+        {
+            return Results.Ok(await tjeneste.KjorAsync(skriv == true, bruker.Navn, dato, ct));
+        }
+        catch (FdbUtilgjengeligException ex)
+        {
+            return Results.Json(new { feil = ex.Message }, statusCode: StatusCodes.Status502BadGateway);
+        }
+    })
+    .WithName("KiSporetFdbStatlige")
+    .WithSummary("Aktive statlige virksomheter fra Forvaltningsdatabasen (docs/37 §9): utvalg (nasjonale organisasjoner og etater som er forvaltningsorgan), " +
+        "avstemming mot katalogen (a/b/c), søk etter hjemmel for nye aktører i korpuset, og den andre veien. Med Sikts sitering. Tørrkjøring er " +
+        "standard, ?skriv=true skriver maskinelle forslag; idempotent.");
 
 app.MapGet("/api/virksomheter/{id:guid}/omrade-tilhorighet", async (Guid id, OmradeTilhorighetTjeneste tjeneste, CancellationToken ct) =>
     {

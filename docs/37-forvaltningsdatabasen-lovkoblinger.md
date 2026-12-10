@@ -398,6 +398,141 @@ Etter rettingen gir den gamle tellingen og den nye det samme (38 av 69).
 **Åpent:** om «retten»/«tingretten» og «departementet» i ekteskapsloven skal løses med standardregler eller bindinger, og om
 «statsforvaltaren» skal registreres som generisk navneform.
 
+## 11. Aktive statlige virksomheter: komplett aktørbilde (prosjekteierens avgjørelse 2026-12-08)
+
+*Status: bygget på grenen `fdb-statlige-aktorer` og tørrkjørt i skript (prototypen) mot en kopi av delt `regelide` 2026-12-08. Kopien er
+slettet. Kaldkjøringen gjennom endepunktet og juristrunden gjenstår (§11.7).*
+
+**Avgjørelsen.** Prosjekteieren besluttet 2026-12-08 å bruke Forvaltningsdatabasen til å gjøre aktørbildet komplett for aktive statlige
+virksomheter: forvaltningsorganer, direktorater, tilsyn og etater under departementene. Interne avdelinger og seksjoner i departementene og
+historiske enheter er ikke med i denne runden. Alt skrives som maskinelle forslag i KI-sporet (docs/33 §5.23). Databasen er aldri hjemmel
+(CLAUDE.md §24).
+
+### 11.1 Steg 1: lista kan hentes med åpne oppslag
+
+Ja. Siden «Lag tabell» (`https://forvaltningsdatabasen.sikt.no/tabell`, prosjekteierens tips) sier selv at samme uttak finnes i API-et på
+`/api/v1/tabell`, og endepunktet har ingen sikkerhetskrav i OpenAPI-beskrivelsen. Ett kall uten token gir alle enheter som er aktive på en dato:
+
+`GET /api/v1/tabell?y=2026&m=12&d=8&t=<tilknytningsform>…&g=0&g=10&g=11&g=20b&g=20c&g=21&v=1&v=2&v=3&v=4&v=41&v=7&v=8`
+
+Variablene er langt og kort navn (1, 2), tilknytningsform (3), grunnenhet (4), orgnr (41) og overordnet departement (7, 8). Svaret 2026-12-08
+hadde 1 370 rader. Kodelistene står i `/api/v1/enheter/koder`. Det åpne endepunktet `/api/v1/enheter/eval/enheter-per-grunnenhet` ga det samme
+utvalget (1 382 rader, også Stortingets organer), og orgnr var like for alle 328 nasjonale enheter, etater og hovedkontor i begge. Tabellen har
+ikke nærmeste overordnede enhet. Den hentes med `/api/v1/enheter/{id}` for etater og hovedkontor (92 kall), med cache og minst 300 ms mellom
+kallene. Bulkuttrekkene som krever token, trengs ikke, og det er ikke skrevet noen henvendelse om token.
+
+### 11.2 Steg 2: utvalget
+
+Reglene (`FdbStatligeRegler.Velg`, tallene fra uttaket 2026-12-08):
+
+| Regel | Hva | Antall |
+|---|---|---:|
+| U1 | Med: nasjonal organisasjon (grunnenhet 0) som er forvaltningsorgan (tilknytningsform 20, 21, 31, 32, 33) | 107 |
+| U2 | Med: etat (grunnenhet 10), forvaltningsorgan, med departementet som nærmeste overordnede | 43 |
+| U3 | Hovedkontoret (grunnenhet 11) slås sammen med etaten sin: én virksomhet med begge enhetene og alle orgnr | 42 |
+| X1 | Utelatt: gruppe (20) eller enhet i etat eller gruppe (21): regionledd, avdelinger og grupper | 1 042 |
+| X2 | Utelatt: etat under en annen enhet enn departementet | 7 |
+| X3 | Utelatt: hovedkontor for en enhet som ikke er med | 0 |
+| P1 | Til prosjekteieren: selskap (41–46) og kirkelig rettssubjekt (47) | 66 |
+| P2 | Til prosjekteieren: statstilknyttet stiftelse (50, 51) | 61 |
+| P3 | Til prosjekteieren: finansieringsinstitusjon (35) | 2 |
+
+Utvalget er altså **150 virksomheter**. Departementene og Stortingets organer (Riksrevisjonen, Sivilombudet, NIM, EOS-utvalget) er ikke i
+uttaket. Departementsinterne avdelinger og seksjoner hentes ikke i det hele tatt.
+
+**Eksempler.**
+- *Med:* Statistisk sentralbyrå, Konkurransetilsynet og Norges handelshøyskole (U1); Skatteetaten med Skattedirektoratet, Statens vegvesen med
+  Vegdirektoratet og Utdanningsdirektoratet med hovedkontoret (U2 og U3).
+- *Utelatt:* Skattekontor, Tollvesenet fagdivisjoner og NAV Agder (X1); Hæren, Sjøforsvaret, Luftforsvaret, Heimevernet og Cyberforsvaret,
+  som ligger under Forsvarets militære organisasjon (X2).
+- *Utelatt, men egne virksomheter:* statsforvalterne, lagmannsrettene, Høgskulen på Vestlandet og Forsvarets høgskole er enheter i en
+  gruppe (grunnenhet 21) og faller under X1. Tingrettene står ikke enkeltvis i uttaket, bare som gruppen «Tingretter». Regelen er prosjekteierens («grunnenhet nasjonal/etat/hovedkontor»). Det er et modellvalg om
+  de skal med (§11.6).
+
+**Etat og hovedkontor.** En etat og hovedkontoret er to enheter med hvert sitt orgnr (Skatteetaten 974761076 og Skattedirektoratet 996250318),
+men én virksomhet. Avstemmingen bruker begge enhetenes navn og orgnr, og koblingen får begge id-ene. Om aktøren hos oss er etaten eller
+direktoratet, avgjøres ikke her (juristens merknad i §6: Skatteetaten er ikke Skattedirektoratet).
+
+### 11.3 Steg 3: avstemmingen mot katalogen
+
+Hver virksomhet i utvalget får ett av tre utfall (`FdbStatligeRegler.Avstem`, regeltekstene står i svaret fra endepunktet):
+
+- **a, finnes:** nøyaktig én aktør hos oss har et av virksomhetens orgnr (A1), eller nøyaktig én aktør uten orgnr har navnet eller kortnavnet som
+  registernavn eller gjeldende navneform (A2). Da kobles aktøren til enheten.
+- **b, mangler:** ingen treff hos oss, og nøyaktig ett av orgnrene er en aktiv hovedenhet i Enhetsregisteret (B1). Da opprettes aktøren.
+- **c, tvetydig:** samme orgnr hos en annen enhet i uttaket (C1), flere aktører med orgnr (C2), samme navn hos oss med et annet orgnr (C3), navnet
+  treffer flere (C4), nedlagt hos oss (C5), samme aktør truffet av flere enheter (C6), ingen aktiv hovedenhet i Enhetsregisteret (C7), flere aktive
+  hovedenheter (C8) eller Enhetsregisteret svarer ikke (C9). Da skrives ingenting. Lista går til prosjekteieren.
+
+Kommuner, fylkeskommuner, avviste aktører og aktører som er erstattet av en annen, er ikke med i katalogen det avstemmes mot.
+
+**Tørrkjøringen i skript (prototypen, 2026-12-08, før Enhetsregister-sjekken):** 77 a (76 på orgnr, 1 på navn: Nasjonalbiblioteket),
+67 b og 6 c. De seks c-ene:
+
+| Enhet i Forvaltningsdatabasen | Aktøren hos oss | Hvorfor tvetydig |
+|---|---|---|
+| Forbrukerrådet | FORBRUKERRÅDET | samme navn, annet orgnr |
+| Integrerings- og mangfoldsdirektoratet | INTEGRERINGS- OG MANGFOLDSDIREKTORATET | samme navn, annet orgnr |
+| Maritim pensjonskasse | MARITIM PENSJONSKASSE | samme navn, annet orgnr |
+| Vegtilsynet | VEGTILSYNET | samme navn, annet orgnr |
+| Domstolsetaten | DOMSTOLADMINISTRASJONEN | hovedkontorets navn, annet orgnr enn etaten |
+| Politi- og lensmannsetaten | POLITIDIREKTORATET | hovedkontorets navn, annet orgnr enn etaten |
+
+De to siste er etat mot hovedkontor (§11.2). Om aktøren vår er direktoratet eller hele etaten, er et juridisk spørsmål. b-lista har blant annet
+universitetene og høyskolene, Statsbygg, Forsvarsbygg, Meteorologisk institutt, Regjeringsadvokaten, Riksantikvaren, Statens pensjonskasse og
+Sysselmesteren på Svalbard. Tallene er prototypens. Kaldkjøringen gjennom endepunktet erstatter dem (§11.7).
+
+### 11.4 Steg 4: hva som skrives
+
+Alt er `maskinelt_foreslatt` med `oppdagelses_kilde = monster:fdb-statlige`, og hvert ledd har Sikts sitering.
+
+- **a:** koblingen fra aktøren til enheten i den nye tabellen `virksomhet_eksterne_referanser` (kilde `forvaltningsdatabasen`, enhetens id,
+  navn, lenke, koblingsregel `orgnr` eller `navn`, sitering). Har etaten et hovedkontor, kobles begge enhetene. Koblingen er ekstern
+  dokumentasjon. Den endrer ikke aktøren.
+- **b:** aktøren med registernavnet fra Enhetsregisteret rått (#158), organisasjonsform og sektorkode, ikke noe forvaltningsnivå (docs/20 §7.2).
+  En gjeldende navneform med Forvaltningsdatabasens navn: som tekstfunn når navnet står ordrett i korpuset (lov foran forskrift), ellers eksternt
+  dokumentert. R `administrativt_underordnet` til departementet, eksternt dokumentert, men bare når departementet er nøyaktig én aktiv aktør
+  hos oss. Til slutt koblingen (koblingsregel `ny`).
+- **Hjemmelen for at aktøren finnes** skrives ikke. For hver b søkes navnet i gjeldende tekst i korpuset, og treffene får en type etter ordlyden
+  (`FdbStatligeRegler.Hjemmelstype`): H1 instruks (tittelen har «instruks» og navnet), H2 oppretting («oppretter/opprettes …» eller «NAVN er et
+  … organ/direktorat/tilsyn …»), H3 navnevedtak («endres … til «NAVN»», «skal hete», «nytt navn»), ellers «nevnt». Typen er et funn som en
+  jurist skal vurdere. Den er ingen fastslått hjemmel. Svaret viser opptil tolv funn med utdrag per aktør, og «hjemmel ikke funnet i korpuset»
+  når det ikke er noen.
+- **c:** ingenting.
+
+Kjøringen er idempotent. En enhet som er koblet, kobles ikke på nytt. En b fra forrige kjøring blir en a på orgnr. En enhet som alt er koblet til
+en annen aktør, rapporteres under «ikke gjort».
+
+### 11.5 Den andre veien
+
+Statlige aktører hos oss som ingen virksomhet i utvalget treffer, listes med kategori: nedlagt hos oss, tvetydig (c), departement (de er ikke i
+uttaket), aktiv i Forvaltningsdatabasen, men utenfor utvalget (med regelen som utelot enheten, for eksempel X1 for en statsforvalter), eller ikke i
+uttaket i det hele tatt (nedlagt, organ uten egen enhet eller med et annet navn). Prototypen fant 160 slike. Lista er grunnlaget for å rydde
+katalogen. Ingenting skrives for den.
+
+### 11.6 Til prosjekteieren
+
+1. **Selskaper, stiftelser og finansieringsinstitusjoner** (P1–P3, 129 enheter): Statkraft AS, Equinor ASA, Norfund, Norsk Tipping, Kommunalbanken,
+   Norges Bank og stiftelser som Sykehjelps- og pensjonsordningen for leger. De er statlige, men ikke forvaltningsorganer. Skal de med?
+2. **Enheter i gruppe** (grunnenhet 21) som er egne virksomheter: statsforvalterne, lagmannsrettene, Høgskulen på Vestlandet og Forsvarets
+   høgskole. Regelen utelater dem. Statsforvalterne finnes alt hos oss (docs/20).
+3. **Etat eller hovedkontor:** skal en aktør hos oss stå for etaten (Skatteetaten) eller direktoratet (Skattedirektoratet)? Koblingen tar begge,
+   men identiteten avgjøres av vedtaket (§6, juristens merknad).
+4. **De seks c-ene** (§11.3).
+
+### 11.7 Det som gjenstår
+
+- **Kaldkjøringen** gjennom endepunktet (`POST /api/ki-sporet/fdb-statlige`, først uten og så med `?skriv=true`) i én testkopi etter
+  CLAUDE.md §25. Under arbeidet ble disken på maskinen full, og den første kopien (`regelide_fdbstat`) er slettet. Kjøringen venter på plass på disken.
+  Tallene i §11.3 er prototypens til da.
+- **Juristrunden** på b-ene med hjemmelsfunn og på c-ene, etter kaldkjøringen.
+- **Visning i appen** av koblingene i `virksomhet_eksterne_referanser`. Den er ikke bygget.
+
+**Kode.** `src/RegelIde.Data/ForvaltningsdatabaseStatlige.cs` (reglene og tjenesten), `ForvaltningsdatabaseKlient.TabellAsync` og
+`GrunndataAsync`, tabellen `virksomhet_eksterne_referanser` (migrasjonen `VirksomhetEksterneReferanser`), endepunktet i `Program.cs`. Testene:
+`FdbStatligeReglerTests` (reglene, uten base) og `ForvaltningsdatabaseStatligeTjenesteTests` (tørrkjøring, skriving og ny kjøring mot embedded
+Postgres med falskt Sikt og falskt Enhetsregister).
+
 ## Vedlegg: prioriteringslista 2026-12-10
 
 Toppen av `GET /api/ki-sporet/prioritering` i kopien `regelide_test` 2026-12-10, 30 av 129 lover, med statsforvalterembetene som én aktør
