@@ -3316,17 +3316,21 @@ handler om den nye lovens egne regler («Kapitlet gjelder likevel for …»), ik
     telt i `nyeTilfellerHoldtTilbake` og `utenGrunnlag`).
 - Migrasjonen `OpphevetForNyeTilfeller` endrer bare CHECK-ene. Regelversjonene er `503-2026-12-08`. Testene står i `OpphevetForNyeTilfellerTests`.
 
-**Kaldkjørt i kopien `regelide_503`** (klone av den delte basen 2026-12-08, API på 5487): hjemmelsstatus, «Hjemmel opphevet» og «Utgått aktør» med
-`?skriv=true&oppfrisk=true`, så en ny kjøring.
+**Kaldkjørt i kopien `regelide_test`** (klone av den delte basen 2026-12-08, CLAUDE.md §25, API på 5387, kjørt på nytt 2026-12-10 med bryteren
+på): hjemmelsstatus og «Hjemmel opphevet» med `?skriv=true&oppfrisk=true`, så en ny kjøring. (Første kaldkjøring 2026-12-08 i `regelide_503` var
+med bryteren av.)
 
 | | Før (delt base) | Etter #503 |
 |---|---|---|
-| Hjemmelsrader med endret status | — | 18, alle til arveavgiftsloven: opphevet → opphevet for nye tilfeller. (Én rad til fikk status for første gang: basen har 25 012 hjemmelsrader, 25 011 med status) |
+| Hjemmelsrader med endret status | — | 18, alle til arveavgiftsloven: opphevet → opphevet for nye tilfeller |
 | Samlet: opphevet for nye tilfeller | — | 5 (DEL/forskrift/1993-08-06-801, 1997-06-23-629, 2007-03-02-1264, 2011-07-06-746 og -747). De fem andre er blandede, uavklart eller ukjent som før |
-| Samlet: hjemmel opphevet | (ikke regnet i den delte basen) | 197. De 5 forskriftene over var hjemmel opphevet før |
-| #472, oppdaget | 393 | 393. 0 nye, 0 forklart bort. De 5 funnene står med undertypen hjemmel opphevet og røres ikke (bryteren). 1 oppfrisket: LTI/forskrift/2007-12-19-1562 (uavklart) fikk linjen om arveavgiftsloven |
-| #429 | 592 oppdaget | Ingen endring fra #503. Kjøringen ga likevel 65 nye og 111 oppfrisket, og 3 nye kildefeil. Det er drift fra aktørsveipet 2026-12-07 (Petroleumstilsynet, Kredittilsynet, Oljedirektoratet og andre utgåtte navn), ikke fra #503: koden for #429 er ikke endret |
+| Samlet: hjemmel opphevet | 205 | 200. De 5 forskriftene over var hjemmel opphevet før |
+| #472, oppdaget | 393 | 396. De 5 funnene er oppfrisket til undertypen opphevet for nye tilfeller, og LTI/forskrift/2007-12-19-1562 (uavklart) fikk linjen om arveavgiftsloven. 3 nye funn er drift i den delte basen, ikke #503: hjemmelsstatusen ble regnet på nytt 2026-12-08 uten at funnregelen ble kjørt etterpå (SF/forskrift/1972-09-22-3, DEL/forskrift/1990-06-15-452 og 1992-01-17-16) |
 | Ny kjøring | — | 0 endrede statuser, 0 nye, 0 forklart bort, 0 oppfrisket |
+
+**Målt (måling 5, to juristrunder, `data/fasit/strukturmodell/juristrunde-472/maling-5/`):** 6/6 riktig (Wilson 0,61–1), N01–N06. Etter
+juristens merknad sier funnteksten nå at den opphevende bestemmelsen kan gi opphevingen virkning også for noen eldre tilfeller, og at det ikke er
+lest (lov 2013 nr. 110 kap. I andre og tredje ledd).
 
 **Avgjort 2026-12-08: (a), funn med egen undertype.** Det var juristens anbefaling i måling 2. «Ikke funn» (b) ville skjult at forskriften har en
 sluttdato i praksis (når de siste eldre sakene er avsluttet). Juristen pekte på at retting og omgjøring etter arveavgiftsloven §§ 34–35 kan skje i
