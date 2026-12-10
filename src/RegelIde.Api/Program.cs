@@ -72,6 +72,10 @@ builder.Services.AddScoped<KiSveipPrioriterteTjeneste>();
 // [Ny, prosjekteierens avgjørelse 2026-12-08] Aktive statlige virksomheter fra Forvaltningsdatabasen (POST /api/ki-sporet/fdb-statlige).
 // Ingen oppstartsjobb: kjøres bare på kall, tørrkjøring er standard.
 builder.Services.AddScoped<ForvaltningsdatabaseStatligeTjeneste>();
+// [Ny, prosjekteierens avgjørelse 2026-12-10] Enheter i gruppe som klasse med medlemmer, og etat og hovedkontor som to aktører med ledes_av
+// (POST /api/ki-sporet/fdb-grupper og /api/ki-sporet/fdb-etat-hovedkontor). Ingen oppstartsjobb: kjøres bare på kall, tørrkjøring er standard.
+builder.Services.AddScoped<ForvaltningsdatabaseGrupperTjeneste>();
+builder.Services.AddScoped<ForvaltningsdatabaseEtatHovedkontorTjeneste>();
 KiAktorsveipTjeneste.Cachefil = builder.Configuration["RegelIde:KiAktorsveip:Cachefil"];
 builder.Services.AddScoped<OmgjoringTjeneste>(); // [Ny, issue #386]
 builder.Services.AddScoped<KlassemedlemskapTjeneste>(); // [Ny, issue #384] utledet medlemskap («kommune» fra områderegisteret)
@@ -4487,6 +4491,47 @@ app.MapPost("/api/ki-sporet/fdb-statlige", async (bool? skriv, DateOnly? dato, H
     .WithSummary("Aktive statlige virksomheter fra Forvaltningsdatabasen (docs/37 §9): utvalg (nasjonale organisasjoner og etater som er forvaltningsorgan), " +
         "avstemming mot katalogen (a/b/c), søk etter hjemmel for nye aktører i korpuset, og den andre veien. Med Sikts sitering. Tørrkjøring er " +
         "standard, ?skriv=true skriver maskinelle forslag; idempotent.");
+
+// [Ny, prosjekteierens avgjørelse 2026-12-10, docs/37 §11.6 punkt 2] Enheter i gruppe (grunnenhet 21) som klasse med medlemmer, slik statsforvalterne er
+// modellert: klassen, nye aktører, koblinger og M medlem_av som maskinelle forslag. Databasen er aldri hjemmel. Tørrkjøring er standard; idempotent.
+app.MapPost("/api/ki-sporet/fdb-grupper", async (bool? skriv, DateOnly? dato, HttpRequest request, RegelIdeDbContext db,
+        ForvaltningsdatabaseGrupperTjeneste tjeneste, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        try
+        {
+            return Results.Ok(await tjeneste.KjorAsync(skriv == true, bruker.Navn, dato, ct));
+        }
+        catch (FdbUtilgjengeligException ex)
+        {
+            return Results.Json(new { feil = ex.Message }, statusCode: StatusCodes.Status502BadGateway);
+        }
+    })
+    .WithName("KiSporetFdbGrupper")
+    .WithSummary("Enheter i gruppe i Forvaltningsdatabasen (docs/37 §11.6 punkt 2): hver gruppe med medlemmer avstemmes mot katalogen, og en gruppe med minst " +
+        "to egne aktører blir en klasse med M medlem_av fra hver aktør. Med Sikts sitering. Første kall slår opp hver enhet hos Sikt og tar minutter. " +
+        "Tørrkjøring er standard, ?skriv=true skriver maskinelle forslag; idempotent.");
+
+// [Ny, prosjekteierens avgjørelse 2026-12-10, docs/37 §11.6 punkt 3] Etat og hovedkontor som to aktører, med R ledes_av fra etaten til hovedkontoret, som
+// maskinelle forslag. Lovkoblingene flyttes ikke. Tørrkjøring er standard; idempotent.
+app.MapPost("/api/ki-sporet/fdb-etat-hovedkontor", async (bool? skriv, DateOnly? dato, HttpRequest request, RegelIdeDbContext db,
+        ForvaltningsdatabaseEtatHovedkontorTjeneste tjeneste, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        try
+        {
+            return Results.Ok(await tjeneste.KjorAsync(skriv == true, bruker.Navn, dato, ct));
+        }
+        catch (FdbUtilgjengeligException ex)
+        {
+            return Results.Json(new { feil = ex.Message }, statusCode: StatusCodes.Status502BadGateway);
+        }
+    })
+    .WithName("KiSporetFdbEtatHovedkontor")
+    .WithSummary("Etat og hovedkontor i Forvaltningsdatabasen (docs/37 §11.6 punkt 3): begge blir aktører, og etaten ledes av hovedkontoret (R ledes_av). " +
+        "Med Sikts sitering. Tørrkjøring er standard, ?skriv=true skriver maskinelle forslag; idempotent.");
 
 app.MapGet("/api/virksomheter/{id:guid}/omrade-tilhorighet", async (Guid id, OmradeTilhorighetTjeneste tjeneste, CancellationToken ct) =>
     {

@@ -1,0 +1,207 @@
+using Microsoft.EntityFrameworkCore;
+
+namespace RegelIde.Data;
+
+/// <summary>Én side av paret i rapporten: enheten, utfallet og aktøren hos oss.</summary>
+public sealed record FdbParside(int FdbId, string Navn, IReadOnlyList<string> Orgnr, string Utfall, string Regel, Guid? AktorId, string? Aktor, string Grunn,
+    string Lenke);
+
+/// <summary>Ett par etat og hovedkontor. <paramref name="Regel"/>: E1 (skrives), E2 (samme orgnr), E3 (flere hovedkontor), E4 (en side er tvetydig),
+/// E5 (samme aktør) eller E6 (kanten er avvist før).</summary>
+public sealed record FdbEtatpar(FdbParside Etat, FdbParside Hovedkontor, string? Departement, string Regel, string Grunn, Guid? KantId);
+
+public sealed record FdbEtatHovedkontorRapport(bool Skrevet, string Dato, string Kilde, string Sitering, string Forbehold,
+    IReadOnlyDictionary<string, string> Regler, IReadOnlyDictionary<string, int> Tall, IReadOnlyList<FdbEtatpar> Par, IReadOnlyList<string> Skrivinger,
+    IReadOnlyList<string> IkkeGjort);
+
+/// <summary>
+/// [Ny, prosjekteierens avgjørelse 2026-12-10, docs/37 §11.6 punkt 3] <b>Etat og hovedkontor blir to aktører, og direktoratet leder etaten.</b>
+/// Forvaltningsdatabasen har etaten (grunnenhet 10) og hovedkontoret (11) som to enheter med hvert sitt orgnr, for eksempel Skatteetaten og
+/// Skattedirektoratet. <see cref="ForvaltningsdatabaseStatligeTjeneste"/> slo dem sammen til én virksomhet (U3); nå blir hver side en aktør, og
+/// paret får R <c>ledes_av</c> fra etaten til hovedkontoret («Skatteetaten ledes av Skattedirektoratet», lest fra den andre siden «leder»).
+/// <para>
+/// <b>Hvorfor <c>ledes_av</c>.</b> Kanttypen finnes i startsettet (docs/33 §4.3, R er struktur uten myndighet: eierskap, ledelse, sekretariat …), og
+/// den sier det prosjekteieren avgjorde. G <c>del_av</c> sier at hovedkontoret er en del av etaten, men ikke at det leder den;
+/// <c>administrativt_underordnet</c> brukes mellom virksomheten og departementet. Instruksjonsmyndighet er K <c>instruksjon</c> og krever hjemmel.
+/// </para>
+/// <para>
+/// Hvem hver side er hos oss: <see cref="FdbIdentitet"/> (A1–A3, B1, B2, C1–C9), med B2 tillatt: begge sidene skal være aktører, også når
+/// hovedkontoret ikke har et aktivt orgnr (Skattedirektoratet). Alt nytt er <c>maskinelt_foreslatt</c> med <c>oppdagelses_kilde =
+/// monster:fdb-etat-hovedkontor</c>. Kanten er eksternt dokumentert (register, sekundær) med Sikts sitering: Forvaltningsdatabasen er aldri hjemmel
+/// (CLAUDE.md §24), og vedtaket som legger etaten under direktoratet, er ikke søkt.
+/// </para>
+/// <para>
+/// <b>Eksisterende kanter flyttes ikke.</b> Hvilken av de to aktørene en lov kobles til, avgjøres av vedtaket (§6, juristens merknad: Skatteetaten er
+/// ikke Skattedirektoratet). Det eneste som flyttes, er koblingen til hovedkontorets enhet i <c>virksomhet_eksterne_referanser</c> når den er et
+/// maskinelt forslag fra <see cref="ForvaltningsdatabaseStatligeTjeneste"/> og peker på etaten: den sa at etaten og hovedkontoret var én aktør.
+/// </para>
+/// Tørrkjøring er standard; idempotent.
+/// </summary>
+public sealed class ForvaltningsdatabaseEtatHovedkontorTjeneste(RegelIdeDbContext db, ForvaltningsdatabaseKlient fdb, BrregKlient brreg,
+    StrukturkantTjeneste strukturkanter)
+{
+    public const string OppdagelsesKilde = "monster:fdb-etat-hovedkontor";
+    public const string LedesAv = "ledes_av";
+    private const string Avgjorelse = "prosjekteierens avgjørelse 2026-12-10, docs/37 §11.6 punkt 3";
+
+    public static readonly IReadOnlyDictionary<string, string> Regeltekster = new Dictionary<string, string>
+    {
+        ["E1"] = "Skrives: begge sidene er eller blir aktører (a eller b), og de er to ulike aktører. R ledes_av fra etaten til hovedkontoret.",
+        ["E2"] = "Ikke skrevet: etaten og hovedkontoret har samme orgnr i Forvaltningsdatabasen. Registeret skiller dem ikke.",
+        ["E3"] = "Ikke skrevet: etaten har flere hovedkontor.",
+        ["E4"] = "Ikke skrevet: en av sidene er tvetydig (c).",
+        ["E5"] = "Ikke skrevet: begge sidene er samme aktør hos oss, oftest fordi hovedkontorets orgnr er en underenhet av etaten i Enhetsregisteret. "
+            + "Hvilken side aktøren er, avgjøres av vedtaket, ikke her.",
+        ["E6"] = "Ikke skrevet: kanten ledes_av mellom de to aktørene er avvist før. Et avvist forslag foreslås ikke på nytt.",
+    };
+
+    public async Task<FdbEtatHovedkontorRapport> KjorAsync(bool skriv, string bruker, DateOnly? dato = null, CancellationToken ct = default)
+    {
+        var d = dato ?? DateOnly.FromDateTime(DateTime.UtcNow);
+        var tabell = await fdb.TabellAsync(d, FdbStatligeRegler.Forvaltningsorgan, [FdbStatligeRegler.Nasjonal, FdbStatligeRegler.Etat, FdbStatligeRegler.Hovedkontor], ct);
+        var rader = tabell.Data;
+        var sitering = tabell.Sitering;
+        var grunndata = new Dictionary<int, FdbGrunndata>();
+        foreach (var r in rader.Where(r => r.Grunnenhet is FdbStatligeRegler.Etat or FdbStatligeRegler.Hovedkontor))
+        {
+            if (await fdb.GrunndataAsync(r.Id, ct) is { } g) grunndata[r.Id] = g.Data;
+        }
+        var par = FdbStatligeRegler.Velg(rader, grunndata).Med.Where(v => v.Hovedkontor.Count > 0).ToList();
+
+        var katalog = await FdbSkriving.LesKatalogAsync(db, ct);
+        FdbVirksomhet Side(FdbTabellrad r, string ge) => new(r.Id, r.Navn, r.Kortnavn, ge, r.Tilknytningsform, r.DepartementId, r.Departement, r.Orgnr, []);
+        var sider = par.Where(p => p.Hovedkontor.Count == 1)
+            .SelectMany(p => new[] { Side(rader.Single(r => r.Id == p.Id), "etat"), Side(p.Hovedkontor[0], "hovedkontor") }).ToList();
+        var forste = FdbStatligeRegler.Avstem(sider, rader, katalog);
+        var oppslag = new Dictionary<int, FdbRegisteroppslag>();
+        foreach (var a in forste.Where(FdbIdentitet.TrengerOppslag)) oppslag[a.Enhet.Id] = await FdbIdentitet.SlaOppAsync(brreg, a.Enhet.AlleOrgnr, ct);
+        // C1 og C6 gjelder ikke mellom de to sidene i samme par: at etaten og hovedkontoret treffer samme aktør, er E5.
+        var avstemt = FdbIdentitet.Fullfor(forste, katalog, oppslag, utenOrgnrTillatt: true).ToDictionary(a => a.Enhet.Id);
+
+        var skrivinger = new List<string>();
+        var ikkeGjort = new List<string>();
+        var rapport = new List<FdbEtatpar>();
+        await using var tx = skriv ? await db.Database.BeginTransactionAsync(ct) : null;
+        foreach (var p in par)
+        {
+            var etatRad = rader.Single(r => r.Id == p.Id);
+            if (p.Hovedkontor.Count != 1)
+            {
+                rapport.Add(new(Tom(etatRad), Tom(p.Hovedkontor[0]), p.Departement, "E3", $"{p.Hovedkontor.Count} hovedkontor", null));
+                continue;
+            }
+            var hkRad = p.Hovedkontor[0];
+            var (e, h) = (avstemt[etatRad.Id], avstemt[hkRad.Id]);
+            string regel, grunn;
+            if (etatRad.Orgnr is not null && etatRad.Orgnr == hkRad.Orgnr) (regel, grunn) = ("E2", $"begge har orgnr {etatRad.Orgnr}");
+            else if (e.Regel == "C6" && h.Regel == "C6" && e.Grunn.Contains(hkRad.Navn, StringComparison.Ordinal))
+                (regel, grunn) = ("E5", $"begge sidene treffer samme aktør ({e.Grunn}); hovedkontoret: {(oppslag.TryGetValue(hkRad.Id, out var o) && o.Underenheter.Count > 0 ? $"orgnr {o.Underenheter[0].Orgnr} er underenhet av {o.Underenheter[0].Hovedenhet} i Enhetsregisteret" : "orgnr eller navn")}");
+            else if (e.Utfall == "c" || h.Utfall == "c") (regel, grunn) = ("E4", $"etaten {e.Regel}, hovedkontoret {h.Regel}");
+            else if (e.AktorId is not null && e.AktorId == h.AktorId) (regel, grunn) = ("E5", $"begge er {e.Aktor}");
+            else (regel, grunn) = ("E1", $"etaten {e.Regel}, hovedkontoret {h.Regel}");
+
+            Guid? kantId = null;
+            if (regel == "E1")
+            {
+                var etatId = await AktorAsync(e, etatRad, sitering, skriv, bruker, skrivinger, ikkeGjort, ct);
+                var hkId = await AktorAsync(h, hkRad, sitering, skriv, bruker, skrivinger, ikkeGjort, ct);
+                if (etatId is { } ei) await KoblAsync(ei, etatRad, "etat", e, p.Departement, sitering, skriv, bruker, skrivinger, ikkeGjort, null, ct);
+                if (hkId is { } hi) await KoblAsync(hi, hkRad, "hovedkontor", h, p.Departement, sitering, skriv, bruker, skrivinger, ikkeGjort, etatId, ct);
+                var tidligere = etatId is { } a1 && hkId is { } a2
+                    ? await strukturkanter.GjeldendeInklAvviste.Where(k => k.Kategori == Strukturkanter.Relasjon && k.Typekode == LedesAv
+                        && k.FraVirksomhetId == a1 && k.TilVirksomhetId == a2).OrderBy(k => k.Status == Strukturkanter.Avvist ? 1 : 0).FirstOrDefaultAsync(ct)
+                    : null;
+                if (tidligere?.Status == Strukturkanter.Avvist) (regel, grunn, kantId) = ("E6", "kanten er avvist før", tidligere.Id);
+                else if (tidligere is not null) kantId = tidligere.Id;
+                else
+                {
+                    skrivinger.Add($"R ledes_av: {e.Aktor ?? etatRad.Navn} → {h.Aktor ?? hkRad.Navn}");
+                    if (skriv && etatId is not null && hkId is not null)
+                    {
+                        var tekst = $"Forvaltningsdatabasen: enhet {hkRad.Id} «{hkRad.Navn}» er hovedkontor (grunnenhet 11) for etaten {etatRad.Id} «{etatRad.Navn}» "
+                            + $"(grunnenhet 10, nærmeste overordnede er departementet {p.Departement ?? "?"}). {sitering}";
+                        kantId = (await strukturkanter.OpprettAsync(new NyStrukturkant(Strukturkanter.Relasjon, LedesAv, Kantnode.Virksomhet(etatId.Value),
+                            Kantnode.Virksomhet(hkId.Value), KildeUtenforKorpusTekst: tekst, KildeUtenforKorpusLenke: ForvaltningsdatabaseKlient.Lenke(hkRad.Id),
+                            Status: Strukturkanter.MaskineltForeslatt, OppdagelsesKilde: OppdagelsesKilde, KildeUtenforKorpusType: Strukturkanter.Register,
+                            KildeUtenforKorpusDokumentasjon: Strukturkanter.Sekundaer, Kunnskapsstatus: Strukturkanter.EksterntDokumentert,
+                            Begrunnelse: $"Maskinelt forslag ({Avgjorelse}): etaten og hovedkontoret er to aktører, og direktoratet leder etaten. "
+                                + "Forvaltningsdatabasen oppgir hovedkontoret som enhet i etaten. Det er ikke hjemmel; vedtaket som legger ledelsen av etaten "
+                                + "til direktoratet, er ikke søkt. Lovkoblingene til de to aktørene er ikke flyttet: hvilken av dem en lov gjelder, avgjøres av "
+                                + "vedtaket (docs/37 §6)."), bruker, ct)).Kant.Id;
+                    }
+                }
+            }
+            rapport.Add(new(Del(e), Del(h), p.Departement, regel, grunn, kantId));
+        }
+        if (skriv) await db.SaveChangesAsync(ct);
+        if (tx is not null) await tx.CommitAsync(ct);
+
+        var tall = new Dictionary<string, int>
+        {
+            ["rader i uttaket"] = rader.Count,
+            ["etater med hovedkontor"] = par.Count,
+            ["sider a"] = rapport.Sum(r => (r.Etat.Utfall == "a" ? 1 : 0) + (r.Hovedkontor.Utfall == "a" ? 1 : 0)),
+            ["sider b"] = rapport.Sum(r => (r.Etat.Utfall == "b" ? 1 : 0) + (r.Hovedkontor.Utfall == "b" ? 1 : 0)),
+            ["sider c"] = rapport.Sum(r => (r.Etat.Utfall == "c" ? 1 : 0) + (r.Hovedkontor.Utfall == "c" ? 1 : 0)),
+        };
+        foreach (var k in Regeltekster.Keys) tall["par " + k] = rapport.Count(r => r.Regel == k);
+        var regler = Regeltekster.Concat(FdbStatligeRegler.Regeltekster.Where(r => r.Key[0] is 'A' or 'B' or 'C')).Concat(FdbIdentitet.Regeltekster)
+            .ToDictionary(x => x.Key, x => x.Value);
+        return new FdbEtatHovedkontorRapport(skriv, d.ToString("yyyy-MM-dd"),
+            $"Forvaltningsdatabasen (Sikt), åpne oppslag: uttaket bak siden «Lag tabell» ({ForvaltningsdatabaseKlient.Nettsted}tabell, /api/v1/tabell) og "
+            + "/api/v1/enheter/{id} for etater og hovedkontor. Enhetsregisteret for orgnr.",
+            sitering, ForvaltningsdatabaseKlient.Forbehold, regler, tall, rapport.OrderBy(r => r.Regel).ThenBy(r => r.Etat.Navn).ToList(), skrivinger, ikkeGjort);
+
+        static FdbParside Tom(FdbTabellrad r) => new(r.Id, r.Navn, r.Orgnr is null ? [] : [r.Orgnr], "", "", null, null, "", ForvaltningsdatabaseKlient.Lenke(r.Id));
+        static FdbParside Del(FdbAvstemming a) => new(a.Enhet.Id, a.Enhet.Navn, a.Enhet.AlleOrgnr, a.Utfall, a.Regel, a.AktorId, a.Aktor, a.Grunn,
+            ForvaltningsdatabaseKlient.Lenke(a.Enhet.Id));
+    }
+
+    /// <summary>Aktøren for én side: den som finnes (a), eller en ny (B1 med orgnr fra Enhetsregisteret, B2 uten orgnr). Null i en tørrkjøring for b.</summary>
+    private async Task<Guid?> AktorAsync(FdbAvstemming a, FdbTabellrad rad, string sitering, bool skriv, string bruker, List<string> skrivinger,
+        List<string> ikkeGjort, CancellationToken ct)
+    {
+        if (a.AktorId is { } finnes) return finnes;
+        var fdbTekst = $"Forvaltningsdatabasen: enhet {rad.Id} «{rad.Navn}» (grunnenhet {rad.Grunnenhet}, tilknytningsform {rad.Tilknytningsform}), aktiv, "
+            + $"overordnet departement {rad.Departement ?? "?"}, orgnr {rad.Orgnr ?? "ingen"}. {sitering}";
+        BrregEnhet? e = null;
+        if (a.Regel == "B1")
+        {
+            if (await db.Virksomheter.AnyAsync(x => x.Organisasjonsnummer == a.NyttOrgnr, ct)) { ikkeGjort.Add($"{rad.Navn}: orgnr {a.NyttOrgnr} finnes alt"); return null; }
+            skrivinger.Add($"ny aktør: {a.NyttOrgnr} (FDB {rad.Id} {rad.Navn})");
+            if (skriv)
+            {
+                (e, var feil) = await brreg.HentHovedenhetMedFeilAsync(a.NyttOrgnr!, ct);
+                if (e is null) { ikkeGjort.Add($"{rad.Navn}: Enhetsregisteret svarte ikke ({feil})"); return null; }
+            }
+        }
+        else skrivinger.Add($"ny aktør uten orgnr: «{rad.Navn}» (FDB {rad.Id}, {a.Grunn})");
+        skrivinger.Add(await FdbSkriving.NavneformTekstAsync(db, rad.Navn, ct));
+        if (!skriv) return null;
+        return (await FdbSkriving.OpprettAktorAsync(db, e, rad.Navn, rad.Id, fdbTekst, OppdagelsesKilde, Avgjorelse, bruker, ct)).Id;
+    }
+
+    /// <summary>Koblingen fra aktøren til enheten. For hovedkontoret flyttes en kobling som peker på etaten (<paramref name="etatId"/>) når den er et
+    /// maskinelt forslag fra <see cref="ForvaltningsdatabaseStatligeTjeneste"/>; ellers rapporteres den.</summary>
+    private async Task KoblAsync(Guid aktorId, FdbTabellrad rad, string ge, FdbAvstemming a, string? departement, string sitering, bool skriv, string bruker,
+        List<string> skrivinger, List<string> ikkeGjort, Guid? etatId, CancellationToken ct)
+    {
+        var eid = rad.Id.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        var regel = a.Regel == "A2" ? "navn" : a.Utfall == "b" ? "ny" : "orgnr";
+        var gammel = await db.VirksomhetEksterneReferanser.FirstOrDefaultAsync(x => x.Kilde == FdbSkriving.Kilde && x.EksternId == eid, ct);
+        if (gammel is not null && etatId is not null && gammel.VirksomhetId == etatId && gammel.VirksomhetId != aktorId
+            && gammel.OppdagelsesKilde == ForvaltningsdatabaseStatligeTjeneste.OppdagelsesKilde && gammel.Godkjenning == Strukturkanter.MaskineltForeslatt)
+        {
+            skrivinger.Add($"kobling flyttet: {rad.Navn} ({rad.Id}) fra etaten til {(a.AktorId is { } id ? $"aktør {id}" : "ny aktør")} ({regel})");
+            if (!skriv) return;
+            gammel.VirksomhetId = aktorId;
+            gammel.Koblingsregel = regel;
+            gammel.OppdagelsesKilde = OppdagelsesKilde;
+            gammel.Sitering = $"Forvaltningsdatabasen: enhet {rad.Id} «{rad.Navn}», grunnenhet {ge}, tilknytningsform {rad.Tilknytningsform?.ToString() ?? "?"}, "
+                + $"overordnet departement {departement ?? "?"}. Flyttet fra etaten ({Avgjorelse}). {sitering}";
+            return;
+        }
+        await FdbSkriving.KoblAsync(db, aktorId, [new FdbSkriving.Enhetsledd(rad.Id, rad.Navn, ge, rad.Tilknytningsform)], departement, regel, sitering,
+            OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct);
+    }
+}

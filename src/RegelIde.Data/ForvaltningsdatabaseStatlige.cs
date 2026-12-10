@@ -24,8 +24,9 @@ public sealed record FdbUtvalg(IReadOnlyList<FdbVirksomhet> Med, IReadOnlyList<F
 /// avviste).</summary>
 public sealed record FdbKatalogaktor(Guid Id, string Visningsnavn, string? Orgnr, bool Nedlagt, IReadOnlyList<string> Navn);
 
-/// <summary>Utfallet for én virksomhet: a (finnes hos oss), b (mangler) eller c (tvetydig), med regelen og grunnen.</summary>
-public sealed record FdbAvstemming(FdbVirksomhet Enhet, string Utfall, string Regel, Guid? AktorId, string? Aktor, string Grunn);
+/// <summary>Utfallet for én virksomhet: a (finnes hos oss), b (mangler) eller c (tvetydig), med regelen og grunnen.
+/// <paramref name="NyttOrgnr"/> er den aktive hovedenheten i Enhetsregisteret når utfallet er B1 fra <see cref="FdbIdentitet.Fullfor"/>.</summary>
+public sealed record FdbAvstemming(FdbVirksomhet Enhet, string Utfall, string Regel, Guid? AktorId, string? Aktor, string Grunn, string? NyttOrgnr = null);
 
 /// <summary>
 /// [Ny, prosjekteierens avgjørelse 2026-12-08] Reglene for å gjøre aktørbildet komplett for aktive statlige virksomheter fra
@@ -252,7 +253,7 @@ public sealed class ForvaltningsdatabaseStatligeTjeneste(RegelIdeDbContext db, F
             if (await fdb.GrunndataAsync(r.Id, ct) is { } g) grunndata[r.Id] = g.Data;
         }
         var utvalg = FdbStatligeRegler.Velg(rader, grunndata);
-        var katalog = await LesKatalogAsync(ct);
+        var katalog = await FdbSkriving.LesKatalogAsync(db, ct);
         var avstemt = FdbStatligeRegler.Avstem(utvalg.Med, rader, katalog);
         var sitering = tabell.Sitering;
 
@@ -321,23 +322,6 @@ public sealed class ForvaltningsdatabaseStatligeTjeneste(RegelIdeDbContext db, F
             rapport.OrderBy(r => r.Utfall).ThenBy(r => r.Navn).ToList(), tilbake, skrivinger, ikkeGjort);
     }
 
-    private async Task<List<FdbKatalogaktor>> LesKatalogAsync(CancellationToken ct)
-    {
-        var aktorer = await db.Virksomheter.AsNoTracking()
-            .Where(v => v.Godkjenning != Strukturkanter.Avvist && v.ErstattetAvId == null
-                && (v.Forvaltningsniva == null || (v.Forvaltningsniva != "kommune" && v.Forvaltningsniva != "fylkeskommune")))
-            .Select(v => new { v.Id, v.Navn, v.Organisasjonsnummer, v.Livsstatus }).ToListAsync(ct);
-        var ider = aktorer.Select(a => a.Id).ToList();
-        var former = await db.Begreper.AsNoTracking()
-            .Where(b => b.Begrepskategori == "virksomhet" && b.VirksomhetReferanseId != null && ider.Contains(b.VirksomhetReferanseId.Value)
-                && b.Entitetsstatus == "gjeldende" && b.Godkjenning != Strukturkanter.Avvist
-                && (b.Navneformgrunn == null || (b.Navneformgrunn != "utgatt" && b.Navneformgrunn != "generisk")))
-            .Select(b => new { Id = b.VirksomhetReferanseId!.Value, b.Term }).ToListAsync(ct);
-        var perAktor = former.ToLookup(f => f.Id, f => f.Term);
-        return aktorer.Select(a => new FdbKatalogaktor(a.Id, a.Navn, a.Organisasjonsnummer, a.Livsstatus == "nedlagt",
-            [a.Navn, .. perAktor[a.Id]])).ToList();
-    }
-
     /// <summary>B1, C7–C9: nøyaktig ett av enhetens orgnr skal være en aktiv hovedenhet i Enhetsregisteret.</summary>
     private async Task<FdbAvstemt> VerifiserIBrregAsync(FdbAvstemt rad, CancellationToken ct)
     {
@@ -391,34 +375,11 @@ public sealed class ForvaltningsdatabaseStatligeTjeneste(RegelIdeDbContext db, F
         return (sortert, forekomster);
     }
 
-    private async Task KoblAsync(Guid aktorId, FdbVirksomhet v, string regel, string sitering, bool skriv, string bruker, List<string> skrivinger,
-        List<string> ikkeGjort, CancellationToken ct)
-    {
-        foreach (var (id, navn, ge, tf) in new[] { (v.Id, v.Navn, v.Grunnenhet, v.Tilknytningsform) }
-                     .Concat(v.Hovedkontor.Select(h => (h.Id, h.Navn, "hovedkontor", h.Tilknytningsform))))
-        {
-            var eid = id.ToString(System.Globalization.CultureInfo.InvariantCulture);
-            var finnes = await db.VirksomhetEksterneReferanser.Where(x => x.Kilde == Kilde && x.EksternId == eid)
-                .Select(x => (Guid?)x.VirksomhetId).FirstOrDefaultAsync(ct);
-            if (finnes is { } annen)
-            {
-                if (annen != aktorId) ikkeGjort.Add($"{id} {navn}: enheten er alt koblet til en annen aktør ({annen})");
-                continue;
-            }
-            if (db.VirksomhetEksterneReferanser.Local.Any(x => x.Kilde == Kilde && x.EksternId == eid)) continue;
-            skrivinger.Add($"kobling: {navn} ({id}) → aktør {aktorId} ({regel})");
-            if (!skriv) continue;
-            db.VirksomhetEksterneReferanser.Add(new VirksomhetEksternReferanseEntitet
-            {
-                Id = Guid.NewGuid(), VirksomhetId = aktorId, Kilde = Kilde, EksternId = eid, EksterntNavn = navn,
-                Lenke = ForvaltningsdatabaseKlient.Lenke(id), Koblingsregel = regel,
-                Sitering = $"Forvaltningsdatabasen: enhet {id} «{navn}», grunnenhet {ge}, tilknytningsform {tf?.ToString() ?? "?"}, "
-                    + $"overordnet departement {v.Departement ?? "?"}. {sitering}",
-                Godkjenning = Strukturkanter.MaskineltForeslatt, OppdagelsesKilde = OppdagelsesKilde, OpprettetAv = bruker,
-                OpprettetTidspunkt = DateTimeOffset.UtcNow,
-            });
-        }
-    }
+    private Task KoblAsync(Guid aktorId, FdbVirksomhet v, string regel, string sitering, bool skriv, string bruker, List<string> skrivinger,
+        List<string> ikkeGjort, CancellationToken ct) =>
+        FdbSkriving.KoblAsync(db, aktorId, new[] { new FdbSkriving.Enhetsledd(v.Id, v.Navn, v.Grunnenhet, v.Tilknytningsform) }
+                .Concat(v.Hovedkontor.Select(h => new FdbSkriving.Enhetsledd(h.Id, h.Navn, "hovedkontor", h.Tilknytningsform))),
+            v.Departement, regel, sitering, OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct);
 
     private async Task OpprettAsync(FdbAvstemt r, FdbVirksomhet v, string sitering, bool skriv, string bruker, List<string> skrivinger,
         List<string> ikkeGjort, CancellationToken ct)
@@ -427,65 +388,17 @@ public sealed class ForvaltningsdatabaseStatligeTjeneste(RegelIdeDbContext db, F
         if (await db.Virksomheter.AnyAsync(x => x.Organisasjonsnummer == orgnr, ct)) { ikkeGjort.Add($"{v.Navn}: orgnr {orgnr} finnes alt"); return; }
         var dep = await FinnDepartementAsync(v.Departement, ct);
         if (dep is null) ikkeGjort.Add($"{v.Navn}: fant ikke departementet «{v.Departement}» som én aktiv aktør, så R administrativt_underordnet skrives ikke");
-        var kilde = await VelgNavnekildeAsync(v.Navn, ct);
         skrivinger.Add($"ny aktør: {r.BrregNavn} {orgnr} (FDB {v.Id} {v.Navn})");
-        skrivinger.Add($"navneform «{v.Navn}» ({(kilde is null ? "eksternt dokumentert" : "tekstfunn " + kilde.Value.Eid)})");
+        skrivinger.Add(await FdbSkriving.NavneformTekstAsync(db, v.Navn, ct));
         if (dep is not null) skrivinger.Add($"R administrativt_underordnet → {dep.Value.Navn}");
         skrivinger.Add($"kobling: {v.Navn} ({string.Join(", ", v.AlleIder)}) → den nye aktøren (ny)");
         if (!skriv) return;
 
         var (e, _) = await brreg.HentHovedenhetMedFeilAsync(orgnr, ct);
-        var aktor = new Virksomhet
-        {
-            Id = Guid.NewGuid(),
-            Navn = e?.Navn ?? r.BrregNavn!, // [LÅST, #158] registernavnet rått
-            Organisasjonsnummer = orgnr,
-            OrganisasjonsformKode = e?.Organisasjonsform?.Kode,
-            Sektorkode = e?.InstitusjonellSektorkode?.Kode,
-            Forvaltningsniva = null, // docs/20 §7.2: bare KOMM/FYLK settes automatisk
-            Aktortype = Nodetyper.UtledAktortypeAutomatisk(e?.Organisasjonsform?.Kode, null),
-            OverordnetEnhetId = e?.OverordnetEnhet is { } mor
-                ? await db.Virksomheter.Where(x => x.Organisasjonsnummer == mor).Select(x => (Guid?)x.Id).FirstOrDefaultAsync(ct) : null,
-            SistBrregSynkronisert = DateOnly.FromDateTime(DateTime.UtcNow),
-            OpprettetTidspunkt = DateTimeOffset.UtcNow,
-            Aktiv = true,
-            Godkjenning = Strukturkanter.MaskineltForeslatt,
-            OppdagelsesKilde = OppdagelsesKilde,
-        };
-        db.Virksomheter.Add(aktor);
-        if (!string.IsNullOrWhiteSpace(e?.Hjemmeside))
-            db.VirksomhetNettsider.Add(new VirksomhetNettsideEntitet { Id = Guid.NewGuid(), VirksomhetId = aktor.Id, Url = e.Hjemmeside, Type = "Hovedside" });
-        db.Proveniens.Add(ProveniensHjelper.NyRad("virksomhet", aktor.Id, virksomhetId: null, "opprettet", bruker));
-
         var fdbTekst = $"Forvaltningsdatabasen: enhet {v.Id} «{v.Navn}» ({v.Grunnenhet}, tilknytningsform {v.Tilknytningsform}), aktiv, overordnet "
             + $"departement {v.Departement ?? "?"}, orgnr {string.Join(", ", v.AlleOrgnr)}. {sitering}";
-        var nf = new BegrepEntitet
-        {
-            Id = Guid.NewGuid(), Begrepskategori = "virksomhet", VirksomhetReferanseId = aktor.Id, Navneformgrunn = "gjeldende", Term = v.Navn,
-            Status = "publisert", Godkjenning = Strukturkanter.MaskineltForeslatt, OppdagelsesKilde = OppdagelsesKilde, OpprettetAv = bruker,
-            OpprettetTidspunkt = DateTimeOffset.UtcNow,
-        };
-        if (kilde is { } k)
-        {
-            nf.LovkildeId = k.RettskildeId;
-            nf.LovreferanseEid = k.Eid;
-            nf.Kunnskapsstatus = Strukturkanter.Tekstfunn;
-            nf.Begrunnelse = $"Maskinelt forslag ({Avgjorelse}), ikke vurdert av et menneske. Navnet er Forvaltningsdatabasens og står ordrett i "
-                + $"{k.Tittel} ({k.Eid}). Bestemmelsen er der navnet står, ikke nødvendigvis der aktøren opprettes. {fdbTekst}";
-        }
-        else
-        {
-            nf.Kunnskapsstatus = Strukturkanter.EksterntDokumentert;
-            nf.KildeUtenforKorpusType = Strukturkanter.Register;
-            nf.KildeUtenforKorpusDokumentasjon = Strukturkanter.Sekundaer;
-            nf.KildeUtenforKorpusTekst = fdbTekst;
-            nf.KildeUtenforKorpusLenker = [ForvaltningsdatabaseKlient.Lenke(v.Id)];
-            nf.Begrunnelse = $"Maskinelt forslag ({Avgjorelse}), ikke vurdert av et menneske. Navnet står ikke ordrett i korpuset; det er "
-                + "Forvaltningsdatabasens navn, som ikke er hjemmel (CLAUDE.md §24).";
-        }
-        db.Begreper.Add(nf);
-        db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", nf.Id, virksomhetId: null, "foreslatt", bruker));
-        await db.SaveChangesAsync(ct);
+        var aktor = await FdbSkriving.OpprettAktorAsync(db, e ?? new BrregEnhet { Organisasjonsnummer = orgnr, Navn = r.BrregNavn! }, v.Navn, v.Id,
+            fdbTekst, OppdagelsesKilde, Avgjorelse, bruker, ct);
 
         if (dep is not null)
         {
@@ -508,19 +421,6 @@ public sealed class ForvaltningsdatabaseStatligeTjeneste(RegelIdeDbContext db, F
             .Where(v => v.Navn.ToLower() == n && v.Livsstatus == null && v.Godkjenning != Strukturkanter.Avvist && v.ErstattetAvId == null)
             .Select(v => new { v.Id, v.Navn }).Take(2).ToListAsync(ct);
         return treff.Count == 1 ? (treff[0].Id, treff[0].Navn) : null;
-    }
-
-    /// <summary>Kilden der navnet står ordrett flest ganger (gjeldende, ikke merknad), med lov foran forskrift. Null når det ikke står der.</summary>
-    private async Task<(Guid RettskildeId, string Eid, string Tittel)?> VelgNavnekildeAsync(string navn, CancellationToken ct)
-    {
-        var treff = await db.RettskildeNoder.AsNoTracking()
-            .Where(x => x.Entitetsstatus == "gjeldende" && !x.ErMerknad && x.Tekst != null && x.Eid != null && x.Tekst.Contains(navn))
-            .Join(db.Rettskilder.Where(r => r.Entitetsstatus == "gjeldende" && r.Status == "Gjeldende"), x => x.RettskildeId, r => r.Id,
-                (x, r) => new { x.RettskildeId, x.Eid, x.Sorteringsrekkefolge, r.Tittel, r.Kildetype })
-            .Take(2000).ToListAsync(ct);
-        var beste = treff.GroupBy(x => x.RettskildeId).OrderByDescending(g => g.Count()).ThenBy(g => g.First().Kildetype == "Lov" ? 0 : 1)
-            .ThenBy(g => g.Key).Select(g => g.OrderBy(x => x.Sorteringsrekkefolge).First()).FirstOrDefault();
-        return beste is null ? null : (beste.RettskildeId, beste.Eid!, beste.Tittel ?? "");
     }
 
     /// <summary>Den andre veien: statlige aktører hos oss (ikke kommuner, fylkeskommuner eller avviste) som ingen virksomhet i utvalget treffer.</summary>

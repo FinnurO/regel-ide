@@ -1,0 +1,148 @@
+using Microsoft.EntityFrameworkCore;
+
+namespace RegelIde.Data;
+
+/// <summary>
+/// [Ny, prosjekteierens avgjørelse 2026-12-10] Det de tre tjenestene for Forvaltningsdatabasen skriver likt: katalogen det avstemmes mot, en ny aktør
+/// med navneform, og koblingen fra en aktør til en enhet (<see cref="VirksomhetEksternReferanseEntitet"/>). Flyttet ut av
+/// <see cref="ForvaltningsdatabaseStatligeTjeneste"/> (docs/37 §11.4) uten endring i hva som skrives, så klassene for enheter i gruppe
+/// (<see cref="ForvaltningsdatabaseGrupperTjeneste"/>) og etat og hovedkontor (<see cref="ForvaltningsdatabaseEtatHovedkontorTjeneste"/>) skriver på samme
+/// måte. Alt er <c>maskinelt_foreslatt</c> med oppdagelseskilden til tjenesten som kaller. Databasen er aldri hjemmel (CLAUDE.md §24).
+/// </summary>
+public static class FdbSkriving
+{
+    public const string Kilde = ForvaltningsdatabaseKlient.KildeFdb;
+
+    /// <summary>Aktørene det avstemmes mot: ikke kommuner, fylkeskommuner, avviste eller erstattede, med registernavnet og navneformene (ikke utgåtte,
+    /// generiske eller avviste).</summary>
+    public static async Task<List<FdbKatalogaktor>> LesKatalogAsync(RegelIdeDbContext db, CancellationToken ct)
+    {
+        var aktorer = await db.Virksomheter.AsNoTracking()
+            .Where(v => v.Godkjenning != Strukturkanter.Avvist && v.ErstattetAvId == null
+                && (v.Forvaltningsniva == null || (v.Forvaltningsniva != "kommune" && v.Forvaltningsniva != "fylkeskommune")))
+            .Select(v => new { v.Id, v.Navn, v.Organisasjonsnummer, v.Livsstatus }).ToListAsync(ct);
+        var ider = aktorer.Select(a => a.Id).ToList();
+        var former = await db.Begreper.AsNoTracking()
+            .Where(b => b.Begrepskategori == "virksomhet" && b.VirksomhetReferanseId != null && ider.Contains(b.VirksomhetReferanseId.Value)
+                && b.Entitetsstatus == "gjeldende" && b.Godkjenning != Strukturkanter.Avvist
+                && (b.Navneformgrunn == null || (b.Navneformgrunn != "utgatt" && b.Navneformgrunn != "generisk")))
+            .Select(b => new { Id = b.VirksomhetReferanseId!.Value, b.Term }).ToListAsync(ct);
+        var perAktor = former.ToLookup(f => f.Id, f => f.Term);
+        return aktorer.Select(a => new FdbKatalogaktor(a.Id, a.Navn, a.Organisasjonsnummer, a.Livsstatus == "nedlagt",
+            [a.Navn, .. perAktor[a.Id]])).ToList();
+    }
+
+    /// <summary>Kilden der navnet står ordrett flest ganger (gjeldende, ikke merknad), med lov foran forskrift. Null når det ikke står der.</summary>
+    public static async Task<(Guid RettskildeId, string Eid, string Tittel)?> VelgNavnekildeAsync(RegelIdeDbContext db, string navn, CancellationToken ct)
+    {
+        var treff = await db.RettskildeNoder.AsNoTracking()
+            .Where(x => x.Entitetsstatus == "gjeldende" && !x.ErMerknad && x.Tekst != null && x.Eid != null && x.Tekst.Contains(navn))
+            .Join(db.Rettskilder.Where(r => r.Entitetsstatus == "gjeldende" && r.Status == "Gjeldende"), x => x.RettskildeId, r => r.Id,
+                (x, r) => new { x.RettskildeId, x.Eid, x.Sorteringsrekkefolge, r.Tittel, r.Kildetype })
+            .Take(2000).ToListAsync(ct);
+        var beste = treff.GroupBy(x => x.RettskildeId).OrderByDescending(g => g.Count()).ThenBy(g => g.First().Kildetype == "Lov" ? 0 : 1)
+            .ThenBy(g => g.Key).Select(g => g.OrderBy(x => x.Sorteringsrekkefolge).First()).FirstOrDefault();
+        return beste is null ? null : (beste.RettskildeId, beste.Eid!, beste.Tittel ?? "");
+    }
+
+    /// <summary>
+    /// En ny aktør med en gjeldende navneform, begge <c>maskinelt_foreslatt</c>. Med <paramref name="brreg"/> er navnet registernavnet rått (#158),
+    /// med orgnr, organisasjonsform og sektorkode. Uten (enheten har ikke et aktivt orgnr i Enhetsregisteret) er navnet Forvaltningsdatabasens og
+    /// orgnr tomt, som for en aktør lovteksten oppretter (docs/20 §2.10). Forvaltningsnivået settes ikke (docs/20 §7.2). Navneformen er
+    /// <paramref name="fdbNavn"/>: tekstfunn når navnet står ordrett i korpuset, ellers eksternt dokumentert med <paramref name="fdbTekst"/>.
+    /// </summary>
+    public static async Task<Virksomhet> OpprettAktorAsync(RegelIdeDbContext db, BrregEnhet? brreg, string fdbNavn, int fdbId, string fdbTekst,
+        string oppdagelsesKilde, string avgjorelse, string bruker, CancellationToken ct)
+    {
+        var aktor = new Virksomhet
+        {
+            Id = Guid.NewGuid(),
+            Navn = brreg?.Navn ?? fdbNavn, // [LÅST, #158] registernavnet rått når det finnes
+            Organisasjonsnummer = brreg?.Organisasjonsnummer,
+            OrganisasjonsformKode = brreg?.Organisasjonsform?.Kode,
+            Sektorkode = brreg?.InstitusjonellSektorkode?.Kode,
+            Forvaltningsniva = null, // docs/20 §7.2: bare KOMM/FYLK settes automatisk
+            Aktortype = brreg is null ? null : Nodetyper.UtledAktortypeAutomatisk(brreg.Organisasjonsform?.Kode, null),
+            OverordnetEnhetId = brreg?.OverordnetEnhet is { } mor
+                ? await db.Virksomheter.Where(x => x.Organisasjonsnummer == mor).Select(x => (Guid?)x.Id).FirstOrDefaultAsync(ct) : null,
+            SistBrregSynkronisert = brreg is null ? null : DateOnly.FromDateTime(DateTime.UtcNow),
+            OpprettetTidspunkt = DateTimeOffset.UtcNow,
+            Aktiv = true,
+            Godkjenning = Strukturkanter.MaskineltForeslatt,
+            OppdagelsesKilde = oppdagelsesKilde,
+        };
+        db.Virksomheter.Add(aktor);
+        if (!string.IsNullOrWhiteSpace(brreg?.Hjemmeside))
+            db.VirksomhetNettsider.Add(new VirksomhetNettsideEntitet { Id = Guid.NewGuid(), VirksomhetId = aktor.Id, Url = brreg.Hjemmeside, Type = "Hovedside" });
+        db.Proveniens.Add(ProveniensHjelper.NyRad("virksomhet", aktor.Id, virksomhetId: null, "opprettet", bruker));
+
+        var kilde = await VelgNavnekildeAsync(db, fdbNavn, ct);
+        var nf = new BegrepEntitet
+        {
+            Id = Guid.NewGuid(), Begrepskategori = "virksomhet", VirksomhetReferanseId = aktor.Id, Navneformgrunn = "gjeldende", Term = fdbNavn,
+            Status = "publisert", Godkjenning = Strukturkanter.MaskineltForeslatt, OppdagelsesKilde = oppdagelsesKilde, OpprettetAv = bruker,
+            OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        };
+        if (kilde is { } k)
+        {
+            nf.LovkildeId = k.RettskildeId;
+            nf.LovreferanseEid = k.Eid;
+            nf.Kunnskapsstatus = Strukturkanter.Tekstfunn;
+            nf.Begrunnelse = $"Maskinelt forslag ({avgjorelse}), ikke vurdert av et menneske. Navnet er Forvaltningsdatabasens og står ordrett i "
+                + $"{k.Tittel} ({k.Eid}). Bestemmelsen er der navnet står, ikke nødvendigvis der aktøren opprettes. {fdbTekst}";
+        }
+        else
+        {
+            nf.Kunnskapsstatus = Strukturkanter.EksterntDokumentert;
+            nf.KildeUtenforKorpusType = Strukturkanter.Register;
+            nf.KildeUtenforKorpusDokumentasjon = Strukturkanter.Sekundaer;
+            nf.KildeUtenforKorpusTekst = fdbTekst;
+            nf.KildeUtenforKorpusLenker = [ForvaltningsdatabaseKlient.Lenke(fdbId)];
+            nf.Begrunnelse = $"Maskinelt forslag ({avgjorelse}), ikke vurdert av et menneske. Navnet står ikke ordrett i korpuset; det er "
+                + "Forvaltningsdatabasens navn, som ikke er hjemmel (CLAUDE.md §24).";
+        }
+        db.Begreper.Add(nf);
+        db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", nf.Id, virksomhetId: null, "foreslatt", bruker));
+        await db.SaveChangesAsync(ct);
+        return aktor;
+    }
+
+    /// <summary>Hvilken navneform en ny aktør får, og hvor (til tørrkjøringens skrivingsliste).</summary>
+    public static async Task<string> NavneformTekstAsync(RegelIdeDbContext db, string navn, CancellationToken ct) =>
+        await VelgNavnekildeAsync(db, navn, ct) is { } k ? $"navneform «{navn}» (tekstfunn {k.Eid})" : $"navneform «{navn}» (eksternt dokumentert)";
+
+    /// <summary>Én enhet i koblingen: id, navn, grunnenhet og tilknytningsform i Forvaltningsdatabasen.</summary>
+    public sealed record Enhetsledd(int Id, string Navn, string Grunnenhet, int? Tilknytningsform);
+
+    /// <summary>
+    /// Kobler aktøren til enhetene. En enhet som alt er koblet til aktøren, hoppes over; en enhet som er koblet til en annen aktør, kobles ikke om
+    /// (den rapporteres i <paramref name="ikkeGjort"/>). Idempotent også innenfor én kjøring.
+    /// </summary>
+    public static async Task KoblAsync(RegelIdeDbContext db, Guid aktorId, IEnumerable<Enhetsledd> enheter, string? departement, string regel,
+        string sitering, string oppdagelsesKilde, bool skriv, string bruker, List<string> skrivinger, List<string> ikkeGjort, CancellationToken ct)
+    {
+        foreach (var (id, navn, ge, tf) in enheter)
+        {
+            var eid = id.ToString(System.Globalization.CultureInfo.InvariantCulture);
+            var finnes = await db.VirksomhetEksterneReferanser.Where(x => x.Kilde == Kilde && x.EksternId == eid)
+                .Select(x => (Guid?)x.VirksomhetId).FirstOrDefaultAsync(ct);
+            if (finnes is { } annen)
+            {
+                if (annen != aktorId) ikkeGjort.Add($"{id} {navn}: enheten er alt koblet til en annen aktør ({annen})");
+                continue;
+            }
+            if (db.VirksomhetEksterneReferanser.Local.Any(x => x.Kilde == Kilde && x.EksternId == eid)) continue;
+            skrivinger.Add($"kobling: {navn} ({id}) → aktør {aktorId} ({regel})");
+            if (!skriv) continue;
+            db.VirksomhetEksterneReferanser.Add(new VirksomhetEksternReferanseEntitet
+            {
+                Id = Guid.NewGuid(), VirksomhetId = aktorId, Kilde = Kilde, EksternId = eid, EksterntNavn = navn,
+                Lenke = ForvaltningsdatabaseKlient.Lenke(id), Koblingsregel = regel,
+                Sitering = $"Forvaltningsdatabasen: enhet {id} «{navn}», grunnenhet {ge}, tilknytningsform {tf?.ToString() ?? "?"}, "
+                    + $"overordnet departement {departement ?? "?"}. {sitering}",
+                Godkjenning = Strukturkanter.MaskineltForeslatt, OppdagelsesKilde = oppdagelsesKilde, OpprettetAv = bruker,
+                OpprettetTidspunkt = DateTimeOffset.UtcNow,
+            });
+        }
+    }
+}
