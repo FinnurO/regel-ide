@@ -1,0 +1,19 @@
+{
+ "runde": 1,
+ "rolle": "modellerer",
+ "dato": "2026-12-10",
+ "merknad": "Modellererens svar på juristens utfordringer i runde 1. Rettingene er kjørt i regelide_test; funnene etter rettingen står i a/etter-runde-1.json.",
+ "kort": [
+  {"id": "I05", "svar": "aksepter", "retting": "Bygget (mønster A): et lagret funn forklares ikke bort når samlet status er ukjent og et kompetanseledd som teller, er en forskrift som ikke finnes blant de gjeldende (status ukjent, uten mål). Utfall beholdt_kompetanseledd_ikke_funnet. Funnet står nå som oppdaget."},
+  {"id": "I06", "svar": "aksepter", "retting": "Som I05. Funnet står."},
+  {"id": "I14", "svar": "aksepter", "retting": "Som I05. Funnet står (undertypen er fortsatt hjemmel opphevet, ikke utløpt; teksten oppfriskes ikke fordi samlet status er ukjent)."},
+  {"id": "I17", "svar": "aksepter", "retting": "Som I05. Funnet står."},
+  {"id": "I03", "svar": "merknad", "retting": "Vakten slår til her også (forskrift 1974 nr. 1 er ikke blant de gjeldende). Funnet står nå. Vurder klassen på nytt."},
+  {"id": "I11", "svar": "merknad", "retting": "Ikke utfordret, men vakten endrer utfallet: kompetanseleddet forskrift 1997 nr. 608 er ikke blant de gjeldende (ukjent, EN), så funnet forklares ikke lenger bort. Du satte forklart bort som riktig. Vurder klassen på nytt. Seks funn beholdes i hele populasjonen, og alle seks er i utvalget (I03, I05, I06, I11, I14, I17). De tre andre med samlet ukjent (I08, I10, I15) forklares fortsatt bort."},
+  {"id": "I07", "svar": "aksepter", "retting": "Ikke bygget. Tittelen på en opphevet lov som ikke er i korpus, kan hentes fra opphevingssitatet, men det er en ny lesing med egen risiko. Juristens grove søk fant 2 av 723 rader. Står som kjent svakhet og forslag til oppfølging."},
+  {"id": "I28", "svar": "aksepter", "retting": "Som I07 (og mønster C)."},
+  {"id": "I09", "svar": "aksepter", "retting": "Ikke bygget. Rollen gjenstand for lover i vedtakets eget innhold er en ny regel for rollene, og den hører til oppfølgingen sammen med I07 og I28."},
+  {"id": "K04", "svar": "aksepter", "retting": "Usikker står. Regelen avstår med vilje når teksten ikke har noe hjemmelsuttrykk."},
+  {"id": "N01-N06", "svar": "aksepter merknaden", "retting": "Funnteksten for #503 er endret: «Den opphevende bestemmelsen kan likevel gi opphevingen virkning også for noen eldre tilfeller (for eksempel «Opphevelsen gis likevel virkning for …»); det er ikke lest.» Oppfrisket for de fem funnene."}
+ ]
+}

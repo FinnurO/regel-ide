@@ -1,0 +1,139 @@
+{
+ "sak": "#472 måling 5 (#503, #504)",
+ "dato": "2026-12-10",
+ "database": "regelide_test",
+ "merknad": "To juristrunder (ki-jurist). Presisjon = riktig/(riktig+feil), Wilson 95 %. I11 er satt til riktig etter rettingen i runde 2, som var juristens eget forslag (vakten gjelder ikke rene endringsvedtak); utfallet er kjørt og kontrollert i kopien.",
+ "resultat": {
+  "totalt": {
+   "riktig": 43,
+   "n": 46,
+   "presisjon": 0.935,
+   "wilson95": [
+    0.82,
+    0.98
+   ]
+  },
+  "N_503": {
+   "riktig": 6,
+   "n": 6,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.61,
+    1.0
+   ]
+  },
+  "I_504a": {
+   "riktig": 26,
+   "n": 29,
+   "presisjon": 0.897,
+   "wilson95": [
+    0.74,
+    0.96
+   ]
+  },
+  "I_504a_endrede_funn": {
+   "riktig": 15,
+   "n": 17,
+   "presisjon": 0.882,
+   "wilson95": [
+    0.66,
+    0.97
+   ]
+  },
+  "I_504a_andre_rader": {
+   "riktig": 11,
+   "n": 12,
+   "presisjon": 0.917,
+   "wilson95": [
+    0.65,
+    0.99
+   ]
+  },
+  "Q_504b": {
+   "riktig": 6,
+   "n": 6,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.61,
+    1.0
+   ]
+  },
+  "K_kontroll": {
+   "riktig": 5,
+   "n": 5,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.57,
+    1.0
+   ]
+  },
+  "feil": [
+   "I07",
+   "I09",
+   "I28"
+  ],
+  "usikre": [
+   "K04"
+  ]
+ },
+ "klasser": {
+  "N01": "riktig",
+  "N02": "riktig",
+  "N03": "riktig",
+  "N04": "riktig",
+  "N05": "riktig",
+  "N06": "riktig",
+  "I01": "riktig",
+  "I02": "riktig",
+  "I03": "riktig",
+  "I04": "riktig",
+  "I05": "riktig",
+  "I06": "riktig",
+  "I07": "feil",
+  "I08": "riktig",
+  "I09": "feil",
+  "I10": "riktig",
+  "I11": "riktig",
+  "I12": "riktig",
+  "I13": "riktig",
+  "I14": "riktig",
+  "I15": "riktig",
+  "I16": "riktig",
+  "I17": "riktig",
+  "I18": "riktig",
+  "I19": "riktig",
+  "I20": "riktig",
+  "I21": "riktig",
+  "I22": "riktig",
+  "I23": "riktig",
+  "I24": "riktig",
+  "I25": "riktig",
+  "I26": "riktig",
+  "I27": "riktig",
+  "I28": "feil",
+  "I29": "riktig",
+  "Q01": "riktig",
+  "Q02": "riktig",
+  "Q03": "riktig",
+  "Q04": "riktig",
+  "Q05": "riktig",
+  "Q06": "riktig",
+  "K01": "riktig",
+  "K02": "riktig",
+  "K03": "riktig",
+  "K04": "usikker",
+  "K05": "riktig",
+  "K06": "riktig"
+ },
+ "runde1": {
+  "riktig": 38,
+  "feil": 7,
+  "usikker": 2
+ },
+ "uenighet": [],
+ "apne_forslag": [
+  "Mønster B (I07, I28): tittelen på en opphevet lov som ikke er i korpus, kan hentes fra opphevingssitatet (anslått 2 av 723 rader). Ikke bygget.",
+  "Mønster C (I09, I28): lover i vedtakets eget innhold bør få rollen gjenstand, ikke ikke_nevnt. Ikke bygget.",
+  "Teksten i de fem funnene vakten beholder, er fra 2026-12-08 og begrunner med lover som nå har rollen ikke_nevnt. En linje om at kompetanseleddet ikke finnes blant de gjeldende forskriftene mangler. Ikke bygget; endrer ingen klasse."
+ ]
+}
