@@ -509,7 +509,7 @@ databasen, beviser ingenting, og flere enheter med samme navn eller orgnr gir in
 [Ny, prosjekteierens avgjørelse 2026-12-08] 8. desember ble C: full. Agentene hadde laget 12 kopier av den delte basen
 (1–2 GB hver) i podman-disken (ext4.vhdx), og Postgres, appen og alle agentene stoppet. Derfor:
 
-- **Sjekk disken før `pg_dump`.** Det skal være minst 15 GB ledig på C:. Er det mindre, stopp og meld fra. Lag ikke kopien.
+- **Sjekk disken før `pg_dump`.** Det skal være minst 10 GB ledig på C: (senket fra 15 GB, prosjekteierens avgjørelse 2026-12-10). Er det mindre, stopp og meld fra. Lag ikke kopien.
 - **Maks én testkopi om gangen**, med navnet `regelide_test`. Er den der fra før, gjenbruk den eller slett den og lag den på nytt. Lag aldri
   én kopi per oppgave.
 - **Slett kopien når oppgaven er ferdig** (`DROP DATABASE regelide_test WITH (FORCE)`), også når oppgaven stopper på en feil.
