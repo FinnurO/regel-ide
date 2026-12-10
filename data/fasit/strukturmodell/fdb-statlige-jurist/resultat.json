@@ -1,0 +1,385 @@
+{
+ "sak": "#557 (docs/37 §11), juristrunde på monster:fdb-statlige",
+ "dato": "2026-12-10",
+ "database": "regelide (delt, bare lesing)",
+ "malt_av": "ki-jurist",
+ "merknad": "To runder. Presisjon = riktig/(riktig+feil), usikre utenfor nevneren, Wilson 95 %. H02 er målt på nytt i runde 2 fordi kortet slo sammen to instrukser med samme tittel (rettet i inndata.py). Juristens klasser er ikke endret av modellereren.",
+ "resultat": {
+  "ledd_aktor_og_R_H_og_S": {
+   "riktig": 48,
+   "n": 48,
+   "usikre": 0,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.93,
+    1.0
+   ]
+  },
+  "H_aktor": {
+   "riktig": 9,
+   "n": 9,
+   "usikre": 0,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.7,
+    1.0
+   ]
+  },
+  "H_departement": {
+   "riktig": 9,
+   "n": 9,
+   "usikre": 0,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.7,
+    1.0
+   ]
+  },
+  "S_aktor": {
+   "riktig": 15,
+   "n": 15,
+   "usikre": 0,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.8,
+    1.0
+   ]
+  },
+  "S_departement": {
+   "riktig": 15,
+   "n": 15,
+   "usikre": 0,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.8,
+    1.0
+   ]
+  },
+  "H_funngrupper": {
+   "riktig": 9,
+   "n": 19,
+   "usikre": 3,
+   "presisjon": 0.474,
+   "wilson95": [
+    0.27,
+    0.68
+   ]
+  },
+  "H_funngrupper_typen_alene": {
+   "riktig": 16,
+   "n": 22,
+   "usikre": 0,
+   "presisjon": 0.727,
+   "wilson95": [
+    0.52,
+    0.87
+   ]
+  },
+  "C_riktig_holdt_tilbake": {
+   "riktig": 6,
+   "n": 10,
+   "usikre": 0,
+   "presisjon": 0.6,
+   "wilson95": [
+    0.31,
+    0.83
+   ]
+  }
+ },
+ "per_type": {
+  "H1 instruks": {
+   "riktig": 7,
+   "n": 14,
+   "usikre": 1,
+   "presisjon": 0.5,
+   "wilson95": [
+    0.27,
+    0.73
+   ]
+  },
+  "H2 oppretting": {
+   "riktig": 1,
+   "n": 4,
+   "usikre": 0,
+   "presisjon": 0.25,
+   "wilson95": [
+    0.05,
+    0.7
+   ]
+  },
+  "H3 navnevedtak": {
+   "riktig": 1,
+   "n": 1,
+   "usikre": 2,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.21,
+    1.0
+   ]
+  }
+ },
+ "c_forslag": {
+  "C01": {
+   "tiltak": "koble_til_eksisterende",
+   "konkret": "Koble aktør 37a3d407-548e-4c8e-b247-e07d891599f3 (orgnr 871033382 beholdes) til enhet 7824 i Forvaltningsdatabasen. Kan få R administrativt_underordnet til Barne- og familiedepartementet som eksternt dokumentert, som de nye."
+  },
+  "C02": {
+   "tiltak": "koble_til_eksisterende",
+   "konkret": "Koble aktør bd70cc5b-274d-4b71-ad9e-364587cbf3e3 (orgnr 987879696 beholdes) til enhet 38602. R til Arbeids- og inkluderingsdepartementet kan legges til som eksternt dokumentert."
+  },
+  "C03": {
+   "tiltak": "koble_til_eksisterende",
+   "konkret": "Koble aktør fbd69b93-6dd6-4127-be06-aab903c0711b (orgnr 940415683 beholdes) til enhet 7810. Ingen ny R før tilknytningsformen er avklart."
+  },
+  "C04": {
+   "tiltak": "koble_til_eksisterende",
+   "konkret": "Koble aktør 2331338e-34c0-4820-99cf-2b22997e7263 (orgnr 917928010 beholdes) til enhet 57043. R til Samferdselsdepartementet kan legges til som eksternt dokumentert."
+  },
+  "C05": {
+   "tiltak": "annet",
+   "konkret": "Koble aktør 34e89712-fac3-403b-8eab-e80e7e175c9b (DOMSTOLADMINISTRASJONEN, 926721720) til enhet 13658 (hovedkontoret). Ikke opprett «Domstolsetaten»/«DOMSTOLENE I NORGE» (984195796) som aktør med R til JD eller med «ledes av» Domstoladministrasjonen. Enheten 13657 står ukoblet, eller kobles senere til en klasse for domstolene når den er bygget (§11.6 punkt 2)."
+  },
+  "C06": {
+   "tiltak": "etat_og_direktorat_med_kobling",
+   "konkret": "Koble aktør 6b38d6a7-19c1-4dc8-98e8-6ab2afd3f422 (POLITIDIREKTORATET, 982531950 beholdes) til enhet 13655. Opprett POLITIET (915429785) som ny aktør koblet til enhet 55340, med navneform «Politiet» med hjemmel i politiloven § 15 første ledd og R ledes_av JD. Koblingen mellom direktoratet og etaten etter §11.6 punkt 3 skal vise at ledelsen er delegert (§ 15 første ledd annet og tredje punktum)."
+  },
+  "C07": {
+   "tiltak": "etat_og_direktorat_med_kobling",
+   "konkret": "Opprett RIKSADVOKATEN (971524758) som aktør koblet til enhet 13618, med navneform «Riksadvokaten» med hjemmel i strpl. § 56. Opprett DEN HØYERE PÅTALEMYNDIGHET (979529805) som etat koblet til enhet 55310, med kobling ledes_av Riksadvokaten (strpl. § 56 annet ledd, [slutning] for etaten) og R administrativt_underordnet JD med avgrensning etter strpl. § 55 første ledd. Alternativt: bare Riksadvokaten, og etaten står ukoblet, siden ingen lov i korpuset nevner den."
+  },
+  "C08": {
+   "tiltak": "opprette_ny_aktor",
+   "konkret": "Opprett «Husleietvistutvalget» uten orgnr (aktørtype organ), med navneform med hjemmel i husleieloven § 12-5 første ledd, og koble den til enhet 9631. Ingen R administrativt_underordnet til et departement før omorganiseringen er lest. R til Husbanken (3dc1c0a5) som forslag med type etter vedtaket."
+  },
+  "C09": {
+   "tiltak": "opprette_ny_aktor",
+   "konkret": "Opprett aktøren «Samisk videregående skole og reindriftsskole, Kautokeino» uten orgnr (974759896 som attributt), koblet til enhet 21822, R til Kunnskapsdepartementet. Eventuelt en fellesaktør med 971578807 og R del_av fra begge skolene (se C10)."
+  },
+  "C10": {
+   "tiltak": "opprette_ny_aktor",
+   "konkret": "Opprett aktøren «Samisk videregående skole, Karasjok» uten orgnr (974760061 som attributt), koblet til enhet 21765, R til Kunnskapsdepartementet. Samme valg om fellesaktøren som i C09."
+  }
+ },
+ "funngrupper": [
+  {
+   "kort": "H01",
+   "g": 1,
+   "oppgitt_type": "H3 navnevedtak",
+   "rettskilde": "Endring av navn på Norsk Romsenter",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2025/03/28/573/nor",
+   "maling": "riktig",
+   "riktig_type": "H3 navnevedtak",
+   "merknad": "Selve navnevedtaket (kgl.res. 28.3.2025), i kraft 1.9.2025."
+  },
+  {
+   "kort": "H02",
+   "g": 1,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Endring i instruks for Direktoratet for utviklingssamarbeid (Norad)",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2024/08/19/1982/nor",
+   "maling": "riktig",
+   "riktig_type": "H1 instruks",
+   "merknad": "Uendret. Rent endringsvedtak i den gjeldende hovedinstruksen FOR-2020-01-31-101; hjemmelen bør være hovedinstruksen."
+  },
+  {
+   "kort": "H02",
+   "g": 2,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks for Direktoratet for utviklingssamarbeid (NORAD).",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2004/03/26/576/nor",
+   "maling": "feil",
+   "riktig_type": "H1 instruks",
+   "merknad": "Uendret. Opphevet ved FOR-2013-12-13-1498 § 7 annet ledd."
+  },
+  {
+   "kort": "H02",
+   "g": 3,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks for Direktoratet for utviklingssamarbeid (Norad)",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2013/12/13/1498/nor",
+   "maling": "feil",
+   "riktig_type": "H1 instruks",
+   "merknad": "Uendret. Gruppen er nå bare FOR-2013-12-13-1498, som er opphevet ved FOR-2020-01-31-101 (Lovdata)."
+  },
+  {
+   "kort": "H02",
+   "g": 4,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks for Direktoratet for utviklingssamarbeid (Norad)",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2020/01/31/101/nor",
+   "maling": "riktig",
+   "riktig_type": "H1 instruks",
+   "merknad": "Ny gruppe. Gjeldende hovedinstruks; § 1 første ledd er også hjemmel for R administrativt_underordnet til UD (tekstfunn)."
+  },
+  {
+   "kort": "H03",
+   "g": 1,
+   "oppgitt_type": "H2 oppretting",
+   "rettskilde": "Instruks for redningstjenesten",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2013/09/13/1102/nor",
+   "maling": "feil",
+   "riktig_type": "H2 oppretting",
+   "merknad": "Status- og organiseringsbestemmelse i opphevet instruks (FOR-2013-09-13-1102). Det gjeldende grunnlaget er FOR-2019-12-06-1740 punkt 1-3 annet ledd."
+  },
+  {
+   "kort": "H04",
+   "g": 1,
+   "oppgitt_type": "H2 oppretting",
+   "rettskilde": "Forskrift om vedtekter for Norsk kulturminnefond",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2003/06/27/801/nor",
+   "maling": "riktig",
+   "riktig_type": "H2 oppretting",
+   "merknad": "Status- og organiseringsbestemmelse («er et statlig forvaltningsorgan»), ikke et opprettingsvedtak. Den faller innenfor H2 slik regelen er definert."
+  },
+  {
+   "kort": "H05",
+   "g": 1,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks for Norsk senter for utvekslingssamarbeid (NOREC)",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2018/08/10/1242/nor",
+   "maling": "feil",
+   "riktig_type": "H1 instruks",
+   "merknad": "Instruks for aktøren, men opphevet 10.6.2021."
+  },
+  {
+   "kort": "H05",
+   "g": 2,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks for Norsk senter for utvekslingssamarbeid (Norec)",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2021/06/04/2544/nor",
+   "maling": "riktig",
+   "riktig_type": "H1 instruks",
+   "merknad": "Gjeldende instruks; § 1 første ledd er også H2 etter regelens definisjon og hjemmel for R."
+  },
+  {
+   "kort": "H06",
+   "g": 1,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Endringer i instruks 19. august 2005 nr. 920 for Politiets sikkerhetstjeneste",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2013/09/27/1139/nor",
+   "maling": "riktig",
+   "riktig_type": "H1 instruks",
+   "merknad": "Endringsvedtak i gjeldende PST-instruks."
+  },
+  {
+   "kort": "H06",
+   "g": 2,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks for Politiets sikkerhetstjeneste",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2005/08/19/920/nor",
+   "maling": "riktig",
+   "riktig_type": "H1 instruks",
+   "merknad": "Gjeldende hovedinstruks; § 2 er hjemmel for R."
+  },
+  {
+   "kort": "H06",
+   "g": 3,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks om endringer i instruks 13. oktober 2006 nr. 1151 om samarbeid mellom Etterretningstjenesten og Politiets sikkerhetstjeneste",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2016/10/21/1226/nor",
+   "maling": "feil",
+   "riktig_type": "nevnt",
+   "merknad": "Endring i samarbeidsinstruks E-tjenesten/PST: oppgaveinstruks, ikke instruks for aktøren."
+  },
+  {
+   "kort": "H06",
+   "g": 4,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks om endringer i instruks 13. oktober 2006 nr. 1151 om samarbeidet mellom Etterretningstjenesten og Politiets sikkerhetstjeneste",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2021/06/18/2046/nor",
+   "maling": "feil",
+   "riktig_type": "nevnt",
+   "merknad": "Som g3."
+  },
+  {
+   "kort": "H06",
+   "g": 5,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks om samarbeidet mellom Etterretningstjenesten og Politiets sikkerhetstjeneste",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2006/10/13/1151/nor",
+   "maling": "feil",
+   "riktig_type": "nevnt",
+   "merknad": "Samarbeidsinstruks for to organer; forutsetter PST, er ikke grunnlag for aktøren."
+  },
+  {
+   "kort": "H07",
+   "g": 1,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks for Regjeringsadvokaten",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/1962/05/09/1/nor",
+   "maling": "riktig",
+   "riktig_type": "H1 instruks",
+   "merknad": "Gjeldende hovedinstruks."
+  },
+  {
+   "kort": "H07",
+   "g": 2,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Vedtak om endring i instruks for Regjeringsadvokaten.",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2001/09/28/1130/nor",
+   "maling": "riktig",
+   "riktig_type": "H1 instruks",
+   "merknad": "Rent endringsvedtak i gjeldende instruks; hjemmelen bør være hovedinstruksen."
+  },
+  {
+   "kort": "H08",
+   "g": 1,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Vedtak om endring i instruks for Statens pensjonskasse",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2007/10/26/1184/nor",
+   "maling": "usikker",
+   "riktig_type": "H1 instruks",
+   "merknad": "Endringsvedtak 2007 i instruksen fra 1976, som Lovdata oppgir opphevet 1.7.2002."
+  },
+  {
+   "kort": "H08",
+   "g": 2,
+   "oppgitt_type": "H2 oppretting",
+   "rettskilde": "Forskrift om beregning av arbeidsgiverandel m.m.",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2009/12/22/1804/nor",
+   "maling": "feil",
+   "riktig_type": "nevnt",
+   "merknad": "«opprette … en konto»: falskt H2-treff."
+  },
+  {
+   "kort": "H09",
+   "g": 1,
+   "oppgitt_type": "H1 instruks",
+   "rettskilde": "Instruks for statsforvalteren og Sysselmesteren på Svalbard sitt arbeid med samfunnssikkerhet, beredskap og krisehåndtering",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2015/06/19/703/nor",
+   "maling": "feil",
+   "riktig_type": "nevnt",
+   "merknad": "Oppgaveinstruks (samfunnssikkerhet og beredskap) for statsforvalteren og Sysselmesteren; ikke grunnlag for aktøren."
+  },
+  {
+   "kort": "H09",
+   "g": 2,
+   "oppgitt_type": "H2 oppretting",
+   "rettskilde": "Lov om miljøvern på Svalbard (svalbardmiljøloven)",
+   "rettskilde_eli": "https://lovdata.no/eli/lov/2001/06/15/79/nor",
+   "maling": "feil",
+   "riktig_type": "nevnt",
+   "merknad": "«verneområder opprettet»: falskt H2-treff; setningen gir kompetanse til skjøtsel."
+  },
+  {
+   "kort": "H09",
+   "g": 3,
+   "oppgitt_type": "H3 navnevedtak",
+   "rettskilde": "Forskrift om endring i forskrifter som følge av at Sysselmannen endrer navn til Sysselmesteren",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2021/06/22/2122/nor",
+   "maling": "usikker",
+   "riktig_type": "H3 navnevedtak",
+   "merknad": "Følgeendring i delegeringsvedtak etter navnebyttet; ikke selve navnevedtaket."
+  },
+  {
+   "kort": "H09",
+   "g": 4,
+   "oppgitt_type": "H3 navnevedtak",
+   "rettskilde": "Forskrift om endringer i forskrifter om delegering av myndighet som følge av endret navn på Sysselmannen",
+   "rettskilde_eli": "https://lovdata.no/eli/forskrift/2021/07/09/2394/nor",
+   "maling": "usikker",
+   "riktig_type": "H3 navnevedtak",
+   "merknad": "Følgeendring i forskrifter etter navnebyttet; ikke selve navnevedtaket."
+  }
+ ]
+}

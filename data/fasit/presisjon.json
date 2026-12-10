@@ -120,6 +120,37 @@
       "merknad": "Ingen egen nøkkel: utfallet er dekningen i hjemmelsstatus (regelversjon 514-2026-11-27). Kontroll 13/13 (med TONO, V05). Før rettingen 4/5. «vedtak» alene som dekning er ikke prøvd."
     },
     {
+      "id": "fdb-statlige",
+      "navn": "Forvaltningsdatabasen, aktive statlige virksomheter: nye aktører og R administrativt_underordnet til departementet (#557, docs/37 §11)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "virksomheter.oppdagelses_kilde",
+          "prefiks": "monster:fdb-statlige"
+        },
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:fdb-statlige"
+        }
+      ],
+      "maling": {
+        "riktige": 48,
+        "n": 48,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.93,
+          1.0
+        ],
+        "dato": "2026-12-10",
+        "kilde": "data/fasit/strukturmodell/fdb-statlige-jurist/resultat.json",
+        "utvalg": "24 av de 63 nye aktørene i den delte basen regelide 2026-12-10: alle 9 med typet hjemmelsfunn (H01–H09) og 15 av de 54 uten, trukket med frøet fdb-statlige-jurist-2026-12-10 (S01–S15). To ledd per aktør: aktøren (reell aktiv statlig virksomhet, riktig hovedenhet) og R-kanten til departementet; to runder",
+        "sak": "#557",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Aktør 24/24 og departement 24/24. Navneformen er ikke med i tallet: to av 24 var feil (H04 «Norsk kulturminnefond, Sekretariatet», S15 bindestrek for tankestrek), og to hadde hjemmel i en opphevet instruks som står som Gjeldende i korpuset (H03, H05). Hjemmelsfunnene (H1 instruks, H2 oppretting, H3 navnevedtak) lagres ikke og har ingen nøkkel: 9 av 19 funngrupper var et gjeldende grunnlag for aktøren av den oppgitte typen, 0,47 (0,27–0,68), 3 usikre; typen alene 16/22. Avstemmingen: 6 av 10 c-er var riktig holdt tilbake (C01–C04 kunne vært koblet: orgnr i Forvaltningsdatabasen er en underenhet av aktørens orgnr). Koblingene i virksomhet_eksterne_referanser (a) er ikke målt."
+    },
+    {
       "id": "hjemmel-opphevet",
       "navn": "Funnet «Hjemmel opphevet» (maskinregelen for opphevede hjemler)",
       "art": "maskinregel",

@@ -1,0 +1,83 @@
+[
+ {
+  "id": "H02",
+  "replikk": "presiserer",
+  "tekst": "Jeg godtar rettingen: den gjeldende instruksen FOR-2020-01-31-101 var funnet, og påstanden min i runde 1 om at den ikke var funnet, var feil. Det kom av at kortet slo to rettskilder sammen. Klassene for g1–g3 står: rettingen gjelder bare hvilke instrukser som var i g3, og g3 er nå bare 2013-instruksen, som er opphevet. g4 er riktig. Til svaret om at statusfeilen hører til korpuset: enig, årsaken er korpuset. Men mekanismen kan likevel unngå å legge fram en opphevet instruks som grunnlag. Har aktøren flere hovedinstrukser med samme tittel, er den nyeste som er i kraft grunnlaget, og de eldre bør merkes «trolig erstattet» (lex posterior). Det trengs ingen oppslag i Lovdata for det. Dommen (innvending, middels) står, fordi to av fire grupper fortsatt viser opphevede instrukser som grunnlag.",
+  "kilder": [
+   {
+    "ref": "FOR-2020-01-31-101 § 1 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2013-12-13-1498 § 7 annet ledd (opphever FOR-2004-03-26-576)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Lovdata, FOR-2013-12-13-1498: «Opphevet ved vedtak 31 jan 2020 nr. 101», lest 2026-12-10",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling_funn": [
+   {
+    "g": 1,
+    "maling": "riktig",
+    "riktig_type": "H1 instruks",
+    "merknad": "Uendret. Rent endringsvedtak i den gjeldende hovedinstruksen FOR-2020-01-31-101; hjemmelen bør være hovedinstruksen."
+   },
+   {
+    "g": 2,
+    "maling": "feil",
+    "riktig_type": "H1 instruks",
+    "merknad": "Uendret. Opphevet ved FOR-2013-12-13-1498 § 7 annet ledd."
+   },
+   {
+    "g": 3,
+    "maling": "feil",
+    "riktig_type": "H1 instruks",
+    "merknad": "Uendret. Gruppen er nå bare FOR-2013-12-13-1498, som er opphevet ved FOR-2020-01-31-101 (Lovdata)."
+   },
+   {
+    "g": 4,
+    "maling": "riktig",
+    "riktig_type": "H1 instruks",
+    "merknad": "Ny gruppe. Gjeldende hovedinstruks; § 1 første ledd er også hjemmel for R administrativt_underordnet til UD (tekstfunn)."
+   }
+  ]
+ },
+ {
+  "id": "H03",
+  "replikk": "godtar",
+  "tekst": "Jeg godtar at grunnen er artikkelen, ikke organordet. Klassen og rettingen står. Til regelendringen: tillat bestemt artikkel («den», «det») og adjektiver mellom «er» og organordet, men bare når organordet avslutter frasen med aktøren som subjekt (her «NAVN … er den sentrale offentlige virksomhet for …»). Ellers gir «er den» falske treff, for eksempel «X er den som avgjør» eller «X er den myndigheten som …» i bestemmelser som fordeler kompetanse og ikke organiserer aktøren.",
+  "kilder": [
+   {
+    "ref": "FOR-2019-12-06-1740 kap. 1 punkt 1-3 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ]
+ },
+ {
+  "id": "C05",
+  "replikk": "presiserer",
+  "tekst": "Jeg godtar at avgjørelsen i docs/37 §11.6 punkt 3 binder: domstolene skal bli en aktør, og Domstoladministrasjonen kobles til enhet 13658. Jeg godtar også forslaget om ingen R til departementet og en kobling som sier sentral administrasjon, ikke ledelse. Uenigheten om ordlyden går altså til prosjekteieren som et unntak, slik du foreslår. Tre presiseringer, som er nye:\n(1) Aktørtypen bør være organisatorisk_enhet, ikke organ. «DOMSTOLENE I NORGE» (STAT) er en registerenhet for arbeidsgiveransvar og regnskap. Den utøver ingen myndighet. Domstolene (Høyesterett, lagmannsrettene, tingrettene) er organene, hver for seg. Aktørtypen settes av et menneske (docs/20 §7.2), så dette er et forslag til den som setter den.\n(2) Aktøren må ikke få ordet «domstolene» som navneform, og aktørsveipet må ikke binde «domstolene» til den. I lovene betyr «domstolene» som regel den domstolen som har saken. Hvis ordet bindes til en samleaktør, ser det ut som om kompetanse loven gir domstolene, ligger hos en etat. Den eneste forekomsten av «Domstolene i Norge» i korpuset er en linje i virksomhetslisten i innkjøpsfullmakten (FOR-2021-09-03-2661 punkt 30). Navneformen blir derfor eksternt dokumentert, med registernavnet.\n(3) Ingen av R-typene som finnes i basen i dag (administrativt_underordnet, etterfolger, avvikler, oppretter, har_delegert_til, sekretariat_for, radgir, rapporterer_til), passer på «har den sentrale administrasjonen av». Koblingen trenger en ny type, for eksempel R administreres_av fra domstolene til Domstoladministrasjonen med hjemmel i domstolloven § 33 første ledd. Den er ikke bygget (implementeringsstatus ikke_bygget). Den bør ikke presses inn i ledes_av eller sekretariat_for i mellomtiden.",
+  "kilder": [
+   {
+    "ref": "Domstolloven (LOV-1915-08-13-5) § 33 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2021-09-03-2661, vedlegg punkt 30 («Domstolene i Norge»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Enhetsregisteret 984195796 (https://data.brreg.no/enhetsregisteret/api/enheter/984195796)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13657 og 13658. Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "implementeringsstatus": "ikke_bygget",
+  "sluttreplikk": "Avgjørelsen din sier at både etaten og direktoratet blir aktører, og at direktoratet leder etaten. For politiet og Skatteetaten passer det. For domstolene passer det ikke. Domstoladministrasjonen har ansvaret for den sentrale administrasjonen av domstolene, for eksempel lokaler, budsjett og IT, men den leder ikke domstolene. Den kan ikke bestemme noe om hvordan en domstol avgjør en sak, og departementet kan heller ikke det. Vi er enige om å følge avgjørelsen og opprette «Domstolene i Norge» som aktør. Vi er også enige om at den ikke skal stå som underordnet departementet, og at koblingen skal si «administreres av», ikke «ledes av». Det vi ber deg om, er å godta dette unntaket fra ordlyden. Juristen ber i tillegg om to ting: at aktøren merkes som en organisatorisk enhet og ikke som et organ som treffer avgjørelser, og at ordet «domstolene» i lovene ikke kobles til denne aktøren, fordi det der betyr den domstolen som har saken."
+ }
+]
