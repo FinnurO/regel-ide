@@ -136,6 +136,20 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
     public const string KlasseStatsforvalter = "klasse_statsforvalter";
     public const string KlasseKommune = "klasse_kommune";
     public const string KlasseFylkeskommune = "klasse_fylkeskommune";
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] «fylkesmannens» → den historiske klassen fylkesmann (navnet til og med 2020).</summary>
+    public const string KlasseFylkesmann = "klasse_fylkesmann";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] Den historiske klassen «fylkesmann» finnes på termen, som klassen statsforvalter.</summary>
+    public const string FylkesmannKlasseTerm = "fylkesmann";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] Kgl.res. 18. desember 2020 nr. 2867 punkt 1 og 4: navnebyttet fra fylkesmann til
+    /// statsforvalter, med den nynorske formen, fra 1. januar 2021. Hjemmelen for de nye navneformene og for den historiske klassen.</summary>
+    public const string NavnebytteEid = "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1";
+    public const string NavnebytteFraEid = "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-4";
+    public const string NavnebytteSitat =
+        "Navn på fylkesmannsembetene endres fra «Fylkesmannen» til «Statsforvalteren» på bokmål og «Statsforvaltaren» på nynorsk.";
+    public const string NavnebytteFraSitat = "Navneendringene gjelder fra 1. januar 2021.";
+    public static readonly DateOnly FylkesmannGyldigTil = new(2020, 12, 31);
 
     /// <summary>Klassen «statsforvalter» finnes på termen (fast term, unik indeks <c>ux_begreper_nodebegrep_fast_term</c>).</summary>
     public const string StatsforvalterKlasseTerm = "statsforvalter";
@@ -143,6 +157,17 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
     /// <summary>[Ny, issue #470] Deklarert før <see cref="Alle"/>, fordi statiske felt initialiseres i tekstrekkefølge. Kommuneloven § 2-1 første ledd, hjemmelen for klassene kommune og fylkeskommune.</summary>
     private static readonly StandardregelHjemmel Inndeling = new(Klasseregler.KommunelovenInndelingEid, "kommuneloven § 2-1 første ledd",
         "Norge er inndelt i kommuner og fylkeskommuner med en egen folkevalgt ledelse.");
+
+    private static readonly StandardregelHjemmel Navnebytte = new(NavnebytteEid, "kgl.res. 18. desember 2020 nr. 2867 punkt 1", NavnebytteSitat);
+    private static readonly StandardregelHjemmel NavnebytteFra = new(NavnebytteFraEid, "kgl.res. 18. desember 2020 nr. 2867 punkt 4", NavnebytteFraSitat);
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] Nynorsk og genitiv av «statsforvalteren»: samme regel og samme klasse.</summary>
+    private static GeneriskStandardregel Statsforvalterform(string term, string beskrivelse) =>
+        new(term, KlasseStatsforvalter, "Klassen statsforvalter",
+            $"«{term}» ({beskrivelse}) betyr en statsforvalter — klassen, ikke én bestemt, som «statsforvalteren». Hvilken statsforvalter det er i en "
+            + "sak, avgjøres av saken. Navngir kilden et embete, gir regelen ikke svar, og ordet bindes.",
+            "Klassen statsforvalter, med hjemmelen klassen har. Den nynorske formen står i kgl.res. 18. desember 2020 nr. 2867 punkt 1.",
+            Strukturkanter.Avledet) { Hjemler = [Navnebytte] };
 
     public static readonly IReadOnlyList<GeneriskStandardregel> Alle =
     [
@@ -157,6 +182,15 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
             + "saken (stedlig tilhørighet), ikke av lovteksten. Eksempel: «statsforvalteren kan gi pålegg» gjelder den statsforvalteren saken hører under.",
             "Klassen statsforvalter, med hjemmelen klassen har.",
             Strukturkanter.Avledet),
+        // [Ny, prosjekteierens avgjørelse 2026-12-10] Formene KI-sveipet på de prioriterte lovene ikke fikk løst (docs/37 §10.6).
+        Statsforvalterform("statsforvaltaren", "nynorsk"),
+        Statsforvalterform("statsforvalterens", "genitiv"),
+        Statsforvalterform("statsforvaltarens", "nynorsk genitiv"),
+        new("fylkesmannens", KlasseFylkesmann, "Den historiske klassen fylkesmann",
+            "«fylkesmannens» betyr en fylkesmann — den historiske klassen, ikke ett bestemt embete. Embetene het fylkesmann til og med 31. desember "
+            + "2020 og statsforvalter fra 1. januar 2021. I en gjeldende kilde som ikke er oppdatert, er det samme embete som i dag heter statsforvalter.",
+            "Den historiske klassen fylkesmann. Navnebyttet: kgl.res. 18. desember 2020 nr. 2867 punkt 1 og 4.",
+            Strukturkanter.Avledet) { Hjemler = [Navnebytte, NavnebytteFra] },
         new("kommunen", KlasseKommune, "Klassen kommune",
             "«kommunen» betyr en kommune — klassen, ikke én bestemt. Hvilken kommune det er i en sak, avgjøres av saken. Eksempel: "
             + "«kommunen skal sørge for» gjelder hver kommune; medlemmene er utledet av områderegisteret.",
@@ -195,7 +229,8 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
     {
         var regel = For(term);
         if (regel is null) return null;
-        var nokkel = (regel.Regelkode, rettskildeId, dato);
+        // [ENDRET 2026-12-10] Nøkkelen er termen: flere termer deler regelkoden (statsforvalteren/statsforvaltaren …), og svaret nevner termen.
+        var nokkel = (regel.Term, rettskildeId, dato);
         if (_cache.TryGetValue(nokkel, out var svar)) return svar;
         svar = regel.Regelkode switch
         {
@@ -206,6 +241,9 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
                 b => b.Medlemskapsregel == Klasseregler.OmraderegisterFylkeskommune && b.Entitetsstatus == "gjeldende", ct), rettskildeId, dato, ct),
             KlasseStatsforvalter => await FastKlasseAsync(regel, await db.Begreper.FirstOrDefaultAsync(
                 b => b.Begrepskategori == Nodetyper.Klasse && b.Term == StatsforvalterKlasseTerm && b.LovkildeId == null
+                     && b.Omradetype == null && b.Entitetsstatus == "gjeldende", ct), rettskildeId, dato, ct),
+            KlasseFylkesmann => await FastKlasseAsync(regel, await db.Begreper.FirstOrDefaultAsync(
+                b => b.Begrepskategori == Nodetyper.Klasse && b.Term == FylkesmannKlasseTerm && b.LovkildeId == null
                      && b.Omradetype == null && b.Entitetsstatus == "gjeldende", ct), rettskildeId, dato, ct),
             _ => null,
         };
@@ -230,7 +268,10 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
     {
         var rk = await db.Rettskilder.Where(x => x.Id == rettskildeId).Select(x => new { x.Tittel, x.Kortnavn, x.VirksomhetId }).FirstOrDefaultAsync(ct);
         if (rk is null) return "Fant ikke rettskilden.";
-        var stamme = r.Regelkode switch { KlasseKommune => "kommun", KlasseFylkeskommune => "fylkeskommun", _ => "statsforvalt" };
+        var stamme = r.Regelkode switch
+        {
+            KlasseKommune => "kommun", KlasseFylkeskommune => "fylkeskommun", KlasseFylkesmann => "fylkesmann", _ => "statsforvalt",
+        };
         // [ENDRET, issue #470] For «fylkeskommunen» tillates noen ord mellom ordet og «menes»: forskrift om regionale kulturfond § 3 andre ledd
         // sier «Med fylkeskommune i denne forskriften menes også Longyearbyen lokalstyre» (målt i delt base 2026-11-17: 0 → 1 kilde). For
         // «kommunen» ville samme utvidelse gitt 1 → 4 kilder; det endrer en regel Johann har godtatt tallene for (#394), og er ikke gjort her.
@@ -241,14 +282,17 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
         {
             return $"Kilden definerer selv hva «{r.Term}» betyr. Definisjonen går foran standardregelen — bind manuelt etter den.";
         }
-        if (r.Regelkode == KlasseStatsforvalter)
+        if (r.Regelkode is KlasseStatsforvalter or KlasseFylkesmann)
         {
+            // [ENDRET 2026-12-10] Også nynorsk («Statsforvaltaren i Vestland») og, for «fylkesmannens», det gamle navnet («Fylkesmannen i Agder»).
+            var embete = r.Regelkode == KlasseFylkesmann ? "Fylkesmannen" : "Statsforvalt[ae]ren";
+            var forEmbete = embete + " i [A-ZÆØÅ]";
             var navngitt = await db.RettskildeNoder.Where(n => n.RettskildeId == rettskildeId && n.Entitetsstatus == "gjeldende" && n.Tekst != null
-                    && Regex.IsMatch(n.Tekst, @"Statsforvalteren i [A-ZÆØÅ]"))
+                    && Regex.IsMatch(n.Tekst, forEmbete))
                 .Select(n => n.Tekst!).Take(20).ToListAsync(ct);
             if (navngitt.Count > 0)
             {
-                var navn = navngitt.SelectMany(t => System.Text.RegularExpressions.Regex.Matches(t, @"Statsforvalteren i [A-ZÆØÅ][\p{L}]+(?:(?:,| og) [A-ZÆØÅ][\p{L}]+)*")
+                var navn = navngitt.SelectMany(t => System.Text.RegularExpressions.Regex.Matches(t, embete + @" i [A-ZÆØÅ][\p{L}]+(?:(?:,| og) [A-ZÆØÅ][\p{L}]+)*")
                     .Select(m => m.Value)).Distinct().Take(3);
                 return $"Kilden navngir et bestemt embete ({string.Join(", ", navn)}). «{r.Term}» kan vise tilbake til det — bind manuelt.";
             }
@@ -359,6 +403,11 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
         if (r.Regelkode == KlasseFylkeskommune)
         {
             merknader.AddRange(await FylkeskommuneMerknaderAsync(rettskildeId, ct));
+        }
+        if (r.Regelkode == KlasseFylkesmann)
+        {
+            merknader.Add($"Den historiske klassen fylkesmann gjaldt til og med {FylkesmannGyldigTil:dd.MM.yyyy}. Fra 1. januar 2021 heter embetene "
+                + "statsforvalter (kgl.res. 18. desember 2020 nr. 2867 punkt 4); i en kilde som ikke er oppdatert, er det samme embete.");
         }
         var premiss = new StandardregelPremiss("klasse",
             $"Klassen «{klasse.Term}»" + (klasse.LovreferanseEid is null ? " (uten hjemmel i korpus)" : vurdert ? "" : " (hjemmel ikke vurdert)"),
