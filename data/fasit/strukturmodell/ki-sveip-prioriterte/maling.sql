@@ -1,4 +1,4 @@
--- KI-sveip på de prioriterte lovene (prosjekteierens avgjørelse 2026-12-08, docs/37 §9): måltallene per lov. Bare lesing.
+-- KI-sveip på de prioriterte lovene (prosjekteierens avgjørelse 2026-12-08, docs/37 §10): måltallene per lov. Bare lesing.
 -- Aktørlista er generert fra utvalg.json (aktørene som er koblet til en enhet i Forvaltningsdatabasen og har loven i lovlisten).
 -- Sitering: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 8. desember 2026, fra https://forvaltningsdatabasen.sikt.no
 --

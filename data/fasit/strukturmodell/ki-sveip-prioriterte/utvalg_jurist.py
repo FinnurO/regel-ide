@@ -1,4 +1,4 @@
-"""Juristutvalget for KI-sveipet på de prioriterte lovene (prosjekteierens avgjørelse 2026-12-08, docs/37 §9). Bare lesing.
+"""Juristutvalget for KI-sveipet på de prioriterte lovene (prosjekteierens avgjørelse 2026-12-08, docs/37 §10). Bare lesing.
 
   MSYS_NO_PATHCONV=1 python data/fasit/strukturmodell/ki-sveip-prioriterte/utvalg_jurist.py <base> > inndata.json
 
