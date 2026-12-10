@@ -20,7 +20,7 @@ rettet (holder/innvending), er ikke en måling av det appen viser. En simulert e
 `merknad`. Dato er målingens dato fra fila eller saken, ellers commit-datoen (`git log -1 --format=%cs`), og da står det i `merknad`.
 
 **Kontroll.** `python data/fasit/presisjon.py` feiler (exit 1) hvis et tall avviker fra k og n, ids ikke er sortert og unike, eller samme
-nøkkel står på to regler. `--skriv` regner tallene og sorterer, `--tabell` gir hele tabellen (87 regler), og `--slaa-opp <felt> <verdi>`
+nøkkel står på to regler. `--skriv` regner tallene og sorterer, `--tabell` gir hele tabellen (90 regler), og `--slaa-opp <felt> <verdi>`
 viser hvilken regel oppslaget gir.
 
 ## Tabellen (per 2026-12-07)

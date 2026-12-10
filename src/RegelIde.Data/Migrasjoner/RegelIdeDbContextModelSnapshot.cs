@@ -2041,7 +2041,7 @@ namespace RegelIde.Data.Migrasjoner
 
                             t.HasCheckConstraint("ck_hjemmelsstatus_oppheving", "status NOT IN ('opphevet', 'viderefort', 'videreforing_utlopt', 'erstattet', 'gjenstandslos', 'opphevet_for_nye_tilfeller') OR (bevistrinn IS NOT NULL AND opphevet_av_sitat IS NOT NULL AND opphevet_av_eid IS NOT NULL)");
 
-                            t.HasCheckConstraint("ck_hjemmelsstatus_rolle", "rolle IS NULL OR rolle IN ('materiell', 'kompetanseledd', 'overgangsgrunnlag', 'gjenstand')");
+                            t.HasCheckConstraint("ck_hjemmelsstatus_rolle", "rolle IS NULL OR rolle IN ('materiell', 'kompetanseledd', 'overgangsgrunnlag', 'gjenstand', 'ikke_nevnt')");
 
                             t.HasCheckConstraint("ck_hjemmelsstatus_status", "status IN ('aktiv', 'opphevet', 'opphevet_bestemmelse', 'viderefort', 'videreforing_utlopt', 'erstattet', 'gjenstandslos', 'ukjent', 'opphevet_for_nye_tilfeller')");
 

@@ -1,5 +1,5 @@
 {
-  "versjon": "2026-12-07",
+  "versjon": "2026-12-10",
   "beskrivelse": "Presisjonsregisteret: målt presisjon per maskinell regel i Regel-IDE. Appen slår opp regelen bak et ledd (oppdagelseskilde, regel-id eller regelversjon) med lengste prefiks per felt og viser målingen, eller «ikke målt».",
   "metode": "Presisjon = riktige / vurderte i et juristutvalg (CLAUDE.md §23), eller treff / predikert mot strukturfasiten der art og kilde sier det. Intervall: Wilson 95 % (z = 1,96), regnet av k og n i presisjon.py. Bare målte tall; en regel uten måling har \"maling\": null. Hvem som har målt (malt_av): «ki-jurist» = juristagenten, en KI, på et utvalg (CLAUDE.md §23); «ki-fasit» = treff mot den KI-annoterte strukturfasiten. Ingen måling er gjort av en menneskelig jurist.",
   "regler": [
@@ -159,7 +159,34 @@
           "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "Målt på regelversjon 472-pr4-2026-11-24. Koden er nå 472-pr5-2026-11-25 (HjemmelOpphevetFunnregel.Regelversjon) med hjemmelsstatus 514-2026-11-27; endringene etterpå er målt bare på de endrede utfallene (se hjemmelsstatus-kortnavn, hjemmel-opphevet-uavklart, r8-hel-oppheving, enkeltvedtak-dekning), ikke på hele populasjonen. Uten #446-kortene: 13/18. Vektet etter lagene om lag 0,73. Juristagenten er en KI-agent."
+      "merknad": "Målt på regelversjon 472-pr4-2026-11-24. Koden er nå 472-pr5-2026-11-25 (HjemmelOpphevetFunnregel.Regelversjon) med hjemmelsstatus 514-2026-11-27; endringene etterpå er målt bare på de endrede utfallene (se hjemmelsstatus-kortnavn, hjemmel-opphevet-uavklart, r8-hel-oppheving, enkeltvedtak-dekning), ikke på hele populasjonen. Uten #446-kortene: 13/18. Vektet etter lagene om lag 0,73. Juristagenten er en KI-agent. [2026-12-10] #503 og #504 er målt bare på de endrede utfallene (hjemmelsstatus-opphevet-for-nye-tilfeller, hjemmelsstatus-ikke-nevnt, hjemmel-opphevet-kildefeil)."
+    },
+    {
+      "id": "hjemmel-opphevet-kildefeil",
+      "navn": "Kildefeil fra «Hjemmel opphevet»: forskriften er selv opphevet av en annen kilde (#504 b)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "kildefeil.funnet_av_mekanisme",
+          "prefiks": "monster:hjemmel-opphevet"
+        }
+      ],
+      "maling": {
+        "riktige": 6,
+        "n": 6,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.61,
+          1.0
+        ],
+        "dato": "2026-12-10",
+        "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-5/resultat.json",
+        "utvalg": "Q01–Q06: 6 av 26 nye kildefeil; kopien regelide_test (klone av den delte basen 2026-12-08), frø 20261208; to runder",
+        "sak": "#504",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Samme lesing som R8 i #429 (r8-hel-oppheving). 7 (i kopien 6) av de 32 forskriftene sto alt i køen fra R8 og fikk ingen ny rad."
     },
     {
       "id": "hjemmel-opphevet-uavklart",
@@ -198,6 +225,48 @@
       "merknad": "Ikke målt som helhet. Bare endringene er målt: hjemmelsstatus-kortnavn, r8-hel-oppheving og enkeltvedtak-dekning. Funnene som bygger på statusen, er målt under hjemmel-opphevet."
     },
     {
+      "id": "hjemmelsstatus-ikke-nevnt",
+      "navn": "Hjemmelsstatus: rollen «ikke nevnt» for en lov i basedOn som hjemmelsteksten ikke nevner (#504 a)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "hjemmelsstatus.rolle_regel",
+          "prefiks": "ikke_nevnt_i_hjemmelsteksten"
+        }
+      ],
+      "maling": {
+        "riktige": 26,
+        "n": 29,
+        "presisjon": 0.897,
+        "wilson95": [
+          0.74,
+          0.96
+        ],
+        "dato": "2026-12-10",
+        "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-5/resultat.json",
+        "utvalg": "I01–I29: alle 17 #472-funn som endret seg, og 12 andre rader stratifisert etter status, av 723 rader; kopien regelide_test (klone av den delte basen 2026-12-08), frø 20261208; to runder",
+        "sak": "#504",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 21,
+          "n": 28,
+          "presisjon": 0.75,
+          "wilson95": [
+            0.57,
+            0.87
+          ],
+          "dato": "2026-12-10",
+          "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-5/resultat.json",
+          "utvalg": "Samme 29 kort i runde 1, før vakten for kompetanseledd utenfor korpus; 1 usikker holdt utenfor; kopien regelide_test (klone av den delte basen 2026-12-08), frø 20261208; to runder",
+          "sak": "#504",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Tallet gjelder både rollen og utfallet for funnet. Feil: I07 og I28 (tittelen på en opphevet lov som ikke er i korpus) og I09 (loven er gjenstand for vedtakets innhold). Endrede funn 15/17, andre rader 11/12. Kontroll (regelen slo ikke til) 5/5, 1 usikker. Etter runde 1 kom vakten: et funn forklares ikke bort når kompetanseleddet er en forskrift som ikke finnes blant de gjeldende (ikke for rene endringsvedtak)."
+    },
+    {
       "id": "hjemmelsstatus-kortnavn",
       "navn": "Hjemmelsstatus: videreført via lovens kortnavn i tittelen (#501, #472 PR 5)",
       "art": "maskinregel",
@@ -233,6 +302,28 @@
         }
       ],
       "merknad": "Ingen egen nøkkel: utfallet er hjemmelsstatus-rader (regel monster:hjemmelsstatus) og funn forklart bort med funn.forklart_bort_av = monster:hjemmel-opphevet, som også gjelder andre bortforklaringer. Tallet er presisjonen for de endrede utfallene; kontrollkortene ga 7/8. Uten #446-kortene 12/13. Datoen er fra 3b-målingen (resultat.json); status-etter-avgjorelsen.json har ingen dato."
+    },
+    {
+      "id": "hjemmelsstatus-opphevet-for-nye-tilfeller",
+      "navn": "Hjemmelsstatus «opphevet for nye tilfeller», med funn av egen undertype (#503)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 6,
+        "n": 6,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.61,
+          1.0
+        ],
+        "dato": "2026-12-10",
+        "kilde": "data/fasit/strukturmodell/juristrunde-472/maling-5/resultat.json",
+        "utvalg": "N01–N06: alle 5 forskrifter med samlet status opphevet for nye tilfeller og LTI/forskrift/2007-12-19-1562; kopien regelide_test (klone av den delte basen 2026-12-08), frø 20261208; to runder",
+        "sak": "#503",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ingen egen nøkkel: utfallet er hjemmelsstatus-rader (status opphevet_for_nye_tilfeller) og funn med undertype opphevet_for_nye_tilfeller under hjemmel-opphevet. Hele populasjonen er 18 rader i 10 forskrifter (bare arveavgiftsloven 1964). Funnteksten ble presisert etter runde 1 (andre og tredje ledd i den opphevende bestemmelsen leses ikke)."
     },
     {
       "id": "ki-aktorsveip-a-kjent",

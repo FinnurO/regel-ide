@@ -20,8 +20,9 @@ public static class Hjemmelsstatus
     /// egne deler (H18).
     /// [ENDRET, #502, prosjekteierens avgjørelse 2026-11-27] Flere former for hel oppheving i den delte tekstlesingen.
     /// [ENDRET, #514, prosjekteierens avgjørelse 2026-11-27] Enkeltvedtak som overgangsregelen dekker.
-    /// [ENDRET, #503, prosjekteierens klarsignal 2026-12-08] Opphevet for nye tilfeller.</summary>
-    public const string Regelversjon = "503-2026-12-08";
+    /// [ENDRET, #503, prosjekteierens klarsignal 2026-12-08] Opphevet for nye tilfeller.
+    /// [ENDRET, #504, prosjekteierens klarsignal 2026-12-08] Rollen «ikke nevnt» for en lov i basedOn som hjemmelsteksten ikke nevner.</summary>
+    public const string Regelversjon = "504-2026-12-08";
 
     // ---- Rolle (juristrunde 1 R1, godtatt i svaret; runde 2 R1: NULL = ikke vurdert) ----
     /// <summary>Rettsgrunnlaget for innholdet.</summary>
@@ -33,7 +34,14 @@ public static class Hjemmelsstatus
     public const string Overgangsgrunnlag = "overgangsgrunnlag";
     /// <summary>Loven vedtaket handler om, ikke hjemmelen (S08: tolloven § 6-4 i et ressortvedtak etter Grl. § 12).</summary>
     public const string Gjenstand = "gjenstand";
-    public static readonly string[] Roller = [Materiell, Kompetanseledd, Overgangsgrunnlag, Gjenstand];
+    /// <summary>
+    /// [Ny, #504 (a), prosjekteierens klarsignal 2026-12-08, juristens forslag i #472 PR 4] Loven står i Lovdatas hjemmelsliste (basedOn), men
+    /// hjemmelsteksten i forskriften nevner den ikke. Den teller ikke som premiss. LTI/forskrift/2001-12-21-1552 (H16 i måling 1) og
+    /// LTI/forskrift/2021-10-11-3043 har barnevernloven 1992 § 1-2 i basedOn, men hjemmelsteksten nevner bare Svalbard-forskriften: loven er
+    /// hjemmelen bak hjemmelen. Regelen er <see cref="RolleregelIkkeNevnt"/>, se <see cref="HjemmelsstatusRegel"/> for vilkårene.
+    /// </summary>
+    public const string IkkeNevnt = "ikke_nevnt";
+    public static readonly string[] Roller = [Materiell, Kompetanseledd, Overgangsgrunnlag, Gjenstand, IkkeNevnt];
 
     // ---- Status per hjemmel ----
     public const string Aktiv = "aktiv";
@@ -111,8 +119,11 @@ public static class Hjemmelsstatus
     /// <summary>[Ny, #472 PR 4, H15] Rolleregelen for en hjemmel som selv er en forskrift eller et vedtak, når ingen annen regel gir rollen.</summary>
     public const string RolleregelForskriftSomHjemmel = "forskrift_som_hjemmel";
 
+    /// <summary>[Ny, #504 (a)] Rolleregelen for <see cref="IkkeNevnt"/>.</summary>
+    public const string RolleregelIkkeNevnt = "ikke_nevnt_i_hjemmelsteksten";
+
     /// <summary>Teller i den samlede statusen: materiell og NULL. Er det ingen slike, teller kompetanseledd og overgangsgrunnlag. Gjenstand teller
-    /// aldri (den er ikke hjemmel).</summary>
+    /// aldri (den er ikke hjemmel). [Ny, #504 (a)] Det gjør heller ikke <see cref="IkkeNevnt"/>.</summary>
     internal static bool ErMateriellPremiss(string? rolle) => rolle is null or Materiell;
 
     internal static bool Baerer(string status) => status is Aktiv or Viderefort or Erstattet;

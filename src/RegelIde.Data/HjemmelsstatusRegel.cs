@@ -783,6 +783,8 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
     /// <item><c>med_hjemmel_i</c>: hjemmelsteksten nevner loven etter «med hjemmel i», før «jf.» → materiell.</item>
     /// <item>[Ny, #472 PR 4, H15] <c>forskrift_som_hjemmel</c>: hjemmelen er en forskrift eller et vedtak, og ingen regel over har gitt rollen →
     /// kompetanseledd.</item>
+    /// <item>[Ny, #504 (a)] <c>ikke_nevnt_i_hjemmelsteksten</c>: hjemmelen er en lov i Lovdatas hjemmelsliste som hjemmelsteksten ikke nevner, og
+    /// ingen regel over har gitt rollen → ikke nevnt (<see cref="IkkeNevntIHjemmelsteksten"/>).</item>
     /// </list>
     /// </summary>
     private static (string? Rolle, string? Regel) Rolle(Hjemmelsrad h, string? eli, Kilde? malKilde, Kilde? f, List<Hjemmelsrad> alle, Data data)
@@ -803,8 +805,67 @@ public sealed class HjemmelsstatusRegel(RegelIdeDbContext db, IKunngjortTekstkil
         // rolle NULL (§5.20 punkt 1), og en gjeldende forskrift som hjemmel arver da sin egen samlede status (R1).
         if (rolle is null && eli.Contains("/eli/forskrift/", StringComparison.Ordinal))
             return (Hjemmelsstatus.Kompetanseledd, Hjemmelsstatus.RolleregelForskriftSomHjemmel);
+        if (rolle is null && IkkeNevntIHjemmelsteksten(h, eli, f, alle, data))
+            return (Hjemmelsstatus.IkkeNevnt, Hjemmelsstatus.RolleregelIkkeNevnt);
         return (rolle, regel);
     }
+
+    /// <summary>
+    /// [Ny, #504 (a), prosjekteierens klarsignal 2026-12-08, juristens forslag i #472 PR 4] <b>En lov i basedOn som hjemmelsteksten ikke nevner,
+    /// teller ikke som premiss.</b> Lovdatas hjemmelsliste tar også med hjemmelen bak en hjemmel: LTI/forskrift/2001-12-21-1552 (H16) og
+    /// LTI/forskrift/2021-10-11-3043 er «fastsatt … med hjemmel i forskrift av 1. september 1995 nr. 772», men basedOn har også barnevernloven
+    /// 1992 § 1-2, som er hjemmelen for Svalbard-forskriften. Uten regelen er barnevernloven den eneste premissen som teller, og funnet sier at
+    /// vedtaket står på en opphevet lov.
+    /// <para>
+    /// [LÅST, CLAUDE.md §8] Regelen slår bare til når teksten beviselig er en liste over hjemler som ikke nevner denne. Alle vilkårene må holde:
+    /// <list type="number">
+    /// <item>hjemmelen er en lov, ikke Grunnloven (Grl. § 12 har sin egen regel og nevnes uten dato);</item>
+    /// <item>hjemmelsteksten finnes, og hoveddelen (teksten foran «Tilføyd hjemmel», «Endret ved» og «Endret hjemmel») har et hjemmelsuttrykk
+    /// («med hjemmel i», «i medhold av») og nevner minst én ANNEN hjemmel for samme forskrift med dato (og nummer). [ENDRET, kaldkjøringen
+    /// 2026-12-08] «Hjemmel: Fastsatt ved kgl.res. 11. desember 1992. … Tilføyd hjemmel: Omorganiseringsvedtak …» (DEL/forskrift/1992-12-11-1050)
+    /// nevner ikke den opprinnelige hjemmelen i det hele tatt, og da er det ikke en liste over hjemler;</item>
+    /// <item>teksten nevner ikke loven med dato (og nummer), heller ikke uten punktum («17 juli 1992 nr 100»). [ENDRET, kaldkjøringen 2026-12-08]
+    /// Heller ikke med datoen alene: «lov om luftfart av 16. desember 1960 § 9 b)» (SF/forskrift/1991-05-31-349) har ikke nummer. En annen lov med
+    /// samme dato stopper også regelen; det er bevisst (ett tall feil i teksten skal ikke gi «ikke nevnt»);</item>
+    /// <item>teksten nevner ingen av kortnavnene kildene gir loven (<see cref="Kortnavnregister.Alle"/>, også de tvetydige, bokmål og nynorsk), og
+    /// ikke tittelen når loven er i korpus («lov om barneverntjenester»).</item>
+    /// </list>
+    /// Ellers står rollen som før (NULL, ikke vurdert), og hjemmelen teller.
+    /// </para>
+    /// </summary>
+    private static bool IkkeNevntIHjemmelsteksten(Hjemmelsrad h, string eli, Kilde? f, List<Hjemmelsrad> alle, Data data)
+    {
+        if (!eli.Contains("/eli/lov/", StringComparison.Ordinal) || eli == Grunnloven) return false;
+        var tekst = Hjemmelstekstlesing.Normaliser(f?.AnnetOmDokumentet);
+        if (tekst.Length == 0 || Hjemmelstekstlesing.Mal(eli) is not { } mal) return false;
+        if (Regex.IsMatch(tekst, Hjemmelstekstlesing.MalRegexLos(mal)) || Regex.IsMatch(tekst, DatoLos(mal), RegexOptions.IgnoreCase)) return false;
+        var hoved = Regex.Split(tekst, @"Tilføyd\s+hjemmel|Endret\s+ved|Endret\s+hjemmel", RegexOptions.IgnoreCase)[0];
+        if (!Regex.IsMatch(hoved, @"\b(med\s+(hjemmel|heimel)(\s+i)?|i\s+medh[oa]ld\s+av)\b", RegexOptions.IgnoreCase)) return false;
+        var andreNevnt = alle.Where(a => a.RettskildeId == h.RettskildeId && a.Id != h.Id)
+            .Select(a => DokumentEli(a, data.Kilder)).Where(e => e is not null && e != eli).Distinct(StringComparer.Ordinal)
+            .Any(e => Hjemmelstekstlesing.Mal(e) is { } m && Regex.IsMatch(hoved, Hjemmelstekstlesing.MalRegexLos(m)));
+        if (!andreNevnt) return false;
+        var smaa = tekst.ToLowerInvariant();
+        foreach (var k in data.Kortnavn.Alle(eli))
+        {
+            if (Hjemmelstekstlesing.Kortnavnformer(k).Any(x => Regex.IsMatch(smaa, $@"\b{Regex.Escape(x.ToLowerInvariant())}\b"))) return false;
+        }
+        if (data.GjeldendePrimaer.GetValueOrDefault(eli) is { } lov)
+        {
+            if (Hjemmelstekstlesing.KortnavnITittel(lov.Tittel) is { } kt
+                && Hjemmelstekstlesing.Kortnavnformer(kt).Any(x => smaa.Contains(x.ToLowerInvariant(), StringComparison.Ordinal))) return false;
+            var kjerne = Regex.Replace(lov.Tittel, @"\s*\(.*$", "").Trim();
+            kjerne = Regex.Replace(kjerne, @"^(Lov|Lova)\s+", "", RegexOptions.IgnoreCase).Trim().ToLowerInvariant();
+            if (kjerne.Length >= 8 && smaa.Contains(kjerne, StringComparison.Ordinal)) return false;
+        }
+        return true;
+    }
+
+    private static readonly string[] Maaneder =
+        ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"];
+
+    /// <summary>[Ny, #504 (a)] Datoen alene, med eller uten punktum etter dagen («16. desember 1960», «16 desember 1960»).</summary>
+    private static string DatoLos(Dokumentmal m) => $@"\b{m.Dag}\.?\s*{Maaneder[m.Mnd - 1]}\s+{m.Aar}\b";
 
     private static (string? Rolle, string? Regel) RolleFraHjemmelsteksten(Hjemmelsrad h, string eli, Kilde? f, List<Hjemmelsrad> alle, Data data)
     {

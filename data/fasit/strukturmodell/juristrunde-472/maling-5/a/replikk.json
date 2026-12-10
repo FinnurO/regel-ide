@@ -1,0 +1,260 @@
+{
+ "runde": 2,
+ "rolle": "ki-jurist",
+ "kort": [
+  {
+   "id": "N01",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1: status per rad og samlet status er riktig. Funnteksten har fått setningen «Den opphevende bestemmelsen kan likevel gi opphevingen virkning også for noen eldre tilfeller …; det er ikke lest». Det dekker merknaden om andre og tredje ledd i lov 2013 nr. 110 kap. I. Lest i regelide_test: funnet er oppfrisket 2026-12-10 med den nye setningen."
+  },
+  {
+   "id": "N02",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1: status per rad og samlet status er riktig. Funnteksten har fått setningen «Den opphevende bestemmelsen kan likevel gi opphevingen virkning også for noen eldre tilfeller …; det er ikke lest». Det dekker merknaden om andre og tredje ledd i lov 2013 nr. 110 kap. I. Lest i regelide_test: funnet er oppfrisket 2026-12-10 med den nye setningen."
+  },
+  {
+   "id": "N03",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1: status per rad og samlet status er riktig. Funnteksten har fått setningen «Den opphevende bestemmelsen kan likevel gi opphevingen virkning også for noen eldre tilfeller …; det er ikke lest». Det dekker merknaden om andre og tredje ledd i lov 2013 nr. 110 kap. I. Lest i regelide_test: funnet er oppfrisket 2026-12-10 med den nye setningen."
+  },
+  {
+   "id": "N04",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1: status per rad og samlet status er riktig. Funnteksten har fått setningen «Den opphevende bestemmelsen kan likevel gi opphevingen virkning også for noen eldre tilfeller …; det er ikke lest». Det dekker merknaden om andre og tredje ledd i lov 2013 nr. 110 kap. I. Lest i regelide_test: funnet er oppfrisket 2026-12-10 med den nye setningen."
+  },
+  {
+   "id": "N05",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1: status per rad og samlet status er riktig. Funnteksten har fått setningen «Den opphevende bestemmelsen kan likevel gi opphevingen virkning også for noen eldre tilfeller …; det er ikke lest». Det dekker merknaden om andre og tredje ledd i lov 2013 nr. 110 kap. I. Lest i regelide_test: funnet er oppfrisket 2026-12-10 med den nye setningen."
+  },
+  {
+   "id": "N06",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "#503-delen er uendret og riktig: raden har status «opphevet for nye tilfeller», samlet status er uavklart, og linjen er oppdatert. Funnet står nå som oppdaget, fordi vakten beholder det (samme dokument som I11). Det vurderes under I11, ikke her."
+  },
+  {
+   "id": "I01",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Hjemmelsteksten nevner bare lov 1959 nr. 2 § 1 og avgiftsvedtaket. Forskriften § 1 første ledd avgrenser den til «fritak fra engangsavgift». Tolloven 2007 § 6-1 og merverdiavgiftsloven § 7-2 i basedOn er ikke hjemmel; § 8 andre ledd nevner bare «toll- og avgiftsfri innførsel» i forbifarten. Forklart bort, med samlet aktiv, er riktig."
+  },
+  {
+   "id": "I02",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Petroleumsloven 1996 § 12-1 er selve videreføringsbestemmelsen (femte ledd), og den står alt som videreføring på raden for 1985-loven. Den er ikke en egen premiss. Funnet står fortsatt som uavklart, bare linjen er fjernet. Merknad: raden er § 57, mens hjemmelsteksten og tittelen sier § 45 annet ledd (Lovdatas basedOn)."
+  },
+  {
+   "id": "I03",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Endret fra usikker. Rollen er riktig. Vakten beholder funnet (uavklart) fordi forskrift 1974 nr. 1 ikke er blant de gjeldende. Å beholde et uavklart funn er riktig utfall uansett om forskriften er opphevet: er den opphevet, er delegeringen uten gjenstand; gjelder den, koster funnet bare en kontroll. Teksten bygger fortsatt på aml. 1977 med «rollen er ikke vurdert» (se uenighet om teksten)."
+  },
+  {
+   "id": "I04",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Selfangstloven 1951 og saltvannsfiskeloven 1983 står bak selforskriften 1996 nr. 414 og er ikke nevnt. Uten dem teller bare kompetanseleddene, og alle er opphevet ved forskrift 2009 nr. 1745 § 16 første ledd («Samtidig oppheves forskrift 6. mai 1996 nr. 414 …»). Nytt funn «hjemmel opphevet» er riktig. Delegeringen etter den gamle forskriften har mistet grunnlaget."
+  },
+  {
+   "id": "I05",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Endret fra feil. Vakten beholder funnet «hjemmel opphevet» (oppdaget, lest i regelide_test). Utfallet er nå riktig: petroleumsfondloven er opphevet uten videreføring, så forskrift 1997 nr. 1078 og instruksen står uten grunnlag. Teksten er den gamle, men grunnen den gir (lov 1990 opphevet), er materielt riktig gjennom kjeden."
+  },
+  {
+   "id": "I06",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Endret fra feil. Vakten beholder funnet (uavklart). Forskrift 1997 nr. 1322 er opphevet ved forskrift 2011 nr. 1355 § 16-3, så funnet skal stå. Teksten peker fortsatt på aml.-videreføringen, ikke på at kompetanseleddet er opphevet (se uenighet om teksten)."
+  },
+  {
+   "id": "I07",
+   "klasse_endelig": "feil",
+   "begrunnelse": "Uendret. Hjemmelsteksten nevner «lov om verdipapirfond § 6-4», og den loven er en reell premiss. Modellereren godtar mønster B, men har ikke bygget rettingen, så rollen ikke_nevnt står fortsatt feil. Utfallet (hjemmel opphevet) er riktig."
+  },
+  {
+   "id": "I08",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Forvaltningsloven § 15a og esignaturloven 2001 § 5 står bak eForvaltningsforskriften 2004 nr. 988 og er ikke nevnt. Kompetanseleddet er aktivt. Samlet ukjent kommer av at statusen arves fra 2004-forskriften (R1). Ingen premiss som faller, gjenstår, så «forklart bort» er materielt riktig. Lest i regelide_test etter rettingen: funnet er fortsatt forklart bort. Vakten slår ikke til fordi kompetanseleddet er en gjeldende forskrift, og det er riktig."
+  },
+  {
+   "id": "I09",
+   "klasse_endelig": "feil",
+   "begrunnelse": "Uendret. Regnskapsloven § 1-7 og forsikringsformidlingsloven § 9-1 er gjenstand for vedtakets ledd 2. Det nye «hjemmel opphevet» er misvisende. Modellereren godtar mønster C, men har ikke bygget rettingen."
+  },
+  {
+   "id": "I10",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Anskaffelsesloven 1999 står bak forskriftene 2006 nr. 402 og 403. «Om offentlige anskaffelser» i hjemmelsteksten er forskriftens tittel, ikke loven. Innholdet (punkt 1–3) er bare ikrafttredelse fra 1.1.2007, og virkningen er uttømt. At funnet forsvinner, er riktig. Lest i regelide_test etter rettingen: funnet er fortsatt forklart bort. Vakten slår ikke til fordi kompetanseleddet er en gjeldende forskrift, og det er riktig."
+  },
+  {
+   "id": "I11",
+   "klasse_endelig": "feil",
+   "begrunnelse": "Endret fra riktig. Vakten beholder nå funnet (uavklart, oppdaget, lest i regelide_test). Vedtaket er et rent endringsvedtak (vedtaksform rent_endringsvedtak) til forskrift 1997 nr. 608, og virkningen er uttømt når endringen er i kraft (#446). At grunnlaget 1997 nr. 608 mangler blant de gjeldende, er et funn for den forskriften, ikke for endringsvedtaket. Utfallet er nå et falskt positivt funn, slik E12 og E13 i måling 3 (feil, #446)."
+  },
+  {
+   "id": "I12",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Pasientjournalloven § 33 («Videreføring av forskrifter») viderefører forskrifter etter helseregisterloven 2001. Den er ikke nevnt og ikke en egen premiss, for videreføringen står alt på radene for 2001-loven via helseregisterloven 2014 § 33. Den ville passet bedre som overgangsgrunnlag, men det har ingen virkning. Funnet (blandede) er uendret."
+  },
+  {
+   "id": "I13",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Lov 2019 nr. 83 er «Lov om opphevelse av omstillingslova», altså den opphevende loven, ikke en hjemmel. Omstillingslova §§ 7 og 8 er opphevet uten videreføring, så «hjemmel opphevet» er riktig utfall."
+  },
+  {
+   "id": "I14",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Endret fra feil. Vakten beholder funnet (hjemmel opphevet, oppdaget). Det er riktig at vedtaket gir funn, fordi stortingsvedtaket for 2009 er utløpt. Undertypen burde helst vært «utløpt», og teksten begrunner med tolloven 2007, som nå har rollen ikke_nevnt. Det reelle grunnlaget nevnes ikke (se uenighet om teksten). Klassen gjelder utfallet."
+  },
+  {
+   "id": "I15",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Forsvarshemmelighetsloven 1914 og territorialfarvannsloven står bak forskrift 1997 nr. 396 og er ikke nevnt. Kompetanseleddet er gjeldende, og arven gir ukjent. Ingenting tyder på at § 18 hviler på 1914-loven. «Forklart bort» er forsvarlig. Lest i regelide_test etter rettingen: funnet er fortsatt forklart bort. Vakten slår ikke til fordi kompetanseleddet er en gjeldende forskrift, og det er riktig."
+  },
+  {
+   "id": "I16",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Som I15. I tillegg er losloven videreført (havne- og farvannsloven § 53), så samlet videreført er riktig. Luftfartsloven er aktiv. Forskriften gjelder også luftfartøy, men hjemmelen er 1997 nr. 396, som gjelder statsfartøy."
+  },
+  {
+   "id": "I17",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Endret fra feil. Vakten beholder funnet (uavklart). Grasrotforskriften 2009 er avløst av forskrift 2022 nr. 2124, så funnet skal stå. Teksten peker på lotteriloven, ikke på kompetanseleddet."
+  },
+  {
+   "id": "I18",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. El-tilsynsloven, produktkontrolloven og brann- og eksplosjonsvernloven står bak den midlertidige forskriften 2003 nr. 1595. Hjemmelsteksten nevner bare forskriften."
+  },
+  {
+   "id": "I19",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Hjemmelen er endringsloven 2023 nr. 114 del X nr. 2. Selskapslovenes paragrafer om kjønnssammensetning er gjenstand for overgangsreglene, ikke hjemmel. «Foretakslovgivningen» er ikke et kortnavn."
+  },
+  {
+   "id": "I20",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Forvaltningsloven § 27a, deltakerloven og havressurslova står bak ervervstillatelsesforskriften og er ikke nevnt."
+  },
+  {
+   "id": "I21",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Havressurslova §§ 11–37 står bak reguleringsforskriften 2020 nr. 1291, og hjemmelsteksten nevner bare den."
+  },
+  {
+   "id": "I22",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Havressurslova §§ 12, 16 og 22 står bak forskrift 2010 nr. 252 og er ikke nevnt."
+  },
+  {
+   "id": "I23",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Aksjeloven og allmennaksjeloven er gjenstand for overgangsreglene. Hjemmelen er endringsloven 2013 nr. 40 del V nr. 2. «Aksjelovgivningen» er ikke kortnavnet."
+  },
+  {
+   "id": "I24",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Petroleumsloven 1985 §§ 47 og 57 (og 1996 § 12-1) står bak sikkerhetssoneforskriften 1987 nr. 810, og hjemmelsteksten nevner bare den."
+  },
+  {
+   "id": "I25",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Kjøttproduksjonsloven 1997 § 13 og de andre næringsmiddellovene står bak forskrift 1998 nr. 1471 og delegeringsvedtaket 2000 nr. 251. Ingen av dem er nevnt."
+  },
+  {
+   "id": "I26",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Verdipapirhandelloven 2007 og finansforetaksloven står bak CRR/CRD IV-forskriften. Hjemmelsteksten nevner bare forskriften § 2 siste ledd."
+  },
+  {
+   "id": "I27",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Lov 2013 nr. 3 (SI-loven) §§ 7–8 omtales i forskriften §§ 10–11 som tidligere regelverk, altså som gjenstand, ikke hjemmel. Hjemmelen er innkrevingsloven § 40 tredje ledd (lest i korpus)."
+  },
+  {
+   "id": "I28",
+   "klasse_endelig": "feil",
+   "begrunnelse": "Uendret. Loven er nevnt med tittel («lov om offentlige anskaffelser») og er gjenstand for overgangsreglene. Mønster B og C er godtatt, men ikke bygget."
+  },
+  {
+   "id": "I29",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Vegtrafikkloven § 18, brannvern- og eksplosivlovene og jernbaneloven står bak farlig gods-forskriften 1996 nr. 1339, og hjemmelsteksten nevner bare den."
+  },
+  {
+   "id": "Q01",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. LTI 2004 nr. 1053 punkt 36 opphever «instruks 2. januar 2001 nr. 1». Tittelforskjellen (BSE/TSE) kommer av endringene i 2001 nr. 1128 og 2002 nr. 165 (lest i korpus). Det er samme dokument, opphevet i sin helhet."
+  },
+  {
+   "id": "Q02",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. LTI 2019 nr. 961 kap. II første ledd opphever «instruks 18. mars 2017 nr. 357» med full tittel. Opphevet i sin helhet."
+  },
+  {
+   "id": "Q03",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. LTI 2021 nr. 3414 kap. I første ledd: «Delegering 16. april 2018 nr. 852 … oppheves». Opphevet i sin helhet. Dette er K01 fra måling 3."
+  },
+  {
+   "id": "Q04",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. DEL 2009 nr. 1586 kap. I fjerde ledd opphever delegeringsvedtak 30. august 2007 nr. 1017 med virkning 1. januar 2010. Opphevet i sin helhet."
+  },
+  {
+   "id": "Q05",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. DEL 2022 nr. 1242 kap. II første ledd: «Samtidig oppheves vedtak 18. mars 2017 nr. 356 …». Opphevet i sin helhet."
+  },
+  {
+   "id": "Q06",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. DEL 2013 nr. 960 tredje ledd lister «delegeringsvedtak 28. mai 2008 nr. 521» blant vedtakene som oppheves (hele setningen lest i korpus). Opphevet i sin helhet."
+  },
+  {
+   "id": "K01",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Hjemmelsteksten har ikke noe hjemmelsuttrykk, men tittelen nevner «lov av 31. mai 1974 nr. 20», og delegeringen er etter den loven. Loven er en reell premiss, så regelen skulle ikke slå til."
+  },
+  {
+   "id": "K02",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Hjemmelsteksten nevner kortnavnet: «forskrift … til verdipapirhandelloven (verdipapirforskriften)». Vilkår 4 stopper regelen med rette."
+  },
+  {
+   "id": "K03",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Ingen hjemmelsuttrykk, men tittelen sier «etter innskuddspensjonsloven». Loven er en reell premiss."
+  },
+  {
+   "id": "K04",
+   "klasse_endelig": "usikker",
+   "begrunnelse": "Uendret, og modellereren er enig. EØS-loven er neppe en premiss for stortingsvedtaket, men regelen avstår med vilje (vilkår 2), og rollen har ingen virkning."
+  },
+  {
+   "id": "K05",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Ingen hjemmelsuttrykk, men tittelen sier «etter plan- og bygningsloven § 18». Loven er en reell premiss."
+  },
+  {
+   "id": "K06",
+   "klasse_endelig": "riktig",
+   "begrunnelse": "Uendret fra runde 1. Riksvåpenresolusjonen har ingen hjemmelsangivelse. Da er Lovdatas basedOn den eneste kilden. Straffeloven 1902 § 328 er hjemmelen bak forskrift 1927 nr. 3729 om bruk av riksvåpenet, og straffeloven 2005 § 411 viderefører forskrifter etter 1902-loven (lest i korpus). Det er riktig at regelen ikke slår til. § 411 ville passet som overgangsgrunnlag."
+  }
+ ],
+ "godtar": [
+  "Mønster A er bygget som vakt. I03, I05, I06, I14 og I17 har nå riktig utfall (funnet står). Lest i regelide_test.",
+  "I08, I10 og I15 forklares fortsatt bort. Det er riktig, fordi kompetanseleddet der er en gjeldende forskrift.",
+  "Mønster B (I07, I28) og C (I09, I28) er godtatt som feil og står som kjente svakheter til oppfølging. Klassene står som feil til rettingen er bygget.",
+  "K04 står som usikker.",
+  "Den nye setningen i #503-funnet dekker merknaden om andre og tredje ledd. N01–N05 er oppfrisket."
+ ],
+ "uenig": [
+  {
+   "id": "I11",
+   "juristens_argument": "Vakten bør ikke beholde funn på rene endrings- og ikrafttredelsesvedtak. FOR-2007-12-19-1562 har vedtaksform rent_endringsvedtak. Innholdet står i forskrift 1997 nr. 608, og virkningen er uttømt (#446). At 1997 nr. 608 mangler blant de gjeldende, er et funn for den forskriften. Forslag: unnta vedtaksform rent_endringsvedtak og rent_ikrafttredelsesvedtak fra vakten, eller la #446 gå foran.",
+   "modellererens_argument": "Kompetanseleddet, forskrift 1997 nr. 608, er ikke blant de gjeldende (ukjent, EN), så vakten slår til, og funnet forklares ikke bort."
+  },
+  {
+   "id": "I14",
+   "juristens_argument": "Gjelder også I03, I05, I06 og I17, men endrer ikke klassene. Funnene står med teksten fra 2026-12-08. Den begrunner med lover som nå har rollen ikke_nevnt («rollen er ikke vurdert», «alle hjemlene som teller, er opphevet»), og den nevner ikke den reelle grunnen. I14 sier at tolloven ble opphevet i 2022, men poenget er at tollvedtaket for 2009 er utløpt. Den som leser funnet, får feil grunn. Forslag: legg til linjen «Kompetanseleddet <forskrift> finnes ikke blant de gjeldende forskriftene; det kan være opphevet eller utløpt», og ta bort «rollen er ikke vurdert» for rader med rollen ikke_nevnt, også når samlet status er ukjent.",
+   "modellererens_argument": "Teksten oppfriskes ikke fordi samlet status er ukjent. Vakten beholder bare det lagrede funnet."
+  }
+ ]
+}
