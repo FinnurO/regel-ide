@@ -3,16 +3,26 @@ using Microsoft.EntityFrameworkCore;
 
 namespace RegelIde.Data;
 
-/// <summary>En aktør på en lov i prioriteringen: hvor mange ledd i loven navnet står i, det første, og navneformene som ble søkt.</summary>
-public sealed record PrioritertAktor(Guid VirksomhetId, string Navn, int FdbId, string FdbLenke, int Forekomster, string ForsteEid, IReadOnlyList<string> Former);
+/// <summary>En aktør på en lov i prioriteringen: hvor mange ledd i loven navnet står i, det første, og navneformene som ble søkt.
+/// [ENDRET, prosjekteierens avgjørelse 2026-12-08] Statsforvalterembetene står som ÉN aktør, klassen «statsforvalter»: da er <paramref name="VirksomhetId"/>
+/// klassens id, <paramref name="FdbId"/> og <paramref name="FdbLenke"/> er null, <paramref name="Medlemmer"/> er embetene, og forekomstene er leddene der
+/// minst ett av dem er nevnt (ikke summen).</summary>
+public sealed record PrioritertAktor(Guid VirksomhetId, string Navn, int? FdbId, string? FdbLenke, int Forekomster, string ForsteEid, IReadOnlyList<string> Former)
+{
+    public IReadOnlyList<string> Medlemmer { get; init; } = [];
+}
+
+/// <summary>Et par (lov, aktør) før rangeringen, med leddene navnet står i (i lovens rekkefølge).</summary>
+public sealed record PrioriteringPar(string Lov, string Eli, Guid RettskildeId, string Tittel, PrioritertAktor Aktor, IReadOnlyList<string> Eider);
 
 /// <summary>En gjeldende lov i korpuset med aktører fra Forvaltningsdatabasens lovliste som DigRett ikke har koblet til loven.</summary>
 public sealed record PrioritertLov(int Rang, string Lov, string Eli, Guid RettskildeId, string Tittel, int Aktorer, int Forekomster,
     IReadOnlyList<PrioritertAktor> AktorListe);
 
-/// <summary>Tellingene bak lista. <c>Grunner</c> er utfallet av koblingen aktør → enhet (CLAUDE.md §24).</summary>
+/// <summary>Tellingene bak lista. <c>Grunner</c> er utfallet av koblingen aktør → enhet (CLAUDE.md §24).
+/// [ENDRET, 2026-12-08] <c>ParMedNavnetILoven</c> teller embetene hver for seg; <c>ParEtterKlasse</c> teller klassen «statsforvalter» som én aktør.</summary>
 public sealed record PrioriteringTelling(int AktorerProvd, int Koblet, IReadOnlyDictionary<string, int> Grunner, int ParILovlistene,
-    int ParGjeldendeUtenKobling, int ParMedNavnetILoven, int Lover);
+    int ParGjeldendeUtenKobling, int ParMedNavnetILoven, int Lover, int ParEtterKlasse = 0);
 
 public sealed record KiPrioritering(DateTimeOffset Beregnet, string Sitering, string Forbehold, string Bruk, PrioriteringTelling Telling,
     IReadOnlyList<PrioritertLov> Lover);
@@ -21,7 +31,8 @@ public sealed record KiPrioritering(DateTimeOffset Beregnet, string Sitering, st
 /// [Ny, prosjekteierens avgjørelse 2026-12-08, oppfølger 1 etter docs/37] <b>Lovlisten som prioritering, ikke som forslag.</b> Hvilke gjeldende lover
 /// i korpuset bør KI-sveipene analysere først? En lov kommer med når en statlig aktør er koblet entydig til en enhet i Forvaltningsdatabasen (Sikt),
 /// loven står i enhetens lovliste, navnet til aktøren står i loven, og DigRett ikke har noen kobling mellom aktøren og loven. Rangert etter antall slike
-/// aktører, så antall ledd navnene står i.
+/// aktører, så antall ledd navnene står i. [ENDRET, prosjekteierens avgjørelse 2026-12-08] Statsforvalterembetene teller som ÉN aktør, klassen
+/// «statsforvalter» (<see cref="SlaSammenKlasse"/>).
 /// <para>
 /// <b>Lager ingenting.</b> Ingen forslag, ingen kanter, ingen tagger; ingenting fra Sikt lagres (cache i prosessen, <see cref="ForvaltningsdatabaseKlient"/>).
 /// Svaret har Sikts faste sitering. Lovlisten er aldri hjemmel (CLAUDE.md §24, docs/37 §6).
@@ -57,8 +68,34 @@ public sealed class KiPrioriteringTjeneste(RegelIdeDbContext db, Forvaltningsdat
 
     private static string Norm(string? s) => Regex.Replace((s ?? "").Normalize().Trim(), @"\s+", " ").ToLowerInvariant();
 
+    /// <summary>
+    /// [Ny, prosjekteierens avgjørelse 2026-12-08] <b>Statsforvalterembetene teller som én aktør.</b> Kompetansen hører hjemme på klassen (docs/37 §6),
+    /// og ti embeter med samme lovtekst («statsforvalteren») ga ti aktører per lov. Parene for medlemmene av klassen slås sammen per lov til ett par for
+    /// klassen: forekomstene er leddene der minst ett medlem er nevnt, og medlemmene står i <see cref="PrioritertAktor.Medlemmer"/>. Andre par er uendret.
+    /// Ren funksjon, så den kan testes uten database og nettverk.
+    /// </summary>
+    public static IReadOnlyList<PrioriteringPar> SlaSammenKlasse(IEnumerable<PrioriteringPar> par, IReadOnlySet<Guid> medlemmer, Guid klasseId, string klasseterm)
+    {
+        var liste = par.ToList();
+        var ut = liste.Where(p => !medlemmer.Contains(p.Aktor.VirksomhetId)).ToList();
+        var sortering = StringComparer.Create(new System.Globalization.CultureInfo("nb-NO"), ignoreCase: true);
+        foreach (var g in liste.Where(p => medlemmer.Contains(p.Aktor.VirksomhetId)).GroupBy(p => p.Lov))
+        {
+            var forste = g.First();
+            // Leddene i lovens rekkefølge: rekkefølgen i hvert medlems liste er lovens, og de flettes uten duplikater.
+            var eider = g.SelectMany(p => p.Eider).Distinct(StringComparer.Ordinal).ToList();
+            var rekkefolge = g.SelectMany(p => p.Eider.Select((e, i) => (e, i))).GroupBy(x => x.e).ToDictionary(x => x.Key, x => x.Min(y => y.i));
+            eider = eider.OrderBy(e => rekkefolge[e]).ToList();
+            var klasse = new PrioritertAktor(klasseId, $"klassen «{klasseterm}» ({g.Count()} {(g.Count() == 1 ? "embete" : "embeter")})", null, null, eider.Count, eider[0],
+                g.SelectMany(p => p.Aktor.Former).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal).ToList())
+            { Medlemmer = g.Select(p => p.Aktor.Navn).Order(sortering).ToList() };
+            ut.Add(forste with { Aktor = klasse, Eider = eider });
+        }
+        return ut;
+    }
+
     /// <summary>Rangeringen: flest aktører, så flest forekomster, så tittelen. Ren funksjon, så den kan testes uten database og nettverk.</summary>
-    public static IReadOnlyList<PrioritertLov> Ranger(IEnumerable<(string Lov, string Eli, Guid RettskildeId, string Tittel, PrioritertAktor Aktor)> par)
+    public static IReadOnlyList<PrioritertLov> Ranger(IEnumerable<PrioriteringPar> par)
     {
         var sortering = StringComparer.Create(new System.Globalization.CultureInfo("nb-NO"), ignoreCase: true);
         return par.GroupBy(p => p.Lov)
@@ -259,7 +296,7 @@ public sealed class KiPrioriteringTjeneste(RegelIdeDbContext db, Forvaltningsdat
             .ToDictionary(g => g.Key, g => g.OrderBy(n => n.Sorteringsrekkefolge).Select(n => (n.Eid, Tekst: n.Tekst!.ToLowerInvariant())).ToList());
         var navn = koblet.ToDictionary(k => k.Id, k => (k.Navn, k.Fdb));
         var visning = await new VirksomhetVisningsnavnTjeneste(db).AlleAsync(ct);
-        var par = new List<(string, string, Guid, string, PrioritertAktor)>();
+        var par = new List<PrioriteringPar>();
         foreach (var (aktor, lov) in kandidater)
         {
             var r = gjeldendeLover[lov];
@@ -267,12 +304,20 @@ public sealed class KiPrioriteringTjeneste(RegelIdeDbContext db, Forvaltningsdat
             var treff = (noder.GetValueOrDefault(r.Id) ?? []).Where(n => f.Any(x => n.Tekst.Contains(x, StringComparison.Ordinal))).ToList();
             if (treff.Count == 0) continue;
             var (an, fdb) = navn[aktor];
-            par.Add((lov, r.Eli!, r.Id, r.Kortnavn ?? r.Tittel,
-                new PrioritertAktor(aktor, visning.GetValueOrDefault(aktor) ?? an, fdb, ForvaltningsdatabaseKlient.Lenke(fdb), treff.Count, treff[0].Eid, f)));
+            par.Add(new PrioriteringPar(lov, r.Eli!, r.Id, r.Kortnavn ?? r.Tittel,
+                new PrioritertAktor(aktor, visning.GetValueOrDefault(aktor) ?? an, fdb, ForvaltningsdatabaseKlient.Lenke(fdb), treff.Count, treff[0].Eid, f),
+                treff.Select(t => t.Eid).ToList()));
         }
-        var rangert = Ranger(par);
+        // [Ny, prosjekteierens avgjørelse 2026-12-08] Embetene i klassen «statsforvalter» (forvaltningsnivået eller en M-kant) teller som én aktør.
+        var etterKlasse = (IReadOnlyList<PrioriteringPar>)par;
+        if (kodeKlasser.TryGetValue(Forvaltningsnivaer.Statsforvalter, out var sfKlasse))
+        {
+            var medlemmer = klasser.Where(k => k.Value.Contains(sfKlasse)).Select(k => k.Key).ToHashSet();
+            etterKlasse = SlaSammenKlasse(par, medlemmer, sfKlasse, klassetermer.GetValueOrDefault(sfKlasse) ?? Forvaltningsnivaer.Statsforvalter);
+        }
+        var rangert = Ranger(etterKlasse);
         return new KiPrioritering(DateTimeOffset.UtcNow, ForvaltningsdatabaseKlient.Sitering(eldste), ForvaltningsdatabaseKlient.Forbehold, Bruk,
-            new PrioriteringTelling(aktorer.Count, koblet.Count, grunner, parILister, parUtenKobling, par.Count, rangert.Count),
+            new PrioriteringTelling(aktorer.Count, koblet.Count, grunner, parILister, parUtenKobling, par.Count, rangert.Count, etterKlasse.Count),
             topp is { } antall ? rangert.Take(antall).ToList() : rangert);
     }
 }
