@@ -95,6 +95,40 @@ public class HjemmelBasedOnOgKildefeilTests(EmbeddedPostgresFixture fixture)
     }
 
     /// <summary>H08-mønsteret: et LTI-vedtak etter utlendingsloven 1988, der både loven og vedtaket selv er opphevet av kilder i korpus.</summary>
+    /// <summary>[Ny, #504, måling 5, mønster A] Som H16, men forskriften som er kompetanseledd, finnes ikke blant de gjeldende (I05, I06, I14, I17).
+    /// Funnet fra før regelen forklares ikke bort når samlet status blir ukjent.</summary>
+    [Fact]
+    public async Task A_Forklares_et_funn_bort_nar_kompetanseleddet_er_en_forskrift_som_ikke_finnes_blant_de_gjeldende_Nei()
+    {
+        await using var db = fixture.NyDbContext();
+        var k = new Korpus(db);
+        DateOnly d1992 = new(1992, 7, 17), d1995 = new(1995, 9, 1);
+        int n1992 = Nr(), n1995 = Nr();
+        var bvl1992 = await k.StubAsync("lov", d1992, n1992);
+        var bvl2021 = await k.DokumentAsync("lov", new(2021, 6, 18), Nr(), "NL", "Lov om barnevern (barnevernsloven)",
+            [("§18-1", null, "Ikrafttredelse"), ("§18-1/ledd-2", $"Fra den tid loven trer i kraft oppheves lov {Ref(d1992, n1992)} om barneverntjenester.", null)]);
+        await k.EndrerAsync(bvl2021, bvl1992);
+        var svalbard = await k.StubAsync("forskrift", d1995, n1995);
+        var vedtak = await k.DokumentAsync("forskrift", new(2001, 12, 21), Nr(), "LTI", "Delegering av myndighet til Longyearbyen lokalstyre.",
+            [("ledd-1", "Myndigheten delegeres til Longyearbyen lokalstyre.", null)]);
+        await k.HjemlerAsync(vedtak, (svalbard, "§3"), (bvl1992, "§1-2"));
+
+        // Uten hjemmelstekst slår regelen ikke til: barnevernloven 1992 teller, og forskriften gir funn.
+        var for_ = await KjorAsync(db, vedtak, skriv: true);
+        Assert.Equal(1, for_.Nye);
+
+        // Med hjemmelstekst som bare nevner forskriften, får loven rollen ikke_nevnt, og samlet status blir ukjent.
+        var tekst = $"Fastsatt av Barne- og familiedepartementet 21. desember 2001 med hjemmel i forskrift av {d1995.Day}. september {d1995.Year} nr. {n1995} "
+            + "§ 3 første ledd.";
+        await db.Rettskilder.Where(r => r.Id == vedtak.Id).ExecuteUpdateAsync(u => u.SetProperty(r => r.AnnetOmDokumentet, tekst));
+        var etter = await KjorAsync(db, vedtak, skriv: true);
+        var rad = Assert.Single(etter.Rader!);
+        Assert.Equal((Hjemmelsstatus.SamletUkjent, HjemmelOpphevetFunnregel.UtfallKompetanseleddIkkeFunnet), (rad.SamletStatus, rad.Utfall));
+        Assert.Equal((0, 1), (etter.ForklaresBort, etter.KompetanseleddIkkeFunnetBeholdt));
+        Assert.Equal(Funn.Oppdaget, (await db.Funn.SingleAsync(f => f.OppdagelsesKilde == HjemmelOpphevetFunnregel.OppdagelsesKilde
+            && f.EksternNokkel == rad.EksternNokkel)).Status);
+    }
+
     private static async Task<(RettskildeEntitet Vedtak, RettskildeEntitet Opphever)> ByggOpphevetVedtakAsync(Korpus k)
     {
         DateOnly d1988 = new(1988, 6, 24), dVedtak = new(2005, 4, 29);
