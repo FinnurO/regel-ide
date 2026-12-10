@@ -1,8 +1,8 @@
 """Måling 5 (#503 og #504): vurderingskort fra kopien regelide_503 (bare lesing).
 Kjør: python inndata.py inndata.json
 
-Kopien er en klone av den delte basen 2026-12-08. Kaldkjøringen skrev først #503 (hjemmelsstatus, «Hjemmel opphevet» og «Utgått aktør»
-med ?skriv=true&oppfrisk=true), så #503 og #504 sammen. Øyeblikkskopiene z503_hs0/z503_funn0 (før), z503_hs1/z503_funn1 (etter #503) og
+Kopien regelide_test er en klone av den delte basen 2026-12-08 (CLAUDE.md §25). Kaldkjøringen skrev først #503 (hjemmelsstatus og «Hjemmel opphevet» med
+?skriv=true&oppfrisk=true, bryteren for «opphevet for nye tilfeller» på), så #503 og #504 sammen. Øyeblikkskopiene z503_hs0/z503_funn0 (før), z503_hs1/z503_funn1 (etter #503) og
 tabellene slik de står nå (etter #504) er det kortene leses av.
 - N01–N06 (#503): de forskriftene som har en hjemmelsrad med status «opphevet for nye tilfeller» (fem har samlet status «opphevet for nye
   tilfeller»), og LTI/forskrift/2007-12-19-1562 der påstanden ble oppfrisket med den nye linjen.
@@ -15,7 +15,7 @@ tabellene slik de står nå (etter #504) er det kortene leses av.
 """
 import json, os, random, re, subprocess, sys
 
-DB = "regelide_503"
+DB = "regelide_test"
 FRO = 20261208
 
 
@@ -110,14 +110,10 @@ for rk in n_rk:
             "samlet_status_etter_503": "opphevet_for_nye_tilfeller" if d in SAMLET_NYE else "uavklart",
             "hjemmelsstatus": hjemler(rk),
             "funn_for": funn(nk, "z503_funn0"), "funn_etter_503": funn(nk, "z503_funn1"), "funn_etter_504": funn(nk),
-            "funn_hvis_bryteren_er_paa": "Undertype «opphevet_for_nye_tilfeller», tittel «Hjemmel opphevet for nye tilfeller: …», påstand: «Minst én hjemmel "
-                       "som teller, er opphevet bare for nye tilfeller: opphevingen gis virkning for tilfeller fra en viss dato, og for de eldre tilfellene "
-                       "gjelder loven etter ordlyden fortsatt. Forskriften kan derfor ha virkning for de eldre tilfellene. Om det finnes slike tilfeller som "
-                       "ikke er avsluttet, og om en annen hjemmel bærer de nye, er ikke kontrollert.» Aldri «mulig bortfalt», uten punktet «Ny hjemmel». "
-                       "Bryteren er av: da lages ingen nye funn, og det lagrede funnet (undertype hjemmel_opphevet) røres ikke.",
         },
-        "sporsmal": "Er markeringen «opphevet for nye tilfeller» riktig for hjemmelsradene og for den samlede statusen? Bør forskriften gi funn med egen "
-                    "undertype (bryteren på), eller ikke gi funn (det lagrede funnet forklares bort)? Begrunn.",
+        "sporsmal": "Er markeringen «opphevet for nye tilfeller» riktig for hjemmelsradene og for den samlede statusen? Prosjekteieren har valgt at den "
+                    "gir funn med egen undertype (aldri «mulig bortfalt», uten punktet «Ny hjemmel»). Er funnet etter #503 riktig og dekkende formulert? "
+                    "Begrunn.",
     })
 
 # ---- I: #504 (a) ----
@@ -190,6 +186,6 @@ for r in null:
 
 ut = {"sak": "#503, #504 (#472)", "dato": "2026-12-08", "database": DB, "antall": len(kort),
       "populasjon": {"ikke_nevnt_rader": len(rader), "kontroll_kandidater": len(null), "nye_kildefeil": len(kf)},
-      "grunnlag": "Kaldkjøringen i kopien regelide_503: #503 først, så #503 og #504 sammen. Se docs/33.", "kort": kort}
+      "grunnlag": "Kaldkjøringen i kopien regelide_test: #503 først, så #503 og #504 sammen. Se docs/33.", "kort": kort}
 json.dump(ut, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(kort), "kort:", ", ".join(k["id"] for k in kort), ut["populasjon"])
