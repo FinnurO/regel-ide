@@ -400,8 +400,8 @@ Etter rettingen gir den gamle tellingen og den nye det samme (38 av 69).
 
 ## 11. Aktive statlige virksomheter: komplett aktørbilde (prosjekteierens avgjørelse 2026-12-08)
 
-*Status: bygget på grenen `fdb-statlige-aktorer` og tørrkjørt i skript (prototypen) mot en kopi av delt `regelide` 2026-12-08. Kopien er
-slettet. Kaldkjøringen gjennom endepunktet og juristrunden gjenstår (§11.7).*
+*Status: bygget på grenen `fdb-statlige-aktorer`. Kaldkjørt 2026-12-10 gjennom endepunktet i testkopien `regelide_test` (pg_dump av delt
+`regelide`, API på 5387, CLAUDE.md §25), og kopien er slettet. Ingenting er skrevet til den delte basen. Juristrunden gjenstår (§11.7).*
 
 **Avgjørelsen.** Prosjekteieren besluttet 2026-12-08 å bruke Forvaltningsdatabasen til å gjøre aktørbildet komplett for aktive statlige
 virksomheter: forvaltningsorganer, direktorater, tilsyn og etater under departementene. Interne avdelinger og seksjoner i departementene og
@@ -466,21 +466,44 @@ Hver virksomhet i utvalget får ett av tre utfall (`FdbStatligeRegler.Avstem`, r
 
 Kommuner, fylkeskommuner, avviste aktører og aktører som er erstattet av en annen, er ikke med i katalogen det avstemmes mot.
 
-**Tørrkjøringen i skript (prototypen, 2026-12-08, før Enhetsregister-sjekken):** 77 a (76 på orgnr, 1 på navn: Nasjonalbiblioteket),
-67 b og 6 c. De seks c-ene:
+**Kaldkjøringen 2026-12-10** (uttaket hadde 1 370 rader, 150 virksomheter i utvalget): **77 a** (76 på orgnr, 1 på navn: Nasjonalbiblioteket),
+**63 b** og **10 c**:
 
-| Enhet i Forvaltningsdatabasen | Aktøren hos oss | Hvorfor tvetydig |
+| Enhet i Forvaltningsdatabasen | Regel | Hvorfor tvetydig |
 |---|---|---|
-| Forbrukerrådet | FORBRUKERRÅDET | samme navn, annet orgnr |
-| Integrerings- og mangfoldsdirektoratet | INTEGRERINGS- OG MANGFOLDSDIREKTORATET | samme navn, annet orgnr |
-| Maritim pensjonskasse | MARITIM PENSJONSKASSE | samme navn, annet orgnr |
-| Vegtilsynet | VEGTILSYNET | samme navn, annet orgnr |
-| Domstolsetaten | DOMSTOLADMINISTRASJONEN | hovedkontorets navn, annet orgnr enn etaten |
-| Politi- og lensmannsetaten | POLITIDIREKTORATET | hovedkontorets navn, annet orgnr enn etaten |
+| Forbrukerrådet | C3 | FORBRUKERRÅDET hos oss har orgnr 871033382, databasen 974705834 |
+| Integrerings- og mangfoldsdirektoratet | C3 | samme navn hos oss, orgnr 987879696 mot 987880562 |
+| Maritim pensjonskasse | C3 | samme navn hos oss, orgnr 940415683 mot 974707055 |
+| Vegtilsynet | C3 | samme navn hos oss, orgnr 917928010 mot 997871588 |
+| Domstolsetaten | C3 | hovedkontorets navn (DOMSTOLADMINISTRASJONEN), annet orgnr enn etaten og hovedkontoret |
+| Politi- og lensmannsetaten | C3 | hovedkontorets navn (POLITIDIREKTORATET), annet orgnr enn etaten og hovedkontoret |
+| Den høyere påtalemyndighet | C8 | to aktive hovedenheter: DEN HØYERE PÅTALEMYNDIGHET og RIKSADVOKATEN |
+| Husleietvistutvalget | C7 | orgnr 982965691 er slettet i Enhetsregisteret (2026-01-19) |
+| Samisk videregående skole og reindriftsskole, Kautokeino | C7 | orgnr er ikke en hovedenhet |
+| Samisk videregående skole, Karasjok | C7 | orgnr er ikke en hovedenhet |
 
-De to siste er etat mot hovedkontor (§11.2). Om aktøren vår er direktoratet eller hele etaten, er et juridisk spørsmål. b-lista har blant annet
+To av c-ene gjelder etat mot hovedkontor (§11.2). Om aktøren vår er direktoratet eller hele etaten, er et juridisk spørsmål. De fire andre
+C3-ene kan være feil orgnr hos oss (en underenhet eller et gammelt nummer) og bør sjekkes mot Enhetsregisteret. b-lista har blant annet
 universitetene og høyskolene, Statsbygg, Forsvarsbygg, Meteorologisk institutt, Regjeringsadvokaten, Riksantikvaren, Statens pensjonskasse og
-Sysselmesteren på Svalbard. Tallene er prototypens. Kaldkjøringen gjennom endepunktet erstatter dem (§11.7).
+Sysselmesteren på Svalbard. Ingen av de 63 finnes hos oss med et lignende navn (kontrollert med delstreng av navnet).
+
+**Hjemmelsfunn for b-ene:** 9 av 63 har et typet funn i korpuset, og 54 har bare treff der navnet er nevnt, eller ingen treff. De ni: Direktoratet for
+romvirksomhet (H3, endring av navn på Norsk Romsenter), Direktoratet for utviklingssamarbeid, Norsk senter for utvekslingssamarbeid, Politiets
+sikkerhetstjeneste og Regjeringsadvokaten (H1, instruksen), Hovedredningssentralen og Norsk kulturminnefond, Sekretariatet (H2), Statens
+pensjonskasse (H1 og H2) og Sysselmesteren på Svalbard (H1, H2 og H3).
+
+**Det som ble skrevet i kopien** (alt `maskinelt_foreslatt`, `monster:fdb-statlige`):
+
+| Hva | Antall |
+|---|---:|
+| Nye aktører | 63 |
+| Navneformer (52 tekstfunn, 11 eksternt dokumentert) | 63 |
+| R `administrativt_underordnet` til departementet (alle 63 fant departementet) | 63 |
+| Koblinger i `virksomhet_eksterne_referanser` (103 orgnr, 2 navn, 74 ny; etat og hovedkontor hver for seg) | 179 |
+| Eksisterende aktører endret | 0 (77 får bare en kobling) |
+
+Kunnskapsdepartementet fikk flest (22), så Justis- og beredskapsdepartementet (7) og Kultur- og likestillingsdepartementet (6). Andre kjøring
+skrev **0**: de 63 nye ble a (A1 på orgnr), og de 10 c-ene står uendret.
 
 ### 11.4 Steg 4: hva som skrives
 
@@ -507,7 +530,8 @@ en annen aktør, rapporteres under «ikke gjort».
 
 Statlige aktører hos oss som ingen virksomhet i utvalget treffer, listes med kategori: nedlagt hos oss, tvetydig (c), departement (de er ikke i
 uttaket), aktiv i Forvaltningsdatabasen, men utenfor utvalget (med regelen som utelot enheten, for eksempel X1 for en statsforvalter), eller ikke i
-uttaket i det hele tatt (nedlagt, organ uten egen enhet eller med et annet navn). Prototypen fant 160 slike. Lista er grunnlaget for å rydde
+uttaket i det hele tatt (nedlagt, organ uten egen enhet eller med et annet navn). Kaldkjøringen fant 159 før skrivingen: 76 ikke i uttaket,
+30 utenfor utvalget, 30 nedlagt hos oss, 17 departementer og 6 tvetydige. Lista er grunnlaget for å rydde
 katalogen. Ingenting skrives for den.
 
 ### 11.6 Til prosjekteieren
@@ -518,14 +542,13 @@ katalogen. Ingenting skrives for den.
    høgskole. Regelen utelater dem. Statsforvalterne finnes alt hos oss (docs/20).
 3. **Etat eller hovedkontor:** skal en aktør hos oss stå for etaten (Skatteetaten) eller direktoratet (Skattedirektoratet)? Koblingen tar begge,
    men identiteten avgjøres av vedtaket (§6, juristens merknad).
-4. **De seks c-ene** (§11.3).
+4. **De ti c-ene** (§11.3).
 
 ### 11.7 Det som gjenstår
 
-- **Kaldkjøringen** gjennom endepunktet (`POST /api/ki-sporet/fdb-statlige`, først uten og så med `?skriv=true`) i én testkopi etter
-  CLAUDE.md §25. Under arbeidet ble disken på maskinen full, og den første kopien (`regelide_fdbstat`) er slettet. Kjøringen venter på plass på disken.
-  Tallene i §11.3 er prototypens til da.
-- **Juristrunden** på b-ene med hjemmelsfunn og på c-ene, etter kaldkjøringen.
+- **Kjøringen mot den delte basen** etter fletting: `POST /api/ki-sporet/fdb-statlige` uten og så med `?skriv=true`. Migrasjonen
+  `VirksomhetEksterneReferanser` må være kjørt først.
+- **Juristrunden** på b-ene med hjemmelsfunn og på c-ene.
 - **Visning i appen** av koblingene i `virksomhet_eksterne_referanser`. Den er ikke bygget.
 
 **Kode.** `src/RegelIde.Data/ForvaltningsdatabaseStatlige.cs` (reglene og tjenesten), `ForvaltningsdatabaseKlient.TabellAsync` og
