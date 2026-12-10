@@ -76,6 +76,8 @@ builder.Services.AddScoped<ForvaltningsdatabaseStatligeTjeneste>();
 // (POST /api/ki-sporet/fdb-grupper og /api/ki-sporet/fdb-etat-hovedkontor). Ingen oppstartsjobb: kjøres bare på kall, tørrkjøring er standard.
 builder.Services.AddScoped<ForvaltningsdatabaseGrupperTjeneste>();
 builder.Services.AddScoped<ForvaltningsdatabaseEtatHovedkontorTjeneste>();
+// [Ny, prosjekteierens avgjørelse 2026-12-10] Navneformene som juristrunden på fdb-statlige rettet (POST /api/ki-sporet/fdb-juristrettinger).
+builder.Services.AddScoped<ForvaltningsdatabaseJuristrettinger>();
 KiAktorsveipTjeneste.Cachefil = builder.Configuration["RegelIde:KiAktorsveip:Cachefil"];
 builder.Services.AddScoped<OmgjoringTjeneste>(); // [Ny, issue #386]
 builder.Services.AddScoped<KlassemedlemskapTjeneste>(); // [Ny, issue #384] utledet medlemskap («kommune» fra områderegisteret)
@@ -4532,6 +4534,16 @@ app.MapPost("/api/ki-sporet/fdb-etat-hovedkontor", async (bool? skriv, DateOnly?
     .WithName("KiSporetFdbEtatHovedkontor")
     .WithSummary("Etat og hovedkontor i Forvaltningsdatabasen (docs/37 §11.6 punkt 3): begge blir aktører, og etaten ledes av hovedkontoret (R ledes_av). " +
         "Med Sikts sitering. Tørrkjøring er standard, ?skriv=true skriver maskinelle forslag; idempotent.");
+app.MapPost("/api/ki-sporet/fdb-juristrettinger", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, ForvaltningsdatabaseJuristrettinger tjeneste,
+        CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        return Results.Ok(await tjeneste.KjorAsync(skriv == true, bruker.Navn, ct));
+    })
+    .WithName("KiSporetFdbJuristrettinger")
+    .WithSummary("Navneformene som juristrunden på fdb-statlige rettet (docs/37 §11.8): term og hjemmel der termen står ordrett, som tekstfunn. " +
+        "Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
 app.MapGet("/api/virksomheter/{id:guid}/omrade-tilhorighet", async (Guid id, OmradeTilhorighetTjeneste tjeneste, CancellationToken ct) =>
     {

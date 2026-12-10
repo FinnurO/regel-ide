@@ -140,4 +140,27 @@ public class FdbGrupperReglerTests
         var ut = FdbIdentitet.Fullfor(forste, [], new Dictionary<int, FdbRegisteroppslag> { [41] = new([], [], [], "HTTP 500") }, utenOrgnrTillatt: true);
         Assert.Equal(("c", "C9"), (ut[0].Utfall, ut[0].Regel));
     }
+
+    [Fact]
+    public void En_underenhet_av_en_hovedenhet_som_ikke_er_en_enhet_i_Forvaltningsdatabasen_blir_aktor_uten_orgnr()
+    {
+        // De samiske videregående skolene: egne enheter i Forvaltningsdatabasen, underenheter av en felles hovedenhet som ikke er det.
+        var enhet = FdbGrupperRegler.SomVirksomhet(Rad(71, "Prøveskole nord", 33, "0", "900000701"));
+        var forste = FdbStatligeRegler.Avstem([enhet], [], []);
+        var oppslag = new Dictionary<int, FdbRegisteroppslag> { [71] = Under("900000701", "900000700", "PRØVESKOLE NORD") };
+        Assert.Equal(("b", "B3"), FdbIdentitet.Fullfor(forste, [], oppslag, utenOrgnrTillatt: true, new HashSet<string>()).Select(a => (a.Utfall, a.Regel)).Single());
+        // Er hovedenheten en enhet i Forvaltningsdatabasen, eller er det ikke tillatt, opprettes ingenting.
+        Assert.Equal("C7", FdbIdentitet.Fullfor(forste, [], oppslag, utenOrgnrTillatt: true, new HashSet<string> { "900000700" }).Single().Regel);
+        Assert.Equal("C7", FdbIdentitet.Fullfor(forste, [], oppslag, utenOrgnrTillatt: false, new HashSet<string>()).Single().Regel);
+    }
+
+    [Theory]
+    [InlineData("Statens prøvevesen", "Prøvedirektoratet", "STATENS PRØVEVESEN", "hovedkontor")]
+    [InlineData("Prøveetaten", "Prøvedirektoratet", "PRØVEDIREKTORATET", "etat")]
+    [InlineData("Prøvetilsynet", "Prøvetilsynet", "PRØVETILSYNET", null)]
+    [InlineData("Prøvetilsynet", "Prøvetilsynet - hovedkontoret", "PRØVETILSYNET", null)]
+    [InlineData("Prøvedirektoratet", "Prøvedirektoratet – direktoratet for prøver", "PRØVEDIREKTORATET", null)]
+    [InlineData("Prøveetaten", "Prøvedirektoratet", "NOE ANNET", null)]
+    public void Etat_og_hovedkontor_som_er_samme_aktor_deles_naar_navnene_skiller_dem(string etat, string hk, string aktor, string? forventet) =>
+        Assert.Equal(forventet, ForvaltningsdatabaseEtatHovedkontorTjeneste.Deling(etat, hk, [aktor]));
 }

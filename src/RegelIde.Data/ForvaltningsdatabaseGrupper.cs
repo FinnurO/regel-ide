@@ -4,7 +4,7 @@ namespace RegelIde.Data;
 
 /// <summary>En gruppe (grunnenhet 20) i Forvaltningsdatabasen med medlemmene: enhetene (grunnenhet 21) som har gruppen som nærmeste overordnede.
 /// <paramref name="Regel"/> er G1 (med) eller GX1, GX2, GP (utelatt).</summary>
-public sealed record FdbGruppe(FdbTabellrad Rad, string? Overordnet, IReadOnlyList<FdbTabellrad> Medlemmer, string Regel);
+public sealed record FdbGruppe(FdbTabellrad Rad, string? Overordnet, IReadOnlyList<FdbTabellrad> Medlemmer, string Regel, int? OverordnetId = null);
 
 /// <summary>
 /// [Ny, prosjekteierens avgjørelse 2026-12-10, docs/37 §11.6 punkt 2] Reglene for å gjøre enheter i gruppe til en klasse med medlemmer, slik
@@ -40,6 +40,10 @@ public static class FdbGrupperRegler
         ["K3"] = "Eksisterende klasse: aktørene for medlemmene er alt medlem (M) av én og samme klasse, som statsforvalterne. Ingenting skrives.",
         ["K4"] = "Konflikt: et fast nodebegrep har alt gruppens navn, eller to grupper har samme navn. Det gjettes ikke at det er samme klasse.",
         ["K5"] = "Finnes: klassen er skrevet av en tidligere kjøring (samme gruppe, samme lenke). Bare manglende medlemmer skrives.",
+        ["D1"] = "Enhet i etat: enheten (grunnenhet 21) har en etat eller et annet ledd enn en gruppe som nærmeste overordnede, enheten er en aktør hos oss "
+            + "(a), og den overordnede er en annen aktør hos oss. Koblingen og G del_av den overordnede skrives (docs/33 §4.3: enhet_i).",
+        ["D3"] = "Enhet i etat, ikke skrevet: den overordnede enheten er ikke én aktør hos oss (ikke koblet).",
+        ["D4"] = "Enhet i etat, ikke skrevet: enheten og den overordnede er samme aktør hos oss.",
         ["K6"] = "Delvis i en eksisterende klasse: noen, men ikke alle, aktørene for medlemmene er alt medlem av en klasse. Det gjettes ikke om gruppen er "
             + "den klassen. Ingenting skrives.",
     };
@@ -56,7 +60,7 @@ public static class FdbGrupperRegler
                 var tf = r.Tilknytningsform ?? 0;
                 var m = medlemmer[r.Id].OrderBy(x => x.Navn, StringComparer.Ordinal).ToList();
                 var regel = !FdbStatligeRegler.Forvaltningsorgan.Contains(tf) ? "GP" : m.Count == 0 ? "GX1" : "G1";
-                return new FdbGruppe(r, grunndata.TryGetValue(r.Id, out var g) ? g.Overordnet : null, m, regel);
+                return grunndata.TryGetValue(r.Id, out var g) ? new FdbGruppe(r, g.Overordnet, m, regel, g.OverordnetId) : new FdbGruppe(r, null, m, regel);
             })
             .OrderBy(g => g.Rad.Navn, StringComparer.Create(new System.Globalization.CultureInfo("nb-NO"), false)).ToList();
     }
@@ -92,9 +96,14 @@ public sealed record FdbGrupperapport(int FdbId, string Navn, string? Overordnet
 
 public sealed record FdbGruppeUtelatt(int FdbId, string Navn, string Regel, int? Tilknytningsform, string? Overordnet);
 
+/// <summary>En enhet i etat (grunnenhet 21 under et annet ledd enn en gruppe) som er en aktør hos oss: D1, D3 eller D4.</summary>
+public sealed record FdbEnhetIEtat(int FdbId, string Navn, int? OverordnetFdbId, string? Overordnet, string Regel, Guid AktorId, string Aktor,
+    Guid? OverordnetAktorId, string? OverordnetAktor, string Grunn, string Lenke);
+
 public sealed record FdbGrupperRapport(bool Skrevet, string Dato, string Kilde, string Sitering, string Forbehold,
     IReadOnlyDictionary<string, string> Regler, IReadOnlyDictionary<string, int> Tall, IReadOnlyList<FdbGrupperapport> Grupper,
-    IReadOnlyList<FdbGruppeUtelatt> Utelatt, IReadOnlyList<string> Skrivinger, IReadOnlyList<string> IkkeGjort);
+    IReadOnlyList<FdbGruppeUtelatt> Utelatt, IReadOnlyList<string> Skrivinger, IReadOnlyList<string> IkkeGjort,
+    IReadOnlyList<FdbEnhetIEtat>? EnheterIEtat = null);
 
 /// <summary>
 /// [Ny, prosjekteierens avgjørelse 2026-12-10, docs/37 §11.6 punkt 2] Enheter i gruppe som klasse med medlemmer. For hver gruppe i uttaket
@@ -174,6 +183,10 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
             Guid? klasseId = egenKlasse?.Id ?? (regel == "K3" ? eksisterende.Single(e => e.Antall == aktorer.Distinct().Count()).Id : null);
             if (regel is "K1" or "K5")
             {
+                // [Prosjekteierens føring 2026-12-10] Gruppens nærmeste overordnede i Forvaltningsdatabasen blir R administrativt_underordnet for hvert medlem.
+                var overordnet = await FdbSkriving.OverordnetAktorAsync(db, g.OverordnetId, g.Rad.DepartementId, g.Rad.Departement, ct);
+                if (overordnet is null)
+                    ikkeGjort.Add($"{g.Rad.Navn}: den overordnede ({g.Overordnet ?? "?"}) er ikke én aktør hos oss, så R administrativt_underordnet skrives ikke");
                 if (regel == "K1")
                 {
                     skrivinger.Add($"klasse «{term}» (FDB {g.Rad.Id})");
@@ -182,7 +195,7 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
                 foreach (var m in egne)
                 {
                     var rad = g.Medlemmer.Single(x => x.Id == m.Enhet.Id);
-                    await SkrivMedlemAsync(g, rad, m, klasseId, term, sitering, skriv, bruker, skrivinger, ikkeGjort, ct);
+                    await SkrivMedlemAsync(g, rad, m, klasseId, term, overordnet, sitering, skriv, bruker, skrivinger, ikkeGjort, ct);
                 }
             }
             rapport.Add(new FdbGrupperapport(g.Rad.Id, g.Rad.Navn, g.Overordnet, g.Rad.Departement, g.Rad.Tilknytningsform,
@@ -190,6 +203,7 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
                 medlemmer.Select(m => new FdbGruppemedlemRapport(m.Enhet.Id, m.Enhet.Navn, m.Enhet.AlleOrgnr, m.Utfall, m.Regel, m.AktorId, m.Aktor, m.Grunn,
                     ForvaltningsdatabaseKlient.Lenke(m.Enhet.Id))).ToList()));
         }
+        var iEtat = await EnheterIEtatAsync(rader, grunndata, gruppeIder, katalog, sitering, skriv, bruker, skrivinger, ikkeGjort, ct);
         if (skriv) await db.SaveChangesAsync(ct);
         if (tx is not null) await tx.CommitAsync(ct);
 
@@ -206,6 +220,7 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
         };
         foreach (var k in new[] { "K1", "K2", "K3", "K4", "K5", "K6" }) tall["grupper " + k] = rapport.Count(r => r.Klasseregel == k);
         foreach (var k in new[] { "GX1", "GP" }) tall["utelatt " + k] = grupper.Count(g => g.Regel == k);
+        foreach (var k in new[] { "D1", "D3", "D4" }) tall["enheter i etat " + k] = iEtat.Count(x => x.Regel == k);
         var regler = FdbGrupperRegler.Regeltekster.Concat(FdbStatligeRegler.Regeltekster.Where(r => r.Key[0] is 'A' or 'B' or 'C'))
             .Concat(FdbIdentitet.Regeltekster.Where(r => r.Key != "B2")).ToDictionary(x => x.Key, x => x.Value);
         return new FdbGrupperRapport(skriv, d.ToString("yyyy-MM-dd"),
@@ -214,7 +229,56 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
             sitering, ForvaltningsdatabaseKlient.Forbehold, regler, tall,
             rapport.OrderBy(r => r.Klasseregel).ThenBy(r => r.Navn).ToList(),
             grupper.Where(g => g.Regel != "G1").Select(g => new FdbGruppeUtelatt(g.Rad.Id, g.Rad.Navn, g.Regel, g.Rad.Tilknytningsform, g.Overordnet)).ToList(),
-            skrivinger, ikkeGjort);
+            skrivinger, ikkeGjort, iEtat.OrderBy(x => x.Regel).ThenBy(x => x.Navn).ToList());
+    }
+
+    /// <summary>
+    /// [Prosjekteierens føring 2026-12-10] Enheter i etat: en enhet med grunnenhet 21 som har en etat (eller et annet ledd enn en gruppe) som
+    /// nærmeste overordnede, for eksempel Forsvarets høgskole i Forsvarets militære organisasjon. Er enheten en aktør hos oss (A1, A2, A3), og er den
+    /// overordnede en annen aktør (koblet), skrives koblingen og G del_av den overordnede (D1). Det opprettes ingen nye aktører her: de fleste slike
+    /// enheter er kontorer og avdelinger. C6 gjelder bare mellom disse enhetene, så gruppene ikke endres.
+    /// </summary>
+    private async Task<List<FdbEnhetIEtat>> EnheterIEtatAsync(IReadOnlyList<FdbTabellrad> rader, IReadOnlyDictionary<int, FdbGrunndata> grunndata,
+        IReadOnlySet<int> gruppeIder, IReadOnlyList<FdbKatalogaktor> katalog, string sitering, bool skriv, string bruker, List<string> skrivinger,
+        List<string> ikkeGjort, CancellationToken ct)
+    {
+        var enheter = rader.Where(r => r.Grunnenhet == FdbGrupperRegler.EnhetIGruppe && grunndata.TryGetValue(r.Id, out var g)
+                && g.OverordnetId is { } o && !gruppeIder.Contains(o))
+            .ToList();
+        var forste = FdbStatligeRegler.Avstem(enheter.Select(FdbGrupperRegler.SomVirksomhet).ToList(), rader, katalog);
+        var oppslag = new Dictionary<int, FdbRegisteroppslag>();
+        // Bare navnetreffene slås opp (A3): en b blir ikke aktør her, så Enhetsregisteret trengs ikke for den.
+        foreach (var a in forste.Where(a => a.Regel is "C3" or "C4")) oppslag[a.Enhet.Id] = await FdbIdentitet.SlaOppAsync(brreg, a.Enhet.AlleOrgnr, ct);
+        var ut = new List<FdbEnhetIEtat>();
+        foreach (var a in FdbIdentitet.Fullfor(forste, katalog, oppslag, utenOrgnrTillatt: false).Where(a => a.Utfall == "a"))
+        {
+            var rad = enheter.Single(r => r.Id == a.Enhet.Id);
+            var g = grunndata[rad.Id];
+            var over = await FdbSkriving.OverordnetAktorAsync(db, g.OverordnetId, rad.DepartementId, rad.Departement, ct);
+            var lenke = ForvaltningsdatabaseKlient.Lenke(rad.Id);
+            if (over is null)
+            {
+                ut.Add(new(rad.Id, rad.Navn, g.OverordnetId, g.Overordnet, "D3", a.AktorId!.Value, a.Aktor!, null, null,
+                    $"{a.Regel}: {a.Grunn}; den overordnede ({g.Overordnet ?? "?"}) er ikke én aktør hos oss", lenke));
+                continue;
+            }
+            if (over.Value.Id == a.AktorId)
+            {
+                ut.Add(new(rad.Id, rad.Navn, g.OverordnetId, g.Overordnet, "D4", a.AktorId!.Value, a.Aktor!, over.Value.Id, over.Value.Navn,
+                    $"{a.Regel}: {a.Grunn}", lenke));
+                continue;
+            }
+            ut.Add(new(rad.Id, rad.Navn, g.OverordnetId, g.Overordnet, "D1", a.AktorId!.Value, a.Aktor!, over.Value.Id, over.Value.Navn, $"{a.Regel}: {a.Grunn}", lenke));
+            await FdbSkriving.KoblAsync(db, a.AktorId!.Value, [new FdbSkriving.Enhetsledd(rad.Id, rad.Navn, "enhet i etat", rad.Tilknytningsform)], rad.Departement,
+                a.Regel switch { "A2" => "navn", _ => "orgnr" }, sitering, OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct);
+            await FdbSkriving.KantAsync(db, strukturkanter, Strukturkanter.Organtilhorighet, "del_av", a.AktorId, a.Aktor!, over.Value.Id, over.Value.Navn,
+                $"Forvaltningsdatabasen: enhet {rad.Id} «{rad.Navn}» (grunnenhet 21, tilknytningsform {rad.Tilknytningsform}) er en enhet i {g.Overordnet ?? "?"} "
+                    + $"({g.OverordnetId}). {sitering}", rad.Id,
+                $"Maskinelt forslag ({Avgjorelse}; organiseringen i Forvaltningsdatabasen, prosjekteierens føring 2026-12-10): enheten inngår i "
+                    + $"{g.Overordnet ?? "den overordnede"} (docs/33 §4.3: enhet_i er G del_av). Det er ikke hjemmel.",
+                OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct);
+        }
+        return ut;
     }
 
     private static string GruppeTekst(FdbGruppe g, string sitering) =>
@@ -252,8 +316,8 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
         return b.Id;
     }
 
-    private async Task SkrivMedlemAsync(FdbGruppe g, FdbTabellrad rad, FdbAvstemming m, Guid? klasseId, string term, string sitering, bool skriv,
-        string bruker, List<string> skrivinger, List<string> ikkeGjort, CancellationToken ct)
+    private async Task SkrivMedlemAsync(FdbGruppe g, FdbTabellrad rad, FdbAvstemming m, Guid? klasseId, string term, (Guid Id, string Navn)? overordnet,
+        string sitering, bool skriv, string bruker, List<string> skrivinger, List<string> ikkeGjort, CancellationToken ct)
     {
         var fdbTekst = $"Forvaltningsdatabasen: enhet {rad.Id} «{rad.Navn}» (grunnenhet 21, tilknytningsform {rad.Tilknytningsform}), aktiv, nærmeste "
             + $"overordnede er gruppen {g.Rad.Id} «{g.Rad.Navn}», departement {rad.Departement ?? "?"}, orgnr {rad.Orgnr ?? "ingen"}. {sitering}";
@@ -276,6 +340,14 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
             }
         }
         var visning = m.Aktor ?? rad.Navn;
+        if (overordnet is { } o)
+        {
+            await FdbSkriving.KantAsync(db, strukturkanter, Strukturkanter.Relasjon, "administrativt_underordnet", aktorId, visning, o.Id, o.Navn,
+                $"Forvaltningsdatabasen: enhet {rad.Id} «{rad.Navn}» er i gruppen {g.Rad.Id} «{g.Rad.Navn}», og gruppens nærmeste overordnede er "
+                    + $"{g.Overordnet ?? "?"}. {sitering}", rad.Id,
+                $"Maskinelt forslag ({Avgjorelse}; organiseringen i Forvaltningsdatabasen, prosjekteierens føring 2026-12-10). Det er ikke hjemmel.",
+                OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct, ettOverordnet: true);
+        }
         if (aktorId is { } aid)
         {
             await FdbSkriving.KoblAsync(db, aid, [new FdbSkriving.Enhetsledd(rad.Id, rad.Navn, "enhet i gruppe", rad.Tilknytningsform)], rad.Departement,

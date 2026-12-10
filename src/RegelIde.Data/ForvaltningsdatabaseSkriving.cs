@@ -125,10 +125,12 @@ public static class FdbSkriving
         {
             var eid = id.ToString(System.Globalization.CultureInfo.InvariantCulture);
             var finnes = await db.VirksomhetEksterneReferanser.Where(x => x.Kilde == Kilde && x.EksternId == eid)
-                .Select(x => (Guid?)x.VirksomhetId).FirstOrDefaultAsync(ct);
-            if (finnes is { } annen)
+                .Select(x => new { x.VirksomhetId, x.OppdagelsesKilde }).FirstOrDefaultAsync(ct);
+            if (finnes is not null)
             {
-                if (annen != aktorId) ikkeGjort.Add($"{id} {navn}: enheten er alt koblet til en annen aktør ({annen})");
+                // Etat og hovedkontor som er delt med vilje (ForvaltningsdatabaseEtatHovedkontorTjeneste), rapporteres ikke på nytt.
+                if (finnes.VirksomhetId != aktorId && finnes.OppdagelsesKilde != ForvaltningsdatabaseEtatHovedkontorTjeneste.OppdagelsesKilde)
+                    ikkeGjort.Add($"{id} {navn}: enheten er alt koblet til en annen aktør ({finnes.VirksomhetId})");
                 continue;
             }
             if (db.VirksomhetEksterneReferanser.Local.Any(x => x.Kilde == Kilde && x.EksternId == eid)) continue;
@@ -144,5 +146,77 @@ public static class FdbSkriving
                 OpprettetTidspunkt = DateTimeOffset.UtcNow,
             });
         }
+    }
+
+    /// <summary>Departementet som én aktiv, ikke avvist aktør med navnet (uten skille på store og små bokstaver). Ellers null: det gjettes ikke.</summary>
+    public static async Task<(Guid Id, string Navn)?> FinnDepartementAsync(RegelIdeDbContext db, string? navn, CancellationToken ct)
+    {
+        if (string.IsNullOrWhiteSpace(navn)) return null;
+        var n = navn.Trim().ToLower();
+        var treff = await db.Virksomheter.AsNoTracking()
+            .Where(v => v.Navn.ToLower() == n && v.Livsstatus == null && v.Godkjenning != Strukturkanter.Avvist && v.ErstattetAvId == null)
+            .Select(v => new { v.Id, v.Navn }).Take(2).ToListAsync(ct);
+        return treff.Count == 1 ? (treff[0].Id, treff[0].Navn) : null;
+    }
+
+    /// <summary>Aktøren en enhet i Forvaltningsdatabasen er koblet til (koblingen er ikke avvist). Med <paramref name="sikreFra"/> telles bare
+    /// koblinger som er godkjent av et menneske eller skrevet av den oppdagelseskilden.</summary>
+    public static async Task<(Guid Id, string Navn)?> KobletAktorAsync(RegelIdeDbContext db, int fdbId, CancellationToken ct, string? sikreFra = null)
+    {
+        var eid = fdbId.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        var q = db.VirksomhetEksterneReferanser.Where(x => x.Kilde == Kilde && x.EksternId == eid && x.Godkjenning != Strukturkanter.Avvist);
+        if (sikreFra is not null) q = q.Where(x => x.OppdagelsesKilde == sikreFra || x.Godkjenning != Strukturkanter.MaskineltForeslatt);
+        var treff = await q.Join(db.Virksomheter, x => x.VirksomhetId, v => v.Id, (x, v) => new { v.Id, v.Navn }).Distinct().Take(2).ToListAsync(ct);
+        return treff.Count == 1 ? (treff[0].Id, treff[0].Navn) : null;
+    }
+
+    /// <summary>
+    /// [Prosjekteierens føring 2026-12-10: de organisatoriske relasjonene følger organiseringen i Forvaltningsdatabasen] Den nærmeste overordnede
+    /// enheten som aktør hos oss: departementet (på navn) når den overordnede er departementet, ellers aktøren den overordnede enheten er koblet til.
+    /// Null når den ikke er én aktør hos oss; det gjettes ikke.
+    /// </summary>
+    public static async Task<(Guid Id, string Navn)?> OverordnetAktorAsync(RegelIdeDbContext db, int? overordnetId, int? departementId, string? departement,
+        CancellationToken ct) =>
+        overordnetId is not { } o ? null
+            : o == departementId ? await FinnDepartementAsync(db, departement, ct)
+            : await KobletAktorAsync(db, o, ct);
+
+    /// <summary>
+    /// Én strukturkant mellom to aktører, eksternt dokumentert (register, sekundær) med Sikts sitering, som maskinelt forslag. Idempotent: finnes
+    /// kanten, skrives ingenting; er den avvist før, rapporteres det. Med <paramref name="ettOverordnet"/> skrives kanten ikke når aktøren alt har en
+    /// kant av samme type (ikke avvist) til en annen aktør: eksisterende kanter flyttes ikke. <paramref name="fra"/> og <paramref name="til"/> er null
+    /// for en aktør som opprettes i samme kjøring (tørrkjøring). Returnerer kantens id når den finnes eller skrives.
+    /// </summary>
+    public static async Task<Guid?> KantAsync(RegelIdeDbContext db, StrukturkantTjeneste strukturkanter, string kategori, string typekode,
+        Guid? fra, string fraNavn, Guid? til, string tilNavn, string tekst, int fdbId, string begrunnelse, string oppdagelsesKilde, bool skriv,
+        string bruker, List<string> skrivinger, List<string> ikkeGjort, CancellationToken ct, bool ettOverordnet = false)
+    {
+        var visning = $"{kategori} {typekode}: {fraNavn} → {tilNavn}";
+        if (fra is { } f && til is { } t)
+        {
+            if (f == t) return null;
+            var tidligere = await strukturkanter.GjeldendeInklAvviste.Where(k => k.Kategori == kategori && k.Typekode == typekode
+                    && k.FraVirksomhetId == f && k.TilVirksomhetId == t)
+                .OrderBy(k => k.Status == Strukturkanter.Avvist ? 1 : 0).FirstOrDefaultAsync(ct);
+            if (tidligere?.Status == Strukturkanter.Avvist) { ikkeGjort.Add($"{visning}: kanten er avvist før"); return null; }
+            if (tidligere is not null) return tidligere.Id;
+            if (ettOverordnet)
+            {
+                var annen = await strukturkanter.GjeldendeInklAvviste.Where(k => k.Kategori == kategori && k.Typekode == typekode && k.FraVirksomhetId == f
+                        && k.Status != Strukturkanter.Avvist && k.TilVirksomhetId != null && k.TilVirksomhetId != t)
+                    .Join(db.Virksomheter, k => k.TilVirksomhetId, v => v.Id, (k, v) => v.Navn).FirstOrDefaultAsync(ct);
+                if (annen is not null)
+                {
+                    ikkeGjort.Add($"{visning}: {fraNavn} har alt {typekode} → {annen}. Eksisterende kanter flyttes ikke.");
+                    return null;
+                }
+            }
+        }
+        skrivinger.Add(visning);
+        if (!skriv || fra is null || til is null) return null;
+        return (await strukturkanter.OpprettAsync(new NyStrukturkant(kategori, typekode, Kantnode.Virksomhet(fra.Value), Kantnode.Virksomhet(til.Value),
+            KildeUtenforKorpusTekst: tekst, KildeUtenforKorpusLenke: ForvaltningsdatabaseKlient.Lenke(fdbId), Status: Strukturkanter.MaskineltForeslatt,
+            OppdagelsesKilde: oppdagelsesKilde, KildeUtenforKorpusType: Strukturkanter.Register, KildeUtenforKorpusDokumentasjon: Strukturkanter.Sekundaer,
+            Kunnskapsstatus: Strukturkanter.EksterntDokumentert, Begrunnelse: begrunnelse), bruker, ct)).Kant.Id;
     }
 }

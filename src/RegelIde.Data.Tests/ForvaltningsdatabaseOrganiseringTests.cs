@@ -1,0 +1,210 @@
+using System.Globalization;
+using System.Net;
+using System.Text;
+using System.Text.Json;
+using Microsoft.EntityFrameworkCore;
+
+namespace RegelIde.Data.Tests;
+
+/// <summary>
+/// [Ny, prosjekteierens føring 2026-12-10: de organisatoriske relasjonene følger organiseringen i Forvaltningsdatabasen] Med oppdiktede enheter, et
+/// falskt Sikt og et falskt Enhetsregister mot den delte testbasen. Spørsmålene: Deles en etat og et hovedkontor som er samme aktør hos oss når
+/// navnene skiller dem (E7), med G del_av og ledes_av, og står delingen i neste kjøring (A0)? Får medlemmene i en gruppe R administrativt_underordnet
+/// gruppens overordnede, og en enhet i etat G del_av etaten (D1)? Kobler de statlige virksomhetene en underenhet med aktørens navn (A3), og
+/// oppretter de en aktør uten orgnr når orgnr er slettet (B2, med R til den overordnede etaten) eller en underenhet av en hovedenhet som ikke er
+/// en enhet i Forvaltningsdatabasen (B3)? Retter juristrettingen navneformen til tekstfunn? Gjør en ny kjøring ingenting?
+/// </summary>
+[Collection(DataTestCollection.Navn)]
+public class ForvaltningsdatabaseOrganiseringTests
+{
+    private readonly EmbeddedPostgresFixture _fixture;
+
+    public ForvaltningsdatabaseOrganiseringTests(EmbeddedPostgresFixture fixture)
+    {
+        _fixture = fixture;
+    }
+
+    private sealed class FalskHandler(Func<Uri, (HttpStatusCode, string)> svar) : HttpMessageHandler
+    {
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            var (kode, json) = svar(request.RequestUri!);
+            return Task.FromResult(new HttpResponseMessage(kode) { Content = new StringContent(json, Encoding.UTF8, "application/json") });
+        }
+    }
+
+    private static object Rad(int id, string navn, string tf, string g, string? orgnr, string dep) => new
+    {
+        idnum = id, verdier = new Dictionary<string, string?> { ["1"] = navn, ["2"] = null, ["3"] = tf, ["4"] = g, ["7"] = "1000", ["8"] = dep, ["41"] = orgnr },
+    };
+
+    private static string Enhet(int id, int grunnenhet, int? overordnet, string? overordnetNavn) => JsonSerializer.Serialize(new
+    {
+        id, name = "", grunnenhet, affiliationType = 33, parentId = overordnet, parentName = overordnetNavn, active = true, organizationNumbers = Array.Empty<long>(),
+    });
+
+    private static string Brreg(string orgnr, string navn, string? slettet = null, string? overordnet = null) => JsonSerializer.Serialize(new
+    {
+        organisasjonsnummer = orgnr, navn, organisasjonsform = new { kode = "ORGL", beskrivelse = "Organisasjonsledd" },
+        institusjonellSektorkode = new { kode = "6100", beskrivelse = "Statsforvaltningen" }, slettedato = slettet, overordnetEnhet = overordnet,
+    });
+
+    private static string Id(int i) => i.ToString(CultureInfo.InvariantCulture);
+
+    [Fact]
+    public async Task Organiseringen_i_Forvaltningsdatabasen_torrkjoring_skriving_og_ny_kjoring()
+    {
+        await using var db = _fixture.NyDbContext();
+        await Strukturkanter.SeedStartsettAsync(db);
+        var s = Random.Shared.Next(10_000_000, 99_999_999).ToString(CultureInfo.InvariantCulture);
+        var b = Random.Shared.Next(700_000, 799_990);
+        int etat = b, hk = b + 1, gruppe = b + 2, m1 = b + 3, m2 = b + 4, skole = b + 5, raad = b + 6, utvalg = b + 7, nord = b + 8;
+        var depNavn = $"Prøvedepartementet {s}";
+        var dep = new Virksomhet { Id = Guid.NewGuid(), Navn = depNavn };
+        var vesenet = new Virksomhet { Id = Guid.NewGuid(), Navn = $"PRØVEVESENET {s}", Organisasjonsnummer = "5" + s };
+        var kjent = new Virksomhet { Id = Guid.NewGuid(), Navn = $"NORD PRØVEDISTRIKT {s}", Organisasjonsnummer = "1" + s };
+        var skolen = new Virksomhet { Id = Guid.NewGuid(), Navn = $"PRØVESKOLEN {s}", Organisasjonsnummer = "3" + s };
+        var radet = new Virksomhet { Id = Guid.NewGuid(), Navn = $"PRØVERÅDET {s}", Organisasjonsnummer = "8" + s };
+        db.Virksomheter.AddRange(dep, vesenet, kjent, skolen, radet);
+        // Koblingene fra den statlige kjøringen (#557): etaten og hovedkontoret ble koblet til samme aktør.
+        foreach (var (enhet, navn) in new[] { (etat, $"Prøvevesenet {s}"), (hk, $"Prøvevegdirektoratet {s}") })
+        {
+            db.VirksomhetEksterneReferanser.Add(new VirksomhetEksternReferanseEntitet
+            {
+                Id = Guid.NewGuid(), VirksomhetId = vesenet.Id, Kilde = "forvaltningsdatabasen", EksternId = Id(enhet), EksterntNavn = navn, Lenke = "x",
+                Koblingsregel = "orgnr", Sitering = "x", OppdagelsesKilde = ForvaltningsdatabaseStatligeTjeneste.OppdagelsesKilde,
+                Godkjenning = Strukturkanter.MaskineltForeslatt, OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow,
+            });
+        }
+        // Juristrettingen: en navneform med sekretariatets navn, og vedtektene der navnet står.
+        var rk = Guid.NewGuid();
+        var eli = $"https://lovdata.no/eli/forskrift/2097/01/01/{s}/nor";
+        db.Rettskilder.Add(new RettskildeEntitet
+        {
+            Id = rk, Doctype = "doc", Kildetype = "Forskrift", Status = "Gjeldende", Importrolle = "referanse", Tittel = $"Vedtekter for Prøvefondet {s}", Eli = eli,
+            OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        });
+        db.RettskildeNoder.Add(new RettskildeNodeEntitet
+        {
+            Id = Guid.NewGuid(), RettskildeId = rk, Eid = eli + "/§5/ledd-1", KildeId = "ledd-1", NodeType = "ledd",
+            Tekst = $"Prøvefondet {s} er et statlig forvaltningsorgan.", Sorteringsrekkefolge = 1,
+        });
+        var fond = new Virksomhet { Id = Guid.NewGuid(), Navn = $"PRØVEFONDET {s}", Organisasjonsnummer = "0" + s[1..] + "1" };
+        db.Virksomheter.Add(fond);
+        var navneform = new BegrepEntitet
+        {
+            Id = Guid.NewGuid(), Begrepskategori = "virksomhet", VirksomhetReferanseId = fond.Id, Navneformgrunn = "gjeldende", Term = $"Prøvefondet {s}, Sekretariatet",
+            Status = "publisert", Godkjenning = Strukturkanter.MaskineltForeslatt, Kunnskapsstatus = Strukturkanter.EksterntDokumentert,
+            KildeUtenforKorpusTekst = "x", OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        };
+        db.Begreper.Add(navneform);
+        await db.SaveChangesAsync();
+
+        var tabell = JsonSerializer.Serialize(new
+        {
+            dato = "2026-12-10", antall = 9,
+            rader = new[]
+            {
+                Rad(etat, $"Prøvevesenet {s}", "33", "10", "5" + s, depNavn), Rad(hk, $"Prøvevegdirektoratet {s}", "20", "11", "6" + s, depNavn),
+                Rad(gruppe, $"Prøvedistriktene {s}", "33", "20", null, depNavn), Rad(m1, $"Nord prøvedistrikt {s}", "33", "21", "1" + s, depNavn),
+                Rad(m2, $"Sør prøvedistrikt {s}", "33", "21", "2" + s, depNavn), Rad(skole, $"Prøveskolen {s}", "33", "21", "3" + s, depNavn),
+                Rad(raad, $"Prøverådet {s}", "33", "0", "7" + s, depNavn), Rad(utvalg, $"Prøveutvalget {s}", "33", "0", "9" + s, depNavn),
+                Rad(nord, $"Prøveskole nord {s}", "33", "0", "4" + s, depNavn),
+            },
+        });
+        var enheter = new Dictionary<int, string>
+        {
+            [etat] = Enhet(etat, 10, 1000, depNavn), [hk] = Enhet(hk, 11, etat, "Prøvevesenet"), [gruppe] = Enhet(gruppe, 20, hk, "Prøvevegdirektoratet"),
+            [m1] = Enhet(m1, 21, gruppe, "Prøvedistriktene"), [m2] = Enhet(m2, 21, gruppe, "Prøvedistriktene"), [skole] = Enhet(skole, 21, etat, "Prøvevesenet"),
+            [raad] = Enhet(raad, 0, 1000, depNavn), [utvalg] = Enhet(utvalg, 0, etat, "Prøvevesenet"), [nord] = Enhet(nord, 0, 1000, depNavn),
+        };
+        var hovedenheter = new Dictionary<string, string>
+        {
+            ["2" + s] = Brreg("2" + s, $"SØR PRØVEDISTRIKT {s}"), ["9" + s] = Brreg("9" + s, $"PRØVEUTVALGET {s}", slettet: "2026-01-19"),
+        };
+        var underenheter = new Dictionary<string, string>
+        {
+            ["6" + s] = Brreg("6" + s, $"PRØVEVESENET {s} PRØVEVEGDIREKTORATET", overordnet: "5" + s),
+            ["7" + s] = Brreg("7" + s, $"PRØVERÅDET {s}", overordnet: "8" + s),
+            ["4" + s] = Brreg("4" + s, $"PRØVESKOLE NORD {s}", overordnet: "0" + s),
+        };
+        var handler = new FalskHandler(u =>
+        {
+            var siste = u.AbsolutePath.Split('/')[^1];
+            return u.Host switch
+            {
+                "forvaltningsdatabasen-api.sikt.no" when u.AbsolutePath == "/api/v1/tabell" => (HttpStatusCode.OK, tabell),
+                "forvaltningsdatabasen-api.sikt.no" when int.TryParse(siste, out var id) && enheter.TryGetValue(id, out var e) => (HttpStatusCode.OK, e),
+                "data.brreg.no" when u.AbsolutePath.Contains("/underenheter/", StringComparison.Ordinal) && underenheter.TryGetValue(siste, out var ue) => (HttpStatusCode.OK, ue),
+                "data.brreg.no" when u.AbsolutePath.Contains("/enheter/", StringComparison.Ordinal) && hovedenheter.TryGetValue(siste, out var h) => (HttpStatusCode.OK, h),
+                _ => (HttpStatusCode.NotFound, "{}"),
+            };
+        });
+        ForvaltningsdatabaseKlient.TomCache();
+        ForvaltningsdatabaseKlient.Pause = TimeSpan.Zero;
+        try
+        {
+            var fdb = new ForvaltningsdatabaseKlient(new HttpClient(handler));
+            var brreg = new BrregKlient(new HttpClient(handler));
+            var statlige = new ForvaltningsdatabaseStatligeTjeneste(db, fdb, brreg, new StrukturkantTjeneste(db));
+            var etater = new ForvaltningsdatabaseEtatHovedkontorTjeneste(db, fdb, brreg, new StrukturkantTjeneste(db));
+            var grupper = new ForvaltningsdatabaseGrupperTjeneste(db, fdb, brreg, new StrukturkantTjeneste(db));
+            var retting = new ForvaltningsdatabaseJuristrettinger(db,
+                [new FdbNavneformRetting(navneform.Id, "Prøvefondet", $"Prøvefondet {s}", eli, eli + "/§5/ledd-1", "test")]);
+            var dato = new DateOnly(2026, 12, 10);
+
+            // ---- Tørrkjøring ----
+            Assert.Single((await retting.KjorAsync(skriv: false, "test")).Endringer);
+            var st = await statlige.KjorAsync(skriv: false, "test", dato);
+            Assert.Equal(("a", "A3"), st.Avstemming.Where(r => r.FdbId == raad).Select(r => (r.Utfall, r.Regel)).Single());
+            Assert.Equal(("b", "B2"), st.Avstemming.Where(r => r.FdbId == utvalg).Select(r => (r.Utfall, r.Regel)).Single());
+            Assert.Equal(("b", "B3"), st.Avstemming.Where(r => r.FdbId == nord).Select(r => (r.Utfall, r.Regel)).Single());
+            var et = await etater.KjorAsync(skriv: false, "test", dato);
+            Assert.Equal("E7", et.Par.Single(p => p.Etat.FdbId == etat).Regel);
+            Assert.False(await db.Virksomheter.AnyAsync(v => v.Navn == $"Prøvevegdirektoratet {s}" || v.Navn == $"Prøveutvalget {s}"));
+            Assert.Equal($"Prøvefondet {s}, Sekretariatet", (await db.Begreper.AsNoTracking().SingleAsync(x => x.Id == navneform.Id)).Term);
+
+            // ---- Skriving: juristrettingen, de statlige, etat og hovedkontor, så gruppene ----
+            await retting.KjorAsync(skriv: true, "test");
+            var nf = await db.Begreper.AsNoTracking().SingleAsync(x => x.Id == navneform.Id);
+            Assert.Equal(($"Prøvefondet {s}", Strukturkanter.Tekstfunn, rk, Strukturkanter.MaskineltForeslatt), (nf.Term, nf.Kunnskapsstatus, nf.LovkildeId!.Value, nf.Godkjenning));
+
+            await statlige.KjorAsync(skriv: true, "test", dato);
+            var raadKobling = await db.VirksomhetEksterneReferanser.AsNoTracking().SingleAsync(x => x.EksternId == Id(raad));
+            Assert.Equal((radet.Id, "orgnr"), (raadKobling.VirksomhetId, raadKobling.Koblingsregel));
+            var utvalget = await db.Virksomheter.AsNoTracking().SingleAsync(v => v.Navn == $"Prøveutvalget {s}");
+            Assert.Null(utvalget.Organisasjonsnummer);
+            Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "administrativt_underordnet" && k.FraVirksomhetId == utvalget.Id && k.TilVirksomhetId == vesenet.Id));
+            var skoleNord = await db.Virksomheter.AsNoTracking().SingleAsync(v => v.Navn == $"Prøveskole nord {s}");
+            Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "administrativt_underordnet" && k.FraVirksomhetId == skoleNord.Id && k.TilVirksomhetId == dep.Id));
+
+            await etater.KjorAsync(skriv: true, "test", dato);
+            var dir = await db.Virksomheter.AsNoTracking().SingleAsync(v => v.Navn == $"Prøvevegdirektoratet {s}");
+            Assert.Equal(dir.Id, (await db.VirksomhetEksterneReferanser.AsNoTracking().SingleAsync(x => x.EksternId == Id(hk))).VirksomhetId);
+            Assert.Equal(vesenet.Id, (await db.VirksomhetEksterneReferanser.AsNoTracking().SingleAsync(x => x.EksternId == Id(etat))).VirksomhetId);
+            Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "ledes_av" && k.FraVirksomhetId == vesenet.Id && k.TilVirksomhetId == dir.Id));
+            var delAv = await db.Strukturkanter.AsNoTracking().SingleAsync(k => k.Kategori == Strukturkanter.Organtilhorighet && k.FraVirksomhetId == dir.Id);
+            Assert.Equal((vesenet.Id, Strukturkanter.MaskineltForeslatt, Strukturkanter.EksterntDokumentert), (delAv.TilVirksomhetId!.Value, delAv.Status, delAv.Kunnskapsstatus));
+
+            var gr = await grupper.KjorAsync(skriv: true, "test", dato);
+            Assert.Equal("D1", gr.EnheterIEtat!.Single(x => x.FdbId == skole).Regel);
+            Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "del_av" && k.FraVirksomhetId == skolen.Id && k.TilVirksomhetId == vesenet.Id));
+            var sor = await db.Virksomheter.AsNoTracking().SingleAsync(v => v.Organisasjonsnummer == "2" + s);
+            foreach (var medlem in new[] { kjent.Id, sor.Id })
+                Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "administrativt_underordnet" && k.FraVirksomhetId == medlem && k.TilVirksomhetId == dir.Id));
+
+            // ---- Ny kjøring ----
+            Assert.Empty((await retting.KjorAsync(skriv: true, "test")).Endringer);
+            Assert.Empty((await statlige.KjorAsync(skriv: true, "test", dato)).Skrivinger);
+            var etAndre = await etater.KjorAsync(skriv: true, "test", dato);
+            Assert.Empty(etAndre.Skrivinger);
+            Assert.Equal(("E1", "A0"), etAndre.Par.Where(p => p.Etat.FdbId == etat).Select(p => (p.Regel, p.Hovedkontor.Regel)).Single());
+            Assert.Empty((await grupper.KjorAsync(skriv: true, "test", dato)).Skrivinger);
+            Assert.Equal(1, await db.Virksomheter.CountAsync(v => v.Navn == $"Prøvevegdirektoratet {s}"));
+        }
+        finally
+        {
+            ForvaltningsdatabaseKlient.Pause = TimeSpan.FromMilliseconds(300);
+        }
+    }
+}

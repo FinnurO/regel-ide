@@ -14,9 +14,14 @@ public sealed record FdbRegisteroppslag(IReadOnlyList<BrregEnhet> AktiveHovedenh
 /// aktør hos oss, og underenhetens navn begynner med aktørens registernavn. Forvaltningsdatabasen oppgir for eksempel Politidirektoratet med underenheten 982533767, som hører til 982531950 POLITIDIREKTORATET,
 /// og Borgarting lagmannsrett med underenheten 974707128, som hører til 926721356. A3 går foran C3 og C4 (navnet treffer en aktør med et annet
 /// orgnr), fordi registeret da forklarer hvorfor orgnr er ulike.</item>
-/// <item><b>B2 uten orgnr</b> (bare for etat og hovedkontor, der prosjekteieren har avgjort at begge skal være aktører): ingen treff hos oss, og
+/// <item><b>B2 uten orgnr</b> (når <c>utenOrgnrTillatt</c>: etat og hovedkontor, der prosjekteieren har avgjort at begge skal være aktører, og de
+/// statlige virksomhetene etter juristrunden 2026-12-10): ingen treff hos oss, og
 /// ingen av enhetens orgnr er en aktiv hovedenhet eller en underenhet i Enhetsregisteret (slettet eller mangler). Da opprettes aktøren uten orgnr,
 /// med Forvaltningsdatabasens navn. Skattedirektoratet har 996250318, som er slettet i Enhetsregisteret.</item>
+/// <item><b>B3 underenhet uten egen virksomhet</b> (når <c>fdbOrgnr</c> er gitt): orgnr er en underenhet av en hovedenhet som verken er en aktør
+/// hos oss eller orgnr til en enhet i Forvaltningsdatabasen. Organiseringen i Forvaltningsdatabasen avgjør (prosjekteierens føring 2026-12-10):
+/// den har enheten som egen virksomhet, og hovedenheten er ikke en enhet der. De samiske videregående skolene er underenheter av
+/// 971578807 DE SAMISKE VIDEREGÅENDE SKOLER, KARASJOK OG KAUTOKEINO (organisasjonsledd under Kunnskapsdepartementet).</item>
 /// </list>
 /// C6 (samme aktør truffet av flere enheter) gjelder etter A3 også, så kontorene til én etat ikke blir etaten, og to enheter med samme nye
 /// hovedenhet (B1) blir ikke to aktører.
@@ -28,7 +33,10 @@ public static class FdbIdentitet
         ["A3"] = "a: ingen aktør har enhetens orgnr, men orgnr er en underenhet i Enhetsregisteret, hovedenheten er orgnr til nøyaktig én aktør hos oss, "
             + "og underenhetens navn begynner med aktørens registernavn.",
         ["B2"] = "b: ingen treff hos oss, og ingen av enhetens orgnr er en aktiv hovedenhet eller underenhet i Enhetsregisteret. Aktøren opprettes uten orgnr "
-            + "(bare etat og hovedkontor).",
+            + "med Forvaltningsdatabasens navn (etat og hovedkontor, og virksomhetene fra juristrunden: Husleietvistutvalget).",
+        ["B3"] = "b: ingen treff hos oss, og enhetens orgnr er en underenhet av en hovedenhet som verken er en aktør hos oss eller en enhet i "
+            + "Forvaltningsdatabasen. Forvaltningsdatabasen har enheten som egen virksomhet, så aktøren opprettes uten orgnr med Forvaltningsdatabasens "
+            + "navn (de to samiske videregående skolene, under den felles hovedenheten 971578807).",
     };
 
     /// <summary>Første steg: <see cref="FdbStatligeRegler.Avstem"/>. Enhetene med utfall b, C3 eller C4 trenger et registeroppslag før
@@ -40,7 +48,7 @@ public static class FdbIdentitet
     /// C8 (flere), C9 (feil), B2 når <paramref name="utenOrgnrTillatt"/>, ellers C7. Til slutt C6 over alle a-ene.
     /// </summary>
     public static IReadOnlyList<FdbAvstemming> Fullfor(IReadOnlyList<FdbAvstemming> forste, IReadOnlyList<FdbKatalogaktor> katalog,
-        IReadOnlyDictionary<int, FdbRegisteroppslag> oppslag, bool utenOrgnrTillatt)
+        IReadOnlyDictionary<int, FdbRegisteroppslag> oppslag, bool utenOrgnrTillatt, IReadOnlySet<string>? fdbOrgnr = null)
     {
         var perOrgnr = katalog.Where(k => k.Orgnr is not null).ToLookup(k => k.Orgnr!);
         var ut = new List<FdbAvstemming>();
@@ -78,10 +86,16 @@ public static class FdbIdentitet
             {
                 ut.Add(a with { Utfall = "c", Regel = "C8", Grunn = "aktive hovedenheter: " + string.Join(", ", nye.Select(e => $"{e.Organisasjonsnummer} {e.Navn}")) });
             }
+            else if (o.Underenheter.Count > 0 && utenOrgnrTillatt && fdbOrgnr is not null && o.Underenheter.All(u => !fdbOrgnr.Contains(u.Hovedenhet)))
+            {
+                ut.Add(a with { Regel = "B3", Grunn = "orgnr er underenhet av en hovedenhet som verken er en aktør hos oss eller en enhet i Forvaltningsdatabasen: "
+                    + string.Join(", ", o.Underenheter.Select(u => $"{u.Orgnr} {u.Navn} under {u.Hovedenhet}")) });
+            }
             else if (o.Underenheter.Count > 0)
             {
-                ut.Add(a with { Utfall = "c", Regel = "C7", Grunn = "underenhet av en hovedenhet som ingen aktør hos oss har: "
-                    + string.Join(", ", o.Underenheter.Select(u => $"{u.Orgnr} under {u.Hovedenhet}")) });
+                ut.Add(a with { Utfall = "c", Regel = "C7", Grunn = "underenhet, og hovedenheten er ingen aktør hos oss med et navn underenheten begynner med: "
+                    + string.Join(", ", o.Underenheter.Select(u => $"{u.Orgnr} {u.Navn} under {u.Hovedenhet}"
+                        + (perOrgnr[u.Hovedenhet].FirstOrDefault() is { } k ? $" ({k.Visningsnavn})" : "")) ) });
             }
             else if (utenOrgnrTillatt)
             {
@@ -97,7 +111,7 @@ public static class FdbIdentitet
         var sammeNye = ut.Where(x => x.Regel == "B1").GroupBy(x => x.NyttOrgnr).Where(g => g.Count() > 1).SelectMany(g => g).ToHashSet();
         return ut.Select(x => flere.Contains(x)
             ? x with { Utfall = "c", Regel = "C6", Grunn = $"{x.Aktor} treffes også av " + string.Join(", ", flere.Where(y => y.AktorId == x.AktorId && y != x)
-                .Select(y => y.Enhet.Navn)), AktorId = null, Aktor = null }
+                .Select(y => y.Enhet.Navn)), AktorId = null, Aktor = null, TrefferAktorId = x.AktorId }
             : sammeNye.Contains(x)
                 ? x with { Utfall = "c", Regel = "C6", Grunn = $"hovedenheten {x.NyttOrgnr} treffes også av " + string.Join(", ", sammeNye
                     .Where(y => y.NyttOrgnr == x.NyttOrgnr && y != x).Select(y => y.Enhet.Navn)), NyttOrgnr = null }
