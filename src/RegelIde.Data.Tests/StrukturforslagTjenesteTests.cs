@@ -131,7 +131,31 @@ public class StrukturforslagTjenesteTests
         var ki = dok with { Utsagn = [Utsagn("m1", node.Eid, "medlemskap", "medlem_av", "a1", "a1", oppdagelseskilde: "ki:test")] };
         var r4 = await laster.LastAsync(lovId, ki, "ki", "ki:test", "Testlaster");
         Assert.Equal(Forslagsarsak.KiMedlemskapSendesIkke, r4.Rader.Single().Arsak);
+
+        // [Ny, prosjekteierens avgjørelse 2026-12-10, #355] KI-laget gjør ikke partsadgang om til ankeinstans; mønsterlaget berøres ikke.
+        var anke = Utsagn("k1", node.Eid, "kompetanse", "overprovingskompetanse", "a1", null, oppdagelseskilde: "ki:test") with
+            { Sitat = "Statsforvalteren kan erklære anke og begjære gjenåpning", Undertype = "anke" };
+        var r5 = await laster.LastAsync(lovId, dok with { Utsagn = [anke] }, "ki", "ki:test", "Testlaster");
+        Assert.Equal((Forslagsutfall.IkkeLastet, Forslagsarsak.KiPartsadgangErIkkeAnkeinstans),
+            (r5.Rader.Single().Utfall, r5.Rader.Single().Arsak));
+        var r6 = await laster.LastAsync(lovId, dok with { Utsagn = [anke with { Oppdagelseskilde = "monster:test" }] }, "monster", "monster:ukjent",
+            "Testlaster");
+        Assert.NotEqual(Forslagsarsak.KiPartsadgangErIkkeAnkeinstans, r6.Rader.Single().Arsak);
     }
+
+    [Theory]
+    [InlineData("Statsforvalteren kan erklære anke og begjære gjenåpning", true)] // ekteskapsloven § 30 a (juristrunde 1, p52)
+    [InlineData("For å vareta offentlege interesser har Arbeids- og velferdsetaten rett til å møte i ei slektskapssak og til å anke eller "
+                + "krevje gjenopning av saka.", true)] // barnelova § 29 b (p67)
+    [InlineData("For å ivareta offentlige interesser kan statsforvalteren opptre i saken.", true)]
+    [InlineData("Departementet har rett til å anke dommen.", true)]
+    [InlineData("Anke over tingrettens dom går til lagmannsretten.", false)]
+    [InlineData("Lagmannsretten behandler anke over avgjørelser fra tingretten.", false)]
+    [InlineData("Partene kan anke dommen til lagmannsretten.", false)]
+    [InlineData("Vedtaket kan ankes.", false)]
+    [InlineData(null, false)]
+    public void Partsadgang_kjennes_igjen_men_ankeinstans_gjor_ikke(string? sitat, bool forventet) =>
+        Assert.Equal(forventet, Partsadgang.Gjelder(sitat));
 
     [Fact]
     public async Task Grunnlaget_er_rettskildens_gjeldende_noder_og_monsterlaget_kan_lastes()
