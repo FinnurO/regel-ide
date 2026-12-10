@@ -236,8 +236,17 @@ lover i korpuset der en koblet statlig aktør står i lovlisten i Forvaltningsda
   («arbeidsretten» i rettshjelploven). Lista er et signal for rekkefølgen, ikke et funn.
 - **Tallene i kopien** stemmer med §3: 237 aktører prøvd, 145 koblet, 1 172 par i lovlistene, 766 gjeldende uten kobling. Av dem har **425 par**
   navnet i loven (§3 sa 509; forskjellen er de nynorske statsforvalterformene som analysen søkte i tillegg). De gir **129 lover**.
-- **Statsforvalterne dominerer:** 271 av de 425 parene er statsforvaltere, og 11 lover har bare dem. De ti embetene teller som ti aktører, selv
-  om kompetansen hører hjemme på klassen (§6). Om de skal telle som én, er et spørsmål til prosjekteieren.
+- ~~**Statsforvalterne dominerer:** 271 av de 425 parene er statsforvaltere, og 11 lover har bare dem. De ti embetene teller som ti aktører, selv
+  om kompetansen hører hjemme på klassen (§6). Om de skal telle som én, er et spørsmål til prosjekteieren.~~
+- **[Endret, prosjekteierens avgjørelse 2026-12-08] Statsforvalterembetene teller som én aktør,** klassen «statsforvalter». Parene for embetene i
+  klassen (forvaltningsnivået «statsforvalter» eller en M-kant til klassen) slås sammen per lov (`KiPrioriteringTjeneste.SlaSammenKlasse`).
+  Klassens ledd er leddene der minst ett embete er nevnt, ikke summen, og embetene står i `medlemmer`. `parMedNavnetILoven` teller fortsatt
+  hvert embete (425); `parEtterKlasse` teller klassen som én (182). Kaldsjekket i kopien `regelide_test` 2026-12-10 (API på 5387): 129 lover
+  som før, 28 av dem med klassen, 11 med bare klassen. Klassen har 10 embeter i 27 lover og 1 i markaloven (Statsforvalteren i Østfold, Buskerud,
+  Oslo og Akershus). Topp 10 er nå lover med flere ulike statlige aktører: smittevernloven, konkursloven og serveringsloven øverst, og
+  folketrygdloven, tobakksskadeloven, helseforskningsloven, aksjeloven, folkehelseloven, forurensningsloven og pasient- og
+  brukerrettighetsloven etter. Ekteskapsloven, helse- og omsorgstjenesteloven og gravplassloven, som var i toppen fordi ti embeter telte, har
+  falt ned. Se vedlegget.
 
 **2. Statsforvalterne i klassen.** `POST /api/ki-sporet/statsforvalter-klasse[?skriv=true]` (`StatsforvalterKlasseTjeneste`) skriver M `medlem_av`
 fra hvert embete med forvaltningsnivået «statsforvalter» til klassen koden peker på (`kodeliste_koder.klasse_begrep_id`). Klassen har ingen
@@ -266,7 +275,8 @@ for hånd. Lovlisten er bare prioriteringen, aldri hjemmel.
 ### 10.1 Utvalget
 
 Rangert som `KiPrioriteringTjeneste` (grenen fdb-oppfolging): flest koblede aktører med navnet i loven og uten kobling hos oss, så flest ledd
-med navnet. Barnehageloven og de fem fasitlovene er tatt ut (godt dekket). Lista og aktørene står i
+med navnet. [Merk 2026-12-10] Rangene her er fra rangeringen der hvert statsforvalterembete telte som en aktør. I lista der klassen teller
+som én (§9 punkt 1, vedlegget 2026-12-10), er smittevernloven 1, konkursloven 2, serveringsloven 3, ekteskapsloven 15 og barnelova 68. Barnehageloven og de fem fasitlovene er tatt ut (godt dekket). Lista og aktørene står i
 `data/fasit/strukturmodell/ki-sveip-prioriterte/utvalg.json`, med Sikts sitering.
 
 | Valgt | Rang | Aktører i lovlisten | Med navnet i loven | Ledd med navnet | Kanter før |
@@ -388,41 +398,43 @@ Etter rettingen gir den gamle tellingen og den nye det samme (38 av 69).
 **Åpent:** om «retten»/«tingretten» og «departementet» i ekteskapsloven skal løses med standardregler eller bindinger, og om
 «statsforvaltaren» skal registreres som generisk navneform.
 
-## Vedlegg: prioriteringslista 2026-12-08
+## Vedlegg: prioriteringslista 2026-12-10
 
-Toppen av `GET /api/ki-sporet/prioritering` i kopien `regelide_fdbopp` 2026-12-08, 30 av 129 lover. «Ledd» er antall ledd navnene står i, summert
-over aktørene. Kilde for lovlistene: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 8. desember 2026, fra
+Toppen av `GET /api/ki-sporet/prioritering` i kopien `regelide_test` 2026-12-10, 30 av 129 lover, med statsforvalterembetene som én aktør
+(§9 punkt 1, prosjekteierens avgjørelse 2026-12-08). «Ledd» er antall ledd navnene står i, summert over aktørene. For klassen er det leddene der
+minst ett embete er nevnt, ikke summen over embetene. Lista 2026-12-08, der hvert embete telte, står i git-historikken til denne fila. Kilde for
+lovlistene: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 10. desember 2026, fra
 https://forvaltningsdatabasen.sikt.no/. Lovlistene er aldri hjemmel.
 
 | Rang | Lov | Aktører | Ledd | Aktørene (ledd med navnet) |
 |---:|---|---:|---:|---|
-| 1 | Smittevernloven – smvl (LOV-1994-08-05-55) | 14 | 127 | Helsedirektoratet (16); Folkehelseinstituttet (5); STATENS HELSETILSYN (4); Mattilsynet (2); 10 statsforvaltere (10 hver) |
-| 2 | Konkursloven – kkl (LOV-1984-06-08-58) | 13 | 24 | Registerenheten i Brønnøysund (8); Finanstilsynet (4); NORGES BANK (2); 10 statsforvaltere (1 hver) |
-| 3 | Serveringsloven (LOV-1997-06-13-55) | 13 | 16 | Arbeidstilsynet (2); DISKRIMINERINGSNEMNDA (2); Mattilsynet (2); 10 statsforvaltere (1 hver) |
-| 4 | Forurensningsloven – forurl (LOV-1981-03-13-6) | 12 | 44 | Miljødirektoratet (3); Registerenheten i Brønnøysund (1); 10 statsforvaltere (4 hver) |
-| 5 | Stiftelsesloven – stiftl (LOV-2001-06-15-59) | 12 | 13 | Registerenheten i Brønnøysund (2); NORGES BANK (1); 10 statsforvaltere (1 hver) |
-| 6 | Ekteskapsloven – el (LOV-1991-07-04-47) | 11 | 251 | Registerenheten i Brønnøysund (1); 10 statsforvaltere (25 hver) |
-| 7 | Friluftsloven – fril (LOV-1957-06-28-16) | 11 | 61 | Miljødirektoratet (1); 10 statsforvaltere (6 hver) |
-| 8 | Alkoholloven – alkhl (LOV-1989-06-02-27) | 11 | 43 | Helsedirektoratet (13); 10 statsforvaltere (3 hver) |
-| 9 | Domstolloven – dl (LOV-1915-08-13-5) | 11 | 42 | Advokattilsynet (2); 10 statsforvaltere (4 hver) |
-| 10 | Tannhelsetjenesteloven – tannhl (LOV-1983-06-03-54) | 11 | 35 | STATENS HELSETILSYN (5); 10 statsforvaltere (3 hver) |
-| 11 | Lakse- og innlandsfiskloven – laksfl (LOV-1992-05-15-47) | 11 | 22 | Miljødirektoratet (2); 10 statsforvaltere (2 hver) |
-| 12 | Straffeprosessloven – strpl (LOV-1981-05-22-25) | 11 | 22 | Kommisjonen for gjenopptakelse av straffesaker (2); 10 statsforvaltere (2 hver) |
-| 13 | Skatteloven – sktl (LOV-1999-03-26-14) | 11 | 12 | NORGES BANK (2); 10 statsforvaltere (1 hver) |
-| 14 | Rekvisisjonsloven (LOV-1951-06-29-19) | 11 | 11 | Forsvaret (1); 10 statsforvaltere (1 hver) |
-| 15 | Rettshjelploven – rhjl (LOV-1980-06-13-35) | 11 | 11 | ARBEIDSRETTEN (1); 10 statsforvaltere (1 hver) |
-| 16 | Skjønnsprosessloven – skjl (LOV-1917-06-01-1) | 11 | 11 | NORGES BANK (1); 10 statsforvaltere (1 hver) |
-| 17 | Helse- og omsorgstjenesteloven – hol (LOV-2011-06-24-30) | 10 | 130 | 10 statsforvaltere (13 hver) |
-| 18 | Gravplassloven (LOV-1996-06-07-32) | 10 | 110 | 10 statsforvaltere (11 hver) |
-| 19 | Partiloven (LOV-2005-06-17-102) | 10 | 40 | 10 statsforvaltere (4 hver) |
-| 20 | Familievernkontorloven (LOV-1997-06-19-62) | 10 | 30 | 10 statsforvaltere (3 hver) |
-| 21 | Helligdagsfredloven (LOV-1995-02-24-12) | 10 | 30 | 10 statsforvaltere (3 hver) |
-| 22 | Motorferdselloven (LOV-1977-06-10-82) | 10 | 30 | 10 statsforvaltere (3 hver) |
-| 23 | Steriliseringsloven – sterill (LOV-1977-06-03-57) | 10 | 30 | 10 statsforvaltere (3 hver) |
-| 24 | Beredskapsloven – beredskl (LOV-1950-12-15-7) | 10 | 20 | 10 statsforvaltere (2 hver) |
-| 25 | Forvaltningsloven – fvl (LOV-1967-02-10) | 10 | 20 | 10 statsforvaltere (2 hver) |
-| 26 | Navneloven (LOV-2002-06-07-19) | 10 | 10 | 10 statsforvaltere (1 hver) |
-| 27 | Vannressursloven – vrl (LOV-2000-11-24-82) | 10 | 10 | 10 statsforvaltere (1 hver) |
-| 28 | Folketrygdloven – ftrl (LOV-1997-02-28-19) | 3 | 108 | Arbeids- og velferdsetaten (103); TRYGDERETTEN (4); Garantikassen for fiskere (1) |
-| 29 | Tobakksskadeloven – tobskl (LOV-1973-03-09-14) | 3 | 32 | Helsedirektoratet (29); Arbeidstilsynet (2); Havindustritilsynet (1) |
-| 30 | Helseforskningsloven – hforsknl (LOV-2008-06-20-44) | 3 | 13 | STATENS HELSETILSYN (7); Datatilsynet (5); NORSK PASIENTSKADEERSTATNING (1) |
+| 1 | Smittevernloven – smvl (LOV-1994-08-05-55) | 5 | 37 | Helsedirektoratet (16); klassen statsforvalter (10 embeter) (10); Folkehelseinstituttet (5); STATENS HELSETILSYN (4); Mattilsynet (2) |
+| 2 | Konkursloven – kkl (LOV-1984-06-08-58) | 4 | 15 | Registerenheten i Brønnøysund (8); Finanstilsynet (4); NORGES BANK (2); klassen statsforvalter (10 embeter) (1) |
+| 3 | Serveringsloven (LOV-1997-06-13-55) | 4 | 7 | Arbeidstilsynet (2); DISKRIMINERINGSNEMNDA (2); Mattilsynet (2); klassen statsforvalter (10 embeter) (1) |
+| 4 | Folketrygdloven – ftrl (LOV-1997-02-28-19) | 3 | 108 | Arbeids- og velferdsetaten (103); TRYGDERETTEN (4); Garantikassen for fiskere (1) |
+| 5 | Tobakksskadeloven – tobskl (LOV-1973-03-09-14) | 3 | 32 | Helsedirektoratet (29); Arbeidstilsynet (2); Havindustritilsynet (1) |
+| 6 | Helseforskningsloven – hforsknl (LOV-2008-06-20-44) | 3 | 13 | STATENS HELSETILSYN (7); Datatilsynet (5); NORSK PASIENTSKADEERSTATNING (1) |
+| 7 | Aksjeloven – asl (LOV-1997-06-13-44) | 3 | 12 | Registerenheten i Brønnøysund (9); Finanstilsynet (2); NORGES BANK (1) |
+| 8 | Folkehelseloven – fhl (LOV-2011-06-24-29) | 3 | 12 | Folkehelseinstituttet (6); Helsedirektoratet (5); STATENS HELSETILSYN (1) |
+| 9 | Forurensningsloven – forurl (LOV-1981-03-13-6) | 3 | 8 | klassen statsforvalter (10 embeter) (4); Miljødirektoratet (3); Registerenheten i Brønnøysund (1) |
+| 10 | Pasient- og brukerrettighetsloven – pbrl (LOV-1999-07-02-63) | 3 | 5 | STATENS HELSETILSYN (3); NASJONALT KLAGEORGAN FOR HELSETJENESTEN (1); NORSK PASIENTSKADEERSTATNING (1) |
+| 11 | Stiftelsesloven – stiftl (LOV-2001-06-15-59) | 3 | 4 | Registerenheten i Brønnøysund (2); klassen statsforvalter (10 embeter) (1); NORGES BANK (1) |
+| 12 | Patentloven – patl (LOV-1967-12-15-9) | 2 | 117 | PATENTSTYRET (109); Konkurransetilsynet (8) |
+| 13 | Trygderettsloven – trrl (LOV-1966-12-16-9) | 2 | 52 | TRYGDERETTEN (51); Arbeids- og velferdsetaten (1) |
+| 14 | Betalingssystemloven (LOV-1999-12-17-95) | 2 | 26 | NORGES BANK (18); Finanstilsynet (8) |
+| 15 | Ekteskapsloven – el (LOV-1991-07-04-47) | 2 | 26 | klassen statsforvalter (10 embeter) (25); Registerenheten i Brønnøysund (1) |
+| 16 | Helsepersonelloven – hpl (LOV-1999-07-02-64) | 2 | 25 | STATENS HELSETILSYN (21); Helsedirektoratet (4) |
+| 17 | Pasientskadeloven – passkl (LOV-2001-06-15-53) | 2 | 22 | NORSK PASIENTSKADEERSTATNING (19); NASJONALT KLAGEORGAN FOR HELSETJENESTEN (3) |
+| 18 | Alkoholloven – alkhl (LOV-1989-06-02-27) | 2 | 16 | Helsedirektoratet (13); klassen statsforvalter (10 embeter) (3) |
+| 19 | Statsborgerloven (LOV-2005-06-10-51) | 2 | 15 | UTLENDINGSNEMNDA (8); Utlendingsdirektoratet (7) |
+| 20 | Markaloven (LOV-2009-06-05-35) | 2 | 10 | klassen statsforvalter (1 embete) (8); Miljødirektoratet (2) |
+| 21 | Barnetrygdloven – btrl (LOV-2002-03-08-4) | 2 | 9 | Arbeids- og velferdsetaten (8); TRYGDERETTEN (1) |
+| 22 | Inkassoloven – inkl (LOV-1988-05-13-26) | 2 | 9 | Finanstilsynet (8); FORBRUKERRÅDET (1) |
+| 23 | Legemiddelloven (LOV-1992-12-04-132) | 2 | 9 | Direktoratet for medisinske produkter (6); STATENS HELSETILSYN (3) |
+| 24 | Tannhelsetjenesteloven – tannhl (LOV-1983-06-03-54) | 2 | 8 | STATENS HELSETILSYN (5); klassen statsforvalter (10 embeter) (3) |
+| 25 | Friluftsloven – fril (LOV-1957-06-28-16) | 2 | 7 | klassen statsforvalter (10 embeter) (6); Miljødirektoratet (1) |
+| 26 | Allmennaksjeloven – asal (LOV-1997-06-13-45) | 2 | 6 | Finanstilsynet (5); NORGES BANK (1) |
+| 27 | Domstolloven – dl (LOV-1915-08-13-5) | 2 | 6 | klassen statsforvalter (10 embeter) (4); Advokattilsynet (2) |
+| 28 | Valutaregisterloven – valregl (LOV-2004-05-28-29) | 2 | 6 | Finanstilsynet (4); NORGES BANK (2) |
+| 29 | Allmenngjøringsloven (LOV-1993-06-04-58) | 2 | 5 | Arbeidstilsynet (4); Havindustritilsynet (1) |
+| 30 | Lakse- og innlandsfiskloven – laksfl (LOV-1992-05-15-47) | 2 | 4 | klassen statsforvalter (10 embeter) (2); Miljødirektoratet (2) |

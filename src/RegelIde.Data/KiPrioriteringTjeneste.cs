@@ -86,7 +86,7 @@ public sealed class KiPrioriteringTjeneste(RegelIdeDbContext db, Forvaltningsdat
             var eider = g.SelectMany(p => p.Eider).Distinct(StringComparer.Ordinal).ToList();
             var rekkefolge = g.SelectMany(p => p.Eider.Select((e, i) => (e, i))).GroupBy(x => x.e).ToDictionary(x => x.Key, x => x.Min(y => y.i));
             eider = eider.OrderBy(e => rekkefolge[e]).ToList();
-            var klasse = new PrioritertAktor(klasseId, $"klassen «{klasseterm}» ({g.Count()} embeter)", null, null, eider.Count, eider[0],
+            var klasse = new PrioritertAktor(klasseId, $"klassen «{klasseterm}» ({g.Count()} {(g.Count() == 1 ? "embete" : "embeter")})", null, null, eider.Count, eider[0],
                 g.SelectMany(p => p.Aktor.Former).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal).ToList())
             { Medlemmer = g.Select(p => p.Aktor.Navn).Order(sortering).ToList() };
             ut.Add(forste with { Aktor = klasse, Eider = eider });

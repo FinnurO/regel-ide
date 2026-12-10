@@ -3853,7 +3853,9 @@ som er koblet entydig til en enhet i Forvaltningsdatabasen, står i enhetens lov
 Rangert etter antall aktører, så ledd med navnet. Den lager ingen forslag og ingen kanter; den sier bare hvilke lover KI-sveipene bør analysere
 først. Bare gruppen der navnet står i loven er med (juristen: 12 av 12, mot 4 av 12 uten). Bruker oppslaget fra #545 (`ForvaltningsdatabaseKlient`,
 utvidet med orgnr, grunndata og lovlisten), åpne endepunkter, cache i prosessen og Sikts sitering i svaret. I kopien: 129 lover og 425 par. Toppen
-står i docs/37, vedlegget.
+står i docs/37, vedlegget. [Endret, prosjekteierens avgjørelse 2026-12-08] Statsforvalterembetene teller som én aktør, klassen «statsforvalter»
+(`SlaSammenKlasse`): klassens ledd er leddene der minst ett embete er nevnt. Kaldsjekket i `regelide_test` 2026-12-10: 129 lover, 182 par etter
+klassen. Se docs/37 §9 punkt 1.
 
 **2. Statsforvalterne i klassen** (`StatsforvalterKlasseTjeneste`, `POST /api/ki-sporet/statsforvalter-klasse[?skriv=true]`, tørrkjøring er
 standard, idempotent):
