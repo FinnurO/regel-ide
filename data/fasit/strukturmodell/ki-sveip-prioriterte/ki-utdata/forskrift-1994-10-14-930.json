@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Delegering av myndighet etter barneloven § 10.",
+  "eli": "https://lovdata.no/eli/forskrift/1994/10/14/930/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sosial- og helsedepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Justis- og politidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Myndighet etter barneloven § 10 siste ledd til å bestemme at andre enn trygdekontorene skal være bidragsfogd overføres fra Justis- og politidepartementet til Sosial- og helsedepartementet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "myndighet etter barneloven § 10 siste ledd til å bestemme at andre enn trygdekontorene skal være bidragsfogd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Overføringen av myndighet er en gjennomført delegering fra Justis- og politidepartementet til Sosial- og helsedepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Myndighet etter barneloven § 10 siste ledd til å bestemme at andre enn trygdekontorene skal være bidragsfogd overføres fra Justis- og politidepartementet til Sosial- og helsedepartementet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "myndighet etter barneloven § 10 siste ledd til å bestemme at andre enn trygdekontorene skal være bidragsfogd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Overføringen innebærer at Justis- og politidepartementet har delegert til Sosial- og helsedepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

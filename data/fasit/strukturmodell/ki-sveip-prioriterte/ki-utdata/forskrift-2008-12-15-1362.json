@@ -1,0 +1,119 @@
+{
+  "rettskilde": "Forskrift om fastsetjing av medmorskap",
+  "eli": "https://lovdata.no/eli/forskrift/2008/12/15/1362/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 24,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Folkeregistermyndigheita",
+      "varianter": [
+        "folkeregistermyndigheita"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/12/15/1362/nor/§3/ledd-3",
+        "https://lovdata.no/eli/forskrift/2008/12/15/1362/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/12/15/1362/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/12/15/1362/nor/§3/ledd-3",
+      "sitat": "Folkeregistermyndigheita kan i særlege tilfelle godkjenne samtykkje gjeve etter behandlinga har funne stad.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "samtykke til assistert befruktning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/12/15/1362/nor/§4/ledd-1",
+      "sitat": "Folkeregistermyndigheita avgjer om vilkåra for medmorskap etter barnelova § 3 og § 4 er oppfylt og gjer vedtak om fastsetjing av medmorskap",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsettelse av medmorskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2008/12/15/1362/nor/§4/ledd-1",
+      "sitat": "Myndigheita kan gjere vedtak før barnet er fødd.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsettelse av medmorskap",
+      "polaritet": "positiv",
+      "avgrensning": "før barnet er født",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2008/12/15/1362/nor/§6/ledd-1",
+      "sitat": "Partane kan klage på vedtaket til Skattedirektoratet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": "a2",
+      "objekt": "vedtak om fastsettelse av medmorskap av Folkeregistermyndigheten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

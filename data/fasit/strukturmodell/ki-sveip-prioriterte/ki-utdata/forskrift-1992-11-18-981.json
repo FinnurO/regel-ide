@@ -1,0 +1,115 @@
+{
+  "rettskilde": "Forskrift om saksbehandlingen for statsforvalteren ved separasjon og skilsmisse m.v.",
+  "eli": "https://lovdata.no/eli/forskrift/1992/11/18/981/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 23,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/11/18/981/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/1992/11/18/981/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/11/18/981/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/1992/11/18/981/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1992/11/18/981/nor/§1/ledd-1",
+      "sitat": "blankett fastsatt av departementet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "blankett for søknad om separasjon og skilsmisse",
+      "polaritet": "positiv",
+      "avgrensning": "søknad om separasjon og skilsmisse",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsatt blankett er forskriftsform, jf. leksikon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1992/11/18/981/nor/§5/ledd-1",
+      "sitat": "Statsforvalteren skal i alle saker der det er mulig innhente skriftlig bekreftelse fra 2 vitner",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "innhente skriftlig bekreftelse fra 2 vitner om at ektefellene har levet adskilt",
+      "polaritet": "positiv",
+      "avgrensning": "saker der det er mulig",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1992/11/18/981/nor/§5/ledd-1",
+      "sitat": "Ved slik erklæring nyttes blankett fastsatt av departementet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "blankett for bekreftelse fra vitner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Samme mønster som n1.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1992/11/18/981/nor/§7/ledd-1",
+      "sitat": "Fra slikt møte skal det settes opp rapport som sendes statsforvalteren",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": null,
+      "objekt": "sette opp rapport og sende til statsforvalteren",
+      "polaritet": "positiv",
+      "avgrensning": "fra møte etter innkalling",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Teksten sier ikke hvem som har plikten – det er sosialkontoret/familievernkontoret som settes opp rapport, men det er ikke eksplisitt. Pliktsubjektet er ikke avgjort.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

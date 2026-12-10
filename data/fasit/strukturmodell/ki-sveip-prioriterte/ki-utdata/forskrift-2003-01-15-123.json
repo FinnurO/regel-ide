@@ -1,0 +1,205 @@
+{
+  "rettskilde": "Forskrift om fastsetjing og endring av fostringstilskot",
+  "eli": "https://lovdata.no/eli/forskrift/2003/01/15/123/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 62,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "tilskotsfut",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/01/15/123/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "statsforvaltar",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/01/15/123/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "domstol",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/01/15/123/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "i avtale",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/01/15/123/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:ordning",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "folketrygda",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedlegg/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/01/15/123/nor/§12/ledd-1",
+      "sitat": "Ved fastsetjing av tilskot som tidlegare er fastsett av tilskotsfut, statsforvaltar, domstol eller i avtale",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tilskot",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2003/01/15/123/nor/§12/ledd-1",
+      "sitat": "Ved fastsetjing av tilskot som tidlegare er fastsett av tilskotsfut, statsforvaltar, domstol eller i avtale",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "tilskot",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2003/01/15/123/nor/§12/ledd-1",
+      "sitat": "Ved fastsetjing av tilskot som tidlegare er fastsett av tilskotsfut, statsforvaltar, domstol eller i avtale",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "tilskot",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2003/01/15/123/nor/§12/ledd-1",
+      "sitat": "Ved fastsetjing av tilskot som tidlegare er fastsett av tilskotsfut, statsforvaltar, domstol eller i avtale",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "tilskot",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2003/01/15/123/nor/§13/ledd-1",
+      "sitat": "Frå same tid blir forskrift av 20. mars 1989 nr. 785 om fastsetjing og endring av fostringstilskot oppheva.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": null,
+      "til": null,
+      "objekt": "forskrift av 20. mars 1989 nr. 785 om fastsetjing og endring av fostringstilskot",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "kap-vedlegg/ledd-1",
+      "sitat": "Grunnlagstala her blir endra kvart år.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": null,
+      "til": null,
+      "objekt": "Grunnlagstala her blir endra kvart år",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Kven som endrar grunnlagstala er ikkje spesifisert.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "kap-vedlegg/ledd-4",
+      "sitat": "Utgifter til barnetilsyn når tilskotsmottakaren mottek stønad til barnetilsyn frå folketrygda",
+      "kategori": "medlemskap",
+      "type": "medlem_av",
+      "fra": "a5",
+      "til": null,
+      "objekt": "stønad til barnetilsyn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Tilskotsmottakaren mottek stønad frå folketrygda - dette er ein relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

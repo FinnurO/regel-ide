@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Delegering av Kongens myndighet etter smittevernloven § 4-3 for å iverksette tiltak for å hindre spredning av ny virusvariant identifisert i Storbritannia til Helse- og omsorgsdepartementet",
+  "eli": "https://lovdata.no/eli/forskrift/2020/12/21/2890/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/21/2890/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Helse- og omsorgsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/21/2890/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/21/2890/nor/ledd-1",
+      "sitat": "Delegering av Kongens myndighet etter smittevernloven § 4-3",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter smittevernloven § 4-3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/21/2890/nor/ledd-1",
+      "sitat": "inkludert registrering av reisende, melding til kommuner, stans av flyvninger, krav om testing og skjerpede karanteneregler",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "registrering av reisende, melding til kommuner, stans av flyvninger, krav om testing og skjerpede karanteneregler",
+      "polaritet": "positiv",
+      "avgrensning": "tiltak for å hindre spredning av ny virusvariant identifisert i Storbritannia",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Delegert myndighet som gir departementet adgang til å treffe vedtak om konkrete tiltak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

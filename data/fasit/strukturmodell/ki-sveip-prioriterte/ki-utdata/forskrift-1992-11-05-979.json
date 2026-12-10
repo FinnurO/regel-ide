@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om når en utenlandsk statsborger skal anses å være fast bosatt i Norge i forbindelse med prøving av ekteskapsvilkår",
+  "eli": "https://lovdata.no/eli/forskrift/1992/11/05/979/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 13,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "folkeregistermyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/11/05/979/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/1992/11/05/979/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Justis- og politidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/11/05/979/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1992/11/05/979/nor/§2/ledd-1",
+      "sitat": "kan etter en skjønnsmessig vurdering foretatt av folkeregistermyndigheten anses som fast bosatt",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vurdering av om utenlandsk statsborger med oppholdstillatelse anses som fast bosatt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "folkeregistermyndigheten foretar skjønnsmessig vurdering",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1992/11/05/979/nor/§4/ledd-1",
+      "sitat": "Folkeregistermyndigheten kan kreve den utenlandske statsborgerens pass og/eller andre relevante dokumenter fremlagt",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a1",
+      "objekt": "utlendingen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "myndighet til å kreve dokumenter fremlagt",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1992/11/05/979/nor/§5/ledd-1",
+      "sitat": "gjelder bestemmelsene i Konvensjon 6. februar 1931 mellom Norge, Danmark, Finland, Island og Sverige",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Konvensjonen og forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "henviser til forskrift gitt av Justis- og politidepartementet, men sier ikke eksplisitt at de har gitt den; kun at den gjelder",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

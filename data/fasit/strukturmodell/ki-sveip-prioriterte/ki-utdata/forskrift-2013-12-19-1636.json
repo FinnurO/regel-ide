@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Forskrift om samvær med tilsyn etter barnelova",
+  "eli": "https://lovdata.no/eli/forskrift/2013/12/19/1636/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 46,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Barne-, ungdoms- og familieetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/12/19/1636/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "tilsynspersonen",
+      "varianter": [
+        "Tilsynspersonen",
+        "tilsynsperson"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/12/19/1636/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/12/19/1636/nor/§7/ledd-1",
+      "sitat": "Barne-, ungdoms- og familieetaten ved regionkontoret har ansvar for å oppnemne tilsynsperson",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tilsynsperson",
+      "polaritet": "positiv",
+      "avgrensning": "støtta samvær",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    }
+  ]
+}

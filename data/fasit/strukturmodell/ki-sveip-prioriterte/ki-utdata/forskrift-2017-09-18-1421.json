@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Forskrift om kommunale vigsler",
+  "eli": "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor/§1/ledd-1",
+      "sitat": "Kommunen skal ha et tilgjengelig vigselstilbud",
+      "kategori": "konstituerende",
+      "type": "skal_finnes",
+      "fra": "a1",
+      "til": null,
+      "objekt": "et tilgjengelig vigselstilbud",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor/§4/ledd-1",
+      "sitat": "Krav om betaling for vigsler etter § 2 andre ledd og § 3, bør fastsettes i egne bestemmelser.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Krav om betaling for vigsler etter § 2 andre ledd og § 3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Bør fastsettes i egne bestemmelser, som kan tolkes som en normgivningsoppgave, men er ikke en direkte kompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "bor"
+    }
+  ]
+}

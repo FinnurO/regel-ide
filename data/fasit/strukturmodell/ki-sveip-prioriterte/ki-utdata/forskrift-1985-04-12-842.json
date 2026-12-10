@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Forskrift om delegering av myndighet etter lov av 8. april 1981 nr. 7 om barn og foreldre (barneloven) – utenlandsk farskap.",
+  "eli": "https://lovdata.no/eli/forskrift/1985/04/12/842/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1985/04/12/842/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Barne- og familiedepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1985/04/12/842/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1985/04/12/842/nor/ledd-1",
+      "sitat": "Kongens myndighet etter lov 8. april 1981 nr. 7 om barn og foreldre (barnelova) § 85 andre ledd til å godkjenne i det enkelte tilfelle utenlandsk farskap fastsatt i utlandet og som ikke følger direkte av utenlandsk lov, delegeres til Barne- og familiedepartementet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "godkjenne i det enkelte tilfelle utenlandsk farskap fastsatt i utlandet og som ikke følger direkte av utenlandsk lov",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -66,6 +66,9 @@ builder.Services.AddScoped<ForvaltningsdatabaseRettinger>();
 builder.Services.AddScoped<KiPrioriteringTjeneste>();
 builder.Services.AddScoped<StatsforvalterKlasseTjeneste>();
 builder.Services.AddScoped<OpphevetKildeTjeneste>();
+// [Ny, prosjekteierens avgjørelse 2026-12-08] KI-sveipene på de prioriterte lovene (POST /api/ki-sporet/prioriterte-lover). Ingen oppstartsjobb:
+// kjøres bare på kall, tørrkjøring er standard, og KI kalles bare med ?kiKall=true.
+builder.Services.AddScoped<KiSveipPrioriterteTjeneste>();
 KiAktorsveipTjeneste.Cachefil = builder.Configuration["RegelIde:KiAktorsveip:Cachefil"];
 builder.Services.AddScoped<OmgjoringTjeneste>(); // [Ny, issue #386]
 builder.Services.AddScoped<KlassemedlemskapTjeneste>(); // [Ny, issue #384] utledet medlemskap («kommune» fra områderegisteret)
@@ -4430,6 +4433,35 @@ app.MapPost("/api/kildefeil/opphevet-av-annen-kilde", async ([Microsoft.AspNetCo
     .WithSummary("R8 for oppgitte kilder (docs/33 §5.15): kilden står som gjeldende, men en annen gjeldende primærkilde opphever den i sin helhet " +
         "(«Endrer» og teksten, også formelen i noden over). Med bevis til kildefeilkøen; uten bevis skrives ingenting. ?dokumentId= kan gjentas. " +
         "Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
+
+// [Ny, prosjekteierens avgjørelse 2026-12-08] KI-sveipene på de fem lovene Forvaltningsdatabasens lovliste peker ut som viktigst (docs/37 §10):
+// strukturforslag fra mønsterlaget og KI-laget for loven og forskriftene, med aktørklassifiseringen og taggingen lasteren gjør, og deretter
+// hjemmelsstatus og funnreglene avgrenset til de samme kildene. Alt er maskinelle forslag. Tørrkjøring er standard (én transaksjon som rulles
+// tilbake); ?skriv=true skriver. KI-laget leser de lagrede utdataene fra kaldkjøringen, så det som skrives, er det som er målt; ?kiKall=true kaller
+// KI for kilder uten lagret fil og lagrer svaret. ?lov= (ELI eller kortnavnet i utvalget) kan gjentas; uten kjøres alle fem.
+app.MapPost("/api/ki-sporet/prioriterte-lover", async (bool? skriv, bool? kiKall, bool? lovtidend, bool? flereHjemmelslover,
+        [Microsoft.AspNetCore.Mvc.FromQuery] string[]? lov, HttpRequest request,
+        RegelIdeDbContext db, KiSveipPrioriterteTjeneste tjeneste, IServiceProvider tjenester, IConfiguration konfig, IWebHostEnvironment miljo,
+        CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var lover = lov is { Length: > 0 }
+            ? lov.Select(l => KiSveipPrioriterteTjeneste.Utvalg.FirstOrDefault(u => u.Kortnavn == l)?.Eli ?? l).Distinct().ToList()
+            : KiSveipPrioriterteTjeneste.Utvalg.Select(u => u.Eli).ToList();
+        var mappe = konfig["RegelIde:KiSveipPrioriterte:Utdatamappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "strukturmodell", "ki-sveip-prioriterte", "ki-utdata"));
+        var ki = kiKall == true ? tjenester.GetRequiredService<RegelIde.Data.Strukturkonvertering.KiStrukturkonverterer>() : null;
+        var nullGirFunn = konfig.GetValue(HjemmelOpphevetFunnregel.KonfignokkelIkkeKlassifisertGirFunn,
+            HjemmelOpphevetFunnregel.StandardIkkeKlassifisertGirFunn);
+        return Results.Ok(await tjeneste.KjorAsync(lover, skriv == true, mappe, bruker.Navn, ki, lovtidend ?? true, nullGirFunn, ct,
+            flereHjemmelslover == true));
+    })
+    .WithName("KiSporetPrioriterteLover")
+    .WithSummary("KI-sveipene på de prioriterte lovene (prosjekteierens avgjørelse 2026-12-08): strukturforslag (mønster og lagret KI), aktørklassifisering " +
+        "og tagger, hjemmelsstatus og funnreglene for loven og forskriftene. Bare maskinelle forslag. Tørrkjøring er standard, ?skriv=true skriver; " +
+        "idempotent. ?kiKall=true kaller KI for kilder uten lagrede utdata. ?lovtidend=false hopper over Lovtidend-arkivet i hjemmelsstatusen. " +
+        "?flereHjemmelslover=true tar med forskrifter som også har hjemmel i andre lover (standard: bare loven som eneste hjemmelslov, docs/37 §6).");
 
 app.MapGet("/api/virksomheter/{id:guid}/omrade-tilhorighet", async (Guid id, OmradeTilhorighetTjeneste tjeneste, CancellationToken ct) =>
     {

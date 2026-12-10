@@ -1,0 +1,177 @@
+{
+  "rettskilde": "Forskrift om etablererprøve for daglig leder av serveringssted",
+  "eli": "https://lovdata.no/eli/forskrift/2000/01/18/46/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 25,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nærings- og handelsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§1/ledd-2",
+        "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Veiledningsinstituttet i Nord-Norge",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "kommuner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§3/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§1/ledd-2",
+      "sitat": "en konkret utdanning som er godkjent av Nærings- og handelsdepartementet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "konkret utdanning",
+      "polaritet": "positiv",
+      "avgrensning": "godkjenning av utdanning som kompetansegivende for etablererprøvekravet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Nærings- og handelsdepartementet godkjenner utdanning som kompetansegivende.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§2/ledd-2",
+      "sitat": "Læremateriell – etablererprøven for serveringsvirksomhet», utarbeidet for Nærings- og handelsdepartementet av Veiledningsinstituttet i Nord-Norge",
+      "kategori": "relasjon",
+      "type": "representerer",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Veiledningsinstituttet utarbeidet materiell for departementet, en oppdragsgiverrelasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§3/ledd-1",
+      "sitat": "Kommunen er ansvarlig for å avholde og rette etablererprøven",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "avholdelse og retting av etablererprøven",
+      "polaritet": "positiv",
+      "avgrensning": "for daglig leder i serveringssteder i kommunen som har eller søker om serveringsbevilling",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Avholde og rette prøve er en forvaltningsoppgave, men utstedelse av bevis (n10) er vedtakskompetanse. Her tolkes det som vedtakskompetanse siden det er en avgjørelse om prøven er bestått.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§3/ledd-3",
+      "sitat": "Flere kommuner kan samarbeide om et felles opplegg for avholdelse av etablererprøven.",
+      "kategori": "plikt",
+      "type": "samarbeidsplikt",
+      "fra": "a4",
+      "til": "a4",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Dette er en adgang til samarbeid, ikke en pålagt plikt, men mønsteret behandler det som samarbeidsplikt med modalitet \"kan\".",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§6/ledd-1",
+      "sitat": "Ved bestått etablererprøve utsteder kommunen bevis.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "utstede bevis for bestått etablererprøve",
+      "polaritet": "positiv",
+      "avgrensning": "ved bestått etablererprøve",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§7/ledd-1",
+      "sitat": "kan kommunen kreve et forskuddsgebyr på inntil kr 400,-",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "forskuddsgebyr for avleggelse av prøve",
+      "polaritet": "positiv",
+      "avgrensning": "inntil kr 400,-",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Kan kreve gebyr er en sanksjonskompetanse (å kreve betaling).",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}
