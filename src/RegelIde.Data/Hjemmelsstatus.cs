@@ -19,8 +19,9 @@ public static class Hjemmelsstatus
     /// [ENDRET, #472 PR 4, prosjekteierens avgjørelse 2026-11-24 etter måling 1] Rollen for en forskrift som hjemmel (H15) og endringslovens
     /// egne deler (H18).
     /// [ENDRET, #502, prosjekteierens avgjørelse 2026-11-27] Flere former for hel oppheving i den delte tekstlesingen.
-    /// [ENDRET, #514, prosjekteierens avgjørelse 2026-11-27] Enkeltvedtak som overgangsregelen dekker.</summary>
-    public const string Regelversjon = "514-2026-11-27";
+    /// [ENDRET, #514, prosjekteierens avgjørelse 2026-11-27] Enkeltvedtak som overgangsregelen dekker.
+    /// [ENDRET, #503, prosjekteierens klarsignal 2026-12-08] Opphevet for nye tilfeller.</summary>
+    public const string Regelversjon = "503-2026-12-08";
 
     // ---- Rolle (juristrunde 1 R1, godtatt i svaret; runde 2 R1: NULL = ikke vurdert) ----
     /// <summary>Rettsgrunnlaget for innholdet.</summary>
@@ -50,7 +51,16 @@ public static class Hjemmelsstatus
     /// <summary>[Johanns avgjørelse 2026-11-18 (5): eget merke] Gjenstanden for vedtaket er opphevet (S08).</summary>
     public const string Gjenstandslos = "gjenstandslos";
     public const string Ukjent = "ukjent";
-    public static readonly string[] Statuser = [Aktiv, Opphevet, OpphevetBestemmelse, Viderefort, VidereforingUtlopt, Erstattet, Gjenstandslos, Ukjent];
+    /// <summary>
+    /// [Ny, #503, prosjekteierens klarsignal 2026-12-08] Opphevet med tekstbevis, men opphevingen gis virkning bare for nye tilfeller
+    /// (<see cref="Hjemmelstekstlesing.VirkningBareForNyeTilfeller"/>): «Opphevelsen gis virkning for gaver som ytes 1. januar 2014 eller senere …»
+    /// (arveavgiftsloven 1964, M04 og M06 i #472 måling 2). For de eldre tilfellene gjelder loven etter ordlyden fortsatt, så hjemmelen hverken
+    /// faller (<see cref="Faller"/>) eller bærer fullt ut (<see cref="Baerer"/>). Juristen anbefalte en egen markering framfor ukjent: den viser
+    /// begge sidene og gjetter ikke (måling 2, replikken på M04). Sitatet er opphevingssetningen og setningen som begrenser virkningen, ordrett.
+    /// </summary>
+    public const string OpphevetForNyeTilfeller = "opphevet_for_nye_tilfeller";
+    public static readonly string[] Statuser =
+        [Aktiv, Opphevet, OpphevetBestemmelse, Viderefort, VidereforingUtlopt, Erstattet, Gjenstandslos, Ukjent, OpphevetForNyeTilfeller];
 
     // ---- Bevistrinn for en oppheving lest av teksten (fase 1, m2) ----
     /// <summary>Hel opphevingssetning i en gjeldende primærkilde som har målet i Lovdatas «Endrer»-felt.</summary>
@@ -94,6 +104,9 @@ public static class Hjemmelsstatus
     /// <summary>[Juristrunde 2 R1, modellereren ga juristen rett] Det eneste som bærer, er hjemler med rolle NULL (ikke vurdert).</summary>
     public const string SamletUavklart = "uavklart";
     public const string SamletUkjent = "ukjent";
+    /// <summary>[Ny, #503] Minst én premiss er opphevet bare for nye tilfeller, og ingen faller eller er ukjent. Forskriften kan ha virkning for de
+    /// eldre tilfellene. Om andre hjemler bærer de nye tilfellene, kan ikke leses uten fortolkning (som R6 for blandede hjemler).</summary>
+    public const string SamletOpphevetForNyeTilfeller = OpphevetForNyeTilfeller;
 
     /// <summary>[Ny, #472 PR 4, H15] Rolleregelen for en hjemmel som selv er en forskrift eller et vedtak, når ingen annen regel gir rollen.</summary>
     public const string RolleregelForskriftSomHjemmel = "forskrift_som_hjemmel";
@@ -116,6 +129,9 @@ public static class Hjemmelsstatus
     internal static bool BaererVurdert(HjemmelPremiss p, string effektivStatus) =>
         p.Rolle is not null && !(effektivStatus == Viderefort && p.VidereforingDekning == DokumenttypeIkkeNevnt);
     internal static bool Faller(string status) => status is Opphevet or VidereforingUtlopt;
+
+    /// <summary>[Ny, #503] Hjemmelen er opphevet bare for nye tilfeller: den bærer de eldre tilfellene, men ikke de nye.</summary>
+    internal static bool BaererBareEldre(string status) => status == OpphevetForNyeTilfeller;
 
     /// <summary>
     /// [Ny, #501, prosjekteierens avgjørelse 2026-11-25 etter måling 3, alternativ (a)] Når ingenting faller: minst én premiss bærer bare ved en
@@ -219,6 +235,8 @@ public sealed record SamletHjemmelsstatus(
 /// <b>videreføring utløpt</b> når alle er utløpt.</item>
 /// <item>Noen faller og noen bærer → <b>blandede hjemler</b>, men <b>uavklart</b> når alle som bærer har rolle NULL (runde 2 R1).
 /// [ENDRET, #472 PR 4, H14] Også når de bare bærer ved en videreføring som ikke nevner vedtakstypen (<see cref="Hjemmelsstatus.BaererVurdert"/>).</item>
+/// <item>[Ny, #503] Ingen faller, og minst én er opphevet bare for nye tilfeller → <b>opphevet for nye tilfeller</b>. Faller en annen, teller
+/// den som bærer de eldre tilfellene (blandede hjemler, eller uavklart når rollen ikke er vurdert).</item>
 /// <item>Ellers <b>videreført</b> når minst én er videreført, og <b>aktiv</b>. [ENDRET, #501, prosjekteierens avgjørelse 2026-11-25] Men
 /// <b>uavklart</b> når minst én bare bærer ved en videreføring som ikke nevner vedtakstypen, og ingen som bærer, er vurdert
 /// (<see cref="Hjemmelsstatus.BaererBareUvurdertVidereforing"/>).</item>
@@ -279,7 +297,9 @@ public static class HjemmelsstatusSamlet
         var gjenstandslos = gjenstander.Count > 0 && gjenstander.All(e => e.Status == Hjemmelsstatus.Gjenstandslos);
 
         string samlet;
-        if (premisser.Count == 0 || premisser.Any(p => !Hjemmelsstatus.Baerer(p.Status) && !Hjemmelsstatus.Faller(p.Status)))
+        // [ENDRET, #503] «Opphevet for nye tilfeller» er hverken ukjent, bærer eller faller.
+        if (premisser.Count == 0 || premisser.Any(p => !Hjemmelsstatus.Baerer(p.Status) && !Hjemmelsstatus.Faller(p.Status)
+                                                       && !Hjemmelsstatus.BaererBareEldre(p.Status)))
         {
             samlet = Hjemmelsstatus.SamletUkjent;
         }
@@ -287,7 +307,14 @@ public static class HjemmelsstatusSamlet
         {
             var faller = premisser.Where(p => Hjemmelsstatus.Faller(p.Status)).ToList();
             var baerer = premisser.Where(p => Hjemmelsstatus.Baerer(p.Status)).ToList();
-            if (faller.Count == 0)
+            var eldre = premisser.Where(p => Hjemmelsstatus.BaererBareEldre(p.Status)).ToList();
+            if (faller.Count == 0 && eldre.Count > 0)
+            {
+                // [Ny, #503, prosjekteierens klarsignal 2026-12-08] Svakeste premiss: en hjemmel som er opphevet for nye tilfeller, bærer ikke de nye.
+                // Om en annen hjemmel bærer dem, er ikke lest (R6), så statusen er den samme også når andre premisser bærer.
+                samlet = Hjemmelsstatus.SamletOpphevetForNyeTilfeller;
+            }
+            else if (faller.Count == 0)
             {
                 // [ENDRET, #501, prosjekteierens avgjørelse 2026-11-25 etter måling 3, alternativ (a)] En videreføring med dekningen
                 // «dokumenttype ikke nevnt» bærer ikke alene, heller ikke når ingenting faller. Er alle premissene som bærer, ikke vurdert (samme
@@ -296,7 +323,7 @@ public static class HjemmelsstatusSamlet
                     ? Hjemmelsstatus.SamletUavklart
                     : baerer.Any(p => p.Status == Hjemmelsstatus.Viderefort) ? Hjemmelsstatus.SamletViderefort : Hjemmelsstatus.SamletAktiv;
             }
-            else if (baerer.Count == 0)
+            else if (baerer.Count == 0 && eldre.Count == 0)
             {
                 samlet = faller.All(p => p.Status == Hjemmelsstatus.VidereforingUtlopt)
                     ? Hjemmelsstatus.SamletVidereforingUtlopt : Hjemmelsstatus.SamletHjemmelOpphevet;
@@ -304,7 +331,9 @@ public static class HjemmelsstatusSamlet
             else
             {
                 // [ENDRET, #472 PR 4, H14] «Ikke vurdert» er også en videreføring som ikke nevner vedtakstypen.
-                samlet = baerer.All(p => !Hjemmelsstatus.BaererVurdert(p.Rad, p.Status)) ? Hjemmelsstatus.SamletUavklart : Hjemmelsstatus.SamletBlandede;
+                // [ENDRET, #503] En hjemmel som er opphevet for nye tilfeller, bærer de eldre, og teller her som en som bærer.
+                var baererNoe = baerer.Concat(eldre).ToList();
+                samlet = baererNoe.All(p => !Hjemmelsstatus.BaererVurdert(p.Rad, p.Status)) ? Hjemmelsstatus.SamletUavklart : Hjemmelsstatus.SamletBlandede;
             }
         }
 
@@ -312,7 +341,9 @@ public static class HjemmelsstatusSamlet
         var ks2 = samlet is Hjemmelsstatus.SamletUkjent or Hjemmelsstatus.SamletUavklart
             ? Strukturkanter.Uavklart
             : SvakestePremiss.SvarStatus(svakest?.Kunnskapsstatus);
+        // [ENDRET, #503] Også opphevet for nye tilfeller: at forskriften gjelder for de eldre tilfellene, er en slutning fra ordlyden.
         if (samlet is Hjemmelsstatus.SamletHjemmelOpphevet or Hjemmelsstatus.SamletBlandede or Hjemmelsstatus.SamletVidereforingUtlopt
+                or Hjemmelsstatus.SamletOpphevetForNyeTilfeller
             && SvakestePremiss.Rang(ks2) < SvakestePremiss.Rang(Strukturkanter.Fortolkning))
         {
             ks2 = Strukturkanter.Fortolkning;
@@ -330,6 +361,8 @@ public static class HjemmelsstatusSamlet
         Hjemmelsstatus.SamletViderefort => Hjemmelsstatus.Viderefort,
         Hjemmelsstatus.SamletVidereforingUtlopt => Hjemmelsstatus.VidereforingUtlopt,
         Hjemmelsstatus.SamletHjemmelOpphevet => Hjemmelsstatus.Opphevet,
+        // [Ny, #503] Forskriften som er hjemmel, gjelder bare for eldre tilfeller, og det gjør da også forskriften som bygger på den.
+        Hjemmelsstatus.SamletOpphevetForNyeTilfeller => Hjemmelsstatus.OpphevetForNyeTilfeller,
         _ => Hjemmelsstatus.Ukjent,
     };
 }

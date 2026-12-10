@@ -182,7 +182,8 @@ public static class Hjemmelstekstlesing
     /// Opphevingen leses da som delvis, ikke som avvist av vakten.
     /// <para>[LÅST, #502] Formen «Opphevelsen gis virkning for gaver som ytes 1. januar 2014 eller senere» (lov 13. desember 2013 nr. 110 om
     /// arveavgiftsloven, M04 og M06 i #472 måling 2) er ikke med. Den hører til #503 («opphevet for nye tilfeller»), som ikke er avgjort, og
-    /// lesingen av den er uendret.</para>
+    /// lesingen av den er uendret. [Merknad, #503] Lest i <see cref="VirkningBareForNyeTilfeller"/>: opphevingen er fortsatt hel her, og
+    /// hjemmelsstatusen markerer den som opphevet for nye tilfeller.</para>
     /// </summary>
     public static bool Begrenset(string? tekst, string sitat)
     {
@@ -192,6 +193,33 @@ public static class Hjemmelstekstlesing
         }
         return false;
     }
+
+    /// <summary>
+    /// [Ny, #503, prosjekteierens klarsignal 2026-12-08] <b>Opphevingen gis virkning bare for nye tilfeller.</b> Setningen rett etter
+    /// opphevingssetningen i samme tekst, når den begrenser opphevingens virkning: «Lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver
+    /// (arveavgiftsloven) oppheves. Opphevelsen gis virkning for gaver som ytes 1. januar 2014 eller senere og arv etter dødsfall som skjer
+    /// 1. januar 2014 eller senere.» (lov 13. desember 2013 nr. 110 kap. I første ledd, M04 og M06 i #472 måling 2). For de eldre tilfellene gjelder
+    /// loven etter ordlyden fortsatt. Returnerer setningen ordrett, eller null.
+    /// <para>
+    /// [LÅST, målt i kopien regelide_503 2026-12-08] Formen er smal med vilje. Det er den eneste lesbare formen i korpuset: 18 hjemmelsrader, alle
+    /// til arveavgiftsloven 1964. Setningen må stå rett etter opphevingssetningen, og den må begynne med «Opphevelsen/Opphevingen/Opphevinga» og
+    /// «gis/får/blir gitt/vert gitt (bare) virkning/verknad (bare) for». «Opphevelsen gis likevel virkning for» og «Opphevingen gis også virkning for»
+    /// utvider opphevingen (andre og tredje ledd i samme lov) og leses ikke. «Delegeringen oppheves for saker der …» (#502,
+    /// <see cref="Begrenset"/>) er en annen form, som R8 også bruker, og den er ikke endret her. Andre former («loven gjelder fortsatt for …») gir
+    /// 0 treff blant de opphevende kildene i korpuset og leses ikke (CLAUDE.md §8).
+    /// </para>
+    /// </summary>
+    public static string? VirkningBareForNyeTilfeller(string? tekst, string sitat)
+    {
+        var setninger = Setninger(Normaliser(tekst)).Select(s => s.Trim()).ToList();
+        var i = setninger.IndexOf(sitat.Trim());
+        if (i < 0 || i + 1 >= setninger.Count) return null;
+        return NyeTilfellerRx.IsMatch(setninger[i + 1]) ? setninger[i + 1] : null;
+    }
+
+    private static readonly Regex NyeTilfellerRx = new(
+        @"^(Opphevelsen|Opphevingen|Opphevinga|Oppheving)\s+(gis|får|blir\s+gitt|vert\s+gitt)\s+((bare|berre|kun)\s+)?(virkning|verknad)\s+((bare|berre|kun)\s+)?for\b",
+        RegexOptions.CultureInvariant);
 
     private static readonly Regex BegrensningRx = new(
         @"^(\(\d+\)\s*)?(Delegeringen|Delegasjonen|Vedtaket|Forskriften|Forskrifta|Instruksen|Resolusjonen)\b[^.;]*?"

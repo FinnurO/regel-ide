@@ -3,10 +3,10 @@ import { kildetekst, norskDato, samletTekst, SAMLET_STATUS, STATUS } from './hje
 
 describe('hjemmelsstatus (#472)', () => {
   it('har tekst for alle statusene API-et kan gi', () => {
-    for (const s of ['aktiv', 'opphevet', 'opphevet_bestemmelse', 'viderefort', 'videreforing_utlopt', 'erstattet', 'gjenstandslos', 'ukjent']) {
+    for (const s of ['aktiv', 'opphevet', 'opphevet_bestemmelse', 'viderefort', 'videreforing_utlopt', 'erstattet', 'gjenstandslos', 'ukjent', 'opphevet_for_nye_tilfeller']) {
       expect(STATUS[s]).toBeTruthy();
     }
-    for (const s of ['aktiv', 'viderefort', 'videreforing_utlopt', 'hjemmel_opphevet', 'blandede_hjemler', 'uavklart', 'ukjent']) {
+    for (const s of ['aktiv', 'viderefort', 'videreforing_utlopt', 'hjemmel_opphevet', 'blandede_hjemler', 'uavklart', 'ukjent', 'opphevet_for_nye_tilfeller']) {
       expect(SAMLET_STATUS[s]?.tekst).toBeTruthy();
     }
   });

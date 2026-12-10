@@ -2308,7 +2308,9 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
                     "undertype IS NULL OR (kategori = 'utgatt_aktor' AND undertype IN ('nedlagt_aktor', 'utgatt_navn', 'avgiverformel')) "
                     + "OR (kategori = 'uklarhet_hull' AND undertype IN ('hull', 'upresis_henvisning', 'publiseringsfeil_kilde')) "
                     // [Ny, #472 PR 2] HjemmelOpphevetFunnregel.Undertyper.
-                    + "OR (kategori = 'hjemmel_opphevet' AND undertype IN ('hjemmel_opphevet', 'blandede_hjemler', 'uavklart', 'videreforing_utlopt', 'gjenstandslos'))");
+                    // [ENDRET, #503] opphevet_for_nye_tilfeller (gis bare når bryteren RegelIde:Hjemmelsstatus:OpphevetForNyeTilfellerGirFunn er på).
+                    + "OR (kategori = 'hjemmel_opphevet' AND undertype IN ('hjemmel_opphevet', 'blandede_hjemler', 'uavklart', 'videreforing_utlopt', 'gjenstandslos', "
+                    + "'opphevet_for_nye_tilfeller'))");
                 t.HasCheckConstraint("ck_funn_status",
                     "status IN ('oppdaget', 'juristvurdert', 'godkjent_for_publisering', 'forklart_bort')");
                 // [ENDRET, #429 PR 3] 'maskinregel': funn som en maskinregel har forklart bort (Funn.Maskinregel).
@@ -2450,11 +2452,13 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.ToTable("hjemmelsstatus", t =>
             {
                 t.HasCheckConstraint("ck_hjemmelsstatus_rolle", "rolle IS NULL OR rolle IN ('materiell', 'kompetanseledd', 'overgangsgrunnlag', 'gjenstand')");
+                // [ENDRET, #503] opphevet_for_nye_tilfeller, med samme krav til bevis som opphevet.
                 t.HasCheckConstraint("ck_hjemmelsstatus_status",
-                    "status IN ('aktiv', 'opphevet', 'opphevet_bestemmelse', 'viderefort', 'videreforing_utlopt', 'erstattet', 'gjenstandslos', 'ukjent')");
+                    "status IN ('aktiv', 'opphevet', 'opphevet_bestemmelse', 'viderefort', 'videreforing_utlopt', 'erstattet', 'gjenstandslos', 'ukjent', "
+                    + "'opphevet_for_nye_tilfeller')");
                 t.HasCheckConstraint("ck_hjemmelsstatus_bevistrinn", "bevistrinn IS NULL OR bevistrinn IN ('E1', 'E1u', 'E2', 'EN_LTI')");
                 t.HasCheckConstraint("ck_hjemmelsstatus_oppheving",
-                    "status NOT IN ('opphevet', 'viderefort', 'videreforing_utlopt', 'erstattet', 'gjenstandslos') "
+                    "status NOT IN ('opphevet', 'viderefort', 'videreforing_utlopt', 'erstattet', 'gjenstandslos', 'opphevet_for_nye_tilfeller') "
                     + "OR (bevistrinn IS NOT NULL AND opphevet_av_sitat IS NOT NULL AND opphevet_av_eid IS NOT NULL)");
                 t.HasCheckConstraint("ck_hjemmelsstatus_bevis_sitat", "bevistrinn IS NULL OR opphevet_av_sitat IS NOT NULL");
                 t.HasCheckConstraint("ck_hjemmelsstatus_videreforing",

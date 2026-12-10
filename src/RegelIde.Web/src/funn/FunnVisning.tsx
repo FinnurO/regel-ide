@@ -41,6 +41,8 @@ export const UNDERTYPE_TEKST: Record<string, string> = {
   uavklart: 'De andre hjemlene ikke vurdert',
   videreforing_utlopt: 'Videreføringen er utløpt',
   gjenstandslos: 'Gjenstandsløs',
+  // [Ny, #503] Gis bare når bryteren RegelIde:Hjemmelsstatus:OpphevetForNyeTilfellerGirFunn er på.
+  opphevet_for_nye_tilfeller: 'Opphevet for nye tilfeller',
 };
 
 export const UNDERTYPER: Record<FunnKategori, string[]> = {

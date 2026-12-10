@@ -117,7 +117,9 @@ export default function FunnDetalj() {
   const sporOmHjemmel = delPremissmangler(funn.premissmangler).hjemmel.length > 0 || hjemmelpunkt(funn) !== undefined
     || funn.kategori === 'hjemmel_opphevet';
   // [Ny, #472 PR 2] «Ny hjemmel» for alle undertyper unntatt gjenstandsløs (premissporten).
-  const sporOmNyHjemmel = funn.kategori === 'hjemmel_opphevet' && funn.undertype !== 'gjenstandslos';
+  // [ENDRET, #503] Heller ikke for «opphevet for nye tilfeller» (FunnTjeneste: den gamle hjemmelen står for de eldre tilfellene).
+  const sporOmNyHjemmel = funn.kategori === 'hjemmel_opphevet' && funn.undertype !== 'gjenstandslos'
+    && funn.undertype !== 'opphevet_for_nye_tilfeller';
   // [Ny, #472 PR 4] «Gjeldende status» når premissporten melder at bare den kunngjorte versjonen er i korpus, eller juristen alt har svart.
   const sporOmGjeldendeStatus = delPremissmangler(funn.premissmangler).kunngjort.length > 0 || gjeldendeStatuspunkt(funn) !== undefined;
 
