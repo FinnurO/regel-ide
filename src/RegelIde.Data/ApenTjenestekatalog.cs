@@ -354,13 +354,16 @@ public static class ApenTjenestekatalogJsonLd
             ["dct:license"] = Iri(Lisens),
             ["dct:language"] = Liste([Iri(Bokmal)]),
             ["dct:spatial"] = Liste([Iri(Norge)]),
-            ["dct:isPartOf"] = Iri(valg.BasisUrl + "catalog.jsonld"),
+            // dct:isPartOf er ikke brukt: i CPSV-AP-NO 1.2 peker den på en annen tjeneste, ikke på katalogen (SHACL-brudd, docs/38 §5).
         };
 
         // Kompetent organ: aktørene i premissene med rollen ansvarlig. Finnes ingen (aktøren mangler i katalogen), står hullet i ri:kjentHull.
         var ansvarlige = t.Premisser.Where(p => p.Rolle == Tjenestenivaer.Ansvarlig && p.Fra is not null).Select(p => p.Fra!)
             .DistinctBy(a => AktorIri(a, valg)).ToList();
         o["cv:hasCompetentAuthority"] = Liste(ansvarlige.Select(a => (JsonNode)Organisasjon(a, valg)));
+        // cv:ownedBy er påkrevd for cpsvno:Service, som cpsv:PublicService er en underklasse av (cpsvno.ttl, SHACL 1.2). Eieren er den samme
+        // ansvarlige aktøren; det finnes ingen annen kilde for eierskap i modellen, og ingen gjettes.
+        o["cv:ownedBy"] = Liste(ansvarlige.Select(a => (JsonNode)Iri(AktorIri(a, valg))));
 
         var allehjemler = t.Hjemler.Concat(t.Vilkar.SelectMany(v => v.Hjemler)).Concat(t.Premisser.Select(p => p.Hjemmel).OfType<KatalogHjemmel>()).ToList();
         o["cv:hasLegalResource"] = Liste(allehjemler.GroupBy(ParagrafIri).Select(g => (JsonNode)Regelverk(g)));
@@ -455,6 +458,8 @@ public static class ApenTjenestekatalogJsonLd
             {
                 ["@id"] = "https://finnuro.github.io/regel-ide/",
                 ["@type"] = "foaf:Agent",
+                ["dct:identifier"] = "https://finnuro.github.io/regel-ide/",
+                ["dct:title"] = Tekst("Regel-IDE"),
                 ["foaf:name"] = Tekst("Regel-IDE"),
             },
             ["cv:contactPoint"] = Liste([Kontaktpunkt(null)]),

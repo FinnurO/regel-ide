@@ -1,0 +1,587 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcatno": "https://data.norge.no/vocabulary/dcatno#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ri": "https://finnuro.github.io/regel-ide/ns/rettighet#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/avlastning.jsonld",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/avlastning.jsonld",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Avlastning"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov, skal kommunen tilby nødvendig pårørendestøtte, blant annet avlastningstiltak. Den som har omsorgsarbeidet, kan kreve at kommunen treffer vedtak om tiltak for å lette omsorgsbyrden. Hvilke tiltak som gis, avgjør kommunen; det er ingen egen rett til avlastning som sådan, unntatt avlastning organisert som BPA."
+  },
+  "owl:versionInfo": "1.0.0",
+  "dct:modified": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Kommune (hver for sitt område)"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "ri:aktortype": "klasse",
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 3-6"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§3-6/ledd-1",
+        "§3-6/ledd-1/punkt-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/2011-06-24-30/§3-6"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 2-8"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§2-8/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1999-07-02-63/§2-8"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-7",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-7",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 2-7"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§2-7/ledd-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1999-07-02-63/§2-7"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 7-2"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§7-2/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1999-07-02-63/§7-2"
+      }
+    }
+  ],
+  "ri:hjemmel": [
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      },
+      "ri:eId": "§3-6/ledd-1/punkt-2",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 3-6 første ledd punkt 2"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+      },
+      "ri:eId": "§2-8/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 2-8 første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+      },
+      "ri:eId": "§2-7/ledd-2",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 2-7 andre ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-7"
+      }
+    }
+  ],
+  "cv:holdsRequirement": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/avlastning.jsonld#v1",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/avlastning.jsonld#v1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Særlig tyngende omsorgsarbeid"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Søkeren har særlig tyngende omsorgsarbeid."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "skjonnsbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+          },
+          "ri:eId": "§3-6/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "helse- og omsorgstjenesteloven § 3-6 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§2-8/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 2-8 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/avlastning.jsonld#v2",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/avlastning.jsonld#v2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Avlastningen er nødvendig"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Avlastningstiltaket er nødvendig pårørendestøtte. Kommunen vurderer hva som skal gis, og hvor mye."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "skjonnsbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+          },
+          "ri:eId": "§3-6/ledd-1/punkt-2",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "helse- og omsorgstjenesteloven § 3-6 første ledd punkt 2"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6"
+          }
+        }
+      ]
+    }
+  ],
+  "cv:isGroupedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "@type": "cv:LifeEvent",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Alvorlig sykt barn"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne. Ordlyden følger pasient- og brukerrettighetsloven § 2-5 c og helse- og omsorgstjenesteloven § 7-2 a første ledd."
+      },
+      "dct:type": [
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#becoming-a-caretaker"
+        },
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#facing-an-emergency-or-health-problem"
+        }
+      ],
+      "cv:contactPoint": [
+        {
+          "@type": "cv:ContactPoint",
+          "cv:contactPage": {
+            "@id": "https://github.com/FinnurO/regel-ide/issues"
+          }
+        }
+      ],
+      "ri:merknad": {
+        "@language": "nb",
+        "@value": "Digdirs vokabular for livshendelsestyper (lest 2026-12-11, 15 begreper, sist endret 2023-03-09) har ikke noe begrep for et alvorlig sykt barn. Nærmest er «å bli en omsorgsperson» (omsorg for en annen enn et nytt barn, for eksempel en funksjonshemmet) og «å møte en nødsituasjon / et helseproblem». Livshendelsen er derfor definert her og typet med begge."
+      }
+    }
+  ],
+  "cv:contactPoint": [
+    {
+      "@type": "cv:ContactPoint",
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Helse- og omsorgstjenesten i kommunen der familien bor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om avlastningstiltak"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om avlastningstiltak"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/service-output-type#rights"
+      }
+    }
+  ],
+  "cpsvno:hasOutputType": {
+    "@id": "https://data.norge.no/vocabulary/service-output-type#rights"
+  },
+  "cv:sector": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/HEAL"
+    }
+  ],
+  "cv:hasChannel": [],
+  "ri:ansvarlig": [
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "ansvarlig",
+      "ri:kategori": "F",
+      "ri:type": "sorge_for",
+      "ri:aktor": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Kommune (hver for sitt område)"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:aktortype": "klasse",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "tilby nødvendig pårørendestøtte til personer med særlig tyngende omsorgsarbeid, blant annet opplæring og veiledning, avlastningstiltak og omsorgsstønad"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+        },
+        "ri:eId": "§3-6/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "helse- og omsorgstjenesteloven § 3-6 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "tekstfunn"
+    },
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "ansvarlig",
+      "ri:kategori": "K",
+      "ri:type": "vedtak",
+      "ri:aktor": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Kommune (hver for sitt område)"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:aktortype": "klasse",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "vedtak om tiltak for å lette omsorgsbyrden for den som har særlig tyngende omsorgsarbeid"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+        },
+        "ri:eId": "§2-8/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "pasient- og brukerrettighetsloven § 2-8 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "tekstfunn"
+    }
+  ],
+  "ri:klageinstans": [
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "klageinstans",
+      "ri:kategori": "K",
+      "ri:type": "klage",
+      "ri:aktor": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Statsforvalter (hver for sitt område)"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:aktortype": "klasse"
+      },
+      "ri:motpart": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Kommune (hver for sitt område)"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:aktortype": "klasse",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "kommunens enkeltvedtak og avgjørelser etter pasient- og brukerrettighetsloven kapittel 2"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+        },
+        "ri:eId": "§7-2/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "tekstfunn"
+    }
+  ],
+  "ri:handling": [
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Søke kommunen om avlastning"
+      },
+      "ri:handlingstype": "soke",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "Kommunens søknadsskjema (lokale skjema er koblet til masteren som forslag)"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§2-8/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 2-8 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Klage til statsforvalteren"
+      },
+      "ri:handlingstype": "klage",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "Sendes til kommunen, som traff vedtaket"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§7-2/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§7-5/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 7-5 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-5"
+          }
+        }
+      ]
+    }
+  ],
+  "ri:malgruppe": [
+    {
+      "@language": "nb",
+      "@value": "Personer med særlig tyngende omsorgsarbeid (her: foreldre til et alvorlig sykt eller funksjonshemmet barn)"
+    }
+  ],
+  "ri:tjenestenivaa": "master",
+  "ri:gjelderForvaltningsniva": "kommune",
+  "ri:godkjenning": "faglig_vurdert",
+  "ri:kjentHull": [
+    {
+      "@language": "nb",
+      "@value": "Retten til brukerstyrt personlig assistanse omfatter avlastning for foreldre til hjemmeboende barn under 18 år med nedsatt funksjonsevne (pasient- og brukerrettighetsloven § 2-1 d første ledd). Det står under BPA."
+    }
+  ]
+}

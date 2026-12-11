@@ -1,0 +1,223 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcatno": "https://data.norge.no/vocabulary/dcatno#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ri": "https://finnuro.github.io/regel-ide/ns/rettighet#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/catalog.jsonld",
+  "@type": "dcat:Catalog",
+  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/catalog.jsonld",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Rettigheter for familier med alvorlig sykt eller funksjonshemmet barn"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Tolv rettigheter fra Nav, helseforetakene og kommunen for familier med et barn som er alvorlig sykt, skadet eller har nedsatt funksjonsevne. Hver rettighet har hjemmel ned på ledd i lov eller forskrift, hvem som gir den, klageinstans og vilkår. Maskinelt forslag fra Regel-IDE, kontrollert av en KI-jurist i to runder, ikke av et menneske."
+  },
+  "dct:publisher": {
+    "@id": "https://finnuro.github.io/regel-ide/",
+    "@type": "foaf:Agent",
+    "dct:identifier": "https://finnuro.github.io/regel-ide/",
+    "dct:title": {
+      "@language": "nb",
+      "@value": "Regel-IDE"
+    },
+    "foaf:name": {
+      "@language": "nb",
+      "@value": "Regel-IDE"
+    }
+  },
+  "cv:contactPoint": [
+    {
+      "@type": "cv:ContactPoint",
+      "cv:contactPage": {
+        "@id": "https://github.com/FinnurO/regel-ide/issues"
+      }
+    }
+  ],
+  "owl:versionInfo": "1.0.0",
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+  },
+  "dct:modified": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "foaf:homepage": {
+    "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/"
+  },
+  "dcatno:containsService": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pleiepenger.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Pleiepenger ved sykt barn"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Opplæringspenger"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/omsorgsdager.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Utvidet rett til omsorgsdager (omsorgspenger)"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpestonad.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Hjelpestønad"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/grunnstonad.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Grunnstønad"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Hjelpemidler fra Nav"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Dekning av utgifter til pasientreiser"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/avlastning.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Avlastning"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/omsorgsstonad.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Omsorgsstønad"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/bpa.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Brukerstyrt personlig assistanse (BPA)"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Barnekoordinator"
+      }
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/individuell-plan.jsonld",
+      "@type": "cpsv:PublicService",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Individuell plan"
+      }
+    }
+  ],
+  "dcatno:containsEvent": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "@type": "cv:LifeEvent",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Alvorlig sykt barn"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne. Ordlyden følger pasient- og brukerrettighetsloven § 2-5 c og helse- og omsorgstjenesteloven § 7-2 a første ledd."
+      },
+      "dct:type": [
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#becoming-a-caretaker"
+        },
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#facing-an-emergency-or-health-problem"
+        }
+      ],
+      "cv:contactPoint": [
+        {
+          "@type": "cv:ContactPoint",
+          "cv:contactPage": {
+            "@id": "https://github.com/FinnurO/regel-ide/issues"
+          }
+        }
+      ],
+      "ri:merknad": {
+        "@language": "nb",
+        "@value": "Digdirs vokabular for livshendelsestyper (lest 2026-12-11, 15 begreper, sist endret 2023-03-09) har ikke noe begrep for et alvorlig sykt barn. Nærmest er «å bli en omsorgsperson» (omsorg for en annen enn et nytt barn, for eksempel en funksjonshemmet) og «å møte en nødsituasjon / et helseproblem». Livshendelsen er derfor definert her og typet med begge."
+      }
+    }
+  ],
+  "ri:presisjon": {
+    "@type": "ri:Presisjon",
+    "ri:regel": "tjenestefasit-sykt-barn",
+    "ri:riktige": 103,
+    "ri:n": 111,
+    "ri:verdi": 0.928,
+    "ri:wilson95": [
+      0.86,
+      0.96
+    ],
+    "ri:dato": "2026-12-11",
+    "ri:maltAv": "ki-jurist",
+    "ri:kilde": "data/fasit/tjenester/juristrunde/sykt-barn/runde2-utfordringer.json"
+  }
+}

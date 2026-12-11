@@ -1,0 +1,784 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcatno": "https://data.norge.no/vocabulary/dcatno#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ri": "https://finnuro.github.io/regel-ide/ns/rettighet#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Dekning av utgifter til pasientreiser"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra helsetjenester, først og fremst spesialisthelsetjenester, men også blant annet tjenester etter folketrygdloven kapittel 5, helsestasjon og familievernkontor. Innen bostedsregionen dekkes reiser til alle spesialisthelsetjenester; ellers regnes stønaden som hovedregel ut fra nærmeste sted helsetjenesten kan gis. Barn under 18 år og ledsagere betaler ikke egenandel."
+  },
+  "owl:versionInfo": "1.0.0",
+  "dct:modified": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [],
+  "cv:ownedBy": [],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 2-6"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§2-6/ledd-1",
+        "§2-6/ledd-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1999-07-02-63/§2-6"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 1a"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#regulation"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§1a/ledd-1",
+        "§1a/ledd-2/punkt-1",
+        "§1a/ledd-2/punkt-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§1a"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 17"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#regulation"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§17/ledd-1",
+        "§17/ledd-1/punkt-1",
+        "§17/ledd-3"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§17"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§24",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§24",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 24"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#regulation"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§24/ledd-3/punkt-1",
+        "§24/ledd-3/punkt-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§24"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 25"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#regulation"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§25/ledd-1",
+        "§25/ledd-2",
+        "§25/ledd-3"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§25"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-1a",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-1a",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "spesialisthelsetjenesteloven § 2-1a"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§2-1a/ledd-1/punkt-6"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1999-07-02-61/§2-1a"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§7",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§7",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 7"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#regulation"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§7/ledd-1/punkt-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§7"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§8",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§8",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 8"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#regulation"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§8/ledd-1",
+        "§8/ledd-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§8"
+      }
+    }
+  ],
+  "ri:hjemmel": [
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+      },
+      "ri:eId": "§2-6/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 2-6 første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+      },
+      "ri:eId": "§2-6/ledd-2",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 2-6 andre ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+      },
+      "ri:eId": "§1a/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 1a første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+      },
+      "ri:eId": "§17/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 17 første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+      },
+      "ri:eId": "§24/ledd-3/punkt-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 24 tredje ledd punkt 1"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§24"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+      },
+      "ri:eId": "§24/ledd-3/punkt-2",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 24 tredje ledd punkt 2"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§24"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+      },
+      "ri:eId": "§25/ledd-3",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 25 tredje ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+      },
+      "ri:eId": "§1a/ledd-2/punkt-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 1a andre ledd punkt 1"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+      },
+      "ri:eId": "§1a/ledd-2/punkt-2",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasientreiseforskriften § 1a andre ledd punkt 2"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor"
+      },
+      "ri:eId": "§2-1a/ledd-1/punkt-6",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "spesialisthelsetjenesteloven § 2-1a første ledd punkt 6"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-1a"
+      }
+    }
+  ],
+  "cv:holdsRequirement": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v1",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Reise til spesialisthelsetjeneste finansiert av et regionalt helseforetak"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Reisen gjelder en helsetjeneste etter spesialisthelsetjenesteloven som et regionalt helseforetak finansierer, eller en annen helsetjeneste loven eller forskriften nevner."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§2-6/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 2-6 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+          },
+          "ri:eId": "§1a/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasientreiseforskriften § 1a første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v2",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Medisinsk eller behandlingsmessig nødvendig"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Helsetjenesten er nødvendig av medisinske eller behandlingsmessige grunner."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "skjonnsbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+          },
+          "ri:eId": "§7/ledd-1/punkt-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasientreiseforskriften § 7 første ledd punkt 1"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§7"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v3",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Reiseveien er minst 10 km"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Beregnet reisevei er minst 10 km, og pasienten kan ikke reise med rutegående transport til lokal minstetakst. Unntak ved øyeblikkelig hjelp eller når helsepersonell har attestert at helsetilstanden krever drosje eller bil."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+          },
+          "ri:eId": "§8/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasientreiseforskriften § 8 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§8"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+          },
+          "ri:eId": "§8/ledd-2",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasientreiseforskriften § 8 andre ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§8"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v4",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Ledsager av medisinske grunner"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "En ledsager får stønad når pasienten av medisinske eller behandlingsmessige grunner trenger ledsager. Behandleren bekrefter behovet."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "skjonnsbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+          },
+          "ri:eId": "§17/ledd-1/punkt-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasientreiseforskriften § 17 første ledd punkt 1"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+          },
+          "ri:eId": "§17/ledd-3",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasientreiseforskriften § 17 tredje ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v5",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#v5",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Krav innen seks måneder"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Kravet settes fram senest seks måneder etter at det tidligst kunne vært satt fram, med unntak opptil tre år."
+      },
+      "ri:vilkarstype": "formell",
+      "ri:vurderingstype": "hybrid",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+          },
+          "ri:eId": "§25/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasientreiseforskriften § 25 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+          },
+          "ri:eId": "§25/ledd-2",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasientreiseforskriften § 25 andre ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25"
+          }
+        }
+      ]
+    }
+  ],
+  "cv:isGroupedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "@type": "cv:LifeEvent",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Alvorlig sykt barn"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne. Ordlyden følger pasient- og brukerrettighetsloven § 2-5 c og helse- og omsorgstjenesteloven § 7-2 a første ledd."
+      },
+      "dct:type": [
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#becoming-a-caretaker"
+        },
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#facing-an-emergency-or-health-problem"
+        }
+      ],
+      "cv:contactPoint": [
+        {
+          "@type": "cv:ContactPoint",
+          "cv:contactPage": {
+            "@id": "https://github.com/FinnurO/regel-ide/issues"
+          }
+        }
+      ],
+      "ri:merknad": {
+        "@language": "nb",
+        "@value": "Digdirs vokabular for livshendelsestyper (lest 2026-12-11, 15 begreper, sist endret 2023-03-09) har ikke noe begrep for et alvorlig sykt barn. Nærmest er «å bli en omsorgsperson» (omsorg for en annen enn et nytt barn, for eksempel en funksjonshemmet) og «å møte en nødsituasjon / et helseproblem». Livshendelsen er derfor definert her og typet med begge."
+      }
+    }
+  ],
+  "cv:contactPoint": [
+    {
+      "@type": "cv:ContactPoint",
+      "cv:contactPage": {
+        "@id": "https://www.helsenorge.no/pasientreiser/"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om reisestønad"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om reisestønad"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/service-output-type#financial-benefit"
+      }
+    }
+  ],
+  "cpsvno:hasOutputType": {
+    "@id": "https://data.norge.no/vocabulary/service-output-type#financial-benefit"
+  },
+  "cv:sector": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/HEAL"
+    }
+  ],
+  "cv:hasChannel": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#kanal-1",
+      "@type": "cv:Channel",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld#kanal-1",
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/service-channel-type#homepage"
+      },
+      "vcard:hasURL": {
+        "@id": "https://www.helsenorge.no/pasientreiser/"
+      }
+    }
+  ],
+  "ri:ansvarlig": [],
+  "ri:klageinstans": [],
+  "ri:handling": [
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Søke om refusjon av reiseutgifter"
+      },
+      "ri:handlingstype": "soke",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "helsenorge.no"
+          },
+          "vcard:hasURL": {
+            "@id": "https://www.helsenorge.no/pasientreiser/"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor"
+          },
+          "ri:eId": "§25/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasientreiseforskriften § 25 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Klage til statsforvalteren"
+      },
+      "ri:handlingstype": "klage",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "Sendes til den som traff vedtaket"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§7-2/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§7-5/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 7-5 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-5"
+          }
+        }
+      ]
+    }
+  ],
+  "ri:malgruppe": [
+    {
+      "@language": "nb",
+      "@value": "Pasienten (barnet) og nødvendig ledsager"
+    }
+  ],
+  "ri:tjenestenivaa": "master",
+  "ri:gjelderForvaltningsniva": "stat",
+  "ri:godkjenning": "faglig_vurdert",
+  "ri:kjentHull": [
+    {
+      "@language": "nb",
+      "@value": "Klassene «regionalt helseforetak» og «helseforetak» finnes ikke i katalogen (de fire regionale helseforetakene finnes som aktører). Ansvarlig og klageinstans står derfor som hull til klassene er opprettet i aktørkøen, og importen kjøres på nytt."
+    },
+    {
+      "@language": "nb",
+      "@value": "KL-FORVALTNINGSNIVA har ingen kode for helseforetak. Masteren har nivået «stat» (statens overordnede ansvar, spesialisthelsetjenesteloven § 2-1)."
+    },
+    {
+      "@language": "nb",
+      "@value": "Premiss ansvarlig: F sorge_for fra klasse:regionalt helseforetak (sphl §2-1a/ledd-1/punkt-6): Aktøren «regionalt helseforetak» (klasse) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
+    },
+    {
+      "@language": "nb",
+      "@value": "Premiss ansvarlig: K vedtak fra klasse:helseforetak (pasientreise §9/ledd-1/punkt-2): Aktøren «helseforetak» (klasse) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
+    },
+    {
+      "@language": "nb",
+      "@value": "Premiss ansvarlig: P betaling fra klasse:regionalt helseforetak (pasientreise §25/ledd-3): Aktøren «regionalt helseforetak» (klasse) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
+    },
+    {
+      "@language": "nb",
+      "@value": "Premiss klageinstans: K klage fra klasse:statsforvalter til klasse:helseforetak (pbrl §7-2/ledd-1): Aktøren «helseforetak» (klasse) finnes ikke i katalogen. Den opprettes i aktørkøen; kjør importen på nytt etterpå."
+    }
+  ]
+}

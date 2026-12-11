@@ -87,6 +87,9 @@ public class ApenTjenestekatalogJsonLdTests
         Assert.Equal("https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782", (string?)nav["@id"]);
         Assert.Equal(("cv:PublicOrganisation", "Arbeids- og velferdsetaten"), ((string?)nav["@type"], (string?)nav["skos:prefLabel"]!["@value"]));
         Assert.NotNull(nav["dct:spatial"]);
+        Assert.Equal("https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+            (string?)Fil("pleiepenger.jsonld")["cv:ownedBy"]![0]!["@id"]); // påkrevd for cpsvno:Service
+        Assert.Null(Fil("pleiepenger.jsonld")["dct:isPartOf"]); // peker på en tjeneste i CPSV-AP-NO, ikke på katalogen
 
         var kommune = Fil("avlastning.jsonld")["cv:hasCompetentAuthority"]!.AsArray().Single()!;
         Assert.Equal("https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune", (string?)kommune["@id"]);
