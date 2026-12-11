@@ -9,7 +9,24 @@ public sealed record TjenestefasitFil(
     [property: JsonPropertyName("rettskilde")] string Rettskilde,
     [property: JsonPropertyName("eli")] string Eli,
     [property: JsonPropertyName("kilder")] Dictionary<string, string> Kilder,
-    [property: JsonPropertyName("tjenester")] IReadOnlyList<TjenestefasitRad> Tjenester);
+    [property: JsonPropertyName("tjenester")] IReadOnlyList<TjenestefasitRad> Tjenester,
+    // [Ny, pilot sykt barn] Metadata for den åpne katalogen (docs/38 §5). Bare eksporten leser den.
+    [property: JsonPropertyName("katalog")] TjenestefasitKatalog? Katalog = null);
+
+/// <summary>[Ny, pilot sykt barn, prosjekteierens avgjørelse 2026-12-11] Katalogens tittel og beskrivelse, og livshendelsene tjenestene viser
+/// til, med typer i Digdirs vokabular (https://data.norge.no/vocabulary/life-event-type).</summary>
+public sealed record TjenestefasitKatalog(
+    [property: JsonPropertyName("id")] string Id,
+    [property: JsonPropertyName("tittel")] string Tittel,
+    [property: JsonPropertyName("beskrivelse")] string Beskrivelse,
+    [property: JsonPropertyName("livshendelser")] IReadOnlyList<TjenestefasitLivshendelse> Livshendelser);
+
+public sealed record TjenestefasitLivshendelse(
+    [property: JsonPropertyName("navn")] string Navn,
+    [property: JsonPropertyName("id")] string Id,
+    [property: JsonPropertyName("beskrivelse")] string Beskrivelse,
+    [property: JsonPropertyName("typer")] IReadOnlyList<string> Typer,
+    [property: JsonPropertyName("merknad")] string? Merknad);
 
 public sealed record TjenestefasitRad(
     [property: JsonPropertyName("id")] string Id,

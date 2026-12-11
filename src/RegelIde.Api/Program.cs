@@ -84,6 +84,7 @@ builder.Services.AddScoped<RegelIde.Data.Strukturkonvertering.KiStrukturkonverte
 builder.Services.AddScoped<OmradeOppslagTjeneste>();
 builder.Services.AddScoped<KjedeTjeneste>();
 builder.Services.AddScoped<TjenestefasitImport>(); // [Ny, barnehagedemoen PR 3]
+builder.Services.AddScoped<ApenTjenestekatalogTjeneste>(); // [Ny, pilot sykt barn, 2026-12-11]
 builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b]
 builder.Services.AddScoped<KommunaltReglementImport>(); // [Ny, barnehagedemoen PR 6]
 builder.Services.AddScoped<KommunaltOrganImport>(); // [Ny, barnehagedemoen PR 6] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
@@ -1400,6 +1401,41 @@ app.MapPost("/api/fasit/tjenester/skjemakobling", async (string? fil, bool? torr
     })
     .WithName("KjorSkjemakobling")
     .WithSummary("Barnehagedemoen PR 3b — foreslår koblinger fra kommunenes skjema til mastertjenestene etter reglene. Tørrkjøring er standard.");
+
+// [Ny, pilot sykt barn, prosjekteierens avgjørelse 2026-12-11] Den åpne tjenestekatalogen (docs/38 §5): CPSV-AP-NO 1.2 som JSON-LD, én fil
+// per tjeneste fra fasitfila og catalog.jsonld. Leser bare basen. Uten ?skriv=true returneres filene; med skriv=true skrives de til
+// RegelIde:Katalogmappe (standard: nettside/katalog/tjenester i repoet), som publiseres på GitHub Pages når PR-en er flettet. Skrivingen
+// rører filer, ikke basen, og kjøres bare når den kalles (ingen oppstartsjobb, CLAUDE.md §4).
+app.MapPost("/api/katalog/apen/eksport", async (string? fil, string? versjon, DateOnly? dato, string? basisUrl, bool? skriv, HttpRequest request,
+        RegelIdeDbContext db, ApenTjenestekatalogTjeneste katalog, IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var filnavn = string.IsNullOrWhiteSpace(fil) ? "sykt-barn.json" : Path.GetFileName(fil);
+        var mappe = konfig["RegelIde:Tjenestefasitmappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", TjenestefasitImport.Mappe));
+        var sti = Path.Combine(mappe, filnavn);
+        if (!File.Exists(sti)) return Results.NotFound(new { feil = $"Fant ikke {sti}." });
+        var fasit = TjenestefasitImport.Les(sti);
+        if (fasit.Katalog is null) return Results.BadRequest(new { feil = $"{filnavn} har ingen «katalog»-blokk." });
+        var valg = new KatalogValg(versjon ?? "1.0.0", dato ?? DateOnly.FromDateTime(DateTime.UtcNow), basisUrl ?? KatalogValg.StandardBasisUrl);
+        var tjenester = await katalog.HentAsync(filnavn, fasit, ct);
+        var filer = ApenTjenestekatalogJsonLd.Bygg(fasit, tjenester, valg);
+        if (skriv != true)
+        {
+            return Results.Ok(new { valg, tjenester = tjenester.Count, filer = filer.ToDictionary(f => f.Key, f => (object)f.Value) });
+        }
+        var utmappe = konfig["RegelIde:Katalogmappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "nettside", "katalog", "tjenester"));
+        Directory.CreateDirectory(utmappe);
+        foreach (var (navn, innhold) in filer)
+        {
+            await File.WriteAllTextAsync(Path.Combine(utmappe, navn), ApenTjenestekatalogJsonLd.Serialiser(innhold), new System.Text.UTF8Encoding(false), ct);
+        }
+        return Results.Ok(new { valg, tjenester = tjenester.Count, skrevet = filer.Keys, mappe = utmappe });
+    })
+    .WithName("EksporterApenTjenestekatalog")
+    .WithSummary("Pilot sykt barn — den åpne katalogen (CPSV-AP-NO 1.2 JSON-LD og DCAT-katalog) for tjenestene i en fasitfil. ?skriv=true skriver filene.");
 
 app.MapGet("/api/tjenester-masterforslag", async (Guid? master, Guid? virksomhet, string? status, RegelIdeDbContext db, CancellationToken ct) =>
     {
