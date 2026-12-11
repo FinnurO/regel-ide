@@ -2182,7 +2182,7 @@
         "dato": "2026-12-11",
         "kilde": "data/fasit/tjenester/juristrunde/sykt-barn/runde2-utfordringer.json",
         "utvalg": "Alle 111 kort i den rettede fasiten (12 hjemmelkort, 18 ansvarlig, 18 klageinstans, 63 vilkår), samme rettigheter som runde 1 (optimistisk: rettet etter runde 1). Holder = riktig, innvending = feil.",
-        "sak": "PILOT-SYKT-BARN",
+        "sak": "#561",
         "malt_av": "ki-jurist"
       },
       "tidligere": [
@@ -2197,7 +2197,7 @@
           "dato": "2026-12-11",
           "kilde": "data/fasit/tjenester/juristrunde/sykt-barn/runde1-utfordringer.json",
           "utvalg": "Alle 99 kort i forslaget før rettingene, uten modellererens begrunnelser; 1 kontroller utenfor nevneren. Holder = riktig, innvending (7 middels, 22 lav) = feil.",
-          "sak": "PILOT-SYKT-BARN",
+          "sak": "#561",
           "malt_av": "ki-jurist"
         }
       ],
