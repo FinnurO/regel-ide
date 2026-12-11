@@ -96,6 +96,10 @@ public class HelseforetakKlasserTests(EmbeddedPostgresFixture fixture)
 
         var andre = await tjeneste.KjorAsync(true, "test", liste);
         Assert.All(andre.Tall.Values, v => Assert.Equal(0, v));
+
+        // Rydd: andre tester i samlingen (aktørkøen) skal ikke se klassene herfra, uansett rekkefølge.
+        await db.Begreper.Where(b => b.OppdagelsesKilde == HelseforetakKlasserTjeneste.OppdagelsesKilde && b.Entitetsstatus == "gjeldende")
+            .ExecuteUpdateAsync(x => x.SetProperty(b => b.Entitetsstatus, "arkivert"));
     }
 
     private static Task ArkiverAndreAsync(RegelIdeDbContext db) =>
