@@ -2793,7 +2793,16 @@ public sealed class DatasettVerdiEntitet
 public sealed class VilkarEntitet
 {
     public Guid Id { get; set; }
-    public required Guid VirksomhetId { get; set; }
+
+    /// <summary>[ENDRET, pilot sykt barn, prosjekteierens avgjørelse 2026-12-11] Nullbar. NULL betyr samlenivå: et vilkår på en
+    /// mastertjeneste, skrevet av tjenestefasiten (<see cref="TjenestefasitImport"/>), samme betydning som NULL har på
+    /// <see cref="TjenesteEntitet.VirksomhetId"/> (docs/17 §5.3). Vilkår en virksomhet lager selv, har alltid eier.</summary>
+    public Guid? VirksomhetId { get; set; }
+
+    /// <summary>[Ny, pilot sykt barn, 2026-12-11] Hvor vilkåret kommer fra, for eksempel
+    /// <c>fasit:tjenester/sykt-barn.json:pleiepenger:v1</c>. Samme form som <see cref="TjenesteEntitet.OppdagelsesKilde"/>; nøkkelen i
+    /// presisjonsregisteret (data/fasit/presisjon.json). NULL for vilkår et menneske har lagt inn.</summary>
+    public string? OppdagelsesKilde { get; set; }
 
     /// <summary>
     /// Hvilken tjeneste dette vilkåret er identifisert for (2026-07-31, fasit-runde 5) — bevisst

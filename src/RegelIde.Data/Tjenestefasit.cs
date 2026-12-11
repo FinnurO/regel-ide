@@ -22,7 +22,36 @@ public sealed record TjenestefasitRad(
     [property: JsonPropertyName("malgruppe")] IReadOnlyList<string>? Malgruppe,
     [property: JsonPropertyName("hjemler")] IReadOnlyList<TjenestefasitHjemmel> Hjemler,
     [property: JsonPropertyName("premisser")] IReadOnlyList<TjenestefasitPremiss> Premisser,
-    [property: JsonPropertyName("kjente_hull")] IReadOnlyList<string>? KjenteHull);
+    [property: JsonPropertyName("kjente_hull")] IReadOnlyList<string>? KjenteHull,
+    // [Ny, pilot sykt barn, prosjekteierens avgjørelse 2026-12-11] Valgfrie felt; barnehageloven.json har dem ikke (docs/38 §3).
+    [property: JsonPropertyName("vilkar")] IReadOnlyList<TjenestefasitVilkar>? Vilkar = null,
+    [property: JsonPropertyName("handlinger")] IReadOnlyList<TjenestefasitHandling>? Handlinger = null,
+    [property: JsonPropertyName("livshendelser")] IReadOnlyList<string>? Livshendelser = null,
+    [property: JsonPropertyName("resultat")] TjenestefasitResultat? Resultat = null,
+    [property: JsonPropertyName("kontaktpunkt")] string? Kontaktpunkt = null,
+    [property: JsonPropertyName("sektor")] string? Sektor = null);
+
+/// <summary>[Ny, pilot sykt barn] Et vilkår for rettigheten, med hjemmel. Skrives til tabellen vilkar på tjenesten (docs/38 §3).</summary>
+public sealed record TjenestefasitVilkar(
+    [property: JsonPropertyName("id")] string Id,
+    [property: JsonPropertyName("tittel")] string Tittel,
+    [property: JsonPropertyName("beskrivelse")] string? Beskrivelse,
+    [property: JsonPropertyName("vilkarstype")] string Vilkarstype,
+    [property: JsonPropertyName("vurderingstype")] string Vurderingstype,
+    [property: JsonPropertyName("hjemler")] IReadOnlyList<TjenestefasitHjemmel> Hjemler);
+
+/// <summary>[Ny, pilot sykt barn] Hvordan man søker eller klager: en handling på tjenesten med kanal eller lenke.</summary>
+public sealed record TjenestefasitHandling(
+    [property: JsonPropertyName("navn")] string Navn,
+    [property: JsonPropertyName("handlingstype")] string Handlingstype,
+    [property: JsonPropertyName("utfort_av")] string? UtfortAv,
+    [property: JsonPropertyName("kanaler")] IReadOnlyList<TjenestefasitKanal>? Kanaler,
+    [property: JsonPropertyName("hjemler")] IReadOnlyList<TjenestefasitHjemmel>? Hjemler);
+
+public sealed record TjenestefasitKanal([property: JsonPropertyName("kanal")] string Kanal, [property: JsonPropertyName("adresse")] string? Adresse);
+
+/// <summary>[Ny, pilot sykt barn] Resultatet tjenesten gir. <see cref="Type"/> er et begrep i Digdirs service-output-type.</summary>
+public sealed record TjenestefasitResultat([property: JsonPropertyName("tittel")] string Tittel, [property: JsonPropertyName("type")] string? Type);
 
 public sealed record TjenestefasitHjemmel([property: JsonPropertyName("kilde")] string Kilde, [property: JsonPropertyName("eid")] string Eid);
 
@@ -48,17 +77,21 @@ public sealed record TjenestefasitNyKant(
     [property: JsonPropertyName("modalitet")] string? Modalitet,
     [property: JsonPropertyName("kunnskapsstatus")] string? Kunnskapsstatus,
     [property: JsonPropertyName("begrunnelse")] string? Begrunnelse,
-    [property: JsonPropertyName("tolkningsargumenter")] IReadOnlyList<string>? Tolkningsargumenter);
+    [property: JsonPropertyName("tolkningsargumenter")] IReadOnlyList<string>? Tolkningsargumenter,
+    // [Ny, pilot sykt barn] Bare K oppnevning/overproving/avsetting/vedtak, for eksempel «anke» (docs/33 §4.3).
+    [property: JsonPropertyName("undertype")] string? Undertype = null);
 
 /// <summary>Hva importen gjorde (eller ville gjort, ved tørrkjøring) med én tjeneste.</summary>
 public sealed record TjenestefasitRadRapport(
-    string Id, string Tittel, string Utfall, int Hjemler, int PremisserKoblet, int NyeKanter, IReadOnlyList<string> Hull);
+    string Id, string Tittel, string Utfall, int Hjemler, int PremisserKoblet, int NyeKanter, IReadOnlyList<string> Hull,
+    int Vilkar = 0, int Handlinger = 0); // [Ny, pilot sykt barn]
 
 public sealed record TjenestefasitRapport(string Fil, bool Torrkjoring, IReadOnlyList<TjenestefasitRadRapport> Tjenester)
 {
     public int Opprettet => Tjenester.Count(t => t.Utfall == "opprettet");
     public int Oppdatert => Tjenester.Count(t => t.Utfall == "oppdatert");
     public int IkkeImportert => Tjenester.Count(t => t.Utfall == "ikke_importert");
+    public int NyeKanter => Tjenester.Sum(t => t.NyeKanter); // [Ny, pilot sykt barn] «andre kjøring gir 0»
 }
 
 /// <summary>
@@ -154,6 +187,43 @@ public sealed class TjenestefasitImport(RegelIdeDbContext db, StrukturkantTjenes
             if (ny) nyeKanter++;
         }
 
+        // [Ny, pilot sykt barn] Vilkårenes og handlingenes hjemler slås opp på samme måte som tjenestens: en node som ikke finnes, blir hull
+        // og tas ikke med (ingen gjetting). Et vilkår uten noen gyldig hjemmel skrives likevel, med hullet synlig.
+        var vilkar = new List<(TjenestefasitVilkar Rad, List<JuridiskGrunnlagInput> Grunnlag)>();
+        foreach (var v in rad.Vilkar ?? [])
+        {
+            if (!GyldigeVilkarstyper.Contains(v.Vilkarstype) || !GyldigeVurderingstyper.Contains(v.Vurderingstype))
+            {
+                hull.Add($"Vilkår {v.Id}: ugyldig vilkarstype «{v.Vilkarstype}» eller vurderingstype «{v.Vurderingstype}». Ikke importert.");
+                continue;
+            }
+            var grunnlag = new List<JuridiskGrunnlagInput>();
+            foreach (var h in v.Hjemler)
+            {
+                var node = await NodeAsync(fil, h.Kilde, h.Eid, ct);
+                if (node is null) hull.Add($"Vilkår {v.Id}: hjemmelen {h.Kilde} {h.Eid} finnes ikke som node i korpuset.");
+                else grunnlag.Add(new JuridiskGrunnlagInput(fil.Kilder[h.Kilde], node.Value.Eid));
+            }
+            vilkar.Add((v, grunnlag));
+        }
+        var handlinger = new List<(TjenestefasitHandling Rad, List<(Guid RettskildeId, string Eid)> Hjemler)>();
+        foreach (var h in rad.Handlinger ?? [])
+        {
+            if (!HandlingregisterTjeneste.GyldigeHandlingstyper.Contains(h.Handlingstype))
+            {
+                hull.Add($"Handling «{h.Navn}»: ukjent handlingstype «{h.Handlingstype}». Ikke importert.");
+                continue;
+            }
+            var hjemlerForHandling = new List<(Guid, string)>();
+            foreach (var x in h.Hjemler ?? [])
+            {
+                var node = await NodeAsync(fil, x.Kilde, x.Eid, ct);
+                if (node is null) hull.Add($"Handling «{h.Navn}»: hjemmelen {x.Kilde} {x.Eid} finnes ikke som node i korpuset.");
+                else hjemlerForHandling.Add(node.Value);
+            }
+            handlinger.Add((h, hjemlerForHandling));
+        }
+
         var tjeneste = await db.Tjenester.FirstOrDefaultAsync(t => t.OppdagelsesKilde == kilde && t.Entitetsstatus == "gjeldende", ct);
         var utfall = tjeneste is null ? "opprettet" : "oppdatert";
         if (!torrkjoring)
@@ -175,6 +245,14 @@ public sealed class TjenestefasitImport(RegelIdeDbContext db, StrukturkantTjenes
             tjeneste.Type = rad.Type;
             tjeneste.Tjenesteomrade = rad.Gruppe;
             tjeneste.Malgruppe = rad.Malgruppe?.ToList() ?? [];
+            // [Ny, pilot sykt barn] Feltene fasiten ikke har, settes ikke til null: barnehageloven.json skal ikke tømme dem.
+            if (rad.Livshendelser is not null) tjeneste.Livshendelser = rad.Livshendelser.ToList();
+            if (rad.Resultat is not null) tjeneste.Output = rad.Resultat.Tittel;
+            if (rad.Kontaktpunkt is not null) tjeneste.Kontaktpunkt = rad.Kontaktpunkt;
+            if (rad.Handlinger is not null)
+            {
+                tjeneste.Kanaler = rad.Handlinger.SelectMany(h => h.Kanaler ?? []).Select(k => k.Adresse ?? k.Kanal).Distinct().ToList();
+            }
             tjeneste.KjenteHull = hull;
             // Et menneskes godkjenning eller avvisning står; ellers er raden faglig vurdert.
             if (tjeneste.Godkjenning is not ("godkjent" or "avvist")) tjeneste.Godkjenning = "faglig_vurdert";
@@ -201,10 +279,114 @@ public sealed class TjenestefasitImport(RegelIdeDbContext db, StrukturkantTjenes
                     OpprettetAv = brukernavn, OpprettetTidspunkt = DateTimeOffset.UtcNow,
                 });
             }
+            if (rad.Vilkar is not null) await SkrivVilkarAsync(kilde, tjeneste, vilkar, brukernavn, ct);
+            if (rad.Handlinger is not null) await SkrivHandlingerAsync(tjeneste, handlinger, brukernavn, ct);
             db.Proveniens.Add(ProveniensHjelper.NyRad("tjeneste", tjeneste.Id, tjeneste.VirksomhetId, $"fasitimport ({utfall})", brukernavn));
             await db.SaveChangesAsync(ct);
         }
-        return new TjenestefasitRadRapport(rad.Id, rad.Tittel, utfall, hjemler.Count, premisser.Count, nyeKanter, hull);
+        return new TjenestefasitRadRapport(rad.Id, rad.Tittel, utfall, hjemler.Count, premisser.Count, nyeKanter, hull, vilkar.Count, handlinger.Count);
+    }
+
+    private static readonly string[] GyldigeVilkarstyper = ["formell", "materiell"];
+    private static readonly string[] GyldigeVurderingstyper = ["regelbasert", "skjonnsbasert", "hybrid"];
+
+    /// <summary>
+    /// [Ny, pilot sykt barn, prosjekteierens avgjørelse 2026-12-11] Vilkårene skrives på tjenesten med eierløs rad (samlenivå) og
+    /// oppdagelseskilden <c>&lt;tjenestens kilde&gt;:&lt;vilkår-id&gt;</c>. Idempotent på kilden. Et vilkår som er tatt ut av fila, settes til
+    /// historisk (aldri hard sletting: et vilkårstre eller en tagg kan peke på det). Status «utkast» som andre vilkår; godkjenningen bærer
+    /// tjenesten (Godkjenning) og presisjonsregisteret.
+    /// </summary>
+    private async Task SkrivVilkarAsync(string kilde, TjenesteEntitet tjeneste,
+        List<(TjenestefasitVilkar Rad, List<JuridiskGrunnlagInput> Grunnlag)> vilkar, string brukernavn, CancellationToken ct)
+    {
+        var prefiks = kilde + ":";
+        var gamle = await db.Vilkar.Where(v => v.OppdagelsesKilde != null && v.OppdagelsesKilde.StartsWith(prefiks) && v.Entitetsstatus == "gjeldende")
+            .ToListAsync(ct);
+        var nokler = vilkar.Select(v => prefiks + v.Rad.Id).ToHashSet();
+        foreach (var g in gamle.Where(g => !nokler.Contains(g.OppdagelsesKilde!)))
+        {
+            g.Entitetsstatus = "historisk";
+            g.SistEndretAv = brukernavn;
+            g.SistEndretTidspunkt = DateTimeOffset.UtcNow;
+        }
+        foreach (var (v, grunnlag) in vilkar)
+        {
+            var nokkel = prefiks + v.Id;
+            var rad = gamle.FirstOrDefault(g => g.OppdagelsesKilde == nokkel);
+            if (rad is null)
+            {
+                rad = new VilkarEntitet
+                {
+                    Id = Guid.NewGuid(), VirksomhetId = tjeneste.VirksomhetId, OppdagelsesKilde = nokkel, Tittel = v.Tittel,
+                    Vilkarstype = v.Vilkarstype, Vurderingstype = v.Vurderingstype, Status = "utkast", OpprettetAv = brukernavn,
+                    OpprettetTidspunkt = DateTimeOffset.UtcNow,
+                };
+                db.Vilkar.Add(rad);
+            }
+            var json = JsonSerializer.Serialize(grunnlag, JsonSerialiseringHjelper.Innstillinger);
+            if (rad.TjenesteId == tjeneste.Id && rad.Tittel == v.Tittel && rad.Beskrivelse == v.Beskrivelse && rad.Vilkarstype == v.Vilkarstype
+                && rad.Vurderingstype == v.Vurderingstype && rad.JuridiskGrunnlagJson == json) continue;
+            rad.TjenesteId = tjeneste.Id;
+            rad.VirksomhetId = tjeneste.VirksomhetId;
+            rad.Tittel = v.Tittel;
+            rad.Beskrivelse = v.Beskrivelse;
+            rad.Vilkarstype = v.Vilkarstype;
+            rad.Vurderingstype = v.Vurderingstype;
+            rad.JuridiskGrunnlagJson = json;
+            rad.SistEndretAv = brukernavn;
+            rad.SistEndretTidspunkt = DateTimeOffset.UtcNow;
+        }
+    }
+
+    /// <summary>
+    /// [Ny, pilot sykt barn] Handlingene (søke, klage) på tjenesten. En master skrives bare av fasitimporten (docs/17 §12), så importen eier
+    /// alle handlingene tjenesten selv eier, og matcher dem på navn. En handling som er tatt ut av fila, settes til historisk. Hjemlene
+    /// skrives som regelverksreferanser på handlingen.
+    /// </summary>
+    private async Task SkrivHandlingerAsync(TjenesteEntitet tjeneste,
+        List<(TjenestefasitHandling Rad, List<(Guid RettskildeId, string Eid)> Hjemler)> handlinger, string brukernavn, CancellationToken ct)
+    {
+        var gamle = await db.Handlinger.Where(h => h.TjenesteId == tjeneste.Id && h.EksternKildeId == null && h.Entitetsstatus == "gjeldende")
+            .ToListAsync(ct);
+        var navn = handlinger.Select(h => h.Rad.Navn).ToHashSet();
+        foreach (var g in gamle.Where(g => !navn.Contains(g.Navn)))
+        {
+            g.Entitetsstatus = "historisk";
+            g.SistEndretAv = brukernavn;
+            g.SistEndretTidspunkt = DateTimeOffset.UtcNow;
+        }
+        foreach (var (h, hjemler) in handlinger)
+        {
+            var rad = gamle.FirstOrDefault(g => g.Navn == h.Navn);
+            if (rad is null)
+            {
+                rad = new HandlingEntitet
+                {
+                    Id = Guid.NewGuid(), TjenesteId = tjeneste.Id, Navn = h.Navn, Handlingstype = h.Handlingstype, Status = "utkast",
+                    OpprettetAv = brukernavn, OpprettetTidspunkt = DateTimeOffset.UtcNow,
+                };
+                db.Handlinger.Add(rad);
+            }
+            var kanaler = JsonSerializer.Serialize((h.Kanaler ?? []).Select(k => new HandlingKanalInput(k.Kanal, k.Adresse)).ToList(),
+                JsonSerialiseringHjelper.Innstillinger);
+            if (rad.Handlingstype != h.Handlingstype || rad.UtfortAv != h.UtfortAv || rad.KanalerJson != kanaler)
+            {
+                rad.Handlingstype = h.Handlingstype;
+                rad.UtfortAv = h.UtfortAv;
+                rad.KanalerJson = kanaler;
+                rad.SistEndretAv = brukernavn;
+                rad.SistEndretTidspunkt = DateTimeOffset.UtcNow;
+            }
+            var gamleRef = await db.HandlingRegelverksreferanser.Where(r => r.HandlingId == rad.Id).ToListAsync(ct);
+            db.HandlingRegelverksreferanser.RemoveRange(gamleRef.Where(r => !hjemler.Contains((r.TilRettskildeId, r.TilEid))));
+            foreach (var (rettskildeId, eid) in hjemler.Distinct().Where(x => !gamleRef.Any(r => r.TilRettskildeId == x.RettskildeId && r.TilEid == x.Eid)))
+            {
+                db.HandlingRegelverksreferanser.Add(new HandlingRegelverksreferanseEntitet
+                {
+                    Id = Guid.NewGuid(), HandlingId = rad.Id, TilRettskildeId = rettskildeId, TilEid = eid,
+                });
+            }
+        }
     }
 
     private async Task<(Guid RettskildeId, string Eid)?> NodeAsync(TjenestefasitFil fil, string kildeNokkel, string eid, CancellationToken ct)
@@ -275,7 +457,7 @@ public sealed class TjenestefasitImport(RegelIdeDbContext db, StrukturkantTjenes
         var opprettet = await kanttjeneste.OpprettAsync(new NyStrukturkant(k.Kategori, k.Type, fra, til,
             HjemmelRettskildeId: rettskildeId, HjemmelEid: eid, Objekt: ny.Objekt, Status: "faglig_vurdert",
             OppdagelsesKilde: $"fasit:{Mappe}/{filnavn}:{rad.Id}", Modalitet: ny.Modalitet, Kunnskapsstatus: ny.Kunnskapsstatus,
-            Begrunnelse: ny.Begrunnelse, Tolkningsargumenter: ny.Tolkningsargumenter,
+            Begrunnelse: ny.Begrunnelse, Tolkningsargumenter: ny.Tolkningsargumenter, Undertype: ny.Undertype,
             Kommentar: $"Fra tjenestefasiten ({rad.Tittel}). Faglig vurdert i juristrunden, ikke uavhengig kontrollert."), brukernavn, ct);
         return (opprettet.Kant.Id, opprettet.VarNy, null);
     }
