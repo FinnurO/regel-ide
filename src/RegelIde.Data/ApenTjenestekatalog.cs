@@ -179,7 +179,8 @@ public static class ApenTjenestekatalogJsonLd
     };
 
     /// <summary>Filene: «catalog.jsonld» og «&lt;tjeneste-id&gt;.jsonld», relativt til <see cref="KatalogValg.BasisUrl"/>.</summary>
-    public static IReadOnlyDictionary<string, JsonObject> Bygg(TjenestefasitFil fil, IReadOnlyList<KatalogTjeneste> tjenester, KatalogValg valg)
+    public static IReadOnlyDictionary<string, JsonObject> Bygg(TjenestefasitFil fil, IReadOnlyList<KatalogTjeneste> tjenester, KatalogValg valg,
+        PresisjonRegel? presisjon = null)
     {
         var katalog = fil.Katalog ?? throw new ArgumentException("Fasitfila har ingen «katalog»-blokk. Den trengs for tittel, beskrivelse og livshendelser.");
         var filer = new SortedDictionary<string, JsonObject>(StringComparer.Ordinal);
@@ -188,7 +189,7 @@ public static class ApenTjenestekatalogJsonLd
             var rad = fil.Tjenester.First(r => r.Id == t.Id);
             filer[$"{t.Id}.jsonld"] = Tjeneste(t, rad, katalog, valg);
         }
-        filer["catalog.jsonld"] = Katalog(katalog, tjenester, valg);
+        filer["catalog.jsonld"] = Katalog(katalog, tjenester, valg, presisjon);
         return filer;
     }
 
@@ -437,10 +438,10 @@ public static class ApenTjenestekatalogJsonLd
         return o;
     }
 
-    private static JsonObject Katalog(TjenestefasitKatalog k, IReadOnlyList<KatalogTjeneste> tjenester, KatalogValg valg)
+    private static JsonObject Katalog(TjenestefasitKatalog k, IReadOnlyList<KatalogTjeneste> tjenester, KatalogValg valg, PresisjonRegel? presisjon)
     {
         var uri = valg.BasisUrl + "catalog.jsonld";
-        return new JsonObject
+        var o = new JsonObject
         {
             ["@context"] = Kontekst(),
             ["@id"] = uri,
@@ -472,6 +473,23 @@ public static class ApenTjenestekatalogJsonLd
             })),
             ["dcatno:containsEvent"] = Liste(k.Livshendelser.Select(l => (JsonNode)Livshendelse(l, valg, full: true))),
         };
+        // Målt presisjon fra presisjonsregisteret (data/fasit/presisjon.json), eller «ikke målt». Tillit = målt presisjon per regel
+        // (prosjekteierens beslutning 2026-12-07).
+        o["ri:presisjon"] = presisjon?.Maling is { } m
+            ? new JsonObject
+            {
+                ["@type"] = "ri:Presisjon",
+                ["ri:regel"] = presisjon.Id,
+                ["ri:riktige"] = m.Riktige,
+                ["ri:n"] = m.N,
+                ["ri:verdi"] = m.Presisjon,
+                ["ri:wilson95"] = Liste(m.Wilson95.Select(x => (JsonNode)JsonValue.Create(x)!)),
+                ["ri:dato"] = m.Dato,
+                ["ri:maltAv"] = m.MaltAv,
+                ["ri:kilde"] = m.Kilde,
+            }
+            : JsonValue.Create("ikke målt");
+        return o;
     }
 
     /// <summary>Skriver JSON-en med innrykk og ekte UTF-8 (ikke \uXXXX), som de andre genererte filene i repoet.</summary>

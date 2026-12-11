@@ -1,0 +1,276 @@
+# 38. Pilot: rettigheter ved alvorlig sykt barn, og den åpne tjenestekatalogen
+
+*Status: SPESIFIKASJON og leveranse for piloten, 2026-12-11. Prosjekteierens avgjørelse 2026-12-11 (formål, utvalg og akseptansekriterier).
+Fasiten, importen, eksporten og juristrundene er bygget og målt. Kjøringen i testkopien er beskrevet i §4. Ingenting er skrevet til den delte
+basen, og ingenting er publisert til data.norge.no.*
+
+## 0. Formål og hvilke spørsmål piloten flytter
+
+**Formål** (prosjekteierens avgjørelse 2026-12-11): én kilde for rettigheter for familier med alvorlig sykt eller funksjonshemmet barn, med
+hjemmel ned på paragraf og ledd, som interesseorganisasjoner, prosjekteierens andre repo arbeidsflate («Min oversikt») og Felles datakatalog kan
+hente, i stedet for at hver lager sin egen oversikt.
+
+**Spørsmålene** (docs/32 §3), for rollen **den som bruker dataene utenfor appen** (en familie gjennom en tjeneste som leser katalogen):
+- **S4** Hvilke tjenester gir loven? Tolv rettigheter, hver med hjemmelen den bygger på.
+- **S2/S9** Hvem har ansvaret, og hvem har hvilken kompetanse etter hvilket ledd? Ansvarlig og klageinstans som strukturkanter med hjemmel.
+- **S3** Hvem blir berørt? Vilkårene, hvert med sin hjemmel.
+
+**Ikke med** (avgjørelsen): vurdering for enkeltpersoner, publisering til data.norge.no i produksjon og kontakt med eksterne.
+
+## 1. Utvalget: 12 rettigheter
+
+| Id | Rettighet | Hjemmel (hovedledd) | Ansvarlig | Klageinstans | Vilkår |
+|---|---|---|---|---|---:|
+| `pleiepenger` | Pleiepenger ved sykt barn | ftrl. § 9-10 første–tredje ledd, § 9-11 første og andre ledd, § 9-15 første ledd, § 9-16 første ledd | Arbeids- og velferdsetaten (K vedtak, ftrl. § 21-11 første ledd) | Nav internt (K klage, ftrl. § 21-12 første ledd); Trygderetten (K overprøving/anke, samme ledd) | 8 |
+| `opplaeringspenger` | Opplæringspenger | ftrl. § 9-14 første og andre ledd, § 9-15 første ledd, § 9-16 femte ledd | Arbeids- og velferdsetaten | Nav internt; Trygderetten | 8 |
+| `omsorgsdager` | Utvidet rett til omsorgsdager | ftrl. § 9-5 første ledd bokstav a og d, tredje ledd, § 9-6 første–fjerde ledd | Arbeids- og velferdsetaten (K vedtak, ftrl. § 9-6 fjerde ledd) | Nav internt; Trygderetten | 7 |
+| `hjelpestonad` | Hjelpestønad | ftrl. § 6-2 første ledd, § 6-4 første, tredje og fjerde ledd, § 6-5 første–tredje ledd, § 6-8 første og sjette ledd | Arbeids- og velferdsetaten | Nav internt; Trygderetten | 8 |
+| `grunnstonad` | Grunnstønad | ftrl. § 6-2 første ledd, § 6-3 første ledd (bokstav a–c, f–h) og tredje ledd, § 6-8 første og fjerde ledd | Arbeids- og velferdsetaten | Nav internt; Trygderetten | 5 |
+| `hjelpemidler` | Hjelpemidler fra Nav | ftrl. § 10-6 første og andre ledd, § 10-7 første ledd bokstav a; hjelpemiddelforskriften § 2 andre, tredje og åttende ledd | Arbeids- og velferdsetaten | Nav internt; Trygderetten | 6 |
+| `pasientreiser` | Dekning av utgifter til pasientreiser | pbrl. § 2-6 første og andre ledd; pasientreiseforskriften § 1a, § 17 første ledd, § 24 tredje ledd bokstav a og b, § 25 tredje ledd; sphl. § 2-1 a første ledd nr. 6 | Regionalt helseforetak (F sørge for, P betaling) og helseforetak (K vedtak, forskriften § 9 første ledd bokstav b) — **hull: klassene finnes ikke** | Statsforvalteren (K klage, pbrl. § 7-2 første ledd), motpart helseforetaket — **hull: klassen finnes ikke** | 5 |
+| `avlastning` | Avlastning | hol. § 3-6 første ledd nr. 2; pbrl. § 2-8, § 2-7 andre ledd | Kommunen (F sørge for, hol. § 3-6 første ledd; K vedtak, pbrl. § 2-8) | Statsforvalteren (pbrl. § 7-2 første ledd) | 2 |
+| `omsorgsstonad` | Omsorgsstønad | hol. § 3-6 første ledd nr. 3; pbrl. § 2-8, § 2-7 andre ledd; ftrl. § 6-4 sjette ledd | Kommunen | Statsforvalteren | 3 |
+| `bpa` | Brukerstyrt personlig assistanse | pbrl. § 2-1 d første–fjerde ledd, § 2-1 andre ledd, § 2-7 andre ledd; hol. § 3-8, § 3-2 første ledd nr. 6 b, § 3-6 første ledd nr. 2 | Kommunen (F sørge for, hol. § 3-8; K vedtak, pbrl. § 2-7 andre ledd) | Statsforvalteren | 5 |
+| `barnekoordinator` | Barnekoordinator | pbrl. § 2-5 c; hol. § 7-2 a første–tredje ledd | Kommunen (F sørge for, hol. § 7-2 a første ledd) | Statsforvalteren | 4 |
+| `individuell-plan` | Individuell plan | pbrl. § 2-5; hol. § 7-1 første og andre ledd; sphl. § 2-5 første og andre ledd; IP-forskriften § 4, § 8 | Kommunen (F sørge for, hol. § 7-1 første og andre ledd) | Statsforvalteren | 2 |
+
+Alle 122 node-referanser i fasiten er kontrollert mot korpuset (`rettskilde_noder`, gjeldende) 2026-12-11: alle finnes. Klageadgangen for Nav-ytelsene
+er klage til et organ i etaten og deretter anke til Trygderetten (ftrl. § 21-12 første ledd tredje punktum). For de kommunale rettighetene og
+pasientreiser er klageinstansen statsforvalteren etter pbrl. § 7-2 første ledd (kapittel 2 med unntak av § 2-4 a).
+
+**Hvorfor mastere med nivået «stat».** Akseptansekriteriet er at hver rettighet er en master. Nav-ytelsene og pasientreiser er mastere med
+`gjelder_forvaltningsniva = "stat"`, og premisset med rollen ansvarlig sier hvilken aktør som gir dem. Det er et avvik fra formatet i
+`barnehageloven.json`, der en tjeneste én navngitt aktør yter, er en instans (t15). Avviket er lagt fram som valg i §8.
+
+## 2. Livshendelsen
+
+Digdirs vokabular for livshendelsestyper (`https://data.norge.no/vocabulary/life-event-type`, lest 2026-12-11, 15 begreper, sist endret
+2023-03-09) har **ikke** noe begrep for et alvorlig sykt barn. Nærmest er `#becoming-a-caretaker` («å bli en omsorgsperson», omsorg for en annen
+enn et nytt barn, for eksempel en funksjonshemmet) og `#facing-an-emergency-or-health-problem`. Livshendelsen «Alvorlig sykt barn» er derfor
+definert i katalogen (`…/katalog/tjenester/livshendelser/alvorlig-sykt-barn`) med ordlyden fra pbrl. § 2-5 c og hol. § 7-2 a, og typet med begge
+Digdir-begrepene (`dct:type`). CPSV-AP-NO bruker selv «Alvorlig sykt barn» som eksempel i innledningen, men det er ikke et begrep i vokabularet.
+
+## 3. Fasiten og importen
+
+**Filer:** `data/fasit/tjenester/sykt-barn.json` (fasiten), `data/fasit/tjenester/sykt-barn-skjemaregler.json` (skjemakoblingen) og
+`data/fasit/tjenester/juristrunde/sykt-barn/` (juristrundene).
+
+**Formatet** er det fra `barnehageloven.json`, utvidet med valgfrie felt (bygget i denne PR-en, `Tjenestefasit.cs`):
+- `vilkar`: vilkår med hjemmel, skrevet til tabellen `vilkar` på masteren. `vilkar.virksomhet_id` er nå nullbar (NULL = samlenivå, samme
+  betydning som på tjenester, docs/17 §5.3), og `vilkar.oppdagelses_kilde` er ny (migrasjonen `VilkarSamleniva`). Et vilkår på samlenivå er
+  skrivebeskyttet i vilkårsregisteret, som masteren (docs/17 §12).
+- `handlinger`: søke og klage, med kanal eller lenke og hjemmel (regelverksreferanser på handlingen).
+- `livshendelser`, `resultat` (Output), `kontaktpunkt`, `sektor`, og `undertype` på en ny kant (for eksempel anke).
+- `katalog`: tittel, beskrivelse og livshendelsene, som bare eksporten leser.
+
+Importen er idempotent på oppdagelseskilden: en ny kjøring oppdaterer, oppretter ingen nye kanter, og et vilkår eller en handling som er tatt ut av
+fila, blir historisk, aldri slettet. Alt skrives som **faglig vurdert**, aldri godkjent. Aktører og klasser opprettes ikke av importen (docs/17 §12).
+
+**Kommunale skjema** (akseptansekriterium 2). Reglene i `sykt-barn-skjemaregler.json` foreslår koblinger fra kommunenes skjema (handlinger under
+samletjenestene «Kommunale skjema — X») til de kommunale masterne, med samme mekanisme som barnehagedemoen (`SkjemakoblingTjeneste`,
+`HandlingMasterforslag`). Godkjenning knytter skjemaet til kommunens instans av masteren (`master_tjeneste_id`, docs/17 §5.3). Simulert mot alle
+15 256 kommunale skjema i den delte basen (bare lesing, 2026-12-11):
+
+| Master | Skjema som får forslag |
+|---|---:|
+| Avlastning | 17 |
+| Omsorgsstønad | 21 |
+| BPA | 6 |
+| Barnekoordinator | 20 |
+| Individuell plan | 40 |
+
+To skjema dekker to tjenester i samme gruppe («Søknad om avlastning, personleg assistanse og omsorgsstønad», «Bu og miljø — Avlastning/BPA»).
+Ingen er tvetydige. Skjema for den som vil bli avlaster eller støttekontakt, timelister, rapporter, evalueringer og jobbsøknader utelates. De rundt
+150 generelle skjemaene («Søknad om helse- og omsorgstjenester») nevner ingen av tjenestene og kobles ikke. Tallene i testkopien står i §4.
+
+## 4. Kjøringen i testkopien
+
+Se PR-en for status. Rekkefølgen (prøvd i testkopien når den er tilgjengelig):
+1. `POST /api/fasit/tjenester/import?fil=sykt-barn.json` (tørrkjøring), deretter `&torrkjoring=false`, og en andre kjøring som skal gi 0 nye kanter.
+2. `POST /api/fasit/tjenester/skjemakobling?fil=sykt-barn-skjemaregler.json` (tørrkjøring), deretter `&torrkjoring=false`.
+3. `POST /api/katalog/apen/eksport?fil=sykt-barn.json&versjon=1.0.0&dato=2026-12-11&skriv=true` skriver filene til `nettside/katalog/tjenester/`.
+
+## 5. Den åpne katalogen
+
+**Prosjekteierens avgjørelse 2026-12-11:** åpen katalog som statiske filer på GitHub Pages. Dette erstatter for piloten de høstbare endepunktene
+i docs/04 §13 og docs/05 §1.2, som ikke er bygget.
+
+**Hvor:** `nettside/katalog/tjenester/` i repoet. Nettsiden publiseres av `.github/workflows/deploy-nettside.yml` til grenen `gh-pages` ved hver
+push til master som endrer `nettside/**`. Filene blir altså offentlige når PR-en flettes, ikke før.
+
+**URL-mønster** (for arbeidsflate og andre):
+- katalogen: `https://finnuro.github.io/regel-ide/katalog/tjenester/catalog.jsonld`
+- én tjeneste: `https://finnuro.github.io/regel-ide/katalog/tjenester/<id>.jsonld`, der `<id>` er id-en i tabellen i §1 (stabil)
+- skjemaet: `https://finnuro.github.io/regel-ide/katalog/tjenester/tjeneste.schema.json`
+- utvidelsen: `https://finnuro.github.io/regel-ide/ns/rettighet#`
+
+**Profilen er CPSV-AP-NO 1.2.0** (Gjeldende, 2026-05-05). Bestillingen nevnte `cpsvno:hasOutputType`. Den finnes bare i utkastet til 2.0, og
+Digdirs SHACL for 1.2 krever `cpsvno:hasPossibleOutput`. Filene har begge: `hasPossibleOutput` med `dct:type` fra `service-output-type`, og
+`hasOutputType` for 2.0.
+
+| Det bestillingen ba om | Hvordan det står i filene |
+|---|---|
+| `@context`, `cpsv:PublicService` | Ja, med prefikser |
+| `cv:hasCompetentAuthority` (orgnr- eller Enhetsregister-URI) | `cv:PublicOrganisation` med IRI i Digdirs organisasjonskatalog (`https://organization-catalog.fellesdatakatalog.digdir.no/organizations/<orgnr>`), som CPSV-AP-NO 1.2 anbefaler; for en klasse (kommune) en IRI i katalogen og `ri:aktortype` |
+| `cv:hasLegalResource` / `cpsv:follows` (ELI eller Lovdata ned på paragraf) | `cv:hasLegalResource` til `eli:LegalResource` med IRI `<ELI>/§<nr>`, `rdfs:seeAlso` til Lovdata og leddene i `ri:eId`. `cpsv:follows` (via `cpsv:Rule`) er ikke brukt: regelen ville bare gjentatt hjemmelen |
+| `cv:holdsRequirement` | `cv:Requirement` per vilkår, med hjemmel i `ri:hjemmel` |
+| `cv:isGroupedBy` og `cv:LifeEvent` | Livshendelsen i §2 |
+| `cv:contactPoint` | `cv:ContactPoint` med `cv:contactPage`, eller tekst når kontaktpunktet er lokalt (kommunen) |
+| `cpsvno:hasOutputType` | Se over |
+| Versjon og dato | `owl:versionInfo`, `dct:modified` (og `dct:issued` på katalogen) |
+| Lisens NLOD 2.0 | `http://publications.europa.eu/resource/authority/licence/NLOD_2_0` (EUs liste, som SHACL-en krever; `data.norge.no/nlod`-URI-en bryter mønsteret) |
+
+**Kode:** `src/RegelIde.Data/ApenTjenestekatalog.cs` (`ApenTjenestekatalogTjeneste` leser basen, `ApenTjenestekatalogJsonLd` bygger filene som
+en ren funksjon) og endepunktet `POST /api/katalog/apen/eksport` i `Program.cs`. Testene: `ApenTjenestekatalogJsonLdTests` og
+`TjenestefasitImportTests`.
+
+## 6. Utvidelsen `ri:`
+
+CPSV-AP-NO dekker ikke vilkår med hjemmel, klageinstans eller ansvarlig med hjemmel (docs/36 F6). Det står i navnerommet
+`https://finnuro.github.io/regel-ide/ns/rettighet#`, dokumentert på `nettside/ns/rettighet.html`: `ri:hjemmel` (ELI, eId, henvisning),
+`ri:ansvarlig`/`ri:klageinstans`/`ri:deltaker` (premisser med kategori, type, undertype, aktør, motpart, hjemmel, status og kunnskapsstatus),
+`ri:vilkarstype`, `ri:vurderingstype`, `ri:handling`, `ri:godkjenning`, `ri:kjentHull` og `ri:presisjon`.
+
+## 7. Juristrundene og presisjonen
+
+To runder med juristagenten (en KI, CLAUDE.md §23) på hjemmel, ansvarlig, klageinstans og vilkår. Kortene, dommene, svarene og replikkene ligger i
+`data/fasit/tjenester/juristrunde/sykt-barn/`. Holder = riktig, innvending = feil, kontroller utenfor nevneren. Wilson 95 %.
+
+| Del | Runde 1 (forslaget) | Runde 2 (etter rettingene) |
+|---|---|---|
+| Hjemmel (per tjeneste) | 2/12 = 0,17 (0,05–0,45) | 11/12 = 0,92 (0,65–0,99) |
+| Ansvarlig | 14/15 = 0,93 (0,70–0,99) | 17/18 = 0,94 (0,74–0,99) |
+| Klageinstans | 11/18 = 0,61 (0,39–0,80) | 18/18 = 1,00 (0,82–1,00) |
+| Vilkår | 42/53 = 0,79 (0,67–0,88) | 57/63 = 0,90 (0,81–0,96) |
+| **Alle** | **69/98 = 0,70 (0,61–0,79)** | **103/111 = 0,93 (0,86–0,96)** |
+
+Runde 2 er målt på det rettede forslaget, med samme rettigheter som runde 1, og er derfor optimistisk (som andre slike målinger i registeret).
+Presisjonsregisteret har tallet under `tjenestefasit-sykt-barn` (nøklene `fasit:tjenester/sykt-barn.json` på tjenester, strukturkanter og
+vilkår). De åtte lave innvendingene i runde 2 er rettet etterpå og ikke målt på nytt.
+
+**Det juristen fant i runde 1** (alt rettet): klagekanten i Nav gikk fra etaten til seg selv, og ville blitt avvist av databasen
+(`ck_strukturkanter_ikke_selv`); pasientreiser manglet vedtaksorganet og sørge-for-ansvaret; kravfristen i ftrl. § 22-13 manglet for Nav-ytelsene;
+bortfall ved institusjonsopphold (§ 6-8) manglet for hjelpestønad; «hjelpestønad først» er utmåling, ikke vilkår; flere hjemler pekte på
+innledningsledd i stedet for bokstavpunktene; legeerklæringen var blandet inn i materielle vilkår.
+
+**Uenighet:** ingen. Modellereren svarte «delvis» på ett kort (P betaling på pasientreiser beholdes ved siden av vedtaket) og «avvis» på ett
+(barnekoordinator er F sørge for, ikke K oppnevning, fordi hvem i kommunen som får oppgaven, er intern arbeidsfordeling). Juristen godtok begge.
+
+**Rettighetene regnes som publisert** etter juristrunden, som maskinelt forslag med målt presisjon (avgjørelsen). Prosjekteieren godkjenner ikke
+hver enkelt. I basen står de som `faglig_vurdert`.
+
+**Funn utenfor omfanget:** teksten til pbrl. § 2-1 a ligger i korpuset under eId `§2-1`, og det finnes ingen node `§2-1a` (juristen, runde 2).
+BPA-hjemmelen `§2-1/ledd-2` gir riktig tekst nå, men brytes hvis korpuset rettes. Bør til kildefeilkøen.
+
+## 8. Valg for prosjekteieren
+
+1. **Nav-ytelsene: master eller instans?** A) Mastere med nivået «stat» og Nav som ansvarlig premiss (slik det er nå, akseptansekriteriet).
+   B) Instanser eid av Arbeids- og velferdsetaten, som t15 i barnehagefasiten. Pris: B er ett felt per rad i fasiten (`eier` i stedet for
+   `gjelder_forvaltningsniva`) og en ny import; eksporten er uendret.
+2. **Pasientreiser: klassene «regionalt helseforetak» og «helseforetak».** Uten dem har pasientreiser ingen ansvarlig eller klageinstans i basen,
+   og `cv:hasCompetentAuthority` er tom (brudd på CPSV-AP-NO). A) Opprett de to klassene i aktørkøen (de fire RHF-ene finnes) og kjør importen på
+   nytt. B) La hullet stå.
+3. **Utgiver før høsting til data.norge.no.** Katalogen har Regel-IDE som utgiver uten organisasjonsnummer. Data.norge.no krever en organisasjon
+   som registrerer endepunktet. Hvilken?
+4. **Nav klageinstans og Arbeids- og velferdsdirektoratet som egne aktører** (docs/37 §11.6 punkt 3, ikke bygget). Med dem får klagekanten en motpart.
+
+## 9. Dekningstabell mot Løvemammaenes rettighetsside
+
+Løvemammaenes side `https://lovemammaene.no/rettigheter/` hadde 82 temaer 2026-12-11. Tabellen har bare titlene og vår klassifisering, ingen
+tekst fra dem. **(a)** rettighet vi kan levere som master med hjemmel; **(b)** klagevei eller organ; **(c)** organisasjonens eget stoff (råd,
+erfaring, oversikter). «Levert» betyr med i denne piloten. Hjemmelshenvisningen i (a) er vår foreløpige lesning og ikke kontrollert av juristen.
+
+**Hovedtall:** (a) 40, av dem 14 dekket av piloten (de 12 rettighetene, pluss «Avlastning i ferier» og delvis «Rettigheter når barn dør»); (b) 18;
+(c) 24.
+
+| Tema (tittel hos Løvemammaene) | Klasse | Hos oss |
+|---|---|---|
+| Akuttplan | c | |
+| Ansvarsgruppemøte | c | |
+| Apotektjenester | c | |
+| ASK / symbolspråk | a | Kan leveres (hjelpemidler, opplæringslova) |
+| Avlastning | a | Levert (`avlastning`) |
+| Avlastning i ferier | a | Levert som del av `avlastning` |
+| Bandagist / helsebutikk | c | |
+| Barnekoordinator | a | Levert (`barnekoordinator`) |
+| Barnepalliative team | b | |
+| Barnets beste | c | |
+| Behandlingshjelpemidler | a | Kan leveres (ftrl. kap. 5) |
+| Behandlingsreiser | a | Kan leveres (spesialisthelsetjenesten) |
+| Bolig / Husbanken | a | Kan leveres (bostøtte, startlån) |
+| BPA | a | Levert (`bpa`) |
+| Brillestøtte | a | Kan leveres (ftrl. § 10-7 a) |
+| BUP / BUPA | b | |
+| CL-team på sykehus | b | |
+| CRPD i norsk lov– om rettigheter og saksbehandling | c | |
+| Energiøkonomisering | c | Uklart om det er en rettighet; ikke vurdert |
+| Familievernkontoret | b | |
+| Ferie med ekstra hjelpebehov | c | |
+| Fosterforeldre til barn med funksjonsvariasjon eller sykdom | c | |
+| Fysio- og ergoterapi | a | Kan leveres (hol. § 3-2) |
+| Grunnstønad | a | Levert (`grunnstonad`) |
+| Habilitering og rehabilitering | a | Kan leveres (hol. § 3-2 nr. 5, forskrift om habilitering) |
+| Helfo | b | |
+| Helsetilsynet | b | |
+| Hjelpemidler og tilrettelegging fra NAV | a | Levert (`hjelpemidler`) |
+| Hjelpestønad | a | Levert (`hjelpestonad`) |
+| Individuell plan (IP) | a | Levert (`individuell-plan`) |
+| Inntak av jodtabletter via PEG/knapp | c | |
+| IOP og IUP | a | Kan leveres (opplæringslova) |
+| Klage på bruk av tvang mot barn og unge med utviklingshemming | b | |
+| Klage på BUP (barne- og ungdomspsykiatrien) | b | |
+| Klage på vedtak fra kommunen | b | Klageinstansen står i hver kommunal master (pbrl. § 7-2) |
+| Klage på vedtak fra NAV | b | Klageinstansen står i hver Nav-master (ftrl. § 21-12) |
+| Kommunale tjenester | c | |
+| Kompetansesentre | b | |
+| Konflikter mellom hjem og barnehage/skole | c | |
+| Koordinator | a | Kan leveres (hol. § 7-2, pbrl. § 2-5 b) |
+| Ledsagerbevis | a | Kan leveres hvis hjemmel finnes; ikke kontrollert |
+| Likestilling og diskriminering | b | |
+| Logoped og audiopedagog | a | Kan leveres (opplæringslova, hol.) |
+| NAV-bil og spesialtilpasninger | a | Kan leveres (ftrl. § 10-7 første ledd bokstav h) |
+| Omsorgsdager fra NAV (sykt barn-dager) | a | Levert (`omsorgsdager`) |
+| Omsorgsstønad fra kommunen | a | Levert (`omsorgsstonad`) |
+| Opplæringspenger | a | Levert (`opplaeringspenger`) |
+| Ortopediteknikk | a | Kan leveres (ftrl. § 10-7 første ledd bokstav i) |
+| Overganger fra barn til voksen – en veileder | c | |
+| Overgangsstønad | a | Kan leveres (ftrl. kap. 15) |
+| Parforhold | c | |
+| Parkeringstillatelse (HC-bevis) | a | Kan leveres (forskrift om parkering for forflytningshemmede) |
+| Pasient- og brukerombudet | b | |
+| Pasientreiser | a | Levert (`pasientreiser`) |
+| Pensjon | a | Kan leveres (ftrl., omsorgsopptjening) |
+| Pleiepenger | a | Levert (`pleiepenger`) |
+| PPT | b | |
+| Råd for personer med funksjonsvariasjon | b | |
+| Rettigheter når barn dør | a | Delvis levert (pleiepenger § 9-10 fjerde ledd, forhøyet hjelpestønad § 6-5 fjerde ledd) |
+| Sivilombudet | b | |
+| Sjelden diagnose – hva nå? | c | |
+| Skatt ved erstatning | c | |
+| Skattemelding | c | |
+| Skolemiljø – kapittel 12 | a | Kan leveres (opplæringslova kap. 12) |
+| Smertebehandling av barn | c | |
+| Søsken som pårørende | c | |
+| Spesialisthelsetjenesten | a | Kan leveres (pbrl. § 2-2) |
+| Statped | b | |
+| Statsforvalteren | b | Klageinstans i de kommunale masterne og pasientreiser |
+| Støttekontakt/ fritidskontakt | a | Kan leveres (hol. § 3-2 første ledd nr. 6 b) |
+| Tannhelse og tannbehandling | a | Kan leveres (tannhelsetjenesteloven, ftrl. kap. 5) |
+| Tegnspråk | a | Kan leveres (barnehageloven § 38 finnes alt som master t07; opplæringslova) |
+| Tilbud til barn og unge, og deres pårørende | c | |
+| Tilbud til fagfolk | c | |
+| Tilpasset opplæring og individuell tilrettelegging i skolen | a | Kan leveres (opplæringslova) |
+| Tilrettelagt fritid | c | |
+| Tilrettelagt skoleskyss | a | Kan leveres (opplæringslova) |
+| Tolk | a | Kan leveres (ftrl. § 10-7 første ledd bokstav f) |
+| TT-kort (tilrettelagt transport) | a | Kan leveres hvis hjemmel finnes; fylkeskommunal ordning, ikke kontrollert |
+| Tvang mot barn – bedre løsninger | c | |
+| Universell utforming | c | |
+| Utsatt skolestart | a | Kan leveres (opplæringslova) |
+
+## 10. Det som ikke er sjekket
+
+- Om Lovdata løser ELI med paragraf (`…/nor/§9-10`) til paragrafen og ikke bare til dokumentet. Adressen svarer 200; `rdfs:seeAlso` peker derfor
+  også på Lovdatas paragraflenke, som er kontrollert (303 til paragrafen).
+- Hjemlene i dekningstabellens kolonne «Hos oss» for temaene som ikke er levert.
+- Om lenkene til nav.no og helsenorge.no er stabile. De svarte 200 2026-12-11 (ingen tekst er hentet).

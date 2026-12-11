@@ -2154,6 +2154,56 @@
       "merknad": "Ikke målt. Juristrunden 2026-12-02 (data/fasit/tjenester/juristrunde/runde1-jurist.json) var en gjennomgang av 17 forslag (holder 4, innvending 12, kontroller 1, og 9 manglende tjenester), ikke en presisjonsmåling; innvendingene er rettet i fasiten. Fasiten er laget av en KI-agent og kontrollert i én juristrunde, ikke av to uavhengige menneskelige jurister (data/fasit/tjenester/README.md). Premisser som fantes fra før, gjenbrukes med sin egen oppdagelseskilde (26 av 36 premisser i barnehageloven.json har ingen «ny»)."
     },
     {
+      "id": "tjenestefasit-sykt-barn",
+      "navn": "Tjenestefasiten for familier med alvorlig sykt barn: 12 rettigheter med hjemmel, ansvarlig, klageinstans og vilkår (pilot sykt barn, docs/38)",
+      "art": "fasit",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "fasit:tjenester/sykt-barn.json"
+        },
+        {
+          "felt": "tjenester.oppdagelses_kilde",
+          "prefiks": "fasit:tjenester/sykt-barn.json"
+        },
+        {
+          "felt": "vilkar.oppdagelses_kilde",
+          "prefiks": "fasit:tjenester/sykt-barn.json"
+        }
+      ],
+      "maling": {
+        "riktige": 103,
+        "n": 111,
+        "presisjon": 0.928,
+        "wilson95": [
+          0.86,
+          0.96
+        ],
+        "dato": "2026-12-11",
+        "kilde": "data/fasit/tjenester/juristrunde/sykt-barn/runde2-utfordringer.json",
+        "utvalg": "Alle 111 kort i den rettede fasiten (12 hjemmelkort, 18 ansvarlig, 18 klageinstans, 63 vilkår), samme rettigheter som runde 1 (optimistisk: rettet etter runde 1). Holder = riktig, innvending = feil.",
+        "sak": "PILOT-SYKT-BARN",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 69,
+          "n": 98,
+          "presisjon": 0.704,
+          "wilson95": [
+            0.61,
+            0.79
+          ],
+          "dato": "2026-12-11",
+          "kilde": "data/fasit/tjenester/juristrunde/sykt-barn/runde1-utfordringer.json",
+          "utvalg": "Alle 99 kort i forslaget før rettingene, uten modellererens begrunnelser; 1 kontroller utenfor nevneren. Holder = riktig, innvending (7 middels, 22 lav) = feil.",
+          "sak": "PILOT-SYKT-BARN",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "To runder med juristagenten (en KI), ikke en menneskelig jurist. Per del i runde 2: hjemmel 11/12, ansvarlig 17/18, klageinstans 18/18, vilkår 57/63; i runde 1: 2/12, 14/15, 11/18, 42/53. De åtte lave innvendingene i runde 2 (fem kravvilkår og pasientreiser/v5 skal være hybrid, to hjemler på pasientreiser) er rettet i fasiten etterpå og er ikke målt på nytt. Premisser som står som hull fordi en klasse mangler i katalogen (pasientreiser), er vurdert som forslag, men finnes ikke i basen. Den generelle tjenestefasit-posten gjelder fortsatt barnehageloven.json."
+    },
+    {
       "id": "utgatt-aktor",
       "navn": "Funnet «utgått aktør» (navn på nedlagt eller omdøpt aktør i gjeldende tekst)",
       "art": "maskinregel",
