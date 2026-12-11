@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Åpen tjenestekatalog: rettigheter ved alvorlig sykt barn — Regel-IDE</title>
+<meta name="description" content="Tolv rettigheter for familier med alvorlig sykt eller funksjonshemmet barn, med hjemmel ned på ledd, ansvarlig, klageinstans og vilkår. CPSV-AP-NO som JSON-LD.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/katalog/tjenester/">
+<link rel="alternate" type="application/ld+json" href="catalog.jsonld">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+<main id="main" class="wrap">
+<h1>Rettigheter for familier med alvorlig sykt barn</h1>
+<p>En åpen katalog over tolv rettigheter fra Nav, helseforetakene og kommunen, med hjemmel ned på ledd i lov eller forskrift, hvem som gir
+rettigheten, klageinstans og vilkår. Maskinelt forslag fra Regel-IDE, kontrollert av en KI-jurist i to runder, ikke av et menneske. Ikke juridisk
+rådgivning.</p>
+<ul>
+<li><a href="catalog.jsonld">catalog.jsonld</a> — katalogen (DCAT/CPSV-AP-NO 1.2)</li>
+<li><a href="tjeneste.schema.json">tjeneste.schema.json</a> — JSON Schema for tjenestefilene</li>
+<li><a href="README.md">README.md</a> — slik leser du filene</li>
+<li><a href="../../ns/rettighet">Utvidelsen ri:</a> — vilkår, klageinstans og hjemmel</li>
+</ul>
+<h2>Tjenestene</h2>
+<ul id="tjenester"><li>Henter katalogen …</li></ul>
+<p class="meta">Lisens NLOD 2.0. Lovteksten er fra Lovdata (NLOD 2.0).</p>
+</main>
+<script>
+// Leser catalog.jsonld og lister tjenestene. Ingen data er skrevet inn her, så siden følger alltid filene.
+fetch('catalog.jsonld').then(r => r.json()).then(k => {
+  const ul = document.getElementById('tjenester');
+  ul.textContent = '';
+  for (const t of k['dcatno:containsService'] || []) {
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = t['@id'].split('/').pop();
+    a.textContent = t['dct:title']['@value'];
+    li.appendChild(a);
+    ul.appendChild(li);
+  }
+}).catch(() => { document.getElementById('tjenester').textContent = 'Fant ikke catalog.jsonld.'; });
+</script>
+</body>
+</html>

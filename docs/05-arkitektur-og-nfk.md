@@ -51,6 +51,12 @@ Felles datakatalog **høster** (crawler, typisk én gang i døgnet) fra registre
 
 Konsekvens for domenemodellen (`03-domenemodell.md` §4): når et Begrep/en Tjeneste settes til `publisert`, betyr det at den nå inngår i regel-IDEs **egne**, offentlig eksponerte RDF-endepunkter (`04-api-kontrakter.md` — nye endepunkter for dette). Selve synligheten på data.norge.no skjer asynkront, ved neste høsting (opptil ett døgn senere) — ikke i publiseringstransaksjonen. `skosUrl`-feltet (`03-domenemodell.md` §1.3) fylles derfor ut *etter* første vellykkede høsting, ikke ved publisering.
 
+**[ENDRET, prosjekteierens avgjørelse 2026-12-11] Bygget som statiske filer.** For tjenester er høstingskravene over oppfylt med statiske
+JSON-LD-filer på GitHub Pages i stedet for et API-endepunkt: CPSV-AP-NO 1.2 (én fil per tjeneste) og en DCAT-katalog i
+`nettside/katalog/tjenester/`, offentlig uten autentisering, validert mot Digdirs SHACL for CPSV-AP-NO (docs/38 §5–§7). Filene genereres av
+`POST /api/katalog/apen/eksport` og publiseres av `deploy-nettside.yml` når PR-en er flettet. Registreringen i data.norge.no er ikke gjort; den
+krever en utgiver med organisasjonsnummer (docs/38 §8 punkt 3). Begrepene (SKOS-AP-NO) er ikke bygget.
+
 **Lesing/søk mot data.norge.no** (for eksterne referanser, kap. 3.2/3.4/3.7 i produktkrav) er en separat, enklere integrasjon: et vanlig utgående søke-/oppslagskall mot data.norge.nos egne API-er — ingen registrering eller RDF-eksponering kreves for dette, kun for publisering.
 
 ## 2. Ikke-funksjonelle krav

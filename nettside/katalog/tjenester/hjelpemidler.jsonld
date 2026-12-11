@@ -1,0 +1,944 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcatno": "https://data.norge.no/vocabulary/dcatno#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ri": "https://finnuro.github.io/regel-ide/ns/rettighet#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Hjelpemidler fra Nav"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen."
+  },
+  "owl:versionInfo": "1.0.0",
+  "dct:modified": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Arbeids- og velferdsetaten"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "ri:organisasjonsnummer": "889640782",
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-6",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-6",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 10-6"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§10-6/ledd-1",
+        "§10-6/ledd-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§10-6"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-7",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-7",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 10-7"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§10-7/ledd-1",
+        "§10-7/ledd-1/punkt-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§10-7"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§2",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Forskrift om stønad til hjelpemidler mv § 2"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#regulation"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§2/ledd-2",
+        "§2/ledd-3",
+        "§2/ledd-6",
+        "§2/ledd-8"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/forskrift/1997-04-15-318/§2"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§2-1",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§2-1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 2-1"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§2-1/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§2-1"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§1",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Forskrift om stønad til hjelpemidler mv § 1"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#regulation"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§1/ledd-3"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/forskrift/1997-04-15-318/§1"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-3",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 10-3"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§10-3/ledd-1",
+        "§10-3/ledd-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§10-3"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 22-13"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§22-13/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§22-13"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 21-11"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§21-11/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§21-11"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 21-12"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§21-12/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§21-12"
+      }
+    }
+  ],
+  "ri:hjemmel": [
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+      },
+      "ri:eId": "§10-6/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 10-6 første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-6"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+      },
+      "ri:eId": "§10-6/ledd-2",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 10-6 andre ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-6"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+      },
+      "ri:eId": "§10-7/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 10-7 første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-7"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+      },
+      "ri:eId": "§10-7/ledd-1/punkt-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 10-7 første ledd punkt 1"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-7"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor"
+      },
+      "ri:eId": "§2/ledd-2",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "Forskrift om stønad til hjelpemidler mv § 2 andre ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§2"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor"
+      },
+      "ri:eId": "§2/ledd-3",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "Forskrift om stønad til hjelpemidler mv § 2 tredje ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§2"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor"
+      },
+      "ri:eId": "§2/ledd-8",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "Forskrift om stønad til hjelpemidler mv § 2 åttende ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§2"
+      }
+    }
+  ],
+  "cv:holdsRequirement": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v1",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Medlem av folketrygden"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Barnet er medlem av folketrygden."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§10-6/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 10-6 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-6"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§2-1/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 2-1 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§2-1"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v2",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vesentlig og varig nedsatt funksjonsevne i dagliglivet"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Funksjonsevnen i dagliglivet er vesentlig og varig nedsatt på grunn av sykdom, skade eller lyte."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "skjonnsbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§10-6/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 10-6 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-6"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v3",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Nødvendig og hensiktsmessig tiltak"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Hjelpemiddelet er nødvendig og hensiktsmessig for å bedre funksjonsevnen i dagliglivet eller for at barnet skal kunne pleies hjemme."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "skjonnsbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§10-6/ledd-2",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 10-6 andre ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-6"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor"
+          },
+          "ri:eId": "§1/ledd-3",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "Forskrift om stønad til hjelpemidler mv § 1 tredje ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§1"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v4",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Opphold i Norge"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Barnet oppholder seg i Norge. Det kan gjøres unntak når særlige grunner gjør det rimelig."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "hybrid",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§10-3/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 10-3 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-3"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§10-3/ledd-2",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 10-3 andre ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§10-3"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v5",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#v5",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Ikke vanlige forbruksvarer"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Det gis ikke stønad til hvitevarer, brunevarer og alminnelig kjøkkenutstyr, og heller ikke til vanlige leker, vanlig sportsutstyr og konkurranseutstyr. Til et medlem under 26 år som får stønad til hjelpemidler til trening, stimulering og aktivisering, kan det likevel gis stønad til brunevarer."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "hybrid",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor"
+          },
+          "ri:eId": "§2/ledd-6",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "Forskrift om stønad til hjelpemidler mv § 2 sjette ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§2"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor"
+          },
+          "ri:eId": "§2/ledd-3",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "Forskrift om stønad til hjelpemidler mv § 2 tredje ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor/§2"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#krav",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#krav",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Krav er satt fram"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Ytelsen forutsetter at det er satt fram krav."
+      },
+      "ri:vilkarstype": "formell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§22-13/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 22-13 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13"
+          }
+        }
+      ]
+    }
+  ],
+  "cv:isGroupedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "@type": "cv:LifeEvent",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Alvorlig sykt barn"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne. Ordlyden følger pasient- og brukerrettighetsloven § 2-5 c og helse- og omsorgstjenesteloven § 7-2 a første ledd."
+      },
+      "dct:type": [
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#becoming-a-caretaker"
+        },
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#facing-an-emergency-or-health-problem"
+        }
+      ],
+      "cv:contactPoint": [
+        {
+          "@type": "cv:ContactPoint",
+          "cv:contactPage": {
+            "@id": "https://github.com/FinnurO/regel-ide/issues"
+          }
+        }
+      ],
+      "ri:merknad": {
+        "@language": "nb",
+        "@value": "Digdirs vokabular for livshendelsestyper (lest 2026-12-11, 15 begreper, sist endret 2023-03-09) har ikke noe begrep for et alvorlig sykt barn. Nærmest er «å bli en omsorgsperson» (omsorg for en annen enn et nytt barn, for eksempel en funksjonshemmet) og «å møte en nødsituasjon / et helseproblem». Livshendelsen er derfor definert her og typet med begge."
+      }
+    }
+  ],
+  "cv:contactPoint": [
+    {
+      "@type": "cv:ContactPoint",
+      "cv:contactPage": {
+        "@id": "https://www.nav.no/kontaktoss"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om stønad til hjelpemiddel"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om stønad til hjelpemiddel"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/service-output-type#physical-object"
+      }
+    }
+  ],
+  "cpsvno:hasOutputType": {
+    "@id": "https://data.norge.no/vocabulary/service-output-type#physical-object"
+  },
+  "cv:sector": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/SOCI"
+    }
+  ],
+  "cv:hasChannel": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#kanal-1",
+      "@type": "cv:Channel",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/hjelpemidler.jsonld#kanal-1",
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/service-channel-type#homepage"
+      },
+      "vcard:hasURL": {
+        "@id": "https://www.nav.no/hjelpemidler"
+      }
+    }
+  ],
+  "ri:ansvarlig": [
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "ansvarlig",
+      "ri:kategori": "K",
+      "ri:type": "vedtak",
+      "ri:aktor": {
+        "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Arbeids- og velferdsetaten"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:organisasjonsnummer": "889640782",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "vedtak etter folketrygdloven"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+        },
+        "ri:eId": "§21-11/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "folketrygdloven § 21-11 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "fortolkning"
+    }
+  ],
+  "ri:klageinstans": [
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "klageinstans",
+      "ri:kategori": "K",
+      "ri:type": "klage",
+      "ri:aktor": {
+        "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Arbeids- og velferdsetaten"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:organisasjonsnummer": "889640782",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "klage over vedtak etter folketrygdloven truffet av underliggende enheter i Arbeids- og velferdsetaten; klageorganet bestemmes av Arbeids- og velferdsdirektoratet (ftrl. § 21-12 første ledd)"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+        },
+        "ri:eId": "§21-12/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "folketrygdloven § 21-12 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "fortolkning"
+    },
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "klageinstans",
+      "ri:kategori": "K",
+      "ri:type": "overproving",
+      "ri:undertype": "anke",
+      "ri:aktor": {
+        "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "TRYGDERETTEN"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:organisasjonsnummer": "974761084",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+        }
+      },
+      "ri:motpart": {
+        "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Arbeids- og velferdsetaten"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:organisasjonsnummer": "889640782",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "klageinstansens vedtak etter folketrygdloven, også vedtak om å avvise en klage (anke)"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+        },
+        "ri:eId": "§21-12/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "folketrygdloven § 21-12 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "tekstfunn"
+    }
+  ],
+  "ri:handling": [
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Søke om hjelpemiddel"
+      },
+      "ri:handlingstype": "soke",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "nav.no"
+          },
+          "vcard:hasURL": {
+            "@id": "https://www.nav.no/hjelpemidler"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§21-2/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 21-2 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-2"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Klage på vedtaket"
+      },
+      "ri:handlingstype": "klage",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "nav.no"
+          },
+          "vcard:hasURL": {
+            "@id": "https://www.nav.no/klage"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§21-12/ledd-3",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 21-12 tredje ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§21-12/ledd-5",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 21-12 femte ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+          }
+        }
+      ]
+    }
+  ],
+  "ri:malgruppe": [
+    {
+      "@language": "nb",
+      "@value": "Medlem av folketrygden (barnet) med vesentlig og varig nedsatt funksjonsevne i dagliglivet"
+    }
+  ],
+  "ri:tjenestenivaa": "master",
+  "ri:gjelderForvaltningsniva": "stat",
+  "ri:godkjenning": "faglig_vurdert",
+  "ri:kjentHull": [
+    {
+      "@language": "nb",
+      "@value": "Hjelpemiddelsentralen (hjelpemiddelforskriften § 2 åttende ledd) er en enhet i Nav og ikke egen aktør i katalogen."
+    },
+    {
+      "@language": "nb",
+      "@value": "Klageenheten i Nav (Nav klageinstans) og Arbeids- og velferdsdirektoratet er ikke egne aktører i katalogen. Ansvarlig peker derfor på Arbeids- og velferdsetaten, og klagekanten har ingen motpart (docs/37 §11.6 punkt 3: etat og direktorat er ikke bygget)."
+    }
+  ]
+}

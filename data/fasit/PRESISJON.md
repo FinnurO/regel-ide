@@ -20,7 +20,7 @@ rettet (holder/innvending), er ikke en måling av det appen viser. En simulert e
 `merknad`. Dato er målingens dato fra fila eller saken, ellers commit-datoen (`git log -1 --format=%cs`), og da står det i `merknad`.
 
 **Kontroll.** `python data/fasit/presisjon.py` feiler (exit 1) hvis et tall avviker fra k og n, ids ikke er sortert og unike, eller samme
-nøkkel står på to regler. `--skriv` regner tallene og sorterer, `--tabell` gir hele tabellen (90 regler), og `--slaa-opp <felt> <verdi>`
+nøkkel står på to regler. `--skriv` regner tallene og sorterer, `--tabell` gir hele tabellen (94 regler), og `--slaa-opp <felt> <verdi>`
 viser hvilken regel oppslaget gir.
 
 ## Tabellen (per 2026-12-07)
@@ -28,6 +28,8 @@ viser hvilken regel oppslaget gir.
 | Regel | Presisjon (Wilson 95 %) | k/n | Dato | Kilde |
 |---|---|---|---|---|
 | skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
+| skjemakobling-sykt-barn | 1,00 (0,90–1,00) | 33/33 | 2026-12-11 | tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json (3 usikre utenfor nevneren) |
+| tjenestefasit-sykt-barn | 0,93 (0,86–0,96) | 103/111 | 2026-12-11 | tjenester/juristrunde/sykt-barn/runde2-utfordringer.json (før: 0,70, 69/98, runde 1) |
 | tjenestefasit, kommunal-fasit, strukturfasit | ikke målt | | | gjennomgang i juristrunde, ikke måling |
 | hjemmel-opphevet | 0,75 (0,53–0,89) | 15/20 | 2026-11-24 | juristrunde-472/maling-2 (før: 0,58, 11/19) |
 | hjemmel-opphevet-uavklart | 0,69 (0,44–0,86) | 11/16 | 2026-11-25 | juristrunde-472/maling-3/b |

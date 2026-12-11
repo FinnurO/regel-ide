@@ -1,0 +1,983 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcatno": "https://data.norge.no/vocabulary/dcatno#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ri": "https://finnuro.github.io/regel-ide/ns/rettighet#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Opplæringspenger"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Erstatter tapt arbeidsinntekt når et medlem trenger nødvendig opplæring for å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år."
+  },
+  "owl:versionInfo": "1.0.0",
+  "dct:modified": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Arbeids- og velferdsetaten"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "ri:organisasjonsnummer": "889640782",
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-14",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-14",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-14"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§9-14/ledd-1",
+        "§9-14/ledd-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-14"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-15",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-15",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-15"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§9-15/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-15"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-16",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-16",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-16"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§9-16/ledd-5"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-16"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§2-1",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§2-1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 2-1"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§2-1/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§2-1"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-3",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-3"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§9-3/ledd-1",
+        "§9-3/ledd-2"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-3"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-2",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-2"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§9-2/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-2"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-4",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-4"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§9-4/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-4"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 22-13"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§22-13/ledd-1",
+        "§22-13/ledd-3",
+        "§22-13/ledd-7"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§22-13"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 21-11"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§21-11/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§21-11"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 21-12"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§21-12/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1997-02-28-19/§21-12"
+      }
+    }
+  ],
+  "ri:hjemmel": [
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+      },
+      "ri:eId": "§9-14/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-14 første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-14"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+      },
+      "ri:eId": "§9-14/ledd-2",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-14 andre ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-14"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+      },
+      "ri:eId": "§9-15/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-15 første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-15"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+      },
+      "ri:eId": "§9-16/ledd-5",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "folketrygdloven § 9-16 femte ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-16"
+      }
+    }
+  ],
+  "cv:holdsRequirement": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v1",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Medlem av folketrygden"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Søkeren er medlem av folketrygden."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§9-14/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 9-14 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-14"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§2-1/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 2-1 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§2-1"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v2",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Nødvendig opplæring for å ta seg av barnet"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Søkeren trenger opplæringen for å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "skjonnsbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§9-14/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 9-14 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-14"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v2b",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v2b",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Legeerklæring om at opplæringen er nødvendig"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Det legges fram legeerklæring om at opplæringen er nødvendig."
+      },
+      "ri:vilkarstype": "formell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§9-16/ledd-5",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 9-16 femte ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-16"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v3",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Godkjent opplæringssted"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Opplæringen gis ved en godkjent helseinstitusjon, eller er et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§9-14/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 9-14 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-14"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v4",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Tapt inntekt"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Søkeren har tapt pensjonsgivende inntekt ved fraværet, og sykepengegrunnlaget er minst halvparten av grunnbeløpet."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§9-3/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 9-3 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-3"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§9-3/ledd-2",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 9-3 andre ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-3"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v5",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v5",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Opptjeningstid"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Søkeren har vært i arbeid i minst fire uker rett før fraværet."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§9-2/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 9-2 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-2"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v6",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#v6",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Opphold i Norge eller EØS"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Søkeren oppholder seg i Norge eller et annet EØS-land, med lovens unntak."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§9-4/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 9-4 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-4"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#krav",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#krav",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Krav er satt fram"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Ytelsen forutsetter at det er satt fram krav. Den gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når søkeren åpenbart ikke har kunnet sette fram krav tidligere, eller trygdens organer har gitt misvisende opplysninger."
+      },
+      "ri:vilkarstype": "formell",
+      "ri:vurderingstype": "hybrid",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§22-13/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 22-13 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§22-13/ledd-3",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 22-13 tredje ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§22-13/ledd-7",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 22-13 sjuende ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13"
+          }
+        }
+      ]
+    }
+  ],
+  "cv:isGroupedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "@type": "cv:LifeEvent",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Alvorlig sykt barn"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne. Ordlyden følger pasient- og brukerrettighetsloven § 2-5 c og helse- og omsorgstjenesteloven § 7-2 a første ledd."
+      },
+      "dct:type": [
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#becoming-a-caretaker"
+        },
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#facing-an-emergency-or-health-problem"
+        }
+      ],
+      "cv:contactPoint": [
+        {
+          "@type": "cv:ContactPoint",
+          "cv:contactPage": {
+            "@id": "https://github.com/FinnurO/regel-ide/issues"
+          }
+        }
+      ],
+      "ri:merknad": {
+        "@language": "nb",
+        "@value": "Digdirs vokabular for livshendelsestyper (lest 2026-12-11, 15 begreper, sist endret 2023-03-09) har ikke noe begrep for et alvorlig sykt barn. Nærmest er «å bli en omsorgsperson» (omsorg for en annen enn et nytt barn, for eksempel en funksjonshemmet) og «å møte en nødsituasjon / et helseproblem». Livshendelsen er derfor definert her og typet med begge."
+      }
+    }
+  ],
+  "cv:contactPoint": [
+    {
+      "@type": "cv:ContactPoint",
+      "cv:contactPage": {
+        "@id": "https://www.nav.no/kontaktoss"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om opplæringspenger"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om opplæringspenger"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/service-output-type#financial-benefit"
+      }
+    }
+  ],
+  "cpsvno:hasOutputType": {
+    "@id": "https://data.norge.no/vocabulary/service-output-type#financial-benefit"
+  },
+  "cv:sector": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/SOCI"
+    }
+  ],
+  "cv:hasChannel": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#kanal-1",
+      "@type": "cv:Channel",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/opplaeringspenger.jsonld#kanal-1",
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/service-channel-type#homepage"
+      },
+      "vcard:hasURL": {
+        "@id": "https://www.nav.no/opplaringspenger"
+      }
+    }
+  ],
+  "ri:ansvarlig": [
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "ansvarlig",
+      "ri:kategori": "K",
+      "ri:type": "vedtak",
+      "ri:aktor": {
+        "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Arbeids- og velferdsetaten"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:organisasjonsnummer": "889640782",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "vedtak etter folketrygdloven"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+        },
+        "ri:eId": "§21-11/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "folketrygdloven § 21-11 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "fortolkning"
+    }
+  ],
+  "ri:klageinstans": [
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "klageinstans",
+      "ri:kategori": "K",
+      "ri:type": "klage",
+      "ri:aktor": {
+        "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Arbeids- og velferdsetaten"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:organisasjonsnummer": "889640782",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "klage over vedtak etter folketrygdloven truffet av underliggende enheter i Arbeids- og velferdsetaten; klageorganet bestemmes av Arbeids- og velferdsdirektoratet (ftrl. § 21-12 første ledd)"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+        },
+        "ri:eId": "§21-12/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "folketrygdloven § 21-12 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "fortolkning"
+    },
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "klageinstans",
+      "ri:kategori": "K",
+      "ri:type": "overproving",
+      "ri:undertype": "anke",
+      "ri:aktor": {
+        "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "TRYGDERETTEN"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:organisasjonsnummer": "974761084",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+        }
+      },
+      "ri:motpart": {
+        "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/889640782",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Arbeids- og velferdsetaten"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:organisasjonsnummer": "889640782",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/NationalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "klageinstansens vedtak etter folketrygdloven, også vedtak om å avvise en klage (anke)"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+        },
+        "ri:eId": "§21-12/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "folketrygdloven § 21-12 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "tekstfunn"
+    }
+  ],
+  "ri:handling": [
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Søke om opplæringspenger"
+      },
+      "ri:handlingstype": "soke",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "nav.no"
+          },
+          "vcard:hasURL": {
+            "@id": "https://www.nav.no/opplaringspenger"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§21-2/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 21-2 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-2"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Klage på vedtaket"
+      },
+      "ri:handlingstype": "klage",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "nav.no"
+          },
+          "vcard:hasURL": {
+            "@id": "https://www.nav.no/klage"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§21-12/ledd-3",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 21-12 tredje ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor"
+          },
+          "ri:eId": "§21-12/ledd-5",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "folketrygdloven § 21-12 femte ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+          }
+        }
+      ]
+    }
+  ],
+  "ri:malgruppe": [
+    {
+      "@language": "nb",
+      "@value": "Medlem av folketrygden som tar seg av et barn med funksjonshemning eller langvarig sykdom"
+    }
+  ],
+  "ri:tjenestenivaa": "master",
+  "ri:gjelderForvaltningsniva": "stat",
+  "ri:godkjenning": "faglig_vurdert",
+  "ri:kjentHull": [
+    {
+      "@language": "nb",
+      "@value": "Hvilke helseinstitusjoner som er «godkjent», står ikke i loven og er ikke modellert."
+    },
+    {
+      "@language": "nb",
+      "@value": "Klageenheten i Nav (Nav klageinstans) og Arbeids- og velferdsdirektoratet er ikke egne aktører i katalogen. Ansvarlig peker derfor på Arbeids- og velferdsetaten, og klagekanten har ingen motpart (docs/37 §11.6 punkt 3: etat og direktorat er ikke bygget)."
+    }
+  ]
+}

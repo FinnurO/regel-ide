@@ -1,0 +1,578 @@
+[
+ {
+  "id": "S01",
+  "dom": "riktig",
+  "begrunnelse": "Søknadsskjema fra den felles skjema.no-malen 701212; navnet sier «søknad» og «avlastning». Brukes av den funksjonshemmede eller på hans/hennes vegne (for barn: foresatte) for å søke avlastning, også om skjemaet i tillegg dekker bolig. Lenken lastes med JavaScript og ble ikke lest (åpnet, tomt skall).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Bolig og avlastning for funksjonshemmede - søknad» (SKIPTVET KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 2; pbrl. § 2-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S02",
+  "dom": "riktig",
+  "begrunnelse": "Søknadsskjema fra den felles skjema.no-malen 701212; navnet sier «søknad» og «avlastning». Brukes av den funksjonshemmede eller på hans/hennes vegne (for barn: foresatte) for å søke avlastning, også om skjemaet i tillegg dekker bolig. Lenken lastes med JavaScript og ble ikke lest (åpnet, tomt skall).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Bolig og avlastning for funksjonshemmede - søknad» (HASVIK KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 2; pbrl. § 2-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S03",
+  "dom": "riktig",
+  "begrunnelse": "KF-standardskjema for søknad om avlastning til den som har særlig tyngende omsorgsoppgaver; navnet gjengir vilkåret i hol. § 3-6 første ledd nr. 2.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Avlastning ved tyngende omsorgsoppgaver» (BERLEVÅG KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 2; pbrl. § 2-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S04",
+  "dom": "riktig",
+  "begrunnelse": "Søknadsskjema fra den felles skjema.no-malen 701212; navnet sier «søknad» og «avlastning». Brukes av den funksjonshemmede eller på hans/hennes vegne (for barn: foresatte) for å søke avlastning, også om skjemaet i tillegg dekker bolig. Lenken lastes med JavaScript og ble ikke lest (åpnet, tomt skall).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Bolig og avlastning for funksjonshemmede - søknad» (RENNEBU KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 2; pbrl. § 2-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S05",
+  "dom": "riktig",
+  "begrunnelse": "Navnet angir avlastning for barn og unge; kategorien Helse og omsorg. Skjema fra familien for avlastning [slutning: «søknad» står ikke i navnet, men et dialogskjema om en tjeneste til barn i Helse og omsorg er innbyggerrettet]. Lenken er et JavaScript-skall (åpnet, ingen tekst).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Avlastning  barn og unge» (STEINKJER KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 2; pbrl. § 2-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S06",
+  "dom": "riktig",
+  "begrunnelse": "KF-127, standard søknadsskjema om avlastning ved tyngende omsorgsoppgaver (samme mal som S03 og S07).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Avlastning ved tyngende omsorgsoppgaver (KF-127)» (GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 2; pbrl. § 2-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S07",
+  "dom": "riktig",
+  "begrunnelse": "KF-127, standard søknadsskjema om avlastning ved tyngende omsorgsoppgaver.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Avlastning ved tyngende omsorgsoppgaver (KF-127)» (VARDØ KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 2; pbrl. § 2-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S08",
+  "dom": "usikker",
+  "begrunnelse": "Kommunelaget skjema (4640) med navnet på tjenesteenheten «Bu- og miljøtenesta» og to tjenester, men uten «søknad». Det kan være familiens søknad, men også et skjema for avlastere eller assistenter (enheten lyser ut avlasterstillinger). Lenken krever ID-porten, og forsiden viser bare personvernsamtykke, ingen ingress. Kan ikke avgjøres.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Bu og miljø - Avlastning/BPA (4640)» (SOGNDAL KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 2; pbrl. § 2-8",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "skjema.kf.no wizardId=6437 (åpnet: bare tittel, språkvalg og personvernsamtykke)",
+    "funksjon": "ikke_funnet"
+   }
+  ]
+ },
+ {
+  "id": "S09",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om omsorgsstønad; navnet er tjenestens navn.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Søknad om omsorgsstønad» (VIK KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S10",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om omsorgsstønad (skjema.no-mal 700245).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Omsorgsstønad - søknad» (LOPPA KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S11",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om omsorgsstønad (skjema.no-mal 700245).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Omsorgsstønad - søknad» (DOVRE KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S12",
+  "dom": "riktig",
+  "begrunnelse": "Samlesøknad om avlastning, personleg assistanse og omsorgsstønad; omsorgsstønad er uttrykkelig én av tjenestene.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Søknad om avlastning, personleg assistanse og omsorgsstønad» (GLOPPEN KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S13",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om omsorgsstønad; tom kategori endrer ikke at navnet er entydig.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Omsorgsstønad-søknad» (GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S14",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om omsorgsstønad (skjema.no-mal 700245).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Omsorgsstønad - søknad» (NORE OG UVDAL KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S15",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om omsorgsstønad (skjema.no-mal 700245).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Omsorgsstønad - søknad» (HASVIK KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S16",
+  "dom": "riktig",
+  "begrunnelse": "KF-133 «Omsorgslønn» er søknadsskjemaet for det som nå heter omsorgsstønad (ytelsen het omsorgslønn i kommunehelsetjenesteloven/sosialtjenesteloven før hol. trådte i kraft 2012). Åpnet: elektronisk søknadsskjema som sendes kommunen; ytelsen er den samme [slutning om navnebyttet].",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Omsorgslønn (KF-133)» (VARDØ KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 3-6 første ledd nr. 3",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "skjema.kf.no wizardId=230 (åpnet): «Omsorgslønn (KF-133)», «sendes elektronisk direkte til kommunen»",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S17",
+  "dom": "usikker",
+  "begrunnelse": "Samme skjema som S08 (samme handling_id). Det kan ikke avgjøres om det er familiens søknad eller et skjema for avlastere eller assistenter. Lenken krever innlogging og har ingen ingress.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Bu og miljø - Avlastning/BPA (4640)» (SOGNDAL KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-1 d; hol. § 3-8",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "skjema.kf.no wizardId=6437 (åpnet: bare tittel, språkvalg og personvernsamtykke)",
+    "funksjon": "ikke_funnet"
+   }
+  ]
+ },
+ {
+  "id": "S18",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om BPA (skjema.no-mal 701198).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Brukerstyrt personlig assistanse (BPA) - søknad» (RENNEBU KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-1 d; hol. § 3-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S19",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om BPA (skjema.no-mal 701198).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Brukerstyrt personlig assistanse (BPA) - søknad» (NORE OG UVDAL KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-1 d; hol. § 3-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S20",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om BPA (skjema.no-mal 701198).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Brukerstyrt personlig assistanse (BPA) - søknad» (HASVIK KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-1 d; hol. § 3-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S21",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om BPA (skjema.no-mal 701198).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Brukerstyrt personlig assistanse (BPA) - søknad» (FLESBERG KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-1 d; hol. § 3-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S22",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om BPA (skjema.no-mal 701198).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Brukerstyrt personlig assistanse (BPA) - søknad» (FITJAR KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-1 d; hol. § 3-8",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S23",
+  "dom": "riktig",
+  "begrunnelse": "Åpnet PDF: «Henvendelse om koordinator, barnekoordinator og individuell plan» til Tjenestetildeling og koordinerende enhet, med «Opplysninger om søker», pårørende, verge/fullmektig og «bakgrunnen for ditt behov for koordinator/barnekoordinator». Fylles ut av søkeren eller på søkerens vegne.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Henvendelse og koordinator, barnekoordinator og individuell plan (pdf)» (DRAMMEN KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 7-2 a; pbrl. § 2-5 c",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "drammen.kommune.no fysisk-foresporsel-om-koordinator.pdf (åpnet, versjon 22.05.24)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S24",
+  "dom": "riktig",
+  "begrunnelse": "Melding om behov for individuell plan og koordinator eller barnekoordinator; å melde behov er uttrykkelig dekket av dommen riktig.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Melding om behov for individuell plan og koordinator, eller barnekoordinator» (ULVIK HERAD)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 7-2 a; pbrl. § 2-5 c",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S25",
+  "dom": "riktig",
+  "begrunnelse": "Søknad som dekker koordinator, barnekoordinator og individuell plan.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Søknad om koordinator, barnekoordinator og individuell plan» (STRYN KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 7-2 a; pbrl. § 2-5 c",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S26",
+  "dom": "riktig",
+  "begrunnelse": "Søknad som dekker koordinator, barnekoordinator og/eller individuell plan.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Søknad om koordinator, barnekoordinator og/eller individuell plan» (FJORD KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 7-2 a; pbrl. § 2-5 c",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S27",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om individuell plan/barnekoordinator; «koordinerende enhet» er mottakeren (hol. § 7-3), ikke en egen tjeneste.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Søknad om individuell plan/barnekoordinator og koordinerende enhet» (STEINKJER KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 7-2 a; pbrl. § 2-5 c",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 7-3 (koordinerende enhet)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S28",
+  "dom": "usikker",
+  "begrunnelse": "«Henvisning» brukes ofte om skjema som fagfolk (helsestasjon, fastlege, sykehus, barnehage) sender til koordinerende enhet, jf. meldeplikten i hpl. § 38 a. Da er det et skjema for fagfolk, ikke for familien. Det kan også være Bodøs navn på familiens egen henvendelse. Kategorien «Oppvekst og kultur» avgjør ikke. Lenken svarte ikke (tilkoblingen ble avbrutt ved to forsøk med WebFetch og ett med curl).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Henvisning om barnekoordinator/ koordinator» (BODØ KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 7-2 a; pbrl. § 2-5 c",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "skjema.bodo.kommune.no BKO281 (ikke nådd)",
+    "funksjon": "ikke_funnet"
+   },
+   {
+    "ref": "helsepersonelloven § 38 a (melding om behov for individuell plan/koordinator) [ikke kontrollert i korpuset]",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S29",
+  "dom": "riktig",
+  "begrunnelse": "KF-665, søknad om individuell plan; navnet er tjenestens navn.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Søknad om individuell plan (KF-665-FK)» (SOGNDAL KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-5; hol. § 7-1",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S30",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om koordinator og individuell plan.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Søknad om koordinator og individuell plan» (HOLMESTRAND KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-5; hol. § 7-1",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S31",
+  "dom": "riktig",
+  "begrunnelse": "Melding som dekker koordinator, barnekoordinator og individuell plan.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Melding om koordinator, barnekoordinator og individuell plan» (ØRSTA KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-5; hol. § 7-1",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S32",
+  "dom": "riktig",
+  "begrunnelse": "Søknad som dekker koordinator, barnekoordinator og individuell plan.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Søknad om koordinator, barnekoordinator og individuell plan» (KINN KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-5; hol. § 7-1",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S33",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om koordinator og individuell plan (Word-skjema).",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Søknad om koordinator og individuell plan» (KVÆFJORD KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-5; hol. § 7-1",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S34",
+  "dom": "riktig",
+  "begrunnelse": "Åpnet PDF: overskriften er bare «Henvendelse om barnekoordinator/koordinator». Søkeren fyller ut navn, behov og hva som er viktig nå, og søkeren eller foresatte/verge/fullmektig signerer. Skjemaet sendes til koordinerende enhet med samtykke til å dele opplysninger. Individuell plan står ikke i selve skjemaet, men kommunen oppgir det som skjemaet for IP, og koordinatoren skal sørge for arbeidet med planen (hol. § 7-2 og § 7-2 a) [slutning]. Riktig, men svakere enn de andre.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Henvendelse om barnekoordinator/koordinator og individuell plan» (SUNNDAL KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-5; hol. § 7-1",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "sunndal.kommune.no Skjema.ashx?skjemaid=46 (åpnet PDF, 2 sider)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "hol. § 7-2 og § 7-2 a (koordinatoren sørger for arbeidet med individuell plan)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S35",
+  "dom": "riktig",
+  "begrunnelse": "Søknad om individuell plan og koordinator.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Individuell plan og koordinator - søknad om» (ORKLAND KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-5; hol. § 7-1",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ },
+ {
+  "id": "S36",
+  "dom": "riktig",
+  "begrunnelse": "Henvendelse om individuell plan/koordinator fra den som ønsker planen; henvendelse er å be om tjenesten.",
+  "kilder": [
+   {
+    "ref": "Skjemanavnet: «Henvendelse om Individuell plan/ koordinator» (VARDØ KOMMUNE)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "pbrl. § 2-5; hol. § 7-1",
+    "funksjon": "forutsatt_kilde"
+   }
+  ]
+ }
+]

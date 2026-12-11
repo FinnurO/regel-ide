@@ -1,0 +1,675 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcatno": "https://data.norge.no/vocabulary/dcatno#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ri": "https://finnuro.github.io/regel-ide/ns/rettighet#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Barnekoordinator"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18."
+  },
+  "owl:versionInfo": "1.0.0",
+  "dct:modified": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Kommune (hver for sitt område)"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "ri:aktortype": "klasse",
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5c",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5c",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 2-5c"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§2-5c/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1999-07-02-63/§2-5c"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 7-2a"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§7-2a/ledd-1",
+        "§7-2a/ledd-2/punkt-1",
+        "§7-2a/ledd-2/punkt-2",
+        "§7-2a/ledd-2/punkt-3",
+        "§7-2a/ledd-2/punkt-4",
+        "§7-2a/ledd-2/punkt-5",
+        "§7-2a/ledd-3"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/2011-06-24-30/§7-2a"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 7-2"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/legal-resource-type#act"
+      },
+      "dct:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+      },
+      "ri:eId": [
+        "§7-2/ledd-1"
+      ],
+      "rdfs:seeAlso": {
+        "@id": "https://lovdata.no/lov/1999-07-02-63/§7-2"
+      }
+    }
+  ],
+  "ri:hjemmel": [
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+      },
+      "ri:eId": "§2-5c/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "pasient- og brukerrettighetsloven § 2-5c første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5c"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      },
+      "ri:eId": "§7-2a/ledd-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 7-2a første ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      },
+      "ri:eId": "§7-2a/ledd-2/punkt-1",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 7-2a andre ledd punkt 1"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      },
+      "ri:eId": "§7-2a/ledd-2/punkt-2",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 7-2a andre ledd punkt 2"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      },
+      "ri:eId": "§7-2a/ledd-2/punkt-3",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 7-2a andre ledd punkt 3"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      },
+      "ri:eId": "§7-2a/ledd-2/punkt-4",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 7-2a andre ledd punkt 4"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      },
+      "ri:eId": "§7-2a/ledd-2/punkt-5",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 7-2a andre ledd punkt 5"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+      }
+    },
+    {
+      "@type": "ri:Hjemmel",
+      "ri:eli": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      },
+      "ri:eId": "§7-2a/ledd-3",
+      "ri:henvisning": {
+        "@language": "nb",
+        "@value": "helse- og omsorgstjenesteloven § 7-2a tredje ledd"
+      },
+      "cv:hasLegalResource": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+      }
+    }
+  ],
+  "cv:holdsRequirement": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld#v1",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld#v1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Barn med alvorlig sykdom, skade eller nedsatt funksjonsevne"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "skjonnsbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§2-5c/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 2-5c første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5c"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+          },
+          "ri:eId": "§7-2a/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "helse- og omsorgstjenesteloven § 7-2a første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld#v2",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld#v2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Behov for langvarige og sammensatte tjenester"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Familien vil trenge langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "skjonnsbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§2-5c/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 2-5c første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5c"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+          },
+          "ri:eId": "§7-2a/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "helse- og omsorgstjenesteloven § 7-2a første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld#v3",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld#v3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Foreldrene ønsker det"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Foreldrene, eller den som samtykker på vegne av barnet, ønsker barnekoordinator."
+      },
+      "ri:vilkarstype": "formell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+          },
+          "ri:eId": "§7-2a/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "helse- og omsorgstjenesteloven § 7-2a første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld#v4",
+      "@type": "cv:Requirement",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/barnekoordinator.jsonld#v4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Barnet er under 18 år"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Plikten gjelder til barnet fyller 18 år."
+      },
+      "ri:vilkarstype": "materiell",
+      "ri:vurderingstype": "regelbasert",
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+          },
+          "ri:eId": "§7-2a/ledd-3",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "helse- og omsorgstjenesteloven § 7-2a tredje ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+          }
+        }
+      ]
+    }
+  ],
+  "cv:isGroupedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "@type": "cv:LifeEvent",
+      "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/livshendelser/alvorlig-sykt-barn",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Alvorlig sykt barn"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne. Ordlyden følger pasient- og brukerrettighetsloven § 2-5 c og helse- og omsorgstjenesteloven § 7-2 a første ledd."
+      },
+      "dct:type": [
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#becoming-a-caretaker"
+        },
+        {
+          "@id": "https://data.norge.no/vocabulary/life-event-type#facing-an-emergency-or-health-problem"
+        }
+      ],
+      "cv:contactPoint": [
+        {
+          "@type": "cv:ContactPoint",
+          "cv:contactPage": {
+            "@id": "https://github.com/FinnurO/regel-ide/issues"
+          }
+        }
+      ],
+      "ri:merknad": {
+        "@language": "nb",
+        "@value": "Digdirs vokabular for livshendelsestyper (lest 2026-12-11, 15 begreper, sist endret 2023-03-09) har ikke noe begrep for et alvorlig sykt barn. Nærmest er «å bli en omsorgsperson» (omsorg for en annen enn et nytt barn, for eksempel en funksjonshemmet) og «å møte en nødsituasjon / et helseproblem». Livshendelsen er derfor definert her og typet med begge."
+      }
+    }
+  ],
+  "cv:contactPoint": [
+    {
+      "@type": "cv:ContactPoint",
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Koordinerende enhet i kommunen der familien bor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Oppnevnt barnekoordinator"
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Oppnevnt barnekoordinator"
+      },
+      "dct:type": {
+        "@id": "https://data.norge.no/vocabulary/service-output-type#rights"
+      }
+    }
+  ],
+  "cpsvno:hasOutputType": {
+    "@id": "https://data.norge.no/vocabulary/service-output-type#rights"
+  },
+  "cv:sector": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/HEAL"
+    }
+  ],
+  "cv:hasChannel": [],
+  "ri:ansvarlig": [
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "ansvarlig",
+      "ri:kategori": "F",
+      "ri:type": "sorge_for",
+      "ri:aktor": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Kommune (hver for sitt område)"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:aktortype": "klasse",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "oppnevne en barnekoordinator for familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, når foreldrene ønsker det"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+        },
+        "ri:eId": "§7-2a/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "helse- og omsorgstjenesteloven § 7-2a første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "tekstfunn"
+    }
+  ],
+  "ri:klageinstans": [
+    {
+      "@type": "ri:Premiss",
+      "ri:rolle": "klageinstans",
+      "ri:kategori": "K",
+      "ri:type": "klage",
+      "ri:aktor": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Statsforvalter (hver for sitt område)"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:aktortype": "klasse"
+      },
+      "ri:motpart": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "@type": "cv:PublicOrganisation",
+        "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune",
+        "skos:prefLabel": {
+          "@language": "nb",
+          "@value": "Kommune (hver for sitt område)"
+        },
+        "dct:spatial": {
+          "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "ri:aktortype": "klasse",
+        "dct:type": {
+          "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+        }
+      },
+      "ri:gjelder": {
+        "@language": "nb",
+        "@value": "kommunens enkeltvedtak og avgjørelser etter pasient- og brukerrettighetsloven kapittel 2"
+      },
+      "ri:hjemmel": {
+        "@type": "ri:Hjemmel",
+        "ri:eli": {
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+        },
+        "ri:eId": "§7-2/ledd-1",
+        "ri:henvisning": {
+          "@language": "nb",
+          "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
+        },
+        "cv:hasLegalResource": {
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+        }
+      },
+      "ri:status": "faglig_vurdert",
+      "ri:kunnskapsstatus": "tekstfunn"
+    }
+  ],
+  "ri:handling": [
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Be kommunen om barnekoordinator"
+      },
+      "ri:handlingstype": "soke",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "Koordinerende enhet i kommunen"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+          },
+          "ri:eId": "§7-2a/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "helse- og omsorgstjenesteloven § 7-2a første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ri:Handling",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Klage til statsforvalteren"
+      },
+      "ri:handlingstype": "klage",
+      "ri:kanal": [
+        {
+          "dct:title": {
+            "@language": "nb",
+            "@value": "Sendes til kommunen, som traff avgjørelsen"
+          }
+        }
+      ],
+      "ri:hjemmel": [
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§7-2/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+          }
+        },
+        {
+          "@type": "ri:Hjemmel",
+          "ri:eli": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor"
+          },
+          "ri:eId": "§7-5/ledd-1",
+          "ri:henvisning": {
+            "@language": "nb",
+            "@value": "pasient- og brukerrettighetsloven § 7-5 første ledd"
+          },
+          "cv:hasLegalResource": {
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-5"
+          }
+        }
+      ]
+    }
+  ],
+  "ri:malgruppe": [
+    {
+      "@language": "nb",
+      "@value": "Familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne"
+    }
+  ],
+  "ri:tjenestenivaa": "master",
+  "ri:gjelderForvaltningsniva": "kommune",
+  "ri:godkjenning": "faglig_vurdert",
+  "ri:kjentHull": [
+    {
+      "@language": "nb",
+      "@value": "Den koordinerende enheten (helse- og omsorgstjenesteloven § 7-3) er en enhet i kommunen, ikke egen aktør i katalogen."
+    }
+  ]
+}

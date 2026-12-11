@@ -2290,7 +2290,8 @@ export interface DatasettDto {
 /** Vilkår (§1.8) — bladnode i vilkårstreet. 'vilkarstype': formell|materiell. 'vurderingstype': regelbasert|skjonnsbasert|hybrid. */
 export interface VilkarDto {
   id: string;
-  virksomhetId: string;
+  /** [ENDRET, pilot sykt barn] null = samlenivå (vilkår på en mastertjeneste, skrevet av fasitimporten). */
+  virksomhetId: string | null;
   /** Hvilken tjeneste dette vilkåret er identifisert for — atskilt fra om det er koblet inn i vilkårstreet. */
   tjenesteId: string | null;
   tittel: string;
