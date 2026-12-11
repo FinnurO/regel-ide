@@ -1,0 +1,428 @@
+{
+  "rettskilde": "Rettigheter for familier med alvorlig sykt eller funksjonshemmet barn (tverrgående, flere lover)",
+  "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+  "annotert_av": "KI-agent (Claude) 2026-12-11, etter to juristrunder (agenten jurist-utfordrer, data/fasit/tjenester/juristrunde/sykt-barn-*). Utvalget på 12 rettigheter og formålet er prosjekteierens avgjørelse 2026-12-11 (docs/38). Ikke uavhengig kontrollert av to menneskelige jurister: importeres som «faglig_vurdert», aldri som godkjent. Beskrivelsene er skrevet med egne ord ut fra lovteksten i korpuset; ingen tekst er hentet fra Nav, helsenorge.no eller Løvemammaene (opphavsrett).",
+  "kilder": {
+    "ftrl": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+    "trrl": "https://lovdata.no/eli/lov/1966/12/16/9/nor",
+    "navl": "https://lovdata.no/eli/lov/2006/06/16/20/nor",
+    "hjmf": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor",
+    "pbrl": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+    "hol": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+    "sphl": "https://lovdata.no/eli/lov/1999/07/02/61/nor",
+    "pasientreise": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+    "ipf": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor"
+  },
+  "format": {
+    "hjemler": "Regelverksreferanser på ledd- eller punktnivå: {kilde: nøkkel i 'kilder', eid: relativ eId}. Noden må finnes; ellers rapporteres den, og ingenting gjettes.",
+    "premisser": "Som i barnehageloven.json. [Ny 2026-12-11] 'ny' kan ha 'undertype' (bare K oppnevning/overproving/avsetting/vedtak, for eksempel anke).",
+    "gjelder_forvaltningsniva": "For en master: koden i KL-FORVALTNINGSNIVA (docs/17 §12). Nav-ytelsene og pasientreiser er mastere med nivået «stat» (statens ansvar, ftrl. § 21-11 og spesialisthelsetjenesteloven § 2-1); premisset med rollen ansvarlig sier hvilken aktør som yter dem. Se docs/38 §4.",
+    "vilkar": "[Ny 2026-12-11] Vilkårene for rettigheten, hvert med hjemmel: {id, tittel, beskrivelse, vilkarstype: formell|materiell, vurderingstype: regelbasert|skjonnsbasert|hybrid, hjemler: [{kilde, eid}]}. Skrives til tabellen vilkar på masteren (virksomhet_id NULL = samlenivå), med oppdagelseskilden fasit:tjenester/<fil>:<tjeneste>:<vilkår>. En hjemmel som ikke finnes som node, blir hull.",
+    "handlinger": "[Ny 2026-12-11] Hvordan man søker eller klager: {navn, handlingstype (HandlingregisterTjeneste.GyldigeHandlingstyper), utfort_av: soker|forvaltning|tredjepart, kanaler: [{kanal, adresse}], hjemler: [{kilde, eid}]}. Adressen er en lenke, aldri tekst fra nettstedet.",
+    "livshendelser": "[Ny 2026-12-11] Navnene på livshendelsene tjenesten hører til. Definisjonen (URI, type i Digdirs vokabular) står i 'katalog.livshendelser'.",
+    "resultat": "[Ny 2026-12-11] Det tjenesten gir: {tittel, type}. type er et begrep i https://data.norge.no/vocabulary/service-output-type (CPSV-AP-NO 1.2, cpsvno:hasPossibleOutput).",
+    "kontaktpunkt": "[Ny 2026-12-11] Lenke til en kontaktside (cv:contactPage), eller en tekst når kontaktpunktet er lokalt (kommunen der barnet bor).",
+    "sektor": "[Ny 2026-12-11] Kode i EUs data-theme (cv:sector), for eksempel HEAL eller SOCI."
+  },
+  "katalog": {
+    "id": "sykt-barn",
+    "tittel": "Rettigheter for familier med alvorlig sykt eller funksjonshemmet barn",
+    "beskrivelse": "Tolv rettigheter fra Nav, helseforetakene og kommunen for familier med et barn som er alvorlig sykt, skadet eller har nedsatt funksjonsevne. Hver rettighet har hjemmel ned på ledd i lov eller forskrift, hvem som gir den, klageinstans og vilkår. Maskinelt forslag fra Regel-IDE, kontrollert av en KI-jurist i to runder, ikke av et menneske.",
+    "livshendelser": [
+      {
+        "navn": "Alvorlig sykt barn",
+        "id": "alvorlig-sykt-barn",
+        "beskrivelse": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne. Ordlyden følger pasient- og brukerrettighetsloven § 2-5 c og helse- og omsorgstjenesteloven § 7-2 a første ledd.",
+        "typer": [
+          "https://data.norge.no/vocabulary/life-event-type#becoming-a-caretaker",
+          "https://data.norge.no/vocabulary/life-event-type#facing-an-emergency-or-health-problem"
+        ],
+        "merknad": "Digdirs vokabular for livshendelsestyper (lest 2026-12-11, 15 begreper, sist endret 2023-03-09) har ikke noe begrep for et alvorlig sykt barn. Nærmest er «å bli en omsorgsperson» (omsorg for en annen enn et nytt barn, for eksempel en funksjonshemmet) og «å møte en nødsituasjon / et helseproblem». Livshendelsen er derfor definert her og typet med begge."
+      }
+    ]
+  },
+  "tjenester": [
+    {
+      "id": "pleiepenger", "tittel": "Pleiepenger ved sykt barn", "gruppe": "Fra Nav", "type": "ytelse", "gjelder_forvaltningsniva": "stat",
+      "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+      "malgruppe": ["Medlem av folketrygden som har omsorg for et barn under 18 år (søker: forelderen)", "Omsorgsperson for en person med utviklingshemming over 18 år (ftrl. § 9-10 tredje ledd)"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om pleiepenger", "type": "financial-benefit"},
+      "kontaktpunkt": "https://www.nav.no/kontaktoss", "sektor": "SOCI",
+      "hjemler": [
+        {"kilde": "ftrl", "eid": "§9-10/ledd-1"}, {"kilde": "ftrl", "eid": "§9-10/ledd-2"}, {"kilde": "ftrl", "eid": "§9-10/ledd-3"},
+        {"kilde": "ftrl", "eid": "§9-11/ledd-1"}, {"kilde": "ftrl", "eid": "§9-15/ledd-1"}, {"kilde": "ftrl", "eid": "§9-16/ledd-1"}
+      ],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "ftrl", "eid": "§21-11/ledd-1", "kategori": "K", "type": "vedtak", "fra": "virksomhet:889640782"},
+         "ny": {"objekt": "vedtak etter folketrygdloven", "kunnskapsstatus": "fortolkning",
+                "begrunnelse": "Loven legger vedtakskompetansen til Arbeids- og velferdsdirektoratet, som kan delegere den til underliggende organer. Direktoratet leder Arbeids- og velferdsetaten (arbeids- og velferdsforvaltningsloven § 3 første ledd) og er ikke egen aktør i katalogen. Kanten går derfor til etaten.",
+                "tolkningsargumenter": ["ordlyd", "kontekst_system"]}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "klage", "fra": "virksomhet:889640782", "til": "virksomhet:889640782"},
+         "ny": {"objekt": "vedtak etter folketrygdloven (klage til nærmeste overordnede organ eller det organet Arbeids- og velferdsdirektoratet bestemmer)", "kunnskapsstatus": "fortolkning",
+                "begrunnelse": "Klagen går til nærmeste overordnede organ eller til det organet direktoratet bestemmer. Begge er organer i Arbeids- og velferdsetaten (arbeids- og velferdsforvaltningsloven § 3 første ledd). Klageenheten er ikke navngitt i loven og er ikke egen aktør i katalogen.",
+                "tolkningsargumenter": ["ordlyd", "kontekst_system"]}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "overproving", "fra": "virksomhet:974761084", "til": "virksomhet:889640782"},
+         "ny": {"objekt": "klageinstansens vedtak etter folketrygdloven, også vedtak om å avvise en klage (anke)", "undertype": "anke", "kunnskapsstatus": "tekstfunn"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Medlem av folketrygden", "beskrivelse": "Søkeren er medlem av folketrygden. Den som er bosatt i Norge, er pliktig medlem.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-10/ledd-1"}, {"kilde": "ftrl", "eid": "§2-1/ledd-1"}]},
+        {"id": "v2", "tittel": "Omsorg for barn under 18 år", "beskrivelse": "Søkeren har omsorg for et barn under 18 år. Aldersgrensen gjelder ikke for en person med utviklingshemming som har en livstruende eller annen svært alvorlig sykdom eller skade.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-10/ledd-1"}, {"kilde": "ftrl", "eid": "§9-10/ledd-3"}]},
+        {"id": "v3", "tittel": "Barnet trenger kontinuerlig tilsyn og pleie", "beskrivelse": "Barnet har behov for kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte, dokumentert med legeerklæring fra lege i spesialisthelsetjenesten.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-10/ledd-1"}, {"kilde": "ftrl", "eid": "§9-16/ledd-1"}, {"kilde": "ftrl", "eid": "§9-16/ledd-2"}]},
+        {"id": "v4", "tittel": "Borte fra arbeidet og tapt inntekt", "beskrivelse": "Søkeren må være borte fra arbeidet på grunn av pleien og har tapt pensjonsgivende inntekt. Sykepengegrunnlaget må være minst halvparten av grunnbeløpet. Det ytes ikke stønad etter fylte 70 år.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-10/ledd-1"}, {"kilde": "ftrl", "eid": "§9-3/ledd-1"}, {"kilde": "ftrl", "eid": "§9-3/ledd-2"}]},
+        {"id": "v5", "tittel": "Opptjeningstid", "beskrivelse": "Søkeren har vært i arbeid i minst fire uker rett før fraværet.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-2/ledd-1"}]},
+        {"id": "v6", "tittel": "Opphold i Norge eller EØS", "beskrivelse": "Søkeren oppholder seg i Norge eller et annet EØS-land, med de unntakene loven gir, blant annet når barnet er innlagt i helseinstitusjon for norsk offentlig regning.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-4/ledd-1"}, {"kilde": "ftrl", "eid": "§9-4/ledd-2"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke om pleiepenger", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/pleiepenger-barn"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-2/ledd-1"}]},
+        {"navn": "Klage på vedtaket", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/klage"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-12/ledd-3"}, {"kilde": "ftrl", "eid": "§21-12/ledd-5"}]}
+      ],
+      "kjente_hull": ["Klageenheten i Nav (Nav klageinstans) og Arbeids- og velferdsdirektoratet er ikke egne aktører i katalogen. Ansvarlig og klageinstans peker derfor på Arbeids- og velferdsetaten (docs/37 §11.6 punkt 3: etat og direktorat er ikke bygget)."]
+    },
+    {
+      "id": "opplaeringspenger", "tittel": "Opplæringspenger", "gruppe": "Fra Nav", "type": "ytelse", "gjelder_forvaltningsniva": "stat",
+      "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+      "malgruppe": ["Medlem av folketrygden som tar seg av et barn med funksjonshemning eller langvarig sykdom"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om opplæringspenger", "type": "financial-benefit"},
+      "kontaktpunkt": "https://www.nav.no/kontaktoss", "sektor": "SOCI",
+      "hjemler": [{"kilde": "ftrl", "eid": "§9-14/ledd-1"}, {"kilde": "ftrl", "eid": "§9-14/ledd-2"}, {"kilde": "ftrl", "eid": "§9-15/ledd-1"}, {"kilde": "ftrl", "eid": "§9-16/ledd-5"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "ftrl", "eid": "§21-11/ledd-1", "kategori": "K", "type": "vedtak", "fra": "virksomhet:889640782"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "klage", "fra": "virksomhet:889640782", "til": "virksomhet:889640782"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "overproving", "fra": "virksomhet:974761084", "til": "virksomhet:889640782"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Medlem av folketrygden", "beskrivelse": "Søkeren er medlem av folketrygden.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-14/ledd-1"}, {"kilde": "ftrl", "eid": "§2-1/ledd-1"}]},
+        {"id": "v2", "tittel": "Nødvendig opplæring for å ta seg av barnet", "beskrivelse": "Søkeren trenger opplæringen for å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, dokumentert med legeerklæring om at opplæringen er nødvendig.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-14/ledd-1"}, {"kilde": "ftrl", "eid": "§9-16/ledd-5"}]},
+        {"id": "v3", "tittel": "Godkjent opplæringssted", "beskrivelse": "Opplæringen gis ved en godkjent helseinstitusjon, eller er et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-14/ledd-1"}]},
+        {"id": "v4", "tittel": "Tapt inntekt", "beskrivelse": "Søkeren har tapt pensjonsgivende inntekt ved fraværet, og sykepengegrunnlaget er minst halvparten av grunnbeløpet.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-3/ledd-1"}, {"kilde": "ftrl", "eid": "§9-3/ledd-2"}]},
+        {"id": "v5", "tittel": "Opptjeningstid", "beskrivelse": "Søkeren har vært i arbeid i minst fire uker rett før fraværet.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-2/ledd-1"}]},
+        {"id": "v6", "tittel": "Opphold i Norge eller EØS", "beskrivelse": "Søkeren oppholder seg i Norge eller et annet EØS-land, med lovens unntak.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-4/ledd-1"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke om opplæringspenger", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/opplaringspenger"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-2/ledd-1"}]},
+        {"navn": "Klage på vedtaket", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/klage"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-12/ledd-3"}, {"kilde": "ftrl", "eid": "§21-12/ledd-5"}]}
+      ],
+      "kjente_hull": ["Hvilke helseinstitusjoner som er «godkjent», står ikke i loven og er ikke modellert.", "Klageenheten i Nav og Arbeids- og velferdsdirektoratet er ikke egne aktører i katalogen (se pleiepenger)."]
+    },
+    {
+      "id": "omsorgsdager", "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)", "gruppe": "Fra Nav", "type": "ytelse", "gjelder_forvaltningsniva": "stat",
+      "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+      "malgruppe": ["Arbeidstaker, frilanser eller selvstendig næringsdrivende med omsorg for et kronisk eller langvarig sykt eller funksjonshemmet barn"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om utvidet rett til omsorgspenger", "type": "rights"},
+      "kontaktpunkt": "https://www.nav.no/kontaktoss", "sektor": "SOCI",
+      "hjemler": [{"kilde": "ftrl", "eid": "§9-5/ledd-1"}, {"kilde": "ftrl", "eid": "§9-5/ledd-3"}, {"kilde": "ftrl", "eid": "§9-6/ledd-2"}, {"kilde": "ftrl", "eid": "§9-6/ledd-4"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "ftrl", "eid": "§9-6/ledd-4", "kategori": "K", "type": "vedtak", "fra": "virksomhet:889640782"},
+         "ny": {"objekt": "godta at barnet er kronisk eller langvarig sykt eller funksjonshemmet og at det gir markert høyere risiko for fravær (utvidet rett til omsorgspenger)", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "klage", "fra": "virksomhet:889640782", "til": "virksomhet:889640782"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "overproving", "fra": "virksomhet:974761084", "til": "virksomhet:889640782"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Barnet er kronisk eller langvarig sykt eller funksjonshemmet", "beskrivelse": "Barnet er kronisk eller langvarig sykt eller funksjonshemmet.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-6/ledd-2"}, {"kilde": "ftrl", "eid": "§9-6/ledd-4"}]},
+        {"id": "v2", "tittel": "Markert høyere risiko for fravær", "beskrivelse": "Sykdommen eller funksjonshemningen gir markert høyere risiko for fravær fra arbeidet for å ta seg av barnet.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-6/ledd-2"}, {"kilde": "ftrl", "eid": "§9-6/ledd-4"}]},
+        {"id": "v3", "tittel": "Til og med året barnet fyller 18", "beskrivelse": "Den utvidede retten gjelder til og med kalenderåret barnet fyller 18 år.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-5/ledd-3"}]},
+        {"id": "v4", "tittel": "Yrkesaktiv med omsorg for barnet", "beskrivelse": "Søkeren er arbeidstaker, frilanser eller selvstendig næringsdrivende og har omsorg for barnet.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-5/ledd-1"}, {"kilde": "ftrl", "eid": "§9-6/ledd-7"}]},
+        {"id": "v5", "tittel": "Opptjeningstid", "beskrivelse": "Søkeren har vært i arbeid i minst fire uker. Hos arbeidsgiver gjelder arbeidsforholdet, ellers arbeid eller likestilt situasjon rett før fraværet.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§9-8/ledd-1"}, {"kilde": "ftrl", "eid": "§9-9/ledd-1"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke om ekstra omsorgsdager", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/omsorgspenger"}], "hjemler": [{"kilde": "ftrl", "eid": "§9-6/ledd-4"}]},
+        {"navn": "Klage på vedtaket", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/klage"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-12/ledd-3"}, {"kilde": "ftrl", "eid": "§21-12/ledd-5"}]}
+      ],
+      "kjente_hull": ["Arbeidsgiveren betaler omsorgspengene for arbeidstakere og får refusjon fra trygden (§ 9-8). Arbeidsgiveren er en rolle som ikke finnes i katalogen og er ikke modellert som deltaker.", "Klageenheten i Nav og Arbeids- og velferdsdirektoratet er ikke egne aktører i katalogen (se pleiepenger)."]
+    },
+    {
+      "id": "hjelpestonad", "tittel": "Hjelpestønad", "gruppe": "Fra Nav", "type": "ytelse", "gjelder_forvaltningsniva": "stat",
+      "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+      "malgruppe": ["Medlem av folketrygden (barnet) med varig sykdom, skade eller lyte; foreldrene søker"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om hjelpestønad", "type": "financial-benefit"},
+      "kontaktpunkt": "https://www.nav.no/kontaktoss", "sektor": "SOCI",
+      "hjemler": [{"kilde": "ftrl", "eid": "§6-2/ledd-1"}, {"kilde": "ftrl", "eid": "§6-4/ledd-1"}, {"kilde": "ftrl", "eid": "§6-4/ledd-3"}, {"kilde": "ftrl", "eid": "§6-4/ledd-4"}, {"kilde": "ftrl", "eid": "§6-5/ledd-1"}, {"kilde": "ftrl", "eid": "§6-5/ledd-2"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "ftrl", "eid": "§21-11/ledd-1", "kategori": "K", "type": "vedtak", "fra": "virksomhet:889640782"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "klage", "fra": "virksomhet:889640782", "til": "virksomhet:889640782"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "overproving", "fra": "virksomhet:974761084", "til": "virksomhet:889640782"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Medlem av folketrygden", "beskrivelse": "Barnet er medlem av folketrygden.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-4/ledd-1"}, {"kilde": "ftrl", "eid": "§2-1/ledd-1"}]},
+        {"id": "v2", "tittel": "Varig sykdom, skade eller lyte", "beskrivelse": "Barnet har fortsatt varig sykdom, skade eller lyte etter hensiktsmessig behandling, eller det er klart at barnet ikke vil bli helbredet.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-2/ledd-1"}, {"kilde": "ftrl", "eid": "§6-2/ledd-2"}]},
+        {"id": "v3", "tittel": "Behov for særskilt tilsyn og pleie ut over friske barn", "beskrivelse": "Barnet trenger særskilt tilsyn og pleie, og bare det omsorgs- og pleiebehovet friske barn på samme alder ikke har, regnes med.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-4/ledd-1"}, {"kilde": "ftrl", "eid": "§6-4/ledd-4"}]},
+        {"id": "v4", "tittel": "Privat pleieforhold", "beskrivelse": "Hjelpen gis i et privat pleieforhold. Pleie av et barn i fosterhjem etter barnevernsloven § 5-3 første ledd er likestilt.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-4/ledd-1"}]},
+        {"id": "v5", "tittel": "Hjelpebehovet svarer minst til satsen", "beskrivelse": "Omfanget av hjelpebehovet svarer til et vederlag på minst samme nivå som satsen for hjelpestønad.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-4/ledd-3"}]},
+        {"id": "v6", "tittel": "Forhøyet sats: vesentlig større behov og bedre mulighet til å bo hjemme", "beskrivelse": "For forhøyet hjelpestønad må barnet være under 18 år og ha vesentlig større behov for tilsyn, pleie og annen hjelp enn ordinær sats dekker, og stønaden må gi bedre muligheter til å bli boende i familiehjemmet.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-5/ledd-1"}, {"kilde": "ftrl", "eid": "§6-5/ledd-3"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke om hjelpestønad", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/hjelpestonad"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-2/ledd-1"}]},
+        {"navn": "Klage på vedtaket", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/klage"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-12/ledd-3"}, {"kilde": "ftrl", "eid": "§21-12/ledd-5"}]}
+      ],
+      "kjente_hull": ["Satsene fastsettes av Stortinget (§ 6-4 andre ledd) og er ikke i korpuset.", "Når både hjelpestønad og kommunal omsorgsstønad kan gis, brukes hjelpestønad først (§ 6-4 sjette ledd). Samordningen er modellert som vilkår på omsorgsstønaden.", "Klageenheten i Nav og Arbeids- og velferdsdirektoratet er ikke egne aktører i katalogen (se pleiepenger)."]
+    },
+    {
+      "id": "grunnstonad", "tittel": "Grunnstønad", "gruppe": "Fra Nav", "type": "ytelse", "gjelder_forvaltningsniva": "stat",
+      "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
+      "malgruppe": ["Medlem av folketrygden (barnet) med varig sykdom, skade eller lyte; foreldrene søker"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om grunnstønad", "type": "financial-benefit"},
+      "kontaktpunkt": "https://www.nav.no/kontaktoss", "sektor": "SOCI",
+      "hjemler": [{"kilde": "ftrl", "eid": "§6-2/ledd-1"}, {"kilde": "ftrl", "eid": "§6-3/ledd-1"}, {"kilde": "ftrl", "eid": "§6-3/ledd-3"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "ftrl", "eid": "§21-11/ledd-1", "kategori": "K", "type": "vedtak", "fra": "virksomhet:889640782"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "klage", "fra": "virksomhet:889640782", "til": "virksomhet:889640782"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "overproving", "fra": "virksomhet:974761084", "til": "virksomhet:889640782"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Medlem av folketrygden", "beskrivelse": "Barnet er medlem av folketrygden.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-3/ledd-1"}, {"kilde": "ftrl", "eid": "§2-1/ledd-1"}]},
+        {"id": "v2", "tittel": "Varig sykdom, skade eller lyte", "beskrivelse": "Barnet har fortsatt varig sykdom, skade eller lyte etter hensiktsmessig behandling, eller det er klart at barnet ikke vil bli helbredet.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-2/ledd-1"}, {"kilde": "ftrl", "eid": "§6-2/ledd-2"}]},
+        {"id": "v3", "tittel": "Nødvendige ekstrautgifter av en type loven nevner", "beskrivelse": "Ekstrautgiftene er nødvendige, skyldes tilstanden og gjelder en av utgiftstypene i loven: drift av tekniske hjelpemidler, transport, førerhund, spesialdiett, slitasje på klær og sengetøy eller servicehund.", "vilkarstype": "materiell", "vurderingstype": "hybrid",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-3/ledd-1"}]},
+        {"id": "v4", "tittel": "Utgiftene svarer minst til laveste sats", "beskrivelse": "Ekstrautgiftene svarer minst til laveste sats. Høyere sats gis når de minst svarer til den høyere satsen.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-3/ledd-3"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke om grunnstønad", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/grunnstonad"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-2/ledd-1"}]},
+        {"navn": "Klage på vedtaket", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/klage"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-12/ledd-3"}, {"kilde": "ftrl", "eid": "§21-12/ledd-5"}]}
+      ],
+      "kjente_hull": ["Satsene fastsettes av Stortinget (§ 6-3 andre ledd) og er ikke i korpuset.", "Klageenheten i Nav og Arbeids- og velferdsdirektoratet er ikke egne aktører i katalogen (se pleiepenger)."]
+    },
+    {
+      "id": "hjelpemidler", "tittel": "Hjelpemidler fra Nav", "gruppe": "Fra Nav", "type": "ytelse", "gjelder_forvaltningsniva": "stat",
+      "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+      "malgruppe": ["Medlem av folketrygden (barnet) med vesentlig og varig nedsatt funksjonsevne i dagliglivet"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om stønad til hjelpemiddel", "type": "physical-object"},
+      "kontaktpunkt": "https://www.nav.no/kontaktoss", "sektor": "SOCI",
+      "hjemler": [{"kilde": "ftrl", "eid": "§10-6/ledd-1"}, {"kilde": "ftrl", "eid": "§10-6/ledd-2"}, {"kilde": "ftrl", "eid": "§10-7/ledd-1"}, {"kilde": "hjmf", "eid": "§2/ledd-2"}, {"kilde": "hjmf", "eid": "§2/ledd-3"}, {"kilde": "hjmf", "eid": "§2/ledd-8"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "ftrl", "eid": "§21-11/ledd-1", "kategori": "K", "type": "vedtak", "fra": "virksomhet:889640782"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "klage", "fra": "virksomhet:889640782", "til": "virksomhet:889640782"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "ftrl", "eid": "§21-12/ledd-1", "kategori": "K", "type": "overproving", "fra": "virksomhet:974761084", "til": "virksomhet:889640782"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Medlem av folketrygden", "beskrivelse": "Barnet er medlem av folketrygden.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§10-6/ledd-1"}, {"kilde": "ftrl", "eid": "§2-1/ledd-1"}]},
+        {"id": "v2", "tittel": "Vesentlig og varig nedsatt funksjonsevne i dagliglivet", "beskrivelse": "Funksjonsevnen i dagliglivet er vesentlig og varig nedsatt på grunn av sykdom, skade eller lyte.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§10-6/ledd-1"}]},
+        {"id": "v3", "tittel": "Nødvendig og hensiktsmessig tiltak", "beskrivelse": "Hjelpemiddelet er nødvendig og hensiktsmessig for å bedre funksjonsevnen i dagliglivet eller for at barnet skal kunne pleies hjemme.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§10-6/ledd-2"}, {"kilde": "hjmf", "eid": "§1/ledd-3"}]},
+        {"id": "v4", "tittel": "Opphold i Norge", "beskrivelse": "Barnet oppholder seg i Norge. Det kan gjøres unntak når særlige grunner gjør det rimelig.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ftrl", "eid": "§10-3/ledd-1"}, {"kilde": "ftrl", "eid": "§10-3/ledd-2"}]},
+        {"id": "v5", "tittel": "Ikke vanlige forbruksvarer", "beskrivelse": "Det gis ikke stønad til hvitevarer, brunevarer og alminnelig kjøkkenutstyr, og heller ikke til vanlige leker og vanlig sportsutstyr.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "hjmf", "eid": "§2/ledd-6"}, {"kilde": "hjmf", "eid": "§2/ledd-3"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke om hjelpemiddel", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/hjelpemidler"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-2/ledd-1"}]},
+        {"navn": "Klage på vedtaket", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "nav.no", "adresse": "https://www.nav.no/klage"}], "hjemler": [{"kilde": "ftrl", "eid": "§21-12/ledd-3"}, {"kilde": "ftrl", "eid": "§21-12/ledd-5"}]}
+      ],
+      "kjente_hull": ["Hjelpemiddelsentralen (hjelpemiddelforskriften § 2 åttende ledd) er en enhet i Nav og ikke egen aktør i katalogen.", "Klageenheten i Nav og Arbeids- og velferdsdirektoratet er ikke egne aktører i katalogen (se pleiepenger)."]
+    },
+    {
+      "id": "pasientreiser", "tittel": "Dekning av utgifter til pasientreiser", "gruppe": "Fra helseforetakene", "type": "ytelse", "gjelder_forvaltningsniva": "stat",
+      "beskrivelse": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra behandling i spesialisthelsetjenesten. Stønaden regnes ut fra reisen til nærmeste sted behandlingen kan gis. Barn under 18 år og ledsagere betaler ikke egenandel.",
+      "malgruppe": ["Pasienten (barnet) og nødvendig ledsager"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om reisestønad", "type": "financial-benefit"},
+      "kontaktpunkt": "https://www.helsenorge.no/pasientreiser/", "sektor": "HEAL",
+      "hjemler": [{"kilde": "pbrl", "eid": "§2-6/ledd-1"}, {"kilde": "pbrl", "eid": "§2-6/ledd-2"}, {"kilde": "pasientreise", "eid": "§1a/ledd-1"}, {"kilde": "pasientreise", "eid": "§17/ledd-1"}, {"kilde": "pasientreise", "eid": "§24/ledd-3/punkt-1"}, {"kilde": "pasientreise", "eid": "§24/ledd-3/punkt-2"}, {"kilde": "pasientreise", "eid": "§25/ledd-3"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "pasientreise", "eid": "§25/ledd-3", "kategori": "P", "type": "betaling", "fra": "klasse:regionalt helseforetak"},
+         "ny": {"objekt": "dekke pasientens reiseutgifter (det regionale helseforetaket i pasientens bostedsregion)", "modalitet": "skal", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "pbrl", "eid": "§7-2/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": null},
+         "ny": {"objekt": "enkeltvedtak og avgjørelser om dekning av utgifter til pasientreiser (pasient- og brukerrettighetsloven § 2-6)", "kunnskapsstatus": "tekstfunn",
+                "begrunnelse": "Klageretten til statsforvalteren gjelder brudd på kapittel 2 med unntak av § 2-4 a, og § 2-6 er i kapittel 2. Motparten (det regionale helseforetaket) er ikke en klasse i katalogen og er derfor ikke oppgitt."}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Reise til spesialisthelsetjeneste finansiert av et regionalt helseforetak", "beskrivelse": "Reisen gjelder en helsetjeneste etter spesialisthelsetjenesteloven som et regionalt helseforetak finansierer, eller en annen helsetjeneste loven eller forskriften nevner.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "pbrl", "eid": "§2-6/ledd-1"}, {"kilde": "pasientreise", "eid": "§1a/ledd-1"}]},
+        {"id": "v2", "tittel": "Medisinsk eller behandlingsmessig nødvendig", "beskrivelse": "Helsetjenesten er nødvendig av medisinske eller behandlingsmessige grunner.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "pasientreise", "eid": "§7/ledd-1/punkt-1"}]},
+        {"id": "v3", "tittel": "Reiseveien er minst 10 km", "beskrivelse": "Beregnet reisevei er minst 10 km, og pasienten kan ikke reise med rutegående transport til lokal minstetakst. Unntak ved øyeblikkelig hjelp eller når helsepersonell har attestert at helsetilstanden krever drosje eller bil.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "pasientreise", "eid": "§8/ledd-1"}, {"kilde": "pasientreise", "eid": "§8/ledd-2"}]},
+        {"id": "v4", "tittel": "Ledsager av medisinske grunner", "beskrivelse": "En ledsager får stønad når pasienten av medisinske eller behandlingsmessige grunner trenger ledsager. Behandleren bekrefter behovet.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "pasientreise", "eid": "§17/ledd-1/punkt-1"}, {"kilde": "pasientreise", "eid": "§17/ledd-3"}]},
+        {"id": "v5", "tittel": "Krav innen seks måneder", "beskrivelse": "Kravet settes fram senest seks måneder etter at det tidligst kunne vært satt fram, med unntak opptil tre år.", "vilkarstype": "formell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "pasientreise", "eid": "§25/ledd-1"}, {"kilde": "pasientreise", "eid": "§25/ledd-2"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke om refusjon av reiseutgifter", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "helsenorge.no", "adresse": "https://www.helsenorge.no/pasientreiser/"}], "hjemler": [{"kilde": "pasientreise", "eid": "§25/ledd-1"}]},
+        {"navn": "Klage til statsforvalteren", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "Sendes til den som traff vedtaket", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§7-2/ledd-1"}, {"kilde": "pbrl", "eid": "§7-5/ledd-1"}]}
+      ],
+      "kjente_hull": ["De fire regionale helseforetakene er aktører i katalogen, men det finnes ingen klasse «regionalt helseforetak». Ansvarlig premiss står derfor som hull til klassen er opprettet i aktørkøen.", "KL-FORVALTNINGSNIVA har ingen kode for helseforetak. Masteren har nivået «stat» (statens overordnede ansvar, spesialisthelsetjenesteloven § 2-1). Saksbehandlingen gjøres i praksis av et felles helseforetak som loven ikke navngir; det er ikke modellert."]
+    },
+    {
+      "id": "avlastning", "tittel": "Avlastning", "gruppe": "Fra kommunen", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen skal gi avlastning til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov. Avlastningen kan gis i eller utenfor hjemmet, og den som har omsorgsarbeidet, kan kreve et vedtak om tiltak.",
+      "malgruppe": ["Personer med særlig tyngende omsorgsarbeid (her: foreldre til et alvorlig sykt eller funksjonshemmet barn)"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om avlastningstiltak", "type": "rights"},
+      "kontaktpunkt": "Helse- og omsorgstjenesten i kommunen der familien bor", "sektor": "HEAL",
+      "hjemler": [{"kilde": "hol", "eid": "§3-6/ledd-1/punkt-2"}, {"kilde": "pbrl", "eid": "§2-8/ledd-1"}, {"kilde": "pbrl", "eid": "§2-7/ledd-2"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "hol", "eid": "§3-6/ledd-1", "kategori": "F", "type": "sorge_for", "fra": "klasse:kommune"},
+         "ny": {"objekt": "tilby nødvendig pårørendestøtte til personer med særlig tyngende omsorgsarbeid, blant annet opplæring og veiledning, avlastningstiltak og omsorgsstønad", "modalitet": "skal", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "ansvarlig", "kant": {"kilde": "pbrl", "eid": "§2-8/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"},
+         "ny": {"objekt": "vedtak om tiltak for å lette omsorgsbyrden for den som har særlig tyngende omsorgsarbeid", "kunnskapsstatus": "tekstfunn",
+                "begrunnelse": "Loven sier «den kommunale helse- og omsorgstjenesten treffer vedtak». Tjenesten er kommunens (helse- og omsorgstjenesteloven § 3-1 fjerde ledd)."}},
+        {"rolle": "klageinstans", "kant": {"kilde": "pbrl", "eid": "§7-2/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"},
+         "ny": {"objekt": "kommunens enkeltvedtak og avgjørelser etter pasient- og brukerrettighetsloven kapittel 2", "kunnskapsstatus": "tekstfunn",
+                "begrunnelse": "Statsforvalteren står i teksten. Motparten er kommunen fordi vedtakene om pårørendestøtte, brukerstyrt personlig assistanse, barnekoordinator og individuell plan treffes av kommunen."}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Særlig tyngende omsorgsarbeid", "beskrivelse": "Søkeren har særlig tyngende omsorgsarbeid.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "hol", "eid": "§3-6/ledd-1"}, {"kilde": "pbrl", "eid": "§2-8/ledd-1"}]},
+        {"id": "v2", "tittel": "Avlastningen er nødvendig", "beskrivelse": "Avlastningstiltaket er nødvendig pårørendestøtte. Kommunen vurderer hva som skal gis, og hvor mye.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "hol", "eid": "§3-6/ledd-1/punkt-2"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke kommunen om avlastning", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "Kommunens søknadsskjema (lokale skjema er koblet til masteren som forslag)", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§2-8/ledd-1"}]},
+        {"navn": "Klage til statsforvalteren", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "Sendes til kommunen, som traff vedtaket", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§7-2/ledd-1"}, {"kilde": "pbrl", "eid": "§7-5/ledd-1"}]}
+      ],
+      "kjente_hull": ["Retten til brukerstyrt personlig assistanse omfatter avlastning for foreldre til hjemmeboende barn under 18 år med nedsatt funksjonsevne (pasient- og brukerrettighetsloven § 2-1 d første ledd). Det står under BPA."]
+    },
+    {
+      "id": "omsorgsstonad", "tittel": "Omsorgsstønad", "gruppe": "Fra kommunen", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut.",
+      "malgruppe": ["Personer med særlig tyngende omsorgsarbeid (her: foreldre til et alvorlig sykt eller funksjonshemmet barn)"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om omsorgsstønad", "type": "financial-benefit"},
+      "kontaktpunkt": "Helse- og omsorgstjenesten i kommunen der familien bor", "sektor": "HEAL",
+      "hjemler": [{"kilde": "hol", "eid": "§3-6/ledd-1/punkt-3"}, {"kilde": "pbrl", "eid": "§2-8/ledd-1"}, {"kilde": "pbrl", "eid": "§2-7/ledd-2"}, {"kilde": "ftrl", "eid": "§6-4/ledd-6"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "hol", "eid": "§3-6/ledd-1", "kategori": "F", "type": "sorge_for", "fra": "klasse:kommune"}},
+        {"rolle": "ansvarlig", "kant": {"kilde": "pbrl", "eid": "§2-8/ledd-1", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "pbrl", "eid": "§7-2/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Særlig tyngende omsorgsarbeid", "beskrivelse": "Søkeren har særlig tyngende omsorgsarbeid.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "hol", "eid": "§3-6/ledd-1"}, {"kilde": "pbrl", "eid": "§2-8/ledd-1"}]},
+        {"id": "v2", "tittel": "Omsorgsstønaden er nødvendig", "beskrivelse": "Omsorgsstønad er nødvendig pårørendestøtte. Kommunen vurderer om den skal gis, og hvor mye.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "hol", "eid": "§3-6/ledd-1/punkt-3"}]},
+        {"id": "v3", "tittel": "Hjelpestønad brukes først", "beskrivelse": "Kan det gis både hjelpestønad og omsorgsstønad, brukes hjelpestønaden først. Kommunen kan ta hensyn til den ved tildeling og utmåling.", "vilkarstype": "materiell", "vurderingstype": "hybrid",
+         "hjemler": [{"kilde": "ftrl", "eid": "§6-4/ledd-6"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke kommunen om omsorgsstønad", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "Kommunens søknadsskjema (lokale skjema er koblet til masteren som forslag)", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§2-8/ledd-1"}]},
+        {"navn": "Klage til statsforvalteren", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "Sendes til kommunen, som traff vedtaket", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§7-2/ledd-1"}, {"kilde": "pbrl", "eid": "§7-5/ledd-1"}]}
+      ],
+      "kjente_hull": ["Satsene for omsorgsstønad fastsetter hver kommune. De er ikke i korpuset."]
+    },
+    {
+      "id": "bpa", "tittel": "Brukerstyrt personlig assistanse (BPA)", "gruppe": "Fra kommunen", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+      "malgruppe": ["Personer under 67 år med langvarig og stort behov for personlig assistanse", "Personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne (avlastning som BPA)"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Vedtak om brukerstyrt personlig assistanse", "type": "rights"},
+      "kontaktpunkt": "Helse- og omsorgstjenesten i kommunen der familien bor", "sektor": "HEAL",
+      "hjemler": [{"kilde": "pbrl", "eid": "§2-1d/ledd-1"}, {"kilde": "pbrl", "eid": "§2-1d/ledd-2"}, {"kilde": "pbrl", "eid": "§2-1d/ledd-3"}, {"kilde": "pbrl", "eid": "§2-1d/ledd-4"}, {"kilde": "hol", "eid": "§3-8/ledd-1"}, {"kilde": "pbrl", "eid": "§2-7/ledd-2"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "hol", "eid": "§3-8/ledd-1", "kategori": "F", "type": "sorge_for", "fra": "klasse:kommune"},
+         "ny": {"objekt": "ha tilbud om personlig assistanse i form av praktisk bistand og opplæring, organisert som brukerstyrt personlig assistanse", "modalitet": "skal", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "ansvarlig", "kant": {"kilde": "pbrl", "eid": "§2-7/ledd-2", "kategori": "K", "type": "vedtak", "fra": "klasse:kommune"},
+         "ny": {"objekt": "vedtak om tjenester etter helse- og omsorgstjenesteloven §§ 3-2 første ledd nr. 6 bokstav a til c, 3-6 og 3-8 som forventes å vare lenger enn to uker", "kunnskapsstatus": "fortolkning",
+                "begrunnelse": "Bestemmelsen forutsetter at det treffes vedtak om disse tjenestene og gir forvaltningsloven kapittel IV og V anvendelse. Tjenestene er kommunens (helse- og omsorgstjenesteloven §§ 3-1, 3-6 og 3-8), og vedtaket treffes derfor av kommunen.",
+                "tolkningsargumenter": ["kontekst_system"]}},
+        {"rolle": "klageinstans", "kant": {"kilde": "pbrl", "eid": "§7-2/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Under 67 år", "beskrivelse": "Den som skal ha assistansen, er under 67 år. Den som fikk innvilget BPA før fylte 67, beholder retten.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "pbrl", "eid": "§2-1d/ledd-1"}]},
+        {"id": "v2", "tittel": "Behov for personlig assistanse", "beskrivelse": "Behovet gjelder personlig assistanse (praktisk bistand og opplæring) etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b, eller avlastning for foreldre til hjemmeboende barn under 18 år med nedsatt funksjonsevne.", "vilkarstype": "materiell", "vurderingstype": "hybrid",
+         "hjemler": [{"kilde": "pbrl", "eid": "§2-1d/ledd-1"}, {"kilde": "hol", "eid": "§3-2/ledd-1/punkt-6/punkt-2"}]},
+        {"id": "v3", "tittel": "Langvarig behov", "beskrivelse": "Behovet varer ut over to år.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "pbrl", "eid": "§2-1d/ledd-1"}, {"kilde": "pbrl", "eid": "§2-1d/ledd-3"}]},
+        {"id": "v4", "tittel": "Stort behov", "beskrivelse": "Tjenestebehovet er minst 32 timer per uke. Ved minst 25 timer per uke gjelder retten også, med mindre kommunen dokumenterer at BPA vil gi vesentlig økt kostnad.", "vilkarstype": "materiell", "vurderingstype": "hybrid",
+         "hjemler": [{"kilde": "pbrl", "eid": "§2-1d/ledd-1"}, {"kilde": "pbrl", "eid": "§2-1d/ledd-4"}]},
+        {"id": "v5", "tittel": "Ikke flere tjenesteytere eller natt, med mindre behovet er kontinuerlig", "beskrivelse": "Retten omfatter ikke tjenester som krever mer enn én tjenesteyter til stede eller nattjenester, med mindre brukeren kontinuerlig trenger dem.", "vilkarstype": "materiell", "vurderingstype": "hybrid",
+         "hjemler": [{"kilde": "pbrl", "eid": "§2-1d/ledd-2"}]}
+      ],
+      "handlinger": [
+        {"navn": "Søke kommunen om BPA", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "Kommunens søknadsskjema (lokale skjema er koblet til masteren som forslag)", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§2-1d/ledd-1"}]},
+        {"navn": "Klage til statsforvalteren", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "Sendes til kommunen, som traff vedtaket", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§7-2/ledd-1"}, {"kilde": "pbrl", "eid": "§7-5/ledd-1"}]}
+      ],
+      "kjente_hull": ["Helsetjenester i avlastningstiltak omfattes ikke av BPA-retten (§ 2-1 d første ledd tredje punktum). Grensen mellom helsetjeneste og praktisk bistand er ikke modellert."]
+    },
+    {
+      "id": "barnekoordinator", "tittel": "Barnekoordinator", "gruppe": "Fra kommunen", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18.",
+      "malgruppe": ["Familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Oppnevnt barnekoordinator", "type": "rights"},
+      "kontaktpunkt": "Koordinerende enhet i kommunen der familien bor", "sektor": "HEAL",
+      "hjemler": [{"kilde": "pbrl", "eid": "§2-5c/ledd-1"}, {"kilde": "hol", "eid": "§7-2a/ledd-1"}, {"kilde": "hol", "eid": "§7-2a/ledd-2"}, {"kilde": "hol", "eid": "§7-2a/ledd-3"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "hol", "eid": "§7-2a/ledd-1", "kategori": "F", "type": "sorge_for", "fra": "klasse:kommune"},
+         "ny": {"objekt": "oppnevne en barnekoordinator for familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, når foreldrene ønsker det", "modalitet": "skal", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "pbrl", "eid": "§7-2/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Barn med alvorlig sykdom, skade eller nedsatt funksjonsevne", "beskrivelse": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "pbrl", "eid": "§2-5c/ledd-1"}, {"kilde": "hol", "eid": "§7-2a/ledd-1"}]},
+        {"id": "v2", "tittel": "Behov for langvarige og sammensatte tjenester", "beskrivelse": "Familien vil trenge langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "pbrl", "eid": "§2-5c/ledd-1"}, {"kilde": "hol", "eid": "§7-2a/ledd-1"}]},
+        {"id": "v3", "tittel": "Foreldrene ønsker det", "beskrivelse": "Foreldrene, eller den som samtykker på vegne av barnet, ønsker barnekoordinator.", "vilkarstype": "formell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "hol", "eid": "§7-2a/ledd-1"}]},
+        {"id": "v4", "tittel": "Barnet er under 18 år", "beskrivelse": "Plikten gjelder til barnet fyller 18 år.", "vilkarstype": "materiell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "hol", "eid": "§7-2a/ledd-3"}]}
+      ],
+      "handlinger": [
+        {"navn": "Be kommunen om barnekoordinator", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "Koordinerende enhet i kommunen", "adresse": null}], "hjemler": [{"kilde": "hol", "eid": "§7-2a/ledd-1"}]},
+        {"navn": "Klage til statsforvalteren", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "Sendes til kommunen, som traff avgjørelsen", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§7-2/ledd-1"}, {"kilde": "pbrl", "eid": "§7-5/ledd-1"}]}
+      ],
+      "kjente_hull": ["Den koordinerende enheten (helse- og omsorgstjenesteloven § 7-3) er en enhet i kommunen, ikke egen aktør i katalogen."]
+    },
+    {
+      "id": "individuell-plan", "tittel": "Individuell plan", "gruppe": "Fra kommunen", "type": "ytelse", "gjelder_forvaltningsniva": "kommune",
+      "beskrivelse": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke.",
+      "malgruppe": ["Pasienter og brukere med behov for langvarige og koordinerte tjenester (her: barnet; foreldrene samtykker)"],
+      "livshendelser": ["Alvorlig sykt barn"],
+      "resultat": {"tittel": "Individuell plan", "type": "rights"},
+      "kontaktpunkt": "Koordinerende enhet i kommunen der familien bor", "sektor": "HEAL",
+      "hjemler": [{"kilde": "pbrl", "eid": "§2-5/ledd-1"}, {"kilde": "hol", "eid": "§7-1/ledd-1"}, {"kilde": "hol", "eid": "§7-1/ledd-2"}, {"kilde": "sphl", "eid": "§2-5/ledd-1"}, {"kilde": "sphl", "eid": "§2-5/ledd-2"}, {"kilde": "ipf", "eid": "§4/ledd-1"}, {"kilde": "ipf", "eid": "§8/ledd-1"}],
+      "premisser": [
+        {"rolle": "ansvarlig", "kant": {"kilde": "hol", "eid": "§7-1/ledd-1", "kategori": "F", "type": "sorge_for", "fra": "klasse:kommune"},
+         "ny": {"objekt": "utarbeide individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester", "modalitet": "skal", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "ansvarlig", "kant": {"kilde": "hol", "eid": "§7-1/ledd-2", "kategori": "F", "type": "sorge_for", "fra": "klasse:kommune"},
+         "ny": {"objekt": "sørge for at det blir utarbeidet en individuell plan og at planarbeidet koordineres, når pasienten trenger tjenester både etter loven her og spesialisthelsetjenesteloven eller psykisk helsevernloven", "modalitet": "skal", "kunnskapsstatus": "tekstfunn"}},
+        {"rolle": "klageinstans", "kant": {"kilde": "pbrl", "eid": "§7-2/ledd-1", "kategori": "K", "type": "klage", "fra": "klasse:statsforvalter", "til": "klasse:kommune"}}
+      ],
+      "vilkar": [
+        {"id": "v1", "tittel": "Behov for langvarige og koordinerte tjenester", "beskrivelse": "Barnet trenger langvarige og koordinerte helse- og omsorgstjenester.", "vilkarstype": "materiell", "vurderingstype": "skjonnsbasert",
+         "hjemler": [{"kilde": "pbrl", "eid": "§2-5/ledd-1"}, {"kilde": "hol", "eid": "§7-1/ledd-1"}, {"kilde": "ipf", "eid": "§4/ledd-1"}]},
+        {"id": "v2", "tittel": "Samtykke", "beskrivelse": "Planen lages ikke uten samtykke fra tjenestemottakeren eller den som kan samtykke på barnets vegne.", "vilkarstype": "formell", "vurderingstype": "regelbasert",
+         "hjemler": [{"kilde": "ipf", "eid": "§5/ledd-1"}]}
+      ],
+      "handlinger": [
+        {"navn": "Be om individuell plan", "handlingstype": "soke", "utfort_av": "soker", "kanaler": [{"kanal": "Koordinerende enhet i kommunen", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§2-5/ledd-1"}]},
+        {"navn": "Klage til statsforvalteren", "handlingstype": "klage", "utfort_av": "soker", "kanaler": [{"kanal": "Sendes til den som traff vedtaket", "adresse": null}], "hjemler": [{"kilde": "pbrl", "eid": "§7-2/ledd-1"}, {"kilde": "ipf", "eid": "§11/ledd-2"}]}
+      ],
+      "kjente_hull": ["Helseforetaket skal medvirke (spesialisthelsetjenesteloven § 2-5 andre ledd). Det finnes ingen klasse «helseforetak» i katalogen, og deltakeren er ikke modellert.", "Nav-kontoret har en egen plikt til individuell plan (arbeids- og velferdsforvaltningsloven § 15 tredje ledd), med klage etter forvaltningsloven (forskriften § 11 første ledd). Den er ikke med i denne masteren."]
+    }
+  ]
+}

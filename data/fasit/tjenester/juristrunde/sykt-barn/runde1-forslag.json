@@ -1,0 +1,2757 @@
+{
+ "fasit": "data/fasit/tjenester/sykt-barn.json",
+ "kilder": {
+  "ftrl": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+  "trrl": "https://lovdata.no/eli/lov/1966/12/16/9/nor",
+  "navl": "https://lovdata.no/eli/lov/2006/06/16/20/nor",
+  "hjmf": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor",
+  "pbrl": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+  "hol": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+  "sphl": "https://lovdata.no/eli/lov/1999/07/02/61/nor",
+  "pasientreise": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+  "ipf": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor"
+ },
+ "antall": 99,
+ "kort": [
+  {
+   "id": "pleiepenger/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-10/ledd-1",
+      "tekst": "Et medlem som har omsorg for barn under 18 år, har rett til pleiepenger når barnet på grunn av sykdom, skade eller lyte har behov for kontinuerlig tilsyn og pleie, og medlemmet derfor må være borte fra arbeidet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-10/ledd-2",
+      "tekst": "Dersom barnets behov for kontinuerlig tilsyn og pleie tilsier det, kan inntil to omsorgspersoner få pleiepenger samtidig, se også § 9-16 andre ledd."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-10/ledd-3",
+      "tekst": "Til et medlem som har omsorg for en person med utviklingshemming som har behov for kontinuerlig tilsyn og pleie på grunn av en livstruende eller annen svært alvorlig sykdom eller skade, ytes det pleiepenger uten hensyn til aldersgrensen på 18 år."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-11/ledd-1",
+      "tekst": "Det kan ytes graderte pleiepenger når barn som nevnt i § 9-10 trenger kontinuerlig tilsyn og pleie, men hvor det er etablert tilsyns- og avlastningsordning deler av dagen eller noen dager i uken."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-15/ledd-1",
+      "tekst": "Trygden yter pleiepenger og opplæringspenger etter de samme bestemmelsene som sykepenger fra trygden, se kapittel 8, men slik at det til selvstendig næringsdrivende gis ytelse med 100 prosent av grunnlaget inntil seks ganger grunnbeløpet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-16/ledd-1",
+      "tekst": "For å få rett til pleiepenger etter § 9-10 må det legges fram en legeerklæring fra lege i spesialisthelsetjenesten. Det samme gjelder ved forlengelse av pleiepengeperioden."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "pleiepenger/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "K",
+    "type": "vedtak",
+    "fra": "virksomhet:889640782",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-11/ledd-1",
+     "tekst": "Vedtak etter denne loven fattes av Arbeids- og velferdsdirektoratet, som kan delegere vedtaksmyndighet til underliggende organer."
+    },
+    "objekt": "vedtak etter folketrygdloven",
+    "kunnskapsstatus": "fortolkning"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "pleiepenger/klageinstans-2",
+   "del": "klageinstans",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "virksomhet:889640782",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    },
+    "objekt": "vedtak etter folketrygdloven (klage til nærmeste overordnede organ eller det organet Arbeids- og velferdsdirektoratet bestemmer)",
+    "kunnskapsstatus": "fortolkning"
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "pleiepenger/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "overproving",
+    "fra": "virksomhet:974761084",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    },
+    "objekt": "klageinstansens vedtak etter folketrygdloven, også vedtak om å avvise en klage (anke)",
+    "undertype": "anke",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "pleiepenger/v1",
+   "del": "vilkar",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Medlem av folketrygden",
+    "beskrivelse": "Søkeren er medlem av folketrygden. Den som er bosatt i Norge, er pliktig medlem.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-10/ledd-1",
+      "tekst": "Et medlem som har omsorg for barn under 18 år, har rett til pleiepenger når barnet på grunn av sykdom, skade eller lyte har behov for kontinuerlig tilsyn og pleie, og medlemmet derfor må være borte fra arbeidet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§2-1/ledd-1",
+      "tekst": "Personer som er bosatt i Norge, er pliktige medlemmer i folketrygden."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pleiepenger/v2",
+   "del": "vilkar",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Omsorg for barn under 18 år",
+    "beskrivelse": "Søkeren har omsorg for et barn under 18 år. Aldersgrensen gjelder ikke for en person med utviklingshemming som har en livstruende eller annen svært alvorlig sykdom eller skade.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-10/ledd-1",
+      "tekst": "Et medlem som har omsorg for barn under 18 år, har rett til pleiepenger når barnet på grunn av sykdom, skade eller lyte har behov for kontinuerlig tilsyn og pleie, og medlemmet derfor må være borte fra arbeidet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-10/ledd-3",
+      "tekst": "Til et medlem som har omsorg for en person med utviklingshemming som har behov for kontinuerlig tilsyn og pleie på grunn av en livstruende eller annen svært alvorlig sykdom eller skade, ytes det pleiepenger uten hensyn til aldersgrensen på 18 år."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pleiepenger/v3",
+   "del": "vilkar",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Barnet trenger kontinuerlig tilsyn og pleie",
+    "beskrivelse": "Barnet har behov for kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte, dokumentert med legeerklæring fra lege i spesialisthelsetjenesten.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-10/ledd-1",
+      "tekst": "Et medlem som har omsorg for barn under 18 år, har rett til pleiepenger når barnet på grunn av sykdom, skade eller lyte har behov for kontinuerlig tilsyn og pleie, og medlemmet derfor må være borte fra arbeidet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-16/ledd-1",
+      "tekst": "For å få rett til pleiepenger etter § 9-10 må det legges fram en legeerklæring fra lege i spesialisthelsetjenesten. Det samme gjelder ved forlengelse av pleiepengeperioden."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-16/ledd-2",
+      "tekst": "Det må dokumenteres at barnet har behov for kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. Dersom det er behov for tilsyn og pleie av to omsorgspersoner, se § 9-10 andre ledd, må dette dokumenteres."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pleiepenger/v4",
+   "del": "vilkar",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Borte fra arbeidet og tapt inntekt",
+    "beskrivelse": "Søkeren må være borte fra arbeidet på grunn av pleien og har tapt pensjonsgivende inntekt. Sykepengegrunnlaget må være minst halvparten av grunnbeløpet. Det ytes ikke stønad etter fylte 70 år.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-10/ledd-1",
+      "tekst": "Et medlem som har omsorg for barn under 18 år, har rett til pleiepenger når barnet på grunn av sykdom, skade eller lyte har behov for kontinuerlig tilsyn og pleie, og medlemmet derfor må være borte fra arbeidet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-3/ledd-1",
+      "tekst": "Et medlem som har tapt pensjonsgivende inntekt (§ 3-15) ved fravær fra arbeidet på grunn av et barns, en barnepassers eller en nærståendes sykdom, har rett til stønad etter bestemmelsene i dette kapitlet. Det ytes ikke stønad til medlem som er fylt 70 år."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-3/ledd-2",
+      "tekst": "Inntektsgrunnlaget for sykepenger (sykepengegrunnlaget, se § 8-10) må utgjøre minst 50 prosent av grunnbeløpet. Denne inntektsgrensen gjelder ikke for omsorgspenger fra arbeidsgiveren, se § 9-8."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pleiepenger/v5",
+   "del": "vilkar",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Opptjeningstid",
+    "beskrivelse": "Søkeren har vært i arbeid i minst fire uker rett før fraværet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-2/ledd-1",
+      "tekst": "For å få rett til stønad må medlemmet ha vært i arbeid i minst fire uker umiddelbart før fraværet fra arbeidet (opptjeningstid). For øvrig gjelder bestemmelsene i § 8-2 tilsvarende, se likevel § 8-47."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pleiepenger/v6",
+   "del": "vilkar",
+   "tjeneste": "pleiepenger",
+   "tittel": "Pleiepenger ved sykt barn",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. To foreldre kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen kan graderes når barnet har tilsyn andre deler av uken.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Opphold i Norge eller EØS",
+    "beskrivelse": "Søkeren oppholder seg i Norge eller et annet EØS-land, med de unntakene loven gir, blant annet når barnet er innlagt i helseinstitusjon for norsk offentlig regning.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-4/ledd-1",
+      "tekst": "Det er et vilkår for rett til ytelser etter dette kapitlet at medlemmet oppholder seg i Norge, i et annet EØS-land eller i et land eller område der trygdeforordningen er gitt anvendelse for vedkommende ved en bi- eller multilateral trygdeavtale som nevnt i § 1-3 b. For et medlem som ikke er EØS-borger, stilles det krav om opphold i Norge, med mindre annet følger av trygdeforordningen, se § 1-3 a, eller en bi- eller multilateral trygdeavtale som nevnt i § 1-3 b."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-4/ledd-2",
+      "tekst": "Ytelser etter dette kapitlet gis uten hinder av første ledd under opphold utenfor Norge til"
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-14/ledd-1",
+      "tekst": "Til et medlem som trenger nødvendig opplæring for å ta seg av og behandle et barn med en funksjonshemning eller en langvarig sykdom, ytes det opplæringspenger dersom medlemmet gjennomgår opplæring ved en godkjent helseinstitusjon eller deltar på foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-14/ledd-2",
+      "tekst": "Stønaden kan gis selv om barnet har fylt 18 år."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-15/ledd-1",
+      "tekst": "Trygden yter pleiepenger og opplæringspenger etter de samme bestemmelsene som sykepenger fra trygden, se kapittel 8, men slik at det til selvstendig næringsdrivende gis ytelse med 100 prosent av grunnlaget inntil seks ganger grunnbeløpet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-16/ledd-5",
+      "tekst": "For å få rett til opplæringspenger etter § 9-14 må det legges fram legeerklæring om at opplæringen er nødvendig."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "K",
+    "type": "vedtak",
+    "fra": "virksomhet:889640782",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-11/ledd-1",
+     "tekst": "Vedtak etter denne loven fattes av Arbeids- og velferdsdirektoratet, som kan delegere vedtaksmyndighet til underliggende organer."
+    }
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/klageinstans-2",
+   "del": "klageinstans",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "virksomhet:889640782",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "overproving",
+    "fra": "virksomhet:974761084",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/v1",
+   "del": "vilkar",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Medlem av folketrygden",
+    "beskrivelse": "Søkeren er medlem av folketrygden.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-14/ledd-1",
+      "tekst": "Til et medlem som trenger nødvendig opplæring for å ta seg av og behandle et barn med en funksjonshemning eller en langvarig sykdom, ytes det opplæringspenger dersom medlemmet gjennomgår opplæring ved en godkjent helseinstitusjon eller deltar på foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§2-1/ledd-1",
+      "tekst": "Personer som er bosatt i Norge, er pliktige medlemmer i folketrygden."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/v2",
+   "del": "vilkar",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Nødvendig opplæring for å ta seg av barnet",
+    "beskrivelse": "Søkeren trenger opplæringen for å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, dokumentert med legeerklæring om at opplæringen er nødvendig.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-14/ledd-1",
+      "tekst": "Til et medlem som trenger nødvendig opplæring for å ta seg av og behandle et barn med en funksjonshemning eller en langvarig sykdom, ytes det opplæringspenger dersom medlemmet gjennomgår opplæring ved en godkjent helseinstitusjon eller deltar på foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-16/ledd-5",
+      "tekst": "For å få rett til opplæringspenger etter § 9-14 må det legges fram legeerklæring om at opplæringen er nødvendig."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/v3",
+   "del": "vilkar",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Godkjent opplæringssted",
+    "beskrivelse": "Opplæringen gis ved en godkjent helseinstitusjon, eller er et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-14/ledd-1",
+      "tekst": "Til et medlem som trenger nødvendig opplæring for å ta seg av og behandle et barn med en funksjonshemning eller en langvarig sykdom, ytes det opplæringspenger dersom medlemmet gjennomgår opplæring ved en godkjent helseinstitusjon eller deltar på foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/v4",
+   "del": "vilkar",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Tapt inntekt",
+    "beskrivelse": "Søkeren har tapt pensjonsgivende inntekt ved fraværet, og sykepengegrunnlaget er minst halvparten av grunnbeløpet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-3/ledd-1",
+      "tekst": "Et medlem som har tapt pensjonsgivende inntekt (§ 3-15) ved fravær fra arbeidet på grunn av et barns, en barnepassers eller en nærståendes sykdom, har rett til stønad etter bestemmelsene i dette kapitlet. Det ytes ikke stønad til medlem som er fylt 70 år."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-3/ledd-2",
+      "tekst": "Inntektsgrunnlaget for sykepenger (sykepengegrunnlaget, se § 8-10) må utgjøre minst 50 prosent av grunnbeløpet. Denne inntektsgrensen gjelder ikke for omsorgspenger fra arbeidsgiveren, se § 9-8."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/v5",
+   "del": "vilkar",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Opptjeningstid",
+    "beskrivelse": "Søkeren har vært i arbeid i minst fire uker rett før fraværet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-2/ledd-1",
+      "tekst": "For å få rett til stønad må medlemmet ha vært i arbeid i minst fire uker umiddelbart før fraværet fra arbeidet (opptjeningstid). For øvrig gjelder bestemmelsene i § 8-2 tilsvarende, se likevel § 8-47."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "opplaeringspenger/v6",
+   "del": "vilkar",
+   "tjeneste": "opplaeringspenger",
+   "tittel": "Opplæringspenger",
+   "beskrivelse": "Erstatter tapt arbeidsinntekt når en forelder må lære seg å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved opplæring på en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Opphold i Norge eller EØS",
+    "beskrivelse": "Søkeren oppholder seg i Norge eller et annet EØS-land, med lovens unntak.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-4/ledd-1",
+      "tekst": "Det er et vilkår for rett til ytelser etter dette kapitlet at medlemmet oppholder seg i Norge, i et annet EØS-land eller i et land eller område der trygdeforordningen er gitt anvendelse for vedkommende ved en bi- eller multilateral trygdeavtale som nevnt i § 1-3 b. For et medlem som ikke er EØS-borger, stilles det krav om opphold i Norge, med mindre annet følger av trygdeforordningen, se § 1-3 a, eller en bi- eller multilateral trygdeavtale som nevnt i § 1-3 b."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "omsorgsdager/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "omsorgsdager",
+   "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
+   "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-5/ledd-1",
+      "tekst": "Til en arbeidstaker, frilanser eller selvstendig næringsdrivende som har omsorg for barn, ytes det omsorgspenger dersom han eller hun er borte fra arbeidet"
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-5/ledd-3",
+      "tekst": "Retten til omsorgspenger gjelder til og med det kalenderåret barnet fyller 12 år. Dersom barnet er kronisk eller langvarig sykt eller funksjonshemmet, og vilkårene for utvidet rett til omsorgspenger etter § 9-6 andre ledd er oppfylt, gjelder retten til og med det året barnet fyller 18 år."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-6/ledd-2",
+      "tekst": "Dersom en arbeidstaker har kronisk eller langvarig syke eller funksjonshemmede barn og dette fører til en markert høyere risiko for fravær fra arbeidet for å ta seg av barnet, ytes det omsorgspenger etter reglene i første ledd med tillegg av 10 stønadsdager for hvert kronisk eller langvarig sykt eller funksjonshemmet barn. Når arbeidstakeren er alene om omsorgen, dobles antall stønadsdager."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-6/ledd-4",
+      "tekst": "For at arbeidstakeren skal få utvidet rett til omsorgspenger etter andre ledd, må Arbeids- og velferdsetaten ha godtatt at barnet er kronisk eller langvarig sykt eller funksjonshemmet, og at dette fører til markert høyere risiko for fravær fra arbeidet for å ta seg av barnet."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "omsorgsdager/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "omsorgsdager",
+   "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
+   "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "K",
+    "type": "vedtak",
+    "fra": "virksomhet:889640782",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§9-6/ledd-4",
+     "tekst": "For at arbeidstakeren skal få utvidet rett til omsorgspenger etter andre ledd, må Arbeids- og velferdsetaten ha godtatt at barnet er kronisk eller langvarig sykt eller funksjonshemmet, og at dette fører til markert høyere risiko for fravær fra arbeidet for å ta seg av barnet."
+    },
+    "objekt": "godta at barnet er kronisk eller langvarig sykt eller funksjonshemmet og at det gir markert høyere risiko for fravær (utvidet rett til omsorgspenger)",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "omsorgsdager/klageinstans-2",
+   "del": "klageinstans",
+   "tjeneste": "omsorgsdager",
+   "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
+   "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "virksomhet:889640782",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "omsorgsdager/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "omsorgsdager",
+   "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
+   "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "overproving",
+    "fra": "virksomhet:974761084",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "omsorgsdager/v1",
+   "del": "vilkar",
+   "tjeneste": "omsorgsdager",
+   "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
+   "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Barnet er kronisk eller langvarig sykt eller funksjonshemmet",
+    "beskrivelse": "Barnet er kronisk eller langvarig sykt eller funksjonshemmet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-6/ledd-2",
+      "tekst": "Dersom en arbeidstaker har kronisk eller langvarig syke eller funksjonshemmede barn og dette fører til en markert høyere risiko for fravær fra arbeidet for å ta seg av barnet, ytes det omsorgspenger etter reglene i første ledd med tillegg av 10 stønadsdager for hvert kronisk eller langvarig sykt eller funksjonshemmet barn. Når arbeidstakeren er alene om omsorgen, dobles antall stønadsdager."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-6/ledd-4",
+      "tekst": "For at arbeidstakeren skal få utvidet rett til omsorgspenger etter andre ledd, må Arbeids- og velferdsetaten ha godtatt at barnet er kronisk eller langvarig sykt eller funksjonshemmet, og at dette fører til markert høyere risiko for fravær fra arbeidet for å ta seg av barnet."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "omsorgsdager/v2",
+   "del": "vilkar",
+   "tjeneste": "omsorgsdager",
+   "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
+   "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Markert høyere risiko for fravær",
+    "beskrivelse": "Sykdommen eller funksjonshemningen gir markert høyere risiko for fravær fra arbeidet for å ta seg av barnet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-6/ledd-2",
+      "tekst": "Dersom en arbeidstaker har kronisk eller langvarig syke eller funksjonshemmede barn og dette fører til en markert høyere risiko for fravær fra arbeidet for å ta seg av barnet, ytes det omsorgspenger etter reglene i første ledd med tillegg av 10 stønadsdager for hvert kronisk eller langvarig sykt eller funksjonshemmet barn. Når arbeidstakeren er alene om omsorgen, dobles antall stønadsdager."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-6/ledd-4",
+      "tekst": "For at arbeidstakeren skal få utvidet rett til omsorgspenger etter andre ledd, må Arbeids- og velferdsetaten ha godtatt at barnet er kronisk eller langvarig sykt eller funksjonshemmet, og at dette fører til markert høyere risiko for fravær fra arbeidet for å ta seg av barnet."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "omsorgsdager/v3",
+   "del": "vilkar",
+   "tjeneste": "omsorgsdager",
+   "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
+   "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Til og med året barnet fyller 18",
+    "beskrivelse": "Den utvidede retten gjelder til og med kalenderåret barnet fyller 18 år.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-5/ledd-3",
+      "tekst": "Retten til omsorgspenger gjelder til og med det kalenderåret barnet fyller 12 år. Dersom barnet er kronisk eller langvarig sykt eller funksjonshemmet, og vilkårene for utvidet rett til omsorgspenger etter § 9-6 andre ledd er oppfylt, gjelder retten til og med det året barnet fyller 18 år."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "omsorgsdager/v4",
+   "del": "vilkar",
+   "tjeneste": "omsorgsdager",
+   "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
+   "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Yrkesaktiv med omsorg for barnet",
+    "beskrivelse": "Søkeren er arbeidstaker, frilanser eller selvstendig næringsdrivende og har omsorg for barnet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-5/ledd-1",
+      "tekst": "Til en arbeidstaker, frilanser eller selvstendig næringsdrivende som har omsorg for barn, ytes det omsorgspenger dersom han eller hun er borte fra arbeidet"
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-6/ledd-7",
+      "tekst": "Reglene i denne paragrafen gjelder tilsvarende for frilansere og selvstendig næringsdrivende, men slik at det ytes omsorgspenger etter utløpet av ventetiden, se § 9-9 første ledd."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "omsorgsdager/v5",
+   "del": "vilkar",
+   "tjeneste": "omsorgsdager",
+   "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
+   "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Opptjeningstid",
+    "beskrivelse": "Søkeren har vært i arbeid i minst fire uker. Hos arbeidsgiver gjelder arbeidsforholdet, ellers arbeid eller likestilt situasjon rett før fraværet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-8/ledd-1",
+      "tekst": "Arbeidsgiveren yter omsorgspenger etter § 9-5 første ledd dersom arbeidsforholdet har vart i minst fire uker (opptjeningstid). For øvrig gjelder bestemmelsene i §§ 8-18 og 8-22 tilsvarende."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§9-9/ledd-1",
+      "tekst": "Trygden yter omsorgspenger dersom arbeidstakeren har vært i arbeid eller i en likestilt situasjon (§ 9-2 jf. § 8-2) i til sammen minst fire uker umiddelbart før fraværet, men ikke har rett til omsorgspenger fra en arbeidsgiver. Til frilansere og selvstendig næringsdrivende ytes det ikke omsorgspenger fra trygden de ti første fraværsdagene (ventetid). Dersom frilanseren eller den selvstendig næringsdrivende bare har omsorg for et kronisk eller langvarig sykt eller funksjonshemmet barn over 12 år, ytes omsorgspenger fra og med 1. fraværsdag."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-2/ledd-1",
+      "tekst": "Det er et vilkår for rett til stønad etter dette kapitlet at medlemmet etter hensiktsmessig behandling fortsatt har varig sykdom, skade eller lyte."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-1",
+      "tekst": "Hjelpestønad ytes til et medlem som på grunn av varig sykdom, skade eller lyte, har behov for særskilt tilsyn og pleie. Hjelpestønad gis bare dersom det foreligger et privat pleieforhold. Likestilt med et privat pleieforhold er tilsyn og pleie av et barn som er plassert i et fosterhjem etter barnevernsloven § 5-3 første ledd."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-3",
+      "tekst": "Det er et vilkår for rett til hjelpestønad at hjelpebehovet har et omfang som kan svare til et vederlag på minst samme nivå som den fastsatte satsen for hjelpestønad."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-4",
+      "tekst": "Hjelpestønad til et barn gis bare for omsorgs- og pleiebehov som friske barn i samme alder ikke har."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-5/ledd-1",
+      "tekst": "Forhøyet hjelpestønad ytes til et medlem under 18 år som har vesentlig større behov for tilsyn, pleie og annen hjelp enn det som hjelpestønad etter § 6-4 dekker. Forhøyet hjelpestønad ytes bare dersom denne stønaden gir medlemmet bedre muligheter til å bli boende i familiehjemmet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-5/ledd-2",
+      "tekst": "Forhøyet hjelpestønad utgjør 2, 4 eller 6 ganger ordinær hjelpestønad for tilsyn og pleie."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "K",
+    "type": "vedtak",
+    "fra": "virksomhet:889640782",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-11/ledd-1",
+     "tekst": "Vedtak etter denne loven fattes av Arbeids- og velferdsdirektoratet, som kan delegere vedtaksmyndighet til underliggende organer."
+    }
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/klageinstans-2",
+   "del": "klageinstans",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "virksomhet:889640782",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "overproving",
+    "fra": "virksomhet:974761084",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/v1",
+   "del": "vilkar",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Medlem av folketrygden",
+    "beskrivelse": "Barnet er medlem av folketrygden.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-1",
+      "tekst": "Hjelpestønad ytes til et medlem som på grunn av varig sykdom, skade eller lyte, har behov for særskilt tilsyn og pleie. Hjelpestønad gis bare dersom det foreligger et privat pleieforhold. Likestilt med et privat pleieforhold er tilsyn og pleie av et barn som er plassert i et fosterhjem etter barnevernsloven § 5-3 første ledd."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§2-1/ledd-1",
+      "tekst": "Personer som er bosatt i Norge, er pliktige medlemmer i folketrygden."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/v2",
+   "del": "vilkar",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Varig sykdom, skade eller lyte",
+    "beskrivelse": "Barnet har fortsatt varig sykdom, skade eller lyte etter hensiktsmessig behandling, eller det er klart at barnet ikke vil bli helbredet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-2/ledd-1",
+      "tekst": "Det er et vilkår for rett til stønad etter dette kapitlet at medlemmet etter hensiktsmessig behandling fortsatt har varig sykdom, skade eller lyte."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-2/ledd-2",
+      "tekst": "Stønad kan ytes selv om behandlingen ikke er avsluttet, når det er klart at vedkommende ikke vil bli helbredet."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/v3",
+   "del": "vilkar",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Behov for særskilt tilsyn og pleie ut over friske barn",
+    "beskrivelse": "Barnet trenger særskilt tilsyn og pleie, og bare det omsorgs- og pleiebehovet friske barn på samme alder ikke har, regnes med.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-1",
+      "tekst": "Hjelpestønad ytes til et medlem som på grunn av varig sykdom, skade eller lyte, har behov for særskilt tilsyn og pleie. Hjelpestønad gis bare dersom det foreligger et privat pleieforhold. Likestilt med et privat pleieforhold er tilsyn og pleie av et barn som er plassert i et fosterhjem etter barnevernsloven § 5-3 første ledd."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-4",
+      "tekst": "Hjelpestønad til et barn gis bare for omsorgs- og pleiebehov som friske barn i samme alder ikke har."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/v4",
+   "del": "vilkar",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Privat pleieforhold",
+    "beskrivelse": "Hjelpen gis i et privat pleieforhold. Pleie av et barn i fosterhjem etter barnevernsloven § 5-3 første ledd er likestilt.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-1",
+      "tekst": "Hjelpestønad ytes til et medlem som på grunn av varig sykdom, skade eller lyte, har behov for særskilt tilsyn og pleie. Hjelpestønad gis bare dersom det foreligger et privat pleieforhold. Likestilt med et privat pleieforhold er tilsyn og pleie av et barn som er plassert i et fosterhjem etter barnevernsloven § 5-3 første ledd."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/v5",
+   "del": "vilkar",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Hjelpebehovet svarer minst til satsen",
+    "beskrivelse": "Omfanget av hjelpebehovet svarer til et vederlag på minst samme nivå som satsen for hjelpestønad.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-3",
+      "tekst": "Det er et vilkår for rett til hjelpestønad at hjelpebehovet har et omfang som kan svare til et vederlag på minst samme nivå som den fastsatte satsen for hjelpestønad."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpestonad/v6",
+   "del": "vilkar",
+   "tjeneste": "hjelpestonad",
+   "tittel": "Hjelpestønad",
+   "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Forhøyet sats: vesentlig større behov og bedre mulighet til å bo hjemme",
+    "beskrivelse": "For forhøyet hjelpestønad må barnet være under 18 år og ha vesentlig større behov for tilsyn, pleie og annen hjelp enn ordinær sats dekker, og stønaden må gi bedre muligheter til å bli boende i familiehjemmet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-5/ledd-1",
+      "tekst": "Forhøyet hjelpestønad ytes til et medlem under 18 år som har vesentlig større behov for tilsyn, pleie og annen hjelp enn det som hjelpestønad etter § 6-4 dekker. Forhøyet hjelpestønad ytes bare dersom denne stønaden gir medlemmet bedre muligheter til å bli boende i familiehjemmet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-5/ledd-3",
+      "tekst": "Ved avgjørelsen av om det skal ytes forhøyet hjelpestønad, og i tilfelle hvilken sats stønaden skal ytes etter, legges det vekt på"
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "grunnstonad/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "grunnstonad",
+   "tittel": "Grunnstønad",
+   "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-2/ledd-1",
+      "tekst": "Det er et vilkår for rett til stønad etter dette kapitlet at medlemmet etter hensiktsmessig behandling fortsatt har varig sykdom, skade eller lyte."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-3/ledd-1",
+      "tekst": "Grunnstønad ytes til et medlem som på grunn av varig sykdom, skade eller lyte, har nødvendige ekstrautgifter"
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-3/ledd-3",
+      "tekst": "Det er et vilkår for rett til grunnstønad at de ekstrautgiftene som er nevnt i første ledd, minst svarer til laveste sats. Stønad etter høyere sats gis dersom ekstrautgiftene minst svarer til den forhøyede satsen."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "grunnstonad/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "grunnstonad",
+   "tittel": "Grunnstønad",
+   "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "K",
+    "type": "vedtak",
+    "fra": "virksomhet:889640782",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-11/ledd-1",
+     "tekst": "Vedtak etter denne loven fattes av Arbeids- og velferdsdirektoratet, som kan delegere vedtaksmyndighet til underliggende organer."
+    }
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "grunnstonad/klageinstans-2",
+   "del": "klageinstans",
+   "tjeneste": "grunnstonad",
+   "tittel": "Grunnstønad",
+   "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "virksomhet:889640782",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "grunnstonad/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "grunnstonad",
+   "tittel": "Grunnstønad",
+   "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "overproving",
+    "fra": "virksomhet:974761084",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "grunnstonad/v1",
+   "del": "vilkar",
+   "tjeneste": "grunnstonad",
+   "tittel": "Grunnstønad",
+   "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Medlem av folketrygden",
+    "beskrivelse": "Barnet er medlem av folketrygden.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-3/ledd-1",
+      "tekst": "Grunnstønad ytes til et medlem som på grunn av varig sykdom, skade eller lyte, har nødvendige ekstrautgifter"
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§2-1/ledd-1",
+      "tekst": "Personer som er bosatt i Norge, er pliktige medlemmer i folketrygden."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "grunnstonad/v2",
+   "del": "vilkar",
+   "tjeneste": "grunnstonad",
+   "tittel": "Grunnstønad",
+   "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Varig sykdom, skade eller lyte",
+    "beskrivelse": "Barnet har fortsatt varig sykdom, skade eller lyte etter hensiktsmessig behandling, eller det er klart at barnet ikke vil bli helbredet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-2/ledd-1",
+      "tekst": "Det er et vilkår for rett til stønad etter dette kapitlet at medlemmet etter hensiktsmessig behandling fortsatt har varig sykdom, skade eller lyte."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-2/ledd-2",
+      "tekst": "Stønad kan ytes selv om behandlingen ikke er avsluttet, når det er klart at vedkommende ikke vil bli helbredet."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "grunnstonad/v3",
+   "del": "vilkar",
+   "tjeneste": "grunnstonad",
+   "tittel": "Grunnstønad",
+   "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Nødvendige ekstrautgifter av en type loven nevner",
+    "beskrivelse": "Ekstrautgiftene er nødvendige, skyldes tilstanden og gjelder en av utgiftstypene i loven: drift av tekniske hjelpemidler, transport, førerhund, spesialdiett, slitasje på klær og sengetøy eller servicehund.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "hybrid",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-3/ledd-1",
+      "tekst": "Grunnstønad ytes til et medlem som på grunn av varig sykdom, skade eller lyte, har nødvendige ekstrautgifter"
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "grunnstonad/v4",
+   "del": "vilkar",
+   "tjeneste": "grunnstonad",
+   "tittel": "Grunnstønad",
+   "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Utgiftene svarer minst til laveste sats",
+    "beskrivelse": "Ekstrautgiftene svarer minst til laveste sats. Høyere sats gis når de minst svarer til den høyere satsen.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-3/ledd-3",
+      "tekst": "Det er et vilkår for rett til grunnstønad at de ekstrautgiftene som er nevnt i første ledd, minst svarer til laveste sats. Stønad etter høyere sats gis dersom ekstrautgiftene minst svarer til den forhøyede satsen."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpemidler/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "hjelpemidler",
+   "tittel": "Hjelpemidler fra Nav",
+   "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§10-6/ledd-1",
+      "tekst": "Når et medlem har fått sin funksjonsevne i dagliglivet vesentlig og varig nedsatt på grunn av sykdom, skade eller lyte, ytes det stønad etter § 10-7."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§10-6/ledd-2",
+      "tekst": "Stønaden ytes i forbindelse med tiltak som er nødvendige og hensiktsmessige for å bedre medlemmets funksjonsevne i dagliglivet eller for at vedkommende skal kunne bli pleid i hjemmet."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§10-7/ledd-1",
+      "tekst": "Et medlem som fyller vilkårene i § 10-5 eller § 10-6, kan få stønad i form av utlån av, tilskott til eller lån til"
+     },
+     {
+      "kilde": "hjmf",
+      "eli": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor",
+      "eid": "§2/ledd-2",
+      "tekst": "Det kan gis stønad i form av hjelpemidler til bruk i dagliglivet og til bruk i barnehagen, grunnskolen, den videregående skolen, og til bruk i lærlingeordningen, jf folketrygdloven § 10-6."
+     },
+     {
+      "kilde": "hjmf",
+      "eli": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor",
+      "eid": "§2/ledd-3",
+      "tekst": "Til et medlem under 26 år kan det gis stønad til hjelpemidler til trening, stimulering og aktivisering for å opprettholde eller bedre funksjonsevnen. Til et slikt medlem kan det også gis stønad til spesial- eller ekstrautstyr i forbindelse med leke- og sportsaktiviteter. Det gis likevel ikke stønad til vanlige leker, vanlig sportsutstyr og konkurranseutstyr."
+     },
+     {
+      "kilde": "hjmf",
+      "eli": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor",
+      "eid": "§2/ledd-8",
+      "tekst": "Hjelpemidler lånes ut gjennom hjelpemiddelsentralen. Hjelpemidlet er folketrygdens eiendom og skal leveres tilbake når det ikke lenger er i bruk. Arbeids- og velferdsdirektoratet gir retningslinjer om stønad i form av tilskott til visse hjelpemidler."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "hjelpemidler/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "hjelpemidler",
+   "tittel": "Hjelpemidler fra Nav",
+   "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "K",
+    "type": "vedtak",
+    "fra": "virksomhet:889640782",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-11/ledd-1",
+     "tekst": "Vedtak etter denne loven fattes av Arbeids- og velferdsdirektoratet, som kan delegere vedtaksmyndighet til underliggende organer."
+    }
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "hjelpemidler/klageinstans-2",
+   "del": "klageinstans",
+   "tjeneste": "hjelpemidler",
+   "tittel": "Hjelpemidler fra Nav",
+   "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "virksomhet:889640782",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "hjelpemidler/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "hjelpemidler",
+   "tittel": "Hjelpemidler fra Nav",
+   "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "overproving",
+    "fra": "virksomhet:974761084",
+    "til": "virksomhet:889640782",
+    "hjemmel": {
+     "kilde": "ftrl",
+     "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+     "eid": "§21-12/ledd-1",
+     "tekst": "Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter kapittel 5 kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i lov 16. desember 1966 nr. 9 om anke til Trygderetten."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "hjelpemidler/v1",
+   "del": "vilkar",
+   "tjeneste": "hjelpemidler",
+   "tittel": "Hjelpemidler fra Nav",
+   "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Medlem av folketrygden",
+    "beskrivelse": "Barnet er medlem av folketrygden.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§10-6/ledd-1",
+      "tekst": "Når et medlem har fått sin funksjonsevne i dagliglivet vesentlig og varig nedsatt på grunn av sykdom, skade eller lyte, ytes det stønad etter § 10-7."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§2-1/ledd-1",
+      "tekst": "Personer som er bosatt i Norge, er pliktige medlemmer i folketrygden."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpemidler/v2",
+   "del": "vilkar",
+   "tjeneste": "hjelpemidler",
+   "tittel": "Hjelpemidler fra Nav",
+   "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Vesentlig og varig nedsatt funksjonsevne i dagliglivet",
+    "beskrivelse": "Funksjonsevnen i dagliglivet er vesentlig og varig nedsatt på grunn av sykdom, skade eller lyte.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§10-6/ledd-1",
+      "tekst": "Når et medlem har fått sin funksjonsevne i dagliglivet vesentlig og varig nedsatt på grunn av sykdom, skade eller lyte, ytes det stønad etter § 10-7."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpemidler/v3",
+   "del": "vilkar",
+   "tjeneste": "hjelpemidler",
+   "tittel": "Hjelpemidler fra Nav",
+   "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Nødvendig og hensiktsmessig tiltak",
+    "beskrivelse": "Hjelpemiddelet er nødvendig og hensiktsmessig for å bedre funksjonsevnen i dagliglivet eller for at barnet skal kunne pleies hjemme.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§10-6/ledd-2",
+      "tekst": "Stønaden ytes i forbindelse med tiltak som er nødvendige og hensiktsmessige for å bedre medlemmets funksjonsevne i dagliglivet eller for at vedkommende skal kunne bli pleid i hjemmet."
+     },
+     {
+      "kilde": "hjmf",
+      "eli": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor",
+      "eid": "§1/ledd-3",
+      "tekst": "Stønad etter folketrygdloven § 10-6 gis i forbindelse med tiltak som er nødvendige og hensiktsmessige for å bedre medlemmets funksjonsevne i dagliglivet eller for at medlemmet skal kunne bli pleiet i hjemmet."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpemidler/v4",
+   "del": "vilkar",
+   "tjeneste": "hjelpemidler",
+   "tittel": "Hjelpemidler fra Nav",
+   "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Opphold i Norge",
+    "beskrivelse": "Barnet oppholder seg i Norge. Det kan gjøres unntak når særlige grunner gjør det rimelig.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§10-3/ledd-1",
+      "tekst": "Det er et vilkår for rett til ytelser etter dette kapitlet at medlemmet oppholder seg i Norge."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§10-3/ledd-2",
+      "tekst": "Et medlem med rett til helsetjenester i utlandet etter § 5-24 får under opphold i utlandet dekket utgifter til høreapparat og ortopediske hjelpemidler m.m. som nevnt i § 10-7 første ledd bokstav i. For annen stønad som er nevnt i § 10-7, kan det gjøres unntak fra bestemmelsen i første ledd når særlige grunner gjør det rimelig."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "hjelpemidler/v5",
+   "del": "vilkar",
+   "tjeneste": "hjelpemidler",
+   "tittel": "Hjelpemidler fra Nav",
+   "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Ikke vanlige forbruksvarer",
+    "beskrivelse": "Det gis ikke stønad til hvitevarer, brunevarer og alminnelig kjøkkenutstyr, og heller ikke til vanlige leker og vanlig sportsutstyr.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "hjmf",
+      "eli": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor",
+      "eid": "§2/ledd-6",
+      "tekst": "Det gis ikke stønad til hvitevarer, brunevarer og alminnelig kjøkkenutstyr. Til medlem som får stønad etter tredje ledd kan det likevel gis stønad til brunevarer."
+     },
+     {
+      "kilde": "hjmf",
+      "eli": "https://lovdata.no/eli/forskrift/1997/04/15/318/nor",
+      "eid": "§2/ledd-3",
+      "tekst": "Til et medlem under 26 år kan det gis stønad til hjelpemidler til trening, stimulering og aktivisering for å opprettholde eller bedre funksjonsevnen. Til et slikt medlem kan det også gis stønad til spesial- eller ekstrautstyr i forbindelse med leke- og sportsaktiviteter. Det gis likevel ikke stønad til vanlige leker, vanlig sportsutstyr og konkurranseutstyr."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pasientreiser/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "pasientreiser",
+   "tittel": "Dekning av utgifter til pasientreiser",
+   "beskrivelse": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra behandling i spesialisthelsetjenesten. Stønaden regnes ut fra reisen til nærmeste sted behandlingen kan gis. Barn under 18 år og ledsagere betaler ikke egenandel.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-6/ledd-1",
+      "tekst": "Pasienten og ledsageren har rett til dekning av nødvendige utgifter når pasienten må reise i forbindelse med en helsetjeneste som omfattes av spesialisthelsetjenesteloven og som dekkes av helseforetak etter helseforetaksloven. Det samme gjelder helsetjenester som omfattes av folketrygdloven kapittel 5 og helsetjenester som ytes ved familievernkontor og helsestasjon. Departementet kan i forskrift bestemme at retten til dekning av nødvendige utgifter også skal gjelde når pasienten må reise til og fra en annen helsetjeneste som omfattes av helse- og omsorgstjenesteloven."
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-6/ledd-2",
+      "tekst": "Stønad ytes til dekning av reiseutgifter til det nærmeste stedet der helsetjenesten kan gis, når ikke annet følger av forskrift gitt i medhold av femte ledd."
+     },
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§1a/ledd-1",
+      "tekst": "En pasient har rett til reisestønad ved reise til og fra spesialisthelsetjenester som er finansiert av et regionalt helseforetak."
+     },
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§17/ledd-1",
+      "tekst": "En reiseledsager har rett til reisestønad ved reise for å følge en pasient med rett til reisestønad etter kapittel 1 når"
+     },
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§24/ledd-3/punkt-1",
+      "tekst": "for ledsager"
+     },
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§24/ledd-3/punkt-2",
+      "tekst": "for barn under 18 år"
+     },
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§25/ledd-3",
+      "tekst": "Det regionale helseforetaket i pasientens bostedsregion dekker utgiftene. Pasienten har ikke krav på renter."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "pasientreiser/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "pasientreiser",
+   "tittel": "Dekning av utgifter til pasientreiser",
+   "beskrivelse": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra behandling i spesialisthelsetjenesten. Stønaden regnes ut fra reisen til nærmeste sted behandlingen kan gis. Barn under 18 år og ledsagere betaler ikke egenandel.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "P",
+    "type": "betaling",
+    "fra": "klasse:regionalt helseforetak",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "pasientreise",
+     "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+     "eid": "§25/ledd-3",
+     "tekst": "Det regionale helseforetaket i pasientens bostedsregion dekker utgiftene. Pasienten har ikke krav på renter."
+    },
+    "objekt": "dekke pasientens reiseutgifter (det regionale helseforetaket i pasientens bostedsregion)",
+    "modalitet": "skal",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "pasientreiser/klageinstans-2",
+   "del": "klageinstans",
+   "tjeneste": "pasientreiser",
+   "tittel": "Dekning av utgifter til pasientreiser",
+   "beskrivelse": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra behandling i spesialisthelsetjenesten. Stønaden regnes ut fra reisen til nærmeste sted behandlingen kan gis. Barn under 18 år og ledsagere betaler ikke egenandel.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "klasse:statsforvalter",
+    "til": null,
+    "hjemmel": {
+     "kilde": "pbrl",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+    },
+    "objekt": "enkeltvedtak og avgjørelser om dekning av utgifter til pasientreiser (pasient- og brukerrettighetsloven § 2-6)",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "pasientreiser/v1",
+   "del": "vilkar",
+   "tjeneste": "pasientreiser",
+   "tittel": "Dekning av utgifter til pasientreiser",
+   "beskrivelse": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra behandling i spesialisthelsetjenesten. Stønaden regnes ut fra reisen til nærmeste sted behandlingen kan gis. Barn under 18 år og ledsagere betaler ikke egenandel.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Reise til spesialisthelsetjeneste finansiert av et regionalt helseforetak",
+    "beskrivelse": "Reisen gjelder en helsetjeneste etter spesialisthelsetjenesteloven som et regionalt helseforetak finansierer, eller en annen helsetjeneste loven eller forskriften nevner.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-6/ledd-1",
+      "tekst": "Pasienten og ledsageren har rett til dekning av nødvendige utgifter når pasienten må reise i forbindelse med en helsetjeneste som omfattes av spesialisthelsetjenesteloven og som dekkes av helseforetak etter helseforetaksloven. Det samme gjelder helsetjenester som omfattes av folketrygdloven kapittel 5 og helsetjenester som ytes ved familievernkontor og helsestasjon. Departementet kan i forskrift bestemme at retten til dekning av nødvendige utgifter også skal gjelde når pasienten må reise til og fra en annen helsetjeneste som omfattes av helse- og omsorgstjenesteloven."
+     },
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§1a/ledd-1",
+      "tekst": "En pasient har rett til reisestønad ved reise til og fra spesialisthelsetjenester som er finansiert av et regionalt helseforetak."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pasientreiser/v2",
+   "del": "vilkar",
+   "tjeneste": "pasientreiser",
+   "tittel": "Dekning av utgifter til pasientreiser",
+   "beskrivelse": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra behandling i spesialisthelsetjenesten. Stønaden regnes ut fra reisen til nærmeste sted behandlingen kan gis. Barn under 18 år og ledsagere betaler ikke egenandel.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Medisinsk eller behandlingsmessig nødvendig",
+    "beskrivelse": "Helsetjenesten er nødvendig av medisinske eller behandlingsmessige grunner.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§7/ledd-1/punkt-1",
+      "tekst": "for å motta helsetjenester etter § 1a, § 2 og § 3 som er nødvendige av medisinske eller behandlingsmessige grunner"
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pasientreiser/v3",
+   "del": "vilkar",
+   "tjeneste": "pasientreiser",
+   "tittel": "Dekning av utgifter til pasientreiser",
+   "beskrivelse": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra behandling i spesialisthelsetjenesten. Stønaden regnes ut fra reisen til nærmeste sted behandlingen kan gis. Barn under 18 år og ledsagere betaler ikke egenandel.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Reiseveien er minst 10 km",
+    "beskrivelse": "Beregnet reisevei er minst 10 km, og pasienten kan ikke reise med rutegående transport til lokal minstetakst. Unntak ved øyeblikkelig hjelp eller når helsepersonell har attestert at helsetilstanden krever drosje eller bil.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§8/ledd-1",
+      "tekst": "En pasient har ikke rett til reisestønad når beregnet reisevei etter § 20 er mindre enn 10 km eller rutegående transportmiddel til lokal minstetakst eller enhetstakst kan benyttes."
+     },
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§8/ledd-2",
+      "tekst": "Unntaket i første ledd gjelder likevel ikke hvis reisen gjelder øyeblikkelig hjelp, eller helsepersonell som nevnt i § 22 første ledd bokstav b har attestert at pasientens helsetilstand gjør det nødvendig å bruke drosje eller bil."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pasientreiser/v4",
+   "del": "vilkar",
+   "tjeneste": "pasientreiser",
+   "tittel": "Dekning av utgifter til pasientreiser",
+   "beskrivelse": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra behandling i spesialisthelsetjenesten. Stønaden regnes ut fra reisen til nærmeste sted behandlingen kan gis. Barn under 18 år og ledsagere betaler ikke egenandel.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Ledsager av medisinske grunner",
+    "beskrivelse": "En ledsager får stønad når pasienten av medisinske eller behandlingsmessige grunner trenger ledsager. Behandleren bekrefter behovet.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§17/ledd-1/punkt-1",
+      "tekst": "pasienten av medisinske eller behandlingsmessige grunner har behov for ledsager på reise, eller"
+     },
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§17/ledd-3",
+      "tekst": "Pasientens behandler skal bekrefte at det er behov for ledsager på reisen av medisinske eller behandlingsmessige grunner."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "pasientreiser/v5",
+   "del": "vilkar",
+   "tjeneste": "pasientreiser",
+   "tittel": "Dekning av utgifter til pasientreiser",
+   "beskrivelse": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra behandling i spesialisthelsetjenesten. Stønaden regnes ut fra reisen til nærmeste sted behandlingen kan gis. Barn under 18 år og ledsagere betaler ikke egenandel.",
+   "gjelder_forvaltningsniva": "stat",
+   "foreslatt": {
+    "tittel": "Krav innen seks måneder",
+    "beskrivelse": "Kravet settes fram senest seks måneder etter at det tidligst kunne vært satt fram, med unntak opptil tre år.",
+    "vilkarstype": "formell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§25/ledd-1",
+      "tekst": "Pasienten må sette fram krav om reisestønad eller dekning av utgifter senest seks måneder etter at kravet tidligst kunne vært satt fram."
+     },
+     {
+      "kilde": "pasientreise",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor",
+      "eid": "§25/ledd-2",
+      "tekst": "Utgiftene kan likevel dekkes opptil tre år etter at kravet tidligst kunne vært satt fram, hvis det er sannsynliggjort at den som har rett til refusjon ikke har vært i stand til å kreve utgiftene dekket tidligere. Det samme gjelder hvis vedkommende ikke har krevd utgiftene dekket tidligere, fordi det regionale helseforetaket, eller noen på foretakets vegne, har gitt misvisende opplysninger."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "avlastning/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "avlastning",
+   "tittel": "Avlastning",
+   "beskrivelse": "Kommunen skal gi avlastning til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov. Avlastningen kan gis i eller utenfor hjemmet, og den som har omsorgsarbeidet, kan kreve et vedtak om tiltak.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§3-6/ledd-1/punkt-2",
+      "tekst": "avlastningstiltak"
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-8/ledd-1",
+      "tekst": "De som har særlig tyngende omsorgsarbeid, kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden og hva tiltakene i tilfelle skal bestå i."
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-7/ledd-2",
+      "tekst": "For vedtak om tjenester etter helse- og omsorgstjenesteloven §§ 3-2 første ledd nr. 6 bokstavene a til c, 3-6 og 3-8, som forventes å vare lenger enn to uker, gjelder likevel reglene i forvaltningsloven kapittel IV og V med de særlige bestemmelsene som følger av loven her. Tilsvarende gjelder for vedtak etter helse- og omsorgstjenesteloven § 3-2 a."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "avlastning/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "avlastning",
+   "tittel": "Avlastning",
+   "beskrivelse": "Kommunen skal gi avlastning til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov. Avlastningen kan gis i eller utenfor hjemmet, og den som har omsorgsarbeidet, kan kreve et vedtak om tiltak.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "F",
+    "type": "sorge_for",
+    "fra": "klasse:kommune",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "hol",
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "eid": "§3-6/ledd-1",
+     "tekst": "Til personer med særlig tyngende omsorgsarbeid skal kommunen tilby nødvendig pårørendestøtte blant annet i form av:"
+    },
+    "objekt": "tilby nødvendig pårørendestøtte til personer med særlig tyngende omsorgsarbeid, blant annet opplæring og veiledning, avlastningstiltak og omsorgsstønad",
+    "modalitet": "skal",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "avlastning/ansvarlig-2",
+   "del": "ansvarlig",
+   "tjeneste": "avlastning",
+   "tittel": "Avlastning",
+   "beskrivelse": "Kommunen skal gi avlastning til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov. Avlastningen kan gis i eller utenfor hjemmet, og den som har omsorgsarbeidet, kan kreve et vedtak om tiltak.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "K",
+    "type": "vedtak",
+    "fra": "klasse:kommune",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "pbrl",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§2-8/ledd-1",
+     "tekst": "De som har særlig tyngende omsorgsarbeid, kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden og hva tiltakene i tilfelle skal bestå i."
+    },
+    "objekt": "vedtak om tiltak for å lette omsorgsbyrden for den som har særlig tyngende omsorgsarbeid",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "avlastning/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "avlastning",
+   "tittel": "Avlastning",
+   "beskrivelse": "Kommunen skal gi avlastning til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov. Avlastningen kan gis i eller utenfor hjemmet, og den som har omsorgsarbeidet, kan kreve et vedtak om tiltak.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "klasse:statsforvalter",
+    "til": "klasse:kommune",
+    "hjemmel": {
+     "kilde": "pbrl",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+    },
+    "objekt": "kommunens enkeltvedtak og avgjørelser etter pasient- og brukerrettighetsloven kapittel 2",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "avlastning/v1",
+   "del": "vilkar",
+   "tjeneste": "avlastning",
+   "tittel": "Avlastning",
+   "beskrivelse": "Kommunen skal gi avlastning til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov. Avlastningen kan gis i eller utenfor hjemmet, og den som har omsorgsarbeidet, kan kreve et vedtak om tiltak.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Særlig tyngende omsorgsarbeid",
+    "beskrivelse": "Søkeren har særlig tyngende omsorgsarbeid.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§3-6/ledd-1",
+      "tekst": "Til personer med særlig tyngende omsorgsarbeid skal kommunen tilby nødvendig pårørendestøtte blant annet i form av:"
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-8/ledd-1",
+      "tekst": "De som har særlig tyngende omsorgsarbeid, kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden og hva tiltakene i tilfelle skal bestå i."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "avlastning/v2",
+   "del": "vilkar",
+   "tjeneste": "avlastning",
+   "tittel": "Avlastning",
+   "beskrivelse": "Kommunen skal gi avlastning til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov. Avlastningen kan gis i eller utenfor hjemmet, og den som har omsorgsarbeidet, kan kreve et vedtak om tiltak.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Avlastningen er nødvendig",
+    "beskrivelse": "Avlastningstiltaket er nødvendig pårørendestøtte. Kommunen vurderer hva som skal gis, og hvor mye.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§3-6/ledd-1/punkt-2",
+      "tekst": "avlastningstiltak"
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "omsorgsstonad/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "omsorgsstonad",
+   "tittel": "Omsorgsstønad",
+   "beskrivelse": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§3-6/ledd-1/punkt-3",
+      "tekst": "omsorgsstønad"
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-8/ledd-1",
+      "tekst": "De som har særlig tyngende omsorgsarbeid, kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden og hva tiltakene i tilfelle skal bestå i."
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-7/ledd-2",
+      "tekst": "For vedtak om tjenester etter helse- og omsorgstjenesteloven §§ 3-2 første ledd nr. 6 bokstavene a til c, 3-6 og 3-8, som forventes å vare lenger enn to uker, gjelder likevel reglene i forvaltningsloven kapittel IV og V med de særlige bestemmelsene som følger av loven her. Tilsvarende gjelder for vedtak etter helse- og omsorgstjenesteloven § 3-2 a."
+     },
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-6",
+      "tekst": "Dersom det kan være adgang til både hjelpestønad og kommunal omsorgsstønad, anvendes hjelpestønad først. Kommunen kan ta hensyn til hjelpestønaden ved tildeling og utmåling av omsorgsstønaden."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "omsorgsstonad/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "omsorgsstonad",
+   "tittel": "Omsorgsstønad",
+   "beskrivelse": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "F",
+    "type": "sorge_for",
+    "fra": "klasse:kommune",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "hol",
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "eid": "§3-6/ledd-1",
+     "tekst": "Til personer med særlig tyngende omsorgsarbeid skal kommunen tilby nødvendig pårørendestøtte blant annet i form av:"
+    }
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "omsorgsstonad/ansvarlig-2",
+   "del": "ansvarlig",
+   "tjeneste": "omsorgsstonad",
+   "tittel": "Omsorgsstønad",
+   "beskrivelse": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "K",
+    "type": "vedtak",
+    "fra": "klasse:kommune",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "pbrl",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§2-8/ledd-1",
+     "tekst": "De som har særlig tyngende omsorgsarbeid, kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden og hva tiltakene i tilfelle skal bestå i."
+    }
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "omsorgsstonad/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "omsorgsstonad",
+   "tittel": "Omsorgsstønad",
+   "beskrivelse": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "klasse:statsforvalter",
+    "til": "klasse:kommune",
+    "hjemmel": {
+     "kilde": "pbrl",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "omsorgsstonad/v1",
+   "del": "vilkar",
+   "tjeneste": "omsorgsstonad",
+   "tittel": "Omsorgsstønad",
+   "beskrivelse": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Særlig tyngende omsorgsarbeid",
+    "beskrivelse": "Søkeren har særlig tyngende omsorgsarbeid.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§3-6/ledd-1",
+      "tekst": "Til personer med særlig tyngende omsorgsarbeid skal kommunen tilby nødvendig pårørendestøtte blant annet i form av:"
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-8/ledd-1",
+      "tekst": "De som har særlig tyngende omsorgsarbeid, kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden og hva tiltakene i tilfelle skal bestå i."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "omsorgsstonad/v2",
+   "del": "vilkar",
+   "tjeneste": "omsorgsstonad",
+   "tittel": "Omsorgsstønad",
+   "beskrivelse": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Omsorgsstønaden er nødvendig",
+    "beskrivelse": "Omsorgsstønad er nødvendig pårørendestøtte. Kommunen vurderer om den skal gis, og hvor mye.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§3-6/ledd-1/punkt-3",
+      "tekst": "omsorgsstønad"
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "omsorgsstonad/v3",
+   "del": "vilkar",
+   "tjeneste": "omsorgsstonad",
+   "tittel": "Omsorgsstønad",
+   "beskrivelse": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Hjelpestønad brukes først",
+    "beskrivelse": "Kan det gis både hjelpestønad og omsorgsstønad, brukes hjelpestønaden først. Kommunen kan ta hensyn til den ved tildeling og utmåling.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "hybrid",
+    "hjemler": [
+     {
+      "kilde": "ftrl",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§6-4/ledd-6",
+      "tekst": "Dersom det kan være adgang til både hjelpestønad og kommunal omsorgsstønad, anvendes hjelpestønad først. Kommunen kan ta hensyn til hjelpestønaden ved tildeling og utmåling av omsorgsstønaden."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "bpa/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-1",
+      "tekst": "Personer under 67 år med langvarig og stort behov for personlig assistanse etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b har rett til å få slike tjenester organisert som brukerstyrt personlig assistanse. Retten omfatter avlastningstiltak etter helse- og omsorgstjenesteloven § 3-6 første ledd nr. 2 for personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne. Helsetjenester i avlastningstiltak omfattes ikke. Retten omfatter også personer over 67 år som før fylte 67 år har fått innvilget brukerstyrt personlig assistanse etter første punktum."
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-2",
+      "tekst": "Rettigheten omfatter ikke tjenester som krever flere enn én tjenesteyter til stede eller nattjenester, med mindre brukeren kontinuerlig har behov for slike tjenester."
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-3",
+      "tekst": "Med langvarig behov i første ledd menes behov ut over 2 år."
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-4",
+      "tekst": "Med stort behov i første ledd menes et tjenestebehov på minst 32 timer per uke. Brukere med tjenestebehov på minst 25 timer per uke har likevel rett til å få tjenester organisert som brukerstyrt personlig assistanse, med mindre kommunen kan dokumentere at slik organisering vil medføre vesentlig økt kostnad for kommunen."
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§3-8/ledd-1",
+      "tekst": "Kommunen skal ha tilbud om personlig assistanse etter § 3-2 første ledd nr. 6 bokstav b, i form av praktisk bistand og opplæring, organisert som brukerstyrt personlig assistanse."
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-7/ledd-2",
+      "tekst": "For vedtak om tjenester etter helse- og omsorgstjenesteloven §§ 3-2 første ledd nr. 6 bokstavene a til c, 3-6 og 3-8, som forventes å vare lenger enn to uker, gjelder likevel reglene i forvaltningsloven kapittel IV og V med de særlige bestemmelsene som følger av loven her. Tilsvarende gjelder for vedtak etter helse- og omsorgstjenesteloven § 3-2 a."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "bpa/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "F",
+    "type": "sorge_for",
+    "fra": "klasse:kommune",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "hol",
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "eid": "§3-8/ledd-1",
+     "tekst": "Kommunen skal ha tilbud om personlig assistanse etter § 3-2 første ledd nr. 6 bokstav b, i form av praktisk bistand og opplæring, organisert som brukerstyrt personlig assistanse."
+    },
+    "objekt": "ha tilbud om personlig assistanse i form av praktisk bistand og opplæring, organisert som brukerstyrt personlig assistanse",
+    "modalitet": "skal",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "bpa/ansvarlig-2",
+   "del": "ansvarlig",
+   "tjeneste": "bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "K",
+    "type": "vedtak",
+    "fra": "klasse:kommune",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "pbrl",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§2-7/ledd-2",
+     "tekst": "For vedtak om tjenester etter helse- og omsorgstjenesteloven §§ 3-2 første ledd nr. 6 bokstavene a til c, 3-6 og 3-8, som forventes å vare lenger enn to uker, gjelder likevel reglene i forvaltningsloven kapittel IV og V med de særlige bestemmelsene som følger av loven her. Tilsvarende gjelder for vedtak etter helse- og omsorgstjenesteloven § 3-2 a."
+    },
+    "objekt": "vedtak om tjenester etter helse- og omsorgstjenesteloven §§ 3-2 første ledd nr. 6 bokstav a til c, 3-6 og 3-8 som forventes å vare lenger enn to uker",
+    "kunnskapsstatus": "fortolkning"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "bpa/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "klasse:statsforvalter",
+    "til": "klasse:kommune",
+    "hjemmel": {
+     "kilde": "pbrl",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "bpa/v1",
+   "del": "vilkar",
+   "tjeneste": "bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Under 67 år",
+    "beskrivelse": "Den som skal ha assistansen, er under 67 år. Den som fikk innvilget BPA før fylte 67, beholder retten.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-1",
+      "tekst": "Personer under 67 år med langvarig og stort behov for personlig assistanse etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b har rett til å få slike tjenester organisert som brukerstyrt personlig assistanse. Retten omfatter avlastningstiltak etter helse- og omsorgstjenesteloven § 3-6 første ledd nr. 2 for personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne. Helsetjenester i avlastningstiltak omfattes ikke. Retten omfatter også personer over 67 år som før fylte 67 år har fått innvilget brukerstyrt personlig assistanse etter første punktum."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "bpa/v2",
+   "del": "vilkar",
+   "tjeneste": "bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Behov for personlig assistanse",
+    "beskrivelse": "Behovet gjelder personlig assistanse (praktisk bistand og opplæring) etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b, eller avlastning for foreldre til hjemmeboende barn under 18 år med nedsatt funksjonsevne.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "hybrid",
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-1",
+      "tekst": "Personer under 67 år med langvarig og stort behov for personlig assistanse etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b har rett til å få slike tjenester organisert som brukerstyrt personlig assistanse. Retten omfatter avlastningstiltak etter helse- og omsorgstjenesteloven § 3-6 første ledd nr. 2 for personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne. Helsetjenester i avlastningstiltak omfattes ikke. Retten omfatter også personer over 67 år som før fylte 67 år har fått innvilget brukerstyrt personlig assistanse etter første punktum."
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§3-2/ledd-1/punkt-6/punkt-2",
+      "tekst": "personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og"
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "bpa/v3",
+   "del": "vilkar",
+   "tjeneste": "bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Langvarig behov",
+    "beskrivelse": "Behovet varer ut over to år.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-1",
+      "tekst": "Personer under 67 år med langvarig og stort behov for personlig assistanse etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b har rett til å få slike tjenester organisert som brukerstyrt personlig assistanse. Retten omfatter avlastningstiltak etter helse- og omsorgstjenesteloven § 3-6 første ledd nr. 2 for personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne. Helsetjenester i avlastningstiltak omfattes ikke. Retten omfatter også personer over 67 år som før fylte 67 år har fått innvilget brukerstyrt personlig assistanse etter første punktum."
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-3",
+      "tekst": "Med langvarig behov i første ledd menes behov ut over 2 år."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "bpa/v4",
+   "del": "vilkar",
+   "tjeneste": "bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Stort behov",
+    "beskrivelse": "Tjenestebehovet er minst 32 timer per uke. Ved minst 25 timer per uke gjelder retten også, med mindre kommunen dokumenterer at BPA vil gi vesentlig økt kostnad.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "hybrid",
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-1",
+      "tekst": "Personer under 67 år med langvarig og stort behov for personlig assistanse etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b har rett til å få slike tjenester organisert som brukerstyrt personlig assistanse. Retten omfatter avlastningstiltak etter helse- og omsorgstjenesteloven § 3-6 første ledd nr. 2 for personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne. Helsetjenester i avlastningstiltak omfattes ikke. Retten omfatter også personer over 67 år som før fylte 67 år har fått innvilget brukerstyrt personlig assistanse etter første punktum."
+     },
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-4",
+      "tekst": "Med stort behov i første ledd menes et tjenestebehov på minst 32 timer per uke. Brukere med tjenestebehov på minst 25 timer per uke har likevel rett til å få tjenester organisert som brukerstyrt personlig assistanse, med mindre kommunen kan dokumentere at slik organisering vil medføre vesentlig økt kostnad for kommunen."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "bpa/v5",
+   "del": "vilkar",
+   "tjeneste": "bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Ikke flere tjenesteytere eller natt, med mindre behovet er kontinuerlig",
+    "beskrivelse": "Retten omfatter ikke tjenester som krever mer enn én tjenesteyter til stede eller nattjenester, med mindre brukeren kontinuerlig trenger dem.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "hybrid",
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-1d/ledd-2",
+      "tekst": "Rettigheten omfatter ikke tjenester som krever flere enn én tjenesteyter til stede eller nattjenester, med mindre brukeren kontinuerlig har behov for slike tjenester."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "barnekoordinator/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "barnekoordinator",
+   "tittel": "Barnekoordinator",
+   "beskrivelse": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-5c/ledd-1",
+      "tekst": "Familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, har rett til barnekoordinator i samsvar med helse- og omsorgstjenesteloven § 7-2 a."
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-2a/ledd-1",
+      "tekst": "For familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, skal kommunen oppnevne en barnekoordinator dersom foreldrene eller den som samtykker på vegne av barnet, ønsker dette."
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-2a/ledd-2",
+      "tekst": "Barnekoordinatoren skal sørge for"
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-2a/ledd-3",
+      "tekst": "Kommunens plikt til å oppnevne barnekoordinator gjelder frem til barnet fyller 18 år."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "barnekoordinator/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "barnekoordinator",
+   "tittel": "Barnekoordinator",
+   "beskrivelse": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "F",
+    "type": "sorge_for",
+    "fra": "klasse:kommune",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "hol",
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "eid": "§7-2a/ledd-1",
+     "tekst": "For familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, skal kommunen oppnevne en barnekoordinator dersom foreldrene eller den som samtykker på vegne av barnet, ønsker dette."
+    },
+    "objekt": "oppnevne en barnekoordinator for familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, når foreldrene ønsker det",
+    "modalitet": "skal",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "barnekoordinator/klageinstans-2",
+   "del": "klageinstans",
+   "tjeneste": "barnekoordinator",
+   "tittel": "Barnekoordinator",
+   "beskrivelse": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "klasse:statsforvalter",
+    "til": "klasse:kommune",
+    "hjemmel": {
+     "kilde": "pbrl",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "barnekoordinator/v1",
+   "del": "vilkar",
+   "tjeneste": "barnekoordinator",
+   "tittel": "Barnekoordinator",
+   "beskrivelse": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Barn med alvorlig sykdom, skade eller nedsatt funksjonsevne",
+    "beskrivelse": "Familien har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-5c/ledd-1",
+      "tekst": "Familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, har rett til barnekoordinator i samsvar med helse- og omsorgstjenesteloven § 7-2 a."
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-2a/ledd-1",
+      "tekst": "For familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, skal kommunen oppnevne en barnekoordinator dersom foreldrene eller den som samtykker på vegne av barnet, ønsker dette."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "barnekoordinator/v2",
+   "del": "vilkar",
+   "tjeneste": "barnekoordinator",
+   "tittel": "Barnekoordinator",
+   "beskrivelse": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Behov for langvarige og sammensatte tjenester",
+    "beskrivelse": "Familien vil trenge langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-5c/ledd-1",
+      "tekst": "Familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, har rett til barnekoordinator i samsvar med helse- og omsorgstjenesteloven § 7-2 a."
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-2a/ledd-1",
+      "tekst": "For familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, skal kommunen oppnevne en barnekoordinator dersom foreldrene eller den som samtykker på vegne av barnet, ønsker dette."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "barnekoordinator/v3",
+   "del": "vilkar",
+   "tjeneste": "barnekoordinator",
+   "tittel": "Barnekoordinator",
+   "beskrivelse": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Foreldrene ønsker det",
+    "beskrivelse": "Foreldrene, eller den som samtykker på vegne av barnet, ønsker barnekoordinator.",
+    "vilkarstype": "formell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-2a/ledd-1",
+      "tekst": "For familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, skal kommunen oppnevne en barnekoordinator dersom foreldrene eller den som samtykker på vegne av barnet, ønsker dette."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "barnekoordinator/v4",
+   "del": "vilkar",
+   "tjeneste": "barnekoordinator",
+   "tittel": "Barnekoordinator",
+   "beskrivelse": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Barnet er under 18 år",
+    "beskrivelse": "Plikten gjelder til barnet fyller 18 år.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-2a/ledd-3",
+      "tekst": "Kommunens plikt til å oppnevne barnekoordinator gjelder frem til barnet fyller 18 år."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "individuell-plan/hjemler",
+   "del": "hjemmel",
+   "tjeneste": "individuell-plan",
+   "tittel": "Individuell plan",
+   "beskrivelse": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-5/ledd-1",
+      "tekst": "Pasient og bruker som har behov for langvarige og koordinerte helse- og omsorgstjenester, har rett til å få utarbeidet individuell plan i samsvar med bestemmelsene i helse- og omsorgstjenesteloven, spesialisthelsetjenesteloven og lov om etablering og gjennomføring av psykisk helsevern."
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-1/ledd-1",
+      "tekst": "Kommunen skal utarbeide en individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her. Kommunen skal samarbeide med andre tjenesteytere om planen for å bidra til et helhetlig tilbud for den enkelte."
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-1/ledd-2",
+      "tekst": "Dersom en pasient eller bruker har behov for tilbud både etter loven her og spesialisthelsetjenesteloven eller psykisk helsevernloven, skal kommunen sørge for at det blir utarbeidet en individuell plan, og at planarbeidet koordineres."
+     },
+     {
+      "kilde": "sphl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/61/nor",
+      "eid": "§2-5/ledd-1",
+      "tekst": "Helseforetaket skal utarbeide en individuell plan for pasienter med behov for langvarige og koordinerte tilbud. Helseforetaket skal samarbeide med andre tjenesteytere om planen for å bidra til et helhetlig tilbud for pasientene."
+     },
+     {
+      "kilde": "sphl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/61/nor",
+      "eid": "§2-5/ledd-2",
+      "tekst": "Dersom en pasient har behov for tjenester både etter loven her og etter helse- og omsorgstjenesteloven, skal kommunen sørge for at arbeidet med planen settes i gang og koordineres. Helseforetaket skal så snart som mulig varsle kommunen når det ser at det er behov for en individuell plan som omfatter tjenester både fra spesialisthelsetjenesten og kommunen, og skal i slike tilfeller medvirke i kommunens arbeid med individuell plan."
+     },
+     {
+      "kilde": "ipf",
+      "eli": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor",
+      "eid": "§4/ledd-1",
+      "tekst": "Tjenestemottaker med behov for langvarige og koordinerte tjenester og deltakere i kvalifiseringsprogram, har rett til å få utarbeidet individuell plan etter bestemmelser som nevnt i § 1. Tjenestemottakeren har rett til å delta i arbeidet med sin individuelle plan, og ansvarlig tjenesteyter skal legge til rette for dette. Dersom tjenestemottakeren er et barn, og barnet er i stand til å danne seg egne synspunkter om utarbeidelse av individuell plan og innholdet i planen, har barnet rett til å medvirke i alle faser i arbeidet med dets individuelle plan. Barnet skal få tilstrekkelig og tilpasset informasjon og gis mulighet til fritt å gi uttrykk for sine synspunkter. Barnet skal bli lyttet til, og barnets synspunkter skal vektlegges i samsvar med barnets alder og modenhet."
+     },
+     {
+      "kilde": "ipf",
+      "eli": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor",
+      "eid": "§8/ledd-1",
+      "tekst": "Dersom en tjenestemottaker har behov for tjenester både etter helse- og omsorgstjenesteloven og etter spesialisthelsetjenesteloven eller psykisk helsevernloven, og vilkårene for å utarbeide individuell plan er oppfylt, skal kommunen sørge for at det blir utarbeidet en individuell plan, og at planarbeidet koordineres, jf. spesialisthelsetjenesteloven § 2-5 andre ledd, psykisk helsevernloven § 4-1 andre ledd og helse- og omsorgstjenesteloven § 7-1 andre ledd."
+     }
+    ]
+   },
+   "sporsmal": "Er hver hjemmel et riktig og relevant rettsgrunnlag for rettigheten, på riktig ledd/punkt? Mangler en sentral hjemmel?"
+  },
+  {
+   "id": "individuell-plan/ansvarlig-1",
+   "del": "ansvarlig",
+   "tjeneste": "individuell-plan",
+   "tittel": "Individuell plan",
+   "beskrivelse": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "F",
+    "type": "sorge_for",
+    "fra": "klasse:kommune",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "hol",
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "eid": "§7-1/ledd-1",
+     "tekst": "Kommunen skal utarbeide en individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her. Kommunen skal samarbeide med andre tjenesteytere om planen for å bidra til et helhetlig tilbud for den enkelte."
+    },
+    "objekt": "utarbeide individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester",
+    "modalitet": "skal",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "individuell-plan/ansvarlig-2",
+   "del": "ansvarlig",
+   "tjeneste": "individuell-plan",
+   "tittel": "Individuell plan",
+   "beskrivelse": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "ansvarlig",
+    "kategori": "F",
+    "type": "sorge_for",
+    "fra": "klasse:kommune",
+    "til": "(ikke en del av nøkkelen)",
+    "hjemmel": {
+     "kilde": "hol",
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "eid": "§7-1/ledd-2",
+     "tekst": "Dersom en pasient eller bruker har behov for tilbud både etter loven her og spesialisthelsetjenesteloven eller psykisk helsevernloven, skal kommunen sørge for at det blir utarbeidet en individuell plan, og at planarbeidet koordineres."
+    },
+    "objekt": "sørge for at det blir utarbeidet en individuell plan og at planarbeidet koordineres, når pasienten trenger tjenester både etter loven her og spesialisthelsetjenesteloven eller psykisk helsevernloven",
+    "modalitet": "skal",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "sporsmal": "Er aktøren riktig ansvarlig for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "individuell-plan/klageinstans-3",
+   "del": "klageinstans",
+   "tjeneste": "individuell-plan",
+   "tittel": "Individuell plan",
+   "beskrivelse": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "rolle": "klageinstans",
+    "kategori": "K",
+    "type": "klage",
+    "fra": "klasse:statsforvalter",
+    "til": "klasse:kommune",
+    "hjemmel": {
+     "kilde": "pbrl",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+    }
+   },
+   "sporsmal": "Er aktøren riktig klageinstans for denne rettigheten, med riktig kategori/type, motpart og hjemmel?"
+  },
+  {
+   "id": "individuell-plan/v1",
+   "del": "vilkar",
+   "tjeneste": "individuell-plan",
+   "tittel": "Individuell plan",
+   "beskrivelse": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Behov for langvarige og koordinerte tjenester",
+    "beskrivelse": "Barnet trenger langvarige og koordinerte helse- og omsorgstjenester.",
+    "vilkarstype": "materiell",
+    "vurderingstype": "skjonnsbasert",
+    "hjemler": [
+     {
+      "kilde": "pbrl",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§2-5/ledd-1",
+      "tekst": "Pasient og bruker som har behov for langvarige og koordinerte helse- og omsorgstjenester, har rett til å få utarbeidet individuell plan i samsvar med bestemmelsene i helse- og omsorgstjenesteloven, spesialisthelsetjenesteloven og lov om etablering og gjennomføring av psykisk helsevern."
+     },
+     {
+      "kilde": "hol",
+      "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+      "eid": "§7-1/ledd-1",
+      "tekst": "Kommunen skal utarbeide en individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her. Kommunen skal samarbeide med andre tjenesteytere om planen for å bidra til et helhetlig tilbud for den enkelte."
+     },
+     {
+      "kilde": "ipf",
+      "eli": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor",
+      "eid": "§4/ledd-1",
+      "tekst": "Tjenestemottaker med behov for langvarige og koordinerte tjenester og deltakere i kvalifiseringsprogram, har rett til å få utarbeidet individuell plan etter bestemmelser som nevnt i § 1. Tjenestemottakeren har rett til å delta i arbeidet med sin individuelle plan, og ansvarlig tjenesteyter skal legge til rette for dette. Dersom tjenestemottakeren er et barn, og barnet er i stand til å danne seg egne synspunkter om utarbeidelse av individuell plan og innholdet i planen, har barnet rett til å medvirke i alle faser i arbeidet med dets individuelle plan. Barnet skal få tilstrekkelig og tilpasset informasjon og gis mulighet til fritt å gi uttrykk for sine synspunkter. Barnet skal bli lyttet til, og barnets synspunkter skal vektlegges i samsvar med barnets alder og modenhet."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  },
+  {
+   "id": "individuell-plan/v2",
+   "del": "vilkar",
+   "tjeneste": "individuell-plan",
+   "tittel": "Individuell plan",
+   "beskrivelse": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke.",
+   "gjelder_forvaltningsniva": "kommune",
+   "foreslatt": {
+    "tittel": "Samtykke",
+    "beskrivelse": "Planen lages ikke uten samtykke fra tjenestemottakeren eller den som kan samtykke på barnets vegne.",
+    "vilkarstype": "formell",
+    "vurderingstype": "regelbasert",
+    "hjemler": [
+     {
+      "kilde": "ipf",
+      "eli": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor",
+      "eid": "§5/ledd-1",
+      "tekst": "Individuell plan skal ikke utarbeides uten samtykke fra tjenestemottakeren eller den som har rett til å samtykke på vegne av tjenestemottakeren."
+     }
+    ]
+   },
+   "sporsmal": "Er vilkåret et riktig vilkår for rettigheten, riktig gjengitt, og har det riktig hjemmel?"
+  }
+ ]
+}
