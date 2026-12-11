@@ -135,17 +135,20 @@ public sealed class HelseforetakKlasserTjeneste(RegelIdeDbContext db, Strukturka
     private async Task<Guid?> KlasseAsync(string term, string hjemmelEid, string definisjon, string bruker, List<string> skrivinger, List<string> finnes,
         List<string> ikkeGjort, Dictionary<string, int> tall, CancellationToken ct)
     {
-        var treff = await db.Begreper.Where(b => b.Entitetsstatus == "gjeldende" && b.LovkildeId == null && b.Omradetype == null
+        // [ENDRET 2026-12-11, etter CI på #561] Også en lovspesifikk klasse med samme term (fra aktørkøen, LovkildeId satt) regnes med: to gjeldende
+        // klasser med samme term gjør oppslaget i tjenestefasiten flertydig (TjenestefasitImport.NodeForAsync). Da skrives ingen ny; et menneske avgjør.
+        var treff = await db.Begreper.Where(b => b.Entitetsstatus == "gjeldende" && b.Omradetype == null
                                                  && b.Term.ToLower() == term && Nodetyper.MedGruppefunksjon.Contains(b.Begrepskategori!))
-            .Select(b => new { b.Id, b.Begrepskategori, b.OppdagelsesKilde }).ToListAsync(ct);
-        if (treff.Count == 1 && treff[0].Begrepskategori == Nodetyper.Klasse)
+            .Select(b => new { b.Id, b.Begrepskategori, b.LovkildeId }).ToListAsync(ct);
+        if (treff.Count == 1 && treff[0].Begrepskategori == Nodetyper.Klasse && treff[0].LovkildeId == null)
         {
             finnes.Add($"klassen «{term}»");
             return treff[0].Id;
         }
         if (treff.Count > 0)
         {
-            ikkeGjort.Add($"«{term}»: det finnes alt {treff.Count} fast(e) nodebegrep med termen ({string.Join(", ", treff.Select(t => t.Begrepskategori))}). "
+            ikkeGjort.Add($"«{term}»: det finnes alt {treff.Count} gjeldende nodebegrep med termen ("
+                + string.Join(", ", treff.Select(t => t.Begrepskategori + (t.LovkildeId is null ? ", fast" : ", lovspesifikt"))) + "). "
                 + "Det gjettes ikke at det er samme klasse; ingen medlemmer skrives.");
             return null;
         }

@@ -67,6 +67,10 @@ public class HelseforetakKlasserTests(EmbeddedPostgresFixture fixture)
         await using var db = await OppsettAsync();
         var s = Guid.NewGuid().ToString("N")[..6];
         var liste = Liste(s);
+        // Basen deles med de andre testene i samlingen. AktorkoForhandGodkjenningTests godkjenner en lovspesifikk klasse «regionalt helseforetak»,
+        // og da skriver tjenesten med rette ingen ny (konflikt). Den testen er ferdig når denne kjører (samlingen kjøres sekvensielt), så dens
+        // begreper med de to termene arkiveres her, slik at denne testen er uavhengig av rekkefølgen. Konflikten testes for seg under.
+        await ArkiverAndreAsync(db);
         var tjeneste = new HelseforetakKlasserTjeneste(db, new StrukturkantTjeneste(db));
 
         var torr = await tjeneste.KjorAsync(false, "test", liste);
@@ -77,7 +81,8 @@ public class HelseforetakKlasserTests(EmbeddedPostgresFixture fixture)
         var forste = await tjeneste.KjorAsync(true, "test", liste);
         db.ChangeTracker.Clear();
         Assert.Equal((3, 3, 2, 2), (forste.Tall["aktorer"], forste.Tall["medlemskanter"], forste.Tall["koblinger"], forste.Tall["r_kanter"]));
-        var rhf = await db.Begreper.SingleAsync(b => b.Term == HelseforetakKlasserTjeneste.RhfTerm && b.Begrepskategori == Nodetyper.Klasse);
+        var rhf = await db.Begreper.SingleAsync(b => b.Term == HelseforetakKlasserTjeneste.RhfTerm && b.Begrepskategori == Nodetyper.Klasse
+                                                     && b.Entitetsstatus == "gjeldende");
         Assert.Equal((HelseforetakKlasserTjeneste.RhfEid, Strukturkanter.Tekstfunn), (rhf.LovreferanseEid, rhf.Kunnskapsstatus));
         var sykehus = await db.Virksomheter.SingleAsync(v => v.Organisasjonsnummer == $"8{s}02");
         Assert.Equal(($"TESTSYKEHUSET {s} HF", Strukturkanter.MaskineltForeslatt), (sykehus.Navn, sykehus.Godkjenning));
@@ -91,5 +96,37 @@ public class HelseforetakKlasserTests(EmbeddedPostgresFixture fixture)
 
         var andre = await tjeneste.KjorAsync(true, "test", liste);
         Assert.All(andre.Tall.Values, v => Assert.Equal(0, v));
+    }
+
+    private static Task ArkiverAndreAsync(RegelIdeDbContext db) =>
+        db.Begreper.Where(b => (b.Term == HelseforetakKlasserTjeneste.RhfTerm || b.Term == HelseforetakKlasserTjeneste.HfTerm)
+                               && b.Entitetsstatus == "gjeldende" && b.OppdagelsesKilde != HelseforetakKlasserTjeneste.OppdagelsesKilde)
+            .ExecuteUpdateAsync(x => x.SetProperty(b => b.Entitetsstatus, "arkivert"));
+
+    /// <summary>En lovspesifikk klasse med samme term (fra aktørkøen) gir konflikt: ingen ny klasse og ingen medlemmer, fordi to klasser med samme
+    /// term gjør oppslaget i tjenestefasiten flertydig.</summary>
+    [Fact]
+    public async Task En_lovspesifikk_klasse_med_samme_term_gir_konflikt_og_ingen_skriving()
+    {
+        await using var db = await OppsettAsync();
+        await ArkiverAndreAsync(db);
+        await db.Begreper.Where(b => b.OppdagelsesKilde == HelseforetakKlasserTjeneste.OppdagelsesKilde && b.Entitetsstatus == "gjeldende")
+            .ExecuteUpdateAsync(x => x.SetProperty(b => b.Entitetsstatus, "arkivert"));
+        var lov = await db.Rettskilder.Where(r => r.Eli == HelseforetakKlasserTjeneste.Helseforetaksloven).Select(r => r.Id).FirstAsync();
+        var lovspesifikk = new BegrepEntitet
+        {
+            Id = Guid.NewGuid(), Term = HelseforetakKlasserTjeneste.RhfTerm, Begrepskategori = Nodetyper.Klasse, LovkildeId = lov, Status = "publisert",
+            OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        };
+        db.Begreper.Add(lovspesifikk);
+        await db.SaveChangesAsync();
+        var s = Guid.NewGuid().ToString("N")[..6];
+
+        var rapport = await new HelseforetakKlasserTjeneste(db, new StrukturkantTjeneste(db)).KjorAsync(false, "test", Liste(s));
+
+        Assert.Contains(rapport.IkkeGjort, x => x.Contains("lovspesifikt"));
+        Assert.Equal(2, rapport.Tall["medlemskanter"]); // bare de to HF-ene (klassen helseforetak) får medlemskant, ikke RHF-et
+        // Tørrkjøringen tømmer ChangeTracker, så begrepet arkiveres direkte (andre tester i samlingen skal ikke se det).
+        await db.Begreper.Where(b => b.Id == lovspesifikk.Id).ExecuteUpdateAsync(x => x.SetProperty(b => b.Entitetsstatus, "arkivert"));
     }
 }
