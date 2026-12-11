@@ -27,7 +27,7 @@ hente, i stedet for at hver lager sin egen oversikt.
 | `hjelpestonad` | Hjelpestønad | ftrl. § 6-2 første ledd, § 6-4 første, tredje og fjerde ledd, § 6-5 første–tredje ledd, § 6-8 første og sjette ledd | Arbeids- og velferdsetaten | Nav internt; Trygderetten | 8 |
 | `grunnstonad` | Grunnstønad | ftrl. § 6-2 første ledd, § 6-3 første ledd (bokstav a–c, f–h) og tredje ledd, § 6-8 første og fjerde ledd | Arbeids- og velferdsetaten | Nav internt; Trygderetten | 5 |
 | `hjelpemidler` | Hjelpemidler fra Nav | ftrl. § 10-6 første og andre ledd, § 10-7 første ledd bokstav a; hjelpemiddelforskriften § 2 andre, tredje og åttende ledd | Arbeids- og velferdsetaten | Nav internt; Trygderetten | 6 |
-| `pasientreiser` | Dekning av utgifter til pasientreiser | pbrl. § 2-6 første og andre ledd; pasientreiseforskriften § 1a, § 17 første ledd, § 24 tredje ledd bokstav a og b, § 25 tredje ledd; sphl. § 2-1 a første ledd nr. 6 | Regionalt helseforetak (F sørge for, P betaling) og helseforetak (K vedtak, forskriften § 9 første ledd bokstav b) — **hull: klassene finnes ikke** | Statsforvalteren (K klage, pbrl. § 7-2 første ledd), motpart helseforetaket — **hull: klassen finnes ikke** | 5 |
+| `pasientreiser` | Dekning av utgifter til pasientreiser | pbrl. § 2-6 første og andre ledd; pasientreiseforskriften § 1a, § 17 første ledd, § 24 tredje ledd bokstav a og b, § 25 tredje ledd; sphl. § 2-1 a første ledd nr. 6 | Klassen regionalt helseforetak (F sørge for, sphl. § 2-1 a første ledd nr. 6; P betaling, forskriften § 25 tredje ledd) og klassen helseforetak (K vedtak, forskriften § 9 første ledd bokstav b) | Statsforvalteren (K klage, pbrl. § 7-2 første ledd), motpart klassen helseforetak | 5 |
 | `avlastning` | Avlastning | hol. § 3-6 første ledd nr. 2; pbrl. § 2-8, § 2-7 andre ledd | Kommunen (F sørge for, hol. § 3-6 første ledd; K vedtak, pbrl. § 2-8) | Statsforvalteren (pbrl. § 7-2 første ledd) | 2 |
 | `omsorgsstonad` | Omsorgsstønad | hol. § 3-6 første ledd nr. 3; pbrl. § 2-8, § 2-7 andre ledd; ftrl. § 6-4 sjette ledd | Kommunen | Statsforvalteren | 3 |
 | `bpa` | Brukerstyrt personlig assistanse | pbrl. § 2-1 d første–fjerde ledd, § 2-1 andre ledd, § 2-7 andre ledd; hol. § 3-8, § 3-2 første ledd nr. 6 b, § 3-6 første ledd nr. 2 | Kommunen (F sørge for, hol. § 3-8; K vedtak, pbrl. § 2-7 andre ledd) | Statsforvalteren | 5 |
@@ -38,9 +38,12 @@ Alle 122 node-referanser i fasiten er kontrollert mot korpuset (`rettskilde_node
 er klage til et organ i etaten og deretter anke til Trygderetten (ftrl. § 21-12 første ledd tredje punktum). For de kommunale rettighetene og
 pasientreiser er klageinstansen statsforvalteren etter pbrl. § 7-2 første ledd (kapittel 2 med unntak av § 2-4 a).
 
-**Hvorfor mastere med nivået «stat».** Akseptansekriteriet er at hver rettighet er en master. Nav-ytelsene og pasientreiser er mastere med
-`gjelder_forvaltningsniva = "stat"`, og premisset med rollen ansvarlig sier hvilken aktør som gir dem. Det er et avvik fra formatet i
-`barnehageloven.json`, der en tjeneste én navngitt aktør yter, er en instans (t15). Avviket er lagt fram som valg i §8.
+**Master eller instans** (prosjekteierens avgjørelse 2026-12-11). De seks Nav-ytelsene er **instanser eid av Arbeids- og velferdsetaten**
+(`eier: 889640782`), slik t15 i barnehagefasiten er laget: én navngitt aktør yter dem. Avlastning, omsorgsstønad, BPA, barnekoordinator og
+individuell plan er **mastere** for nivået kommune. **Pasientreiser forblir master** med nivået «stat» (statens overordnede ansvar,
+spesialisthelsetjenesteloven § 2-1): den ytes av to typer aktører i flere eksemplarer (de fire regionale helseforetakene sørger for og betaler, og
+helseforetaket treffer vedtaket), ikke av én navngitt aktør. KL-FORVALTNINGSNIVA har ingen kode for helseforetak; nivået er det nærmeste som
+ikke er gjettet, og premissene sier hvem som yter den. Id-ene og URL-ene i katalogen er de samme; bare `ri:tjenestenivaa` er endret for Nav-ytelsene.
 
 ## 2. Livshendelsen
 
@@ -214,19 +217,15 @@ hver enkelt. I basen står de som `faglig_vurdert`.
 **Funn utenfor omfanget:** teksten til pbrl. § 2-1 a ligger i korpuset under eId `§2-1`, og det finnes ingen node `§2-1a` (juristen, runde 2).
 BPA-hjemmelen `§2-1/ledd-2` gir riktig tekst nå, men brytes hvis korpuset rettes. Bør til kildefeilkøen.
 
-## 8. Valg for prosjekteieren
+## 8. Prosjekteierens avgjørelser 2026-12-11 og det som står igjen
 
-1. **Nav-ytelsene: master eller instans?** A) Mastere med nivået «stat» og Nav som ansvarlig premiss (slik det er nå, akseptansekriteriet).
-   B) Instanser eid av Arbeids- og velferdsetaten, som t15 i barnehagefasiten. Pris: B er ett felt per rad i fasiten (`eier` i stedet for
-   `gjelder_forvaltningsniva`) og en ny import; eksporten er uendret.
-2. **Pasientreiser: klassene «regionalt helseforetak» og «helseforetak».** Uten dem har pasientreiser ingen ansvarlig eller klageinstans i basen,
-   og `cv:hasCompetentAuthority` er tom (brudd på CPSV-AP-NO). A) Opprett de to klassene i aktørkøen (de fire RHF-ene finnes) og kjør importen på
-   nytt. B) La hullet stå.
-3. **Utgiver før høsting til data.norge.no.** Katalogen har Regel-IDE som utgiver uten organisasjonsnummer. Data.norge.no krever en organisasjon
-   som registrerer endepunktet. Hvilken?
-4. **Nav klageinstans og Arbeids- og velferdsdirektoratet som egne aktører** (docs/37 §11.6 punkt 3, ikke bygget). Med dem får klagekanten en motpart.
-5. **De 104 skjemaforslagene i den delte basen.** A) Godkjenn alle samlet etter at modellereren har lest dem (tre er tvilsomme, §4), slik at 95
-   kommuneinstanser opprettes. B) Mål skjemakoblingen med juristagenten først, slik barnehagedemoen gjorde (0,91). C) Godkjenn hvert enkelt i appen.
+1. **Nav-ytelsene er instanser** eid av Nav (§1). Pasientreiser er master (begrunnelsen i §1).
+2. **Klassene «regionalt helseforetak» og «helseforetak»** er laget før fletting (§11). Pasientreiser har nå ansvarlig og klageinstans.
+3. **Skjemakoblingen er målt** av juristagenten (§4): 33/33, de usikre og de tre tvilsomme holdt tilbake. Forslagene står som maskinelle
+   forslag (status Venter i `handling_masterforslag`, vist i KI-sporet med målt presisjon), ikke godkjent.
+4. **Utgiveren** av katalogen står uten organisasjonsnummer til registrering på data.norge.no blir aktuelt (ikke med i piloten).
+5. **Nav klageinstans og Arbeids- og velferdsdirektoratet** håndteres av #560 (etat og hovedkontor etter Forvaltningsdatabasen). Klagekanten står
+   som den er.
 
 ## 9. Dekningstabell mot Løvemammaenes rettighetsside
 
@@ -330,3 +329,28 @@ erfaring, oversikter). «Levert» betyr med i denne piloten. Hjemmelshenvisninge
 - Trygderetten (974761084) har ingen godkjent navneform i katalogen, så filene viser registernavnet «TRYGDERETTEN» (ingen omskriving,
   CLAUDE.md §8). En navneform rettes i aktørkøen.
 - Om lenkene til nav.no og helsenorge.no er stabile. De svarte 200 2026-12-11 (ingen tekst er hentet).
+
+## 11. Klassene «regionalt helseforetak» og «helseforetak» (prosjekteierens avgjørelse 2026-12-11)
+
+**Hvorfor:** pasientreiser trenger dem for ansvarlig og klageinstans (§1). Prosjekteieren ba om dem før fletting, med medlemmene fra
+Enhetsregisteret og organiseringen fra Forvaltningsdatabasen (docs/37 §11.9: de organisatoriske relasjonene følger Forvaltningsdatabasen; loven
+avgjør bare kompetansen).
+
+**Endepunkt:** `POST /api/klasser/helseforetak` (tørrkjøring), `?skriv=true` skriver. `HelseforetakKlasserTjeneste`
+(`src/RegelIde.Data/HelseforetakKlasser.cs`), oppdagelseskilden `monster:helseforetak-klasser`, alt `maskinelt_foreslatt`. Idempotent. Egen
+tjeneste fordi #560 (ikke flettet) eier `ForvaltningsdatabaseGrupper.cs` og `ForvaltningsdatabaseEtatHovedkontor.cs`.
+
+| Det som skrives | Grunnlag |
+|---|---|
+| Klassen «regionalt helseforetak» | Hjemmel helseforetaksloven § 2 andre ledd («Regionalt helseforetak er virksomhet som eies av staten alene …»), tekstfunn |
+| Klassen «helseforetak» | Hjemmel § 2 tredje ledd («Helseforetak er virksomhet som eies av ett eller flere regionale helseforetak …»), tekstfunn |
+| Aktører for medlemmene som mangler | Enhetsregisteret, registernavnet rått (#158) |
+| M `medlem_av` fra hvert medlem til klassen | Enhetsregisteret: aktive hovedenheter med organisasjonsform SÆR og navn som slutter på « RHF» (4) eller « HF» (32), hentet 2026-12-11 (`Seed/helseforetak-klasser.json`). Eksternt dokumentert (register, sekundær): vedtakene etter § 8 og § 9 er ikke i korpuset |
+| Kobling til enheten og R `administrativt_underordnet` Helse- og omsorgsdepartementet | Bare for de 8 som står i Forvaltningsdatabasen (tilknytningsform 46 Helseforetak, nærmeste overordnede departementet): de fire RHF-ene og Sykehusbygg, Helsetjenestens driftsorganisasjon for nødnett, Sykehusinnkjøp og Pasientreiser HF. Eksternt dokumentert med Sikts sitering |
+
+**Det Forvaltningsdatabasen ikke har:** de 28 andre HF-ene (sykehusene og sykehusapotekene) står ikke der. De får klassen, men ingen R: eieren etter
+§ 2 tredje ledd er et regionalt helseforetak, og hvilket står ikke i registrene vi leser. Det gjettes ikke. Forvaltningsdatabasen har ingen gruppe
+for RHF-ene eller HF-ene, så klassene bygger på loven, ikke på en gruppe (forskjellen fra #560). Pasientreiser HF har ikke orgnr i
+Forvaltningsdatabasen og er koblet på navn.
+
+**Kjørt i testkopien:** se §4.
