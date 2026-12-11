@@ -1,0 +1,402 @@
+{
+ "beskrivelse": "Utvalget til juristagentens måling av skjemakoblingen (pilot sykt barn). Stratifisert per mastertjeneste, frø 'sykt-barn-skjema-2026-12-11'. Populasjon: forslagene etter sykt-barn-skjemaregler.json med de tre tvilsomme holdt tilbake.",
+ "populasjon": 101,
+ "per_tjeneste": {
+  "omsorgsstonad": 21,
+  "individuell-plan": 38,
+  "barnekoordinator": 20,
+  "avlastning": 16,
+  "bpa": 6
+ },
+ "kvote": {
+  "avlastning": 8,
+  "omsorgsstonad": 8,
+  "bpa": 6,
+  "barnekoordinator": 6,
+  "individuell-plan": 8
+ },
+ "mastertjenester": {
+  "avlastning": {
+   "tittel": "Avlastning",
+   "beskrivelse": "Til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov, skal kommunen tilby nødvendig pårørendestøtte, blant annet avlastningstiltak. Den som har omsorgsarbeidet, kan kreve at kommunen treffer vedtak om tiltak for å lette omsorgsbyrden. Hvilke tiltak som gis, avgjør kommunen; det er ingen egen rett til avlastning som sådan, unntatt avlastning organisert som BPA."
+  },
+  "omsorgsstonad": {
+   "tittel": "Omsorgsstønad",
+   "beskrivelse": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut."
+  },
+  "bpa": {
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "beskrivelse": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen."
+  },
+  "barnekoordinator": {
+   "tittel": "Barnekoordinator",
+   "beskrivelse": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18."
+  },
+  "individuell-plan": {
+   "tittel": "Individuell plan",
+   "beskrivelse": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke."
+  }
+ },
+ "kort": [
+  {
+   "handling_id": "497b9152-7743-4855-8d42-9d8d4daa9bd7",
+   "skjema": "Bolig og avlastning for funksjonshemmede - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/skiptvet/701212",
+   "kommune": "SKIPTVET KOMMUNE",
+   "tjeneste": "avlastning",
+   "grunnlag": "Navnet inneholder «avlast» (regel avlastning).",
+   "id": "S01"
+  },
+  {
+   "handling_id": "2782209d-1fef-4a9f-89c5-141904cfe5e6",
+   "skjema": "Bolig og avlastning for funksjonshemmede - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/hasvik/701212",
+   "kommune": "HASVIK KOMMUNE",
+   "tjeneste": "avlastning",
+   "grunnlag": "Navnet inneholder «avlast» (regel avlastning).",
+   "id": "S02"
+  },
+  {
+   "handling_id": "ac7e1456-374c-404e-9950-6d8aa622d834",
+   "skjema": "Avlastning ved tyngende omsorgsoppgaver",
+   "kategori": "Skjema",
+   "lenke": "https://skjema.kf.no/more/wizard/wizard.jsp?wizardid=237&ouref=5440",
+   "kommune": "BERLEVÅG KOMMUNE",
+   "tjeneste": "avlastning",
+   "grunnlag": "Navnet inneholder «Avlast» (regel avlastning).",
+   "id": "S03"
+  },
+  {
+   "handling_id": "adf53028-d842-4a37-b82d-00a9180e48f3",
+   "skjema": "Bolig og avlastning for funksjonshemmede - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/rennebu/701212",
+   "kommune": "RENNEBU KOMMUNE",
+   "tjeneste": "avlastning",
+   "grunnlag": "Navnet inneholder «avlast» (regel avlastning).",
+   "id": "S04"
+  },
+  {
+   "handling_id": "e737b9ab-ea26-4406-850e-87f7e99185e8",
+   "skjema": "Avlastning  barn og unge",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://dialog.steinkjer.kommune.no/dialogue/STK-38",
+   "kommune": "STEINKJER KOMMUNE",
+   "tjeneste": "avlastning",
+   "grunnlag": "Navnet inneholder «Avlast» (regel avlastning).",
+   "id": "S05"
+  },
+  {
+   "handling_id": "a19892b6-3a4f-479f-a17f-7a3d0b8d83ab",
+   "skjema": "Avlastning ved tyngende omsorgsoppgaver (KF-127)",
+   "kategori": "A",
+   "lenke": "https://skjema.kf.no/FormsEngine/?wizardId=237&externalId=5540&languageCode=nb",
+   "kommune": "GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI",
+   "tjeneste": "avlastning",
+   "grunnlag": "Navnet inneholder «Avlast» (regel avlastning).",
+   "id": "S06"
+  },
+  {
+   "handling_id": "a4739b95-be85-45f2-9aa0-6a9fab545428",
+   "skjema": "Avlastning ved tyngende omsorgsoppgaver (KF-127)",
+   "kategori": "A",
+   "lenke": "https://skjema.kf.no/FormsEngine/?wizardId=237&externalId=5634&languageCode=nb",
+   "kommune": "VARDØ KOMMUNE",
+   "tjeneste": "avlastning",
+   "grunnlag": "Navnet inneholder «Avlast» (regel avlastning).",
+   "id": "S07"
+  },
+  {
+   "handling_id": "629bd427-3b8c-4c64-b197-852ca05abe7f",
+   "skjema": "Bu og miljø - Avlastning/BPA (4640)",
+   "kategori": "B",
+   "lenke": "https://skjema.kf.no/FormsEngine/?wizardId=6437&externalId=4640&languageCode=nn",
+   "kommune": "SOGNDAL KOMMUNE",
+   "tjeneste": "avlastning",
+   "grunnlag": "Navnet inneholder «Avlast» (regel avlastning).",
+   "id": "S08"
+  },
+  {
+   "handling_id": "2c66b772-27bc-4fc9-92da-8c47337db74a",
+   "skjema": "Søknad om omsorgsstønad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://dialog.vik.kommune.no/dialogue/VKO-6",
+   "kommune": "VIK KOMMUNE",
+   "tjeneste": "omsorgsstonad",
+   "grunnlag": "Navnet inneholder «omsorgsstønad» (regel omsorgsstonad).",
+   "id": "S09"
+  },
+  {
+   "handling_id": "91a4f4ad-be0e-44a0-9775-98356540674f",
+   "skjema": "Omsorgsstønad - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/loppa/700245",
+   "kommune": "LOPPA KOMMUNE",
+   "tjeneste": "omsorgsstonad",
+   "grunnlag": "Navnet inneholder «Omsorgsstønad» (regel omsorgsstonad).",
+   "id": "S10"
+  },
+  {
+   "handling_id": "9c6e3cf5-a953-476d-ba02-5f9a9729dc71",
+   "skjema": "Omsorgsstønad - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/dovre/700245",
+   "kommune": "DOVRE KOMMUNE",
+   "tjeneste": "omsorgsstonad",
+   "grunnlag": "Navnet inneholder «Omsorgsstønad» (regel omsorgsstonad).",
+   "id": "S11"
+  },
+  {
+   "handling_id": "fb147260-e7c6-4d78-8298-2e3b52c5d25e",
+   "skjema": "Søknad om avlastning, personleg assistanse og omsorgsstønad",
+   "kategori": "Helse og velferd",
+   "lenke": "https://dialog.gloppen.kommune.no/dialogue/GKO-27",
+   "kommune": "GLOPPEN KOMMUNE",
+   "tjeneste": "omsorgsstonad",
+   "grunnlag": "Navnet inneholder «omsorgsstønad» (regel omsorgsstonad).",
+   "id": "S12"
+  },
+  {
+   "handling_id": "1096b4b7-315e-4ff7-b560-eda748a3e6a6",
+   "skjema": "Omsorgsstønad-søknad",
+   "kategori": "",
+   "lenke": "https://dialog.kautokeino.kommune.no/dialogue/KAU-21",
+   "kommune": "GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE",
+   "tjeneste": "omsorgsstonad",
+   "grunnlag": "Navnet inneholder «Omsorgsstønad» (regel omsorgsstonad).",
+   "id": "S13"
+  },
+  {
+   "handling_id": "4e5d2d0a-2230-43e9-978f-c0ced8e3a5f3",
+   "skjema": "Omsorgsstønad - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/noreuvdal/700245",
+   "kommune": "NORE OG UVDAL KOMMUNE",
+   "tjeneste": "omsorgsstonad",
+   "grunnlag": "Navnet inneholder «Omsorgsstønad» (regel omsorgsstonad).",
+   "id": "S14"
+  },
+  {
+   "handling_id": "e17d82b9-e28d-4c3d-9bd2-2bf7bd419260",
+   "skjema": "Omsorgsstønad - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/hasvik/700245",
+   "kommune": "HASVIK KOMMUNE",
+   "tjeneste": "omsorgsstonad",
+   "grunnlag": "Navnet inneholder «Omsorgsstønad» (regel omsorgsstonad).",
+   "id": "S15"
+  },
+  {
+   "handling_id": "7b13abc6-9fe9-4212-8db5-1a802fcbdf82",
+   "skjema": "Omsorgslønn (KF-133)",
+   "kategori": "O",
+   "lenke": "https://skjema.kf.no/FormsEngine/?wizardId=230&externalId=5634&languageCode=nb",
+   "kommune": "VARDØ KOMMUNE",
+   "tjeneste": "omsorgsstonad",
+   "grunnlag": "Navnet inneholder «Omsorgslønn» (regel omsorgsstonad).",
+   "id": "S16"
+  },
+  {
+   "handling_id": "629bd427-3b8c-4c64-b197-852ca05abe7f",
+   "skjema": "Bu og miljø - Avlastning/BPA (4640)",
+   "kategori": "B",
+   "lenke": "https://skjema.kf.no/FormsEngine/?wizardId=6437&externalId=4640&languageCode=nn",
+   "kommune": "SOGNDAL KOMMUNE",
+   "tjeneste": "bpa",
+   "grunnlag": "Navnet inneholder «/BPA » (regel bpa).",
+   "id": "S17"
+  },
+  {
+   "handling_id": "a99dc1ea-d652-4c48-ad52-4d2b31827931",
+   "skjema": "Brukerstyrt personlig assistanse (BPA) - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/rennebu/701198",
+   "kommune": "RENNEBU KOMMUNE",
+   "tjeneste": "bpa",
+   "grunnlag": "Navnet inneholder «Brukerstyrt» (regel bpa).",
+   "id": "S18"
+  },
+  {
+   "handling_id": "ae2d77e0-c8b9-4cdc-b47e-3651bb765442",
+   "skjema": "Brukerstyrt personlig assistanse (BPA) - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/noreuvdal/701198",
+   "kommune": "NORE OG UVDAL KOMMUNE",
+   "tjeneste": "bpa",
+   "grunnlag": "Navnet inneholder «Brukerstyrt» (regel bpa).",
+   "id": "S19"
+  },
+  {
+   "handling_id": "b787fc08-a048-4ecb-afa0-e19ac17145b9",
+   "skjema": "Brukerstyrt personlig assistanse (BPA) - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/hasvik/701198",
+   "kommune": "HASVIK KOMMUNE",
+   "tjeneste": "bpa",
+   "grunnlag": "Navnet inneholder «Brukerstyrt» (regel bpa).",
+   "id": "S20"
+  },
+  {
+   "handling_id": "0bc282ae-a221-4a33-92a4-400f6aabde13",
+   "skjema": "Brukerstyrt personlig assistanse (BPA) - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/flesberg/701198",
+   "kommune": "FLESBERG KOMMUNE",
+   "tjeneste": "bpa",
+   "grunnlag": "Navnet inneholder «Brukerstyrt» (regel bpa).",
+   "id": "S21"
+  },
+  {
+   "handling_id": "7e520bb4-9be2-4ace-bff1-f621139bc4bd",
+   "skjema": "Brukerstyrt personlig assistanse (BPA) - søknad",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://skjema.no/fitjar/701198",
+   "kommune": "FITJAR KOMMUNE",
+   "tjeneste": "bpa",
+   "grunnlag": "Navnet inneholder «Brukerstyrt» (regel bpa).",
+   "id": "S22"
+  },
+  {
+   "handling_id": "8df8df00-86f9-4eb8-836d-184976b7e325",
+   "skjema": "Henvendelse og koordinator, barnekoordinator og individuell plan (pdf)",
+   "kategori": "Helse og velferd",
+   "lenke": "https://www.drammen.kommune.no/globalassets/tjenester/helse-og-omsorg/dokumenter/fysisk-foresporsel-om-koordinator.pdf",
+   "kommune": "DRAMMEN KOMMUNE",
+   "tjeneste": "barnekoordinator",
+   "grunnlag": "Navnet inneholder «barnekoordinator» (regel barnekoordinator).",
+   "id": "S23"
+  },
+  {
+   "handling_id": "622d376b-e4ea-4bc4-8c6e-3431d5a1b807",
+   "skjema": "Melding om behov for individuell plan og koordinator, eller barnekoordinator",
+   "kategori": "Helse - og velferd",
+   "lenke": "https://dialog.ulvik.kommune.no/dialogue/UKO-63",
+   "kommune": "ULVIK HERAD",
+   "tjeneste": "barnekoordinator",
+   "grunnlag": "Navnet inneholder «barnekoordinator» (regel barnekoordinator).",
+   "id": "S24"
+  },
+  {
+   "handling_id": "76b746f0-1bd4-4787-9780-337081d0970e",
+   "skjema": "Søknad om koordinator, barnekoordinator og individuell plan",
+   "kategori": "Pleie og omsorg, Barn og familie",
+   "lenke": "https://dialog.stryn.kommune.no/dialogue/SKO-20",
+   "kommune": "STRYN KOMMUNE",
+   "tjeneste": "barnekoordinator",
+   "grunnlag": "Navnet inneholder «barnekoordinator» (regel barnekoordinator).",
+   "id": "S25"
+  },
+  {
+   "handling_id": "8759fa11-a318-441b-bab9-e1f5c13c91d7",
+   "skjema": "Søknad om koordinator, barnekoordinator og/eller individuell plan",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://dialog.fjord.kommune.no/dialogue/FKO-33",
+   "kommune": "FJORD KOMMUNE",
+   "tjeneste": "barnekoordinator",
+   "grunnlag": "Navnet inneholder «barnekoordinator» (regel barnekoordinator).",
+   "id": "S26"
+  },
+  {
+   "handling_id": "a95930be-e64a-4fb9-ab71-2224bb0c19c6",
+   "skjema": "Søknad om individuell plan/barnekoordinator og koordinerende enhet",
+   "kategori": "Helse og omsorg",
+   "lenke": "https://dialog.steinkjer.kommune.no/dialogue/STK-37",
+   "kommune": "STEINKJER KOMMUNE",
+   "tjeneste": "barnekoordinator",
+   "grunnlag": "Navnet inneholder «barnekoordinator» (regel barnekoordinator).",
+   "id": "S27"
+  },
+  {
+   "handling_id": "aa9b3082-6cbb-4a25-8de0-e6834e0024f6",
+   "skjema": "Henvisning om barnekoordinator/ koordinator",
+   "kategori": "Oppvekst og kultur",
+   "lenke": "https://skjema.bodo.kommune.no/skjema/BKO281/Henvisning_om_barnekoordinator_koordinator",
+   "kommune": "BODØ KOMMUNE",
+   "tjeneste": "barnekoordinator",
+   "grunnlag": "Navnet inneholder «barnekoordinator» (regel barnekoordinator).",
+   "id": "S28"
+  },
+  {
+   "handling_id": "0158bc51-0625-46e7-bc23-245105ba05eb",
+   "skjema": "Søknad om individuell plan (KF-665-FK)",
+   "kategori": "S",
+   "lenke": "https://skjema.kf.no/FormsEngine/?wizardId=5890&externalId=4640&languageCode=nn&auth=KFPORTEN",
+   "kommune": "SOGNDAL KOMMUNE",
+   "tjeneste": "individuell-plan",
+   "grunnlag": "Navnet inneholder «individuell plan» (regel individuell-plan).",
+   "id": "S29"
+  },
+  {
+   "handling_id": "800268ef-ec5d-48ae-b4b1-85985a62e696",
+   "skjema": "Søknad om koordinator og individuell plan",
+   "kategori": "Helse",
+   "lenke": "https://dialog.holmestrand.kommune.no/dialogue/HKO-47",
+   "kommune": "HOLMESTRAND KOMMUNE",
+   "tjeneste": "individuell-plan",
+   "grunnlag": "Navnet inneholder «individuell plan» (regel individuell-plan).",
+   "id": "S30"
+  },
+  {
+   "handling_id": "2bc36812-6513-48d3-a65f-a73570adcf68",
+   "skjema": "Melding om koordinator, barnekoordinator og individuell plan",
+   "kategori": "Helse, omsorg og velferd",
+   "lenke": "https://dialog.orsta.kommune.no/dialogue/ORK-25",
+   "kommune": "ØRSTA KOMMUNE",
+   "tjeneste": "individuell-plan",
+   "grunnlag": "Navnet inneholder «individuell plan» (regel individuell-plan).",
+   "id": "S31"
+  },
+  {
+   "handling_id": "7f945b4d-2666-41c2-9fa0-1d0c668c5e3e",
+   "skjema": "Søknad om koordinator, barnekoordinator og individuell plan",
+   "kategori": "Helse og velferd",
+   "lenke": "https://dialog.kinn.kommune.no/dialogue/KKO-23",
+   "kommune": "KINN KOMMUNE",
+   "tjeneste": "individuell-plan",
+   "grunnlag": "Navnet inneholder «individuell plan» (regel individuell-plan).",
+   "id": "S32"
+  },
+  {
+   "handling_id": "24dad9d4-bba1-42eb-a228-db8776593cd9",
+   "skjema": "Søknad om koordinator og individuell plan",
+   "kategori": "S",
+   "lenke": "https://www.kvafjord.kommune.no/download/18.628541b919d9a49ccc2aa56/1777279165447/S%C3%B8knad%20om%20koordinator%20og%20individuell%20plan.docx",
+   "kommune": "KVÆFJORD KOMMUNE",
+   "tjeneste": "individuell-plan",
+   "grunnlag": "Navnet inneholder «individuell plan» (regel individuell-plan).",
+   "id": "S33"
+  },
+  {
+   "handling_id": "daa78551-2d94-48bc-8cb9-1dc5687b3ee0",
+   "skjema": "Henvendelse om barnekoordinator/koordinator og individuell plan",
+   "kategori": "Populært akkurat nå",
+   "lenke": "https://www.sunndal.kommune.no/Handlers/Skjema.ashx?skjemaid=46&MId1=709",
+   "kommune": "SUNNDAL KOMMUNE",
+   "tjeneste": "individuell-plan",
+   "grunnlag": "Navnet inneholder «individuell plan» (regel individuell-plan).",
+   "id": "S34"
+  },
+  {
+   "handling_id": "e95c4051-85a2-4d92-86be-81f8411c3c99",
+   "skjema": "Individuell plan og koordinator - søknad om",
+   "kategori": "I",
+   "lenke": "https://skjema.kf.no/FormsEngine/?wizardId=5774&externalId=5059&languageCode=nb&auth=KFPORTEN",
+   "kommune": "ORKLAND KOMMUNE",
+   "tjeneste": "individuell-plan",
+   "grunnlag": "Navnet inneholder «Individuell plan» (regel individuell-plan).",
+   "id": "S35"
+  },
+  {
+   "handling_id": "af1a0fa0-0d19-4e8c-b40f-81fc4bcce64f",
+   "skjema": "Henvendelse om Individuell plan/ koordinator",
+   "kategori": "H",
+   "lenke": "https://skjema.kf.no/FormsEngine/?wizardId=5676&externalId=5634&languageCode=nb",
+   "kommune": "VARDØ KOMMUNE",
+   "tjeneste": "individuell-plan",
+   "grunnlag": "Navnet inneholder «Individuell plan» (regel individuell-plan).",
+   "id": "S36"
+  }
+ ]
+}

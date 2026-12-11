@@ -16,13 +16,14 @@
   "format": {
     "hjemler": "Regelverksreferanser på ledd- eller punktnivå: {kilde: nøkkel i 'kilder', eid: relativ eId}. Noden må finnes; ellers rapporteres den, og ingenting gjettes.",
     "premisser": "Som i barnehageloven.json. [Ny 2026-12-11] 'ny' kan ha 'undertype' (bare K oppnevning/overproving/avsetting/vedtak, for eksempel anke).",
-    "gjelder_forvaltningsniva": "For en master: koden i KL-FORVALTNINGSNIVA (docs/17 §12). Nav-ytelsene og pasientreiser er mastere med nivået «stat» (statens ansvar, ftrl. § 21-11 og spesialisthelsetjenesteloven § 2-1); premisset med rollen ansvarlig sier hvilken aktør som yter dem. Se docs/38 §4.",
+    "gjelder_forvaltningsniva": "For en master: koden i KL-FORVALTNINGSNIVA (docs/17 §12). [ENDRET, prosjekteierens avgjørelse 2026-12-11] Nav-ytelsene er instanser eid av Arbeids- og velferdsetaten (feltet eier, som t15 i barnehageloven.json). Pasientreiser er master med nivået «stat»: den ytes av klassene regionalt helseforetak og helseforetak (flere aktører, to typer), ikke av én navngitt aktør. Se docs/38 §1.",
     "vilkar": "[Ny 2026-12-11] Vilkårene for rettigheten, hvert med hjemmel: {id, tittel, beskrivelse, vilkarstype: formell|materiell, vurderingstype: regelbasert|skjonnsbasert|hybrid, hjemler: [{kilde, eid}]}. Skrives til tabellen vilkar på masteren (virksomhet_id NULL = samlenivå), med oppdagelseskilden fasit:tjenester/<fil>:<tjeneste>:<vilkår>. En hjemmel som ikke finnes som node, blir hull.",
     "handlinger": "[Ny 2026-12-11] Hvordan man søker eller klager: {navn, handlingstype (HandlingregisterTjeneste.GyldigeHandlingstyper), utfort_av: soker|forvaltning|tredjepart, kanaler: [{kanal, adresse}], hjemler: [{kilde, eid}]}. Adressen er en lenke, aldri tekst fra nettstedet.",
     "livshendelser": "[Ny 2026-12-11] Navnene på livshendelsene tjenesten hører til. Definisjonen (URI, type i Digdirs vokabular) står i 'katalog.livshendelser'.",
     "resultat": "[Ny 2026-12-11] Det tjenesten gir: {tittel, type}. type er et begrep i https://data.norge.no/vocabulary/service-output-type (CPSV-AP-NO 1.2, cpsvno:hasPossibleOutput).",
     "kontaktpunkt": "[Ny 2026-12-11] Lenke til en kontaktside (cv:contactPage), eller en tekst når kontaktpunktet er lokalt (kommunen der barnet bor).",
-    "sektor": "[Ny 2026-12-11] Kode i EUs data-theme (cv:sector), for eksempel HEAL eller SOCI."
+    "sektor": "[Ny 2026-12-11] Kode i EUs data-theme (cv:sector), for eksempel HEAL eller SOCI.",
+    "eier": "Bare for en tjeneste én navngitt aktør yter (en instans, ikke en master): organisasjonsnummeret. Finnes ikke aktøren, importeres ikke tjenesten, og det rapporteres som hull."
   },
   "katalog": {
     "id": "sykt-barn",
@@ -47,7 +48,7 @@
       "tittel": "Pleiepenger ved sykt barn",
       "gruppe": "Fra Nav",
       "type": "ytelse",
-      "gjelder_forvaltningsniva": "stat",
+      "eier": "889640782",
       "beskrivelse": "Erstatter tapt arbeidsinntekt når et medlem som har omsorg for barnet, må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. Inntil to omsorgspersoner kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen graderes ned for hver time barnet har tilsyn av andre, målt mot en normalarbeidsuke på 37,5 timer, men ikke under 20 prosent.",
       "malgruppe": [
         "Medlem av folketrygden som har omsorg for et barn under 18 år",
@@ -340,7 +341,7 @@
       "tittel": "Opplæringspenger",
       "gruppe": "Fra Nav",
       "type": "ytelse",
-      "gjelder_forvaltningsniva": "stat",
+      "eier": "889640782",
       "beskrivelse": "Erstatter tapt arbeidsinntekt når et medlem trenger nødvendig opplæring for å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år.",
       "malgruppe": [
         "Medlem av folketrygden som tar seg av et barn med funksjonshemning eller langvarig sykdom"
@@ -578,7 +579,7 @@
       "tittel": "Utvidet rett til omsorgsdager (omsorgspenger)",
       "gruppe": "Fra Nav",
       "type": "ytelse",
-      "gjelder_forvaltningsniva": "stat",
+      "eier": "889640782",
       "beskrivelse": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt.",
       "malgruppe": [
         "Arbeidstaker, frilanser eller selvstendig næringsdrivende med omsorg for et kronisk eller langvarig sykt eller funksjonshemmet barn"
@@ -839,7 +840,7 @@
       "tittel": "Hjelpestønad",
       "gruppe": "Fra Nav",
       "type": "ytelse",
-      "gjelder_forvaltningsniva": "stat",
+      "eier": "889640782",
       "beskrivelse": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats.",
       "malgruppe": [
         "Medlem av folketrygden (barnet) med varig sykdom, skade eller lyte; foreldrene søker"
@@ -1142,7 +1143,7 @@
       "tittel": "Grunnstønad",
       "gruppe": "Fra Nav",
       "type": "ytelse",
-      "gjelder_forvaltningsniva": "stat",
+      "eier": "889640782",
       "beskrivelse": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy.",
       "malgruppe": [
         "Medlem av folketrygden (barnet) med varig sykdom, skade eller lyte; foreldrene søker"
@@ -1393,7 +1394,7 @@
       "tittel": "Hjelpemidler fra Nav",
       "gruppe": "Fra Nav",
       "type": "ytelse",
-      "gjelder_forvaltningsniva": "stat",
+      "eier": "889640782",
       "beskrivelse": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen.",
       "malgruppe": [
         "Medlem av folketrygden (barnet) med vesentlig og varig nedsatt funksjonsevne i dagliglivet"
@@ -1863,7 +1864,7 @@
         }
       ],
       "kjente_hull": [
-        "Klassene «regionalt helseforetak» og «helseforetak» finnes ikke i katalogen (de fire regionale helseforetakene finnes som aktører). Ansvarlig og klageinstans står derfor som hull til klassene er opprettet i aktørkøen, og importen kjøres på nytt.",
+        "Klassene «regionalt helseforetak» og «helseforetak» lages av POST /api/klasser/helseforetak (prosjekteierens avgjørelse 2026-12-11, docs/38 §11). Kjøres importen før klassene finnes, står ansvarlig og klageinstans som hull.",
         "KL-FORVALTNINGSNIVA har ingen kode for helseforetak. Masteren har nivået «stat» (statens overordnede ansvar, spesialisthelsetjenesteloven § 2-1)."
       ]
     },

@@ -85,6 +85,7 @@ builder.Services.AddScoped<OmradeOppslagTjeneste>();
 builder.Services.AddScoped<KjedeTjeneste>();
 builder.Services.AddScoped<TjenestefasitImport>(); // [Ny, barnehagedemoen PR 3]
 builder.Services.AddScoped<ApenTjenestekatalogTjeneste>(); // [Ny, pilot sykt barn, 2026-12-11]
+builder.Services.AddScoped<HelseforetakKlasserTjeneste>(); // [Ny, pilot sykt barn, 2026-12-11]
 builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b]
 builder.Services.AddScoped<KommunaltReglementImport>(); // [Ny, barnehagedemoen PR 6]
 builder.Services.AddScoped<KommunaltOrganImport>(); // [Ny, barnehagedemoen PR 6] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
@@ -1437,6 +1438,20 @@ app.MapPost("/api/katalog/apen/eksport", async (string? fil, string? versjon, Da
     })
     .WithName("EksporterApenTjenestekatalog")
     .WithSummary("Pilot sykt barn — den åpne katalogen (CPSV-AP-NO 1.2 JSON-LD og DCAT-katalog) for tjenestene i en fasitfil. ?skriv=true skriver filene.");
+
+// [Ny, pilot sykt barn, prosjekteierens avgjørelse 2026-12-11, docs/38 §11] Klassene «regionalt helseforetak» og «helseforetak» med medlemmer fra
+// Enhetsregisteret og organiseringen fra Forvaltningsdatabasen. Tørrkjøring er standard; ?skriv=true skriver. Idempotent. Ingen nettverkskall
+// (lista er innebygd), og kjøres bare når den kalles.
+app.MapPost("/api/klasser/helseforetak", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, HelseforetakKlasserTjeneste tjeneste,
+        CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        try { return Results.Ok(await tjeneste.KjorAsync(skriv == true, bruker.Navn, ct: ct)); }
+        catch (InvalidOperationException ex) { return Results.Conflict(new { feil = ex.Message }); }
+    })
+    .WithName("KjorHelseforetakKlasser")
+    .WithSummary("Pilot sykt barn — klassene regionalt helseforetak og helseforetak med M medlem_av og organiseringen fra Forvaltningsdatabasen. Tørrkjøring er standard.");
 
 app.MapGet("/api/tjenester-masterforslag", async (Guid? master, Guid? virksomhet, string? status, RegelIdeDbContext db, CancellationToken ct) =>
     {
