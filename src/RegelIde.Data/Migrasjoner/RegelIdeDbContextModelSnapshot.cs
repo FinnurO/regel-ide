@@ -5140,6 +5140,10 @@ namespace RegelIde.Data.Migrasjoner
                         .HasDefaultValue(false)
                         .HasColumnName("krever_dokumentasjon");
 
+                    b.Property<string>("OppdagelsesKilde")
+                        .HasColumnType("text")
+                        .HasColumnName("oppdagelses_kilde");
+
                     b.Property<string>("OpprettetAv")
                         .IsRequired()
                         .HasColumnType("text")
@@ -5212,7 +5216,7 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnType("text")
                         .HasColumnName("vilkarstype");
 
-                    b.Property<Guid>("VirksomhetId")
+                    b.Property<Guid?>("VirksomhetId")
                         .HasColumnType("uuid")
                         .HasColumnName("virksomhet_id");
 
@@ -5227,6 +5231,9 @@ namespace RegelIde.Data.Migrasjoner
                     b.HasIndex("BegrepId");
 
                     b.HasIndex("ErstatterId");
+
+                    b.HasIndex("OppdagelsesKilde")
+                        .HasDatabaseName("ix_vilkar_oppdagelses_kilde");
 
                     b.HasIndex("SkjonnsgrunnlagBegrepId");
 
@@ -6485,8 +6492,7 @@ namespace RegelIde.Data.Migrasjoner
                     b.HasOne("RegelIde.Data.Virksomhet", null)
                         .WithMany()
                         .HasForeignKey("VirksomhetId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .OnDelete(DeleteBehavior.Cascade);
                 });
 
             modelBuilder.Entity("RegelIde.Data.VilkarInputDatasettEntitet", b =>

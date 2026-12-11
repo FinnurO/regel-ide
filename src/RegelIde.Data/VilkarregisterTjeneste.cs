@@ -88,6 +88,7 @@ public sealed class VilkarregisterTjeneste(RegelIdeDbContext db)
 
         var vilkar = await db.Vilkar.FirstOrDefaultAsync(v => v.Id == id && v.Entitetsstatus == "gjeldende", ct);
         if (vilkar is null) return null;
+        SikreIkkeSamleniva(vilkar);
 
         vilkar.TjenesteId = tjenesteId;
         vilkar.Tittel = tittel;
@@ -115,6 +116,16 @@ public sealed class VilkarregisterTjeneste(RegelIdeDbContext db)
         return vilkar;
     }
 
+    /// <summary>[Ny, pilot sykt barn, 2026-12-11] Et vilkår uten eier hører til en mastertjeneste og er skrivebeskyttet som masteren
+    /// (docs/17 §12): bare fasitimporten skriver det.</summary>
+    private static void SikreIkkeSamleniva(VilkarEntitet vilkar)
+    {
+        if (vilkar.VirksomhetId is null)
+        {
+            throw new ArgumentException($"Vilkår '{vilkar.Id}' er på samlenivå (en mastertjeneste). Det er skrivebeskyttet; bare fasitimporten kan endre det.");
+        }
+    }
+
     public async Task<VilkarEntitet?> SettStatusAsync(Guid id, string nyStatus, string endretAv, CancellationToken ct = default)
     {
         if (!GyldigeStatuser.Contains(nyStatus))
@@ -124,6 +135,7 @@ public sealed class VilkarregisterTjeneste(RegelIdeDbContext db)
 
         var vilkar = await db.Vilkar.FirstOrDefaultAsync(v => v.Id == id && v.Entitetsstatus == "gjeldende", ct);
         if (vilkar is null) return null;
+        SikreIkkeSamleniva(vilkar);
 
         vilkar.Status = nyStatus;
         vilkar.SistEndretAv = endretAv;
