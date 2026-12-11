@@ -566,19 +566,20 @@ katalogen. Ingenting skrives for den.
    nevner** blir med. De legges ikke inn i bulk. En enhet blir aktør når korpuset nevner den med navn. Det skjer via aktørsveipet, og
    Forvaltningsdatabasen brukes da til å verifisere.
 2. **Enheter i gruppe** (grunnenhet 21), som statsforvalterne, lagmannsrettene, Høgskulen på Vestlandet og Forsvarets høgskole: **klasse med
-   medlemmer**, slik statsforvalterne er modellert (docs/20). Dette er ikke bygget ennå.
+   medlemmer**, slik statsforvalterne er modellert (docs/20). Bygget, §11.10.
 3. **Etat og hovedkontor** (Skatteetaten og Skattedirektoratet, Domstolsetaten og Domstoladministrasjonen, politiet og Politidirektoratet):
-   **begge blir aktører, med en kobling** der direktoratet leder etaten. Hvilken av dem en lov kobles til, avgjøres av vedtaket (§6). Dette er
-   ikke bygget ennå.
-4. **De ti c-ene** (§11.3) er ikke avgjort. De går til juristrunden. [Juristrunden 2026-12-10 har forslag for hver, §11.8.]
+   **begge blir aktører, med en kobling** der direktoratet leder etaten. Hvilken av dem en lov kobles til, avgjøres av vedtaket (§6). Bygget, §11.11.
+4. **De ti c-ene** (§11.3) er ikke avgjort. De går til juristrunden. [Juristrunden 2026-12-10 har forslag for hver, §11.8. Rettingene er bygget etter organiseringen i
+   Forvaltningsdatabasen, §11.9 og §11.11.]
 
 Kjørt mot den delte basen 2026-12-10: 63 nye aktører, 63 navneformer, 63 R-kanter (`administrativt_underordnet`) og 179 koblinger i
 `virksomhet_eksterne_referanser`, alle som `maskinelt_foreslatt`. Ingen eksisterende aktør er endret. En ny kjøring skrev 0.
 
 ### 11.7 Det som gjenstår
 
-- **Klasser for enheter i gruppe** og **koblingen mellom etat og direktorat** (§11.6 punkt 2 og 3).
-- ~~**Juristrunden** på b-ene med hjemmelsfunn og på c-ene.~~ Gjort 2026-12-10, §11.8. Rettingene i den delte basen venter på prosjekteieren.
+- ~~**Klasser for enheter i gruppe** og **koblingen mellom etat og direktorat** (§11.6 punkt 2 og 3).~~ Bygget 2026-12-10, §11.10 og
+  §11.11. Kjøringen mot den delte basen står i §11.12.
+- ~~**Juristrunden** på b-ene med hjemmelsfunn og på c-ene.~~ Gjort 2026-12-10, §11.8. Rettingene er bygget (§11.11) og kjøres etter §11.12.
 - **Visning i appen** av koblingene i `virksomhet_eksterne_referanser`. Den er ikke bygget.
 
 **Kode.** `src/RegelIde.Data/ForvaltningsdatabaseStatlige.cs` (reglene og tjenesten), `ForvaltningsdatabaseKlient.TabellAsync` og
@@ -620,7 +621,250 @@ kobling «administreres av» Domstoladministrasjonen; og nye aktører uten orgnr
 
 **Til prosjekteieren.** Juristen og modellereren er enige om alt. Ett punkt er et unntak fra ordlyden i §11.6 punkt 3: for domstolene skal
 koblingen si at Domstoladministrasjonen *administrerer* domstolene (domstolloven § 33), ikke at den *leder* dem, og domstolene får ingen R til
-departementet. Det trengs en ny R-type (for eksempel `administreres_av`), som ikke er bygget. Rettingene i den delte basen er ikke gjort.
+departementet. Det trengs en ny R-type (for eksempel `administreres_av`), som ikke er bygget. [Prosjekteieren besluttet 2026-12-10 at organiseringen i
+Forvaltningsdatabasen avgjør. Domstolene får derfor `ledes_av` som de andre etatene, §11.9.]
+
+### 11.9 Organiseringen i Forvaltningsdatabasen (prosjekteierens avgjørelse 2026-12-10)
+
+**Føringen.** Prosjekteieren svarte 2026-12-10 på spørsmålene om Domstolsetaten og de samiske skolene: «se organisering i
+forvaltningsdatabasen, da ser du sammenhengene. du må sjekke at vi har samsvar med den.» Det er nå prinsippet. De organisatoriske relasjonene
+følger organiseringen i Forvaltningsdatabasen, ikke vår eller juristens vurdering. Det gjelder overordnet og underordnet enhet, tilknytningsform og
+grupper. Loven avgjør bare kompetansen. Forvaltningsdatabasen er aldri hjemmel (CLAUDE.md §24), så alt herfra er eksternt dokumentert
+(register, sekundær) og `maskinelt_foreslatt`, med Sikts sitering: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen.
+Hentet 10. desember 2026, fra https://forvaltningsdatabasen.sikt.no/.
+
+**Fra organiseringen til kanter.** Hver enhet mappes ut fra sin nærmeste overordnede (`parentId` i `/api/v1/enheter/{id}`):
+
+| I Forvaltningsdatabasen | Hos oss |
+|---|---|
+| Etat (10) eller nasjonal enhet (0) under departementet | R `administrativt_underordnet` departementet |
+| Nasjonal enhet (0) under en annen enhet | R `administrativt_underordnet` aktøren den enheten er koblet til (Husleietvistutvalget under Husbanken) |
+| Hovedkontor (11) i en etat | G `del_av` etaten (docs/33 §4.3: `enhet_i`) og R `ledes_av` fra etaten (§11.6 punkt 3) |
+| Enhet (21) i en gruppe (20) | M `medlem_av` klassen (§11.10) og R `administrativt_underordnet` gruppens overordnede |
+| Enhet (21) i en etat | G `del_av` etaten, når enheten alt er en aktør hos oss (D1) |
+
+Den overordnede er departementet (på navn) eller aktøren den overordnede enheten er koblet til i `virksomhet_eksterne_referanser`
+(`FdbSkriving.OverordnetAktorAsync`). Finnes den ikke som én aktør, skrives ingenting, og det står i svaret. Har aktøren alt en
+`administrativt_underordnet`-kant til en annen aktør, skrives ingen ny: eksisterende kanter flyttes ikke.
+
+**Det organiseringen viste for punktene i §11.6:**
+
+- **Domstolsetaten og Domstoladministrasjonen.** Domstolsetaten er en etat (tilknytningsform 33) under Justis- og beredskapsdepartementet.
+  Domstoladministrasjonen er hovedkontoret i etaten, og gruppen Lagmannsrettene står under Domstoladministrasjonen. Det er samme form som for
+  politiet (Politidirektoratet er hovedkontoret i Politi- og lensmannsetaten, og gruppene for distriktene og særorganene står under direktoratet).
+  Domstolene får derfor `ledes_av` som de andre etatene, og ingen ny R-type. Juristens forslag i §11.8 («administreres av», ingen R til
+  departementet) er ikke fulgt. Det står som et spørsmål i §11.12.
+- **De statlige høgskolene.** Gruppen «Statlige høgskoler» (55001) står under Kunnskapsdepartementet og har tilknytningsform 31. Klassen følger
+  gruppen: de fire medlemmene, med R `administrativt_underordnet` Kunnskapsdepartementet.
+- **Forsvarets høgskole** er en enhet (21) i etaten Forsvarets militære organisasjon (56989), ikke i en gruppe. Den får derfor ingen klasse, men
+  G `del_av` FORSVARET, som enheten 56989 er koblet til.
+- **De 26 parene som sto som én aktør** (E5 i første runde). Forvaltningsdatabasen har etaten og hovedkontoret som to enheter med hvert sitt
+  orgnr, men i Enhetsregisteret er hovedkontoret en underenhet av etaten, og hos oss var de én aktør. Parene deles nå når navnene skiller dem
+  (E7 og E8, `ForvaltningsdatabaseEtatHovedkontorTjeneste.Deling`). Navnene avgjør hvilken side som blir ny aktør, for lovene og navneformene
+  knytter seg til aktøren vi har. Har aktøren etatens navn, blir hovedkontoret ny aktør. Har den hovedkontorets navn, blir etaten ny aktør.
+  Parene deles ikke når Forvaltningsdatabasen gir begge samme navn (Miljødirektoratet, Statsbygg, Utlendingsdirektoratet og andre), når
+  hovedkontoret heter «… hovedkontor(et)» eller «… sentralt», eller når aktørens navn er ingen av dem (KONFLIKTRÅDET mot «Konfliktrådene»).
+- **Termen på klassene** er gruppens navn i Forvaltningsdatabasen.
+
+### 11.10 Enheter i gruppe som klasse (prosjekteierens avgjørelse 2026-12-10)
+
+`POST /api/ki-sporet/fdb-grupper`. Tørrkjøring er standard, og `?skriv=true` skriver. Oppdagelseskilden er `monster:fdb-grupper`.
+
+**Gruppene.** En gruppe har grunnenhet 20b (nasjonal gruppe under departement) eller 20c (regional gruppe). Medlemmene er enhetene med
+grunnenhet 21 som har gruppen som nærmeste overordnede. Gruppen er med (G1) når den er et forvaltningsorgan og har medlemmer. Den er utelatt
+når den ikke har medlemmer i uttaket (GX1, for eksempel Tingretter og Jordskifterettene) eller er selskap, stiftelse eller kirkelig (GP).
+
+**Medlemmene** avstemmes som i §11.3. A3 og C6 er utvidet (§11.11).
+
+**Klassen.**
+
+| Regel | Når | Hva skjer |
+|---|---|---|
+| K1 | minst to medlemmer er a eller b | klassen lages, b-ene blir aktører, og alle får M `medlem_av` og R `administrativt_underordnet` gruppens overordnede |
+| K2 | færre enn to | ingenting |
+| K3 | alle aktørene er alt medlem av én klasse | ingenting (statsforvalterne) |
+| K4 | termen er tatt av et annet fast begrep | ingenting |
+| K5 | klassen finnes fra før (lenken til gruppen) | bare det som mangler |
+| K6 | noen av aktørene er alt i en klasse | ingenting, går til prosjekteieren |
+
+Klassen er et fast begrep med kategorien `klasse`. Termen er gruppens navn. Den har ingen hjemmel og er eksternt dokumentert, med gruppens
+lenke som kilde utenfor korpus. Hjemmelen legges til ved gjennomgangen.
+
+**Enheter i etat** (D1, D3 og D4). En enhet (21) som har en etat eller et annet ledd enn en gruppe som nærmeste overordnede, og som alt er en
+aktør hos oss, får koblingen og G `del_av` den overordnede (D1). Her opprettes ingen nye aktører, fordi de fleste slike enheter er kontorer og
+avdelinger. D3: den overordnede er ikke en aktør. D4: enheten og den overordnede er samme aktør.
+
+### 11.11 Etat og hovedkontor, og rettingene fra juristrunden (prosjekteierens avgjørelse 2026-12-10)
+
+**Etat og hovedkontor.** `POST /api/ki-sporet/fdb-etat-hovedkontor`, med oppdagelseskilden `monster:fdb-etat-hovedkontor`. Kanten er R
+`ledes_av` fra etaten til hovedkontoret (startsettet, docs/33 §4.3), og hovedkontoret får G `del_av` etaten. Grunnen til at det ikke er en annen
+type: `del_av` sier ikke at noen leder, `administrativt_underordnet` brukes mot den overordnede, og `instruksjon` er en kompetanse (K) som krever
+hjemmel. En ny etat får R `administrativt_underordnet` departementet.
+
+| Regel | Når | Hva skjer |
+|---|---|---|
+| E1 | to ulike aktører (a eller b) | b-ene opprettes, begge kobles, og `ledes_av` og `del_av` skrives |
+| E2 | etat og hovedkontor har samme orgnr | ingenting |
+| E3 | flere hovedkontor | ingenting |
+| E4 | en side er c | ingenting, går til prosjekteieren (ingen par etter §11.14) |
+| E5 | samme aktør, og navnene skiller dem ikke | [Endret 2026-12-11, §11.14] én aktør, koblet til begge enhetene |
+| E6 | `ledes_av` er avvist før | ingenting |
+| E7 | samme aktør, aktøren har etatens navn, og hovedkontoret har et eget | hovedkontoret blir ny aktør uten orgnr, så som E1 |
+| E8 | samme aktør, aktøren har hovedkontorets navn, og etaten har et eget | etaten blir ny aktør uten orgnr, så som E1 |
+| E9 | [Ny 2026-12-11, §11.14] to hovedenheter med samme navn i Enhetsregisteret | siden uten aktør blir ny aktør med sitt orgnr, så som E1 |
+
+Koblingen som `monster:fdb-statlige` ga den andre siden av paret, flyttes til den nye aktøren. Lovkoblingene flyttes ikke, for hvilken aktør en
+lov gjelder, avgjøres av vedtaket (§6). Ved neste kjøring er siden som ble delt ut, koblet av denne tjenesten (A0), og paret er E1.
+
+**Avstemmingsreglene** (`FdbIdentitet`) gjelder nå også for de statlige virksomhetene uten hovedkontor (`monster:fdb-statlige`):
+
+- **A3:** orgnr er en underenhet i Enhetsregisteret, og hovedenheten er orgnr til nøyaktig én aktør hos oss. I tillegg må underenhetens navn
+  begynne med aktørens registernavn. A3 går foran C3 og C4. Navneregelen hindrer at et namsfogdkontor (underenhet av et politidistrikt) blir
+  politidistriktet. Koblingsregelen er `orgnr`.
+- **B2:** ingen aktiv hovedenhet eller underenhet i Enhetsregisteret. Aktøren opprettes uten orgnr, med navnet fra Forvaltningsdatabasen.
+- **B3:** orgnr er en underenhet av en hovedenhet som verken er en aktør hos oss eller en enhet i Forvaltningsdatabasen. Aktøren opprettes uten
+  orgnr.
+- **C6** gjelder også når to enheter ville fått samme nye hovedenhet.
+
+For etat og hovedkontor gjelder ikke A3, for der ville etaten blitt direktoratet. Der er det `ForvaltningsdatabaseEtatHovedkontorTjeneste` som
+avgjør.
+
+**Rettingene fra juristrunden (§11.8).** Prosjekteieren sa «flett, og bygg rettingene». De er bygget slik:
+
+| Retting | Hvordan | Det organiseringen viste |
+|---|---|---|
+| De fire navneformene (Norsk kulturminnefond, UiT med tankestrek, Hovedredningssentralen og Norec med gjeldende instruks) | `POST /api/ki-sporet/fdb-juristrettinger`, en fast liste. Termen må stå ordrett i noden, og navneformen blir tekstfunn | – |
+| Forbrukerrådet, IMDi, Maritim pensjonskasse, Vegtilsynet (C01–C04) | A3 i `fdb-statlige` | orgnr er underenheter av aktørene hos oss |
+| Domstolsetaten, politiet, Den høyere påtalemyndighet og Riksadvokaten (C05–C07) | `fdb-etat-hovedkontor`, E1 | etat og hovedkontor, se §11.9 |
+| Husleietvistutvalget (C08) | B2 i `fdb-statlige`, R `administrativt_underordnet` HUSBANKEN | nasjonal enhet under etaten Husbanken, orgnr slettet 2026-01-19 |
+| De samiske videregående skolene (C09, C10) | B3 i `fdb-statlige`, R `administrativt_underordnet` Kunnskapsdepartementet | to nasjonale enheter direkte under departementet. Den felles hovedenheten 971578807 (DE SAMISKE VIDEREGÅENDE SKOLER, KARASJOK OG KAUTOKEINO, organisasjonsledd under Kunnskapsdepartementet) er ingen enhet i Forvaltningsdatabasen, så den blir ingen fellesaktør |
+
+R-kantene som kan få hjemmel i korpuset, og kildefeilene i §11.8 er ikke en del av dette.
+
+**Kaldkjøringen i `regelide_test` 2026-12-10.** Rekkefølgen var juristrettingene, `fdb-statlige`, `fdb-etat-hovedkontor` og `fdb-grupper`.
+Hver ble kjørt tørt, med `?skriv=true` og en gang til.
+
+| Endepunkt | Tørt | Skrevet | Tredje kjøring |
+|---|---|---|---|
+| `fdb-juristrettinger` | 4 endringer | 4 navneformer rettet | 0 |
+| `fdb-statlige` | 144 a (4 A3), 3 b (B2 og B3), 3 c | 4 koblinger (A3), 3 nye aktører uten orgnr med navneform, R og kobling | 0 skrivinger, 149 a |
+| `fdb-etat-hovedkontor` | 42 par: E1 4, E2 6, E4 4, E5 20, E7 4, E8 4 | 13 nye aktører (9 uten orgnr), 12 `ledes_av`, 12 G `del_av`, 7 R `administrativt_underordnet`, 6 koblinger og 9 flyttede koblinger | 0, med E1 12 |
+| `fdb-grupper` | K1 4, K2 64, K3 1, D1 2 | 4 klasser, 19 nye aktører, 27 M `medlem_av`, 27 R `administrativt_underordnet`, 29 koblinger og 1 G `del_av` | 0, med K5 4 |
+
+Parene som ble delt:
+
+| Etat | Hovedkontor | Ny aktør |
+|---|---|---|
+| Arbeids- og velferdsetaten | Arbeids- og velferdsdirektoratet | direktoratet |
+| Arbeidstilsynet | Direktoratet for arbeidstilsynet | direktoratet |
+| Barneverns- og helsenemnda | Sentralenheten for barneverns- og helsenemnda | sentralenheten |
+| Statens vegvesen | Vegdirektoratet | direktoratet |
+| Barne-, ungdoms- og familieetaten | Barne-, ungdoms- og familiedirektoratet | etaten |
+| Kriminalomsorgsetaten | Kriminalomsorgsdirektoratet | etaten |
+| Norges vassdrags- og energiverk | Norges vassdrags- og energidirektorat | etaten |
+| Sjøfartsdirektoratet med Skipskontrollen | Sjøfartsdirektoratet | etaten |
+
+De andre E1-parene er Skatteetaten og Skattedirektoratet, Domstolsetaten og Domstoladministrasjonen, Politi- og lensmannsetaten og
+Politidirektoratet, og Den høyere påtalemyndighet og Riksadvokaten. Gruppenes medlemmer fikk R til Domstoladministrasjonen (lagmannsrettene),
+Politidirektoratet (distriktene og særorganene) og Kunnskapsdepartementet (høgskolene). E4 er Hovedredningssentralen, Kystverket, Norsk institutt
+for bioøkonomi og Tolletaten. Der har etat og hovedkontor samme navn, og den ene siden treffer en aktør med et annet orgnr.
+
+### 11.12 Rekkefølgen mot den delte basen og spørsmålene
+
+Kjøres etter flettingen, i denne rekkefølgen, først tørt og så med `?skriv=true`:
+
+1. `fdb-juristrettinger`
+2. `fdb-statlige`
+3. `fdb-etat-hovedkontor`
+4. `fdb-grupper`
+5. `POST /api/navneformer/generiske/politidistrikt-former` (§11.13 punkt 3)
+
+Gruppene går etter steg 3, fordi R-kanten til gruppens overordnede krever at Domstoladministrasjonen og Politidirektoratet er koblet (det gjør
+steg 3). Steg 5 går sist, fordi det krever klassen fra gruppen «Politi- og lensmannsdistrikter». Så kjøres alle fem en gang til som kontroll.
+Da skal de skrive 0.
+
+**Der loven og Forvaltningsdatabasen spriker.** Prosjekteieren avgjorde de tre punktene 2026-12-11 (§11.13):
+
+- **Domstolene.** *Forvaltningsdatabasen:* Domstolsetaten er en etat under Justis- og beredskapsdepartementet, Domstoladministrasjonen er
+  hovedkontoret i den, og lagmannsrettene står under Domstoladministrasjonen. Det gir `administrativt_underordnet` departementet, `ledes_av`
+  Domstoladministrasjonen, og lagmannsrettene `administrativt_underordnet` Domstoladministrasjonen. *Loven (juristen, §11.8 og
+  [juristrunde-37-fdb-grupper-etat.json](juristrunde-37-fdb-grupper-etat.json)):* domstolene er uavhengige (Grl. §§ 91 og 95). Domstoladministrasjonen
+  har «den sentrale administrasjonen» (domstolloven § 33), ikke ledelsen, og domstolene står ikke under departementet. Kantene sier noe loven ikke
+  sier.
+- **Statlige høgskoler.** *Forvaltningsdatabasen:* gruppen har fire medlemmer. *Loven:* universitets- og høyskoleloven bruker «statlige universiteter og
+  høyskoler», og Kongen avgjør institusjonskategorien (§ 3-1). En klasse leses distributivt (#418), så bare de fire får det loven sier om
+  høyskolene. NHH, Politihøgskolen og Forsvarets høgskole gjør det ikke.
+- **Termen «Politi- og lensmannsdistrikter».** *Forvaltningsdatabasen:* gruppen heter så. *Loven:* politiloven § 16 sier «politidistrikt».
+  Standardreglene for generiske omtaler (docs/33 §5.10) treffer klassetermen, så lovens ord treffer ikke klassen.
+
+### 11.13 Prosjekteierens avgjørelse 2026-12-11: domstolene, høgskolene og politidistriktene
+
+Prosjekteieren sa ja til å flette og kjøre (#560), med tre avgjørelser om punktene i §11.12. Organiseringen i Forvaltningsdatabasen står.
+Myndighet kommer bare fra loven.
+
+1. **Domstolene følger Forvaltningsdatabasen**: R `administrativt_underordnet` Justis- og beredskapsdepartementet, `ledes_av`
+   Domstoladministrasjonen og G `del_av` Domstolsetaten, og lagmannsrettene R `administrativt_underordnet` Domstoladministrasjonen og M
+   `medlem_av` klassen «Lagmannsrettene». Kantene til og i Domstolsetaten og lagmannsrettene får en merknad i kantens felt `kommentar`
+   (`FdbSkriving.Domstolsmerknad`). Merknaden sier at kanten ikke gir departementet eller Domstoladministrasjonen instruksjonsmyndighet over
+   domstolene, og viser til Grunnloven § 91 («Statens myndigheter skal sikre en uavhengig administrasjon av domstolene»), § 95 andre ledd og
+   domstolloven § 33. Ingen ny kanttype. Det gjelder enhetene i Domstolsetaten (13657) og hovedkontoret Domstoladministrasjonen (13658), og
+   gruppene og enhetene under dem (`FdbSkriving.DomstolsmerknadFor`).
+2. **Statlige høgskoler**: klassen beholdes som gruppen i Forvaltningsdatabasen. Lovens ord «høyskole», «høyskolene» og «statlige høyskoler» skal
+   ikke treffe den. Sjekket 2026-12-11: ingen standardregel har ordene, og den delte basen har ingen navneform med dem. Klassetermen har
+   «høgskoler», så lovens «høyskoler» er heller ikke en form som begynner med klassens term (lovlisteprioriteringen,
+   `KiPrioriteringTjeneste`). Testen `FdbAvgjorelse20261211Tests` sperrer det: en ny standardregel med «skol» eller «skul» bryter den.
+3. **Politiet**: klassen «Politi- og lensmannsdistrikter» får lovens ord som generiske navneformer med standardregelen «Klassen politidistrikt», slik
+   statsforvalteren fikk sine (§10.6). Formene er politidistrikt, politidistriktet, politidistrikter, politidistriktene og politidistrikta, og
+   genitivene politidistrikts, politidistriktets, politidistrikters, politidistriktenes og politidistriktas. Hjemmelen for ordet er politiloven § 16
+   første ledd («Riket inndeles i politidistrikter …»). Klassen finnes på lenken til gruppen 13621, ikke på termen. Navngir kilden et distrikt
+   («Oslo politidistrikt», «Sør-Øst politidistrikts»), gir regelen ikke svar, og ordet bindes manuelt. Ord som «Hvert» og «Det» foran
+   «politidistrikt» er ikke navn (en lukket liste). Formene skrives av `POST /api/navneformer/generiske/politidistrikt-former`, som forslag
+   (`manuelt_foreslatt`), og bare når klassen og § 16 første ledd finnes.
+
+### 11.14 Prosjekteierens avgjørelse 2026-12-11: de fire E4-parene
+
+De fire parene som sto som E4 (§11.11), er avgjort. De er gjort til regler, ikke unntak:
+
+| Regel | Når | Hva skjer | Par |
+|---|---|---|---|
+| E9 | to hovedenheter med samme navn i Enhetsregisteret: den ene siden er aktøren vår, og den andre har sitt eget aktive orgnr med samme registernavn, som ingen aktør har | siden uten aktør blir ny aktør med sitt orgnr, og paret skrives som E1 (`ledes_av`, G `del_av` og R til departementet for en ny etat). Aktøren som står, får typen fra Forvaltningsdatabasen i navnet | Tolletaten: etaten 55150 (880455702) blir ny aktør «Tolletaten», og aktøren vår (974761343, hovedkontoret 1408) får navneformen «Tolletaten (hovedkontor)» |
+| E5 | hovedkontoret er bare en underenhet av etatens aktør i Enhetsregisteret (alle aktive orgnr), eller den ene siden er ingen enhet der (uten orgnr eller bare slettede) og navnet er den andre sidens aktør | én aktør, koblet til begge enhetene i `virksomhet_eksterne_referanser`. Ingen `ledes_av` | Kystverket (974713616 KYSTVERKET ÅLESUND under 874783242; 970237372 slettet 2014), NIBIO (973596438 NIBIO ÅS under 988983837), Hovedredningssentralen (etaten 58068 uten orgnr, hovedkontoret 971390425) |
+| D5 | en enhet (21) i en etat eller et hovedkontor som ikke er aktør hos oss, som Enhetsregisteret knytter til den overordnedes aktør (alle orgnr er underenheter av den), og som en gjeldende lov eller forskrift har navnet på | egen aktør, koblet til enheten, med G `del_av` den overordnede. Med orgnr når Enhetsregisteret har én hovedenhet for den, ellers uten. R bare når Forvaltningsdatabasen viser et departement som overordnet (aldri for en enhet i etat) | Brann- og redningsskolen (under DSB), Kriminalomsorgens høgskole og utdanningssenter KRUS (under Kriminalomsorgsdirektoratet), Det nasjonale statsadvokatembetet (under Riksadvokaten). Alle tre bare som underenheter, så uten orgnr |
+| D2 | som D5, men korpuset navngir den ikke, og prosjekteieren har bedt om den (`ForvaltningsdatabaseGrupperTjeneste.OrganisatoriskeEnheter`) | organisatorisk enhet (`aktortype organisatorisk_enhet`) uten orgnr, koblet til enheten, med G `del_av` den overordnede og ingen R | Hovedredningssentralen Nord-Norge (13674, 974042754) og Sør-Norge (13675, 974796112; 971513756 slettet 2020) |
+| D6 | som D5, men korpuset navngir den ikke, og prosjekteieren har ikke bedt om den | ingen oppføring. Den overordnede aktøren kobles til enheten i `virksomhet_eksterne_referanser`, så organiseringen i Forvaltningsdatabasen står som lenke på den | avdelingene i Bufdir, divisjonene i Forsvarsmateriell, regionene i Forsvarsbygg og de andre (§ nedenfor) |
+
+**Navnene for Tolletaten.** Forvaltningsdatabasen kaller begge «Tolletaten», og Enhetsregisteret kaller begge TOLLETATEN. Typen er grunnenheten i
+Forvaltningsdatabasen (10 etat, 11 hovedkontor). Den nye aktøren for etaten får navnet uten type. Aktøren som står, er hovedkontoret, og navneformen
+dens blir «Tolletaten (hovedkontor)». Navneformen beholder id-en, så taggene og koblingene som peker på den, står. Ingen lovkobling flyttes (§6).
+Registernavnet (TOLLETATEN) er urørt på begge.
+
+**Hele orgnr-listen.** Avstemmingen bruker nå alle orgnr enheten har i Forvaltningsdatabasen (`/api/v1/enheter/{id}`), ikke bare det første i uttaket.
+Hovedkontoret til Kystverket har to: 974713616 og 970237372.
+
+**De to sentralene i korpuset.** Ingen gjeldende lov eller forskrift navngir dem. Akuttmedisinforskriften (§§ 4, 14 og 15), forskriften om
+meldeplikt ved sjøulykker (§ 4) og vedtaket om departementsstrukturen 2019 har flertallsformen «hovedredningssentralene». Organisasjonsplanen for
+redningstjenesten (kgl.res.) har «Hovedredningssentralen, avdeling Nord-Norge» og «avdeling Sør-Norge». De blir derfor organisatoriske enheter
+(D2), ikke aktører med R.
+
+**Enheter under et hovedkontor (prosjekteierens avgjørelse 2026-12-11, andre runde).** Den første versjonen av D2 gjorde alle slike enheter til
+organisatoriske enheter, og i `regelide_test` traff den 35: avdelingene i Bufdir, divisjonene i Forsvarsmateriell, regionene i Forsvarsbygg,
+kontorene til Statsforvalterens fellestjenester, Teknologirådets sekretariat og andre. Prosjekteieren strammet den inn: en enhet under et
+hovedkontor blir oppføring bare når korpuset nevner den ved navn (D5, en regel) eller når prosjekteieren har bedt om den (D2, i dag bare de to
+redningssentralene). De andre blir ikke oppføringer (D6), men organiseringen holdes som kobling på den overordnede aktøren, så vi fortsatt
+samsvarer med Forvaltningsdatabasen. Testen `E4_parene_deles_eller_blir_en_aktor_etter_registeret` viser at en avdeling (som en avdeling i
+Bufdir) ikke blir oppføring, men er koblet til den overordnede.
+
+**Kontrollkjøringen i `regelide_test` 2026-12-11** (alle fem stegene i §11.12, tørt, skrevet og en gang til). Endringen fra kaldkjøringen i §11.11:
+
+| Endepunkt | Skrevet | Endring | Andre kjøring |
+|---|---|---|---|
+| `fdb-juristrettinger` | 4 navneformer | uendret | 0 |
+| `fdb-statlige` | 4 koblinger (A3), 3 nye aktører uten orgnr med navneform, R og kobling | uendret | 0 |
+| `fdb-etat-hovedkontor` | E1 4, E2 6, E4 0, E5 23, E7 4, E8 4, E9 1. 14 nye aktører, 13 `ledes_av`, 13 G `del_av`, 8 R, 6 koblinger og 10 flyttede, 1 navneform med typen | E4 4 → 0, E5 20 → 23, E9 +1 (Tolletaten) | 0, med E1 13 |
+| `fdb-grupper` | 4 klasser, 19 nye aktører, 27 M, 27 R; enheter i etat: D1 4, D2 2 (organisatoriske enheter), D5 3 (nye aktører uten orgnr), D6 34 (koblinger til den overordnede). 70 koblinger og 8 G `del_av` | D1 2 → 4, D2 2, D5 3, D6 34 (kontrollkjøringen etter innstrammingen; den første versjonen av D2 ga 35 organisatoriske enheter) | 0 |
+| `politidistrikt-former` | 10 navneformer | ny (§11.13) | 0 |
+
+Merknaden om domstolene (§11.13 punkt 1) står på 15 kanter.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 

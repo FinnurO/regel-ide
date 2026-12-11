@@ -69,7 +69,7 @@ public sealed class StatsforvalterNavneformerOppsettTjeneste(RegelIdeDbContext d
         var navneformer = new List<StatsforvalterNavneform>();
         foreach (var term in Termer)
         {
-            navneformer.Add(await NavneformAsync(term, bruker, ct));
+            navneformer.Add(await NavneformAsync(db, term, "2026-12-10", "docs/37 §10.6", bruker, ct));
         }
         return new(false, statsforvalter, fylkesmann, navneformer);
     }
@@ -129,7 +129,10 @@ public sealed class StatsforvalterNavneformerOppsettTjeneste(RegelIdeDbContext d
         return new("opprettet", b.Id, b.Godkjenning, b.GyldigTil);
     }
 
-    private async Task<StatsforvalterNavneform> NavneformAsync(string term, string bruker, CancellationToken ct)
+    /// <summary>Én generisk navneform med standardregelen for termen, som forslag (<c>manuelt_foreslatt</c>: prosjekteierens avgjørelse
+    /// <paramref name="dato"/>). Brukes også av <see cref="PolitidistriktNavneformerOppsettTjeneste"/>.</summary>
+    internal static async Task<StatsforvalterNavneform> NavneformAsync(RegelIdeDbContext db, string term, string dato, string henvisning, string bruker,
+        CancellationToken ct)
     {
         var regel = GeneriskStandardregelTjeneste.For(term)
             ?? throw new InvalidOperationException($"«{term}» har ingen standardregel.");
@@ -157,7 +160,7 @@ public sealed class StatsforvalterNavneformerOppsettTjeneste(RegelIdeDbContext d
             VirksomhetReferanseId = null,
             Navneformgrunn = VirksomhetsbegrepTjeneste.Generisk,
             Term = term,
-            Begrunnelse = $"Generisk navneform for «{term}» med standardregelen «{regel.Navn}» (prosjekteierens avgjørelse 2026-12-10, docs/37 §10.6). "
+            Begrunnelse = $"Generisk navneform for «{term}» med standardregelen «{regel.Navn}» (prosjekteierens avgjørelse {dato}, {henvisning}). "
                 + regel.Grunnlag,
             Godkjenning = Strukturkanter.ManueltForeslatt,
             OppdagelsesKilde = "manuell",
@@ -169,7 +172,7 @@ public sealed class StatsforvalterNavneformerOppsettTjeneste(RegelIdeDbContext d
         var p = ProveniensHjelper.NyRad("begrep", nf.Id, virksomhetId: null, "foreslatt", bruker);
         p.KildeReferanserJson = JsonSerializer.Serialize(new
         {
-            beslutning = "prosjekteieren 2026-12-10", standardregel = regel.Regelkode, hjemler = regel.Hjemler.Select(h => h.Eid),
+            beslutning = $"prosjekteieren {dato}", standardregel = regel.Regelkode, hjemler = regel.Hjemler.Select(h => h.Eid),
         });
         db.Proveniens.Add(p);
         await db.SaveChangesAsync(ct);
