@@ -1,0 +1,152 @@
+[
+ {
+  "id": "pleiepenger/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "pleiepenger/klageinstans-2",
+  "svar": "aksepter",
+  "tekst": "Rettet: til = null og avgrensningen i objektet, som foreslått. Begrunnelsen på kanten sier hvorfor motparten ikke står (ck_strukturkanter_ikke_selv; klageenheten er ikke egen aktør)."
+ },
+ {
+  "id": "pleiepenger/v3",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "pleiepenger/v6",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått."
+ },
+ {
+  "id": "opplaeringspenger/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "opplaeringspenger/klageinstans-2",
+  "svar": "aksepter",
+  "tekst": "Rettet: til = null og avgrensningen i objektet, som foreslått. Begrunnelsen på kanten sier hvorfor motparten ikke står (ck_strukturkanter_ikke_selv; klageenheten er ikke egen aktør)."
+ },
+ {
+  "id": "opplaeringspenger/v2",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "omsorgsdager/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "omsorgsdager/klageinstans-2",
+  "svar": "aksepter",
+  "tekst": "Rettet: til = null og avgrensningen i objektet, som foreslått. Begrunnelsen på kanten sier hvorfor motparten ikke står (ck_strukturkanter_ikke_selv; klageenheten er ikke egen aktør)."
+ },
+ {
+  "id": "omsorgsdager/v5",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "hjelpestonad/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "hjelpestonad/klageinstans-2",
+  "svar": "aksepter",
+  "tekst": "Rettet: til = null og avgrensningen i objektet, som foreslått. Begrunnelsen på kanten sier hvorfor motparten ikke står (ck_strukturkanter_ikke_selv; klageenheten er ikke egen aktør)."
+ },
+ {
+  "id": "hjelpestonad/v4",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "hjelpestonad/v6",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått."
+ },
+ {
+  "id": "grunnstonad/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "grunnstonad/klageinstans-2",
+  "svar": "aksepter",
+  "tekst": "Rettet: til = null og avgrensningen i objektet, som foreslått. Begrunnelsen på kanten sier hvorfor motparten ikke står (ck_strukturkanter_ikke_selv; klageenheten er ikke egen aktør)."
+ },
+ {
+  "id": "grunnstonad/v3",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått."
+ },
+ {
+  "id": "hjelpemidler/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "hjelpemidler/klageinstans-2",
+  "svar": "aksepter",
+  "tekst": "Rettet: til = null og avgrensningen i objektet, som foreslått. Begrunnelsen på kanten sier hvorfor motparten ikke står (ck_strukturkanter_ikke_selv; klageenheten er ikke egen aktør)."
+ },
+ {
+  "id": "hjelpemidler/v4",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått."
+ },
+ {
+  "id": "hjelpemidler/v5",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått."
+ },
+ {
+  "id": "pasientreiser/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått (ny rad lagt til)."
+ },
+ {
+  "id": "pasientreiser/ansvarlig-1",
+  "svar": "delvis",
+  "tekst": "Godtatt at vedtaket mangler: ny K vedtak fra klassen «helseforetak» med pasientreiseforskriften § 26 første ledd, og ny F sorge_for fra «regionalt helseforetak» med spesialisthelsetjenesteloven § 2-1 a første ledd nr. 6. P betaling etter § 25 tredje ledd beholdes som tredje ansvarlig-premiss, fordi den sier hvem som bærer kostnaden, og det er et annet spørsmål enn hvem som avgjør. Klassene opprettes ikke av importen (aktørkøen, docs/17 §12); premissene står som hull til de finnes. Kilder: FORMAT.md (én rad per disposisjon), docs/33 §4.5 (P betaling er plikt overfor motpart, ikke kompetanse)."
+ },
+ {
+  "id": "pasientreiser/klageinstans-2",
+  "svar": "aksepter",
+  "tekst": "Rettet: til = klasse:helseforetak. Premisset står som hull til klassen finnes i katalogen."
+ },
+ {
+  "id": "avlastning/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet: beskrivelsen sier nå at kommunen skal tilby nødvendig pårørendestøtte, blant annet avlastningstiltak, at det kan kreves vedtak om tiltak, og at det ikke er en egen rett til avlastning som sådan, unntatt som BPA. «I eller utenfor hjemmet» er tatt ut."
+ },
+ {
+  "id": "omsorgsstonad/v3",
+  "svar": "aksepter",
+  "tekst": "Rettet: tittelen sier nå «Samordning med hjelpestønad (utmåling, ikke inngangsvilkår)», og beskrivelsen sier at det ikke er et vilkår at hjelpestønad er søkt eller avslått. Raden beholdes i vilkårstabellen fordi den styrer utmålingen."
+ },
+ {
+  "id": "bpa/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet: pbrl. § 2-1 andre ledd (i korpuset eId «§2-1/ledd-2», kontrollert: «rett til nødvendige helse- og omsorgstjenester fra kommunen»), hol. § 3-2 første ledd nr. 6 bokstav b og § 3-6 første ledd nr. 2 lagt til på hjemmelkortet."
+ },
+ {
+  "id": "bpa/v3",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått."
+ },
+ {
+  "id": "barnekoordinator/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten som foreslått."
+ },
+ {
+  "id": "barnekoordinator/ansvarlig-1",
+  "svar": "avvis",
+  "tekst": "F sorge_for beholdes, og det legges ikke til K oppnevning. Etter docs/33 §4.3 og #352 gjelder oppnevning hvem som skal inneha et verv, et organ eller en stilling i forvaltningen (undertypene valg, ansettelse, utpeking, oppnevning, utnevning, konstitusjon). Barnekoordinatoren er en funksjon kommunen gir familien som en tjeneste etter § 7-2 a første ledd, og hvem i kommunen som får oppgaven, er intern organisering uten rettsvirkning utad. Plikten er da en oppgave (F). Om avgjørelsen er et enkeltvedtak, avgjøres ikke her: klagen går uansett til statsforvalteren etter pbrl. § 7-2, som gjelder «enkeltvedtaket eller avgjørelsen»."
+ }
+]
