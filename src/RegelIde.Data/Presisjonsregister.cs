@@ -111,6 +111,7 @@ public static class Presisjonsfelt
 {
     public const string Strukturkant = "strukturkanter.oppdagelses_kilde";
     public const string Tjeneste = "tjenester.oppdagelses_kilde";
+    public const string Vilkar = "vilkar.oppdagelses_kilde"; // [Ny, pilot sykt barn, 2026-12-11]
     public const string Skjemaforslag = "handling_masterforslag.regel";
 
     /// <summary>[Ny, KI-aktørsveipet 2026-12-07] En aktør som maskinen har opprettet (<c>ki-aktorsveip:brreg</c>).</summary>

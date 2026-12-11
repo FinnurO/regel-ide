@@ -140,6 +140,17 @@ public class ApenTjenestekatalogJsonLdTests
     }
 
     [Fact]
+    public void Katalogen_har_malt_presisjon_fra_registeret_eller_ikke_malt()
+    {
+        var (fil, tjenester) = Oppsett();
+        Assert.Equal("ikke målt", (string?)ApenTjenestekatalogJsonLd.Bygg(fil, tjenester, Valg)["catalog.jsonld"]["ri:presisjon"]);
+        var regel = Presisjonsregister.Standard.SlaOpp(Presisjonsfelt.Tjeneste, "fasit:tjenester/sykt-barn.json:pleiepenger");
+        Assert.Equal("tjenestefasit-sykt-barn", regel?.Id);
+        var p = ApenTjenestekatalogJsonLd.Bygg(fil, tjenester, Valg, regel)["catalog.jsonld"]["ri:presisjon"]!;
+        Assert.Equal((regel!.Maling!.Riktige, regel.Maling.N, "ki-jurist"), ((int)p["ri:riktige"]!, (int)p["ri:n"]!, (string?)p["ri:maltAv"]));
+    }
+
+    [Fact]
     public void Samme_inndata_gir_samme_filer()
     {
         var (fil, tjenester) = Oppsett();

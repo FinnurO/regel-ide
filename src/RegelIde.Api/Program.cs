@@ -1420,7 +1420,8 @@ app.MapPost("/api/katalog/apen/eksport", async (string? fil, string? versjon, Da
         if (fasit.Katalog is null) return Results.BadRequest(new { feil = $"{filnavn} har ingen «katalog»-blokk." });
         var valg = new KatalogValg(versjon ?? "1.0.0", dato ?? DateOnly.FromDateTime(DateTime.UtcNow), basisUrl ?? KatalogValg.StandardBasisUrl);
         var tjenester = await katalog.HentAsync(filnavn, fasit, ct);
-        var filer = ApenTjenestekatalogJsonLd.Bygg(fasit, tjenester, valg);
+        var presisjon = Presisjonsregister.Standard.SlaOpp(Presisjonsfelt.Tjeneste, $"fasit:{TjenestefasitImport.Mappe}/{filnavn}:");
+        var filer = ApenTjenestekatalogJsonLd.Bygg(fasit, tjenester, valg, presisjon);
         if (skriv != true)
         {
             return Results.Ok(new { valg, tjenester = tjenester.Count, filer = filer.ToDictionary(f => f.Key, f => (object)f.Value) });

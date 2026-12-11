@@ -154,6 +154,12 @@ Ingen `PUT`/publiseringsendepunkt for AI-forslag — AI kan aldri publisere (RBA
 
 Organisasjonen (Testkommunen) registrerer disse URL-ene **én gang** i data.norge.nos registreringsløsning (Altinn-autorisert) — ikke noe regel-IDE gjør per publisering.
 
+**[ENDRET, prosjekteierens avgjørelse 2026-12-11]** De to endepunktene over er **ikke bygget**. For tjenestene er det i stedet bygget en eksport til
+statiske filer på GitHub Pages (docs/38 §5): `POST /api/katalog/apen/eksport?fil=<fasitfil>&versjon=&dato=&skriv=true` skriver CPSV-AP-NO 1.2 i
+JSON-LD (én fil per tjeneste og `catalog.jsonld`) til `nettside/katalog/tjenester/`, publisert på
+`https://finnuro.github.io/regel-ide/katalog/tjenester/` når PR-en er flettet. Uten `skriv=true` returneres filene. Krever innlogget bruker
+(`X-Bruker-Id`). Begrepene er ikke med.
+
 ## 14. Strukturkanter (issue #311, 2026-10-07)
 
 Én endepunktfamilie for alle strukturutsagn (`docs/33` §4.3). Erstatter `/api/myndighetstildelinger`,
