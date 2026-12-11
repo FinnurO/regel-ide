@@ -44,9 +44,14 @@ public static class FdbGrupperRegler
             + "(a), og den overordnede er en annen aktør hos oss. Koblingen og G del_av den overordnede skrives (docs/33 §4.3: enhet_i).",
         ["D3"] = "Enhet i etat, ikke skrevet: den overordnede enheten er ikke én aktør hos oss (ikke koblet).",
         ["D4"] = "Enhet i etat, ikke skrevet: enheten og den overordnede er samme aktør hos oss.",
-        ["D2"] = "Enhet i etat (prosjekteierens avgjørelse 2026-12-11): Enhetsregisteret har enheten bare som underenheter av den overordnedes aktør. Den "
-            + "blir en organisatorisk enhet uten orgnr, koblet til enheten, med G del_av den overordnede og ingen R (Hovedredningssentralen Nord-Norge).",
-        ["D5"] = "Enhet i etat, ikke skrevet: som D2, men en gjeldende lov eller forskrift navngir enheten. Prosjekteieren avgjør om den er egen aktør.",
+        ["D2"] = "Enhet i etat (prosjekteierens avgjørelse 2026-12-11): prosjekteieren har bedt om enheten som oppføring (OrganisatoriskeEnheter: "
+            + "Hovedredningssentralen Nord-Norge og Sør-Norge), og Enhetsregisteret har den bare som underenheter av den overordnedes aktør. Den blir en "
+            + "organisatorisk enhet uten orgnr, koblet til enheten, med G del_av den overordnede og ingen R.",
+        ["D5"] = "Enhet i etat (prosjekteierens avgjørelse 2026-12-11): Enhetsregisteret knytter enheten til den overordnedes aktør, og en gjeldende lov "
+            + "eller forskrift navngir den. Den blir egen aktør (med orgnr når Enhetsregisteret har én hovedenhet for den, ellers uten), koblet til "
+            + "enheten, med G del_av den overordnede. Ingen R: den nærmeste overordnede i Forvaltningsdatabasen er ikke et departement.",
+        ["D6"] = "Enhet i etat (prosjekteierens avgjørelse 2026-12-11): Enhetsregisteret har enheten bare som underenheter av den overordnedes aktør, "
+            + "og korpuset navngir den ikke. Den blir ingen oppføring. Organiseringen holdes som en kobling fra den overordnede aktøren til enheten.",
         ["K6"] = "Delvis i en eksisterende klasse: noen, men ikke alle, aktørene for medlemmene er alt medlem av en klasse. Det gjettes ikke om gruppen er "
             + "den klassen. Ingenting skrives.",
     };
@@ -126,6 +131,15 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
     StrukturkantTjeneste strukturkanter)
 {
     public const string OppdagelsesKilde = "monster:fdb-grupper";
+
+    /// <summary>[Prosjekteierens avgjørelse 2026-12-11] Enhetene under et hovedkontor som prosjekteieren har bedt om som oppføringer (D2):
+    /// Hovedredningssentralen Nord-Norge (13674) og Sør-Norge (13675). En enhet som korpuset navngir, blir egen aktør etter regelen D5.</summary>
+    public static readonly IReadOnlySet<int> OrganisatoriskeEnheter = new HashSet<int> { 13674, 13675 };
+
+    private readonly IReadOnlySet<int> _organisatoriskeEnheter = OrganisatoriskeEnheter;
+
+    internal ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, ForvaltningsdatabaseKlient fdb, BrregKlient brreg, StrukturkantTjeneste strukturkanter,
+        IReadOnlySet<int> organisatoriskeEnheter) : this(db, fdb, brreg, strukturkanter) => _organisatoriskeEnheter = organisatoriskeEnheter;
     private const string Avgjorelse = "prosjekteierens avgjørelse 2026-12-10, docs/37 §11.6 punkt 2";
 
     public async Task<FdbGrupperRapport> KjorAsync(bool skriv, string bruker, DateOnly? dato = null, CancellationToken ct = default)
@@ -223,7 +237,7 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
         };
         foreach (var k in new[] { "K1", "K2", "K3", "K4", "K5", "K6" }) tall["grupper " + k] = rapport.Count(r => r.Klasseregel == k);
         foreach (var k in new[] { "GX1", "GP" }) tall["utelatt " + k] = grupper.Count(g => g.Regel == k);
-        foreach (var k in new[] { "D1", "D2", "D3", "D4", "D5" }) tall["enheter i etat " + k] = iEtat.Count(x => x.Regel == k);
+        foreach (var k in new[] { "D1", "D2", "D3", "D4", "D5", "D6" }) tall["enheter i etat " + k] = iEtat.Count(x => x.Regel == k);
         var regler = FdbGrupperRegler.Regeltekster.Concat(FdbStatligeRegler.Regeltekster.Where(r => r.Key[0] is 'A' or 'B' or 'C'))
             .Concat(FdbIdentitet.Regeltekster.Where(r => r.Key != "B2")).ToDictionary(x => x.Key, x => x.Value);
         return new FdbGrupperRapport(skriv, d.ToString("yyyy-MM-dd"),
@@ -267,7 +281,7 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
             // dens orgnr er underenheter av den overordnedes aktør i Enhetsregisteret: en organisatorisk enhet med G del_av den overordnede (D2).
             if (a.Utfall != "a" || a.Regel == "A3")
             {
-                if (await OrganisatoriskEnhetAsync(a, rad, g, oppslag, sitering, skriv, bruker, skrivinger, ikkeGjort, ct) is { } d2)
+                if (await UnderenhetAsync(a, rad, g, oppslag, sitering, skriv, bruker, skrivinger, ikkeGjort, ct) is { } d2)
                 {
                     ut.Add(d2);
                     continue;
@@ -301,51 +315,76 @@ public sealed class ForvaltningsdatabaseGrupperTjeneste(RegelIdeDbContext db, Fo
     }
 
     /// <summary>
-    /// [Prosjekteierens avgjørelse 2026-12-11] D2 og D5: en enhet (21) i et hovedkontor eller en etat, som Enhetsregisteret bare har som
-    /// underenheter av den overordnedes aktør (Hovedredningssentralen Nord-Norge og Sør-Norge under HOVEDREDNINGSSENTRALEN). Den blir en
-    /// organisatorisk enhet (<c>aktortype organisatorisk_enhet</c>, uten orgnr) med G <c>del_av</c> den overordnede, og ingen R: den er ikke en
-    /// egen aktør. Navngir en gjeldende lov eller forskrift enheten med Forvaltningsdatabasens navn, skrives ingenting (D5): da avgjør
-    /// prosjekteieren om den skal være egen aktør. Null når regelen ikke gjelder.
+    /// [Prosjekteierens avgjørelse 2026-12-11] En enhet (21) i et hovedkontor eller en etat som ikke er en aktør hos oss, og som Enhetsregisteret knytter
+    /// til den overordnedes aktør: alle orgnr er underenheter av aktøren, og en eventuell aktiv hovedenhet har ingen aktør. Null når regelen ikke gjelder.
+    /// <list type="bullet">
+    /// <item><b>D5</b>: en gjeldende lov eller forskrift har enhetens navn i Forvaltningsdatabasen. Den blir egen aktør, med orgnr når Enhetsregisteret
+    /// har én aktiv hovedenhet for den, ellers uten (koblingen og navneformen sier hvilken underenhet), og G <c>del_av</c> den overordnede. Ingen R.</item>
+    /// <item><b>D2</b>: prosjekteieren har bedt om enheten (<see cref="OrganisatoriskeEnheter"/>). Organisatorisk enhet uten orgnr med G <c>del_av</c>.</item>
+    /// <item><b>D6</b>: ellers. Ingen oppføring: den overordnede aktøren kobles til enheten, så organiseringen i Forvaltningsdatabasen står som lenke
+    /// på den (en avdeling i Bufdir er koblet til Bufdir).</item>
+    /// </list>
     /// </summary>
-    private async Task<FdbEnhetIEtat?> OrganisatoriskEnhetAsync(FdbAvstemming a, FdbTabellrad rad, FdbGrunndata g, IReadOnlyDictionary<int, FdbRegisteroppslag> oppslag,
+    private async Task<FdbEnhetIEtat?> UnderenhetAsync(FdbAvstemming a, FdbTabellrad rad, FdbGrunndata g, IReadOnlyDictionary<int, FdbRegisteroppslag> oppslag,
         string sitering, bool skriv, string bruker, List<string> skrivinger, List<string> ikkeGjort, CancellationToken ct)
     {
-        if (!oppslag.TryGetValue(rad.Id, out var o) || o.Feil is not null || o.AktiveHovedenheter.Count > 0 || o.Underenheter.Count == 0) return null;
+        if (!oppslag.TryGetValue(rad.Id, out var o) || o.Feil is not null || o.Underenheter.Count == 0 || o.AktiveHovedenheter.Count > 1) return null;
         var over = await FdbSkriving.OverordnetAktorAsync(db, g.OverordnetId, rad.DepartementId, rad.Departement, ct);
         if (over is null) return null;
         var overOrgnr = await db.Virksomheter.Where(v => v.Id == over.Value.Id).Select(v => v.Organisasjonsnummer).FirstOrDefaultAsync(ct);
         if (overOrgnr is null || !o.Underenheter.All(u => u.Hovedenhet == overOrgnr)) return null;
+        var hovedenhet = o.AktiveHovedenheter.SingleOrDefault();
+        if (hovedenhet is not null && await db.Virksomheter.AnyAsync(v => v.Organisasjonsnummer == hovedenhet.Organisasjonsnummer, ct)) return null;
         var lenke = ForvaltningsdatabaseKlient.Lenke(rad.Id);
         var under = string.Join(", ", o.Underenheter.Select(u => $"{u.Orgnr} {u.Navn}"));
         var navn = rad.Navn.Trim();
+        var ledd = new FdbSkriving.Enhetsledd(rad.Id, rad.Navn, "enhet i etat", rad.Tilknytningsform);
         var iLov = await db.RettskildeNoder.Where(n => n.Entitetsstatus == "gjeldende" && n.Tekst != null && n.Tekst.Contains(navn))
             .Join(db.Rettskilder.Where(r => r.Entitetsstatus == "gjeldende" && (r.Kildetype == "Lov" || r.Kildetype == "Forskrift")),
                 n => n.RettskildeId, r => r.Id, (n, r) => r.Tittel + " (" + n.Eid + ")").FirstOrDefaultAsync(ct);
-        if (iLov is not null)
-        {
-            return new(rad.Id, rad.Navn, g.OverordnetId, g.Overordnet, "D5", Guid.Empty, "", over.Value.Id, over.Value.Navn,
-                $"underenhet av {over.Value.Navn} ({under}), men navnet står i {iLov}: prosjekteieren avgjør om den er egen aktør", lenke);
-        }
         var fdbTekst = $"Forvaltningsdatabasen: enhet {rad.Id} «{navn}» (grunnenhet 21, tilknytningsform {rad.Tilknytningsform}) er en enhet i "
             + $"{g.Overordnet ?? "?"} ({g.OverordnetId}). Enhetsregisteret har den som underenhet av {overOrgnr} {over.Value.Navn}: {under}. {sitering}";
-        skrivinger.Add($"ny organisatorisk enhet uten orgnr: «{navn}» (FDB {rad.Id}, underenhet av {over.Value.Navn})");
-        skrivinger.Add(await FdbSkriving.NavneformTekstAsync(db, navn, ct));
+        var merknad = FdbSkriving.DomstolsmerknadFor(rad.Id, g.OverordnetId);
+
+        if (iLov is null && !_organisatoriskeEnheter.Contains(rad.Id))
+        {
+            // D6: ingen oppføring, men den overordnede aktøren kobles til enheten.
+            await FdbSkriving.KoblAsync(db, over.Value.Id, [ledd], rad.Departement, "orgnr", sitering, OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct);
+            return new(rad.Id, rad.Navn, g.OverordnetId, g.Overordnet, "D6", over.Value.Id, over.Value.Navn, over.Value.Id, over.Value.Navn,
+                $"{a.Regel}: alle orgnr er underenheter av {overOrgnr} {over.Value.Navn} ({under}), og korpuset navngir den ikke; koblet til {over.Value.Navn}", lenke);
+        }
+
+        var regel = iLov is not null ? "D5" : "D2";
         Guid? id = null;
+        if (regel == "D5" && hovedenhet is not null)
+        {
+            skrivinger.Add($"ny aktør: {hovedenhet.Organisasjonsnummer} (FDB {rad.Id} {navn}, navngitt i {iLov})");
+        }
+        else skrivinger.Add($"{(regel == "D5" ? "ny aktør" : "ny organisatorisk enhet")} uten orgnr: «{navn}» (FDB {rad.Id}, underenhet av {over.Value.Navn}"
+            + (iLov is null ? ")" : $", navngitt i {iLov})"));
+        skrivinger.Add(await FdbSkriving.NavneformTekstAsync(db, navn, ct));
         if (skriv)
         {
-            var enhet = await FdbSkriving.OpprettAktorAsync(db, null, navn, rad.Id, fdbTekst, OppdagelsesKilde, Avgjorelse2, bruker, ct);
-            enhet.Aktortype = "organisatorisk_enhet";
+            BrregEnhet? e = null;
+            if (regel == "D5" && hovedenhet is not null)
+            {
+                (e, var feil) = await brreg.HentHovedenhetMedFeilAsync(hovedenhet.Organisasjonsnummer, ct);
+                if (e is null) { ikkeGjort.Add($"{navn}: Enhetsregisteret svarte ikke ({feil})"); return null; }
+            }
+            var enhet = await FdbSkriving.OpprettAktorAsync(db, e, navn, rad.Id, fdbTekst, OppdagelsesKilde, Avgjorelse2, bruker, ct);
+            if (regel == "D2") enhet.Aktortype = "organisatorisk_enhet";
             await db.SaveChangesAsync(ct);
             id = enhet.Id;
-            await FdbSkriving.KoblAsync(db, enhet.Id, [new FdbSkriving.Enhetsledd(rad.Id, rad.Navn, "enhet i etat", rad.Tilknytningsform)], rad.Departement,
-                "ny", sitering, OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct);
+            await FdbSkriving.KoblAsync(db, enhet.Id, [ledd], rad.Departement, "ny", sitering, OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct);
         }
         await FdbSkriving.KantAsync(db, strukturkanter, Strukturkanter.Organtilhorighet, "del_av", id, navn, over.Value.Id, over.Value.Navn, fdbTekst, rad.Id,
-            $"Maskinelt forslag ({Avgjorelse2}): enheten inngår i {over.Value.Navn} (docs/33 §4.3: enhet_i er G del_av). Den er en organisatorisk enhet, "
-                + "ikke en egen aktør, og får ingen R. Det er ikke hjemmel.",
-            OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct, kommentar: FdbSkriving.DomstolsmerknadFor(rad.Id, g.OverordnetId));
-        return new(rad.Id, rad.Navn, g.OverordnetId, g.Overordnet, "D2", id ?? Guid.Empty, navn, over.Value.Id, over.Value.Navn,
-            $"{a.Regel}: alle orgnr er underenheter av {overOrgnr} {over.Value.Navn} ({under})", lenke);
+            $"Maskinelt forslag ({Avgjorelse2}): enheten inngår i {over.Value.Navn} (docs/33 §4.3: enhet_i er G del_av). "
+                + (regel == "D5" ? $"Den er egen aktør fordi {iLov} navngir den. " : "Den er en organisatorisk enhet, ikke en egen aktør. ")
+                + "Ingen R: den nærmeste overordnede i Forvaltningsdatabasen er ikke et departement. Det er ikke hjemmel.",
+            OppdagelsesKilde, skriv, bruker, skrivinger, ikkeGjort, ct, kommentar: merknad);
+        return new(rad.Id, rad.Navn, g.OverordnetId, g.Overordnet, regel, id ?? Guid.Empty, navn, over.Value.Id, over.Value.Navn,
+            $"{a.Regel}: alle orgnr er underenheter av {overOrgnr} {over.Value.Navn} ({under})" + (iLov is null ? "; prosjekteieren har bedt om den" : $"; navngitt i {iLov}"),
+            lenke);
     }
 
     private const string Avgjorelse2 = "prosjekteierens avgjørelse 2026-12-11, docs/37 §11.14";

@@ -829,8 +829,9 @@ De fire parene som sto som E4 (§11.11), er avgjort. De er gjort til regler, ikk
 |---|---|---|---|
 | E9 | to hovedenheter med samme navn i Enhetsregisteret: den ene siden er aktøren vår, og den andre har sitt eget aktive orgnr med samme registernavn, som ingen aktør har | siden uten aktør blir ny aktør med sitt orgnr, og paret skrives som E1 (`ledes_av`, G `del_av` og R til departementet for en ny etat). Aktøren som står, får typen fra Forvaltningsdatabasen i navnet | Tolletaten: etaten 55150 (880455702) blir ny aktør «Tolletaten», og aktøren vår (974761343, hovedkontoret 1408) får navneformen «Tolletaten (hovedkontor)» |
 | E5 | hovedkontoret er bare en underenhet av etatens aktør i Enhetsregisteret (alle aktive orgnr), eller den ene siden er ingen enhet der (uten orgnr eller bare slettede) og navnet er den andre sidens aktør | én aktør, koblet til begge enhetene i `virksomhet_eksterne_referanser`. Ingen `ledes_av` | Kystverket (974713616 KYSTVERKET ÅLESUND under 874783242; 970237372 slettet 2014), NIBIO (973596438 NIBIO ÅS under 988983837), Hovedredningssentralen (etaten 58068 uten orgnr, hovedkontoret 971390425) |
-| D2 | en enhet (21) i en etat eller et hovedkontor, som Enhetsregisteret bare har som underenheter av den overordnedes aktør | organisatorisk enhet (`aktortype organisatorisk_enhet`) uten orgnr, koblet til enheten, med G `del_av` den overordnede og ingen R | Hovedredningssentralen Nord-Norge (13674, 974042754) og Sør-Norge (13675, 974796112; 971513756 slettet 2020) |
-| D5 | som D2, men en gjeldende lov eller forskrift har enhetens navn | ingenting. Prosjekteieren avgjør om enheten skal være egen aktør | – |
+| D5 | en enhet (21) i en etat eller et hovedkontor som ikke er aktør hos oss, som Enhetsregisteret knytter til den overordnedes aktør (alle orgnr er underenheter av den), og som en gjeldende lov eller forskrift har navnet på | egen aktør, koblet til enheten, med G `del_av` den overordnede. Med orgnr når Enhetsregisteret har én hovedenhet for den, ellers uten. R bare når Forvaltningsdatabasen viser et departement som overordnet (aldri for en enhet i etat) | Brann- og redningsskolen (under DSB), Kriminalomsorgens høgskole og utdanningssenter KRUS (under Kriminalomsorgsdirektoratet), Det nasjonale statsadvokatembetet (under Riksadvokaten). Alle tre bare som underenheter, så uten orgnr |
+| D2 | som D5, men korpuset navngir den ikke, og prosjekteieren har bedt om den (`ForvaltningsdatabaseGrupperTjeneste.OrganisatoriskeEnheter`) | organisatorisk enhet (`aktortype organisatorisk_enhet`) uten orgnr, koblet til enheten, med G `del_av` den overordnede og ingen R | Hovedredningssentralen Nord-Norge (13674, 974042754) og Sør-Norge (13675, 974796112; 971513756 slettet 2020) |
+| D6 | som D5, men korpuset navngir den ikke, og prosjekteieren har ikke bedt om den | ingen oppføring. Den overordnede aktøren kobles til enheten i `virksomhet_eksterne_referanser`, så organiseringen i Forvaltningsdatabasen står som lenke på den | avdelingene i Bufdir, divisjonene i Forsvarsmateriell, regionene i Forsvarsbygg og de andre (§ nedenfor) |
 
 **Navnene for Tolletaten.** Forvaltningsdatabasen kaller begge «Tolletaten», og Enhetsregisteret kaller begge TOLLETATEN. Typen er grunnenheten i
 Forvaltningsdatabasen (10 etat, 11 hovedkontor). Den nye aktøren for etaten får navnet uten type. Aktøren som står, er hovedkontoret, og navneformen
@@ -845,10 +846,13 @@ meldeplikt ved sjøulykker (§ 4) og vedtaket om departementsstrukturen 2019 har
 redningstjenesten (kgl.res.) har «Hovedredningssentralen, avdeling Nord-Norge» og «avdeling Sør-Norge». De blir derfor organisatoriske enheter
 (D2), ikke aktører med R.
 
-**D2 er en regel, og den treffer mer enn sentralene.** I `regelide_test` traff D2 35 enheter (33 i tørrkjøringen, som ikke ser koblingene
-steg 3 skriver), nesten alle i et hovedkontor: avdelingene i Bufdir, divisjonene i Forsvarsmateriell, regionene i Forsvarsbygg, kontorene til
-Statsforvalterens fellestjenester, Teknologirådets sekretariat og andre. D5 holdt tilbake tre som en forskrift navngir: Brann- og
-redningsskolen, Kriminalomsorgens høgskole og utdanningssenter (KRUS) og Det nasjonale statsadvokatembetet.
+**Enheter under et hovedkontor (prosjekteierens avgjørelse 2026-12-11, andre runde).** Den første versjonen av D2 gjorde alle slike enheter til
+organisatoriske enheter, og i `regelide_test` traff den 35: avdelingene i Bufdir, divisjonene i Forsvarsmateriell, regionene i Forsvarsbygg,
+kontorene til Statsforvalterens fellestjenester, Teknologirådets sekretariat og andre. Prosjekteieren strammet den inn: en enhet under et
+hovedkontor blir oppføring bare når korpuset nevner den ved navn (D5, en regel) eller når prosjekteieren har bedt om den (D2, i dag bare de to
+redningssentralene). De andre blir ikke oppføringer (D6), men organiseringen holdes som kobling på den overordnede aktøren, så vi fortsatt
+samsvarer med Forvaltningsdatabasen. Testen `E4_parene_deles_eller_blir_en_aktor_etter_registeret` viser at en avdeling (som en avdeling i
+Bufdir) ikke blir oppføring, men er koblet til den overordnede.
 
 **Kontrollkjøringen i `regelide_test` 2026-12-11** (alle fem stegene i §11.12, tørt, skrevet og en gang til). Endringen fra kaldkjøringen i §11.11:
 

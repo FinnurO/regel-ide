@@ -211,7 +211,8 @@ public class ForvaltningsdatabaseOrganiseringTests
     /// <summary>
     /// [Prosjekteierens avgjørelse 2026-12-11] De tre reglene som fjernet E4: to hovedenheter med samme navn deles (E9, Tolletaten), hovedkontoret som bare er
     /// en underenhet av etatens aktør er samme aktør koblet til begge (E5, NIBIO), og en etat uten orgnr med hovedkontorets navn er samme aktør (E5,
-    /// Hovedredningssentralen). En enhet i hovedkontoret som bare er underenhet av aktøren, blir organisatorisk enhet med G del_av (D2).
+    /// Hovedredningssentralen). En enhet i hovedkontoret som bare er underenhet av aktøren, blir organisatorisk enhet med G del_av når prosjekteieren
+    /// har bedt om den (D2), egen aktør når en forskrift navngir den (D5), og ellers ingen oppføring, bare en kobling fra den overordnede (D6).
     /// </summary>
     [Fact]
     public async Task E4_parene_deles_eller_blir_en_aktor_etter_registeret()
@@ -220,7 +221,7 @@ public class ForvaltningsdatabaseOrganiseringTests
         await Strukturkanter.SeedStartsettAsync(db);
         var s = Random.Shared.Next(10_000_000, 99_999_999).ToString(CultureInfo.InvariantCulture);
         var b = Random.Shared.Next(800_000, 899_990);
-        int tEtat = b, tHk = b + 1, kEtat = b + 2, kHk = b + 3, hEtat = b + 4, hHk = b + 5, hNord = b + 6;
+        int tEtat = b, tHk = b + 1, kEtat = b + 2, kHk = b + 3, hEtat = b + 4, hHk = b + 5, hNord = b + 6, kAvd = b + 7, tSkole = b + 8;
         var depNavn = $"Prøvedepartementet {s}";
         var dep = new Virksomhet { Id = Guid.NewGuid(), Navn = depNavn };
         var toll = new Virksomhet { Id = Guid.NewGuid(), Navn = $"PRØVETOLL {s}", Organisasjonsnummer = "2" + s };
@@ -233,17 +234,31 @@ public class ForvaltningsdatabaseOrganiseringTests
             Status = "publisert", OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow,
         };
         db.Begreper.Add(tollNavneform);
+        // D5: en forskrift navngir skolen under hovedkontoret.
+        var rk = Guid.NewGuid();
+        var eli = $"https://lovdata.no/eli/forskrift/2096/01/01/{s}/nor";
+        db.Rettskilder.Add(new RettskildeEntitet
+        {
+            Id = rk, Doctype = "act", Kildetype = "Forskrift", Status = "Gjeldende", Tittel = $"Forskrift om prøveskolen {s}", Eli = eli, AknXml = "<akomaNtoso/>",
+            OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        });
+        db.RettskildeNoder.Add(new RettskildeNodeEntitet
+        {
+            Id = Guid.NewGuid(), RettskildeId = rk, Eid = eli + "/§1/ledd-1", KildeId = "ledd-1", NodeType = "ledd",
+            Tekst = $"Prøvetollskolen {s} gir utdanning.", Sorteringsrekkefolge = 1,
+        });
         await db.SaveChangesAsync();
 
         var tabell = JsonSerializer.Serialize(new
         {
-            dato = "2026-12-11", antall = 7,
+            dato = "2026-12-11", antall = 9,
             rader = new[]
             {
                 Rad(tEtat, $"Prøvetoll {s}", "33", "10", "1" + s, depNavn), Rad(tHk, $"Prøvetoll {s}", "20", "11", "2" + s, depNavn),
                 Rad(kEtat, $"Prøvekyst {s}", "33", "10", "3" + s, depNavn), Rad(kHk, $"Prøvekyst {s}", "20", "11", "5" + s, depNavn),
                 Rad(hEtat, $"Prøveredning {s}", "33", "10", null, depNavn), Rad(hHk, $"Prøveredning {s}", "33", "11", "4" + s, depNavn),
                 Rad(hNord, $"Prøveredning nord {s}", "33", "21", "6" + s, depNavn),
+                Rad(kAvd, $"Prøvekyst avd Ås {s}", "33", "21", "7" + s, depNavn), Rad(tSkole, $"Prøvetollskolen {s}", "33", "21", "8" + s, depNavn),
             },
         });
         var enheter = new Dictionary<int, string>
@@ -251,12 +266,15 @@ public class ForvaltningsdatabaseOrganiseringTests
             [tEtat] = Enhet(tEtat, 10, 1000, depNavn), [tHk] = Enhet(tHk, 11, tEtat, "Prøvetoll"),
             [kEtat] = Enhet(kEtat, 10, 1000, depNavn), [kHk] = Enhet(kHk, 11, kEtat, "Prøvekyst"),
             [hEtat] = Enhet(hEtat, 10, 1000, depNavn), [hHk] = Enhet(hHk, 11, hEtat, "Prøveredning"), [hNord] = Enhet(hNord, 21, hHk, "Prøveredning"),
+            [kAvd] = Enhet(kAvd, 21, kHk, "Prøvekyst"), [tSkole] = Enhet(tSkole, 21, tHk, "Prøvetoll"),
         };
         var hovedenheter = new Dictionary<string, string> { ["1" + s] = Brreg("1" + s, $"PRØVETOLL {s}") };
         var underenheter = new Dictionary<string, string>
         {
             ["5" + s] = Brreg("5" + s, $"PRØVESTED ÅS {s}", overordnet: "3" + s), // NIBIO ÅS under NIBIO: et annet navn enn aktøren
             ["6" + s] = Brreg("6" + s, $"PRØVEREDNING {s} NORD", overordnet: "4" + s),
+            ["7" + s] = Brreg("7" + s, $"PRØVEKYST AVD ÅS {s}", overordnet: "3" + s), // som en avdeling i Bufdir
+            ["8" + s] = Brreg("8" + s, $"PRØVETOLLSKOLEN {s}", overordnet: "2" + s),
         };
         var handler = new FalskHandler(u =>
         {
@@ -277,7 +295,8 @@ public class ForvaltningsdatabaseOrganiseringTests
             var fdb = new ForvaltningsdatabaseKlient(new HttpClient(handler));
             var brreg = new BrregKlient(new HttpClient(handler));
             var etater = new ForvaltningsdatabaseEtatHovedkontorTjeneste(db, fdb, brreg, new StrukturkantTjeneste(db));
-            var grupper = new ForvaltningsdatabaseGrupperTjeneste(db, fdb, brreg, new StrukturkantTjeneste(db));
+            // D2 bare for enhetene prosjekteieren har bedt om (her den oppdiktede redningssentralen).
+            var grupper = new ForvaltningsdatabaseGrupperTjeneste(db, fdb, brreg, new StrukturkantTjeneste(db), new HashSet<int> { hNord });
             var dato = new DateOnly(2026, 12, 11);
 
             var torr = await etater.KjorAsync(skriv: false, "test", dato);
@@ -310,6 +329,19 @@ public class ForvaltningsdatabaseOrganiseringTests
             Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "del_av" && k.FraVirksomhetId == nord.Id && k.TilVirksomhetId == redning.Id));
             Assert.False(await db.Strukturkanter.AnyAsync(k => k.Typekode == "administrativt_underordnet" && k.FraVirksomhetId == nord.Id));
             Assert.Equal(nord.Id, (await db.VirksomhetEksterneReferanser.AsNoTracking().SingleAsync(x => x.EksternId == Id(hNord))).VirksomhetId);
+
+            // D6: avdelingen (som en avdeling i Bufdir) blir ingen oppføring, men den overordnede aktøren er koblet til enheten.
+            Assert.Equal("D6", gr.EnheterIEtat!.Single(x => x.FdbId == kAvd).Regel);
+            Assert.False(await db.Virksomheter.AnyAsync(v => v.Navn == $"Prøvekyst avd Ås {s}"));
+            Assert.Equal(kyst.Id, (await db.VirksomhetEksterneReferanser.AsNoTracking().SingleAsync(x => x.EksternId == Id(kAvd))).VirksomhetId);
+
+            // D5: forskriften navngir skolen, så den blir egen aktør (uten orgnr: Enhetsregisteret har den bare som underenhet), med G del_av og uten R.
+            Assert.Equal("D5", gr.EnheterIEtat!.Single(x => x.FdbId == tSkole).Regel);
+            var skolen = await db.Virksomheter.AsNoTracking().SingleAsync(v => v.Navn == $"Prøvetollskolen {s}");
+            Assert.Equal(((string?)null, (string?)null), (skolen.Organisasjonsnummer, skolen.Aktortype));
+            Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "del_av" && k.FraVirksomhetId == skolen.Id && k.TilVirksomhetId == toll.Id));
+            Assert.False(await db.Strukturkanter.AnyAsync(k => k.Typekode == "administrativt_underordnet" && k.FraVirksomhetId == skolen.Id));
+            Assert.Equal(skolen.Id, (await db.VirksomhetEksterneReferanser.AsNoTracking().SingleAsync(x => x.EksternId == Id(tSkole))).VirksomhetId);
 
             // Ny kjøring: ingenting.
             var andre = await etater.KjorAsync(skriv: true, "test", dato);
