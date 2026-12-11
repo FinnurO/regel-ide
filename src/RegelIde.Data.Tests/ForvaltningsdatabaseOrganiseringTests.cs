@@ -207,4 +207,119 @@ public class ForvaltningsdatabaseOrganiseringTests
             ForvaltningsdatabaseKlient.Pause = TimeSpan.FromMilliseconds(300);
         }
     }
+
+    /// <summary>
+    /// [Prosjekteierens avgjørelse 2026-12-11] De tre reglene som fjernet E4: to hovedenheter med samme navn deles (E9, Tolletaten), hovedkontoret som bare er
+    /// en underenhet av etatens aktør er samme aktør koblet til begge (E5, NIBIO), og en etat uten orgnr med hovedkontorets navn er samme aktør (E5,
+    /// Hovedredningssentralen). En enhet i hovedkontoret som bare er underenhet av aktøren, blir organisatorisk enhet med G del_av (D2).
+    /// </summary>
+    [Fact]
+    public async Task E4_parene_deles_eller_blir_en_aktor_etter_registeret()
+    {
+        await using var db = _fixture.NyDbContext();
+        await Strukturkanter.SeedStartsettAsync(db);
+        var s = Random.Shared.Next(10_000_000, 99_999_999).ToString(CultureInfo.InvariantCulture);
+        var b = Random.Shared.Next(800_000, 899_990);
+        int tEtat = b, tHk = b + 1, kEtat = b + 2, kHk = b + 3, hEtat = b + 4, hHk = b + 5, hNord = b + 6;
+        var depNavn = $"Prøvedepartementet {s}";
+        var dep = new Virksomhet { Id = Guid.NewGuid(), Navn = depNavn };
+        var toll = new Virksomhet { Id = Guid.NewGuid(), Navn = $"PRØVETOLL {s}", Organisasjonsnummer = "2" + s };
+        var kyst = new Virksomhet { Id = Guid.NewGuid(), Navn = $"PRØVEKYST {s}", Organisasjonsnummer = "3" + s };
+        var redning = new Virksomhet { Id = Guid.NewGuid(), Navn = $"PRØVEREDNING {s}", Organisasjonsnummer = "4" + s };
+        db.Virksomheter.AddRange(dep, toll, kyst, redning);
+        var tollNavneform = new BegrepEntitet
+        {
+            Id = Guid.NewGuid(), Begrepskategori = "virksomhet", VirksomhetReferanseId = toll.Id, Navneformgrunn = "gjeldende", Term = $"Prøvetoll {s}",
+            Status = "publisert", OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        };
+        db.Begreper.Add(tollNavneform);
+        await db.SaveChangesAsync();
+
+        var tabell = JsonSerializer.Serialize(new
+        {
+            dato = "2026-12-11", antall = 7,
+            rader = new[]
+            {
+                Rad(tEtat, $"Prøvetoll {s}", "33", "10", "1" + s, depNavn), Rad(tHk, $"Prøvetoll {s}", "20", "11", "2" + s, depNavn),
+                Rad(kEtat, $"Prøvekyst {s}", "33", "10", "3" + s, depNavn), Rad(kHk, $"Prøvekyst {s}", "20", "11", "5" + s, depNavn),
+                Rad(hEtat, $"Prøveredning {s}", "33", "10", null, depNavn), Rad(hHk, $"Prøveredning {s}", "33", "11", "4" + s, depNavn),
+                Rad(hNord, $"Prøveredning nord {s}", "33", "21", "6" + s, depNavn),
+            },
+        });
+        var enheter = new Dictionary<int, string>
+        {
+            [tEtat] = Enhet(tEtat, 10, 1000, depNavn), [tHk] = Enhet(tHk, 11, tEtat, "Prøvetoll"),
+            [kEtat] = Enhet(kEtat, 10, 1000, depNavn), [kHk] = Enhet(kHk, 11, kEtat, "Prøvekyst"),
+            [hEtat] = Enhet(hEtat, 10, 1000, depNavn), [hHk] = Enhet(hHk, 11, hEtat, "Prøveredning"), [hNord] = Enhet(hNord, 21, hHk, "Prøveredning"),
+        };
+        var hovedenheter = new Dictionary<string, string> { ["1" + s] = Brreg("1" + s, $"PRØVETOLL {s}") };
+        var underenheter = new Dictionary<string, string>
+        {
+            ["5" + s] = Brreg("5" + s, $"PRØVESTED ÅS {s}", overordnet: "3" + s), // NIBIO ÅS under NIBIO: et annet navn enn aktøren
+            ["6" + s] = Brreg("6" + s, $"PRØVEREDNING {s} NORD", overordnet: "4" + s),
+        };
+        var handler = new FalskHandler(u =>
+        {
+            var siste = u.AbsolutePath.Split('/')[^1];
+            return u.Host switch
+            {
+                "forvaltningsdatabasen-api.sikt.no" when u.AbsolutePath == "/api/v1/tabell" => (HttpStatusCode.OK, tabell),
+                "forvaltningsdatabasen-api.sikt.no" when int.TryParse(siste, out var id) && enheter.TryGetValue(id, out var e) => (HttpStatusCode.OK, e),
+                "data.brreg.no" when u.AbsolutePath.Contains("/underenheter/", StringComparison.Ordinal) && underenheter.TryGetValue(siste, out var ue) => (HttpStatusCode.OK, ue),
+                "data.brreg.no" when u.AbsolutePath.Contains("/enheter/", StringComparison.Ordinal) && hovedenheter.TryGetValue(siste, out var h) => (HttpStatusCode.OK, h),
+                _ => (HttpStatusCode.NotFound, "{}"),
+            };
+        });
+        ForvaltningsdatabaseKlient.TomCache();
+        ForvaltningsdatabaseKlient.Pause = TimeSpan.Zero;
+        try
+        {
+            var fdb = new ForvaltningsdatabaseKlient(new HttpClient(handler));
+            var brreg = new BrregKlient(new HttpClient(handler));
+            var etater = new ForvaltningsdatabaseEtatHovedkontorTjeneste(db, fdb, brreg, new StrukturkantTjeneste(db));
+            var grupper = new ForvaltningsdatabaseGrupperTjeneste(db, fdb, brreg, new StrukturkantTjeneste(db));
+            var dato = new DateOnly(2026, 12, 11);
+
+            var torr = await etater.KjorAsync(skriv: false, "test", dato);
+            Assert.DoesNotContain(torr.Par, p => p.Regel == "E4");
+            Assert.Equal("E9", torr.Par.Single(p => p.Etat.FdbId == tEtat).Regel);
+            Assert.Equal("E5", torr.Par.Single(p => p.Etat.FdbId == kEtat).Regel);
+            Assert.Equal("E5", torr.Par.Single(p => p.Etat.FdbId == hEtat).Regel);
+
+            await etater.KjorAsync(skriv: true, "test", dato);
+            // E9: etaten blir ny aktør med sitt orgnr, og aktøren som står (hovedkontoret), får typen i navnet. Navneformen beholder id-en.
+            var tollEtat = await db.Virksomheter.AsNoTracking().SingleAsync(v => v.Organisasjonsnummer == "1" + s);
+            Assert.Equal($"Prøvetoll {s} (hovedkontor)", (await db.Begreper.AsNoTracking().SingleAsync(x => x.Id == tollNavneform.Id)).Term);
+            Assert.True(await db.Begreper.AnyAsync(x => x.VirksomhetReferanseId == tollEtat.Id && x.Term == $"Prøvetoll {s}"));
+            Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "ledes_av" && k.FraVirksomhetId == tollEtat.Id && k.TilVirksomhetId == toll.Id));
+            Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "del_av" && k.FraVirksomhetId == toll.Id && k.TilVirksomhetId == tollEtat.Id));
+            Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "administrativt_underordnet" && k.FraVirksomhetId == tollEtat.Id && k.TilVirksomhetId == dep.Id));
+            // E5: én aktør, koblet til begge, uten ledes_av.
+            foreach (var (aktor, ider) in new[] { (kyst.Id, new[] { kEtat, kHk }), (redning.Id, new[] { hEtat, hHk }) })
+            {
+                foreach (var id in ider)
+                    Assert.Equal(aktor, (await db.VirksomhetEksterneReferanser.AsNoTracking().SingleAsync(x => x.EksternId == Id(id))).VirksomhetId);
+                Assert.False(await db.Strukturkanter.AnyAsync(k => k.Typekode == "ledes_av" && k.FraVirksomhetId == aktor));
+            }
+
+            // D2: enheten i hovedkontoret er bare underenhet av aktøren: organisatorisk enhet uten orgnr, G del_av, ingen R.
+            var gr = await grupper.KjorAsync(skriv: true, "test", dato);
+            Assert.Equal("D2", gr.EnheterIEtat!.Single(x => x.FdbId == hNord).Regel);
+            var nord = await db.Virksomheter.AsNoTracking().SingleAsync(v => v.Navn == $"Prøveredning nord {s}");
+            Assert.Equal(("organisatorisk_enhet", (string?)null), (nord.Aktortype, nord.Organisasjonsnummer));
+            Assert.True(await db.Strukturkanter.AnyAsync(k => k.Typekode == "del_av" && k.FraVirksomhetId == nord.Id && k.TilVirksomhetId == redning.Id));
+            Assert.False(await db.Strukturkanter.AnyAsync(k => k.Typekode == "administrativt_underordnet" && k.FraVirksomhetId == nord.Id));
+            Assert.Equal(nord.Id, (await db.VirksomhetEksterneReferanser.AsNoTracking().SingleAsync(x => x.EksternId == Id(hNord))).VirksomhetId);
+
+            // Ny kjøring: ingenting.
+            var andre = await etater.KjorAsync(skriv: true, "test", dato);
+            Assert.Empty(andre.Skrivinger);
+            Assert.Equal("E1", andre.Par.Single(p => p.Etat.FdbId == tEtat).Regel);
+            Assert.Empty((await grupper.KjorAsync(skriv: true, "test", dato)).Skrivinger);
+        }
+        finally
+        {
+            ForvaltningsdatabaseKlient.Pause = TimeSpan.FromMilliseconds(300);
+        }
+    }
 }

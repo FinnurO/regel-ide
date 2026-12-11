@@ -706,11 +706,12 @@ hjemmel. En ny etat får R `administrativt_underordnet` departementet.
 | E1 | to ulike aktører (a eller b) | b-ene opprettes, begge kobles, og `ledes_av` og `del_av` skrives |
 | E2 | etat og hovedkontor har samme orgnr | ingenting |
 | E3 | flere hovedkontor | ingenting |
-| E4 | en side er c | ingenting, går til prosjekteieren |
-| E5 | samme aktør, og navnene skiller dem ikke | ingenting |
+| E4 | en side er c | ingenting, går til prosjekteieren (ingen par etter §11.14) |
+| E5 | samme aktør, og navnene skiller dem ikke | [Endret 2026-12-11, §11.14] én aktør, koblet til begge enhetene |
 | E6 | `ledes_av` er avvist før | ingenting |
 | E7 | samme aktør, aktøren har etatens navn, og hovedkontoret har et eget | hovedkontoret blir ny aktør uten orgnr, så som E1 |
 | E8 | samme aktør, aktøren har hovedkontorets navn, og etaten har et eget | etaten blir ny aktør uten orgnr, så som E1 |
+| E9 | [Ny 2026-12-11, §11.14] to hovedenheter med samme navn i Enhetsregisteret | siden uten aktør blir ny aktør med sitt orgnr, så som E1 |
 
 Koblingen som `monster:fdb-statlige` ga den andre siden av paret, flyttes til den nye aktøren. Lovkoblingene flyttes ikke, for hvilken aktør en
 lov gjelder, avgjøres av vedtaket (§6). Ved neste kjøring er siden som ble delt ut, koblet av denne tjenesten (A0), og paret er E1.
@@ -819,6 +820,47 @@ Myndighet kommer bare fra loven.
    («Oslo politidistrikt», «Sør-Øst politidistrikts»), gir regelen ikke svar, og ordet bindes manuelt. Ord som «Hvert» og «Det» foran
    «politidistrikt» er ikke navn (en lukket liste). Formene skrives av `POST /api/navneformer/generiske/politidistrikt-former`, som forslag
    (`manuelt_foreslatt`), og bare når klassen og § 16 første ledd finnes.
+
+### 11.14 Prosjekteierens avgjørelse 2026-12-11: de fire E4-parene
+
+De fire parene som sto som E4 (§11.11), er avgjort. De er gjort til regler, ikke unntak:
+
+| Regel | Når | Hva skjer | Par |
+|---|---|---|---|
+| E9 | to hovedenheter med samme navn i Enhetsregisteret: den ene siden er aktøren vår, og den andre har sitt eget aktive orgnr med samme registernavn, som ingen aktør har | siden uten aktør blir ny aktør med sitt orgnr, og paret skrives som E1 (`ledes_av`, G `del_av` og R til departementet for en ny etat). Aktøren som står, får typen fra Forvaltningsdatabasen i navnet | Tolletaten: etaten 55150 (880455702) blir ny aktør «Tolletaten», og aktøren vår (974761343, hovedkontoret 1408) får navneformen «Tolletaten (hovedkontor)» |
+| E5 | hovedkontoret er bare en underenhet av etatens aktør i Enhetsregisteret (alle aktive orgnr), eller den ene siden er ingen enhet der (uten orgnr eller bare slettede) og navnet er den andre sidens aktør | én aktør, koblet til begge enhetene i `virksomhet_eksterne_referanser`. Ingen `ledes_av` | Kystverket (974713616 KYSTVERKET ÅLESUND under 874783242; 970237372 slettet 2014), NIBIO (973596438 NIBIO ÅS under 988983837), Hovedredningssentralen (etaten 58068 uten orgnr, hovedkontoret 971390425) |
+| D2 | en enhet (21) i en etat eller et hovedkontor, som Enhetsregisteret bare har som underenheter av den overordnedes aktør | organisatorisk enhet (`aktortype organisatorisk_enhet`) uten orgnr, koblet til enheten, med G `del_av` den overordnede og ingen R | Hovedredningssentralen Nord-Norge (13674, 974042754) og Sør-Norge (13675, 974796112; 971513756 slettet 2020) |
+| D5 | som D2, men en gjeldende lov eller forskrift har enhetens navn | ingenting. Prosjekteieren avgjør om enheten skal være egen aktør | – |
+
+**Navnene for Tolletaten.** Forvaltningsdatabasen kaller begge «Tolletaten», og Enhetsregisteret kaller begge TOLLETATEN. Typen er grunnenheten i
+Forvaltningsdatabasen (10 etat, 11 hovedkontor). Den nye aktøren for etaten får navnet uten type. Aktøren som står, er hovedkontoret, og navneformen
+dens blir «Tolletaten (hovedkontor)». Navneformen beholder id-en, så taggene og koblingene som peker på den, står. Ingen lovkobling flyttes (§6).
+Registernavnet (TOLLETATEN) er urørt på begge.
+
+**Hele orgnr-listen.** Avstemmingen bruker nå alle orgnr enheten har i Forvaltningsdatabasen (`/api/v1/enheter/{id}`), ikke bare det første i uttaket.
+Hovedkontoret til Kystverket har to: 974713616 og 970237372.
+
+**De to sentralene i korpuset.** Ingen gjeldende lov eller forskrift navngir dem. Akuttmedisinforskriften (§§ 4, 14 og 15), forskriften om
+meldeplikt ved sjøulykker (§ 4) og vedtaket om departementsstrukturen 2019 har flertallsformen «hovedredningssentralene». Organisasjonsplanen for
+redningstjenesten (kgl.res.) har «Hovedredningssentralen, avdeling Nord-Norge» og «avdeling Sør-Norge». De blir derfor organisatoriske enheter
+(D2), ikke aktører med R.
+
+**D2 er en regel, og den treffer mer enn sentralene.** I `regelide_test` traff D2 35 enheter (33 i tørrkjøringen, som ikke ser koblingene
+steg 3 skriver), nesten alle i et hovedkontor: avdelingene i Bufdir, divisjonene i Forsvarsmateriell, regionene i Forsvarsbygg, kontorene til
+Statsforvalterens fellestjenester, Teknologirådets sekretariat og andre. D5 holdt tilbake tre som en forskrift navngir: Brann- og
+redningsskolen, Kriminalomsorgens høgskole og utdanningssenter (KRUS) og Det nasjonale statsadvokatembetet.
+
+**Kontrollkjøringen i `regelide_test` 2026-12-11** (alle fem stegene i §11.12, tørt, skrevet og en gang til). Endringen fra kaldkjøringen i §11.11:
+
+| Endepunkt | Skrevet | Endring | Andre kjøring |
+|---|---|---|---|
+| `fdb-juristrettinger` | 4 navneformer | uendret | 0 |
+| `fdb-statlige` | 4 koblinger (A3), 3 nye aktører uten orgnr med navneform, R og kobling | uendret | 0 |
+| `fdb-etat-hovedkontor` | E1 4, E2 6, E4 0, E5 23, E7 4, E8 4, E9 1. 14 nye aktører, 13 `ledes_av`, 13 G `del_av`, 8 R, 6 koblinger og 10 flyttede, 1 navneform med typen | E4 4 → 0, E5 20 → 23, E9 +1 (Tolletaten) | 0, med E1 13 |
+| `fdb-grupper` | 4 klasser, 19 nye aktører, 27 M, 27 R, 35 organisatoriske enheter (D2), 66 koblinger og 38 G `del_av`. D1 4, D5 3 | D2 +35, D1 2 → 4 | 0 |
+| `politidistrikt-former` | 10 navneformer | ny (§11.13) | 0 |
+
+Merknaden om domstolene (§11.13 punkt 1) står på 15 kanter.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 
