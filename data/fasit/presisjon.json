@@ -2065,6 +2065,33 @@
       "merknad": "Bare presisjon, ikke gjenfinning: av 25 ukoblede skjema burde 4 vært koblet (16 %, 4 tvilsomme). Målt på reglene FØR rettingene: regelfila ble rettet etter juristens fire regelforslag (t10 høring, t01 ny plass, SFO, t11–t13 som tillatt gruppe), og den rettede versjonen er ikke målt. Utvalget er stratifisert, så tallet er ikke vektet for alle 393 forslag. Per tjeneste (riktig/feil): t01 6/0, t02 1/0, t03 8/1 (+1 tvilsom), t04 6/0, t05 3/0, t06 6/0, t08 1/1, t09 1/0, t10 0/2, t11 5/0, t12 2/0, t13 1/0, t14 2/0. Vurdert av juristagenten (KI), ikke av et menneske."
     },
     {
+      "id": "skjemakobling-sykt-barn",
+      "navn": "Skjemakoblingen for de kommunale masterne i sykt-barn.json (avlastning, omsorgsstønad, BPA, barnekoordinator, individuell plan; docs/38 §4)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "handling_masterforslag.regel",
+          "prefiks": "skjemaregler:sykt-barn.json"
+        }
+      ],
+      "maling": {
+        "riktige": 33,
+        "n": 33,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.9,
+          1.0
+        ],
+        "dato": "2026-12-11",
+        "kilde": "data/fasit/tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json",
+        "utvalg": "36 av 101 forslag (de tre tvilsomme holdt tilbake), stratifisert per master (avlastning 8, omsorgsstønad 8, BPA 6, barnekoordinator 6, individuell plan 8), frø sykt-barn-skjema-2026-12-11. 3 usikre utenfor nevneren.",
+        "sak": "#561",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Mange kort er samme nasjonale mal i ulike kommuner (alle fem riktige BPA-kort er skjema.no 701198), så utvalget er smalere enn 36 tilsier. De to mønstrene juristen ikke kunne avgjøre («henvisning», «Bu og miljø …») er holdt tilbake i reglene etter målingen; de er ikke målt på nytt. Forslagene står som Venter (maskinelt forslag i KI-sporet), ikke godkjent."
+    },
+    {
       "id": "statsrad-ordlydsregler",
       "navn": "Ordlydsreglene for «statsråd»: lesning per forekomst",
       "art": "monster",
