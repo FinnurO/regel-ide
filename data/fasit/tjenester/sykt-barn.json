@@ -273,7 +273,7 @@
           "id": "krav",
           "tittel": "Krav er satt fram",
           "vilkarstype": "formell",
-          "vurderingstype": "regelbasert",
+          "vurderingstype": "hybrid",
           "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Den gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når søkeren åpenbart ikke har kunnet sette fram krav tidligere, eller trygdens organer har gitt misvisende opplysninger.",
           "hjemler": [
             {
@@ -510,7 +510,7 @@
           "id": "krav",
           "tittel": "Krav er satt fram",
           "vilkarstype": "formell",
-          "vurderingstype": "regelbasert",
+          "vurderingstype": "hybrid",
           "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Den gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når søkeren åpenbart ikke har kunnet sette fram krav tidligere, eller trygdens organer har gitt misvisende opplysninger.",
           "hjemler": [
             {
@@ -771,7 +771,7 @@
           "id": "krav",
           "tittel": "Krav er satt fram",
           "vilkarstype": "formell",
-          "vurderingstype": "regelbasert",
+          "vurderingstype": "hybrid",
           "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Den gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når søkeren åpenbart ikke har kunnet sette fram krav tidligere, eller trygdens organer har gitt misvisende opplysninger.",
           "hjemler": [
             {
@@ -1073,7 +1073,7 @@
           "id": "krav",
           "tittel": "Krav er satt fram",
           "vilkarstype": "formell",
-          "vurderingstype": "regelbasert",
+          "vurderingstype": "hybrid",
           "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Den gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når søkeren åpenbart ikke har kunnet sette fram krav tidligere, eller trygdens organer har gitt misvisende opplysninger.",
           "hjemler": [
             {
@@ -1325,7 +1325,7 @@
           "id": "krav",
           "tittel": "Krav er satt fram",
           "vilkarstype": "formell",
-          "vurderingstype": "regelbasert",
+          "vurderingstype": "hybrid",
           "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Den gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når søkeren åpenbart ikke har kunnet sette fram krav tidligere, eller trygdens organer har gitt misvisende opplysninger.",
           "hjemler": [
             {
@@ -1662,7 +1662,11 @@
         },
         {
           "kilde": "pasientreise",
-          "eid": "§1a/ledd-2"
+          "eid": "§1a/ledd-2/punkt-1"
+        },
+        {
+          "kilde": "pasientreise",
+          "eid": "§1a/ledd-2/punkt-2"
         },
         {
           "kilde": "sphl",
@@ -1689,7 +1693,7 @@
           "rolle": "ansvarlig",
           "kant": {
             "kilde": "pasientreise",
-            "eid": "§26/ledd-1",
+            "eid": "§9/ledd-1/punkt-2",
             "kategori": "K",
             "type": "vedtak",
             "fra": "klasse:helseforetak"
@@ -1697,7 +1701,7 @@
           "ny": {
             "objekt": "vedtak om reisestønad og dekning av utgifter etter pasient- og brukerrettighetsloven § 2-6 og pasientreiseforskriften",
             "kunnskapsstatus": "fortolkning",
-            "begrunnelse": "Forskriften forutsetter at helseforetaket treffer vedtak om reisestønad (§ 9 første ledd bokstav b og § 26 første ledd andre punktum). Juristrunde 1, 2026-12-11.",
+            "begrunnelse": "Forskriften forutsetter at helseforetaket treffer vedtak om reisestønad (§ 9 første ledd bokstav b: «vedtak om reisestønad fra et helseforetak»). Juristrunde 1 og 2, 2026-12-11.",
             "tolkningsargumenter": [
               "kontekst_system"
             ]
@@ -1805,7 +1809,7 @@
           "tittel": "Krav innen seks måneder",
           "beskrivelse": "Kravet settes fram senest seks måneder etter at det tidligst kunne vært satt fram, med unntak opptil tre år.",
           "vilkarstype": "formell",
-          "vurderingstype": "regelbasert",
+          "vurderingstype": "hybrid",
           "hjemler": [
             {
               "kilde": "pasientreise",

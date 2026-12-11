@@ -120,4 +120,58 @@ public class TjenestefasitImportTests
         Assert.Equal("godkjent", (await db.Tjenester.SingleAsync(x => x.Id == t.Id)).Godkjenning);
         Assert.Equal(2, await db.TjenestePremisser.CountAsync(p => p.TjenesteId == t.Id));
     }
+
+    /// <summary>[Ny, pilot sykt barn, 2026-12-11] Spørsmålene: blir vilkårene skrevet på masteren uten eier (samlenivå), med hjemmelen som
+    /// finnes og hullet for den som ikke finnes? Får tjenesten handlingen med kanal og hjemmel, livshendelsen, resultatet og kontaktpunktet?
+    /// Gir en ny kjøring ingen nye kanter, vilkår eller handlinger, og blir et vilkår som er tatt ut av fila historisk (ikke slettet)?
+    /// Er et vilkår på samlenivå skrivebeskyttet i vilkårsregisteret?</summary>
+    [Fact]
+    public async Task Vilkar_handlinger_og_livshendelser_skrives_pa_samleniva_og_er_idempotente()
+    {
+        var (db, o) = await OppsettAsync();
+        await using var _ = db;
+        var rad = o.Fil.Tjenester[0] with
+        {
+            Vilkar =
+            [
+                new("v1", "Testvilkåret", "Beskrivelse.", "materiell", "skjonnsbasert", [new("lov", "§1/ledd-1"), new("lov", "§9/ledd-1")]),
+                new("v2", "Formelt vilkår", null, "formell", "regelbasert", [new("lov", "§2/ledd-1")]),
+            ],
+            Handlinger = [new("Søke om testtjenesten", "soke", "soker", [new("nettsted", "https://example.test/sok")], [new("lov", "§1/ledd-1")])],
+            Livshendelser = ["Alvorlig sykt barn"],
+            Resultat = new TjenestefasitResultat("Vedtak om testtjenesten", "rights"),
+            Kontaktpunkt = "https://example.test/kontakt",
+        };
+        var fil = o.Fil with { Tjenester = [rad] };
+        var import = new TjenestefasitImport(db, new StrukturkantTjeneste(db));
+
+        var forste = await import.ImporterAsync(o.Filnavn, fil, torrkjoring: false, "test");
+
+        Assert.Equal((2, 1), (forste.Tjenester[0].Vilkar, forste.Tjenester[0].Handlinger));
+        var t = await db.Tjenester.SingleAsync(x => x.OppdagelsesKilde == $"fasit:tjenester/{o.Filnavn}:t01");
+        Assert.Equal((["Alvorlig sykt barn"], "Vedtak om testtjenesten", "https://example.test/kontakt"), (t.Livshendelser, t.Output, t.Kontaktpunkt));
+        var vilkar = await db.Vilkar.Where(v => v.TjenesteId == t.Id).OrderBy(v => v.OppdagelsesKilde).ToListAsync();
+        Assert.Equal(2, vilkar.Count);
+        Assert.All(vilkar, v => Assert.Null(v.VirksomhetId));
+        Assert.Equal($"fasit:tjenester/{o.Filnavn}:t01:v1", vilkar[0].OppdagelsesKilde);
+        Assert.Contains($"{o.Eli}/§1/ledd-1", vilkar[0].JuridiskGrunnlagJson);
+        Assert.DoesNotContain("§9/ledd-1", vilkar[0].JuridiskGrunnlagJson); // noden finnes ikke: hull, ikke gjettet
+        Assert.Contains(t.KjenteHull, h => h.StartsWith("Vilkår v1:") && h.Contains("§9/ledd-1"));
+        var handling = await db.Handlinger.SingleAsync(h => h.TjenesteId == t.Id);
+        Assert.Contains("https://example.test/sok", handling.KanalerJson);
+        Assert.Equal([$"{o.Eli}/§1/ledd-1"], await db.HandlingRegelverksreferanser.Where(r => r.HandlingId == handling.Id).Select(r => r.TilEid).ToListAsync());
+
+        // Vilkåret på samlenivå kan ikke endres i vilkårsregisteret (bare fasitimporten skriver det).
+        await Assert.ThrowsAsync<ArgumentException>(() => new VilkarregisterTjeneste(db).SettStatusAsync(vilkar[0].Id, "validert", "test"));
+
+        // Ny kjøring med v2 tatt ut: ingen nye kanter, ingen nye rader, v2 blir historisk.
+        var andreFil = fil with { Tjenester = [rad with { Vilkar = [rad.Vilkar![0]] }] };
+        var andre = await import.ImporterAsync(o.Filnavn, andreFil, torrkjoring: false, "test");
+        Assert.Equal(0, andre.NyeKanter);
+        db.ChangeTracker.Clear();
+        Assert.Equal(1, await db.Vilkar.CountAsync(v => v.TjenesteId == t.Id && v.Entitetsstatus == "gjeldende"));
+        Assert.Equal("historisk", (await db.Vilkar.SingleAsync(v => v.Id == vilkar[1].Id)).Entitetsstatus);
+        Assert.Equal(1, await db.Handlinger.CountAsync(h => h.TjenesteId == t.Id && h.Entitetsstatus == "gjeldende"));
+        Assert.Equal(1, await db.HandlingRegelverksreferanser.CountAsync(r => r.HandlingId == handling.Id));
+    }
 }

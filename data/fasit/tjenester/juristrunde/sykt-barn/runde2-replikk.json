@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pasientreiser/ansvarlig-1",
+    "replikk": "godtar",
+    "tekst": "Jeg godtar svaret. Innvendingen i runde 1 var at vedtaksorganet og sørge-for-ansvaret manglet, ikke at P betaling var feil. Jeg kalte betalingsplikten «en rimelig lesning» av § 25 tredje ledd. Nå står alle tre premissene: F sorge_for (spesialisthelsetjenesteloven § 2-1 a første ledd nr. 6), K vedtak (helseforetaket) og P betaling (det regionale helseforetaket). At betaling og avgjørelse er ulike disposisjoner, er i tråd med docs/33 §4.5. At klassene står som hull til aktørkøen har opprettet dem, er riktig håndtering. En gjenværende merknad på K vedtak-kortet (ansvarlig-2) gjelder bare hjemmelsstedet: § 9 første ledd bokstav b er bedre enn § 26 første ledd, som jeg selv foreslo.",
+    "kilder": [
+      {
+        "ref": "pasientreiseforskriften § 25 tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pasientreiseforskriften § 9 første ledd bokstav b",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "spesialisthelsetjenesteloven § 2-1 a første ledd nr. 6",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/33 §4.5",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "barnekoordinator/ansvarlig-1",
+    "replikk": "godtar",
+    "tekst": "Jeg godtar svaret. Kortet mitt var «kontroller», ikke en innvending. Modellererens argument avgjør spørsmålet: undertypene i oppnevningsfamilien (valg, ansettelse, utpeking, oppnevning, utnevning, konstitusjon) gjelder posisjoner i forvaltningen. Hvilken ansatt kommunen gir oppgaven barnekoordinator, er intern arbeidsfordeling uten virkning for familien utad. Det familien har krav på, er at funksjonen ytes, og det er en oppgave (F sorge_for). Om avgjørelsen er et enkeltvedtak, trenger ikke avgjøres for strukturen, fordi pbrl. § 7-2 første ledd gir klage over både «enkeltvedtaket eller avgjørelsen».",
+    "kilder": [
+      {
+        "ref": "hol. § 7-2 a første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pbrl. § 7-2 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/33 §4.3 (#352 punkt 1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  }
+]

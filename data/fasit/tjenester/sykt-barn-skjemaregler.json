@@ -1,0 +1,20 @@
+{
+  "fasit": "sykt-barn.json",
+  "juristrunde": "Ikke målt av juristagenten. Modellereren gikk gjennom alle forslagene i tørrkjøringen mot testkopien 2026-12-11 (docs/38 §4); tallet står der.",
+  "beskrivelse": "[Ny, pilot sykt barn, prosjekteierens avgjørelse 2026-12-11] Regler som foreslår å knytte kommunenes skjema (handlinger fra importen av kommunale tjenester, kildetype kommune_tjeneste, under samletjenestene «Kommunale skjema — X») til de kommunale mastertjenestene i sykt-barn.json. Samme mekanisme som barnehageloven-skjemaregler.json (SkjemakoblingTjeneste): bare navnet leses, konteksten må stå i navnet, og et skjema som passer flere tjenester som ikke er en tillatt gruppe, blir stående ukoblet. Skjema for den som vil bli avlaster eller støttekontakt, timelister, rapporter og evalueringer er ikke søknader fra familien og utelates. Generelle skjema («Søknad om helse- og omsorgstjenester») nevner ingen av tjenestene og kobles ikke (ingen gjetting, CLAUDE.md §8). Alt skrives som forslag med grunnlag; godkjenningen knytter skjemaet til kommunens instans av masteren (docs/17 §5.3).",
+  "kontekst": "avlast|omsorgsst(ø|o)nad|omsorgsl(ø|o)nn|brukerstyrt|brukarstyrt|(^|[^a-zæøå])bpa([^a-zæøå]|$)|barnekoordinator|individuell(e)? plan",
+  "kontekst_bare_kategori_utelat": null,
+  "utelat_alltid": [
+    "(å|aa) bli |ønske om å bli|ønsker å bli|^bli |meld deg som",
+    "avlastningshjem|avlastingsheim|avlastnings- og besøkshjem|besøkshjem|familieavlaster|private avlastere|privat avlast|individuell avlaster|skjemapakke",
+    "timeliste|rapport|evaluering|registrering|utbetaling|tilsetting|barnevern|søknad om arbeid"
+  ],
+  "tillatte_par": [["avlastning", "omsorgsstonad", "bpa"], ["barnekoordinator", "individuell-plan"]],
+  "regler": [
+    {"tjeneste": "avlastning", "inkluder": ["avlast"], "utelat": []},
+    {"tjeneste": "omsorgsstonad", "inkluder": ["omsorgsst(ø|o)nad", "omsorgsl(ø|o)nn"], "utelat": []},
+    {"tjeneste": "bpa", "inkluder": ["brukerstyrt", "brukarstyrt", "(^|[^a-zæøå])bpa([^a-zæøå]|$)"], "utelat": []},
+    {"tjeneste": "barnekoordinator", "inkluder": ["barnekoordinator"], "utelat": []},
+    {"tjeneste": "individuell-plan", "inkluder": ["individuell(e)? plan"], "utelat": []}
+  ]
+}
