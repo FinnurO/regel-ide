@@ -149,7 +149,8 @@ public class TjenestefasitImportTests
 
         Assert.Equal((2, 1), (forste.Tjenester[0].Vilkar, forste.Tjenester[0].Handlinger));
         var t = await db.Tjenester.SingleAsync(x => x.OppdagelsesKilde == $"fasit:tjenester/{o.Filnavn}:t01");
-        Assert.Equal((["Alvorlig sykt barn"], "Vedtak om testtjenesten", "https://example.test/kontakt"), (t.Livshendelser, t.Output, t.Kontaktpunkt));
+        Assert.Equal(["Alvorlig sykt barn"], t.Livshendelser);
+        Assert.Equal(("Vedtak om testtjenesten", "https://example.test/kontakt"), (t.Output, t.Kontaktpunkt));
         var vilkar = await db.Vilkar.Where(v => v.TjenesteId == t.Id).OrderBy(v => v.OppdagelsesKilde).ToListAsync();
         Assert.Equal(2, vilkar.Count);
         Assert.All(vilkar, v => Assert.Null(v.VirksomhetId));
