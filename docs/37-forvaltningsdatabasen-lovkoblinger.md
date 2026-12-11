@@ -861,7 +861,7 @@ Bufdir) ikke blir oppføring, men er koblet til den overordnede.
 | `fdb-juristrettinger` | 4 navneformer | uendret | 0 |
 | `fdb-statlige` | 4 koblinger (A3), 3 nye aktører uten orgnr med navneform, R og kobling | uendret | 0 |
 | `fdb-etat-hovedkontor` | E1 4, E2 6, E4 0, E5 23, E7 4, E8 4, E9 1. 14 nye aktører, 13 `ledes_av`, 13 G `del_av`, 8 R, 6 koblinger og 10 flyttede, 1 navneform med typen | E4 4 → 0, E5 20 → 23, E9 +1 (Tolletaten) | 0, med E1 13 |
-| `fdb-grupper` | 4 klasser, 19 nye aktører, 27 M, 27 R, 35 organisatoriske enheter (D2), 66 koblinger og 38 G `del_av`. D1 4, D5 3 | D2 +35, D1 2 → 4 | 0 |
+| `fdb-grupper` | 4 klasser, 19 nye aktører, 27 M, 27 R; enheter i etat: D1 4, D2 2 (organisatoriske enheter), D5 3 (nye aktører uten orgnr), D6 34 (koblinger til den overordnede). 70 koblinger og 8 G `del_av` | D1 2 → 4, D2 2, D5 3, D6 34 (kontrollkjøringen etter innstrammingen; den første versjonen av D2 ga 35 organisatoriske enheter) | 0 |
 | `politidistrikt-former` | 10 navneformer | ny (§11.13) | 0 |
 
 Merknaden om domstolene (§11.13 punkt 1) står på 15 kanter.
