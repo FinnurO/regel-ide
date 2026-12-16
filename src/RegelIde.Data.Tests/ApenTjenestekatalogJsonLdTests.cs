@@ -8,6 +8,8 @@ namespace RegelIde.Data.Tests;
 /// mulig resultat)? Peker kompetent organ på organisasjonskatalogen når orgnr finnes, og på en klasse-IRI ellers? Peker hjemmelen på ELI-en
 /// ned på paragraf, med leddet i ri:eId og en lesbar henvisning? Står klageinstansen og vilkårene med hjemmel i utvidelsen? Har filene versjon,
 /// dato og lisensen NLOD 2.0 fra EUs liste? Er livshendelsen typet i Digdirs vokabular? Gir samme inndata samme filer?
+/// [Utvidet, #566, 2026-12-16] Får en konsument alle tjenestene i én fil? Er alle IRI-ene gyldige URI-er? Har tjenesten en kort, stabil
+/// dct:identifier lik filnavnet? Svarer IRI-ene til livshendelsen og klassene (de har en side med de samme dataene)?
 /// </summary>
 public class ApenTjenestekatalogJsonLdTests
 {
@@ -57,7 +59,7 @@ public class ApenTjenestekatalogJsonLdTests
     public void Gir_en_fil_per_tjeneste_og_katalogen()
     {
         var (fil, tjenester) = Oppsett();
-        Assert.Equal(["avlastning.jsonld", "catalog.jsonld", "pleiepenger.jsonld"], ApenTjenestekatalogJsonLd.Bygg(fil, tjenester, Valg).Keys);
+        Assert.Equal(["avlastning.jsonld", "catalog-full.jsonld", "catalog.jsonld", "pleiepenger.jsonld"], ApenTjenestekatalogJsonLd.Bygg(fil, tjenester, Valg).Keys);
     }
 
     [Fact]
@@ -66,7 +68,8 @@ public class ApenTjenestekatalogJsonLdTests
         var t = Fil("pleiepenger.jsonld");
         Assert.NotNull(t["@context"]);
         Assert.Equal("cpsv:PublicService", (string?)t["@type"]);
-        Assert.Equal("https://finnuro.github.io/regel-ide/katalog/tjenester/pleiepenger.jsonld", (string?)t["dct:identifier"]);
+        Assert.Equal("https://finnuro.github.io/regel-ide/katalog/tjenester/pleiepenger.jsonld", (string?)t["@id"]);
+        Assert.Equal("pleiepenger", (string?)t["dct:identifier"]); // [ENDRET, #566] den korte id-en, lik filnavnet
         Assert.Equal("nb", (string?)t["dct:title"]!["@language"]);
         Assert.Equal("Erstatter tapt inntekt.", (string?)t["dct:description"]!["@value"]);
         Assert.Equal("1.0.0", (string?)t["owl:versionInfo"]);
@@ -103,11 +106,13 @@ public class ApenTjenestekatalogJsonLdTests
     {
         var t = Fil("pleiepenger.jsonld");
         var paragrafer = t["cv:hasLegalResource"]!.AsArray().Select(x => (string?)x!["@id"]).ToList();
-        Assert.Contains($"{Ftrl}/§9-10", paragrafer);
-        Assert.Contains($"{Ftrl}/§21-12", paragrafer); // premissenes hjemler er med
-        var p910 = t["cv:hasLegalResource"]!.AsArray().First(x => (string?)x!["@id"] == $"{Ftrl}/§9-10")!;
+        // [ENDRET, #566] «§» er prosentkodet: IRI-en er en gyldig URI.
+        Assert.Contains($"{Ftrl}/%C2%A79-10", paragrafer);
+        Assert.Contains($"{Ftrl}/%C2%A721-12", paragrafer); // premissenes hjemler er med
+        var p910 = t["cv:hasLegalResource"]!.AsArray().First(x => (string?)x!["@id"] == $"{Ftrl}/%C2%A79-10")!;
         Assert.Equal(["§9-10/ledd-1", "§9-10/ledd-2"], p910["ri:eId"]!.AsArray().Select(x => (string?)x));
-        Assert.Equal("https://lovdata.no/lov/1997-02-28-19/§9-10", (string?)p910["rdfs:seeAlso"]!["@id"]);
+        Assert.Equal("https://lovdata.no/lov/1997-02-28-19/%C2%A79-10", (string?)p910["rdfs:seeAlso"]!["@id"]);
+        Assert.Equal($"{Ftrl}/%C2%A79-10", (string?)t["ri:hjemmel"]![0]!["cv:hasLegalResource"]!["@id"]); // samme IRI som ressursen, så den slås opp
         Assert.Equal("https://data.norge.no/vocabulary/legal-resource-type#act", (string?)p910["dct:type"]!["@id"]);
         Assert.Equal("folketrygdloven § 9-10 første ledd", (string?)t["ri:hjemmel"]![0]!["ri:henvisning"]!["@value"]);
     }
@@ -161,6 +166,117 @@ public class ApenTjenestekatalogJsonLdTests
         var b = ApenTjenestekatalogJsonLd.Bygg(fil, tjenester, Valg).ToDictionary(x => x.Key, x => ApenTjenestekatalogJsonLd.Serialiser(x.Value));
         Assert.Equal(a, b);
         Assert.Contains("«", ApenTjenestekatalogJsonLd.Serialiser(new JsonObject { ["x"] = "«ø»" })); // ekte UTF-8, ikke \\uXXXX
+    }
+
+    // [Ny, #566] Én fil med alt: samme katalog som catalog.jsonld, men med hele tjenestene innbakt.
+    [Fact]
+    public void Den_samlede_fila_er_katalogen_med_hele_tjenestene_innbakt()
+    {
+        var (fil, tjenester) = Oppsett();
+        var filer = ApenTjenestekatalogJsonLd.Bygg(fil, tjenester, Valg);
+        var samlet = filer[ApenTjenestekatalogJsonLd.SamletFil];
+        var katalog = filer["catalog.jsonld"];
+        Assert.Equal("catalog-full.jsonld", ApenTjenestekatalogJsonLd.SamletFil);
+        Assert.Equal(((string?)katalog["@id"], (string?)katalog["@type"]), ((string?)samlet["@id"], (string?)samlet["@type"]));
+        Assert.NotNull(samlet["@context"]);
+        var innbakt = samlet["dcatno:containsService"]!.AsArray().Select(x => x!.AsObject()).ToList();
+        Assert.Equal(katalog["dcatno:containsService"]!.AsArray().Select(x => (string?)x!["@id"]), innbakt.Select(x => (string?)x["@id"]));
+        foreach (var t in innbakt)
+        {
+            // Hele tjenestenoden, lik tjenestefila bortsett fra @context, som katalogens gjelder.
+            var tjenestefil = filer[$"{(string?)t["dct:identifier"]}.jsonld"].DeepClone().AsObject();
+            tjenestefil.Remove("@context");
+            Assert.Null(t["@context"]);
+            Assert.True(JsonNode.DeepEquals(tjenestefil, t));
+        }
+        // Resten av katalogen er den samme, så triplene fra de to filene ikke strider mot hverandre.
+        var a = samlet.DeepClone().AsObject(); a.Remove("dcatno:containsService");
+        var b = katalog.DeepClone().AsObject(); b.Remove("dcatno:containsService");
+        Assert.True(JsonNode.DeepEquals(a, b));
+    }
+
+    // [Ny, #566] Ingen IRI med tegn som ikke er lov i en URI, i noen av filene.
+    [Fact]
+    public void Alle_IRI_ene_er_gyldige_URI_er()
+    {
+        var (fil, tjenester) = Oppsett();
+        var iri = new List<string>();
+        void Samle(JsonNode? n)
+        {
+            switch (n)
+            {
+                case JsonObject o:
+                    foreach (var (k, v) in o)
+                    {
+                        if (k == "@id" && v is JsonValue s) iri.Add((string)s!);
+                        else if (k != "@context") Samle(v);
+                    }
+                    break;
+                case JsonArray a:
+                    foreach (var x in a) Samle(x);
+                    break;
+            }
+        }
+        foreach (var f in ApenTjenestekatalogJsonLd.Bygg(fil, tjenester, Valg).Values) Samle(f);
+        Assert.Contains(iri, x => x.Contains("%C2%A7", StringComparison.Ordinal));
+        Assert.All(iri, x =>
+        {
+            Assert.Matches("^[A-Za-z0-9\\-._~:/?#\\[\\]@!$&'()*+,;=%]+$", x);
+            Assert.True(Uri.TryCreate(x, UriKind.Absolute, out _), x);
+        });
+    }
+
+    [Theory]
+    [InlineData("https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10", "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10")]
+    [InlineData("https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10", "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10")] // kodes ikke på nytt
+    [InlineData("https://eksempel.no/a b/ø?x=æ#å", "https://eksempel.no/a%20b/%C3%B8?x=%C3%A6#%C3%A5")]
+    [InlineData("https://eksempel.no/100%", "https://eksempel.no/100%25")] // en løs «%» er ikke en kode
+    [InlineData("https://eksempel.no/x<y>{z}|^`\\\"", "https://eksempel.no/x%3Cy%3E%7Bz%7D%7C%5E%60%5C%22")]
+    [InlineData("https://www.nav.no/pleiepenger-barn", "https://www.nav.no/pleiepenger-barn")]
+    public void SomUri_prosentkoder_det_som_ikke_er_lov_i_en_URI(string inn, string ut) => Assert.Equal(ut, ApenTjenestekatalogJsonLd.SomUri(inn));
+
+    // [Ny, #566] Id-en er filnavnet og dct:identifier, så den må være en slug.
+    [Fact]
+    public void En_tjeneste_id_som_ikke_er_en_slug_avvises()
+    {
+        var (fil, tjenester) = Oppsett();
+        var feil = tjenester[0] with { Id = "Pleie penger" };
+        Assert.Throws<ArgumentException>(() => ApenTjenestekatalogJsonLd.Bygg(fil, [feil], Valg));
+    }
+
+    // [Ny, #566] IRI-ene til livshendelsen og klassene svarte 404. Nå har hver en side på den adressen (Pages gir x.html for x), med de samme
+    // dataene som JSON-LD.
+    [Fact]
+    public void Livshendelsen_og_klassene_har_en_side_pa_IRI_en_sin()
+    {
+        var (fil, tjenester) = Oppsett();
+        var filer = ApenTjenestekatalogJsonLd.Bygg(fil, tjenester, Valg);
+        var sider = ApenTjenestekatalogJsonLd.Sider(fil, tjenester, Valg);
+        Assert.Equal(["aktorer/klasse/kommune.html", "livshendelser/alvorlig-sykt-barn.html"], sider.Keys);
+
+        // Hver IRI i filene som peker inn i katalogmappa, har en side eller en fil.
+        var iri = filer.Values.SelectMany(f => System.Text.RegularExpressions.Regex.Matches(ApenTjenestekatalogJsonLd.Serialiser(f), "\"@id\": \"([^\"#]+)")
+                .Select(m => m.Groups[1].Value))
+            .Where(x => x.StartsWith(Valg.BasisUrl, StringComparison.Ordinal)).Select(x => Uri.UnescapeDataString(x[Valg.BasisUrl.Length..])).Distinct().ToList();
+        Assert.Contains("aktorer/klasse/kommune", iri);
+        Assert.Contains("livshendelser/alvorlig-sykt-barn", iri);
+        // "" er foaf:homepage, katalogmappa selv, som har den håndskrevne index.html.
+        Assert.All(iri.Where(x => x.Length > 0), x => Assert.True(filer.ContainsKey(x) || sider.ContainsKey(x + ".html"), x));
+
+        var kommune = sider["aktorer/klasse/kommune.html"];
+        Assert.Contains("<link rel=\"canonical\" href=\"https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune\">", kommune);
+        Assert.Contains("href=\"../../../../assets/css/site.css\"", kommune); // nettstedets rot fra aktorer/klasse/
+        Assert.Contains("href=\"../../avlastning.jsonld\"", kommune);
+        var data = JsonNode.Parse(System.Text.RegularExpressions.Regex.Match(kommune, "<script type=\"application/ld\\+json\">(.*?)</script>",
+            System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value)!;
+        Assert.Equal(("https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune", "cv:PublicOrganisation", "klasse"),
+            ((string?)data["@id"], (string?)data["@type"], (string?)data["ri:aktortype"]));
+        Assert.NotNull(data["@context"]);
+
+        var livshendelse = sider["livshendelser/alvorlig-sykt-barn.html"];
+        Assert.Contains("href=\"../pleiepenger.jsonld\"", livshendelse);
+        Assert.Contains("href=\"../../../assets/css/site.css\"", livshendelse);
+        Assert.Contains("cv:LifeEvent", livshendelse);
     }
 
     [Theory]
