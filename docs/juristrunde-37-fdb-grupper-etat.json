@@ -1,0 +1,732 @@
+{
+ "tema": "docs/37 §11.8–11.10, prosjekteierens avgjørelse 2026-12-10: enheter i gruppe som klasse, etat og hovedkontor",
+ "inndata": {
+  "oppdrag": "Prosjekteierens avgjørelse 2026-12-10 (docs/37 §11.6 punkt 2 og 3 i repoet C:/Users/jsf/source/regel-ide-fdbgrupper): enheter i gruppe skal bli klasse med medlemmer slik statsforvalterne er modellert (docs/20), og etat og hovedkontor skal bli to aktører med en kobling der direktoratet leder etaten. Alt skrives som maskinelle forslag. Forvaltningsdatabasen er aldri hjemmel (CLAUDE.md §24). Lovkoblinger til aktørene flyttes ikke; hvilken aktør en lov gjelder avgjøres av vedtaket.",
+  "kort": [
+   {
+    "id": "g1",
+    "tema": "klasse fra gruppe",
+    "foreslatt": {
+     "kategori": "klasse (nodebegrep)",
+     "term": "Lagmannsrettene",
+     "hjemmel": null,
+     "kunnskapsstatus": "eksternt_dokumentert",
+     "utenfor": "Forvaltningsdatabasen (Sikt), gruppe 55330 «Lagmannsrettene», grunnenhet 20 (regional gruppe), nærmeste overordnede Domstoladministrasjonen",
+     "medlemmer_M_medlem_av": [
+      "Agder lagmannsrett",
+      "Borgarting lagmannsrett",
+      "Eidsivating lagmannsrett",
+      "Frostating lagmannsrett",
+      "Gulating lagmannsrett",
+      "Hålogaland lagmannsrett"
+     ]
+    }
+   },
+   {
+    "id": "g2",
+    "tema": "klasse fra gruppe",
+    "foreslatt": {
+     "kategori": "klasse (nodebegrep)",
+     "term": "Statlige høgskoler",
+     "hjemmel": null,
+     "kunnskapsstatus": "eksternt_dokumentert",
+     "utenfor": "Forvaltningsdatabasen, gruppe 55001 «Statlige høgskoler», nasjonal gruppe under Kunnskapsdepartementet, tilknytningsform 31 (forvaltningsorgan med særskilte fullmakter)",
+     "medlemmer_M_medlem_av": [
+      "Høgskulen på Vestlandet",
+      "Høgskulen i Volda (ny aktør)",
+      "Høgskolen i Østfold (ny aktør)",
+      "Samisk høgskole / Sámi allaskuvla (ny aktør)"
+     ]
+    }
+   },
+   {
+    "id": "g3",
+    "tema": "klasse fra gruppe",
+    "foreslatt": {
+     "kategori": "klasse (nodebegrep)",
+     "term": "Politi- og lensmannsdistrikter",
+     "hjemmel": null,
+     "kunnskapsstatus": "eksternt_dokumentert",
+     "utenfor": "Forvaltningsdatabasen, gruppe 13621, regional gruppe, nærmeste overordnede Politidirektoratet",
+     "medlemmer_M_medlem_av": [
+      "de 12 politidistriktene (Agder, Finnmark, Innlandet, Møre og Romsdal, Nordland, Oslo, Sør-Vest, Sør-Øst, Troms, Trøndelag, Vest, Øst), alle nye aktører med registernavnet fra Enhetsregisteret"
+     ]
+    }
+   },
+   {
+    "id": "g4",
+    "tema": "klasse fra gruppe",
+    "foreslatt": {
+     "kategori": "klasse (nodebegrep)",
+     "term": "Politiets særorgan",
+     "hjemmel": null,
+     "kunnskapsstatus": "eksternt_dokumentert",
+     "utenfor": "Forvaltningsdatabasen, gruppe 13682, regional gruppe, nærmeste overordnede Politidirektoratet",
+     "medlemmer_M_medlem_av": [
+      "Kripos (ny)",
+      "Politiets utlendingsenhet (ny)",
+      "Politihøgskolen (ny)",
+      "Utrykningspolitiet (ny)",
+      "Økokrim (finnes)"
+     ]
+    }
+   },
+   {
+    "id": "g5",
+    "tema": "gruppe uten ny klasse",
+    "foreslatt": {
+     "gruppe": "Statsforvalteren (13600)",
+     "modellering": "ingen ny klasse; de ti embetene er alt M medlem_av klassen «statsforvalter» (hjemmel kgl.res. 18. desember 2020 nr. 2867 punkt 1)"
+    }
+   },
+   {
+    "id": "g6",
+    "tema": "enhet i etat, ikke gruppe",
+    "foreslatt": {
+     "enhet": "Forsvarets høgskole (5632)",
+     "modellering": "ingen klasse: Forvaltningsdatabasen har den som enhet direkte i etaten Forsvarets militære organisasjon, ikke i en gruppe"
+    }
+   },
+   {
+    "id": "g7",
+    "tema": "grupper uten klasse",
+    "foreslatt": {
+     "modellering": "ingen klasse for grupper der færre enn to medlemmer er egne hovedenheter i Enhetsregisteret eller aktører hos oss: NAV-kontorene, skattekontorene, regionkontorer, divisjoner, Namsfogdene (namsfogdkontorene er underenheter av politidistriktene), Konfliktrådene, Sivilforsvarsdistriktene m.fl. Grupper uten enkeltmedlemmer i registeret (Tingretter, Jordskifterettene) får heller ingen klasse."
+    }
+   },
+   {
+    "id": "e1",
+    "tema": "etat og hovedkontor",
+    "foreslatt": {
+     "kategori": "R",
+     "type": "ledes_av",
+     "fra": "Skatteetaten (SKATTEETATEN 974761076, finnes)",
+     "til": "Skattedirektoratet (ny aktør uten orgnr; 996250318 er slettet i Enhetsregisteret)",
+     "utenfor": "Forvaltningsdatabasen: Skattedirektoratet er hovedkontor (grunnenhet 11) i etaten Skatteetaten",
+     "kunnskapsstatus": "eksternt_dokumentert"
+    }
+   },
+   {
+    "id": "e2",
+    "tema": "etat og hovedkontor",
+    "foreslatt": {
+     "kategori": "R",
+     "type": "ledes_av",
+     "fra": "Politi- og lensmannsetaten (ny aktør POLITIET 915429785, navneform «Politi- og lensmannsetaten»)",
+     "til": "Politidirektoratet (finnes, 982531950)",
+     "utenfor": "Forvaltningsdatabasen: Politidirektoratet er hovedkontor i Politi- og lensmannsetaten",
+     "kunnskapsstatus": "eksternt_dokumentert"
+    }
+   },
+   {
+    "id": "e3",
+    "tema": "etat og hovedkontor",
+    "foreslatt": {
+     "kategori": "R",
+     "type": "ledes_av",
+     "fra": "Domstolsetaten (ny aktør DOMSTOLENE I NORGE 984195796, orgform STAT, navneform «Domstolsetaten»)",
+     "til": "Domstoladministrasjonen (finnes, 926721720)",
+     "utenfor": "Forvaltningsdatabasen: Domstoladministrasjonen er hovedkontor i Domstolsetaten",
+     "kunnskapsstatus": "eksternt_dokumentert"
+    }
+   },
+   {
+    "id": "e4",
+    "tema": "etat og hovedkontor",
+    "foreslatt": {
+     "kategori": "R",
+     "type": "ledes_av",
+     "fra": "Den høyere påtalemyndighet (ny aktør DEN HØYERE PÅTALEMYNDIGHET 979529805)",
+     "til": "Riksadvokaten (ny aktør RIKSADVOKATEN 971524758)",
+     "utenfor": "Forvaltningsdatabasen: Riksadvokaten er hovedkontor i etaten Den høyere påtalemyndighet",
+     "kunnskapsstatus": "eksternt_dokumentert"
+    }
+   },
+   {
+    "id": "e5",
+    "tema": "etat og hovedkontor som ikke deles",
+    "foreslatt": {
+     "modellering": "26 par der hovedkontorets orgnr er en underenhet av etaten i Enhetsregisteret (f.eks. Statens vegvesen/Vegdirektoratet, Arbeids- og velferdsetaten/Arbeids- og velferdsdirektoratet, Bufetat/Bufdir, Kriminalomsorgen/Kriminalomsorgsdirektoratet) får ingen ny aktør og ingen ledes_av; de står som én aktør hos oss. 6 par med samme orgnr (Helsedirektoratet, Nasjonalbiblioteket m.fl.) og 6 par der en side ikke kan avstemmes sikkert (Kystverket, Tolletaten, Hovedredningssentralen m.fl.) heller ikke."
+    }
+   }
+  ]
+ },
+ "runde1": [
+  {
+   "id": "g1",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Klassen har hjemmel i korpus, så hjemmel = null og eksternt_dokumentert lar Forvaltningsdatabasen bære en klasse som loven selv definerer (CLAUDE.md §24). «lagmannsrettene» står i Grl. § 87 første ledd og domstolloven § 1 første ledd nr. 2. Medlemmene følger av inndelingsforskriften § 10 første ledd med navneregelen fra #345, og de seks stemmer med FdB-gruppen 55330 (kontrollert). Termen bør være entall som de andre klassene («kommune», «statsforvalter»). FdBs «nærmeste overordnede Domstoladministrasjonen» må ikke bli noen kant: DA har bare den sentrale administrasjonen (domstolloven § 33 første ledd), og Grl. §§ 91 og 95 annet ledd krever uavhengige domstoler.",
+   "retting": {
+    "term": "lagmannsrett",
+    "hjemmel": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§1/ledd-1/punkt-2 (også Grl. § 87 første ledd)",
+    "kunnskapsstatus": "tekstfunn",
+    "utenfor": "FdB-gruppe 55330 bare som ekstern bekreftelse av medlemslisten; medlemskapet har hjemmel i FOR-2021-01-22-163 § 10 første ledd med navneregelen (#345)"
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§1/ledd-1/punkt-2",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1814/05/17/nor/§87/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§10/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§33/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "Forvaltningsdatabasen (Sikt), enhet 55330, lest 2026-12-10 via forvaltningsdatabasen-api.sikt.no/api/v1/enheter/55330. Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Aldri hjemmel.",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "«Statlige høgskoler» er en administrativ gruppe i FdB (laget 1994 av distrikts-, ingeniør- og sosialhøgskoler osv.), ikke en rettslig kategori. Loven bruker «statlige universiteter og høyskoler» (uhl. 2024 §§ 2-5, 2-6, 3-1 femte ledd, 7-4), og Kongen avgjør institusjonskategorien (universitet, vitenskapelig høyskole, høyskole) etter § 3-1 første ledd. Med FdBs fire medlemmer blir det som gjelder klassen distributivt, feil: NHH, NIH, NMH, AHO, KHiO og Høgskolen i Molde (alle forslag hos oss), Politihøgskolen og Forsvarets høgskole (akkreditert høyskole, jf. FOR-2026-08-21-1658 § 2-11) faller utenfor. Klassen må avgrenses etter loven. FdB-gruppen er ikke uttømmende og kan bare bekrefte.",
+   "retting": {
+    "term": "statlig høyskole (statlig institusjon i kategorien høyskole eller vitenskapelig høyskole, uhl. § 3-1 første ledd); vurder om klassen heller skal være lovens «statlige universiteter og høyskoler»",
+    "hjemmel": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§3-1/ledd-1",
+    "kunnskapsstatus": "fortolkning",
+    "utenfor": "Medlemskap etter Kongens kategorivedtak per institusjon (ikke kontrollert i korpus); FdB-gruppe 55001 bare som ekstern bekreftelse",
+    "medlemmer_M_medlem_av": [
+     "de fire fra FdB-gruppen",
+     "pluss øvrige statlige høyskoler og vitenskapelige høyskoler etter kategorivedtaket, blant dem Politihøgskolen og Forsvarets høgskole (kontroller hver mot vedtaket)"
+    ]
+   },
+   "ny_rad": null,
+   "implementeringsstatus": "bygget",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§3-1/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§3-1/ledd-5",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§2-5/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "https://lovdata.no/eli/forskrift/2026/08/21/1658/nor/§2-11/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "Kongens vedtak om institusjonskategori for den enkelte høyskolen",
+     "funksjon": "ikke_funnet"
+    },
+    {
+     "ref": "Forvaltningsdatabasen (Sikt), enhet 55001, lest 2026-12-10 via forvaltningsdatabasen-api.sikt.no/api/v1/enheter/55001. Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Aldri hjemmel.",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Termen er FdBs, ikke lovens. Lensmannsdistrikt finnes ikke i politiloven. Politiloven § 16 første ledd sier: «Riket inndeles i politidistrikter med en politimester som sjef for hvert distrikt. Inndelingen fastsettes av Kongen.» Klassen er altså «politidistrikt» og har tekstfunn som hjemmel. Medlemskapet følger av Kongens inndelingsvedtak, men vedtaket med de 12 navnene fant jeg ikke i korpuset. De 12 (FdB-gruppe 13621, kontrollert, hver med eget orgnr) er organisatoriske enheter i politiet, ikke selvstendige organer. Kompetansen ligger hos politimesteren (rolle). FdBs «nærmeste overordnede Politidirektoratet» skal ikke bli administrativt_underordnet. Direktoratets styring er delegert (politiloven § 15 første ledd), og FOR-2014-11-04-1430 annet ledd gjengir den bare som premiss. Kanten til etaten mangler.",
+   "retting": {
+    "term": "politidistrikt",
+    "hjemmel": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§16/ledd-1",
+    "kunnskapsstatus": "tekstfunn",
+    "utenfor": "Medlemskap etter Kongens inndelingsvedtak (ikke funnet i korpus); FdB-gruppe 13621 som ekstern bekreftelse"
+   },
+   "ny_rad": {
+    "kategori": "G",
+    "type": "del_av",
+    "fra": "hvert av de 12 politidistriktene (aktortype organisatorisk_enhet)",
+    "til": "politiet (aktøren i e2)",
+    "hjemmel": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§16/ledd-1",
+    "kunnskapsstatus": "fortolkning",
+    "merknad": "[slutning] teksten sier at riket inndeles i distrikter med politimester som sjef, ikke ordrett at distriktet er en del av etaten"
+   },
+   "implementeringsstatus": "bygget",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§16/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§15/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "https://lovdata.no/eli/forskrift/2014/11/04/1430/nor/ledd-2",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "Kongens vedtak om inndeling i 12 politidistrikter",
+     "funksjon": "ikke_funnet"
+    },
+    {
+     "ref": "Forvaltningsdatabasen (Sikt), enhet 13621, lest 2026-12-10 via forvaltningsdatabasen-api.sikt.no/api/v1/enheter/13621. Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Aldri hjemmel.",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "lav",
+   "innvending": "Klassen har hjemmel i korpus. «politiets særorganer» står i politiloven § 19 tredje ledd, § 20 annet ledd og § 21 første og annet ledd. Opprettingen hjemles i § 16 tredje ledd nr. 1. For Økokrim er medlemskapet et tekstfunn (§ 19 tredje ledd: «Sjefen for ØKOKRIM utnevnes likevel …»). For de fire andre følger det av Kongens opprettingsvedtak og er eksternt dokumentert. FdB plasserer Kripos, PU, PHS og UP i gruppen 13682 (kontrollert). Nasjonalt ID-senter (FdB 57337) ligger direkte under POD. Om det og Politiets fellestjenester er særorganer, må kontrolleres. Politihøgskolen er også en høyskole etter uhl. (FOR-2026-09-11-1772), så den kan stå i begge klassene. Økokrim er også påtalemyndighet under Riksadvokaten (se e4).",
+   "retting": {
+    "term": "politiets særorgan",
+    "hjemmel": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§21/ledd-1",
+    "kunnskapsstatus": "tekstfunn",
+    "utenfor": "Medlemskap for Kripos, PU, PHS og UP etter Kongens opprettingsvedtak (ikke kontrollert i korpus); FdB-gruppe 13682 som ekstern bekreftelse"
+   },
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§21/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§19/ledd-3",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§16/ledd-3/punkt-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "Forvaltningsdatabasen (Sikt), enhet 13682, lest 2026-12-10 via forvaltningsdatabasen-api.sikt.no/api/v1/enheter/13682. Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Aldri hjemmel.",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "Forvaltningsdatabasen (Sikt), enhet 57337, lest 2026-12-10 via forvaltningsdatabasen-api.sikt.no/api/v1/enheter/57337. Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Aldri hjemmel.",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "dom": "holder",
+   "gjelder": "raden",
+   "alvor": null,
+   "innvending": "Riktig. Klassen og de ti M-kantene finnes, med hjemmel i FOR-2020-12-18-2867 punkt 1 (docs/33 §5.23.3). FdB-gruppen 13600 har de ti embetene. Statsforvalterens fellestjenester (FdB 57611) er en egen etat under DFD og skal ikke bli medlem.",
+   "retting": null,
+   "ny_rad": null,
+   "implementeringsstatus": null,
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "Forvaltningsdatabasen (Sikt), enhet 13600, lest 2026-12-10 via forvaltningsdatabasen-api.sikt.no/api/v1/enheter/13600. Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Aldri hjemmel.",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "Forvaltningsdatabasen (Sikt), enhet 57611, lest 2026-12-10 via forvaltningsdatabasen-api.sikt.no/api/v1/enheter/57611. Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Aldri hjemmel.",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Faktum stemmer. FdB 5632 har grunnenhet 21 og overordnet Forsvarets militære organisasjon, ikke en gruppe. Men (1) prosjekteieren nevnte Forsvarets høgskole uttrykkelig i §11.6 punkt 2. Avviket må legges fram for Johann og ikke avgjøres i stillhet. (2) Om FHS er medlem av en klasse, avgjøres av loven, ikke av FdBs gruppering. FHS er en akkreditert høyskole som uhl. gjelder for med tilpasninger (uhl. § 1-2 tredje ledd bokstav a, FOR-2026-08-21-1658), og hører derfor hjemme i høyskoleklassen fra g2. (3) Aktøren finnes alt (FORSVARETS HØGSKOLE FHS, 995967219, godkjent), så det trengs ingen ny aktør.",
+   "retting": {
+    "modellering": "Ingen FdB-gruppe, men M medlem_av høyskoleklassen fra g2 hvis den avgrenses etter loven. G del_av Forsvaret er en [slutning] uten funnet hjemmel og skal kontrolleres. Avviket fra prosjekteierens eksempel legges fram."
+   },
+   "ny_rad": {
+    "kategori": "M",
+    "type": "medlem_av",
+    "fra": "Forsvarets høgskole (995967219)",
+    "til": "klassen statlig høyskole (g2)",
+    "hjemmel": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§1-2/ledd-3/punkt-1",
+    "kunnskapsstatus": "fortolkning",
+    "merknad": "kontroller kategorivedtaket for FHS"
+   },
+   "implementeringsstatus": "bygget",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§1-2/ledd-3/punkt-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "https://lovdata.no/eli/forskrift/2026/08/21/1658/nor/§2-11/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "Forvaltningsdatabasen (Sikt), enhet 5632, lest 2026-12-10 via forvaltningsdatabasen-api.sikt.no/api/v1/enheter/5632. Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Aldri hjemmel.",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "g7",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "(a) Regelen faller for tingrettene etter sin egen ordlyd. Vi har 28 levende tingrett-aktører med eget orgnr (fra #312). Klassen «tingrett» har hjemmel i Grl. § 87 første ledd og domstolloven § 1 første ledd nr. 3, og den trengs: ankeoppslaget (docs/33 §4.3, #355 punkt 4) bruker K overproving/anke til klassen tingrett, og hullet «ingen klasse tingrett» er registrert. (b) Kriteriet er et registerkriterium. Om en klasse finnes, følger av loven. FdB og Enhetsregisteret kan bare avgjøre hva som bygges nå, så det bør stå som avgrensning av runden («ikke nå»), ikke som «ingen klasse». (c) Jeg er enig i at skattekontorene ikke skal være en klasse, men begrunnelsen er en annen: skatteforvaltningsloven § 2-1 første ledd har ett organ, «skattekontoret», og det bør bli en aktør (se e1). (d) Namsfogd er en rolle (politiloven § 17 første ledd, I innehar), ikke en klasse. Enig.",
+   "retting": {
+    "modellering": "Klasse «tingrett» med hjemmel i domstolloven § 1 første ledd nr. 3 (Grl. § 87), medlemmene er de levende tingrett-aktørene etter inndelingsforskriften §§ 2–9. Grupper uten aktører hos oss står som avgrenset ut av denne runden, ikke som «ingen klasse»."
+   },
+   "ny_rad": {
+    "kategori": "klasse (nodebegrep)",
+    "term": "tingrett",
+    "hjemmel": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§1/ledd-1/punkt-3",
+    "kunnskapsstatus": "tekstfunn",
+    "medlemmer_M_medlem_av": "de 28 levende tingrett-aktørene, hjemmel FOR-2021-01-22-163 §§ 2–9"
+   },
+   "implementeringsstatus": "bygget",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§1/ledd-1/punkt-3",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1814/05/17/nor/§87/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§2-1/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§17/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "dom": "innvending",
+   "gjelder": "utenfor_raden",
+   "alvor": "lav",
+   "innvending": "Selve raden holder som eksternt dokumentert. Ingen tekst i korpus sier at direktoratet leder etaten. Skatteforvaltningsloven § 2-1 første ledd har bare «Skattekontoret, Skattedirektoratet …» som myndigheter, og «Skatteetaten» står bare i forskrifter. Skattedirektoratet er et organ som loven navngir (547 ledd i 222 kilder), så en egen aktør er riktig. Det mangler organtilhørighet: Skattedirektoratet og skattekontoret er organer i etaten (Enhetsregisteret: SKATTEETATEN er ORGL under Finansdepartementet, og direktoratets orgnr er slettet). Uten G del_av ser ledes_av ut som en kant mellom to selvstendige aktører.",
+   "retting": null,
+   "ny_rad": {
+    "kategori": "G",
+    "type": "del_av",
+    "fra": "Skattedirektoratet (og tilsvarende skattekontoret, ny aktør)",
+    "til": "Skatteetaten (974761076)",
+    "hjemmel": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§2-1/ledd-1",
+    "kunnskapsstatus": "fortolkning",
+    "merknad": "[slutning]: § 2-1 navngir organene, ikke etaten"
+   },
+   "implementeringsstatus": "bygget",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§2-1/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "Enhetsregisteret 974761076 og 996250318, lest 2026-12-10",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Rettsgrunnlaget er feil. Politiloven § 15 første ledd første punktum sier at politiet «ledes av det departement Kongen bestemmer». Direktoratets ledelse er delegert: departementets myndighet «kan legges til Politidirektoratet» (annet og tredje punktum), og basen har alt K delegering fra JD til POD (FOR-2020-03-17-381). En ledes_av til POD med bare FdB som kilde skjuler den lovfestede linjen. Kanten kan bare stå som fortolkning med § 15 og FOR-2014-11-04-1430 annet ledd («faglig ledelse, styring …» av distriktene og særorganene) som grunnlag. Navnet: loven sier «politiet». «Politi- og lensmannsetaten» står i 15 gjeldende forskrifter og instrukser, så den holder som navneform, men den bør ikke være den eneste.",
+   "retting": {
+    "kunnskapsstatus": "fortolkning",
+    "utenfor": "Grunnlag i korpus: politiloven § 15 første ledd annet og tredje punktum (delegert ledelse) og FOR-2014-11-04-1430 annet ledd (forutsatt); FdB bare som bekreftelse"
+   },
+   "ny_rad": {
+    "kategori": "R",
+    "type": "ledes_av",
+    "fra": "politiet (POLITIET 915429785)",
+    "til": "Justis- og beredskapsdepartementet",
+    "hjemmel": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§15/ledd-1",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "implementeringsstatus": "bygget",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§15/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/forskrift/2014/11/04/1430/nor/ledd-2",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "hoy",
+   "innvending": "Dette er en styringslinje som ikke finnes. «Domstolsetaten» har null treff i korpuset. DOMSTOLENE I NORGE (STAT) er en administrativ enhet i registeret, ikke et organ. Domstolene er uavhengige (Grl. § 95 annet ledd), og administrasjonen deres skal også være uavhengig (Grl. § 91). Domstoladministrasjonen har bare «den sentrale administrasjonen av domstolene» (domstolloven § 33 første ledd) og leder ikke domstolene. Hver domstol ledes av sin domstolleder. Funksjonen er en oppgave (F), ikke ledes_av. Merk også at FdB oppgir orgnr 984359489 for DA, og det er underenheten «DOMSTOLADMINISTRASJONEN TRONDHEIM» under 926721720. Koblingen må kontrolleres.",
+   "retting": {
+    "kategori": "F",
+    "type": "forvaltning",
+    "fra": "Domstoladministrasjonen (926721720), objekt «den sentrale administrasjonen av domstolene»",
+    "til": "domstolene: klassene lagmannsrett og tingrett (g1, g7), eventuelt Høyesterett",
+    "utenfor": "Hjemmel i korpus: domstolloven § 33 første ledd. Ingen aktør «Domstolsetaten»",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "ny_rad": null,
+   "implementeringsstatus": "bygget",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§33/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1814/05/17/nor/§91/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1814/05/17/nor/§95/ledd-2",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "«Domstolsetaten» i gjeldende korpus",
+     "funksjon": "ikke_funnet"
+    },
+    {
+     "ref": "Enhetsregisteret 984195796, 926721720 og underenhet 984359489, lest 2026-12-10",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "middels",
+   "innvending": "Fra-siden er feil, og hjemmelen finnes i korpus. Straffeprosessloven § 56 annet ledd: «Riksadvokaten har den overordnede ledelse av påtalemyndigheten.» Det gjelder hele påtalemyndigheten, også politiets påtalemyndighet (§ 58 første ledd), ikke bare «Den høyere påtalemyndighet». Det navnet har null treff i korpuset og er en administrativ enhet i registeret (ORGL under JD). Ledelsen er også myndighet: Riksadvokaten kan gi pålegg, overta saker og gi ordre om påtale (§ 58 annet ledd, § 59 første ledd). Det er K instruksjon, avgrenset av § 55 første ledd (ingen utenfra kan instruere i enkeltsaker). Riksadvokaten som ny aktør er riktig. Formatmangel: R krever en aktør på fra-siden, mens påtalemyndigheten er en samling organer.",
+   "retting": {
+    "fra": "påtalemyndigheten (samlebetegnelse for Riksadvokaten, statsadvokatene og politiets påtalemyndighet). Ingen ny aktør «Den høyere påtalemyndighet»",
+    "utenfor": "Hjemmel i korpus: straffeprosessloven § 56 annet ledd",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "ny_rad": {
+    "kategori": "K",
+    "type": "instruksjon",
+    "fra": "Riksadvokaten",
+    "til": "statsadvokatene og politimestrene som påtalemyndighet",
+    "hjemmel": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§58/ledd-2",
+    "avgrensning": "også strpl. § 59 første ledd; ikke instruksjon utenfra i enkeltsaker (§ 55 første ledd)",
+    "kunnskapsstatus": "tekstfunn"
+   },
+   "implementeringsstatus": "bygget",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§56/ledd-2",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§58/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§58/ledd-2",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§59/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§55/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    },
+    {
+     "ref": "«Den høyere påtalemyndighet» i gjeldende korpus",
+     "funksjon": "ikke_funnet"
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "dom": "innvending",
+   "gjelder": "raden",
+   "alvor": "hoy",
+   "innvending": "Om et direktorat er et eget organ, avgjør loven, ikke om orgnr er en underenhet i Enhetsregisteret (CLAUDE.md §24, docs/33 §5.8). Regelen snur prosjekteierens avgjørelse i §11.6 punkt 3 for de fleste parene, og den er inkonsekvent med e1, der Skattedirektoratet blir aktør uten orgnr. Korpuset skiller organene uttrykkelig: Nav-loven § 3 første ledd («Arbeids- og velferdsdirektoratet leder Arbeids- og velferdsetatens virksomhet», 353 ledd nevner direktoratet), straffegjennomføringsloven § 5 første og annet ledd (kriminalomsorgen inndelt i Kriminalomsorgsdirektoratet …; direktoratet har den faglige og administrative ledelsen), vegloven § 9 første ledd («Statens vegvesen med eit Vegdirektorat», 314 ledd) og barnevernsloven (Bufetat 114 ledd, Bufdir 48). Hos oss finnes bare én aktør i hvert par (Nav-etaten, Kriminalomsorgsdirektoratet, Statens vegvesen, Bufdir). Tekster om den andre vil da bli tagget til feil organ. For parene med samme orgnr er én aktør riktig bare der loven bruker ett navn. De seks uavklarte skal til prosjekteieren som en c-liste, ikke avgjøres som «heller ikke».",
+   "retting": {
+    "modellering": "§11.6 punkt 3 gjelder alle par der korpuset navngir både etaten og direktoratet. Enhetsregisterets status er et attributt. Minst Nav, kriminalomsorgen, Statens vegvesen og Bufetat får to aktører med G del_av og R ledes_av, med hjemmel i korpus der den finnes. Parene med samme orgnr kontrolleres mot lovens navn, og de seks uavklarte legges fram."
+   },
+   "ny_rad": {
+    "kategori": "R",
+    "type": "ledes_av",
+    "fra": "Arbeids- og velferdsetaten (889640782)",
+    "til": "Arbeids- og velferdsdirektoratet (ny aktør)",
+    "hjemmel": "https://lovdata.no/eli/lov/2006/06/16/20/nor/§3/ledd-1",
+    "kunnskapsstatus": "tekstfunn",
+    "merknad": "tilsvarende: Kriminalomsorgen ledes_av Kriminalomsorgsdirektoratet (strgjfl. § 5 annet ledd, tekstfunn); Vegdirektoratet del_av Statens vegvesen (vegloven § 9 første ledd)"
+   },
+   "implementeringsstatus": "bygget",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/2006/06/16/20/nor/§3/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§5/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§5/ledd-2",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§9/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§6-1/ledd-4",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  }
+ ],
+ "runde2": [
+  {
+   "id": "g1",
+   "replikk": "godtar",
+   "tekst": "Jeg godtar at hjemmel = null og eksternt_dokumentert er riktig status for et maskinelt forslag, når gjennomgangen legger til domstolloven § 1 første ledd nr. 2. Valget mellom entall og flertall kan gå til Johann.",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§1/ledd-1/punkt-2",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "replikk": "presiserer",
+   "tekst": "Hjemmel ved gjennomgangen og G del_av som egen sak godtar jeg. Men termen er ikke bare et spørsmål om entall eller flertall: «lensmannsdistrikt» står ikke i politiloven. Klassetermen er det standardreglene for generiske omtaler leser fra lovteksten (docs/33 §5.10), og en klasse som heter «Politi- og lensmannsdistrikter», blir aldri truffet av lovens «politidistrikt» (politiloven § 16 første ledd). Spørsmålet til Johann bør derfor være «politidistrikt» eller FdB-navnet, ikke bare entall eller flertall.",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§16/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "replikk": "godtar",
+   "tekst": "Jeg godtar at hjemmelen (politiloven § 21 første ledd, § 19 tredje ledd) legges til ved gjennomgangen. «Politiets særorgan» er alt lovens ord.",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§21/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "replikk": "fastholder",
+   "tekst": "Det nye argumentet: en klasse i modellen leses distributivt (#418). Det som står om klassen, gjelder hvert medlem, og merket «FdB-gruppe» endrer ikke den lesningen. «Statlige høyskoler» står i lovtekst (blant annet forskrift om særavgifter, og «statlige universiteter og høyskoler» i uhl. §§ 2-5, 2-6 og 7-4). Når en tagg eller en kant treffer klassen, får bare de fire FdB-medlemmene rettsvirkningen, ikke NHH, Politihøgskolen, Forsvarets høgskole og de andre. En FdB-gruppe uten rettslig avgrensning bør derfor ikke være en klasse. Den kan stå som en ekstern gruppering, eller som en klasse avgrenset etter uhl. § 3-1 første ledd.",
+   "sluttreplikk_til_johann": "FdB samler fire høyskoler i en gruppe som heter «Statlige høgskoler». Loven bruker samme ord om flere skoler, blant andre NHH, Politihøgskolen og Forsvarets høgskole. Hvis gruppen blir en klasse hos oss, vil en regel om «statlige høyskoler» bare treffe de fire. Jeg anbefaler at klassen enten følger loven, eller at gruppen ikke blir en klasse i det hele tatt.",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§3-1/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§2-5/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "replikk": "godtar",
+   "tekst": "Jeg godtar at den legges fram for Johann. Om FHS skal være medlem av høyskoleklassen, henger på hvordan g2 avgjøres.",
+   "kilder": []
+  },
+  {
+   "id": "g7",
+   "replikk": "godtar",
+   "tekst": "Jeg godtar ordlyden «ikke i denne runden» og at tingrettsklassen blir en egen sak. Saken bør vise til hullet i ankeoppslaget (#355 punkt 4).",
+   "kilder": []
+  },
+  {
+   "id": "e1",
+   "replikk": "godtar",
+   "tekst": "Jeg godtar at G del_av for Skattedirektoratet og skattekontoret blir en egen sak.",
+   "kilder": []
+  },
+  {
+   "id": "e2",
+   "replikk": "godtar",
+   "tekst": "Jeg godtar at prosjekteierens avgjørelse bærer kanten, og at ledelsen fra departementet er en annen kant. Den som gjennomgår, bør sette fortolkning med politiloven § 15 første ledd annet og tredje punktum (delegert ledelse) som grunnlag, ikke tekstfunn.",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§15/ledd-1",
+     "funksjon": "forutsatt_kilde"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "replikk": "fastholder",
+   "tekst": "Orgnr-punktet godtar jeg: A3 kobler riktig. Det nye argumentet: Grunnloven § 91 verner nettopp den administrative linjen («uavhengig administrasjon av domstolene»), så å skille administrasjonen fra det dømmende hjelper ikke. Domstolloven § 33 første ledd gir DA «den sentrale administrasjonen», ikke ledelse. DA er heller ikke et direktorat som leder en etat, slik avgjørelsen i §11.6 punkt 3 forutsetter. Når tingrettene og lagmannsrettene senere knyttes til DOMSTOLENE I NORGE, vil ledes_av vise DA som leder av domstolene. Kanten bør være F forvaltning med hjemmel i § 33 første ledd.",
+   "sluttreplikk_til_johann": "Forslaget sier at Domstoladministrasjonen «leder» Domstolsetaten. Domstolene er uavhengige etter Grunnloven, og det gjelder også administrasjonen av dem (§ 91). Loven gir Domstoladministrasjonen oppgaven å stå for den sentrale administrasjonen, ikke å lede domstolene. Jeg anbefaler å registrere det som en oppgave, ikke som ledelse, selv om paret var nevnt i avgjørelsen din. Modellereren mener avgjørelsen din dekker «leder», fordi kanten bare gjelder den administrative etaten.",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1814/05/17/nor/§91/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§33/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "replikk": "godtar",
+   "tekst": "Jeg godtar dette. Den høyere påtalemyndighet er en del av påtalemyndigheten, så ledes_av til Riksadvokaten er i samsvar med strpl. § 56 annet ledd, bare snevrere. Hjemmelen ved gjennomgangen er § 56 annet ledd. Navnet har ingen treff i korpuset og er eksternt dokumentert. K instruksjon blir en egen sak.",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§56/ledd-2",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "replikk": "presiserer",
+   "tekst": "Jeg godtar at det blir et valg for Johann, men valgene er ikke likeverdige. For minst fire par skiller loven selv organene: Nav-loven § 3 første ledd, straffegjennomføringsloven § 5 første og annet ledd, vegloven § 9 første ledd og barnevernsloven. Der strider (a) mot teksten. (b) er dessuten samme løsning som Skattedirektoratet i e1. Framlegget bør si det, og anbefale (b) der loven navngir begge og (a) bare der den ikke gjør det.",
+   "sluttreplikk_til_johann": "26 etater har et hovedkontor uten eget organisasjonsnummer. Forslaget lar dem være én aktør. For flere av dem sier loven selv at det er to organer, for eksempel «Arbeids- og velferdsdirektoratet leder Arbeids- og velferdsetatens virksomhet» (Nav-loven § 3). Jeg anbefaler å dele parene der loven nevner begge, slik som Skattedirektoratet, og la resten være én aktør.",
+   "kilder": [
+    {
+     "ref": "https://lovdata.no/eli/lov/2006/06/16/20/nor/§3/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§5/ledd-2",
+     "funksjon": "direkte_hjemmel"
+    },
+    {
+     "ref": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§9/ledd-1",
+     "funksjon": "direkte_hjemmel"
+    }
+   ]
+  }
+ ]
+}

@@ -44,6 +44,11 @@ public sealed class BrregKlient(HttpClient http)
     public async Task<(BrregEnhet? Enhet, string? Feil)> HentHovedenhetMedFeilAsync(string orgnr, CancellationToken ct = default) =>
         await HentAsync<BrregEnhet>($"{BaseUrl}/enheter/{orgnr.Replace(" ", "")}", ct);
 
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] Ett oppslag på en underenhet med feilen. <see cref="BrregEnhet.OverordnetEnhet"/> er da
+    /// hovedenheten den hører til.</summary>
+    public async Task<(BrregEnhet? Enhet, string? Feil)> HentUnderenhetMedFeilAsync(string orgnr, CancellationToken ct = default) =>
+        await HentAsync<BrregEnhet>($"{BaseUrl}/underenheter/{orgnr.Replace(" ", "")}", ct);
+
     /// <summary>
     /// Ett konkret oppslag på organisasjonsnummer — prøver hovedenhet først, deretter underenhet
     /// (driftsenhet/avdeling) som fallback, siden Brreg har to separate endepunkt for de to formene.

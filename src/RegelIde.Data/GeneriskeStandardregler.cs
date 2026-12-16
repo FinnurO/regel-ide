@@ -139,6 +139,25 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
     /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] «fylkesmannens» → den historiske klassen fylkesmann (navnet til og med 2020).</summary>
     public const string KlasseFylkesmann = "klasse_fylkesmann";
 
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] «politidistrikt» med bøyningsformene → klassen fra gruppen «Politi- og
+    /// lensmannsdistrikter» i Forvaltningsdatabasen (docs/37 §11.13).</summary>
+    public const string KlassePolitidistrikt = "klasse_politidistrikt";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Gruppen i Forvaltningsdatabasen klassen kommer fra. Klassen finnes på lenken til
+    /// gruppen (<see cref="ForvaltningsdatabaseGrupperTjeneste"/>), ikke på termen, som er gruppens navn.</summary>
+    public const int PolitidistriktGruppeFdbId = 13621;
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Politiloven § 16 første ledd: inndelingen i politidistrikter.</summary>
+    public const string PolitidistriktEid = "https://lovdata.no/eli/lov/1995/08/04/53/nor/§16/ledd-1";
+    public const string PolitidistriktSitat = "Riket inndeles i politidistrikter med en politimester som sjef for hvert distrikt.";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Lovens ord og bøyningsformene, bokmål og nynorsk.</summary>
+    public static readonly string[] Politidistriktformer =
+    [
+        "politidistrikt", "politidistriktet", "politidistrikter", "politidistriktene", "politidistrikta",
+        "politidistrikts", "politidistriktets", "politidistrikters", "politidistriktenes", "politidistriktas",
+    ];
+
     /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] Den historiske klassen «fylkesmann» finnes på termen, som klassen statsforvalter.</summary>
     public const string FylkesmannKlasseTerm = "fylkesmann";
 
@@ -160,6 +179,17 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
 
     private static readonly StandardregelHjemmel Navnebytte = new(NavnebytteEid, "kgl.res. 18. desember 2020 nr. 2867 punkt 1", NavnebytteSitat);
     private static readonly StandardregelHjemmel NavnebytteFra = new(NavnebytteFraEid, "kgl.res. 18. desember 2020 nr. 2867 punkt 4", NavnebytteFraSitat);
+
+    private static readonly StandardregelHjemmel Politidistrikter = new(PolitidistriktEid, "politiloven § 16 første ledd", PolitidistriktSitat);
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] «politidistrikt» og bøyningsformene: klassen politidistrikt, som «statsforvalteren».</summary>
+    private static GeneriskStandardregel Politidistriktform(string term) =>
+        new(term, KlassePolitidistrikt, "Klassen politidistrikt",
+            $"«{term}» betyr et politidistrikt — klassen, ikke ett bestemt. Hvilket politidistrikt det er i en sak, avgjøres av saken. Navngir kilden "
+            + "et distrikt («Oslo politidistrikt»), gir regelen ikke svar, og ordet bindes.",
+            "Klassen er gruppen «Politi- og lensmannsdistrikter» i Forvaltningsdatabasen (organiseringen, ikke hjemmel). Lovens ord står i politiloven "
+            + "§ 16 første ledd: riket inndeles i politidistrikter, og Kongen fastsetter inndelingen.",
+            Strukturkanter.Avledet) { Hjemler = [Politidistrikter] };
 
     /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] Nynorsk og genitiv av «statsforvalteren»: samme regel og samme klasse.</summary>
     private static GeneriskStandardregel Statsforvalterform(string term, string beskrivelse) =>
@@ -191,6 +221,8 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
             + "2020 og statsforvalter fra 1. januar 2021. I en gjeldende kilde som ikke er oppdatert, er det samme embete som i dag heter statsforvalter.",
             "Den historiske klassen fylkesmann. Navnebyttet: kgl.res. 18. desember 2020 nr. 2867 punkt 1 og 4.",
             Strukturkanter.Avledet) { Hjemler = [Navnebytte, NavnebytteFra] },
+        // [Ny, prosjekteierens avgjørelse 2026-12-11] Lovens ord for klassen fra gruppen «Politi- og lensmannsdistrikter» (docs/37 §11.13).
+        .. Politidistriktformer.Select(Politidistriktform),
         new("kommunen", KlasseKommune, "Klassen kommune",
             "«kommunen» betyr en kommune — klassen, ikke én bestemt. Hvilken kommune det er i en sak, avgjøres av saken. Eksempel: "
             + "«kommunen skal sørge for» gjelder hver kommune; medlemmene er utledet av områderegisteret.",
@@ -242,6 +274,7 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
             KlasseStatsforvalter => await FastKlasseAsync(regel, await db.Begreper.FirstOrDefaultAsync(
                 b => b.Begrepskategori == Nodetyper.Klasse && b.Term == StatsforvalterKlasseTerm && b.LovkildeId == null
                      && b.Omradetype == null && b.Entitetsstatus == "gjeldende", ct), rettskildeId, dato, ct),
+            KlassePolitidistrikt => await FastKlasseAsync(regel, await PolitidistriktKlasseAsync(ct), rettskildeId, dato, ct),
             KlasseFylkesmann => await FastKlasseAsync(regel, await db.Begreper.FirstOrDefaultAsync(
                 b => b.Begrepskategori == Nodetyper.Klasse && b.Term == FylkesmannKlasseTerm && b.LovkildeId == null
                      && b.Omradetype == null && b.Entitetsstatus == "gjeldende", ct), rettskildeId, dato, ct),
@@ -250,6 +283,32 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
         _cache[nokkel] = svar;
         return svar;
     }
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Klassen fra gruppen «Politi- og lensmannsdistrikter» (lenken til gruppen), eller null.</summary>
+    public Task<BegrepEntitet?> PolitidistriktKlasseAsync(CancellationToken ct = default)
+    {
+        var lenke = ForvaltningsdatabaseKlient.Lenke(PolitidistriktGruppeFdbId);
+        return db.Begreper.Where(b => b.Begrepskategori == Nodetyper.Klasse && b.Entitetsstatus == "gjeldende" && b.Godkjenning != Strukturkanter.Avvist
+                && b.KildeUtenforKorpusLenker != null && b.KildeUtenforKorpusLenker.Contains(lenke))
+            .OrderBy(b => b.OpprettetTidspunkt).FirstOrDefaultAsync(ct);
+    }
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Et navngitt politidistrikt: et ord med stor forbokstav foran «politidistrikt»
+    /// («Oslo politidistrikt», «Sør-Øst politidistrikts»). Ord i <see cref="IkkeNavn"/> og <see cref="IkkeNavnIntetkjonn"/> («Hvert
+    /// politidistrikt») er ikke navn.</summary>
+    public static IReadOnlyList<string> NavngittePolitidistrikter(string tekst) =>
+        NavngittPolitidistrikt.Matches(tekst).Where(m => m.Groups["navn"].Value is var n && !IkkeNavn.Contains(n) && !IkkeNavnIntetkjonn.Contains(n))
+            .Select(m => m.Value.TrimEnd('s')).Distinct().ToList();
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Intetkjønnsformene foran «politidistrikt» som ikke er navn. Lukket liste, som
+    /// <see cref="IkkeNavn"/>; den er egen, så sperren for «fylkeskommunen» er urørt.</summary>
+    public static readonly IReadOnlySet<string> IkkeNavnIntetkjonn = new HashSet<string>(StringComparer.Ordinal)
+    {
+        "Hvert", "Ethvert", "Kvart", "Eitt", "Ett", "Dette", "Eget", "Eige", "Annet", "Nytt", "Hvilket", "Sitt", "Sjølve", "Selve",
+    };
+
+    private static readonly Regex NavngittPolitidistrikt = new(
+        @"(?<![\p{L}\-])(?<navn>[A-ZÆØÅ][\p{L}\-]*) politidistrikts?(?![\p{L}])", RegexOptions.Compiled);
 
     private static StandardregelSvar IkkeLost(GeneriskStandardregel r, DateOnly d, string forklaring, List<StandardregelPremiss> premisser,
         List<string> merknader, string utfall = StandardregelUtfall.IkkeLost) =>
@@ -270,7 +329,8 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
         if (rk is null) return "Fant ikke rettskilden.";
         var stamme = r.Regelkode switch
         {
-            KlasseKommune => "kommun", KlasseFylkeskommune => "fylkeskommun", KlasseFylkesmann => "fylkesmann", _ => "statsforvalt",
+            KlasseKommune => "kommun", KlasseFylkeskommune => "fylkeskommun", KlasseFylkesmann => "fylkesmann", KlassePolitidistrikt => "politidistrikt",
+            _ => "statsforvalt",
         };
         // [ENDRET, issue #470] For «fylkeskommunen» tillates noen ord mellom ordet og «menes»: forskrift om regionale kulturfond § 3 andre ledd
         // sier «Med fylkeskommune i denne forskriften menes også Longyearbyen lokalstyre» (målt i delt base 2026-11-17: 0 → 1 kilde). For
@@ -295,6 +355,19 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
                 var navn = navngitt.SelectMany(t => System.Text.RegularExpressions.Regex.Matches(t, embete + @" i [A-ZÆØÅ][\p{L}]+(?:(?:,| og) [A-ZÆØÅ][\p{L}]+)*")
                     .Select(m => m.Value)).Distinct().Take(3);
                 return $"Kilden navngir et bestemt embete ({string.Join(", ", navn)}). «{r.Term}» kan vise tilbake til det — bind manuelt.";
+            }
+        }
+        if (r.Regelkode == KlassePolitidistrikt)
+        {
+            // [Ny, prosjekteierens avgjørelse 2026-12-11] Sperren for navngitte enkeltdistrikter, som for embetene over.
+            var tekster = await db.RettskildeNoder.Where(n => n.RettskildeId == rettskildeId && n.Entitetsstatus == "gjeldende" && n.Tekst != null
+                    && n.Tekst.Contains(" politidistrikt"))
+                .Select(n => n.Tekst!).Take(200).ToListAsync(ct);
+            var distrikter = tekster.SelectMany(NavngittePolitidistrikter).Distinct().ToList();
+            if (distrikter.Count > 0)
+            {
+                return $"Kilden navngir et bestemt politidistrikt ({string.Join(", ", distrikter.Take(3))}{(distrikter.Count > 3 ? " …" : "")}). "
+                    + $"«{r.Term}» kan vise til det — bind manuelt.";
             }
         }
         if (r.Regelkode == KlasseFylkeskommune && (await NavngitteFylkeskommunerAsync(rettskildeId, ct)) is { Count: > 0 } fylkeskommuner)
