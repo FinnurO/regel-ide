@@ -16,6 +16,12 @@ namespace RegelIde.Data;
 //
 // Det CPSV-AP-NO ikke dekker (vilkår med hjemmel, klageinstans, ansvarlig med hjemmel, kjente hull, godkjenning), ligger i utvidelsen
 // https://finnuro.github.io/regel-ide/ns/rettighet# (prefiks ri), dokumentert i nettside/ns/rettighet.md og docs/38 §6.
+//
+// [Ny, #566, 2026-12-16] Rettinger for konsumentene, funnet da arbeidsflate ble første konsument (FinnurO/arbeidsflate#1):
+// - catalog-full.jsonld: katalogen med alle tjenestene innbakt, så en konsument trenger én forespørsel, ikke 13.
+// - Alle IRI-er prosentkodes (SomUri). «§» i ELI-ene og Lovdata-lenkene var ikke gyldige URI-er (RFC 3986).
+// - dct:identifier på tjenesten er id-en («pleiepenger»), som er filnavnet. @id er fortsatt URL-en.
+// - Livshendelsen og klassene har egne HTML-sider (Sider), så IRI-ene deres svarer 200 på Pages i stedet for 404.
 
 /// <summary>Én hjemmel: rettskildens ELI, nodens relative eId og en lesbar henvisning.</summary>
 public sealed record KatalogHjemmel(string Eli, string Eid, string Kildenavn, string Doctype);
@@ -178,26 +184,74 @@ public static class ApenTjenestekatalogJsonLd
         ["ri"] = Utvidelse,
     };
 
-    /// <summary>Filene: «catalog.jsonld» og «&lt;tjeneste-id&gt;.jsonld», relativt til <see cref="KatalogValg.BasisUrl"/>.</summary>
+    /// <summary>Den samlede fila: katalogen med alle tjenestene innbakt (#566).</summary>
+    public const string SamletFil = "catalog-full.jsonld";
+
+    /// <summary>[#566] Tjeneste-id-en er både filnavnet og <c>dct:identifier</c>, så den må være en kort, stabil slug.</summary>
+    private static readonly System.Text.RegularExpressions.Regex GyldigId = new("^[a-z0-9][a-z0-9-]*$", System.Text.RegularExpressions.RegexOptions.CultureInvariant);
+
+    /// <summary>Filene: «catalog.jsonld», «catalog-full.jsonld» og «&lt;tjeneste-id&gt;.jsonld», relativt til <see cref="KatalogValg.BasisUrl"/>.</summary>
     public static IReadOnlyDictionary<string, JsonObject> Bygg(TjenestefasitFil fil, IReadOnlyList<KatalogTjeneste> tjenester, KatalogValg valg,
         PresisjonRegel? presisjon = null)
     {
         var katalog = fil.Katalog ?? throw new ArgumentException("Fasitfila har ingen «katalog»-blokk. Den trengs for tittel, beskrivelse og livshendelser.");
         var filer = new SortedDictionary<string, JsonObject>(StringComparer.Ordinal);
+        var tjenestenoder = new List<JsonObject>();
         foreach (var t in tjenester)
         {
+            if (!GyldigId.IsMatch(t.Id))
+                throw new ArgumentException($"Tjeneste-id-en «{t.Id}» er ikke en slug (a–z, 0–9 og bindestrek). Den er filnavnet og dct:identifier (#566).");
             var rad = fil.Tjenester.First(r => r.Id == t.Id);
-            filer[$"{t.Id}.jsonld"] = Tjeneste(t, rad, katalog, valg);
+            var node = Tjeneste(t, rad, katalog, valg);
+            filer[$"{t.Id}.jsonld"] = node;
+            tjenestenoder.Add(node);
         }
         filer["catalog.jsonld"] = Katalog(katalog, tjenester, valg, presisjon);
+
+        // [Ny, #566] Den samlede fila er den samme katalogen (samme @id, samme felt) der dcatno:containsService har hele tjenestene i stedet
+        // for lenker. Tjenestenodene er de samme som i tjenestefilene, uten egen @context (katalogens gjelder). Fila alene gir nøyaktig de
+        // samme triplene som catalog.jsonld og de tolv tjenestefilene til sammen (3 649, målt 2026-12-16). Leses begge, blir IRI-triplene de
+        // samme, men de blanke nodene (hjemler, premisser, kontaktpunkter) kommer to ganger; en høster bør lese den ene eller den andre. Et
+        // @graph ble vurdert og forkastet: med containsService har fila samme form som catalog.jsonld, så en konsument leser den med samme kode.
+        var samlet = Katalog(katalog, tjenester, valg, presisjon);
+        samlet["dcatno:containsService"] = Liste(tjenestenoder.Select(n =>
+        {
+            var kopi = n.DeepClone().AsObject();
+            kopi.Remove("@context");
+            return (JsonNode)kopi;
+        }));
+        filer[SamletFil] = samlet;
         return filer;
     }
 
-    public static string TjenesteUri(KatalogValg valg, string id) => $"{valg.BasisUrl}{id}.jsonld";
-    public static string LivshendelseUri(KatalogValg valg, string id) => $"{valg.BasisUrl}livshendelser/{id}";
+    public static string TjenesteUri(KatalogValg valg, string id) => SomUri($"{valg.BasisUrl}{id}.jsonld");
+    public static string LivshendelseUri(KatalogValg valg, string id) => SomUri($"{valg.BasisUrl}{LivshendelseSti(id)}");
+    private static string LivshendelseSti(string id) => $"livshendelser/{id}";
+
+    /// <summary>
+    /// [Ny, #566] En IRI som gyldig URI (RFC 3987 §3.1): hvert tegn som ikke er lov i en URI etter RFC 3986 (tegn utenfor ASCII som «§»,
+    /// mellomrom, kontrolltegn og <c>"&lt;&gt;\^`{|}</c>), prosentkodes som UTF-8 med store heksadesimaler («§» → «%C2%A7»). Reserverte tegn
+    /// (<c>:/?#[]@!$&amp;'()*+,;=</c>) og en «%» som alt innleder en kode, står urørt, så en adresse som alt er kodet, kodes ikke på nytt.
+    /// Gir det samme som <c>encodeURI(decodeURI(x))</c> i JavaScript, som arbeidsflate bruker (somUri i tjenestekatalog.ts).
+    /// </summary>
+    public static string SomUri(string iri)
+    {
+        var sb = new System.Text.StringBuilder(iri.Length + 16);
+        var bytes = System.Text.Encoding.UTF8.GetBytes(iri);
+        for (var i = 0; i < bytes.Length; i++)
+        {
+            var b = bytes[i];
+            var tillatt = b is >= (byte)'a' and <= (byte)'z' or >= (byte)'A' and <= (byte)'Z' or >= (byte)'0' and <= (byte)'9'
+                || "-._~:/?#[]@!$&'()*+,;=".Contains((char)b) && b < 0x80;
+            var kode = b == (byte)'%' && i + 2 < bytes.Length && Uri.IsHexDigit((char)bytes[i + 1]) && Uri.IsHexDigit((char)bytes[i + 2]);
+            if (tillatt || kode) sb.Append((char)b);
+            else sb.Append('%').Append(b.ToString("X2"));
+        }
+        return sb.ToString();
+    }
 
     private static JsonObject Tekst(string verdi) => new() { ["@language"] = "nb", ["@value"] = verdi };
-    private static JsonObject Iri(string iri) => new() { ["@id"] = iri };
+    private static JsonObject Iri(string iri) => new() { ["@id"] = SomUri(iri) };
     private static JsonObject Dato(DateOnly d) => new() { ["@type"] = "xsd:date", ["@value"] = d.ToString("yyyy-MM-dd") };
     private static JsonArray Liste(IEnumerable<JsonNode?> noder) => new(noder.ToArray());
 
@@ -249,15 +303,17 @@ public static class ApenTjenestekatalogJsonLd
 
     private static string Ordenstall(int n) => n >= 1 && n <= Ordenstallene.Length ? Ordenstallene[n - 1] : $"{n}.";
 
-    /// <summary>Paragrafens IRI: ELI-en med paragrafen («…/nor/§9-10»), som Lovdata svarer på. Leddet står i ri:eId.</summary>
-    public static string ParagrafIri(KatalogHjemmel h) => $"{h.Eli}/{h.Eid.Split('/')[0]}";
+    /// <summary>Paragrafens IRI: ELI-en med paragrafen («…/nor/%C2%A79-10», prosentkodet etter #566), som Lovdata svarer på. Leddet står i
+    /// ri:eId.</summary>
+    public static string ParagrafIri(KatalogHjemmel h) => SomUri($"{h.Eli}/{h.Eid.Split('/')[0]}");
 
-    /// <summary>Lenken til paragrafen på Lovdata («https://lovdata.no/lov/1997-02-28-19/§9-10»), avledet av ELI-en.</summary>
+    /// <summary>Lenken til paragrafen på Lovdata («https://lovdata.no/lov/1997-02-28-19/%C2%A79-10»), avledet av ELI-en. Lovdata svarer 303 til
+    /// paragrafen for den kodede formen (kontrollert 2026-12-16).</summary>
     public static string? LovdataLenke(KatalogHjemmel h)
     {
         var d = h.Eli.Replace("https://lovdata.no/eli/", "", StringComparison.Ordinal).Split('/');
         if (d.Length < 5 || d[0] is not ("lov" or "forskrift")) return null;
-        return $"https://lovdata.no/{d[0]}/{d[1]}-{d[2]}-{d[3]}-{d[4]}/{h.Eid.Split('/')[0]}";
+        return SomUri($"https://lovdata.no/{d[0]}/{d[1]}-{d[2]}-{d[3]}-{d[4]}/{h.Eid.Split('/')[0]}");
     }
 
     private static JsonObject Hjemmelobjekt(KatalogHjemmel h) => new()
@@ -291,7 +347,9 @@ public static class ApenTjenestekatalogJsonLd
     /// rollen.</summary>
     public static string AktorIri(KatalogAktor a, KatalogValg valg) => a.Organisasjonsnummer is { } orgnr
         ? Organisasjonskatalog + orgnr
-        : $"{valg.BasisUrl}aktorer/{a.Nodetype}/{Uri.EscapeDataString(a.Navn.ToLowerInvariant().Replace(' ', '-'))}";
+        : SomUri($"{valg.BasisUrl}aktorer/{a.Nodetype}/{Uri.EscapeDataString(AktorSlug(a))}");
+
+    private static string AktorSlug(KatalogAktor a) => a.Navn.ToLowerInvariant().Replace(' ', '-');
 
     private static JsonObject Organisasjon(KatalogAktor a, KatalogValg valg)
     {
@@ -346,7 +404,9 @@ public static class ApenTjenestekatalogJsonLd
             ["@context"] = Kontekst(),
             ["@id"] = uri,
             ["@type"] = "cpsv:PublicService",
-            ["dct:identifier"] = uri,
+            // [ENDRET, #566, 2026-12-16] Var URL-en (lik @id). Nå den korte, stabile id-en, som er filnavnet («pleiepenger» for
+            // pleiepenger.jsonld), så en konsument slipper å utlede den av URL-en. CPSV-AP-NO tillater én dct:identifier, som literal eller IRI.
+            ["dct:identifier"] = t.Id,
             ["dct:title"] = Tekst(t.Tittel),
             ["dct:description"] = Tekst(t.Beskrivelse ?? t.Tittel),
             ["owl:versionInfo"] = valg.Versjon,
@@ -373,9 +433,9 @@ public static class ApenTjenestekatalogJsonLd
         {
             var vo = new JsonObject
             {
-                ["@id"] = $"{uri}#{v.Id}",
+                ["@id"] = SomUri($"{uri}#{v.Id}"),
                 ["@type"] = "cv:Requirement",
-                ["dct:identifier"] = $"{uri}#{v.Id}",
+                ["dct:identifier"] = SomUri($"{uri}#{v.Id}"),
                 ["dct:title"] = Tekst(v.Tittel),
             };
             if (v.Beskrivelse is not null) vo["dct:description"] = Tekst(v.Beskrivelse);
@@ -443,7 +503,7 @@ public static class ApenTjenestekatalogJsonLd
 
     private static JsonObject Katalog(TjenestefasitKatalog k, IReadOnlyList<KatalogTjeneste> tjenester, KatalogValg valg, PresisjonRegel? presisjon)
     {
-        var uri = valg.BasisUrl + "catalog.jsonld";
+        var uri = SomUri(valg.BasisUrl + "catalog.jsonld");
         var o = new JsonObject
         {
             ["@context"] = Kontekst(),
@@ -495,6 +555,123 @@ public static class ApenTjenestekatalogJsonLd
             }
             : JsonValue.Create("ikke målt");
         return o;
+    }
+
+    /// <summary>
+    /// [Ny, #566, 2026-12-16] HTML-sidene som gjør IRI-ene til livshendelsene og klassene/rollene oppslagbare. Nøkkelen er stien relativt til
+    /// <see cref="KatalogValg.BasisUrl"/> («livshendelser/alvorlig-sykt-barn.html», «aktorer/klasse/kommune.html»). GitHub Pages svarer på
+    /// adressen uten «.html» med fila, slik <c>nettside/ns/rettighet.html</c> svarer på navnerommet <c>…/ns/rettighet</c>. IRI-ene står
+    /// derfor som før, og ingen konsument må endre noe.
+    /// <para>Hver side har en lesbar del og den samme noden som i tjenestefilene som JSON-LD i <c>&lt;script type="application/ld+json"&gt;</c>
+    /// (JSON-LD 1.1 §7), så en maskin som slår opp IRI-en, får dataene. Egne .jsonld-filer ble vurdert og forkastet: de ville svart på
+    /// «…/kommune.jsonld», ikke på IRI-en, og IRI-ene måtte da endres.</para>
+    /// <para>Sidene antar at <see cref="KatalogValg.BasisUrl"/> ligger to nivåer under nettstedets rot (katalog/tjenester/), som på Pages; det
+    /// er der stilarkene ligger.</para>
+    /// </summary>
+    public static IReadOnlyDictionary<string, string> Sider(TjenestefasitFil fil, IReadOnlyList<KatalogTjeneste> tjenester, KatalogValg valg)
+    {
+        var katalog = fil.Katalog ?? throw new ArgumentException("Fasitfila har ingen «katalog»-blokk. Den trengs for tittel, beskrivelse og livshendelser.");
+        var sider = new SortedDictionary<string, string>(StringComparer.Ordinal);
+
+        foreach (var l in katalog.Livshendelser)
+        {
+            var sti = LivshendelseSti(l.Id);
+            var grupperte = tjenester.Where(t => t.Livshendelser.Contains(l.Navn)).ToList();
+            var tilbake = Tilbake(sti);
+            var innhold = new System.Text.StringBuilder();
+            innhold.Append("<p>").Append(Html(l.Beskrivelse)).Append("</p>\n");
+            if (l.Merknad is not null) innhold.Append("<p>").Append(Html(l.Merknad)).Append("</p>\n");
+            innhold.Append("<p>Typet med Digdirs livshendelsestyper (<code>dct:type</code>):</p>\n<ul>\n");
+            foreach (var type in l.Typer) innhold.Append("<li><a href=\"").Append(Html(SomUri(type))).Append("\">").Append(Html(type)).Append("</a></li>\n");
+            innhold.Append("</ul>\n<h2>Tjenestene i katalogen</h2>\n<ul>\n");
+            foreach (var t in grupperte)
+                innhold.Append("<li><a href=\"").Append(tilbake).Append(t.Id).Append(".jsonld\">").Append(Html(t.Tittel)).Append("</a></li>\n");
+            innhold.Append("</ul>\n");
+            sider[sti + ".html"] = Side(sti, LivshendelseUri(valg, l.Id), $"Livshendelse: {l.Navn}", l.Navn, l.Beskrivelse, innhold.ToString(),
+                Livshendelse(l, valg, full: true));
+        }
+
+        // Aktørene uten orgnr (klasser og roller) i premissene. En virksomhet med orgnr har IRI-en i Digdirs organisasjonskatalog og ingen side her.
+        var aktorer = tjenester.SelectMany(t => t.Premisser.SelectMany(p => new[] { (Tjeneste: t, Premiss: p, Aktor: p.Fra, Motpart: false),
+                (Tjeneste: t, Premiss: p, Aktor: p.Til, Motpart: true) }))
+            .Where(x => x.Aktor is { Organisasjonsnummer: null })
+            .GroupBy(x => AktorIri(x.Aktor!, valg), StringComparer.Ordinal);
+        foreach (var gruppe in aktorer)
+        {
+            var a = gruppe.First().Aktor!;
+            var slug = AktorSlug(a);
+            if (slug.Length == 0 || slug.IndexOfAny(['/', '\\', ':', '*', '?', '"', '<', '>', '|', '#', '%']) >= 0)
+                throw new ArgumentException($"Aktøren «{a.Navn}» gir ikke et gyldig filnavn for siden («{slug}»).");
+            var sti = $"aktorer/{a.Nodetype}/{slug}";
+            var tilbake = Tilbake(sti);
+            var hva = a.Nodetype == Nodetyper.Klasse
+                ? $"Klassen «{a.Navn}» i Regel-IDE. Den er ikke én virksomhet: hver aktør i klassen har rollen for sitt eget område (klassen leses distributivt, docs/33 §4.3). Medlemmene står i Regel-IDE, ikke på denne siden."
+                : $"Rollen «{a.Navn}» i Regel-IDE. Den er ikke én virksomhet, men den som har rollen i den enkelte saken.";
+            var innhold = new System.Text.StringBuilder();
+            innhold.Append("<p>").Append(Html(hva)).Append("</p>\n");
+            innhold.Append("<h2>Der den står i katalogen</h2>\n<table class=\"ds-table\">\n<thead><tr><th>Tjeneste</th><th>Rolle</th><th>Type</th><th>Hjemmel</th></tr></thead>\n<tbody>\n");
+            foreach (var x in gruppe)
+            {
+                var rolle = x.Motpart ? $"motpart ({x.Premiss.Rolle})" : x.Premiss.Rolle;
+                var type = x.Premiss.Undertype is { } u ? $"{x.Premiss.Kategori} {x.Premiss.Typekode} ({u})" : $"{x.Premiss.Kategori} {x.Premiss.Typekode}";
+                innhold.Append("<tr><td><a href=\"").Append(tilbake).Append(x.Tjeneste.Id).Append(".jsonld\">").Append(Html(x.Tjeneste.Tittel)).Append("</a></td><td>")
+                    .Append(Html(rolle)).Append("</td><td>").Append(Html(type)).Append("</td><td>");
+                if (x.Premiss.Hjemmel is { } h)
+                {
+                    if (LovdataLenke(h) is { } lenke) innhold.Append("<a href=\"").Append(Html(lenke)).Append("\">").Append(Html(Henvisning(h))).Append("</a>");
+                    else innhold.Append(Html(Henvisning(h)));
+                }
+                innhold.Append("</td></tr>\n");
+            }
+            innhold.Append("</tbody>\n</table>\n");
+            sider[sti + ".html"] = Side(sti, AktorIri(a, valg), Generisk(a), Generisk(a), hva, innhold.ToString(), Organisasjon(a, valg));
+        }
+        return sider;
+    }
+
+    /// <summary>Den relative veien fra siden tilbake til katalogmappa («livshendelser/x» → «../»).</summary>
+    private static string Tilbake(string sti) => string.Concat(Enumerable.Repeat("../", sti.Count(c => c == '/')));
+
+    /// <summary>Koder bare det HTML krever (&amp; &lt; &gt; " '), og lar «§», «ø» og resten stå som UTF-8. WebUtility.HtmlEncode gjør dem
+    /// til &amp;#248; og liknende, som er gyldig, men uleselig i kilden.</summary>
+    private static string Html(string tekst) => tekst.Replace("&", "&amp;", StringComparison.Ordinal).Replace("<", "&lt;", StringComparison.Ordinal)
+        .Replace(">", "&gt;", StringComparison.Ordinal).Replace("\"", "&quot;", StringComparison.Ordinal).Replace("'", "&#39;", StringComparison.Ordinal);
+
+    private static string Side(string sti, string iri, string tittel, string overskrift, string beskrivelse, string innhold, JsonObject node)
+    {
+        var tilbake = Tilbake(sti);
+        var rot = tilbake + "../../"; // nettstedets rot, der assets/ ligger
+        var data = new JsonObject { ["@context"] = Kontekst() };
+        foreach (var (k, v) in node) data[k] = v?.DeepClone();
+        // «</» inne i et script-element ville avsluttet det; «<\/» er den samme JSON-strengen.
+        var jsonld = Serialiser(data).TrimEnd().Replace("</", "<\\/", StringComparison.Ordinal);
+        return $$"""
+            <!DOCTYPE html>
+            <html lang="nb">
+            <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>{{Html(tittel)}} — Regel-IDE</title>
+            <meta name="description" content="{{Html(beskrivelse)}}">
+            <link rel="canonical" href="{{Html(iri)}}">
+            <link rel="icon" href="{{rot}}assets/favicon.svg" type="image/svg+xml">
+            <link rel="stylesheet" href="{{rot}}assets/css/fonts.css">
+            <link rel="stylesheet" href="{{rot}}assets/css/vendor/designsystemet.css">
+            <link rel="stylesheet" href="{{rot}}assets/css/vendor/designsystemet-theme.css">
+            <link rel="stylesheet" href="{{rot}}assets/css/site.css">
+            <script type="application/ld+json">
+            {{jsonld}}
+            </script>
+            </head>
+            <body>
+            <main id="main" class="wrap">
+            <h1>{{Html(overskrift)}}</h1>
+            <p class="meta">IRI: <code>{{Html(iri)}}</code>. Fra <a href="{{tilbake}}">den åpne tjenestekatalogen</a> (CPSV-AP-NO 1.2, lisens NLOD 2.0). Generert av Regel-IDE; ikke rediger for hånd.</p>
+            {{innhold}}</main>
+            </body>
+            </html>
+
+            """;
     }
 
     /// <summary>Skriver JSON-en med innrykk og ekte UTF-8 (ikke \uXXXX), som de andre genererte filene i repoet.</summary>

@@ -2,7 +2,8 @@
 
 *Status: SPESIFIKASJON og leveranse for piloten, 2026-12-11. Prosjekteierens avgjørelse 2026-12-11 (formål, utvalg og akseptansekriterier).
 Fasiten, importen, eksporten og juristrundene er bygget og målt. Kjøringen i testkopien er beskrevet i §4. Ingenting er skrevet til den delte
-basen, og ingenting er publisert til data.norge.no.*
+basen, og ingenting er publisert til data.norge.no. [ENDRET 2026-12-16, #566] Rettingene for konsumentene (samlet fil, prosentkodede IRI-er,
+kort `dct:identifier`, sider for livshendelsen og klassene) står i §5.1.*
 
 ## 0. Formål og hvilke spørsmål piloten flytter
 
@@ -50,7 +51,7 @@ ikke er gjettet, og premissene sier hvem som yter den. Id-ene og URL-ene i katal
 Digdirs vokabular for livshendelsestyper (`https://data.norge.no/vocabulary/life-event-type`, lest 2026-12-11, 15 begreper, sist endret
 2023-03-09) har **ikke** noe begrep for et alvorlig sykt barn. Nærmest er `#becoming-a-caretaker` («å bli en omsorgsperson», omsorg for en annen
 enn et nytt barn, for eksempel en funksjonshemmet) og `#facing-an-emergency-or-health-problem`. Livshendelsen «Alvorlig sykt barn» er derfor
-definert i katalogen (`…/katalog/tjenester/livshendelser/alvorlig-sykt-barn`) med ordlyden fra pbrl. § 2-5 c og hol. § 7-2 a, og typet med begge
+definert i katalogen (`…/katalog/tjenester/livshendelser/alvorlig-sykt-barn`, som har en egen side fra #566, §5.1) med ordlyden fra pbrl. § 2-5 c og hol. § 7-2 a, og typet med begge
 Digdir-begrepene (`dct:type`). CPSV-AP-NO bruker selv «Alvorlig sykt barn» som eksempel i innledningen, men det er ikke et begrep i vokabularet.
 
 ## 3. Fasiten og importen
@@ -97,6 +98,7 @@ kopien slettet etterpå). Den delte basen er bare lest.
 | `POST /api/fasit/tjenester/import?fil=sykt-barn.json&torrkjoring=false` | 12 tjenester (6 instanser eid av Nav, 6 mastere), 16 nye kanter, 35 premisser, 63 vilkår, 24 handlinger | 0 nye kanter, 12 oppdatert |
 | `POST /api/fasit/tjenester/skjemakobling?fil=sykt-barn-skjemaregler.json&torrkjoring=false` | 98 forslag (avlastning 15, omsorgsstønad 21, BPA 5, barnekoordinator 19, individuell plan 38), 0 tvetydige, 1 ukoblet | 0 nye, 98 fantes |
 | `POST /api/katalog/apen/eksport?…&versjon=1.1.0&dato=2026-12-16&skriv=true` | 12 tjenestefiler og `catalog.jsonld`, 3 649 tripler | |
+| [#566] `POST /api/katalog/apen/eksport?versjon=1.2.0&dato=2026-12-16&skriv=true` | | Tredje kjøring, se §5.1: de samme 12 tjenestene, pluss `catalog-full.jsonld` og 5 sider |
 
 Pasientreiser har nå 4 premisser (klassene). Skjemaforslagene er målt av juristagenten: 33/33 = 1,00 (0,90–1,00), 3 usikre utenfor nevneren
 (`juristrunde/sykt-barn/skjemakobling-*`). De tre tvilsomme og de to usikre mønstrene («henvisning», «Bu og miljø …») er holdt tilbake. Forslagene
@@ -122,7 +124,10 @@ push til master som endrer `nettside/**`. Filene blir altså offentlige når PR-
 
 **URL-mønster** (for arbeidsflate og andre):
 - katalogen: `https://finnuro.github.io/regel-ide/katalog/tjenester/catalog.jsonld`
-- én tjeneste: `https://finnuro.github.io/regel-ide/katalog/tjenester/<id>.jsonld`, der `<id>` er id-en i tabellen i §1 (stabil)
+- én tjeneste: `https://finnuro.github.io/regel-ide/katalog/tjenester/<id>.jsonld`, der `<id>` er id-en i tabellen i §1 (stabil, og fra 1.2.0
+  også `dct:identifier`)
+- alt i én fil: `https://finnuro.github.io/regel-ide/katalog/tjenester/catalog-full.jsonld` (#566)
+- livshendelsen og klassene: `…/livshendelser/alvorlig-sykt-barn`, `…/aktorer/klasse/<navn>` (HTML med JSON-LD, #566)
 - skjemaet: `https://finnuro.github.io/regel-ide/katalog/tjenester/tjeneste.schema.json`
 - utvidelsen: `https://finnuro.github.io/regel-ide/ns/rettighet#`
 
@@ -145,13 +150,42 @@ Digdirs SHACL for 1.2 krever `cpsvno:hasPossibleOutput`. Filene har begge: `hasP
 **Validering mot Digdirs SHACL** (`CPSV-AP-NO_shacl_shapes_v1.ttl`, versjon 1.2.000, hentet 2026-12-11; skriptet
 `data/fasit/tjenester/valider-katalog.py`, pyshacl 0.40 med RDFS-inferens og underklassene `cpsv:PublicService ⊂ cpsvno:Service` og
 `cv:LifeEvent ⊂ cv:Event`):
-- **0 brudd** for alle 12 tjenester og katalogen (2026-12-16, versjon 1.1.0). Før klassene for helseforetak fantes, hadde pasientreiser 2 brudd
+- **0 brudd** for alle 12 tjenester og katalogen (2026-12-16, versjon 1.1.0; versjon 1.2.0 i §5.1). Før klassene for helseforetak fantes, hadde pasientreiser 2 brudd
   (kompetent organ og eier manglet).
 - **7 advarsler:** 5 kontaktpunkter uten lenke, e-post eller telefon (de kommunale; kontaktpunktet er kommunen der familien bor, og ingen
   adresse gjettes), og 2 om at livshendelsens `dct:type` ikke er fra `event-type` (SHACL-en sjekker `cv:Event` med det vokabularet, men
   CPSV-AP-NO sier at en livshendelse skal ha type fra `life-event-type`, som den har).
 - Første validering ga 39 brudd. Rettet i eksporten: `dct:isPartOf` peker i CPSV-AP-NO på en tjeneste og er tatt ut; `cv:ownedBy` er påkrevd for
   `cpsvno:Service` og settes til den ansvarlige aktøren; utgiveren fikk `dct:identifier` og `dct:title`.
+
+### 5.1 Rettinger for konsumentene (#566, 2026-12-16)
+
+Funnet da arbeidsflate ble første konsument (FinnurO/arbeidsflate#1). Versjon 1.2.0. De andre funnene i saken (skjemalenker for de kommunale
+rettighetene, Lovdata-lenker ned på ledd, satser, sammenhenger mellom tjenester) er ikke med.
+
+| Funn | Retting |
+|---|---|
+| `catalog.jsonld` lister tjenestene bare som lenker; en konsument må gjøre 13 forespørsler | `catalog-full.jsonld`: den samme katalogen (samme `@id` og felt) der `dcatno:containsService` har hele tjenestenodene i stedet for lenker. Samme form som `catalog.jsonld`, så samme kode leser den. |
+| Adresser med «§» er ikke gyldige URI-er | Alle IRI-er prosentkodes ved eksport (`ApenTjenestekatalogJsonLd.SomUri`, RFC 3986, UTF-8, store heksadesimaler): `…/nor/§9-10` → `…/nor/%C2%A79-10`, også Lovdata-lenkene. En adresse som alt er kodet, kodes ikke på nytt. `ri:eId` er tekst og beholder «§». Lovdata svarer på den kodede formen (ELI 200, paragraflenken 303 til paragrafen, kontrollert 2026-12-16). |
+| Tjenestene mangler en kort, stabil id | `dct:identifier` er id-en i §1 (`pleiepenger`), lik filnavnet. Var URL-en. CPSV-AP-NO tillater én `dct:identifier`, som literal eller IRI; `@id` er fortsatt URL-en. Eksporten avviser en id som ikke er en slug. |
+| Livshendelsen og klassene svarer 404 | Eksporten skriver en HTML-side per livshendelse og per klasse eller rolle uten orgnr (`livshendelser/alvorlig-sykt-barn.html`, `aktorer/klasse/{kommune,statsforvalter,regionalt-helseforetak,helseforetak}.html`). Pages svarer på adressen uten `.html` med fila, slik `nettside/ns/rettighet.html` svarer på navnerommet. IRI-ene er derfor uendret. Hver side har noden som JSON-LD i `<script type="application/ld+json">` og en tabell over hvor den står i katalogen. |
+
+**Bakoverkompatibilitet.** Tjenestefilene og `catalog.jsonld` ligger på de samme adressene, og tjeneste-URI-ene (`<id>.jsonld`) er uendret,
+fordi id-ene er ASCII. Det som er endret i filene, er bare de prosentkodede ELI- og Lovdata-IRI-ene, `dct:identifier` på tjenesten og
+`owl:versionInfo` (målt: med «%C2%A7» tilbakeført til «§» og de to feltene tilbakeført er alle 13 filene tegn for tegn like 1.1.0). arbeidsflate
+(`packages/oversikt-api/src/tjenestekatalog.ts`) prosentkoder alt selv med `somUri` (`encodeURI(decodeURI(x))`), som gir det samme, og slår opp
+`cv:hasLegalResource` på IRI-en fra den samme fila, så oppslaget treffer fortsatt. Den leser ikke `dct:identifier` (id-en utledes av URL-en).
+Målt 2026-12-16: arbeidsflates adapter (`fraKatalog`/`hentKatalogbilde` fra `origin/main`) gir de samme 12 tjenestene, felt for felt (bortsett fra
+versjonen), fra 1.1.0 og 1.2.0, og det samme fra `catalog-full.jsonld` lest direkte (`dcatno:containsService` som tjenestene).
+
+**Kjøringen:** `regelide_test` laget med pg_dump av den delte basen (som hadde de 12 tjenestene fra før), API fra grenen på 5387, eksporten med
+`versjon=1.2.0&dato=2026-12-16&skriv=true`, kopien slettet etterpå. Den delte basen er bare lest.
+
+**Validering mot Digdirs SHACL** (samme former og skript som over; skriptet leser nå også JSON-LD-en i sidene, og tar én fil som argument):
+- `catalog-full.jsonld` alene: 3 649 tripler, de samme som de 13 filene til sammen. **0 brudd**, de samme 7 advarslene.
+- Hele mappa (de 13 filene, den samlede fila og sidene): 6 010 tripler, **0 brudd**, 12 advarsler. De blanke nodene (hjemler, premisser,
+  kontaktpunkter) kommer to ganger når både tjenestefilene og den samlede fila leses, og de 5 advarslene om kontaktpunkt dobles derfor. En høster
+  bør lese den ene eller den andre (README).
 
 **Kode:** `src/RegelIde.Data/ApenTjenestekatalog.cs` (`ApenTjenestekatalogTjeneste` leser basen, `ApenTjenestekatalogJsonLd` bygger filene som
 en ren funksjon) og endepunktet `POST /api/katalog/apen/eksport` i `Program.cs`. Testene: `ApenTjenestekatalogJsonLdTests` og

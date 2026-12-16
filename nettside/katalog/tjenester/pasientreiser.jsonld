@@ -18,7 +18,7 @@
   },
   "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld",
   "@type": "cpsv:PublicService",
-  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/pasientreiser.jsonld",
+  "dct:identifier": "pasientreiser",
   "dct:title": {
     "@language": "nb",
     "@value": "Dekning av utgifter til pasientreiser"
@@ -27,7 +27,7 @@
     "@language": "nb",
     "@value": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra helsetjenester, først og fremst spesialisthelsetjenester, men også blant annet tjenester etter folketrygdloven kapittel 5, helsestasjon og familievernkontor. Innen bostedsregionen dekkes reiser til alle spesialisthelsetjenester; ellers regnes stønaden som hovedregel ut fra nærmeste sted helsetjenesten kan gis. Barn under 18 år og ledsagere betaler ikke egenandel."
   },
-  "owl:versionInfo": "1.1.0",
+  "owl:versionInfo": "1.2.0",
   "dct:modified": {
     "@type": "xsd:date",
     "@value": "2026-12-16"
@@ -83,9 +83,9 @@
   ],
   "cv:hasLegalResource": [
     {
-      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6",
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-6",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-6",
       "dct:title": {
         "@language": "nb",
         "@value": "pasient- og brukerrettighetsloven § 2-6"
@@ -101,13 +101,13 @@
         "§2-6/ledd-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1999-07-02-63/§2-6"
+        "@id": "https://lovdata.no/lov/1999-07-02-63/%C2%A72-6"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a",
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A71a",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A71a",
       "dct:title": {
         "@language": "nb",
         "@value": "pasientreiseforskriften § 1a"
@@ -124,13 +124,13 @@
         "§1a/ledd-2/punkt-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§1a"
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/%C2%A71a"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17",
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A717",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A717",
       "dct:title": {
         "@language": "nb",
         "@value": "pasientreiseforskriften § 17"
@@ -147,13 +147,13 @@
         "§17/ledd-3"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§17"
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/%C2%A717"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§24",
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A724",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§24",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A724",
       "dct:title": {
         "@language": "nb",
         "@value": "pasientreiseforskriften § 24"
@@ -169,13 +169,13 @@
         "§24/ledd-3/punkt-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§24"
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/%C2%A724"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25",
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A725",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A725",
       "dct:title": {
         "@language": "nb",
         "@value": "pasientreiseforskriften § 25"
@@ -192,13 +192,13 @@
         "§25/ledd-3"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§25"
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/%C2%A725"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-1a",
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/%C2%A72-1a",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-1a",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/61/nor/%C2%A72-1a",
       "dct:title": {
         "@language": "nb",
         "@value": "spesialisthelsetjenesteloven § 2-1a"
@@ -213,13 +213,13 @@
         "§2-1a/ledd-1/punkt-6"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1999-07-02-61/§2-1a"
+        "@id": "https://lovdata.no/lov/1999-07-02-61/%C2%A72-1a"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§7",
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A77",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§7",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A77",
       "dct:title": {
         "@language": "nb",
         "@value": "pasientreiseforskriften § 7"
@@ -234,13 +234,13 @@
         "§7/ledd-1/punkt-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§7"
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/%C2%A77"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§8",
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A78",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§8",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A78",
       "dct:title": {
         "@language": "nb",
         "@value": "pasientreiseforskriften § 8"
@@ -256,13 +256,13 @@
         "§8/ledd-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§8"
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/%C2%A78"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§9",
+      "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A79",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§9",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A79",
       "dct:title": {
         "@language": "nb",
         "@value": "pasientreiseforskriften § 9"
@@ -277,13 +277,13 @@
         "§9/ledd-1/punkt-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2015-06-25-793/§9"
+        "@id": "https://lovdata.no/forskrift/2015-06-25-793/%C2%A79"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2",
       "dct:title": {
         "@language": "nb",
         "@value": "pasient- og brukerrettighetsloven § 7-2"
@@ -298,7 +298,7 @@
         "§7-2/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1999-07-02-63/§7-2"
+        "@id": "https://lovdata.no/lov/1999-07-02-63/%C2%A77-2"
       }
     }
   ],
@@ -314,7 +314,7 @@
         "@value": "pasient- og brukerrettighetsloven § 2-6 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6"
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-6"
       }
     },
     {
@@ -328,7 +328,7 @@
         "@value": "pasient- og brukerrettighetsloven § 2-6 andre ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6"
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-6"
       }
     },
     {
@@ -342,7 +342,7 @@
         "@value": "pasientreiseforskriften § 1a første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a"
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A71a"
       }
     },
     {
@@ -356,7 +356,7 @@
         "@value": "pasientreiseforskriften § 17 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17"
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A717"
       }
     },
     {
@@ -370,7 +370,7 @@
         "@value": "pasientreiseforskriften § 24 tredje ledd punkt 1"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§24"
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A724"
       }
     },
     {
@@ -384,7 +384,7 @@
         "@value": "pasientreiseforskriften § 24 tredje ledd punkt 2"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§24"
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A724"
       }
     },
     {
@@ -398,7 +398,7 @@
         "@value": "pasientreiseforskriften § 25 tredje ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25"
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A725"
       }
     },
     {
@@ -412,7 +412,7 @@
         "@value": "pasientreiseforskriften § 1a andre ledd punkt 1"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a"
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A71a"
       }
     },
     {
@@ -426,7 +426,7 @@
         "@value": "pasientreiseforskriften § 1a andre ledd punkt 2"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a"
+        "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A71a"
       }
     },
     {
@@ -440,7 +440,7 @@
         "@value": "spesialisthelsetjenesteloven § 2-1a første ledd punkt 6"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-1a"
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/%C2%A72-1a"
       }
     }
   ],
@@ -471,7 +471,7 @@
             "@value": "pasient- og brukerrettighetsloven § 2-6 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-6"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-6"
           }
         },
         {
@@ -485,7 +485,7 @@
             "@value": "pasientreiseforskriften § 1a første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§1a"
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A71a"
           }
         }
       ]
@@ -516,7 +516,7 @@
             "@value": "pasientreiseforskriften § 7 første ledd punkt 1"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§7"
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A77"
           }
         }
       ]
@@ -547,7 +547,7 @@
             "@value": "pasientreiseforskriften § 8 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§8"
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A78"
           }
         },
         {
@@ -561,7 +561,7 @@
             "@value": "pasientreiseforskriften § 8 andre ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§8"
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A78"
           }
         }
       ]
@@ -592,7 +592,7 @@
             "@value": "pasientreiseforskriften § 17 første ledd punkt 1"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17"
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A717"
           }
         },
         {
@@ -606,7 +606,7 @@
             "@value": "pasientreiseforskriften § 17 tredje ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§17"
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A717"
           }
         }
       ]
@@ -637,7 +637,7 @@
             "@value": "pasientreiseforskriften § 25 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25"
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A725"
           }
         },
         {
@@ -651,7 +651,7 @@
             "@value": "pasientreiseforskriften § 25 andre ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25"
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A725"
           }
         }
       ]
@@ -771,7 +771,7 @@
           "@value": "spesialisthelsetjenesteloven § 2-1a første ledd punkt 6"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-1a"
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/%C2%A72-1a"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -810,7 +810,7 @@
           "@value": "pasientreiseforskriften § 9 første ledd punkt 2"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§9"
+          "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A79"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -849,7 +849,7 @@
           "@value": "pasientreiseforskriften § 25 tredje ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25"
+          "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A725"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -903,7 +903,7 @@
           "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -941,7 +941,7 @@
             "@value": "pasientreiseforskriften § 25 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/§25"
+            "@id": "https://lovdata.no/eli/forskrift/2015/06/25/793/nor/%C2%A725"
           }
         }
       ]
@@ -973,7 +973,7 @@
             "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2"
           }
         },
         {
@@ -987,7 +987,7 @@
             "@value": "pasient- og brukerrettighetsloven § 7-5 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-5"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-5"
           }
         }
       ]

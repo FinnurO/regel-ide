@@ -18,7 +18,7 @@
   },
   "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/omsorgsstonad.jsonld",
   "@type": "cpsv:PublicService",
-  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/omsorgsstonad.jsonld",
+  "dct:identifier": "omsorgsstonad",
   "dct:title": {
     "@language": "nb",
     "@value": "Omsorgsstønad"
@@ -27,7 +27,7 @@
     "@language": "nb",
     "@value": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut."
   },
-  "owl:versionInfo": "1.1.0",
+  "owl:versionInfo": "1.2.0",
   "dct:modified": {
     "@type": "xsd:date",
     "@value": "2026-12-16"
@@ -70,9 +70,9 @@
   ],
   "cv:hasLegalResource": [
     {
-      "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6",
+      "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-6",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6",
+      "dct:identifier": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-6",
       "dct:title": {
         "@language": "nb",
         "@value": "helse- og omsorgstjenesteloven § 3-6"
@@ -88,13 +88,13 @@
         "§3-6/ledd-1/punkt-3"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/2011-06-24-30/§3-6"
+        "@id": "https://lovdata.no/lov/2011-06-24-30/%C2%A73-6"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8",
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-8",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-8",
       "dct:title": {
         "@language": "nb",
         "@value": "pasient- og brukerrettighetsloven § 2-8"
@@ -109,13 +109,13 @@
         "§2-8/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1999-07-02-63/§2-8"
+        "@id": "https://lovdata.no/lov/1999-07-02-63/%C2%A72-8"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-7",
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-7",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-7",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-7",
       "dct:title": {
         "@language": "nb",
         "@value": "pasient- og brukerrettighetsloven § 2-7"
@@ -130,13 +130,13 @@
         "§2-7/ledd-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1999-07-02-63/§2-7"
+        "@id": "https://lovdata.no/lov/1999-07-02-63/%C2%A72-7"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§6-4",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A76-4",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§6-4",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A76-4",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 6-4"
@@ -151,13 +151,13 @@
         "§6-4/ledd-6"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§6-4"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A76-4"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2",
       "dct:title": {
         "@language": "nb",
         "@value": "pasient- og brukerrettighetsloven § 7-2"
@@ -172,7 +172,7 @@
         "§7-2/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1999-07-02-63/§7-2"
+        "@id": "https://lovdata.no/lov/1999-07-02-63/%C2%A77-2"
       }
     }
   ],
@@ -188,7 +188,7 @@
         "@value": "helse- og omsorgstjenesteloven § 3-6 første ledd punkt 3"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6"
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-6"
       }
     },
     {
@@ -202,7 +202,7 @@
         "@value": "pasient- og brukerrettighetsloven § 2-8 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8"
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-8"
       }
     },
     {
@@ -216,7 +216,7 @@
         "@value": "pasient- og brukerrettighetsloven § 2-7 andre ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-7"
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-7"
       }
     },
     {
@@ -230,7 +230,7 @@
         "@value": "folketrygdloven § 6-4 sjette ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§6-4"
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A76-4"
       }
     }
   ],
@@ -261,7 +261,7 @@
             "@value": "helse- og omsorgstjenesteloven § 3-6 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6"
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-6"
           }
         },
         {
@@ -275,7 +275,7 @@
             "@value": "pasient- og brukerrettighetsloven § 2-8 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-8"
           }
         }
       ]
@@ -306,7 +306,7 @@
             "@value": "helse- og omsorgstjenesteloven § 3-6 første ledd punkt 3"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6"
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-6"
           }
         }
       ]
@@ -337,7 +337,7 @@
             "@value": "folketrygdloven § 6-4 sjette ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§6-4"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A76-4"
           }
         }
       ]
@@ -449,7 +449,7 @@
           "@value": "helse- og omsorgstjenesteloven § 3-6 første ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6"
+          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-6"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -491,7 +491,7 @@
           "@value": "pasient- og brukerrettighetsloven § 2-8 første ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8"
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-8"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -548,7 +548,7 @@
           "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -583,7 +583,7 @@
             "@value": "pasient- og brukerrettighetsloven § 2-8 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-8"
           }
         }
       ]
@@ -615,7 +615,7 @@
             "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2"
           }
         },
         {
@@ -629,7 +629,7 @@
             "@value": "pasient- og brukerrettighetsloven § 7-5 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-5"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-5"
           }
         }
       ]

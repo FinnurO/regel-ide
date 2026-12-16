@@ -1429,21 +1429,30 @@ app.MapPost("/api/katalog/apen/eksport", async (string? fil, string? versjon, Da
         var tjenester = await katalog.HentAsync(filnavn, fasit, ct);
         var presisjon = Presisjonsregister.Standard.SlaOpp(Presisjonsfelt.Tjeneste, $"fasit:{TjenestefasitImport.Mappe}/{filnavn}:");
         var filer = ApenTjenestekatalogJsonLd.Bygg(fasit, tjenester, valg, presisjon);
+        // [Ny, #566] HTML-sidene for livshendelsene og klassene, så IRI-ene deres svarer på Pages.
+        var sider = ApenTjenestekatalogJsonLd.Sider(fasit, tjenester, valg);
         if (skriv != true)
         {
-            return Results.Ok(new { valg, tjenester = tjenester.Count, filer = filer.ToDictionary(f => f.Key, f => (object)f.Value) });
+            return Results.Ok(new { valg, tjenester = tjenester.Count, filer = filer.ToDictionary(f => f.Key, f => (object)f.Value), sider = sider.Keys });
         }
         var utmappe = konfig["RegelIde:Katalogmappe"]
             ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "nettside", "katalog", "tjenester"));
         Directory.CreateDirectory(utmappe);
+        var utf8 = new System.Text.UTF8Encoding(false);
         foreach (var (navn, innhold) in filer)
         {
-            await File.WriteAllTextAsync(Path.Combine(utmappe, navn), ApenTjenestekatalogJsonLd.Serialiser(innhold), new System.Text.UTF8Encoding(false), ct);
+            await File.WriteAllTextAsync(Path.Combine(utmappe, navn), ApenTjenestekatalogJsonLd.Serialiser(innhold), utf8, ct);
         }
-        return Results.Ok(new { valg, tjenester = tjenester.Count, skrevet = filer.Keys, mappe = utmappe });
+        foreach (var (sidesti, html) in sider)
+        {
+            var full = Path.Combine(utmappe, sidesti.Replace('/', Path.DirectorySeparatorChar));
+            Directory.CreateDirectory(Path.GetDirectoryName(full)!);
+            await File.WriteAllTextAsync(full, html, utf8, ct);
+        }
+        return Results.Ok(new { valg, tjenester = tjenester.Count, skrevet = filer.Keys.Concat(sider.Keys), mappe = utmappe });
     })
     .WithName("EksporterApenTjenestekatalog")
-    .WithSummary("Pilot sykt barn — den åpne katalogen (CPSV-AP-NO 1.2 JSON-LD og DCAT-katalog) for tjenestene i en fasitfil. ?skriv=true skriver filene.");
+    .WithSummary("Pilot sykt barn — den åpne katalogen (CPSV-AP-NO 1.2 JSON-LD, DCAT-katalog, samlet fil og HTML-sider for livshendelser og klasser) for tjenestene i en fasitfil. ?skriv=true skriver filene.");
 
 // [Ny, pilot sykt barn, prosjekteierens avgjørelse 2026-12-11, docs/38 §11] Klassene «regionalt helseforetak» og «helseforetak» med medlemmer fra
 // Enhetsregisteret og organiseringen fra Forvaltningsdatabasen. Tørrkjøring er standard; ?skriv=true skriver. Idempotent. Ingen nettverkskall

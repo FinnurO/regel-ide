@@ -18,7 +18,7 @@
   },
   "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/pleiepenger.jsonld",
   "@type": "cpsv:PublicService",
-  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/pleiepenger.jsonld",
+  "dct:identifier": "pleiepenger",
   "dct:title": {
     "@language": "nb",
     "@value": "Pleiepenger ved sykt barn"
@@ -27,7 +27,7 @@
     "@language": "nb",
     "@value": "Erstatter tapt arbeidsinntekt når et medlem som har omsorg for barnet, må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. Inntil to omsorgspersoner kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen graderes ned for hver time barnet har tilsyn av andre, målt mot en normalarbeidsuke på 37,5 timer, men ikke under 20 prosent."
   },
-  "owl:versionInfo": "1.1.0",
+  "owl:versionInfo": "1.2.0",
   "dct:modified": {
     "@type": "xsd:date",
     "@value": "2026-12-16"
@@ -70,9 +70,9 @@
   ],
   "cv:hasLegalResource": [
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 9-10"
@@ -89,13 +89,13 @@
         "§9-10/ledd-3"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-10"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A79-10"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-11",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-11",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-11",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-11",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 9-11"
@@ -111,13 +111,13 @@
         "§9-11/ledd-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-11"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A79-11"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-15",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-15",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-15",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-15",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 9-15"
@@ -132,13 +132,13 @@
         "§9-15/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-15"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A79-15"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-16",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-16",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-16",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-16",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 9-16"
@@ -154,13 +154,13 @@
         "§9-16/ledd-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-16"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A79-16"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§2-1",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A72-1",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§2-1",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A72-1",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 2-1"
@@ -175,13 +175,13 @@
         "§2-1/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§2-1"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A72-1"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-3",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-3",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-3",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-3",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 9-3"
@@ -197,13 +197,13 @@
         "§9-3/ledd-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-3"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A79-3"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-2",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-2",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-2",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-2",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 9-2"
@@ -218,13 +218,13 @@
         "§9-2/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-2"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A79-2"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-4",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-4",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-4",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-4",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 9-4"
@@ -241,13 +241,13 @@
         "§9-4/ledd-3"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§9-4"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A79-4"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A722-13",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A722-13",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 22-13"
@@ -264,13 +264,13 @@
         "§22-13/ledd-7"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§22-13"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A722-13"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-11",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-11",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 21-11"
@@ -285,13 +285,13 @@
         "§21-11/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§21-11"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A721-11"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12",
+      "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-12",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12",
+      "dct:identifier": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-12",
       "dct:title": {
         "@language": "nb",
         "@value": "folketrygdloven § 21-12"
@@ -306,7 +306,7 @@
         "§21-12/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1997-02-28-19/§21-12"
+        "@id": "https://lovdata.no/lov/1997-02-28-19/%C2%A721-12"
       }
     }
   ],
@@ -322,7 +322,7 @@
         "@value": "folketrygdloven § 9-10 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10"
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10"
       }
     },
     {
@@ -336,7 +336,7 @@
         "@value": "folketrygdloven § 9-10 andre ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10"
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10"
       }
     },
     {
@@ -350,7 +350,7 @@
         "@value": "folketrygdloven § 9-10 tredje ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10"
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10"
       }
     },
     {
@@ -364,7 +364,7 @@
         "@value": "folketrygdloven § 9-11 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-11"
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-11"
       }
     },
     {
@@ -378,7 +378,7 @@
         "@value": "folketrygdloven § 9-15 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-15"
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-15"
       }
     },
     {
@@ -392,7 +392,7 @@
         "@value": "folketrygdloven § 9-16 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-16"
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-16"
       }
     },
     {
@@ -406,7 +406,7 @@
         "@value": "folketrygdloven § 9-11 andre ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-11"
+        "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-11"
       }
     }
   ],
@@ -437,7 +437,7 @@
             "@value": "folketrygdloven § 9-10 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10"
           }
         },
         {
@@ -451,7 +451,7 @@
             "@value": "folketrygdloven § 2-1 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§2-1"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A72-1"
           }
         }
       ]
@@ -482,7 +482,7 @@
             "@value": "folketrygdloven § 9-10 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10"
           }
         },
         {
@@ -496,7 +496,7 @@
             "@value": "folketrygdloven § 9-10 tredje ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10"
           }
         }
       ]
@@ -527,7 +527,7 @@
             "@value": "folketrygdloven § 9-10 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10"
           }
         }
       ]
@@ -558,7 +558,7 @@
             "@value": "folketrygdloven § 9-16 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-16"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-16"
           }
         },
         {
@@ -572,7 +572,7 @@
             "@value": "folketrygdloven § 9-16 andre ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-16"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-16"
           }
         }
       ]
@@ -603,7 +603,7 @@
             "@value": "folketrygdloven § 9-10 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-10"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-10"
           }
         },
         {
@@ -617,7 +617,7 @@
             "@value": "folketrygdloven § 9-3 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-3"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-3"
           }
         },
         {
@@ -631,7 +631,7 @@
             "@value": "folketrygdloven § 9-3 andre ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-3"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-3"
           }
         }
       ]
@@ -662,7 +662,7 @@
             "@value": "folketrygdloven § 9-2 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-2"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-2"
           }
         }
       ]
@@ -693,7 +693,7 @@
             "@value": "folketrygdloven § 9-4 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-4"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-4"
           }
         },
         {
@@ -707,7 +707,7 @@
             "@value": "folketrygdloven § 9-4 andre ledd punkt 2"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-4"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-4"
           }
         },
         {
@@ -721,7 +721,7 @@
             "@value": "folketrygdloven § 9-4 tredje ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§9-4"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A79-4"
           }
         }
       ]
@@ -752,7 +752,7 @@
             "@value": "folketrygdloven § 22-13 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A722-13"
           }
         },
         {
@@ -766,7 +766,7 @@
             "@value": "folketrygdloven § 22-13 tredje ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A722-13"
           }
         },
         {
@@ -780,7 +780,7 @@
             "@value": "folketrygdloven § 22-13 sjuende ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-13"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A722-13"
           }
         }
       ]
@@ -903,7 +903,7 @@
           "@value": "folketrygdloven § 21-11 første ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11"
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-11"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -947,7 +947,7 @@
           "@value": "folketrygdloven § 21-12 første ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-12"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -1006,7 +1006,7 @@
           "@value": "folketrygdloven § 21-12 første ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+          "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-12"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -1044,7 +1044,7 @@
             "@value": "folketrygdloven § 21-2 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-2"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-2"
           }
         }
       ]
@@ -1079,7 +1079,7 @@
             "@value": "folketrygdloven § 21-12 tredje ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-12"
           }
         },
         {
@@ -1093,7 +1093,7 @@
             "@value": "folketrygdloven § 21-12 femte ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-12"
+            "@id": "https://lovdata.no/eli/lov/1997/02/28/19/nor/%C2%A721-12"
           }
         }
       ]

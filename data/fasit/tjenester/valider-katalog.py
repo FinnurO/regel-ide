@@ -5,14 +5,24 @@ https://raw.githubusercontent.com/Informasjonsforvaltning/cpsv-ap-no/develop/sha
 committes ikke. Krever pyshacl og rdflib (pip install pyshacl), helst i et eget virtuelt miljø.
 
   python data/fasit/tjenester/valider-katalog.py nettside/katalog/tjenester <shapes.ttl> [stier å vise fokusnoder for, kommaseparert]
+  python data/fasit/tjenester/valider-katalog.py nettside/katalog/tjenester/catalog-full.jsonld <shapes.ttl>
+
+[Utvidet, #566, 2026-12-16] Første argument kan være mappa eller én fil (for eksempel den samlede catalog-full.jsonld alene). For mappa leses
+*.jsonld og JSON-LD-en i HTML-sidene for livshendelsene og klassene (<script type="application/ld+json"> i undermappene).
 """
-import sys, glob, os
+import sys, glob, os, re
 from rdflib import Graph, Namespace, RDFS
 from pyshacl import validate
 mappe, shapes = sys.argv[1], sys.argv[2]
 data = Graph()
-for f in sorted(glob.glob(os.path.join(mappe, '*.jsonld'))):
-    data.parse(f, format='json-ld')
+if os.path.isfile(mappe):
+    data.parse(mappe, format='json-ld')
+else:
+    for f in sorted(glob.glob(os.path.join(mappe, '*.jsonld'))):
+        data.parse(f, format='json-ld')
+    for f in sorted(glob.glob(os.path.join(mappe, '**', '*.html'), recursive=True)):
+        for blokk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', open(f, encoding='utf-8').read(), re.S):
+            data.parse(data=blokk.replace('<\\/', '</'), format='json-ld')
 print('tripler', len(data))
 ont = Graph()
 CPSV = Namespace('http://purl.org/vocab/cpsv#'); CPSVNO = Namespace('https://data.norge.no/vocabulary/cpsvno#'); CV = Namespace('http://data.europa.eu/m8g/')
