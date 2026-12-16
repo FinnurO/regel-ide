@@ -313,8 +313,12 @@ public sealed partial class StrukturforslagTjeneste(
     /// Laster <paramref name="dokument"/> (konverteringen av <paramref name="rettskildeId"/>) som forslag. <paramref name="lag"/> er
     /// <c>monster</c> eller <c>ki</c>; utsagn uten egen oppdagelseskilde får <paramref name="standardOppdagelseskilde"/>.
     /// </summary>
+    /// <param name="navnekandidater">[Ny, KI-sveipet for aktører uten hjemmel, docs/37 §12] Med <c>false</c> legges ingen navnekandidater i køen for
+    /// aktørene som ikke ble løst. Sveipet ser bare leddene der en bestemt aktør er nevnt, og de uløste motpartene står i rapporten i stedet.
+    /// Standard er som før.</param>
     public async Task<StrukturforslagRapport> LastAsync(
-        Guid rettskildeId, Strukturdokument dokument, string lag, string standardOppdagelseskilde, string opprettetAv, CancellationToken ct = default)
+        Guid rettskildeId, Strukturdokument dokument, string lag, string standardOppdagelseskilde, string opprettetAv, CancellationToken ct = default,
+        bool navnekandidater = true)
     {
         if (lag is not ("monster" or "ki")) throw new ArgumentException($"Ukjent lag '{lag}'. Gyldige verdier: monster, ki.");
         var rettskilde = await db.Rettskilder.FirstOrDefaultAsync(r => r.Id == rettskildeId, ct)
@@ -535,7 +539,7 @@ public sealed partial class StrukturforslagTjeneste(
         {
             var aktor = aktorer[aktorId];
             Guid? kandidatId = null;
-            if (arsak is Forslagsarsak.AktorIkkeIKatalogen or Forslagsarsak.AktorGeneriskUtenBinding)
+            if (navnekandidater && arsak is Forslagsarsak.AktorIkkeIKatalogen or Forslagsarsak.AktorGeneriskUtenBinding)
             {
                 kandidatId = await OpprettNavnekandidatAsync(rettskildeId, eid, aktor.Tekstform, opprettetAv, ct);
             }
