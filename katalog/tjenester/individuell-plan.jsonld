@@ -18,7 +18,7 @@
   },
   "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/individuell-plan.jsonld",
   "@type": "cpsv:PublicService",
-  "dct:identifier": "https://finnuro.github.io/regel-ide/katalog/tjenester/individuell-plan.jsonld",
+  "dct:identifier": "individuell-plan",
   "dct:title": {
     "@language": "nb",
     "@value": "Individuell plan"
@@ -27,7 +27,7 @@
     "@language": "nb",
     "@value": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke."
   },
-  "owl:versionInfo": "1.1.0",
+  "owl:versionInfo": "1.2.0",
   "dct:modified": {
     "@type": "xsd:date",
     "@value": "2026-12-16"
@@ -70,9 +70,9 @@
   ],
   "cv:hasLegalResource": [
     {
-      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5",
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-5",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-5",
       "dct:title": {
         "@language": "nb",
         "@value": "pasient- og brukerrettighetsloven § 2-5"
@@ -87,13 +87,13 @@
         "§2-5/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1999-07-02-63/§2-5"
+        "@id": "https://lovdata.no/lov/1999-07-02-63/%C2%A72-5"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1",
+      "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A77-1",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1",
+      "dct:identifier": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A77-1",
       "dct:title": {
         "@language": "nb",
         "@value": "helse- og omsorgstjenesteloven § 7-1"
@@ -109,13 +109,13 @@
         "§7-1/ledd-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/2011-06-24-30/§7-1"
+        "@id": "https://lovdata.no/lov/2011-06-24-30/%C2%A77-1"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-5",
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/%C2%A72-5",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-5",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/61/nor/%C2%A72-5",
       "dct:title": {
         "@language": "nb",
         "@value": "spesialisthelsetjenesteloven § 2-5"
@@ -131,13 +131,13 @@
         "§2-5/ledd-2"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1999-07-02-61/§2-5"
+        "@id": "https://lovdata.no/lov/1999-07-02-61/%C2%A72-5"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§4",
+      "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A74",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§4",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A74",
       "dct:title": {
         "@language": "nb",
         "@value": "Forskrift om individuell plan ved ytelse av velferdstjenester § 4"
@@ -152,13 +152,13 @@
         "§4/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2022-06-22-1110/§4"
+        "@id": "https://lovdata.no/forskrift/2022-06-22-1110/%C2%A74"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§8",
+      "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A78",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§8",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A78",
       "dct:title": {
         "@language": "nb",
         "@value": "Forskrift om individuell plan ved ytelse av velferdstjenester § 8"
@@ -173,13 +173,13 @@
         "§8/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2022-06-22-1110/§8"
+        "@id": "https://lovdata.no/forskrift/2022-06-22-1110/%C2%A78"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§5",
+      "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A75",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§5",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A75",
       "dct:title": {
         "@language": "nb",
         "@value": "Forskrift om individuell plan ved ytelse av velferdstjenester § 5"
@@ -194,13 +194,13 @@
         "§5/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/forskrift/2022-06-22-1110/§5"
+        "@id": "https://lovdata.no/forskrift/2022-06-22-1110/%C2%A75"
       }
     },
     {
-      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2",
       "@type": "eli:LegalResource",
-      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2",
+      "dct:identifier": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2",
       "dct:title": {
         "@language": "nb",
         "@value": "pasient- og brukerrettighetsloven § 7-2"
@@ -215,7 +215,7 @@
         "§7-2/ledd-1"
       ],
       "rdfs:seeAlso": {
-        "@id": "https://lovdata.no/lov/1999-07-02-63/§7-2"
+        "@id": "https://lovdata.no/lov/1999-07-02-63/%C2%A77-2"
       }
     }
   ],
@@ -231,7 +231,7 @@
         "@value": "pasient- og brukerrettighetsloven § 2-5 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5"
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-5"
       }
     },
     {
@@ -245,7 +245,7 @@
         "@value": "helse- og omsorgstjenesteloven § 7-1 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1"
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A77-1"
       }
     },
     {
@@ -259,7 +259,7 @@
         "@value": "helse- og omsorgstjenesteloven § 7-1 andre ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1"
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A77-1"
       }
     },
     {
@@ -273,7 +273,7 @@
         "@value": "spesialisthelsetjenesteloven § 2-5 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-5"
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/%C2%A72-5"
       }
     },
     {
@@ -287,7 +287,7 @@
         "@value": "spesialisthelsetjenesteloven § 2-5 andre ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-5"
+        "@id": "https://lovdata.no/eli/lov/1999/07/02/61/nor/%C2%A72-5"
       }
     },
     {
@@ -301,7 +301,7 @@
         "@value": "Forskrift om individuell plan ved ytelse av velferdstjenester § 4 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§4"
+        "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A74"
       }
     },
     {
@@ -315,7 +315,7 @@
         "@value": "Forskrift om individuell plan ved ytelse av velferdstjenester § 8 første ledd"
       },
       "cv:hasLegalResource": {
-        "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§8"
+        "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A78"
       }
     }
   ],
@@ -346,7 +346,7 @@
             "@value": "pasient- og brukerrettighetsloven § 2-5 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-5"
           }
         },
         {
@@ -360,7 +360,7 @@
             "@value": "helse- og omsorgstjenesteloven § 7-1 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1"
+            "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A77-1"
           }
         },
         {
@@ -374,7 +374,7 @@
             "@value": "Forskrift om individuell plan ved ytelse av velferdstjenester § 4 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§4"
+            "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A74"
           }
         }
       ]
@@ -405,7 +405,7 @@
             "@value": "Forskrift om individuell plan ved ytelse av velferdstjenester § 5 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§5"
+            "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A75"
           }
         }
       ]
@@ -517,7 +517,7 @@
           "@value": "helse- og omsorgstjenesteloven § 7-1 første ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1"
+          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A77-1"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -559,7 +559,7 @@
           "@value": "helse- og omsorgstjenesteloven § 7-1 andre ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1"
+          "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A77-1"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -616,7 +616,7 @@
           "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
         },
         "cv:hasLegalResource": {
-          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+          "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2"
         }
       },
       "ri:status": "faglig_vurdert",
@@ -651,7 +651,7 @@
             "@value": "pasient- og brukerrettighetsloven § 2-5 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A72-5"
           }
         }
       ]
@@ -683,7 +683,7 @@
             "@value": "pasient- og brukerrettighetsloven § 7-2 første ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2"
+            "@id": "https://lovdata.no/eli/lov/1999/07/02/63/nor/%C2%A77-2"
           }
         },
         {
@@ -697,7 +697,7 @@
             "@value": "Forskrift om individuell plan ved ytelse av velferdstjenester § 11 andre ledd"
           },
           "cv:hasLegalResource": {
-            "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/§11"
+            "@id": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor/%C2%A711"
           }
         }
       ]
