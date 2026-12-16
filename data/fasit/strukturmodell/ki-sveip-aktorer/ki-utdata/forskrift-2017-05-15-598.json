@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av myndighet til Husbanken til å begjære påtale på statens vegne",
+  "eli": "https://lovdata.no/eli/forskrift/2017/05/15/598/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Husbankens hovedkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/05/15/598/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Husbankens hovedkontor",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/05/15/598/nor/ledd-1",
+      "sitat": "Fullmakten til å begjære påtale gjelder for fremtidige lovbrudd og allerede begåtte lovbrudd i 2017",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "begjære påtale av straffbare handlinger",
+      "polaritet": "positiv",
+      "avgrensning": "gjelder for fremtidige lovbrudd og allerede begåtte lovbrudd i 2017",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Dette er en gjennomført delegering, og myndigheten ligger hos Husbankens hovedkontor. Kategorien kunne vært 'relasjon/har_delegert_til', men siden fullmakten beskriver en selvstendig kompetanse, brukes vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

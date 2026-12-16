@@ -1,0 +1,147 @@
+{
+  "rettskilde": "Forskrift om iverksetting av matrikkelen",
+  "eli": "https://lovdata.no/eli/forskrift/2007/02/09/151/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens kartverk",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "kommune",
+      "varianter": [
+        "kommuner",
+        "kommunen"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§1/ledd-2",
+        "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Longyearbyen lokalstyre",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§1/ledd-1",
+      "sitat": "Statens kartverk bestemmer når matrikkelen skal settes i verk for den enkelte kommune og for Svalbard.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "når matrikkelen skal settes i verk",
+      "polaritet": "positiv",
+      "avgrensning": "for den enkelte kommune og for Svalbard",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§1/ledd-2",
+      "sitat": "Kommuner kan før iverksettingen etter avtale med Statens kartverk føre matrikkelen sammen med GAB-registeret og eiendomskart.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "føre matrikkelen sammen med GAB-registeret og eiendomskart",
+      "polaritet": "positiv",
+      "avgrensning": "etter avtale med Statens kartverk",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§3/ledd-1",
+      "sitat": "Føring av opplysninger i matrikkelen skal følge instruks fastsatt av Statens kartverk.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "instruks",
+      "polaritet": "positiv",
+      "avgrensning": "Føring av opplysninger i matrikkelen",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§4/ledd-1",
+      "sitat": "Statens kartverk bestemmer når kommunen skal overføre data fra kommunale grunneiendoms-, adresse- og bygningsregistre og digitale eiendomskart til matrikkelen, og på hvilken måte.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "når og på hvilken måte kommunen skal overføre data",
+      "polaritet": "positiv",
+      "avgrensning": "data fra kommunale grunneiendoms-, adresse- og bygningsregistre og digitale eiendomskart til matrikkelen",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2007/02/09/151/nor/§4/ledd-1",
+      "sitat": "Bestemmelsen gjelder tilsvarende for Longyearbyen lokalstyre.",
+      "kategori": "relasjon",
+      "type": "annet:underlagt",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "når og på hvilken måte Longyearbyen lokalstyre skal overføre data til matrikkelen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

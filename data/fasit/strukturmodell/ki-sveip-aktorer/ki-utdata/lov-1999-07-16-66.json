@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Lov om Schengen informasjonssystem (SIS) [SIS-loven]",
+  "eli": "https://lovdata.no/eli/lov/1999/07/16/66/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Datatilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1999/07/16/66/nor/§21/ledd-1",
+        "https://lovdata.no/eli/lov/1999/07/16/66/nor/§21/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1999/07/16/66/nor/§21/ledd-1",
+      "sitat": "For behandling av personopplysninger etter politisamarbeidsforordningen gjelder politiregisterloven §§ 58 første punktum, 59, 60 og 61 om Datatilsynets tilsyn og kontroll mv.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "behandling av personopplysninger etter politisamarbeidsforordningen",
+      "polaritet": "positiv",
+      "avgrensning": "politiregisterloven §§ 58 første punktum, 59, 60 og 61",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1999/07/16/66/nor/§21/ledd-2",
+      "sitat": "Datatilsynets tilsyn og kontroll med behandling av personopplysninger etter grensekontrollforordningen og returforordningen reguleres av personvernforordningen kapittel VI til VIII og personopplysningsloven kapittel 6 og 7.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "behandling av personopplysninger etter grensekontrollforordningen og returforordningen",
+      "polaritet": "positiv",
+      "avgrensning": "personvernforordningen kapittel VI til VIII og personopplysningsloven kapittel 6 og 7",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Utpeking av offisiell sjøkartmyndighet etter havne- og farvannsloven § 12",
+  "eli": "https://lovdata.no/eli/forskrift/2019/06/21/874/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens kartverk",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/06/21/874/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": "Statens kartverk",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/06/21/874/nor/ledd-1",
+      "sitat": "Statens kartverk utpekes som offisiell sjøkartmyndighet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "offisiell sjøkartmyndighet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

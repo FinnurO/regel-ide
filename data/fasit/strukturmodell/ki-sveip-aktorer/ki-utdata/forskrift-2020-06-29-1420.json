@@ -1,0 +1,191 @@
+{
+  "rettskilde": "Forskrift til utfylling og gjennomføring av lov om tilskudd ved avbrutt permittering (økonomiske tiltak i møte med virusutbruddet)",
+  "eli": "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§2-2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens vegvesen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§2-2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§4-2/ledd-4",
+        "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§4-3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Skatteetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§4-5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§2-2/ledd-1",
+      "sitat": "skal være godkjent og registrert hos Arbeidstilsynet etter gjeldende regler",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godkjenning og registrering av foretak innen rengjøring, bemanning, bedriftshelsetjeneste eller asbestfjerning",
+      "polaritet": "positiv",
+      "avgrensning": "foretak innen rengjøring, bemanning, bedriftshelsetjeneste eller asbestfjerning",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§2-2/ledd-1",
+      "sitat": "Kjøretøyverksteder skal være oppført i Statens vegvesens register",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a2",
+      "til": null,
+      "objekt": "register over kjøretøyverksteder",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§4-2/ledd-2/punkt-3",
+      "sitat": "Brønnøysundregistrene",
+      "kategori": "annet:opplysning",
+      "type": "annet:nett_node",
+      "fra": null,
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Overskrift uten innhold, ingen struktur.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§4-2/ledd-2/punkt-4",
+      "sitat": "Arbeidstilsynet",
+      "kategori": "annet:opplysning",
+      "type": "annet:nett_node",
+      "fra": null,
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Overskrift uten innhold, ingen struktur.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§4-2/ledd-4",
+      "sitat": "Opplysningene skal leveres i den formen og innen den fristen Skattedirektoratet bestemmer",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "form og frist for levering av opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§4-3/ledd-1",
+      "sitat": "Søknad om tilskudd skal leveres elektronisk i den formen Skattedirektoratet bestemmer",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "form for levering av søknad om tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/29/1420/nor/§4-5/ledd-1",
+      "sitat": "Skatteetaten kan kreve bekreftelse fra revisor",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "bekreftelse fra revisor",
+      "polaritet": "positiv",
+      "avgrensning": "søker må fremlegge bekreftelse på innholdet i søknaden",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

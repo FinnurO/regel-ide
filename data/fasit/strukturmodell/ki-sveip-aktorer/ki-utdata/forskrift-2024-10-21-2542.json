@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om delvis allmenngjøring av tariffavtale for fiskeindustribedrifter",
+  "eli": "https://lovdata.no/eli/forskrift/2024/10/21/2542/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Tariffnemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/10/21/2542/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/10/21/2542/nor/§6/ledd-2",
+      "sitat": "Forskriften gjelder inntil Tariffnemnda treffer nytt vedtak.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "nytt vedtak om forskriftens gyldighet",
+      "polaritet": "positiv",
+      "avgrensning": "Forskriftens gyldighet",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Tidsbegrensningen gir Tariffnemnda kompetanse til å treffe nytt vedtak som avløser forskriften.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

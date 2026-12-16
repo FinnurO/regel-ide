@@ -1,0 +1,304 @@
+{
+  "rettskilde": "Mandat for og sammensetning av Kriseutvalget for atomberedskap med rådgivere, samt mandat for Statsforvalteren",
+  "eli": "https://lovdata.no/eli/forskrift/2013/08/23/1023/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-7",
+        "kap-9/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kriseutvalget",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-7",
+        "kap-9/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Helse- og omsorgsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "andre berørte departementer",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Statsministerens kontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Kriserådet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "lederdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "berørte etater",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "Direktoratet for strålevern og atomsikkerhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-9/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-1/ledd-7",
+      "sitat": "Statsforvalteren har ansvar for koordinering av beredskapen på regionalt nivå",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "beredskapen på regionalt nivå",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-1/ledd-7",
+      "sitat": "På sentralt nivå skal Kriseutvalget umiddelbart varsle Helse- og omsorgsdepartementet, andre berørte departementer og Statsministerens kontor om alvorlige atomhendelser",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "alvorlige atomhendelser",
+      "polaritet": "positiv",
+      "avgrensning": "på sentralt nivå",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-1/ledd-7",
+      "sitat": "Kriseutvalget umiddelbart varsle Helse- og omsorgsdepartementet, andre berørte departementer og Statsministerens kontor",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "alvorlige atomhendelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-1/ledd-7",
+      "sitat": "Kriseutvalget umiddelbart varsle Helse- og omsorgsdepartementet, andre berørte departementer og Statsministerens kontor",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a5",
+      "objekt": "alvorlige atomhendelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-1/ledd-7",
+      "sitat": "Kriserådet ivaretar koordinering på departementsnivå gjennom lederdepartementet",
+      "kategori": "oppgave",
+      "type": "samordningsoppgave",
+      "fra": "a6",
+      "til": "a7",
+      "objekt": "koordinering på departementsnivå",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "kap-9/ledd-1",
+      "sitat": "Statsforvalteren skal etablere det nødvendige regionale forum for koordinering",
+      "kategori": "konstituerende",
+      "type": "oppretter",
+      "fra": "a1",
+      "til": null,
+      "objekt": "regionalt forum for koordinering",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "kap-9/ledd-1",
+      "sitat": "der berørte etater deltar",
+      "kategori": "medlemskap",
+      "type": "medlem_av",
+      "fra": "a8",
+      "til": "a1",
+      "objekt": "regionale forum",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u8",
+      "eid": "kap-9/ledd-1",
+      "sitat": "skal rapportere regelmessig om dette til Direktoratet for strålevern og atomsikkerhet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a9",
+      "objekt": "planlegging for atomhendelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u9",
+      "eid": "kap-9/ledd-1",
+      "sitat": "Direktoratet for strålevern og atomsikkerhet som sekretariat for Kriseutvalget",
+      "kategori": "relasjon",
+      "type": "sekretariat_for",
+      "fra": "a9",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

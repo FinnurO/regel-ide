@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Lov om vern mot smittsomme sykdommer [smittevernloven]",
+  "eli": "https://lovdata.no/eli/lov/1994/08/05/55/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "De",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/08/05/55/nor/§4-10/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": "a1",
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§4-10/ledd-1",
+      "sitat": "De plikter å bistå med gjennomføringen og overholdelsen av bestemmelsene som er gitt i denne loven",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

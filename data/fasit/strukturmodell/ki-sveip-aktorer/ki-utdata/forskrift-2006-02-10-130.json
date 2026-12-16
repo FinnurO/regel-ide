@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Skattedirektoratet etter forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14 § 5-22.",
+  "eli": "https://lovdata.no/eli/forskrift/2006/02/10/130/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/02/10/130/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/02/10/130/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/02/10/130/nor/ledd-1",
+      "sitat": "Departementet delegerer herved den kompetansen vi har til å fastsette skjermingsrenten etter forskrift 19. november 1999 nr. 1158 til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14 § 5-22 til Skattedirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fastsette skjermingsrenten etter forskrift 19. november 1999 nr. 1158 til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14 § 5-22",
+      "polaritet": "positiv",
+      "avgrensning": "kompetansen vi har til å fastsette skjermingsrenten etter forskrift 19. november 1999 nr. 1158 til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14 § 5-22",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Teksten beskriver en gjennomført delegering fra Departementet til Skattedirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

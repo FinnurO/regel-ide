@@ -1,0 +1,149 @@
+{
+  "rettskilde": "Lov om regnskapsførere (regnskapsførerloven)",
+  "eli": "https://lovdata.no/eli/lov/2022/12/16/90/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 14,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "en klagenemnd",
+      "varianter": [
+        "klagenemnd"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2022/12/16/90/nor/§7-1/ledd-1",
+        "https://lovdata.no/eli/lov/2022/12/16/90/nor/§7-1/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2022/12/16/90/nor/§7-1/ledd-1",
+        "https://lovdata.no/eli/lov/2022/12/16/90/nor/§7-1/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2022/12/16/90/nor/§7-1/ledd-3",
+        "https://lovdata.no/eli/lov/2022/12/16/90/nor/§2-5/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2022/12/16/90/nor/§7-1/ledd-1",
+      "sitat": "Klager på vedtak truffet av Finanstilsynet etter denne loven behandles av en klagenemnd som oppnevnes av departementet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak truffet av Finanstilsynet etter denne loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klagenemnda er klageinstans for Finanstilsynets vedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2022/12/16/90/nor/§7-1/ledd-1",
+      "sitat": "klagenemnd som oppnevnes av departementet",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2022/12/16/90/nor/§7-1/ledd-3",
+      "sitat": "Klagenemndens utgifter til klagebehandling etter første ledd dekkes av Finanstilsynet.",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "Klagenemndens utgifter til klagebehandling etter første ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2022/12/16/90/nor/§7-1/ledd-3",
+      "sitat": "Departementet fastsetter medlemmenes godtgjørelse.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "medlemmenes godtgjørelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av godtgjørelse er enkeltvedtakslignende myndighet, men siden det ikke er typisk normgivning, brukes vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2022/12/16/90/nor/§2-5/ledd-1",
+      "sitat": "Finanstilsynet fører et offentlig register over statsautoriserte regnskapsførere og regnskapsforetak.",
+      "kategori": "oppgave",
+      "type": "oversiktsoppgave",
+      "fra": "a3",
+      "til": null,
+      "objekt": "føre et offentlig register over statsautoriserte regnskapsførere og regnskapsforetak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

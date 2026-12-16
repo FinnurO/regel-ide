@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Forskrift om tilskudd til utleieboliger fra Husbanken",
+  "eli": "https://lovdata.no/eli/forskrift/2017/12/18/2235/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kommunene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/12/18/2235/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Husbanken",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/12/18/2235/nor/§12/ledd-1",
+        "https://lovdata.no/eli/forskrift/2017/12/18/2235/nor/§13/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/12/18/2235/nor/§12/ledd-1",
+      "sitat": "Kommunene skal hvert år rapportere til Husbanken om hvordan boligene er blitt brukt",
+      "kategori": "relasjon",
+      "type": "rapporterer_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kommunene rapporterer til Husbanken.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/12/18/2235/nor/§13/ledd-2",
+      "sitat": "Samtidig oppheves forskrift 23. februar 2011 nr. 192 om tilskudd til utleieboliger fra Husbanken",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": "a2",
+      "til": null,
+      "objekt": "forskrift 23. februar 2011 nr. 192 om tilskudd til utleieboliger fra Husbanken",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelse av tidligere forskrift.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

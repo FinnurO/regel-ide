@@ -1,0 +1,99 @@
+{
+  "rettskilde": "Lov om Bankenes sikringsfond",
+  "eli": "https://lovdata.no/eli/lov/2018/03/23/3/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/03/23/3/nor/§3/ledd-5",
+        "https://lovdata.no/eli/lov/2018/03/23/3/nor/§5/ledd-1",
+        "https://lovdata.no/eli/lov/2018/03/23/3/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Bankenes sikringsfond",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/03/23/3/nor/§3/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2018/03/23/3/nor/§3/ledd-5",
+      "sitat": "Departementet kan fastsette instruks for styret, herunder regler om saksbehandling, utsetting av arbeidsoppgaver og saker som skal forelegges departementet, Finanstilsynet eller Norges Bank før vedtak treffes.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "styret i Bankenes sikringsfond",
+      "polaritet": "positiv",
+      "avgrensning": "regler om saksbehandling, utsetting av arbeidsoppgaver, saker som skal forelegges",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": null,
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2018/03/23/3/nor/§5/ledd-1",
+      "sitat": "Departementet kan fastsette nærmere regler om slike prosedyrer.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "prosedyrer for samarbeid, samordning og informasjonsutveksling",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": null,
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2018/03/23/3/nor/§7/ledd-2",
+      "sitat": "Departementet kan i forskrift gi regler om avgrensning av taushetsplikten.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "avgrensning av taushetsplikten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": null,
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

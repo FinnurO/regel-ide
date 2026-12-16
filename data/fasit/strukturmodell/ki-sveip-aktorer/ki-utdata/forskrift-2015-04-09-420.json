@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om søknad om mesterbrev med bakgrunn i mesterkvalifikasjon fra andre land",
+  "eli": "https://lovdata.no/eli/forskrift/2015/04/09/420/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Mesterbrevnemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-II/ledd-1",
+      "sitat": "Forskrift om søknad om mesterbrev med bakgrunn i mesterkvalifikasjon fra andre land ble vedtatt i Mesterbrevnemnda",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-II/ledd-1",
+      "sitat": "Samtidig oppheves forskrift 20. juni 2003 nr. 1160 om godkjenning av annen utdanning og arbeidspraksis (realkompetanse) i stedet for mestereksamener",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelse av forskrift er en form for avvikling av norm.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

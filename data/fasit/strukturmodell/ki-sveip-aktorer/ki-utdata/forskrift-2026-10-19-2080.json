@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Vedtak om endring i vedtak om delegering av myndighet etter adopsjonsloven",
+  "eli": "https://lovdata.no/eli/forskrift/2026/10/19/2080/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Barne-, ungdoms- og familiedirektoratet",
+      "varianter": [
+        "Bufdir"
+      ],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Barne-, ungdoms- og familieetaten region øst",
+      "varianter": [
+        "Bufetat region øst"
+      ],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-2",
+      "sitat": "Barne-, ungdoms- og familiedirektoratet er klagemyndighet for enkeltvedtak fattet av Barne-, ungdoms- og familieetaten region øst",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "enkeltvedtak fattet av Barne-, ungdoms- og familieetaten region øst",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-2",
+      "sitat": "Som klagemyndighet har Bufdir samme myndighet som Bufetat region øst til å innhente opplysninger mv. i saken.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "å innhente opplysninger mv. i saken",
+      "polaritet": "positiv",
+      "avgrensning": "som klagemyndighet",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

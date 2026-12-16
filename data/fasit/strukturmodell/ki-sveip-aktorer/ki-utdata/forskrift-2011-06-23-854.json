@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Forskrift om eksamen ved fengselsbetjentutdanningen",
+  "eli": "https://lovdata.no/eli/forskrift/2011/06/23/854/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kriminalomsorgsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/06/23/854/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2011/06/23/854/nor/§13/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "klagenemnd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/06/23/854/nor/§13/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/06/23/854/nor/§7/ledd-1",
+      "sitat": "Rammeplan for fengselsbetjentutdanningen fastsettes av Kriminalomsorgsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Rammeplan for fengselsbetjentutdanningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/06/23/854/nor/§13/ledd-1",
+      "sitat": "Kriminalomsorgsdirektoratet oppretter en klagenemnd",
+      "kategori": "kompetanse",
+      "type": "opprettingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "klagenemnd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2011/06/23/854/nor/§13/ledd-1",
+      "sitat": "som skal behandle klage over formelle feil ved eksamen etter § 23",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "klage over formelle feil ved eksamen etter § 23",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

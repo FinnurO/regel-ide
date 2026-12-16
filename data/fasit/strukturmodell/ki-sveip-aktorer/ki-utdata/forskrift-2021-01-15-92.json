@@ -1,0 +1,97 @@
+{
+  "rettskilde": "Forskrift om nasjonale tilretteleggingsmidler til næringsutvikling og kompetanseheving i landbruket",
+  "eli": "https://lovdata.no/eli/forskrift/2021/01/15/92/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/01/15/92/nor/§6/ledd-2",
+        "https://lovdata.no/eli/forskrift/2021/01/15/92/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/01/15/92/nor/§8/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/01/15/92/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/01/15/92/nor/§6/ledd-2",
+      "sitat": "Landbruksdirektoratet kan etter søknad fra tilskuddsmottaker godkjenne endringer dersom dette ikke tilsidesetter vesentlige forutsetninger",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godkjenne endringer i tiltaket",
+      "polaritet": "positiv",
+      "avgrensning": "dersom dette ikke tilsidesetter vesentlige forutsetninger for gjennomføring av tiltaket",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/01/15/92/nor/§7/ledd-1",
+      "sitat": "Landbruksdirektoratet kan utbetale deler av tilskuddet etter hvert som tilskuddsmottaker godtgjør fremdrift i gjennomføringen av tiltaket.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utbetale deler av tilskuddet",
+      "polaritet": "positiv",
+      "avgrensning": "etter hvert som tilskuddsmottaker godtgjør fremdrift",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Myndighet til å beslutte delutbetaling.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/01/15/92/nor/§8/ledd-1",
+      "sitat": "Landbruksdirektoratet administrerer tilskuddsordningen og fatter vedtak om tilskudd etter denne forskriften.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak om tilskudd etter forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/01/15/92/nor/§9/ledd-1",
+      "sitat": "Landbruksdirektoratet kan kontrollere at vilkårene for utbetaling av tilskuddet er oppfylt",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kontrollere at vilkårene for utbetaling av tilskuddet er oppfylt og at tilskuddet er benyttet i samsvar med vilkårene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

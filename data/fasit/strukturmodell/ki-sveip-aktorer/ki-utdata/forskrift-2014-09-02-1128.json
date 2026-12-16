@@ -1,0 +1,96 @@
+{
+  "rettskilde": "Forskrift om standarder, fravik, kontroll, godkjenning m.m. ved prosjektering, bygging og forvaltning av bru, ferjekai og annen bærende konstruksjon på fylkesveg (bruforskrift for fylkesveg)",
+  "eli": "https://lovdata.no/eli/forskrift/2014/09/02/1128/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/09/02/1128/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2014/09/02/1128/nor/§4/ledd-4",
+        "https://lovdata.no/eli/forskrift/2014/09/02/1128/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/09/02/1128/nor/§4/ledd-1",
+      "sitat": "Ved prosjektering av bru, ferjekai og annen bærende konstruksjon kontrollerer og godkjenner Vegdirektoratet at tekniske og funksjonelle bestemmelser fastsatt med hjemmel i lov 21. juni 1963 nr. 23 (vegloven) er oppfylt.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tekniske og funksjonelle bestemmelser fastsatt med hjemmel i vegloven",
+      "polaritet": "positiv",
+      "avgrensning": "ved prosjektering av bru, ferjekai og annen bærende konstruksjon",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2014/09/02/1128/nor/§4/ledd-1",
+      "sitat": "Vegdirektoratet kontrollerer prosjekteringsmateriale og godkjenner arbeidstegninger.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "arbeidstegninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2014/09/02/1128/nor/§4/ledd-4",
+      "sitat": "Vegdirektoratet fastsetter bruksklasse.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bruksklasse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2014/09/02/1128/nor/§5/ledd-2",
+      "sitat": "Vegdirektoratet bestemmer på hvilken måte høring av vegnormal skal foregå",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "på hvilken måte høring av vegnormal skal foregå",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

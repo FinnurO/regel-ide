@@ -1,0 +1,98 @@
+{
+  "rettskilde": "Forskrift om bruk av fartøy i oljevern",
+  "eli": "https://lovdata.no/eli/forskrift/2011/02/08/130/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/02/08/130/nor/§2/ledd-1/punkt-3",
+        "https://lovdata.no/eli/forskrift/2011/02/08/130/nor/§9/ledd-7",
+        "https://lovdata.no/eli/forskrift/2011/02/08/130/nor/§16/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "godkjent foretak",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/02/08/130/nor/§2/ledd-1/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/02/08/130/nor/§2/ledd-1/punkt-3",
+      "sitat": "foretak som er godkjent av Sjøfartsdirektoratet til å gjennomføre kontroll",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "gjennomføre kontroll i henhold til forskrift 22. november 2013 nr. 1404 om fiske- og fangstfartøy under 15 meter største lengde",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/02/08/130/nor/§9/ledd-7",
+      "sitat": "stabilitetsberegninger godkjennes av Sjøfartsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godkjenning av stabilitetsberegninger for øvrige fartøy",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2011/02/08/130/nor/§16/ledd-1",
+      "sitat": "kontrollskjema fastsatt av Sjøfartsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsette kontrollskjema",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier 'fastsatt', noe som impliserer normgivningsmyndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

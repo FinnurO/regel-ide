@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Forskrift om utfyllende regler til det forenklede solvenskapitalkravet for pensjonskasser",
+  "eli": "https://lovdata.no/eli/forskrift/2018/11/09/1689/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/11/09/1689/nor/§1/ledd-2",
+        "https://lovdata.no/eli/forskrift/2018/11/09/1689/nor/§11/ledd-2/punkt-3",
+        "https://lovdata.no/eli/forskrift/2018/11/09/1689/nor/§11/ledd-3/punkt-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/11/09/1689/nor/§1/ledd-2",
+      "sitat": "risikofri markedsrente som er offentliggjort av Finanstilsynet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "offentliggjøring av risikofri markedsrente",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet beskriver en funksjon Finanstilsynet utfører, men uten eksplisitt myndighetsord; tolkes som en kompetanse til å offentliggjøre.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/11/09/1689/nor/§11/ledd-2/punkt-3",
+      "sitat": "supplerende kapital som er godkjent av Finanstilsynet etter artikkel 62 til 67 i forordningen",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "supplerende kapital etter artikkel 62 til 67 i forordningen",
+      "polaritet": "positiv",
+      "avgrensning": "kapitalgruppe 1",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2018/11/09/1689/nor/§11/ledd-3/punkt-3",
+      "sitat": "supplerende kapital som er godkjent av Finanstilsynet etter artikkel 62 til 67 i forordningen",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "supplerende kapital etter artikkel 62 til 67 i forordningen",
+      "polaritet": "positiv",
+      "avgrensning": "kapitalgruppe 2",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

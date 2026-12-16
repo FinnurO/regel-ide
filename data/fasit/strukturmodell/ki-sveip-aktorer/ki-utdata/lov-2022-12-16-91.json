@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Lov om låneformidling (låneformidlingsloven)",
+  "eli": "https://lovdata.no/eli/lov/2022/12/16/91/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 35,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2022/12/16/91/nor/§2-5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2022/12/16/91/nor/§2-5/ledd-1",
+      "sitat": "Låneformidlingsvirksomhet etter reglene i kapittelet her kan ikke igangsettes før den fysiske eller juridiske personen er registrert i Finanstilsynets register.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "registrering i Finanstilsynets register",
+      "polaritet": "negativ",
+      "avgrensning": "for igangsettelse av virksomhet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": null,
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

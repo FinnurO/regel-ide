@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Forskrift om registre for administrering og samordning av syketransport (syketransportregisterforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2016/06/03/573/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "behandleren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/06/03/573/nor/§7/ledd-1/punkt-21"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "HELFO",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/06/03/573/nor/§7/ledd-1/punkt-21"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/06/03/573/nor/§7/ledd-1/punkt-21",
+      "sitat": "om behandleren får refusjon fra HELFO for helsehjelpen",
+      "kategori": "relasjon",
+      "type": "annet:mottar_betaling_fra",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "refusjon for helsehjelpen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet beskriver en økonomisk relasjon (mottak av refusjon) fra HELFO til behandler, ikke direkte struktur, men er den eneste strukturelle informasjonen i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

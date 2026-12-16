@@ -1,0 +1,190 @@
+{
+  "rettskilde": "Forskrift om stønad til dekning av utgifter til undersøkelse og behandling hos lege",
+  "eli": "https://lovdata.no/eli/forskrift/2024/06/26/1322/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nasjonalt klageorgan for helsetjenesten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/26/1322/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "urolog",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/rom-E/rom-gynekologi-og-fodselshjelp/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "spesialist i gynekologi, urologi og indremedisin",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/rom-E/rom-gynekologi-og-fodselshjelp/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Spesialisten",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/rom-I/ledd-12"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "henvisende behandler",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/rom-I/ledd-12"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "pasientens faste lege",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/rom-I/ledd-12"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/26/1322/nor/§9/ledd-1",
+      "sitat": "Vedtak om stønad etter denne forskriften kan påklages til Nasjonalt klageorgan for helsetjenesten.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Vedtak om stønad etter denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "etter denne forskriften",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-II/rom-E/rom-gynekologi-og-fodselshjelp/ledd-1",
+      "sitat": "Taksten kan benyttes av urolog.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Utredning av urininkontinens",
+      "polaritet": "positiv",
+      "avgrensning": "Takst 205a",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-II/rom-E/rom-gynekologi-og-fodselshjelp/ledd-1",
+      "sitat": "Taksten kan benyttes av spesialist i gynekologi, urologi og indremedisin.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "Utredning og behandling av infertilitet, klimakterielle plager, endokrinologiske forstyrrelser eller PMDD",
+      "polaritet": "positiv",
+      "avgrensning": "Takst 218",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-II/rom-I/ledd-12",
+      "sitat": "Spesialisten skal sende skriftlig rapport (epikrise) til henvisende behandler og, under forutsetning om tilsagn fra pasienten eller dennes verge, også til pasientens faste lege.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a4",
+      "til": "a5",
+      "objekt": "sende skriftlig rapport (epikrise)",
+      "polaritet": "positiv",
+      "avgrensning": "til henvisende behandler; til pasientens faste lege under forutsetning om tilsagn",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-II/rom-I/ledd-12",
+      "sitat": "Spesialisten skal sende skriftlig rapport (epikrise) til henvisende behandler og, under forutsetning om tilsagn fra pasienten eller dennes verge, også til pasientens faste lege.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a4",
+      "til": "a6",
+      "objekt": "sende skriftlig rapport (epikrise)",
+      "polaritet": "positiv",
+      "avgrensning": "under forutsetning om tilsagn fra pasienten eller dennes verge",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

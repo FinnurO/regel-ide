@@ -1,0 +1,128 @@
+{
+  "rettskilde": "Forskrift om regulering av høsting av rødåte",
+  "eli": "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "rederiet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Eier av fartøy som deltar",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor/§3/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor/§3/ledd-3",
+        "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor/§3/ledd-1",
+      "sitat": "Havforskningsinstituttets kostnader med å analysere prøvene tilfaller rederiet",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Havforskningsinstituttets kostnader med å analysere prøvene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor/§3/ledd-3",
+      "sitat": "Eier av fartøy som deltar skal innen utgangen av hvert år sende en rapport til Fiskeridirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor/§6/ledd-1",
+      "sitat": "Fiskeridirektoratet kan stoppe høstingen når totalkvoten eller områdekvoten er oppfisket",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "stoppe høstingen",
+      "polaritet": "positiv",
+      "avgrensning": "når totalkvoten eller områdekvoten er oppfisket",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/05/2943/nor/§6/ledd-2",
+      "sitat": "Fiskeridirektoratet kan endre denne forskriften og fastsette nærmere bestemmelser",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

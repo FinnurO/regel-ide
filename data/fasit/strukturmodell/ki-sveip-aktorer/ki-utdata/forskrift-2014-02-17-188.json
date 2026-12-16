@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om gjennomføring av TSI-rullende materiell – godsvogner på det nasjonale jernbanenettet (TSI WAG-forskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2014/02/17/188/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens jernbanetilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/02/17/188/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/02/17/188/nor/§2/ledd-1",
+      "sitat": "Den Statens jernbanetilsyn utpeker gjennomfører verifisering av samsvar med nasjonale regler",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "verifisering av samsvar med nasjonale regler som nevnt i artikkel 4 og 5 i forordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten er grammatisk uklar ('utpeker' og 'gjennomfører'); tolket som at Statens jernbanetilsyn gjennomfører verifisering av samsvar.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

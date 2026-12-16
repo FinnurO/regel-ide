@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om gebyrer for utstedelse av radiooperatørsertifikat og lisenser til skipsradio",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/10/2852/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/10/2852/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/10/2852/nor/§2/ledd-2",
+      "sitat": "Gebyr for behandling av søknad om radiooperatørsertifikat eller lisens til skipsradio betales til Sjøfartsdirektoratet",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Gebyr for behandling av søknad om radiooperatørsertifikat eller lisens til skipsradio",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Betalingsplikten er til Sjøfartsdirektoratet, men subjektet som betaler er ikke angitt i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

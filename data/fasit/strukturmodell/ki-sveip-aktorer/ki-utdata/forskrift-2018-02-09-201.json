@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Etablering av Norsk nukleær dekommisjonering – statlig etat for avvikling av nasjonale atomanlegg og håndtering av atomavfall",
+  "eli": "https://lovdata.no/eli/forskrift/2018/02/09/201/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nærings- og fiskeridepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/02/09/201/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Norsk nukleær dekommisjonering",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/02/09/201/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/02/09/201/nor/ledd-1",
+      "sitat": "Opprettelse av Norsk nukleær dekommisjonering som et ordinært forvaltningsorgan underlagt Nærings- og fiskeridepartementet",
+      "kategori": "konstituerende",
+      "type": "oppretter",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opprettelsen skjer under departementet, noe som også innebærer en underordningsrelasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/02/09/201/nor/ledd-1",
+      "sitat": "som et ordinært forvaltningsorgan underlagt Nærings- og fiskeridepartementet",
+      "kategori": "relasjon",
+      "type": "administrativt_underordnet",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

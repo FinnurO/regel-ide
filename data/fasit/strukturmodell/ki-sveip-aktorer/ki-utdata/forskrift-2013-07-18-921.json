@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Delegering av myndighet til Arbeids- og velferdsdirektoratet til å samtykke i at personell i Arbeids- og velferdsetaten avgir vitneforklaring for domstolene uten hinder av lovbestemt taushetsplikt",
+  "eli": "https://lovdata.no/eli/forskrift/2013/07/18/921/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeidsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/07/18/921/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/07/18/921/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/07/18/921/nor/ledd-1",
+      "sitat": "Arbeidsdepartementets myndighet etter lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker § 118 og lov 17. juni 2005 nr. 90 om mekling og rettergang i sivile tvister § 22-3 til å samtykke i at personell i Arbeids- og velferdsetaten avgir vitneforklaring for domstolene uten hinder av lovbestemt taushetsplikt, delegeres herved til Arbeids- og velferdsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "samtykke til at personell i Arbeids- og velferdsetaten avgir vitneforklaring for domstolene uten hinder av lovbestemt taushetsplikt",
+      "polaritet": "positiv",
+      "avgrensning": "lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker § 118 og lov 17. juni 2005 nr. 90 om mekling og rettergang i sivile tvister § 22-3",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet, som er en gjennomført delegering i vedtaket",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig"
+    }
+  ]
+}

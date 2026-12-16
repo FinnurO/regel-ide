@@ -1,0 +1,90 @@
+{
+  "rettskilde": "Delegering av myndighet til skattekontoret etter lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 44 første punktum",
+  "eli": "https://lovdata.no/eli/forskrift/2011/07/06/747/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratets",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "skattekontoret",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "finansdepartementets",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Skattedirektoratets myndighet etter lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 44 første punktum, jf. finansdepartementets delegeringsvedtak 23. juni 1997 nr. 629 delegeres til skattekontoret.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 44 første punktum",
+      "polaritet": "positiv",
+      "avgrensning": "jf. finansdepartementets delegeringsvedtak 23. juni 1997 nr. 629",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "jf. finansdepartementets delegeringsvedtak 23. juni 1997 nr. 629",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "myndighet etter lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 44 første punktum",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Refererer til et tidligere delegeringsvedtak som ikke er i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av myndighet til Skattedirektoratet til å fastsette forskrift om at offentlige myndigheter skal gi opplysninger til bruk for folkeregistreringen i elektronisk form.",
+  "eli": "https://lovdata.no/eli/forskrift/2006/09/19/1085/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/09/19/1085/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/09/19/1085/nor/§1/ledd-1",
+      "sitat": "Myndigheten til å fastsette forskrift etter lov 16. januar 1970 nr. 1 om folkeregistrering § 12 annet ledd om at offentlige myndigheter skal gi opplysninger til bruk for folkeregistreringen i elektronisk form, delegeres til Skattedirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": null,
+      "til": "a1",
+      "objekt": "forskrift etter lov 16. januar 1970 nr. 1 om folkeregistrering § 12 annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av normgivningskompetanse fra ikke-navngitt myndighet (antagelig Finansdepartementet, men ikke angitt) til Skattedirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om kontroll av rutegående roro- og hurtiggående passasjerskip",
+  "eli": "https://lovdata.no/eli/forskrift/2025/06/24/1308/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/24/1308/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/24/1308/nor/§2/ledd-1",
+      "sitat": "Rederiet skal gi Sjøfartsdirektoratet dokumentasjon på samsvar med kravene i vedlegg 1 en måned før kontrollen.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a1",
+      "objekt": "dokumentasjon på samsvar med kravene i vedlegg 1",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Rederiet har plikt til å gi dokumentasjon til Sjøfartsdirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

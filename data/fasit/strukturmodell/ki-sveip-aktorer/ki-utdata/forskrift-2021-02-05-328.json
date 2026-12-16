@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Instruks for arbeidet med forebyggende objekt- og infrastruktursikkerhet for departementsbygningene",
+  "eli": "https://lovdata.no/eli/forskrift/2021/02/05/328/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forsvarsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Unntak er Forsvarsdepartementet og Statsministerens kontors midlertidige lokaler i Forsvarets ledelsesbygg",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Forsvarsdepartementet og Statsministerens kontors midlertidige lokaler i Forsvarets ledelsesbygg",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utgjør unntak fra Kommunal- og moderniseringsdepartementets ansvar.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

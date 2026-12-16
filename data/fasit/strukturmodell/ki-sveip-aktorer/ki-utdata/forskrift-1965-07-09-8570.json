@@ -1,0 +1,110 @@
+{
+  "rettskilde": "Forskrift om fastsettelse av vilkår for statens grunnkjøpsobligasjoner",
+  "eli": "https://lovdata.no/eli/forskrift/1965/07/09/8570/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norges Bank",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1/punkt-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Norges Bank",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Obligasjonseierne",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1/punkt-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "staten",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1/punkt-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1/punkt-4",
+      "sitat": "Norges Bank utsteder sertifikater til obligasjonseierne",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "utstedelse av sertifikater",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1/punkt-4",
+      "sitat": "Obligasjonene innskrives på navn i register i Norges Bank",
+      "kategori": "oppgave",
+      "type": "oversiktsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "innskriving av obligasjonene på navn i register",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/ledd-1/punkt-4",
+      "sitat": "som på statens vegne utbetaler renter og avdrag på obligasjonene",
+      "kategori": "oppgave",
+      "type": "bistandsoppgave",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "utbetaling av renter og avdrag på obligasjonene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Norges Bank utbetaler på vegne av staten, en bistandsoppgave til staten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om tilskudd til automatisk fredete og andre arkeologiske kulturminner",
+  "eli": "https://lovdata.no/eli/forskrift/2021/08/13/2507/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Riksantikvaren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/08/13/2507/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/08/13/2507/nor/§11/ledd-1",
+      "sitat": "Riksantikvaren og Riksrevisjonen kan kontrollere",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "betingelsene for tilskuddet og vilkårene i tilskuddsvedtaket",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kontrollkompetanse for begge aktører over tilskuddsmottaker, men mottaker er ikke spesifisert i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

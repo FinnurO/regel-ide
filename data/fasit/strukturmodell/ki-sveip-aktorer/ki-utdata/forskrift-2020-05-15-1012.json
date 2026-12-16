@@ -1,0 +1,250 @@
+{
+  "rettskilde": "Forskrift om tildeling av produksjonskapasitet til akvakultur med matfisk i sjø av laks, ørret og regnbueørret i 2020 gjennom auksjon (auksjonsforskriften 2020)",
+  "eli": "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 15,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [
+        "direktoratet",
+        "Fiskeridirektoratets"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§8/ledd-4",
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§13/ledd-6",
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§18/ledd-1"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "fylkeskommunene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§18/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "budgiveren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "fylkeskommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "utstederen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§13/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§4/ledd-1",
+      "sitat": "Fiskeridirektoratet og fylkeskommunene står for den offentlige kunngjøringen av tildelingsrunden",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "den offentlige kunngjøringen av tildelingsrunden",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§4/ledd-1",
+      "sitat": "Departementet avgjør kunngjøringstidspunktet.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "kunngjøringstidspunktet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§5/ledd-1",
+      "sitat": "Produksjonskapasitet vunnet gjennom auksjonen tildeles til aktuelle budgivere gjennom tilsagn fra Fiskeridirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "tilsagn om tildeling av produksjonskapasitet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§7/ledd-1",
+      "sitat": "Rett til drift starter når tillatelsesdokument er skrevet ut av fylkeskommunen.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "utskrivning av tillatelsesdokument",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§8/ledd-4",
+      "sitat": "Dersom tillatelsesstørrelsen er mindre enn 100 tonn per 31. desember 2021 trekker Fiskeridirektoratet tilsagnet om tillatelse eller tillatelsen tilbake.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tilsagnet om tillatelse eller tillatelsen",
+      "polaritet": "positiv",
+      "avgrensning": "tillatelsesstørrelse mindre enn 100 tonn per 31. desember 2021",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§13/ledd-6",
+      "sitat": "ber direktoratet utstederen om originalen",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a6",
+      "objekt": "anmodning om original bankgaranti",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§18/ledd-1",
+      "sitat": "Departementet vil fastsette detaljerte regler for auksjonen.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "detaljerte regler for auksjonen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/forskrift/2020/05/15/1012/nor/§18/ledd-1",
+      "sitat": "Reglene publiseres på Fiskeridirektoratets nettsider.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "publisering av reglene på nettsidene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

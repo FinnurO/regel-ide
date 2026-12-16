@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Delegering av myndighet fra Mattilsynet til Debio etter økologiforskriften",
+  "eli": "https://lovdata.no/eli/forskrift/2022/06/29/1242/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Debio",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/rom-2/ledd-1",
+        "kap-I/rom-3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": "Debio",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Mattilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/rom-2/ledd-1",
+        "kap-I/rom-3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Mattilsynet",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/rom-2/ledd-1",
+      "sitat": "Debio delegeres myndighet til å kreve inn gebyrer på vegne av Mattilsynet etter økologiforskriften § 20.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "økologiforskriften § 20",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Innkrevingsmyndighet på vegne av Mattilsynet; dette er en form for vedtakskompetanse, men kan også betraktes som en oppgave. Valgt vedtakskompetanse med forbehold.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_forbudt"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/rom-3/ledd-1",
+      "sitat": "Debio delegeres myndighet til å administrere økodatabasen etter økologiforskriften § 2 forordning (EU) 2018/848",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "administrere økodatabasen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Administrering av database er en oppgave, ikke myndighet. 'delegeres' indikerer plikt/oppgave.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

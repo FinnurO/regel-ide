@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Delegering av myndighet til å frafalle vedtak om tvangsmulkt",
+  "eli": "https://lovdata.no/eli/forskrift/2021/11/29/3299/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/11/29/3299/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/11/29/3299/nor/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/11/29/3299/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/11/29/3299/nor/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/11/29/3299/nor/ledd-1",
+      "sitat": "Myndighet etter lov 19. juni 2009 nr. 100 om forvaltning av naturens mangfold (naturmangfoldloven) § 73 fjerde ledd delegeres hermed til Miljødirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak om tvangsmulkt etter naturmangfoldloven § 73 fjerde ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet i et vedtak, ikke kompetansen til å delegere.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/11/29/3299/nor/ledd-2",
+      "sitat": "Delegeringen trer i kraft straks og gjelder i tillegg til departementets tidligere vedtak om delegering av myndighet for andre bestemmelser naturmangfoldloven til Miljødirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet for andre bestemmelser i naturmangfoldloven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Viser til tidligere delegering som fortsatt gjelder.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

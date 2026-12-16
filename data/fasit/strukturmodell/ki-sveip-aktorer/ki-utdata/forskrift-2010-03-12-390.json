@@ -1,0 +1,160 @@
+{
+  "rettskilde": "Forskrift om inndraging av fangst og bruk av inndregne midlar",
+  "eli": "https://lovdata.no/eli/forskrift/2010/03/12/390/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Klagesakeininga i Fiskeridirektoratet",
+      "varianter": [
+        "Klagesakeininga"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/03/12/390/nor/§2/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/03/12/390/nor/§2/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Salslaget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/03/12/390/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Nærings- og fiskeridepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/03/12/390/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/03/12/390/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2010/03/12/390/nor/§2/ledd-4",
+      "sitat": "Klagesakeininga i Fiskeridirektoratet er klageinstans for vedtak etter første ledd, andre ledd bokstav a) til d) og tredje ledd.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak etter første ledd, andre ledd bokstav a) til d) og tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2010/03/12/390/nor/§2/ledd-4",
+      "sitat": "Departementet er klageinstans for vedtak etter andre ledd bokstav e).",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "vedtak etter andre ledd bokstav e)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2010/03/12/390/nor/§6/ledd-1",
+      "sitat": "Salslaget skal kvart år innan 1. april gi melding til Nærings- og fiskeridepartementet og Fiskeridirektoratet om kva midlar som er inndregne det føregåande år, heimelsgrunnlag og om kva midlane har vorte nytta til.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "kva midlar som er inndregne det føregåande år, heimelsgrunnlag og om kva midlane har vorte nytta til",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikten gjelder overfor både Nærings- og fiskeridepartementet og Fiskeridirektoratet; registreres som to utsagn for tydelighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2010/03/12/390/nor/§6/ledd-1",
+      "sitat": "Salslaget skal kvart år innan 1. april gi melding til Nærings- og fiskeridepartementet og Fiskeridirektoratet om kva midlar som er inndregne det føregåande år, heimelsgrunnlag og om kva midlane har vorte nytta til.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a5",
+      "objekt": "kva midlar som er inndregne det føregåande år, heimelsgrunnlag og om kva midlane har vorte nytta til",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikten gjelder overfor både Nærings- og fiskeridepartementet og Fiskeridirektoratet; registreres som to utsagn for tydelighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

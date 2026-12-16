@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om gebyr til statskassen for arbeid med kontroll etter produktkontrolloven, produktforskriften, leketøyforskriften og internkontrollforskriften (produktgebyrforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2024/04/17/649/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 12,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/04/17/649/nor/§1/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/04/17/649/nor/§1/ledd-3",
+      "sitat": "Bestemmelsene gjelder ikke for Miljødirektoratets arbeid med kontroll som er omfattet av andre gebyrordninger.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "arbeid med kontroll som er omfattet av andre gebyrordninger",
+      "polaritet": "negativ",
+      "avgrensning": "andre gebyrordninger",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Avgrensning av Miljødirektoratets kontrollområde.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

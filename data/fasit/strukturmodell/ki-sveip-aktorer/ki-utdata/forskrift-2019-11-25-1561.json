@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Vedtak om samlet periode for oppnevning av medlemmer til Norges Banks representantskap",
+  "eli": "https://lovdata.no/eli/forskrift/2019/11/25/1561/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norges Banks representantskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/25/1561/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/25/1561/nor/§1/ledd-1",
+      "sitat": "Kravet til en samlet periode på åtte år ved gjenoppnevning av medlemmer til Norges Banks representantskap, som følger av sentralbankloven § 2-16 annet ledd tredje punktum, er ikke til hinder for at medlemmer av representantskapet som er valgt før 1. januar 2020 kan inneha vervet ut valgperioden.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gjenoppnevning av medlemmer",
+      "polaritet": "negativ",
+      "avgrensning": "sentralbankloven § 2-16 annet ledd tredje punktum",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet er negativt formulert: kravet er ikke til hinder for at valgte medlemmer kan inneha vervet ut valgperioden; det gir ikke direkte myndighet, men unntar en begrensning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

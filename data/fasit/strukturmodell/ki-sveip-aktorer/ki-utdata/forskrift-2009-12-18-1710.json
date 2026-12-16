@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Delegering av myndighet til Kystverket etter lov 17. april 2009 nr. 19 § 12",
+  "eli": "https://lovdata.no/eli/forskrift/2009/12/18/1710/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeri- og kystdepartementets",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kystverkets hovedkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Fiskeri- og kystdepartementets myndighet som klageinstans for enkeltvedtak som er truffet av kommunen",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "etter lov 17. april 2009 nr. 19 § 12",
+      "betinget": null,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Fiskeri- og kystdepartementets myndighet som klageinstans for enkeltvedtak som er truffet av kommunen eller etter myndighet delegert fra kommunen, jf. lov 17. april 2009 nr. 19 § 12, delegeres til Kystverkets hovedkontor.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "enkeltvedtak truffet av kommunen",
+      "polaritet": "positiv",
+      "avgrensning": "lov 17. april 2009 nr. 19 § 12",
+      "betinget": null,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Klagekompetansen delegeres til Kystverket; kompetansen er beskrevet i loven som delegeres.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

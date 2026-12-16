@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift om skogfond o.a.",
+  "eli": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statsforvaltaren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/07/03/881/nor/§8/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/07/03/881/nor/§8/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor/§8/ledd-4",
+      "sitat": "Statsforvaltaren skal sørgje for å halde skogfondsmidlane skilte frå midlane løyvd over statsbudsjettet, og at dei står på renteberande konto til best mogleg rente i bank eller annan finansinstitusjon som Landbruksdirektoratet godkjenner.",
+      "kategori": "oppgave",
+      "type": "sorge_for_ansvar",
+      "fra": "a1",
+      "til": null,
+      "objekt": "holde skogfondsmidlene skilt fra statsbudsjettmidler og sørge for at de står på rentebærende konto",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor/§8/ledd-4",
+      "sitat": "som Landbruksdirektoratet godkjenner",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "bank eller annen finansinstitusjon for oppbevaring av skogfondsmidler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

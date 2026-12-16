@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Forskrift om desinfeksjon av inntaksvann til og avløpsvann fra akvakulturrelatert virksomhet",
+  "eli": "https://lovdata.no/eli/forskrift/1997/02/20/192/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Veterinærinstituttet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/02/20/192/nor/§8/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/02/20/192/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fiskeridepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/02/20/192/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/02/20/192/nor/§8/ledd-1",
+      "sitat": "Veterinærinstituttet kan etter søknad godkjenne metoder og teknisk utstyr for desinfeksjon av inntaksvann og avløpsvann som oppfyller de krav som går frem av §§ 10 og 11 i denne forskrift.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "metoder og teknisk utstyr for desinfeksjon av inntaksvann og avløpsvann",
+      "polaritet": "positiv",
+      "avgrensning": "som oppfyller kravene i §§ 10 og 11",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/02/20/192/nor/§17/ledd-1",
+      "sitat": "Vedtak fattet av Veterinærinstituttet kan påklages til Fiskeridepartementet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "vedtak fattet av Veterinærinstituttet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

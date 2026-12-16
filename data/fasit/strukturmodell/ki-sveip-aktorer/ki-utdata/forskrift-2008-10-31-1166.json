@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Forskrift om pasientskadelovens virkeområde og om tilskuddsplikt for den som yter helsehjelp utenfor den offentlige helse- og omsorgstjenesten",
+  "eli": "https://lovdata.no/eli/forskrift/2008/10/31/1166/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/10/31/1166/nor/§4/ledd-5",
+      "sitat": "Tilskuddet skal bidra til å dekke Norsk pasientskadeserstatnings erstatningsutbetalinger",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": null,
+      "til": null,
+      "objekt": "Norsk pasientskadeserstatnings erstatningsutbetalinger for pasientskader voldt i virksomhet utenfor den offentlige helse- og omsorgstjenesten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/10/31/1166/nor/§4/ledd-5",
+      "sitat": "Tilskuddet skal videre bidra til å dekke Norsk pasientskadeserstatnings og Pasientskadenemndas driftsutgifter",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": null,
+      "til": null,
+      "objekt": "Norsk pasientskadeserstatnings og Pasientskadenemndas driftsutgifter knyttet til krav om erstatning for helsehjelp utenfor den offentlige helse- og omsorgstjenesten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

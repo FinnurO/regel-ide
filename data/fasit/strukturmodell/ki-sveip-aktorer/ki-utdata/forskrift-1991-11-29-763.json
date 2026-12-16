@@ -1,0 +1,139 @@
+{
+  "rettskilde": "Forskrift for virksomheten til Statens Banksikringsfond.",
+  "eli": "https://lovdata.no/eli/forskrift/1991/11/29/763/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Stortinget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1991/11/29/763/nor/§1-4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fondet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1991/11/29/763/nor/§1-4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "vedkommende sikringsfond",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1991/11/29/763/nor/§1-4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "staten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1991/11/29/763/nor/§1-4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1991/11/29/763/nor/§1-4/ledd-1",
+      "sitat": "Støttelån som ytes av Fondet skal betales tilbake dersom ikke annet fastsettes av Fondet og godkjennes av Stortinget.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsettelse av annet om tilbakebetaling",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Stortingets godkjenningskompetanse uttrykt som et vilkår for at Fondets fastsettelse skal være gyldig.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1991/11/29/763/nor/§1-4/ledd-1",
+      "sitat": "Med Stortingets samtykke kan det, i særlige tilfelle, ytes rentefrie støttelån.",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ytelse av rentefrie støttelån",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1991/11/29/763/nor/§1-4/ledd-1",
+      "sitat": "Fondet kan pålegge vedkommende sikringsfond å realisere aktiva.",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "pålegg om å realisere aktiva",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1991/11/29/763/nor/§1-4/ledd-1",
+      "sitat": "Det skal påløpe en rente tilsvarende den rente staten oppnår på ordinær foliokonto i Norges Bank.",
+      "kategori": "annet:rentefastsettelse",
+      "type": "annet:rentefastsettelse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "rentesats for støttelån",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Renten for støttelån bestemmes indirekte av den rente staten oppnår, noe som gir staten en normgivende funksjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

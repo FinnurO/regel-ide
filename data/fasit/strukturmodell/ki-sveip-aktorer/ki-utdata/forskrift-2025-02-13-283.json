@@ -1,0 +1,242 @@
+{
+  "rettskilde": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Bergen",
+  "eli": "https://lovdata.no/eli/forskrift/2025/02/13/283/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 29,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Universitetsstyret",
+      "varianter": [
+        "styret"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Universitetet i Bergen",
+      "varianter": [
+        "UiB"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§15/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Rektor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "fakultetene",
+      "varianter": [
+        "Fakultetet",
+        "fakultetsstyret"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§5-1/ledd-5",
+        "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§5-5-4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§7-3/ledd-3"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Den sentrale klagenemnd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§5-5-3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§3/ledd-1",
+      "sitat": "Universitetsstyret har det overordnede ansvaret for ph.d.-utdanningen ved Universitetet i Bergen og vedtar forskrift for graden.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "ph.d.-graden i kunstnerisk utviklingsarbeid",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§3/ledd-1",
+      "sitat": "Rektor kan på fullmakt vedta mindre viktige endringer i denne forskriften.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "mindre viktige endringer i denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§5-1/ledd-5",
+      "sitat": "Fakultetet selv kan stille ytterligere krav til kvalifikasjoner",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "ytterligere kvalifikasjonskrav",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§5-5-3/ledd-2",
+      "sitat": "Vedtak om annullering og utestenging på bakgrunn av fusk fattes av Den sentrale klagenemnd ved Universitetet i Bergen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "annullering og utestenging på grunn av fusk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§5-5-4/ledd-1",
+      "sitat": "kan fakultetsstyret, etter en vurdering av muligheter for alternative løsninger, fatte vedtak om tvungen avslutning av utdanningen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "tvungen avslutning av utdanningen på grunn av eksportkontroll",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§7-3/ledd-3",
+      "sitat": "Fakultetet fatter vedtak om godkjenning av opplæringsdelen.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "opplæringsdelen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§7-3/ledd-3",
+      "sitat": "Fakultetet kan godkjenne at emner og andre faglige aktiviteter gjennomført utenfor Universitetet i Bergen inngår i opplæringsdelen.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "emner og aktiviteter utenfor UiB i opplæringsdelen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/forskrift/2025/02/13/283/nor/§15/ledd-3",
+      "sitat": "Disputas skal normalt avholdes ved Universitetet i Bergen.",
+      "kategori": "annet:sted_for_aktivitet",
+      "type": "annet:sted_for_aktivitet",
+      "fra": "a2",
+      "til": null,
+      "objekt": "disputas",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Angir at disputas normalt skal holdes ved UiB, men dette er ikke en myndighet eller plikt mot en part.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

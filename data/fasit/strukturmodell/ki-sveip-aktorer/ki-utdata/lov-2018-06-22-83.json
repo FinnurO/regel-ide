@@ -1,0 +1,149 @@
+{
+  "rettskilde": "Lov om kommuner og fylkeskommuner (kommuneloven)",
+  "eli": "https://lovdata.no/eli/lov/2018/06/22/83/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kommunen",
+      "varianter": [
+        "kommunale"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Nasjonalarkivet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-2/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "fylkeskommunen",
+      "varianter": [
+        "fylkeskommunale"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-2/ledd-3",
+      "sitat": "Kommunen og fylkeskommunen skal uten ugrunnet opphold sende vedtak om kommunale eller fylkeskommunale våpen og flagg til Nasjonalarkivet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak om kommunale eller fylkeskommunale våpen og flagg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-2/ledd-3",
+      "sitat": "Kommunen og fylkeskommunen skal uten ugrunnet opphold sende vedtak om kommunale eller fylkeskommunale våpen og flagg til Nasjonalarkivet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "vedtak om kommunale eller fylkeskommunale våpen og flagg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-2/ledd-3",
+      "sitat": "Nasjonalarkivet skal publisere mottatte våpen og flagg uten ugrunnet opphold.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "publisere mottatte våpen og flagg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-2/ledd-3",
+      "sitat": "Departementet kan gi forskrift om innsendingen og publiseringen.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "innsendingen og publiseringen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

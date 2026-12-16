@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Delegering av myndighet etter havne- og farvannsloven § 13 bokstav c til å fastsette farvannsrestriksjoner",
+  "eli": "https://lovdata.no/eli/forskrift/2011/08/29/1536/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverkets hovedkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/08/29/1536/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Kystverkets hovedkontor",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/08/29/1536/nor/ledd-1",
+      "sitat": "Kystverkets hovedkontor gis myndighet til å fastsette forskrifter med hjemmel i lov 17. april 2009 nr. 19 om havner og farvann § 13 bokstav c",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forbud mot at fartøy eller bestemte grupper av fartøy bruker bestemte farleder eller farvann, eller særskilte vilkår for slik bruk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet etter havne- og farvannsloven § 13 bokstav c til Kystverkets hovedkontor.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "uttrykkelig_forbudt"
+    }
+  ]
+}

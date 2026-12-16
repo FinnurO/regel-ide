@@ -1,0 +1,131 @@
+{
+  "rettskilde": "Forskrift om ikke-næringsmessig transport av dyr og transport av sirkusdyr",
+  "eli": "https://lovdata.no/eli/forskrift/2012/02/08/129/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens vegvesen",
+      "varianter": [
+        "Statens vegvesen Vegdirektoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-2",
+        "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-3",
+        "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-4"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Mattilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-2",
+        "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-2",
+      "sitat": "Statens vegvesen gir enkeltgodkjenning av transportmidler for hest.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "enkeltgodkjenning av transportmidler for hest",
+      "polaritet": "positiv",
+      "avgrensning": "for hest",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Enkeltgodkjenning er et enkeltvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-2",
+      "sitat": "Klager på vedtak som er fattet av Statens vegvesen i henhold til denne bestemmelsen, skal behandles av Mattilsynet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "klager på vedtak etter § 5",
+      "polaritet": "positiv",
+      "avgrensning": "vedtak etter denne bestemmelsen",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-3",
+      "sitat": "Slik typegodkjenning skal foretas av Statens vegvesen Vegdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "typegodkjenning av transportmidler for hest",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Typegodkjenning er en form for godkjenning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-3",
+      "sitat": "Klager på vedtak som er fattet av Statens vegvesen Vegdirektoratet i henhold til denne bestemmelsen, skal behandles av Mattilsynet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "klager på vedtak etter § 5",
+      "polaritet": "positiv",
+      "avgrensning": "vedtak etter denne bestemmelsen",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2012/02/08/129/nor/§5/ledd-4",
+      "sitat": "Alle godkjente transportmidler iht. andre og tredje ledd skal fremstilles for kontroll hos Statens vegvesen hvert tredje år.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kontroll av godkjente transportmidler",
+      "polaritet": "positiv",
+      "avgrensning": "hvert tredje år",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Kontrollen er en form for tilsyn.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

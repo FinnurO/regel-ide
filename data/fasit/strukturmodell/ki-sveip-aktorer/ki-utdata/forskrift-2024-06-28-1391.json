@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om lasteskip som skal føre industrielt personell",
+  "eli": "https://lovdata.no/eli/forskrift/2024/06/28/1391/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/28/1391/nor/§23/ledd-3",
+        "kap-vedlegg1/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedlegg1/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/28/1391/nor/§23/ledd-3",
+      "sitat": "Andre metoder eller retningslinjer kan brukes etter avtale med Sjøfartsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "andre metoder eller retningslinjer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-vedlegg1/ledd-2",
+      "sitat": "Rederiet skal utføre eller få utført eventuelle øvelser, tester, målinger mv., som Sjøfartsdirektoratet vurderer som nødvendige for å kunne ta stilling til søknaden.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "hvilke øvelser, tester, målinger mv. som er nødvendige for søknadsbehandlingen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-vedlegg1/ledd-5",
+      "sitat": "Det vil ikke bli utstedt sertifikat etter denne forskriften før Direktoratet for samfunnssikkerhet og beredskap (DSB) eller den de har delegert myndighet til, har utført tilsyn etter forskrift 4. desember 2001 nr. 1450 om maritime elektriske anlegg.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "tilsyn etter forskrift 4. desember 2001 nr. 1450 om maritime elektriske anlegg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

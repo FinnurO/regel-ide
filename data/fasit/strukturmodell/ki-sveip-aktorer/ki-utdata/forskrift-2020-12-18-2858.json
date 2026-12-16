@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om lovpålagte forsikringer mv. som er tegnet i britiske foretak og adgangen til å yte forsikringstjenester mv. etter utløpet av overgangsperioden",
+  "eli": "https://lovdata.no/eli/forskrift/2020/12/18/2858/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/18/2858/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/12/18/2858/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "foretak",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/18/2858/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/18/2858/nor/§1/ledd-1",
+      "sitat": "til et tidspunkt fastsatt av Finanstilsynet i medhold av annet ledd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tidspunkt",
+      "polaritet": "positiv",
+      "avgrensning": "annet ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet gjelder fastsettelse av et tidspunkt, ikke et enkeltvedtak i vanlig forstand, men er en beslutning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/18/2858/nor/§2/ledd-1",
+      "sitat": "kan etter utløpet av overgangsperioden fortsatt drive slik virksomhet, unntatt nytegning, fra forretningssted i Storbritannia eller Gibraltar overfor kunder i Norge uten tillatelse fra Finanstilsynet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "drive forsikringsvirksomhet (unntatt nytegning) fra forretningssted i Storbritannia eller Gibraltar",
+      "polaritet": "positiv",
+      "avgrensning": "etter utløpet av overgangsperioden, uten tillatelse fra Finanstilsynet",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Foretak gis en rett til å drive virksomhet uten tillatelse, som er en form for kompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/18/2858/nor/§2/ledd-1",
+      "sitat": "uten tillatelse fra Finanstilsynet",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Negativt utsagn: Finanstilsynet har ikke tillatelseskompetanse i dette tilfellet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

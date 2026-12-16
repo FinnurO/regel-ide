@@ -1,0 +1,142 @@
+{
+  "rettskilde": "Lov om Aktieselskapet Vinmonopolet [vinmonopolloven]",
+  "eli": "https://lovdata.no/eli/lov/1931/06/19/18/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1931/06/19/18/nor/§10/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1931/06/19/18/nor/§10/ledd-2",
+        "https://lovdata.no/eli/lov/1931/06/19/18/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "selskapet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1931/06/19/18/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Stortinget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1931/06/19/18/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1931/06/19/18/nor/§10/ledd-2",
+      "sitat": "Departementet velger ekstern revisor etter innstilling fra selskapet.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ekstern revisor",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "valg"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1931/06/19/18/nor/§10/ledd-2",
+      "sitat": "Instruks for revisor utarbeides av departementet og godkjennes av Riksrevisjonen.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Instruks for revisor",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1931/06/19/18/nor/§14/ledd-1",
+      "sitat": "Riksrevisjonen fører kontroll med forvaltningen av statens interesser og kan foreta undersøkelser mv. i selskapet og heleide datterselskaper etter lov om Riksrevisjonen og instruks fastsatt av Stortinget.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "forvaltningen av statens interesser",
+      "polaritet": "positiv",
+      "avgrensning": "kan foreta undersøkelser mv. etter lov om Riksrevisjonen og instruks fastsatt av Stortinget",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1931/06/19/18/nor/§14/ledd-1",
+      "sitat": "instruks fastsatt av Stortinget",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "instruks",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "instruks"
+    }
+  ]
+}

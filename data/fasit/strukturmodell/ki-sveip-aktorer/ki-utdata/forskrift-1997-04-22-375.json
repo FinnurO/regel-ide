@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Forskrift om pensjonsordninger for folkevalgte i kommune eller fylkeskommune",
+  "eli": "https://lovdata.no/eli/forskrift/1997/04/22/375/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/22/375/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/22/375/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/22/375/nor/§5/ledd-1",
+      "sitat": "kan departementet – eller Finanstilsynet i den utstrekning departementet har gitt fullmakt til det – dispensere fra bestemmelsene i forskriften her",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bestemmelsene i forskriften her",
+      "polaritet": "positiv",
+      "avgrensning": "Når særlige grunner taler for det",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/22/375/nor/§5/ledd-1",
+      "sitat": "Finanstilsynet i den utstrekning departementet har gitt fullmakt til det",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "bestemmelsene i forskriften her",
+      "polaritet": "positiv",
+      "avgrensning": "Når særlige grunner taler for det; i den utstrekning departementet har gitt fullmakt",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Finanstilsynets kompetanse er et resultat av delegasjon fra departementet, jf. «i den utstrekning departementet har gitt fullmakt».",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    }
+  ]
+}

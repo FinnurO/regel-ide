@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Lov om stamhuset Rosendal og om forandring i arverettsreglene for stamhuset Jarlsberg [stamhusloven]",
+  "eli": "https://lovdata.no/eli/lov/1927/07/04/11/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "den nuværende norske linje av slekten Wedel Jarlsberg",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1927/07/04/11/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1927/07/04/11/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1927/07/04/11/nor/§2/ledd-1",
+      "sitat": "I arvefølgen i stamhuset Jarlsberg gjøres den innskrenkning at stamhuset kun skal arves av mannlige og kvinnelige medlemmer av den nuværende norske linje av slekten Wedel Jarlsberg",
+      "kategori": "ansvarsomrade",
+      "type": "har_jurisdiksjon",
+      "fra": "a1",
+      "til": null,
+      "objekt": "stamhuset Jarlsberg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1927/07/04/11/nor/§2/ledd-1",
+      "sitat": "Er ingen sådan arving til, tilfaller stamhuset Universitetet i Oslo som fri eiendom på nærmere vilkår som Kongen bestemmer.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "nærmere vilkår for overføring av stamhuset til Universitetet i Oslo",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "lav",
+      "kommentar": "Kongen bestemmer vilkårene; formen er ikke angitt, men antas å kunne være forskrift.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

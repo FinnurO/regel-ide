@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om gjerde ved offentlig veg",
+  "eli": "https://lovdata.no/eli/forskrift/1969/10/09/3815/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1969/10/09/3815/nor/punkt-3/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1969/10/09/3815/nor/punkt-3/punkt-3",
+      "sitat": "Elektrisk gjerde forutsettes utført og satt opp etter forskrifter fastsatt av Direktoratet for samfunnssikkerhet og beredskap",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Elektrisk gjerde forutsettes utført og satt opp etter forskrifter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

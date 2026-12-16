@@ -1,0 +1,91 @@
+{
+  "rettskilde": "Delegering av myndighet til Statens legemiddelkontroll til å implementere norske legemiddelstandarder og nye deler av farmakopéen.",
+  "eli": "https://lovdata.no/eli/forskrift/1994/12/16/4659/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for medisinske produkter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1994/12/16/4659/nor/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1994/12/16/4659/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Statens helsetilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1994/12/16/4659/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1994/12/16/4659/nor/ledd-2",
+      "sitat": "og forelegge saken for departmentet hvis det viser seg at endringer fører til betydelige administrative og/eller økonomiske konsekvenser",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "forelegge saken",
+      "polaritet": "positiv",
+      "avgrensning": "ved betydelige administrative og/eller økonomiske konsekvenser",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Forelegging for departementet gir ikke departementet en bindende avgjørelse; det er en plikt til å forelegge.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1994/12/16/4659/nor/ledd-2",
+      "sitat": "Likeledes får Direktoratet for medisinske produkter ansvar for å innhente uttalelser fra Statens helsetilsyn hvis faglige hensyn som berører Statens helsetilsyns ansvarsområder tilsier dette.",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "innhente uttalelser",
+      "polaritet": "positiv",
+      "avgrensning": "hvis faglige hensyn som berører Statens helsetilsyns ansvarsområder tilsier dette",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Innhenting av uttalelse er konsultasjonsplikt overfor Statens helsetilsyn.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

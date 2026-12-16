@@ -1,0 +1,108 @@
+{
+  "rettskilde": "Forskrift om samordnet innkreving av avgift på fiskeeksport",
+  "eli": "https://lovdata.no/eli/forskrift/2000/12/13/1253/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/12/13/1253/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Norges sjømatråd AS",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/12/13/1253/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": "Norges sjømatråd AS",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Fiskeri- og havbruksnæringens forskningsfinansiering AS",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/12/13/1253/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": "Fiskeri- og havbruksnæringens forskningsfinansiering AS",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/12/13/1253/nor/§3/ledd-1",
+      "sitat": "Innkrevingsmyndigheten krever inn eksportavgiften etter innkrevingsloven.",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "eksportavgiften etter innkrevingsloven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2000/12/13/1253/nor/§3/ledd-1",
+      "sitat": "De innkrevde midlene overføres til en konto som forvaltes av Norges sjømatråd AS og Fiskeri- og havbruksnæringens forskningsfinansiering AS.",
+      "kategori": "relasjon",
+      "type": "forvaltes_av",
+      "fra": "a2",
+      "til": null,
+      "objekt": "en konto",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2000/12/13/1253/nor/§3/ledd-1",
+      "sitat": "De innkrevde midlene overføres til en konto som forvaltes av Norges sjømatråd AS og Fiskeri- og havbruksnæringens forskningsfinansiering AS.",
+      "kategori": "relasjon",
+      "type": "forvaltes_av",
+      "fra": "a3",
+      "til": null,
+      "objekt": "en konto",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om gjennomføring av forordning (EU) 2019/250 av 12. februar 2019 om malene for EF-erklæringer og -sertifikater for samtrafikkomponenter og delsystemer, om malen for erklæring av samsvar med en godkjent type jernbanekjøretøy, og om fremgangsmåten for EF-verifisering for delsystemer",
+  "eli": "https://lovdata.no/eli/forskrift/2021/09/08/2717/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens jernbanetilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/08/2717/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/08/2717/nor/§2/ledd-1",
+      "sitat": "Statens jernbanetilsyn utøver myndighet etter denne forskriften.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "myndighet etter denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

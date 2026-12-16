@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Finansdepartementet etter lov om Folketrygdfondet § 8 første og femte ledd og § 17 tredje ledd",
+  "eli": "https://lovdata.no/eli/forskrift/2007/06/29/938/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongens",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/29/938/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/29/938/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/29/938/nor/ledd-1",
+      "sitat": "Kongens myndighet etter lov 29. juni 2007 nr. 44 om Folketrygdfondet § 8 første og femte ledd delegeres til Finansdepartementet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter lov 29. juni 2007 nr. 44 om Folketrygdfondet § 8 første og femte ledd",
+      "polaritet": "positiv",
+      "avgrensning": "myndighet etter § 8 første og femte ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet fra Kongen til Finansdepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

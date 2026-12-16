@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Sjøfartsdirektoratet etter lov om fritids- og småbåter kapittel 3",
+  "eli": "https://lovdata.no/eli/forskrift/1998/12/01/4532/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nærings- og fiskeridepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/12/01/4532/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/12/01/4532/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1998/12/01/4532/nor/ledd-1",
+      "sitat": "Nærings- og fiskeridepartementets myndighet etter lov 26. juni 1998 nr. 47 om fritids- og småbåter kapittel 3, jf. kgl.res. 27. november 1998 nr. 1095, delegeres til Sjøfartsdirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter lov 26. juni 1998 nr. 47 om fritids- og småbåter kapittel 3, jf. kgl.res. 27. november 1998 nr. 1095",
+      "polaritet": "positiv",
+      "avgrensning": "myndighet etter lov 26. juni 1998 nr. 47 om fritids- og småbåter kapittel 3, jf. kgl.res. 27. november 1998 nr. 1095",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegeringen refererer til myndighet fastsatt i kgl.res. 27. november 1998 nr. 1095, som er kilde utenfor korpus.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

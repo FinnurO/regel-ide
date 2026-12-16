@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Delegering av myndighet til Vegdirektoratet til å begjære påtale i medhold av straffeprosessloven",
+  "eli": "https://lovdata.no/eli/forskrift/2017/01/24/227/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Samferdselsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/24/227/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/24/227/nor/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/24/227/nor/ledd-2",
+      "sitat": "har Samferdselsdepartementet 24. januar 2017 gitt Vegdirektoratet eller den Vegdirektoratet bemyndiger, fullmakt til å begjære påtale på statens vegne i saker som hører under Vegdirektoratets saksområde og til å utøve de beføyelser som tilligger fornærmede etter straffeprosesslovens kapittel 29 (Sivile rettskrav) for så vidt angår verdier forvaltet av Statens vegvesen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "saker som hører under Vegdirektoratets saksområde og til å utøve de beføyelser som tilligger fornærmede etter straffeprosesslovens kapittel 29 (Sivile rettskrav)",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt angår verdier forvaltet av Statens vegvesen",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/24/227/nor/ledd-2",
+      "sitat": "gitt Vegdirektoratet eller den Vegdirektoratet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "den Vegdirektoratet bemyndiger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om dverggås (Anser erythropus) som prioritert art",
+  "eli": "https://lovdata.no/eli/forskrift/2011/05/20/518/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/05/20/518/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/05/20/518/nor/§8/ledd-1",
+      "sitat": "Miljødirektoratet kan, etter søknad, gjøre unntak fra forbudene i § 3, § 4 annet ledd annet punktum, § 4 tredje ledd og § 4 fjerde ledd",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra forbudene i § 3, § 4 annet ledd annet punktum, § 4 tredje ledd og § 4 fjerde ledd",
+      "polaritet": "positiv",
+      "avgrensning": "etter søknad, i samsvar med naturmangfoldloven § 24 femte ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

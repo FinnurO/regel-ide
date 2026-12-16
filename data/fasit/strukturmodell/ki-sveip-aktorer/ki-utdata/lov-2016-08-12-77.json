@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Lov om verneplikt og tjeneste i Forsvaret m.m. (forsvarsloven)",
+  "eli": "https://lovdata.no/eli/lov/2016/08/12/77/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Klagenemnda for krav om erstatning og kompensasjon for psykiske belastningsskader som følge av deltagelse i internasjonale operasjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2016/08/12/77/nor/§56/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens pensjonskasse",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2016/08/12/77/nor/§56/ledd-3",
+        "https://lovdata.no/eli/lov/2016/08/12/77/nor/§56/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2016/08/12/77/nor/§56/ledd-3",
+      "sitat": "endelig vedtak i Klagenemnda for krav om erstatning og kompensasjon for psykiske belastningsskader som følge av deltagelse i internasjonale operasjoner",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "krav om erstatning og kompensasjon for psykiske belastningsskader som følge av deltagelse i internasjonale operasjoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Klagenemnda treffer endelige vedtak i disse sakene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2016/08/12/77/nor/§56/ledd-3",
+      "sitat": "endelig vedtak i Statens pensjonskasse",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "avgjørelse om erstatning i saker etter § 55 første ledd som ikke kan påklages",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Statens pensjonskasse treffer endelige vedtak i saker som ikke kan påklages.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2016/08/12/77/nor/§56/ledd-2",
+      "sitat": "søknad om dette fremsettes for Statens pensjonskasse",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "krav om erstatning og kompensasjon som følge av deltagelse i en internasjonal operasjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Søknad fremsettes for Statens pensjonskasse, som dermed behandler slike søknader.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

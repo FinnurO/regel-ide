@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Forskrift om norsk farmakopé",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/12/2507/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for medisinske produkter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/12/2507/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "www.dmp.no/godkjenning/nls",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/12/2507/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:nettsted",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/12/2507/nor/ledd-1",
+      "sitat": "Direktoratet for medisinske produkter godkjenner følgende som del av norsk farmakopé",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "følgende som del av norsk farmakopé",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Godkjenningen gjelder innholdet som publiseres på nettstedet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/12/2507/nor/ledd-1",
+      "sitat": "publisert elektronisk på www.dmp.no/godkjenning/nls",
+      "kategori": "oppgave",
+      "type": "annet:publiseringssted",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "publisering av norsk farmakopé",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Angir hvor godkjent innhold publiseres",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

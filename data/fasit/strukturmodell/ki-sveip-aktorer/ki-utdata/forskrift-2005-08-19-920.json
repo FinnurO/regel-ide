@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Instruks for Politiets sikkerhetstjeneste",
+  "eli": "https://lovdata.no/eli/forskrift/2005/08/19/920/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 26,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Politiets sikkerhetstjeneste",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/08/19/920/nor/§20/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "sjefen for Politiets sikkerhetstjeneste",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/08/19/920/nor/§20/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/08/19/920/nor/§20/ledd-2",
+      "sitat": "Personellet i Politiets sikkerhetstjeneste må ikke uten samtykke av sjefen for Politiets sikkerhetstjeneste pålegges annen polititjeneste",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "pålegg om annen polititjeneste",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/08/19/920/nor/§20/ledd-2",
+      "sitat": "Uniformert tjeneste skal godkjennes av sjefen for Politiets sikkerhetstjeneste",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "uniformert tjeneste",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

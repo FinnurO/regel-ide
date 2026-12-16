@@ -1,0 +1,87 @@
+{
+  "rettskilde": "Forskrift for produksjons- og hjelpesystemer på produksjonsanlegg m.v. for utvinning av petroleumsforekomster i indre norske farvann, norsk sjøterritorium og den del av kontinentalsokkelen som er undergitt norsk statshøyhet.",
+  "eli": "https://lovdata.no/eli/forskrift/1978/04/03/9460/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Oljedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-5/rom-5.1/punkt-2",
+        "kap-5/rom-5.2/punkt-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-5/rom-5.1/punkt-2",
+      "sitat": "I henhold til delegasjonsvedtak av 12. juli 1976 er myndighet hva angår elektriske anlegg og utstyr på produksjonsanlegg som nevnt i pkt. 1.2, tillagt Oljedirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "myndighet hva angår elektriske anlegg og utstyr på produksjonsanlegg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Viser til delegeringsvedtak fra 1976. Typen er usikker, men vedtakskompetanse er nærliggende.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-5/rom-5.1/punkt-2",
+      "sitat": "Den myndighet, plikt m v som i Forskrifter for elektriske anlegg er tillagt NVE, Elektrisitetstilsynet, Det stedlige tilsyn og Sprengstoffinspeksjonen er ved forskriftenes bruk ved elektriske anlegg på produksjonsanlegg tillagt Oljedirektoratet.",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "myndighet, plikt og annet tillagt NVE, Elektrisitetstilsynet, Det stedlige tilsyn og Sprengstoffinspeksjonen i Forskrifter for elektriske anlegg",
+      "polaritet": "positiv",
+      "avgrensning": "ved bruk ved elektriske anlegg på produksjonsanlegg",
+      "betinget": true,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Overføring av myndighet og plikter til Oljedirektoratet. Egentlig kompetanse, men typen er ikke spesifisert.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-5/rom-5.2/punkt-1",
+      "sitat": "Kravet i forskriftene som nevnt i 5.1.1 ovenfor om at vedkommende kontroll og godkjenning skal utføres av NEMKO, gjelder i den utstrekning Oljedirektoratet finner det hensiktsmessig.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "om kravet om NEMKO-kontroll skal gjelde",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": "Oljedirektoratet avgjør om NEMKO-kravet skal gjelde. Typen er vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "rettskilde": "Forskrift om vedtekter for Norsk kulturminnefond",
+  "eli": "https://lovdata.no/eli/forskrift/2003/06/27/801/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norsk kulturminnefond",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/06/27/801/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "styre og administrasjon",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/06/27/801/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/06/27/801/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Kulturminnefondets styre",
+      "varianter": [
+        "Kulturminnefondet",
+        "styre"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/06/27/801/nor/§5/ledd-2",
+        "https://lovdata.no/eli/forskrift/2003/06/27/801/nor/§19/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/06/27/801/nor/§19/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/06/27/801/nor/§5/ledd-1",
+      "sitat": "Norsk kulturminnefond er et statlig forvaltningsorgan, og består av styre og administrasjon.",
+      "kategori": "annet:organstatus",
+      "type": "annet:bestar_av",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2003/06/27/801/nor/§5/ledd-2",
+      "sitat": "Stortingets bevilgning til Norsk kulturminnefond stilles til disposisjon for Kulturminnefondets styre gjennom tildelingsbrev fra Klima- og miljødepartementet.",
+      "kategori": "annet:finansiering",
+      "type": "annet:stilles_til_disposisjon",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "Stortingets bevilgning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Bevilgningen stilles til disposisjon gjennom tildelingsbrev fra departementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2003/06/27/801/nor/§19/ledd-1",
+      "sitat": "Kulturminnefondets regnskap skal revideres av Riksrevisjonen.",
+      "kategori": "kompetanse",
+      "type": "revisjonskompetanse",
+      "fra": "a5",
+      "til": "a4",
+      "objekt": "regnskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

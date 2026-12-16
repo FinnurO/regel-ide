@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift om regulering av fisket etter vassild og strømsild i 2026",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/18/2689/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratets sjøtjeneste",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/18/2689/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Havforskningsinstituttet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/18/2689/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/18/2689/nor/§5/ledd-1",
+      "sitat": "må melde fra til Fiskeridirektoratets sjøtjeneste senest 48 timer før utseiling",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "melding om deltakelse i fisket etter vassild",
+      "polaritet": "positiv",
+      "avgrensning": "fartøy som skal delta i fisket etter vassild",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/18/2689/nor/§6/ledd-1",
+      "sitat": "plikter å sende inn fryseprøver av uer til Havforskningsinstituttet på forespørsel",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a2",
+      "objekt": "fryseprøver av uer",
+      "polaritet": "positiv",
+      "avgrensning": "fartøy som fisker vassild i områder angitt i denne bestemmelsen i perioden 1. januar til 16. februar",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

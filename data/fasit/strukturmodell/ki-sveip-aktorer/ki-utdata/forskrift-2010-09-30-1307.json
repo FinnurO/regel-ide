@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om takstberegning og maksimalpriser for løyvepliktig drosjetransport med motorvogn",
+  "eli": "https://lovdata.no/eli/forskrift/2010/09/30/1307/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/09/30/1307/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2010/09/30/1307/nor/§10/ledd-1",
+      "sitat": "Med bomring menes de bompengeanlegg som til enhver tid defineres som bomring av Vegdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bomring",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Vegdirektoratet definerer hva som er bomring, noe som innebærer en vedtakskompetanse om klassifisering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    }
+  ]
+}

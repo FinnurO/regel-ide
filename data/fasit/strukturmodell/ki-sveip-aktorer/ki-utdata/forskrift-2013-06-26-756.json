@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Retningslinjer for Finansdepartementets fastsettelse av rentesats for forsinkelsesrente og standardkompensasjon for inndrivelseskostnader i norske kroner etter lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m.",
+  "eli": "https://lovdata.no/eli/forskrift/2013/06/26/756/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-bakgrunn/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-fastsettelse-av-standardkompensasjon-for-inndrivningskostnader/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Norges Bank",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-fastsettelse-av-standardkompensasjon-for-inndrivningskostnader/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-bakgrunn/ledd-2",
+      "sitat": "Myndigheten til å fastsette forsinkelsesrenten er delegert til Finansdepartementet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forsinkelsesrenten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegert myndighet, men kilden til delegasjonen er ikke i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-fastsettelse-av-standardkompensasjon-for-inndrivningskostnader/ledd-2",
+      "sitat": "departementet vil be Norges Bank om tilråding for hva satsen for kompensasjon bør være",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "tilråding om satsen for kompensasjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Uttrykt som en intensjon, men 'vil be' tolkes som en plikt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

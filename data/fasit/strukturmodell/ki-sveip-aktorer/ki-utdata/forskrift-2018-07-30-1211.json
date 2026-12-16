@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om delvis anvendelse av universitets- og høyskoleloven for Forsvarets høgskole og om nemnder",
+  "eli": "https://lovdata.no/eli/forskrift/2018/07/30/1211/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 21,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "forsvarssjefen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/07/30/1211/nor/§4/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/07/30/1211/nor/§4/ledd-3",
+      "sitat": "kan forsvarssjefen bestemme at universitets- og høyskoleloven kapittel 9 ikke skal gjelde for Forsvarets høgskole",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "universitets- og høyskoleloven kapittel 9",
+      "polaritet": "negativ",
+      "avgrensning": "I krise, i krig eller når krig truer",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forsvarssjefen kan bestemme at kapittel 9 ikke skal gjelde, dvs. suspendere anvendelsen for Forsvarets høgskole.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

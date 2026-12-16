@@ -1,0 +1,110 @@
+{
+  "rettskilde": "Oppdatering av delegering av myndighet etter forsøksloven",
+  "eli": "https://lovdata.no/eli/forskrift/2025/10/24/2091/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/24/2091/nor/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "KDD",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/24/2091/nor/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "DFD",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/24/2091/nor/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/24/2091/nor/ledd-3",
+      "sitat": "departementene blant annet fikk «fullmakt til å foreta nødvendige endringer i forskrifter, avtaler, instrukser, bestemmelser mv. som følge av endringene i departementsstrukturen»",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "endringer i forskrifter, avtaler, instrukser, bestemmelser mv.",
+      "polaritet": "positiv",
+      "avgrensning": "som følge av endringene i departementsstrukturen",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fullmakten gitt av Statsministerens kontor via kgl.res. til departementene; dette er delegeringskompetanse overført til dem.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/24/2091/nor/ledd-3",
+      "sitat": "i enighet med DFD, har KDD vedtatt endringer i delegeringen av myndighet til å godkjenne forsøk etter forsøksloven",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "godkjenne forsøk etter forsøksloven",
+      "polaritet": "positiv",
+      "avgrensning": "etter forsøksloven",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "KDD har vedtatt endringer i delegeringen av myndighet til DFD, i enighet med DFD.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/24/2091/nor/ledd-3",
+      "sitat": "i enighet med DFD",
+      "kategori": "plikt",
+      "type": "samarbeidsplikt",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Uttrykket 'i enighet med' indikerer et samarbeidsforhold; ikke en formalisert plikt, men tolkes som samarbeidsplikt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

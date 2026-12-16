@@ -1,0 +1,139 @@
+{
+  "rettskilde": "Forskrift om tilskudd til stavkirker, bygg og anlegg fra middelalderen, konservering og brannsikring",
+  "eli": "https://lovdata.no/eli/forskrift/2021/08/13/2510/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Riksantikvaren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/08/13/2510/nor/§16/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "fylkeskommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/08/13/2510/nor/§16/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/08/13/2510/nor/§16/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Sametinget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/08/13/2510/nor/§16/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/08/13/2510/nor/§16/ledd-1",
+      "sitat": "Ved kontroll med fylkeskommunen og Sametinget sin forvaltning av tilskuddsordningen kan Riksantikvaren og Riksrevisjonen foreta stedlig kontroll og innhente nødvendig dokumentasjon.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fylkeskommunens forvaltning av tilskuddsordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/08/13/2510/nor/§16/ledd-1",
+      "sitat": "Ved kontroll med fylkeskommunen og Sametinget sin forvaltning av tilskuddsordningen kan Riksantikvaren og Riksrevisjonen foreta stedlig kontroll og innhente nødvendig dokumentasjon.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "fylkeskommunens forvaltning av tilskuddsordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/08/13/2510/nor/§16/ledd-1",
+      "sitat": "Ved kontroll med fylkeskommunen og Sametinget sin forvaltning av tilskuddsordningen kan Riksantikvaren og Riksrevisjonen foreta stedlig kontroll og innhente nødvendig dokumentasjon.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "Sametingets forvaltning av tilskuddsordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/08/13/2510/nor/§16/ledd-1",
+      "sitat": "Ved kontroll med fylkeskommunen og Sametinget sin forvaltning av tilskuddsordningen kan Riksantikvaren og Riksrevisjonen foreta stedlig kontroll og innhente nødvendig dokumentasjon.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "Sametingets forvaltning av tilskuddsordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

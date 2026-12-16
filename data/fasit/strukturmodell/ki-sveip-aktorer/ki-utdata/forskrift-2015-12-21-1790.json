@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Forskrift om fartøys meldeplikter etter havne- og farvannsloven",
+  "eli": "https://lovdata.no/eli/forskrift/2015/12/21/1790/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/12/21/1790/nor/§5/ledd-3",
+        "https://lovdata.no/eli/forskrift/2015/12/21/1790/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2015/12/21/1790/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "involverte kyst- og havnestater",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/12/21/1790/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/21/1790/nor/§5/ledd-3",
+      "sitat": "Melding etter kapittel 6 skal gis på den måten Kystverket bestemmer.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "melding etter kapittel 6",
+      "polaritet": "positiv",
+      "avgrensning": "kapittel 6",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Kystverket bestemmer måten meldingen gis på.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/21/1790/nor/§7/ledd-1",
+      "sitat": "kan Kystverket nekte fartøyet å anløpe havn inntil fartøyet har oppfylt meldeplikten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "nekte fartøy å anløpe havn",
+      "polaritet": "positiv",
+      "avgrensning": "manglende oppfyllelse av meldepliktene etter kapitlene 2 og 3",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/21/1790/nor/§9/ledd-3",
+      "sitat": "kan Kystverket, etter samtykke fra involverte kyst- og havnestater, gi fartøy i internasjonal rutefart unntak fra bestemmelsene i § 8 og § 11.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "unntak fra bestemmelsene i § 8 og § 11",
+      "polaritet": "positiv",
+      "avgrensning": "fartøy i internasjonal rutefart; manglende oppfyllelse av meldepliktene; samtykke fra involverte kyst- og havnestater",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

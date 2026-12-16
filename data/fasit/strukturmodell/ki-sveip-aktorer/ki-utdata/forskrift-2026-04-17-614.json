@@ -1,0 +1,131 @@
+{
+  "rettskilde": "Forskrift om regulering av ungdoms rett til å delta i fisket i 2026 (ungdomsfiskeordningen)",
+  "eli": "https://lovdata.no/eli/forskrift/2026/04/17/614/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 9,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "ungdom",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/04/17/614/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/04/17/614/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2026/04/17/614/nor/§2/ledd-4",
+        "https://lovdata.no/eli/forskrift/2026/04/17/614/nor/§5/ledd-5"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "kommuner",
+      "varianter": [
+        "kommune"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/04/17/614/nor/§5/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/04/17/614/nor/§2/ledd-1",
+      "sitat": "Ungdomsfiskeordningen gjelder for ungdom som fyller 12 år senest i 2026, og som ikke har fylt 25 år på forskriftens ikrafttredelsestidspunkt.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ungdomsfiskeordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Ungdomsfiskeordningen gjelder for en klasse av ungdom med bestemte aldre",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2026/04/17/614/nor/§2/ledd-1",
+      "sitat": "Fartøyet som benyttes i ungdomsfiskeordningen skal være registrert i Fiskeridirektoratets merkeregister, Småbåtregisteret hos Redningsselskapet eller Skipsregisteret.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "merkeregister for fartøy",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Registreringen skjer i et register som Fiskeridirektoratet forvalter; alternativt i Småbåtregisteret hos Redningsselskapet eller Skipsregisteret",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2026/04/17/614/nor/§2/ledd-4",
+      "sitat": "For å delta i fisket etter leppefisk under ungdomsfiskeordningen, skal kopi av leveringsavtale med godkjent kjøper være vedlagt ved registrering hos Fiskeridirektoratet.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "registrering av deltakelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fiskeridirektoratet mottar registrering; en godkjent kjøper er involvert i avtalen",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2026/04/17/614/nor/§5/ledd-5",
+      "sitat": "Kommuner som arrangerer ungdomsfiske skal sende melding til Fiskeridirektoratet før fisket tar til.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "melding om ungdomsfiske",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om tilskudd til pelsdyrfôrlag og andre tilvirkere av pelsdyrfôr.",
+  "eli": "https://lovdata.no/eli/forskrift/2000/07/13/772/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen i statsråd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/07/13/772/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/07/13/772/nor/§9/ledd-1",
+      "sitat": "Det er ikke anledning til å klage til Kongen i statsråd på dispensasjonsvedtak som er fattet av departementet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "klage på dispensasjonsvedtak fattet av departementet",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Uttrykkelig forbud mot klage til Kongen i statsråd.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "rettskilde": "Forskrift om post (postforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2015/09/18/1063/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/09/18/1063/nor/§30/ledd-1/punkt-1/punkt-3",
+      "sitat": "forskrift 31. mai 2011 nr. 697 om studier og eksamen ved Politihøgskolen § 24 nr. 3.",
+      "kategori": "annet:henvisning",
+      "type": "annet:henvisning",
+      "fra": null,
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Ren henvisning til annen forskrift, ingen strukturell informasjon",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

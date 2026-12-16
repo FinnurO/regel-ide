@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Delegering av myndighet til Vegdirektoratet etter lov om merking av forbruksvarer m.v. § 3, § 6, § 7 fjerde ledd, § 8 og § 10 fjerde ledd",
+  "eli": "https://lovdata.no/eli/forskrift/2012/12/14/1268/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Samferdselsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/12/14/1268/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/12/14/1268/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/12/14/1268/nor/ledd-1",
+      "sitat": "Samferdselsdepartementets myndighet etter lov 18. desember 1981 nr. 90 om merking av forbruksvarer m.v. § 3, § 6, § 7 fjerde ledd, § 8 og § 10 fjerde ledd for fastsettelse av forskrift om merking av dekk vedrørende drivstoffeffektivitet med mer (dekkmerkeforskriften), jf. kgl.res. 7. desember 2012 nr. 1185, delegeres videre til Vegdirektoratet med virkning fra 17. desember 2012.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "forskrift om merking av dekk vedrørende drivstoffeffektivitet med mer (dekkmerkeforskriften) etter lov 18. desember 1981 nr. 90 om merking av forbruksvarer m.v. § 3, § 6, § 7 fjerde ledd, § 8 og § 10 fjerde ledd",
+      "polaritet": "positiv",
+      "avgrensning": "jf. kgl.res. 7. desember 2012 nr. 1185",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Teksten sier at Samferdselsdepartementets myndighet delegeres videre til Vegdirektoratet, noe som innebærer en gjennomført delegering og dermed kompetanse for Vegdirektoratet. Utsagnet er formet som en kompetanse for Vegdirektoratet etter delegasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

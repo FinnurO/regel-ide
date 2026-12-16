@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Forskrift om delegering av myndighet etter lov om elektronisk kommunikasjon (ekomloven)",
+  "eli": "https://lovdata.no/eli/forskrift/2024/12/20/3413/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Datatilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-12/punkt-1",
+        "kap-I/punkt-12/punkt-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/punkt-12/punkt-1",
+      "sitat": "Datatilsynet skal ha ansvar for å vurdere om samtykke i første ledd er i samsvar med personvernforordningen",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "om samtykke i første ledd er i samsvar med personvernforordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Vurderingsansvar er en form for myndighet, men typen er ikke klart angitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/punkt-12/punkt-3",
+      "sitat": "Datatilsynet skal føre tilsyn etter § 15-1 første ledd med om samtykkekravet i § 3-15 første ledd er oppfylt",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "om samtykkekravet i § 3-15 første ledd er oppfylt",
+      "polaritet": "positiv",
+      "avgrensning": "etter § 15-1 første ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/punkt-12/punkt-3",
+      "sitat": "ilegge nødvendige sanksjoner etter § 15-11 første ledd og § 15-12 første ledd bokstav a",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "nødvendige sanksjoner",
+      "polaritet": "positiv",
+      "avgrensning": "etter § 15-11 første ledd og § 15-12 første ledd bokstav a",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

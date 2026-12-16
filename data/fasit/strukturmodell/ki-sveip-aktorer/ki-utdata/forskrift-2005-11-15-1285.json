@@ -1,0 +1,124 @@
+{
+  "rettskilde": "Delegering av myndighet til Rikstrygdeverket etter straffeloven § 79 fjerde ledd første punktum til å begjære påtale på statens vegne.",
+  "eli": "https://lovdata.no/eli/forskrift/2005/11/15/1285/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Rikstrygdeverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/11/15/1285/nor/ledd-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "fylkestrygdekontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/11/15/1285/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Folketrygdkontoret for utenlandssaker",
+      "varianter": [
+        "FFU"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/11/15/1285/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Nasjonal oppgjørsenhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/11/15/1285/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/11/15/1285/nor/ledd-4",
+      "sitat": "Rikstrygdeverket kan delegere sin myndighet til å begjære påtale til fylkestrygdekontorene, Folketrygdkontoret for utenlandssaker (FFU) og Nasjonal oppgjørsenhet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å begjære påtale",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/11/15/1285/nor/ledd-4",
+      "sitat": "Rikstrygdeverket kan delegere sin myndighet til å begjære påtale til fylkestrygdekontorene, Folketrygdkontoret for utenlandssaker (FFU) og Nasjonal oppgjørsenhet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "myndighet til å begjære påtale",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2005/11/15/1285/nor/ledd-4",
+      "sitat": "Rikstrygdeverket kan delegere sin myndighet til å begjære påtale til fylkestrygdekontorene, Folketrygdkontoret for utenlandssaker (FFU) og Nasjonal oppgjørsenhet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "myndighet til å begjære påtale",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

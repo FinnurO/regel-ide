@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om gebyr og avgift i forbindelse med akvakulturvirksomhet",
+  "eli": "https://lovdata.no/eli/forskrift/2001/12/21/1597/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/12/21/1597/nor/§2/ledd-3",
+        "https://lovdata.no/eli/forskrift/2001/12/21/1597/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "søker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/12/21/1597/nor/§2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/12/21/1597/nor/§2/ledd-3",
+      "sitat": "kan Fiskeridirektoratet fastsette at søker skal betale gebyr",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "gebyr som tilsvarer kostnadene ved å behandle søknaden",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2001/12/21/1597/nor/§4/ledd-1",
+      "sitat": "Fiskeridirektoratet kan frafalle gebyr og avgift for tilsyn og kontroll etter § 2 og § 3 når særlige grunner foreligger.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gebyr og avgift for tilsyn og kontroll etter § 2 og § 3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2001/12/21/1597/nor/§4/ledd-1",
+      "sitat": "Vedtak om å opprettholde gebyr kan ikke påklages.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "vedtak om å opprettholde gebyr",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

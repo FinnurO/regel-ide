@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Delegering av myndighet til Direktoratet for arbeidstilsynet etter lov om arbeidervern og arbeidsmiljø m.v. § 2 nr. 7.",
+  "eli": "https://lovdata.no/eli/forskrift/2003/06/26/886/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og administrasjonsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/06/26/886/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Direktoratet for arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/06/26/886/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/06/26/886/nor/ledd-1",
+      "sitat": "delegerer Arbeids- og administrasjonsdepartementet med dette myndighet til Direktoratet for arbeidstilsynet til å fastsette at ny forskrift om helse og sikkerhet i eksplosjonsfarlige atmosfærer skal gjelde for virksomheter som ikke sysselsetter arbeidstakere.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fastsette at ny forskrift om helse og sikkerhet i eksplosjonsfarlige atmosfærer skal gjelde for virksomheter som ikke sysselsetter arbeidstakere",
+      "polaritet": "positiv",
+      "avgrensning": "loven § 2 nr. 7",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

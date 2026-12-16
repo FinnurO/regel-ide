@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om flyselskaper som er underlagt driftsforbud og om plikt til å informere passasjerene om identiteten til det flyselskap som skal utføre en flyreise",
+  "eli": "https://lovdata.no/eli/forskrift/2007/12/04/1353/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/12/04/1353/nor/§3/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/12/04/1353/nor/§3/ledd-3",
+      "sitat": "Første punktum gjelder likevel ikke når slike endringer innebærer nasjonale avveininger av politisk karakter",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "endringer i § 1 tredje ledd i denne forskriften",
+      "polaritet": "negativ",
+      "avgrensning": "unntak: endringer som innebærer nasjonale avveininger av politisk karakter",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

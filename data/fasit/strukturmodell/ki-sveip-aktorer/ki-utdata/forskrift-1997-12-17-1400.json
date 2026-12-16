@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Forskrift til utfylling og gjennomføring av reglene i lov om skatt på honorar til utenlandske artister mv",
+  "eli": "https://lovdata.no/eli/forskrift/1997/12/17/1400/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/12/17/1400/nor/§2-4/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/12/17/1400/nor/§2-4/ledd-3",
+      "sitat": "satser som fastsettes årlig av Skattedirektoratet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "satser for utgifter til kost og bruk av eget transportmiddel",
+      "polaritet": "positiv",
+      "avgrensning": "For utgifter til kost og bruk av eget transportmiddel kan det i stedet kreves fradrag for sannsynliggjorte utgifter etter satser",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Skattedirektoratet fastsetter satser årlig; dette er normgivningskompetanse (forskrift) - i leksikonet: 'X fastsetter ved forskrift' - men her står bare 'fastsettes årlig av Skattedirektoratet' - så deterministisk pattern treffer ikke, men det er normgivning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

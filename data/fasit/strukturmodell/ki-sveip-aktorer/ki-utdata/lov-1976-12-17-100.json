@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Lov om renter ved forsinket betaling m.m. (forsinkelsesrenteloven)",
+  "eli": "https://lovdata.no/eli/lov/1976/12/17/100/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1976/12/17/100/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1976/12/17/100/nor/§3/ledd-1",
+      "sitat": "Departementet fastsetter hvert halvår størrelsen av forsinkelsesrenten til en fast prosent årlig rente",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsettelse av forsinkelsesrentens størrelse",
+      "polaritet": "positiv",
+      "avgrensning": "hvert halvår",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1976/12/17/100/nor/§3/ledd-1",
+      "sitat": "kan departementet fastsette en lavere forsinkelsesrente",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "lavere forsinkelsesrente for skyldnere som er skyldner i egenskap av forbruker",
+      "polaritet": "positiv",
+      "avgrensning": "for skyldnere som er skyldner i egenskap av forbruker",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

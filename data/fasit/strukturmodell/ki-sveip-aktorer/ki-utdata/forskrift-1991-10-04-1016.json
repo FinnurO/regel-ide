@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Delegering av myndighet til Oljedirektoratet etter lov om petroleumsvirksomhet § 45.",
+  "eli": "https://lovdata.no/eli/forskrift/1991/10/04/1016/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Oljedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1991/10/04/1016/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1991/10/04/1016/nor/ledd-1",
+      "sitat": "delegeres myndighet til å fastsette forskrift i medhold av lov av 22. mars 1985 nr. 11 om petroleumsvirksomhet § 45 annet ledd",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fiskerikyndig person om bord på seismiske fartøy som foretar undersøkelse etter petroleum på norsk sokkel",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegeringen gir Oljedirektoratet normgivningskompetanse for dette spesifikke saksforholdet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

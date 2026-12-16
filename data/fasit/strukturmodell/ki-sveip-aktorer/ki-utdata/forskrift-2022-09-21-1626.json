@@ -1,0 +1,130 @@
+{
+  "rettskilde": "Forskrift om tilskudd til produsenter som gjennomfører opphold i eggproduksjonen",
+  "eli": "https://lovdata.no/eli/forskrift/2022/09/21/1626/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/09/21/1626/nor/§11/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/09/21/1626/nor/§11/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "eggpakkerier",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/09/21/1626/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "fondet for omsetningsavgift",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/09/21/1626/nor/§11/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/09/21/1626/nor/§11/ledd-1",
+      "sitat": "Landbruksdirektoratet kan kontrollere at denne forskriften og avtalen jf. § 5-1 overholdes og har i den forbindelse krav på å få tilgang på alle dokumenter som er relevante for kontrollen og dessuten tilgang på driftsbygninger jf. markedsreguleringsforskriften § 7-3.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "overholdelse av denne forskriften og avtalen jf. § 5-1",
+      "polaritet": "positiv",
+      "avgrensning": "jf. markedsreguleringsforskriften § 7-3",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/09/21/1626/nor/§11/ledd-1",
+      "sitat": "Landbruksdirektoratet kan også be om opplysninger fra eggpakkerier som produsentene leverer egg til.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "opplysninger fra eggpakkerier",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Kan be om opplysninger – dette er en form for påleggskompetanse/innhentingskompetanse, men klassifisert som vedtakskompetanse i henhold til instruksjonen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2022/09/21/1626/nor/§11/ledd-2",
+      "sitat": "Utbetalte beløp kan kreves tilbakebetalt til fondet for omsetningsavgift, inkludert morarenter dersom det forekommer brudd på denne forskrift eller avtalen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": null,
+      "til": "a3",
+      "objekt": "tilbakekreving av utbetalte beløp inkludert morarenter",
+      "polaritet": "positiv",
+      "avgrensning": "dersom det forekommer brudd på denne forskrift eller avtalen",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Subjektet som krever tilbakebetaling er ikke eksplisitt angitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2022/09/21/1626/nor/§11/ledd-2",
+      "sitat": "Landbruksdirektoratet kan til dette formål tre inn i et hvert krav som markedsregulator har mot produsent eller andre som er forpliktet etter avtalen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tre inn i ethvert krav som markedsregulator har mot produsent eller andre forpliktet etter avtalen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

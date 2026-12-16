@@ -1,0 +1,141 @@
+{
+  "rettskilde": "Lov om avslutning av avtaler, om fuldmagt og om ugyldige viljeserklæringer [avtaleloven]",
+  "eli": "https://lovdata.no/eli/lov/1918/05/31/4/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "den myndighet som fører Foretaksregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1918/05/31/4/nor/§17/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Forbrukertilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1918/05/31/4/nor/§38c/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Markedsrådet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1918/05/31/4/nor/§38c/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1918/05/31/4/nor/§17/ledd-2",
+      "sitat": "Begjæringen indgives til den myndighet som fører Foretaksregisteret.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "begjæringen om erklæring om at fuldmagten skal være magtesløs",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1918/05/31/4/nor/§17/ledd-2",
+      "sitat": "Finder denne myndighet, at begjæringen bør indvilges, utfærdiger den en erklæring om, at fuldmagten skal være magtesløs",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "erklæring om at fuldmagten skal være magtesløs",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1918/05/31/4/nor/§17/ledd-2",
+      "sitat": "Det kan i erklæringen bestemmes, at den ogsaa skal kundgjøres paa anden maate",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bestemmelse om kundgjøring på annen måte",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1918/05/31/4/nor/§38c/ledd-1",
+      "sitat": "Forbrukertilsynet og Markedsrådet skal ut fra hensyn til forbrukerne føre tilsyn med at næringsdrivende følger bestemmelsene gitt i § 38 b.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "at næringsdrivende følger bestemmelsene gitt i § 38 b",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilsynskompetansen er gitt til Forbrukertilsynet og Markedsrådet samlet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/1918/05/31/4/nor/§38c/ledd-1",
+      "sitat": "Forbrukertilsynet og Markedsrådet skal ut fra hensyn til forbrukerne føre tilsyn med at næringsdrivende følger bestemmelsene gitt i § 38 b.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "at næringsdrivende følger bestemmelsene gitt i § 38 b",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilsynskompetansen er gitt til Forbrukertilsynet og Markedsrådet samlet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

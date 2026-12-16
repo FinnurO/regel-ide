@@ -1,0 +1,109 @@
+{
+  "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+  "eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 25,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "sekretariatet for Skatteklagenemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2016/05/27/14/nor/§2-9/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skatteklagenemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2016/05/27/14/nor/§13-3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§2-9/ledd-1",
+      "sitat": "Departementet, Skattedirektoratet, skattekontoret og Oljeskattekontoret kan verken generelt eller i enkeltsaker instruere Skatteklagenemnda, Skatteklagenemnda for Svalbard og Klagenemnda for petroleumsskatt.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "Skatteklagenemnda, Skatteklagenemnda for Svalbard og Klagenemnda for petroleumsskatt",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§2-9/ledd-2",
+      "sitat": "Departementet, Skattedirektoratet, skattekontoret og Oljeskattekontoret kan ikke endre vedtak fra Skatteklagenemnda, Skatteklagenemnda for Svalbard og Klagenemnda for petroleumsskatt.",
+      "kategori": "kompetanse",
+      "type": "omgjoringskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "vedtak fra Skatteklagenemnda, Skatteklagenemnda for Svalbard og Klagenemnda for petroleumsskatt",
+      "polaritet": "negativ",
+      "avgrensning": "unntatt endringer i skattefastsettingen etter § 12-1 tredje ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§2-9/ledd-3",
+      "sitat": "Departementet, Skattedirektoratet og skattekontoret kan verken generelt eller i enkeltsaker instruere sekretariatet for Skatteklagenemnda.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": null,
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§13-3/ledd-2",
+      "sitat": "Skatteklagenemnda skal ikke være klageinstans ved klager over vedtak om liten skatteevne etter skatteloven § 17-4.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "klager over vedtak om liten skatteevne etter skatteloven § 17-4",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift om sertifisering av besetningsmedlemmer",
+  "eli": "https://lovdata.no/eli/forskrift/2015/11/28/1365/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nasjonalt klageorgan for helsetjenesten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/11/28/1365/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Samferdselsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/11/28/1365/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/11/28/1365/nor/§5/ledd-1",
+      "sitat": "Enkeltvedtak vedrørende legeattester som er fattet med hjemmel i denne forskrift, kan påklages til Nasjonalt klageorgan for helsetjenesten",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Enkeltvedtak vedrørende legeattester fattet med hjemmel i forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "vedrørende legeattester",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/11/28/1365/nor/§5/ledd-1",
+      "sitat": "Øvrige vedtak fattet med hjemmel i forskriften, kan påklages til Samferdselsdepartementet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Øvrige vedtak fattet med hjemmel i forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "unntatt enkeltvedtak vedrørende legeattester",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

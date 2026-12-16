@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Delegering av myndighet til Sjøfartsdirektoratet etter lov om Sjøfarten § 7, § 9, § 11 annet ledd og § 34",
+  "eli": "https://lovdata.no/eli/forskrift/1972/11/06/4694/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet for handel og sjøfart",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1972/11/06/4694/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1972/11/06/4694/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1972/11/06/4694/nor/ledd-1",
+      "sitat": "Departementet for handel og sjøfart bemyndiger herved Sjøfartsdirektoratet til å utøve den myndighet til å gi nærmere forskrifter, regler og bestemmelser",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å gi nærmere forskrifter, regler og bestemmelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Selve delegasjonen er en gjennomført delegering, men uttrykket 'bemyndiger' indikerer delegeringskompetanse. Den underliggende myndigheten er normgivningskompetanse, men her er det delegeringen som er hovedhandlingen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "rettskilde": "Forskrift om studier og eksamener ved Universitetet i Tromsø – Norges arktiske universitet",
+  "eli": "https://lovdata.no/eli/forskrift/2020/06/26/1617/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Universitetet i Tromsø – Norges arktiske universitet (UiT)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/06/26/1617/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "ph.d.-forskriften",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/06/26/1617/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:forskrift",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "forskrift 7. mai 2009 nr. 533 om eksamener ved Universitetet i Tromsø – Norges arktiske universitet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/06/26/1617/nor/§54/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:forskrift",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "forskrift 12. desember 2008 nr. 1568 om studier ved Universitetet i Tromsø – Norges arktiske universitet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/06/26/1617/nor/§54/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:forskrift",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/26/1617/nor/§1/ledd-1",
+      "sitat": "Denne forskriften gjelder grader, studier og eksamener ved Universitetet i Tromsø – Norges arktiske universitet (UiT).",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "grader, studier og eksamener",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/26/1617/nor/§1/ledd-1",
+      "sitat": "Den gjelder også så langt det passer for eksamener i opplæringsdelen av ph.d.-programmene og for ph.d.-studiet generelt dersom forholdet ikke er regulert i ph.d.-forskriften.",
+      "kategori": "annet:anvendelsesomrade",
+      "type": "annet:anvendelsesomrade",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "eksamener i opplæringsdelen av ph.d.-programmene og for ph.d.-studiet generelt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Forskriften gjelder for ph.d.-studiet dersom ikke ph.d.-forskriften regulerer forholdet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/26/1617/nor/§54/ledd-1",
+      "sitat": "Samtidig oppheves forskrift 7. mai 2009 nr. 533 om eksamener ved Universitetet i Tromsø – Norges arktiske universitet, og forskrift 12. desember 2008 nr. 1568 om studier ved Universitetet i Tromsø – Norges arktiske universitet.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": null,
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Forskriften opphever de to gamle forskriftene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/06/26/1617/nor/§54/ledd-1",
+      "sitat": "Samtidig oppheves forskrift 7. mai 2009 nr. 533 om eksamener ved Universitetet i Tromsø – Norges arktiske universitet, og forskrift 12. desember 2008 nr. 1568 om studier ved Universitetet i Tromsø – Norges arktiske universitet.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": null,
+      "til": "a4",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Forskriften opphever de to gamle forskriftene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

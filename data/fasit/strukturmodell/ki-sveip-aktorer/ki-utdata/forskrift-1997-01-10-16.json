@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Forskrift til lov om gravplasser, kremasjon og gravferd (gravplassforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/1997/01/10/16/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens kartverk",
+      "varianter": [
+        "Statens kartverk (SOSI)"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/01/10/16/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Statens kartverk",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/01/10/16/nor/§4/ledd-2",
+      "sitat": "standard fastsatt av Statens kartverk (SOSI)",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "standard for ID for gravplass, gravfelt og grav",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier at Statens kartverk fastsetter en standard for ID, som er en form for normgivning, men spesifiserer ikke om det er forskrift. Antar derfor normform som forskrift med middels sikkerhet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

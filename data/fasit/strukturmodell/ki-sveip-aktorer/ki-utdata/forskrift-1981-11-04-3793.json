@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Forskrift om fartsområder",
+  "eli": "https://lovdata.no/eli/forskrift/1981/11/04/3793/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [
+        "Sjøfartsdirektoratets"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1981/11/04/3793/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1981/11/04/3793/nor/§4/ledd-1",
+      "sitat": "I enkelttilfeller kan Sjøfartsdirektoratet etter skriftlig søknad fravike forskriftens krav",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forskriftens krav",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fravik er en form for vedtakskompetanse, men ikke tilbakekall; antar lovens kontekst.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    }
+  ]
+}

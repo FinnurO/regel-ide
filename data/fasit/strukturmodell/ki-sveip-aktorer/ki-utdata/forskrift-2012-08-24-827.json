@@ -1,0 +1,307 @@
+{
+  "rettskilde": "Instruks om sikring og beskyttelse av objekter ved bruk av sikringsstyrker fra Forsvaret og politiet i fred, krise og krig",
+  "eli": "https://lovdata.no/eli/forskrift/2012/08/24/827/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "NSM",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§2/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Nasjonal sikkerhetsmyndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§2/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "DSB",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§2/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§2/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Forsvaret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§3/ledd-5",
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§4/ledd-4",
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§5/ledd-3"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "berørte sivile myndigheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§3/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "politiet",
+      "varianter": [
+        "Politiet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§4/ledd-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "andre relevante myndigheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§4/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "private virksomheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§4/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a10",
+      "tekstform": "Forsvaret, politiet og NSM",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§5/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§2/ledd-6",
+      "sitat": "Med NSM menes Nasjonal sikkerhetsmyndighet.",
+      "kategori": "relasjon",
+      "type": "annet:forklaring",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "NSM forklares som forkortelse for Nasjonal sikkerhetsmyndighet, ikke en relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§2/ledd-7",
+      "sitat": "Med DSB menes Direktoratet for samfunnssikkerhet og beredskap.",
+      "kategori": "relasjon",
+      "type": "annet:forklaring",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "DSB forklares som forkortelse for Direktoratet for samfunnssikkerhet og beredskap, ikke en relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§3/ledd-5",
+      "sitat": "I vurderingen av sivile objekter skal Forsvaret rådføre seg og på annen måte samarbeide med berørte sivile myndigheter, herunder politiet, fylkesmennene, NSM og DSB.",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a5",
+      "til": "a6",
+      "objekt": "berørte sivile myndigheter, herunder politiet, fylkesmennene, NSM og DSB",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forsvaret skal rådføre seg med sivile myndigheter ved vurdering av sivile objekter.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§3/ledd-5",
+      "sitat": "I vurderingen av sivile objekter skal Forsvaret rådføre seg og på annen måte samarbeide med berørte sivile myndigheter, herunder politiet, fylkesmennene, NSM og DSB.",
+      "kategori": "plikt",
+      "type": "samarbeidsplikt",
+      "fra": "a5",
+      "til": "a6",
+      "objekt": "berørte sivile myndigheter, herunder politiet, fylkesmennene, NSM og DSB",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forsvaret skal samarbeide med sivile myndigheter ved vurdering av sivile objekter.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§4/ledd-4",
+      "sitat": "Politiets planer for objektsikring skal koordineres med andre relevante myndigheter, herunder fylkesmenn, NSM og DSB.",
+      "kategori": "oppgave",
+      "type": "samordningsoppgave",
+      "fra": "a7",
+      "til": "a8",
+      "objekt": "andre relevante myndigheter, herunder fylkesmenn, NSM og DSB",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Politiets planer for objektsikring skal koordineres med andre myndigheter.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§4/ledd-4",
+      "sitat": "Politiet skal også ha nødvendig kontakt med private virksomheter.",
+      "kategori": "plikt",
+      "type": "samarbeidsplikt",
+      "fra": "a7",
+      "til": "a9",
+      "objekt": "private virksomheter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Politiet skal ha nødvendig kontakt med private virksomheter, samarbeidspålegg.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§4/ledd-4",
+      "sitat": "Planene skal også koordineres med Forsvaret for å avklare berøringspunkter mellom politiets objektsikring og Forsvarets objektsikring av nøkkelpunkter etter § 3.",
+      "kategori": "plikt",
+      "type": "samarbeidsplikt",
+      "fra": "a7",
+      "til": "a5",
+      "objekt": "koordinering av planene med Forsvaret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Politiets planer skal koordineres med Forsvaret.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/24/827/nor/§5/ledd-3",
+      "sitat": "Forsvaret, politiet og NSM skal så langt det lar seg gjøre ha innsyn i hverandres objektlister.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a10",
+      "til": "a5",
+      "objekt": "innsyn i hverandres objektlister",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Forsvaret, politiet og NSM skal ha innsyn i hverandres objektlister, gjensidig plikt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "rettskilde": "Forskrift om studier og eksamen ved Universitetet i Stavanger",
+  "eli": "https://lovdata.no/eli/forskrift/2025/06/12/1278/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 18,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Universitetet i Stavanger",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/12/1278/nor/§1-1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/06/12/1278/nor/§2-1/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "dekan",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/12/1278/nor/§3-1/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/12/1278/nor/§1-1/ledd-1",
+      "sitat": "Forskriften fastsetter reglene for grader, studier og eksamen ved Universitetet i Stavanger",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "grader, studier og eksamen",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor rammene av lov om universiteter og høyskoler",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/12/1278/nor/§2-1/ledd-1",
+      "sitat": "Universitetet i Stavanger tildeler grader",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "grader",
+      "polaritet": "positiv",
+      "avgrensning": "i samsvar med forskrift til universitets- og høyskoleloven",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/12/1278/nor/§3-1/ledd-3",
+      "sitat": "søknaden avgjøres av dekan ved det fakultet det søkes overgang til",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "søknad om overgang til et annet studieprogram",
+      "polaritet": "positiv",
+      "avgrensning": "ved det fakultet det søkes overgang til",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_forbudt"
+    }
+  ]
+}

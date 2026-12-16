@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Forskrift om de regionale forskningsfondene",
+  "eli": "https://lovdata.no/eli/forskrift/2019/12/18/2110/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "fylkeskommunene",
+      "varianter": [
+        "fylkeskommunen",
+        "fylkeskommunenes"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/12/18/2110/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/12/18/2110/nor/§6/ledd-1",
+      "sitat": "Det er ikke adgang til å klage over fylkeskommunenes skjønnsutøvelse.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": "a1",
+      "objekt": "fylkeskommunenes skjønnsutøvelse",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Negativ avgrensning av klageadgangen som ellers gjelder rådet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

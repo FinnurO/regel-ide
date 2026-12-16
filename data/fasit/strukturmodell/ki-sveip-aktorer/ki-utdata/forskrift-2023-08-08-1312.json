@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om midler til satsing på bærekraftig matproduksjon og verdiskaping i nord",
+  "eli": "https://lovdata.no/eli/forskrift/2023/08/08/1312/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/08/08/1312/nor/§11/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/08/08/1312/nor/§11/ledd-3",
+      "sitat": "Når Landbruksdirektoratet behandler en enkeltsak, har de samme myndighet som fylkeskommunen til å innhente opplysninger etter § 11 første og andre ledd.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "innhente opplysninger etter § 11 første og andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": "enkeltsak",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Landbruksdirektoratet gis samme innhentingsmyndighet som fylkeskommunen i enkeltsaker; dette er en vedtakskompetanse siden innhenting av opplysninger er en bindende myndighetsutøvelse i forbindelse med enkeltsaksbehandling.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

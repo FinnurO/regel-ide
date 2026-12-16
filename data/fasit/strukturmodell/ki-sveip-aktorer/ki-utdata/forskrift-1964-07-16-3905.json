@@ -1,0 +1,124 @@
+{
+  "rettskilde": "Forskrift om alminnelige regler om bygging og vedlikehold av avkjørsler fra offentlig veg.",
+  "eli": "https://lovdata.no/eli/forskrift/1964/07/16/3905/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "vegmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens vegvesen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "fylkeskommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/punkt-1",
+      "sitat": "Anlegg av avkjørsel må ikke foretas uten etter skriftlig tillatelse av vegmyndigheten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til avkjørsel",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/punkt-1",
+      "sitat": "kan Statens vegvesen og fylkeskommunen for henholdsvis riksveg og fylkesveg overlate til kommunen å gi tillatelse til avkjørsel.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "gi tillatelse til avkjørsel for riksveg",
+      "polaritet": "positiv",
+      "avgrensning": "når det gjelder riksveg som holdes ved like av kommunen",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/punkt-1",
+      "sitat": "kan Statens vegvesen og fylkeskommunen for henholdsvis riksveg og fylkesveg overlate til kommunen å gi tillatelse til avkjørsel.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a4",
+      "til": "a3",
+      "objekt": "gi tillatelse til avkjørsel for fylkesveg",
+      "polaritet": "positiv",
+      "avgrensning": "når det gjelder fylkesveg som holdes ved like av kommunen",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

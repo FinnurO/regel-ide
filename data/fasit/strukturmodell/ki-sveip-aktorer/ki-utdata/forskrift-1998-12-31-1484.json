@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om tilsyn og kontroll ved import og eksport av levende dyr, annet avlsmateriale og animalsk avfall innen EØS, og ved import av levende dyr fra tredjestater",
+  "eli": "https://lovdata.no/eli/forskrift/1998/12/31/1484/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratets konsesjonsregister",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/12/31/1484/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1998/12/31/1484/nor/§4/ledd-2",
+      "sitat": "Fiskeridirektoratets konsesjonsregister",
+      "kategori": "oppgave",
+      "type": "oversiktsoppgave",
+      "fra": null,
+      "til": "a1",
+      "objekt": "registrering av alle driftsenheter med akvakulturdyr",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet sier at alle driftsenheter skal registreres i registeret, men angir ikke hvem som fører registeret.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

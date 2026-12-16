@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om andres bruk av innretninger.",
+  "eli": "https://lovdata.no/eli/forskrift/2005/12/20/1625/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/20/1625/nor/§10/ledd-1",
+        "https://lovdata.no/eli/forskrift/2005/12/20/1625/nor/§14/ledd-6"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/20/1625/nor/§10/ledd-1",
+      "sitat": "standardiserte avtaleklausuler som er godkjent av departementet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "standardiserte avtaleklausuler",
+      "polaritet": "positiv",
+      "avgrensning": "avtaler om andres bruk av innretninger under denne forskriften",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/20/1625/nor/§14/ledd-6",
+      "sitat": "Rapporteringen skal skje i henhold til skjema utformet av departementet",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "skjema for rapportering",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Teksten sier at skjemaet er utformet av departementet, men ikke hvilken type kompetanse dette innebærer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

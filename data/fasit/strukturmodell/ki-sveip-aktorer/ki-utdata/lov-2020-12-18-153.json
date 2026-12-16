@@ -1,0 +1,124 @@
+{
+  "rettskilde": "Lov om økonomisk støtte til mediene (mediestøtteloven)",
+  "eli": "https://lovdata.no/eli/lov/2020/12/18/153/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2020/12/18/153/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Medietilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2020/12/18/153/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Medieklagenemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2020/12/18/153/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2020/12/18/153/nor/§11/ledd-1",
+      "sitat": "Kongen kan ikke instruere Medietilsynet eller Medieklagenemnda om avgjørelser i enkeltsaker",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "avgjørelser i enkeltsaker",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2020/12/18/153/nor/§11/ledd-1",
+      "sitat": "Kongen kan ikke instruere Medietilsynet eller Medieklagenemnda om avgjørelser i enkeltsaker",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "avgjørelser i enkeltsaker",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2020/12/18/153/nor/§11/ledd-1",
+      "sitat": "Kongen kan heller ikke omgjøre Medietilsynets eller Medieklagenemndas vedtak",
+      "kategori": "kompetanse",
+      "type": "omgjoringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "vedtak etter forskrifter i medhold av denne loven",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2020/12/18/153/nor/§11/ledd-1",
+      "sitat": "Kongen kan heller ikke omgjøre Medietilsynets eller Medieklagenemndas vedtak",
+      "kategori": "kompetanse",
+      "type": "omgjoringskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "vedtak etter forskrifter i medhold av denne loven",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

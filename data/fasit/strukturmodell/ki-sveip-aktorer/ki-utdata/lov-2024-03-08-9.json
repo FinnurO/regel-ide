@@ -1,0 +1,92 @@
+{
+  "rettskilde": "Lov om universiteter og høyskoler (universitets- og høyskoleloven)",
+  "eli": "https://lovdata.no/eli/lov/2024/03/08/9/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sametinget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2024/03/08/9/nor/§4-4/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Samisk høgskole",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2024/03/08/9/nor/§4-4/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2024/03/08/9/nor/§4-4/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§4-4/ledd-4",
+      "sitat": "Sametinget oppnevner to av de eksterne styremedlemmene og ett varamedlem ved Samisk høgskole.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "to av de eksterne styremedlemmene og ett varamedlem",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§4-4/ledd-4",
+      "sitat": "Departementet oppnevner styreledere, med mindre institusjonen har valgt rektor som styrets leder, og andre eksterne medlemmer og varamedlemmer.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "styreledere, med mindre institusjonen har valgt rektor som styrets leder, og andre eksterne medlemmer og varamedlemmer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    }
+  ]
+}

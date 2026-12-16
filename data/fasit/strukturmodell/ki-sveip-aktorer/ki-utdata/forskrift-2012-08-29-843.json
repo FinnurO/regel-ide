@@ -1,0 +1,122 @@
+{
+  "rettskilde": "Forskrift om pasient- og brukerrettigheter i fastlegeordningen",
+  "eli": "https://lovdata.no/eli/forskrift/2012/08/29/843/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Helsetjenesten ved Universitetet i Oslo",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/29/843/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "studenter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/29/843/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "ansatte ved Universitetet i Oslo og Studentsamskipnaden i Oslo",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/29/843/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "ansatte som går av med alderspensjon",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/29/843/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/29/843/nor/§3/ledd-1",
+      "sitat": "Fastleger tilknyttet Helsetjenesten ved Universitetet i Oslo kan bare velges av studenter som har betalt semesteravgift og deres barn under 16 år, samt av ansatte ved Universitetet i Oslo og Studentsamskipnaden i Oslo og deres barn under 16 år.",
+      "kategori": "annet:tilgangsbegrensning",
+      "type": "annet:tilgangsbegrensning",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fastlegetjenester",
+      "polaritet": "positiv",
+      "avgrensning": "studenter som har betalt semesteravgift",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Angir hvem som kan velge fastleger tilknyttet Helsetjenesten, en avgrensning av tjenestens brukerkrets, ikke en plikt eller kompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/29/843/nor/§3/ledd-1",
+      "sitat": "Fastleger tilknyttet Helsetjenesten ved Universitetet i Oslo kan bare velges av studenter som har betalt semesteravgift og deres barn under 16 år, samt av ansatte ved Universitetet i Oslo og Studentsamskipnaden i Oslo og deres barn under 16 år.",
+      "kategori": "annet:tilgangsbegrensning",
+      "type": "annet:tilgangsbegrensning",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "fastlegetjenester",
+      "polaritet": "positiv",
+      "avgrensning": "ansatte ved Universitetet i Oslo og Studentsamskipnaden i Oslo",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Angir hvem som kan velge fastleger tilknyttet Helsetjenesten, en avgrensning av tjenestens brukerkrets, ikke en plikt eller kompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/29/843/nor/§3/ledd-1",
+      "sitat": "Tilbudet gjelder også for ansatte som går av med alderspensjon.",
+      "kategori": "annet:tilgangsbegrensning",
+      "type": "annet:tilgangsbegrensning",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "fastlegetjenester",
+      "polaritet": "positiv",
+      "avgrensning": "ansatte som går av med alderspensjon",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utvider brukerkretsen til også å omfatte pensjonerte ansatte.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

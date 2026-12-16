@@ -1,0 +1,92 @@
+{
+  "rettskilde": "Delegering av myndighet etter lov om tekniske kontrollorgan",
+  "eli": "https://lovdata.no/eli/forskrift/2018/04/25/633/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/04/25/633/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/04/25/633/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/2018/04/25/633/nor/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Justis- og politidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/04/25/633/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/04/25/633/nor/ledd-1",
+      "sitat": "Justis- og beredskapsdepartementet delegerer med dette departementets myndighet etter lov 16. juni 1994 nr. 20 om tekniske kontrollorgan som har til oppgåve å gjennomføre samsvarsvurdering § 2, § 3, § 4 og § 7 til Direktoratet for samfunnssikkerhet og beredskap.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter § 2, § 3, § 4 og § 7",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/04/25/633/nor/ledd-2",
+      "sitat": "Samtidig oppheves Justis- og politidepartementets delegering 15. januar 2009 til Direktoratet for samfunnssikkerhet og beredskap av departementets myndighet til å utpeke tekniske kontrollorgan",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "myndighet til å utpeke tekniske kontrollorgan",
+      "polaritet": "negativ",
+      "avgrensning": "delegering 15. januar 2009",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Opphevelse av tidligere delegering; viser til en tidligere delegeringsakt som nå avvikles.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

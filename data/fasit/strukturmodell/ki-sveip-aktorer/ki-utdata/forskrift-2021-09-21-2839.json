@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om tilsyn etter havne- og farvannsloven",
+  "eli": "https://lovdata.no/eli/forskrift/2021/09/21/2839/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/21/2839/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/09/21/2839/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "tilsynspersonell i følge med Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/21/2839/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/21/2839/nor/§2/ledd-1",
+      "sitat": "Kystverket og tilsynspersonell i følge med Kystverket skal ha uhindret tilgang til havner, fartøy, tiltak og innretninger og til sted der autonom kystseilas styres fra eller overvåkes",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "havner, fartøy, tiltak og innretninger og til sted der autonom kystseilas styres fra eller overvåkes",
+      "polaritet": "positiv",
+      "avgrensning": "så langt det er nødvendig for å gjennomføre tilsynet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilgangsretten er en del av tilsynskompetansen. Kystverket har myndighet; tilsynspersonell er medhjelpere.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/21/2839/nor/§2/ledd-1",
+      "sitat": "tilsynspersonell i følge med Kystverket skal ha uhindret tilgang",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "havner, fartøy, tiltak og innretninger og til sted der autonom kystseilas styres fra eller overvåkes",
+      "polaritet": "positiv",
+      "avgrensning": "så langt det er nødvendig for å gjennomføre tilsynet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/21/2839/nor/§3/ledd-1",
+      "sitat": "Kystverket kan bestemme i hvilken form opplysninger av betydning for tilsynet skal gis",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "hvilken form opplysninger av betydning for tilsynet skal gis",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

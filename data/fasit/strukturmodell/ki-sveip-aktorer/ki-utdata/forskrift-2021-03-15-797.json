@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om fiske etter anadrome laksefisk i sjøen",
+  "eli": "https://lovdata.no/eli/forskrift/2021/03/15/797/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratets",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedleggII/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-vedleggII/ledd-1",
+      "sitat": "Nullfiskeområdene i Oslofjorden er vist i kartverktøyet på Fiskeridirektoratets nettsider",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a1",
+      "objekt": "publisering av kart over nullfiskeområdene i Oslofjorden",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fiskeridirektoratet har ansvar for å vise nullfiskeområdene i kartverktøyet på sine nettsider.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

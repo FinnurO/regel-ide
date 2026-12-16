@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift om EØS-krav til radioutstyr",
+  "eli": "https://lovdata.no/eli/forskrift/2016/04/15/377/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Digitaliserings- og forvaltningsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/04/15/377/nor/§29/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Norsk akkreditering",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/04/15/377/nor/§29/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/04/15/377/nor/§29/ledd-2",
+      "sitat": "Søknad om utpeking som teknisk kontrollorgan skal sendes til Digitaliserings- og forvaltningsdepartementet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utpeking som teknisk kontrollorgan",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/04/15/377/nor/§29/ledd-2",
+      "sitat": "Der det finnes akkrediteringssertifikat utstedt av Norsk akkreditering som erklærer at teknisk kontrollorgan oppfyller vilkårene i § 30 og § 31",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "akkrediteringssertifikat som erklærer at teknisk kontrollorgan oppfyller vilkårene i § 30 og § 31",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

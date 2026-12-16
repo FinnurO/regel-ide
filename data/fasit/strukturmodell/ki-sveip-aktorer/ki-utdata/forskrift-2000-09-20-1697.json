@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om fiske etter reker – stenging av områder i fiskevernsonen ved Svalbard, Svalbards territorialfarvann og indre farvann.",
+  "eli": "https://lovdata.no/eli/forskrift/2000/09/20/1697/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektøren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/09/20/1697/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/09/20/1697/nor/ledd-1",
+      "sitat": "Fiskeridirektøren har 20. september 2000 med ikrafttredelse straks fastsatt forskrift om fiske etter reker",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "om fiske etter reker – stenging av områder i fiskevernsonen ved Svalbard, Svalbards territorialfarvann og indre farvann",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

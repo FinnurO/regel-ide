@@ -1,0 +1,114 @@
+{
+  "rettskilde": "Forskrift om tilskudd til avrensordningen for poteter",
+  "eli": "https://lovdata.no/eli/forskrift/2009/04/02/386/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Mottakere av tilskudd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§4/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§4/ledd-3",
+        "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§4/ledd-1",
+      "sitat": "Mottakere av tilskudd plikter å gi alle opplysninger som Landbruksdirektoratet finner nødvendig",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§4/ledd-3",
+      "sitat": "Landbruksdirektoratet kan foreta stedlig kontroll hos tilskuddsmottaker",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "stedlig kontroll",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§5/ledd-1",
+      "sitat": "Landbruksdirektoratet kan rette feil i utbetalt tilskudd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "rette feil i utbetalt tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/02/386/nor/§6/ledd-1",
+      "sitat": "Landbruksdirektoratet administrerer tilskuddsordningen",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "administrere tilskuddsordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

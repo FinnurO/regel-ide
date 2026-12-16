@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Forskrift om tilskudd til kvensk språk og kvensk og norskfinsk kultur",
+  "eli": "https://lovdata.no/eli/forskrift/2019/11/22/1570/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Mottakere av driftsstøtte",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/22/1570/nor/§5/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kulturdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/22/1570/nor/§5/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/22/1570/nor/§5/ledd-4",
+      "sitat": "Mottakere av driftsstøtte skal innen fastsatt frist i tilskuddsvedtaket sende Kulturdirektoratet et budsjett og en aktivitetsplan for neste driftsår.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "et budsjett og en aktivitetsplan for neste driftsår",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

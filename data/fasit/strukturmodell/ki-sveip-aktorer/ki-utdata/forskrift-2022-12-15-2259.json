@@ -1,0 +1,112 @@
+{
+  "rettskilde": "Forskrift om tilbakebetaling av utdanningslån",
+  "eli": "https://lovdata.no/eli/forskrift/2022/12/15/2259/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/12/15/2259/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Lånekassen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/12/15/2259/nor/§41/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/12/15/2259/nor/§68/ledd-6"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Skatteetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/12/15/2259/nor/§41/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/12/15/2259/nor/§68/ledd-6"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/12/15/2259/nor/§7/ledd-1",
+      "sitat": "ei basisrente som er fastsett av Finanstilsynet i samsvar med forskrift til utfylling og gjennomføring mv. av skattelova av 26. mars 1999 nr. 14 § 5-12-5",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "basisrente",
+      "polaritet": "positiv",
+      "avgrensning": "forskrift til utfylling og gjennomføring mv. av skattelova av 26. mars 1999 nr. 14 § 5-12-5",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Finanstilsynet fastsetter basisrenten, men i henhold til en forskrift - dette er normgivning/vedtak om rentesats.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/12/15/2259/nor/§41/ledd-1",
+      "sitat": "Lånekassen hentar opplysningar om brutto person- og kapitalinntekt i Noreg direkte frå Skatteetaten",
+      "kategori": "oppgave",
+      "type": "annet:informasjonsinnhenting",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "opplysninger om brutto person- og kapitalinntekt i Norge",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Lånekassen henter opplysninger fra Skatteetaten - dette er en oppgave/aktivitet, ikke en plikt mot en motpart, men en del av saksbehandlingen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2022/12/15/2259/nor/§68/ledd-6",
+      "sitat": "Lånekassen hentar inn inntektsopplysningar frå Skatteetaten",
+      "kategori": "oppgave",
+      "type": "annet:informasjonsinnhenting",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "inntektsopplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Samme type oppgave som i n2, men med mer generell formulering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

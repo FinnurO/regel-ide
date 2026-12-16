@@ -1,0 +1,174 @@
+{
+  "rettskilde": "Forskrift om sikkerhet ved leketøy (leketøyforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§20/ledd-1",
+        "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§21/ledd-1",
+        "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§22/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "den Direktoratet for samfunnssikkerhet og beredskap bemyndiger",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§20/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§20/ledd-2",
+        "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§22/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "den Miljødirektoratet bemyndiger",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§20/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§21/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§20/ledd-1",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap, eller den Direktoratet for samfunnssikkerhet og beredskap bemyndiger, fører tilsyn med at de deler av forskriften som omhandler fysiske og mekaniske egenskaper, brann- og eksplosjonsegenskaper og elektriske og radioaktive egenskaper ved leketøy følges.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "de deler av forskriften som omhandler fysiske og mekaniske egenskaper, brann- og eksplosjonsegenskaper og elektriske og radioaktive egenskaper ved leketøy, samt emballasje og relevant merking",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilsynskompetansen gjelder for DSB og den DSB bemyndiger; bemyndigelsen er en delegasjonsadgang, men utsagnet er tilsynskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§20/ledd-2",
+      "sitat": "Miljødirektoratet eller den Miljødirektoratet bemyndiger, fører tilsyn med at de deler av forskriften som omhandler kjemiske, hygieniske, støyende og biologiske egenskaper ved leketøy følges.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "de deler av forskriften som omhandler kjemiske, hygieniske, støyende og biologiske egenskaper ved leketøy, samt emballasje og relevant merking",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§21/ledd-1",
+      "sitat": "Vedtak truffet av Direktoratet for samfunnssikkerhet og beredskap eller den Direktoratet for samfunnssikkerhet og beredskap bemyndiger, kan påklages til Justis- og beredskapsdepartementet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a5",
+      "til": "a1",
+      "objekt": "vedtak truffet av Direktoratet for samfunnssikkerhet og beredskap eller den Direktoratet for samfunnssikkerhet og beredskap bemyndiger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Klagekompetanse for Justis- og beredskapsdepartementet overfor DSB.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§22/ledd-1",
+      "sitat": "kan Direktoratet for samfunnssikkerhet og beredskap eller Miljødirektoratet fastsette tvangsmulkt etter reglene i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produtkontrollforskriften) § 13.",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tvangsmulkt etter reglene i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester § 13",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Betinget på at det er nødvendig for å sikre gjennomføring.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2013/11/18/1403/nor/§22/ledd-1",
+      "sitat": "kan Direktoratet for samfunnssikkerhet og beredskap eller Miljødirektoratet fastsette tvangsmulkt etter reglene i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produtkontrollforskriften) § 13.",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "tvangsmulkt etter reglene i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester § 13",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Betinget på at det er nødvendig for å sikre gjennomføring.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

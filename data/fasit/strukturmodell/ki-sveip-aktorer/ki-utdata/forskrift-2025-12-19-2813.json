@@ -1,0 +1,80 @@
+{
+  "rettskilde": "Forskrift om regulering av fisket etter hyse i Nordsjøen og Skagerrak i 2026",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/19/2813/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/19/2813/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/12/19/2813/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/12/19/2813/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/19/2813/nor/§3/ledd-1",
+      "sitat": "Fiskeridirektoratet kan fastsette maksimalkvoter for fartøy med adgang til å fiske hyse i Skagerrak",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "maksimalkvoter for fartøy med adgang til å fiske hyse i Skagerrak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/19/2813/nor/§4/ledd-1",
+      "sitat": "Fiskeridirektoratet kan stoppe fisket når totalkvoten eller områdekvotene er beregnet oppfisket",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "stoppe fisket",
+      "polaritet": "positiv",
+      "avgrensning": "når totalkvoten eller områdekvotene er beregnet oppfisket",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/19/2813/nor/§4/ledd-2",
+      "sitat": "Fiskeridirektoratet kan endre forskriften og fastsette nærmere bestemmelser som er nødvendige for å oppnå en rasjonell og hensiktsmessig utøvelse eller gjennomføring av fisket",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "nærmere bestemmelser om utøvelse eller gjennomføring av fisket",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Dette er en endringskompetanse som også gir adgang til å fastsette nye bestemmelser som forskrift.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

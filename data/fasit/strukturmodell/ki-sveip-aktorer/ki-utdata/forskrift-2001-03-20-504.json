@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om behandling av næringsmidler med ioniserende stråling",
+  "eli": "https://lovdata.no/eli/forskrift/2001/03/20/504/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for strålevern og atomsikkerhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/03/20/504/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/03/20/504/nor/§7/ledd-2",
+      "sitat": "være godkjent av Direktoratet for strålevern og atomsikkerhet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "anlegget",
+      "polaritet": "positiv",
+      "avgrensning": "for å bli godkjent skal anlegget oppfylle de krav som er fastsatt i denne forskriften",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

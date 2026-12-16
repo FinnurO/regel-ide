@@ -1,0 +1,236 @@
+{
+  "rettskilde": "Lov om behandling av opplysninger i kredittopplysningsvirksomhet (kredittopplysningsloven)",
+  "eli": "https://lovdata.no/eli/lov/2019/12/20/109/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Brønnøysundregistrene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/109/nor/§1/ledd-2/punkt-3",
+        "https://lovdata.no/eli/lov/2019/12/20/109/nor/§9/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens kartverk",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/109/nor/§9/ledd-1/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "virksomheter som videreformidler eiendomsopplysninger fra Statens kartverk i henhold til forskrift om utlevering, viderebruk og annen behandling av opplysninger fra grunnboken og matrikkelen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/109/nor/§9/ledd-1/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/109/nor/§9/ledd-1/punkt-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Norsk lysingsblad",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/109/nor/§9/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Statistisk sentralbyrå",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/109/nor/§14/ledd-6/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Norges Bank",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/109/nor/§14/ledd-6/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/109/nor/§29/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2019/12/20/109/nor/§1/ledd-2/punkt-3",
+      "sitat": "Brønnøysundregistrenes behandling av lovpålagte registre",
+      "kategori": "annet:behandlingsomrade",
+      "type": "annet:behandlingsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "lovpålagte registre",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Angir hva Brønnøysundregistrene behandler.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2019/12/20/109/nor/§9/ledd-1/punkt-3",
+      "sitat": "Statens kartverk og virksomheter som videreformidler eiendomsopplysninger fra Statens kartverk i henhold til forskrift om utlevering, viderebruk og annen behandling av opplysninger fra grunnboken og matrikkelen",
+      "kategori": "annet:behandlingsomrade",
+      "type": "annet:behandlingsomrade",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "eiendomsopplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Angir at Statens kartverk og videreformidlere behandler eiendomsopplysninger. a3 er klasse av virksomheter.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2019/12/20/109/nor/§9/ledd-1/punkt-5",
+      "sitat": "Skattedirektoratet",
+      "kategori": "annet:behandlingsomrade",
+      "type": "annet:behandlingsomrade",
+      "fra": "a4",
+      "til": null,
+      "objekt": "skattefastsetting",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Teksten sier bare aktøren, ikke hva den gjør. Utsagnet gir lite struktur; sikkerhet lav.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2019/12/20/109/nor/§9/ledd-2",
+      "sitat": "Opplysninger om konkurs, akkord og gjeldsforhandlinger kan bare hentes fra Brønnøysundregistrene og Norsk lysingsblad.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": "a5",
+      "objekt": "opplysninger om konkurs, akkord og gjeldsforhandlinger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Bare disse to kan utlevere slike opplysninger.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2019/12/20/109/nor/§14/ledd-6/punkt-2",
+      "sitat": "til Statistisk sentralbyrå, Norges Bank og Finanstilsynet for analyse-, overvåkings- og statistikkformål.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a6",
+      "til": "a7",
+      "objekt": "utlevering for analyse-, overvåkings- og statistikkformål",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Teksten er fragmentert; angir mottakere, ikke kilde. Utsagnet er usikkert.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/2019/12/20/109/nor/§29/ledd-2",
+      "sitat": "Kongen kan gi forskrift om dekning av Datatilsynets kostnader ved kontroll med etterlevelse av denne loven.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a8",
+      "til": null,
+      "objekt": "dekning av Datatilsynets kostnader ved kontroll med etterlevelse av denne loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

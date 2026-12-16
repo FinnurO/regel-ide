@@ -1,0 +1,139 @@
+{
+  "rettskilde": "Lov om sosiale tjenester i arbeids- og velferdsforvaltningen (sosialtjenesteloven)",
+  "eli": "https://lovdata.no/eli/lov/2009/12/18/131/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/12/18/131/nor/§43a/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/12/18/131/nor/§43a/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Statens helsetilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/12/18/131/nor/§43a/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/12/18/131/nor/§43a/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§43a/ledd-1",
+      "sitat": "Kommunen, statsforvalteren, Statens helsetilsyn og Arbeids- og velferdsdirektoratet kan behandle personopplysninger",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "personopplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§43a/ledd-1",
+      "sitat": "Kommunen, statsforvalteren, Statens helsetilsyn og Arbeids- og velferdsdirektoratet kan behandle personopplysninger",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "personopplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§43a/ledd-1",
+      "sitat": "Kommunen, statsforvalteren, Statens helsetilsyn og Arbeids- og velferdsdirektoratet kan behandle personopplysninger",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "personopplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§43a/ledd-1",
+      "sitat": "Kommunen, statsforvalteren, Statens helsetilsyn og Arbeids- og velferdsdirektoratet kan behandle personopplysninger",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "personopplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet etter forvaltningsloven § 13d første ledd til Integrerings- og mangfoldsdirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2025/03/05/411/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Integrerings- og mangfoldsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Departementets myndighet etter forvaltningsloven § 13d første ledd til å bestemme at opplysninger kan eller skal gis til bruk for forskning uten hinder av taushetsplikt etter § 13, delegeres i samsvar med forvaltningslovforskriften § 8 til Integrerings- og mangfoldsdirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter forvaltningsloven § 13d første ledd til å bestemme at opplysninger kan eller skal gis til bruk for forskning uten hinder av taushetsplikt etter § 13",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt gjelder opplysninger i saker på direktoratets ansvarsområde",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering gjennomført i henhold til forvaltningslovforskriften § 8, som fastsettes utenfor denne teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

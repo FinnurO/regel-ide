@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Delegering av myndighet til Skattedirektoratet etter lov om betaling og innkreving av skatt § 12, § 33, § 46 og § 48.",
+  "eli": "https://lovdata.no/eli/forskrift/2001/08/27/997/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-2",
+      "sitat": "Skattedirektoratet gis samtidig myndighet til å oppheve ovennevnte forskrifter.",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ovennevnte forskrifter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Myndighet til å oppheve forskrifter er avviklingskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

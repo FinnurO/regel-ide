@@ -1,0 +1,141 @@
+{
+  "rettskilde": "Forskrift om tilskudd til forebyggende tiltak mot rovviltskader og konfliktdempende tiltak (FKT-forskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor/§10/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratets",
+      "varianter": [
+        "Miljødirektoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor/§10/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Norsk institutt for bioøkonomi (NIBIO)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor/§10/ledd-2",
+      "sitat": "Søknader om tiltak etter §§ 5, 6 og 7 behandles av statsforvalteren i søkerens bostedsfylke/reinbeiteområde.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknader om tiltak etter §§ 5, 6 og 7",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Behandling av søknader innebærer vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor/§10/ledd-2",
+      "sitat": "Søknader av nasjonal karakter i §§ 8 og 9 behandles av Miljødirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "søknader av nasjonal karakter i §§ 8 og 9",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Behandling av søknader innebærer vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor/§15/ledd-1",
+      "sitat": "Klima- og miljødepartementet fastsetter sats for utbetaling av tilskudd til kompensasjon",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "sats for utbetaling av tilskudd til kompensasjon for tidlig nedsanking av sau og for hjemmebeite hele beitesesongen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av satser er normgivning, men normformen er ikke spesifisert.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor/§15/ledd-1",
+      "sitat": "Fastsettelsen av satsene skjer på bakgrunn av en vurdering av Norsk institutt for bioøkonomi (NIBIO).",
+      "kategori": "relasjon",
+      "type": "radgir",
+      "fra": "a4",
+      "til": "a3",
+      "objekt": "vurdering av satser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "NIBIO gir vurdering som grunnlag for departementets fastsettelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

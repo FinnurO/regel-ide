@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Forskrift om fordeling av tidsluker (slots) på lufthavner",
+  "eli": "https://lovdata.no/eli/forskrift/2024/03/05/385/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/03/05/385/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/03/05/385/nor/§4/ledd-1",
+      "sitat": "Luftfartstilsynet har myndighet til å håndheve forskriften og forvalte de oppgavene etter slotsforordningen som ikke er omfattet av § 5.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "håndheve forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/03/05/385/nor/§4/ledd-1",
+      "sitat": "Luftfartstilsynet har myndighet til å håndheve forskriften og forvalte de oppgavene etter slotsforordningen som ikke er omfattet av § 5.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forvalte oppgaver etter slotsforordningen som ikke er omfattet av § 5",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Uklart om dette er vedtakskompetanse eller forvaltningsoppgave; myndighet er nevnt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

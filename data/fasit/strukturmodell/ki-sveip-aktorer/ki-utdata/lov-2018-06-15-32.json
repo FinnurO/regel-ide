@@ -1,0 +1,215 @@
+{
+  "rettskilde": "Lov om pakkereiser og reisegaranti mv. (pakkereiseloven)",
+  "eli": "https://lovdata.no/eli/lov/2018/06/15/32/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "De næringsdrivende",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/15/32/nor/§42/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Reisegarantifondet",
+      "varianter": [
+        "Reisegarantifondets"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/15/32/nor/§42/ledd-1",
+        "https://lovdata.no/eli/lov/2018/06/15/32/nor/§42/ledd-3",
+        "https://lovdata.no/eli/lov/2018/06/15/32/nor/§46/ledd-1",
+        "https://lovdata.no/eli/lov/2018/06/15/32/nor/§50/ledd-2"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "den som stiller reisegaranti",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/15/32/nor/§50/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "nemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/15/32/nor/§50/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "forskrift_utenfor",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/15/32/nor/§50/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2018/06/15/32/nor/§42/ledd-1",
+      "sitat": "De næringsdrivende skal også betale årsgebyr til Reisegarantifondet",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "årsgebyr",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2018/06/15/32/nor/§42/ledd-3",
+      "sitat": "På forespørsel fra Reisegarantifondet skal det kunne dokumenteres at det er stilt betryggende garanti",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a2",
+      "objekt": "dokumentasjon av betryggende garanti",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2018/06/15/32/nor/§46/ledd-1",
+      "sitat": "Reisegarantifondet skal administrere ordningen med reisegaranti",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "administrere ordningen med reisegaranti",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2018/06/15/32/nor/§46/ledd-1",
+      "sitat": "være nasjonalt kontaktpunkt",
+      "kategori": "oppgave",
+      "type": "bistandsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "være nasjonalt kontaktpunkt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2018/06/15/32/nor/§50/ledd-2",
+      "sitat": "Den som stiller reisegaranti for pakkereiser skal delta i nemnda og betale gebyr til nemndas drift",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "gebyr til nemndas drift",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/2018/06/15/32/nor/§50/ledd-2",
+      "sitat": "Gebyret kreves inn av Reisegarantifondet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "kreve inn gebyret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/2018/06/15/32/nor/§50/ledd-2",
+      "sitat": "Departementet fastsetter nærmere bestemmelser om gebyret i forskrift",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "nærmere bestemmelser om gebyret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

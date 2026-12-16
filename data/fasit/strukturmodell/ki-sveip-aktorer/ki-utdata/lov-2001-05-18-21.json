@@ -1,0 +1,165 @@
+{
+  "rettskilde": "Lov om gjennomføring av straff mv. (straffegjennomføringsloven)",
+  "eli": "https://lovdata.no/eli/lov/2001/05/18/21/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 17,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Datatilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2001/05/18/21/nor/§4j/ledd-1",
+        "https://lovdata.no/eli/lov/2001/05/18/21/nor/§4j/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2001/05/18/21/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kriminalomsorgsdirektoratet",
+      "varianter": [
+        "direktoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2001/05/18/21/nor/§5/ledd-2",
+        "https://lovdata.no/eli/lov/2001/05/18/21/nor/§19/ledd-1",
+        "https://lovdata.no/eli/lov/2001/05/18/21/nor/§20/ledd-2",
+        "https://lovdata.no/eli/lov/2001/05/18/21/nor/§38/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§4j/ledd-1",
+      "sitat": "Datatilsynet skal etter begjæring fra den registrerte eller den som antar å være registrert, kontrollere at opplysningene om vedkommende er behandlet i samsvar med loven",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "behandling av opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": "unntatt opplysninger kriminalomsorgen har mottatt fra Politiets sikkerhetstjeneste",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§4j/ledd-3",
+      "sitat": "Datatilsynet kan ikke gi pålegg om innsyn i opplysninger som kriminalomsorgen eller politiet har unntatt fra innsynsretten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "pålegg om innsyn",
+      "polaritet": "negativ",
+      "avgrensning": "opplysninger unntatt etter § 4h annet ledd eller politiregisterloven § 49 fjerde ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§5/ledd-2",
+      "sitat": "Lederen utnevnes av Kongen.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "leder av Kriminalomsorgsdirektoratet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utnevning"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§19/ledd-1",
+      "sitat": "Satsene fastsettes av Kriminalomsorgsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "satser for dagpenger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§20/ledd-2",
+      "sitat": "Satsene fastsettes av Kriminalomsorgsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "satser for trekk i arbeidslønn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§38/ledd-2",
+      "sitat": "Håndjern, transportjern, bodycuff, spyttbeskytter og tilsvarende tvangsmidler som er godkjent av Kriminalomsorgsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "tvangsmidler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

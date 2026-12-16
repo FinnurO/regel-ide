@@ -1,0 +1,81 @@
+{
+  "rettskilde": "Forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet",
+  "eli": "https://lovdata.no/eli/forskrift/2019/09/30/1310/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fylkeskommunen",
+      "varianter": [
+        "Fylkeskommunene"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/09/30/1310/nor/§2/ledd-4",
+        "https://lovdata.no/eli/forskrift/2019/09/30/1310/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/09/30/1310/nor/§2/ledd-4",
+        "https://lovdata.no/eli/forskrift/2019/09/30/1310/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/09/30/1310/nor/§2/ledd-4",
+      "sitat": "Fylkeskommunen skal bistå Miljødirektoratet i arbeidet med kompetansebygging i driftsområdene.",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2019/09/30/1310/nor/§3/ledd-1",
+      "sitat": "Fylkeskommunene skal vurdere og uttale seg til Miljødirektoratet om søknader fra kommuner og interkommunale friluftsråd om statlig sikring av nye områder for friluftsliv.",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "søknader fra kommuner og interkommunale friluftsråd om statlig sikring av nye områder for friluftsliv",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Uttalelse er rådgivende, ikke bindende; derfor plikt/konsultasjonsplikt, ikke kompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

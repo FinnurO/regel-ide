@@ -1,0 +1,111 @@
+{
+  "rettskilde": "Forskrift om endring i diverse forskrifter som følge av nedleggelse av Helsedepartementet og opprettelse av Helse- og omsorgsdepartementet.",
+  "eli": "https://lovdata.no/eli/forskrift/2005/02/18/167/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-XV/ledd-5",
+        "kap-XV/ledd-7"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Sosial- og helsedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-XV/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Brønnøysundregistrene",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-XV/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-XV/ledd-5",
+      "sitat": "Størrelsen på registreringsgebyr og årlig avgift etter første og andre ledd fastsettes av departementet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "registreringsgebyr og årlig avgift etter første og andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-XV/ledd-7",
+      "sitat": "Før det begjæres utelukkelse skal Sosial- og helsedirektoratet ha innhentet uttalelse fra den registrerte utøver.",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a2",
+      "til": null,
+      "objekt": "den registrerte utøver",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-XV/ledd-7",
+      "sitat": "Avgjørelse om utelukkelse kan påklages til departementet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "avgjørelse om utelukkelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

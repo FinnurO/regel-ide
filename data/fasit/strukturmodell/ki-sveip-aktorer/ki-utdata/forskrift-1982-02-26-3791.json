@@ -1,0 +1,163 @@
+{
+  "rettskilde": "Forskrift om behandling av avkjørslesaker for riksveg",
+  "eli": "https://lovdata.no/eli/forskrift/1982/02/26/3791/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens vegvesen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-innleiing/ledd-4",
+        "kap-4/rom-4.4/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-innleiing/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "statsforvaltaren",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-innleiing/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-innleiing/ledd-4",
+      "sitat": "Avgjerdsmakta i desse sakene ligg til Statens vegvesen eller kommunen som ved delegering etter veglova § 9 første ledd eventuelt vil få denne styremakta",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "enkeltvedtak som gjeld avkjørsle til riksveg",
+      "polaritet": "positiv",
+      "avgrensning": "kommunen som ved delegering etter veglova § 9 første ledd eventuelt vil få styremakta",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-innleiing/ledd-4",
+      "sitat": "Avgjerdsmakta i desse sakene ligg til Statens vegvesen eller kommunen som ved delegering etter veglova § 9 første ledd eventuelt vil få denne styremakta",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "enkeltvedtak som gjeld avkjørsle til riksveg",
+      "polaritet": "positiv",
+      "avgrensning": "eventuelt etter delegering etter veglova § 9 første ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-innleiing/ledd-4",
+      "sitat": "Klageinstans i avkjørslesaker for riksvegar er statsforvaltaren",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "avkjørslesaker for riksvegar",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-4/rom-4.4/ledd-2",
+      "sitat": "kan Statens vegvesen krevje at den enkelte avkjørsla skal byggjast etter plan det godkjenner",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "plan for bygging av avkjørsle",
+      "polaritet": "positiv",
+      "avgrensning": "etter veglova § 40 tredje ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-5/ledd-1",
+      "sitat": "Vegdirektoratet kan gi utfyllande bestemmelser for behandling av avkjørslesaker",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "behandling av avkjørslesaker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "rettskilde": "Forskrift om tilskudd til pensjonistenes organisasjoner",
+  "eli": "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§10/ledd-1",
+        "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§11/ledd-2",
+        "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§14/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§9/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratets vedtak om tilskudd kan påklages til departementet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak om tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§10/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet bestemmer om utbetaling skal skje i to eller flere terminer.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "utbetaling i to eller flere terminer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§11/ledd-2",
+      "sitat": "frist fastsatt av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "frist for innlevering av årsrapport og årsregnskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "fastsetting av frist er enkel beslutning",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§14/ledd-4",
+      "sitat": "Vedtak om tilbakebetaling av tilskudd er tvangsgrunnlag for utlegg og kan innkreves av Innkrevingsmyndigheten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "Vedtak om tilbakebetaling av tilskudd (utlegg og innkreving)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Innkrevingsmyndigheten har kompetanse til å innkreve vedtak, noe som er en sanksjons- eller vedtakskompetanse knyttet til gjennomføring.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§15/ledd-1",
+      "sitat": "Departementet, eller Arbeids- og velferdsdirektoratet i samråd med departementet, kan beslutte at tilskuddsordningen skal evalueres.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at tilskuddsordningen skal evalueres",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "beslutning om evaluering",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§15/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet i samråd med departementet, kan beslutte at tilskuddsordningen skal evalueres.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "at tilskuddsordningen skal evalueres",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktoratet kan beslutte i samråd med departementet – dette innebærer en avhengighet, men kompetansen er fortsatt hos direktoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

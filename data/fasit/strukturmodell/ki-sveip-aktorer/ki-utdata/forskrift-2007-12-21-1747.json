@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om krav til automatiske gravimetriske fyllemaskiner",
+  "eli": "https://lovdata.no/eli/forskrift/2007/12/21/1747/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justervesenet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/12/21/1747/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/12/21/1747/nor/§29/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/12/21/1747/nor/§5/ledd-1",
+      "sitat": "med mindre Justervesenet anser det mer hensiktsmessig og måleteknisk forsvarlig å utføre testingen på annen måte",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "valg av testmetode for automatiske gravimetriske fyllemaskiner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/12/21/1747/nor/§29/ledd-5",
+      "sitat": "Ved veiing av andre produkter vil nøyaktighetsklasse bli bestemt av Justervesenet i hvert enkelt tilfelle",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "nøyaktighetsklasse for automatiske gravimetriske fyllemaskiner ved veiing av andre produkter",
+      "polaritet": "positiv",
+      "avgrensning": "ved veiing av andre produkter enn ferdig bearbeidede produkter, fisk og lignende handelstransaksjoner",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

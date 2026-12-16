@@ -1,0 +1,232 @@
+{
+  "rettskilde": "Forskrift om landtransport av farlig gods",
+  "eli": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 17,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Virksomhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§10/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§32b/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "DSB",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§10/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§31/ledd-3",
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§32b/ledd-4",
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§32g/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§33/ledd-1"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Direktoratet for strålevern og atomsikkerhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§30/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "laboratorier",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§31/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "kontrollorganer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§32g/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "eksamensadministrator",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§33/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§10/ledd-1",
+      "sitat": "Virksomheten skal sende melding om hvem den har utpekt som sikkerhetsrådgiver til DSB",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§30/ledd-2",
+      "sitat": "Direktoratet for strålevern og atomsikkerhet er fag- og tilsynsmyndighet for klasse 7 radioaktivt materiale.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "klasse 7 radioaktivt materiale",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§31/ledd-3",
+      "sitat": "laboratorier anerkjent av DSB",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "laboratorier",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "DSB anerkjenner laboratorier for nærmere undersøkelser.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§32b/ledd-4",
+      "sitat": "Virksomheter skal i søknaden til DSB dokumentere med et akkrediteringssertifikat fra et nasjonalt akkrediteringsorgan",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§32g/ledd-1",
+      "sitat": "Kontrollorganer skal innen første kvartal hvert år fremlegge en rapport til DSB",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a5",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§33/ledd-1",
+      "sitat": "DSB utpeker eksamensadministrator for sikkerhetsrådgiver og ADR-kompetansebevis.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a2",
+      "til": "a6",
+      "objekt": "eksamensadministrator for sikkerhetsrådgiver og ADR-kompetansebevis",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "DSB utpeker eksamensadministrator.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§33/ledd-1",
+      "sitat": "Eksamensadministrator utarbeider og gjør kjent de nødvendige administrative rutiner for gjennomføring av eksamen og utstedelse av bevis.",
+      "kategori": "oppgave",
+      "type": "sekretariatsfunksjon",
+      "fra": "a6",
+      "til": null,
+      "objekt": "utarbeide og gjøre kjent administrative rutiner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Administrative oppgaver knyttet til eksamen og bevis.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

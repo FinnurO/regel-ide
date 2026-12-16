@@ -1,0 +1,270 @@
+{
+  "rettskilde": "Lov om kontroll med markedsføring og avtalevilkår mv. (markedsføringsloven)",
+  "eli": "https://lovdata.no/eli/lov/2009/01/09/2/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 20,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§32/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Forbrukertilsynet og Markedsrådet",
+      "varianter": [
+        "Forbrukertilsynets eller Markedsrådet",
+        "Forbrukertilsynets eller Markedsrådets",
+        "Forbrukertilsynets og Markedsrådets"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§32/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§32/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Forbrukertilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§43/ledd-1",
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§45/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "retten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§43/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "en registerenhet for toppdomener",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§43/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "en domeneregistrar",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§43/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Utenlandske myndigheter og organisasjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§45/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "Markedsrådet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/01/09/2/nor/§45/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2009/01/09/2/nor/§32/ledd-2",
+      "sitat": "Kongen og departementet kan ikke styre Forbrukertilsynets eller Markedsrådets utøving av myndighet i enkeltsaker eller generelle lovtolkning.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "styring av Forbrukertilsynets eller Markedsrådets utøving av myndighet i enkeltsaker eller generelle lovtolkning",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2009/01/09/2/nor/§32/ledd-2",
+      "sitat": "Departementet behandler ikke avgjørelser fattet av Forbrukertilsynet eller Markedsrådet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "avgjørelser fattet av Forbrukertilsynet eller Markedsrådet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Departementet har ikke kompetanse til å behandle (overprøve) avgjørelsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2009/01/09/2/nor/§43/ledd-1",
+      "sitat": "bestemmelser som Forbrukertilsynet fører tilsyn med etter § 35 første ledd",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "bestemmelser etter § 35 første ledd",
+      "polaritet": "positiv",
+      "avgrensning": "§ 35 første ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2009/01/09/2/nor/§43/ledd-1",
+      "sitat": "kan retten etter begjæring fra Forbrukertilsynet pålegge",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a5",
+      "til": "a6",
+      "objekt": "å slette, suspendere eller omregistrere et fullt kvalifisert domenenavn",
+      "polaritet": "positiv",
+      "avgrensning": "risiko for alvorlig skade på forbrukernes interesser, ikke andre effektive midler",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Retten kan pålegge registerenheten tiltak, jf. n19.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2009/01/09/2/nor/§43/ledd-1",
+      "sitat": "kan retten etter begjæring fra Forbrukertilsynet pålegge",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a5",
+      "til": "a7",
+      "objekt": "å slette, suspendere eller omregistrere et fullt kvalifisert domenenavn",
+      "polaritet": "positiv",
+      "avgrensning": "risiko for alvorlig skade på forbrukernes interesser, ikke andre effektive midler",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Retten kan pålegge domeneregistraren tiltak, jf. n19.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/2009/01/09/2/nor/§45/ledd-1",
+      "sitat": "kan bringe sak inn for Forbrukertilsynet og Markedsrådet med sikte på å få nedlagt forbud",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a8",
+      "til": "a4",
+      "objekt": "forbud mot handling som nevnt i § 44 annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": "oppført på listen over godkjente institusjoner, § 44 annet ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utenlandske myndigheter kan bringe sak inn for Forbrukertilsynet, men teksten sier ikke eksplisitt at Forbrukertilsynet har kompetanse til å nedlegge forbud.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/2009/01/09/2/nor/§45/ledd-1",
+      "sitat": "kan bringe sak inn for Forbrukertilsynet og Markedsrådet med sikte på å få nedlagt forbud",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a8",
+      "til": "a9",
+      "objekt": "forbud mot handling som nevnt i § 44 annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": "oppført på listen over godkjente institusjoner, § 44 annet ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utenlandske myndigheter kan bringe sak inn for Markedsrådet, men teksten sier ikke eksplisitt at Markedsrådet har kompetanse til å nedlegge forbud.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

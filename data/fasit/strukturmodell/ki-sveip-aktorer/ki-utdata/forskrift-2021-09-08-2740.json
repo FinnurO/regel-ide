@@ -1,0 +1,200 @@
+{
+  "rettskilde": "Forskrift om sikkerhet på jernbanenettet (sikkerhetsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 50,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens jernbanetilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§9-7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§9-8/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-2/ledd-1"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "jernbanevirksomheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§9-7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§9-8/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-2/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Byrået",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "enhver aktør nevnt i kapittel 2",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "jernbaneforetakene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§9-7/ledd-1",
+      "sitat": "Statens jernbanetilsyn kan skriftlig advare jernbanevirksomheter som ikke oppfyller sine forpliktelser angitt i § 11-1.",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "manglende oppfyllelse av forpliktelser i § 11-1",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§9-8/ledd-1",
+      "sitat": "Når Statens jernbanetilsyn fører tilsyn med jernbanevirksomheter",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "jernbanevirksomhetene",
+      "polaritet": "positiv",
+      "avgrensning": "skal gjøre bruk av opplysninger som ligger til grunn for søknad om sikkerhetssertifikat eller sikkerhetstillatelse",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-1/ledd-1",
+      "sitat": "Byrået og Statens jernbanetilsyn skal vurdere søknader om et felles sikkerhetssertifikat",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "søknader om felles sikkerhetssertifikat i samsvar med § 5-1 første og annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": "på en transparent måte og uten forskjellsbehandling",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-2/ledd-1",
+      "sitat": "de skal ha tilgang til alle relevante dokumenter og til jernbanevirksomhetenes lokaler, anlegg og utstyr",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tilgang til alle relevante dokumenter og til jernbanevirksomhetenes lokaler, anlegg og utstyr",
+      "polaritet": "positiv",
+      "avgrensning": "i forbindelse med utførelsen av dens oppgaver",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-2/ledd-1",
+      "sitat": "Om nødvendig skal de også ha tilgang til lokaler, anlegg og utstyr hos enhver aktør nevnt i kapittel 2.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "tilgang til lokaler, anlegg og utstyr",
+      "polaritet": "positiv",
+      "avgrensning": "om nødvendig",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/08/2740/nor/§10-2/ledd-1",
+      "sitat": "Byrået skal ha de samme rettighetene overfor jernbaneforetakene når det utfører sine sikkerhetssertifiseringsoppgaver i samsvar med § 5-2 annet ledd.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": "a5",
+      "objekt": "de samme rettighetene [som Statens jernbanetilsyn har]",
+      "polaritet": "positiv",
+      "avgrensning": "når det utfører sine sikkerhetssertifiseringsoppgaver i samsvar med § 5-2 annet ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

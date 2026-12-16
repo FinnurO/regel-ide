@@ -1,0 +1,166 @@
+{
+  "rettskilde": "Forskrift om fangstsertifikat mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Salgslagene",
+      "varianter": [
+        "Salgslaget"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§3/ledd-4",
+        "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§7/ledd-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§3/ledd-4",
+        "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§7/ledd-4",
+        "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Fiskeridirektoratets klagesaksenhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§7/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Fiskeridirektoratets klagesaksenhet",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§3/ledd-1",
+      "sitat": "Salgslagene utsteder og godkjenner norske fangstsertifikater til eksportør for partier som består av norskfanget fisk i portalen Catch Certificate.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utstede og godkjenne norske fangstsertifikater til eksportør",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsteder og godkjenner fangstsertifikater – vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§3/ledd-4",
+      "sitat": "Salgslaget skal formidle kopi av godkjente fangstsertifikat, lager- og produsenterklæringer til Fiskeridirektoratet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§7/ledd-3",
+      "sitat": "Fiskeridirektoratets klagesaksenhet er klageinstans for vedtak truffet i medhold av denne forskrift.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "klageinstans for vedtak truffet i medhold av denne forskrift",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§7/ledd-4",
+      "sitat": "Fiskeridirektoratet og salgslagene kan opprette register for å oppfylle formålet med denne forskrift.",
+      "kategori": "kompetanse",
+      "type": "opprettingskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "opprette register",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§7/ledd-4",
+      "sitat": "Fiskeridirektoratet og salgslagene kan opprette register for å oppfylle formålet med denne forskrift.",
+      "kategori": "kompetanse",
+      "type": "opprettingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "opprette register",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§9/ledd-1",
+      "sitat": "Fiskeridirektoratet kan endre denne forskriften og fastsette nærmere bestemmelser som er nødvendige for å oppnå en korrekt og hensiktsmessig gjennomføring av utstedelse og godkjenning av fangstsertifikater mv.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "endre denne forskriften og fastsette nærmere bestemmelser om gjennomføring av utstedelse og godkjenning av fangstsertifikater",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "rettskilde": "Forskrift om høyere yrkesfaglig utdanning ved Trøndelag høyere yrkesfagskole",
+  "eli": "https://lovdata.no/eli/forskrift/2025/06/24/1643/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/24/1643/nor/§5-5-5/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Styret ved THYF",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/24/1643/nor/§11-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/24/1643/nor/§5-5-5/ledd-5",
+      "sitat": "Sjøfartsdirektoratet har gitt egne retningslinjer for særordninger ved eksamen for maritime emner.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "særordninger ved eksamen for maritime emner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/24/1643/nor/§11-1/ledd-1",
+      "sitat": "Styret ved THYF har rett til å gjøre mindre endringer i denne forskriften",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "mindre endringer",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/24/1643/nor/§11-1/ledd-1",
+      "sitat": "krav som er framsatt av Nasjonalt organ for kvalitet i utdanningen (NOKUT), Sjøfartsdirektoratet eller andre nasjonale og internasjonale bestemmelser.",
+      "kategori": "annet:kilde_til_endringer",
+      "type": "annet:kilde_til_endringer",
+      "fra": null,
+      "til": null,
+      "objekt": "krav framsatt av NOKUT, Sjøfartsdirektoratet eller andre",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet viser at endringsretten er begrenset av krav fra disse aktørene, men etablerer ikke direkte strukturell relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

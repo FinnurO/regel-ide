@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om samtaleprosess i barneverns- og helsenemnda (samtaleprosessforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2023/01/27/106/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Barne-, ungdoms- og familieetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/01/27/106/nor/§13/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/01/27/106/nor/§13/ledd-3",
+      "sitat": "Det kan ikke inngås avtale som krever bruk av statlige tiltak før det er avtalt med Barne-, ungdoms- og familieetaten at tiltak kan tilbys og iverksettes innen rimelig tid.",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": null,
+      "til": "a1",
+      "objekt": "avtale som krever bruk av statlige tiltak",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Teksten etablerer at etaten må samtykke (avtale) før en avtale om statlige tiltak kan inngås; dette er en samtykkekompetanse for etaten, selv om den er indirekte uttrykt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

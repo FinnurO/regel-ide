@@ -1,0 +1,100 @@
+{
+  "rettskilde": "Rundskriv om filialetablering og fusjoner.",
+  "eli": "https://lovdata.no/eli/forskrift/1984/02/16/3908/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Bankinspeksjonen",
+      "varianter": [
+        "Inspeksjonen",
+        "inspeksjonen"
+      ],
+      "eid_eksempler": [
+        "kap-1/ledd-5",
+        "kap-1/ledd-8"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-1/ledd-5",
+      "sitat": "søknad sendes Bankinspeksjonen. Inspeksjonen forelegger søknaden for Norges Bank og vedkommende fylkesting til uttalelse",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknad om filialetablering hvor særskilt forhåndssamtykke er nødvendig",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Bankinspeksjonen mottar søknaden som behandles; den forelegger den for andre til uttalelse, men teksten sier ikke eksplisitt at den avgjør søknaden.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-1/ledd-5",
+      "sitat": "Samtidig utarbeider Bankinspeksjonen utkast til kunngjøring om den planlagte filialetableringen",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utarbeide utkast til kunngjøring om den planlagte filialetableringen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-1/ledd-5",
+      "sitat": "berørte parter gis anledning til å uttale seg",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gi berørte parter anledning til å uttale seg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "'Berørte parter' er ikke en aktør som kan identifiseres som en spesifikk enhet; det er en oppgave for Bankinspeksjonen å sørge for at de får uttale seg.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-1/ledd-8",
+      "sitat": "Bankinspeksjonen utarbeider utkast til kunngjøring som banken skal rykke inn",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utarbeide utkast til kunngjøring om fusjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

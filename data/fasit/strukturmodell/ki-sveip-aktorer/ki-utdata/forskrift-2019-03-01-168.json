@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift om pasientjournal (pasientjournalforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2019/03/01/168/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "et bestemt helsepersonell",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/03/01/168/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Nasjonalarkivet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/03/01/168/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/03/01/168/nor/§17/ledd-1",
+      "sitat": "skal de avleveres til Nasjonalarkivet eller det organ Nasjonalarkivet bestemmer",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "avlevering av pasientjournaler",
+      "polaritet": "positiv",
+      "avgrensning": "overdragelse eller opphør av virksomhet, ikke aktuelt å overføre til bestemt helsepersonell eller virksomhet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2019/03/01/168/nor/§17/ledd-1",
+      "sitat": "det organ Nasjonalarkivet bestemmer",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "hvilket organ pasientjournalene skal avleveres til",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

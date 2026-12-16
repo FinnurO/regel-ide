@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Forskrift om kran og løft på flyttbare innretninger",
+  "eli": "https://lovdata.no/eli/forskrift/2017/12/21/2381/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/12/21/2381/nor/§3/ledd-3",
+        "https://lovdata.no/eli/forskrift/2017/12/21/2381/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/12/21/2381/nor/§3/ledd-3",
+      "sitat": "Søknad om godkjenning etter første og andre ledd sendes til Sjøfartsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Søknad om godkjenning etter første og andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/12/21/2381/nor/§4/ledd-1",
+      "sitat": "Godkjenningen er bare gyldig når den sakkyndige virksomheten type A-1 eller den sakkyndige personen type B-1 står oppført på Sjøfartsdirektoratets oversikt",
+      "kategori": "oppgave",
+      "type": "oversiktsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "oversikt over godkjente sakkyndige virksomheter og personer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Sjøfartsdirektoratets oversikt er en oversiktsoppgave.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

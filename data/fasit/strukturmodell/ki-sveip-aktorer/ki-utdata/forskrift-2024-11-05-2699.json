@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Valgdirektoratet etter valgloven, valgforskriften og forskrift om valg til Sametinget",
+  "eli": "https://lovdata.no/eli/forskrift/2024/11/05/2699/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Valgdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Myndigheten som etter valgloven § 2-3, § 2-4, § 2-5, § 2-10, § 5-13 første ledd, § 7-2 sjette ledd, § 7-3 andre ledd, § 8-2 andre ledd, § 8-3 andre ledd og § 20-1 første ledd, valgforskriften § 5-1 første ledd, § 6-6 tredje ledd og § 12-1, og forskrift 19. desember 2008 nr. 1480 om valg til Sametinget § 67 fjerde ledd er lagt til departementet, legges til Valgdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter valgloven § 2-3, § 2-4, § 2-5, § 2-10, § 5-13 første ledd, § 7-2 sjette ledd, § 7-3 andre ledd, § 8-2 andre ledd, § 8-3 andre ledd og § 20-1 første ledd, valgforskriften § 5-1 første ledd, § 6-6 tredje ledd og § 12-1, og forskrift 19. desember 2008 nr. 1480 om valg til Sametinget § 67 fjerde ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet fra departementet til Valgdirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

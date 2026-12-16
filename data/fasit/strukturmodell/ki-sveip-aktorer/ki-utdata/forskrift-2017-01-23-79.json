@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Delegering av myndighet til Valgdirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2017/01/23/79/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Valgdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/23/79/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/23/79/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/23/79/nor/ledd-1",
+      "sitat": "Myndigheten som etter valgloven § 2-3 første ledd og tredje ledd, § 2-5 andre ledd, § 8-2 første ledd bokstav c og andre ledd bokstav b, § 8-3 femte ledd, valgforskriften § 2 første ledd, § 5, § 22 første og sjette ledd, og § 41 og forskrift om valg til Sametinget § 85 ligger til departementet, legges til Valgdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter valgloven § 2-3 første og tredje ledd, § 2-5 andre ledd, § 8-2 første ledd bokstav c og andre ledd bokstav b, § 8-3 femte ledd, valgforskriften § 2 første ledd, § 5, § 22 første og sjette ledd, § 41 og forskrift om valg til Sametinget § 85",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Teksten overfører departementets myndighet til Valgdirektoratet; dette er en gjennomført delegering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

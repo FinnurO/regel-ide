@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift om saksbehandlingsfrister ved erverv av betydelig eierandel i verdipapirregistre",
+  "eli": "https://lovdata.no/eli/forskrift/2016/11/09/1306/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/11/09/1306/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/11/09/1306/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/11/09/1306/nor/§1/ledd-1",
+      "sitat": "Søknaden skal avgjøres innen fire måneder etter at Finanstilsynet har mottatt søknaden",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknad om tillatelse etter verdipapirregisterloven § 5-2 første ledd",
+      "polaritet": "positiv",
+      "avgrensning": "innen fire måneder etter mottak",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/11/09/1306/nor/§1/ledd-1",
+      "sitat": "Har departementet eller Finanstilsynet innen tre måneder fremsatt skriftlig anmodning om ytterligere opplysninger",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "anmodning om ytterligere opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": "innen tre måneder",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Anmodningen avbryter fristen, men er ikke en selvstendig beslutning som binder erververen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "rettskilde": "Forskrift om restriktive tiltak vedrørende situasjonen i Guinea-Bissau",
+  "eli": "https://lovdata.no/eli/forskrift/2015/12/11/1434/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for eksportkontroll og sanksjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/12/11/1434/nor/§2/ledd-3",
+        "https://lovdata.no/eli/forskrift/2015/12/11/1434/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/11/1434/nor/§2/ledd-3",
+      "sitat": "Henvisningene til medlemsstatenes kompetente myndigheter, i enkelte tilfelle med referanser til vedlegg II, skal forstås som «Direktoratet for eksportkontroll og sanksjoner».",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Henvisningene til medlemsstatenes kompetente myndigheter",
+      "polaritet": "positiv",
+      "avgrensning": "I enkelte tilfelle med referanser til vedlegg II",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktoratet er identifisert som kompetent myndighet for henvisninger i forskriften.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/11/1434/nor/§4/ledd-1",
+      "sitat": "Direktoratet for eksportkontroll og sanksjoner kan dispensere fra forskriften på grunnlag av vedlagte forordnings dispensasjonsbestemmelser.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dispensere fra forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "på grunnlag av vedlagte forordnings dispensasjonsbestemmelser",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/11/1434/nor/§4/ledd-1",
+      "sitat": "Direktoratet for eksportkontroll og sanksjoner kan også i særskilte tilfeller dispensere fra forskriften dersom den får en klart utilsiktet virkning, og forutsatt at det ikke strider mot Norges folkerettslige forpliktelser eller hensynene bak tiltakene og sanksjonene mot Guinea-Bissau.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dispensere fra forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "i særskilte tilfeller; dersom den får en klart utilsiktet virkning; forutsatt at det ikke strider mot Norges folkerettslige forpliktelser eller hensynene bak tiltakene og sanksjonene",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

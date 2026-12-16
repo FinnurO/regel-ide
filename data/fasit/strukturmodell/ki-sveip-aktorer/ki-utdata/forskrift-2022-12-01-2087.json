@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Forskrift om gradene philosophiae doctor (ph.d.) og philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Tromsø – Norges arktiske universitet (UiT)",
+  "eli": "https://lovdata.no/eli/forskrift/2022/12/01/2087/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Universitetet i Tromsø – Norges arktiske universitet (UiT)",
+      "varianter": [
+        "UiT"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/12/01/2087/nor/§35/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/12/01/2087/nor/§35/ledd-1",
+      "sitat": "Samtidig oppheves forskrift 25. oktober 2012 nr. 1150 om graden philosophiae doctor (ph.d.) ved Universitetet i Tromsø – Norges arktiske universitet (UiT).",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forskrift 25. oktober 2012 nr. 1150 om graden philosophiae doctor (ph.d.) ved Universitetet i Tromsø – Norges arktiske universitet (UiT)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Opphevelse av eldre forskrift angir UiTs avvikling av tidligere forskrift.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

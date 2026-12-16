@@ -1,0 +1,129 @@
+{
+  "rettskilde": "Lov om åpenhet om eierskap i medier",
+  "eli": "https://lovdata.no/eli/lov/2016/06/17/64/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Medietilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2016/06/17/64/nor/§3/ledd-1",
+        "https://lovdata.no/eli/lov/2016/06/17/64/nor/§4/ledd-1",
+        "https://lovdata.no/eli/lov/2016/06/17/64/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Enhver",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2016/06/17/64/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Klagenemnda for mediesaker (Medieklagenemnda)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2016/06/17/64/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2016/06/17/64/nor/§3/ledd-1",
+      "sitat": "Medietilsynet skal bidra til å skape større åpenhet, oppmerksomhet og kunnskap om eierforholdene i norske medier. Tilsynet skal innhente og systematisere informasjon om eierforholdene",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bidra til å skape større åpenhet, oppmerksomhet og kunnskap om eierforholdene i norske medier",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2016/06/17/64/nor/§3/ledd-1",
+      "sitat": "Tilsynet skal innhente og systematisere informasjon om eierforholdene",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "innhente og systematisere informasjon om eierforholdene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2016/06/17/64/nor/§4/ledd-1",
+      "sitat": "Enhver plikter å gi Medietilsynet de opplysninger tilsynet krever for å kunne utføre sine oppgaver etter loven.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "de opplysninger tilsynet krever for å kunne utføre sine oppgaver etter loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2016/06/17/64/nor/§6/ledd-1",
+      "sitat": "Klager over Medietilsynets enkeltvedtak etter denne loven eller etter forskrift fastsatt i medhold av loven behandles av Klagenemnda for mediesaker (Medieklagenemnda).",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "enkeltvedtak etter denne loven eller etter forskrift fastsatt i medhold av loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

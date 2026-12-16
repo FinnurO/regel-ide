@@ -1,0 +1,128 @@
+{
+  "rettskilde": "Delegering av kompetanse til fylkeskommunene til å fatte vedtak om undervisningskvoter etter lov 6. juni 2008 nr. 37 om forvaltning av viltlevande marine ressursar (havressurslova) § 13",
+  "eli": "https://lovdata.no/eli/forskrift/2009/10/26/1314/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeri- og kystdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1",
+        "kap-I/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fiskeridirektoratets regionkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1",
+        "kap-I/ledd-4",
+        "kap-I/ledd-5"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Følgende vedtakskompetanse som etter lov 6. juni 2008 nr. 37 om forvaltning av viltlevande marine ressursar § 13 er delegert til Fiskeridirektoratets regionkontor ved forskrift 28. februar 2003 nr. 258, delegeres som følger:",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtakskompetanse etter havressurslova § 13",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegeringen av vedtakskompetanse fra Fiskeri- og kystdepartementet til Fiskeridirektoratets regionkontor er gjenstand for en ny delegering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "delegeres som følger",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": "a2",
+      "objekt": "vedtak om undervisningskvoter etter havressurslova § 13",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Uklarhet: 'delegeres' refererer sannsynligvis til en videre delegering fra Fiskeridirektoratets regionkontor eller fra Fiskeridirektoratet, men teksten er uklar om hvem som er mottaker. Annoterer med lav sikkerhet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/ledd-4",
+      "sitat": "skal utøves i samsvar med regler som er fastsatt i loven og de instrukser som måtte bli gitt av Fiskeridirektoratet.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "utøvelse av den delegerte kompetansen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fiskeridirektoratet kan gi instrukser for utøvelsen av den delegerte kompetansen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-I/ledd-5",
+      "sitat": "Samtidig oppheves Fiskeri- og kystdepartementets delegeringsbeslutning 28. februar 2003 nr. 258 bokstav a) om delegering av kompetanse til Fiskeridirektoratets regionkontor til å fatte vedtak om undervisningskvoter etter lov 3. juni 1983 nr. 40 om saltvannsfiske m.v. § 2.",
+      "kategori": "annet:opphever_delegering",
+      "type": "annet:opphever_delegering",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "delegeringsbeslutning 28. februar 2003 nr. 258 bokstav a)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Oppheving av tidligere delegering – en hendelse som konstituerer avslutning av en relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

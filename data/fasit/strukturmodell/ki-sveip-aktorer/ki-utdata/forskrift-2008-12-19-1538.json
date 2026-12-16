@@ -1,0 +1,99 @@
+{
+  "rettskilde": "Delegering av Finansdepartementets myndighet til å utøve statens partsstilling i saker om fastsettelse av arveavgift til Skattedirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2008/12/19/1538/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementets",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1",
+        "kap-II/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Skattedirektoratet delegeres alminnelig partsstilling (full prosessuell handleevne) i saker om fastsettelse av arveavgift",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "alminnelig partsstilling (full prosessuell handleevne) i saker om fastsettelse av arveavgift",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av partsstilling fra Finansdepartementet til Skattedirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "samt kompetanse til å motta og vedta forkynnelse av stevning etter domstolloven § 191",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "å motta og vedta forkynnelse av stevning etter domstolloven § 191",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegerer kompetanse til å motta og vedta forkynnelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-II/ledd-1",
+      "sitat": "Delegeringen har virkning fra 1. januar 2009",
+      "kategori": "annet:ikrafttredelse",
+      "type": "annet:ikrafttredelse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Delegeringen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-II/ledd-1",
+      "sitat": "Fra samme tidspunkt oppheves Finansdepartementets delegering 26. september 2005 nr. 1093 av utøvelsen av statens partsstilling i prosesser på Skattedirektoratets område.",
+      "kategori": "annet:opphevelse",
+      "type": "annet:opphevelse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Finansdepartementets delegering 26. september 2005 nr. 1093",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

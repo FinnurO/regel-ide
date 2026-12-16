@@ -1,0 +1,142 @@
+{
+  "rettskilde": "Delegasjon av myndighet i henhold til lov om Statskontrol med Skibes Sjødygtighed og lov om Sjøfarten.",
+  "eli": "https://lovdata.no/eli/forskrift/1978/12/01/1/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Energidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Oljedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/punkt-2",
+      "sitat": "Myndighet etter lovens § 1 tredje ledd nr. 2 og § 3 delegeres til Energidepartementet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": null,
+      "til": "a1",
+      "objekt": "myndighet etter lovens § 1 tredje ledd nr. 2 og § 3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/punkt-2",
+      "sitat": "for så vidt angår de boretekniske sider som er tillagt Oljedirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "de boretekniske sider",
+      "polaritet": "positiv",
+      "avgrensning": "i medhold av kgl.res. 3. oktober 1975, jfr. lov 21. juni 1963 om utforskning og utnyttelse av undersjøiske naturforekomster § 3",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-II/ledd-1",
+      "sitat": "Sjøfartsdirektoratet bemyndiges til å gi forskrifter",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-II/ledd-1",
+      "sitat": "treffe enkeltvedtak",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "enkeltvedtak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-II/ledd-1",
+      "sitat": "utføre den nødvendige kontroll",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

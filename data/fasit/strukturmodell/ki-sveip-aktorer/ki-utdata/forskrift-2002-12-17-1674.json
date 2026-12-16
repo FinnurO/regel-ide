@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Midlertidig delegering av myndighet til Avinor AS etter luftfartsloven § 7-4, § 7-29 og § 15-3.",
+  "eli": "https://lovdata.no/eli/forskrift/2002/12/17/1674/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Avinor AS",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "gis Avinor AS myndighet til å sertifisere, autorisere og tildele rettigheter i henhold til følgende forskrifter:",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "myndighet til å sertifisere, autorisere og tildele rettigheter i henhold til følgende forskrifter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet er en delegering av myndighet til Avinor AS, men teksten spesifiserer ikke hvilken aktør som delegerer (Kongen eller departementet). Derfor er 'til' satt til a1 (Avinor AS) som mottaker, og 'fra' er null.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    }
+  ]
+}

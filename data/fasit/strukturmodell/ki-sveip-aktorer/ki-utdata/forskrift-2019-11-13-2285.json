@@ -1,0 +1,173 @@
+{
+  "rettskilde": "Forskrift om trafikkflyger fagskoleutdanning CAE Oslo Aviation Academy",
+  "eli": "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skolens",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§1-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§1-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "CAE-OAA",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§2-6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Styret ved CAE Oslo Aviation Academy",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§7-1/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Nasjonalt organ for kvalitet i utdanningen (NOKUT)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§7-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§1-1/ledd-1",
+      "sitat": "Skolens fagskolegodkjente trafikkflygerutdanninger er underlagt lov om høyere yrkesfaglig utdanning",
+      "kategori": "relasjon",
+      "type": "del_av",
+      "fra": "a1",
+      "til": null,
+      "objekt": "lov om høyere yrkesfaglig utdanning (fagskoleloven)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet sier at skolens utdanninger er underlagt fagskoleloven, men det er uklart hvilken aktør som er subjekt; 'skolens' refererer til skolen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§1-1/ledd-1",
+      "sitat": "EASA-lovgivning er en felles europeisk lovsamling som administreres av i de respektive EASA-landenes nasjonale luftfartsmyndigheter",
+      "kategori": "relasjon",
+      "type": "forvaltes_av",
+      "fra": null,
+      "til": "a2",
+      "objekt": "EASA-lovgivning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Sier at EASA-lovgivning administreres av nasjonale luftfartsmyndigheter, herunder Luftfartstilsynet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§2-6/ledd-1",
+      "sitat": "anbefaler vi at studenten innen studiestart kontakter sin nasjonale luftfartsmyndighet",
+      "kategori": "oppgave",
+      "type": "veiledningsoppgave",
+      "fra": "a3",
+      "til": null,
+      "objekt": "kontakte nasjonal luftfartsmyndighet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Anbefaling, ikke plikt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "bor"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§7-1/ledd-1",
+      "sitat": "Styret ved CAE Oslo Aviation Academy har rett til å gjøre nødvendige endringer i denne forskriften",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Styret har rett til å endre forskriften for å være i tråd med gjeldende lover/forskrifter og krav fra NOKUT.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/13/2285/nor/§7-1/ledd-1",
+      "sitat": "slik at den er i tråd med gjeldende lover og tilhørende forskrifter, samt krav som er framsatt av Nasjonalt organ for kvalitet i utdanningen (NOKUT)",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a4",
+      "til": "a5",
+      "objekt": "gjøre endringer i tråd med lover/forskrifter og krav fra NOKUT",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Beskriver formålet med styrets rett, ikke en direkte myndighet over NOKUT.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

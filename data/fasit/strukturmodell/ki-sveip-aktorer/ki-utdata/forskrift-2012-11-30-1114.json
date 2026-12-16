@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Forskrift om registrering av regjeringsmedlemmers, statssekretærers og politiske rådgiveres verv og økonomiske interesser",
+  "eli": "https://lovdata.no/eli/forskrift/2012/11/30/1114/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementenes sikkerhets- og serviceorganisasjon",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/11/30/1114/nor/§4/ledd-2",
+        "https://lovdata.no/eli/forskrift/2012/11/30/1114/nor/§1/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/11/30/1114/nor/§4/ledd-2",
+      "sitat": "Departementenes sikkerhets- og serviceorganisasjon skal sørge for å publisere oppdateringer i registeret minst annenhver uke",
+      "kategori": "oppgave",
+      "type": "sorge_for_ansvar",
+      "fra": "a1",
+      "til": null,
+      "objekt": "publisere oppdateringer i registeret minst annenhver uke",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/11/30/1114/nor/§1/ledd-2",
+      "sitat": "som skal føres av Departementenes sikkerhets- og serviceorganisasjon",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "register for verv og økonomiske interesser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Registeret er en ordning som forvaltes av aktøren.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

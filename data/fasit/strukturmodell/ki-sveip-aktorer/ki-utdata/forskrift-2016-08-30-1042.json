@@ -1,0 +1,170 @@
+{
+  "rettskilde": "Forskrift om skipsutstyr",
+  "eli": "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 16,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "produsenten",
+      "varianter": [
+        "produsentens",
+        "produsenter"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§4/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§4/ledd-5",
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§8/ledd-2",
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§13/ledd-3",
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§13/ledd-4"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "markedsdeltakere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§8/ledd-2",
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Rederiet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§13/ledd-3",
+        "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§13/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§4/ledd-5",
+      "sitat": "skal produsenten umiddelbart varsle Sjøfartsdirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§8/ledd-2",
+      "sitat": "skal produsenter eller deres representanter, importører og distributører (markedsdeltakere) utlevere all nødvendig informasjon og dokumentasjon",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "Når Sjøfartsdirektoratet krever det",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§9/ledd-1",
+      "sitat": "har markedsdeltakere plikt til å samarbeide med Sjøfartsdirektoratet",
+      "kategori": "plikt",
+      "type": "samarbeidsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "Dersom det avdekkes skipsutstyr som utgjør en risiko for liv, helse, miljø eller materielle verdier",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§13/ledd-3",
+      "sitat": "Rederiet skal straks informere Sjøfartsdirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a4",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2016/08/30/1042/nor/§13/ledd-4",
+      "sitat": "Rederiet skal så snart som mulig gi Sjøfartsdirektoratet tilstrekkelig dokumentasjon",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a4",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

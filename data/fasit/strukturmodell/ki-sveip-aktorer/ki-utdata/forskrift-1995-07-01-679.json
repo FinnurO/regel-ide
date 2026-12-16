@@ -1,0 +1,127 @@
+{
+  "rettskilde": "Forskrift om delegering av myndigheit etter lov av 6. juni 1975 nr. 31 om utnytting av rettar og lunnende m.m. i statsallmenningane (fjellova).",
+  "eli": "https://lovdata.no/eli/forskrift/1995/07/01/679/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1995/07/01/679/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [
+        "Landbruksdepartementet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1995/07/01/679/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/1995/07/01/679/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1995/07/01/679/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1995/07/01/679/nor/§1/ledd-1",
+      "sitat": "I denne forskrifta videredelegerast til Statskog SF og Landbruksdirektoratet, med einskilde unntak, den myndigheit departementet og Kongen har etter lov av 6. juni 1975 nr. 31 om utnytting av rettar og lunnende m.m. i statsallmenningane (fjellova), og som i kgl.res. av 21. november 1975 er delegera til Landbruksdepartementet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "myndigheit etter fjellova",
+      "polaritet": "positiv",
+      "avgrensning": "unntatt det som er delegert til Landbruksdepartementet i kgl.res. av 21. november 1975",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Delegering av Kongens myndighet til to aktører",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1995/07/01/679/nor/§1/ledd-1",
+      "sitat": "I denne forskrifta videredelegerast til Statskog SF og Landbruksdirektoratet, med einskilde unntak, den myndigheit departementet og Kongen har etter lov av 6. juni 1975 nr. 31 om utnytting av rettar og lunnende m.m. i statsallmenningane (fjellova), og som i kgl.res. av 21. november 1975 er delegera til Landbruksdepartementet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "myndigheit etter fjellova",
+      "polaritet": "positiv",
+      "avgrensning": "unntatt det som er delegert til Landbruksdepartementet i kgl.res. av 21. november 1975",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Delegering av departementets myndighet til to aktører",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1995/07/01/679/nor/§2/ledd-2",
+      "sitat": "Myndigheit lagt til departementet etter § 10 i fjellova, om klagesakshandsaming og omgjering av fjellstyrevedtak, delegerast til Landbruksdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "klagesakshandsaming av fjellstyrevedtak etter § 10 i fjellova",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegert klagekompetanse fra departementet til Landbruksdirektoratet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1995/07/01/679/nor/§2/ledd-2",
+      "sitat": "Myndigheit lagt til departementet etter § 10 i fjellova, om klagesakshandsaming og omgjering av fjellstyrevedtak, delegerast til Landbruksdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "omgjoringskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "omgjering av fjellstyrevedtak etter § 10 i fjellova",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegert omgjøringskompetanse fra departementet til Landbruksdirektoratet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

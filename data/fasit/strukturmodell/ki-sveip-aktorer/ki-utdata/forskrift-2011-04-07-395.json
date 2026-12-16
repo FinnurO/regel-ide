@@ -1,0 +1,111 @@
+{
+  "rettskilde": "Forskrift om konkurransekjøring med motorvogn på veg åpen for alminnelig ferdsel",
+  "eli": "https://lovdata.no/eli/forskrift/2011/04/07/395/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens vegvesen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/04/07/395/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2011/04/07/395/nor/§4/ledd-4"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "alle berørte politidistrikt",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/04/07/395/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/04/07/395/nor/§3/ledd-1",
+      "sitat": "Søknad om konkurransekjøring sendes til Statens vegvesen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Søknad om konkurransekjøring",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Søknad sendes til Statens vegvesen, som behandler søknaden.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/04/07/395/nor/§3/ledd-1",
+      "sitat": "Gjenpart av søknad sendes til alle berørte politidistrikt.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Gjenpart av søknad",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier at gjenpart sendes til politidistriktene, noe som indikerer en plikt for avsenderen (søkeren) snarere enn Statens vegvesen; men siden søknaden sendes til Statens vegvesen, kan dette være en plikt for søkeren. Uten klart subjekt markeres som usikkert.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2011/04/07/395/nor/§4/ledd-4",
+      "sitat": "Statens vegvesen kan kreve nærmere opplysninger og kan sette de vilkår for konkurransen som tjener hensynet til sikkerhet, miljø og trafikkavvikling.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kreve nærmere opplysninger og sette vilkår for konkurransen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2011/04/07/395/nor/§4/ledd-4",
+      "sitat": "Det kan fastsettes at starten skal skje i puljer.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsette at starten skal skje i puljer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Subjektet er ikke eksplisitt, men gitt konteksten antas Statens vegvesen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

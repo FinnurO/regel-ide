@@ -1,0 +1,141 @@
+{
+  "rettskilde": "Delegering av myndighet til Det akademiske kollegium ved Universitetet i Oslo etter lov om universiteter og høgskoler § 50 nr. 2.",
+  "eli": "https://lovdata.no/eli/forskrift/2001/06/08/1315/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kirke-, utdannings- og forskningsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/08/1315/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Det akademiske kollegium ved Universitetet i Oslo",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/08/1315/nor/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Det medisinske fakultet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/08/1315/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "fakultetsstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/08/1315/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/08/1315/nor/ledd-1",
+      "sitat": "gir Det akademiske kollegium ved Universitetet i Oslo adgang til å delegere myndighet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å gjøre unntak fra bestemmelsen om ekstern sensor i lov av 12. mai 1995 nr. 22 om universiteter og høgskoler § 50 nr. 2",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/08/1315/nor/ledd-1",
+      "sitat": "å delegere myndighet til å gjøre unntak fra bestemmelsen om ekstern sensor i lov av 12. mai 1995 nr. 22 om universiteter og høgskoler § 50 nr. 2 til Det medisinske fakultet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "myndighet til å gjøre unntak fra bestemmelsen om ekstern sensor i lov av 12. mai 1995 nr. 22 om universiteter og høgskoler § 50 nr. 2",
+      "polaritet": "positiv",
+      "avgrensning": "fakultetets øvrige studier enn legestudiet",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/08/1315/nor/ledd-1",
+      "sitat": "En forutsetning for slik delegering er at myndigheten delegeres til fakultetsstyret selv, uten adgang til videredelegering",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "myndighet til å gjøre unntak fra bestemmelsen om ekstern sensor i lov av 12. mai 1995 nr. 22 om universiteter og høgskoler § 50 nr. 2",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/08/1315/nor/ledd-1",
+      "sitat": "uten adgang til videredelegering",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "myndighet til å gjøre unntak fra bestemmelsen om ekstern sensor i lov av 12. mai 1995 nr. 22 om universiteter og høgskoler § 50 nr. 2",
+      "polaritet": "negativ",
+      "avgrensning": "videre delegering",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

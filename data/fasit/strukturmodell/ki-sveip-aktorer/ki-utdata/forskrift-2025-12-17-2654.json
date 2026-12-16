@@ -1,0 +1,178 @@
+{
+  "rettskilde": "Forskrift om tillatelse til å opprette og drive radioutstyr om bord i norske skip og flyttbare innretninger",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§2/ledd-2",
+        "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "skip og flyttbare innretninger med kjenningssignal",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Sjøfartsdirektoratet eller den det bemyndiger",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "radiooperatør",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "den som har ansvar for radiotjenesten om bord",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§2/ledd-2",
+      "sitat": "Sjøfartsdirektoratet utsteder og fører oversikt over lisenser til skip og flyttbare innretninger med kjenningssignal.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "lisenser til skip og flyttbare innretninger med kjenningssignal",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§2/ledd-2",
+      "sitat": "Sjøfartsdirektoratet utsteder og fører oversikt over lisenser til skip og flyttbare innretninger med kjenningssignal.",
+      "kategori": "oppgave",
+      "type": "oversiktsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "føre oversikt over lisenser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§4/ledd-1",
+      "sitat": "Radiooperatør skal ha relevant kompetansesertifikat for radiooperatør utstedt av Sjøfartsdirektoratet eller den det bemyndiger.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "kompetansesertifikat for radiooperatør",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§9/ledd-1",
+      "sitat": "Sjøfartsdirektoratet har rett til å kontrollere at radioutstyret tilfredsstiller lisensvilkårene.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "radioutstyret tilfredsstiller lisensvilkårene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/17/2654/nor/§9/ledd-3",
+      "sitat": "Sjøfartsdirektoratet kan kreve at den som har ansvar for radiotjenesten om bord, er til stede under kontroll.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a5",
+      "objekt": "kreve tilstedeværelse av den som har ansvar for radiotjenesten under kontroll",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

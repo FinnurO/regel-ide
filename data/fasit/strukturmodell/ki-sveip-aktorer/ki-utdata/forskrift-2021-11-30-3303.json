@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om adgang for visse foretak etablert i Det Forente Kongeriket Storbritannia og Nord-Irland til å yte porteføljeforvaltning til nærmere angitte norske profesjonelle kunder lokalisert i Norge",
+  "eli": "https://lovdata.no/eli/forskrift/2021/11/30/3303/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Foretak etablert i Det Forente Kongeriket Storbritannia og Nord-Irland",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/11/30/3303/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/11/30/3303/nor/§1/ledd-1",
+      "sitat": "Foretak etablert i Det Forente Kongeriket Storbritannia og Nord-Irland kan uten tillatelse fra Finanstilsynet yte investeringstjenesten porteføljeforvaltning",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "investeringstjenesten porteføljeforvaltning",
+      "polaritet": "negativ",
+      "avgrensning": "nærmere angitte norske profesjonelle kunder lokalisert i Norge",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet sier at foretakene ikke trenger tillatelse fra Finanstilsynet, noe som innebærer vedtakskompetanse (å yte tjenesten) uten tillatelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

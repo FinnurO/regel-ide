@@ -1,0 +1,126 @@
+{
+  "rettskilde": "Forskrift om skipsmedisin",
+  "eli": "https://lovdata.no/eli/forskrift/2001/03/09/439/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/03/09/439/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2001/03/09/439/nor/§23/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "den det gir myndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/03/09/439/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Helsedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/03/09/439/nor/§23/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/03/09/439/nor/§6/ledd-1",
+      "sitat": "Sjøfartsdirektoratet, eller den det gir myndighet, fører tilsyn",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at rederi og skipsfører overholder bestemmelsene i forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Myndigheten kan delegeres; 'den det gir myndighet' er en rolle.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2001/03/09/439/nor/§6/ledd-1",
+      "sitat": "eller den det gir myndighet, fører tilsyn",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "at rederi og skipsfører overholder bestemmelsene i forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Rollen som får delegert myndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2001/03/09/439/nor/§23/ledd-3",
+      "sitat": "på anmodning forevises Sjøfartsdirektoratet og Helsedirektoratet eller den disse har gitt myndighet til det",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dokumentasjonen på utført ettersyn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Plikten til å forevise dokumentasjonen retter seg mot rederi/skipsfører, men utsagnet er her fra Sjøfartsdirektoratets perspektiv som mottaker av informasjonen; dette er ikke en plikt pålagt Sjøfartsdirektoratet, men plikten ligger på den som skal forevise.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2001/03/09/439/nor/§23/ledd-3",
+      "sitat": "på anmodning forevises Sjøfartsdirektoratet og Helsedirektoratet eller den disse har gitt myndighet til det",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": null,
+      "objekt": "dokumentasjonen på utført ettersyn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Plikten til å forevise dokumentasjonen retter seg mot den som har dokumentet, ikke mot Helsedirektoratet; dette utsagnet er ikke korrekt som en plikt fra Helsedirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

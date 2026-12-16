@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Delegering av myndighet etter tvisteloven § 22-3 og straffeprosessloven §§ 118 og 230 fra Arbeids- og inkluderingsdepartementet til statsforvalteren og Integrerings- og mangfoldsdirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2024/06/19/1377/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1/punkt-1",
+        "kap-II/ledd-1/punkt-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Integrerings- og mangfoldsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1/punkt-1",
+        "kap-II/ledd-1/punkt-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-II/ledd-1/punkt-1",
+      "sitat": "Departementets myndighet etter straffeprosessloven § 118 til å samtykke i at ansatte i Integrerings- og mangfoldsdirektoratet avgir vitneforklaring",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "straffeprosessloven § 118",
+      "polaritet": "positiv",
+      "avgrensning": "ansatte i Integrerings- og mangfoldsdirektoratet avgir vitneforklaring for domstolene",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-II/ledd-1/punkt-1",
+      "sitat": "Departementets myndighet etter straffeprosessloven § 230 til å samtykke i at ansatte i Integrerings- og mangfoldsdirektoratet avgir forklaring til politiet",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "straffeprosessloven § 230",
+      "polaritet": "positiv",
+      "avgrensning": "ansatte i Integrerings- og mangfoldsdirektoratet avgir forklaring til politiet",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-II/ledd-1/punkt-2",
+      "sitat": "Departementets myndighet etter tvisteloven § 22-3 til å samtykke i at ansatte i Integrerings- og mangfoldsdirektoratet avgir vitneforklaring",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tvisteloven § 22-3",
+      "polaritet": "positiv",
+      "avgrensning": "ansatte i Integrerings- og mangfoldsdirektoratet avgir vitneforklaring for domstolene",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

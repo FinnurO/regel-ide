@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Lov om Kystvakten (kystvaktloven)",
+  "eli": "https://lovdata.no/eli/lov/1997/06/13/42/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sysselmesteren på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1997/06/13/42/nor/§19/ledd-3",
+        "https://lovdata.no/eli/lov/1997/06/13/42/nor/§22/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Sysselmesteren på Svalbard",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/42/nor/§19/ledd-3",
+      "sitat": "skal i alle tilfeller skje i samsvar med direktiver gitt av Sysselmesteren på Svalbard",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Kontroll i Svalbards indre farvann og sjøterritorium",
+      "polaritet": "positiv",
+      "avgrensning": "Kontroll i Svalbards indre farvann og sjøterritorium",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktiver gitt av Sysselmesteren er instruksjonskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/42/nor/§22/ledd-1",
+      "sitat": "skal bare skje i samsvar med direktiver gitt av Sysselmesteren på Svalbard",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Utøvelse av kontroll- og tvangstiltak i Svalbards indre farvann og sjøterritorium",
+      "polaritet": "positiv",
+      "avgrensning": "Utøvelse av kontroll- og tvangstiltak i Svalbards indre farvann og sjøterritorium",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktiver gitt av Sysselmesteren er instruksjonskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

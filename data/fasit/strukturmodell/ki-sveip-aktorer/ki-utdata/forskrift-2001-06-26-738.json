@@ -1,0 +1,167 @@
+{
+  "rettskilde": "Forskrift om tilvirkning av legemidler i apotek",
+  "eli": "https://lovdata.no/eli/forskrift/2001/06/26/738/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for strålevern og atomsikkerhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§4/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "apotek",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§4/ledd-3",
+        "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Direktoratet for medisinske produkter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§8/ledd-1",
+        "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "kontrollfarmasøyt",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§4/ledd-3",
+      "sitat": "For tilvirkning av radiofarmaka kreves også tillatelse fra Direktoratet for strålevern og atomsikkerhet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tilvirkning av radiofarmaka",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§7/ledd-1",
+      "sitat": "Søknad om tilvirkertillatelse skal sendes til Direktoratet for medisinske produkter",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "tilvirkertillatelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§8/ledd-1",
+      "sitat": "Kontrollfarmasøyt og eventuell stedfortreder skal godkjennes av Direktoratet for medisinske produkter",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "godkjenning av kontrollfarmasøyt og stedfortreder",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§9/ledd-1",
+      "sitat": "Endring av tilvirkertillatelsens omfang og vilkår, herunder ved skifte av kontrollfarmasøyt, må godkjennes av Direktoratet for medisinske produkter",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "endring av tilvirkertillatelsens omfang og vilkår",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/26/738/nor/§10/ledd-1",
+      "sitat": "Direktoratet for medisinske produkter skal kalle tilbake hele eller deler av tilvirkertillatelsen",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "tilvirkertillatelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

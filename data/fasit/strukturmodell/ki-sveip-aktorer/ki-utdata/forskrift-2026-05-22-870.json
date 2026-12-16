@@ -1,0 +1,271 @@
+{
+  "rettskilde": "Forskrift til oreigningslova (oreigningsforskrifta)",
+  "eli": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Jernbanedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-1/punkt-8"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "statsforvaltaren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-1/punkt-8",
+        "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Statsbygg",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-1/punkt-12"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-1/punkt-19",
+        "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Statens vegvesen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§3/ledd-1/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§3/ledd-3/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-1/punkt-8",
+      "sitat": "oreigningslova § 2 første ledd nr. 17 til Jernbanedirektoratet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "oreigningslova § 2 første ledd nr. 17",
+      "polaritet": "positiv",
+      "avgrensning": "for å utvide og drifte eksisterande og å etablere vedtekne statlege jernbanar",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet til Jernbanedirektoratet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-1/punkt-8",
+      "sitat": "og til statsforvaltaren til å samtykke til oreigningsinngrep",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "oreigningsinngrep for å drifte, utvide og etablere andre vedtekne sporbundne transportmiddel og til veggfester for kontaktleidning for sporveg",
+      "polaritet": "positiv",
+      "avgrensning": "oreigningslova § 2 første ledd nr. 17",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av samtykkekompetanse til statsforvaltaren",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-1/punkt-12",
+      "sitat": "oreigningslova § 2 første ledd nr. 23 til Statsbygg",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "oreigningslova § 2 første ledd nr. 23",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet til Statsbygg",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-1/punkt-19",
+      "sitat": "oreigningslova § 2 første ledd nr. 37 til Miljødirektoratet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "oreigningslova § 2 første ledd nr. 37",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet til Miljødirektoratet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-3",
+      "sitat": "Statsforvaltaren kan ikkje samtykke til oreigningsinngrep dersom saka skal leggjast fram for statsforvaltaren etter oreigningslova § 12 første ledd andre punktum, vedkjem fleire statsforvaltarar eller reiser vesentlege prinsipielle spørsmål.",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "saker som skal leggjast fram for statsforvaltaren etter oreigningslova § 12 første ledd andre punktum, vedkjem fleire statsforvaltarar eller reiser vesentlege prinsipielle spørsmål",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-3",
+      "sitat": "Statsforvaltaren skal då sende saka og si vurdering til departementet, som avgjer om det skal gjevast samtykke til oreigningsinngrepet.",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "om det skal gjevast samtykke til oreigningsinngrepet",
+      "polaritet": "positiv",
+      "avgrensning": "saker der statsforvaltaren ikkje kan samtykke etter første punktum",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§1/ledd-3",
+      "sitat": "Når statsforvaltaren har mynde etter første ledd bokstav v, eller mynde etter bokstav y i saker etter oreigningslova § 2 første ledd nr. 42, skal statsforvaltaren likevel sende saka og si vurdering til Miljødirektoratet, som avgjer om det skal gjevast samtykke til oreigningsinngrep.",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "om det skal gjevast samtykke til oreigningsinngrep",
+      "polaritet": "positiv",
+      "avgrensning": "saker der statsforvaltaren har mynde etter første ledd bokstav v, eller mynde etter bokstav y i saker etter oreigningslova § 2 første ledd nr. 42",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§3/ledd-1/punkt-2",
+      "sitat": "delegerer til Statens vegvesen for riksvegar i saker etter veglova",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a6",
+      "til": null,
+      "objekt": "myndighet i saker etter veglova",
+      "polaritet": "positiv",
+      "avgrensning": "for riksvegar",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet til Statens vegvesen",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u9",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/22/870/nor/§3/ledd-3/punkt-1",
+      "sitat": "Vegdirektoratet i saker etter veglova",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a7",
+      "til": null,
+      "objekt": "myndighet i saker etter veglova",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet til Vegdirektoratet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

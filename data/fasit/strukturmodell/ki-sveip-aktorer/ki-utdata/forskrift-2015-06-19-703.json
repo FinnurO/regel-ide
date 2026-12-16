@@ -1,0 +1,248 @@
+{
+  "rettskilde": "Instruks for statsforvalteren og Sysselmesteren på Svalbard sitt arbeid med samfunnssikkerhet, beredskap og krisehåndtering",
+  "eli": "https://lovdata.no/eli/forskrift/2015/06/19/703/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sysselmesteren på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-IX/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "statsforvalteren",
+      "varianter": [
+        "Fylkesmannen"
+      ],
+      "eid_eksempler": [
+        "kap-IX/ledd-2",
+        "kap-2/rom-III/ledd-4",
+        "kap-2/rom-IV/ledd-4",
+        "kap-2/rom-VI/ledd-2"
+      ],
+      "antall_forekomster": 6,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "fylkesmannsembeter",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-IX/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "kommunene",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-2/rom-VI/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [
+        "DSB"
+      ],
+      "eid_eksempler": [
+        "kap-2/rom-VI/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-II/ledd-1",
+      "sitat": "Instruksen gjelder for Sysselmesteren på Svalbard",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "instruks",
+      "polaritet": "positiv",
+      "avgrensning": "Instruksen gjelder for Sysselmesteren på Svalbard",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Instruksen gjelder for Sysselmesteren på Svalbard",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-IX/ledd-2",
+      "sitat": "Statsforvalteren fremlegger eventuelle saker der det ikke er enighet om hvilke sivile tiltak som bør iverksettes, for Justis- og beredskapsdepartementet via Direktoratet for samfunnssikkerhet og beredskap for videre behandling og avgjørelse.",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "saker der det ikke er enighet om sivile tiltak",
+      "polaritet": "positiv",
+      "avgrensning": "via Direktoratet for samfunnssikkerhet og beredskap",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Siden departementet avgjør saken, er det overprøvingskompetanse",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-IX/ledd-2",
+      "sitat": "Der hvor flere fylkesmannsembeter er berørt og det ikke oppnås enighet mellom embetene om nødvendige tiltak, skal saken fremlegges for Justis- og beredskapsdepartementet via Direktoratet for samfunnssikkerhet og beredskap på samme måte.",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "saker med uenighet mellom fylkesmannsembeter",
+      "polaritet": "positiv",
+      "avgrensning": "flere fylkesmannsembeter berørt og ikke enighet",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Saken fremlegges for JD for avgjørelse",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-2/rom-III/ledd-4",
+      "sitat": "Fylkesmannens samordning av samfunnssikkerhet og beredskap er et tverrsektorielt arbeid",
+      "kategori": "oppgave",
+      "type": "samordningsoppgave",
+      "fra": "a3",
+      "til": null,
+      "objekt": "samordning av samfunnssikkerhet og beredskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tverrsektorielt arbeid",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-2/rom-III/ledd-4",
+      "sitat": "Fylkesmannens samordning foregår både horisontalt og vertikalt: Horisontalt i forhold til andre samfunnssikkerhetsaktører i fylket (både offentlige og private virksomheter), og vertikalt i forhold til kommunene, Direktoratet for samfunnssikkerhet og beredskap (DSB) og Justis- og beredskapsdepartementet (JD).",
+      "kategori": "oppgave",
+      "type": "samordningsoppgave",
+      "fra": "a3",
+      "til": null,
+      "objekt": "samordning horisontalt og vertikalt",
+      "polaritet": "positiv",
+      "avgrensning": "horisontalt med samfunnssikkerhetsaktører; vertikalt med kommunene, DSB og JD",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Spesifiserer retning på samordningen",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "kap-2/rom-IV/ledd-4",
+      "sitat": "Fylkesmannen skal utarbeide fylkesROS i tråd med DSBs veileder.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a3",
+      "til": null,
+      "objekt": "utarbeide fylkesROS",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u7",
+      "eid": "kap-2/rom-VI/ledd-2",
+      "sitat": "På bakgrunn av tilsynene tilbyr fylkesmannen kommunene bistand i oppfølgingen.",
+      "kategori": "oppgave",
+      "type": "bistandsoppgave",
+      "fra": "a3",
+      "til": "a5",
+      "objekt": "bistand i oppfølgingen",
+      "polaritet": "positiv",
+      "avgrensning": "på bakgrunn av tilsynene",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u8",
+      "eid": "kap-2/rom-VI/ledd-2",
+      "sitat": "Tilsynene skal rapporteres inn i DSBs innmeldingsløsning i SamBas.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a6",
+      "objekt": "tilsynsrapportering",
+      "polaritet": "positiv",
+      "avgrensning": "i DSBs innmeldingsløsning i SamBas",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Rapportering til DSB",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "rettskilde": "Forskrift om behandling av saker etter lov om oppfinnelser av betydning for rikets forsvar.",
+  "eli": "https://lovdata.no/eli/forskrift/2000/03/09/215/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Patentstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/03/09/215/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2000/03/09/215/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Forsvarets overkommando",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/03/09/215/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2000/03/09/215/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Forsvarets forskningsinstitutt",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/03/09/215/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/03/09/215/nor/§6/ledd-1",
+      "sitat": "Patentstyret plikter å underrette Forsvarets overkommando om innkomne patentsøknader for oppfinnelser som anses å være av betydning for rikets forsvar, jf. lovens § 5.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "innkomne patentsøknader for oppfinnelser som anses å være av betydning for rikets forsvar, jf. lovens § 5",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2000/03/09/215/nor/§8/ledd-1",
+      "sitat": "Forsvarets forskningsinstitutt og Patentstyret skal etter anmodning fra Forsvarets overkommando bistå i behandlingen av saker som omfattes av denne forskrift.",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "behandling av saker som omfattes av denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Både Forsvarets forskningsinstitutt og Patentstyret har bistandsplikt overfor Forsvarets overkommando; har annotert to utsagn, ett for hver aktør.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2000/03/09/215/nor/§8/ledd-1",
+      "sitat": "Forsvarets forskningsinstitutt og Patentstyret skal etter anmodning fra Forsvarets overkommando bistå i behandlingen av saker som omfattes av denne forskrift.",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "behandling av saker som omfattes av denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Både Forsvarets forskningsinstitutt og Patentstyret har bistandsplikt overfor Forsvarets overkommando; har annotert to utsagn, ett for hver aktør.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

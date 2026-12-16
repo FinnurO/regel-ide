@@ -1,0 +1,151 @@
+{
+  "rettskilde": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Stavanger",
+  "eli": "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "fakultetet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§2-10/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§3-2/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Universitetet i Stavanger",
+      "varianter": [
+        "UiS",
+        "Universitetet i Stavanger."
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§8-5/ledd-2",
+        "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§9-2/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Universitetet i Agder",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§8-5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§2-10/ledd-1",
+      "sitat": "kan fakultetet, etter uttalelse fra det forskningsetiske utvalg ved Universitetet i Stavanger, vedta tvungen avslutning.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tvungen avslutning",
+      "polaritet": "positiv",
+      "avgrensning": "etter uttalelse fra det forskningsetiske utvalg; dersom kandidat har opptrådt vitenskapelig uredelig",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§3-2/ledd-2",
+      "sitat": "Dersom fakultetet oppnevner ekstern hovedveileder, skal det oppnevnes medveileder fra Universitetet i Stavanger.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ekstern hovedveileder",
+      "polaritet": "positiv",
+      "avgrensning": "når ekstern hovedveileder oppnevnes",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§8-5/ledd-2",
+      "sitat": "Vitnemål og diplom utstedes av Universitetet i Stavanger og Universitetet i Agder.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Vitnemål og diplom",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utstedelse av vitnemål er en beslutning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§8-5/ledd-2",
+      "sitat": "Vitnemål og diplom utstedes av Universitetet i Stavanger og Universitetet i Agder.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "Vitnemål og diplom",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utstedelse av vitnemål er en beslutning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/12/1280/nor/§9-2/ledd-2",
+      "sitat": "Avtaler om fellesgrader skal normalt bare inngås dersom det fra før er et etablert, stabilt faglig samarbeid mellom Universitetet i Stavanger og minst én av de andre institusjonene.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Avtaler om fellesgrader",
+      "polaritet": "positiv",
+      "avgrensning": "normalt bare dersom etablert samarbeid med minst én annen institusjon",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Inngåelse av avtale er en beslutning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

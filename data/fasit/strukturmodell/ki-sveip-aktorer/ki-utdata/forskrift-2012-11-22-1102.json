@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Administrasjonsinstruks for pensjonsordningen for apotekvirksomhet",
+  "eli": "https://lovdata.no/eli/forskrift/2012/11/22/1102/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "et styre",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-3/rom-3.5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-3/rom-3.5/ledd-1",
+      "sitat": "For direkte investeringer skal det ikke investeres i papirer som er utelukket i henhold til vedtak fattet av styret basert på etisk forsvarlige retningslinjer",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utelukkelse av papirer for direkte investeringer",
+      "polaritet": "positiv",
+      "avgrensning": "basert på etisk forsvarlige retningslinjer",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Styret fatter vedtak om utelukkelse av papirer basert på etiske retningslinjer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

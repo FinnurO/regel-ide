@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Vedtak om opphevelse av delegering av myndighet til Avinor AS etter luftfartsloven § 15-3.",
+  "eli": "https://lovdata.no/eli/forskrift/2004/09/27/1295/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Samferdselsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Samferdselsdepartementet opphever med hjemmel i lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) § 15-3 vedtak 4. mai 2004 nr. 717 om delegering av myndighet til Avinor AS etter luftfartsloven § 15-3",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "delegering av myndighet til Avinor AS etter luftfartsloven § 15-3",
+      "polaritet": "positiv",
+      "avgrensning": "vedtak 4. mai 2004 nr. 717",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelse av delegeringsvedtak utgjør avviklingskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

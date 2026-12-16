@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Kongeriket Norges Grunnlov",
+  "eli": "https://lovdata.no/eli/lov/1814/05/17/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Riksvalgstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1814/05/17/nor/§72/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Norges Bank",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1814/05/17/nor/§120a/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1814/05/17/nor/§72/ledd-2",
+      "sitat": "Riksvalgstyret fungerer i fire år fra 1. januar det andre årsskiftet etter stortingsvalget.",
+      "kategori": "konstituerende",
+      "type": "skal_finnes",
+      "fra": "a1",
+      "til": null,
+      "objekt": "funksjon i fire år",
+      "polaritet": "positiv",
+      "avgrensning": "fra 1. januar det andre årsskiftet etter stortingsvalget",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1814/05/17/nor/§120a/ledd-1",
+      "sitat": "Norges Bank er landets sentralbank.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "sentralbank",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "rettskilde": "Instruks for Regjeringsadvokaten",
+  "eli": "https://lovdata.no/eli/forskrift/1962/05/09/1/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statsministerens kontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1962/05/09/1/nor/§2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Regjeringsadvokaten",
+      "varianter": [
+        "regjeringsadvokaten"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1962/05/09/1/nor/§2/ledd-3",
+        "https://lovdata.no/eli/forskrift/1962/05/09/1/nor/§2/ledd-5",
+        "https://lovdata.no/eli/forskrift/1962/05/09/1/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Stortinget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1962/05/09/1/nor/§2/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1962/05/09/1/nor/§2/ledd-3",
+      "sitat": "Etter uttalelse fra vedkommende fagdepartement kan Statsministerens kontor bestemme at regjeringsadvokaten ikke skal arbeide for visse institusjoner eller med saker av en bestemt karakter eller for enkelte særdomstoler",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "arbeid for visse institusjoner, saker av bestemt karakter, enkelte særdomstoler",
+      "polaritet": "negativ",
+      "avgrensning": "etter uttalelse fra vedkommende fagdepartement",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1962/05/09/1/nor/§2/ledd-5",
+      "sitat": "Regjeringsadvokaten skal ikke utføre arbeid for Stortinget eller for institusjoner under dette",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "utføre arbeid",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1962/05/09/1/nor/§3/ledd-1",
+      "sitat": "Regjeringsadvokaten skal ikke drive sakførervirksomhet for egen regning",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "drive sakførervirksomhet",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

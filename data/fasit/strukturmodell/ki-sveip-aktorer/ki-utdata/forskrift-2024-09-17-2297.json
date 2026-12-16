@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Forskrift om graden philosophiae doctor (ph.d.) ved OsloMet – storbyuniversitetet",
+  "eli": "https://lovdata.no/eli/forskrift/2024/09/17/2297/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "OsloMet – storbyuniversitetet",
+      "varianter": [
+        "OsloMet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/09/17/2297/nor/§1-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/09/17/2297/nor/§1-1/ledd-1",
+      "sitat": "Forskriften gjelder for doktorgradsutdanning som fører fram til graden philosophiae doctor (ph.d.) ved OsloMet – storbyuniversitetet",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "doktorgradsutdanning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forskriften gjelder ved OsloMet, som behandles som rettssubjekt/område.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Delegering av myndighet til Fiskeridirektoratet.",
+  "eli": "https://lovdata.no/eli/forskrift/1996/12/13/1142/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/12/13/1142/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1996/12/13/1142/nor/ledd-1",
+      "sitat": "Fiskeridirektoratet oppnevnes som den myndighet som skal motta underretninger",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "motta underretninger sendt i henhold til artikkel 21 i De Forente Nasjoners havrettskonvensjon av 10. desember 1982 om bevaring og forvaltning av vandrende fiskebestander og langtmigrerende fiskebestander, med tilhørende norske erklæringer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Oppnevningen gir Fiskeridirektoratet en mottaksfunksjon, ikke en avgjørelsesmyndighet, så det regnes som forvaltningsoppgave.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

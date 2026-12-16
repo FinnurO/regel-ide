@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Kredittilsynet etter lov om eiendomsmegling § 2-3 tredje ledd.",
+  "eli": "https://lovdata.no/eli/forskrift/2002/01/07/1081/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementets",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/01/07/1081/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Finansdepartementet",
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kredittilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/01/07/1081/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Kredittilsynet",
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2002/01/07/1081/nor/ledd-1",
+      "sitat": "Finansdepartementets hjemmel etter lov av 16. juni 1989 nr. 53 om eiendomsmegling § 2-3 tredje ledd delegeres med dette til Kredittilsynet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "hjemmel etter lov av 16. juni 1989 nr. 53 om eiendomsmegling § 2-3 tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": "lov om eiendomsmegling § 2-3 tredje ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

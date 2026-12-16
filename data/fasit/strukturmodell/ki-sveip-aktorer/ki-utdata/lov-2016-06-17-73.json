@@ -1,0 +1,92 @@
+{
+  "rettskilde": "Lov om offentlige anskaffelser (anskaffelsesloven)",
+  "eli": "https://lovdata.no/eli/lov/2016/06/17/73/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2016/06/17/73/nor/§5j/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Havindustritilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2016/06/17/73/nor/§5j/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2016/06/17/73/nor/§5j/ledd-1",
+      "sitat": "Arbeidstilsynet fører innenfor sitt myndighetsområde tilsyn med at pliktene etter §§ 5e, 5f og 5i overholdes.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "pliktene etter §§ 5e, 5f og 5i",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor sitt myndighetsområde",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2016/06/17/73/nor/§5j/ledd-1",
+      "sitat": "Tilsynet gir pålegg og treffer enkeltvedtak som er nødvendige for gjennomføring av bestemmelsen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "pålegg og enkeltvedtak",
+      "polaritet": "positiv",
+      "avgrensning": "nødvendige for gjennomføring",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2016/06/17/73/nor/§5j/ledd-2",
+      "sitat": "Havindustritilsynet har innenfor sitt myndighetsområde tilsvarende tilsynsansvar og myndighet.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "pliktene etter §§ 5e, 5f og 5i",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor sitt myndighetsområde",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilsvarende myndighet viser til Arbeidstilsynets tilsyn og vedtakskompetanse",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "rettskilde": "Endringer i departementsstrukturen og i ansvarsfordelingen mellom departementene",
+  "eli": "https://lovdata.no/eli/forskrift/2019/05/03/560/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/05/03/560/nor/punkt-3",
+      "sitat": "Det konstitusjonelle ansvaret endres ikke ved utpeking av hovedansvarlig statsråd.",
+      "kategori": "annet:ansvar_uendret",
+      "type": "annet:konstitusjonelt_ansvar",
+      "fra": null,
+      "til": null,
+      "objekt": "konstitusjonelt ansvar",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

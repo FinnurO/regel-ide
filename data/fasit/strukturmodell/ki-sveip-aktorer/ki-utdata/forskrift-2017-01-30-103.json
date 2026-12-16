@@ -1,0 +1,124 @@
+{
+  "rettskilde": "Merverdiavgiftsloven § 3-32 – Vedtak om unntak fra merverdiavgiftsloven for leveranser innenfor vedlikeholdsprogrammet for våpensystemet F-35",
+  "eli": "https://lovdata.no/eli/forskrift/2017/01/30/103/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 9,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/30/103/nor/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/30/103/nor/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "ni nasjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/30/103/nor/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/30/103/nor/ledd-6",
+      "sitat": "Finansdepartementet har i delegeringsvedtak 23. desember 2016 nr. 1882 delegert kompetansen til å gi enkeltvedtak til Skattedirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "kompetansen til å gi enkeltvedtak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Dette er en gjennomført delegering i et delegeringsvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/30/103/nor/ledd-7",
+      "sitat": "Flyene utvikles, testes og produseres i et partnerskap bestående av ni nasjoner, herunder Norge",
+      "kategori": "medlemskap",
+      "type": "medlem_av",
+      "fra": "a3",
+      "til": null,
+      "objekt": "partnerskap",
+      "polaritet": "positiv",
+      "avgrensning": "herunder Norge",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Ni nasjoner er medlemmer av partnerskapet; Norge er en av dem.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/30/103/nor/ledd-7",
+      "sitat": "Norge",
+      "kategori": "medlemskap",
+      "type": "medlem_av",
+      "fra": null,
+      "til": null,
+      "objekt": "partnerskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Norge er en av nasjonene i partnerskapet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/30/103/nor/ledd-12",
+      "sitat": "den statlige nettoføringsordningen",
+      "kategori": "oppgave",
+      "type": "annet:ordning",
+      "fra": null,
+      "til": null,
+      "objekt": "den statlige nettoføringsordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Nettoføringsordningen er en ordning som Forsvaret kan benytte, men ikke en aktør med myndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

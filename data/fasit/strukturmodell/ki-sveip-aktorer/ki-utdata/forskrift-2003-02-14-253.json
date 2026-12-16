@@ -1,0 +1,181 @@
+{
+  "rettskilde": "Instruks om grensekontrollstasjoner mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2003/02/14/253/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens næringsmiddeltilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "en offentlig veterinær",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-3",
+        "kap-II/punkt-1/punkt-5",
+        "kap-II/punkt-2",
+        "kap-III/punkt-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "en offentlig representant",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/punkt-1",
+      "sitat": "kan det i tilknytning til en grensekontrollstasjon, opprettes ett eller flere tilhørende kontrollsentre i henhold til bestemmelsene i denne instruks",
+      "kategori": "kompetanse",
+      "type": "opprettingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kontrollsentre i tilknytning til grensekontrollstasjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Indirekte: siden organene skal påse at stasjoner opprettes, har de også kompetanse til å opprette kontrollsentre.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/punkt-3",
+      "sitat": "Grensekontrollstasjoner skal være underlagt ansvar og effektiv kontroll av en offentlig veterinær.",
+      "kategori": "relasjon",
+      "type": "administrativt_underordnet",
+      "fra": "a2",
+      "til": null,
+      "objekt": "grensekontrollstasjoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Underleggelse av grensekontrollstasjonene under offentlig veterinær.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/punkt-3",
+      "sitat": "Fiskeridirektoratet skal for disse grensekontrollstasjoner utpeke en offentlig representant med egnet utdanning.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "offentlig representant",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-II/punkt-1/punkt-5",
+      "sitat": "skal stå under tilsyn av den offentlige veterinær, eller for fisk og fiskevarer den av Fiskeridirektoratet utpekte representant.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "lagerlokaler og lagerområder",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Tilsyn med lager; for fisk gjelder dette den utpekte representanten (a6).",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-II/punkt-2",
+      "sitat": "Lagerrom eller lagringsområde må være underlagt kontroll av den offentlige veterinær, eller for fisk og fiskevarer, den av Fiskeridirektoratet utpekte offentlige representant.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Lagerrom og lagringsområde",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u6",
+      "eid": "kap-III/punkt-1",
+      "sitat": "Det skal synliggjøres at kontrollsenteret er underlagt kontroll av den offentlige veterinær, eller for fisk og fiskevarer, den av Fiskeridirektoratet utpekte offentlige representant.",
+      "kategori": "relasjon",
+      "type": "administrativt_underordnet",
+      "fra": "a2",
+      "til": null,
+      "objekt": "kontrollsenteret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

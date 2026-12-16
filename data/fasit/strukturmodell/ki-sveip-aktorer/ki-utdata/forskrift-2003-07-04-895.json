@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om restriktive tiltak i lys av situasjonen i Myanmar/Burma",
+  "eli": "https://lovdata.no/eli/forskrift/2003/07/04/895/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for eksportkontroll og sanksjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/07/04/895/nor/§2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/07/04/895/nor/§2/ledd-3",
+      "sitat": "Henvisningen til medlemsstatenes kompetente myndigheter, i enkelte tilfelle med referanser til vedlegg II, skal forstås som «Direktoratet for eksportkontroll og sanksjoner»",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Henvisninger til medlemsstatenes kompetente myndigheter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Bestemmelsen identifiserer Direktoratet som den norske kompetente myndigheten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

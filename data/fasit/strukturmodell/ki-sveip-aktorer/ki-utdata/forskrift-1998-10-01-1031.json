@@ -1,0 +1,107 @@
+{
+  "rettskilde": "Forskrift om aspirantordning for kunstnere i etableringsfasen",
+  "eli": "https://lovdata.no/eli/forskrift/1998/10/01/1031/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norsk kulturråd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/10/01/1031/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kulturdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/10/01/1031/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/10/01/1031/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1998/10/01/1031/nor/§14/ledd-1",
+      "sitat": "Norsk kulturråd, Kulturdepartementet og Riksrevisjonen kan ifølge Stortingets bevilgningsreglement § 17 kontrollere at tilskuddet nyttes etter forutsetningene.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tilskuddet nyttes etter forutsetningene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Kontrollkompetanse etter ekstern regel – Stortingets bevilgningsreglement § 17.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1998/10/01/1031/nor/§14/ledd-1",
+      "sitat": "Norsk kulturråd, Kulturdepartementet og Riksrevisjonen kan ifølge Stortingets bevilgningsreglement § 17 kontrollere at tilskuddet nyttes etter forutsetningene.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "tilskuddet nyttes etter forutsetningene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Samme kontrollkompetanse som Norsk kulturråd for Kulturdepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1998/10/01/1031/nor/§14/ledd-1",
+      "sitat": "Norsk kulturråd, Kulturdepartementet og Riksrevisjonen kan ifølge Stortingets bevilgningsreglement § 17 kontrollere at tilskuddet nyttes etter forutsetningene.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "tilskuddet nyttes etter forutsetningene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Samme kontrollkompetanse som Norsk kulturråd for Riksrevisjonen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om krav til vekter og automatiske veiesystemer til bruk ved landing av fisk",
+  "eli": "https://lovdata.no/eli/forskrift/2026/02/04/165/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justervesenet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/02/04/165/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/02/04/165/nor/§4/ledd-1",
+      "sitat": "Den som gjør en vekt til bruk ved landing av fisk tilgjengelig på markedet, skal informere Justervesenet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a1",
+      "objekt": "hvem som er kjøper, samt om vekttype, brukssted og bruksformål",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Plikten er kun uttrykt overfor Justervesenet; pliktsubjektet er ikke en aktør i strukturen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

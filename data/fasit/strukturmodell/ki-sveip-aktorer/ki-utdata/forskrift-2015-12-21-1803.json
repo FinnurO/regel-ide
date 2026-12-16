@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Delegering av departementets myndighet etter finansforetaksloven til Finanstilsynet",
+  "eli": "https://lovdata.no/eli/forskrift/2015/12/21/1803/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/12/21/1803/nor/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finansdepartementet",
+      "varianter": [
+        "departementet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/12/21/1803/nor/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/21/1803/nor/ledd-3",
+      "sitat": "Delegasjon av myndighet gjelder ikke for saker av viktighet og/eller prinsipiell karakter",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "saker av viktighet og/eller prinsipiell karakter",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/21/1803/nor/ledd-3",
+      "sitat": "saker av viktighet og/eller prinsipiell karakter skal oversendes departementet for avgjørelse",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "saker av viktighet og/eller prinsipiell karakter",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/21/1803/nor/ledd-3",
+      "sitat": "Delegasjon av myndighet gjelder heller ikke myndighet til å fatte vedtak som gjelder institusjoner av særlig betydning.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "institusjoner av særlig betydning",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

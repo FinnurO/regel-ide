@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Instruks til Statens dyrehelsetilsyn – distriktsveterinæren om tilsyn og kontroll ved innførsel og utførsel av levende dyr, annet avlsmateriale, animalsk avfall og produkter av animalsk opprinnelse innen EØS.",
+  "eli": "https://lovdata.no/eli/forskrift/2001/02/01/1702/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Veterinærinstituttet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-III/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens dyrehelsetilsyn – distriktsveterinæren",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-III/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-III/ledd-3",
+      "sitat": "Prøvene skal analyseres ved Veterinærinstituttet",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "analyse av prøver",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-III/ledd-3",
+      "sitat": "Statens dyrehelsetilsyn – distriktsveterinæren kan ved stikkprøvekontroll ta ut de prøver som vurderes som nødvendige",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "prøveuttak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

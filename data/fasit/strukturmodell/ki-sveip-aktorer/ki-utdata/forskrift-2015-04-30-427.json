@@ -1,0 +1,118 @@
+{
+  "rettskilde": "Forskrift om tilskudd til utjevning av kostnadene ved forsendelse av sæd og inseminering av storfe og svin",
+  "eli": "https://lovdata.no/eli/forskrift/2015/04/30/427/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/04/30/427/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2015/04/30/427/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2015/04/30/427/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruks- og matdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/04/30/427/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/04/30/427/nor/§4/ledd-1",
+      "sitat": "Landbruksdirektoratet fastsetter fordelingen av tilskuddsmidler mellom søkerne.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fordelingen av tilskuddsmidler mellom søkerne",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/04/30/427/nor/§9/ledd-1",
+      "sitat": "Landbruksdirektoratet kan helt eller delvis kreve utbetalt tilskudd tilbakebetalt",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utbetalt tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": "dersom det viser seg at forskriftens bestemmelser ikke er oppfylt",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2015/04/30/427/nor/§10/ledd-1",
+      "sitat": "Landbruksdirektoratet kan i særlige tilfeller fravike bestemmelsene i forskriften.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bestemmelsene i forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "i særlige tilfeller",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2015/04/30/427/nor/§11/ledd-1",
+      "sitat": "Vedtak etter forskriften kan påklages til Landbruks- og matdepartementet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Vedtak etter forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "jf. forvaltningslovens § 28",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

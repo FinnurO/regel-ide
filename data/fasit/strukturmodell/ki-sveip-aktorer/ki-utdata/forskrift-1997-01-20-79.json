@@ -1,0 +1,100 @@
+{
+  "rettskilde": "Forskrift om fastsettelse av skattemessige inngangsverdier pr. 1. januar 1997 for særskilte driftsmidler i kraftforetak.",
+  "eli": "https://lovdata.no/eli/forskrift/1997/01/20/79/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norges vassdrags- og energiverk (NVE)",
+      "varianter": [
+        "NVE"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/01/20/79/nor/§1-3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/01/20/79/nor/§4-2/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/01/20/79/nor/§5-2/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/01/20/79/nor/§1-3/ledd-1",
+      "sitat": "Enhver som deltar eller har deltatt i Norges vassdrags- og energiverk (NVE) sitt arbeid med beregning av gjenanskaffelsesverdier etter disse bestemmelsene",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "arbeid med beregning av gjenanskaffelsesverdier",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet er en taushetsplikt for deltakere i NVEs arbeid, ikke en informasjonsplikt overfor en motpart; derfor brukes 'annet'.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/01/20/79/nor/§4-2/ledd-1",
+      "sitat": "Skattedirektoratet fastsetter skjema for beregnede avskrivninger i eiertiden.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "skjema for beregnede avskrivninger i eiertiden",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av skjema anses som forskriftskompetanse, selv om skjemaet ikke er forskrift i formell forstand.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1997/01/20/79/nor/§5-2/ledd-3",
+      "sitat": "Kontoopplysninger skal føres på særskilt skjema som Skattedirektoratet fastsetter, og følge som vedlegg til selvangivelsen for inntektsåret 1997.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "særskilt skjema for kontoopplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av skjema anses som forskriftskompetanse, selv om skjemaet ikke er forskrift i formell forstand.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

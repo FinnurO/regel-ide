@@ -1,0 +1,90 @@
+{
+  "rettskilde": "Delegering av Kongens kompetanse etter lov 19. juni 2015 nr. 70 om informasjonsplikt, karantene og saksforbud for politikere, embetsmenn og tjenestemenn",
+  "eli": "https://lovdata.no/eli/forskrift/2016/02/05/96/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/02/05/96/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "det enkelte departement",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/02/05/96/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Statsministerens kontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/02/05/96/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/02/05/96/nor/ledd-1",
+      "sitat": "Delegering av Kongens kompetanse som tilsettingsmyndighet for embetsmenn og tjenestemenn beskikket av Kongen i statsråd",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "kompetanse som tilsettingsmyndighet for embetsmenn og tjenestemenn beskikket av Kongen i statsråd etter lov 19. juni 2015 nr. 70 § 13, § 14, § 18, § 19 og § 20",
+      "polaritet": "positiv",
+      "avgrensning": "lov 19. juni 2015 nr. 70 § 13, § 14, § 18, § 19 og § 20",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/02/05/96/nor/ledd-1",
+      "sitat": "Delegering av Kongens kompetanse som tilsettingsmyndighet for embetsmenn og tjenestemenn beskikket av Kongen i statsråd",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "kompetanse som tilsettingsmyndighet for embetsmenn og tjenestemenn beskikket av Kongen i statsråd etter lov 19. juni 2015 nr. 70 § 13, § 14, § 18, § 19 og § 20",
+      "polaritet": "positiv",
+      "avgrensning": "lov 19. juni 2015 nr. 70 § 13, § 14, § 18, § 19 og § 20",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

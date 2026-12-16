@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift om arbeidsgivers innrapportering av ansettelses- og inntektsforhold med mer (a-opplysningsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2014/06/24/857/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/06/24/857/nor/§3-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/24/857/nor/§3-1/ledd-1",
+      "sitat": "Opplysningene skal leveres i den form Skattedirektoratet bestemmer.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "form for levering av opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/24/857/nor/§4-1/ledd-2",
+      "sitat": "Det kan også ilegges tvangsmulkt dersom opplysninger ikke er gitt i den form Skattedirektoratet har bestemt etter § 3-1.",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "tvangsmulkt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/24/857/nor/§4-3/ledd-2",
+      "sitat": "Det kan også ilegges overtredelsesgebyr dersom opplysninger ikke er levert i den form Skattedirektoratet har bestemt etter forskriften § 3-1.",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "overtredelsesgebyr",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

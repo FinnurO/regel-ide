@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Lov om enerett til foretaksnavn og andre forretningskjennetegn mv. (foretaksnavneloven)",
+  "eli": "https://lovdata.no/eli/lov/1985/06/21/79/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 13,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Patentstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1985/06/21/79/nor/§3-8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1985/06/21/79/nor/§3-8/ledd-1",
+      "sitat": "Er det reist søksmål etter § 5-1, skal Patentstyret utsette behandlingen av en overprøvingssak inntil søksmålet er rettskraftig avgjort.",
+      "kategori": "oppgave",
+      "type": "sorge_for_ansvar",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utsette behandlingen av overprøvingssak",
+      "polaritet": "positiv",
+      "avgrensning": "inntil søksmålet er rettskraftig avgjort",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

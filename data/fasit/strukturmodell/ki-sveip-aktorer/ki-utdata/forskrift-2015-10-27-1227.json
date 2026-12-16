@@ -1,0 +1,113 @@
+{
+  "rettskilde": "Forskrift om validerings- og kontrollflyorganisasjoner",
+  "eli": "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "en virksomhet med godkjenning fra Luftfartstilsynet som validerings- og kontrollflyorganisasjon",
+      "varianter": [
+        "innehaveren av en godkjenning gitt i medhold av denne forskrift"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Valideringspiloter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor/§4/ledd-1",
+      "sitat": "Validerings- og kontrollflyging skal kun utføres av en virksomhet med godkjenning fra Luftfartstilsynet som validerings- og kontrollflyorganisasjon.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "virksomhet som validerings- og kontrollflyorganisasjon",
+      "polaritet": "positiv",
+      "avgrensning": "validerings- og kontrollflyging",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor/§6/ledd-1",
+      "sitat": "Valideringspiloter skal ha kompetanse i samsvar med DOC 9906 Volum VI og være godkjent av Luftfartstilsynet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "godkjenning av valideringspiloter",
+      "polaritet": "positiv",
+      "avgrensning": "kompetanse i samsvar med DOC 9906 Volum VI",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2015/10/27/1227/nor/§9/ledd-1",
+      "sitat": "kan Luftfartstilsynet helt eller delvis begrense, suspendere eller tilbakekalle godkjenningen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "godkjenning",
+      "polaritet": "positiv",
+      "avgrensning": "dersom innehaveren av en godkjenning ikke overholder vilkårene",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet inkluderer også begrense og suspendere, som er andre former for vedtakskompetanse, men tilbakekall er nevnt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    }
+  ]
+}

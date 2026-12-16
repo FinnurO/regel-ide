@@ -1,0 +1,111 @@
+{
+  "rettskilde": "Lov om rettsgebyr (rettsgebyrloven)",
+  "eli": "https://lovdata.no/eli/lov/1982/12/17/86/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1982/12/17/86/nor/§3/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "overordnet domstol",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1982/12/17/86/nor/§5a/ledd-1/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Arbeidsretten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1982/12/17/86/nor/§5a/ledd-1/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1982/12/17/86/nor/§3/ledd-4",
+      "sitat": "med mindre departementet bestemmer annet",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra Innkrevingsmyndighetens innkreving",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1982/12/17/86/nor/§5a/ledd-1/punkt-1",
+      "sitat": "Avgjørelser som gjelder forretninger som nevnt i kapittel 2, 3, 4 og 5 hos en domstol kan ankes til overordnet domstol",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": null,
+      "til": "a2",
+      "objekt": "avgjørelser om forretninger i kapittel 2, 3, 4 og 5 hos en domstol",
+      "polaritet": "positiv",
+      "avgrensning": "forretninger som nevnt i kapittel 2, 3, 4 og 5",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "anke"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1982/12/17/86/nor/§5a/ledd-1/punkt-1",
+      "sitat": "Avgjørelser truffet av Arbeidsretten kan ikke ankes",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "avgjørelser truffet av Arbeidsretten",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "anke"
+    }
+  ]
+}

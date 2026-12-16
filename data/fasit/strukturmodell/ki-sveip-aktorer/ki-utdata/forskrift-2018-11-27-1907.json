@@ -1,0 +1,111 @@
+{
+  "rettskilde": "Forskrift om opptak til Universitetet i Bergen",
+  "eli": "https://lovdata.no/eli/forskrift/2018/11/27/1907/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 16,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Klagenemnda ved Universitetet i Bergen",
+      "varianter": [
+        "klagenemnda ved Universitetet i Bergen"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/11/27/1907/nor/§7-7/ledd-4",
+        "https://lovdata.no/eli/forskrift/2018/11/27/1907/nor/§7-7/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Klagenemnda ved Universitetet i Bergen",
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Universitetet i Bergen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/11/27/1907/nor/§7-8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": "Universitetet i Bergen",
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "sentral opptakskomité",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/11/27/1907/nor/§7-8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/11/27/1907/nor/§7-7/ledd-4",
+      "sitat": "Klager som gjeld opptak etter universitets- og høyskoleloven § 3-6 andre og tredje ledd, blir handsama av Klagenemnda ved Universitetet i Bergen",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "klager etter universitets- og høyskoleloven § 3-6 andre og tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/11/27/1907/nor/§7-7/ledd-5",
+      "sitat": "Klage på enkeltvedtak i samband med opptak til studium som ikkje inngår i samordna opptak, blir handsama av klagenemnda ved Universitetet i Bergen",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "klage på enkeltvedtak i samband med opptak til studium som ikkje inngår i samordna opptak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2018/11/27/1907/nor/§7-8/ledd-1",
+      "sitat": "Ved behov kan Universitetet i Bergen utnemne ein sentral opptakskomité.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utnevning"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "rettskilde": "Forskrift om tilskudd til produksjon og formidling av audiovisuelle verk",
+  "eli": "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "tilskuddsforvalter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Klagenemnda for mediesaker (Medieklagenemnda)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Norsk filminstitutt",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§8/ledd-1",
+        "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§8/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Medieklagenemnda",
+      "varianter": [
+        "Klagenemnda for mediesaker (Medieklagenemnda)"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§8/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§6/ledd-1",
+      "sitat": "Departementet kan gi generelle pålegg til tilskuddsforvalter,",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "generelle pålegg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Generelle pålegg til tilskuddsforvalter; ikke instruksjon i enkeltsaker",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§6/ledd-1",
+      "sitat": "men kan ikke instruere tilskuddsforvalter i enkeltsaker.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "enkeltsaker",
+      "polaritet": "negativ",
+      "avgrensning": "i enkeltsaker",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§8/ledd-1",
+      "sitat": "Enkeltvedtak med hjemmel i denne forskriften kan påklages til Klagenemnda for mediesaker (Medieklagenemnda)",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "Enkeltvedtak med hjemmel i denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "Enkeltvedtak med hjemmel i denne forskriften",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§8/ledd-1",
+      "sitat": "Vedtak truffet av Norsk filminstitutt etter kunstnerisk vurdering ved konsulent, utvalg eller ekspertpanel kan ikke påklages når det gjelder det kunstneriske eller filmfaglige skjønn etter denne forskriften",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": "a4",
+      "objekt": "vedtak truffet av Norsk filminstitutt etter kunstnerisk vurdering",
+      "polaritet": "negativ",
+      "avgrensning": "kunstnerisk vurdering ved konsulent, utvalg eller ekspertpanel; det kunstneriske eller filmfaglige skjønn",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utelukker klageadgang for denne typen vedtak",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§8/ledd-2",
+      "sitat": "Søkere som får avslag som nevnt i første ledd andre punktum etter kunstnerisk vurdering ved konsulent, har krav på en ny og uavhengig kunstnerisk vurdering hos Norsk filminstitutt.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "ny og uavhengig kunstnerisk vurdering",
+      "polaritet": "positiv",
+      "avgrensning": "avslag etter kunstnerisk vurdering ved konsulent",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Norsk filminstitutt skal foreta en ny vurdering på forespørsel",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2016/10/07/1196/nor/§8/ledd-3",
+      "sitat": "Ved behandling av klager etter denne forskriften skal Medieklagenemnda bestå av medlemmer med filmfaglig, mediefaglig og juridisk kompetanse.",
+      "kategori": "organsammensetning",
+      "type": "settes_med",
+      "fra": "a5",
+      "til": null,
+      "objekt": "medlemmer med filmfaglig, mediefaglig og juridisk kompetanse",
+      "polaritet": "positiv",
+      "avgrensning": "ved behandling av klager etter denne forskriften",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Lov om årsregnskap m.v. (regnskapsloven)",
+  "eli": "https://lovdata.no/eli/lov/1998/07/17/56/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-4/ledd-1",
+      "sitat": "Krav som nevnt i § 8-3 innkreves av Innkrevingsmyndigheten",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "krav etter § 8-3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-4/ledd-1",
+      "sitat": "med mindre departementet bestemmer annet",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "unntak fra Innkrevingsmyndighetens innkreving etter § 8-3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Departementet har kompetanse til å beslutte at innkreving ikke skjer av Innkrevingsmyndigheten; dette er en beslutningskompetanse, ikke en normgivningskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

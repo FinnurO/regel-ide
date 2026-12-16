@@ -1,0 +1,145 @@
+{
+  "rettskilde": "Forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2010/04/29/634/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§1/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Havindustritilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§1/ledd-4/punkt-4",
+        "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§71/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§71/ledd-1",
+        "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§71/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§1/ledd-4",
+      "sitat": "kan relevante tekniske krav i Sjøfartsdirektoratets regelverk for flyttbare innretninger (rødboka) slik det lyder etter endringene i 2007 og senere endringer, legges til grunn med følgende presiseringer og begrensinger, jamfør rammeforskriften § 3",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "relevante tekniske krav i Sjøfartsdirektoratets regelverk for flyttbare innretninger (rødboka)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Sjøfartsdirektoratets regelverk legges til grunn; dette er en normgivningskompetanse utøvd av Sjøfartsdirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§1/ledd-4/punkt-4",
+      "sitat": "eventuelle unntak som er gitt av flaggstatsmyndigheten, skal vurderes og legges fram for Havindustritilsynet for vurdering dersom de har betydning for sikkerheten i petroleumsvirksomheten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "unntak gitt av flaggstatsmyndigheten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Havindustritilsynet skal vurdere unntakene; dette er en vurderings-/vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§71/ledd-1",
+      "sitat": "Merking av innretninger skal være i samsvar med Kystverkets bestemmelser.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "merking av innretninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kystverkets bestemmelser fastsetter krav til merking.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§71/ledd-3",
+      "sitat": "Alle sjømerker som legges ut i forbindelse med petroleumsvirksomheten skal være i samsvar med IALA-regler og av en type som er akseptert av Kystverket for slik merking.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "sjømerker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2010/04/29/634/nor/§71/ledd-3",
+      "sitat": "Ved plassering av ankerfester utenfor sikkerhetssonen kan Havindustritilsynet forlange slike merket med gule ankerbøyer med gul refleks, eventuelt med gult blinkende lys.",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "merking av ankerfester",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Havindustritilsynet kan forlange slik merking; dette er et pålegg.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

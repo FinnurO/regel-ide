@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift til stiftelsesloven mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2004/12/21/1793/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Stiftelsestilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2004/12/21/1793/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Lotteri- og stiftelsestilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2004/12/21/1793/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2004/12/21/1793/nor/§1/ledd-1",
+      "sitat": "Stiftelsestilsynet har de oppgaver som følger av stiftelsesloven § 7 og samvirkelova § 103 andre ledd, § 120 andre ledd, § 135 sjette ledd og § 146 andre ledd.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "oppgaver etter stiftelsesloven § 7 og samvirkelova § 103 andre ledd, § 120 andre ledd, § 135 sjette ledd og § 146 andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Oppgavene er definert i andre lover, så dette er oppgavetildeling.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2004/12/21/1793/nor/§1/ledd-1",
+      "sitat": "Stiftelsestilsynets kompetanse etter disse lovene legges til Lotteri- og stiftelsestilsynet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "kompetanse etter stiftelsesloven § 7 og samvirkelova § 103 andre ledd, § 120 andre ledd, § 135 sjette ledd og § 146 andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kompetansen legges til Lotteri- og stiftelsestilsynet, noe som er en overføring av myndighet fra Stiftelsestilsynet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

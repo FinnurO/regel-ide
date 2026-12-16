@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Vedtak om opprettelse av Petroleumstilsynet.",
+  "eli": "https://lovdata.no/eli/forskrift/2003/12/19/1592/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Petroleumstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/12/19/1592/nor/punkt-2",
+        "https://lovdata.no/eli/forskrift/2003/12/19/1592/nor/punkt-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "HMS-myndighetene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/12/19/1592/nor/punkt-2",
+        "https://lovdata.no/eli/forskrift/2003/12/19/1592/nor/punkt-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/12/19/1592/nor/punkt-2",
+      "sitat": "samt ivareta oppgaven som koordinerende myndighet for HMS-myndighetene for petroleumsvirksomheten på norsk kontinentalsokkel",
+      "kategori": "oppgave",
+      "type": "samordningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "koordinerende myndighet for HMS-myndighetene",
+      "polaritet": "positiv",
+      "avgrensning": "petroleumsvirksomhet på norsk kontinentalsokkel",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2003/12/19/1592/nor/punkt-3",
+      "sitat": "samt ivareta oppgaven som koordinerende myndighet for HMS-myndighetene for den samlede virksomheten ved petroleumsanleggene på Kårstø, Kollsnes, Sture, Tjeldbergodden, Mongstad, Melkøya og Slagentangen",
+      "kategori": "oppgave",
+      "type": "samordningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "koordinerende myndighet for HMS-myndighetene",
+      "polaritet": "positiv",
+      "avgrensning": "Kårstø, Kollsnes, Sture, Tjeldbergodden, Mongstad, Melkøya og Slagentangen",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

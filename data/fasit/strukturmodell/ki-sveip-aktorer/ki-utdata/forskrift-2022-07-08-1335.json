@@ -1,0 +1,128 @@
+{
+  "rettskilde": "Forskrift om særskilte kompensasjonsordninger mv. etter avvikling av hold av pelsdyr",
+  "eli": "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor/§6/ledd-1",
+      "sitat": "søknadsskjema fastsatt av Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknadsskjema",
+      "polaritet": "positiv",
+      "avgrensning": "søknad om kompensasjon etter § 3 og § 4",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor/§7/ledd-1",
+      "sitat": "Landbruksdirektoratet administrerer ordningene etter denne forskriften",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "administrering av ordningene etter denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor/§7/ledd-1",
+      "sitat": "Vedtak om kompensasjon etter denne forskriften fattes av statsforvalteren",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "vedtak om kompensasjon etter denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor/§7/ledd-1",
+      "sitat": "Gjenbruksverdi etter § 5 beregnes av Landbruksdirektoratet",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "beregning av gjenbruksverdi etter § 5",
+      "polaritet": "positiv",
+      "avgrensning": "i forbindelse med utarbeidelse av tilbud om erstatning etter lov om forbud mot hold av pelsdyr § 3",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2022/07/08/1335/nor/§8/ledd-1",
+      "sitat": "plikter å gi alle opplysninger som statsforvalteren og Landbruksdirektoratet finner nødvendig",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": null,
+      "objekt": "opplysninger for å forvalte ordningene og gjennomføre kontroll",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Statsforvalteren er mottaker av opplysninger, men plikten ligger hos den som krever erstatning, ikke hos statsforvalteren; utsagnet er derfor ikke relevant for struktur",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

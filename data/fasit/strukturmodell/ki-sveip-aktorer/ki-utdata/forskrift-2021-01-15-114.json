@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av myndighet etter lakse- og innlandsfiskloven § 25 andre og tredje ledd til Miljødirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2021/01/15/114/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/01/15/114/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/01/15/114/nor/ledd-1",
+      "sitat": "Myndighet etter lakse- og innlandsfiskloven § 25 annet ledd tredje og fjerde punktum, samt etter § 25 tredje ledd, overføres med dette til Miljødirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": null,
+      "til": "a1",
+      "objekt": "Myndighet etter lakse- og innlandsfiskloven § 25 annet ledd tredje og fjerde punktum, samt etter § 25 tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": "sakstype: lakse- og innlandsfiskloven § 25 annet ledd tredje og fjerde punktum, samt etter § 25 tredje ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Overføring av myndighet, men kilden (delegeringsvedtaket) er utenfor korpus; avsender ikke angitt i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

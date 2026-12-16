@@ -1,0 +1,92 @@
+{
+  "rettskilde": "Forskrift om kompensasjon for utgifter, merarbeid og økonomiske tap som reineiere påføres som følge av tiltak mot radioaktivitet i reinkjøtt",
+  "eli": "https://lovdata.no/eli/forskrift/2015/07/01/814/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/07/01/814/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/07/01/814/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/07/01/814/nor/§9/ledd-1",
+      "sitat": "Statsforvalteren godkjenner og attesterer alle krav om kompensasjoner",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "alle krav om kompensasjoner etter at dyrene er levert offentlig slakteri og godkjent for omsetning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/07/01/814/nor/§9/ledd-1",
+      "sitat": "Landbruksdirektoratet anviser kompensasjonene til utbetaling",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "kompensasjonene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2015/07/01/814/nor/§9/ledd-1",
+      "sitat": "For fôring kan inntil 60 % av den beregnede kompensasjonen utbetales",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "inntil 60 % av den beregnede kompensasjonen for fôring",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet gir en generell adgang til å utbetale deler av kompensasjonen ved fôring, men angir ikke hvem som har kompetansen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

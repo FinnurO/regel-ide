@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om anvendelse av lov 15. desember 1950 nr. 7 om særlige rådgjerder under krig, krigsfare og liknende forhold for Svalbard",
+  "eli": "https://lovdata.no/eli/forskrift/2023/12/01/1943/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sysselmesteren på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/12/01/1943/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/12/01/1943/nor/§2/ledd-1",
+      "sitat": "Sysselmesteren på Svalbard har samme myndighet som statsforvalteren.",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "samme myndighet som statsforvalteren",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet gir Sysselmesteren samme myndighet som statsforvalteren, men spesifiserer ikke typen. Siden teksten ikke definerer myndighetens art, brukes 'ukjent'.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "rettskilde": "Forskrift om klagebehandling av vedtak fattet av Norsk akkreditering",
+  "eli": "https://lovdata.no/eli/forskrift/2019/12/18/2175/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norsk akkreditering",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/12/18/2175/nor/§1/ledd-2",
+        "https://lovdata.no/eli/forskrift/2019/12/18/2175/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "klageutvalg",
+      "varianter": [
+        "Klageutvalget",
+        "Utvalget",
+        "utvalget"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/12/18/2175/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "medlem",
+      "varianter": [
+        "medlemmer"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/12/18/2175/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/12/18/2175/nor/§1/ledd-2",
+      "sitat": "som avgjør om vedtaket skal endres eller opprettholdes",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "om vedtaket skal endres eller opprettholdes",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2019/12/18/2175/nor/§2/ledd-1",
+      "sitat": "som alle oppnevnes av Norsk akkreditering",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "leder, nestleder og ett medlem",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2019/12/18/2175/nor/§2/ledd-1",
+      "sitat": "Et medlem kan oppnevnes på nytt etter utløpet av treårsperioden",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "oppnevnes på nytt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Implisitt at Norsk akkreditering kan oppnevne på nytt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2019/12/18/2175/nor/§2/ledd-1",
+      "sitat": "Utvalgets medlemmer kan ikke være ansatt i Norsk akkreditering",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a2",
+      "til": null,
+      "objekt": "medlemmer kan ikke være ansatt i Norsk akkreditering",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Begrensning på medlemmers ansettelsesforhold, ikke en kompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

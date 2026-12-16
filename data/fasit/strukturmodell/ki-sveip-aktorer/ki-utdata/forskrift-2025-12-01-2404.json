@@ -1,0 +1,150 @@
+{
+  "rettskilde": "Forskrift om taksering av formues-, inntekts og fradragsposter mv. som må fastsettes ved skjønn til bruk ved fastsettingen for 2025",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§3-1-1/ledd-3",
+        "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§4-5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§4-6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§4-11/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§5-2/ledd-3"
+      ],
+      "antall_forekomster": 6,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruks- og matdepartementets",
+      "varianter": [
+        "Landbruks- og matdepartementet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§5-2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§3-1-1/ledd-3",
+      "sitat": "Generell revisjon av de skattemessige formuesverdiene skal skje når Skattedirektoratet bestemmer.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "generell revisjon av skattemessige formuesverdier",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Bestemmelsesrett om når revisjon skjer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§4-5/ledd-1",
+      "sitat": "I hver sone fastsetter Skattedirektoratet en beregnet gjennomsnittspris.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "beregnet gjennomsnittspris per prissone",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§4-6/ledd-1",
+      "sitat": "I hver sone fastsetter Skattedirektoratet en gjennomsnittskostnad (kostnadssjablong)",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gjennomsnittskostnad per kostnadssone",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§4-11/ledd-1",
+      "sitat": "Generelle revisjoner av skogens formuesverdi skal skje når Skattedirektoratet bestemmer det.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "generelle revisjoner av skogens formuesverdi",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Bestemmelsesrett om når revisjon skjer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§5-2/ledd-3",
+      "sitat": "Skattedirektoratet fastsetter hvert år etter at Landbruks- og matdepartementets uttalelse er innhentet, de enhetspriser som skal nyttes for nye dyr",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "enhetspriser for nye dyr",
+      "polaritet": "positiv",
+      "avgrensning": "etter at Landbruks- og matdepartementets uttalelse er innhentet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/01/2404/nor/§5-2/ledd-3",
+      "sitat": "etter at Landbruks- og matdepartementets uttalelse er innhentet",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Skattedirektoratet skal innhente uttalelse fra Landbruks- og matdepartementet før fastsetting.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

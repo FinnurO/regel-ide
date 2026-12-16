@@ -1,0 +1,110 @@
+{
+  "rettskilde": "Lov om skadeserstatning (skadeserstatningsloven)",
+  "eli": "https://lovdata.no/eli/lov/1969/06/13/26/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "tingretten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1969/06/13/26/nor/§3-10/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "den dømmende rett",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1969/06/13/26/nor/§3-10/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Pasientskadenemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1969/06/13/26/nor/§3-10/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1969/06/13/26/nor/§3-10/ledd-3",
+      "sitat": "Avgjørelse etter denne paragraf treffes ved kjennelse av tingretten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Avgjørelse etter denne paragraf",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1969/06/13/26/nor/§3-10/ledd-3",
+      "sitat": "med mindre spørsmålet bringes inn for den dømmende rett eller Pasientskadenemnda til avgjørelse i samband med avgjørelsen av erstatningskravet eller ved kjennelse forut for dette",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "spørsmålet om avgjørelse etter denne paragraf, i samband med avgjørelsen av erstatningskravet",
+      "polaritet": "positiv",
+      "avgrensning": "betinget av at spørsmålet bringes inn i samband med avgjørelsen av erstatningskravet eller ved kjennelse forut for dette",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Unntak fra tingrettens kompetanse; den dømmende rett har overprøvingskompetanse i saken.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1969/06/13/26/nor/§3-10/ledd-3",
+      "sitat": "med mindre spørsmålet bringes inn for den dømmende rett eller Pasientskadenemnda til avgjørelse",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "spørsmålet om avgjørelse etter denne paragraf, i samband med avgjørelsen av erstatningskravet",
+      "polaritet": "positiv",
+      "avgrensning": "betinget av at spørsmålet bringes inn i samband med avgjørelsen av erstatningskravet",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Unntak fra tingrettens kompetanse; Pasientskadenemnda treffer vedtak i slike saker.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

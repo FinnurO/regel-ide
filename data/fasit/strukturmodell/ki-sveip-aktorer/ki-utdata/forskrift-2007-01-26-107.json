@@ -1,0 +1,119 @@
+{
+  "rettskilde": "Forskrift om rammer for delegering mellom stat og kommune om oppgaveutførelsen i de felles lokale kontorene i arbeids- og velferdsforvaltningen.",
+  "eli": "https://lovdata.no/eli/forskrift/2007/01/26/107/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [
+        "direktoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§5/ledd-3",
+        "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§5/ledd-4"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "en leder som har felles administrativt ansvar og som er kommunalt ansatt i det felles lokale kontoret",
+      "varianter": [
+        "kommunalt ansatt leder av det felles lokale kontoret"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§5/ledd-3",
+        "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§5/ledd-4"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§2/ledd-1",
+      "sitat": "kan direktoratet eller det organet som direktoratet bestemmer helt eller delvis delegere til en leder som har felles administrativt ansvar og som er kommunalt ansatt i det felles lokale kontoret",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Oppgaver på statsetatens myndighetsområde som er lagt til Arbeids- og velferdsdirektoratet, jf. loven § 4 og § 5",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§4/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet kan legge utøvende deler av behandlingsansvaret etter personvernforordningen (GDPR) artikkel 4 nr. 7 til en kommunalt ansatt leder av det felles lokale kontoret",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "utøvende deler av behandlingsansvaret etter personvernforordningen (GDPR) artikkel 4 nr. 7",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§5/ledd-3",
+      "sitat": "skal rapportere til Arbeids- og velferdsdirektoratet eller det organet direktoratet bestemmer i tråd med fastsatte retningslinjer for slik rapportering",
+      "kategori": "relasjon",
+      "type": "rapporterer_til",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "har ansvar for statlige oppgaver",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2007/01/26/107/nor/§5/ledd-4",
+      "sitat": "skal rapportere til Arbeids- og velferdsdirektoratet eller det organet direktoratet bestemmer ved behov for tilførsel av personell",
+      "kategori": "relasjon",
+      "type": "rapporterer_til",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "har ansvar for statlige oppgaver og ved behov for tilførsel av personell",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

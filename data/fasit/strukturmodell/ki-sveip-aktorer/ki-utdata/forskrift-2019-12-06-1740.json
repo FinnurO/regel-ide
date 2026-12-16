@@ -1,0 +1,126 @@
+{
+  "rettskilde": "Organisasjonsplan for redningstjenesten",
+  "eli": "https://lovdata.no/eli/forskrift/2019/12/06/1740/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 32,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Hovedredningssentralen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-2/rom-2-7/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "lokale redningssentraler",
+      "varianter": [
+        "lokal redningssentral",
+        "lokale redningssentralene"
+      ],
+      "eid_eksempler": [
+        "kap-2/rom-2-7/ledd-1",
+        "kap-3/rom-3-1/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-2/rom-2-7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Hovedredningssentralens avdelinger",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-3/rom-3-1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-2/rom-2-7/ledd-1",
+      "sitat": "Hovedredningssentralen skal jevnlig føre tilsyn med lokale redningssentraler",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "lokale redningssentraler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-2/rom-2-7/ledd-1",
+      "sitat": "etter nærmere instruks fra Justis- og beredskapsdepartementet.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "tilsynet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-3/rom-3-1/ledd-2",
+      "sitat": "Hovedredningssentralens avdelinger kan om nødvendig overta ledelses- og koordineringsansvaret fra en lokal redningssentral under en redningsaksjon.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a4",
+      "til": "a2",
+      "objekt": "ledelses- og koordineringsansvaret",
+      "polaritet": "positiv",
+      "avgrensning": "om nødvendig, under en redningsaksjon",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

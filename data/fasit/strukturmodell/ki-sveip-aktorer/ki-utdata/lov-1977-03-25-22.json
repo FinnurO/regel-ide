@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Lov om overføring av straffeforfølging fra eller til annet europeisk land",
+  "eli": "https://lovdata.no/eli/lov/1977/03/25/22/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Riksadvokaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1977/03/25/22/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1977/03/25/22/nor/§2/ledd-1",
+      "sitat": "Vedtak i samsvar med artiklene 6-12 i konvensjonen om overføring av straffeforfølging til en fremmed stat og avgjørelse av en anmodning fra en fremmed stat om overføring av straffeforfølging til Norge hører under Riksadvokaten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak i samsvar med artiklene 6-12 i konvensjonen om overføring av straffeforfølging til en fremmed stat og avgjørelse av en anmodning fra en fremmed stat om overføring av straffeforfølging til Norge",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1977/03/25/22/nor/§2/ledd-1",
+      "sitat": "Det samme gjelder vedtak i samsvar med artiklene 31 og 32 i konvensjonen om at straffeforfølging skal finne sted i Norge eller en fremmed stat.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak i samsvar med artiklene 31 og 32 i konvensjonen om at straffeforfølging skal finne sted i Norge eller en fremmed stat",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

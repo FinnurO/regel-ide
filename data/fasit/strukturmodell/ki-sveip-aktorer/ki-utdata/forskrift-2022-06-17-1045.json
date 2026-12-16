@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2022/06/17/1045/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Ansatte i Arbeidstilsynet, Arbeids- og velferdsetaten, Skatteetaten, Tolletaten og politiet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/06/17/1045/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Ansatte i offentlige organer nevnt i § 3 første ledd som deltar i et etablert a-krimsamarbeid",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/06/17/1045/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/06/17/1045/nor/§4/ledd-2",
+      "sitat": "Ansatte i Arbeidstilsynet, Arbeids- og velferdsetaten, Skatteetaten, Tolletaten og politiet skal gis tilgang til det felles IKT-systemet",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": null,
+      "til": "a1",
+      "objekt": "tilgang til felles IKT-system",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Tilgangsrett, ikke en myndighet til å binde andre.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/06/17/1045/nor/§4/ledd-2",
+      "sitat": "Ansatte i offentlige organer nevnt i § 3 første ledd som deltar i et etablert a-krimsamarbeid, kan også gis tilgang til systemet",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": null,
+      "til": "a2",
+      "objekt": "tilgang til felles IKT-system",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2022/06/17/1045/nor/§8/ledd-1",
+      "sitat": "Det skal utpekes et kontaktpunkt for de registrerte.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "kontaktpunkt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Hvem som utpeker er ikke angitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking"
+    }
+  ]
+}

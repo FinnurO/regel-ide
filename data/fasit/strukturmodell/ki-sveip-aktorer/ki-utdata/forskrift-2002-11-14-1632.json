@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Vedtak om utvidelse av forskrifter til å gjelde for Svalbard.",
+  "eli": "https://lovdata.no/eli/forskrift/2002/11/14/1632/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/11/14/1632/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2002/11/14/1632/nor/ledd-1",
+      "sitat": "Direktoratet for arbeidstilsynet fastsatte 14. november 2002 at følgende forskrifter gjøres gjeldende for Svalbard",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "følgende forskrifter gjøres gjeldende for Svalbard",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Selve forskriftene er ikke i korpus; utsagnet fastslår at direktoratet har kompetanse til å gjøre forskrifter gjeldende for Svalbard.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

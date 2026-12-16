@@ -1,0 +1,279 @@
+{
+  "rettskilde": "Forskrift om inn- og utførsel av varer (vareførselsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 12,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§4-8-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "tollmyndighetene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§6-12-1/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Norges Bank",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§6-12-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Tolletaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§7-9-1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§7-9-2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "tollmyndighetenes",
+      "varianter": [
+        "tollmyndighetene"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§7-11-1/ledd-2/punkt-6",
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§8-9-1/ledd-1/punkt-6"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "politi",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§7-11-1/ledd-2/punkt-6",
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§8-9-1/ledd-1/punkt-6"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§7-11-1/ledd-2/punkt-6",
+        "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§8-9-1/ledd-1/punkt-6"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§4-8-1/ledd-1",
+      "sitat": "foretak som har tillatelse fra Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "innenlandsk bearbeiding av landbruksvare",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§6-12-1/ledd-1",
+      "sitat": "fastsetter tollmyndighetene annenhver tirsdag omregningskurser",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "omregningskurser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§6-12-1/ledd-1",
+      "sitat": "For øvrige valutaer skal det ved fastsettelse av tollverdi benyttes Norges Banks daglige markedskurser",
+      "kategori": "relasjon",
+      "type": "annet:benytter",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "Norges Banks daglige markedskurser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§7-9-1/ledd-1",
+      "sitat": "Ekspedisjonsstedenes åpningstid og beliggenhet fastsettes av Tolletaten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "ekspedisjonsstedenes åpningstid og beliggenhet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§7-9-2/ledd-1",
+      "sitat": "Gebyr beregnes på grunnlag av de timesatser som er fastsatt av Tolletaten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "timesatser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§7-11-1/ledd-2/punkt-6",
+      "sitat": "til politi, påtalemyndighet eller skattemyndighet i forbindelse med samarbeid",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a5",
+      "til": "a6",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "samarbeid med sikte på å bekjempe, hindre og undersøke overtredelser av lovgivningen om inn- og utførsel av varer og tollavgift",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§7-11-1/ledd-2/punkt-6",
+      "sitat": "kan opplysninger også gis til Direktoratet for samfunnssikkerhet og beredskap.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a5",
+      "til": "a7",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "utenfor tollmyndighetenes forvaltningsområde",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§8-9-1/ledd-1/punkt-6",
+      "sitat": "til politi, påtalemyndighet eller skattemyndighet i forbindelse med samarbeid",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a5",
+      "til": "a6",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "samarbeid med sikte på å bekjempe, hindre og undersøke overtredelser av lovgivningen om inn- og utførsel av varer og tollavgift",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u9",
+      "eid": "https://lovdata.no/eli/forskrift/2022/10/27/1901/nor/§8-9-1/ledd-1/punkt-6",
+      "sitat": "kan opplysninger også gis til Direktoratet for samfunnssikkerhet og beredskap.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a5",
+      "til": "a7",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "utenfor tollmyndighetenes forvaltningsområde",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    }
+  ]
+}

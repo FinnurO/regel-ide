@@ -1,0 +1,160 @@
+{
+  "rettskilde": "Forskrift om risikostyring og internkontroll",
+  "eli": "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§3/ledd-1/punkt-5",
+        "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§5/ledd-2",
+        "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§8/ledd-3"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "virksomheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§3/ledd-1/punkt-5",
+        "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§5/ledd-2",
+        "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§8/ledd-3"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "styret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§3/ledd-1/punkt-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "administrasjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§3/ledd-1/punkt-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§3/ledd-1/punkt-5",
+      "sitat": "pålegg fra Finanstilsynet",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "risikostyring og internkontroll",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Finanstilsynet kan gi pålegg, men det er uklart om dette er et strukturelt utsagn om kompetanse eller bare en henvisning til annet regelverk. Sikkerheten settes lav fordi teksten ikke direkte tildeler myndighet, men bare refererer til eksisterende pålegg.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§3/ledd-1/punkt-5",
+      "sitat": "retningslinjer gitt av styret til administrasjonen",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "risikostyring og internkontroll",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Styret har retningslinjer til administrasjonen, noe som indikerer en instruksjonskompetanse, men det er ikke helt eksplisitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§5/ledd-2",
+      "sitat": "Avtalen skal sikre at Finanstilsynet gis tilgang til opplysninger fra og tilsyn med virksomheten",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "virksomheten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Finanstilsynets tilsynskompetanse er sikret gjennom avtale, men avtalen er ikke en lovfestet kompetanse direkte.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§5/ledd-2",
+      "sitat": "Avtalen skal sikre at Finanstilsynet gis tilgang til opplysninger fra",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Tilgang til opplysninger indikerer en form for tilgangs- eller innsynsrett, men det er uklart om dette er en vedtakskompetanse. Sikkerheten settes lav.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2008/09/22/1080/nor/§8/ledd-3",
+      "sitat": "Dokumentasjonen skal oppbevares i minst tre år, og være tilgjengelig for Finanstilsynet",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "dokumentasjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Tilgjengelighet for Finanstilsynet indikerer en tilsynskompetanse, men det er uklart om dette bare er en plikt for virksomheten. Sikkerheten settes lav.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

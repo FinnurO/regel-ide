@@ -1,0 +1,108 @@
+{
+  "rettskilde": "Delegering av myndighet til Sjøfartsdirektoratet etter sjømannsloven.",
+  "eli": "https://lovdata.no/eli/forskrift/1988/12/27/4321/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1988/12/27/4321/nor/ledd-2",
+        "https://lovdata.no/eli/forskrift/1988/12/27/4321/nor/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "lokale kontorer i arbeids- og velferdsforvaltningen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1988/12/27/4321/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "norske utenriksstasjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1988/12/27/4321/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1988/12/27/4321/nor/ledd-2",
+      "sitat": "Videre gis Sjøfartsdirektoratet myndighet til å bemyndige lokale kontorer i arbeids- og velferdsforvaltningen og norske utenriksstasjoner til å treffe beslutninger etter de ovennevnte bestemmelser.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "lokale kontorer i arbeids- og velferdsforvaltningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Sjøfartsdirektoratet kan bemyndige lokale kontorer i arbeids- og velferdsforvaltningen til å treffe beslutninger.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1988/12/27/4321/nor/ledd-2",
+      "sitat": "Videre gis Sjøfartsdirektoratet myndighet til å bemyndige lokale kontorer i arbeids- og velferdsforvaltningen og norske utenriksstasjoner til å treffe beslutninger etter de ovennevnte bestemmelser.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "norske utenriksstasjoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Sjøfartsdirektoratet kan bemyndige norske utenriksstasjoner til å treffe beslutninger.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1988/12/27/4321/nor/ledd-3",
+      "sitat": "Hyretilgodehavender til sjømenn som ulovlig har gått fra tjenesten skal sendes Sjøfartsdirektoratet, jf. sjømannsloven § 22 femte ledd første punktum.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "hyretilgodehavender til sjømenn som ulovlig har gått fra tjenesten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Hyretilgodehavender skal sendes til Sjøfartsdirektoratet; underforstått plikt for noen å sende.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

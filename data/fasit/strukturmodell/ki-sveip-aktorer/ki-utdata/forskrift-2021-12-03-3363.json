@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Instruks om endring i enkelte instrukser som følge av endret navn på Sysselmannen m.m.",
+  "eli": "https://lovdata.no/eli/forskrift/2021/12/03/3363/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "aktuell redningssentral",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-IV/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Den lokale redningssentralen på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-IV/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-IV/ledd-4",
+      "sitat": "eventuelt andre områder etter pålegg fra aktuell redningssentral",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "utvidelse av ansvarsområde",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "'pålegg fra aktuell redningssentral' innebærer at redningssentralen kan instruere om å utvide området.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

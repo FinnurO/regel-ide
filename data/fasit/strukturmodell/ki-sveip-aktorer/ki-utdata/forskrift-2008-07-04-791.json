@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om merking av rein utenfor det samiske reinbeiteområdet",
+  "eli": "https://lovdata.no/eli/forskrift/2008/07/04/791/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Staten v/Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/07/04/791/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/07/04/791/nor/§3/ledd-1",
+      "sitat": "Rein født tidligere år og som etter 31. mai finnes uten lovlig merke, skal slaktes og utbyttet av salget overføres Staten v/Landbruksdirektoratet.",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utbyttet av salget",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Overføring til Staten v/Landbruksdirektoratet er en betalingsplikt fra en uspesifisert betaler til aktøren.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

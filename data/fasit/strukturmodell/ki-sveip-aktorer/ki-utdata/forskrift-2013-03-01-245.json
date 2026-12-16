@@ -1,0 +1,123 @@
+{
+  "rettskilde": "Overgangsreglar til lov 22. juni 2012 nr. 58 om Patentstyret og Klagenemnda for industrielle rettar",
+  "eli": "https://lovdata.no/eli/forskrift/2013/03/01/245/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Patentstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/03/01/245/nor/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Klagenemnda for industrielle rettar",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/03/01/245/nor/ledd-3",
+        "https://lovdata.no/eli/forskrift/2013/03/01/245/nor/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Patentstyrets andre avdeling",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/03/01/245/nor/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "leiaren i Klagenemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/03/01/245/nor/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/03/01/245/nor/ledd-3",
+      "sitat": "Patentstyret og Klagenemnda for industrielle rettar ikkje kan instruerast når det gjeld handteringa av søksmål mot deira avgjerder i saker etter lovgivinga om industrielle rettar",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "handteringa av søksmål mot deira avgjerder i saker etter lovgivinga om industrielle rettar",
+      "polaritet": "negativ",
+      "avgrensning": "gjeld berre for søksmål der stemning blir fremja 1. april 2013 eller seinare",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forbudet mot instruksjon gjelder begge organene, men utsagnet er et felles forbud mot instruksjon fra enhver overordnet myndighet. 'fra' settes til Patentstyret og 'til' til Klagenemnda for å dekke begge; egentlig er det en negativ instruksjonskompetanse for enhver overordnet, men teksten angir ikke instruktøren.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2013/03/01/245/nor/ledd-5",
+      "sitat": "Klagenemnda for industrielle rettar tek over alle saker frå Patentstyrets andre avdeling frå 1. april 2013",
+      "kategori": "relasjon",
+      "type": "etterfolger",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "alle saker frå 1. april 2013",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klagenemnda overtar sakene fra Patentstyrets andre avdeling, dvs. etterfølger i funksjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2013/03/01/245/nor/ledd-5",
+      "sitat": "I den grad det er nødvendig, fordeler leiaren i Klagenemnda på nytt ikkje avslutta klagesaker etter føresegnene i patentstyrelova § 4.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "fordeling av ikkje avslutta klagesaker etter patentstyrelova § 4",
+      "polaritet": "positiv",
+      "avgrensning": "I den grad det er nødvendig",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

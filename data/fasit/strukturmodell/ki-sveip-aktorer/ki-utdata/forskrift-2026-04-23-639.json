@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om kartleggingsfisket etter torsk i fiskerisonen ved Jan Mayen i 2026",
+  "eli": "https://lovdata.no/eli/forskrift/2026/04/23/639/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Havforskningsinstituttet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/04/23/639/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/04/23/639/nor/§6/ledd-1",
+      "sitat": "retningslinjer, herunder krav om prøvetaking, som utarbeides av Havforskningsinstituttet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "retningslinjer for fisket, herunder krav om prøvetaking",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Havforskningsinstituttet utarbeider retningslinjer som fisket skal gjennomføres i henhold til",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

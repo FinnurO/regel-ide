@@ -1,0 +1,127 @@
+{
+  "rettskilde": "Vedtak etter merverdiavgiftsloven § 19-3 om videreføring av fritak fra plikten til å beregne merverdiavgift for Fellesforbundets målekontorer",
+  "eli": "https://lovdata.no/eli/forskrift/2010/05/27/729/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/05/27/729/nor/ledd-5",
+        "https://lovdata.no/eli/forskrift/2010/05/27/729/nor/ledd-6",
+        "https://lovdata.no/eli/forskrift/2010/05/27/729/nor/ledd-7"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/05/27/729/nor/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Fellesforbundets oppmålingskontorer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/05/27/729/nor/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2010/05/27/729/nor/ledd-5",
+      "sitat": "Søknaden er en søknad om videreføring av eksisterende/tilsvarende fritak som tidligere er innvilget av Finansdepartementet, og Skattedirektoratet har derfor myndighet til å treffe vedtak i saken.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak i saken",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2010/05/27/729/nor/ledd-6",
+      "sitat": "myndigheten til å treffe vedtak er ved Finansdepartementets delegeringsvedtak 23. september 2009 nr. 1214 delegert til Skattedirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "myndigheten til å treffe vedtak",
+      "polaritet": "positiv",
+      "avgrensning": "delegeringsvedtak 23. september 2009 nr. 1214",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2010/05/27/729/nor/ledd-6",
+      "sitat": "Skattedirektoratet er blant annet gitt myndighet til å innvilge og avslå alle søknader om videreføring av tidligere gitt enkeltvedtak.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "alle søknader om videreføring av tidligere gitt enkeltvedtak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2010/05/27/729/nor/ledd-7",
+      "sitat": "Skattedirektoratet finner i medhold av merverdiavgiftsloven § 19-3 første ledd inntil videre å kunne frita Fellesforbundets oppmålingskontorer fra plikten til å beregne merverdiavgift",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "fritak fra plikten til å beregne merverdiavgift",
+      "polaritet": "positiv",
+      "avgrensning": "inntil videre",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

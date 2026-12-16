@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Bevilgningsreglementet",
+  "eli": "https://lovdata.no/eli/forskrift/2005/05/26/876/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Stortinget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/05/26/876/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statskassens",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/05/26/876/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/05/26/876/nor/§14/ledd-1",
+      "sitat": "bare benyttes i samsvar med gitte bevilgninger eller særlig samtykke fra Stortinget",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "benyttelse av Statsskassens kontantbeholdning",
+      "polaritet": "positiv",
+      "avgrensning": "særlig samtykke",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

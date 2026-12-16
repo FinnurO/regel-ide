@@ -1,0 +1,115 @@
+{
+  "rettskilde": "Forskrift om sikkerhetsstyringssystem for norske skip og flyttbare innretninger",
+  "eli": "https://lovdata.no/eli/forskrift/2014/09/05/1191/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/09/05/1191/nor/§4/ledd-5",
+        "https://lovdata.no/eli/forskrift/2014/09/05/1191/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2014/09/05/1191/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "godkjent klasseselskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/09/05/1191/nor/§4/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/09/05/1191/nor/§4/ledd-5",
+      "sitat": "Sjøfartsdirektoratet eller godkjent klasseselskap kan ved behov utføre ytterligere revisjoner av sikkerhetsstyringssystemet.",
+      "kategori": "kompetanse",
+      "type": "revisjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "sikkerhetsstyringssystemet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Sjøfartsdirektoratet har revisjonskompetanse; klasseselskapet har også den, men er samlet i samme utsagn.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2014/09/05/1191/nor/§4/ledd-5",
+      "sitat": "Sjøfartsdirektoratet eller godkjent klasseselskap kan ved behov utføre ytterligere revisjoner av sikkerhetsstyringssystemet.",
+      "kategori": "kompetanse",
+      "type": "revisjonskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "sikkerhetsstyringssystemet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2014/09/05/1191/nor/§5/ledd-1",
+      "sitat": "Sjøfartsdirektoratet kan unnta et fiskefartøy eller en flyttbar innretning som ikke er boreplattform fra ett eller flere av kravene i forskriften",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra krav i forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2014/09/05/1191/nor/§6/ledd-1",
+      "sitat": "Sjøfartsdirektoratet kan forlenge midlertidig sertifikat for fiskefartøy eller flyttbar innretning som ikke er boreplattform over flere perioder enn det som følger av ISM-normen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forlengelse av midlertidig sertifikat",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

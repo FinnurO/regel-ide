@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av myndighet til å begjære påtale til Statens kartverk etter straffeloven § 79 fjerde ledd",
+  "eli": "https://lovdata.no/eli/forskrift/2014/04/11/541/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljøverndepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-II/ledd-1",
+      "sitat": "Miljøverndepartementets vedtak 3. september 2012 nr. 850 om delegering av myndighet til å begjære påtale til Statens kartverk etter straffeloven § 79 fjerde ledd, oppheves.",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak 3. september 2012 nr. 850 om delegering av myndighet til å begjære påtale til Statens kartverk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelse av et delegeringsvedtak; dette avvikler tidligere delegert myndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

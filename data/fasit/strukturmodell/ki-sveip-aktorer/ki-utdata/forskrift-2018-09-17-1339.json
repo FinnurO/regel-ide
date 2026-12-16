@@ -1,0 +1,97 @@
+{
+  "rettskilde": "Forskrift om tilleggskrav for ervervsmessige luftfartsoperasjoner på kortbanelufthavner",
+  "eli": "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor/§11/ledd-1",
+        "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor/§11/ledd-2",
+        "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "luftfartsoperatør",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor/§11/ledd-1",
+        "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor/§11/ledd-2",
+        "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor/§11/ledd-1",
+      "sitat": "må det foreligge en godkjenning fra Luftfartstilsynet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "godkjenning for luftfartsoperasjoner på kortbanelufthavn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor/§11/ledd-2",
+      "sitat": "Luftfartstilsynet skal utstede godkjenning dersom kravene i denne forskriften etter en konkret helhetsvurdering anses oppfylt",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "godkjenning for luftfartsoperasjoner på kortbanelufthavn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2018/09/17/1339/nor/§12/ledd-1",
+      "sitat": "kan Luftfartstilsynet begrense, midlertidig oppheve og tilbakekalle luftfartsoperatørens godkjenning",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "godkjenning til å utføre luftfartsoperasjoner på kortbanelufthavner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    }
+  ]
+}

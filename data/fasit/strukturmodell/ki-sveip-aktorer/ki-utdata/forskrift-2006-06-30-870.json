@@ -1,0 +1,133 @@
+{
+  "rettskilde": "Forskrift om innskuddspensjonsordninger som skal oppfylle minstekravene i lov om obligatorisk tjenestepensjon",
+  "eli": "https://lovdata.no/eli/forskrift/2006/06/30/870/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "forsikringsselskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§1/ledd-3",
+        "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§1/ledd-3",
+        "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "pensjonsleverandør",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§1/ledd-3",
+      "sitat": "Forskriften her berører ikke forsikringsselskapers og pensjonsforetaks plikter etter ellers gjeldende regler til å gi melding til Finanstilsynet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "melding om produkter, premier, beregningsgrunnlag mv. vedrørende forsikringer som skal dekke innskuddsfritak ved uførhet",
+      "polaritet": "negativ",
+      "avgrensning": "plikten er ikke berørt av forskriften, men følger av andre regler",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet bekrefter at plikten eksisterer, men den er ikke etablert av denne teksten. Det er ikke en ny plikt, men en henvisning til eksisterende plikt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§4/ledd-1",
+      "sitat": "En pensjonsleverandør skal gi Finanstilsynet melding om de pensjonsprodukter basert på innskuddspensjon som er eller vil bli markedsført",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "melding om pensjonsprodukter basert på innskuddspensjon som er eller vil bli markedsført",
+      "polaritet": "positiv",
+      "avgrensning": "gjelder også ved produktendring",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§6/ledd-1",
+      "sitat": "Pristariffer skal meldes til Finanstilsynet når de tas i bruk",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "melding om pristariffer når de tas i bruk og ved endring",
+      "polaritet": "positiv",
+      "avgrensning": "gjelder også ved endring av pristariff",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Subjektet er ikke eksplisitt, men konteksten tilsier pensjonsleverandøren.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2006/06/30/870/nor/§9/ledd-1",
+      "sitat": "Forsikringsselskap som i tilfelle som nevnt i § 4 tredje ledd overtar forsikring som skal dekke innskuddsfritak knyttet til pensjonsordning med innskuddspensjon, skal etter ellers gjeldende regler gi melding til Finanstilsynet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "melding om slike produkter, premier, beregningsgrunnlag mv.",
+      "polaritet": "positiv",
+      "avgrensning": "gjelder forsikringsselskap som overtar forsikring i tilfelle som nevnt i § 4 tredje ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Forskrift om restriktive tiltak i lys av situasjonen i Belarus og Belarus' medvirkning i Russlands aggresjon mot Ukraina",
+  "eli": "https://lovdata.no/eli/forskrift/2006/09/08/1041/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for eksportkontroll og sanksjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/09/08/1041/nor/§2/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/09/08/1041/nor/§2/ledd-5",
+      "sitat": "Henvisningene til medlemsstatenes kompetente myndigheter, i enkelte tilfeller med referanser til vedlegg II, skal forstås som «Direktoratet for eksportkontroll og sanksjoner», med unntak av artikkel 1zc nr. 1d, hvor kompetente myndigheter skal forstås som «Direktoratet for eksportkontroll og sanksjoner, Samferdselsdepartementet eller Statens vegvesen»",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kompetente myndigheter i forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "unntak: artikkel 1zc nr. 1d",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Første setning definerer at kompetente myndigheter er Direktoratet; i unntaket utvides dette til flere aktører, men sier ikke at hver har kompetansen individuelt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2006/09/08/1041/nor/§2/ledd-5",
+      "sitat": "hvor kompetente myndigheter skal forstås som «Direktoratet for eksportkontroll og sanksjoner, Samferdselsdepartementet eller Statens vegvesen»",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kompetente myndigheter i forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "artikkel 1zc nr. 1d",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet identifiserer flere aktører som kompetente myndigheter i unntaket, men sier ikke at hver har kompetansen individuelt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

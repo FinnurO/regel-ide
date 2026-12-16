@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift om skips navn, kjenningssignal, merking og hjemsted mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2002/06/27/754/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/06/27/754/nor/§4/ledd-2",
+        "https://lovdata.no/eli/forskrift/2002/06/27/754/nor/§9/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "klasseselskapet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/06/27/754/nor/§9/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/27/754/nor/§4/ledd-2",
+      "sitat": "fremlegges for Sjøfartsdirektoratet, som skal påse at det ikke finnes",
+      "kategori": "oppgave",
+      "type": "kontrolloppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at det ikke finnes: på det valgte navnet eller navn som ortografisk eller fonetisk er egnet til å forveksles med dette navnet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/27/754/nor/§9/ledd-5",
+      "sitat": "For skip hvor kontrollen er delegert sendes meldingen til klasseselskapet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "skip hvor kontrollen er delegert",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "rettskilde": "Forskrift om årsavgift for motorvogn",
+  "eli": "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "skattekontoret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens vegvesens motorvognregister",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:register",
+      "navngitt": true,
+      "referent": "Statens vegvesens motorvognregister",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Regionvegkontoret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Skattedirektoratet",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Direktoratet",
+      "varianter": [
+        "Skattedirektoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": "Skattedirektoratet",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§1/ledd-1",
+      "sitat": "avgift betales til skattekontoret",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "avgiftsbetaling",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§1/ledd-1",
+      "sitat": "kjøretøy som er eller skal være registrert i Statens vegvesens motorvognregister",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a2",
+      "til": null,
+      "objekt": "kjøretøy registrert i registeret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§2/ledd-2",
+      "sitat": "slik salgsmelding er registrert innkommet til Regionvegkontoret",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "mottak og registrering av salgsmelding",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§12/ledd-1",
+      "sitat": "Spørsmål om avgiftspliktens omfang forelegges Skattedirektoratet.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "avgjørelse av avgiftspliktens omfang",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/1986/07/04/1433/nor/§12/ledd-1",
+      "sitat": "Direktoratet kan gi nærmere bestemmelser til presisering, utfylling og gjennomføring av denne forskrift, herunder beregning, tilbakebetaling og kontroll mv.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "presisering, utfylling og gjennomføring av forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "rettskilde": "Delegering av myndighet til Skattedirektoratet etter ligningsloven § 4-4 nr. 7.",
+  "eli": "https://lovdata.no/eli/forskrift/2000/05/11/427/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/05/11/427/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/05/11/427/nor/ledd-1",
+      "sitat": "Myndigheten til å fastsette forskrifter etter lov av 13. juni 1980 nr. 24 om ligningsforvaltning (ligningsloven) § 4-4 nr. 7 annet punktum delegeres til Skattedirektoratet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forskrifter etter ligningsloven § 4-4 nr. 7 annet punktum",
+      "polaritet": "positiv",
+      "avgrensning": "Lov av 13. juni 1980 nr. 24 om ligningsforvaltning (ligningsloven) § 4-4 nr. 7 annet punktum",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Vedtaket delegerer myndighet til Skattedirektoratet; den opprinnelige myndigheten tilkommer ikke en aktør nevnt i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

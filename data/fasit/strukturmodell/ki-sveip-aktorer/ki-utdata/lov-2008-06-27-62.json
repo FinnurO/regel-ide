@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Lov om individuell pensjonsordning",
+  "eli": "https://lovdata.no/eli/lov/2008/06/27/62/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2008/06/27/62/nor/§1-9/ledd-1",
+        "https://lovdata.no/eli/lov/2008/06/27/62/nor/§1-9/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "institusjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2008/06/27/62/nor/§1-9/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2008/06/27/62/nor/§1-9/ledd-1",
+      "sitat": "Finanstilsynet fører tilsyn med pensjonsordninger etter loven her.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "pensjonsordninger etter loven her",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2008/06/27/62/nor/§1-9/ledd-2",
+      "sitat": "Finner Finanstilsynet at en pensjonsordning er eller forvaltes i strid med lov eller forskrift, kan Finanstilsynet pålegge institusjonen å rette på forholdet innen en fastsatt frist.",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "rette på forholdet innen en fastsatt frist",
+      "polaritet": "positiv",
+      "avgrensning": "pensjonsordning er eller forvaltes i strid med lov eller forskrift",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

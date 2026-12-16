@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Lov om barn og foreldre (barnelova)",
+  "eli": "https://lovdata.no/eli/lov/2025/06/20/40/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "næraste overordna organ",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2025/06/20/40/nor/§9-12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "det organet som Arbeids- og velferdsdirektoratet bestemmer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2025/06/20/40/nor/§9-12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2025/06/20/40/nor/§9-12/ledd-1",
+      "sitat": "Avgjerd om bidrag fastsett av Arbeids- og velferdsetaten kan klagast inn for næraste overordna organ eller det organet som Arbeids- og velferdsdirektoratet bestemmer",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Avgjerd om bidrag fastsett av Arbeids- og velferdsetaten",
+      "polaritet": "positiv",
+      "avgrensning": "unntatt avgjerd som berre gjeld regulering ved overgang til ny aldersgruppe etter § 9-6 andre ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klageinstans er næraste overordna organ.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2025/06/20/40/nor/§9-12/ledd-1",
+      "sitat": "Avgjerd om bidrag fastsett av Arbeids- og velferdsetaten kan klagast inn for næraste overordna organ eller det organet som Arbeids- og velferdsdirektoratet bestemmer",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Avgjerd om bidrag fastsett av Arbeids- og velferdsetaten",
+      "polaritet": "positiv",
+      "avgrensning": "unntatt avgjerd som berre gjeld regulering ved overgang til ny aldersgruppe etter § 9-6 andre ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Klageinstans kan også være organ bestemt av direktoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

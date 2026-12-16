@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Lov om beskyttelse av supplerende pensjonsrettigheter for arbeidstakere og selvstendig næringsdrivende som flytter innenfor EØS-området",
+  "eli": "https://lovdata.no/eli/lov/2001/12/14/95/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2001/12/14/95/nor/§7/ledd-1",
+        "https://lovdata.no/eli/lov/2001/12/14/95/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2001/12/14/95/nor/§7/ledd-1",
+      "sitat": "Finanstilsynet kan gi en supplerende pensjonsordning pålegg om retting",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "supplerende pensjonsordning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2001/12/14/95/nor/§7/ledd-1",
+      "sitat": "Finanstilsynet kan også kreve at ordningen etablerer rutiner slik at informasjonsplikten etter § 6 oppfylles innen en nærmere fastsatt frist",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ordningen",
+      "polaritet": "positiv",
+      "avgrensning": "etablere rutiner for informasjonsplikten etter § 6",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2001/12/14/95/nor/§7/ledd-2",
+      "sitat": "Finanstilsynsloven § 4-3 om ileggelse av tvangsmulkt dersom Finanstilsynets pålegg ikke blir etterkommet, gjelder tilsvarende",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tvangsmulkt",
+      "polaritet": "positiv",
+      "avgrensning": "dersom pålegg ikke blir etterkommet, etter Finanstilsynsloven § 4-3",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten henviser til tvangsmulkt etter Finanstilsynsloven § 4-3, som gir Finanstilsynet sanksjonskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

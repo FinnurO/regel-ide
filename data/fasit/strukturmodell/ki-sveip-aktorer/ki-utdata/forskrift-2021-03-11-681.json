@@ -1,0 +1,116 @@
+{
+  "rettskilde": "Forskrift om jakt, felling, fangst og fiske i statsallmenning",
+  "eli": "https://lovdata.no/eli/forskrift/2021/03/11/681/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/11/681/nor/§3/ledd-2",
+        "https://lovdata.no/eli/forskrift/2021/03/11/681/nor/§13/ledd-2",
+        "https://lovdata.no/eli/forskrift/2021/03/11/681/nor/§13/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fjellstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/11/681/nor/§13/ledd-2",
+        "https://lovdata.no/eli/forskrift/2021/03/11/681/nor/§13/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/11/681/nor/§3/ledd-2",
+      "sitat": "Landbruksdirektoratet eller Miljødirektoratet kan i særlige tilfeller godkjenne andre grenser",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "andre grenser for hva som definerer hvem som er innenbygdsboende",
+      "polaritet": "positiv",
+      "avgrensning": "for henholdsvis jakt og fangst og for fiske; i særlige tilfeller",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/11/681/nor/§13/ledd-2",
+      "sitat": "Fjellstyret kan selge felleskort for statsallmenninger og annen eiendom.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "salg av felleskort",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Salg er et vedtak/avtale, ikke en forvaltningsavgjørelse, men utgjør en beslutningskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/11/681/nor/§13/ledd-2",
+      "sitat": "Prisen på slike felleskort fastsettes av fjellstyret med Landbruksdirektoratets eller Miljødirektoratets samtykke",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsettelse av pris på felleskort",
+      "polaritet": "positiv",
+      "avgrensning": "for henholdsvis jakt eller fiske",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Samtykke fra Landbruksdirektoratet eller Miljødirektoratet; ett utsagn for hele kompetansen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/11/681/nor/§13/ledd-3",
+      "sitat": "Fjellstyrets vedtak om prisfastsettelse skal sendes Landbruksdirektoratet eller Miljødirektoratet til orientering",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "vedtak om prisfastsettelse",
+      "polaritet": "positiv",
+      "avgrensning": "for henholdsvis jakt og fangst og for felling og fiske",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Forskrift om førstehandsomsetning av viltlevande marine ressursar",
+  "eli": "https://lovdata.no/eli/forskrift/2013/12/20/1665/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/12/20/1665/nor/§2/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/12/20/1665/nor/§2/ledd-4",
+      "sitat": "på dei verksemder som Fiskeridirektoratet har godkjent for dette formålet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "verksemder for utførsel av viltlevande marine ressursar",
+      "polaritet": "positiv",
+      "avgrensning": "jf. forskrift 21. april 2006 nr. 433",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Fiskeridirektoratet har godkjenningskompetanse for verksemder for dette formålet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

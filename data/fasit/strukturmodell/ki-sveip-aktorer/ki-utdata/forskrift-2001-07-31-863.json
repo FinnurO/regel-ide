@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Delvis ikrafttredelse av og overgangsbestemmelser til lov av 15. juni 2001 nr. 48 om endringer i lov 12. juni 1981 nr. 52 om verdipapirfond mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2001/07/31/863/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kredittilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/07/31/863/nor/§2/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/07/31/863/nor/§2/ledd-3",
+      "sitat": "Kredittilsynet kan sette frist for innsendelse av dokumentasjon",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "innsendelse av dokumentasjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2001/07/31/863/nor/§2/ledd-3",
+      "sitat": "Kredittilsynet kan kreve at det utarbeides oppdaterte vedtekter for verdipapirfondet",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utarbeidelse av oppdaterte vedtekter for verdipapirfondet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2001/07/31/863/nor/§2/ledd-3",
+      "sitat": "Kredittilsynet kan i særlige tilfeller ved enkeltvedtak gi tidsbegrenset dispensasjon",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tidsbegrenset dispensasjon for kravene etter annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": "i særlige tilfeller",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

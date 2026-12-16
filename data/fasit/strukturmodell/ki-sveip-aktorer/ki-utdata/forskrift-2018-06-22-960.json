@@ -1,0 +1,149 @@
+{
+  "rettskilde": "Vedtak om delegering av myndighet etter adopsjonsloven",
+  "eli": "https://lovdata.no/eli/forskrift/2018/06/22/960/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Barne- og likestillingsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1",
+        "kap-II/ledd-1",
+        "kap-III/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "regionkontorene i Barne-, ungdoms- og familieetaten",
+      "varianter": [
+        "Barne-, ungdoms- og familieetaten region øst",
+        "Barne-, ungdoms- og familieetatens regionkontor",
+        "regionkontorene i Bufetat"
+      ],
+      "eid_eksempler": [
+        "kap-I/ledd-1",
+        "kap-V/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Barne-, ungdoms- og familieetaten region øst",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Barne-, ungdoms- og familiedirektoratet",
+      "varianter": [
+        "Bufdir"
+      ],
+      "eid_eksempler": [
+        "kap-III/ledd-1",
+        "kap-V/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Barne- og likestillingsdepartementet delegerer sin myndighet etter lov 16. juni 2017 nr. 48 om adopsjon til regionkontorene i Barne-, ungdoms- og familieetaten",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter lov 16. juni 2017 nr. 48 om adopsjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-II/ledd-1",
+      "sitat": "Barne- og likestillingsdepartementet delegerer sin myndighet etter lov 16. juni 2017 nr. 48 om adopsjon til Barne-, ungdoms- og familieetaten region øst",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "myndighet etter lov 16. juni 2017 nr. 48 om adopsjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-III/ledd-1",
+      "sitat": "Barne- og likestillingsdepartementet delegerer sin myndighet etter lov 16. juni 2017 nr. 48 om adopsjon til Barne-, ungdoms- og familiedirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "myndighet etter lov 16. juni 2017 nr. 48 om adopsjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-V/ledd-1",
+      "sitat": "Barne-, ungdoms- og familiedirektoratet er klagemyndighet for enkeltvedtak fattet av Barne-, ungdoms- og familieetatens regionkontor.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a4",
+      "til": "a2",
+      "objekt": "enkeltvedtak fattet av regionkontoret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

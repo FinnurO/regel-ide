@@ -1,0 +1,27 @@
+{
+  "rettskilde": "Forskrift om regnskapsføring av reindriftsfond og reinbeitedistriktenes regnskap.",
+  "eli": "https://lovdata.no/eli/forskrift/1993/12/14/1435/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1993/12/14/1435/nor/§16/ledd-1",
+      "sitat": "Samtidig oppheves Reindriftsstyrets forskrift om regnskapsføring av reindriftsfond og reinbeitedistriktenes regnskap av 24. mars 1992.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": null,
+      "til": null,
+      "objekt": "forskrift om regnskapsføring av reindriftsfond og reinbeitedistriktenes regnskap av 24. mars 1992",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Teksten sier at forskriften oppheves, men hvem som opphever er ikke angitt. Reindriftsstyret er nevnt som subjekt for å ha gitt den opphevede forskriften, men ikke som den som opphever.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

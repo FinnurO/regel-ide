@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Overføring av forvaltningsansvaret for lov 4. juni 2010 nr. 21 om fornybar energiproduksjon til havs (havenergilova) § 5-1 fra Arbeids- og sosialdepartementet til Petroleumstilsynet",
+  "eli": "https://lovdata.no/eli/forskrift/2020/08/17/1653/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Petroleumstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/08/17/1653/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/08/17/1653/nor/ledd-1",
+      "sitat": "Forvaltningsansvaret for lov 4. juni 2010 nr. 21 om fornybar energiproduksjon til havs (havenergilova) § 5-1 overføres fra Arbeids- og sosialdepartementet til Petroleumstilsynet.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forvaltningsansvaret for § 5-1 i havenergilova",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "rettskilde": "Forskrift om utsendte arbeidstakere",
+  "eli": "https://lovdata.no/eli/forskrift/2005/12/16/1566/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 17,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/16/1566/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2005/12/16/1566/nor/§6/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "ansvarlig myndighet i et annet EØS-land",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/16/1566/nor/§6/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/16/1566/nor/§7/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1566/nor/§6/ledd-1",
+      "sitat": "Anmodningen kan avvises",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "anmodningen",
+      "polaritet": "positiv",
+      "avgrensning": "hvis den har ufullstendige opplysninger eller det er åpenbart at det ikke er samsvar mellom anmodningen og avgjørelsen det skal underrettes om",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": null,
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1566/nor/§6/ledd-4",
+      "sitat": "Arbeidstilsynet kan anmode ansvarlig myndighet i andre EØS-land om å underrette",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak etter arbeidsmiljøloven § 18-7 (tvangsmulkt) og § 18-10 (overtredelsesgebyr)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": null,
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1566/nor/§7/ledd-3",
+      "sitat": "Innkrevingsmyndigheten kan avvise en anmodning om innkreving",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "anmodning om innkreving",
+      "polaritet": "positiv",
+      "avgrensning": "hvis anmodningen har ufullstendige opplysninger eller det er åpenbart at det ikke er samsvar mellom anmodningen og avgjørelsen som ligger til grunn for den",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": null,
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

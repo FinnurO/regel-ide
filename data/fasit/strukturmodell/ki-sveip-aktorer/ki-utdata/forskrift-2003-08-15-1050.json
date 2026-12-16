@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Forskrift om restriktive tiltak mot Republikken Zimbabwe",
+  "eli": "https://lovdata.no/eli/forskrift/2003/08/15/1050/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for eksportkontroll og sanksjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/08/15/1050/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2003/08/15/1050/nor/§8/ledd-2",
+        "https://lovdata.no/eli/forskrift/2003/08/15/1050/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/08/15/1050/nor/§6/ledd-1",
+      "sitat": "kan Direktoratet for eksportkontroll og sanksjoner tillate",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra § 3 til § 5",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2003/08/15/1050/nor/§8/ledd-2",
+      "sitat": "kan Direktoratet for eksportkontroll og sanksjoner gjøre unntak fra bestemmelsene i § 7 første og tredje ledd, og gi tillatelse",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra § 7 første og tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2003/08/15/1050/nor/§9/ledd-1",
+      "sitat": "kan Direktoratet for eksportkontroll og sanksjoner tillate at visse fryste midler eller økonomiske ressurser frigjøres eller stilles til rådighet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "frigjøring av visse fryste midler eller økonomiske ressurser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

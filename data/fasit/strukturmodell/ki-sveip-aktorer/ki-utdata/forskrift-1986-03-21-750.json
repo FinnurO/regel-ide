@@ -1,0 +1,91 @@
+{
+  "rettskilde": "Delegering av myndighet til Vegdirektoratet etter vegtrafikkloven.",
+  "eli": "https://lovdata.no/eli/forskrift/1986/03/21/750/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1986/03/21/750/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/1986/03/21/750/nor/ledd-2",
+        "https://lovdata.no/eli/forskrift/1986/03/21/750/nor/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1986/03/21/750/nor/ledd-1",
+      "sitat": "gis Vegdirektoratet myndighet til med hjemmel i vegtrafikkloven § 4, første ledd å fastsette forskrifter om bruk av kjøretøy",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bruk av kjøretøy",
+      "polaritet": "positiv",
+      "avgrensning": "vegtrafikkloven § 4, første ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1986/03/21/750/nor/ledd-2",
+      "sitat": "gis Vegdirektoratet myndighet til med hjemmel i vegtrafikkloven § 4, første ledd å fastsette forskrifter om konkurransekjøring",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "konkurransekjøring",
+      "polaritet": "positiv",
+      "avgrensning": "vegtrafikkloven § 4, første ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1986/03/21/750/nor/ledd-3",
+      "sitat": "gis Vegdirektoratet myndighet til med hjemmel i vegtrafikkloven § 11 å fastsette forskrifter om godkjenning og registrering av utrykningskjøretøyer",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godkjenning og registrering av utrykningskjøretøyer",
+      "polaritet": "positiv",
+      "avgrensning": "vegtrafikkloven § 11",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Midlertidig forskrift om midlertidig innførsel og utførsel av varer i forbindelse med kongelig gravferd",
+  "eli": "https://lovdata.no/eli/forskrift/2026/08/31/1708/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "norsk politimyndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/08/31/1708/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2026/08/31/1708/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "fastlagt kontaktpunkt i Tolletaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/08/31/1708/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2026/08/31/1708/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/08/31/1708/nor/§1/ledd-1",
+      "sitat": "kan deklareres av norsk politimyndighet ved at det legges frem en liste over varene til fastlagt kontaktpunkt i Tolletaten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "varer som midlertidig innføres etter vareførselsloven § 4-6 i forbindelse med en kongelig gravferd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Deklarasjon er en form for vedtak/registrering; kontaktpunktet er mottaker, ikke myndighetsutøver.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2026/08/31/1708/nor/§2/ledd-1",
+      "sitat": "skal det samtidig meldes fra til fastlagt kontaktpunkt i Tolletaten om ankomststed",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "ankomststed, ankomsttidspunkt og identifikator for transportmiddelet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Meldingen skjer i forbindelse med deklarasjonen, men pliktsubjektet er ikke eksplisitt; norsk politimyndighet er den som kan deklarere.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

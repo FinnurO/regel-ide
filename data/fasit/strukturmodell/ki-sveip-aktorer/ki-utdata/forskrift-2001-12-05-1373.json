@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Vedtak om endring i delegering til kommunen, fylkeslandbruksstyret, fylkesmannen og Statens landbruksforvaltning, og forskrift om saksbehandling i kommunen og om intern arbeidsdeling mellom fylkeslandbruksstyret og fylkesmannen i saker etter konsesjonslova, odelslova og jordlova.",
+  "eli": "https://lovdata.no/eli/forskrift/2001/12/05/1373/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens landbruksforvaltning",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fylkeslandbruksstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-4",
+      "sitat": "Fylkeslandbruksstyret sine avgjerder etter § 2-1 kan klagast inn for Statens landbruksforvaltning.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "avgjerder etter § 2-1",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

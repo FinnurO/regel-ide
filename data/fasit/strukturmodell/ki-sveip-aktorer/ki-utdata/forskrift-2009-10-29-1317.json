@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Delegering av myndighet til fylkeskommunene etter forskrift 6. mai 1996 nr. 414 om forvaltning av sel på norskekysten § 5 – § 9 og § 12",
+  "eli": "https://lovdata.no/eli/forskrift/2009/10/29/1317/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fiskeridirektoratets regionkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Vedtakskompetanse som etter forskrift 6. mai 1996 nr. 414 om forvaltning av sel på norskekysten er tillagt Fiskeridirektoratets regionkontor, delegeres som følger:",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtakskompetanse etter forskrift 6. mai 1996 nr. 414 om forvaltning av sel på norskekysten",
+      "polaritet": "positiv",
+      "avgrensning": "etter forskrift 6. mai 1996 nr. 414 om forvaltning av sel på norskekysten",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fiskeridirektoratet delegerer vedtakskompetanse til regionkontoret.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

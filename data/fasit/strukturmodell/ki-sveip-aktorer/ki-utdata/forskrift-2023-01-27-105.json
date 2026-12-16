@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Forskrift om betaling av bompenger på offentlig veg",
+  "eli": "https://lovdata.no/eli/forskrift/2023/01/27/105/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "bompengeselskapet",
+      "varianter": [
+        "bompengeselskap"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/01/27/105/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/01/27/105/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/01/27/105/nor/§6/ledd-2",
+      "sitat": "Avslag kan påklages til bompengeselskapet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": "a1",
+      "objekt": "Avslag",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2023/01/27/105/nor/§6/ledd-2",
+      "sitat": "Dersom vedtaket opprettholdes, oversender bompengeselskapet klagen til Vegdirektoratet",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "klagen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Oversendelse til Vegdirektoratet etter opprettholdelse indikerer at investeringen er overprovingsinstans.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "anke"
+    }
+  ]
+}

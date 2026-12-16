@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Forskrift om stengning av et område i Kongsfjorden på Svalbard for fiskeaktivitet.",
+  "eli": "https://lovdata.no/eli/forskrift/2007/02/02/136/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sysselmesteren på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/02/02/136/nor/§2/ledd-2",
+        "https://lovdata.no/eli/forskrift/2007/02/02/136/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/02/02/136/nor/§2/ledd-2",
+      "sitat": "Sysselmesteren på Svalbard kan i konkrete tilfeller avgjøre hvorvidt en aktivitet omfattes av forskriften eller ikke",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "hvorvidt en aktivitet omfattes av forskriften eller ikke",
+      "polaritet": "positiv",
+      "avgrensning": "i konkrete tilfeller",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/02/02/136/nor/§4/ledd-1",
+      "sitat": "Sysselmesteren på Svalbard håndhever denne forskriften",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "håndhever denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

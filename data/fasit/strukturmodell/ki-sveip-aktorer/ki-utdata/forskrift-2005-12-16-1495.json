@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Forskrift om konsekvensutredning etter genteknologiloven",
+  "eli": "https://lovdata.no/eli/forskrift/2005/12/16/1495/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Godkjenningsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/16/1495/nor/§3a/ledd-1",
+        "https://lovdata.no/eli/forskrift/2005/12/16/1495/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Direktoratet for medisinske produkter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/16/1495/nor/§3a/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1495/nor/§3a/ledd-1",
+      "sitat": "Forskriftens krav gjelder ikke ved klinisk utprøving av GMO-legemidler til mennesker som omfattes av EUs ferdige søknadsskjemaer. I slike saker er det tilstrekkelig med en melding fra søker til Direktoratet for medisinske produkter.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "melding til Direktoratet for medisinske produkter",
+      "polaritet": "positiv",
+      "avgrensning": "klinisk utprøving av GMO-legemidler til mennesker som omfattes av EUs ferdige søknadsskjemaer",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Meldingen er fra søker, ikke fra godkjenningsmyndigheten. Utsagnet er usikkert og kan utgå.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1495/nor/§3a/ledd-1",
+      "sitat": "I slike saker er det tilstrekkelig med en melding fra søker til Direktoratet for medisinske produkter.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "motta melding om klinisk utprøving av GMO-legemidler",
+      "polaritet": "positiv",
+      "avgrensning": "klinisk utprøving av GMO-legemidler til mennesker som omfattes av EUs ferdige søknadsskjemaer",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet uttrykker ikke en oppgave for direktoratet, men en plikt for søker. Kan utgå.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1495/nor/§11/ledd-1",
+      "sitat": "Godkjenningsmyndigheten kan fremlegge konsekvensutredningen for Bioteknologinemnda til vurdering og uttalelse før vedtak treffes",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "konsekvensutredningen",
+      "polaritet": "positiv",
+      "avgrensning": "før vedtak treffes, jf. genteknologiloven § 26",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet gir godkjenningsmyndigheten kompetanse til å fremlegge utredningen, men ikke til å binde noen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

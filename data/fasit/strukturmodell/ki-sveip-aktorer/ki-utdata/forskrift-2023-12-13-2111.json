@@ -1,0 +1,27 @@
+{
+  "rettskilde": "Forskrift om opptak ved Universitetet i Sørøst-Norge",
+  "eli": "https://lovdata.no/eli/forskrift/2023/12/13/2111/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/12/13/2111/nor/§25/ledd-2",
+      "sitat": "Samtidig oppheves forskrift 14. desember 2017 nr. 2225 om opptak til Universitetet i Sørøst-Norge.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": null,
+      "til": null,
+      "objekt": "forskrift 14. desember 2017 nr. 2225 om opptak til Universitetet i Sørøst-Norge",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelse av forskrift er en avviklingshendelse for rettsakten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

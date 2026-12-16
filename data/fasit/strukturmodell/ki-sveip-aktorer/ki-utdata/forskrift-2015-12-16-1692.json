@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om gjennomføring av Kommisjonsdelegert forordning (EU) nr. 886/2013 om utfylling av europaparlaments- og rådsdirektiv 2010/40/EU med hensyn til data og framgangsmåter for vederlagsfri framskaffelse av et minimum av generell sikkerhetsrelevant trafikkinformasjon for brukerne, dersom dette er mulig",
+  "eli": "https://lovdata.no/eli/forskrift/2015/12/16/1692/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Vegtilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/12/16/1692/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/16/1692/nor/§2/ledd-1",
+      "sitat": "Et upartisk og uavhengig nasjonalt organ, jf. forordning (EU) nr. 886/2013 artikkel 9, skal forstås som Vegtilsynet.",
+      "kategori": "konstituerende",
+      "type": "skal_finnes",
+      "fra": "a1",
+      "til": null,
+      "objekt": "nasjonalt organ",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

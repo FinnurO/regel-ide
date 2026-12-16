@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift om opptak, eksamen, disiplinære sanksjoner og klagehåndtering for Lofoten reiselivfagskole",
+  "eli": "https://lovdata.no/eli/forskrift/2017/10/30/2479/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Styret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/10/30/2479/nor/§7-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Nasjonalt organ for kvalitet i utdanningen (NOKUT)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/10/30/2479/nor/§7-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "NOKUT",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/10/30/2479/nor/§7-1/ledd-1",
+      "sitat": "Styret har rett til å gjøre mindre endringer i denne forskriften slik at den er i tråd med gjeldende lover og tilhørende forskrifter, samt krav som er framsatt av Nasjonalt organ for kvalitet i utdanningen (NOKUT).",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "mindre endringer i denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "slik at den er i tråd med gjeldende lover og tilhørende forskrifter, samt krav som er framsatt av NOKUT",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/10/30/2479/nor/§7-1/ledd-1",
+      "sitat": "krav som er framsatt av Nasjonalt organ for kvalitet i utdanningen (NOKUT)",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Styrets kompetanse til endring av forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "NOKUTs krav utgjør en føring som styret må innrette seg etter når det gjør endringer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

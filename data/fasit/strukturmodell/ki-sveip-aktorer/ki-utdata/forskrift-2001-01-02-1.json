@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Instruks om overvåking av og tiltak mot bovin spongiform encefalopati (BSE) ved nødslakting og slakting av storfe som avviker fra det normale samt ved slakting av importert storfe og avkom etter importerte kyr.",
+  "eli": "https://lovdata.no/eli/forskrift/2001/01/02/1/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Veterinærinstituttet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-4/punkt-2",
+        "kap-4/punkt-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-4/punkt-2",
+      "sitat": "Når Veterinærinstituttet fastslår at BSE ikke er påvist, kan slakt godkjennes",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godkjenning av slakt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-4/punkt-3",
+      "sitat": "Når Veterinærinstituttet påviser BSE eller diagnose som omtalt i pkt. 4.2 ikke kan stilles, skal slaktet kasseres",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kassasjon av slakt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

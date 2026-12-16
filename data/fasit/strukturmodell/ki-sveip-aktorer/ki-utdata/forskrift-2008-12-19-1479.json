@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av Finansdepartementets myndighet til å nedsette eller frafalle skatte- og avgiftskrav til Skattedirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2008/12/19/1479/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Finansdepartementets myndighet til å nedsette eller frafalle skatte- og avgiftskrav etter arveavgiftsloven § 46 annet ledd, ligningsloven § 9-12 nr. 1, slik den vil lyde fra 1. januar 2009, svalbardskatteloven § 5-3 første ledd, slik den vil lyde fra 1. januar 2009 og folketrygdloven § 24-4 sjette ledd, slik den vil lyde fra 1. januar 2009, delegeres til Skattedirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å nedsette eller frafalle skatte- og avgiftskrav",
+      "polaritet": "positiv",
+      "avgrensning": "etter arveavgiftsloven § 46 annet ledd, ligningsloven § 9-12 nr. 1, svalbardskatteloven § 5-3 første ledd og folketrygdloven § 24-4 sjette ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

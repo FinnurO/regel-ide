@@ -1,0 +1,175 @@
+{
+  "rettskilde": "Forskrift om behandling av straffesaker når norske skip deltar i en Frontex-operasjon",
+  "eli": "https://lovdata.no/eli/forskrift/2015/06/05/582/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kripos",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§4/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Det nasjonale statsadvokatembetet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§4/ledd-3",
+        "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§9/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§4/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Utenriksdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§4/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Riksadvokaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§9/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§4/ledd-3",
+      "sitat": "Kripos skal påse at Det nasjonale statsadvokatembetet, Justis- og beredskapsdepartementet samt Utenriksdepartementet snarest mulig blir informert om saken.",
+      "kategori": "oppgave",
+      "type": "kontrolloppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "informasjon til Det nasjonale statsadvokatembetet, Justis- og beredskapsdepartementet og Utenriksdepartementet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kripos har kontrolloppgave med å påse at informasjon gis.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§4/ledd-3",
+      "sitat": "Kripos skal påse at Det nasjonale statsadvokatembetet, Justis- og beredskapsdepartementet samt Utenriksdepartementet snarest mulig blir informert om saken.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "saken",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Informasjonsplikt overfor Justis- og beredskapsdepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§4/ledd-3",
+      "sitat": "Kripos skal påse at Det nasjonale statsadvokatembetet, Justis- og beredskapsdepartementet samt Utenriksdepartementet snarest mulig blir informert om saken.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "saken",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Informasjonsplikt overfor Utenriksdepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§9/ledd-2",
+      "sitat": "Myndigheten til å treffe denne beslutningen tilligger Det nasjonale statsadvokatembetet.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "beslutning om at pågrepne skal straffeforfølges i Norge i stedet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Det nasjonale statsadvokatembetet har beslutningsmyndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/05/582/nor/§9/ledd-2",
+      "sitat": "Straffeprosessloven § 59a om klage til Riksadvokaten gjelder tilsvarende så langt den passer.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "beslutning truffet av Det nasjonale statsadvokatembetet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Riksadvokaten er klageinstans for beslutningen, jf. straffeprosessloven § 59a.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

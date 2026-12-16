@@ -1,0 +1,111 @@
+{
+  "rettskilde": "Forskrift om tiltak mot sjukdommer og zoonotiske agens hos dyr på Svalbard",
+  "eli": "https://lovdata.no/eli/forskrift/2002/06/27/732/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Mattilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/06/27/732/nor/§14/ledd-1",
+        "https://lovdata.no/eli/forskrift/2002/06/27/732/nor/§14/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Direktoratet for medisinske produkter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/06/27/732/nor/§14/ledd-1",
+        "https://lovdata.no/eli/forskrift/2002/06/27/732/nor/§14/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/27/732/nor/§14/ledd-1",
+      "sitat": "dersom Mattilsynet har gitt tillatelse til å bruke vaksinen",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bruk av vaksine mot A- og B-sjukdommer",
+      "polaritet": "positiv",
+      "avgrensning": "vaksinasjoner i vedlegg I og påbudte vaksinasjoner etter § 15",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/27/732/nor/§14/ledd-1",
+      "sitat": "Direktoratet for medisinske produkter har gitt markedsføringstillatelse for vaksinen",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "markedsføring av vaksine",
+      "polaritet": "positiv",
+      "avgrensning": "vaksiner mot A- og B-sjukdommer",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/27/732/nor/§14/ledd-2",
+      "sitat": "hvis Mattilsynet har gitt tillatelse til å bruke vaksinen",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bruk av vaksine mot andre sjukdommer enn A- og B-sjukdommer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/27/732/nor/§14/ledd-2",
+      "sitat": "Direktoratet for medisinske produkter har gitt markedsføringstillatelse for vaksinen",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "markedsføring av vaksine",
+      "polaritet": "positiv",
+      "avgrensning": "vaksinasjoner i vedlegg II",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

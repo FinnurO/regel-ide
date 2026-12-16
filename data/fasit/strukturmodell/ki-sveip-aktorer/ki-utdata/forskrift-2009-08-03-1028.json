@@ -1,0 +1,178 @@
+{
+  "rettskilde": "Forskrift om sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplasser (byggherreforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Byggherren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§10/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§15/ledd-3"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§10/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§15/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "arbeidsgiveren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§15/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "verneombudet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§15/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "skattemyndighetene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§15/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§10/ledd-1",
+      "sitat": "sendes en forhåndsmelding på fastsatt elektronisk skjema til Arbeidstilsynet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "bygge- eller anleggsarbeidet",
+      "polaritet": "positiv",
+      "avgrensning": "senest en uke før arbeidet igangsettes, dersom arbeidet vil vare utover 15 virkedager eller den forventede arbeidsmengde overstiger 250 dagsverk",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§15/ledd-3",
+      "sitat": "Oversiktslisten skal være tilgjengelig og skal på oppfordring vises til arbeidsgiveren, verneombudet, Arbeidstilsynet og skattemyndighetene",
+      "kategori": "oppgave",
+      "type": "kontrolloppgave",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "Oversiktslisten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikt til å vise oversiktslisten på oppfordring til de nevnte aktørene. Oversiktslisten er et dokument, ikke en aktør. Forholdet til a4 og a5 er også dekket her.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§15/ledd-3",
+      "sitat": "Oversiktslisten skal være tilgjengelig og skal på oppfordring vises til arbeidsgiveren, verneombudet, Arbeidstilsynet og skattemyndighetene",
+      "kategori": "oppgave",
+      "type": "kontrolloppgave",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "Oversiktslisten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikt til å vise oversiktslisten på oppfordring til de nevnte aktørene. Forholdet til a3 og a5 er også dekket her.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§15/ledd-3",
+      "sitat": "Oversiktslisten skal være tilgjengelig og skal på oppfordring vises til arbeidsgiveren, verneombudet, Arbeidstilsynet og skattemyndighetene",
+      "kategori": "oppgave",
+      "type": "kontrolloppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Oversiktslisten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikt til å vise oversiktslisten på oppfordring til de nevnte aktørene. Forholdet til a3 og a4 er også dekket her.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§15/ledd-3",
+      "sitat": "Oversiktslisten skal være tilgjengelig og skal på oppfordring vises til arbeidsgiveren, verneombudet, Arbeidstilsynet og skattemyndighetene",
+      "kategori": "oppgave",
+      "type": "kontrolloppgave",
+      "fra": "a1",
+      "til": "a5",
+      "objekt": "Oversiktslisten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikt til å vise oversiktslisten på oppfordring til de nevnte aktørene. Forholdet til a3 og a4 er også dekket her.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

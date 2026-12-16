@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Fullmakt til å inngå og forvalte felles innkjøpsavtaler som er obligatoriske for sivile virksomheter i statsforvaltningen",
+  "eli": "https://lovdata.no/eli/forskrift/2021/09/03/2661/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 105,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for forvaltning og økonomistyring (DFØ)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/03/2661/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "sivile virksomheter i statsforvaltningen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/03/2661/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/03/2661/nor/ledd-1",
+      "sitat": "Direktoratet for forvaltning og økonomistyring (DFØ) har fullmakt til å inngå felles innkjøpsavtaler for sivile virksomheter i statsforvaltningen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "felles innkjøpsavtaler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

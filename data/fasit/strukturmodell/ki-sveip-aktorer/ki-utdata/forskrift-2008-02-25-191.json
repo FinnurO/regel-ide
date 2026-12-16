@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Forskrift om investeringstilskudd til omsorgsboliger og sykehjemsplasser fra Husbanken",
+  "eli": "https://lovdata.no/eli/forskrift/2008/02/25/191/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Husbanken",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/02/25/191/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/02/25/191/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/02/25/191/nor/§7/ledd-1",
+      "sitat": "kan Husbanken kreve tilbake hele eller deler av tilskuddet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "Dersom forutsetningene for tilskuddet ikke er overholdt",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilbakekreving av tilskudd er en form for vedtakskompetanse med tilbakekall som undertype.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/02/25/191/nor/§8/ledd-1",
+      "sitat": "Husbanken gir nærmere retningslinjer for gjennomføringen av ordningen i overensstemmelse med føringer fra departementet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gjennomføringen av ordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Å gi retningslinjer for gjennomføring av ordningen er en form for normgivning, selv om ordet 'forskrift' ikke brukes. Føringer fra departementet viser en relasjon, men beskriver ikke en strukturell myndighet i seg selv.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

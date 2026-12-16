@@ -1,0 +1,129 @@
+{
+  "rettskilde": "Forskrift om behandling av personopplysninger",
+  "eli": "https://lovdata.no/eli/forskrift/2018/06/15/876/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktøren i Datatilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/15/876/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Personvernnemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/15/876/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2018/06/15/876/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2018/06/15/876/nor/§5/ledd-5"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/15/876/nor/§3/ledd-1",
+      "sitat": "Direktøren i Datatilsynet utnevnes på åremål",
+      "kategori": "konstituerende",
+      "type": "oppretter",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Direktøren i Datatilsynet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet sier at direktøren utnevnes på åremål, men nevner ikke hvem som utnevner. Det er en konstituerende hendelse med ukjent oppretter.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/15/876/nor/§4/ledd-1",
+      "sitat": "Personvernnemnda skal ha et sekretariat som tilrettelegger for nemndas arbeid og forbereder saker for behandling i nemnda.",
+      "kategori": "organsammensetning",
+      "type": "har_organ",
+      "fra": "a2",
+      "til": null,
+      "objekt": "sekretariat",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Sekretariatet er ikke en egen aktør med navn, men en intern enhet. Utsagnet sier at Personvernnemnda skal ha et sekretariat.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/15/876/nor/§4/ledd-1",
+      "sitat": "et sekretariat som tilrettelegger for nemndas arbeid og forbereder saker for behandling i nemnda",
+      "kategori": "oppgave",
+      "type": "sekretariatsfunksjon",
+      "fra": null,
+      "til": "a2",
+      "objekt": "tilrettelegger for nemndas arbeid og forbereder saker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Sekretariatet har oppgaven å tilrettelegge og forberede saker for nemnda. 'fra' er null siden sekretariatet ikke er en egen aktør.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/15/876/nor/§5/ledd-1",
+      "sitat": "Personvernnemnda er beslutningsdyktig når minst fem av nemndas medlemmer eller deres varamedlemmer deltar.",
+      "kategori": "organsammensetning",
+      "type": "settes_med",
+      "fra": "a2",
+      "til": null,
+      "objekt": "minst fem av nemndas medlemmer eller deres varamedlemmer",
+      "polaritet": "positiv",
+      "avgrensning": "for beslutningsdyktighet",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Antall medlemmer som må delta for at nemnda er beslutningsdyktig.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/15/876/nor/§5/ledd-5",
+      "sitat": "Personvernnemnda kan i det enkelte tilfelle bestemme at klager eller andre skal gis møte- og talerett under nemndas behandling av en sak.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "at klager eller andre skal gis møte- og talerett under nemndas behandling av en sak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Personvernnemnda har kompetanse til å beslutte møte- og talerett i det enkelte tilfelle.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

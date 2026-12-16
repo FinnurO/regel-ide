@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Forskrift om utvalgte naturtyper etter naturmangfoldloven",
+  "eli": "https://lovdata.no/eli/forskrift/2011/05/13/512/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/05/13/512/nor/§3/ledd-1/punkt-1",
+        "https://lovdata.no/eli/forskrift/2011/05/13/512/nor/§3/ledd-1/punkt-2",
+        "https://lovdata.no/eli/forskrift/2011/05/13/512/nor/§3/ledd-1/punkt-6"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/05/13/512/nor/§3/ledd-1/punkt-1",
+      "sitat": "klassifisert av Miljødirektoratet som",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "slåttemark som naturtype",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klassifisering innebærer en beslutning om inndeling/status for naturtypen; dette er en form for vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/05/13/512/nor/§3/ledd-1/punkt-2",
+      "sitat": "klassifisert av Miljødirektoratet som",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "slåttemyr som naturtype",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klassifisering innebærer en beslutning om inndeling/status for naturtypen; dette er en form for vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2011/05/13/512/nor/§3/ledd-1/punkt-6",
+      "sitat": "klassifisert av Miljødirektoratet som",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kystlynghei som naturtype",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klassifisering innebærer en beslutning om inndeling/status for naturtypen; dette er en form for vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "rettskilde": "Forskrift om behandling av begjæringer om anerkjennelse av ekteskap etter ekteskapsloven §§ 18b og 18c",
+  "eli": "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Barne-, ungdoms- og familiedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/§4/ledd-5"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/§2/ledd-1",
+      "sitat": "Begjæringer om anerkjennelse som nevnt i § 1 behandles av Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "begjæringer om anerkjennelse av ekteskap etter ekteskapsloven §§ 18b og 18c",
+      "polaritet": "positiv",
+      "avgrensning": "saker som nevnt i § 1",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/§2/ledd-1",
+      "sitat": "skal settes fram på en blankett fastsatt av Barne-, ungdoms- og familiedirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "fastsettelse av blankett for begjæringer om anerkjennelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av blankett er et enkeltvedtakstypisk uttrykk, her tolket som vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/§3/ledd-1",
+      "sitat": "Statsforvalterens vedtak kan påklages til Barne-, ungdoms- og familiedirektoratet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "vedtak etter § 2",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/§4/ledd-5",
+      "sitat": "gjelder paragrafen her tilsvarende for Barne-, ungdoms- og familiedirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "saker som påklages etter § 3",
+      "polaritet": "positiv",
+      "avgrensning": "i saker som påklages etter § 3",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Bestemmelsen gir direktoratet samme kompetanse som Statsforvalteren i klagesaker.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "rettskilde": "Midlertidig forskrift om tilskudd til kornkjøpere – tilbud om utsatt leveranse av korn til markedsregulator mot kompensasjon",
+  "eli": "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Omsetningsrådet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor/§8/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor/§8/ledd-3",
+        "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor/§10/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor/§12/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "kornkjøperen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor/§8/ledd-3",
+      "sitat": "Omsetningsrådet delegerer myndigheten til å behandle klager fra kornkjøperen til Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndigheten til å behandle klager fra kornkjøperen",
+      "polaritet": "positiv",
+      "avgrensning": "jf. omsetningsloven § 3 femte ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor/§8/ledd-3",
+      "sitat": "myndigheten til å behandle klager fra kornkjøperen",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "klager fra kornkjøperen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Landbruksdirektoratet får klagekompetanse gjennom delegeringen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor/§10/ledd-1",
+      "sitat": "kan Landbruksdirektoratet helt eller delvis kreve det feilutbetalte beløpet tilbakebetalt fra mottaker eller motregnet i senere utbetaling",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "feilutbetalte beløpet",
+      "polaritet": "positiv",
+      "avgrensning": "Dersom mottaker av tilskudd ikke oppfyller vilkår i denne forskriften eller vedtak truffet med hjemmel i denne",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2137/nor/§12/ledd-2",
+      "sitat": "Forskriften kan oppheves av Landbruksdirektoratet når tiltaket er gjennomført",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "når tiltaket er gjennomført",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

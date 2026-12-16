@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Delegering av myndighet etter Stortingets årlige avgiftsvedtak og dokumentavgiftsloven § 3",
+  "eli": "https://lovdata.no/eli/forskrift/2015/12/15/1679/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Finansdepartementets myndighet til å fatte vedtak om fritak for eller nedsettelse av dokumentavgiftskrav, herunder tilleggsavgift og renter, etter Stortingets årlige avgiftsvedtak og lov 12. desember 1975 nr. 59 om dokumentavgift § 3 delegeres til Skattedirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å fatte vedtak om fritak for eller nedsettelse av dokumentavgiftskrav, herunder tilleggsavgift og renter",
+      "polaritet": "positiv",
+      "avgrensning": "etter Stortingets årlige avgiftsvedtak og lov 12. desember 1975 nr. 59 om dokumentavgift § 3",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Finansdepartementets myndighet til å fatte vedtak om fritak for eller nedsettelse av dokumentavgiftskrav, herunder tilleggsavgift og renter",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fritak for eller nedsettelse av dokumentavgiftskrav, herunder tilleggsavgift og renter",
+      "polaritet": "positiv",
+      "avgrensning": "etter Stortingets årlige avgiftsvedtak og lov 12. desember 1975 nr. 59 om dokumentavgift § 3",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "rettskilde": "Forskrift om luftfartsoperasjoner med nasjonalt sertifiserte luftfartøy",
+  "eli": "https://lovdata.no/eli/forskrift/2021/02/15/524/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§12/ledd-2",
+        "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§13/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§14/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§19/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§24/ledd-1"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "operativ organisasjon",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§12/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "flygesjef",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§24/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "organisasjonen",
+      "varianter": [
+        "En organisasjon",
+        "Den operative organisasjonen"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§24/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§12/ledd-2",
+      "sitat": "Luftfartstilsynet kan også stille krav om en operativ organisasjon for driften av andre luftfartøy",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "operativ organisasjon for driften av andre luftfartøy",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§13/ledd-1",
+      "sitat": "Før luftfartøy omfattet av § 12 settes i drift, skal den operative organisasjonen sende en erklæring på skjema fastsatt av Luftfartstilsynet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "skjema for erklæring",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kompetanse til å fastsette skjema.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§14/ledd-1",
+      "sitat": "Dersom organisasjonen gjør endringer på områder som er omfattet av erklæringen, skal den sende oppdatert erklæring til Luftfartstilsynet før endringene tas i bruk.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "oppdatert erklæring ved endringer",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Plikt for organisasjonen til å sende inn, men strukturelt relevant for tilsynets godkjenningsrolle.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§19/ledd-1",
+      "sitat": "En organisasjon som skal tilby opplevelsesflyging må ha tillatelse etter luftfartsloven § 8-8 første ledd. Søknad gjøres på skjema fastsatt av Luftfartstilsynet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "skjema for søknad om tillatelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kompetanse til å fastsette skjema.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§24/ledd-1",
+      "sitat": "Den operative organisasjonen skal ha en flygesjef som er godkjent av Luftfartstilsynet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "flygesjef",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2021/02/15/524/nor/§24/ledd-1",
+      "sitat": "Den operative organisasjonen skal ha en flygesjef som er godkjent av Luftfartstilsynet.",
+      "kategori": "organsammensetning",
+      "type": "har_medlemmer",
+      "fra": "a4",
+      "til": "a3",
+      "objekt": "flygesjef",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Organisasjonen skal ha en flygesjef.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

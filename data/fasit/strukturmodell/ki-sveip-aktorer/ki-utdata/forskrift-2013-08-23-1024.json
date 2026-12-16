@@ -1,0 +1,191 @@
+{
+  "rettskilde": "Delegering av Kongens myndighet etter strålevernlovens § 16, annet ledd til Kriseutvalget for atomberedskap",
+  "eli": "https://lovdata.no/eli/forskrift/2013/08/23/1024/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kriseutvalget for atomberedskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-1",
+        "kap-3/ledd-1"
+      ],
+      "antall_forekomster": 6,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "statlige og kommunale organer",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "private og offentlige virksomheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Direktoratet for strålevern og atomsikkerhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-1",
+        "kap-3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-1/ledd-1",
+      "sitat": "Kongens myndighet etter strålevernloven § 16 annet ledd delegeres til Kriseutvalget for atomberedskap.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter strålevernloven § 16 annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av Kongens myndighet, hvor Kongen har kompetanse til å delegere, men dette er en faktisk delegasjon utført.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-1/ledd-1",
+      "sitat": "Kriseutvalget i akuttfasen av en atomulykke eller annen hendelse som kan innebære ioniserende stråling eller spredning av radioaktivitet, uten hinder av myndighetstildeling i andre lover, kan pålegge statlige og kommunale organer å gjennomføre evakuering, adgangsbegrensning til områder, samt tiltak knyttet til sikring av næringsmidler, herunder drikkevann og beskyttelse av dyr.",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "å gjennomføre evakuering, adgangsbegrensning til områder, samt tiltak knyttet til sikring av næringsmidler, herunder drikkevann og beskyttelse av dyr",
+      "polaritet": "positiv",
+      "avgrensning": "i akuttfasen av en atomulykke eller annen hendelse som kan innebære ioniserende stråling eller spredning av radioaktivitet, uten hinder av myndighetstildeling i andre lover",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-1/ledd-1",
+      "sitat": "Kriseutvalget kan dessuten pålegge private og offentlige virksomheter å gjennomføre analyser og innhente opplysninger for vurdering av situasjonen.",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "å gjennomføre analyser og innhente opplysninger for vurdering av situasjonen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-1/ledd-1",
+      "sitat": "Direktoratet for strålevern og atomsikkerhet som leder av Kriseutvalget kan ved behov fatte beslutninger om tiltak på vegne av Kriseutvalget i tiden fra det foreligger kunnskap om en atomhendelse og til Kriseutvalget er samlet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a5",
+      "til": "a2",
+      "objekt": "beslutninger om tiltak på vegne av Kriseutvalget",
+      "polaritet": "positiv",
+      "avgrensning": "i tiden fra det foreligger kunnskap om en atomhendelse og til Kriseutvalget er samlet",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-3/ledd-1",
+      "sitat": "Kriseutvalget med rådgivere vil i nært samarbeid med Direktoratet for strålevern og atomsikkerhet løpende utarbeide oppdaterte overslag over stråledoser til utsatte befolkningsgrupper og risikovurderinger i en akutt fase.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": "a5",
+      "objekt": "utarbeide oppdaterte overslag over stråledoser til utsatte befolkningsgrupper og risikovurderinger i en akutt fase",
+      "polaritet": "positiv",
+      "avgrensning": "i nært samarbeid med Direktoratet for strålevern og atomsikkerhet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "kap-3/ledd-1",
+      "sitat": "Det vil videre bli utarbeidet prognoser for fremtidige doser og risiko.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "utarbeide prognoser for fremtidige doser og risiko",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet sier ikke eksplisitt hvem som skal gjøre det, men fortsettelse av forrige setning, derfor satt til Kriseutvalget.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "rettskilde": "Lov om bidragsforskott (forskotteringsloven)",
+  "eli": "https://lovdata.no/eli/lov/1989/02/17/2/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "bidragsfogden",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1989/02/17/2/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "nærmeste overordnede organ",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1989/02/17/2/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1989/02/17/2/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "det organ som Arbeids- og velferdsdirektoratet bestemmer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1989/02/17/2/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1989/02/17/2/nor/§10/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1989/02/17/2/nor/§9/ledd-3",
+      "sitat": "Vedtak etter loven her treffes av bidragsfogden.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak etter loven her",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1989/02/17/2/nor/§9/ledd-3",
+      "sitat": "Vedtak kan påklages innen 6 uker til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "vedtak etter loven her",
+      "polaritet": "positiv",
+      "avgrensning": "kan også gå til det organ som Arbeids- og velferdsdirektoratet bestemmer",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Klageinstansen er alternativt 'det organ som Arbeids- og velferdsdirektoratet bestemmer' – det ligger en bestemmelseskompetanse hos direktoratet, men denne er ikke eksplisitt uttalt som egen kompetanse i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1989/02/17/2/nor/§9/ledd-3",
+      "sitat": "det organ som Arbeids- og velferdsdirektoratet bestemmer",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Direktoratet kan bestemme hvilket organ som skal være klageinstans – dette er en bestemmelseskompetanse, men typen er ikke klart angitt; teksten sier bare at direktoratet bestemmer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1989/02/17/2/nor/§10/ledd-2",
+      "sitat": "Folketrygdens tilgodehavende innkreves av Innkrevingsmyndigheten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "Folketrygdens tilgodehavende",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Innkrevingsmyndigheten har kompetanse til å inndrive Folketrygdens tilgodehavende; dette er en form for vedtakskompetanse, selv om det ikke er enkeltvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

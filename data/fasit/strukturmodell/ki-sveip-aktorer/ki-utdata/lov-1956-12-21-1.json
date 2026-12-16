@@ -1,0 +1,107 @@
+{
+  "rettskilde": "Lov om aldersgrenser for statsansatte m.fl.",
+  "eli": "https://lovdata.no/eli/lov/1956/12/21/1/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens pensjonskasse",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1956/12/21/1/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statsbanenes Pensjonskasse",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1956/12/21/1/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "pensjonskassen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1956/12/21/1/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1956/12/21/1/nor/§1/ledd-1",
+      "sitat": "gjelder for den som har stilling som er eller blir innlemmet i Statens pensjonskasse",
+      "kategori": "relasjon",
+      "type": "del_av",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Angir at personer i stilling innlemmet i Statens pensjonskasse omfattes av loven, ikke en aktør-relasjon i forvaltningsstrukturforstand.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1956/12/21/1/nor/§5/ledd-1",
+      "sitat": "Den som er blitt medlem av Statens pensjonskasse eller [Statsbanenes Pensjonskasse]",
+      "kategori": "medlemskap",
+      "type": "medlem_av",
+      "fra": null,
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Indirekte: 'den som er blitt medlem' - angir hvem som er medlem, ikke en strukturrelasjon mellom aktører.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1956/12/21/1/nor/§5/ledd-2",
+      "sitat": "skal i forhold til loven om Statens pensjonskasse [og Statsbanenes Pensjonskasse] anses å følge de hittil gjeldende regler om aldersgrenser, hvis de ikke innen en frist som fastsettes av pensjonskassen, skriftlig erklærer",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "fastsettelse av valgfrister",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Pensjonskassen fastsetter frist for erklæring, men dette er ikke en klassisk vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

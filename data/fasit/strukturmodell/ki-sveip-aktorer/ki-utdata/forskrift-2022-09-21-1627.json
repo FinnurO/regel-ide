@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om fartøy som blir brukte av opplæringsinstitusjonar",
+  "eli": "https://lovdata.no/eli/forskrift/2022/09/21/1627/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/09/21/1627/nor/§10/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/09/21/1627/nor/§10/ledd-3",
+      "sitat": "inspektør frå Sjøfartsdirektoratet til stades",
+      "kategori": "relasjon",
+      "type": "annet:tilstede",
+      "fra": "a1",
+      "til": null,
+      "objekt": "krengjeprøva",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Sjøfartsdirektoratet har en inspektør til stede under prøven, men det er ikke klart om dette gir myndighet eller plikt. Det er en tilstedeværelsesrolle.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

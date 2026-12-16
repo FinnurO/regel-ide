@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Delegering av myndighet til Fiskeridirektoratet til å fastsette og gjøre endringer i forskrift om forvaltning av sel på norskekysten.",
+  "eli": "https://lovdata.no/eli/forskrift/2005/01/11/30/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeri- og kystdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/01/11/30/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/01/11/30/nor/ledd-1",
+      "sitat": "Den myndighet som etter lov 3. juni 1983 nr. 40 om saltvannsfiske m.v. § 4, § 9 og § 24, lov 26. mars 1999 nr. 15 om retten til å delta i fiske og fangst (deltakerloven) § 12, jf. § 13 og lov 17. juni 1966 nr. 19 om forbud mot at utlendinger driver fiske m.v. i Norges territorialfarvann § 3 tilligger Fiskeri- og kystdepartementet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forskrift om forvaltning av sel på norskekysten",
+      "polaritet": "positiv",
+      "avgrensning": "lov 3. juni 1983 nr. 40 om saltvannsfiske m.v. § 4, § 9 og § 24, deltakerloven § 12, jf. § 13, lov 17. juni 1966 nr. 19 § 3",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Forskrift om stønad til dekning av utgifter til ortopediske hjelpemidler, brystprotese, ansiktsdefektprotese, øyeprotese og parykk",
+  "eli": "https://lovdata.no/eli/forskrift/1997/04/18/336/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/18/336/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/04/18/336/nor/§5/punkt-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/18/336/nor/§4/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet skal inngå avtaler med ortopediske verksteder og forhandlere om levering av og priser på ortopediske hjelpemidler.",
+      "kategori": "plikt",
+      "type": "avtaleplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ortopediske verksteder og forhandlere",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/18/336/nor/§5/punkt-3",
+      "sitat": "Arbeids- og velferdsdirektoratet skal inngå avtaler med leverandører om levering av og priser på brystproteser.",
+      "kategori": "plikt",
+      "type": "avtaleplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "leverandører av brystproteser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

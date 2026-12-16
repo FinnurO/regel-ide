@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Sammenslåing av Statens reindriftsforvaltning og Statens landbruksforvaltning til et nytt direktorat – Landbruksdirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2014/06/06/729/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/06/06/729/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/06/729/nor/ledd-1",
+      "sitat": "Det nye Landbruksdirektoratet opprettes",
+      "kategori": "konstituerende",
+      "type": "oppretter",
+      "fra": null,
+      "til": "a1",
+      "objekt": "Landbruksdirektoratet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opprettelsen skjer ved lov, men ingen aktør er oppgitt som oppretter.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

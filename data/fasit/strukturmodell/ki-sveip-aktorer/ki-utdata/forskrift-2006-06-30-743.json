@@ -1,0 +1,111 @@
+{
+  "rettskilde": "Forskrift om at visse vedtak kan ankes direkte inn for Trygderetten.",
+  "eli": "https://lovdata.no/eli/forskrift/2006/06/30/743/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/06/30/743/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2006/06/30/743/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Trygderetten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/06/30/743/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Rikstrygdeverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/06/30/743/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/06/30/743/nor/§1/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet kan bestemme at vedtak fattet av visse organer i Arbeids- og velferdsetaten på bestemte saksområder ikke skal kunne påklages etter folketrygdloven § 21-12 første ledd.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak fattet av visse organer i Arbeids- og velferdsetaten på bestemte saksområder",
+      "polaritet": "positiv",
+      "avgrensning": "folketrygdloven § 21-12 første ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Direktoratet kan bestemme at vedtak ikke skal kunne påklages, noe som er en vedtakskompetanse om klageadgangen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2006/06/30/743/nor/§1/ledd-1",
+      "sitat": "Slike vedtak skal ankes direkte inn for Trygderetten.",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "vedtak fattet av visse organer i Arbeids- og velferdsetaten på bestemte saksområder",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Trygderetten er ankeinstans for slike vedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "anke"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2006/06/30/743/nor/§2/ledd-1",
+      "sitat": "Bestemmelser om særskilt avgjørelsesmyndighet som er gitt av Rikstrygdeverket i medhold av tidligere § 20-2 i folketrygdloven",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "særskilt avgjørelsesmyndighet",
+      "polaritet": "positiv",
+      "avgrensning": "tidligere § 20-2 i folketrygdloven",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet gjelder bestemmelser gitt av Rikstrygdeverket, men det er uklart om dette er en delegasjon til Arbeids- og velferdsdirektoratet eller noe annet. Det står at bestemmelsene gjelder inntil de endres eller oppheves av Arbeids- og velferdsdirektoratet, noe som indikerer en videreføring av myndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til skattekontoret etter lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 35 første ledd fjerde punktum",
+  "eli": "https://lovdata.no/eli/forskrift/2011/07/06/746/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "skattekontoret",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Skattedirektoratets myndighet etter lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 35 første ledd fjerde punktum delegeres til skattekontoret.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 35 første ledd fjerde punktum",
+      "polaritet": "positiv",
+      "avgrensning": "lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 35 første ledd fjerde punktum",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Gjennomført delegering i et delegeringsvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

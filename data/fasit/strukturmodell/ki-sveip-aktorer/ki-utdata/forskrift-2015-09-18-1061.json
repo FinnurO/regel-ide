@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om sanksjoner og restriktive tiltak vedrørende situasjonen i Den sentralafrikanske republikk",
+  "eli": "https://lovdata.no/eli/forskrift/2015/09/18/1061/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for eksportkontroll og sanksjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/09/18/1061/nor/§2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/09/18/1061/nor/§2/ledd-3",
+      "sitat": "Henvisningene til medlemsstatenes kompetente myndigheter, i enkelte tilfelle med referanser til vedlegg II, skal forstås som «Direktoratet for eksportkontroll og sanksjoner».",
+      "kategori": "relasjon",
+      "type": "representerer",
+      "fra": "a1",
+      "til": null,
+      "objekt": "medlemsstatenes kompetente myndigheter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktoratet erstatter henvisninger til medlemsstatenes kompetente myndigheter.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

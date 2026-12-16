@@ -1,0 +1,129 @@
+{
+  "rettskilde": "Forskrift om fordeling av tollkvoter for landbruksvarer",
+  "eli": "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 31,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§15/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§45/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§46/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Virksomhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kvoteeier",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§45/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§46/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§15/ledd-1",
+      "sitat": "må virksomheten registrere seg innen kunngjort frist og vurderes kredittverdig av Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "kredittverdighet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§45/ledd-1",
+      "sitat": "kan Landbruksdirektoratet kreve å få seg forelagt dokumenter og vareprøver, samt foreta stedlig kontroll hos kvoteeier",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "overholdelse av vilkår satt i forskriften eller i vedtak om tollnedsettelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§45/ledd-1",
+      "sitat": "Kvoteeier plikter å yte bistand ved slik kontroll",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2008/10/10/1132/nor/§46/ledd-1",
+      "sitat": "kan Landbruksdirektoratet trekke hele eller deler av kvoteandelen tilbake",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "kvoteandel",
+      "polaritet": "positiv",
+      "avgrensning": "ved brudd på bestemmelsene i forskriften eller vilkår fastsatt med hjemmel i forskriften",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder",
+  "eli": "https://lovdata.no/eli/forskrift/2021/09/15/4051/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 12,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "institusjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/15/4051/nor/§15/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/15/4051/nor/§15/ledd-2",
+      "sitat": "Eksterne medlemmer som er oppnevnt kan ikke være ansatt ved Universitetet i Stavanger (grunnet fellesgrad).",
+      "kategori": "annet:forbud",
+      "type": "annet:ansettelsesforhold",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Eksterne medlemmer oppnevnt kan ikke være ansatt ved UiS",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Inhabilitetsbegrensning for eksterne medlemmer",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

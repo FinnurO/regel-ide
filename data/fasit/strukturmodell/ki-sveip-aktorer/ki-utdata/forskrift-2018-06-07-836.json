@@ -1,0 +1,108 @@
+{
+  "rettskilde": "Forskrift om luftfart med ballong",
+  "eli": "https://lovdata.no/eli/forskrift/2018/06/07/836/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norsk luftsportstilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/07/836/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/07/836/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2018/06/07/836/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "luftfartsoperatører som driver etter en selverklæring",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/07/836/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/07/836/nor/§3/ledd-1",
+      "sitat": "Norsk luftsportstilsyn er ansvarlig myndighet etter forordning (EU) 2018/395 så langt det gjelder bestemmelsene om sertifikat og trening",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forordning (EU) 2018/395 så langt det gjelder bestemmelsene om sertifikat og trening",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/07/836/nor/§3/ledd-1",
+      "sitat": "Luftfartstilsynet er ansvarlig myndighet for forordning (EU) 2018/395 så langt det gjelder operative bestemmelser",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a2",
+      "til": null,
+      "objekt": "forordning (EU) 2018/395 så langt det gjelder operative bestemmelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/07/836/nor/§6/ledd-1",
+      "sitat": "kan Luftfartstilsynet pålegge luftfartsoperatører som driver etter en selverklæring",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "å stanse eller begrense sine flyginger",
+      "polaritet": "positiv",
+      "avgrensning": "ved brudd på bestemmelser gitt i lov eller forskrift, jf. forordning (EU) 2018/395, BOP.ADD.100",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

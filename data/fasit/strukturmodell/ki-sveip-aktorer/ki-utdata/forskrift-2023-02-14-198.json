@@ -1,0 +1,177 @@
+{
+  "rettskilde": "Forskrift om opptak, studier og vurdering ved Forsvarets høgskole",
+  "eli": "https://lovdata.no/eli/forskrift/2023/02/14/198/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 39,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forsvarets personell- og vernepliktsenter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§3-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "sjef Forsvarets høgskole",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§6-1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Dekan",
+      "varianter": [
+        "dekan"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§6-1/ledd-2",
+        "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§9-9/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "styret",
+      "varianter": [
+        "Styret"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§6-4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Avdeling fagstab",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§9-9/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§3-1/ledd-1",
+      "sitat": "Forsvarets personell- og vernepliktsenter er administrativt ansvarlig for å gjennomføre opptak og seleksjon.",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gjennomføre opptak og seleksjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§6-1/ledd-2",
+      "sitat": "etter delegasjon fra sjef Forsvarets høgskole",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "ansvar for utdanning og forskning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§6-4/ledd-1",
+      "sitat": "Styret fatter vedtak om etablering av nye studieprogram og fordypninger på lavere grads nivå og nedleggelser av studieprogram innenfor Forsvarets høgskoles faglige fullmakter.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "etablering av nye studieprogram og fordypninger på lavere grads nivå og nedleggelser av studieprogram",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§9-9/ledd-3",
+      "sitat": "Avdeling fagstab eller dekan kan innvilge søknad om dispensasjon",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "søknad om dispensasjon med hensyn til antall eksamensforsøk",
+      "polaritet": "positiv",
+      "avgrensning": "Kadetter og studenter som har fått ikke bestått eksamen to ganger",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2023/02/14/198/nor/§9-9/ledd-3",
+      "sitat": "Avdeling fagstab eller dekan kan innvilge søknad om dispensasjon",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "søknad om dispensasjon med hensyn til antall eksamensforsøk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

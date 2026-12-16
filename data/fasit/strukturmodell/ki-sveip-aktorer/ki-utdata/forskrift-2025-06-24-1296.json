@@ -1,0 +1,117 @@
+{
+  "rettskilde": "Forskrift om digital operasjonell motstandsdyktighet i finanssektoren (DORA-forskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§12/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§13/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§15/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Norges Bank",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§12/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§13/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§12/ledd-1",
+      "sitat": "Før Finanstilsynet treffer en beslutning om utpeking av foretak eller testfrekvens, skal Norges Bank gis anledning til å uttale seg.",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Før beslutning om utpeking og testfrekvens",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§13/ledd-1",
+      "sitat": "Før Norges Bank godkjenner forslag til testing av funksjoner, skal Finanstilsynet gis anledning til å uttale seg.",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "Før godkjenning av forslag til funksjonstesting",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§14/ledd-1",
+      "sitat": "og være ansvarlig for å koordinere testgjennomføringen.",
+      "kategori": "oppgave",
+      "type": "samordningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "koordinere testgjennomføringen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/24/1296/nor/§15/ledd-2",
+      "sitat": "Finanstilsynet er ansvarlig for å følge opp testfunnene og tiltaksplanen.",
+      "kategori": "oppgave",
+      "type": "kontrolloppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "følge opp testfunnene og tiltaksplanen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

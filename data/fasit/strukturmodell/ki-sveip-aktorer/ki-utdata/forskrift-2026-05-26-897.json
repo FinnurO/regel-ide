@@ -1,0 +1,166 @@
+{
+  "rettskilde": "Forskrift om Statens kunstnarstipend",
+  "eli": "https://lovdata.no/eli/forskrift/2026/05/26/897/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kulturdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§27/ledd-3",
+        "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§27/ledd-5",
+        "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§31/ledd-1",
+        "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§31/ledd-2"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kultur- og likestillingsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§27/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "utvalet for Statens kunstnarstipend",
+      "varianter": [
+        "Utvalet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§31/ledd-1",
+        "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§31/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§27/ledd-3",
+      "sitat": "Kulturdirektoratet avgjer om ein organisasjon er representativ",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "representativitet etter første ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§27/ledd-5",
+      "sitat": "Kulturdirektoratet set fristen for semje etter fjerde ledd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsetting av frist",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§27/ledd-5",
+      "sitat": "Dersom organisasjonane ikkje blir samde, bestemmer Kulturdirektoratet kor mange medlemmer kvar organisasjon kan oppnemne",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "antall medlemmer hver organisasjon kan oppnevne",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§27/ledd-6",
+      "sitat": "Kulturdirektoratet sine avgjerder etter denne føresegna kan påklagast til Kultur- og likestillingsdepartementet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": "a2",
+      "objekt": "Kulturdirektoratets avgjørelser etter denne bestemmelsen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§31/ledd-1",
+      "sitat": "Utvalet for Statens kunstnarstipend kan delegere myndigheit til Kulturdirektoratet i saker som klart ikkje inneber vurdering av kunst- og kulturfagleg skjønn",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "myndighet i saker som klart ikke innebærer kunst- og kulturfaglig skjønn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/26/897/nor/§31/ledd-2",
+      "sitat": "Utvalet kan òg delegere til Kulturdirektoratet å godkjenne rapportar",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "godkjenning av rapporter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

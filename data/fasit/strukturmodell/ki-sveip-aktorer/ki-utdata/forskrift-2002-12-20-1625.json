@@ -1,0 +1,113 @@
+{
+  "rettskilde": "Forskrift om Norsk Pasientskadeerstatning og Pasientskadenemnda",
+  "eli": "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Norsk Pasientskadeerstatning",
+      "varianter": [
+        "Norsk pasientskadeerstatning"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Pasientskadenemnda",
+      "varianter": [
+        "nemnda",
+        "Pasientskadenemndas"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§2/ledd-1",
+      "sitat": "Departementet kan ikke instruere Norsk Pasientskadeerstatning eller Pasientskadenemnda om lovtolkning, skjønnsutøvelse eller avgjørelse av enkeltsaker.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "lovtolkning, skjønnsutøvelse eller avgjørelse av enkeltsaker",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§2/ledd-1",
+      "sitat": "Departementet kan ikke instruere Norsk Pasientskadeerstatning eller Pasientskadenemnda om lovtolkning, skjønnsutøvelse eller avgjørelse av enkeltsaker.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "lovtolkning, skjønnsutøvelse eller avgjørelse av enkeltsaker",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2002/12/20/1625/nor/§9/ledd-3",
+      "sitat": "skal ikke Pasientskadenemnda overta behandlingen av saken før avgjørelse i førsteinstansen er truffet",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "overta behandlingen av saken",
+      "polaritet": "negativ",
+      "avgrensning": "saker der saksbehandlingstid over to år er nødvendig",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om farleder (farledsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2019/12/11/1834/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/12/11/1834/nor/§1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/12/11/1834/nor/§1/ledd-2",
+      "sitat": "Hvilke farleder som er hovedleder og bileder fremkommer i Kystverkets digitale kart Kystinfo",
+      "kategori": "ansvarsomrade",
+      "type": "har_jurisdiksjon",
+      "fra": "a1",
+      "til": null,
+      "objekt": "farleder",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kystverket angir farlederstatus i Kystinfo.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

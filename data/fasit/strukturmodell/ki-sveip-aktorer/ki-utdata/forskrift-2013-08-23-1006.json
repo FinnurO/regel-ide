@@ -1,0 +1,97 @@
+{
+  "rettskilde": "Forskrift om pensjonsordning for sametingsrepresentanter",
+  "eli": "https://lovdata.no/eli/forskrift/2013/08/23/1006/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens pensjonskasse",
+      "varianter": [
+        "Pensjonskassen"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/08/23/1006/nor/§3/ledd-4",
+        "https://lovdata.no/eli/forskrift/2013/08/23/1006/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "lov 28. juli 1949 nr. 26 om Statens pensjonskasse",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/08/23/1006/nor/§3/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/08/23/1006/nor/§3/ledd-4",
+      "sitat": "Pensjonsgrunnlaget fastsettes etter reglene i lov 28. juli 1949 nr. 26 om Statens pensjonskasse kapittel 3.",
+      "kategori": "annet:henvisning",
+      "type": "annet:henvisning",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "kapittel 3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Henviser til ekstern lov som regulerer pensjonsgrunnlaget.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2013/08/23/1006/nor/§6/ledd-1",
+      "sitat": "Pensjonsordningen administreres av Statens pensjonskasse.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "administrere pensjonsordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2013/08/23/1006/nor/§6/ledd-1",
+      "sitat": "Pensjonskassen gir årlig en beretning om virksomheten i siste regnskapsår.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "årlig beretning om virksomheten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift om elektriske lavspenningsanlegg",
+  "eli": "https://lovdata.no/eli/forskrift/1998/11/06/1060/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-forord/ledd-17"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Tilsynsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-forord/ledd-17"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-forord/ledd-17",
+      "sitat": "anlegg skal både forhåndsmeldes og ferdigmeldes enten til Direktoratet for samfunnssikkerhet og beredskap eller det lokale eltilsyn (DLE)",
+      "kategori": "oppgave",
+      "type": "annet:meldingsmottaker",
+      "fra": "a1",
+      "til": null,
+      "objekt": "melding om elektriske bygningsinstallasjoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Direktoratet eller DLE mottar meldinger; dette er en funksjon, ikke en plikt",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-forord/ledd-17",
+      "sitat": "Tilsynsmyndigheten må ut fra en vurdering av risiko avgjøre hvordan tilsynet skal utøves i hvert enkelt tilfelle",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "hvordan tilsynet skal utøves",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilsynsmyndigheten avgjør tilsynsutøvelse per sak",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

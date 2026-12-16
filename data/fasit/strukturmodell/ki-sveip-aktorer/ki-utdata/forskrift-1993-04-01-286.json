@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Delegering av myndighet etter vegtrafikkloven av 18. juni 1965 nr. 4 § 36 nr. 7 og 8.",
+  "eli": "https://lovdata.no/eli/forskrift/1993/04/01/286/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [
+        "Samferdselsdepartementet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1993/04/01/286/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1993/04/01/286/nor/ledd-1",
+      "sitat": "skal gebyrets størrelse fastsettes av departementet",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gebyrets størrelse",
+      "polaritet": "positiv",
+      "avgrensning": "krav om gebyr innført med hjemmel i § 36 nr. 7",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fastsettelse av gebyrstørrelse er en avgjørelsesmyndighet som ikke faller inn under opplistede typer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om driftsstøttetjenester til Nødnettutstyret ved brannvesenets nødalarmeringssentraler og brannvesenet for øvrig",
+  "eli": "https://lovdata.no/eli/forskrift/2012/06/14/530/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/14/530/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/14/530/nor/§2/ledd-1",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap har enerett til å levere driftsstøttetjenester for Nødnettutstyret ved brannvesenets nødalarmeringssentraler og brannvesenet for øvrig",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "levere driftsstøttetjenester for Nødnettutstyret ved brannvesenets nødalarmeringssentraler og brannvesenet for øvrig",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet gir DSB en enerett (monopol) til å levere nærmere angitte tjenester, men tekstens formulering er ikke en typisk vedtakskompetanse. Jeg har valgt 'vedtakskompetanse' som nærmeste generiske kategori, men mer presist er det en tjenesteleveringsrett.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

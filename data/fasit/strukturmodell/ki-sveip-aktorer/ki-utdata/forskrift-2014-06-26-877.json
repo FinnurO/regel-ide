@@ -1,0 +1,153 @@
+{
+  "rettskilde": "Forskrift til lov om forvaltning av alternative investeringsfond",
+  "eli": "https://lovdata.no/eli/forskrift/2014/06/26/877/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 12,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§2-1/ledd-2",
+        "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§2-2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§2-4/ledd-3",
+        "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§3-1/ledd-4",
+        "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§3-2/ledd-8"
+      ],
+      "antall_forekomster": 6,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "forvalter",
+      "varianter": [
+        "forvaltere",
+        "forvalteren",
+        "forvaltningsselskapet",
+        "søkeren"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§3-2/ledd-8",
+        "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§6-1/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§2-1/ledd-2",
+      "sitat": "Finanstilsynet kan bare gi tillatelse til å forvalte alternative investeringsfond etter samråd med kompetent myndighet i vedkommende EØS-stat",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til å forvalte alternative investeringsfond",
+      "polaritet": "positiv",
+      "avgrensning": "etter samråd med kompetent myndighet i EØS-stat",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§2-2/ledd-1",
+      "sitat": "Finanstilsynet kan forlenge fristen med inntil tre måneder",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forlenge fristen for å meddele avgjørelse",
+      "polaritet": "positiv",
+      "avgrensning": "dersom nødvendig på grunn av særskilte omstendigheter",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§2-4/ledd-3",
+      "sitat": "Finanstilsynet kan tilpasse kravet basert på faste kostnader",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kravet til ansvarlig kapital",
+      "polaritet": "positiv",
+      "avgrensning": "dersom vesentlig endring i forvalterens virksomhet i forhold til foregående år",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§3-1/ledd-4",
+      "sitat": "Finanstilsynet samtykker til utkontrakteringen",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utkontraktering av porteføljeforvaltning eller risikostyring",
+      "polaritet": "positiv",
+      "avgrensning": "med mindre Finanstilsynet samtykker",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§3-2/ledd-8",
+      "sitat": "Finanstilsynet kan kreve at det utpekes en annen oppdragstaker dersom vilkårene for utkontraktering ikke er oppfylt.",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "utpeking av annen oppdragstaker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2014/06/26/877/nor/§6-1/ledd-2",
+      "sitat": "Finanstilsynet kan ved enkeltvedtak samtykke til at forvalteren utpeker en depotmottaker etablert utenfor EØS",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "utpeking av depotmottaker etablert utenfor EØS",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

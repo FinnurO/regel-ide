@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Lov om pant (panteloven)",
+  "eli": "https://lovdata.no/eli/lov/1980/02/08/2/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Patentstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/02/08/2/nor/§4-12/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1980/02/08/2/nor/§4-12/ledd-1",
+      "sitat": "får rettsvern ved anmerkning i patentregisteret",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "anmerkning i patentregisteret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Rettsvern oppnås ved anmerkning, som utføres av registerfører (Patentstyret), men dette er indirekte.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1980/02/08/2/nor/§4-12/ledd-1",
+      "sitat": "får panteretten rettsvern ved anmerkning i Patentstyrets særskilte register over europeiske patentsøknader",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "anmerkning i Patentstyrets særskilte register over europeiske patentsøknader",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Rettsvern oppnås ved anmerkning, som utføres av registerfører (Patentstyret), men dette er indirekte.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1980/02/08/2/nor/§4-12/ledd-1",
+      "sitat": "Frempantsettelse får rettsvern på samme måte.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "anmerkning av frempantsettelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Rettsvern for frempantsettelse oppnås også ved anmerkning, utført av Patentstyret.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

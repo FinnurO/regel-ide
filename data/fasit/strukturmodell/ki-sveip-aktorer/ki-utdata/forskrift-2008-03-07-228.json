@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Forskrift om sikkerhetsmekanisme ved import av landbruksvarer omfattet av ordningen for det generelle preferansesystemet for utviklingsland (Generalized System of Preferences for goods imported from developing countries – GSP)",
+  "eli": "https://lovdata.no/eli/forskrift/2008/03/07/228/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/03/07/228/nor/§3/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/03/07/228/nor/§3/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/03/07/228/nor/§3/ledd-3",
+      "sitat": "Fra det tidspunkt begrunnet forslag om bruk av sikkerhetsmekanismen er sendt fra Landbruksdirektoratet, kan utstedelsen av GSP-innførselstillatelser likevel utsettes inntil Kongen har tatt stilling til om tiltak for å fjerne markedsforstyrrelsen skal iverksettes",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "om tiltak for å fjerne markedsforstyrrelsen skal iverksettes",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Kongen avgjør om tiltak skal iverksettes, som kan påvirke utstedelsen av tillatelser.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/03/07/228/nor/§3/ledd-6",
+      "sitat": "Landbruksdirektoratet kan fastsette krav til søknader om GSP-innførselstillatelser etter denne paragrafen",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "krav til søknader om GSP-innførselstillatelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier 'fastsette krav', som kan være forskrift eller enkeltvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

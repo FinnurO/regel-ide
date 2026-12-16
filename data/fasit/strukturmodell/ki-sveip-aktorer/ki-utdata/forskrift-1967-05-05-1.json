@@ -1,0 +1,67 @@
+{
+  "rettskilde": "Res. om ikraftsetting av lov av 17. juni 1966 om endring i lov om sjøfarten og visse andre lover, og om bestemmelser iht. sjøfartsloven.",
+  "eli": "https://lovdata.no/eli/forskrift/1967/05/05/1/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1/punkt-2/punkt-1",
+        "kap-II/ledd-1/punkt-3/punkt-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-II/ledd-1/punkt-2/punkt-1",
+      "sitat": "Myndigheten til å gi regler etter § 300 første ledd om føring av skipsbøker legges til Sjøfartsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "regler etter § 300 første ledd om føring av skipsbøker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-II/ledd-1/punkt-3/punkt-1",
+      "sitat": "Myndigheten til å gi regler etter § 323 nr. 1, 2, 3, 5, 6 og 7 legges til Sjøfartsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "regler etter § 323 nr. 1, 2, 3, 5, 6 og 7",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

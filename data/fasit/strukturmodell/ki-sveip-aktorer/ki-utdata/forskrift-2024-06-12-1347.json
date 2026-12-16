@@ -1,0 +1,114 @@
+{
+  "rettskilde": "Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea",
+  "eli": "https://lovdata.no/eli/forskrift/2024/06/12/1347/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 9,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norges grønne fagskole – Vea",
+      "varianter": [
+        "fagskolen",
+        "fagskolens"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/12/1347/nor/§2-6-1/ledd-2/punkt-4",
+        "https://lovdata.no/eli/forskrift/2024/06/12/1347/nor/§3-3/ledd-3",
+        "https://lovdata.no/eli/forskrift/2024/06/12/1347/nor/§8-1/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "student",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/12/1347/nor/§3-3/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/12/1347/nor/§2-6-1/ledd-2/punkt-4",
+      "sitat": "Realkompetansevurdering gjennomføres av Norges grønne fagskole – Vea.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "realkompetansevurdering",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fagskolen gjennomfører realkompetansevurdering, en oppgave uten bindende myndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/12/1347/nor/§3-3/ledd-3",
+      "sitat": "Fagskolen vil kreve fremlagt dokumentasjon",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fremlagt dokumentasjon",
+      "polaritet": "positiv",
+      "avgrensning": "søknad om permisjon",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fagskolen krever dokumentasjon som grunnlag for vedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/12/1347/nor/§3-3/ledd-3",
+      "sitat": "som gir fagskolen tilstrekkelig vurderingsgrunnlag for vedtak",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak om permisjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fagskolen treffer vedtak om permisjon basert på dokumentasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/12/1347/nor/§8-1/ledd-2",
+      "sitat": "Fra samme tid oppheves forskrift 25. februar 2022 nr. 368 om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea.",
+      "kategori": "relasjon",
+      "type": "etterfolger",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forskriften opphever en tidligere forskrift – dette er en etterfølgerrelasjon mellom forskriftene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

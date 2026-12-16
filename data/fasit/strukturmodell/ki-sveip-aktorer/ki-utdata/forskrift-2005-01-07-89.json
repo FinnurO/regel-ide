@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Instruks for tilsyn etter forskrift 2. april 2001 nr. 384 om transport av levende dyr.",
+  "eli": "https://lovdata.no/eli/forskrift/2005/01/07/89/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens vegvesen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/rom-II/ledd-1/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/rom-II/ledd-1/punkt-3",
+      "sitat": "den/de transportmidler som ønskes brukt til transport av levende dyr er godkjent av Statens vegvesen",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "transportmidler brukt til transport av levende dyr",
+      "polaritet": "positiv",
+      "avgrensning": "etter forskriftens § 21",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

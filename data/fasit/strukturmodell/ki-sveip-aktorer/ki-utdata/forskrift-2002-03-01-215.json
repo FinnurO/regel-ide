@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Forskrift om administrasjon av pensjonstrygden for fiskere.",
+  "eli": "https://lovdata.no/eli/forskrift/2002/03/01/215/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/03/01/215/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2002/03/01/215/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Garantikassen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/03/01/215/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Trygderetten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/03/01/215/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2002/03/01/215/nor/§2/ledd-1",
+      "sitat": "kan oppheve og endre vedtak som Garantikassen har gjort etter fiskerpensjonsloven",
+      "kategori": "kompetanse",
+      "type": "omgjoringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak etter fiskerpensjonsloven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktoratet kan oppheve og endre Garantikassens vedtak, noe som er omgjøringskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2002/03/01/215/nor/§2/ledd-2",
+      "sitat": "Arbeids- og velferdsdirektoratet er ankemotpart for Trygderetten",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "anker for Trygderetten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Som ankemotpart for Trygderetten har direktoratet en rolle i overprøvingsprosessen, men dette er ikke klagekompetanse over egne vedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "anke",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

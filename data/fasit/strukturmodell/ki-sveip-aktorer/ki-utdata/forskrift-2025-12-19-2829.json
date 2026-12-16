@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om regulering av fisket etter blåkveite nord for 62° N i 2026",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/19/2829/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/19/2829/nor/§9/ledd-7",
+        "https://lovdata.no/eli/forskrift/2025/12/19/2829/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/19/2829/nor/§9/ledd-7",
+      "sitat": "Fiskeridirektoratet kan gjøre unntak fra første ledd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra første ledd, annet ledd annet punktum og tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": "for fartøy som erverves til erstatning for fartøy som på grunn av havari eller forlis har vesentlig driftsavbrudd",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/19/2829/nor/§11/ledd-1",
+      "sitat": "Fiskeridirektoratet kan stoppe fisket når totalkvoten, gruppekvotene eller periodekvoten er beregnet oppfisket",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "stoppe fisket",
+      "polaritet": "positiv",
+      "avgrensning": "når totalkvoten, gruppekvotene eller periodekvoten er beregnet oppfisket",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

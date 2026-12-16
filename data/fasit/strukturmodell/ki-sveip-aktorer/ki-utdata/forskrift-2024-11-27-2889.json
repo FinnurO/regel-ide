@@ -1,0 +1,65 @@
+{
+  "rettskilde": "Forskrift om satser mv. til bruk for forskudd og skattefastsetting for 2025",
+  "eli": "https://lovdata.no/eli/forskrift/2024/11/27/2889/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratets",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/11/27/2889/nor/§2/ledd-8",
+        "https://lovdata.no/eli/forskrift/2024/11/27/2889/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/11/27/2889/nor/§2/ledd-8",
+      "sitat": "Skattedirektoratets forskrift 22. november 1999 nr. 1160 § 6-13",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "krav til legitimasjon vedrørende fradrag for merkostnader til kost og losji ved arbeidsopphold utenfor hjemmet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten viser til en forskrift gitt av Skattedirektoratet, som er et uttrykk for normgivningskompetanse, men selve kompetansen er ikke eksplisitt uttrykt i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/11/27/2889/nor/§10/ledd-1",
+      "sitat": "Skattedirektoratets forskrift 22. november 1999 nr. 1160 til skatteloven § 6-21-2 første ledd fjerde punktum",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fradrag for kostnader til uteservering",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten viser til en forskrift gitt av Skattedirektoratet, som er et uttrykk for normgivningskompetanse, men selve kompetansen er ikke eksplisitt uttrykt i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

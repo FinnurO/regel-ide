@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Vegdirektoratet etter lov om merking av forbruksvarer m.v. § 3 og § 6a.",
+  "eli": "https://lovdata.no/eli/forskrift/2001/07/06/821/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Samferdselsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/07/06/821/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/07/06/821/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/07/06/821/nor/ledd-1",
+      "sitat": "Samferdselsdepartementets myndighet etter lov av 18. desember 1981 nr. 90 om merking av forbruksvarer m.v. § 3 og § 6a, for fastsettelse av forskrift til gjennomføring av direktiv 1999/94/EF om adgang til forbrukerinformasjon om drivstofforbruk og CO2 -utslipp i forbindelse med markedsføring av nye personbiler, delegeres til Vegdirektoratet med virkning fra 6. juli 2001.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fastsettelse av forskrift til gjennomføring av direktiv 1999/94/EF om adgang til forbrukerinformasjon om drivstofforbruk og CO2-utslipp i forbindelse med markedsføring av nye personbiler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Gjennomført delegering fra Samferdselsdepartementet til Vegdirektoratet med virkning fra en bestemt dato.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

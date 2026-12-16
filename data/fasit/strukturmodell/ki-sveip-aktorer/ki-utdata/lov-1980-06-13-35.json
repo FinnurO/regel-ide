@@ -1,0 +1,284 @@
+{
+  "rettskilde": "Lov om fri rettshjelp [rettshjelploven]",
+  "eli": "https://lovdata.no/eli/lov/1980/06/13/35/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§8/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§8/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "overordnet domstol",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§27/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "domstol",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§27/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Arbeidsretten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§27/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Borgarting lagmannsrett",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§27/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Trygderetten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§27/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Offentlige organer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§28/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "Folkeregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§28/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a10",
+      "tekstform": "Skatteetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1980/06/13/35/nor/§28/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§8/ledd-2",
+      "sitat": "med mindre departementet bestemmer annet.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "innkreving av krav",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Departementet kan bestemme annet, så de kan instruere om innkreving.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§27/ledd-1",
+      "sitat": "Avgjørelser etter denne lov som er truffet av en domstol, kan ankes til overordnet domstol.",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "avgjørelser truffet av en domstol",
+      "polaritet": "positiv",
+      "avgrensning": "etter denne lov",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Klageinstans er overordnet domstol, men det er ikke spesifisert hvilken.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "anke"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§27/ledd-1",
+      "sitat": "Avgjørelser truffet av Arbeidsretten kan ikke ankes.",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": null,
+      "til": "a5",
+      "objekt": "avgjørelser truffet av Arbeidsretten",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "anke"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§27/ledd-1",
+      "sitat": "Avgjørelser truffet av Trygderetten kan ankes til Borgarting lagmannsrett.",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": "a6",
+      "til": "a7",
+      "objekt": "avgjørelser truffet av Trygderetten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "anke"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§28/ledd-1",
+      "sitat": "Offentlige organer som behandler søknader om rettshjelp kan, uten hinder av taushetsplikt, innhente fra Folkeregisteret og Skatteetaten opplysninger om søker og søkers ektefelle eller samboer",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a8",
+      "til": "a9",
+      "objekt": "innhenting av opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": "uten hinder av taushetsplikt; om søker og søkers ektefelle eller samboer",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Innhenting fra Folkeregisteret og Skatteetaten, men kan også gjelde andre organer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§28/ledd-1",
+      "sitat": "Offentlige organer som behandler søknader om rettshjelp kan, uten hinder av taushetsplikt, innhente fra Folkeregisteret og Skatteetaten opplysninger om søker og søkers ektefelle eller samboer",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a8",
+      "til": "a10",
+      "objekt": "innhenting av opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": "uten hinder av taushetsplikt; om søker og søkers ektefelle eller samboer",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Innhenting fra Folkeregisteret og Skatteetaten, men kan også gjelde andre organer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§28/ledd-1",
+      "sitat": "Organene skal også ha tilgang til opplysninger til utredning og produksjon av statistikk.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a8",
+      "til": null,
+      "objekt": "tilgang til opplysninger til utredning og produksjon av statistikk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

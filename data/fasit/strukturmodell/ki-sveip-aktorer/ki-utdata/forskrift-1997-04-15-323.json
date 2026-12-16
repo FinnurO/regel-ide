@@ -1,0 +1,148 @@
+{
+  "rettskilde": "Forskrift om hjelpemiddelsentralenes virksomhet og ansvar",
+  "eli": "https://lovdata.no/eli/forskrift/1997/04/15/323/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§8/ledd-2",
+        "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§10/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§11/punkt-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Hjelpemiddelsentralen",
+      "varianter": [
+        "hjelpemiddelsentralen",
+        "hjelpemiddelsentralene"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§8/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "andre",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "den Arbeids- og velferdsdirektoratet bemyndiger",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§11/punkt-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§8/ledd-2",
+      "sitat": "Arbeids- og velferdsdirektoratet skal meddele hjelpemiddelsentralene om sentrale pris- og leveringsavtaler som er inngått for et produkt eller en produktgruppe.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "sentrale pris- og leveringsavtaler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§10/ledd-1",
+      "sitat": "Dersom lageret skal administreres av andre enn Arbeids- og velferdsetaten, skal Arbeids- og velferdsdirektoratet inngå skriftlig avtale om dette.",
+      "kategori": "plikt",
+      "type": "avtaleplikt",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "skriftlig avtale om administrering av lageret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Avtaleplikt mellom direktoratet og andre, men motpart er generisk.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§11/punkt-4",
+      "sitat": "Arbeids- og velferdsdirektoratet eller den Arbeids- og velferdsdirektoratet bemyndiger fatter beslutning om utrangering.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utrangering av hjelpemidler på lager som er blitt uegnet til formidling",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/15/323/nor/§11/punkt-4",
+      "sitat": "Arbeids- og velferdsdirektoratet eller den Arbeids- og velferdsdirektoratet bemyndiger fatter beslutning om utrangering.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "utrangering av hjelpemidler på lager som er blitt uegnet til formidling",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Den bemyndigede har delegert vedtakskompetanse, men betingelsen er at vedkommende er bemyndiget av direktoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

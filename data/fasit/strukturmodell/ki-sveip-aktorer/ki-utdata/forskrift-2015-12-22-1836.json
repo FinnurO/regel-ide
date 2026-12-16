@@ -1,0 +1,95 @@
+{
+  "rettskilde": "Delegering av myndighet etter Stortingets årlige avgiftsvedtak, særavgiftsloven § 4 tredje punktum og motorkjøretøy- og båtavgiftsloven § 3",
+  "eli": "https://lovdata.no/eli/forskrift/2015/12/22/1836/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1",
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Skattedirektoratet gis myndighet til å treffe vedtak om tilleggsavgift",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tilleggsavgift etter lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter § 3",
+      "polaritet": "positiv",
+      "avgrensning": "lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter § 3",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-2",
+      "sitat": "Finansdepartementets myndighet til å fatte vedtak om fritak for eller nedsettelse av avgiftskrav, herunder tilleggsavgift og renter, etter Stortingets årlige avgiftsvedtak, lov 19. mai 1933 nr. 11 om særavgifter § 4 tredje punktum, lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter § 3 delegeres til Skattedirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "Stortingets årlige avgiftsvedtak",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Selve delegeringen er gjennomført; kompetansen som delegeres er vedtakskompetanse, men det er ett utsagn per type.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/ledd-2",
+      "sitat": "myndighet til å fatte vedtak om fritak for eller nedsettelse av avgiftskrav, herunder tilleggsavgift og renter",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fritak for eller nedsettelse av avgiftskrav, herunder tilleggsavgift og renter",
+      "polaritet": "positiv",
+      "avgrensning": "Stortingets årlige avgiftsvedtak, lov 19. mai 1933 nr. 11 om særavgifter § 4 tredje punktum, lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter § 3",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Vedtakskompetansen er delegert til Skattedirektoratet; dette utsagnet beskriver den delegerte kompetansen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}
