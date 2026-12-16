@@ -1443,9 +1443,9 @@ app.MapPost("/api/katalog/apen/eksport", async (string? fil, string? versjon, Da
         {
             await File.WriteAllTextAsync(Path.Combine(utmappe, navn), ApenTjenestekatalogJsonLd.Serialiser(innhold), utf8, ct);
         }
-        foreach (var (sti, html) in sider)
+        foreach (var (sidesti, html) in sider)
         {
-            var full = Path.Combine(utmappe, sti.Replace('/', Path.DirectorySeparatorChar));
+            var full = Path.Combine(utmappe, sidesti.Replace('/', Path.DirectorySeparatorChar));
             Directory.CreateDirectory(Path.GetDirectoryName(full)!);
             await File.WriteAllTextAsync(full, html, utf8, ct);
         }

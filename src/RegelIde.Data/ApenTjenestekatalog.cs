@@ -209,9 +209,10 @@ public static class ApenTjenestekatalogJsonLd
         filer["catalog.jsonld"] = Katalog(katalog, tjenester, valg, presisjon);
 
         // [Ny, #566] Den samlede fila er den samme katalogen (samme @id, samme felt) der dcatno:containsService har hele tjenestene i stedet
-        // for lenker. Tjenestenodene er de samme som i tjenestefilene, uten egen @context (katalogens gjelder). Den samme katalog-IRI-en i
-        // to filer gir de samme triplene, så en høster som leser begge, får ikke motstridende data. Et @graph ble vurdert og forkastet:
-        // med containsService har fila samme form som catalog.jsonld, så en konsument leser den med samme kode.
+        // for lenker. Tjenestenodene er de samme som i tjenestefilene, uten egen @context (katalogens gjelder). Fila alene gir nøyaktig de
+        // samme triplene som catalog.jsonld og de tolv tjenestefilene til sammen (3 649, målt 2026-12-16). Leses begge, blir IRI-triplene de
+        // samme, men de blanke nodene (hjemler, premisser, kontaktpunkter) kommer to ganger; en høster bør lese den ene eller den andre. Et
+        // @graph ble vurdert og forkastet: med containsService har fila samme form som catalog.jsonld, så en konsument leser den med samme kode.
         var samlet = Katalog(katalog, tjenester, valg, presisjon);
         samlet["dcatno:containsService"] = Liste(tjenestenoder.Select(n =>
         {
@@ -631,7 +632,10 @@ public static class ApenTjenestekatalogJsonLd
     /// <summary>Den relative veien fra siden tilbake til katalogmappa («livshendelser/x» → «../»).</summary>
     private static string Tilbake(string sti) => string.Concat(Enumerable.Repeat("../", sti.Count(c => c == '/')));
 
-    private static string Html(string tekst) => System.Net.WebUtility.HtmlEncode(tekst);
+    /// <summary>Koder bare det HTML krever (&amp; &lt; &gt; " '), og lar «§», «ø» og resten stå som UTF-8. WebUtility.HtmlEncode gjør dem
+    /// til &amp;#248; og liknende, som er gyldig, men uleselig i kilden.</summary>
+    private static string Html(string tekst) => tekst.Replace("&", "&amp;", StringComparison.Ordinal).Replace("<", "&lt;", StringComparison.Ordinal)
+        .Replace(">", "&gt;", StringComparison.Ordinal).Replace("\"", "&quot;", StringComparison.Ordinal).Replace("'", "&#39;", StringComparison.Ordinal);
 
     private static string Side(string sti, string iri, string tittel, string overskrift, string beskrivelse, string innhold, JsonObject node)
     {

@@ -267,6 +267,7 @@ public class ApenTjenestekatalogJsonLdTests
         Assert.Contains("<link rel=\"canonical\" href=\"https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune\">", kommune);
         Assert.Contains("href=\"../../../../assets/css/site.css\"", kommune); // nettstedets rot fra aktorer/klasse/
         Assert.Contains("href=\"../../avlastning.jsonld\"", kommune);
+        Assert.Contains("<h1>Kommune (hver for sitt område)</h1>", kommune); // ekte UTF-8, ikke &#229;
         var data = JsonNode.Parse(System.Text.RegularExpressions.Regex.Match(kommune, "<script type=\"application/ld\\+json\">(.*?)</script>",
             System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value)!;
         Assert.Equal(("https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune", "cv:PublicOrganisation", "klasse"),

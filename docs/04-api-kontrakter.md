@@ -156,9 +156,10 @@ Organisasjonen (Testkommunen) registrerer disse URL-ene **én gang** i data.norg
 
 **[ENDRET, prosjekteierens avgjørelse 2026-12-11]** De to endepunktene over er **ikke bygget**. For tjenestene er det i stedet bygget en eksport til
 statiske filer på GitHub Pages (docs/38 §5): `POST /api/katalog/apen/eksport?fil=<fasitfil>&versjon=&dato=&skriv=true` skriver CPSV-AP-NO 1.2 i
-JSON-LD (én fil per tjeneste og `catalog.jsonld`) til `nettside/katalog/tjenester/`, publisert på
-`https://finnuro.github.io/regel-ide/katalog/tjenester/` når PR-en er flettet. Uten `skriv=true` returneres filene. Krever innlogget bruker
-(`X-Bruker-Id`). Begrepene er ikke med.
+JSON-LD (én fil per tjeneste, `catalog.jsonld` og den samlede `catalog-full.jsonld`) og HTML-sidene for livshendelsene og klassene
+(`livshendelser/<id>.html`, `aktorer/<type>/<navn>.html`, #566) til `nettside/katalog/tjenester/`, publisert på
+`https://finnuro.github.io/regel-ide/katalog/tjenester/` når PR-en er flettet. Uten `skriv=true` returneres filene og navnene på sidene. Krever
+innlogget bruker (`X-Bruker-Id`). Begrepene er ikke med.
 
 ## 14. Strukturkanter (issue #311, 2026-10-07)
 

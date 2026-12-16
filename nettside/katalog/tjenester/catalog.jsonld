@@ -48,7 +48,7 @@
       }
     }
   ],
-  "owl:versionInfo": "1.1.0",
+  "owl:versionInfo": "1.2.0",
   "dct:issued": {
     "@type": "xsd:date",
     "@value": "2026-12-16"
