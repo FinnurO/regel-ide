@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utvidelsen ri: rettighet, hjemmel og klageinstans — Regel-IDE</title>
+<meta name="description" content="Navnerommet https://finnuro.github.io/regel-ide/ns/rettighet# for det CPSV-AP-NO ikke dekker: vilkår med hjemmel, klageinstans og ansvarlig med hjemmel.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/ns/rettighet">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<main id="main" class="wrap">
+<h1>Utvidelsen <code>ri:</code> — rettighet, hjemmel og klageinstans</h1>
+<p>Navnerom: <code>https://finnuro.github.io/regel-ide/ns/rettighet#</code>, prefiks <code>ri</code>. Versjon 1.0.0, 2026-12-11. Lisens NLOD 2.0.
+Brukes i <a href="../katalog/tjenester/">den åpne tjenestekatalogen</a> for det CPSV-AP-NO 1.2 ikke dekker. Forslag fra Regel-IDE (DigRett), ikke fra
+Digdir. Bakgrunn: docs/38 og docs/36 F6 i repoet <a href="https://github.com/FinnurO/regel-ide">FinnurO/regel-ide</a>.</p>
+
+<h2>Klasser</h2>
+<table class="ds-table">
+<thead><tr><th>Klasse</th><th>Betyr</th></tr></thead>
+<tbody>
+<tr><td><code>ri:Hjemmel</code></td><td>Et ledd eller punkt i en lov eller forskrift som rettsgrunnlag: ELI-en (<code>ri:eli</code>), nodens eId (<code>ri:eId</code>), en lesbar henvisning (<code>ri:henvisning</code>) og paragrafen som <code>cv:hasLegalResource</code>.</td></tr>
+<tr><td><code>ri:Premiss</code></td><td>Et strukturutsagn tjenesten bygger på: hvem som er ansvarlig, klageinstans eller deltaker, med kategori og type fra strukturmodellen (docs/33 §4.3), hjemmel og status.</td></tr>
+<tr><td><code>ri:Handling</code></td><td>Noe en søker gjør: søke eller klage, med kanal og hjemmel.</td></tr>
+<tr><td><code>ri:Presisjon</code></td><td>Målt presisjon for regelen som laget dataene: riktige av n, Wilson 95 %, dato og hvem som målte.</td></tr>
+</tbody>
+</table>
+
+<h2>Egenskaper</h2>
+<table class="ds-table">
+<thead><tr><th>Egenskap</th><th>På</th><th>Verdi</th></tr></thead>
+<tbody>
+<tr><td><code>ri:hjemmel</code></td><td>tjeneste, vilkår (<code>cv:Requirement</code>), premiss, handling</td><td><code>ri:Hjemmel</code></td></tr>
+<tr><td><code>ri:ansvarlig</code>, <code>ri:klageinstans</code>, <code>ri:deltaker</code></td><td>tjeneste</td><td><code>ri:Premiss</code></td></tr>
+<tr><td><code>ri:rolle</code></td><td>premiss</td><td>ansvarlig | klageinstans | deltaker</td></tr>
+<tr><td><code>ri:kategori</code>, <code>ri:type</code>, <code>ri:undertype</code></td><td>premiss</td><td>Kategori (K kompetanse, F oppgave, P plikt …) og type (vedtak, klage, overproving med undertype anke, sorge_for, betaling …)</td></tr>
+<tr><td><code>ri:aktor</code>, <code>ri:motpart</code></td><td>premiss</td><td><code>cv:PublicOrganisation</code>. Motparten er den hvis vedtak det klages på.</td></tr>
+<tr><td><code>ri:gjelder</code></td><td>premiss</td><td>Hva kompetansen eller plikten gjelder (tekst)</td></tr>
+<tr><td><code>ri:status</code>, <code>ri:kunnskapsstatus</code></td><td>premiss</td><td>godkjent | faglig_vurdert | maskinelt_foreslatt …; tekstfunn | fortolkning | avledet …</td></tr>
+<tr><td><code>ri:vilkarstype</code>, <code>ri:vurderingstype</code></td><td>vilkår</td><td>formell | materiell; regelbasert | skjonnsbasert | hybrid</td></tr>
+<tr><td><code>ri:handling</code>, <code>ri:handlingstype</code>, <code>ri:kanal</code></td><td>tjeneste, handling</td><td>Handlingene, typen (soke, klage) og kanalen (tittel og eventuelt <code>vcard:hasURL</code>)</td></tr>
+<tr><td><code>ri:aktortype</code>, <code>ri:organisasjonsnummer</code></td><td><code>cv:PublicOrganisation</code></td><td>klasse | rolle (hver aktør i klassen for sitt område); orgnr for en virksomhet</td></tr>
+<tr><td><code>ri:godkjenning</code></td><td>tjeneste</td><td>Hvem som har godkjent: faglig_vurdert betyr maskinelt forslag kontrollert av en KI-jurist, ikke av et menneske</td></tr>
+<tr><td><code>ri:kjentHull</code></td><td>tjeneste</td><td>Det modellen vet at den mangler, i klartekst</td></tr>
+<tr><td><code>ri:malgruppe</code>, <code>ri:tjenestenivaa</code>, <code>ri:gjelderForvaltningsniva</code></td><td>tjeneste</td><td>Målgruppe; master eller instans (docs/17); forvaltningsnivået masteren gjelder for</td></tr>
+<tr><td><code>ri:presisjon</code></td><td>katalog</td><td><code>ri:Presisjon</code> eller «ikke målt»</td></tr>
+<tr><td><code>ri:merknad</code></td><td>livshendelse</td><td>Hvorfor livshendelsen er definert her og ikke hentet fra Digdirs vokabular</td></tr>
+</tbody>
+</table>
+</main>
+</body>
+</html>
