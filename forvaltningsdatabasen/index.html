@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Forvaltningsdatabasen og DigRett — DigRett showcase</title>
-<meta name="description" content="Hvor Forvaltningsdatabasen (Sikt) og DigRett sammenfaller om lovene per virksomhet, hvor de ikke gjør det, og hvorfor DigRett går ned på paragraf, forskrift og kommune. Skrevet av DigRett, ikke av Sikt.">
+<meta name="description" content="Hvor Forvaltningsdatabasen (Sikt) og DigRett sammenfaller om lovene per virksomhet, hvordan organiseringen i DigRett følger databasen, og hvilke lovkoblinger KI-sveipet ga. Databasen er aldri hjemmel. Skrevet av DigRett, ikke av Sikt.">
 <link rel="canonical" href="https://finnuro.github.io/regel-ide/forvaltningsdatabasen/">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/css/fonts.css">
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
 <link rel="stylesheet" href="../assets/css/site.css">
 <meta property="og:title" content="Forvaltningsdatabasen og DigRett — DigRett showcase">
-<meta property="og:description" content="Lovkoblingene i Forvaltningsdatabasen sammenlignet med DigRett, 8. desember 2026.">
+<meta property="og:description" content="Lovkoblingene i Forvaltningsdatabasen sammenlignet med DigRett (8. desember 2026), og organiseringen og KI-sveipet (oppdatert 16. desember 2026).">
 <meta property="og:type" content="article">
 </head>
 <body>
@@ -58,7 +58,7 @@
        ikke se ut som den kommer fra Sikt: ingen logo, ingen grafikk fra dem, høyst ett kort sitat, og Sikts faste sitering. Ingen personnavn;
        rollen er «prosjekteieren». Ingenting fra Forvaltningsdatabasen er lagret i DigRett. Forslaget i «Lovlisten som forslag» er ikke bygget. -->
   <div class="wrap page-head">
-    <span class="eyebrow">Kilder · 8. desember 2026</span>
+    <span class="eyebrow">Kilder · 8. desember 2026, oppdatert 16. desember 2026</span>
     <h1>Forvaltningsdatabasen og DigRett</h1>
     <p class="lead">Forvaltningsdatabasen viser hvordan staten har vært organisert siden 1947, og hvilke lover som hører til hver virksomhet. DigRett går ned i lovteksten og viser hvem som har myndighet etter hvilken paragraf. Her er hvor de to sammenfaller, hvor de ikke gjør det, og hvorfor DigRett går lenger.</p>
   </div>
@@ -69,8 +69,16 @@
       <div class="purpose-box__pills">
         <span class="pill" data-tone="neutral">Skrevet av DigRett</span><span class="pill" data-tone="neutral">Ikke fra Sikt</span>
       </div>
-      <p>Siden er skrevet av DigRett-prosjektet. Den er ikke laget av eller sammen med Sikt, som eier Forvaltningsdatabasen, og vi har ikke noe samarbeid med dem. Alt vi skriver om databasen, er lest på deres offentlige sider og hentet fra de åpne oppslagene i API-et 8. desember 2026. Dataene er sitert i Sikts faste form under <a href="#kilder">Kilder</a>.</p>
+      <p>Siden er skrevet av DigRett-prosjektet. Den er ikke laget av eller sammen med Sikt, som eier Forvaltningsdatabasen, og vi har ikke noe samarbeid med dem. Alt vi skriver om databasen, er lest på deres offentlige sider og hentet fra de åpne oppslagene i API-et 8.–11. desember 2026. Dataene er sitert i Sikts faste form under <a href="#kilder">Kilder</a>.</p>
     </div>
+    <!-- [ENDRET, nettside-oppdatering, 2026-12-16] Fire nye seksjoner: KI-sveipet (#548, #554), organiseringen (#557, #560, #561), juristrunden
+         (docs/37 §11.8) og prosjekteierens avgjørelser (docs/37 §9–§11.14). Seksjonene fra 8. desember står som de var, med to pekere. -->
+    <ul class="nytt-innhold" aria-label="Nytt siden 8. desember">
+      <li><a href="#organiseringen">Nytt: organiseringen følger databasen</a></li>
+      <li><a href="#juristen">Nytt: juristagenten, 48 av 48</a></li>
+      <li><a href="#ki-sveipet">Nytt: lovkoblinger fra KI-sveipet</a></li>
+      <li><a href="#avgjorelser">Nytt: prosjekteierens avgjørelser</a></li>
+    </ul>
     <ul class="nytt-innhold" aria-label="Innhold på siden">
       <li><a href="#hva-er-det">Hva er Forvaltningsdatabasen?</a></li>
       <li><a href="#lagene">Hvem dekker hva</a></li>
@@ -78,7 +86,11 @@
       <li><a href="#utvider">Hvorfor DigRett går lenger</a></li>
       <li><a href="#eksempler">Fem eksempler</a></li>
       <li><a href="#forslag">Lovlisten som forslag</a></li>
+      <li><a href="#ki-sveipet">KI-sveipet</a></li>
       <li><a href="#bruk">Slik bruker vi den</a></li>
+      <li><a href="#organiseringen">Organiseringen</a></li>
+      <li><a href="#juristen">Juristagenten</a></li>
+      <li><a href="#avgjorelser">Avgjørelsene</a></li>
       <li><a href="#ikke-sjekket">Ikke sjekket</a></li>
       <li><a href="#kilder">Kilder</a></li>
     </ul>
@@ -284,7 +296,9 @@
   <section class="section" id="forslag">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Lovlisten som forslag <span class="pill" data-tone="warning">Forslag, ikke bygget</span></span>
+        <!-- [ENDRET, nettside-oppdatering, 2026-12-16] Merket var «Forslag, ikke bygget». Prosjekteieren avgjorde 8. desember at lovlisten brukes
+             til prioritering, ikke som forslag (docs/37 §9 punkt 1), og prioriteringen er bygget. Teksten fra 8. desember står ellers som den var. -->
+        <span class="kicker">Lovlisten som forslag <span class="pill" data-tone="neutral">Avgjort 8. desember: prioritering, ikke forslag</span></span>
         <h2>Et signal om hvor vi bør se, ikke et svar</h2>
         <p>Kan de 766 parene der vi ikke har noen kobling, bli forslag til vurdering i KI-sporet? Vi lot en juristagent prøve 24 av dem, trukket tilfeldig. Juristagenten er en KI, ikke en menneskelig jurist.</p>
       </div>
@@ -318,8 +332,92 @@
             <li>Merk forslaget med Forvaltningsdatabasen som ekstern kilde, aldri som hjemmel.</li>
           </ul>
           <p>Alle innvendingene er tatt inn, og ingen uenighet står igjen. Prosjekteieren avgjør om forslaget skal bygges.</p>
+          <p><strong>Avgjort 8. desember 2026:</strong> lovlisten lager ingen forslag. Den brukes til å velge hvilke lover KI-sveipet kjøres på først. Se <a href="#ki-sveipet">KI-sveipet</a>.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6b. KI-sveipet ===================== -->
+  <!-- [Ny, nettside-oppdatering, 2026-12-16] KI-sveipet på de prioriterte lovene (#548) og prioriteringslisten (#554). Kilder: docs/37 §9 punkt 1,
+       §10 og vedlegget; presisjonen for KI-laget fra data/fasit/presisjon.json (ki-sveip-prioriterte-lover, 20/34), for mønsterlaget fra docs/37
+       §10.4 og runde1/sammendrag.md (35/36), som ikke står i registeret fordi mønstrene har egne målinger. «48 av 69» er målt 16. desember 2026
+       med maling.sql (bare lesing) i en kopi av den delte basen (regelide_test, slettet etterpå). 10. desember var tallet 38; forskjellen er
+       statsforvalteren i barnelova, som ble koblet da «statsforvaltaren» fikk standardregelen (docs/37 §10.7). 69 er aktører i lovlistene, ikke lover. -->
+  <section class="section" id="ki-sveipet">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Lovkoblinger fra KI-sveipet · 10.–16. desember 2026</span>
+        <h2>Fem lover der navnene står i teksten, men koblingen manglet</h2>
+        <p>Lovlisten i Forvaltningsdatabasen peker ut lover der en statlig virksomhet er nevnt med navn, men der DigRett ikke hadde koblet den. Prosjekteieren bestemte 8. desember 2026 å kjøre KI-sveipene på lovene øverst på den listen. Alt sveipet skrev, er maskinelle forslag i KI-sporet, med målt presisjon. Ingen godkjenner dem for hånd.</p>
+      </div>
+      <div class="stat-row">
+        <div class="stat-tile"><span class="n">48 av 69</span><span class="l">aktører i lovlistene for de fem lovene har nå en kobling, mot 0 før sveipet</span></div>
+        <div class="stat-tile"><span class="n">0,97</span><span class="l">presisjon for forslagene fra mønstre (35 av 36)</span></div>
+        <div class="stat-tile"><span class="n">0,59</span><span class="l">presisjon for forslagene fra KI (20 av 34, usikkerhet 0,42–0,74)</span></div>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">Lov</th><th scope="col">Aktører i lovlisten</th><th scope="col">Koblet nå</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Smittevernloven</th><td>16</td><td>14</td></tr>
+            <tr><th scope="row">Barnelova</th><td>13</td><td>11</td></tr>
+            <tr><th scope="row">Ekteskapsloven</th><td>12</td><td>10</td></tr>
+            <tr><th scope="row">Serveringsloven</th><td>14</td><td>10</td></tr>
+            <tr><th scope="row">Konkursloven</th><td>14</td><td>3</td></tr>
+            <tr><th scope="row">Sum</th><td>69</td><td>48</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="nytt-kort-grid struktur-etter-tabell">
+        <div class="nytt-kort">
+          <h3>Hva tallene betyr</h3>
+          <ul>
+            <li>69 er antall aktører i lovlistene for de fem lovene, ikke antall lover. En aktør regnes som koblet når den har en kobling med hjemmel i loven eller i en forskrift etter loven, direkte eller gjennom en klasse, som statsforvalteren.</li>
+            <li>Tallet er målt 16. desember 2026. 10. desember var det 38. Økningen er de ti statsforvalterne i barnelova, som bruker den nynorske formen «statsforvaltaren». Den formen ble lest først etter avgjørelsen 10. desember.</li>
+            <li>Konkursloven har lavest dekning. Det eneste utsagnet om statsforvalteren der ble ikke lastet, og de fleste aktørene KI fant i loven og forskriftene, finnes ikke i katalogen.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Det juristagenten fant</h3>
+          <ul>
+            <li>Juristagenten, som er en KI, vurderte 70 forslag, 14 per lov. Utvalget er ikke vektet, så tallene er et anslag med stor usikkerhet.</li>
+            <li>Mønsterlaget traff nesten alltid. Utvalget var mest bestemmelser om hvem som kan gi forskrift, der mønstrene er sikre.</li>
+            <li>Feilene i KI-laget gjelder typen myndighet, ikke hvem aktøren er. Et eksempel er vedtak lest der teksten handler om å hente inn opplysninger eller gi forskrift.</li>
+            <li>En rett til å anke for å ivareta offentlige interesser ble lest som at aktøren er ankeinstans. Prosjekteieren ga juristen rett 10. desember. Det er en partsadgang, og KI-laget lager ikke lenger slike forslag (<a href="https://github.com/FinnurO/regel-ide/pull/555" target="_blank" rel="noopener">PR #555</a>).</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 id="prioritering">Prioriteringslisten</h3>
+      <div class="prose">
+        <p>Listen rangerer gjeldende lover der en statlig aktør står i lovlisten i Forvaltningsdatabasen, navnet står i loven, og DigRett ikke har noen kobling. Den rangeres etter antall slike aktører og så etter antall ledd navnene står i. De ti statsforvalterne teller som én aktør, klassen statsforvalter (prosjekteierens avgjørelse 8. desember). Listen lager ingenting. Den sier bare hvor vi bør se først. Her er de ti øverste av 129 lover, slik listen så ut 10. desember 2026. Navnene er slik de står i katalogen, og noen er registernavn med store bokstaver.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">Rang</th><th scope="col">Lov</th><th scope="col">Aktører</th><th scope="col">Ledd med navnet</th><th scope="col">Aktørene (ledd)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><th scope="row">Smittevernloven</th><td>5</td><td>37</td><td>Helsedirektoratet (16), klassen statsforvalter (10), Folkehelseinstituttet (5), STATENS HELSETILSYN (4), Mattilsynet (2)</td></tr>
+            <tr><td>2</td><th scope="row">Konkursloven</th><td>4</td><td>15</td><td>Registerenheten i Brønnøysund (8), Finanstilsynet (4), NORGES BANK (2), klassen statsforvalter (1)</td></tr>
+            <tr><td>3</td><th scope="row">Serveringsloven</th><td>4</td><td>7</td><td>Arbeidstilsynet (2), DISKRIMINERINGSNEMNDA (2), Mattilsynet (2), klassen statsforvalter (1)</td></tr>
+            <tr><td>4</td><th scope="row">Folketrygdloven</th><td>3</td><td>108</td><td>Arbeids- og velferdsetaten (103), TRYGDERETTEN (4), Garantikassen for fiskere (1)</td></tr>
+            <tr><td>5</td><th scope="row">Tobakksskadeloven</th><td>3</td><td>32</td><td>Helsedirektoratet (29), Arbeidstilsynet (2), Havindustritilsynet (1)</td></tr>
+            <tr><td>6</td><th scope="row">Helseforskningsloven</th><td>3</td><td>13</td><td>STATENS HELSETILSYN (7), Datatilsynet (5), NORSK PASIENTSKADEERSTATNING (1)</td></tr>
+            <tr><td>7</td><th scope="row">Aksjeloven</th><td>3</td><td>12</td><td>Registerenheten i Brønnøysund (9), Finanstilsynet (2), NORGES BANK (1)</td></tr>
+            <tr><td>8</td><th scope="row">Folkehelseloven</th><td>3</td><td>12</td><td>Folkehelseinstituttet (6), Helsedirektoratet (5), STATENS HELSETILSYN (1)</td></tr>
+            <tr><td>9</td><th scope="row">Forurensningsloven</th><td>3</td><td>8</td><td>klassen statsforvalter (4), Miljødirektoratet (3), Registerenheten i Brønnøysund (1)</td></tr>
+            <tr><td>10</td><th scope="row">Pasient- og brukerrettighetsloven</th><td>3</td><td>5</td><td>STATENS HELSETILSYN (3), NASJONALT KLAGEORGAN FOR HELSETJENESTEN (1), NORSK PASIENTSKADEERSTATNING (1)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="prose struktur-etter-tabell">
+        <p>Sveipet ble kjørt på fem lover fra listen slik den så ut 8. desember, da hvert statsforvalterembete telte for seg: smittevernloven, serveringsloven, konkursloven, ekteskapsloven og barnelova. Barnehageloven og de fem lovene i fasiten er tatt ut fordi de alt er godt dekket. De 30 øverste står i <a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/37-forvaltningsdatabasen-lovkoblinger.md#vedlegg-prioriteringslista-2026-12-10" target="_blank" rel="noopener">vedlegget til analysen</a>.</p>
+      </div>
+      <p class="struktur-forbehold"><strong>Forbehold.</strong> Lovlistene er data om lovene, ikke lovene selv. De brukes bare til å velge rekkefølgen og er aldri hjemmel. Koblingene er maskinelle forslag. Presisjonen er målt av en juristagent, ikke av en menneskelig jurist. Bygget i <a href="https://github.com/FinnurO/regel-ide/pull/548" target="_blank" rel="noopener">PR #548</a> og <a href="https://github.com/FinnurO/regel-ide/pull/554" target="_blank" rel="noopener">PR #554</a>.</p>
     </div>
   </section>
 
@@ -348,6 +446,143 @@
     </div>
   </section>
 
+  <!-- ===================== 7b. Organiseringen ===================== -->
+  <!-- [Ny, nettside-oppdatering, 2026-12-16] Organiseringen følger Forvaltningsdatabasen (#557, #560, #561). Kilder: docs/37 §11 (særlig §11.6,
+       §11.9–§11.14) og docs/38 §11. Tallene er målt 16. desember 2026 med SELECT i en kopi av den delte basen (regelide_test, slettet etterpå):
+       virksomheter per oppdagelses_kilde (monster:fdb-statlige 66, monster:fdb-etat-hovedkontor 14, monster:fdb-grupper 24,
+       monster:helseforetak-klasser 30), strukturkanter per typekode for de samme kildene (ledes_av 13), virksomhet_eksterne_referanser (270),
+       klassene i begreper (4 fra grupper, 2 for helseforetak) og kantene med merknaden om domstolene (15). -->
+  <section class="section" id="organiseringen">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Organiseringen · 10.–16. desember 2026</span>
+        <h2>Organiseringen følger Forvaltningsdatabasen, myndigheten følger loven</h2>
+        <p>Prosjekteieren bestemte 10. desember 2026 at hvem som ligger under hvem i DigRett, skal samsvare med Forvaltningsdatabasen. Det gjelder overordnet og underordnet enhet, tilknytningsform og grupper. Hvem som har myndighet, avgjøres fortsatt bare av loven.</p>
+      </div>
+      <div class="stat-row">
+        <div class="stat-tile"><span class="n">742</span><span class="l">aktører i katalogen, mot 569 i eksporten 24. november</span></div>
+        <div class="stat-tile"><span class="n">104</span><span class="l">nye statlige aktører fra Forvaltningsdatabasen</span></div>
+        <div class="stat-tile"><span class="n">270</span><span class="l">koblinger fra en aktør til en enhet i Forvaltningsdatabasen</span></div>
+        <div class="stat-tile"><span class="n">4</span><span class="l">klasser fra grupper i Forvaltningsdatabasen</span></div>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">I Forvaltningsdatabasen</th><th scope="col">Hos oss</th><th scope="col">Eksempel</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Etat eller nasjonal enhet under departementet</th><td>Administrativt underordnet departementet</td><td>Sysselmesteren på Svalbard</td></tr>
+            <tr><th scope="row">Nasjonal enhet under en annen enhet</th><td>Administrativt underordnet aktøren for den enheten</td><td>Husleietvistutvalget under Husbanken</td></tr>
+            <tr><th scope="row">Hovedkontor i en etat</th><td>To aktører: hovedkontoret er del av etaten, og etaten ledes av hovedkontoret</td><td>Skatteetaten og Skattedirektoratet, Statens vegvesen og Vegdirektoratet</td></tr>
+            <tr><th scope="row">Enhet i en gruppe</th><td>Medlem av en klasse med gruppens navn, og administrativt underordnet gruppens overordnede</td><td>Lagmannsrettene, Statlige høgskoler</td></tr>
+            <tr><th scope="row">Enhet i en etat</th><td>Del av etaten, men bare når loven nevner enheten ved navn, eller prosjekteieren har bedt om den. Ellers blir organiseringen en lenke på etaten</td><td>Brann- og redningsskolen under DSB</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="nytt-kort-grid struktur-etter-tabell">
+        <div class="nytt-kort">
+          <h3>Hva som er lagt til</h3>
+          <ul>
+            <li><strong>Aktive statlige virksomheter:</strong> forvaltningsorganer, direktorater, tilsyn og etater under departementene. Er en virksomhet alt i katalogen, får den bare en kobling til enheten.</li>
+            <li><strong>Etat og hovedkontor:</strong> 13 etater ledes nå av sitt hovedkontor, blant dem Arbeids- og velferdsetaten, Politi- og lensmannsetaten og Domstolsetaten.</li>
+            <li><strong>Grupper som klasser:</strong> Lagmannsrettene, Politi- og lensmannsdistrikter, Politiets særorgan og Statlige høgskoler. Termen er gruppens navn i databasen.</li>
+            <li><strong>Helseforetakene:</strong> klassene «regionalt helseforetak» og «helseforetak» har hjemmel i helseforetaksloven § 2. Medlemmene er hentet fra Enhetsregisteret, og de åtte som står i Forvaltningsdatabasen, ligger under Helse- og omsorgsdepartementet.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Forvaltningsdatabasen er aldri hjemmel</h3>
+          <ul>
+            <li>Alt som kommer fra databasen, er merket som eksternt dokumentert, fra et register. Det er maskinelle forslag i KI-sporet, med Sikts sitering.</li>
+            <li>En kobling om organisering gir ingen myndighet. Det er loven som avgjør hvem som kan fatte vedtak, føre tilsyn eller behandle klager.</li>
+            <li>Hvilken aktør en lov gjelder, avgjøres av vedtaket. Når et par etat og hovedkontor deles, flyttes derfor ingen lovkoblinger.</li>
+            <li>Selskaper, stiftelser og finansieringsinstitusjoner, som Statkraft og Norges Bank, legges ikke inn fra databasen. De blir med først når en lov nevner dem.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Der loven og databasen spriker: domstolene</h3>
+          <p>I Forvaltningsdatabasen er Domstolsetaten en etat under Justis- og beredskapsdepartementet, med Domstoladministrasjonen som hovedkontor. DigRett følger det. Men domstolene er uavhengige, og kantene sier noe loven ikke sier. De 15 kantene til og i Domstolsetaten og lagmannsrettene har derfor en merknad: kanten gir verken departementet eller Domstoladministrasjonen myndighet til å instruere domstolene.</p>
+        </div>
+      </div>
+      <blockquote class="quote-block struktur-merk">Statens myndigheter skal sikre en uavhengig administrasjon av domstolene.<cite><a href="https://lovdata.no/dokument/NL/lov/1814-05-17/§91" target="_blank" rel="noopener">Grunnloven § 91</a>, en av bestemmelsene merknaden viser til, sammen med § 95 andre ledd og domstolloven § 33.</cite></blockquote>
+      <p class="struktur-forbehold"><strong>Forbehold.</strong> De nye aktørene og kantene er maskinelle forslag. Aktørene og kanten til departementet for de første 63 er målt (se <a href="#juristen">juristagenten</a>). Aktørene fra etat og hovedkontor, gruppene og helseforetakene er ikke målt ennå, og merket på <a href="../virksomheter/">virksomhetssiden</a> sier «ikke målt». Koblingene til enhetene vises ennå ikke i appen. Bygget i <a href="https://github.com/FinnurO/regel-ide/pull/557" target="_blank" rel="noopener">PR #557</a>, <a href="https://github.com/FinnurO/regel-ide/pull/560" target="_blank" rel="noopener">PR #560</a> og <a href="https://github.com/FinnurO/regel-ide/pull/561" target="_blank" rel="noopener">PR #561</a>.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 7c. Juristagenten ===================== -->
+  <!-- [Ny, nettside-oppdatering, 2026-12-16] Juristrunden 10. desember (docs/37 §11.8, data/fasit/strukturmodell/fdb-statlige-jurist/). 48/48 står
+       også i data/fasit/presisjon.json under fdb-statlige. -->
+  <section class="section" id="juristen">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Juristagenten · 10. desember 2026</span>
+        <h2>48 av 48 riktige for aktørene og plassen under departementet</h2>
+        <p>En juristagent, som er en KI og ikke en menneskelig jurist, vurderte i to runder det som ble skrevet for de første 63 nye aktørene. Utvalget var 24 aktører: alle 9 der vi fant en mulig hjemmel i lovsamlingen, og 15 trukket tilfeldig av de 54 andre. For hver aktør ble to ting vurdert: er det en reell, aktiv statlig virksomhet med riktig orgnr, og ligger den under riktig departement?</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">Hva</th><th scope="col">Riktige</th><th scope="col">Presisjon (usikkerhet)</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Aktøren og kanten til departementet</th><td>48 av 48</td><td>1,00 (0,93–1,00)</td></tr>
+            <tr><th scope="row">Hjemmelsfunnene: hvor aktøren er opprettet eller får instruks</th><td>9 av 19, 3 usikre</td><td>0,47 (0,27–0,68)</td></tr>
+            <tr><th scope="row">Uklare tilfeller som med rette ble holdt tilbake</th><td>6 av 10</td><td>0,60 (0,31–0,83)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="nytt-kort-grid struktur-etter-tabell">
+        <div class="nytt-kort">
+          <h3>Det juristen fant</h3>
+          <ul>
+            <li>Ingen av de 24 aktørene var feil identifisert eller lagt under feil departement.</li>
+            <li>Hjemmelsfunnene var svake. Fire var instrukser som er opphevet, men som lovsamlingen fortsatt har som gjeldende.</li>
+            <li>Fire av de uklare kunne vært koblet: orgnr i databasen var en underenhet av aktøren vi alt hadde.</li>
+            <li>Noen manglet i katalogen, blant dem Riksadvokaten og Husleietvistutvalget.</li>
+            <li>To av 24 navneformer var feil, blant dem en tankestrek som var blitt bindestrek.</li>
+          </ul>
+        </div>
+        <div class="nytt-kort">
+          <h3>Hva som ble gjort</h3>
+          <ul>
+            <li>Navneformene er rettet.</li>
+            <li>Underenhetene kobles nå til aktøren de hører til, når navnet også stemmer.</li>
+            <li>De manglende aktørene er lagt til, også uten orgnr der Enhetsregisteret ikke har dem.</li>
+            <li>Hjemmelsfunnene er ikke skrevet som hjemmel. De er bare et signal en jurist kan følge opp.</li>
+          </ul>
+          <p>Juristen og modellereren ble enige om alt. Det ene punktet der prosjekteieren valgte annerledes enn juristen, er domstolene, se <a href="#organiseringen">organiseringen</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 7d. Avgjørelsene ===================== -->
+  <!-- [Ny, nettside-oppdatering, 2026-12-16] Prosjekteierens avgjørelser 7.–11. desember. Kilder: CLAUDE.md §24, docs/37 §9, §10, §10.7, §11,
+       §11.6, §11.9, §11.13 og §11.14, og docs/38 §11. Rollen, ikke personnavnet. -->
+  <section class="section" id="avgjorelser">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Prosjekteierens avgjørelser · 7.–11. desember 2026</span>
+        <h2>Hva som er bestemt om Forvaltningsdatabasen</h2>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table struktur-tabell">
+          <thead>
+            <tr><th scope="col">Dato</th><th scope="col">Avgjørelse</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">7. desember</th><td>Når en virksomhet er opprettet, lagt ned, slått sammen, delt eller har byttet navn, sjekkes navnet i Forvaltningsdatabasen. Databasen er aldri hjemmel. Om et organ er nytt eller har byttet navn, avgjøres av vedtaket.</td></tr>
+            <tr><th scope="row">8. desember</th><td>Lovlisten brukes til å prioritere, ikke til å lage forslag. KI-sveipet kjøres på lovene øverst på listen, og statsforvalterne teller som én aktør. Databasen brukes til å gjøre bildet av de aktive statlige virksomhetene komplett, som maskinelle forslag.</td></tr>
+            <tr><th scope="row">10. desember</th><td>Selskaper, stiftelser og finansieringsinstitusjoner blir med bare når en lov nevner dem. Enheter i en gruppe blir en klasse med medlemmer. Etat og hovedkontor blir to aktører med en kobling. Organiseringen i databasen avgjør hvem som ligger under hvem, og loven avgjør bare myndigheten.</td></tr>
+            <tr><th scope="row">10. desember</th><td>En rett til å anke for å ivareta offentlige interesser er en partsadgang og gjør ikke aktøren til ankeinstans. «statsforvaltaren» og genitivformene leses som klassen statsforvalter, og «fylkesmannens» som den historiske klassen fylkesmann.</td></tr>
+            <tr><th scope="row">11. desember</th><td>Domstolene følger databasen, med en merknad om at kantene ikke gir instruksjonsmyndighet. Klassen Statlige høgskoler beholdes, men lovens ord «høyskole» treffer den ikke. Lovens ord «politidistrikt» peker på klassen for politidistriktene.</td></tr>
+            <tr><th scope="row">11. desember</th><td>Etat og hovedkontor med samme navn avgjøres etter Enhetsregisteret, som regler og ikke som unntak. En enhet under et hovedkontor blir egen aktør bare når loven nevner den, eller prosjekteieren ber om den.</td></tr>
+            <tr><th scope="row">11. desember</th><td>Klassene regionalt helseforetak og helseforetak lages, med medlemmene fra Enhetsregisteret og organiseringen fra databasen, slik at pasientreiser i <a href="../katalog/tjenester/">tjenestekatalogen</a> har ansvarlig og klageinstans.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== 8. Ikke sjekket ===================== -->
   <section class="section" id="ikke-sjekket">
     <div class="wrap">
@@ -360,7 +595,12 @@
           <li>Hvordan Sikt velger lovene på en enhet, og når listene sist ble oppdatert. Sidene sier det ikke.</li>
           <li>Lovlistene for de 79 aktørene som ikke ble funnet, og de 13 som ikke kunne kobles entydig.</li>
           <li>De fleste av de 766 parene. Bare 24 er vurdert, og bare av en juristagent.</li>
-          <li>Om Sikt mener at siteringen også dekker lagring og ny visning av dataene. Vi lagrer ingenting fra databasen i dag.</li>
+          <li>Om Sikt mener at siteringen også dekker lagring og ny visning av dataene. <!-- [ENDRET, nettside-oppdatering, 2026-12-16] Før: «Vi lagrer ingenting fra databasen i dag.» Koblingene til enhetene lagres nå (docs/37 §11.4). -->Siden 10. desember lagrer vi koblingen fra en aktør til enheten i databasen, med navn, lenke og Sikts sitering.</li>
+          <!-- [Ny, nettside-oppdatering, 2026-12-16] Fra docs/37 §10.6, §11.7, §11.8 og målingen 16. desember. -->
+          <li>Presisjonen for aktørene fra etat og hovedkontor, gruppene og helseforetakene. Den er ikke målt.</li>
+          <li>Hvilket regionalt helseforetak som eier hvert av de 28 helseforetakene som ikke står i Forvaltningsdatabasen. Det står ikke i registrene vi leser, og det gjettes ikke.</li>
+          <li>Hjemmel i lovsamlingen for kanten til departementet. For minst åtte aktører kan den trolig finnes, men i dag er den bare eksternt dokumentert.</li>
+          <li>Mønsterlagets presisjon på andre typer bestemmelser enn forskriftshjemler. Utvalget i KI-sveipet var mest slike.</li>
         </ul>
       </div>
     </div>
@@ -371,15 +611,18 @@
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Kilder</span>
-        <h2>Lest 8. desember 2026</h2>
+        <h2>Lest 8.–11. desember 2026</h2>
         <p>Data fra Forvaltningsdatabasen er sitert slik Sikt ber om: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). <em>Forvaltningsdatabasen</em>. Hentet 8. desember 2026, fra <a href="https://forvaltningsdatabasen.sikt.no/" target="_blank" rel="noopener">https://forvaltningsdatabasen.sikt.no/</a></p>
+        <p>Organiseringen og prioriteringslisten: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). <em>Forvaltningsdatabasen</em>. Hentet 10. desember 2026, fra <a href="https://forvaltningsdatabasen.sikt.no/" target="_blank" rel="noopener">https://forvaltningsdatabasen.sikt.no/</a></p>
       </div>
       <ul class="source-list struktur-lenker">
         <li><span class="dot" aria-hidden="true"></span><span><a href="https://forvaltningsdatabasen.sikt.no/dokumentasjon/om" target="_blank" rel="noopener">Om Forvaltningsdatabasen</a><span class="desc">Formål, omfang og kilder.</span></span></li>
         <li><span class="dot" aria-hidden="true"></span><span><a href="https://forvaltningsdatabasen.sikt.no/dokumentasjon/api" target="_blank" rel="noopener">API-dokumentasjonen</a><span class="desc">Hvilke oppslag som er åpne, og hvilke uttrekk som krever nøkkel.</span></span></li>
         <li><span class="dot" aria-hidden="true"></span><span><a href="https://forvaltningsdatabasen.sikt.no/enhet/26611/lovdata" target="_blank" rel="noopener">Lovlisten for Lotteri- og stiftelsestilsynet</a><span class="desc">Eksempel på lovene per enhet.</span></span></li>
         <li><span class="dot" aria-hidden="true"></span><span><a href="https://lovdata.no/dokument/NL/lov/2005-06-17-64" target="_blank" rel="noopener">Barnehageloven</a><span class="desc">§ 56, brukt i eksemplet.</span></span></li>
-        <li><span class="dot" aria-hidden="true"></span><span><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/37-forvaltningsdatabasen-lovkoblinger.md" target="_blank" rel="noopener">Hele analysen (docs/37)</a><span class="desc">Metoden, alle tallene, eksemplene, juristrunden og det som ikke er sjekket.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/37-forvaltningsdatabasen-lovkoblinger.md" target="_blank" rel="noopener">Hele analysen (docs/37)</a><span class="desc">Metoden, alle tallene, eksemplene, juristrundene, KI-sveipet (§10), organiseringen (§11) og det som ikke er sjekket.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/data/fasit/presisjon.json" target="_blank" rel="noopener">Presisjonsregisteret</a><span class="desc">De målte tallene for hver regel, blant dem KI-sveipet og de statlige aktørene.</span></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><a href="https://lovdata.no/dokument/NL/lov/2001-06-15-93/§2" target="_blank" rel="noopener">Helseforetaksloven § 2</a><span class="desc">Hjemmelen for klassene regionalt helseforetak og helseforetak.</span></span></li>
       </ul>
     </div>
   </section>
@@ -415,7 +658,7 @@
         <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/docs/37-forvaltningsdatabasen-lovkoblinger.md" target="_blank" rel="noopener">Analysen (docs/37)</a></li>
       </ul>
     </div>
-    <p class="fine">Forvaltningsdatabasen eies og driftes av Sikt – Kunnskapssektorens tjenesteleverandør. Denne siden er skrevet av DigRett og er ikke tilknyttet eller godkjent av Sikt. Opplysningene er hentet fra Sikts offentlige sider og åpne oppslag 8. desember 2026.</p>
+    <p class="fine">Forvaltningsdatabasen eies og driftes av Sikt – Kunnskapssektorens tjenesteleverandør. Denne siden er skrevet av DigRett og er ikke tilknyttet eller godkjent av Sikt. Opplysningene er hentet fra Sikts offentlige sider og åpne oppslag 8.–11. desember 2026.</p>
   </div>
 </footer>
 
