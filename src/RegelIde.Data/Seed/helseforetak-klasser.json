@@ -1,0 +1,249 @@
+{
+  "_kilde": "Enhetsregisteret (data.brreg.no/enhetsregisteret/api/enheter?organisasjonsform=SÆR), hentet 2026-12-11: aktive hovedenheter med organisasjonsform SÆR (annet foretak iflg. særskilt lov) og navn som slutter på « RHF» eller « HF». Forvaltningsdatabasen (forvaltningsdatabasen.sikt.no, tabell med tilknytningsform 46 Helseforetak, aktiv 2026-12-11) har 8 av dem: de fire RHF-ene og fire felleseide HF, alle med Helse- og omsorgsdepartementet som nærmeste overordnede. Pasientreiser HF har ikke orgnr i Forvaltningsdatabasen og kobles på navn.",
+  "_bruk": "HelseforetakKlasserTjeneste (pilot sykt barn, prosjekteierens avgjørelse 2026-12-11, docs/38 §11). Lista fornyes ved å hente på nytt; den leses aldri ved oppstart.",
+  "sitering_fdb": "Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 11. desember 2026, fra https://forvaltningsdatabasen.sikt.no/.",
+  "regionale_helseforetak": [
+    {
+      "organisasjonsnummer": "983658776",
+      "registernavn": "HELSE MIDT-NORGE RHF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100",
+      "fdb_id": 7677,
+      "fdb_navn": "Helse Midt-Norge RHF",
+      "fdb_orgnr_i_fdb": true
+    },
+    {
+      "organisasjonsnummer": "883658752",
+      "registernavn": "HELSE NORD RHF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100",
+      "fdb_id": 7676,
+      "fdb_navn": "Helse Nord RHF",
+      "fdb_orgnr_i_fdb": true
+    },
+    {
+      "organisasjonsnummer": "991324968",
+      "registernavn": "HELSE SØR-ØST RHF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100",
+      "fdb_id": 39600,
+      "fdb_navn": "Helse Sør-Øst RHF",
+      "fdb_orgnr_i_fdb": true
+    },
+    {
+      "organisasjonsnummer": "983658725",
+      "registernavn": "HELSE VEST RHF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100",
+      "fdb_id": 7678,
+      "fdb_navn": "Helse Vest RHF",
+      "fdb_orgnr_i_fdb": true
+    }
+  ],
+  "helseforetak": [
+    {
+      "organisasjonsnummer": "983971636",
+      "registernavn": "AKERSHUS UNIVERSITETSSYKEHUS HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974880",
+      "registernavn": "FINNMARKSSYKEHUSET HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974929",
+      "registernavn": "HELGELANDSSYKEHUSET HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974724",
+      "registernavn": "HELSE BERGEN HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974694",
+      "registernavn": "HELSE FONNA HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974732",
+      "registernavn": "HELSE FØRDE HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "997005562",
+      "registernavn": "HELSE MØRE OG ROMSDAL HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "918177833",
+      "registernavn": "HELSE NORD IKT HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974791",
+      "registernavn": "HELSE NORD-TRØNDELAG HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974678",
+      "registernavn": "HELSE STAVANGER HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "911912759",
+      "registernavn": "HELSETJENESTENS DRIFTSORGANISASJON FOR NØDNETT HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100",
+      "fdb_id": 57384,
+      "fdb_navn": "Helsetjenestens driftsorganisasjon for nødnett HF",
+      "fdb_orgnr_i_fdb": true
+    },
+    {
+      "organisasjonsnummer": "928033821",
+      "registernavn": "HEMIT HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "818711832",
+      "registernavn": "LUFTAMBULANSETJENESTEN HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974910",
+      "registernavn": "NORDLANDSSYKEHUSET HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "993467049",
+      "registernavn": "OSLO UNIVERSITETSSYKEHUS HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "918695079",
+      "registernavn": "PASIENTREISER HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100",
+      "fdb_id": 58070,
+      "fdb_navn": "Pasientreiser HF",
+      "fdb_orgnr_i_fdb": false
+    },
+    {
+      "organisasjonsnummer": "983974716",
+      "registernavn": "SJUKEHUSAPOTEKA VEST HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "1110"
+    },
+    {
+      "organisasjonsnummer": "883974832",
+      "registernavn": "ST. OLAVS HOSPITAL HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "883971752",
+      "registernavn": "SUNNAAS SYKEHUS HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974937",
+      "registernavn": "SYKEHUSAPOTEK NORD HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "1110"
+    },
+    {
+      "organisasjonsnummer": "992281618",
+      "registernavn": "SYKEHUSAPOTEKENE HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "1110"
+    },
+    {
+      "organisasjonsnummer": "983974805",
+      "registernavn": "SYKEHUSAPOTEKENE I MIDT-NORGE HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "1110"
+    },
+    {
+      "organisasjonsnummer": "814630722",
+      "registernavn": "SYKEHUSBYGG HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100",
+      "fdb_id": 57382,
+      "fdb_navn": "Sykehusbygg HF",
+      "fdb_orgnr_i_fdb": true
+    },
+    {
+      "organisasjonsnummer": "983975259",
+      "registernavn": "SYKEHUSET I VESTFOLD HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983971709",
+      "registernavn": "SYKEHUSET INNLANDET HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983975267",
+      "registernavn": "SYKEHUSET TELEMARK HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983971768",
+      "registernavn": "SYKEHUSET ØSTFOLD HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "916879067",
+      "registernavn": "SYKEHUSINNKJØP HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100",
+      "fdb_id": 57592,
+      "fdb_navn": "Sykehusinnkjøp HF",
+      "fdb_orgnr_i_fdb": true
+    },
+    {
+      "organisasjonsnummer": "914637651",
+      "registernavn": "SYKEHUSPARTNER HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983975240",
+      "registernavn": "SØRLANDET SYKEHUS HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "983974899",
+      "registernavn": "UNIVERSITETSSYKEHUSET NORD-NORGE HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    },
+    {
+      "organisasjonsnummer": "894166762",
+      "registernavn": "VESTRE VIKEN HF",
+      "organisasjonsform": "SÆR",
+      "sektorkode": "6100"
+    }
+  ]
+}

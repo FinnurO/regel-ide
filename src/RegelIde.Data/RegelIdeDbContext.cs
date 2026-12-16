@@ -1957,6 +1957,7 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.HasKey(x => x.Id).HasName("vilkar_pkey");
             e.Property(x => x.VirksomhetId).HasColumnName("virksomhet_id");
             e.Property(x => x.TjenesteId).HasColumnName("tjeneste_id");
+            e.Property(x => x.OppdagelsesKilde).HasColumnName("oppdagelses_kilde"); // [Ny, pilot sykt barn]
             e.Property(x => x.Tittel).HasColumnName("tittel");
             e.Property(x => x.Beskrivelse).HasColumnName("beskrivelse");
             e.Property(x => x.GeneriskMal).HasColumnName("generisk_mal");
@@ -1985,7 +1986,9 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.Property(x => x.SistEndretAv).HasColumnName("sist_endret_av");
             e.Property(x => x.SistEndretTidspunkt).HasColumnName("sist_endret_tidspunkt");
 
-            e.HasOne<Virksomhet>().WithMany().HasForeignKey(x => x.VirksomhetId);
+            // [ENDRET, pilot sykt barn] VirksomhetId er nullbar (samlenivå). Cascade beholdes eksplisitt: uten den ville EF endret FK-en til
+            // NO ACTION når kolonnen ble nullbar, og sletting av en virksomhet ville feilet på egne vilkår i stedet for å ta dem med.
+            e.HasOne<Virksomhet>().WithMany().HasForeignKey(x => x.VirksomhetId).OnDelete(DeleteBehavior.Cascade);
             e.HasOne<VilkarEntitet>().WithMany().HasForeignKey(x => x.ErstatterId);
             e.HasOne<BegrepEntitet>().WithMany().HasForeignKey(x => x.BegrepId);
             e.HasOne<BegrepEntitet>().WithMany().HasForeignKey(x => x.SkjonnsgrunnlagBegrepId);
@@ -1998,6 +2001,7 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.HasOne<TjenesteEntitet>().WithMany().HasForeignKey(x => x.TjenesteId).OnDelete(DeleteBehavior.SetNull);
             e.HasIndex(x => x.VirksomhetId).HasDatabaseName("ix_vilkar_virksomhet");
             e.HasIndex(x => x.TjenesteId).HasDatabaseName("ix_vilkar_tjeneste");
+            e.HasIndex(x => x.OppdagelsesKilde).HasDatabaseName("ix_vilkar_oppdagelses_kilde"); // [Ny, pilot sykt barn]
         });
 
         b.Entity<VilkarInputDatasettEntitet>(e =>

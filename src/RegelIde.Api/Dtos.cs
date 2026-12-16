@@ -1628,7 +1628,7 @@ public sealed record DatasettDto(
 
 /// <summary>Vilkår (§1.8) — bladnode i vilkårstreet. <c>ErFormel</c>/<c>FormelBeskrivelse</c>: se docs/10-rules-as-code-landskap.md.</summary>
 public sealed record VilkarDto(
-    Guid Id, Guid VirksomhetId, Guid? TjenesteId, string Tittel, string? Beskrivelse, string? GeneriskMal, string Vilkarstype,
+    Guid Id, Guid? VirksomhetId, Guid? TjenesteId, string Tittel, string? Beskrivelse, string? GeneriskMal, string Vilkarstype,
     string? GjelderRolle, IReadOnlyList<JuridiskGrunnlagInput> JuridiskGrunnlag, Guid? BegrepId, string Vurderingstype,
     string ParametreJson, Guid? SkjonnsgrunnlagBegrepId, IReadOnlyList<SkjonnsmomentInput> Skjonnsmomenter,
     bool KreverDokumentasjon, string? Eskaleringsrolle, string? VeiledningTilBruker, string? VeiledningTilSaksbehandler,

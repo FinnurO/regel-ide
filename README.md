@@ -48,6 +48,15 @@ viser kompetansen kommunen har via klassen og rollen («lokal barnehagemyndighet
 Klassene kommune, fylkeskommune og departement (#442) har hver en medlemsregel, og medlemskapet regnes ut: de 357 kommunene og de 14
 fylkeskommunene via territoriekanten til sitt område (fylkeskommunen med hjemmel i kommuneloven § 3-1, ikke statsforvalteren og ikke Oslo), og de
 16 departementene via organiseringsvedtakene. En klasse skal ha minst hjemmel eller medlemsregel, og kan ha begge.
+
+## Åpen tjenestekatalog (pilot: alvorlig sykt barn)
+
+Tolv rettigheter for familier med alvorlig sykt eller funksjonshemmet barn (pleiepenger, opplæringspenger, omsorgsdager, hjelpestønad,
+grunnstønad, hjelpemidler, pasientreiser, avlastning, omsorgsstønad, BPA, barnekoordinator og individuell plan) er mastertjenester med hjemmel
+ned på ledd, ansvarlig, klageinstans og vilkår (`data/fasit/tjenester/sykt-barn.json`, to juristrunder, presisjon 0,93). Eksporten
+(`POST /api/katalog/apen/eksport`) skriver dem som CPSV-AP-NO 1.2 i JSON-LD med en DCAT-katalog til `nettside/katalog/tjenester/`, som
+publiseres på [finnuro.github.io/regel-ide/katalog/tjenester/](https://finnuro.github.io/regel-ide/katalog/tjenester/). Det CPSV-AP-NO ikke
+dekker, står i utvidelsen `ri:`. Se [`docs/38`](docs/38-pilot-sykt-barn-apen-tjenestekatalog.md) (prosjekteierens avgjørelse 2026-12-11).
 Norge er et område av typen rike (Grl. § 1, #463), og fylkene og Svalbard er deler av det. Staten er en egen aktør (rettssubjekt), og
 departementene er organer for den (avledet av medlemskapet i klassen departement). Navneformen «staten» har en ordsperre: «den anmodede
 staten», «staten der …», «EØS-staten» og konvensjonstekst betyr ikke den norske staten og tagges ikke.

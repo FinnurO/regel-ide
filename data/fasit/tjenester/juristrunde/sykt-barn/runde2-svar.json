@@ -1,0 +1,42 @@
+[
+ {
+  "id": "pleiepenger/krav",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten etter runde 2."
+ },
+ {
+  "id": "opplaeringspenger/krav",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten etter runde 2."
+ },
+ {
+  "id": "omsorgsdager/krav",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten etter runde 2."
+ },
+ {
+  "id": "hjelpestonad/krav",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten etter runde 2."
+ },
+ {
+  "id": "grunnstonad/krav",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten etter runde 2."
+ },
+ {
+  "id": "pasientreiser/hjemler",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten etter runde 2."
+ },
+ {
+  "id": "pasientreiser/ansvarlig-2",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten etter runde 2."
+ },
+ {
+  "id": "pasientreiser/v5",
+  "svar": "aksepter",
+  "tekst": "Rettet i fasiten etter runde 2."
+ }
+]

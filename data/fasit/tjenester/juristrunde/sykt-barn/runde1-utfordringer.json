@@ -1,0 +1,2325 @@
+[
+  {
+    "id": "pleiepenger/hjemler",
+    "dom": "innvending",
+    "gjelder": "utenfor_raden",
+    "alvor": "lav",
+    "innvending": "Hjemlene er riktige og på riktig ledd. To svakheter: (1) Beskrivelsen er snevrere enn loven. § 9-10 gir rett til «et medlem som har omsorg for barn», ikke bare en forelder, og andre ledd sier «inntil to omsorgspersoner», ikke «to foreldre». Graderingen i § 9-11 skjer per time barnet har tilsyn av andre, mot en normalarbeidsuke på 37,5 timer og ned til 20 prosent (andre ledd). (2) Et formelt vilkår mangler: krav må settes fram (ftrl. § 22-13 første ledd), og ytelsen gis bare for tre måneder før kravmåneden (tredje ledd, unntak i sjuende ledd). Pasientreiser har den tilsvarende kravfristen som eget vilkår, så Nav-tjenestene er inkonsistente. Foreslått som ny_rad (vilkår).",
+    "retting": null,
+    "ny_rad": {
+      "tittel": "Krav er satt fram",
+      "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Ytelsen gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når vilkårene i § 22-13 sjuende ledd er oppfylt.",
+      "vilkarstype": "formell",
+      "vurderingstype": "regelbasert",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-7"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-10 første og andre ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 9-11 andre ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 22-13 første, tredje og sjuende ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pleiepenger/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 21-11 første ledd legger vedtaksmyndigheten til Arbeids- og velferdsdirektoratet, som etter NAV-loven § 3 første ledd leder Arbeids- og velferdsetaten. Å la etaten (889640782) bære kanten er en slutning, fordi direktoratet ikke er egen aktør. Kunnskapsstatus «fortolkning» merker det riktig (kjent hull i fasiten).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-11 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "NAV-loven § 3 første ledd",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "pleiepenger/klageinstans-2",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Kanten går fra Arbeids- og velferdsetaten til seg selv. Det avviser både CHECK ck_strukturkanter_ikke_selv og StrukturkantTjeneste (selvkant er bare tillatt for K normgivning og P innad i en klasse). Premisset kan derfor ikke opprettes og blir et hull. Juridisk stemmer klageordningen: § 21-12 første ledd gir klage til «nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer», i praksis Nav klageinstans, som er en enhet i etaten. Motparten er en underliggende enhet i samme etat, ikke etaten som sådan. Retting: sett til = null (motparten er ikke en egen aktør) og legg avgrensningen i objekt. Et alternativ er å opprette Nav klageinstans som enhet (G del_av 889640782) og la fra peke på den, men det krever en ny aktør. Kunnskapsstatus «fortolkning» er riktig, fordi teksten ikke navngir klageorganet.",
+    "retting": {
+      "til": null,
+      "objekt": "klage over vedtak etter folketrygdloven truffet av underliggende enheter i Arbeids- og velferdsetaten; klageorganet bestemmes av Arbeids- og velferdsdirektoratet (ftrl. § 21-12 første ledd)"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "src/RegelIde.Data/RegelIdeDbContext.cs ck_strukturkanter_ikke_selv; StrukturkantTjeneste.cs (selvkant-sjekken)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "pleiepenger/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Anken til Trygderetten følger uttrykkelig av ftrl. § 21-12 første ledd tredje punktum og trygderettsloven § 2 første ledd bokstav a. Forskrift om unntak fra anke til Trygderetten § 1 unntar ingen av ytelsene her. K overproving, undertype anke, fra Trygderetten til etaten, er i tråd med #352 punkt 2. Trygderettsloven § 2 første ledd bokstav a kan godt føyes til som hjemmel, men det er ikke nødvendig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "trygderettsloven § 2 første ledd bokstav a",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift 15. april 1997 nr. 324 om unntak fra anke til Trygderetten § 1",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "pleiepenger/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Medlemskap følger av «et medlem» i § 9-10 første ledd, og § 2-1 første ledd er riktig hovedregel.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-10 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 2-1 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pleiepenger/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Gjengivelsen av unntaket i § 9-10 tredje ledd er dekkende.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-10 første og tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pleiepenger/v3",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Kortet slår sammen et materielt vilkår (behov for kontinuerlig tilsyn og pleie, § 9-10 første ledd: skjønnsbasert) med et formelt bevisvilkår (legeerklæring fra lege i spesialisthelsetjenesten, § 9-16 første ledd: «For å få rett … må det legges fram»). Med én vilkarstype blir dokumentasjonskravet feilklassifisert som materielt. Skill det ut som eget formelt, regelbasert vilkår med § 9-16 første og andre ledd, og la dette kortet beholde § 9-10 første ledd.",
+    "retting": {
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§9-10/ledd-1"
+        }
+      ],
+      "beskrivelse": "Barnet har behov for kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte."
+    },
+    "ny_rad": {
+      "tittel": "Legeerklæring fra spesialisthelsetjenesten",
+      "beskrivelse": "Det legges fram legeerklæring fra lege i spesialisthelsetjenesten som dokumenterer behovet for kontinuerlig tilsyn og pleie, også ved forlengelse og når to omsorgspersoner søker.",
+      "vilkarstype": "formell",
+      "vurderingstype": "regelbasert",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§9-16/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-16/ledd-2"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-10 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 9-16 første og andre ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pleiepenger/v4",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 9-3 første og andre ledd er riktig gjengitt (tapt pensjonsgivende inntekt, 50 prosent av G, 70 år).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-3 første og andre ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pleiepenger/v5",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-2 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pleiepenger/v6",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Riktig innhold, men hjemmelen peker på innledningsleddet i § 9-4 andre ledd («… under opphold utenfor Norge til»), som ikke sier noe alene. Unntaket beskrivelsen nevner (barn innlagt i helseinstitusjon for norsk offentlig regning), er bokstav b, altså noden §9-4/ledd-2/punkt-2. Det generelle unntaket for opphold i utlandet i inntil åtte uker per tolvmånedersperiode (§ 9-4 tredje ledd) mangler.",
+    "retting": {
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§9-4/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-4/ledd-2/punkt-2"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-4/ledd-3"
+        }
+      ]
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-4 første, andre (bokstav b) og tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/hjemler",
+    "dom": "innvending",
+    "gjelder": "utenfor_raden",
+    "alvor": "lav",
+    "innvending": "Hjemlene er riktige. To svakheter: (1) Beskrivelsen sier «en forelder», men § 9-14 første ledd gjelder «et medlem som trenger nødvendig opplæring for å ta seg av og behandle et barn». Også andre omsorgspersoner kan ha rett. (2) Et formelt vilkår mangler: krav må settes fram (ftrl. § 22-13 første ledd), og ytelsen gis bare for tre måneder før kravmåneden (tredje ledd, unntak i sjuende ledd). Pasientreiser har den tilsvarende kravfristen som eget vilkår, så Nav-tjenestene er inkonsistente. Foreslått som ny_rad (vilkår).",
+    "retting": null,
+    "ny_rad": {
+      "tittel": "Krav er satt fram",
+      "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Ytelsen gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når vilkårene i § 22-13 sjuende ledd er oppfylt.",
+      "vilkarstype": "formell",
+      "vurderingstype": "regelbasert",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-7"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-14 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 22-13 første, tredje og sjuende ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 21-11 første ledd legger vedtaksmyndigheten til Arbeids- og velferdsdirektoratet, som etter NAV-loven § 3 første ledd leder Arbeids- og velferdsetaten. Å la etaten (889640782) bære kanten er en slutning, fordi direktoratet ikke er egen aktør. Kunnskapsstatus «fortolkning» merker det riktig (kjent hull i fasiten).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-11 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "NAV-loven § 3 første ledd",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/klageinstans-2",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Kanten går fra Arbeids- og velferdsetaten til seg selv. Det avviser både CHECK ck_strukturkanter_ikke_selv og StrukturkantTjeneste (selvkant er bare tillatt for K normgivning og P innad i en klasse). Premisset kan derfor ikke opprettes og blir et hull. Juridisk stemmer klageordningen: § 21-12 første ledd gir klage til «nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer», i praksis Nav klageinstans, som er en enhet i etaten. Motparten er en underliggende enhet i samme etat, ikke etaten som sådan. Retting: sett til = null (motparten er ikke en egen aktør) og legg avgrensningen i objekt. Et alternativ er å opprette Nav klageinstans som enhet (G del_av 889640782) og la fra peke på den, men det krever en ny aktør. Kunnskapsstatus «fortolkning» er riktig, fordi teksten ikke navngir klageorganet.",
+    "retting": {
+      "til": null,
+      "objekt": "klage over vedtak etter folketrygdloven truffet av underliggende enheter i Arbeids- og velferdsetaten; klageorganet bestemmes av Arbeids- og velferdsdirektoratet (ftrl. § 21-12 første ledd)"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "src/RegelIde.Data/RegelIdeDbContext.cs ck_strukturkanter_ikke_selv; StrukturkantTjeneste.cs (selvkant-sjekken)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Anken til Trygderetten følger uttrykkelig av ftrl. § 21-12 første ledd tredje punktum og trygderettsloven § 2 første ledd bokstav a. Forskrift om unntak fra anke til Trygderetten § 1 unntar ingen av ytelsene her. K overproving, undertype anke, fra Trygderetten til etaten, er i tråd med #352 punkt 2. Trygderettsloven § 2 første ledd bokstav a kan godt føyes til som hjemmel, men det er ikke nødvendig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "trygderettsloven § 2 første ledd bokstav a",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift 15. april 1997 nr. 324 om unntak fra anke til Trygderetten § 1",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-14 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 2-1 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/v2",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Kortet blander det samme som pleiepenger/v3: et materielt vilkår (nødvendig opplæring, § 9-14) og et formelt bevisvilkår (legeerklæring om at opplæringen er nødvendig, § 9-16 femte ledd). Skill legeerklæringen ut som eget formelt, regelbasert vilkår.",
+    "retting": {
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§9-14/ledd-1"
+        }
+      ],
+      "beskrivelse": "Søkeren trenger opplæringen for å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom."
+    },
+    "ny_rad": {
+      "tittel": "Legeerklæring om at opplæringen er nødvendig",
+      "beskrivelse": "Det legges fram legeerklæring om at opplæringen er nødvendig.",
+      "vilkarstype": "formell",
+      "vurderingstype": "regelbasert",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§9-16/ledd-5"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-14 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 9-16 femte ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/v3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Hvilke institusjoner som er «godkjent», står ikke i loven (kjent hull).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-14 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/v4",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Aldersgrensen på 70 år (§ 9-3 første ledd andre punktum) er ikke nevnt, men den er uten praktisk betydning her.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-3 første og andre ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/v5",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-2 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "opplaeringspenger/v6",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. «Med lovens unntak» dekker § 9-4 andre og tredje ledd, men de kan gjerne pekes på slik som i pleiepenger/v6.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-4",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsdager/hjemler",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "(1) §9-5/ledd-1 er et innledningsledd («… dersom han eller hun er borte fra arbeidet») uten fraværsgrunnene. For denne tjenesten er bokstav a (tilsyn med og pleie av sykt barn, punkt-1) og bokstav d (oppfølging med legebesøk mv. selv om barnet ikke er sykt den dagen, punkt-4) sentrale. Pek på punktene. (2) § 9-6 første ledd (grunnkvoten som de ti dagene legges til) og tredje ledd (hva «alene om omsorgen» betyr, som beskrivelsen bygger på) bør være med. Beskrivelsen er ellers riktig: ti dager per barn per kalenderår, dobling ved aleneomsorg, til og med det året barnet fyller 18, og Nav må ha godtatt vilkårene. (3) Et formelt vilkår mangler: krav må settes fram (ftrl. § 22-13 første ledd), og ytelsen gis bare for tre måneder før kravmåneden (tredje ledd, unntak i sjuende ledd). Pasientreiser har den tilsvarende kravfristen som eget vilkår, så Nav-tjenestene er inkonsistente. Foreslått som ny_rad (vilkår).",
+    "retting": {
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§9-5/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-5/ledd-1/punkt-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-5/ledd-1/punkt-4"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-5/ledd-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-6/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-6/ledd-2"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-6/ledd-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-6/ledd-4"
+        }
+      ]
+    },
+    "ny_rad": {
+      "tittel": "Krav er satt fram",
+      "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Ytelsen gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når vilkårene i § 22-13 sjuende ledd er oppfylt.",
+      "vilkarstype": "formell",
+      "vurderingstype": "regelbasert",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-7"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-5 første ledd bokstav a og d",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 9-6 første–fjerde ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 22-13",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsdager/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 9-6 fjerde ledd navngir Arbeids- og velferdsetaten direkte. Godkjenningen er et enkeltvedtak om utvidet rett, og «tekstfunn» er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-6 fjerde ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsdager/klageinstans-2",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Kanten går fra Arbeids- og velferdsetaten til seg selv. Det avviser både CHECK ck_strukturkanter_ikke_selv og StrukturkantTjeneste (selvkant er bare tillatt for K normgivning og P innad i en klasse). Premisset kan derfor ikke opprettes og blir et hull. Juridisk stemmer klageordningen: § 21-12 første ledd gir klage til «nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer», i praksis Nav klageinstans, som er en enhet i etaten. Motparten er en underliggende enhet i samme etat, ikke etaten som sådan. Retting: sett til = null (motparten er ikke en egen aktør) og legg avgrensningen i objekt. Et alternativ er å opprette Nav klageinstans som enhet (G del_av 889640782) og la fra peke på den, men det krever en ny aktør. Kunnskapsstatus «fortolkning» er riktig, fordi teksten ikke navngir klageorganet.",
+    "retting": {
+      "til": null,
+      "objekt": "klage over vedtak etter folketrygdloven truffet av underliggende enheter i Arbeids- og velferdsetaten; klageorganet bestemmes av Arbeids- og velferdsdirektoratet (ftrl. § 21-12 første ledd)"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "src/RegelIde.Data/RegelIdeDbContext.cs ck_strukturkanter_ikke_selv; StrukturkantTjeneste.cs (selvkant-sjekken)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsdager/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Anken til Trygderetten følger uttrykkelig av ftrl. § 21-12 første ledd tredje punktum og trygderettsloven § 2 første ledd bokstav a. Forskrift om unntak fra anke til Trygderetten § 1 unntar ingen av ytelsene her. K overproving, undertype anke, fra Trygderetten til etaten, er i tråd med #352 punkt 2. Trygderettsloven § 2 første ledd bokstav a kan godt føyes til som hjemmel, men det er ikke nødvendig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "trygderettsloven § 2 første ledd bokstav a",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift 15. april 1997 nr. 324 om unntak fra anke til Trygderetten § 1",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsdager/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-6 andre og fjerde ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsdager/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-6 andre og fjerde ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsdager/v3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-5 tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsdager/v4",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 9-6 sjuende ledd utvider til frilansere og selvstendig næringsdrivende, med ventetid etter § 9-9 første ledd.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-5 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 9-6 sjuende ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsdager/v5",
+    "dom": "innvending",
+    "gjelder": "utenfor_raden",
+    "alvor": "lav",
+    "innvending": "Opptjeningskortet holder. Men tjenesten mangler kapittel 9s fellesvilkår, som pleie- og opplæringspenger har: tapt pensjonsgivende inntekt (§ 9-3 første ledd) og opphold i Norge/EØS (§ 9-4). Inntektsgrensen på 50 prosent av G gjelder bare omsorgspenger fra trygden, ikke fra arbeidsgiveren (§ 9-3 andre ledd andre punktum). Det bør stå i vilkåret. Gjelder utbetalingen av omsorgsdagene, ikke selve godkjenningen etter § 9-6 fjerde ledd.",
+    "retting": null,
+    "ny_rad": {
+      "tittel": "Tapt inntekt og opphold",
+      "beskrivelse": "Søkeren har tapt pensjonsgivende inntekt ved fraværet og oppholder seg i Norge eller et annet EØS-land, med lovens unntak. Kravet om at sykepengegrunnlaget utgjør minst halvparten av grunnbeløpet gjelder bare omsorgspenger fra trygden.",
+      "vilkarstype": "materiell",
+      "vurderingstype": "regelbasert",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§9-3/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-3/ledd-2"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§9-4/ledd-1"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 9-3 første og andre ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 9-4 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. §§ 9-8 og 9-9 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/hjemler",
+    "dom": "innvending",
+    "gjelder": "utenfor_raden",
+    "alvor": "lav",
+    "innvending": "Hjemlene er riktige. Det mangler: (1) § 6-8 (retten faller bort under opphold i institusjon etter helse- og omsorgstjenesteloven eller spesialisthelsetjenesteloven, med unntak for barn under 18 år i spesialisthelsetjenesten etter sjette ledd og for deltidsopphold etter sjuende ledd). Den er sentral for barn med avlastningsopphold. (2) Momentene i § 6-5 tredje ledd ligger som punktnoder (punkt-1 til punkt-4); innledningsleddet alene sier ikke hva det legges vekt på. (3) Et formelt vilkår mangler: krav må settes fram (ftrl. § 22-13 første ledd), og ytelsen gis bare for tre måneder før kravmåneden (tredje ledd, unntak i sjuende ledd). Pasientreiser har den tilsvarende kravfristen som eget vilkår, så Nav-tjenestene er inkonsistente. Foreslått som ny_rad (vilkår). Beskrivelsen er ellers juridisk korrekt.",
+    "retting": null,
+    "ny_rad": {
+      "tittel": "Krav er satt fram",
+      "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Ytelsen gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når vilkårene i § 22-13 sjuende ledd er oppfylt.",
+      "vilkarstype": "formell",
+      "vurderingstype": "regelbasert",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-7"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-8 første, sjette og sjuende ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 6-5 tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 22-13",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 21-11 første ledd legger vedtaksmyndigheten til Arbeids- og velferdsdirektoratet, som etter NAV-loven § 3 første ledd leder Arbeids- og velferdsetaten. Å la etaten (889640782) bære kanten er en slutning, fordi direktoratet ikke er egen aktør. Kunnskapsstatus «fortolkning» merker det riktig (kjent hull i fasiten).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-11 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "NAV-loven § 3 første ledd",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/klageinstans-2",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Kanten går fra Arbeids- og velferdsetaten til seg selv. Det avviser både CHECK ck_strukturkanter_ikke_selv og StrukturkantTjeneste (selvkant er bare tillatt for K normgivning og P innad i en klasse). Premisset kan derfor ikke opprettes og blir et hull. Juridisk stemmer klageordningen: § 21-12 første ledd gir klage til «nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer», i praksis Nav klageinstans, som er en enhet i etaten. Motparten er en underliggende enhet i samme etat, ikke etaten som sådan. Retting: sett til = null (motparten er ikke en egen aktør) og legg avgrensningen i objekt. Et alternativ er å opprette Nav klageinstans som enhet (G del_av 889640782) og la fra peke på den, men det krever en ny aktør. Kunnskapsstatus «fortolkning» er riktig, fordi teksten ikke navngir klageorganet.",
+    "retting": {
+      "til": null,
+      "objekt": "klage over vedtak etter folketrygdloven truffet av underliggende enheter i Arbeids- og velferdsetaten; klageorganet bestemmes av Arbeids- og velferdsdirektoratet (ftrl. § 21-12 første ledd)"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "src/RegelIde.Data/RegelIdeDbContext.cs ck_strukturkanter_ikke_selv; StrukturkantTjeneste.cs (selvkant-sjekken)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Anken til Trygderetten følger uttrykkelig av ftrl. § 21-12 første ledd tredje punktum og trygderettsloven § 2 første ledd bokstav a. Forskrift om unntak fra anke til Trygderetten § 1 unntar ingen av ytelsene her. K overproving, undertype anke, fra Trygderetten til etaten, er i tråd med #352 punkt 2. Trygderettsloven § 2 første ledd bokstav a kan godt føyes til som hjemmel, men det er ikke nødvendig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "trygderettsloven § 2 første ledd bokstav a",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift 15. april 1997 nr. 324 om unntak fra anke til Trygderetten § 1",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Det er barnet som er medlemmet stønaden knytter seg til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-4 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 2-1 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-2 første og andre ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/v3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-4 første og fjerde ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/v4",
+    "dom": "innvending",
+    "gjelder": "utenfor_raden",
+    "alvor": "lav",
+    "innvending": "Vilkåret om privat pleieforhold er riktig gjengitt. Det mangler et beslektet vilkår: retten faller bort under opphold i institusjon (§ 6-8 første ledd). For barn er unntakene viktige: et barn under 18 år beholder hjelpestønaden uendret under opphold i institusjon etter spesialisthelsetjenesteloven (sjette ledd), og ved langvarige deltidsopphold kan stønaden gis så langt det fortsatt er et privat pleieforhold (sjuende ledd). Korttidsopphold under tre måneder gir uendret ordinær stønad (femte ledd).",
+    "retting": null,
+    "ny_rad": {
+      "tittel": "Ikke opphold i institusjon",
+      "beskrivelse": "Hjelpestønaden faller bort under opphold i institusjon etter helse- og omsorgstjenesteloven eller spesialisthelsetjenesteloven. Barn under 18 år beholder stønaden under opphold i institusjon i spesialisthelsetjenesten. Korttidsopphold under tre måneder gir uendret ordinær stønad, og ved langvarige deltidsopphold kan det gis stønad så langt det fortsatt er et privat pleieforhold.",
+      "vilkarstype": "materiell",
+      "vurderingstype": "hybrid",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§6-8/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-8/ledd-5"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-8/ledd-6"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-8/ledd-7"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-8 første, femte, sjette og sjuende ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/v5",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. «Skjønnsbasert» er rimelig, fordi omfanget må vurderes mot satsen.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-4 tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpestonad/v6",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Riktig gjengitt, men §6-5/ledd-3 er et innledningsledd («… legges det vekt på») uten momentene. Pek på punktnodene (funksjonsevne, pleieoppgavens omfang, behov for stimulering/opplæring/trening, hvor mye pleien binder omsorgspersonen).",
+    "retting": {
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§6-5/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-5/ledd-3/punkt-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-5/ledd-3/punkt-2"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-5/ledd-3/punkt-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-5/ledd-3/punkt-4"
+        }
+      ]
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-5 første og tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "grunnstonad/hjemler",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "(1) §6-3/ledd-1 slutter med «nødvendige ekstrautgifter» og har utgiftstypene som punktnoder (punkt-1, 2, 3, 6, 7, 8; punkt-4 og punkt-5 er opphevet). Pek på punktene. Beskrivelsen er riktig og i tråd med dem. (2) § 6-8 (bortfall under institusjonsopphold, med adgang til grunnstønad for spesielle personlige ekstrautgifter etter fjerde ledd) mangler. (3) Et formelt vilkår mangler: krav må settes fram (ftrl. § 22-13 første ledd), og ytelsen gis bare for tre måneder før kravmåneden (tredje ledd, unntak i sjuende ledd). Pasientreiser har den tilsvarende kravfristen som eget vilkår, så Nav-tjenestene er inkonsistente. Foreslått som ny_rad (vilkår).",
+    "retting": {
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§6-2/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-2"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-6"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-7"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-8"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-8/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-8/ledd-4"
+        }
+      ]
+    },
+    "ny_rad": {
+      "tittel": "Krav er satt fram",
+      "beskrivelse": "Ytelsen forutsetter at det er satt fram krav. Ytelsen gis for opptil tre måneder før måneden kravet ble satt fram, eller opptil tre år når vilkårene i § 22-13 sjuende ledd er oppfylt.",
+      "vilkarstype": "formell",
+      "vurderingstype": "regelbasert",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-7"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-3 første ledd bokstav a–c, f–h",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 6-8 første og fjerde ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 22-13",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "grunnstonad/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 21-11 første ledd legger vedtaksmyndigheten til Arbeids- og velferdsdirektoratet, som etter NAV-loven § 3 første ledd leder Arbeids- og velferdsetaten. Å la etaten (889640782) bære kanten er en slutning, fordi direktoratet ikke er egen aktør. Kunnskapsstatus «fortolkning» merker det riktig (kjent hull i fasiten).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-11 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "NAV-loven § 3 første ledd",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "grunnstonad/klageinstans-2",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Kanten går fra Arbeids- og velferdsetaten til seg selv. Det avviser både CHECK ck_strukturkanter_ikke_selv og StrukturkantTjeneste (selvkant er bare tillatt for K normgivning og P innad i en klasse). Premisset kan derfor ikke opprettes og blir et hull. Juridisk stemmer klageordningen: § 21-12 første ledd gir klage til «nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer», i praksis Nav klageinstans, som er en enhet i etaten. Motparten er en underliggende enhet i samme etat, ikke etaten som sådan. Retting: sett til = null (motparten er ikke en egen aktør) og legg avgrensningen i objekt. Et alternativ er å opprette Nav klageinstans som enhet (G del_av 889640782) og la fra peke på den, men det krever en ny aktør. Kunnskapsstatus «fortolkning» er riktig, fordi teksten ikke navngir klageorganet.",
+    "retting": {
+      "til": null,
+      "objekt": "klage over vedtak etter folketrygdloven truffet av underliggende enheter i Arbeids- og velferdsetaten; klageorganet bestemmes av Arbeids- og velferdsdirektoratet (ftrl. § 21-12 første ledd)"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "src/RegelIde.Data/RegelIdeDbContext.cs ck_strukturkanter_ikke_selv; StrukturkantTjeneste.cs (selvkant-sjekken)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "grunnstonad/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Anken til Trygderetten følger uttrykkelig av ftrl. § 21-12 første ledd tredje punktum og trygderettsloven § 2 første ledd bokstav a. Forskrift om unntak fra anke til Trygderetten § 1 unntar ingen av ytelsene her. K overproving, undertype anke, fra Trygderetten til etaten, er i tråd med #352 punkt 2. Trygderettsloven § 2 første ledd bokstav a kan godt føyes til som hjemmel, men det er ikke nødvendig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "trygderettsloven § 2 første ledd bokstav a",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift 15. april 1997 nr. 324 om unntak fra anke til Trygderetten § 1",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "grunnstonad/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-3 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 2-1 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "grunnstonad/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-2",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "grunnstonad/v3",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Innholdet er riktig, men hjemmelen er bare innledningsleddet. Utgiftstypene beskrivelsen lister opp, står i punktnodene (§6-3/ledd-1/punkt-1, 2, 3, 6, 7, 8). Hybrid er rimelig.",
+    "retting": {
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-2"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-3"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-6"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-7"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§6-3/ledd-1/punkt-8"
+        }
+      ]
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-3 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "grunnstonad/v4",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-3 tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpemidler/hjemler",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "(1) §10-7/ledd-1 er et innledningsledd («… utlån av, tilskott til eller lån til») og sier ikke hva det gis stønad til. For denne tjenesten er bokstav a «hjelpemidler, herunder skolehjelpemidler med unntak av læremidler» (punkt-1) sentral. Pek på den. (2) Beskrivelsen er ellers riktig og i tråd med hjelpemiddelforskriften § 2 andre, tredje og åttende ledd. (3) Krav må settes fram (ftrl. § 22-13 første ledd). Tremånedersregelen i tredje ledd gjelder ikke, fordi stønaden ikke ytes per dag eller måned.",
+    "retting": {
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§10-6/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§10-6/ledd-2"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§10-7/ledd-1"
+        },
+        {
+          "kilde": "ftrl",
+          "eid": "§10-7/ledd-1/punkt-1"
+        },
+        {
+          "kilde": "hjmf",
+          "eid": "§2/ledd-2"
+        },
+        {
+          "kilde": "hjmf",
+          "eid": "§2/ledd-3"
+        },
+        {
+          "kilde": "hjmf",
+          "eid": "§2/ledd-8"
+        }
+      ]
+    },
+    "ny_rad": {
+      "tittel": "Krav er satt fram",
+      "beskrivelse": "Ytelsen forutsetter at det er satt fram krav.",
+      "vilkarstype": "formell",
+      "vurderingstype": "regelbasert",
+      "hjemler": [
+        {
+          "kilde": "ftrl",
+          "eid": "§22-13/ledd-1"
+        }
+      ]
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 10-7 første ledd bokstav a",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "hjelpemiddelforskriften § 2",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 22-13 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpemidler/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 21-11 første ledd legger vedtaksmyndigheten til Arbeids- og velferdsdirektoratet, som etter NAV-loven § 3 første ledd leder Arbeids- og velferdsetaten. Å la etaten (889640782) bære kanten er en slutning, fordi direktoratet ikke er egen aktør. Kunnskapsstatus «fortolkning» merker det riktig (kjent hull i fasiten).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-11 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "NAV-loven § 3 første ledd",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "hjelpemidler/klageinstans-2",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Kanten går fra Arbeids- og velferdsetaten til seg selv. Det avviser både CHECK ck_strukturkanter_ikke_selv og StrukturkantTjeneste (selvkant er bare tillatt for K normgivning og P innad i en klasse). Premisset kan derfor ikke opprettes og blir et hull. Juridisk stemmer klageordningen: § 21-12 første ledd gir klage til «nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer», i praksis Nav klageinstans, som er en enhet i etaten. Motparten er en underliggende enhet i samme etat, ikke etaten som sådan. Retting: sett til = null (motparten er ikke en egen aktør) og legg avgrensningen i objekt. Et alternativ er å opprette Nav klageinstans som enhet (G del_av 889640782) og la fra peke på den, men det krever en ny aktør. Kunnskapsstatus «fortolkning» er riktig, fordi teksten ikke navngir klageorganet.",
+    "retting": {
+      "til": null,
+      "objekt": "klage over vedtak etter folketrygdloven truffet av underliggende enheter i Arbeids- og velferdsetaten; klageorganet bestemmes av Arbeids- og velferdsdirektoratet (ftrl. § 21-12 første ledd)"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "src/RegelIde.Data/RegelIdeDbContext.cs ck_strukturkanter_ikke_selv; StrukturkantTjeneste.cs (selvkant-sjekken)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "hjelpemidler/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Anken til Trygderetten følger uttrykkelig av ftrl. § 21-12 første ledd tredje punktum og trygderettsloven § 2 første ledd bokstav a. Forskrift om unntak fra anke til Trygderetten § 1 unntar ingen av ytelsene her. K overproving, undertype anke, fra Trygderetten til etaten, er i tråd med #352 punkt 2. Trygderettsloven § 2 første ledd bokstav a kan godt føyes til som hjemmel, men det er ikke nødvendig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 21-12 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "trygderettsloven § 2 første ledd bokstav a",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift 15. april 1997 nr. 324 om unntak fra anke til Trygderetten § 1",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "hjelpemidler/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 10-6 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 2-1 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpemidler/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 10-6 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpemidler/v3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 10-6 andre ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "hjelpemiddelforskriften § 1 tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpemidler/v4",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Vurderingstypen bør være hybrid, ikke regelbasert. Hovedregelen om opphold i Norge er regelbasert, men unntaket i § 10-3 andre ledd andre punktum («når særlige grunner gjør det rimelig») er rent skjønn. Unntaket for høreapparat og ortopediske hjelpemidler (første punktum) er neppe relevant her.",
+    "retting": {
+      "vurderingstype": "hybrid"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 10-3 første og andre ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "hjelpemidler/v5",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Avgrensningen mot hvitevarer, brunevarer og kjøkkenutstyr gjengis uten unntaket i § 2 sjette ledd andre punktum: et medlem under 26 år som får stønad til trening, stimulering og aktivisering (tredje ledd), kan likevel få stønad til brunevarer. For barn er unntaket praktisk viktig. Tilføy det i beskrivelsen. Vurderingstypen bør være hybrid, fordi grensen mot «vanlige» leker og vanlig sportsutstyr er skjønnsmessig.",
+    "retting": {
+      "beskrivelse": "Det gis ikke stønad til hvitevarer, brunevarer og alminnelig kjøkkenutstyr, og heller ikke til vanlige leker, vanlig sportsutstyr og konkurranseutstyr. Til medlem under 26 år som får stønad til hjelpemidler til trening, stimulering og aktivisering, kan det likevel gis stønad til brunevarer.",
+      "vurderingstype": "hybrid"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hjelpemiddelforskriften § 2 tredje og sjette ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pasientreiser/hjemler",
+    "dom": "innvending",
+    "gjelder": "utenfor_raden",
+    "alvor": "lav",
+    "innvending": "(1) Beskrivelsen er snevrere enn loven. Retten gjelder ikke bare behandling i spesialisthelsetjenesten. Den omfatter også tjenester etter folketrygdloven kapittel 5, fastlege og helsestasjon (pbrl. § 2-6 første ledd andre punktum; pasientreiseforskriften §§ 2 og 3). Også innenfor spesialisthelsetjenesten gis det stønad til alle tjenester i bostedsregionen, ikke bare til nærmeste sted (forskriften § 1a andre ledd). (2) Det sentrale sørge-for-ansvaret mangler: det regionale helseforetaket skal sørge for «transport til undersøkelse eller behandling i helse- og omsorgstjenesten» (spesialisthelsetjenesteloven § 2-1 a første ledd nr. 6). Det er en F sorge_for-kant og bør være ansvarlig-premiss, med samme klasseproblem som ansvarlig-1. Foreslått som ny_rad. (3) Egenandelsfritaket for barn under 18 år og ledsagere er riktig (forskriften § 24 tredje ledd bokstav a og b).",
+    "retting": null,
+    "ny_rad": {
+      "rolle": "ansvarlig",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "klasse:regionalt helseforetak",
+      "hjemmel": {
+        "kilde": "sphl",
+        "eid": "§2-1a/ledd-1/punkt-6"
+      },
+      "objekt": "sørge for transport til undersøkelse eller behandling i helse- og omsorgstjenesten for personer med fast bopel eller oppholdssted i helseregionen",
+      "modalitet": "skal",
+      "kunnskapsstatus": "tekstfunn"
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-6 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pasientreiseforskriften §§ 1a, 2, 3 og 24 tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "spesialisthelsetjenesteloven § 2-1 a første ledd nr. 6",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pasientreiser/ansvarlig-1",
+    "dom": "innvending",
+    "gjelder": "utenfor_raden",
+    "alvor": "middels",
+    "innvending": "P betaling er en rimelig lesning av § 25 tredje ledd («dekker utgiftene»), og klassen er riktig lest distributivt. Men: (1) Klassen «regionalt helseforetak» finnes ikke, så premisset blir et hull (kjent). De fire RHF-ene finnes som aktører (991324968, 983658725, 983658776, 883658752). Klassen bør opprettes i aktørkøen; spesialisthelsetjenesteloven § 2-1 a og § 25 tredje ledd («i pasientens bostedsregion») gir grunnlag for et klasse- og områdeoppslag. (2) En betalingsplikt alene svarer ikke på hvem som treffer vedtaket. Forskriften forutsetter at helseforetaket fatter vedtak om reisestønad (§ 9 bokstav b: «vedtak om reisestønad fra et helseforetak»; § 26 første ledd andre punktum). Uten en K vedtak-kant har klagekortet ingen vedtak å henge på (docs/36 F6). Foreslått som ny_rad. Klassen «helseforetak» finnes heller ikke. At saksbehandlingen i praksis gjøres av et felles helseforetak, er en kilde utenfor korpus.",
+    "retting": null,
+    "ny_rad": {
+      "rolle": "ansvarlig",
+      "kategori": "K",
+      "type": "vedtak",
+      "fra": "klasse:helseforetak",
+      "hjemmel": {
+        "kilde": "pasientreise",
+        "eid": "§26/ledd-1"
+      },
+      "objekt": "vedtak om reisestønad og dekning av utgifter etter pasient- og brukerrettighetsloven § 2-6 og pasientreiseforskriften",
+      "kunnskapsstatus": "fortolkning"
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pasientreiseforskriften § 25 tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pasientreiseforskriften § 9 bokstav b og § 26 første ledd",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "spesialisthelsetjenesteloven § 2-1 a",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "pasientreiser/klageinstans-2",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Klageinstansen er riktig. Pbrl. § 7-2 første ledd gir klage til statsforvalteren over brudd på kapittel 2, og § 2-6 er ikke unntatt (bare § 2-4 a går til Nasjonalt klageorgan for helsetjenesten). Praksis er den samme: Pasientreiser oversender klagesaker til Statsforvalteren. Men til = null betyr i formatet «ingen motpart». Det er galt, fordi klagen gjelder vedtak truffet av helseforetaket. Til bør være samme klasse som vedtaksorganet (se ansvarlig-1/ny_rad) eller stå som hull til klassen finnes, ikke null.",
+    "retting": {
+      "til": "klasse:helseforetak"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 7-2 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pasientreiseforskriften § 26 første ledd",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "pasientreiser/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-6 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pasientreiseforskriften § 1a første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pasientreiser/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pasientreiseforskriften § 7 første ledd bokstav a",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pasientreiser/v3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Ledsagerens egne avstandsregler (§ 17 fjerde og femte ledd) hører til ledsagerkortet.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pasientreiseforskriften § 8",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pasientreiser/v4",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 17 første ledd bokstav b (rømning/rus) er ikke relevant her. Det finnes ingen egen ledsagerregel for barn i § 17, så behovet må bekreftes etter tredje ledd.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pasientreiseforskriften § 17 første og tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "pasientreiser/v5",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pasientreiseforskriften § 25 første og andre ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "avlastning/hjemler",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Hjemlene er riktige. Beskrivelsen overdriver plikten: «Kommunen skal gi avlastning» står ikke i loven. Hol. § 3-6 første ledd pålegger kommunen å tilby «nødvendig pårørendestøtte blant annet i form av» avlastningstiltak, og pbrl. § 2-8 gir rett til vedtak om tiltak for å lette omsorgsbyrden. Hvilke tiltak som gis, avgjør kommunen. Det er ingen individuell rett til avlastning som sådan, unntatt når BPA-retten omfatter avlastning (pbrl. § 2-1 d første ledd andre punktum). At avlastning kan gis i eller utenfor hjemmet, står ikke i lovteksten [slutning/praksis].",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 3-6 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pbrl. § 2-8 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pbrl. § 2-1 d første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "avlastning/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. F sorge_for med modalitet skal følger barnehagemønsteret.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 3-6 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "avlastning/ansvarlig-2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Pbrl. § 2-8 gir kompetanse og plikt til å treffe vedtak, og pbrl. § 2-7 andre ledd viser at forvaltningsloven gjelder for vedtak etter hol. § 3-6.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-8 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pbrl. § 2-7 andre ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "avlastning/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 2-8 står i kapittel 2. Pårørende som ber om pårørendestøtte etter hol. § 3-6, er «bruker» etter definisjonen i pbrl. § 1-3 bokstav f, så klageretten følger av teksten. «Tekstfunn» står seg.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 7-2 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pbrl. § 1-3 bokstav f",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "avlastning/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 3-6 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pbrl. § 2-8 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "avlastning/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 3-6 første ledd nr. 2",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsstonad/hjemler",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Hjemlene er riktige, og beskrivelsen gjengir samordningsregelen i ftrl. § 6-4 sjette ledd riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 3-6 første ledd nr. 3",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pbrl. § 2-8",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "ftrl. § 6-4 sjette ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsstonad/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder (samme kant som avlastning/ansvarlig-1).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 3-6 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsstonad/ansvarlig-2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder (samme kant som avlastning/ansvarlig-2).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-8 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsstonad/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder (samme kant som avlastning/klageinstans-3).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 7-2 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsstonad/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 3-6 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pbrl. § 2-8",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsstonad/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 3-6 første ledd nr. 3",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "omsorgsstonad/v3",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Ftrl. § 6-4 sjette ledd er ikke et vilkår for retten til omsorgsstønad. Den er en forrangsregel («anvendes hjelpestønad først») og et utmålingsmoment («Kommunen kan ta hensyn til hjelpestønaden ved tildeling og utmåling»). At søkeren har eller kan få hjelpestønad, avskjærer ikke omsorgsstønad. Modellert som vilkår kan den leses som at hjelpestønad må være søkt eller avslått først. Det sier loven ikke. Flytt den til utmåling eller samordning, eller omformuler tittelen så det framgår at den ikke er et inngangsvilkår. Gjengivelsen er ellers riktig.",
+    "retting": {
+      "tittel": "Samordning med hjelpestønad (utmåling)"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "ftrl. § 6-4 sjette ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "bpa/hjemler",
+    "dom": "innvending",
+    "gjelder": "utenfor_raden",
+    "alvor": "lav",
+    "innvending": "Hjemlene er riktige. To mangler: (1) Den underliggende retten til nødvendige helse- og omsorgstjenester (pbrl. § 2-1 a andre ledd; i korpuset ser noden ut til å ha eId «§2-1/ledd-2», kontroller eId-en) mangler. BPA er en organiseringsform for tjenester vedkommende allerede har rett til. (2) Hol. § 3-2 første ledd nr. 6 bokstav b og § 3-6 første ledd nr. 2, som pbrl. § 2-1 d viser til, bør være med på hjemmelkortet, ikke bare på vilkårskortet. Beskrivelsen er juridisk korrekt.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-1 a andre ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "hol. § 3-2 første ledd nr. 6 bokstav b",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "hol. § 3-6 første ledd nr. 2",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "bpa/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 3-8 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "bpa/ansvarlig-2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Pbrl. § 2-7 andre ledd viser at kommunen treffer enkeltvedtak om tjenester etter hol. § 3-8, men den regulerer saksbehandlingen og gir ikke kompetansen. «Fortolkning» er derfor riktig. Pbrl. § 2-1 d kan føyes til som støtte.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-7 andre ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "pbrl. § 2-1 d",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "bpa/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder (samme kant som avlastning/klageinstans-3; § 2-1 d står i kapittel 2).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 7-2 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "bpa/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-1 d første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "bpa/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-1 d første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "hol. § 3-2 første ledd nr. 6 bokstav b",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "bpa/v3",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "«Behov ut over 2 år» er en prognose for framtiden, ikke en regelbasert konstatering. Definisjonen i tredje ledd gir terskelen, men om behovet vil vare så lenge, er et skjønnsmessig anslag. Det er samme type vurdering som «varig» i ftrl. § 6-2, som forslaget selv har satt som skjønnsbasert. Vurderingstypen bør være hybrid.",
+    "retting": {
+      "vurderingstype": "hybrid"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-1 d første og tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "bpa/v4",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-1 d første og fjerde ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "bpa/v5",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-1 d andre ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "barnekoordinator/hjemler",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Hjemlene og beskrivelsen er riktige. Men §7-2a/ledd-2 er et innledningsledd («Barnekoordinatoren skal sørge for») uten innhold. Oppgavene beskrivelsen gjengir (koordinering, oversikt, informasjon og veiledning om tjenester og organisasjoner, fremdrift i individuell plan), ligger i punktnodene punkt-1 til punkt-5. Pek på dem.",
+    "retting": {
+      "hjemler": [
+        {
+          "kilde": "pbrl",
+          "eid": "§2-5c/ledd-1"
+        },
+        {
+          "kilde": "hol",
+          "eid": "§7-2a/ledd-1"
+        },
+        {
+          "kilde": "hol",
+          "eid": "§7-2a/ledd-2/punkt-1"
+        },
+        {
+          "kilde": "hol",
+          "eid": "§7-2a/ledd-2/punkt-2"
+        },
+        {
+          "kilde": "hol",
+          "eid": "§7-2a/ledd-2/punkt-3"
+        },
+        {
+          "kilde": "hol",
+          "eid": "§7-2a/ledd-2/punkt-4"
+        },
+        {
+          "kilde": "hol",
+          "eid": "§7-2a/ledd-2/punkt-5"
+        },
+        {
+          "kilde": "hol",
+          "eid": "§7-2a/ledd-3"
+        }
+      ]
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 7-2 a andre ledd bokstav a–e",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "barnekoordinator/ansvarlig-1",
+    "dom": "kontroller",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "F sorge_for fanger plikten, men selve disposisjonen i § 7-2 a første ledd er å «oppnevne en barnekoordinator». Etter #352 er oppnevning myndighet til å bestemme hvem som skal inneha en rolle eller funksjon (K oppnevning med motpart). Det må avklares om en slik intern tildeling av en funksjon til en ansatt skal modelleres som K oppnevning (fra klasse:kommune, til en rolle «barnekoordinator», undertype oppnevning) i tillegg til F sorge_for, eller om oppnevning bare gjelder verv og organer. For tjenesten holder F sorge_for som ansvarlig-premiss. Det må også kontrolleres om avgjørelsen om barnekoordinator er et enkeltvedtak. Pbrl. § 7-2 gir uansett klage over «avgjørelsen».",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 7-2 a første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/33 §4.3 (#352 punkt 1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "barnekoordinator/klageinstans-2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. § 2-5 c står i kapittel 2, og § 7-2 gir klage også over avgjørelser som ikke er enkeltvedtak.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 7-2 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "barnekoordinator/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-5 c",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "hol. § 7-2 a første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "barnekoordinator/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-5 c",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "hol. § 7-2 a første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "barnekoordinator/v3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Ønsket er et formelt utløsende vilkår.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 7-2 a første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "barnekoordinator/v4",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 7-2 a tredje ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "individuell-plan/hjemler",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder. Hjemlene er riktige, og beskrivelsen er juridisk korrekt (kommunens koordineringsansvar etter hol. § 7-1 andre ledd og spesialisthelsetjenesteloven § 2-5 andre ledd; samtykke etter forskriften § 5). At helseforetaket ikke er modellert som deltaker, og at Nav-kontorets plikt etter NAV-loven § 15 mangler, er kjente hull.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-5",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "hol. § 7-1",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "spesialisthelsetjenesteloven § 2-5",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift om individuell plan ved ytelse av velferdstjenester §§ 4, 5 og 8",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "individuell-plan/ansvarlig-1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 7-1 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "individuell-plan/ansvarlig-2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "hol. § 7-1 andre ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "individuell-plan/klageinstans-3",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder (§ 2-5 står i kapittel 2).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 7-2 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "individuell-plan/v1",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "pbrl. § 2-5",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "hol. § 7-1 første ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "individuell-plan/v2",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift om individuell plan ved ytelse av velferdstjenester § 5",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  }
+]
