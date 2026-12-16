@@ -88,47 +88,25 @@ Ingen er tvetydige. Skjema for den som vil bli avlaster eller støttekontakt, ti
 
 ## 4. Kjøringen i testkopien
 
-Kjørt 2026-12-11 i `regelide_test` (pg_dump av den delte basen `regelide` samme dag, API fra grenen på 5387, migrasjonen `VilkarSamleniva`
-kjørt ved oppstart). Den delte basen er bare lest. Kopien er slettet etterpå (CLAUDE.md §25).
+**Andre kjøring 2026-12-16** (etter #560 og avgjørelsene 2026-12-11; `regelide_test` laget med pg_dump av den delte basen, API fra grenen på 5387,
+kopien slettet etterpå). Den delte basen er bare lest.
 
-**Importen** (`POST /api/fasit/tjenester/import?fil=sykt-barn.json&torrkjoring=false`):
+| Steg | Første kjøring | Andre kjøring |
+|---|---|---|
+| `POST /api/klasser/helseforetak?skriv=true` | 2 klasser, 30 nye aktører, 36 M `medlem_av`, 8 koblinger, 8 R | 0 |
+| `POST /api/fasit/tjenester/import?fil=sykt-barn.json&torrkjoring=false` | 12 tjenester (6 instanser eid av Nav, 6 mastere), 16 nye kanter, 35 premisser, 63 vilkår, 24 handlinger | 0 nye kanter, 12 oppdatert |
+| `POST /api/fasit/tjenester/skjemakobling?fil=sykt-barn-skjemaregler.json&torrkjoring=false` | 98 forslag (avlastning 15, omsorgsstønad 21, BPA 5, barnekoordinator 19, individuell plan 38), 0 tvetydige, 1 ukoblet | 0 nye, 98 fantes |
+| `POST /api/katalog/apen/eksport?…&versjon=1.1.0&dato=2026-12-16&skriv=true` | 12 tjenestefiler og `catalog.jsonld`, 3 649 tripler | |
 
-| | Første kjøring | Andre kjøring |
-|---|---:|---:|
-| Tjenester opprettet / oppdatert | 12 / 0 | 0 / 12 |
-| Nye strukturkanter (faglig vurdert) | 12 | **0** |
-| Premisser koblet | 32 | 32 |
-| Vilkår (gjeldende) | 63 | 63 (ingen nye rader) |
-| Handlinger | 24 | 24 |
-
-Premissene: hver Nav-ytelse 3 (ansvarlig, klage, anke), avlastning, omsorgsstønad, BPA og individuell plan 3, barnekoordinator 2, pasientreiser
-**0**: de fire premissene står som hull fordi klassene «regionalt helseforetak» og «helseforetak» ikke finnes (§8 punkt 2). Tørrkjøringen viser
-flere hull enn skrivingen, fordi en kant som opprettes av en tidligere rad i samme fil, ikke finnes før den er skrevet.
-
-**Skjemakoblingen** (`POST /api/fasit/tjenester/skjemakobling?fil=sykt-barn-skjemaregler.json&torrkjoring=false`): 15 256 skjema vurdert, 86 i
-konteksten, **104 forslag**, 0 tvetydige, 1 ukoblet («Egensøknad omsorg.doc», konteksten står bare i kategorien). Andre kjøring: 0 nye, 104 fantes.
-
-| Master | Forslag | Kommuner (instanser ved godkjenning) |
-|---|---:|---:|
-| Avlastning | 17 | 17 |
-| Omsorgsstønad | 21 | 21 |
-| BPA | 6 | 6 |
-| Barnekoordinator | 20 | 18 |
-| Individuell plan | 40 | 33 |
-
-Til sammen 59 kommuner. For å kontrollere mekanismen ble alle 104 godkjent **i kopien**: det ga 95 kommuneinstanser med `master_tjeneste_id`
-(17 + 21 + 6 + 18 + 33). I den delte basen er godkjenningen ikke gjort (§8 punkt 5). Modellereren har lest alle 104 skjemanavnene: tre er
-tvilsomme («Henvendelse vedr avlastning», «Oppstart og avslutning av ansvarsgruppe, individuell plan og koordinator», «Individuell plan —
-reservasjon»). Skjemakoblingen er ikke målt av juristagenten.
-
-**Eksporten** (`POST /api/katalog/apen/eksport?fil=sykt-barn.json&versjon=1.0.0&dato=2026-12-11&skriv=true`): 12 tjenestefiler og
-`catalog.jsonld` i `nettside/katalog/tjenester/`, 3 575 tripler.
+Pasientreiser har nå 4 premisser (klassene). Skjemaforslagene er målt av juristagenten: 33/33 = 1,00 (0,90–1,00), 3 usikre utenfor nevneren
+(`juristrunde/sykt-barn/skjemakobling-*`). De tre tvilsomme og de to usikre mønstrene («henvisning», «Bu og miljø …») er holdt tilbake. Forslagene
+står som maskinelle forslag (Venter), ikke godkjent.
 
 **Rekkefølgen mot den delte basen** (gjøres av hovedøkta etter fletting, ikke av piloten):
 1. Migrasjonen `VilkarSamleniva` kjøres når API-et startes fra master.
-2. (Valgfritt, §8 punkt 2) Opprett klassene «regionalt helseforetak» og «helseforetak» i aktørkøen.
+2. `POST /api/klasser/helseforetak` (tørrkjøring), så `?skriv=true` (§11).
 3. `POST /api/fasit/tjenester/import?fil=sykt-barn.json` (tørrkjøring), så `&torrkjoring=false`, så én gang til: skal gi 0 nye kanter.
-4. `POST /api/fasit/tjenester/skjemakobling?fil=sykt-barn-skjemaregler.json&torrkjoring=false`. Godkjenningen av de 104 forslagene er §8 punkt 5.
+4. `POST /api/fasit/tjenester/skjemakobling?fil=sykt-barn-skjemaregler.json&torrkjoring=false`. Forslagene står som maskinelle forslag med målt presisjon; ingen godkjenning.
 5. Eksporten kan kjøres på nytt mot den delte basen; den gir de samme filene så lenge fasiten og aktørene er de samme.
 
 **Publisering til Pages:** filene i `nettside/katalog/tjenester/` er en del av PR-en og publiseres av `deploy-nettside.yml` når PR-en flettes
@@ -167,8 +145,8 @@ Digdirs SHACL for 1.2 krever `cpsvno:hasPossibleOutput`. Filene har begge: `hasP
 **Validering mot Digdirs SHACL** (`CPSV-AP-NO_shacl_shapes_v1.ttl`, versjon 1.2.000, hentet 2026-12-11; skriptet
 `data/fasit/tjenester/valider-katalog.py`, pyshacl 0.40 med RDFS-inferens og underklassene `cpsv:PublicService ⊂ cpsvno:Service` og
 `cv:LifeEvent ⊂ cv:Event`):
-- **11 av 12 tjenester og katalogen har ingen brudd.**
-- **2 brudd, begge på pasientreiser:** `cv:hasCompetentAuthority` og `cv:ownedBy` mangler, fordi ansvarlig er et hull (§4, §8 punkt 2).
+- **0 brudd** for alle 12 tjenester og katalogen (2026-12-16, versjon 1.1.0). Før klassene for helseforetak fantes, hadde pasientreiser 2 brudd
+  (kompetent organ og eier manglet).
 - **7 advarsler:** 5 kontaktpunkter uten lenke, e-post eller telefon (de kommunale; kontaktpunktet er kommunen der familien bor, og ingen
   adresse gjettes), og 2 om at livshendelsens `dct:type` ikke er fra `event-type` (SHACL-en sjekker `cv:Event` med det vokabularet, men
   CPSV-AP-NO sier at en livshendelse skal ha type fra `life-event-type`, som den har).

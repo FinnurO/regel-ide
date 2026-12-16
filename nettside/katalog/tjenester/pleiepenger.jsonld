@@ -27,10 +27,10 @@
     "@language": "nb",
     "@value": "Erstatter tapt arbeidsinntekt når et medlem som har omsorg for barnet, må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. Inntil to omsorgspersoner kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen graderes ned for hver time barnet har tilsyn av andre, målt mot en normalarbeidsuke på 37,5 timer, men ikke under 20 prosent."
   },
-  "owl:versionInfo": "1.0.0",
+  "owl:versionInfo": "1.1.0",
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-11"
+    "@value": "2026-12-16"
   },
   "dct:license": {
     "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -1109,8 +1109,7 @@
       "@value": "Omsorgsperson for en person med utviklingshemming over 18 år (ftrl. § 9-10 tredje ledd)"
     }
   ],
-  "ri:tjenestenivaa": "master",
-  "ri:gjelderForvaltningsniva": "stat",
+  "ri:tjenestenivaa": "instans",
   "ri:godkjenning": "faglig_vurdert",
   "ri:kjentHull": [
     {

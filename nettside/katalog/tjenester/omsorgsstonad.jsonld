@@ -27,10 +27,10 @@
     "@language": "nb",
     "@value": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut."
   },
-  "owl:versionInfo": "1.0.0",
+  "owl:versionInfo": "1.1.0",
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-11"
+    "@value": "2026-12-16"
   },
   "dct:license": {
     "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
