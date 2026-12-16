@@ -34,7 +34,10 @@ param(
     [string]$BaseUrl = "https://localhost:7010",
     [string]$BrukerId = "33c42690-e92c-4b09-b9ff-960963c13240",
     # [Ny, barnehagedemoen PR 5] Bare kjeden (steg 8), uten å skrive de andre filene på nytt.
-    [switch]$BareKjeden
+    [switch]$BareKjeden,
+    # [Ny, nettside-oppdatering 2026-12-16] Bare aktørkatalogen (steg 2), uten å skrive de andre filene på nytt. Brukt da katalogen gikk fra 569
+    # til 742 aktører etter Forvaltningsdatabasen-rundene (#557, #560) og klassene for helseforetak (#561).
+    [switch]$BareVirksomheter
 )
 
 $ErrorActionPreference = "Stop"
@@ -166,6 +169,32 @@ if ($BareKjeden) {
     return
 }
 
+# [Ny, nettside-oppdatering 2026-12-16] Aktørkatalogen (steg 2) som funksjon, så -BareVirksomheter kan kjøre den alene før steg 1.
+function Export-Virksomheter {
+    Write-Host "`n[2/7] Virksomheter-katalog" -ForegroundColor Cyan
+    $alle = Get-Api "/api/virksomheter"
+    # [ENDRET, nettside-oppdatering 2026-12-16] _merk: aktører som bare er maskinelt foreslått, er med (KI-sporet) og har merket med målt presisjon.
+    Write-JsonFile -RelPath "virksomheter/katalog.json" -Data ([ordered]@{
+        "_kilde"        = "GET /api/virksomheter (hele resultatet, ingen filtrering) — eksportert $(Nu)"
+        "_merk"         = "Hele aktørkatalogen, også aktører som bare er maskinelt foreslått (godkjenning maskinelt_foreslatt, KI-sporet). merke.regel.maling er den målte presisjonen fra data/fasit/presisjon.json; null betyr ikke målt. 'aktiv' styrer bare velgerne i appen og betyr ikke at aktøren finnes eller er nedlagt (se livsstatus)."
+        "antall"        = $alle.Count
+        "virksomheter"  = $alle
+    })
+    return $alle
+}
+
+if ($BareVirksomheter) {
+    $null = Export-Virksomheter
+    $fil = Join-Path $DataRoot "virksomheter/katalog.json"
+    $treff = Select-String -Path $fil -Pattern "Johann", "Olafsson", "Ólafsson" -SimpleMatch -List
+    if ($treff) {
+        Remove-Item $fil
+        throw "Personnavn stod igjen i virksomheter/katalog.json, og fila er slettet. Bytt til rollen før publisering."
+    }
+    Write-Host "`nFerdig (bare aktørkatalogen)." -ForegroundColor Cyan
+    return
+}
+
 # ---------------------------------------------------------------------------------------------
 # 1. Katalogfiler — hele resultatet, ingen filtrering
 # ---------------------------------------------------------------------------------------------
@@ -178,13 +207,7 @@ Write-JsonFile -RelPath "rettskilder/katalog.json" -Data ([ordered]@{
     "rettskilder" = $rettskilder
 })
 
-Write-Host "`n[2/7] Virksomheter-katalog" -ForegroundColor Cyan
-$virksomheter = Get-Api "/api/virksomheter"
-Write-JsonFile -RelPath "virksomheter/katalog.json" -Data ([ordered]@{
-    "_kilde"        = "GET /api/virksomheter (hele resultatet, ingen filtrering) — eksportert $(Nu)"
-    "antall"        = $virksomheter.Count
-    "virksomheter"  = $virksomheter
-})
+$virksomheter = Export-Virksomheter
 
 # ---------------------------------------------------------------------------------------------
 # 2. Virksomhets-detaljfiler

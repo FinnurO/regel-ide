@@ -1002,6 +1002,32 @@
         </ul>
         <p>Ingen uenighet med juristagenten står igjen etter noen av målingene.</p>
       </div>
+      <!-- [Ny, nettside-oppdatering, 2026-12-16] #503 og #504 (PR #549 og #550, flettet 10. desember). Kilder: PR-beskrivelsene, docs/33 §5.20.1 og
+           §5.21.1, data/fasit/strukturmodell/juristrunde-472/maling-5/resultat.json (43/46 = 0,935) og data/fasit/presisjon.json. 18 rader i 10
+           forskrifter og 26 kildefeil (status Ny, mekanismen monster:hjemmel-opphevet) er kontrollert 16. desember 2026 med SELECT i en kopi av den
+           delte basen (regelide_test, slettet etterpå). 723 rader i 249 forskrifter er fra kopien 10. desember (PR #550) og ikke målt på nytt. -->
+      <div class="prose struktur-etter-tabell" id="opphevet-for-nye-tilfeller">
+        <h3>Nytt 10. desember: opphevet bare for nye tilfeller</h3>
+        <p>Noen lover er opphevet bare for nye tilfeller. Arveavgiftsloven fra 1964 er eksempelet: den gjelder fortsatt for eldre tilfeller. Før fantes det ingen status for dette, og hjemmelen ble stående som opphevet eller ukjent. Nå har den en egen status, <strong>opphevet for nye tilfeller</strong>. Regelen leser setningen rett etter opphevingen, der loven sier hvilke tilfeller opphevingen gjelder for. Begge setningene står ordrett som bevis.</p>
+        <ul>
+          <li>18 hjemler i 10 forskrifter har fått den nye statusen, alle med hjemmel i arveavgiftsloven.</li>
+          <li>For hele forskriften gjelder fortsatt regelen om det svakeste premisset. Faller en annen hjemmel, blir svaret blandet eller uavklart.</li>
+          <li>Funnet får en egen undertype. Det kalles aldri «mulig bortfalt», og det krever ikke vurderingen «Ny hjemmel». Funnteksten sier at en eldre sak likevel kan være omfattet, og at det ikke er lest.</li>
+        </ul>
+        <h3>En lov som hjemmelsteksten ikke nevner, teller ikke</h3>
+        <p>Lovdatas liste over hjemler kan ha med lover som forskriftens egen hjemmelstekst ikke nevner. De får nå rollen «ikke nevnt» og teller ikke som premiss for forskriften. I en kopi av databasen 10. desember gjaldt det 723 rader i 249 forskrifter.</p>
+        <h3>26 kildefeil</h3>
+        <p>Er forskriften selv opphevet av en annen kilde, mens Lovdata fortsatt viser den som gjeldende, er det en feil i kilden, ikke et spørsmål om hjemmel. Slike treff går nå til kildefeilkøen. 26 nye kildefeil står der, i tillegg til de som alt var funnet med regelen for hel oppheving.</p>
+        <h3>Måling 5 (10. desember)</h3>
+        <p>En juristagent kontrollerte endringene i to runder: <strong>43 av 46 riktige, 0,935 (0,82–0,98)</strong>. Ingen uenighet står igjen.</p>
+        <ul>
+          <li>Opphevet for nye tilfeller: 6 av 6.</li>
+          <li>Rollen «ikke nevnt»: 26 av 29, 0,90 (0,74–0,96). De tre feilene er kjente mønstre som ikke er bygget, for eksempel en opphevet lov som ikke er i korpuset.</li>
+          <li>Kildefeil: 6 av 6.</li>
+          <li>Kontroll av rader som ikke skulle endres: 5 av 5, og én usikker.</li>
+        </ul>
+        <p>Bygget i <a href="https://github.com/FinnurO/regel-ide/issues/503" target="_blank" rel="noopener">#503</a> og <a href="https://github.com/FinnurO/regel-ide/issues/504" target="_blank" rel="noopener">#504</a> (<a href="https://github.com/FinnurO/regel-ide/pull/549" target="_blank" rel="noopener">PR #549</a> og <a href="https://github.com/FinnurO/regel-ide/pull/550" target="_blank" rel="noopener">PR #550</a>). Kildefeilene er ikke publisert, og funnene er til vurdering.</p>
+      </div>
       <!-- [ENDRET, nettside-2026-11-27, 2026-11-27] Før: «De publiseres først når det er avklart hvilke kunngjorte vedtak som bare endrer andre
            (#446), og en jurist har målt hvor presis regelen er.» #446 er flettet 26. november, og presisjonen er målt (over). -->
       <p class="struktur-forbehold"><strong>Forbehold.</strong> Statusen er beregnet for hjemlene i korpuset og vises på rettskildesiden i appen. Det er flere hundre funn til vurdering (27. november 2026), og ingen av dem er publisert. Hvert funn må vurderes av en jurist, også «Ny hjemmel», og godkjennes før det kan publiseres. Vedtak som bare endrer andre, er skilt ut 26. november (se <a href="#vedtaksform">vedtaksform</a>). Bygget i <a href="https://github.com/FinnurO/regel-ide/issues/472" target="_blank" rel="noopener">#472</a> (<a href="https://github.com/FinnurO/regel-ide/pull/484" target="_blank" rel="noopener">PR #484</a>, <a href="https://github.com/FinnurO/regel-ide/pull/492" target="_blank" rel="noopener">PR #492</a>, <a href="https://github.com/FinnurO/regel-ide/pull/500" target="_blank" rel="noopener">PR #500</a> og <a href="https://github.com/FinnurO/regel-ide/pull/506" target="_blank" rel="noopener">PR #506</a>).</p>
@@ -1195,10 +1221,14 @@
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Endringslogg</span>
-        <h2>Hva som er kommet til, oktober–november 2026</h2>
+        <h2>Hva som er kommet til, oktober–desember 2026</h2>
       </div>
       <div class="prose">
         <ul class="nyhet-liste">
+          <!-- [Ny, nettside-oppdatering, 2026-12-16] Tre linjer for 10.–16. desember. Datoene er flettedatoene i git log for origin/master. -->
+          <li><strong>16. desember:</strong> organiseringen følger <a href="../forvaltningsdatabasen/#organiseringen">Forvaltningsdatabasen</a>: etat og hovedkontor, grupper som klasser og klassene for helseforetak (<a href="https://github.com/FinnurO/regel-ide/pull/560" target="_blank" rel="noopener">PR #560</a>, <a href="https://github.com/FinnurO/regel-ide/pull/561" target="_blank" rel="noopener">PR #561</a>).</li>
+          <li><strong>10. desember:</strong> aktive statlige virksomheter fra Forvaltningsdatabasen som maskinelle forslag (<a href="https://github.com/FinnurO/regel-ide/pull/557" target="_blank" rel="noopener">PR #557</a>), og <a href="../forvaltningsdatabasen/#ki-sveipet">KI-sveipet på de prioriterte lovene</a> (<a href="https://github.com/FinnurO/regel-ide/pull/548" target="_blank" rel="noopener">PR #548</a>, <a href="https://github.com/FinnurO/regel-ide/pull/554" target="_blank" rel="noopener">PR #554</a>).</li>
+          <li><strong>10. desember:</strong> <a href="#opphevet-for-nye-tilfeller">hjemmelsstatus «opphevet for nye tilfeller»</a>, rollen «ikke nevnt» og kildefeil for forskrifter som selv er opphevet (<a href="https://github.com/FinnurO/regel-ide/issues/503" target="_blank" rel="noopener">#503</a>, <a href="https://github.com/FinnurO/regel-ide/issues/504" target="_blank" rel="noopener">#504</a>, <a href="https://github.com/FinnurO/regel-ide/pull/549" target="_blank" rel="noopener">PR #549</a>, <a href="https://github.com/FinnurO/regel-ide/pull/550" target="_blank" rel="noopener">PR #550</a>).</li>
           <!-- [ENDRET, nettside-2026-11-27, 2026-11-27] Fem linjer for 24.–26. november. Datoene er flettedatoene i git log for origin/master. -->
           <li><strong>26. november:</strong> <a href="#statsrad">«statsråd»</a>: en sperre og en lesning for hver forekomst (<a href="https://github.com/FinnurO/regel-ide/issues/486" target="_blank" rel="noopener">#486</a>, <a href="https://github.com/FinnurO/regel-ide/pull/510" target="_blank" rel="noopener">PR #510</a>, <a href="https://github.com/FinnurO/regel-ide/pull/511" target="_blank" rel="noopener">PR #511</a>).</li>
           <li><strong>26. november:</strong> <a href="#vedtaksform">vedtaksformen</a>, lest ledd for ledd. Rene endrings-, ikrafttredelses- og opphevingsvedtak gir ikke funn (<a href="https://github.com/FinnurO/regel-ide/issues/446" target="_blank" rel="noopener">#446</a>, <a href="https://github.com/FinnurO/regel-ide/pull/512" target="_blank" rel="noopener">PR #512</a>, <a href="https://github.com/FinnurO/regel-ide/pull/513" target="_blank" rel="noopener">PR #513</a>).</li>

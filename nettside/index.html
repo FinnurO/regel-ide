@@ -90,13 +90,21 @@
        [ENDRET, arkitektur, 2026-12-07] Linjen om nasjonal arkitektur (docs/36, nettside/arkitektur/): prosjekteierens hypotese testet,
        åtte forslag fra DigRett, juristrunde uten gjenværende uenighet. Forslagene er ikke sendt til Digdir.
        [ENDRET, forvaltningsdatabasen, 2026-12-08] Linjen om Forvaltningsdatabasen (docs/37, nettside/forvaltningsdatabasen/): lovkoblingene
-       sammenlignet 8. desember 2026, bare åpne oppslag og SELECT; juristrunde uten gjenværende uenighet; forslaget er ikke bygget. -->
+       sammenlignet 8. desember 2026, bare åpne oppslag og SELECT; juristrunde uten gjenværende uenighet; forslaget er ikke bygget.
+       [ENDRET, nettside-oppdatering, 2026-12-16] Fire linjer: aktørkatalogen og organiseringen (#557, #560, #561; 742 aktører i en kopi av den
+       delte basen 16. desember), den åpne tjenestekatalogen (docs/38), KI-sveipet (#548, #554; 48 av 69 målt 16. desember, presisjonen fra
+       data/fasit/presisjon.json og docs/37 §10.4) og hjemmelsstatus (#503, #504; 0,935 fra maling-5/resultat.json, 26 kildefeil kontrollert
+       16. desember). -->
   <section class="section">
     <div class="wrap">
       <div class="nyhet-boks">
-        <span class="kicker">Siste nytt · oppdatert 8. desember 2026</span>
+        <span class="kicker">Siste nytt · oppdatert 16. desember 2026</span>
         <h2>Hva som er nytt i DigRett</h2>
         <ul class="nyhet-liste">
+          <li><strong>16. desember:</strong> <a href="forvaltningsdatabasen/#organiseringen">Organiseringen følger Forvaltningsdatabasen.</a> Hvem som ligger under hvem i DigRett, skal nå samsvare med Sikts Forvaltningsdatabasen: departement, etat og hovedkontor, og grupper som lagmannsrettene. Hvem som har myndighet, avgjøres fortsatt bare av loven, og databasen er aldri hjemmel. <a href="virksomheter/">Aktørkatalogen</a> har nå 742 aktører, mot 569 i november. De nye er maskinelle forslag. En juristagent fant 48 av 48 riktige for aktørene og plassen under departementet i utvalget den kontrollerte.</li>
+          <li><strong>16. desember:</strong> <a href="katalog/tjenester/">Åpen tjenestekatalog for familier med alvorlig sykt barn.</a> Tolv rettigheter, som pleiepenger, hjelpestønad og avlastning, med hjemmel ned på paragraf og ledd, hvem som har ansvaret, hvem som er klageinstans, og vilkårene. Katalogen følger den norske standarden for beskrivelse av offentlige tjenester (CPSV-AP-NO) og kan leses av andre tjenester som <a href="katalog/tjenester/catalog.jsonld">JSON-LD</a>. Den er ikke publisert på data.norge.no.</li>
+          <li><strong>10. desember:</strong> <a href="forvaltningsdatabasen/#ki-sveipet">Lovkoblinger fra KI-sveipet.</a> Lovlisten i Forvaltningsdatabasen pekte ut lover der en statlig virksomhet er nevnt, men ikke koblet. Etter sveipet på fem av dem har 48 av 69 aktører i lovlistene en kobling, mot 0 før. Presisjonen er 0,97 for forslagene fra mønstre og 0,59 for forslagene fra KI, målt av en juristagent. Siden viser også <a href="forvaltningsdatabasen/#prioritering">prioriteringslisten</a>.</li>
+          <li><strong>10. desember:</strong> <a href="strukturmodell/#opphevet-for-nye-tilfeller">Hjemmelsstatus: opphevet bare for nye tilfeller.</a> Noen lover gjelder fortsatt for eldre tilfeller etter at de er opphevet. Det har nå en egen status og en egen type funn. En lov som hjemmelsteksten ikke nevner, teller ikke lenger som premiss, og 26 forskrifter som selv er opphevet, er meldt som kildefeil. Presisjonen er 0,935 i juristagentens kontroll.</li>
           <!-- [ENDRET, forvaltningsdatabasen, 2026-12-08] Innslag om Forvaltningsdatabasen og DigRett (docs/37). -->
           <li><strong>8. desember:</strong> <a href="forvaltningsdatabasen/">Forvaltningsdatabasen og DigRett.</a> Sikts Forvaltningsdatabasen har en liste over lover for hver statlig virksomhet. Vi har sammenlignet den med koblingene i DigRett for 145 virksomheter. Der begge har noe, er de enige, men det gjelder bare 13 par. Databasen er bred og viser organisasjonshistorien. DigRett går ned på paragraf og ledd, tar med forskrifter, kommuner og delegeringsreglementer, og sier hva slags myndighet det er. Lovlisten kan vise hvilke lover vi bør analysere først, men den er aldri hjemmel. Siden er skrevet av DigRett, ikke av Sikt.</li>
           <!-- [ENDRET, arkitektur, 2026-12-07] Innslag om regelverk og myndighet i nasjonal arkitektur (docs/36). -->
@@ -129,8 +137,9 @@
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Tallene er ekte</span>
-        <h2>Alt under er lest fra katalogfiler eksportert 24. november 2026</h2>
-        <p>Ingen av tallene nedenfor er skrevet inn i HTML-en — de leses med <code>fetch()</code> fra JSON-filene under <code>data/</code>, som igjen er eksportert fra en kjørende lokal instans av <code>RegelIde.Api</code>. <strong>Eksporten er fra 24. november 2026</strong>, så tallene er lavere enn i appen i dag. Se <a href="https://github.com/FinnurO/regel-ide/blob/HEAD/nettside/data/README.md" target="_blank" rel="noopener">datakontrakten</a>.</p>
+        <!-- [ENDRET, nettside-oppdatering, 2026-12-16] Aktørkatalogen er eksportert på nytt 16. desember; de andre katalogfilene er fra 24. november. -->
+        <h2>Alt under er lest fra katalogfiler eksportert fra appen</h2>
+        <p>Ingen av tallene nedenfor er skrevet inn i HTML-en — de leses med <code>fetch()</code> fra JSON-filene under <code>data/</code>, som igjen er eksportert fra en kjørende lokal instans av <code>RegelIde.Api</code>. <strong>Virksomhetene er eksportert 16. desember 2026, de andre tallene 24. november 2026</strong>, så de kan være lavere enn i appen i dag. Se <a href="https://github.com/FinnurO/regel-ide/blob/HEAD/nettside/data/README.md" target="_blank" rel="noopener">datakontrakten</a>.</p>
       </div>
       <div class="stat-row" id="stat-row">
         <div class="stat-tile is-loading" data-stat="rettskilder"><span class="n">–</span><span class="l">rettskilder i katalogen</span></div>
