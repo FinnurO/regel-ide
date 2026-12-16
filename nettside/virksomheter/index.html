@@ -55,6 +55,15 @@
     <p class="lead">Alle virksomheter DigRett kjenner til, identifisert ved organisasjonsnummer der de har en. En virksomhet trenger ikke ha egne brukere i systemet for å stå i katalogen.</p>
   </div>
 
+  <!-- [Ny, nettside-oppdatering, 2026-12-16] Ny eksport av katalogen (742 aktører, mot 569 i eksporten 24. november). Aktørene som bare er
+       maskinelt foreslått (KI-sporet, docs/09 §62), vises med merket fra presisjonsregisteret, som i kjeden. Kilde: GET /api/virksomheter i en
+       kopi av den delte basen 16. desember 2026 (regelide_test, slettet etterpå), eksportert med eksporter-data.ps1 -BareVirksomheter.
+       Kolonnen «Status» viste før «Aktiv/Inaktiv» fra feltet aktiv. Det feltet styrer bare velgerne i appen, og «Inaktiv» kunne leses som at
+       aktøren er nedlagt (CLAUDE.md §9). Nå viser kolonnen godkjenningen og om aktøren er nedlagt eller erstattet. -->
+  <div class="wrap">
+    <p class="fine">Eksportert 16. desember 2026. Katalogen har vokst siden forrige eksport 24. november, mest fordi statlige virksomheter fra <a href="../forvaltningsdatabasen/#organiseringen">Forvaltningsdatabasen</a> og klassene for helseforetak er lagt til. De nye aktørene er maskinelle forslag i KI-sporet: de er ikke godkjent av et menneske, og merket viser regelen og den målte presisjonen, eller «ikke målt».</p>
+  </div>
+
   <div class="wrap">
     <div class="purpose-box">
       <span class="purpose-box__label">Spørsmålene denne siden svarer på</span>
@@ -67,7 +76,7 @@
     <div class="wrap">
       <div class="stat-row" id="stat-row">
         <div class="stat-tile is-loading" data-stat="total"><span class="n">–</span><span class="l">virksomheter i katalogen</span></div>
-        <div class="stat-tile is-loading" data-stat="aktive"><span class="n">–</span><span class="l">aktive</span></div>
+        <div class="stat-tile is-loading" data-stat="forslag"><span class="n">–</span><span class="l">maskinelle forslag, ikke godkjent</span></div>
         <div class="stat-tile is-loading" data-stat="medorgnr"><span class="n">–</span><span class="l">med organisasjonsnummer</span></div>
         <div class="stat-tile" data-stat="detalj"><span class="n">1</span><span class="l">med egen detaljvisning her</span></div>
       </div>
@@ -86,7 +95,7 @@
               <th scope="col" data-sort-key="visningsnavn" aria-sort="ascending">Navn</th>
               <th scope="col" data-sort-key="organisasjonsnummer">Org.nummer</th>
               <th scope="col" data-sort-key="forvaltningsniva">Forvaltningsnivå</th>
-              <th scope="col" data-sort-key="aktivSort">Status</th>
+              <th scope="col" data-sort-key="statusSort">Status</th>
               <th scope="col">Detaljvisning</th>
             </tr>
           </thead>
@@ -175,6 +184,36 @@
   var KARASJOK_ID = '455d90bf-3b8e-4d75-a735-b6b2768d17fa';
   var allRows = [];
 
+  // [Ny, nettside-oppdatering, 2026-12-16] Merket for en aktør: samme regel og ord som merke() i kjeden/index.html (leddMerkeVisning i appen,
+  // docs/09 §62). Tallet kommer bare fra presisjonsregisteret i eksporten (merke.regel.maling), aldri fra et anslag.
+  var MALT_AV = { 'ki-jurist': 'målt av KI-jurist', 'ki-fasit': 'målt mot KI-fasit' };
+  function pill(tekst, tone, title) {
+    return '<span class="pill" data-tone="' + tone + '"' + (title ? ' title="' + S.esc(title) + '"' : '') + '>' + S.esc(tekst) + '</span>';
+  }
+  function tall(x) { return x.toFixed(2).replace('.', ','); }
+  function presisjon(m) {
+    return tall(m.presisjon) + (m.wilsonLav != null && m.wilsonHoy != null ? ' (' + tall(m.wilsonLav) + '–' + tall(m.wilsonHoy) + ')' : '') +
+      ', n=' + m.n + ', ' + (MALT_AV[m.maltAv] || 'målt') + ' ' + m.dato;
+  }
+  function erForslag(v) { return v.godkjenning === 'maskinelt_foreslatt' || v.godkjenning === 'manuelt_foreslatt'; }
+  function godkjenningMerke(v) {
+    var m = v.merke;
+    var kilde = v.oppdagelsesKilde ? 'Kilde: ' + v.oppdagelsesKilde + '.' : 'Kilden er ikke registrert.';
+    if (v.godkjenning === 'manuelt_foreslatt') return pill('Manuelt forslag', 'accent', 'Registrert av et menneske, ikke godkjent ennå. ' + kilde);
+    if (v.godkjenning !== 'maskinelt_foreslatt') return pill('Godkjent', 'neutral', 'Godkjent av et menneske, eller fantes før KI-sporet. ' + kilde);
+    var r = m && m.regel, ma = r && r.maling;
+    var title = [r ? 'Regel: ' + r.navn + ' (' + r.id + ').' : 'Regelen har ingen post i presisjonsregisteret.',
+      ma ? 'Målt: ' + ma.riktige + ' av ' + ma.n + ' riktige, ' + presisjon(ma) + ' (Wilson 95 %). Ingen menneskelig jurist har målt. Kilde: ' + ma.kilde + (ma.sak ? ', ' + ma.sak : '') + '.'
+        : 'Presisjonen er ikke målt. Det står ikke et anslag i stedet.', (r && r.merknad) || '', kilde].filter(Boolean).join('\n');
+    return pill('KI-forslag, ' + (ma ? presisjon(ma) : 'ikke målt'), ma ? 'accent' : 'warning', title);
+  }
+  function statusCelle(v) {
+    var livslop = v.livsstatus === 'nedlagt'
+      ? ' ' + pill('Nedlagt', 'neutral', 'Aktøren er nedlagt etter vedtaket' + (v.gyldigTil ? ', gyldig til ' + v.gyldigTil : '') + '.')
+      : v.erstattetAvId ? ' ' + pill('Erstattet', 'neutral', 'Duplikat, erstattet av en annen aktør i katalogen.') : '';
+    return godkjenningMerke(v) + livslop;
+  }
+
   function renderRows(rows) {
     var tbody = document.getElementById('virksomhet-tbody');
     var shown = rows.slice(0, MAX_ROWS);
@@ -187,7 +226,7 @@
           '<td><strong>' + S.esc(v.visningsnavn || v.navn) + '</strong></td>' +
           '<td>' + S.esc(v.organisasjonsnummer || '—') + '</td>' +
           '<td>' + S.esc(v.forvaltningsniva || '—') + '</td>' +
-          '<td>' + (v.aktiv ? '<span class="pill" data-tone="success">Aktiv</span>' : '<span class="pill" data-tone="neutral">Inaktiv</span>') + '</td>' +
+          '<td>' + statusCelle(v) + '</td>' +
           '<td>' + (hasDetail ? '<a class="ds-link" href="#karasjok-section">Se under ↓</a>' : '<span style="color:var(--ds-color-text-subtle);">—</span>') + '</td>' +
           '</tr>';
       }).join('');
@@ -264,7 +303,7 @@
       tile.querySelector('.n').textContent = n.toLocaleString('nb-NO');
     }
     setStat('total', allRows.length);
-    setStat('aktive', allRows.filter(function (v) { return v.aktiv; }).length);
+    setStat('forslag', allRows.filter(erForslag).length);
     setStat('medorgnr', allRows.filter(function (v) { return !!v.organisasjonsnummer; }).length);
 
     var nivaer = Array.from(new Set(allRows.map(function (v) { return v.forvaltningsniva; }).filter(Boolean))).sort();
@@ -273,7 +312,7 @@
       var opt = document.createElement('option'); opt.value = n; opt.textContent = n; sel.appendChild(opt);
     });
 
-    allRows.forEach(function (v) { v.aktivSort = v.aktiv ? 1 : 0; });
+    allRows.forEach(function (v) { v.statusSort = (erForslag(v) ? 0 : 2) + (v.livsstatus === 'nedlagt' || v.erstattetAvId ? 1 : 0); });
     applyFilters();
 
     document.getElementById('q').addEventListener('input', S.debounce(applyFilters, 120));

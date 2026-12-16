@@ -15,7 +15,7 @@ virksomhets-, gruppe-, rettskilde- og begrepsdata (se «Personvern» nederst).
 | Fil | Kilde | Innhold |
 |---|---|---|
 | `rettskilder/katalog.json` | `GET /api/rettskilder` | Alle rettskilder: id, tittel, kildetype, ansvarlig(e) departement(er), eier-virksomhet. **Ingen fulltekst.** |
-| `virksomheter/katalog.json` | `GET /api/virksomheter` | Alle virksomheter: id, navn, orgnr, forvaltningsnivå, sektorkode. |
+| `virksomheter/katalog.json` | `GET /api/virksomheter` | Alle virksomheter: id, navn, orgnr, forvaltningsnivå, sektorkode. [ENDRET, 2026-12-16] Også aktører som bare er maskinelt foreslått (`godkjenning`, `oppdagelsesKilde`), med `merke.regel.maling` fra presisjonsregisteret (null = ikke målt), og `livsstatus`/`erstattetAvId`. Feltet `aktiv` styrer bare velgerne i appen. Eksporteres alene med `-BareVirksomheter`. |
 
 Disse to brukes av `rettskilder/index.html` og `virksomheter/index.html` til søk/filter/telling over
 *hele* katalogen — de skal aldri kuttes ned til et utvalg.
