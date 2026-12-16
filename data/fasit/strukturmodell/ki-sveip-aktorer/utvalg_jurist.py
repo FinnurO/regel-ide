@@ -43,7 +43,7 @@ for i, k in enumerate(utvalg, 1):
     r = rader[k["kantId"]]
     kort.append({
         "id": f"a{i}", "kant_id": k["kantId"], "lag": k["lag"], "aktor": ", ".join(k["aktorer"]),
-        "rettskilde": r[11], "eli": r[12], "eid": (r[12] or "") + "/" + r[10] if r[12] else r[10], "hele_leddet": r[13],
+        "rettskilde": r[11], "eli": r[12], "eid": r[10], "hele_leddet": r[13],
         "foreslatt": {
             "kategori": r[1], "type": r[2], "fra": r[14] or None, "fra_art": r[15] or None, "til": r[16] or None, "til_art": r[17] or None,
             "objekt": r[3] or None, "polaritet": r[4], "normform": r[5] or None, "undertype": r[6] or None, "modalitet": r[7] or None,

@@ -1,0 +1,1040 @@
+[
+ {
+  "id": "a36",
+  "kant_id": "ad44d80f-b452-4601-866d-1e712ae1448a",
+  "lov": "FOR-1999-12-16-1342 (satellittovervåking utenlandske fiskefartøy)",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Kanten holder på aktør, kategori og type: «godkjenne» gir godkjenning etter ordformregelen (kompetanseleksikonet, vedtak-godkjennes-av), selv om neste punktum kaller det «Dispensasjon». Avgrensningen mangler: kompetansen gjelder bare «i en overgangsperiode», bare utstyr som var installert og i drift ved ikrafttredelsen (1. januar 2000, § 9), og «Dispensasjon … kan ikke påregnes etter 30. juni 2001». Overgangsregelen er i praksis uttømt [slutning], noe brukeren bør se på kanten.",
+  "retting": {
+   "avgrensning": "overgangsperiode; utstyr installert og i drift ved ikrafttredelsen 1. januar 2000 (§ 9); dispensasjon kan ikke påregnes etter 30. juni 2001 (§ 3 annet ledd annet punktum)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 16. desember 1999 nr. 1342 § 3 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "forskrift 16. desember 1999 nr. 1342 § 9",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "src/RegelIde.Data/Strukturkonvertering/kompetanseleksikon.json (vedtak-godkjennes-av)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«I en overgangsperiode kan Fiskeridirektoratet etter særskilt søknad godkjenne utstyr som ikke tilfredsstiller kravene …» Fiskeridirektoratet og K godkjenning er riktig lest; det som mangler er tidsavgrensningen («kan ikke påregnes etter 30. juni 2001»), som gjør kompetansen historisk.",
+  "motargument": null
+ },
+ {
+  "id": "a37",
+  "kant_id": "45797852-d511-47b6-9aa8-eeaea0f3b298",
+  "lov": "kjøretøyforskriften",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "kjøretøyforskriften (FOR-1994-10-04-918) § 26-5 punkt 63",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Det må ikke foretas endringer av eller tilkoplinger til godkjent bremseanlegg uten godkjenning av Statens vegvesen.» «uten godkjenning av X» er K godkjenning med X som innehaver; motparten (kjøretøyeieren) er privat og skal ikke være til-node. «Diagram 1» i leddet er en rest fra tabellen og påvirker ikke kanten.",
+  "motargument": null
+ },
+ {
+  "id": "a38",
+  "kant_id": "aed46057-fd95-45a3-9bf5-381bf7d23d11",
+  "lov": "FOR-2006-12-11-1397 (delegering til Direktoratet for arbeidstilsynet)",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2006-12-11-1397 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 7806 (Sikt, hentet 16.12.2026)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Arbeids- og inkluderingsdepartementets myndighet til å fastsette endringer i forskrift … om vern mot mekaniske vibrasjoner § 4 bokstav a delegeres til Direktoratet for arbeidstilsynet.» Gjennomført delegering med begge ender er R har_delegert_til (FORMAT R0/R7). Direktoratet for arbeidstilsynet er en aktiv enhet under Arbeidstilsynet i Forvaltningsdatabasen (enhet 7806, orgnr 974718898), og AID har samme orgnr som i dag. Merk [slutning, ikke kontrollert]: forskriften om vibrasjoner fra 2005 er trolig opphevet og erstattet, så delegeringen kan være uten gjenstand.",
+  "motargument": null
+ },
+ {
+  "id": "a39",
+  "kant_id": "8428c3cf-1321-491f-a447-5b26e8513a0e",
+  "lov": "rettshjelploven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "Kanten skaper en styringslinje som ikke finnes. Innkrevingsmyndigheten (tidligere Statens innkrevingssentral) har siden 2001 ligget under Finansdepartementet og siden 2015 i Skatteetaten (Forvaltningsdatabasen enhet 13513, overordnet Skattedirektoratet). Justisdepartementet kan ikke instruere den. «med mindre departementet bestemmer annet» er en adgang for lovens departement til å bestemme at kravene skal kreves inn på annen måte eller av en annen, altså en generell beslutning om fordelingen av oppgaven, ikke instruksjon overfor Innkrevingsmyndigheten. Retting: beslutning (samme lesning som p20 i juristrunden for de prioriterte lovene), uten motpart. Det leddet sier om Innkrevingsmyndigheten selv, er en oppgave (F forvaltning), se ny_rad.",
+  "retting": {
+   "type": "beslutning",
+   "til": null,
+   "til_art": null,
+   "objekt": "annen innkreving av refusjonskrav etter rettshjelploven § 8 første ledd"
+  },
+  "ny_rad": {
+   "kategori": "F",
+   "type": "forvaltning",
+   "fra": "INNKREVINGSMYNDIGHETEN",
+   "fra_art": "virksomhet",
+   "til": null,
+   "objekt": "innkreving av refusjonskrav etter rettshjelploven § 8 første ledd (og salær etter fjerde ledd)",
+   "avgrensning": "med mindre departementet bestemmer annet",
+   "modalitet": null,
+   "sitat": "Krav som nevnt i første ledd innkreves av Innkrevingsmyndigheten"
+  },
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "rettshjelploven § 8 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "rettshjelploven § 8 første og fjerde ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13513 (Sikt, hentet 16.12.2026)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "ki-sveip-prioriterte/runde1/utfordringer.json p20",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Krav som nevnt i første ledd innkreves av Innkrevingsmyndigheten med mindre departementet bestemmer annet.» Unntaket gir departementet en adgang til å velge en annen innkrevingsordning, ikke rett til å gi Innkrevingsmyndigheten ordre. Innkrevingsmyndigheten hører under Finansdepartementet, så en instruksjonskant fra JD er feil.",
+  "motargument": null
+ },
+ {
+  "id": "a40",
+  "kant_id": "01bbacfb-87c2-4c8b-a8ff-189f06c01d1e",
+  "lov": "Mandat for forvaltningen av Statens pensjonsfond Norge",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Feil type og en motpart som ikke står i teksten. F bistand betyr å hjelpe en annen aktør med dens oppgaver; her er det en rapporteringsplikt. Mottakeren er ikke Finansdepartementet etter teksten: kapittel 6 gjelder «Den offentlige rapporteringen» (§ 6-1 annet ledd), og «Halvårsrapporteringen skal offentliggjøres» (§ 6-2 femte ledd). Til = Finansdepartementet er en skjult slutning fra at mandatet er departementets. Riktig: P informasjon, modalitet skal, til null. [slutning] Hvis man leser mandatet som departementets styringsdokument, kan R rapporterer_til til FIN forsvares, men da som slutning og ikke tekstfunn. Innholdskravene (punktene) hører til regellaget.",
+  "retting": {
+   "kategori": "P",
+   "type": "informasjon",
+   "til": null,
+   "til_art": null,
+   "objekt": "halvårlig offentlig rapportering om forvaltningen av investeringsporteføljen"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "Mandat for forvaltningen av Statens pensjonsfond Norge § 6-2 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "samme mandat § 6-1 annet ledd og § 6-2 femte ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Folketrygdfondet skal halvårlig rapportere om og redegjøre særskilt for (halvårsrapportering)» og «Halvårsrapporteringen skal offentliggjøres senest to måneder etter utløpet av halvåret». Det er en informasjonsplikt overfor offentligheten, ikke bistand til departementet.",
+  "motargument": null
+ },
+ {
+  "id": "a41",
+  "kant_id": "593b33a0-98ed-40fe-8bbe-3b1f8957c5b5",
+  "lov": "forskrift om eremitt som prioritert art",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 20. mai 2011 nr. 520 § 6 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Statsforvalteren kan, etter søknad, gjøre unntak fra forbudet i § 3 … Gjelder søknaden flere fylker, behandles den av Miljødirektoratet.» «behandles» leses med første punktum: Miljødirektoratet avgjør søknaden om unntak når den gjelder flere fylker. Dispensasjon etter søknad er enkeltvedtak, og vilkåret står riktig i avgrensningen.",
+  "motargument": null
+ },
+ {
+  "id": "a42",
+  "kant_id": "aa616991-6153-4e26-bb40-17cef6a0ce2b",
+  "lov": "FOR-2003-12-19-1948 (delegering fra AAD til Petroleumstilsynet)",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Dokumentet er et delegeringsvedtak, og punktet er en gjennomført delegering: «gis Petroleumstilsynet myndighet til å føre tilsyn med og fatte de enkeltvedtak …». Etter FORMAT (#356 R0/R7 og kort nr. 8, «Delegeringen omfatter myndigheten …» er delegeringens rekkevidde) er det R har_delegert_til fra Arbeids- og administrasjonsdepartementet (tittelen) til Petroleumstilsynet, i dag Havindustritilsynet. Rekkevidden (tilsyn og enkeltvedtak etter forskriften § 10 i kgl.res. 25. mars 1988 nr. 250) står i objekt, Svalbard i avgrensningen. Som K vedtak alene mister kanten delegeringen og tilsynsdelen (L13). Organisasjon: AAD ble nedlagt 30.09.2004 og delt på AID og FAD (Forvaltningsdatabasen enhet 29000); Petroleumstilsynet er samme enhet som Havindustritilsynet (enhet 29603).",
+  "retting": {
+   "kategori": "R",
+   "type": "har_delegert_til",
+   "fra": "Arbeids- og administrasjonsdepartementet",
+   "fra_art": "virksomhet",
+   "til": "HAVINDUSTRITILSYNET",
+   "til_art": "virksomhet",
+   "objekt": "myndighet til å føre tilsyn med og fatte de enkeltvedtak som er nødvendige for gjennomføringen av § 10 i kgl.res. 25. mars 1988 nr. 250 om sikkerhet ved undersøkelse og leteboring etter petroleum på Svalbard"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2003-12-19-1948 første ledd punkt 6",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2003-12-19-1948 tittel og første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 29000 og 29603 (Sikt, hentet 16.12.2026)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«… fattes følgende vedtak om delegering av myndighet til Petroleumstilsynet» og punkt 6: «gis Petroleumstilsynet myndighet til å føre tilsyn med og fatte de enkeltvedtak som er nødvendig for gjennomføringen av forskriften § 10». Det er delegeringen som er struktur her; tilsynsmyndighetens egen kompetanse følger av den.",
+  "motargument": null
+ },
+ {
+  "id": "a43",
+  "kant_id": "71f4690c-1c97-4adf-8711-dd348905bf9b",
+  "lov": "avfallsforskriften",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "avfallsforskriften § 1-13a fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "avfallsforskriften § 1-13a første og tredje ledd",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Når særlige grunner foreligger kan Miljødirektoratet redusere eller frafalle gebyr etter denne bestemmelsen.» Gebyret pålegges returselskapet i den enkelte sak (tredje ledd: «Miljødirektoratet vedtar hvilken gebyrsats som skal gjelde i det enkelte tilfelle»), så reduksjon eller frafall er enkeltvedtak. Vilkåret står riktig i avgrensningen.",
+  "motargument": null
+ },
+ {
+  "id": "a44",
+  "kant_id": "0b6322c4-522e-47ec-b59f-3804a178dbbc",
+  "lov": "politiloven",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "politiloven § 17b tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "politiloven §§ 17a–17c",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 13510 (Sikt, hentet 16.12.2026)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan bestemme at Politiets sikkerhetstjeneste skal tillegges et ansvar i saker som gjelder organisert kriminalitet …» Lovens departement er JD, og det er en generell beslutning om PSTs oppgaver, ikke enkeltvedtak. Til-noden har registernavnet «… DEN SENTRALE ENHET», men orgnr 974769484 er PST som helhet (Forvaltningsdatabasen enhet 13510, overordnet JD), så aktøren er riktig; loven skiller selv den sentrale enheten ut i § 17c. [slutning] Organisasjonskompetanse kunne vært mer presis, men beslutning holder.",
+  "motargument": null
+ },
+ {
+  "id": "a45",
+  "kant_id": "da1adc81-db77-49ad-ac28-d28ceefc74c9",
+  "lov": "forskrift om sikkerhetstiltak på passasjerskip, lasteskip og lektere",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 15. juni 1987 nr. 507 § 14e tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "src/RegelIde.Data/Strukturkonvertering/kompetanseleksikon.json (vedtak-godkjennes-av)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Sjøfartsdirektoratet kan godkjenne at en slik vanntett dør kan åpnes under fart etter nøye vurdering av innvirkningen på skipets drift …» «kan godkjenne» gir K godkjenning etter ordformregelen; rederiet er privat motpart og står ikke som til-node.",
+  "motargument": null
+ },
+ {
+  "id": "a46",
+  "kant_id": "7ebff75c-4c50-43db-8ac1-4fce87d3e6fd",
+  "lov": "FOR-2018-01-30-118 (delegering til Arbeids- og velferdsdirektoratet etter strpl. § 81a)",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Leddet er en gjennomført delegering («… delegeres til Arbeids- og velferdsdirektoratet»), ikke kompetanse til å delegere. Etter FORMAT (#341, #356 R7) er det R har_delegert_til, med rekkevidden i objekt og forbeholdet («for så vidt gjelder verdier eller interesser som Arbeids- og velferdsetaten forvalter eller fører tilsyn med») i avgrensning, slik KI-laget alt har satt dem. Samme feil som p4 og p51 i juristrunden for de prioriterte lovene. Fra: BLD i teksten er løst til BFD, som er samme enhet i Forvaltningsdatabasen (enhet 18000), så det holder. [slutning] Det som delegeres, retten til å begjære påtale som fornærmet, er i seg selv en prosessuell adgang; men delegeringen mellom to organer er struktur.",
+  "retting": {
+   "kategori": "R",
+   "type": "har_delegert_til"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2018-01-30-118 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "straffeprosessloven § 81a første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "ki-sveip-prioriterte/runde1/utfordringer.json p4, p51",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Barne- og likestillingsdepartementets myndighet etter … straffeprosessloven § 81a første ledd første punktum til å begjære påtale delegeres til Arbeids- og velferdsdirektoratet …» Verbet «delegeres» i et delegeringsvedtak er R0/R7-tilfellet: gjennomført delegering.",
+  "motargument": null
+ },
+ {
+  "id": "a47",
+  "kant_id": "ffe9c57b-aa56-4724-959b-b8ca9d4e075c",
+  "lov": "forskrift om sikkerhetstiltak på passasjerskip, lasteskip og lektere",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "«Uten hensyn til kravene i tredje ledd kan Sjøfartsdirektoratet tillate …» er en dispensasjon fra kravene i tredje ledd, ikke godkjenning av en annens beslutning. Ordet er «tillate», ikke «godkjenne», så ordformregelen for godkjenning gjelder ikke. Tillatelse og dispensasjon til private er K vedtak (FORMAT-fasiten energiloven u125, hotl. u110; p45 i juristrunden for de prioriterte lovene). Vilkårene («bare i et tidsrom som er nødvendig av hensyn til gjennomgang og når det er helt nødvendig for selve driften av skipet») mangler i avgrensningen.",
+  "retting": {
+   "type": "vedtak",
+   "objekt": "tillatelse til å åpne atkomstveier under reisen (unntak fra tredje ledd)",
+   "avgrensning": "bare i et tidsrom som er nødvendig av hensyn til gjennomgang og når det er helt nødvendig for selve driften av skipet"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "forskrift 15. juni 1987 nr. 507 § 14f sjette ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "ki-sveip-prioriterte/runde1/utfordringer.json p45",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "src/RegelIde.Data/Strukturkonvertering/kompetanseleksikon.json (vedtak-forvaltningsverb)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Uten hensyn til kravene i tredje ledd kan Sjøfartsdirektoratet tillate at noen atkomstveier åpnes under reisen, men bare i et tidsrom som er nødvendig …» Det er en avgjørelse i den enkelte sak om unntak fra et krav, altså enkeltvedtak.",
+  "motargument": null
+ },
+ {
+  "id": "a48",
+  "kant_id": "11a89134-d0b0-4551-80ec-0dc9a124386e",
+  "lov": "forskrift om opptak mv. ved fagskolen Pilot Flight Academy",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Feil type. «ankes til Samferdselsdepartementet» er en forvaltningsklage over Luftfartstilsynets avgjørelse, ikke anke til en domstol: departementet er klageinstans for sitt underliggende tilsyn (§ 3-4 fjerde ledd i samme forskrift sier det rett ut: «Samferdselsdepartementet er klageinstans for avgjørelser fattet av Luftfartstilsynet»). Verbet alene avgjør ikke undertypen (#355). Riktig er K klage fra SD til Luftfartstilsynet, uten undertype anke. [slutning] Forskriften er gitt av en privat fagskole (§ 1-2: «Skolen er en privat fagskole»), og den kan ikke selv gi SD klagekompetanse; den følger av fvl. § 28 første ledd. Hjemmelen bør derfor merkes som svak.",
+  "retting": {
+   "type": "klage",
+   "undertype": null,
+   "objekt": "avgjørelser om tap av retten til å avlegge teoretisk eksamen (§ 4-4)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "forskrift 23. april 2025 nr. 746 § 4-4 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "samme forskrift § 1-2 første ledd og § 3-4 fjerde ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "forvaltningsloven § 28 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.3 (#355)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Blir vedtaket ikke omgjort av Luftfartstilsynet kan avgjørelsen ankes til Samferdselsdepartementet.» Vedtaket er et forvaltningsvedtak; overprøvingen skjer i forvaltningen, så det er klage, ikke anke.",
+  "motargument": null
+ },
+ {
+  "id": "a49",
+  "kant_id": "2b5774f9-ce89-403e-8b89-72c6c8063fbd",
+  "lov": "forskrift om fangstdokumentasjon for makrellstørje mv.",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 20. mars 2009 nr. 332 § 7 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "samme forskrift §§ 4 og 6",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«… fangstdokument og reeksportdokument utstedt av Fiskeridirektoratet.» Sammenholdt med § 4 og § 6 («godkjent fangstdokument utstedt av Fiskeridirektoratet») er det Fiskeridirektoratet som validerer dokumentene eksportøren fyller ut, og godkjenning er forsvarlig. Forbudet og oppbevaringsplikten i sitatet er private plikter og er riktig ikke gjort til struktur.",
+  "motargument": null
+ },
+ {
+  "id": "a50",
+  "kant_id": "3ef154b7-13cd-4ae2-9887-b4ff6e9ea56d",
+  "lov": "bokføringsforskriften",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "bokføringsforskriften § 7-8 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Skattedirektoratet kan i særlige tilfeller gjøre unntak fra kravet etter første ledd, herunder gi utsettelse med å oppfylle kravet.» Dispensasjon i det enkelte tilfelle er K vedtak (leksikonet: «X kan dispensere fra»). «i særlige tilfeller» kunne stått i avgrensningen, men det endrer ikke kanten.",
+  "motargument": null
+ },
+ {
+  "id": "a51",
+  "kant_id": "a1154976-70d0-45e6-a953-13675b78194c",
+  "lov": "førerkortforskriften",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Kanten holder (K vedtak, Statens vegvesen). Vilkårene for frafall mangler i avgrensningen: det gjelder når avbestillingsfristen er utløpt, og bare «dersom det fremlegges legeerklæring eller dokumentasjon for andre forhold som gjør det rimelig å frafalle gebyret».",
+  "retting": {
+   "avgrensning": "avbestillingsfristen er utløpt; det fremlegges legeerklæring eller dokumentasjon for andre forhold som gjør det rimelig å frafalle gebyret"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "førerkortforskriften § 14-2 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Selv om fristen for avbestilling er utløpt, kan gebyret for manglende gjennomføring frafalles av Statens vegvesen, dersom det fremlegges legeerklæring …» Avgjørelse i den enkelte sak er enkeltvedtak; bare vilkåret mangler.",
+  "motargument": null
+ },
+ {
+  "id": "a52",
+  "kant_id": "c26b09bf-8fbf-4913-ad3b-6eeb5c3e6dfc",
+  "lov": "konsesjonsforskriften (fiske)",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 13. oktober 2006 nr. 1157 § 2-24 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Fiskeridirektoratet tildeler vassildtråltillatelse.» Tildeling av en tillatelse til en bestemt søker er enkeltvedtak: K vedtak med Fiskeridirektoratet som innehaver.",
+  "motargument": null
+ },
+ {
+  "id": "a53",
+  "kant_id": "1ecff323-701d-41c4-b2fc-63ffd508a263",
+  "lov": "barnelova",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "Adgang forvekslet med vedtakskompetanse. «kan Arbeids- og velferdsdirektoratet reise saka» gir direktoratet søksmålsadgang i en farskapssak for domstolene; det er domstolen som avgjør farskapet. K vedtak gjør NAV til den som treffer enkeltvedtak om farskap. Etter klassifikasjonsregelen (en part utløser ordningen) og #355 er det annet:prosessuell_adgang i regellaget, samme mønster som p52 og p67 (partsadgang lest som ankeinstans) i juristrunden for de prioriterte lovene. Lastersperren `Partsadgang.Gjelder` tar bare K overproving og fanger ikke dette, fordi KI-laget her valgte vedtak.",
+  "retting": {
+   "kategori": "annet:partsposisjon",
+   "type": "annet:prosessuell_adgang",
+   "objekt": "adgang til å reise sak for domstolene om farskap etter ekteskap eller erklæring"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "ikke_bygget",
+  "kilder": [
+   {
+    "ref": "barnelova § 6 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.3 (#355 punkt 5)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "ki-sveip-prioriterte/runde1/utfordringer.json (p45, p47, p52, p67)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Barnet, kvar av foreldra og tredjemann … kan alltid reise sak for domstolane om farskap … Når særlege grunnar taler for det, kan Arbeids- og velferdsdirektoratet reise saka.» Direktoratet er saksøker på linje med de private, ikke avgjørelsesorgan.",
+  "motargument": null
+ },
+ {
+  "id": "a54",
+  "kant_id": "81ec581f-bd1d-44dd-925f-b47cfb839689",
+  "lov": "forskrift om tilleggskrav for autorisasjon (yrkeskvalifikasjoner fra land utenfor EØS)",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 19. desember 2016 nr. 1732 § 9 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Helsedirektoratet kan etter søknad forlenge fristen … Vedtaket kan påklages til Nasjonalt klageorgan for helsetjenesten.» K klage fra klageinstansen til organet som traff vedtaket, med objektet avgrenset til fristforlengelsen. Retningen er riktig.",
+  "motargument": null
+ },
+ {
+  "id": "a55",
+  "kant_id": "81d0746a-be7b-4dd8-967f-2b3041f56304",
+  "lov": "akvakulturdriftsforskriften",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "akvakulturdriftsforskriften § 40f annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "src/RegelIde.Data/Strukturkonvertering/kompetanseleksikon.json (vedtak-forvaltningsverb)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«… kan Fiskeridirektoratet pålegge brakklegging eller andre tiltak inntil en ny undersøkelse viser at lokalitetstilstanden … er god eller meget god.» Pålegg til en bestemt oppdretter er enkeltvedtak, og leksikonet gir «X kan gi pålegg» som vedtak. [slutning] Typen palegg (styring) ville vært mer presis, men vedtak er ikke feil. Vilkåret («Dersom Fiskeridirektoratet vurderer at de planlagte tiltakene ikke er tilstrekkelige») kunne stått i avgrensningen.",
+  "motargument": null
+ },
+ {
+  "id": "a56",
+  "kant_id": "016b2624-72fa-468e-84ce-9da1565e5fb0",
+  "lov": "forskrift om norsk farmakopé (FOR-2025-12-12-2507)",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Feil type, og leddet er bruk av kompetansen, ikke en hjemmel for den. Forskriften selv er DMPs fastsetting av hvilke standarder som utgjør norsk farmakopé, gjeldende for alle (ledd 2: «Fra 1. januar 2026 består gyldig norsk farmakopé av …»). Det er normgivning med normform forskrift, ikke godkjenning (styring), som gjelder godkjenning av en annens beslutning eller ordning. Etter lærdom 1 (#309) er forskriften som gis, bruken av hjemmelen. En kompetansekant hjemlet i dette leddet viser bare at DMP har brukt den. Den egentlige hjemmelen bør hentes fra legemiddellovgivningen. Jeg fant den ikke ved søk på «farmakop» i korpuset, så den er ikke kontrollert.",
+  "retting": {
+   "type": "normgivning",
+   "normform": "forskrift",
+   "objekt": "fastsetting av norsk farmakopé (Ph. Eur. og Norske legemiddelstandarder)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2025-12-12-2507 første og annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "hjemmelen for DMPs fastsetting av norsk farmakopé (legemiddelloven/legemiddelforskriften)",
+    "funksjon": "ikke_funnet"
+   },
+   {
+    "ref": "issue #309 lærdom 1",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Direktoratet for medisinske produkter godkjenner følgende som del av norsk farmakopé …» og «Fra 1. januar 2026 består gyldig norsk farmakopé av …». Ordet «godkjenner» betyr her å fastsette bindende standarder generelt. Det er ikke godkjenning av en annens beslutning.",
+  "motargument": null
+ },
+ {
+  "id": "a57",
+  "kant_id": "54a89ab0-94d2-4d98-b902-c48637b26dea",
+  "lov": "forskrift om energimerking mv. av nye personbiler",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Normform forskrift er ikke et tekstfunn: «retningslinjer» er ikke forskrift (samme lesning som p47 og p53 i juristrunden for de prioriterte lovene). KI-laget sier selv at det er «usikkert». Normform bør være null. delegering_slutning brukes etter D5 bare for Kongen-aktøren, så «trolig_delegerbar» på Statens vegvesen er en udokumentert slutning og bør være null. Leddets hovedkompetanse, «kan Statens vegvesen fastsette tvangsmulkt» (K sanksjon), er en egen rad som ikke står her.",
+  "retting": {
+   "normform": null,
+   "delegering_slutning": null
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 11. juli 2001 nr. 829 § 8 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "ki-sveip-prioriterte/runde1/utfordringer.json p47, p53",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Statens vegvesen kan gi nærmere retningslinjer for ileggelse av tvangsmulkt.» Det er generelle regler for egen praksis, altså normgivning, men uten at teksten sier forskrift.",
+  "motargument": null
+ },
+ {
+  "id": "a58",
+  "kant_id": "663d9ce3-2af2-4f32-96eb-89fc0ca9e2c7",
+  "lov": "eksportkontrollforskriften (forsvarsmateriell mv.)",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Feil type. En generell overføringslisens er ikke et enkeltvedtak. Den gjelder «bestemte varekategorier, til en kategori eller kategorier av mottakere i EØS», og den «kan benyttes av leverandører i Norge etter forutgående registrering». Den retter seg altså mot en ubestemt krets, og etter fvl. § 2 første ledd bokstav c ligger den nærmere forskrift eller generell beslutning [slutning]. Kontrast: individuelle og globale lisenser etter § 11 gis «etter skriftlig søknad fra leverandør» og er enkeltvedtak. Riktig er normgivning uten normform, fordi teksten ikke sier forskrift.",
+  "retting": {
+   "type": "normgivning"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "forskrift 19. juni 2013 nr. 718 § 10 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "samme forskrift §§ 9 og 11",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "forvaltningsloven § 2 første ledd bokstav c",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "ki-sveip-prioriterte/runde1/utfordringer.json p32",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Generelle overføringslisenser for forsvarsrelaterte varer kunngjøres av Direktoratet for eksportkontroll og sanksjoner. Lisensene kan benyttes av leverandører i Norge etter forutgående registrering …» En lisens som kunngjøres og kan brukes av alle registrerte leverandører, avgjør ikke rettigheter for bestemte personer.",
+  "motargument": null
+ },
+ {
+  "id": "a59",
+  "kant_id": "3d091c33-a506-47a2-83da-07338963d67a",
+  "lov": "forskrift om utøvelse av jakt, felling og fangst",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 22. mars 2002 nr. 313 § 18 sjette ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2025-04-10-635 punkt 1 og 2 (forvaltningsansvaret for høstbare viltarter)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«… godkjennes som skyteprøve når skyteprogrammene er godkjent av Landbruksdirektoratet.» «godkjent av X» gir K godkjenning. At aktøren er Landbruksdirektoratet og ikke Miljødirektoratet, stemmer med at forvaltningen av høstbart vilt er flyttet til landbruksmyndighetene (jf. FOR-2025-04-10-635).",
+  "motargument": null
+ },
+ {
+  "id": "a60",
+  "kant_id": "33118284-3b44-46fc-a570-938fffa487f7",
+  "lov": "forskrift om gjenvinning av skip og flyttbare innretninger",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 6. desember 2018 nr. 1813 § 5 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "Første punktum: «Miljødirektoratet eller den Klima- og miljødepartementet bemyndiger fatter vedtak etter skipsgjenvinningsforordningen artikkel 7 …». Annet punktum: «Beslutninger om å godkjenne skipsgjenvinningsplaner etter … artikkel 7 nr. 3 skal fattes ved enkeltvedtak.» Det passive sitatet løses til Miljødirektoratet fra første punktum (foregående setning), og «godkjenne» gir K godkjenning. Vedtaks- og tilsynskompetansen i første punktum er egne rader.",
+  "motargument": null
+ },
+ {
+  "id": "a61",
+  "kant_id": "74f6c16e-e0fc-4fb9-a7a2-85bef0cb043d",
+  "lov": "forskrift om skadefelling, dødt vilt og bruk av vilt i oppdrett mv.",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 1. april 2020 nr. 565 § 8-2 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "samme forskrift § 8-2 femte ledd og § 8-1",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Kommunen og Miljødirektoratet eller Landbruksdirektoratet kan føre tilsyn med viltoppdrett og dyreparker … og kontrollere vilt som holdes.» K tilsyn er riktig. Tilsynsmyndigheten kan kreve dokumenter og iverksette tiltak for eiers regning (§ 8-2 tredje og femte ledd), så det er kontroll med oppfølging. Én rad per innehaver (L13), og dette er Miljødirektoratets. Avgrensningen gjentar objektet, men det er uten betydning.",
+  "motargument": null
+ },
+ {
+  "id": "a62",
+  "kant_id": "23ce0e0f-b18f-40de-b613-773c71792ece",
+  "lov": "forskrift om konkurransekjøring med motorvogn på veg",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 7. april 2011 nr. 395 § 3 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "samme forskrift § 1 tredje punktum, § 2 første ledd og § 3 overskrift «Avgjørelsesmyndighet»",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "Sitatet alene («Søknad om konkurransekjøring sendes til Statens vegvesen») er saksgang. Men § 3 har overskriften «Avgjørelsesmyndighet», § 2 sier «Konkurransekjøring er forbudt uten tillatelse etter § 3», og § 1 omtaler «søknadsmyndigheten etter § 3 ved enkeltvedtak». Statens vegvesen er altså vedtaksmyndigheten, og hjemmelsstedet § 3 første ledd er riktig. [slutning] Klage til «Vegdirektoratet» (annet ledd) gjelder i dag en del av Statens vegvesen.",
+  "motargument": null
+ },
+ {
+  "id": "a63",
+  "kant_id": "677c197c-0196-4d37-aacb-35abd9902e34",
+  "lov": "FOR-2016-06-03-1951 (delegering av ansvar etter målbruksforskrifta § 8 til Språkrådet)",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Kategori og type er feil. Dokumentet er et delegeringsvedtak («Kulturdepartementet delegerer med dette ansvaret for oppfølging av § 8 … til Språkrådet», første ledd), og femte ledd angir rekkevidden. Etter FORMAT (#356 R7 og kort nr. 8: «Delegeringen omfatter myndigheten til å endre og oppheve forskrift …» er delegeringens rekkevidde) er det R har_delegert_til fra departementet til Språkrådet, med fullmakten til å endre, oppheve og fastsette forskrift i objekt. delegeringsadgang skal ikke settes på delegeringen selv (D0), og «uttrykkelig_tillatt» er uansett ikke et tekstfunn. Fra: «Kulturdepartementet» er løst til Kultur- og likestillingsdepartementet, som er samme enhet i Forvaltningsdatabasen (enhet 34000), så det holder. Leddet har også to F-oppgaver (melding til Lovdata og kunngjøring, og innhenting av opplysninger om målvedtak), som er egne rader.",
+  "retting": {
+   "kategori": "R",
+   "type": "har_delegert_til",
+   "objekt": "ansvaret for oppfølging av målbruksforskrifta § 8 første og andre ledd, med fullmakt til å endre og oppheve forskrift 1. april 2007 nr. 378 om målvedtak og fastsette ny forskrift",
+   "delegeringsadgang": null
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2016-06-03-1951 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2016-06-03-1951 første og fjerde ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen enhet 34000 (Sikt, hentet 16.12.2026)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Delegeringa av desse oppgåvene inneber at Språkrådet får fullmakt til å endre og oppheva den gjeldande forskrifta og til å fastsetja ny forskrift». Setningen beskriver hva den gjennomførte delegeringen omfatter. Den gir ingen kompetanse til å delegere.",
+  "motargument": null
+ },
+ {
+  "id": "a64",
+  "kant_id": "d4513f2f-9243-4ae0-857f-6120bc14d334",
+  "lov": "FOR-2025-04-10-635 (forvaltningsansvar for høstbare, fremmede viltarter)",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Feil type. Etatsstyring er en styringslinje (departementet styrer direktoratet) og ikke rapportering. Det nærmeste i modellen er R administrativt_underordnet fra Miljødirektoratet til LMD, med saksfeltet i avgrensning. Alternativt kan det leses som K instruksjon fra LMD [slutning]. Polaritet negativ er en nødløsning: punktet er en hendelse som avslutter en relasjon fra en dato. Riktig modellering er den positive relasjonen med gyldig_til satt og dette punktet som hjemmel for opphøret (#367 historikk). Feltet gyldig_til finnes ikke i forslaget, derfor står det her. Punkt 1, overføringen av forvaltningsansvaret fra KLD til LMD, er en egen rad.",
+  "retting": {
+   "type": "administrativt_underordnet"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2025-04-10-635 punkt 2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2025-04-10-635 punkt 1",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.3",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Landbruks- og matdepartementets ansvar for etatsstyring av Miljødirektoratet i saker som gjelder forvaltningen av høstbare viltressurser opphører.» Teksten avslutter en styringsrelasjon. Den sier ikke at Miljødirektoratet ikke rapporterer.",
+  "motargument": null
+ },
+ {
+  "id": "a65",
+  "kant_id": "0c15f115-d31e-4da2-818a-297283af31cb",
+  "lov": "skatteforskriften (FSFIN)",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Feil type. Satsene «som fastsettes årlig av Skattedirektoratet» gjelder alle skattytere som krever fradrag for besøksreiser med bil. Det er generelle regler for en ubestemt krets, ikke enkeltvedtak (fvl. § 2 første ledd bokstav c). Samme lesning som p32 i juristrunden for de prioriterte lovene (gebyr og opplysninger fastsatt generelt). Riktig er normgivning; normformen står ikke i teksten og bør være null.",
+  "retting": {
+   "type": "normgivning"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "skatteforskriften § 6-13-12 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "forvaltningsloven § 2 første ledd bokstav c",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "ki-sveip-prioriterte/runde1/utfordringer.json p32",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Ved bruk av bil innrømmes fradrag etter satser som fastsettes årlig av Skattedirektoratet.» En årlig sats for alle skattytere er en generell regel, ikke en avgjørelse om én skattyters rettigheter.",
+  "motargument": null
+ },
+ {
+  "id": "a66",
+  "kant_id": "cd86f7ea-980b-4e58-96c0-ce1fe77e0417",
+  "lov": "laksetildelingsforskriften",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 7. november 2022 nr. 1929 § 6-4 første ledd",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Fiskeridirektoratet kan gi akvakulturtillatelse til særlige formål etter en faglig vurdering.» Å gi tillatelse til en bestemt søker er enkeltvedtak: K vedtak. Varigheten i annet og tredje punktum hører til regellaget.",
+  "motargument": null
+ },
+ {
+  "id": "a67",
+  "kant_id": "8e8bac04-216e-44aa-9d9d-2fb243174662",
+  "lov": "forskrift om prisutjevningsordningen for melk",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 29. juni 2007 nr. 832 § 13 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Landbruksdirektoratet administrerer prisutjevningsordningen for melk.» Ansvaret for å forvalte en ordning uten egen myndighet er F forvaltning (#368). [slutning] Hvis ordningen blir registrert som node, kan R forvaltes_av (ordning → organ) være riktigere. Annet punktum gir egne rader: innkreving og utbetaling (F) og «kan gi utfyllende bestemmelser» (K normgivning).",
+  "motargument": null
+ },
+ {
+  "id": "a68",
+  "kant_id": "95924c52-286f-4362-b673-4ff3a798d170",
+  "lov": "forskrift om reduksjon av utslipp av bensindamp",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 10. februar 1999 nr. 206 § 4 nr. 1",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Miljødirektoratet og Direktoratet for samfunnssikkerhet og beredskap kan etter søknad godkjenne andre tekniske tiltak …» To innehavere gir to rader (L13). Dette er DSBs rad, og den er riktig som K godkjenning etter ordformregelen. At søknaden sendes Miljødirektoratet, er saksgang.",
+  "motargument": null
+ },
+ {
+  "id": "a69",
+  "kant_id": "771b8a48-8509-4264-b2f2-328247437ce6",
+  "lov": "finansforetaksloven",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Leddet er en materiell skranke for hvordan Finanstilsynet kan bruke krisetiltak (vernet om at ingen kreditor skal komme dårligere ut enn ved avvikling). Det gir ingen egen negativ vedtakskompetanse. Etter FORMAT hører materielle vilkår ikke til strukturlaget, og en negasjon som avgrenser en positiv kompetanse føres som avgrensning på den positive kanten (#356, juristkort nr. 30, 50, 62), ikke som en egen negativ rad. Den positive kanten er Finanstilsynets kompetanse til krisetiltak, overføring og vedtak etter § 20-15 m.fl. Annet ledd har samme form for nedskriving, konvertering og intern oppkapitalisering. Raden bør tas bort, og vilkåret føres som avgrensning der.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "finansforetaksloven § 20-37 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "finansforetaksloven § 20-37 annet ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Finanstilsynet skal ikke bruke krisetiltak på en måte som medfører at bare en del av foretakets eiendeler … blir overført … dersom tiltaket innebærer at kreditorer og aksjeeiere … ikke vil oppnå en dekning … som minst tilsvarer den dekning de ville ha oppnådd ved en avvikling». Dette er et vilkår for en kompetanse Finanstilsynet har etter andre bestemmelser. Det er ikke en egen kompetanse.",
+  "motargument": null
+ },
+ {
+  "id": "a70",
+  "kant_id": "362d79c7-cf89-495f-95c8-1158bf496a7e",
+  "lov": "utstederforskriften",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Som a57: «retningslinjer» er ikke forskrift, så normform forskrift er ikke et tekstfunn og bør være null. Aktør, kategori og type holder. Retningslinjene utfyller vilkårene for godkjenning som EETS-utsteder (første ledd), og godkjenningen er selv en egen rad (sjette ledd: enkeltvedtak).",
+  "retting": {
+   "normform": null
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "forskrift 14. desember 2018 nr. 1917 § 24 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "samme forskrift § 24 første og sjette ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "ki-sveip-prioriterte/runde1/utfordringer.json p47, p53",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Statens vegvesen kan gi nærmere retningslinjer om vilkårene i første ledd.» Det er generelle utfyllende regler, altså normgivning, men teksten sier ikke at de er forskrift.",
+  "motargument": null
+ }
+]
