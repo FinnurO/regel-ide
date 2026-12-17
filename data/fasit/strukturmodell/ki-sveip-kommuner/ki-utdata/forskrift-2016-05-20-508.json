@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Samtykke etter barnevernloven § 2-4 om å forlenge og utvide forsøk om tverretatlig akuttjeneste for barn og unge i Kristiansand kommune",
+  "eli": "https://lovdata.no/eli/forskrift/2016/05/20/508/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kristiansand kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/05/20/508/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/05/20/508/nor/ledd-2",
+      "sitat": "Kristiansand kommune gis samtykke til å utvide forsøket med de øvrige kommunene i vertskommunesamarbeidet.",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utvide forsøket med de øvrige kommunene i vertskommunesamarbeidet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Samtykket er gitt — kompetansen til å utvide ligger hos Kristiansand kommune.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

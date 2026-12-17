@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Vedtak om inndeling av riket i helseregioner – Sammenslåing av Helseregion Sør og Helseregion Øst.",
+  "eli": "https://lovdata.no/eli/forskrift/2007/02/02/127/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Helseregion Sør-Øst",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedlegg/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-vedlegg/punkt-3",
+      "sitat": "Helseregion Sør-Øst som utgjøres av fylkene Vest-Agder, Aust-Agder, Telemark, Vestfold, Buskerud, Østfold, Akershus, Hedmark og Oppland samt Oslo kommune.",
+      "kategori": "sammensetning_omrade",
+      "type": "bestar_av",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fylkene Vest-Agder, Aust-Agder, Telemark, Vestfold, Buskerud, Østfold, Akershus, Hedmark og Oppland samt Oslo kommune",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

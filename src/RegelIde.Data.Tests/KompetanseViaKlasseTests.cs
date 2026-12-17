@@ -161,6 +161,53 @@ public class KompetanseViaKlasseTests
         Assert.Equal(Strukturkanter.Avledet, t.Kunnskapsstatus);
     }
 
+    /// <summary>[Ny, oppdraget 2026-12-17] Aktørlista med lovkoblinger (docs/37 §13): egne kanter og kantene aktøren arver gjennom klassen, med
+    /// samme vei som kompetanse via klasse. Arves bare det som ikke er medlemskap eller rolleinnehav, og avviste kanter er ute.</summary>
+    [Fact]
+    public async Task Aktorlista_har_egne_koblinger_og_alle_kategorier_aktoren_arver_gjennom_klassen()
+    {
+        var (db, lov, eid) = await OppsettAsync();
+        await using var _ = db;
+        var tjeneste = new StrukturkantTjeneste(db);
+        var klasse = await BegrepAsync(db, Nodetyper.Klasse, "eksportkommune");
+        var v = await AktorAsync(db, "Eksportby kommune");
+        var annen = await AktorAsync(db, "Statsforvalteren i Eksportfylke");
+
+        async Task<Guid> Kant(string kat, string type, Kantnode fra, Kantnode? til, string status = Strukturkanter.Godkjent, string? objekt = null) =>
+            (await tjeneste.OpprettAsync(new NyStrukturkant(kat, type, fra, til, HjemmelRettskildeId: lov, HjemmelEid: eid, Objekt: objekt ?? Unik("objekt"),
+                Status: status, OppdagelsesKilde: "monster:test"), "test")).Kant.Id;
+
+        var medlem = await Kant(Strukturkanter.Medlemskap, "medlem_av", Kantnode.Virksomhet(v), Kantnode.Begrep(klasse));
+        var egen = await Kant(Strukturkanter.Kompetanse, "vedtak", Kantnode.Virksomhet(v), null, Strukturkanter.MaskineltForeslatt);
+        var klageinstans = await Kant(Strukturkanter.Kompetanse, "tilsyn", Kantnode.Virksomhet(annen), Kantnode.Virksomhet(v));
+        var oppgave = await Kant(Strukturkanter.Oppgave, "forvaltning", Kantnode.Begrep(klasse), null, Strukturkanter.MaskineltForeslatt);
+        var plikt = await Kant(Strukturkanter.Plikt, "samarbeid", Kantnode.Begrep(klasse), null);
+        var overfor = await Kant(Strukturkanter.Kompetanse, "tilsyn", Kantnode.Virksomhet(annen), Kantnode.Begrep(klasse));
+        var avvist = await Kant(Strukturkanter.Kompetanse, "vedtak", Kantnode.Begrep(klasse), null, Strukturkanter.MaskineltForeslatt);
+        await tjeneste.AvvisAsync(avvist, "test", "feil", default);
+
+        var svar = await new AktorLovkoblingTjeneste(db, tjeneste).AlleAsync();
+
+        var fil = svar.Aktorer.Single(a => a.Aktor.Id == v);
+        Assert.Equal([(egen, "fra"), (klageinstans, "til"), (medlem, "fra")],
+            fil.Egne.Select(x => (x.Id, x.Retning)).OrderBy(x => x.Id == egen ? 0 : x.Id == klageinstans ? 1 : 2));
+        Assert.True(fil.Egne.Single(x => x.Id == egen).Merke.Maskinelt);
+        var vei = Assert.Single(fil.Klasser, k => k.Id == klasse);
+        Assert.Equal([medlem], vei.Premisser);
+        Assert.Equal(3, vei.Koblinger);
+        var klassefil = svar.Klasser.Single(k => k.Klasse.Id == klasse);
+        Assert.Equal(1, klassefil.Aktorer);
+        Assert.Equal(new[] { (oppgave, "har"), (plikt, "har"), (overfor, "overfor") }.OrderBy(x => x.Item1),
+            klassefil.Koblinger.Select(x => (x.Id, x.Retning)).OrderBy(x => x.Id));
+        Assert.DoesNotContain(klassefil.Koblinger, x => x.Id == avvist || x.Id == medlem);
+        Assert.All(fil.Egne.Concat(klassefil.Koblinger), x => Assert.Contains(x.RettskildeId, fil.Rettskilder.Keys.Concat(klassefil.Rettskilder.Keys)));
+        var rad = svar.Register.Single(r => r.Id == v);
+        Assert.Equal((3, 1, 3), (rad.Egne, rad.EgneMaskinelle, rad.ViaKlasse));
+        // «Kvalitetssikret»: de godkjente egne (medlemskapet og kanten fra statsforvalteren) og de godkjente arvede (plikten og tilsynet).
+        Assert.Equal((2, 2), (rad.EgneKvalitetssikret, rad.ViaKlasseKvalitetssikret));
+        Assert.Contains(rad.Klasser, k => k.Id == klasse);
+    }
+
     [Fact]
     public async Task Rolle_opprettes_som_forslag_med_tekstfunn_hjemmel_og_kan_ikke_opprettes_godkjent()
     {

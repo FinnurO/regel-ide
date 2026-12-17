@@ -1,0 +1,140 @@
+{
+  "rettskilde": "Lov om barnevern (barnevernsloven)",
+  "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Oslo kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2021/06/18/97/nor/§16-6/ledd-1",
+        "https://lovdata.no/eli/lov/2021/06/18/97/nor/§16-6/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "barne-, ungdoms- og familieetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2021/06/18/97/nor/§16-6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "sentralt nivå i barne-, ungdoms- og familieetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2021/06/18/97/nor/§16-6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2021/06/18/97/nor/§16-6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2021/06/18/97/nor/§16-6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§16-6/ledd-1",
+      "sitat": "Lovens bestemmelser om barne-, ungdoms- og familieetatens oppgaver og myndighet gjelder ikke Oslo kommune",
+      "kategori": "annet:avgrensning",
+      "type": "annet:avgrensning",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "Oslo kommune",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Avgrenser etatens myndighet i Oslo kommune.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§16-6/ledd-1",
+      "sitat": "Kommunens vedtak om godkjenning etter § 10-19 kan påklages til sentralt nivå i barne-, ungdoms- og familieetaten.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "vedtak om godkjenning etter § 10-19",
+      "polaritet": "positiv",
+      "avgrensning": "Oslo kommune; godkjenning etter § 10-19",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§16-6/ledd-2",
+      "sitat": "Departementet kan gi forskrift om Oslo kommunes plikter, oppgaver og kompetanse og om statlig tilsyn og kontroll.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a5",
+      "til": "a1",
+      "objekt": "Oslo kommunes plikter, oppgaver og kompetanse og om statlig tilsyn og kontroll",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

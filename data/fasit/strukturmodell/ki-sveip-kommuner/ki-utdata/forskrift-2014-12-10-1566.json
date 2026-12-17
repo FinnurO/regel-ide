@@ -1,0 +1,190 @@
+{
+  "rettskilde": "Forskrift om minimum sikkerhetskrav til visse tunneler på fylkesvegnettet og kommunalt vegnett i Oslo (tunnelsikkerhetsforskrift for fylkesveg m.m.)",
+  "eli": "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fylkeskommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "tunnelforvalter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Oslo kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§6/ledd-2",
+        "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Sikkerhetskontrolløren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§5/ledd-1",
+      "sitat": "Fylkeskommunen er tunnelforvalter for fylkesveg.",
+      "kategori": "relasjon",
+      "type": "forvaltes_av",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fylkesveg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§5/ledd-1",
+      "sitat": "Oslo kommune peker ut tunnelforvalter for tunneler på kommunal veg i Oslo.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "tunnelforvalter for tunneler på kommunal veg i Oslo",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§6/ledd-2",
+      "sitat": "Sikkerhetskontrolløren skal være uavhengig i alle spørsmål om sikkerhet i vegtunneler",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a4",
+      "til": "a5",
+      "objekt": "alle spørsmål om sikkerhet i vegtunneler",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet definerer uavhengighet ved å forbud mot instruksjon, som er en negativ instruksjonskompetanse overfor sikkerhetskontrolløren.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§6/ledd-2",
+      "sitat": "skal ikke være underlagt instrukser fra fylkeskommunen, Oslo kommune eller staten",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "fylkeskommunen, Oslo kommune eller staten",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Sikkerhetskontrollørens uavhengighet er definert ved at den ikke er underlagt instrukser fra de nevnte aktørene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§6/ledd-2",
+      "sitat": "Sikkerhetskontrolløren kan ha oppgaver og funksjoner for flere tunneler.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a5",
+      "til": null,
+      "objekt": "oppgaver og funksjoner for flere tunneler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2014/12/10/1566/nor/§11/ledd-1",
+      "sitat": "Vegdirektoratet eller den som direktoratet delegerer myndighet til",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "myndighet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Implisitt delegering: Vegdirektoratet kan delegere myndighet til å gjøre unntak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "rettskilde": "Vedtak etter merverdiavgiftsloven § 19-3 første ledd om avgiftslemping – Stiftelsen Tønsbergmessen",
+  "eli": "https://lovdata.no/eli/forskrift/2012/07/02/904/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Stiftelsen Tønsbergmessen",
+      "varianter": [
+        "ST"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/07/02/904/nor/ledd-3",
+        "https://lovdata.no/eli/forskrift/2012/07/02/904/nor/ledd-10"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Tønsberg kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/07/02/904/nor/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/07/02/904/nor/ledd-10"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/07/02/904/nor/ledd-3",
+      "sitat": "Stiftelsen Tønsbergmessen (heretter ST) en stiftelse",
+      "kategori": "konstituerende",
+      "type": "skal_finnes",
+      "fra": "a1",
+      "til": null,
+      "objekt": "stiftelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/07/02/904/nor/ledd-3",
+      "sitat": "med vedtektsfestet formål å yte økonomisk støtte til idrettslige aktiviteter i Tønsberg kommune",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "idrettslige aktiviteter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2012/07/02/904/nor/ledd-10",
+      "sitat": "ST i dag er unntatt fra plikt til å beregne merverdiavgift på omsetning av inngangsbilletter i medhold av departementets vedtak 30. oktober 2003",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "unntak fra plikt til å beregne merverdiavgift",
+      "polaritet": "positiv",
+      "avgrensning": "omsetning av inngangsbilletter",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Departementet har gjennom vedtak 30. oktober 2003 gitt ST unntak; dette er et vedtak som gjelder ST.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

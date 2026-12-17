@@ -4554,6 +4554,27 @@ app.MapPost("/api/ki-sporet/aktorer-uten-hjemmel", async (bool? skriv, bool? kiK
         "leddene der aktøren er nevnt med navn, avgrenset til utsagnene med aktøren, og resultatet per aktør. Bare maskinelle forslag. Tørrkjøring er " +
         "standard, ?skriv=true skriver; idempotent. ?kiKall=true kaller KI for kilder uten lagrede utdata, med anslaget i svaret.");
 
+// [Ny, oppdraget 2026-12-17 «komplett aktørliste»] Samme sveip for kommunene og fylkeskommunene som er nevnt med egennavn (docs/37 §13). #568 utelot
+// dem (X3), fordi klassen dekker «kommunen». «Oslo kommune» er noe annet: et egennavn som bare treffer én kommune. Samme parametre og samme kode som
+// over; bare målgruppen, formene, utdatamappen og tillegget til oppdagelseskilden (:kommuner-med-navn) er andre.
+app.MapPost("/api/ki-sporet/kommuner-med-navn", async (bool? skriv, bool? kiKall, int? kiMaks, int? kiParallelle, bool? medKanter, HttpRequest request,
+        RegelIdeDbContext db, KiSveipPrioriterteTjeneste tjeneste, IServiceProvider tjenester, IConfiguration konfig, IWebHostEnvironment miljo,
+        CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        if (kiMaks is < 0 || kiParallelle is < 1 or > 16) return Results.BadRequest(new { feil = "kiMaks må være minst 0, og kiParallelle mellom 1 og 16." });
+        var mappe = konfig["RegelIde:KiSveipKommuner:Utdatamappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "strukturmodell", "ki-sveip-kommuner", "ki-utdata"));
+        var ki = kiKall == true ? tjenester.GetRequiredService<RegelIde.Data.Strukturkonvertering.KiStrukturkonverterer>() : null;
+        return Results.Ok(await tjeneste.KjorAktorerAsync(skriv == true, mappe, bruker.Navn, ki, medKanter == true, kiParallelle ?? 4, kiMaks, ct,
+            AktorSveipMalgrupper.Kommuner));
+    })
+    .WithName("KiSporetKommunerMedNavn")
+    .WithSummary("KI-sveipet for kommuner og fylkeskommuner som er nevnt med egennavn (docs/37 §13): målgruppen er de 371 kommunale aktørene, søkt " +
+        "bare med egennavnet («Oslo kommune», ikke «kommunen» eller «Oslo»). Ellers som /api/ki-sporet/aktorer-uten-hjemmel: mønsterlaget, så KI-laget " +
+        "på resten, bare maskinelle forslag, tørrkjøring som standard og ?skriv=true for å skrive.");
+
 // [Ny, prosjekteierens avgjørelse 2026-12-08] Komplett aktørbilde for aktive statlige virksomheter fra Forvaltningsdatabasen (Sikt): utvalget fra
 // uttaket bak «Lag tabell» (åpent), avstemming mot katalogen (a finnes, b mangler, c tvetydig), nye aktører og koblinger som maskinelle forslag i
 // KI-sporet. Databasen er aldri hjemmel (CLAUDE.md §24). Tørrkjøring er standard; ?skriv=true skriver. Idempotent. Svarer Sikt ikke: 502.

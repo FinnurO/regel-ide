@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2009/10/15/1286/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongeriket Norges grenseområde",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedlegg19/rom-vedlegg-til-avtalen-mellom-kongeriket-norges-regjering-og-den-russiske-foderasjons-regjering-om-forenkling-av-gjensidige-reiser-for-grenseboere-i-den-russiske-foderasjon-og-kongeriket-norge/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-vedlegg19/rom-vedlegg-til-avtalen-mellom-kongeriket-norges-regjering-og-den-russiske-foderasjons-regjering-om-forenkling-av-gjensidige-reiser-for-grenseboere-i-den-russiske-foderasjon-og-kongeriket-norge/ledd-2",
+      "sitat": "Kongeriket Norges grenseområde består av territoriet i Sør-Varanger kommune som ligger innenfor en sone på 30 km fra riksgrensen mellom Kongeriket Norge og Den Russiske Føderasjon, samt territoriet i bygda Neiden, avgrenset til Neiden grunnkrets.",
+      "kategori": "sammensetning_omrade",
+      "type": "bestar_av",
+      "fra": "a1",
+      "til": null,
+      "objekt": "a2",
+      "polaritet": "positiv",
+      "avgrensning": "territoriet i Sør-Varanger kommune som ligger innenfor en sone på 30 km fra riksgrensen",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-vedlegg19/rom-vedlegg-til-avtalen-mellom-kongeriket-norges-regjering-og-den-russiske-foderasjons-regjering-om-forenkling-av-gjensidige-reiser-for-grenseboere-i-den-russiske-foderasjon-og-kongeriket-norge/ledd-2",
+      "sitat": "samt territoriet i bygda Neiden, avgrenset til Neiden grunnkrets",
+      "kategori": "sammensetning_omrade",
+      "type": "bestar_av",
+      "fra": "a1",
+      "til": null,
+      "objekt": "a5",
+      "polaritet": "positiv",
+      "avgrensning": "bygda Neiden",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

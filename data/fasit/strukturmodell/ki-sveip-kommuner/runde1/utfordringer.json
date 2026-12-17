@@ -1,0 +1,865 @@
+[
+ {
+  "id": "a1",
+  "kant_id": "2cbdc718-593f-4555-984e-5b48d8e47baa",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet «relevant organ» er bare leddinnledningen. Oppgaven står i punkt 1–4 under leddet (prøving og inspeksjon, beredskapsordninger, framgangsmåte for stenging, risikoreduserende tiltak); mønsteret leste ikke undernodene. Ordlyden er «skal påse at», som er F (FORMAT #368); «relevant organ» er ikke en navngitt motpart, så til = null holder. Fylkeskommunen er eget pliktsubjekt i samme setning og hører til en egen rad (L13), utenfor dette kortet.",
+  "retting": {
+   "objekt": "påse at relevant organ regelmessig prøver og inspiserer tunneler, iverksetter beredskapsordninger, definerer framgangsmåten for stenging ved nødssituasjon og gjennomfører risikoreduserende tiltak (tunneler på kommunal veg i Oslo)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2014-12-10-1566 § 4 fjerde ledd nr. 1–4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2014-12-10-1566 § 4 første ledd og § 2 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md (#368)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Fylkeskommunen og Oslo kommune skal påse at relevant organ …» er en oppgave uten myndighet over en navngitt motpart: F kontroll med modalitet skal holder. Bare objektet er avkortet. Oslo kommune er pliktsubjektet, ikke et sted.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a2",
+  "kant_id": "67d43664-578d-4c78-9c6f-3de96eb471b5",
+  "lag": "monster",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2023-08-08-1312 § 9 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2023-08-08-1312 § 10 første ledd (klage til Landbruksdirektoratet)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Vedtak om tilskudd fattes av Troms fylkeskommune.» Tildeling til en bestemt søker er enkeltvedtak, og § 10 gir klage etter forvaltningsloven kap. VI. K vedtak uten offentlig motpart er riktig. Troms fylkeskommune er vedtaksorganet.",
+  "aktorkobling": "riktig"
+ },
+ {
+  "id": "a3",
+  "kant_id": "006c77d5-e470-469f-b3a3-ef162f3a0763",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Motparten er feil: mønsteret har kuttet «Nordland og Finnmark fylkeskommuner» til «Nordland» og løst det til et område. Teksten angir motpartene som fylkeskommunene (aktører), og en delegering kan bare gå til en aktør. Finnmark fylkeskommune mangler som egen rad (én rad per motpart, L13). Objektet bør si hva som kan delegeres.",
+  "retting": {
+   "til": "NORDLAND FYLKESKOMMUNE",
+   "til_art": "virksomhet",
+   "objekt": "forvaltningen av en andel av tilskuddsmidlene (Arktis 2030)"
+  },
+  "ny_rad": {
+   "kategori": "K",
+   "type": "delegering",
+   "fra": "TROMS FYLKESKOMMUNE",
+   "fra_art": "virksomhet",
+   "til": "FINNMARK FYLKESKOMMUNE",
+   "til_art": "virksomhet",
+   "objekt": "forvaltningen av en andel av tilskuddsmidlene (Arktis 2030)",
+   "polaritet": "positiv",
+   "sitat": "Troms fylkeskommune kan delegere forvaltningen av en andel av midlene til Nordland og Finnmark fylkeskommuner."
+  },
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2019-12-19-2112 § 14 første ledd tredje punktum",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md (L13, K delegering)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Troms fylkeskommune kan delegere … til Nordland og Finnmark fylkeskommuner.» K delegering fra Troms fylkeskommune er riktig, men motparten er et område i stedet for Nordland fylkeskommune, og den andre motparten mangler. Feil motpart er middels. Troms fylkeskommune er riktig aktør.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Mønsteret delegerer-kan-delegere kuttet motparten «Nordland og Finnmark fylkeskommuner» til områdenavnet «Nordland». Flertallsformen «X og Y fylkeskommuner» er ikke en navneform, så sveipet ser ikke Finnmark. Ingen retting i sveipet nå."
+ },
+ {
+  "id": "a4",
+  "kant_id": "ac197e07-b066-479e-b52f-aab08ee6dd7f",
+  "lag": "monster",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Motparten mangler: teksten angir rollen som oppnevnes («sikkerhetskontrollør»), og ved oppnevning er rollen eller organet motpart (FORMAT #352). Etter prosjekteierens avgjørelse 2026-12-17 teller det som feil. Avgrensningen «tunneler på kommunal veg i Oslo» mangler også. Rollen finnes ikke i katalogen (søkt i begreper i regelide_test), så lasteren ville ikke ha lastet kanten med motpart; det er grunnen, ikke en unnskyldning.",
+  "retting": {
+   "til": "sikkerhetskontrollør",
+   "til_art": "rolle",
+   "avgrensning": "tunneler på kommunal veg i Oslo"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2014-12-10-1566 § 6 første ledd annet punktum",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2014-12-10-1566 § 6 annet og tredje ledd (sikkerhetskontrollørens stilling og oppgaver)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md (#352)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Oslo kommune oppnevner sikkerhetskontrollør for tunneler på kommunal veg i Oslo.» Aktør, type og undertype holder, men kanten er uten motpart der teksten angir den (avgjørelsen 2026-12-17). Oslo kommune er den som oppnevner.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer, etter prosjekteierens avgjørelse 2026-12-17 (docs/37 §12.5 punkt 1): kant uten motpart der teksten angir den, er feil. Rollen (sikkerhetskontrollør) finnes ikke i katalogen, så lasteren kunne ikke laste den."
+ },
+ {
+  "id": "a5",
+  "kant_id": "5fb6dc1d-64e2-424d-8e72-9adf435114df",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2022-06-07-972 § 16 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 25 første ledd",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområde 1 og 2 … sendes … Rogaland fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a6",
+  "kant_id": "a68aae91-87a0-435e-9764-51d0df98f226",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2022-06-07-972 § 11 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 12 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 22 og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "Sitatet («for produksjonsområde 6 sendes søknaden til Trøndelag fylkeskommune») er saksgang, men § 12 første ledd sier at «Fylkeskommunen i det produksjonsområdet tillatelsen hører hjemme skal behandle søknaden og gjøre vedtak», og vedtaket kan påklages til Fiskeridirektoratet (§ 22 og § 25). K vedtak med produksjonsområdet som avgrensning er riktig (som a62 i §12.4). Aktørkoblingen: fylkeskommunen er vedtaksorganet.",
+  "aktorkobling": "riktig"
+ },
+ {
+  "id": "a7",
+  "kant_id": "de24ea35-1a78-4a3d-9d95-1677de01ad12",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Typen bør være vedtak, ikke beslutning: avgjørelsen er enkeltvedtak som kan påklages til Fiskeridirektoratet (§ 20 fjerde ledd og § 25), og beslutning er bare for tekst som sier «beslutningsmyndighet» (FORMAT #356). Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)",
+   "type": "vedtak"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-02-04-105 § 13 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 20 fjerde ledd og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområde 3 og 4 … sendes … Vestland fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder, men typen er for vag; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a8",
+  "kant_id": "1c1fc680-b7f6-458d-acb9-3e0d5f6d5b08",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Typen bør være vedtak, ikke beslutning: § 9 første ledd sier «gjøre vedtak», og vedtaket er enkeltvedtak som kan påklages til Fiskeridirektoratet (§ 19 og § 25). Beslutning brukes bare når teksten sier «beslutningsmyndighet» (FORMAT #356). Samme ledd i 2022-forskriften er lastet som vedtak (a6, a9, a23), så KI-laget er inkonsekvent.",
+  "retting": {
+   "type": "vedtak"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-02-04-105 § 8 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 9 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 19 og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«produksjonsområde 1 og 2 sendes søknaden til Rogaland fylkeskommune» lest med § 9 første ledd («skal behandle søknaden og gjøre vedtak») gir kompetanse i familien vedtak hos fylkeskommunen. Aktør, retning og avgrensning holder; beslutning er overbegrepet og for vagt, men ikke feil familie. Aktørkoblingen: fylkeskommunen er vedtaksorganet.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a9",
+  "kant_id": "f566762e-3071-43d0-b8e9-b05965e988e9",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2022-06-07-972 § 11 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 12 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 22 og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "Sitatet («for produksjonsområdene 8 og 9 sendes søknaden til Nordland fylkeskommune») er saksgang, men § 12 første ledd sier at «Fylkeskommunen i det produksjonsområdet tillatelsen hører hjemme skal behandle søknaden og gjøre vedtak», og vedtaket kan påklages til Fiskeridirektoratet (§ 22 og § 25). K vedtak med produksjonsområdet som avgrensning er riktig (som a62 i §12.4). Aktørkoblingen: fylkeskommunen er vedtaksorganet.",
+  "aktorkobling": "riktig"
+ },
+ {
+  "id": "a10",
+  "kant_id": "3a58c117-a8a4-4534-bc82-1caf1f2b239c",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Setningen er passiv («Tilskuddsmidlene skal forvaltes i nært samarbeid med …») og nevner ikke hvem som forvalter. At det er Troms fylkeskommune, er en slutning fra annet punktum og § 12 femte ledd («Oppdragsgiver har ansvaret for forvaltning av ordningen»). Slutningen er godt begrunnet, men skal merkes som fortolkning, ikke stå som tekstfunn. Den anskaffede «forvalter» (§ 14) er en annen aktør og er ikke pliktsubjektet her [slutning].",
+  "retting": {
+   "kunnskapsstatus": "fortolkning"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2023-02-20-222 § 12 første ledd tredje punktum",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2023-02-20-222 § 12 første ledd annet punktum og femte ledd",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«skal forvaltes i nært samarbeid med … fra 1. januar 2024 Finnmark fylkeskommune» er P samarbeid med modalitet skal og riktig tidsavgrensning. Fra-aktøren er utledet, men riktig utledet. Finnmark fylkeskommune er reell motpart, ikke sted.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a11",
+  "kant_id": "a4d636ca-04e1-4ff3-9697-93b73357e564",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "Feil subjekt: «Kristiansand kommune gis samtykke» betyr at kommunen MOTTAR samtykket. Kanten gjør kommunen til den som har samtykkekompetanse. Setningen er passiv, så fra = null; samtykket er gitt ved kgl.res. 20. mai 2016 med hjemmel i barnevernloven 1992 § 2-4 (hjemmelsfeltet i rettskildemetadataene i regelide_test, ikke kontrollert på Lovdata, som ga 404). Til = Kristiansand kommune. Forsøksperioden er trolig utløpt [slutning, ikke kontrollert], og 1992-loven er opphevet.",
+  "retting": {
+   "fra": null,
+   "fra_art": null,
+   "til": "KRISTIANSAND KOMMUNE",
+   "til_art": "virksomhet"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2016-05-20-508 nr. 2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "lov 17. juli 1992 nr. 100 (barnevernloven) § 2-4",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2016-05-20-508 nr. 5 (departementets kompetanse til å forlenge)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Kristiansand kommune gis samtykke til å utvide forsøket …» Kommunen er mottaker av samtykket. Kompetanse forvekslet med posisjonen som mottaker gir motsatt retning: høy. Aktørkoblingen er riktig (kommunen er motpart for det leddet sier), men den står på feil side av kanten.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Kommunen er mottaker av samtykket, ikke den som gir det. Kanten bør avvises i delt base etter skrivingen (docs/37 §13.6)."
+ },
+ {
+  "id": "a12",
+  "kant_id": "dbe663f4-70d1-4f52-9aa1-85034930500d",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Typen bør være vedtak, ikke beslutning: avgjørelsen er enkeltvedtak som kan påklages til Fiskeridirektoratet (§ 20 fjerde ledd og § 25), og beslutning er bare for tekst som sier «beslutningsmyndighet» (FORMAT #356). Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)",
+   "type": "vedtak"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-02-04-105 § 13 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 20 fjerde ledd og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområde 1 og 2 … sendes … Rogaland fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder, men typen er for vag; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a13",
+  "kant_id": "119fdb5c-b44b-4dd1-9fce-568e573b2ac5",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "«overtar Oslo kommune statens rettigheter og forpliktelser» er en rettsovergang ved lov, ikke kompetanse til å beslutte noe. Oslo kommune treffer ingen avgjørelse; loven flytter rettsposisjonene fra 1. januar 2010 (§ 1, § 4). Nærmeste bygde type er R etterfolger (fra = etterfølgeren, til = staten, #330), avgrenset til vegene som er omklassifisert. Den privatrettslige delen (første punktum) er dessuten ikke struktur (FORMAT: grunnlag privatrettslig).",
+  "retting": {
+   "kategori": "R",
+   "type": "etterfolger",
+   "objekt": "statens rettigheter og forpliktelser mv. knyttet til riksveg omklassifisert til kommunal veg i Oslo (fra 1. januar 2010)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "LOV-2009-06-19-109 § 2 første ledd tredje punktum",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "LOV-2009-06-19-109 § 1 og § 2 fjerde ledd (Kongen avgjør uenighet)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "Ingen myndighet i teksten: Oslo kommune er subjekt for en lovbestemt overtakelse. K beslutning gjør en rettsovergang til kompetanse (høy). Oslo kommune er riktig aktør; «kommunal veg i Oslo» i samme setning er stedet, men subjektet er kommunen.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer at K beslutning er feil. Om R etterfølger passer for en lovbestemt overtakelse av bestemte rettigheter og plikter, er et modellspørsmål som ikke avgjøres her. Kanten bør avvises i delt base etter skrivingen (docs/37 §13.6)."
+ },
+ {
+  "id": "a14",
+  "kant_id": "23f08e19-0fac-4818-8442-b2f4e2dd6206",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2022-06-07-972 § 16 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 25 første ledd",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområde 5 … sendes … Møre og Romsdal fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a15",
+  "kant_id": "f6b1ae7d-994e-4b07-ad29-38c55c7b2ff7",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Typen bør være vedtak, ikke beslutning: avgjørelsen er enkeltvedtak som kan påklages til Fiskeridirektoratet (§ 20 fjerde ledd og § 25), og beslutning er bare for tekst som sier «beslutningsmyndighet» (FORMAT #356). Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)",
+   "type": "vedtak"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-02-04-105 § 13 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 20 fjerde ledd og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområde 5 … sendes … Møre og Romsdal fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder, men typen er for vag; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a16",
+  "kant_id": "8fff0288-488a-419f-9e63-36bcae567a21",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2022-06-07-972 § 16 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 25 første ledd",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområdene 8 og 9 … sendes … Nordland fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a17",
+  "kant_id": "734a667f-17b2-4673-bcd9-471b8fc5f762",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Typen bør være vedtak, ikke beslutning: avgjørelsen er enkeltvedtak som kan påklages til Fiskeridirektoratet (§ 20 fjerde ledd og § 25), og beslutning er bare for tekst som sier «beslutningsmyndighet» (FORMAT #356). Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)",
+   "type": "vedtak"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-02-04-105 § 13 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 20 fjerde ledd og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområdene 8 og 9 … sendes … Nordland fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder, men typen er for vag; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a18",
+  "kant_id": "48c1a21c-6af9-4a76-8d21-a6fb9ed27b91",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Typen bør være vedtak, ikke beslutning: § 9 første ledd sier «gjøre vedtak», og vedtaket er enkeltvedtak som kan påklages til Fiskeridirektoratet (§ 19 og § 25). Beslutning brukes bare når teksten sier «beslutningsmyndighet» (FORMAT #356). Samme ledd i 2022-forskriften er lastet som vedtak (a6, a9, a23), så KI-laget er inkonsekvent.",
+  "retting": {
+   "type": "vedtak"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-02-04-105 § 8 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 9 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 19 og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområdene 8 og 9 sendes søknaden til Nordland fylkeskommune» lest med § 9 første ledd («skal behandle søknaden og gjøre vedtak») gir kompetanse i familien vedtak hos fylkeskommunen. Aktør, retning og avgrensning holder; beslutning er overbegrepet og for vagt, men ikke feil familie. Aktørkoblingen: fylkeskommunen er vedtaksorganet.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a19",
+  "kant_id": "cff20a6b-52ee-40d3-a170-37e96b3a98d7",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2022-06-07-972 § 16 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 25 første ledd",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområdene 6 og 7 … sendes … Trøndelag fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a20",
+  "kant_id": "c8ef5fc7-783f-4350-9ffb-fa5b29011442",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2023-02-20-222 § 12 første ledd annet punktum",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2023-02-20-222 § 12 annet, femte og sjette ledd (innholdet i oppdragsgiveransvaret)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Fra 1. januar 2024 har Troms fylkeskommune oppdragsgiveransvaret.» Et ansvar uten myndighet over en navngitt motpart er F forvaltning (FORMAT #368, «forvaltningsansvaret for»); innholdet står i § 12 femte og sjette ledd. Departementets overføring (første punktum) er en egen R-kant, utenfor kortet. Troms fylkeskommune er riktig aktør etter delingen 2024.",
+  "aktorkobling": "riktig"
+ },
+ {
+  "id": "a21",
+  "kant_id": "399aa2f6-0a4d-41d9-85cb-c413a66709f7",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Avgrensningen «Fra 1. januar 2024» gjelder bare Finnmark fylkeskommune i teksten («og fra 1. januar 2024 Finnmark fylkeskommune»); samarbeidet med Nordland fylkeskommune er ikke tidsavgrenset. Fra-aktøren er en slutning fra en passiv setning, som a10, og bør merkes som fortolkning.",
+  "retting": {
+   "avgrensning": null,
+   "kunnskapsstatus": "fortolkning"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2023-02-20-222 § 12 første ledd tredje punktum",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2023-02-20-222 § 12 femte ledd",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«skal forvaltes i nært samarbeid med Nordland fylkeskommune» er P samarbeid (skal) med riktig motpart. Tidsavgrensningen er kopiert fra Finnmark-leddet og er feil, men datoen er passert, så den endrer ikke hva kanten sier i dag (lav). Nordland fylkeskommune er reell motpart.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a22",
+  "kant_id": "dc19f09e-a636-414d-8197-22c52f068357",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Typen bør være vedtak, ikke beslutning: § 9 første ledd sier «gjøre vedtak», og vedtaket er enkeltvedtak som kan påklages til Fiskeridirektoratet (§ 19 og § 25). Beslutning brukes bare når teksten sier «beslutningsmyndighet» (FORMAT #356). Samme ledd i 2022-forskriften er lastet som vedtak (a6, a9, a23), så KI-laget er inkonsekvent.",
+  "retting": {
+   "type": "vedtak"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-02-04-105 § 8 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 9 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 19 og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområdene 6 og 7 sendes søknaden til Trøndelag fylkeskommune» lest med § 9 første ledd («skal behandle søknaden og gjøre vedtak») gir kompetanse i familien vedtak hos fylkeskommunen. Aktør, retning og avgrensning holder; beslutning er overbegrepet og for vagt, men ikke feil familie. Aktørkoblingen: fylkeskommunen er vedtaksorganet.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a23",
+  "kant_id": "b4640b16-960b-4cb3-b303-4bf4df3ea60b",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2022-06-07-972 § 11 fjerde ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 12 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 22 og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "Sitatet («produksjonsområde 1 sendes søknaden til Rogaland fylkeskommune») er saksgang, men § 12 første ledd sier at «Fylkeskommunen i det produksjonsområdet tillatelsen hører hjemme skal behandle søknaden og gjøre vedtak», og vedtaket kan påklages til Fiskeridirektoratet (§ 22 og § 25). K vedtak med produksjonsområdet som avgrensning er riktig (som a62 i §12.4). Aktørkoblingen: fylkeskommunen er vedtaksorganet.",
+  "aktorkobling": "riktig"
+ },
+ {
+  "id": "a24",
+  "kant_id": "32d406f6-571a-4a7b-a0c5-d340f8db98a9",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Typen bør være vedtak, ikke beslutning: avgjørelsen er enkeltvedtak som kan påklages til Fiskeridirektoratet (§ 20 fjerde ledd og § 25), og beslutning er bare for tekst som sier «beslutningsmyndighet» (FORMAT #356). Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)",
+   "type": "vedtak"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": "bygget",
+  "kilder": [
+   {
+    "ref": "FOR-2020-02-04-105 § 13 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2020-02-04-105 § 20 fjerde ledd og § 25",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområdene 6 og 7 … sendes … Trøndelag fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 15 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 13 sjuende ledd («er det fylkeskommunen nevnt i femte ledd som fatter vedtak») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder, men typen er for vag; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a25",
+  "kant_id": "f9a27740-b1a5-4d1d-a631-f8ead8f236c1",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "lav",
+  "innvending": "Objektet «skjema for lokaliteter» er gjenstanden som sendes, ikke saken det treffes vedtak i. Sitatet alene er saksgang; vedtakskompetansen står i § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»), som viser tilbake til fylkeskommunen nevnt i dette leddet. Hjemmel-eId bør derfor også vise til kompetanseleddet (feltet finnes ikke i foreslatt).",
+  "retting": {
+   "objekt": "søknad fra innehaver av tillatelse med lokaliteter som har fått unntak etter produksjonsområdeforskriften § 12 (kapasitetsøkning eller tillatelseskapasitet som unntas fra nedjustering)"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2022-06-07-972 § 16 femte ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd»)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2022-06-07-972 § 25 første ledd",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«for produksjonsområde 3 og 4 … sendes … Vestland fylkeskommune» sier hvilken fylkeskommune som er «fylkeskommunen nevnt i femte ledd»; § 18 første ledd («skal behandle søknader etter dette kapitlet og fatte vedtak») og § 16 sjette ledd («fylkeskommunen nevnt i femte ledd») gjør den til vedtaksorgan. Aktør, kategori og avgrensning (produksjonsområdet) holder; objektet er unøyaktig. Samme lesning som a62 i §12.4 («sendes til» + bestemmelsen som gjør mottakeren til vedtaksmyndighet). Aktørkoblingen: fylkeskommunen er mottaker og avgjørende organ, ikke en stedsangivelse.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer. Lav alvorsgrad; målt som riktig."
+ },
+ {
+  "id": "a26",
+  "kant_id": "2ae709c1-c0d9-4e28-8308-9c26dba8a284",
+  "lag": "ki",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "LOV-2021-06-18-97 § 16-6 annet ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "LOV-2021-06-18-97 § 16-6 første ledd (Oslo kommune ivaretar Bufetats oppgaver)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "riktig",
+  "argument": "«Departementet kan gi forskrift om Oslo kommunes plikter, oppgaver og kompetanse …» er K normgivning, normform forskrift (står i teksten), fra lovens departement (Barne- og familiedepartementet). Oslo kommune er den forskriften regulerer, så motparten er riktig; første ledd forklarer hvorfor (kommunen ivaretar etatens oppgaver).",
+  "aktorkobling": "riktig"
+ },
+ {
+  "id": "a27",
+  "kant_id": "25d89e34-6971-4eec-b323-b83d191fa29b",
+  "lag": "ki",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Motparten står i objektet: rollen som pekes ut («tunnelforvalter») er motparten ved oppnevning (FORMAT #352), og teksten angir den. Etter prosjekteierens avgjørelse 2026-12-17 er en kant uten motpart der teksten angir den, feil (som a27 i §12.4, der motparten sto som genitiv i objektet). Avgrensningen hører i avgrensning, ikke i objektet. Rollen finnes ikke i katalogen.",
+  "retting": {
+   "til": "tunnelforvalter",
+   "til_art": "rolle",
+   "objekt": null,
+   "avgrensning": "tunneler på kommunal veg i Oslo"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "FOR-2014-12-10-1566 § 5 første ledd annet punktum",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2014-12-10-1566 § 5 annet og tredje ledd (tunnelforvalterens oppgaver)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "maling": "feil",
+  "argument": "«Oslo kommune peker ut tunnelforvalter for tunneler på kommunal veg i Oslo.» K oppnevning med undertype utpeking er riktig, men motparten mangler i til (middels). Oslo kommune er den som peker ut.",
+  "aktorkobling": "riktig",
+  "svar": "aksepter",
+  "motargument": "Aksepterer, samme grunn som a4 (tunnelforvalter er ikke i katalogen)."
+ }
+]

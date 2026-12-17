@@ -759,6 +759,55 @@
       "merknad": "Ingen egen nøkkel: kantene har oppdagelseskilde monster:<id>, og hvert mønster har sin egen måling her. Hele kanten: 24 av 30. Aktørkoblingen er riktig på alle 30. Tre av fem feil er manglende motpart (a5, a23, a27); modellereren mener de er ufullstendige, juristen fastholder feil (uenighet til prosjekteier, docs/37 §12). Slik Johann avgjør: med de tre som riktige blir det 27 av 30."
     },
     {
+      "id": "ki-sveip-kommuner-med-navn",
+      "navn": "KI-sveipet for kommuner nevnt med egennavn: KI-forslag til strukturkanter (DeepSeek-V4-Flash, lagrede utdata) (docs/37 §13)",
+      "art": "ki",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "ki:deepseek-ai/DeepSeek-V4-Flash:kommuner-med-navn"
+        }
+      ],
+      "maling": {
+        "riktige": 20,
+        "n": 23,
+        "presisjon": 0.87,
+        "wilson95": [
+          0.68,
+          0.95
+        ],
+        "dato": "2026-12-17",
+        "kilde": "data/fasit/strukturmodell/ki-sveip-kommuner/runde1/sammendrag.md",
+        "utvalg": "Hele populasjonen (utvalg_jurist.py, seed ki-sveip-kommuner-2026-12-17): alle 23 KI-kanter sveipet skrev i regelide_test 2026-12-17.",
+        "sak": "KI-sveipet for kommuner nevnt med egennavn",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Hele kanten: 20 av 23. Aktørkoblingen er riktig på alle 23. 16 av de 23 kommer fra fire ledd i to nesten like akvakulturforskrifter, så intervallet er for smalt; uten dem 4 av 7. Feilene: a11 (kommunen får samtykket, gir det ikke), a13 (rettsovergang ved lov lest som K beslutning) og a27 (motparten mangler)."
+    },
+    {
+      "id": "ki-sveip-kommuner-med-navn-monsterlag",
+      "navn": "KI-sveipet for kommuner nevnt med egennavn: mønsterlaget (monster:<id>) på leddene der kommunen er nevnt (docs/37 §13)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 2,
+        "n": 4,
+        "presisjon": 0.5,
+        "wilson95": [
+          0.15,
+          0.85
+        ],
+        "dato": "2026-12-17",
+        "kilde": "data/fasit/strukturmodell/ki-sveip-kommuner/runde1/sammendrag.md",
+        "utvalg": "Hele populasjonen (utvalg_jurist.py, seed ki-sveip-kommuner-2026-12-17): alle 4 mønsterkanter sveipet skrev i regelide_test 2026-12-17.",
+        "sak": "KI-sveipet for kommuner nevnt med egennavn",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ingen egen nøkkel: kantene har oppdagelseskilde monster:<id>, og hvert mønster har sin egen måling. Hele kanten: 2 av 4 (n er lite). Aktørkoblingen er riktig på alle 4. Feilene: a3 (motparten kuttet til områdenavnet) og a4 (motparten mangler)."
+    },
+    {
       "id": "ki-sveip-prioriterte-lover",
       "navn": "KI-sveipet på de prioriterte lovene: KI-forslag til strukturkanter (DeepSeek-V4-Flash, lagrede utdata) (docs/37 §10)",
       "art": "ki",

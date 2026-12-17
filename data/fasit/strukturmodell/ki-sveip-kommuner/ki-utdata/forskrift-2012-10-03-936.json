@@ -1,0 +1,27 @@
+{
+  "rettskilde": "Forskrift om beskyttelse av Lofotlam som geografisk betegnelse",
+  "eli": "https://lovdata.no/eli/forskrift/2012/10/03/936/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/10/03/936/nor/§3/ledd-4",
+      "sitat": "Det geografiske området for produksjon av Lofotlam er avgrenset til kommunene Røst, Værøy, Moskenes, Flakstad, Vestvågøy og Vågan, Hadsel kommune beliggende på Austvågøy, Hadsel kommune beliggende på Hinnøya avgrenset mot øst av kommunegrensen til Lødingen kommune og i nord i linje fra Høgtinden mot Svartskarvika i Ingelsfjorden, samt øyene i Raftsundet og Ingelsfjorden.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": null,
+      "til": null,
+      "objekt": "det geografiske området for produksjon av Lofotlam",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Områdeavgrensning for produksjonsområdet; aktøren er et sammensatt område, ikke en enkelt myndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

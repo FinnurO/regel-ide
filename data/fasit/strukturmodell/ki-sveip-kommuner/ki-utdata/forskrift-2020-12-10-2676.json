@@ -1,0 +1,27 @@
+{
+  "rettskilde": "Forskrift om tilskudd til spesielle rettshjelptiltak",
+  "eli": "https://lovdata.no/eli/forskrift/2020/12/10/2676/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/10/2676/nor/§2/ledd-4",
+      "sitat": "Oslo kommune Fri rettshjelp, Pro Sentret og krisesentre i kommunal regi kan få tilskudd.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Bestemmelsen sier at disse aktørene kan motta tilskudd, noe som er en beslutningskompetanse for mottakerne, men ikke klart hvem som gir tilskuddet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til endring i forskrift 1. september 2023 nr. 1388 om tilskudd til nitrogenfjerning ved avløpsrenseanlegg",
+  "eli": "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor/ledd-3",
+      "sitat": "Klima- og miljødepartementet delegerer med dette myndighet til å fastsette endring i vedlegg I til forskrift om tilskudd til nitrogenfjerning ved avløpsrenseanlegg til Miljødirektoratet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å fastsette endring i vedlegg I til forskrift om tilskudd til nitrogenfjerning ved avløpsrenseanlegg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet til å fastsette endring i vedlegg I til forskriften. Bakgrunnen nevner Stange kommune som ikke er kommet med i vedlegg I.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

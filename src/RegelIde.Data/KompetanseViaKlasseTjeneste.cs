@@ -10,6 +10,10 @@ public sealed record KompetanseViaKlasseTreff(
     StrukturkantVisning Kant, string Retning, IReadOnlyList<KantnodeVisning> Via, string Kunnskapsstatus, IReadOnlyList<Guid> Premisser,
     Guid? SvakestePremissId, string? SvakestePremissStatus, bool Forslag);
 
+/// <summary>[Ny, oppdraget 2026-12-17] Veien fra en aktør til én klasse eller rolle: nodene i rekkefølge (den siste er <see cref="NodeId"/>) og
+/// premissene (medlemskap, rolleinnehav eller territoriekanten for et utledet medlemskap).</summary>
+public sealed record Klassevei(Guid NodeId, IReadOnlyList<Guid> Noder, IReadOnlyList<Guid> Premisser);
+
 /// <summary>[Ny, issue #418] Svaret på «hvilken kompetanse har aktøren via klasser og roller?». <see cref="Premisser"/> er alle kantene svarene
 /// bygger på, én gang hver. <see cref="Hull"/> sier hva som ikke er avgjort (klasser uten registrert eller utledet medlemskap).</summary>
 public sealed record KompetanseViaKlasse(
@@ -51,60 +55,9 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
         var aktor = new KantnodeVisning("virksomhet", v.Id, visningsnavn.GetValueOrDefault(v.Id) ?? v.Navn, v.Aktortype);
 
         // M- og I-kantene (medlemskap og rolleinnehav). Små tabeller; veiene går på tvers av dem.
-        var mi = await kanttjeneste.FiltrerGjeldendeAsync(await db.Strukturkanter
-            .Where(k => (k.Kategori == Strukturkanter.Medlemskap || k.Kategori == Strukturkanter.Rolleinnehav) && k.TilBegrepId != null)
-            .ToListAsync(ct), ct);
+        var mi = await MiKanterAsync(ct);
         var kantPerId = mi.ToDictionary(k => k.Id);
-
-        int Rang(IReadOnlyList<Guid> vei) => vei.Count == 0 ? 0 : vei.Max(id => SvakestePremiss.Rang(kantPerId[id].Kunnskapsstatus));
-        int Forslag(IReadOnlyList<Guid> vei) => vei.Count(id => kantPerId[id].Status != Strukturkanter.Godkjent);
-        bool Bedre(IReadOnlyList<Guid> ny, IReadOnlyList<Guid>? gammel) => gammel is null
-            || Rang(ny) < Rang(gammel)
-            || (Rang(ny) == Rang(gammel) && Forslag(ny) < Forslag(gammel))
-            || (Rang(ny) == Rang(gammel) && Forslag(ny) == Forslag(gammel) && ny.Count < gammel.Count);
-
-        // Veien til hver klasse/rolle (og til territoriet, som bare er et mellomledd: et område kan være medlem av en klasse, #164).
-        var vei = new Dictionary<Guid, (List<Guid> Premisser, List<Guid> Noder)>();
-        var ko = new Queue<Guid>();
-        void Besok(Guid node, List<Guid> premisser, List<Guid> noder)
-        {
-            if (premisser.Count > 12 || !Bedre(premisser, vei.TryGetValue(node, out var g) ? g.Premisser : null)) return;
-            vei[node] = (premisser, noder);
-            ko.Enqueue(node);
-        }
-
-        // (1) Utledet medlemskap (klassen «kommune», #384): territoriekanten er premisset. Territoriet selv er et mellomledd.
-        var territorier = new HashSet<Guid>();
-        foreach (var klasseId in (await klassemedlemskap.KlasserMedRegelAsync(ct)).Keys)
-        {
-            var m = (await klassemedlemskap.UtledAsync(klasseId, v.Id, ct))?.Medlemmer.FirstOrDefault();
-            if (m is null) continue;
-            if (!kantPerId.ContainsKey(m.PremissKantId))
-            {
-                var premiss = await db.Strukturkanter.FirstOrDefaultAsync(k => k.Id == m.PremissKantId, ct);
-                if (premiss is null) continue;
-                kantPerId[premiss.Id] = premiss;
-            }
-            Besok(klasseId, [m.PremissKantId], [klasseId]);
-            // [ENDRET, issue #442] Et departement er medlem uten territorium (premisset er R oppretter eller en M-kant).
-            if (m.OmradeId is not { } omrade) continue;
-            territorier.Add(omrade);
-            Besok(omrade, [m.PremissKantId], []);
-        }
-        // (2) Registrerte M- og I-kanter fra aktøren.
-        foreach (var k in mi.Where(k => k.FraVirksomhetId == v.Id)) Besok(k.TilBegrepId!.Value, [k.Id], [k.TilBegrepId!.Value]);
-        // (3) Videre fra en klasse/et område: klasse i klasse (M) og rolle klassen har (I).
-        var steg = 0;
-        while (ko.Count > 0 && steg++ < 10_000)
-        {
-            var node = ko.Dequeue();
-            var (premisser, veinoder) = vei[node];
-            foreach (var k in mi.Where(k => k.FraBegrepId == node && k.TilBegrepId != node))
-            {
-                Besok(k.TilBegrepId!.Value, [.. premisser, k.Id], [.. veinoder, k.TilBegrepId!.Value]);
-            }
-        }
-        foreach (var t in territorier.Where(t => vei.TryGetValue(t, out var x) && x.Noder.Count == 0)) vei.Remove(t);
+        var vei = await VeierAsync(v.Id, mi, kantPerId, ct);
 
         var noderIder = vei.Keys.ToList();
         var noder = await db.Begreper.Where(b => noderIder.Contains(b.Id))
@@ -126,7 +79,7 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
                 if (node is not { } n || !vei.TryGetValue(n, out var x)) continue;
                 List<Guid> premisser = [.. x.Premisser, k.Id];
                 var nokkel = (k.Id, retning);
-                if (beste.TryGetValue(nokkel, out var g) && !Bedre(premisser, g.Premisser)) continue;
+                if (beste.TryGetValue(nokkel, out var g) && !Bedre(premisser, g.Premisser, kantPerId)) continue;
                 beste[nokkel] = (k, retning, premisser, x.Noder);
             }
         }
@@ -158,5 +111,94 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
         var premissIder = treff.SelectMany(t => t.Premisser).Distinct().ToList();
         var premissVisninger = await kanttjeneste.ByggVisningerAsync(premissIder.Select(id => kantPerId[id]).ToList(), perspektiv: null, ct);
         return new KompetanseViaKlasse(aktor, treff, premissVisninger, hull);
+    }
+
+    /// <summary>Er den nye veien bedre: sterkere svakeste premiss, så færrest forslag, så kortest.</summary>
+    private static bool Bedre(IReadOnlyList<Guid> ny, IReadOnlyList<Guid>? gammel, IReadOnlyDictionary<Guid, StrukturkantEntitet> kantPerId)
+    {
+        int Rang(IReadOnlyList<Guid> vei) => vei.Count == 0 ? 0 : vei.Max(id => SvakestePremiss.Rang(kantPerId[id].Kunnskapsstatus));
+        int Forslag(IReadOnlyList<Guid> vei) => vei.Count(id => kantPerId[id].Status != Strukturkanter.Godkjent);
+        return gammel is null
+            || Rang(ny) < Rang(gammel)
+            || (Rang(ny) == Rang(gammel) && Forslag(ny) < Forslag(gammel))
+            || (Rang(ny) == Rang(gammel) && Forslag(ny) == Forslag(gammel) && ny.Count < gammel.Count);
+    }
+
+    /// <summary>M- og I-kantene som gjelder (medlemskap og rolleinnehav til et begrep).</summary>
+    private async Task<List<StrukturkantEntitet>> MiKanterAsync(CancellationToken ct) => await kanttjeneste.FiltrerGjeldendeAsync(await db.Strukturkanter
+        .Where(k => (k.Kategori == Strukturkanter.Medlemskap || k.Kategori == Strukturkanter.Rolleinnehav) && k.TilBegrepId != null)
+        .ToListAsync(ct), ct);
+
+    /// <summary>
+    /// Veien fra aktøren til hver klasse og rolle den er medlem av eller har: premissene (kant-id-er) og nodene i rekkefølge. Utledet medlemskap
+    /// (#384, #442), registrerte M- og I-kanter, og videre klasse i klasse og rolle klassen har. Territoriet er bare et mellomledd og er ikke med.
+    /// Premisskanter som ikke er M eller I, legges i <paramref name="kantPerId"/>.
+    /// </summary>
+    private async Task<Dictionary<Guid, (List<Guid> Premisser, List<Guid> Noder)>> VeierAsync(Guid virksomhetId, List<StrukturkantEntitet> mi,
+        Dictionary<Guid, StrukturkantEntitet> kantPerId, CancellationToken ct)
+    {
+        // Veien til hver klasse/rolle (og til territoriet, som bare er et mellomledd: et område kan være medlem av en klasse, #164).
+        var vei = new Dictionary<Guid, (List<Guid> Premisser, List<Guid> Noder)>();
+        var ko = new Queue<Guid>();
+        void Besok(Guid node, List<Guid> premisser, List<Guid> noder)
+        {
+            if (premisser.Count > 12 || !Bedre(premisser, vei.TryGetValue(node, out var g) ? g.Premisser : null, kantPerId)) return;
+            vei[node] = (premisser, noder);
+            ko.Enqueue(node);
+        }
+
+        // (1) Utledet medlemskap (klassen «kommune», #384): territoriekanten er premisset. Territoriet selv er et mellomledd.
+        var territorier = new HashSet<Guid>();
+        foreach (var klasseId in (await klassemedlemskap.KlasserMedRegelAsync(ct)).Keys)
+        {
+            var m = (await klassemedlemskap.UtledAsync(klasseId, virksomhetId, ct))?.Medlemmer.FirstOrDefault();
+            if (m is null) continue;
+            if (!kantPerId.ContainsKey(m.PremissKantId))
+            {
+                var premiss = await db.Strukturkanter.FirstOrDefaultAsync(k => k.Id == m.PremissKantId, ct);
+                if (premiss is null) continue;
+                kantPerId[premiss.Id] = premiss;
+            }
+            Besok(klasseId, [m.PremissKantId], [klasseId]);
+            // [ENDRET, issue #442] Et departement er medlem uten territorium (premisset er R oppretter eller en M-kant).
+            if (m.OmradeId is not { } omrade) continue;
+            territorier.Add(omrade);
+            Besok(omrade, [m.PremissKantId], []);
+        }
+        // (2) Registrerte M- og I-kanter fra aktøren.
+        foreach (var k in mi.Where(k => k.FraVirksomhetId == virksomhetId)) Besok(k.TilBegrepId!.Value, [k.Id], [k.TilBegrepId!.Value]);
+        // (3) Videre fra en klasse/et område: klasse i klasse (M) og rolle klassen har (I).
+        var steg = 0;
+        while (ko.Count > 0 && steg++ < 10_000)
+        {
+            var node = ko.Dequeue();
+            var (premisser, veinoder) = vei[node];
+            foreach (var k in mi.Where(k => k.FraBegrepId == node && k.TilBegrepId != node))
+            {
+                Besok(k.TilBegrepId!.Value, [.. premisser, k.Id], [.. veinoder, k.TilBegrepId!.Value]);
+            }
+        }
+        foreach (var t in territorier.Where(t => vei.TryGetValue(t, out var x) && x.Noder.Count == 0)) vei.Remove(t);
+        return vei;
+    }
+
+    /// <summary>
+    /// [Ny, oppdraget 2026-12-17 «komplett aktørliste»] Veiene til klassene og rollene for mange aktører i ett kall (eksporten av aktørlista, docs/37
+    /// §13). Samme regel som <see cref="ForVirksomhetAsync"/>; utregningen av klassene med medlemskapsregel gjøres én gang. <c>Premisser</c> har
+    /// kantene veiene bygger på, én gang hver.
+    /// </summary>
+    public async Task<(Dictionary<Guid, List<Klassevei>> Veier, Dictionary<Guid, StrukturkantEntitet> Premisser)> KlasseveierAsync(
+        IReadOnlyCollection<Guid> virksomheter, CancellationToken ct = default)
+    {
+        var mi = await MiKanterAsync(ct);
+        var kantPerId = mi.ToDictionary(k => k.Id);
+        var ut = new Dictionary<Guid, List<Klassevei>>();
+        foreach (var id in virksomheter)
+        {
+            var vei = await VeierAsync(id, mi, kantPerId, ct);
+            ut[id] = vei.Select(x => new Klassevei(x.Key, x.Value.Noder, x.Value.Premisser)).ToList();
+        }
+        var brukte = ut.Values.SelectMany(l => l.SelectMany(v => v.Premisser)).ToHashSet();
+        return (ut, kantPerId.Where(k => brukte.Contains(k.Key)).ToDictionary(k => k.Key, k => k.Value));
     }
 }

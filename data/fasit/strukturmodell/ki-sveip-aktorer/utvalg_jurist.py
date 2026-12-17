@@ -3,14 +3,17 @@
 Trekker et tilfeldig utvalg av de nye kantene fra skrivingen i kopien, per lag (mønster og KI), med fast seed, og lager kortene i samme form
 som ki-sveip-prioriterte/runde1/inndata.json. Kantene leses fra rapporten (medKanter=true), og feltene og leddet fra basen.
 
-Bruk: python -X utf8 utvalg_jurist.py <rapport.json> <base> <ut.json> [n_monster] [n_ki]
+Bruk: python -X utf8 utvalg_jurist.py <rapport.json> <base> <ut.json> [n_monster] [n_ki] [seed]
+
+[Ny, 2026-12-17] Seed som sjette argument, så samme skript lager utvalget for kommunene som er nevnt med navn (docs/37 §13,
+seed ki-sveip-kommuner-2026-12-17). Uten er seeden den fra §12.
 """
 import csv, hashlib, io, json, subprocess, sys
 
 rapport, base, ut = sys.argv[1], sys.argv[2], sys.argv[3]
 n_monster = int(sys.argv[4]) if len(sys.argv) > 4 else 35
 n_ki = int(sys.argv[5]) if len(sys.argv) > 5 else 35
-SEED = "ki-sveip-aktorer-2026-12-16"
+SEED = sys.argv[6] if len(sys.argv) > 6 else "ki-sveip-aktorer-2026-12-16"
 
 d = json.load(open(rapport, encoding="utf-8"))
 kanter = d["kanter"]

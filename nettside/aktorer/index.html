@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aktører og lovkoblinger — DigRett showcase</title>
+<meta name="description" content="Alle aktørene i DigRett med lovkoblingene: hva hver aktør er ansvarlig for etter lov og forskrift, egne og arvet gjennom en klasse som kommune.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/aktorer/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../">Forside</a>
+      <a href="../rettskilder/">Rettskilder</a>
+      <a href="../virksomheter/">Virksomheter</a>
+      <a href="../aktorer/" aria-current="page">Aktører</a>
+      <a href="../grupper/">Grupper</a>
+      <a href="../koblinger/">Koblinger</a>
+      <a href="../kjeden/">Kjeden</a>
+      <a href="../strukturmodell/">Strukturmodellen</a>
+      <a href="../funn/">Funn til vurdering</a>
+      <a href="../profil/">Profilforslag</a>
+      <a href="../pilot-barnehageloven/">Pilot</a>
+      <a href="../begreper/">Begreper</a>
+      <a href="../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap page-head">
+    <span class="eyebrow">Aktører og lovkoblinger</span>
+    <h1>Hva er hver aktør ansvarlig for?</h1>
+    <p class="lead">Alle aktørene i katalogen, med alle bestemmelsene i lov og forskrift som gir dem kompetanse, plikter, oppgaver eller relasjoner. En kommune får det meste gjennom klassen «kommune»: det loven sier om «kommunen», gjelder hver kommune. Det som står om akkurat Oslo kommune eller Troms fylkeskommune, står i tillegg, med navnet.</p>
+  </div>
+
+  <!-- [Ny, oppdraget 2026-12-17 «komplett aktørliste med alle lovkoblinger», docs/37 §13] Data: nettside/data/aktorer/ (eksporter-data.ps1 steg 9,
+       GET /api/aktorer/lovkoblinger). Lista leser register.json; en aktør leser sin egen fil og klassefilene den arver fra. Merket per kobling har
+       samme regel og ord som virksomheter/ og kjeden/ (leddMerkeVisning i appen, docs/09 §62). Bryteren mellom KI-sporet og «Kvalitetssikret»
+       står i adressen (?spor=kvalitetssikret), som i kjeden. -->
+  <div class="wrap">
+    <p class="fine" id="eksportert">Laster eksporten …</p>
+  </div>
+
+  <div class="wrap">
+    <div class="purpose-box">
+      <span class="purpose-box__label">Spørsmålene denne siden svarer på</span>
+      <div class="purpose-box__pills"><span class="pill" data-tone="accent">S1 — Hvem forvalter?</span><span class="pill" data-tone="accent">S2 — Hvilke plikter og oppgaver har aktøren?</span><span class="pill" data-tone="accent">S6 — Hva gjelder for denne aktøren?</span></div>
+      <p>En <strong>egen kobling</strong> er et utsagn der aktøren selv er nevnt som den som har kompetansen, plikten eller oppgaven, eller som motpart. En kobling <strong>via klassen</strong> står på klassen (for eksempel «kommune» eller «statsforvalter») og gjelder hvert medlem. Medlemskapet har sitt eget grunnlag, som vises over tabellen. Forvaltningsdatabasen brukes til å avgjøre organiseringen, men er aldri hjemmel: hver kobling her har en bestemmelse i lov eller forskrift.</p>
+    </div>
+  </div>
+
+  <div id="spor-omrade">
+  <div class="wrap spor-banner" id="spor-banner" hidden data-spor="ki" role="status" aria-live="polite">
+    <div class="spor-banner__tekst">
+      <strong id="spor-tittel">KI-sporet: maskinelt laget, ikke kvalitetssikret</strong>
+      <span id="spor-tekst" class="meta"></span>
+    </div>
+    <div class="spor-banner__bryter" role="group" aria-label="Velg spor">
+      <button type="button" class="ds-button" data-size="sm" data-color="neutral" data-variant="primary" data-spor="ki" aria-pressed="true">KI-sporet</button>
+      <button type="button" class="ds-button" data-size="sm" data-color="neutral" data-variant="secondary" data-spor="kvalitetssikret" aria-pressed="false">Kvalitetssikret</button>
+    </div>
+  </div>
+  <style>
+    .spor-banner{ position: sticky; z-index: 30; display:flex; gap: var(--ds-size-4); align-items:center; justify-content:space-between; flex-wrap:wrap;
+      padding: var(--ds-size-3) var(--ds-size-4); margin-block: var(--ds-size-4); border-radius: var(--ds-border-radius-md); }
+    .spor-banner[data-spor="ki"]{ background: var(--ds-color-warning-surface-tinted); border:1px solid var(--ds-color-warning-border-default); }
+    .spor-banner[data-spor="kvalitetssikret"]{ background: var(--ds-color-accent-surface-tinted); border:1px solid var(--ds-color-accent-border-subtle); }
+    .spor-banner__tekst{ display:flex; flex-direction:column; gap: var(--ds-size-1); min-width: 16rem; flex:1; }
+    .spor-banner__bryter{ display:flex; gap: var(--ds-size-2); }
+    .eksempler{ display:flex; flex-wrap:wrap; gap: var(--ds-size-2); margin: var(--ds-size-3) 0 var(--ds-size-5); }
+    .kobling-tabell th.gruppe{ background: var(--ds-color-surface-tinted); font-weight:600; }
+    .kobling-tabell td.utsagn{ min-width: 18rem; }
+    .kobling-tabell .sitat{ display:block; margin-top: var(--ds-size-1); font-size: var(--ds-body-xs-font-size); color: var(--ds-color-text-subtle); font-style: italic; }
+    .klasseblokk{ margin-top: var(--ds-size-8); }
+    .klasseblokk h3, .egne h3{ margin: 0 0 var(--ds-size-2); }
+    .aktor-topp .pill{ margin-right: var(--ds-size-1); }
+  </style>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hele lista</span>
+        <h2>Aktørene og hvor mange lovkoblinger de har</h2>
+        <p>Klikk på en aktør for å se koblingene. «Egne» er utsagnene der aktøren er nevnt selv; «via klasse» er det aktøren arver som medlem av en klasse eller som innehaver av en rolle. Samme bestemmelse telles én gang per aktør.</p>
+      </div>
+      <div class="stat-row" id="stat-row">
+        <div class="stat-tile is-loading" data-stat="total"><span class="n">–</span><span class="l">aktører i lista</span></div>
+        <div class="stat-tile is-loading" data-stat="medkobling"><span class="n">–</span><span class="l">med minst én lovkobling</span></div>
+        <div class="stat-tile is-loading" data-stat="egne"><span class="n">–</span><span class="l">egne koblinger i alt</span></div>
+        <div class="stat-tile is-loading" data-stat="klasser"><span class="n">–</span><span class="l">klasser og roller som gir arvede koblinger</span></div>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" class="filter-input" id="q" placeholder="Søk på navn eller organisasjonsnummer …" aria-label="Søk i aktørene">
+        <select class="filter-select" id="f-niva" aria-label="Filtrer på forvaltningsnivå"><option value="">Alle forvaltningsnivå</option></select>
+        <select class="filter-select" id="f-kobling" aria-label="Filtrer på koblinger">
+          <option value="">Alle aktører</option>
+          <option value="egne">Med egne koblinger</option>
+          <option value="klasse">Med koblinger via klasse</option>
+          <option value="ingen">Uten lovkoblinger</option>
+        </select>
+        <span class="filter-count" id="result-count"></span>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table data-table" id="aktor-table">
+          <thead>
+            <tr>
+              <th scope="col" data-sort-key="navn" aria-sort="ascending">Aktør</th>
+              <th scope="col" data-sort-key="forvaltningsniva">Forvaltningsnivå</th>
+              <th scope="col" data-sort-key="egneSort">Egne</th>
+              <th scope="col" data-sort-key="viaSort">Via klasse</th>
+              <th scope="col" data-sort-key="rettskilder">Rettskilder</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody id="aktor-tbody"><tr><td colspan="6" class="loading-note">Laster aktørene …</td></tr></tbody>
+        </table>
+      </div>
+      <p class="filter-count" id="truncation-note" style="margin-top:var(--ds-size-3);"></p>
+    </div>
+  </section>
+
+  <section class="section" id="aktor" style="border-bottom:none;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Én aktør</span>
+        <h2 id="aktor-navn">Velg en aktør</h2>
+        <p>Eksempler: en kommune med koblinger både via klassen og med navnet, en fylkeskommune, en kommune i forvaltningsområdet for samisk språk, en statsforvalter og et tilsyn.</p>
+        <div class="eksempler" id="eksempler"></div>
+      </div>
+      <div id="aktor-detalj" class="loading-note">Laster …</div>
+    </div>
+  </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../">Forside</a></li>
+        <li><a href="../rettskilder/">Rettskilder</a></li>
+        <li><a href="../virksomheter/">Virksomheter</a></li>
+        <li><a href="../grupper/">Grupper</a></li>
+        <li><a href="../koblinger/">Koblinger</a></li>
+        <li><a href="../kjeden/">Kjeden</a></li>
+        <li><a href="../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../funn/">Funn til vurdering</a></li>
+        <li><a href="../profil/">Profilforslag</a></li>
+        <li><a href="../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../begreper/">Begreper</a></li>
+        <li><a href="../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/nettside/data/README.md" target="_blank" rel="noopener">Datakontrakt</a></li>
+      </ul>
+    </div>
+    <p class="fine">Data eksportert fra en kjørende lokal instans på et gitt tidspunkt — ikke sanntid.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/feedback.js"></script>
+<script>
+(function () {
+  var S = DigRettSite;
+  var MAX_ROWS = 400;
+  // Eksemplene velges med organisasjonsnummer (stabilt i alle miljøer), ikke med database-id.
+  var EKSEMPLER = [
+    ['958935420', 'Oslo kommune'], ['963376030', 'Karasjok kommune'], ['930068128', 'Troms fylkeskommune'],
+    ['974761319', 'Statsforvalteren i Østfold, Buskerud, Oslo og Akershus'], ['840747972', 'Finanstilsynet']
+  ];
+  var KATEGORI = { K: 'Kompetanse', P: 'Plikt', F: 'Oppgave', R: 'Relasjon', M: 'Medlemskap', O: 'Områdesammensetning', A: 'Ansvarsområde',
+    G: 'Organtilhørighet', I: 'Rolleinnehav', T: 'Klassenivå' };
+  var KUNNSKAP = { tekstfunn: 'Tekstfunn', normalisering: 'Normalisering', fortolkning: 'Fortolkning', avledet: 'Avledet',
+    eksternt_dokumentert: 'Eksternt dokumentert', uavklart: 'Uavklart', omstridt: 'Omstridt', foreldet: 'Foreldet' };
+  var ORDENSTALL = ['', 'første', 'andre', 'tredje', 'fjerde', 'femte', 'sjette', 'sjuende', 'åttende', 'niende', 'tiende'];
+  var BANNER = {
+    ki: ['KI-sporet: maskinelt laget, ikke kvalitetssikret',
+      'Du ser også forslag som ingen har godkjent. Hver kobling viser regelen som laget den og den målte presisjonen, eller «ikke målt». ' +
+      'Målingene er gjort av KI (en KI-jurist eller mot en KI-laget fasit), ikke av jurister.'],
+    kvalitetssikret: ['Kvalitetssikret: bare det et menneske har godkjent eller vurdert faglig',
+      'Maskinelle forslag og KI-laget fasit er tatt ut, også arv gjennom en klasse der medlemskapet bare er foreslått. Slå over til KI-sporet for å se forslagene.']
+  };
+  var MALT_AV = { 'ki-jurist': 'målt av KI-jurist', 'ki-fasit': 'målt mot KI-fasit' };
+
+  var reg = null, regler = {}, allRows = [], perOrgnr = {}, klasseCache = {}, valgt = null;
+  var spor = new URLSearchParams(location.search).get('spor') === 'kvalitetssikret' ? 'kvalitetssikret' : 'ki';
+
+  function pill(tekst, tone, title) {
+    return '<span class="pill" data-tone="' + tone + '"' + (title ? ' title="' + S.esc(title) + '"' : '') + '>' + S.esc(tekst) + '</span>';
+  }
+  function tall(x) { return x.toFixed(2).replace('.', ','); }
+  function presisjon(m) {
+    return tall(m.presisjon) + (m.wilsonLav != null && m.wilsonHoy != null ? ' (' + tall(m.wilsonLav) + '–' + tall(m.wilsonHoy) + ')' : '') +
+      ', n=' + m.n + ', ' + (MALT_AV[m.maltAv] || 'målt') + ' ' + m.dato;
+  }
+  // Merket for én kobling: samme regel og ord som merke() i kjeden/index.html (leddMerkeVisning i appen, docs/09 §62). Regelen slås opp i
+  // register.json (regler), og tallet kommer bare derfra, aldri fra et anslag.
+  function merke(m) {
+    if (!m) return '';
+    var st = { godkjent: 'Godkjent', manuelt_foreslatt: 'Manuelt forslag', maskinelt_foreslatt: 'KI-forslag', avvist: 'Avvist',
+      faglig_vurdert: m.kilde && m.kilde.indexOf('fasit:') === 0 ? 'Fra fasiten, faglig vurdert, ikke uavhengig kontrollert' : 'Faglig vurdert' }[m.godkjenning] || 'Ikke vurdert';
+    var kilde = m.kilde ? 'Kilde: ' + m.kilde + '.' : 'Kilden er ikke registrert.';
+    if (m.godkjenning === 'godkjent') return pill(st, 'neutral', 'Godkjent av et menneske. ' + kilde);
+    if (!m.maskinelt) return pill(st, 'accent', 'Registrert av et menneske, ikke godkjent ennå. ' + kilde);
+    var r = m.regelId ? regler[m.regelId] : null, ma = r && r.maling;
+    var title = [r ? 'Regel: ' + r.navn + ' (' + r.id + ').' : 'Regelen har ingen post i presisjonsregisteret.',
+      ma ? 'Målt: ' + ma.riktige + ' av ' + ma.n + ' riktige, ' + presisjon(ma) + ' (Wilson 95 %). Ingen menneskelig jurist har målt. Utvalg: ' + (ma.utvalg || 'ikke oppgitt') + '. Kilde: ' + ma.kilde + (ma.sak ? ', ' + ma.sak : '') + '.'
+        : 'Presisjonen er ikke målt. Det står ikke et anslag i stedet.', (r && r.merknad) || '', kilde].filter(Boolean).join('\n');
+    return pill(st + ', ' + (ma ? presisjon(ma) : 'ikke målt'), ma ? 'accent' : 'warning', title);
+  }
+  // Aktørmerket vises bare for en aktør som ikke er kvalitetssikret (docs/09 §62: 600 «Godkjent» ville vært støy).
+  function aktorMerke(m) { return m && !m.kvalitetssikret ? merke(m) : ''; }
+  function etikett(eid) {
+    var m = /\/§([^/]+)(?:\/ledd-(\d+))?(?:\/punkt-(\d+))?/.exec(eid);
+    if (!m) { var l = /\/ledd-(\d+)$/.exec(eid); return l ? (ORDENSTALL[+l[1]] ? ORDENSTALL[+l[1]] + ' ledd' : 'ledd ' + l[1]) : ''; }
+    var p = '§ ' + m[1].replace(/^(\d+(?:-\d+)?)([a-z])$/, '$1 $2');
+    var ledd = m[2] ? ' ' + (ORDENSTALL[+m[2]] ? ORDENSTALL[+m[2]] + ' ledd' : 'ledd ' + m[2]) : '';
+    return p + ledd + (m[3] ? ' nr. ' + m[3] : '');
+  }
+  function iSporet(m) { return spor === 'ki' || (m && m.kvalitetssikret); }
+  function fmt(n) { return (n || 0).toLocaleString('nb-NO'); }
+
+  // ------------------------------------------------------------------ Lista
+  function radEgne(v) { return spor === 'ki' ? v.egne : v.egneKvalitetssikret; }
+  function radVia(v) { return spor === 'ki' ? v.viaKlasse : v.viaKlasseKvalitetssikret; }
+  function renderRows(rows) {
+    var tbody = document.getElementById('aktor-tbody');
+    var shown = rows.slice(0, MAX_ROWS);
+    tbody.innerHTML = shown.length ? shown.map(function (v) {
+      var kat = Object.keys(v.egnePerKategori || {}).map(function (k) { return k + ' ' + v.egnePerKategori[k]; }).join(', ');
+      var klasser = (v.klasser || []).map(function (k) { return k.navn; }).join(', ');
+      return '<tr>' +
+        '<td><a class="ds-link" href="#' + S.esc(v.id) + '"><strong>' + S.esc(v.navn) + '</strong></a>' + (v.organisasjonsnummer ? '<br><span class="meta">' + S.esc(v.organisasjonsnummer) + '</span>' : '') + '</td>' +
+        '<td>' + S.esc(v.forvaltningsniva || '—') + '</td>' +
+        '<td>' + fmt(radEgne(v)) + (spor === 'ki' && kat ? '<br><span class="meta" title="Per kategori: K kompetanse, P plikt, F oppgave, R relasjon, M medlemskap, A ansvarsområde, G organtilhørighet">' + S.esc(kat) + '</span>' : '') + '</td>' +
+        '<td>' + fmt(radVia(v)) + (klasser ? '<br><span class="meta">' + S.esc(klasser) + '</span>' : '') + '</td>' +
+        '<td>' + fmt(v.rettskilder) + '</td>' +
+        '<td>' + (aktorMerke(v.merke) || '') + (v.livsstatus === 'nedlagt' ? ' ' + pill('Nedlagt', 'neutral') : '') + '</td>' +
+        '</tr>';
+    }).join('') : '<tr><td colspan="6"><div class="empty-state">Ingen aktører matcher søket.</div></td></tr>';
+    document.getElementById('result-count').textContent = fmt(rows.length) + ' treff';
+    document.getElementById('truncation-note').textContent = rows.length > MAX_ROWS
+      ? 'Viser de første ' + MAX_ROWS + ' av ' + fmt(rows.length) + ' treff — snevre inn søket for å se flere.' : '';
+  }
+  function currentFiltered() {
+    var q = document.getElementById('q').value.trim();
+    var niva = document.getElementById('f-niva').value;
+    var kob = document.getElementById('f-kobling').value;
+    return allRows.filter(function (v) {
+      if (niva && v.forvaltningsniva !== niva) return false;
+      if (kob === 'egne' && !radEgne(v)) return false;
+      if (kob === 'klasse' && !radVia(v)) return false;
+      if (kob === 'ingen' && (radEgne(v) || radVia(v))) return false;
+      return !q || S.matches(q, [v.navn, v.organisasjonsnummer]);
+    }).map(function (v) { v.egneSort = radEgne(v); v.viaSort = radVia(v); return v; });
+  }
+  function applyFilters() { renderRows(currentFiltered()); }
+
+  // ------------------------------------------------------------------ Én aktør
+  function motpart(k) {
+    var n = (k.retning === 'fra' || k.retning === 'har') ? k.til : k.fra;
+    return n ? S.esc(n.navn) + (n.type === 'begrep' && n.nodetype ? ' <span class="meta">(' + S.esc(n.nodetype) + ')</span>' : '')
+      : '<span class="meta" title="Teksten angir ikke en motpart, eller lasteren fant den ikke.">ikke angitt</span>';
+  }
+  function rolle(k) {
+    return { fra: 'Aktøren har', til: 'Overfor aktøren', har: 'Klassen har', overfor: 'Overfor klassen' }[k.retning] || '';
+  }
+  function tabell(koblinger, kilder, viaTekst) {
+    var grupper = [], perKilde = {};
+    koblinger.forEach(function (k) {
+      if (!perKilde[k.rettskildeId]) { perKilde[k.rettskildeId] = []; grupper.push(k.rettskildeId); }
+      perKilde[k.rettskildeId].push(k);
+    });
+    var rader = grupper.map(function (rid) {
+      var r = kilder[rid] || { tittel: 'Ukjent rettskilde' };
+      var lenke = S.lovdataLenke(r.eli);
+      var hode = '<tr><th class="gruppe" colspan="5" scope="colgroup">' + (lenke ? '<a href="' + S.esc(lenke) + '" target="_blank" rel="noopener">' + S.esc(r.tittel) + '</a>' : S.esc(r.tittel)) +
+        ' <span class="meta">' + S.esc(r.kildetype || '') + ' · ' + perKilde[rid].length + ' ' + (perKilde[rid].length === 1 ? 'kobling' : 'koblinger') + '</span></th></tr>';
+      return hode + perKilde[rid].map(function (k) {
+        var l = S.lovdataLenke(k.eid);
+        return '<tr>' +
+          '<td><a href="' + S.esc(l) + '" target="_blank" rel="noopener" title="' + S.esc(k.eid) + '">' + S.esc(etikett(k.eid) || 'bestemmelsen') + '</a></td>' +
+          '<td>' + S.esc(KATEGORI[k.kategori] || k.kategori) + '<br><span class="meta">' + S.esc(k.typekode) + (k.modalitet ? ' · ' + S.esc(k.modalitet) : '') + (k.polaritet === 'negativ' ? ' · negativ' : '') + '</span></td>' +
+          '<td class="utsagn">' + (viaTekst ? pill(viaTekst, 'neutral') + ' ' : '') + '<span class="meta">' + S.esc(rolle(k)) + ':</span> ' + S.esc(k.visningstekst) +
+            (k.avgrensning ? '<br><span class="meta">Avgrensning: ' + S.esc(k.avgrensning) + '</span>' : '') +
+            (k.sitat ? '<span class="sitat">' + S.esc(k.sitat.length > 320 ? k.sitat.slice(0, 317) + '…' : k.sitat) + '</span>' : '') + '</td>' +
+          '<td>' + motpart(k) + '</td>' +
+          '<td>' + merke(k.merke) + (k.kunnskapsstatus ? '<br>' + pill(KUNNSKAP[k.kunnskapsstatus] || k.kunnskapsstatus, 'neutral', 'Kunnskapsstatus: hvordan utsagnet er funnet (docs/33 §4.6).') : '') + '</td>' +
+          '</tr>';
+      }).join('');
+    }).join('');
+    return '<div class="table-scroll"><table class="ds-table data-table kobling-tabell"><thead><tr>' +
+      '<th scope="col">Bestemmelse</th><th scope="col">Kategori og type</th><th scope="col">Utsagnet</th><th scope="col">Motpart</th><th scope="col">Status</th>' +
+      '</tr></thead><tbody>' + rader + '</tbody></table></div>';
+  }
+  function premissTekst(fil, k) {
+    var p = {}; (fil.premisser || []).forEach(function (x) { p[x.id] = x; });
+    return k.premisser.map(function (id) {
+      var x = p[id]; if (!x) return '';
+      var kilde = x.eid ? '<a href="' + S.esc(S.lovdataLenke(x.eid)) + '" target="_blank" rel="noopener">' + S.esc(((fil.rettskilder[x.rettskildeId] || {}).tittel || '') + ' ' + etikett(x.eid)) + '</a>'
+        : S.esc('Kilde utenfor korpus (' + (x.kildeUtenforKorpusType || 'ukjent') + ')' + (x.kildeUtenforKorpusTekst ? ': ' + x.kildeUtenforKorpusTekst : ''));
+      return S.esc(x.visningstekst) + ' — ' + kilde + ' ' + merke(x.merke);
+    }).filter(Boolean).join('<br>');
+  }
+  function hentKlasse(id) {
+    if (!klasseCache[id]) klasseCache[id] = S.fetchData('aktorer/klasser/' + id + '.json');
+    return klasseCache[id];
+  }
+  function visAktor(id) {
+    var el = document.getElementById('aktor-detalj');
+    var rad = allRows.filter(function (v) { return v.id === id; })[0];
+    if (!rad) { el.innerHTML = '<p class="empty-state">Fant ikke aktøren i lista.</p>'; return; }
+    valgt = id;
+    document.getElementById('aktor-navn').textContent = rad.navn;
+    el.innerHTML = '<p class="loading-note">Laster koblingene …</p>';
+    S.fetchData('aktorer/' + id + '.json').then(function (fil) {
+      var klasser = (fil.klasser || []).filter(function (k) { return k.koblinger > 0; });
+      return Promise.all(klasser.map(function (k) { return hentKlasse(k.id); })).then(function (kf) {
+        if (valgt !== id) return;
+        var a = fil.aktor;
+        var egne = fil.egne.filter(function (k) { return iSporet(k.merke); });
+        var skjultEgne = fil.egne.length - egne.length;
+        var html = '<p class="aktor-topp">' + pill(a.forvaltningsniva || 'uten forvaltningsnivå', 'neutral') +
+          (a.organisasjonsnummer ? pill('Org.nr ' + a.organisasjonsnummer, 'neutral') : '') + aktorMerke(a.merke) +
+          (a.registernavn && a.registernavn !== a.navn ? ' <span class="meta">Registernavn: ' + S.esc(a.registernavn) + '</span>' : '') + '</p>';
+        var sumVia = 0;
+        var blokker = klasser.map(function (k, i) {
+          var kfil = kf[i], ok = spor === 'ki' || !k.forslag;
+          var liste = ok ? kfil.koblinger.filter(function (x) { return iSporet(x.merke); }) : [];
+          sumVia += liste.length;
+          var vei = [a.navn].concat(k.vei.map(function (n) { return n.navn; })).join(' → ');
+          return '<div class="klasseblokk"><h3>Via ' + (k.nodetype === 'rolle' ? 'rollen' : 'klassen') + ' «' + S.esc(k.term) + '» <span class="meta">' + fmt(liste.length) + ' av ' + fmt(kfil.koblinger.length) + '</span></h3>' +
+            '<p class="meta">Veien: ' + S.esc(vei) + ' · svaret er ' + pill(KUNNSKAP[k.kunnskapsstatus] || k.kunnskapsstatus, k.kunnskapsstatus === 'uavklart' ? 'warning' : 'neutral', 'Etter det svakeste premisset (docs/33 §4.6).') +
+            (k.forslag ? ' ' + pill('Medlemskapet er et forslag', 'accent', 'Minst ett premiss i veien er ikke godkjent av et menneske.') : '') + '. Klassen gjelder ' + fmt(kfil.aktorer) + ' aktører i lista.</p>' +
+            '<p class="meta">Grunnlaget for medlemskapet: ' + premissTekst(fil, k) + '</p>' +
+            (ok && !liste.length ? '<p class="empty-state">Ingen kvalitetssikrede koblinger på ' + (k.nodetype === 'rolle' ? 'rollen' : 'klassen') + '. Se KI-sporet.</p>' : '') +
+            (ok && liste.length ? tabell(liste, kfil.rettskilder, 'via ' + (k.nodetype === 'rolle' ? 'rollen ' : 'klassen ') + k.term)
+              : '<p>' + pill('Hull', 'warning') + ' Medlemskapet er bare foreslått, så det som arves, er ikke kvalitetssikret. Se KI-sporet.</p>') + '</div>';
+        }).join('');
+        var uten = (fil.klasser || []).filter(function (k) { return k.koblinger === 0; });
+        html += '<p>' + fmt(egne.length) + ' egne koblinger og ' + fmt(sumVia) + ' via ' + (klasser.length === 1 ? 'klassen «' + S.esc(klasser[0].term) + '»' : klasser.length + ' klasser og roller') +
+          (spor === 'kvalitetssikret' ? '. <span class="meta">I «Kvalitetssikret»; ' + fmt(skjultEgne) + ' egne forslag er skjult.</span>' : '.') + '</p>';
+        html += '<div class="egne"><h3>Egne koblinger <span class="meta">aktøren er nevnt med navn</span></h3>' +
+          (egne.length ? tabell(egne, fil.rettskilder, null) : '<p class="empty-state">' + (fil.egne.length ? 'Ingen kvalitetssikrede egne koblinger. Se KI-sporet.' : 'Ingen egne koblinger: aktøren er ikke nevnt med navn som avsender eller motpart i noen kobling med hjemmel.') + '</p>') + '</div>';
+        html += blokker;
+        if (uten.length) {
+          html += '<p class="meta" style="margin-top:var(--ds-size-6);">Også medlem av eller innehaver av, uten egne koblinger på klassen eller rollen: ' +
+            uten.map(function (k) { return '«' + S.esc(k.term) + '» (' + premissTekst(fil, k) + ')'; }).join('; ') + '</p>';
+        }
+        el.innerHTML = html;
+      });
+    }).catch(function (err) { S.renderError(el, err); });
+  }
+
+  // ------------------------------------------------------------------ Sporet
+  function tegnSpor() {
+    var banner = document.getElementById('spor-banner');
+    banner.setAttribute('data-spor', spor);
+    document.getElementById('spor-tittel').textContent = BANNER[spor][0];
+    document.getElementById('spor-tekst').textContent = BANNER[spor][1];
+    Array.prototype.forEach.call(banner.querySelectorAll('button[data-spor]'), function (b) {
+      var p = b.getAttribute('data-spor') === spor;
+      b.setAttribute('aria-pressed', p ? 'true' : 'false');
+      b.setAttribute('data-variant', p ? 'primary' : 'secondary');
+    });
+  }
+  function settSpor(s) {
+    spor = s;
+    var url = new URL(location.href);
+    if (s === 'kvalitetssikret') url.searchParams.set('spor', s); else url.searchParams.delete('spor');
+    history.replaceState(null, '', url);
+    tegnSpor(); applyFilters();
+    if (valgt) visAktor(valgt);
+  }
+
+  S.fetchData('aktorer/register.json').then(function (d) {
+    reg = d; regler = d.regler || {}; allRows = d.aktorer || [];
+    allRows.forEach(function (v) { if (v.organisasjonsnummer) perOrgnr[v.organisasjonsnummer] = v; });
+    var dato = new Date(d.generert);
+    document.getElementById('eksportert').innerHTML = 'Eksportert ' + S.esc(dato.toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' })) +
+      ' fra en kopi av den delte basen (<code>GET /api/aktorer/lovkoblinger</code>). Lisens: NLOD, som resten av dataene. Koblingene er for det meste maskinelle forslag i KI-sporet; merket viser den målte presisjonen, eller «ikke målt».';
+    function setStat(key, n) {
+      var t = document.querySelector('.stat-tile[data-stat="' + key + '"]');
+      t.classList.remove('is-loading'); t.querySelector('.n').textContent = fmt(n);
+    }
+    setStat('total', allRows.length);
+    setStat('medkobling', allRows.filter(function (v) { return v.egne + v.viaKlasse > 0; }).length);
+    setStat('egne', allRows.reduce(function (s, v) { return s + v.egne; }, 0));
+    setStat('klasser', (d.klasser || []).length);
+    var sel = document.getElementById('f-niva');
+    Array.from(new Set(allRows.map(function (v) { return v.forvaltningsniva; }).filter(Boolean))).sort().forEach(function (n) {
+      var o = document.createElement('option'); o.value = n; o.textContent = n; sel.appendChild(o);
+    });
+    document.getElementById('eksempler').innerHTML = EKSEMPLER.filter(function (e) { return perOrgnr[e[0]]; }).map(function (e) {
+      return '<a class="ds-button" data-size="sm" data-variant="secondary" data-color="accent" href="#' + S.esc(perOrgnr[e[0]].id) + '">' + S.esc(e[1]) + '</a>';
+    }).join('');
+
+    var banner = document.getElementById('spor-banner');
+    var topp = document.querySelector('.site-header');
+    banner.style.top = (topp ? topp.offsetHeight : 0) + 'px';
+    banner.hidden = false;
+    Array.prototype.forEach.call(banner.querySelectorAll('button[data-spor]'), function (b) {
+      b.addEventListener('click', function () { settSpor(b.getAttribute('data-spor')); });
+    });
+    tegnSpor();
+    applyFilters();
+    document.getElementById('q').addEventListener('input', S.debounce(applyFilters, 120));
+    document.getElementById('f-niva').addEventListener('change', applyFilters);
+    document.getElementById('f-kobling').addEventListener('change', applyFilters);
+    S.makeSortableTable(document.querySelector('#aktor-table thead tr'), currentFiltered, renderRows);
+
+    function fraHash() {
+      var id = decodeURIComponent(location.hash.slice(1));
+      if (id && allRows.some(function (v) { return v.id === id; })) {
+        visAktor(id);
+        document.getElementById('aktor').scrollIntoView();
+      } else {
+        visAktor((perOrgnr[EKSEMPLER[0][0]] || allRows[0]).id);
+      }
+    }
+    window.addEventListener('hashchange', fraHash);
+    fraHash();
+  }).catch(function (err) {
+    S.renderError(document.getElementById('aktor-tbody').parentElement.parentElement, err);
+    S.renderError(document.getElementById('aktor-detalj'), err);
+  });
+})();
+</script>
+</body>
+</html>

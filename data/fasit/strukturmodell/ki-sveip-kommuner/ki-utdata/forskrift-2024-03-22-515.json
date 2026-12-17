@@ -1,0 +1,243 @@
+{
+  "rettskilde": "Forskrift om kapasitetsjusteringer for tillatelser til akvakultur med matfisk i sjø av laks, ørret og regnbueørret i 2024",
+  "eli": "https://lovdata.no/eli/forskrift/2024/03/22/515/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Rogaland fylkeskommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§11/ledd-4",
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "produksjonsområde 1",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§11/ledd-4",
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Nordland fylkeskommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§11/ledd-4",
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "produksjonsområde 9",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§11/ledd-4",
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Vestland fylkeskommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "produksjonsområde 3",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Møre og Romsdal fylkeskommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "produksjonsområde 5",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§11/ledd-4",
+      "sitat": "Søknad om økning av kapasitet på tillatelser hjemmehørende i produksjonsområde 1 sendes til Rogaland fylkeskommune",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Motta søknad om økning av kapasitet på tillatelser hjemmehørende i produksjonsområde 1",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§11/ledd-4",
+      "sitat": "for produksjonsområde 9 sendes søknaden til Nordland fylkeskommune",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "Motta søknad om økning av kapasitet på tillatelser hjemmehørende i produksjonsområde 9",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5",
+      "sitat": "For lokaliteter i produksjonsområde 1 og 2 skal skjemaet sendes til Rogaland fylkeskommune",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Motta skjema for lokaliteter i produksjonsområdene 1 og 2",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5",
+      "sitat": "for produksjonsområde 3 og 4 skal det sendes Vestland fylkeskommune",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a5",
+      "til": "a6",
+      "objekt": "Motta skjema for lokaliteter i produksjonsområdene 3 og 4",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5",
+      "sitat": "for produksjonsområde 5 sendes det til Møre og Romsdal fylkeskommune",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a7",
+      "til": "a8",
+      "objekt": "Motta skjema for lokaliteter i produksjonsområde 5",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2024/03/22/515/nor/§16/ledd-5",
+      "sitat": "for produksjonsområdene 8 og 9 skal det sendes til Nordland fylkeskommune",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "Motta skjema for lokaliteter i produksjonsområdene 8 og 9",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

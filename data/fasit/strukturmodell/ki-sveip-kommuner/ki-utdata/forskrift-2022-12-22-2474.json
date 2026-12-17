@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Forskrift om krav til kvalitet og godkjenning av barnevernsinstitusjoner (kvalitets- og godkjenningsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2022/12/22/2474/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/12/22/2474/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/12/22/2474/nor/§15/ledd-1",
+      "sitat": "Det kan ikke gjøres unntak fra forskriftens § 3 annet ledd bokstav b og d, § 8 tredje ledd bokstav f eller § 10.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra forskriftens § 3 annet ledd bokstav b og d, § 8 tredje ledd bokstav f eller § 10",
+      "polaritet": "negativ",
+      "avgrensning": "forskriftens § 3 annet ledd bokstav b og d, § 8 tredje ledd bokstav f eller § 10",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/12/22/2474/nor/§15/ledd-1",
+      "sitat": "Det kan heller ikke gjøres unntak fra krav i kapittel 4 om internkontroll.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra krav i kapittel 4 om internkontroll",
+      "polaritet": "negativ",
+      "avgrensning": "krav i kapittel 4 om internkontroll",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}
