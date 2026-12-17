@@ -1,0 +1,90 @@
+{
+  "rettskilde": "Vedtekter for Norsk Tipping AS",
+  "eli": "https://lovdata.no/eli/forskrift/1992/12/11/1266/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Generalforsamling",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/12/11/1266/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "selskapets aksjer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/12/11/1266/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "møteleder",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/12/11/1266/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1992/12/11/1266/nor/§6/ledd-2",
+      "sitat": "Generalforsamling avholdes i Oslo kommune eller i Hamar kommune.",
+      "kategori": "ansvarsomrade",
+      "type": "har_sete_i",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Oslo kommune eller i Hamar kommune",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1992/12/11/1266/nor/§6/ledd-2",
+      "sitat": "Den som representerer selskapets aksjer er møteleder.",
+      "kategori": "annet:rolle_tildeling",
+      "type": "annet:rolle_tildeling",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "møteleder",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Angir hvem som fyller rollen som møteleder, ikke en fast struktur.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

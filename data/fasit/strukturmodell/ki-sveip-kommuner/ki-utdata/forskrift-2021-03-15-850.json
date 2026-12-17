@@ -1,0 +1,427 @@
+{
+  "rettskilde": "Forskrift om trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+  "eli": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 13,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Balsfjord kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Karlsøy kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Lyngen kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Omasvuotna/Storfjord/Omasvuono kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Tromsø kommune.",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Gáivuotna/Kåfjord/Kaivuno kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-2/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Nordreisa/Ráisa/Raisi kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-2/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Skjervøy kommune.",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-2/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "Bardu kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a10",
+      "tekstform": "Dyrøy kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a11",
+      "tekstform": "Målselv kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a12",
+      "tekstform": "Senja kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a13",
+      "tekstform": "Sørreisa kommune.",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-1",
+      "sitat": "Balsfjord kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a1",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-2",
+      "sitat": "Karlsøy kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a2",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-3",
+      "sitat": "Lyngen kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a3",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-4",
+      "sitat": "Omasvuotna/Storfjord/Omasvuono kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a4",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-1/punkt-5",
+      "sitat": "Tromsø kommune.",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a5",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-2/punkt-1",
+      "sitat": "Gáivuotna/Kåfjord/Kaivuno kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a6",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-2/punkt-2",
+      "sitat": "Nordreisa/Ráisa/Raisi kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a7",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-2/punkt-3",
+      "sitat": "Skjervøy kommune.",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a8",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u9",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-1",
+      "sitat": "Bardu kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a9",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u10",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-2",
+      "sitat": "Dyrøy kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a10",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u11",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-3",
+      "sitat": "Målselv kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a11",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u12",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-4",
+      "sitat": "Senja kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a12",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u13",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/15/850/nor/§1/ledd-1/punkt-3/punkt-5",
+      "sitat": "Sørreisa kommune.",
+      "kategori": "sammensetning_omrade",
+      "type": "del_av",
+      "fra": "a13",
+      "til": null,
+      "objekt": "trekningskretser for meddommere ved Nord-Troms og Senja tingrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Listen angir kommuner som inngår i trekningskretsene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Forskrift om opptak, studier og eksamen ved Fagskolen Viken",
+  "eli": "https://lovdata.no/eli/forskrift/2021/06/14/1978/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fagskolen Viken KO",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/06/14/1978/nor/§2-5/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Akershus, Buskerud og Østfold fylkeskommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/06/14/1978/nor/§2-5/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/06/14/1978/nor/§2-5/ledd-3",
+      "sitat": "Skoleeierne for Fagskolen Viken KO (Akershus, Buskerud og Østfold fylkeskommune) er selvassurandører og bærer det økonomiske ansvaret for refusjon etter denne bestemmelsen.",
+      "kategori": "relasjon",
+      "type": "eies_av",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fylkeskommunene er skoleeiere for Fagskolen Viken KO.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

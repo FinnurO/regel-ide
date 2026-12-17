@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift om medieregioner.",
+  "eli": "https://lovdata.no/eli/forskrift/2005/07/01/754/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Medieregion Nord-Norge",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Medieregion Nordvestlandet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1/punkt-1",
+      "sitat": "består av Troms, Finnmark og Nordland, bortsett fra Bindal kommune i Nordland",
+      "kategori": "sammensetning_omrade",
+      "type": "bestar_av",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Bindal kommune i Nordland",
+      "polaritet": "negativ",
+      "avgrensning": "unntak",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1/punkt-3",
+      "sitat": "bortsett fra Rindal kommune",
+      "kategori": "sammensetning_omrade",
+      "type": "bestar_av",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Rindal kommune",
+      "polaritet": "negativ",
+      "avgrensning": "unntak",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

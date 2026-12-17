@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om forvaltningsområdet for samiske språk",
+  "eli": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forvaltningsområdet for samiske språk",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+      "sitat": "Forvaltningsområdet for samiske språk består i tillegg av Troms fylkeskommune, Finnmark fylkeskommune, Nordland fylkeskommune og Trøndelag fylkeskommune.",
+      "kategori": "sammensetning_omrade",
+      "type": "bestar_av",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Troms fylkeskommune, Finnmark fylkeskommune, Nordland fylkeskommune og Trøndelag fylkeskommune",
+      "polaritet": "positiv",
+      "avgrensning": "i tillegg",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

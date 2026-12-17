@@ -111,4 +111,46 @@ public class KiSveipAktorerTests
         Assert.True(a.InnTokens > 2 * (KiStrukturkonverterer.SystemInstruks.Length / 4));
         Assert.True(a.KostnadEur >= 0);
     }
+
+    // ---------------------------------------------------------------- [Ny, oppdraget 2026-12-17] Kommunene som er nevnt med egennavn (docs/37 §13)
+
+    [Fact]
+    public void Kommunemalgruppen_er_kommunene_og_fylkeskommunene_som_lever_ogsaa_med_egne_kanter_og_klasse()
+    {
+        Assert.Equal(AktorMalgruppeRegler.KommuneMed, AktorMalgruppeRegler.VurderKommune(Fakta(niva: "kommune")).Regel);
+        Assert.Equal(AktorMalgruppeRegler.KommuneMed, AktorMalgruppeRegler.VurderKommune(Fakta(niva: "fylkeskommune", egen: true, klasser: ["kommune"])).Regel);
+        Assert.Equal(AktorMalgruppeRegler.IkkeKommune, AktorMalgruppeRegler.VurderKommune(Fakta(niva: "stat")).Regel);
+        Assert.Equal(AktorMalgruppeRegler.IkkeKommune, AktorMalgruppeRegler.VurderKommune(Fakta()).Regel);
+        Assert.Equal(AktorMalgruppeRegler.Nedlagt, AktorMalgruppeRegler.VurderKommune(Fakta(niva: "kommune", nedlagt: true)).Regel);
+        // Den andre målgruppen er uendret: kommunene er fortsatt utelatt der (X3).
+        Assert.Equal(AktorMalgruppeRegler.KommunalKlasse, AktorMalgruppeRegler.Vurder(Fakta(niva: "kommune")).Regel);
+    }
+
+    [Theory]
+    [InlineData("Oslo kommune", true)]
+    [InlineData("Møre og Romsdal fylkeskommune", true)]
+    [InlineData("Voss herad", true)]
+    [InlineData("Kárášjoga gielda", true)]
+    [InlineData("Kaivuonon komuuni", true)]
+    [InlineData("Osloven tjïelte", true)]
+    [InlineData("Nordre Follo kommune", true)]
+    [InlineData("Oslo", false)] // stedsnavnet alene treffer Oslo tingrett og Oslo politidistrikt
+    [InlineData("OSLO KOMMUNE", false)] // registernavnet i versaler
+    [InlineData("kommune", false)]
+    [InlineData("Fylkeskommune", false)] // ingen egennavn foran
+    [InlineData("en kommune", false)]
+    public void En_kommune_sokes_bare_med_egennavnet(string form, bool egennavn) => Assert.Equal(egennavn, KommunaleNavneformer.ErEgennavn(form));
+
+    [Fact]
+    public void Kommunens_egennavn_treffer_ogsaa_i_genitiv_men_ikke_det_generiske_kommunen()
+    {
+        Guid oslo = Guid.NewGuid(), follo = Guid.NewGuid(), nordreFollo = Guid.NewGuid();
+        var sok = new Navneformsok([(oslo, "Oslo kommune"), (follo, "Follo kommune"), (nordreFollo, "Nordre Follo kommune")]);
+        Assert.Contains(oslo, sok.Finn("Oslo kommune kan gi forskrift om parkering."));
+        Assert.Contains(oslo, sok.Finn("etter samtykke fra Oslo kommunes bystyre"));
+        Assert.Empty(sok.Finn("Kommunen kan gi forskrift. Saken avgjøres av kommunen."));
+        Assert.Empty(sok.Finn("Oslo tingrett og Oslo politidistrikt"));
+        // Lengste form først: «Nordre Follo kommune» er ikke «Follo kommune».
+        Assert.Equal([nordreFollo], sok.Finn("Nordre Follo kommune skal varsles."));
+    }
 }

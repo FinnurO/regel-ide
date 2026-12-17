@@ -39,6 +39,10 @@ public static class AktorMalgruppeRegler
     public const string EgenHjemmelskant = "X4";
     public const string DekketAvKlasse = "X5";
 
+    // [Ny, oppdraget 2026-12-17 «komplett aktørliste»] Den andre målgruppen: kommuner og fylkeskommuner som er nevnt med egennavn (docs/37 §13).
+    public const string KommuneMed = "K1";
+    public const string IkkeKommune = "X6";
+
     public static string Tekst(string regel) => regel switch
     {
         Med => "Med: ingen egen hjemmelskant, og ikke medlem av en klasse som har hjemmelskanter",
@@ -47,6 +51,8 @@ public static class AktorMalgruppeRegler
         KommunalKlasse => "Utelatt: kommune eller fylkeskommune. Medlemskapet i klassen er utledet (#384), og kantene ligger på klassen",
         EgenHjemmelskant => "Utelatt: har alt minst én egen strukturkant med hjemmel i korpus",
         DekketAvKlasse => "Utelatt: medlem av en klasse (eller har en rolle) som har hjemmelskanter, og arver dem gjennom kompetanse via klasse (#418)",
+        KommuneMed => "Med: kommune eller fylkeskommune, søkt bare med egennavnet («Oslo kommune»). «kommunen» dekkes av klassen",
+        IkkeKommune => "Utelatt: ikke kommune eller fylkeskommune (målgruppen «aktører uten hjemmel», docs/37 §12)",
         _ => regel,
     };
 
@@ -63,6 +69,48 @@ public static class AktorMalgruppeRegler
         }
         return (Med, Tekst(Med));
     }
+
+    /// <summary>
+    /// [Ny, oppdraget 2026-12-17] Regelen for kommunemålgruppen (docs/37 §13). Kommunene og fylkeskommunene som lever, er med, også når de har
+    /// egne kanter eller er medlem av klassen: klassen dekker «kommunen», ikke «Oslo kommune». Idempotensen kommer fra lasteren, som ikke lager en
+    /// kant som finnes. Ren funksjon.
+    /// </summary>
+    public static (string Regel, string Grunn) VurderKommune(AktorMalgruppeFakta a)
+    {
+        if (a.Nedlagt) return (Nedlagt, Tekst(Nedlagt));
+        if (a.Aktortype == "organisatorisk_enhet") return (OrganisatoriskEnhet, Tekst(OrganisatoriskEnhet));
+        if (a.Forvaltningsniva is not ("kommune" or "fylkeskommune")) return (IkkeKommune, Tekst(IkkeKommune));
+        return (KommuneMed, Tekst(KommuneMed));
+    }
+}
+
+/// <summary>[Ny, oppdraget 2026-12-17] De to målgruppene sveipet kan kjøres på.</summary>
+public static class AktorSveipMalgrupper
+{
+    /// <summary>Aktører uten egen hjemmelskant som ikke er dekket av en klasse (docs/37 §12, #568).</summary>
+    public const string UtenHjemmel = "uten-hjemmel";
+
+    /// <summary>Kommuner og fylkeskommuner, søkt bare med egennavnet (docs/37 §13).</summary>
+    public const string Kommuner = "kommuner";
+}
+
+/// <summary>
+/// [Ny, oppdraget 2026-12-17] Hvilke navneformer en kommune søkes med. Bare egennavnet: et stedsnavn med «kommune», «fylkeskommune», «herad» eller
+/// den samiske eller kvenske formen bak («Oslo kommune», «Voss herad», «Kárášjoga gielda», «Kaivuonon komuuni»). Stedsnavnet alene («Oslo»,
+/// «Bergen») er også en navneform, men treffer domstoler, politidistrikter og steder, og det generiske «kommunen» dekkes av klassen. Registernavnet i
+/// versaler er heller ikke med. Ren funksjon.
+/// </summary>
+public static class KommunaleNavneformer
+{
+    /// <summary>Ordet bak stedsnavnet, i liten bokstav som i løpende tekst.</summary>
+    public static readonly string[] Kommuneord =
+        ["kommune", "fylkeskommune", "herad", "suohkan", "gielda", "tjïelte", "komuuni", "fylkkasuohkan", "fylhkentjïelte"];
+
+    private static readonly Regex Egennavn = new(
+        $@"^\p{{Lu}}[\p{{L}}\p{{N}}.'’-]*(?:\s+[\p{{L}}\p{{N}}.'’-]+)*\s+(?:{string.Join("|", Kommuneord)})$", RegexOptions.CultureInvariant);
+
+    /// <summary>Er formen et egennavn på en kommune: stor forbokstav, minst ett ord foran og et kommuneord i liten bokstav til slutt?</summary>
+    public static bool ErEgennavn(string? form) => form is not null && Egennavn.IsMatch(Regex.Replace(form.Trim(), @"\s+", " "));
 }
 
 /// <summary>
@@ -174,6 +222,9 @@ public sealed record AktorSveipRapport(bool Skrevet, bool KiKall, string Utdatam
     IReadOnlyList<KiSveipUloest> UloesteMotparter)
 {
     public string Bruk { get; init; } = KiSveipPrioriterteTjeneste.BrukAktorer;
+
+    /// <summary>[Ny, 2026-12-17] Målgruppen som ble kjørt (<see cref="AktorSveipMalgrupper"/>).</summary>
+    public string Malgruppevalg { get; init; } = AktorSveipMalgrupper.UtenHjemmel;
     public IReadOnlyList<AktorSveipKant>? Kanter { get; init; }
     public int? KiKallGjort { get; init; }
     public long? KiInnTokens { get; init; }
@@ -193,6 +244,14 @@ public sealed partial class KiSveipPrioriterteTjeneste
     /// </summary>
     public const string KiKildeSuffiksAktorer = ":aktorer-uten-hjemmel";
 
+    /// <summary>[Ny, oppdraget 2026-12-17] Tillegget for kommunemålgruppen (docs/37 §13): «ki:&lt;modell&gt;:kommuner-med-navn», med egen måling.</summary>
+    public const string KiKildeSuffiksKommuner = ":kommuner-med-navn";
+
+    public const string BrukKommuner = "KI-sveipet for kommuner og fylkeskommuner som er nevnt med egennavn (oppdraget 2026-12-17, docs/37 §13): samme "
+        + "sveip som for aktører uten hjemmel, men målgruppen er kommunene og fylkeskommunene, og de søkes bare med egennavnet («Oslo kommune»). Det "
+        + "generiske «kommunen» dekkes av klassen. Skriver bare maskinelle forslag (maskinelt_foreslatt), som vises i KI-sporet med målt presisjon. "
+        + "Tørrkjøring er standard.";
+
     /// <summary>Listeprisen hos HostYourAI for DeepSeek-V4-Flash lest 2026-10-07 (docs/33 §5.3): euro per million tokens inn og ut.</summary>
     public const decimal EurPerMillionInn = 0.29m, EurPerMillionUt = 0.35m;
 
@@ -201,8 +260,12 @@ public sealed partial class KiSveipPrioriterteTjeneste
     public const double TegnPerToken = 3.0;
 
     /// <summary>Målgruppen fra basen: alle aktører i katalogen (ikke avviste) med regel og grunn, og navneformene til dem som er med.</summary>
-    public async Task<(List<AktorMalgruppeRad> Med, List<AktorMalgruppeRad> Utelatt)> MalgruppeAsync(CancellationToken ct = default)
+    /// <param name="malgruppe">[Ny, 2026-12-17] <see cref="AktorSveipMalgrupper.UtenHjemmel"/> (standard) eller <see cref="AktorSveipMalgrupper.Kommuner"/>.
+    /// For kommunene er formene bare egennavnene (<see cref="KommunaleNavneformer"/>), uten registernavnet.</param>
+    public async Task<(List<AktorMalgruppeRad> Med, List<AktorMalgruppeRad> Utelatt)> MalgruppeAsync(CancellationToken ct = default,
+        string malgruppe = AktorSveipMalgrupper.UtenHjemmel)
     {
+        var kommuner = malgruppe == AktorSveipMalgrupper.Kommuner;
         var idag = DateOnly.FromDateTime(DateTime.UtcNow);
         var aktorer = await db.Virksomheter.AsNoTracking().Where(v => v.Godkjenning != Strukturkanter.Avvist)
             .Select(v => new { v.Id, v.Navn, v.Forvaltningsniva, v.Aktortype, v.Livsstatus, v.ErstattetAvId, v.GyldigTil }).ToListAsync(ct);
@@ -232,11 +295,13 @@ public sealed partial class KiSveipPrioriterteTjeneste
             var fakta = new AktorMalgruppeFakta(a.Id, a.Navn, a.Forvaltningsniva, a.Aktortype,
                 a.Livsstatus == "nedlagt" || a.ErstattetAvId is not null || (a.GyldigTil is { } t && t < idag),
                 egne.Contains(a.Id), klasserPerAktor.GetValueOrDefault(a.Id) ?? []);
-            var (regel, grunn) = AktorMalgruppeRegler.Vurder(fakta);
-            if (regel == AktorMalgruppeRegler.Med)
+            var (regel, grunn) = kommuner ? AktorMalgruppeRegler.VurderKommune(fakta) : AktorMalgruppeRegler.Vurder(fakta);
+            if (regel is AktorMalgruppeRegler.Med or AktorMalgruppeRegler.KommuneMed)
             {
-                var former = navneformer.GetValueOrDefault(a.Id, []).Append(a.Navn).Select(f => f.Trim()).Distinct(StringComparer.Ordinal)
-                    .Order(StringComparer.Ordinal).ToList();
+                var former = (kommuner
+                        ? navneformer.GetValueOrDefault(a.Id, []).Where(KommunaleNavneformer.ErEgennavn)
+                        : navneformer.GetValueOrDefault(a.Id, []).Append(a.Navn))
+                    .Select(f => f.Trim()).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal).ToList();
                 med.Add(new AktorMalgruppeRad(a.Id, a.Navn, regel, grunn) { Former = former });
             }
             else utelatt.Add(new AktorMalgruppeRad(a.Id, a.Navn, regel, grunn));
@@ -259,10 +324,14 @@ public sealed partial class KiSveipPrioriterteTjeneste
     /// kant, er ikke lenger i målgruppen.
     /// </summary>
     /// <param name="kiMaks">Høyst så mange nye KI-kilder i denne kjøringen (null = alle). Til å måle tokens på et lite utvalg før en full kjøring.</param>
+    /// <param name="malgruppe">[Ny, 2026-12-17] <see cref="AktorSveipMalgrupper.UtenHjemmel"/> (standard, docs/37 §12) eller
+    /// <see cref="AktorSveipMalgrupper.Kommuner"/> (kommunene som er nevnt med egennavn, docs/37 §13). Bare målgruppen, formene og tillegget til
+    /// oppdagelseskilden skiller dem; resten er samme kode.</param>
     public async Task<AktorSveipRapport> KjorAktorerAsync(bool skriv, string utdatamappe, string bruker, KiStrukturkonverterer? ki, bool medKanter,
-        int kiParallelle = 4, int? kiMaks = null, CancellationToken ct = default)
+        int kiParallelle = 4, int? kiMaks = null, CancellationToken ct = default, string malgruppe = AktorSveipMalgrupper.UtenHjemmel)
     {
-        var (med, utelatt) = await MalgruppeAsync(ct);
+        var (med, utelatt) = await MalgruppeAsync(ct, malgruppe);
+        var kiSuffiks = malgruppe == AktorSveipMalgrupper.Kommuner ? KiKildeSuffiksKommuner : KiKildeSuffiksAktorer;
         var navn = med.ToDictionary(m => m.Id, m => m.Navn);
         var sok = new Navneformsok(med.SelectMany(m => m.Former.Select(f => (m.Id, f))));
 
@@ -378,8 +447,8 @@ public sealed partial class KiSveipPrioriterteTjeneste
             var raa = JsonSerializer.Deserialize<Strukturdokument>(await File.ReadAllTextAsync(fil, ct)) ?? throw new InvalidOperationException($"{fil} er tom.");
             var (dok, foreldet) = FiltrerMotNoder(raa, grunnlag);
             dok = sok.Avgrens(dok, rester[kilde.Id]);
-            var standard = (dok.Utsagn.Select(u => u.Oppdagelseskilde).FirstOrDefault(o => o is not null) ?? "ki:ukjent") + KiKildeSuffiksAktorer;
-            dok = dok with { Utsagn = dok.Utsagn.Select(u => u with { Oppdagelseskilde = u.Oppdagelseskilde is { } o ? o + KiKildeSuffiksAktorer : standard }).ToList() };
+            var standard = (dok.Utsagn.Select(u => u.Oppdagelseskilde).FirstOrDefault(o => o is not null) ?? "ki:ukjent") + kiSuffiks;
+            dok = dok with { Utsagn = dok.Utsagn.Select(u => u with { Oppdagelseskilde = u.Oppdagelseskilde is { } o ? o + kiSuffiks : standard }).ToList() };
             kiKilde[kilde.Id] = "lagret";
             if (dok.Utsagn.Count == 0)
             {
@@ -455,6 +524,7 @@ public sealed partial class KiSveipPrioriterteTjeneste
             var p = perAktor[m.Id];
             var (noder, kilder2) = treffPerAktor.GetValueOrDefault(m.Id);
             string? fordi = p.Monster + p.Ki + p.Fantes > 0 ? null
+                : m.Former.Count == 0 ? "Ingen navneform å søke med (kommunene søkes bare med egennavnet, som «Oslo kommune»)"
                 : noder == 0 ? "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
                 : p.IkkeLastet.Count > 0 ? "Utsagn med aktøren, men ingen lastet: " + string.Join(", ", p.IkkeLastet.OrderByDescending(x => x.Value).Select(x => $"{x.Key} ({x.Value})"))
                 : kiManglerPerAktor.Contains(m.Id) ? "Nevnt, mønsterlaget fant ingen rolle, og KI-utdata mangler for minst én kilde"
@@ -471,6 +541,8 @@ public sealed partial class KiSveipPrioriterteTjeneste
                 .Select(g => new KiSveipUloest(g.Key.Tekstform, g.Key.Lag, g.Key.Status, g.Key.Arsak, g.Sum(x => x.Utsagn), g.Select(x => x.Kilde).Distinct().Count()))
                 .OrderByDescending(u => u.Utsagn).ThenBy(u => u.Tekstform, StringComparer.Ordinal).Take(200).ToList())
         {
+            Bruk = malgruppe == AktorSveipMalgrupper.Kommuner ? BrukKommuner : BrukAktorer,
+            Malgruppevalg = malgruppe,
             Kanter = medKanter ? kantliste : null,
             KiKallGjort = kallGjort,
             KiInnTokens = innTokens,

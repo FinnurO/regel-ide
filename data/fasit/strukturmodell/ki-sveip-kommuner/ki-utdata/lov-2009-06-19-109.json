@@ -1,0 +1,206 @@
+{
+  "rettskilde": "Lov om overføring av rettigheter og forpliktelser ved omklassifisering av veg etter vegloven § 62 tredje ledd i forbindelse med forvaltningsreformen",
+  "eli": "https://lovdata.no/eli/lov/2009/06/19/109/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "fylkeskommunen",
+      "varianter": [
+        "fylkeskommunene"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "staten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Oslo kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "de alminnelige domstolene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "private fordringshavere og rettighetshavere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-1",
+      "sitat": "Ved omklassifiseringen nevnt i § 1 av øvrig riksveg med tilhørende riksvegferjeforbindelser til fylkesveg overtar fylkeskommunen statens privatrettslige rettigheter og forpliktelser knyttet til vegen og riksvegferjeforbindelsen med frigjørende virkning for staten.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "statens privatrettslige rettigheter og forpliktelser knyttet til vegen og riksvegferjeforbindelsen",
+      "polaritet": "positiv",
+      "avgrensning": "omklassifisering av øvrig riksveg med tilhørende riksvegferjeforbindelser til fylkesveg",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Overføring av rettigheter og forpliktelser er en kompetanseoverføring, ikke en plikt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-1",
+      "sitat": "Samtidig overføres offentlige rettigheter, konsesjoner, tillatelser mv. som staten innehar for vegen, til fylkeskommunen.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "offentlige rettigheter, konsesjoner, tillatelser mv. som staten innehar for vegen",
+      "polaritet": "positiv",
+      "avgrensning": "omklassifisering av øvrig riksveg med tilhørende riksvegferjeforbindelser til fylkesveg",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-1",
+      "sitat": "Ved slik omklassifisering av riksveg til kommunal veg i Oslo overtar Oslo kommune statens rettigheter og forpliktelser mv. etter reglene i første og annet punktum.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "statens rettigheter og forpliktelser mv.",
+      "polaritet": "positiv",
+      "avgrensning": "omklassifisering av riksveg til kommunal veg i Oslo",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-4",
+      "sitat": "kan hvert av organene bringe spørsmålet inn for Kongen til avgjørelse.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": null,
+      "til": "a4",
+      "objekt": "spørsmålet om hvilke rettigheter eller forpliktelser mv. som er overtatt",
+      "polaritet": "positiv",
+      "avgrensning": "uenighet mellom stat og fylkeskommune eller Oslo kommune",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kongen har vedtakskompetanse; 'hvert av organene' er stat, fylkeskommune eller Oslo kommune, men som fellesskapsubjekter settes fra til null.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-4",
+      "sitat": "Søksmål om spørsmål som nevnt i første punktum kan bringes inn for de alminnelige domstolene først når muligheten til å få saken avgjort av Kongen er nyttet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "søksmål om spørsmål om hvilke rettigheter eller forpliktelser mv. som er overtatt",
+      "polaritet": "positiv",
+      "avgrensning": "etter at muligheten til å få saken avgjort av Kongen er nyttet; gjelder ikke søksmål mot eller fra private fordringshavere og rettighetshavere",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Domstolene har vedtakskompetanse i saken, men adgangen er betinget.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-4",
+      "sitat": "Kongens avgjørelse etter første punktum har ingen virkning overfor private fordringshavere og rettighetshavere.",
+      "kategori": "relasjon",
+      "type": "representerer",
+      "fra": "a6",
+      "til": null,
+      "objekt": "Kongens avgjørelse",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet avgrenser Kongens vedtakskompetanse overfor en klasse; her registrert som et negativt forhold uten å definere en kompetansetype.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1799,3 +1799,19 @@ egen variant.
   - KI-sporet er standard, med banner og presisjon på leddene.
   - Bryteren gir `?spor=kvalitetssikret`, og hullene står i cellene.
   - Banneret står klistret ved rulling.
+
+## 63. Aktørlista med lovkoblinger på nettsiden (oppdraget 2026-12-17)
+
+`nettside/aktorer/` er lista over alle aktørene og koblingene deres (docs/37 §13.5). Siden følger §62 og kjeden:
+- **Sporet:** KI-sporet er standard, med samme banner og bryter som kjeden (`?spor=kvalitetssikret`). I «Kvalitetssikret» vises bare kanter
+  som er godkjent eller faglig vurdert, og arv bare gjennom en klasse der medlemskapet ikke er et forslag. Tallene i lista følger sporet.
+- **Merket** per kobling er det samme som i kjeden og på virksomhetssiden: godkjenning, regel og målt presisjon (Wilson 95 %, hvem som
+  målte og når), eller «ikke målt». Aktørmerket vises bare for en aktør som ikke er kvalitetssikret.
+- **Egne og arvede koblinger står hver for seg.** Først «Egne koblinger» (aktøren er nevnt med navn), så én blokk per klasse eller rolle,
+  «Via klassen «kommune»», med veien (Oslo kommune → kommune), kunnskapsstatus for svaret og grunnlaget for medlemskapet. Hver arvet rad har
+  pillen «via klassen …», så den kan ikke forveksles med en egen kobling når man ser én rad.
+- **Gruppert per rettskilde** med Lovdata-lenke på tittelen og på paragrafen (paragraf og ledd i klartekst, som i kjeden). Kolonnene er
+  bestemmelse, kategori og type, utsagnet (med «Aktøren har» eller «Overfor aktøren», avgrensning og sitat), motpart og status. En motpart
+  teksten ikke angir eller lasteren ikke fant, står som «ikke angitt», ikke tom.
+- **Eksemplene** velges med organisasjonsnummer (Oslo kommune er standard), ikke database-id, så de virker etter en ny eksport fra en annen
+  base.

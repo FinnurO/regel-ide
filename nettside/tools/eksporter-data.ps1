@@ -37,7 +37,9 @@ param(
     [switch]$BareKjeden,
     # [Ny, nettside-oppdatering 2026-12-16] Bare aktørkatalogen (steg 2), uten å skrive de andre filene på nytt. Brukt da katalogen gikk fra 569
     # til 742 aktører etter Forvaltningsdatabasen-rundene (#557, #560) og klassene for helseforetak (#561).
-    [switch]$BareVirksomheter
+    [switch]$BareVirksomheter,
+    # [Ny, oppdraget 2026-12-17 «komplett aktørliste»] Bare aktørlista med lovkoblinger (steg 9, nettside/aktorer/), uten å skrive de andre filene på nytt.
+    [switch]$BareAktorliste
 )
 
 $ErrorActionPreference = "Stop"
@@ -166,6 +168,74 @@ if ($BareKjeden) {
         throw "Personnavn stod igjen i $KjedeFil, og fila er slettet. Bytt til rollen før publisering."
     }
     Write-Host "`nFerdig (bare kjeden)." -ForegroundColor Cyan
+    return
+}
+
+# ---------------------------------------------------------------------------------------------
+# 9. [Ny, oppdraget 2026-12-17 «komplett aktørliste med alle lovkoblinger»] Aktørlista (nettside/aktorer/, docs/37 §13). Ett kall
+#    (GET /api/aktorer/lovkoblinger) gir alle aktørene, klassene og reglene. Fila deles opp: aktorer/register.json (lista, tallene og
+#    reglene fra presisjonsregisteret), aktorer/<aktør-id>.json (egne koblinger og klassene med veien) og aktorer/klasser/<klasse-id>.json
+#    (koblingene medlemmene arver). En kommune har 200+ arvede koblinger; de står én gang i klassefila, ikke i 357 kommunefiler. Mappa
+#    skrives på nytt hver gang, så en aktør som er borte, ikke blir stående. JSON-en skrives kompakt og med æøå som tegn (filstørrelsen).
+#    Avviste kanter er ikke med (API-et), og Forvaltningsdatabasen er aldri hjemmel.
+# ---------------------------------------------------------------------------------------------
+function Export-Aktorliste {
+    Write-Host "`n[9/9] Aktørlista med lovkoblinger (aktorer/)" -ForegroundColor Cyan
+    Write-Host "  GET /api/aktorer/lovkoblinger" -ForegroundColor DarkGray
+    $svar = Invoke-WebRequest -Uri "$BaseUrl/api/aktorer/lovkoblinger" -Headers @{ "X-Bruker-Id" = $BrukerId } -SkipCertificateCheck
+    $dok = [System.Text.Json.JsonDocument]::Parse([string]$svar.Content)
+    $rot = $dok.RootElement
+    $valg = [System.Text.Json.JsonSerializerOptions]::new()
+    $valg.Encoder = [System.Text.Encodings.Web.JavaScriptEncoder]::UnsafeRelaxedJsonEscaping
+    $tid = Nu
+    $mappe = Join-Path $DataRoot "aktorer"
+    if (Test-Path $mappe) { Remove-Item $mappe -Recurse -Force }
+    New-Item -ItemType Directory -Path (Join-Path $mappe "klasser") -Force | Out-Null
+    $utf8 = [System.Text.UTF8Encoding]::new($false)
+    function Skriv([string]$RelPath, [string]$Kilde, [string]$Kompakt) {
+        # _kilde først, så resten av objektet. Rollen i stedet for personnavnet, som i Write-JsonFile.
+        $json = '{"_kilde":' + (ConvertTo-Json $Kilde -Compress) + ',' + $Kompakt.Substring(1)
+        # Kommentarene på kantene og merknadene i presisjonsregisteret kan også nevne prosjekteieren med navn («Bekreftet som regel av …»).
+        $json = $json -creplace "Johanns avgjørelse", "Prosjekteierens avgjørelse" -creplace "\bJohanns\b", "prosjekteierens" -creplace "\bJohann\b", "prosjekteieren"
+        [System.IO.File]::WriteAllText((Join-Path $mappe $RelPath), $json, $utf8)
+    }
+    function Kompakt($element) { [System.Text.Json.JsonSerializer]::Serialize($element, [System.Text.Json.JsonElement], $valg) }
+
+    $n = 0
+    foreach ($a in $rot.GetProperty("aktorer").EnumerateArray()) {
+        $id = $a.GetProperty("aktor").GetProperty("id").GetString()
+        Skriv "$id.json" "GET /api/aktorer/lovkoblinger (aktorer[], denne aktøren) — eksportert $tid fra $BaseUrl" (Kompakt $a)
+        $n++
+    }
+    $klasser = @()
+    foreach ($k in $rot.GetProperty("klasser").EnumerateArray()) {
+        $node = $k.GetProperty("klasse")
+        $id = $node.GetProperty("id").GetString()
+        Skriv "klasser/$id.json" "GET /api/aktorer/lovkoblinger (klasser[], denne klassen eller rollen) — eksportert $tid fra $BaseUrl" (Kompakt $k)
+        $klasser += [ordered]@{ "id" = $id; "navn" = $node.GetProperty("navn").GetString(); "nodetype" = $node.GetProperty("nodetype").GetString()
+            "aktorer" = $k.GetProperty("aktorer").GetInt32(); "koblinger" = $k.GetProperty("koblinger").GetArrayLength() }
+    }
+    $merk = "Hele aktørlista med lovkoblingene: egne kanter med hjemmel i korpus (aktøren er avsender eller motpart) og kantene aktøren arver " +
+        "gjennom en klasse eller rolle («via klassen X», i aktorer/klasser/). Også maskinelle forslag (KI-sporet); merke.regelId viser til regler, " +
+        "med målt presisjon fra data/fasit/presisjon.json. Avviste og ikke lenger gjeldende kanter er ikke med. Forvaltningsdatabasen er aldri hjemmel."
+    $register = '{"_merk":' + (ConvertTo-Json $merk -Compress) + ',"generert":' + (Kompakt $rot.GetProperty("generert")) +
+        ',"antall":' + $rot.GetProperty("register").GetArrayLength() + ',"regler":' + (Kompakt $rot.GetProperty("regler")) +
+        ',"klasser":' + (ConvertTo-Json @($klasser) -Compress -Depth 5) + ',"aktorer":' + (Kompakt $rot.GetProperty("register")) + '}'
+    Skriv "register.json" "GET /api/aktorer/lovkoblinger (register, regler og klassene) — eksportert $tid fra $BaseUrl" $register
+    $dok.Dispose()
+    $storrelse = (Get-ChildItem $mappe -Recurse -File | Measure-Object Length -Sum).Sum
+    Write-Host ("  skrev aktorer/register.json, {0} aktørfiler og {1} klassefiler ({2:N1} MB)" -f $n, $klasser.Count, ($storrelse / 1MB)) -ForegroundColor Green
+}
+
+if ($BareAktorliste) {
+    Export-Aktorliste
+    $treff = Get-ChildItem -Path (Join-Path $DataRoot "aktorer") -Recurse -Filter *.json |
+        Select-String -Pattern "Johann", "Olafsson", "Ólafsson" -SimpleMatch -List
+    if ($treff) {
+        Remove-Item (Join-Path $DataRoot "aktorer") -Recurse -Force
+        throw "Personnavn stod igjen i aktorer/ ($(($treff | ForEach-Object { $_.Path }) -join ', ')), og mappa er slettet. Bytt til rollen før publisering."
+    }
+    Write-Host "`nFerdig (bare aktørlista)." -ForegroundColor Cyan
     return
 }
 
@@ -339,6 +409,7 @@ Write-JsonFile -RelPath "funn/register.json" -Data ([ordered]@{
 })
 
 Export-Kjeden
+Export-Aktorliste
 
 # Personnavnsperre: ingen fil under nettside/data skal inneholde prosjekteierens navn.
 $navnetreff = Get-ChildItem -Path $DataRoot -Recurse -Filter *.json |

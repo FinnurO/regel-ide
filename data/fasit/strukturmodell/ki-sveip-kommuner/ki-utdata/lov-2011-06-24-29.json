@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Lov om folkehelsearbeid (folkehelseloven)",
+  "eli": "https://lovdata.no/eli/lov/2011/06/24/29/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "kommuner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2011/06/24/29/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Oslo kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2011/06/24/29/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2011/06/24/29/nor/§2/ledd-1",
+      "sitat": "Det som er fastsatt for fylkeskommuner i denne loven gjelder også for Oslo kommune.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fylkeskommunale forpliktelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Oslo kommune underlegges samme regler som fylkeskommuner, noe som gir et strukturelt likestillingsforhold.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

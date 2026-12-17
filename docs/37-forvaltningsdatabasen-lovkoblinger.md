@@ -993,6 +993,127 @@ Etter fletting og omstart av API-et på master. KI-laget leser de lagrede filene
    Begge har oppdagelseskilden `ki:deepseek-ai/DeepSeek-V4-Flash:aktorer-uten-hjemmel` og er de eneste KI-kantene fra sveipet på sitt ledd
    (kontrollert i tørrkjøringen 2026-12-17).
 
+## 13. Kommuner og fylkeskommuner nevnt med navn, og aktørlista på nettsiden (oppdraget 2026-12-17)
+
+**Oppdraget.** Prosjekteieren ba om en komplett aktørliste med alle lovkoblinger på nettsiden, med vekt på hvordan det ser ut for en
+kommune. Kommunene som er nevnt med navn i lov eller forskrift, skal med, og alle som er medlem av en klasse, skal få vist rettskildene de
+får gjennom klassen. Sveipet i §12 holdt kommunene utenfor (X3) fordi klassen «kommune» dekker det loven sier om «kommunen». Det dekker ikke
+det som står om akkurat Oslo kommune eller Troms fylkeskommune.
+
+### 13.1 Målgruppen og navnesøket
+
+`POST /api/ki-sporet/kommuner-med-navn` er samme sveip som §12 (`KjorAktorerAsync`, malgruppe `kommuner`), med egen målgruppe og eget
+navnesøk:
+
+| Regel | Utelatt fordi | Antall 2026-12-17 |
+|---|---|---:|
+| X1 | nedlagt, erstattet eller gyldig til er passert | 31 |
+| X2 | organisatorisk enhet | 2 |
+| X6 | ikke kommune eller fylkeskommune (de er §12) | 338 |
+| **K1** | **med** | **371** |
+
+Aktører med egne kanter eller klassemedlemskap er med, i motsetning til §12 (X4 og X5): de arvede kantene sier ikke noe om det som står om
+kommunen med navn. Søket bruker **bare egennavnet** (`KommunaleNavneformer.ErEgennavn`): en navneform som begynner med stor bokstav og ender
+på et av kommuneordene (kommune, fylkeskommune, herad, og de samiske og kvenske formene suohkan, gielda, tjïelte, komuuni, fylkkasuohkan,
+fylhkentjïelte). «Oslo», registernavnet «OSLO KOMMUNE» og det generiske «kommunen» treffer ikke. Genitiv («Bergen kommunes») treffer, som i
+§12. Uten dette ville stedsnavnet alene («i Oslo») gitt kanter for kommunen.
+
+Oppdagelseskilden er `ki:<modell>:kommuner-med-navn`, og KI-utdataene står i `data/fasit/strukturmodell/ki-sveip-kommuner/ki-utdata/`.
+
+### 13.2 Kjøringen i testkopien (`regelide_test`, 2026-12-17)
+
+582 ledd i 111 kilder har treff, og 349 av de 371 er nevnt i minst ett ledd. **Anslag:** 123 KI-kall, cirka 0,19 €. **Faktisk:** 123 kall,
+685 023 tokens inn og 137 076 ut, cirka 0,25 € til listepris, ingen feil.
+
+| Kjøring | Målgruppe | Nye mønster | Nye KI |
+|---|---:|---:|---:|
+| Tørr | 371 | 4 (K 3, F 1) | 23 (K 20, P 2, F 1) |
+| `?skriv=true` | 371 | 4 | 23 |
+| `?skriv=true` igjen | 371 | 0 | 0 |
+
+Ni kommunale aktører fikk egne kanter: Oslo kommune (2 mønster, 3 KI), Troms fylkeskommune (2 og 3), Nordland fylkeskommune (5 KI),
+Trøndelag, Rogaland, Finnmark, Vestland og Møre og Romsdal fylkeskommune og Kristiansand kommune. **Ikke lastet** i KI-laget: 12 fordi den
+andre aktøren ikke er i katalogen, 8 fordi fra-aktøren ikke står i teksten, 2 avvist av valideringen, 2 medlemskap (sendes ikke), 1 uten
+typekode. Rapportene står i `ki-sveip-kommuner/kaldkjoring.json`.
+
+Mange kommuner som er nevnt, får ingen kant, og det er riktig: de står som stedsangivelse (inndelinger, grenser, lister over kommuner i et
+område), ikke som den som har kompetansen eller plikten. Kommunene som er nevnt, men nedlagt ved sammenslåing (for eksempel Tysfjord,
+Skedsmo, Ski og fylkeskommunene Viken, Hordaland og Sogn og Fjordane), er X1 og får ingen kant.
+
+### 13.3 Navneformene som manglet
+
+Alle 371 har en egennavnform, men åtte kommuner er nevnt i korpuset med et samisk, kvensk eller sørsamisk parallellnavn som ikke var
+registrert. De er lagt inn som navneform (`POST /api/virksomhetsbegrep`, `navneformgrunn: parallellnavn`, ikke godkjent):
+
+| Navneform | Kommune |
+|---|---|
+| Raisi kommune | Nordreisa kommune |
+| Omasvuono kommune | Storfjord kommune |
+| Kaivuno kommune | Kåfjord kommune |
+| Porsanki kommune | Porsanger kommune |
+| Guovdageaidnu kommune | Kautokeino kommune |
+| Nåavmesjenjaelmie kommune | Namsos kommune |
+| Fuossko kommune | Fauske kommune |
+| Tråante kommune | Trondheim kommune |
+
+«Voss kommune» og «Ullensvang herad» er ikke lagt inn: kommunene ble slått sammen i 2020, og det er ikke sikkert at teksten mener den nye
+kommunen.
+
+### 13.4 Måling (juristrunde 1, 2026-12-17)
+
+Alle 27 kantene er målt (hele populasjonen). Resultatet står i `ki-sveip-kommuner/runde1/`.
+
+| Lag | Riktig | Feil | Presisjon (Wilson 95 %) |
+|---|---:|---:|---|
+| Mønster | 2 | 2 | **0,50** (0,15–0,85) |
+| KI | 20 | 3 | **0,87** (0,68–0,95) |
+| Aktørkoblingen (begge lag) | 27 | 0 | **1,00** (0,88–1,00) |
+
+16 av de 23 KI-kortene kommer fra fire ledd i to nesten like akvakulturforskrifter. Uten dem er KI-laget 4 av 7, så den reelle
+usikkerheten er større enn intervallet. Ingen av kantene bygger på en ren stedsangivelse. Registeret: `ki-sveip-kommuner-med-navn` og
+`ki-sveip-kommuner-med-navn-monsterlag` i `data/fasit/presisjon.json`.
+
+**Uenighet:** ingen. Modellereren aksepterte alle 21 innvendingene. De to høye feilene avvises (§13.6): a11 (Kristiansand kommune *gis*
+samtykke, retningen er snudd) og a13 (Oslo kommune *overtar* statens rettigheter ved omklassifisering, det er ikke K beslutning). Ett
+modellspørsmål står åpent fra a13: om rettsovergang ved lov skal være R etterfølger.
+
+### 13.5 Aktørlista på nettsiden
+
+`GET /api/aktorer/lovkoblinger` (`AktorLovkoblingTjeneste`) gir alle aktører som ikke er avvist, med:
+- **egne koblinger:** gjeldende kanter med hjemmel i lov eller forskrift der aktøren er fra eller til;
+- **koblinger via klassen:** veiene til klassene og rollene aktøren er medlem av eller innehar (`KompetanseViaKlasseTjeneste.KlasseveierAsync`,
+  samme vei og samme premisser som «Kompetanse via klasse»), og kantene på klassen eller rollen med hjemmel. Medlemskap (M) og rolleinnehav
+  (I) arves ikke, og vises som grunnlaget for veien, ikke som arvede koblinger;
+- **merket** per kobling (godkjenning, kilde, regel), og presisjonsregisteret for reglene som er brukt.
+
+Avviste kanter er ikke med (filteret i modellen). Kanter med bare kilde utenfor korpus, som Forvaltningsdatabasen, er ikke koblinger; de kan
+stå som premiss for et medlemskap. `nettside/tools/eksporter-data.ps1 -BareAktorliste` (steg 9) skriver én fil per aktør og én per klasse
+under `nettside/data/aktorer/`, og siden `nettside/aktorer/` viser lista og én aktør om gangen.
+
+**Tall i eksporten 2026-12-17 (testkopien, etter avvisningen av a11 og a13):** 742 aktører, 686 med minst én kobling, 10 389 egne koblinger,
+6 klasser og roller med arvede koblinger (kommune 357 medlemmer og 213 koblinger, statsforvalter 10 og 96, fylkeskommune 14 og 16,
+helseforetak 32 og 2, regionalt helseforetak 4 og 2, rollen kommunens klageorgan 1 og 2). Alle 371 kommunale aktører har koblinger via
+klassen; 30 har egne. Oslo kommune: 4 egne (K 3, F 1, alle maskinelle forslag) og 213 via klassen «kommune», 42 rettskilder. Eksporten er
+11,8 MB i 749 filer; den største aktørfilen er cirka 650 kB.
+
+Klasser og roller med hjemmelskanter som ingen aktør når (departementet som rolle, statsråd, reguleringsmyndighet), vises ikke: de mangler
+medlemmer eller innehavere i modellen.
+
+### 13.6 Kjøreplan mot delt base
+
+Etter fletting og omstart av API-et på master. KI-laget leser de lagrede filene, så `kiKall` trengs ikke. Alle kall med `X-Bruker-Id`:
+1. Legg inn de åtte navneformene i §13.3: `POST /api/virksomhetsbegrep` med `{ "virksomhetId", "term", "skosUrl": null,
+   "navneformgrunn": "parallellnavn" }`. Id-ene står i PR-en og er de samme i delt base.
+2. `POST /api/ki-sporet/kommuner-med-navn` (tørr). Forventet: målgruppe 371, 4 mønster og 23 KI nye. Sammenlign med `kaldkjoring.json`
+   (`torr_med_ki`). Avvik betyr at basen er endret; skriv ikke før det er forklart.
+3. `POST /api/ki-sporet/kommuner-med-navn?skriv=true`, så det samme én gang til. Forventet andre gang: 0 nye.
+4. Avvis a11 og a13 med `POST /api/strukturkanter/{id}/avvis` og en begrunnelse. Finn id-ene på hjemmelen og oppdagelseskilden
+   `ki:deepseek-ai/DeepSeek-V4-Flash:kommuner-med-navn`:
+   - a11: hjemmel `https://lovdata.no/eli/forskrift/2016/05/20/508/nor/ledd-2`, K `samtykke` fra Kristiansand kommune;
+   - a13: hjemmel `https://lovdata.no/eli/lov/2009/06/19/109/nor/§2/ledd-1`, K `beslutning` fra Oslo kommune til staten.
+5. `pwsh nettside/tools/eksporter-data.ps1 -BaseUrl http://localhost:5187 -BrukerId <id> -BareAktorliste`, og sjekk inn
+   `nettside/data/aktorer/`.
+
 ## Vedlegg: prioriteringslista 2026-12-10
 
 Toppen av `GET /api/ki-sporet/prioritering` i kopien `regelide_test` 2026-12-10, 30 av 129 lover, med statsforvalterembetene som én aktør

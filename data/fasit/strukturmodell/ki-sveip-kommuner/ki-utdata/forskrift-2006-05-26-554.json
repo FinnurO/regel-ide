@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om beskyttelse av produktbetegnelsen Fjellmandel fra Oppdal som Beskyttet geografisk betegnelse.",
+  "eli": "https://lovdata.no/eli/forskrift/2006/05/26/554/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Oppdal kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/05/26/554/nor/§3/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/05/26/554/nor/§3/punkt-2",
+      "sitat": "Fjellmandel fra Oppdal skal dyrkes i Oppdal kommune begrenset til høydelaget over 400 moh.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": null,
+      "til": "a1",
+      "objekt": "dyrking av Fjellmandel fra Oppdal",
+      "polaritet": "positiv",
+      "avgrensning": "i høydelaget over 400 moh.",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Angir at produktet må dyrkes i Oppdal kommune, men teksten sier ikke noe om en aktørs myndighet over området.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

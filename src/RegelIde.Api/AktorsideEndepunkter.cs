@@ -53,6 +53,17 @@ public static class AktorsideEndepunkter
                          + "utsagn), «Fastsatt av» og «Navnet tagget». Rettskilden med hjemmelen for aktøren gjentas ikke. For en kommune står utsagn via "
                          + "klasse (kompetanse #418, plikter #353) i egne rader med svakeste premiss.");
 
+        // [Ny, oppdraget 2026-12-17 «komplett aktørliste»] Hele aktørlista med lovkoblingene, for eksporten til nettsiden (nettside/aktorer/, docs/37 §13).
+        // Ett kall i stedet for fire per aktør. Bare lesing; ingenting lagres.
+        app.MapGet("/api/aktorer/lovkoblinger", async (RegelIdeDbContext db, StrukturkantTjeneste kanttjeneste, CancellationToken ct) =>
+                Results.Ok(AktorLovkoblingerDto.Fra(await new AktorLovkoblingTjeneste(db, kanttjeneste).AlleAsync(ct))))
+            .WithOpenApi()
+            .WithName("HentAktorLovkoblinger")
+            .WithSummary("Hele aktørlista med alle lovkoblinger (oppdraget 2026-12-17, docs/37 §13): for hver aktør de egne kantene med hjemmel i korpus "
+                         + "(aktøren er avsender eller motpart), klassene og rollene aktøren er medlem av eller har (veien, premissene og svaret etter "
+                         + "svakeste premiss), og for hver klasse koblingene medlemmene arver («via klassen X»). Avviste, foreldede og ikke lenger gjeldende "
+                         + "kanter er ute. Hvert merke viser til en regel i presisjonsregisteret (regler). Forvaltningsdatabasen er aldri hjemmel.");
+
         app.MapPost("/api/virksomheter/{id:guid}/rettskilder/{rettskildeId:guid}/godkjenn-alle", async (Guid id, Guid rettskildeId, HttpRequest request,
                 RegelIdeDbContext db, AktorsideTjeneste tjeneste, CancellationToken ct) =>
             {
@@ -105,4 +116,13 @@ public sealed record AktorRettskilderDto(
                 t.Via.Select(StrukturnodeDto.FraVisning).ToList(), t.Kunnskapsstatus, t.Premisser, t.SvakestePremissId, t.SvakestePremissStatus,
                 t.Forslag)).ToList())).ToList(),
         r.Premisser.Select(StrukturkantDto.FraVisning).ToList(), r.Hull, r.Tall);
+}
+
+/// <summary>[Ny, oppdraget 2026-12-17] Svaret på GET /api/aktorer/lovkoblinger — se <see cref="AktorLovkoblingTjeneste"/>. Reglene som DTO, med Wilson-grensene
+/// som egne felter (samme form som merkene i kjeden).</summary>
+public sealed record AktorLovkoblingerDto(DateTimeOffset Generert, IReadOnlyList<AktorLovkoblingRad> Register,
+    IReadOnlyDictionary<string, PresisjonRegelDto> Regler, IReadOnlyList<AktorLovkoblingFil> Aktorer, IReadOnlyList<KlasseLovkoblingFil> Klasser)
+{
+    public static AktorLovkoblingerDto Fra(AktorLovkoblinger r) => new(r.Generert, r.Register,
+        r.Regler.ToDictionary(x => x.Key, x => PresisjonRegelDto.Fra(x.Value)), r.Aktorer, r.Klasser);
 }
