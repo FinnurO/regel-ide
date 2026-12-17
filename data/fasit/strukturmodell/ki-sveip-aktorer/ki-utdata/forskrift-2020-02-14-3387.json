@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet etter tvisteloven § 2-5",
+  "eli": "https://lovdata.no/eli/forskrift/2020/02/14/3387/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/02/14/3387/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Politidirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/02/14/3387/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/02/14/3387/nor/ledd-1",
+      "sitat": "Politidirektoratets myndighet gitt i delegeringsvedtak 10. februar 2020 nr. 116 fra Justis- og beredskapsdepartementet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å utøve statens partsstilling etter tvisteloven § 2-5",
+      "polaritet": "positiv",
+      "avgrensning": "delegeringsvedtak 10. februar 2020 nr. 116",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Delegering fra departementet til Politidirektoratet er referert i teksten som allerede gjennomført.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

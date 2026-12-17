@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om særskilte krav til akvakulturrelatert virksomhet i eller ved nasjonale laksevassdrag og nasjonale laksefjorder",
+  "eli": "https://lovdata.no/eli/forskrift/2009/06/22/961/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/06/22/961/nor/§16/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/06/22/961/nor/§16/ledd-2",
+      "sitat": "Fiskeridirektoratet fører tilsyn med bestemmelser gitt i forskriftens § 3, § 5, § 6, § 10, § 12 og § 13.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bestemmelser gitt i forskriftens § 3, § 5, § 6, § 10, § 12 og § 13",
+      "polaritet": "positiv",
+      "avgrensning": "forskriftens § 3, § 5, § 6, § 10, § 12 og § 13",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

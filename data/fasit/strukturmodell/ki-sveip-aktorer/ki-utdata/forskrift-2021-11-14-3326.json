@@ -1,0 +1,154 @@
+{
+  "rettskilde": "Forskrift om Den norske kirkes medlemsregister",
+  "eli": "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Datatilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§9/ledd-3/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Sentral behandlingsansvarlig",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§10/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Statens kartverks matrikkel",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§10/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Det sentrale folkeregister",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§10/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Enhetsregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§10/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§9/ledd-3/punkt-3",
+      "sitat": "utlevere informasjon i henhold til prinsippet om dataportabilitet etter bransjenormer godkjent av Datatilsynet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bransjenormer for dataportabilitet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten angir at bransjenormer må godkjennes av Datatilsynet, men subjektet for utleveringen er uklart (muligens behandlingsansvarlig).",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§10/ledd-2",
+      "sitat": "på grunnlag av opplysninger fra Statens kartverks matrikkel, Det sentrale folkeregister og Enhetsregisteret",
+      "kategori": "relasjon",
+      "type": "annet:kilde",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "opplysninger fra Statens kartverks matrikkel",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Sentral behandlingsansvarlig bruker opplysninger fra disse kildene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§10/ledd-2",
+      "sitat": "på grunnlag av opplysninger fra Statens kartverks matrikkel, Det sentrale folkeregister og Enhetsregisteret",
+      "kategori": "relasjon",
+      "type": "annet:kilde",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "opplysninger fra Det sentrale folkeregister",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§10/ledd-2",
+      "sitat": "på grunnlag av opplysninger fra Statens kartverks matrikkel, Det sentrale folkeregister og Enhetsregisteret",
+      "kategori": "relasjon",
+      "type": "annet:kilde",
+      "fra": "a2",
+      "til": "a5",
+      "objekt": "opplysninger fra Enhetsregisteret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om krav til bruk av elektronisk brikke i motorvogner over 3\u00A0500 kg",
+  "eli": "https://lovdata.no/eli/forskrift/2014/10/10/1276/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Tolletaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/10/10/1276/nor/§5/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/10/10/1276/nor/§5/ledd-4",
+      "sitat": "For gebyrer som ilegges av Tolletaten, utfører Tolletaten myndigheten og oppgavene lagt til politiet og Statens vegvesen etter disse bestemmelsene.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "myndighet og oppgaver lagt til politiet og Statens vegvesen etter bestemmelsene",
+      "polaritet": "positiv",
+      "avgrensning": "for gebyrer som ilegges av Tolletaten",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Tolletaten utøver politiets og Statens vegvesen sine oppgaver i saker der Tolletaten ilegger gebyr.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2014/10/10/1276/nor/§5/ledd-4",
+      "sitat": "For gebyrer som ilegges av Tolletaten, utfører Tolletaten myndigheten og oppgavene lagt til politiet og Statens vegvesen etter disse bestemmelsene.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "oppgaver lagt til politiet og Statens vegvesen",
+      "polaritet": "positiv",
+      "avgrensning": "for gebyrer som ilegges av Tolletaten",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

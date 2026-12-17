@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om studiene ved Norges musikkhøgskole",
+  "eli": "https://lovdata.no/eli/forskrift/2005/12/16/1559/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "NMHs styre",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/16/1559/nor/§48/ledd-1/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1559/nor/§48/ledd-1/punkt-1",
+      "sitat": "Fra samme tid oppheves: Forskrift 24. juni 2003 nr. 949 om studiene ved Norges musikkhøgskole, fastsatt av NMHs styre.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Forskrift 24. juni 2003 nr. 949 om studiene ved Norges musikkhøgskole",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelse av en forskrift er avvikling.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

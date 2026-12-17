@@ -1,0 +1,113 @@
+{
+  "rettskilde": "Forskrift om midlertidig kompensasjonsordning for frivillighets- og idrettssektoren som følge av covid-19-utbruddet",
+  "eli": "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Lotteri- og stiftelsestilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§4-1/ledd-3",
+        "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§4-2/ledd-2",
+        "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§5-1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§5-2/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kulturdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§5-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§4-1/ledd-3",
+      "sitat": "Lotteri- og stiftelsestilsynet kan be om ytterligere opplysninger som er nødvendige for behandling av søknader etter denne forskriften",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ytterligere opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Kompetanse til å be om opplysninger; type er ikke avgjort.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§4-2/ledd-2",
+      "sitat": "Lotteri- og stiftelsestilsynet kan sammenstille nødvendige opplysninger og treffe vedtak som utelukkende er basert på automatisert behandling av opplysninger",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak som utelukkende er basert på automatisert behandling av opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Vedtakskompetanse, men særskilt automatisert behandling.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§5-1/ledd-1",
+      "sitat": "Kulturdepartementet er klageinstans for Lotteri- og stiftelsestilsynets vedtak etter forskriften",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "vedtak etter forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§5-2/ledd-1",
+      "sitat": "Lotteri- og stiftelsestilsynet kan også holde tilbake utbetalinger dersom det er uavklarte forhold knyttet til søknader etter tidligere forskrift",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utbetalinger",
+      "polaritet": "positiv",
+      "avgrensning": "uavklarte forhold knyttet til søknader etter tidligere forskrift",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "rettskilde": "Forskrift om overføring av myndighet til kommunen, statsforvalteren, Landbruksdirektoratet og Direktoratet for mineralforvaltning etter konsesjonsloven, jordlova og odelsloven",
+  "eli": "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§6/ledd-2",
+        "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statsforvalterens",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Landbruks- og matdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§6/ledd-1",
+      "sitat": "Landbruksdirektoratet fastsetter forskrift som gjelder gebyr for behandling av saker etter konsesjonsloven og jordlova",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gebyr for behandling av saker etter konsesjonsloven og jordlova",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§6/ledd-2",
+      "sitat": "Landbruksdirektoratet fastsetter forskrift etter konsesjonsloven § 7 om å sette konsesjonsfriheten etter § 4 første ledd nr. 2 eller 4 og § 5 første ledd nr. 1 ut av kraft.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "å sette konsesjonsfriheten etter konsesjonsloven § 4 første ledd nr. 2 eller 4 og § 5 første ledd nr. 1 ut av kraft",
+      "polaritet": "positiv",
+      "avgrensning": "etter konsesjonsloven § 7",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§9/ledd-1",
+      "sitat": "Statsforvalterens vedtak etter § 3 kan klages inn for Landbruksdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak etter § 3",
+      "polaritet": "positiv",
+      "avgrensning": "etter § 3",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor/§10/ledd-1",
+      "sitat": "Landbruksdirektoratets vedtak etter § 4 kan klages inn for Landbruks- og matdepartementet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "vedtak etter § 4",
+      "polaritet": "positiv",
+      "avgrensning": "etter § 4",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

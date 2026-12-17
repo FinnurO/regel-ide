@@ -1,0 +1,122 @@
+{
+  "rettskilde": "Forskrift til offentleglova (offentlegforskrifta)",
+  "eli": "https://lovdata.no/eli/forskrift/2008/10/17/1119/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeidsretten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/10/17/1119/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Arbeidsretten",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Offentleglova",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/10/17/1119/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "annet:lov",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Rikslønnsnemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/10/17/1119/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Rikslønnsnemnda",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Husleigetvistutvalet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/10/17/1119/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Husleigetvistutvalet",
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/10/17/1119/nor/§3/ledd-2",
+      "sitat": "Offentleglova gjeld ikkje for gjeremål som Arbeidsretten har",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "gjeremål etter arbeidstvistlova andre kapittel og tenestetvistlova sjette kapittel",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/10/17/1119/nor/§3/ledd-2",
+      "sitat": "Lova gjeld heller ikkje for gjeremål som Rikslønnsnemnda har",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "gjeremål etter lønnsnemndlova § 1 andre ledd og tenestetvistlova sjuande kapittel",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2008/10/17/1119/nor/§3/ledd-2",
+      "sitat": "gjeremål som Husleigetvistutvalet har i tvistar etter husleigelovene",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a4",
+      "til": "a2",
+      "objekt": "tvistar etter husleigelovene",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

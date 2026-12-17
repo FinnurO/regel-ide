@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Delegering av myndighet til statsforvalteren etter jordlova § 18",
+  "eli": "https://lovdata.no/eli/forskrift/2018/11/23/1751/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "for så vidt gjelder å fastsette forskrifter for produsentrettede tilskudd i henhold til nasjonalt miljøprogram",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "produsentrettede tilskudd i henhold til nasjonalt miljøprogram",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Kompetansen følger av delegeringen fra LMD til statsforvalteren.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "instruks for regionale miljøtilskudd fastsatt av Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "instruks for regionale miljøtilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "instruks"
+    }
+  ]
+}

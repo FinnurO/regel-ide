@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om besittelse, omsetning og transport av nukleært materiale og flerbruksvarer.",
+  "eli": "https://lovdata.no/eli/forskrift/2000/05/12/433/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for strålevern og atomsikkerhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/05/12/433/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2000/05/12/433/nor/§15a/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/05/12/433/nor/§9/ledd-1",
+      "sitat": "Særlige kontrolltiltak som vil føre til store ekstraomkostninger for innehaveren, for eksempel grunnet midlertidig produksjonsstopp, skal ikke gjennomføres før Direktoratet for strålevern og atomsikkerhet har godkjent tiltaket.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godkjenning av særlige kontrolltiltak",
+      "polaritet": "positiv",
+      "avgrensning": "tiltak som fører til store ekstraomkostninger",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2000/05/12/433/nor/§15a/ledd-1",
+      "sitat": "Direktoratet for strålevern og atomsikkerhet kan ilegge den som forsettlig eller uaktsomt overtrer bestemmelsene i §§ 3 til 8 og §§ 10 til 12 i denne forskriften, overtredelsesgebyr.",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "overtredelsesgebyr",
+      "polaritet": "positiv",
+      "avgrensning": "forsettlig eller uaktsom overtredelse av §§ 3-8, 10-12",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Ileggelse av overtredelsesgebyr er en sanksjonskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

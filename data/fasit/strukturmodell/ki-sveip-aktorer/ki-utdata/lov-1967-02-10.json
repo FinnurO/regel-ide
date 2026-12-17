@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+  "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "andre organer for Stortinget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1967/02/10/nor/§4/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1967/02/10/nor/§51/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§4/ledd-4",
+      "sitat": "Loven gjelder ikke for Stortinget, Riksrevisjonen, Sivilombudet og andre organer for Stortinget.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Stortinget, Riksrevisjonen, Sivilombudet og andre organer for Stortinget",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§51/ledd-3",
+      "sitat": "krav som kreves inn av Innkrevingsmyndigheten",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "kreve inn krav",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

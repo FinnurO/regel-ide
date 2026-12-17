@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Forskrift om kommunens myndighet etter forurensningsloven",
+  "eli": "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor/§8/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor/§8/ledd-3",
+      "sitat": "Klima- og miljødepartementet kan i enkeltsak bestemme at Miljødirektoratet eller departementet skal være klageinstans i stedet for statsforvalteren.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "klageinstansbytte i enkeltsak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Klima- og miljødepartementet bestemmer i enkeltvedtak hvem som skal være klageinstans; dette etablerer en kompetanse til å beslutte klageinstans.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor/§8/ledd-3",
+      "sitat": "Miljødirektoratet eller departementet skal være klageinstans i stedet for statsforvalteren.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "klage over enkeltvedtak (underforstått statsforvalterens)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": "Teksten sier at Miljødirektoratet eller departementet kan bli klageinstans, men hvem avgjøres av departementets enkeltvedtak; klageobjektet er ikke eksplisitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

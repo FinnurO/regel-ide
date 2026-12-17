@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Delegering av myndighet til Kystverket etter havne- og farvannsloven § 16 første ledd om farleder",
+  "eli": "https://lovdata.no/eli/forskrift/2013/09/24/1128/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverkets hovedkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "regionkontorene",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Kystverkets hovedkontor gis myndighet til å fastsette forskrifter med hjemmel i lov 17. april 2009 nr. 19 om havner og farvann § 16 første ledd om farleder",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "lov 17. april 2009 nr. 19 om havner og farvann § 16 første ledd om farleder",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "uttrykkelig_forbudt"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Forskriftskompetansen kan ikke delegeres videre til regionkontorene.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "forskriftskompetansen",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_forbudt"
+    }
+  ]
+}

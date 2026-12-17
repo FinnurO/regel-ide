@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Lov om offentliggjøring av bærekraftsinformasjon i finanssektoren og et rammeverk for bærekraftige investeringer",
+  "eli": "https://lovdata.no/eli/lov/2021/12/22/161/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2021/12/22/161/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2021/12/22/161/nor/§4/ledd-1",
+      "sitat": "Finanstilsynet fører tilsyn med overholdelse av bestemmelsene i denne loven og i forskrift gitt med hjemmel i denne loven",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "overholdelse av bestemmelsene i denne loven og i forskrift gitt med hjemmel i denne loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

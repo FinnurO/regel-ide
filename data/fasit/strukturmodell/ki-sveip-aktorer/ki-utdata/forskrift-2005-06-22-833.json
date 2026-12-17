@@ -1,0 +1,107 @@
+{
+  "rettskilde": "Forskrift om studier og eksamen ved Universitetet i Agder",
+  "eli": "https://lovdata.no/eli/forskrift/2005/06/22/833/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 9,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Universitetsstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/06/22/833/nor/§30/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "universitetet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/06/22/833/nor/§40/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "det fakultet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/06/22/833/nor/§41/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/06/22/833/nor/§30/ledd-1",
+      "sitat": "Universitetsstyret fastsetter funksjonsbeskrivelse for inspektører, emneansvarlige og sensorer",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "funksjonsbeskrivelse for inspektører, emneansvarlige og sensorer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av funksjonsbeskrivelse er å gi normer, men ikke forskrift.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/06/22/833/nor/§40/ledd-1",
+      "sitat": "Universitetet avgjør om det for studieprogram som tilbys på engelsk, skal utstedes vitnemål på norsk eller engelsk.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "om vitnemål for engelskspråklige studieprogram skal utstedes på norsk eller engelsk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2005/06/22/833/nor/§41/ledd-3",
+      "sitat": "Søknader om faglig godkjenning av tidligere utdanning fra Universitetet i Agder som del av utdanning, behandles av det fakultet som har ansvar for vedkommende studieprogram.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a3",
+      "til": null,
+      "objekt": "Søknader om faglig godkjenning av tidligere utdanning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Behandling av søknader er en forvaltningsoppgave uten at kompetansen spesifiseres.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

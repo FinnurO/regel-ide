@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Forskrift om infrastruktur for geografisk informasjon (geodataforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2012/08/08/797/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens kartverk",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/08/797/nor/§12/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "deltakende virksomheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/08/08/797/nor/§12/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "forskrift_utenfor",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/08/08/797/nor/§12/ledd-7",
+      "sitat": "Statens kartverk kan pålegge deltakende virksomheter å rette mangler ved delingen",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "å rette mangler ved delingen",
+      "polaritet": "positiv",
+      "avgrensning": "når det er nødvendig for å oppfylle kravene i første ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

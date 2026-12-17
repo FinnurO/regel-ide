@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om endringer i forskrift om fiske etter anadrome laksefisk i vassdrag",
+  "eli": "https://lovdata.no/eli/forskrift/2024/05/20/1548/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-II/ledd-2",
+      "sitat": "Flyttingen av Batnfjordelva, Drivavassdraget og Litlevassdraget fra vedlegg I til vedlegg II trer i kraft fra den tid Miljødirektoratet bestemmer.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tidspunkt for ikrafttredelse av flytting av Batnfjordelva, Drivavassdraget og Litlevassdraget fra vedlegg I til vedlegg II",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Miljødirektoratet har myndighet til å bestemme ikrafttredelsestidspunktet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

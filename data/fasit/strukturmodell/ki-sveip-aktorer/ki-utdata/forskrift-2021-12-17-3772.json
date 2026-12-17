@@ -1,0 +1,116 @@
+{
+  "rettskilde": "Forskrift om erstatning for sterkt skadde eller bortkomne sedler og mynter",
+  "eli": "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norges Bank",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor/§5/ledd-3",
+        "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor/§5/ledd-5"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Banker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor/§5/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor/§2/ledd-1",
+      "sitat": "Norges Bank kan erstatte sterkt skadde sedler og mynter med utgangspunkt i pålydende verdi",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "erstatning for sterkt skadde sedler og mynter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor/§4/ledd-1",
+      "sitat": "Sedler og mynter som er helt eller delvis tilintetgjort eller kommet bort for godt kan erstattes",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "erstatning for tilintetgjorte eller bortkomne sedler og mynter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor/§5/ledd-3",
+      "sitat": "Banker kan innlevere skadde sedler og mynter etter vilkår for bankenes innskudd og uttak av kontanter i Norges Bank",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "innlevering av skadde sedler og mynter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Dette er en rettighet for banker til å innlevere, ikke en plikt; derfor klassifisert som oppgave.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/17/3772/nor/§5/ledd-5",
+      "sitat": "Norges Bank kan fastsette nærmere saksbehandlingsregler og gebyr etter denne bestemmelsen",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "saksbehandlingsregler og gebyr etter denne bestemmelsen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Selv om ordet 'fastsette' brukes, er dette normgivningskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

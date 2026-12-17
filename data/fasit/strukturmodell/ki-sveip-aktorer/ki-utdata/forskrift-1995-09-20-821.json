@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet fra Finans- og tolldepartementet til Skattedirektoratet – fastsetting av personinntekt i særlige tilfeller.",
+  "eli": "https://lovdata.no/eli/forskrift/1995/09/20/821/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finans- og tolldepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1995/09/20/821/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1995/09/20/821/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1995/09/20/821/nor/ledd-1",
+      "sitat": "Finans- og tolldepartementets myndighet til å gi forskrift etter skatteloven § 55 siste ledd delegeres til Skattedirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å gi forskrift etter skatteloven § 55 siste ledd",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt gjelder fastsetting av personinntekt i særlige tilfeller",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

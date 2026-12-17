@@ -1,0 +1,131 @@
+{
+  "rettskilde": "Forskrift for kullgruvene på Svalbard",
+  "eli": "https://lovdata.no/eli/forskrift/1993/01/18/33/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§51/ledd-4"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§5/ledd-1",
+      "sitat": "Samtidig oppheves Sikkerhetsforskrifter for kullgruvene på Svalbard, vedtatt av Direktoratet for Arbeidstilsynet 17. august 1979 nr. 4.",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Sikkerhetsforskrifter for kullgruvene på Svalbard",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelse av en forskrift som en avviklingshendelse; teksten sier den oppheves, men ikke hvem som nå har kompetansen. Det var Direktoratet som vedtok den, men teksten sier ikke hvem som opphever nå.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§6/ledd-1",
+      "sitat": "Arbeidstilsynet skal klassifisere gruver etter følgende inndeling:",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "klassifisering av gruver",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klassifisering som beslutning/vedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§7/ledd-1",
+      "sitat": "skal dette straks meldes Arbeidstilsynet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a2",
+      "objekt": "overskridelse av grensene for klassen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Pliktsubjektet er 'Virksomheten' (jf. n4), men teksten her sier ikke hvem. Arbeidstilsynet får opplysningene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§9/ledd-1",
+      "sitat": "Virksomheten skal varsle Arbeidstilsynet:",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a2",
+      "objekt": "varsling om angitte forhold",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Pliktsubjektet er 'Virksomheten', men den er ikke en bestemt aktør i strukturen; objektet er ikke spesifisert her (listen følger).",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§51/ledd-4",
+      "sitat": "Ajourførte ventilasjonskart sendes Arbeidstilsynet innen 1. februar hvert år.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a2",
+      "objekt": "ventilasjonskart",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Pliktsubjektet er ikke eksplisitt; Arbeidstilsynet mottar.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

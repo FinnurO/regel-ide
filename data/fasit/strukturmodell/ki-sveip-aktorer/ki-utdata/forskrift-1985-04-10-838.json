@@ -1,0 +1,130 @@
+{
+  "rettskilde": "Forskrift om adgang for viderekomne veterinærstudenter til å utføre kortvarig assistenttjeneste",
+  "eli": "https://lovdata.no/eli/forskrift/1985/04/10/838/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Mattilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1985/04/10/838/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/1985/04/10/838/nor/§2/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Norges miljø- og biovitenskapelige universitet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1985/04/10/838/nor/§2/ledd-3",
+        "https://lovdata.no/eli/forskrift/1985/04/10/838/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "universitetet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1985/04/10/838/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1985/04/10/838/nor/§1/ledd-1",
+      "sitat": "må søke Mattilsynet om tillatelse til å utføre slik tjeneste",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til kortvarig assistenttjeneste",
+      "polaritet": "positiv",
+      "avgrensning": "viderekomne veterinærstudenter fra Norges miljø- og biovitenskapelige universitet eller utenlandske universitet og høgskoler",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1985/04/10/838/nor/§2/ledd-3",
+      "sitat": "må vedlegge søknaden uttalelse fra universitetet om søkerens faglige kvalifikasjoner",
+      "kategori": "relasjon",
+      "type": "radgir",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "uttalelse fra universitetet til Mattilsynet om søkerens kvalifikasjoner",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1985/04/10/838/nor/§3/ledd-1",
+      "sitat": "Søknad fra student fra utenlandsk universitet eller høgskole skal forelegges Norges miljø- og biovitenskapelige universitet til uttalelse",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "uttalelse om søkerens faglige kvalifikasjoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1985/04/10/838/nor/§3/ledd-1",
+      "sitat": "kan det kreve at søkeren fremstiller seg for en av universitetet oppnevnt komite til eventuell eksaminasjon/klinisk prøve",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "krav om at søkeren fremstiller seg for komite til eksaminasjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

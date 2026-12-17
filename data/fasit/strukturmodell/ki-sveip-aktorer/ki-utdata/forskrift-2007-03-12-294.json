@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om løsning av tvister mellom Arbeids- og velferdsetaten og kommunene etter arbeids- og velferdsforvaltningsloven",
+  "eli": "https://lovdata.no/eli/forskrift/2007/03/12/294/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "tvisteløsningsnemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/03/12/294/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/03/12/294/nor/§4/ledd-2",
+      "sitat": "Saken sendes senest innen tre uker til tvisteløsningsnemnda for avgjørelse.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "saken",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

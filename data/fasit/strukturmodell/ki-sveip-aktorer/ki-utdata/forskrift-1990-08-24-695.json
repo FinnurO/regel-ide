@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Delegering av myndighet etter vegtrafikklovens § 20.",
+  "eli": "https://lovdata.no/eli/forskrift/1990/08/24/695/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Samferdselsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1990/08/24/695/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1990/08/24/695/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1990/08/24/695/nor/ledd-1",
+      "sitat": "Samferdselsdepartementet gir Vegdirektoratet fullmakt til å fastsette tilleggsbestemmelser",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fullmakt til å fastsette tilleggsbestemmelser til forskrift 28. mars 1967 nr. 9350",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Fullmakten er en delegert normgivningskompetanse, men utsagnet er strukturert som delegering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

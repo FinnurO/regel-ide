@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om lufthavnrelaterte tjenester.",
+  "eli": "https://lovdata.no/eli/forskrift/2000/11/03/1096/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/11/03/1096/nor/§4-1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2000/11/03/1096/nor/§5-5/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "EFTAs overvåkingsorgan",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/11/03/1096/nor/§4-3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/11/03/1096/nor/§4-1/ledd-1",
+      "sitat": "kan Luftfartstilsynet beslutte følgende:",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "beslutte begrensninger i lufthavn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2000/11/03/1096/nor/§4-3/ledd-1",
+      "sitat": "EFTAs overvåkingsorgan kan etter anmodning fra Luftfartstilsynet beslutte at tidsrommet forlenges én gang med to år.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "forlenge unntakets tidsrom med to år",
+      "polaritet": "positiv",
+      "avgrensning": "unntak som nevnt i § 4-1 pkt. b",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2000/11/03/1096/nor/§5-5/ledd-1",
+      "sitat": "Dersom yter av lufthavnrelaterte tjenester eller brukere som utøver egentjeneste mener at lufthavnadministrasjonen har truffet beslutning i strid med bestemmelsene i denne forskrift, kan vedkommende bringe saken inn for Luftfartstilsynet til avgjørelse.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "avgjøre sak om beslutning truffet i strid med bestemmelsene",
+      "polaritet": "positiv",
+      "avgrensning": "klage fra yter av lufthavnrelaterte tjenester eller brukere som utøver egentjeneste",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

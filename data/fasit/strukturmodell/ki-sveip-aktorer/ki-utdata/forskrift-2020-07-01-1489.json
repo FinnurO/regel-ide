@@ -1,0 +1,224 @@
+{
+  "rettskilde": "Delegering av myndighet til å tildele vedtakskompetanse",
+  "eli": "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Utlendingsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Politidirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "politimestrene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Sysselmannen på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Tolletaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Forsvarets personell",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4",
+      "sitat": "delegerer Justis- og beredskapsdepartementet med dette myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell til Utlendingsdirektoratet og Politidirektoratet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Typen 'delegeringskompetanse' dekker også overføring av myndighet i samme dokument, jf. leksikonet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4",
+      "sitat": "delegerer Justis- og beredskapsdepartementet med dette myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell til Utlendingsdirektoratet og Politidirektoratet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Typen 'delegeringskompetanse' dekker også overføring av myndighet i samme dokument, jf. leksikonet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4",
+      "sitat": "Politidirektoratet kan delegere sin myndighet til å tildele vedtakskompetanse til politimestrene og Sysselmannen på Svalbard",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "myndighet til å tildele vedtakskompetanse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4",
+      "sitat": "Politidirektoratet kan delegere sin myndighet til å tildele vedtakskompetanse til politimestrene og Sysselmannen på Svalbard",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a5",
+      "objekt": "myndighet til å tildele vedtakskompetanse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4",
+      "sitat": "myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": null,
+      "til": "a6",
+      "objekt": "vedtakskompetanse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet om at Tolletaten kan tildeles vedtakskompetanse fremgår av n1/n2; her tolkes 'tildele vedtakskompetanse til Tolletaten' som at Tolletaten gis vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2020/07/01/1489/nor/ledd-4",
+      "sitat": "myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": null,
+      "til": "a7",
+      "objekt": "vedtakskompetanse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet om at Forsvarets personell kan tildeles vedtakskompetanse fremgår av n1/n2; her tolkes 'tildele vedtakskompetanse til Forsvarets personell' som at personellet gis vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

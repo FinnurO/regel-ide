@@ -866,6 +866,133 @@ Bufdir) ikke blir oppføring, men er koblet til den overordnede.
 
 Merknaden om domstolene (§11.13 punkt 1) står på 15 kanter.
 
+## 12. KI-sveipet for aktører uten hjemmel (oppdraget 2026-12-16)
+
+**Oppdraget.** Prosjekteieren spurte om aktørene nå kan kobles til rettskildene, slik at man ser hva hver aktør er ansvarlig for. Sveipet
+kjøres på aktørene som ikke har egen hjemmelskant, over alle gjeldende lover og forskrifter. Alt skrives som `maskinelt_foreslatt` og vises i
+KI-sporet med målt presisjon. Forvaltningsdatabasen avgjør organiseringen (§11.9), men er aldri hjemmel.
+
+### 12.1 Målgruppen
+
+`POST /api/ki-sporet/aktorer-uten-hjemmel` (`KiSveipPrioriterteTjeneste.KjorAktorerAsync`, regler i `AktorMalgruppeRegler`). Reglene
+prøves i rekkefølge, og første treff avgjør:
+
+| Regel | Utelatt fordi | Antall 2026-12-16 |
+|---|---|---:|
+| X1 | nedlagt, erstattet eller gyldig til er passert | 31 |
+| X2 | organisatorisk enhet: underenheter som bare Forvaltningsdatabasen navngir, får ikke egne kanter (D2, §11.14) | 2 |
+| X3 | kommune eller fylkeskommune (kommunale aktører dekkes av klassene og standardreglene) | 371 |
+| X4 | har allerede egen hjemmelskant | 94 |
+| X5 | medlem (M eller I) av en klasse som har hjemmelskanter, for eksempel helseforetakene | 36 |
+| **M1** | **med** | **208** |
+
+Med er blant annet politidistriktene, de statlige høgskolene og Politiets særorgan, fordi klassene deres ikke har hjemmelskanter. Testkommunen
+(seed) er med og får naturlig nok ingen treff.
+
+### 12.2 Hva som kjøres
+
+Gjenbruker sveipet fra §10 (samme laster, samme KI-konverterer, samme tørrkjøring i én transaksjon som rulles tilbake):
+1. **Korpus:** primære, gjeldende lover og forskrifter (ikke rene endringsvedtak), gjeldende noder som ikke er opphevet eller merknad:
+   6 276 kilder og 406 679 ledd.
+2. **Navneformsøk først** (`Navneformsok`): ett regulært uttrykk over alle navneformene til aktørene i målgruppen, lengste først, store og små
+   bokstaver som skrevet, hele ord, valgfri genitiv-s. Store bokstaver gjelder fordi registernavnet i versaler ellers treffer vanlige ord
+   («POLITIET»). 19 959 ledd i 2 666 kilder har treff.
+3. **Mønsterlaget** på leddene med treff. Bare utsagn der fra eller til er en aktør i målgruppen, nevnt i det leddet, lastes.
+4. **KI-laget på resten:** for de (ledd, aktør)-parene mønsterlaget ikke dekket. Samme avgrensning. Egen oppdagelseskilde
+   `ki:<modell>:aktorer-uten-hjemmel`. KI-utdataene er lagret (`ki-sveip-aktorer/ki-utdata/`, 2 503 kilder), og kjøringen leser dem;
+   `?kiKall=true` kaller KI for kilder uten fil.
+5. Lasteren legger ikke navnekandidater i aktørkøen fra dette sveipet (`navnekandidater: false`): KI-navnene som ikke finnes i katalogen
+   (2 506) hører hjemme i KI-aktørsveipet over hele korpuset, ikke her.
+
+**Anslaget før full kjøring:** 2 809 kall, cirka 14,2 M tokens inn og 1,5 M ut, cirka 4,6 € (under grensen på 5 000 kall).
+**Faktisk:** 2 827 kall (25 prøvekall, 2 796 i full kjøring, 6 omkjøringer av kilder som feilet), cirka 15,9 M tokens inn og 3,7 M ut,
+cirka 5,9 € til listepris (HostYourAI, DeepSeek-V4-Flash). KI svarte lenger enn anslått.
+
+### 12.3 Kjøringen i testkopien (`regelide_test`, 2026-12-16)
+
+pg_dump av delt `regelide` (30 GB ledig på C: før kopien), API på 5387. Kjørt på nytt 2026-12-17 i en ny kopi etter avgjørelsen i §12.5: alle
+tallene er de samme, bortsett fra at én mønsterkant (a13) er K i stedet for P. Rapportene står i `ki-sveip-aktorer/kaldkjoring.json`.
+
+| Kjøring | Målgruppe | Nye kanter mønster | Nye kanter KI | Nye tagger | Aktører med kobling |
+|---|---:|---:|---:|---:|---|
+| Tørr | 208 | 1 755 | 5 651 | 2 396 + 8 846 | 153 av 208 |
+| `?skriv=true` | 208 | 1 755 | 5 651 | 2 396 + 8 846 | 153 av 208 |
+| `?skriv=true` igjen | 55 | 0 | 0 | 0 | (de 153 er nå X4) |
+
+- **Mønster per kategori:** K 1 605, R 104, F 33, P 13 (kjørt på nytt 2026-12-17 med mønsteret fra §12.5; 2026-12-16 var det K 1 604 og P 14). Flest fra `vedtak-forvaltningsverb`, `vedtak-treffe`, `vedtak-godkjennes-av` og
+  `forskrift-naermere-regler`.
+- **KI per kategori:** K 4 866, F 427, P 236, R 119, G 2, A 1.
+- **Ikke lastet:** 239 mønsterutsagn og 3 123 KI-utsagn, mest fordi den andre aktøren ikke er i katalogen (2 506 i KI-laget), fra-aktøren
+  ikke står i teksten (225), typen mangler typekode (194) eller valideringen avviste raden (171).
+- **Også skrevet:** 10 navneformforslag og 191 aktørtype-forslag, alle `maskinelt_foreslatt`.
+- Alt skrevet har status `maskinelt_foreslatt`. Den andre skrivingen ga 0, så sveipet er idempotent.
+
+### 12.4 Måling (juristrunde 1 og 2, 2026-12-16)
+
+70 kort (30 mønster, 40 KI), trukket per lag. Resultatet står i `ki-sveip-aktorer/runde1/` (`sammendrag.md`, `utfordringer.json`,
+`replikk.json`).
+
+| Lag | Riktig | Feil | Usikker | Presisjon (Wilson 95 %) |
+|---|---:|---:|---:|---|
+| Mønster | 24 | 5 | 1 | **0,80** (0,63–0,90) |
+| KI | 25 | 15 | 0 | **0,62** (0,47–0,76) |
+| Aktørkoblingen (begge lag) | 70 | 0 | 0 | **1,00** (0,95–1,00) |
+
+**Registeret:** `ki-sveip-aktorer-uten-hjemmel` (KI, nøkkel på oppdagelseskilden) og `ki-sveip-aktorer-uten-hjemmel-monsterlag` (uten nøkkel,
+fordi mønstrene har sine målinger per mønster) i `data/fasit/presisjon.json`.
+
+**Feilene** gjelder type, kategori eller motpart, aldri aktøren: gjennomført delegering lest som K delegering, normgivning lest som vedtak,
+pålegg som vedtak, partsadgang som vedtak (a53, som p52 og p67 i §10.7) og én instruksjonslinje som ikke står i teksten (a39).
+
+### 12.5 Uenigheten
+
+1. **Kant uten motpart: feil eller ufullstendig?** (a5 statsborgerloven § 27, a23 revisorloven § 15-1, a27 forskrift om kommunal beredskap
+   mot akutt forurensning.) Modellereren: aktør, kategori og hjemmel er riktige, og sveipet skal vise ansvaret. Juristen: et tomt motpartfelt
+   betyr «ikke angitt i teksten», og her angir teksten motparten. Regnes de som riktige, blir mønsterlaget 27 av 30 (0,90).
+2. **Adgang til å inngå avtale** (a13, NTNU). Juristen anbefaler K beslutning, modellereren lastet P avtale. Modellspørsmål.
+
+**Prosjekteierens avgjørelse 2026-12-17:**
+- **Sveipet kjøres mot delt base** (flettes og kjøres etter §12.7).
+- **Punkt 1: juristen har rett.** En kant uten motpart der teksten angir motparten, teller som feil. Mønsterlaget står på 24 av 30 (0,80).
+  Lasteren henter ikke motparten nå. Det er ikke en enkel retting: a5 krever å følge en intern henvisning («vedtak som nevnt i første og
+  annet ledd»), a23 en genitiv etter leddnummeret «(3)», og a27 en genitiv inne i objektet («kommunens beredskap»). En motpart som ikke
+  finnes i katalogen, gjør dessuten at hele utsagnet ikke lastes, så en slik retting kan koste kanter.
+- **Punkt 2: juristen har rett.** «kan inngå avtale» er K beslutning. Mønsteret `plikt-inngaa-avtale` tar nå bare «skal», «bør» og
+  «plikter å», og det nye mønsteret `beslutning-kan-inngaa-avtale` gir K beslutningskompetanse for «kan» (kompetanseleksikonet,
+  `Monsterkatalog`, test i `KompetanseleksikonTests`). I dette sveipet gjelder det bare a13. Endringen gjelder alle senere mønsterkjøringer;
+  eksisterende P avtale-kanter med «kan» i delt base er ikke endret.
+
+### 12.6 Aktørene som fortsatt ikke har kobling (55)
+
+- **21: navnet står ikke i noe gjeldende ledd.** Fire av dem mangler navneform og har bare registernavnet i versaler, som ikke treffer
+  løpende tekst: Norsk pasientskadeerstatning, Sametinget, Statens lånekasse for utdanning og Frivillighetsregisternemnda. De tre første er
+  nevnt i mange lover. En navneform for hver gir treff ved neste kjøring. De andre 17 er ikke nevnt med navn (for eksempel 22. juli-senteret,
+  Sikt, Kulturtanken, Statsforvalterens fellestjenester), eller bare med en annen form (Norges Høyesterett er «Høyesterett» i lovene).
+- **26: nevnt, men ingen rolle.** Navnet står i teksten, men verken mønsterlaget eller KI-laget fant en kant der aktøren er fra eller til.
+  De fleste er politidistriktene (nevnt i inndelingsforskrifter), høgskoler og museer.
+- **8: utsagn, men ingen lastet.** Den andre aktøren er ikke i katalogen (Abortklagenemnda, Godkjenningsnemnda, Meteorologisk institutt),
+  valideringen avviste raden (Tolletaten, Oslo og Trøndelag politidistrikt, De nasjonale forskningsetiske komiteene), eller typen mangler
+  typekode (Norsk kulturminnefond).
+
+Per aktør står årsaken i `kaldkjoring.json` (`torr.aktorer[].utenKoblingFordi`).
+
+### 12.7 Kjøreplan mot delt base
+
+Etter fletting og omstart av API-et på master. KI-laget leser de lagrede filene, så `kiKall` trengs ikke. Alle kall med `X-Bruker-Id`:
+1. `POST /api/ki-sporet/aktorer-uten-hjemmel` (tørr). Forventet: målgruppe 208, 1 755 mønster (K 1 605, P 13) og 5 651 KI nye, 153 av 208
+   med kobling.
+   Sammenlign med `kaldkjoring.json` (`torr`, kjørt 2026-12-17). Avvik betyr at basen eller teksten er endret; skriv ikke før det er forklart.
+2. `POST /api/ki-sporet/aktorer-uten-hjemmel?skriv=true`.
+3. `POST /api/ki-sporet/aktorer-uten-hjemmel?skriv=true` én gang til. Forventet: målgruppe 55, 0 nye.
+4. Hvis prosjekteieren følger juristen på de høye feilene: avvis de to KI-kantene med `POST /api/strukturkanter/{id}/avvis`. Kant-id-ene i
+   kopien gjelder ikke i delt base; finn dem på hjemmelen:
+   - a39: hjemmel `https://lovdata.no/eli/lov/1980/06/13/35/nor/§8/ledd-2`, K `instruksjon` fra Justis- og beredskapsdepartementet til
+     Innkrevingsmyndigheten;
+   - a53: hjemmel `https://lovdata.no/eli/lov/1981/04/08/7/nor/§6/ledd-1`, K `vedtak` fra Arbeids- og velferdsdirektoratet, uten motpart.
+
+   Begge har oppdagelseskilden `ki:deepseek-ai/DeepSeek-V4-Flash:aktorer-uten-hjemmel` og er de eneste KI-kantene fra sveipet på sitt ledd
+   (kontrollert i tørrkjøringen 2026-12-17).
+
 ## Vedlegg: prioriteringslista 2026-12-10
 
 Toppen av `GET /api/ki-sporet/prioritering` i kopien `regelide_test` 2026-12-10, 30 av 129 lover, med statsforvalterembetene som én aktør

@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Lov om tvangsfullbyrdelse (tvangsfullbyrdelsesloven)",
+  "eli": "https://lovdata.no/eli/lov/1992/06/26/86/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1992/06/26/86/nor/§7-21/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": "Kongen i statsråd",
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1992/06/26/86/nor/§7-21/ledd-2",
+      "sitat": "Kongen kan gi forskrift om hvilken namsmyndighet som skal treffe slike avgjørelser",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "hvilken namsmyndighet som skal treffe slike avgjørelser",
+      "polaritet": "positiv",
+      "avgrensning": "i tilfeller som ikke dekkes av første og annet punktum",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

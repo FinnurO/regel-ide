@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av kompetanse til Vegdirektoratet etter vegtrafikkloven § 43a og § 13 fjerde ledd",
+  "eli": "https://lovdata.no/eli/forskrift/2009/08/20/1530/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Kompetanse etter vegtrafikklov 18. juni 1965 nr. 4 § 43a og § 13 fjerde ledd vert med dette delegert til Vegdirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": null,
+      "til": "a1",
+      "objekt": "kompetanse etter vegtrafikklov § 43a og § 13 fjerde ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

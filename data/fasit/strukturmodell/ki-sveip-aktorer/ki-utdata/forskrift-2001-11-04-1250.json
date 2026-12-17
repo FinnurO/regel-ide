@@ -1,0 +1,90 @@
+{
+  "rettskilde": "Forskrift om gebyr for offentlig fastsettelse av barnebidrag",
+  "eli": "https://lovdata.no/eli/forskrift/2001/11/04/1250/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "nærmeste overordnede organ",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/11/04/1250/nor/§1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Bidragsfogden",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/11/04/1250/nor/§1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/11/04/1250/nor/§1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/11/04/1250/nor/§1/ledd-2",
+      "sitat": "Bidragsfogdens vedtak kan påklages til nærmeste overordnede organ eller det organ som Arbeids- og velferdsdirektoratet bestemmer.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klageinstans for Bidragsfogdens vedtak er nærmeste overordnede organ eller det organ som Arbeids- og velferdsdirektoratet bestemmer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2001/11/04/1250/nor/§1/ledd-2",
+      "sitat": "det organ som Arbeids- og velferdsdirektoratet bestemmer",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "bestemmelse av klageorgan",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Arbeids- og velferdsdirektoratet kan bestemme hvilket organ som skal være klageinstans.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift om overvåkning av og kontroll med forekomsten av salmonella hos levende storfe og svin",
+  "eli": "https://lovdata.no/eli/forskrift/1995/01/31/107/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Veterinærinstituttet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1995/01/31/107/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Folkehelseinstituttet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1995/01/31/107/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1995/01/31/107/nor/§5/ledd-2",
+      "sitat": "Ved positive funn skal stammene oversendes Veterinærinstituttet",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "stammene ved positive funn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Plikten er lagt på en uidentifisert aktør; utsagnet beskriver oversendelse av prøver til Veterinærinstituttet, som er en strukturell relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1995/01/31/107/nor/§5/ledd-2",
+      "sitat": "Ett isolat med tilhørende opplysninger skal samtidig også sendes til Folkehelseinstituttet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a2",
+      "objekt": "ett isolat med tilhørende opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Plikten er lagt på en uidentifisert aktør; utsagnet beskriver oversendelse av materiale til Folkehelseinstituttet, som er en strukturell relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

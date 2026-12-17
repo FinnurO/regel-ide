@@ -1,0 +1,91 @@
+{
+  "rettskilde": "Lov om interkommunale selskaper (IKS-loven)",
+  "eli": "https://lovdata.no/eli/lov/1999/01/29/6/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Foretaksregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1999/01/29/6/nor/§33/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "avviklingsstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1999/01/29/6/nor/§33/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "selskapet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1999/01/29/6/nor/§33/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1999/01/29/6/nor/§33/ledd-4",
+      "sitat": "Straks avviklingsstyret er oppnevnt, plikter det å sende melding om oppløsningsvedtaket og oppnevningen av avviklingsstyre til Foretaksregisteret",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "melding om oppløsningsvedtaket og oppnevningen av avviklingsstyre",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Foretaksregisteret mottar melding; dette er en plikt for avviklingsstyret, men strukturelt angir det at Foretaksregisteret har mottakskompetanse, udefinert type.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1999/01/29/6/nor/§33/ledd-4",
+      "sitat": "varsle selskapets kreditorer om at de må melde seg til selskapet innen seks uker",
+      "kategori": "oppgave",
+      "type": "bistandsoppgave",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "varsle selskapets kreditorer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

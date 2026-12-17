@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift angående bruk av Rikets segl og Riksvåbenet.",
+  "eli": "https://lovdata.no/eli/forskrift/1927/05/20/3729/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens myndigheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1927/05/20/3729/nor/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Utenriksdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1927/05/20/3729/nor/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1927/05/20/3729/nor/punkt-3",
+      "sitat": "Riksvåbenet må kun benyttes av Statens myndigheter i utøvelsen av deres offentlige virksomhet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Riksvåbenet",
+      "polaritet": "positiv",
+      "avgrensning": "i utøvelsen av deres offentlige virksomhet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1927/05/20/3729/nor/punkt-3",
+      "sitat": "Utenriksdepartementet kan dog i særlige tilfelle gi andre enn statsmyndigheter tillatelse til å bruke Riksvåbenet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "tillatelse til å bruke Riksvåbenet",
+      "polaritet": "positiv",
+      "avgrensning": "i særlige tilfelle",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

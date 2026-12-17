@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Lov om medisinsk og helsefaglig forskning (helseforskningsloven)",
+  "eli": "https://lovdata.no/eli/lov/2008/06/20/44/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Datatilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2008/06/20/44/nor/§47/ledd-1",
+        "https://lovdata.no/eli/lov/2008/06/20/44/nor/§53/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2008/06/20/44/nor/§47/ledd-1",
+      "sitat": "Datatilsynet fører tilsyn med bruken av helseopplysninger etter denne loven",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bruken av helseopplysninger etter denne loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2008/06/20/44/nor/§53/ledd-2",
+      "sitat": "Datatilsynet kan fastsette tvangsmulkt etter personopplysningsloven § 29.",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tvangsmulkt etter personopplysningsloven § 29",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

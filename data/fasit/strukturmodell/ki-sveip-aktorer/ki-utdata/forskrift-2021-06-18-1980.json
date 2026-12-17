@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om Van Mijenfjorden nasjonalpark på Svalbard",
+  "eli": "https://lovdata.no/eli/forskrift/2021/06/18/1980/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sysselmesteren på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/06/18/1980/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/06/18/1980/nor/§11/ledd-1",
+      "sitat": "Sysselmesteren på Svalbard er forvaltningsmyndighet etter denne forskriften.",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Generell forvaltningsmyndighet uten spesifisert kompetansetype; typen er ikke avgjort i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

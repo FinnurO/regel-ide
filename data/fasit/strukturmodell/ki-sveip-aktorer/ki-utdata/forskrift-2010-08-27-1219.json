@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Vedtak etter merverdiavgiftsloven § 19-3 om videreføring av fritak for merverdiavgift – Nammo NAD AS",
+  "eli": "https://lovdata.no/eli/forskrift/2010/08/27/1219/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedtak-om-videreforing-av-fritak-for-merverdiavgift-nammo-nad-as-org-nr-959-024-022/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Nammo NAD AS",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedtak-om-videreforing-av-fritak-for-merverdiavgift-nammo-nad-as-org-nr-959-024-022/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-vedtak-om-videreforing-av-fritak-for-merverdiavgift-nammo-nad-as-org-nr-959-024-022/ledd-6",
+      "sitat": "Fritaket gjelder ikke destruksjonsoppdrag som selskapet utfører for andre enn NAMSA eller NATO-land.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fritak fra plikten til å beregne utgående merverdiavgift",
+      "polaritet": "negativ",
+      "avgrensning": "destruksjonsoppdrag som selskapet utfører for andre enn NAMSA eller NATO-land",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Avgrensning av vedtakskompetansen/fritaket.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

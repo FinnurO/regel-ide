@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Vedtak om status som vitenskapelig høgskole og nytt navn for Høgskolen i Molde",
+  "eli": "https://lovdata.no/eli/forskrift/2009/11/20/1428/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Høgskolen i Molde",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/11/20/1428/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/11/20/1428/nor/ledd-1",
+      "sitat": "får Høgskolen i Molde med virkning fra 1. januar 2010 status som vitenskapelig høyskole",
+      "kategori": "konstituerende",
+      "type": "skal_finnes",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vitenskapelig høyskole",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilskrivelsen er en konstituerende hendelse, ikke kompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2009/11/20/1428/nor/ledd-1",
+      "sitat": "med fullmakter etter loven § 3-3 annet ledd",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "loven § 3-3 annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Mottar fullmakter etter en annen bestemmelse; typen er generell beslutningskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

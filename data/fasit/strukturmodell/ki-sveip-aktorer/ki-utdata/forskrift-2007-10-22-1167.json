@@ -1,0 +1,144 @@
+{
+  "rettskilde": "Forskrift om tilskot til landbruksvikarordninga",
+  "eli": "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§5/ledd-3",
+        "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "statsforvaltaren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Avløysarlag",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§3/ledd-1",
+      "sitat": "Søknadsskjema og rapporteringsskjema vert fastsett av Landbruksdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Søknadsskjema og rapporteringsskjema",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av skjema er et vedtak; ingen angitt normform",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§5/ledd-1",
+      "sitat": "Vedtak om tilskot etter forskrifta gjerast av statsforvaltaren.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Vedtak om tilskot etter forskrifta",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§5/ledd-3",
+      "sitat": "Vedtak som er fatta i medhald av forskrifta kan påklagast til Landbruksdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Vedtak som er fatta i medhald av forskrifta",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§6/ledd-2",
+      "sitat": "Statsforvaltaren og Landbruksdirektoratet kontrollerar at utbetaling av tilskot etter denne forskrifta er rett, og kan foreta stadleg kontroll hos avløysarlag som mottek tilskot.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "utbetaling av tilskot etter denne forskrifta",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§6/ledd-2",
+      "sitat": "Statsforvaltaren og Landbruksdirektoratet kontrollerar at utbetaling av tilskot etter denne forskrifta er rett, og kan foreta stadleg kontroll hos avløysarlag som mottek tilskot.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "utbetaling av tilskot etter denne forskrifta",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

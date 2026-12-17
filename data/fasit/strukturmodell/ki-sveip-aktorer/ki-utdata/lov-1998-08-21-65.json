@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Lov om pensjonsordning for ballettdansere, sangsolister og korsangere ved Den Norske Opera & Ballett [operapensjonsloven]",
+  "eli": "https://lovdata.no/eli/lov/1998/08/21/65/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1998/08/21/65/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1998/08/21/65/nor/§5/ledd-2",
+      "sitat": "Kongen kan gi forskrifter om utbetalingstidspunktet for oppsatt pensjon som avviker fra bestemmelsene i lov av 28. juli 1949 nr. 26 om Statens pensjonskasse.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utbetalingstidspunktet for oppsatt pensjon",
+      "polaritet": "positiv",
+      "avgrensning": "lovens § 4 (forskrift kan avvike fra bestemmelsene i lov om Statens pensjonskasse)",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

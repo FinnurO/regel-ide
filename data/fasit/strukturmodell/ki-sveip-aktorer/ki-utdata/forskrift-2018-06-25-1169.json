@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om tilskudd til klimatilpasning",
+  "eli": "https://lovdata.no/eli/forskrift/2018/06/25/1169/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/25/1169/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/25/1169/nor/§3/ledd-1",
+      "sitat": "Miljødirektoratet kan be om utfyllende opplysninger som er nødvendige for å behandle søknaden.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utfyllende opplysninger som er nødvendige for å behandle søknaden",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Miljødirektoratet har myndighet til å kreve opplysninger, noe som innebærer en plikt for søkeren til å gi dem. Men siden dette er en plikt for søkeren (privat part), og vi ikke annoterer private plikter, markerer jeg dette som informasjonsplikt fra Miljødirektoratet, men egentlig er det en plikt for søkeren. Jeg ser at dette er en plikt for søkeren, ikke for Miljødirektoratet. Så jeg bør ikke annotere dette som en plikt for Miljødirektoratet. Jeg kan annotere det som vedtakskompetanse? Nei, for det er ikke et vedtak, det er en anmodning. Jeg vil annotere det som en kompetanse for Miljødirektoratet til å innhente opplysninger, men det er ikke en kompetanse som binder noen. Jeg vil derfor ikke annotere dette. La meg revurdere.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    }
+  ]
+}

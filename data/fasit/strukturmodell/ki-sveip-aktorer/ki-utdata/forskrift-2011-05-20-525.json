@@ -1,0 +1,174 @@
+{
+  "rettskilde": "Bestemmelser om hvilket forvaltningsorgan som skal behandle søknader om dispensasjon etter forskriftene om prioriterte arter, samt etterfølgende klager",
+  "eli": "https://lovdata.no/eli/forskrift/2011/05/20/525/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Energidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-8"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-8"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-6",
+      "sitat": "Kun Kongen kan sette vilkår for dispensasjon etter forskriften om prioritering av elvesandjeger som legger begrensninger på handlingsrommet til drift av vassdrags- og energianlegg innenfor gjeldende tillatelser etter vassdrags- og energilovgivningen som er gitt av Kongen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vilkår for dispensasjon etter forskriften om prioritering av elvesandjeger som gjelder tillatelser gitt av Kongen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_forbudt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-6",
+      "sitat": "Vilkår for dispensasjon etter forskriften om elvesandjeger som legger begrensninger på handlingsrommet til drift av vassdrags- og energianlegg innenfor gjeldende tillatelser etter energi- og vassdragslovgivningen som er gitt av Norges vassdrags- og energidirektorat, kan fastsettes av Miljødirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "vilkår for dispensasjon etter forskriften om elvesandjeger som gjelder tillatelser gitt av Norges vassdrags- og energidirektorat",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-7",
+      "sitat": "skal dispensasjonsmyndigheten være det organ som har myndighet etter standardvilkårene (statsforvalteren eller Miljødirektoratet).",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "dispensasjon innenfor handlingsrommet i standardvilkårene om naturforvaltning i tillatelsen etter vassdragslovgivningen",
+      "polaritet": "positiv",
+      "avgrensning": "der vilkår settes innenfor handlingsrommet i standardvilkårene",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet gjelder både statsforvalteren og Miljødirektoratet, men registreres under statsforvalteren som første nevnte; Miljødirektoratet er allerede aktør.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-8",
+      "sitat": "Eventuell klage på vedtak fattet av hhv. Norges vassdrags- og energidirektorat og Miljødirektoratet etter de respektive lovverk, behandles av hhv. Energidepartementet og Klima- og miljødepartementet i samråd.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "vedtak fattet av Norges vassdrags- og energidirektorat",
+      "polaritet": "positiv",
+      "avgrensning": "eventuell klage på vedtak etter de respektive lovverk",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2011/05/20/525/nor/ledd-8",
+      "sitat": "Eventuell klage på vedtak fattet av hhv. Norges vassdrags- og energidirektorat og Miljødirektoratet etter de respektive lovverk, behandles av hhv. Energidepartementet og Klima- og miljødepartementet i samråd.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "vedtak fattet av Miljødirektoratet",
+      "polaritet": "positiv",
+      "avgrensning": "eventuell klage på vedtak etter de respektive lovverk",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

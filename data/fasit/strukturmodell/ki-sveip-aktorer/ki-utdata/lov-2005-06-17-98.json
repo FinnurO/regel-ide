@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Lov om endringar i lov 4. desember 1992 nr. 127 om kringkasting",
+  "eli": "https://lovdata.no/eli/lov/2005/06/17/98/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Medietilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-2",
+      "sitat": "kan Medietilsynet pålegge kabeleier eller den som disponerer kabelnettet å gjennomføre nytt valg",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kabeleier eller den som disponerer kabelnettet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

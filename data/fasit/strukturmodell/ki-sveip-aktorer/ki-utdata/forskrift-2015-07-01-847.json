@@ -1,0 +1,123 @@
+{
+  "rettskilde": "Forskrift om stans i utbetalinga av offentlege ytingar og barnebidrag når ein av foreldra har bortført eit barn til utlandet",
+  "eli": "https://lovdata.no/eli/forskrift/2015/07/01/847/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "NAV Forvaltning Troms",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/07/01/847/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "den kommunale delen av arbeids- og velferdsforvaltninga",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/07/01/847/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Arbeids- og velferdsforvaltninga",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/07/01/847/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Husbanken",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/07/01/847/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/07/01/847/nor/§2/ledd-1",
+      "sitat": "Sistnemnde skal straks sende meldinga til den kommunale delen av arbeids- og velferdsforvaltninga.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "meldinga",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/07/01/847/nor/§3/ledd-1",
+      "sitat": "Arbeids- og velferdsforvaltninga og Husbanken skal vurdere å stanse ytingar i medhald av lova § 5",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "stanse ytingar etter lova § 5",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier 'skal vurdere å stanse', noe som innebærer en plikt til å vurdere, men også en mulighet til å stanse – kompetansen til å stanse er implisitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2015/07/01/847/nor/§3/ledd-1",
+      "sitat": "Arbeids- og velferdsforvaltninga og Husbanken skal vurdere å stanse ytingar i medhald av lova § 5",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "stanse ytingar etter lova § 5",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier 'skal vurdere å stanse', noe som innebærer en plikt til å vurdere, men også en mulighet til å stanse – kompetansen til å stanse er implisitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

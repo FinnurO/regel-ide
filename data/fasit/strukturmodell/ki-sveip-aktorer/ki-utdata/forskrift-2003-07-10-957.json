@@ -1,0 +1,91 @@
+{
+  "rettskilde": "Forskrift om lån til omsorgsboliger, sykehjemsplasser og lokaler for omsorgstiltak fra Husbanken",
+  "eli": "https://lovdata.no/eli/forskrift/2003/07/10/957/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/07/10/957/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "kommuner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/07/10/957/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Husbanken",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/07/10/957/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/07/10/957/nor/§4/ledd-1",
+      "sitat": "Departementet fastsetter hvor lenge kommunen må disponere boligen eller sykehjemsplassen",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "hvor lenge kommunen må disponere boligen eller sykehjemsplassen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2003/07/10/957/nor/§7/ledd-1",
+      "sitat": "Husbanken gir nærmere retningslinjer for gjennomføringen av ordningen og om krav til standard og tilrettelegging",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "gjennomføringen av ordningen og krav til standard og tilrettelegging",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Retningslinjer her kan anses som forskrift, men er noe usikkert.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

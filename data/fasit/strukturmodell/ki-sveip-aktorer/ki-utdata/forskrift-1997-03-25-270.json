@@ -1,0 +1,194 @@
+{
+  "rettskilde": "Forskrift om forsikringsbasert refusjon av trygdeutgifter ved yrkesskade og yrkessykdommer",
+  "eli": "https://lovdata.no/eli/forskrift/1997/03/25/270/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forsikringsgiver",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§3/ledd-2",
+        "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Yrkesskadeforsikringsforeningen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "forsikringselskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Forsikringsgivere",
+      "varianter": [
+        "Forsikringsgiver"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "den økonomiansvarlige",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§3/ledd-1",
+      "sitat": "Forsikringsgiver skal uoppfordret overføre refusjonsbeløpet til Arbeids- og velferdsdirektoratet",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "refusjonsbeløpet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§3/ledd-2",
+      "sitat": "Etter avtale mellom Yrkesskadeforsikringsforeningen og Arbeids- og velferdsdirektoratet kan overføringen av refusjonsbeløpene for nærmere angitte forsikringselskap foretas samlet gjennom Yrkesskadeforsikringsforeningen",
+      "kategori": "plikt",
+      "type": "avtaleplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "avtale om samlet overføring",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§3/ledd-2",
+      "sitat": "kan overføringen av refusjonsbeløpene for nærmere angitte forsikringselskap foretas samlet gjennom Yrkesskadeforsikringsforeningen",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "samlet overføring av refusjonsbeløp",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§5/ledd-1",
+      "sitat": "Forsikringsgivere skal uoppfordret sende bekreftede oppgaver over utbetalte erstatninger i oppgjørsåret til Arbeids- og velferdsdirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a5",
+      "til": "a2",
+      "objekt": "bekreftede oppgaver over utbetalte erstatninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/1997/03/25/270/nor/§5/ledd-1",
+      "sitat": "Oppgaven skal være bekreftet av den økonomiansvarlige",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a6",
+      "til": null,
+      "objekt": "bekreftelse av oppgaven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

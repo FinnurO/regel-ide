@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om kryptosikkerhet",
+  "eli": "https://lovdata.no/eli/forskrift/2018/12/20/2055/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 44,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "NSM",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/12/20/2055/nor/§41/ledd-3/punkt-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/12/20/2055/nor/§41/ledd-3/punkt-6",
+      "sitat": "mangfoldiggjøring eller reproduksjon av kryptonøkler som ikke er godkjent av NSM",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "mangfoldiggjøring eller reproduksjon av kryptonøkler",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

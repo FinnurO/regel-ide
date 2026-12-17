@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift for graden doctor philosophiae (dr.philos.) ved Universitetet i Sørøst-Norge",
+  "eli": "https://lovdata.no/eli/forskrift/2019/11/21/2304/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fakultetet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/21/2304/nor/§17/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "klagenemnda ved Universitetet i Sørøst-Norge",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/21/2304/nor/§17/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/21/2304/nor/§17/ledd-2",
+      "sitat": "Fakultetet kan oppheve eller endre det påklagde vedtaket dersom klagen finnes begrunnet.",
+      "kategori": "kompetanse",
+      "type": "omgjoringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "oppheve eller endre påklagde vedtak",
+      "polaritet": "positiv",
+      "avgrensning": "Hvis klagen finnes begrunnet",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/21/2304/nor/§17/ledd-2",
+      "sitat": "Dersom vedtaket opprettholdes fremmes saken for klagenemnda ved Universitetet i Sørøst-Norge til endelig avgjørelse.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "endelig avgjørelse av klager over vedtak",
+      "polaritet": "positiv",
+      "avgrensning": "Dersom vedtaket opprettholdes",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

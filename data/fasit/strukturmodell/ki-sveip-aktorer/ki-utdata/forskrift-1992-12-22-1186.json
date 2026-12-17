@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet etter lov om skogsdrift m.v. i statsallmenningene.",
+  "eli": "https://lovdata.no/eli/forskrift/1992/12/22/1186/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/12/22/1186/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statskog SF",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/12/22/1186/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1992/12/22/1186/nor/§2/ledd-2",
+      "sitat": "Klage over avgjørelser truffet av Statskog SF i medhold av delegert myndighet etter første ledd kan påklages til Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "avgjørelser truffet av Statskog SF i medhold av delegert myndighet etter første ledd",
+      "polaritet": "positiv",
+      "avgrensning": "etter bestemmelsene i kap. VI i forvaltningsloven",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Landbruksdirektoratet er klageinstans for vedtak truffet av Statskog SF.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Delegering av myndighet fra Mattilsynet hovedkontoret til Mattilsynet tilsynet",
+  "eli": "https://lovdata.no/eli/forskrift/2025/04/29/743/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Mattilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-enkeltvedtak-etter-folgende-bestemmelser-skal-fattes-av-andre/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Debio",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-enkeltvedtak-etter-folgende-bestemmelser-skal-fattes-av-andre/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-enkeltvedtak-etter-folgende-bestemmelser-skal-fattes-av-andre/punkt-3",
+      "sitat": "der myndigheten er delegert til Debio",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "økologiforskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

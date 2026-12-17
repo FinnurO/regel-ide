@@ -1,0 +1,91 @@
+{
+  "rettskilde": "Delegering av myndighet til å utøve statens partsstilling ved søksmål om erstatning",
+  "eli": "https://lovdata.no/eli/forskrift/2016/11/16/1332/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "statens partsstilling",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "skattekontoret",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Skattedirektoratet delegeres myndigheten til å utøve statens partsstilling",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "saker der den skatte- eller avgiftspliktige går til søksmål om erstatning mot skatteetaten på grunnlag av ulovfestet ansvar eller arbeidsgiveransvaret i skadeserstatningsloven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Myndigheten kan delegeres videre, noe som indikerer uttrykkelig tillatt delegering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Myndigheten kan delegeres videre til skattekontoret på generelt grunnlag eller i hver enkelt sak.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "myndigheten til å utøve statens partsstilling",
+      "polaritet": "positiv",
+      "avgrensning": "på generelt grunnlag eller i hver enkelt sak",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

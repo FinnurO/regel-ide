@@ -1,0 +1,203 @@
+{
+  "rettskilde": "Lov om arbeidsmarkedstjenester (arbeidsmarkedsloven)",
+  "eli": "https://lovdata.no/eli/lov/2004/12/10/76/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2004/12/10/76/nor/§8/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "det lokale Nav-kontoret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2004/12/10/76/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "nærmeste overordnede organ",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2004/12/10/76/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "det organ som Arbeids- og velferdsdirektoratet bestemmer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2004/12/10/76/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "det felles lokale kontoret i arbeids- og velferdsforvaltningen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2004/12/10/76/nor/§17/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Arbeids- og velferdsetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2004/12/10/76/nor/§17/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2004/12/10/76/nor/§8/ledd-5",
+      "sitat": "Arbeids- og velferdsdirektoratet kan fastsette innskrenkninger i meldeplikten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "innskrenkninger i meldeplikten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2004/12/10/76/nor/§15/ledd-1",
+      "sitat": "Krav om stønad i forbindelse med arbeidsmarkedstiltak etter kapittel 5 i denne loven, settes fram for det lokale Nav-kontoret",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Krav om stønad i forbindelse med arbeidsmarkedstiltak etter kapittel 5 i denne loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2004/12/10/76/nor/§17/ledd-1",
+      "sitat": "Enkeltvedtak etter loven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "enkeltvedtak etter loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2004/12/10/76/nor/§17/ledd-1",
+      "sitat": "Enkeltvedtak etter loven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "enkeltvedtak etter loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2004/12/10/76/nor/§17/ledd-2",
+      "sitat": "Klage settes fram for det felles lokale kontoret i arbeids- og velferdsforvaltningen der klageren bor eller oppholder seg,",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "mottak av klage over enkeltvedtak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/2004/12/10/76/nor/§17/ledd-2",
+      "sitat": "For Arbeids- og velferdsetatens tildeling av tiltaksplass hos en arbeidsgiver gjelder likevel tre ukers klagefrist",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a6",
+      "til": null,
+      "objekt": "tildeling av tiltaksplass hos en arbeidsgiver",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

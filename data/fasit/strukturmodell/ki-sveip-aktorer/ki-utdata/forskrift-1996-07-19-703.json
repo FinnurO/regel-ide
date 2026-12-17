@@ -1,0 +1,129 @@
+{
+  "rettskilde": "Forskrift om sikkerhet ved lekeplassutstyr",
+  "eli": "https://lovdata.no/eli/forskrift/1996/07/19/703/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/07/19/703/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/07/19/703/nor/§17/ledd-1",
+        "https://lovdata.no/eli/forskrift/1996/07/19/703/nor/§18/ledd-2",
+        "https://lovdata.no/eli/forskrift/1996/07/19/703/nor/§20/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Justis- og politidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/07/19/703/nor/§20/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/703/nor/§17/ledd-1",
+      "sitat": "kan Miljødirektoratet og Direktoratet for samfunnssikkerhet og beredskap gjøre unntak fra denne forskrift",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "denne forskrift",
+      "polaritet": "positiv",
+      "avgrensning": "i særskilte tilfeller og etter nærmere vurdering",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/703/nor/§17/ledd-1",
+      "sitat": "kan Miljødirektoratet og Direktoratet for samfunnssikkerhet og beredskap gjøre unntak fra denne forskrift",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "denne forskrift",
+      "polaritet": "positiv",
+      "avgrensning": "i særskilte tilfeller og etter nærmere vurdering",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/703/nor/§18/ledd-2",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap eller den Direktoratet for samfunnssikkerhet og beredskap bemyndiger fører tilsyn",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "den del av forskriften som omhandler fysiske og mekaniske egenskaper, brann- og eksplosjonsegenskaper og elektriske og radioaktive egenskaper",
+      "polaritet": "positiv",
+      "avgrensning": "merking og informasjon",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/703/nor/§20/ledd-2",
+      "sitat": "Vedtak truffet av Direktoratet for samfunnssikkerhet og beredskap eller den Direktoratet for samfunnssikkerhet og beredskap bemyndiger, kan påklages til Justis- og politidepartementet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "vedtak truffet av Direktoratet for samfunnssikkerhet og beredskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

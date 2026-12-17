@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Lov om informasjonstilgang mv. for utvalget for ekstern gransking av saken knyttet til feilaktig praktisering av adgangen til å motta sykepenger, arbeidsavklaringspenger og pleiepenger ved opphold i et annet EØS-land",
+  "eli": "https://lovdata.no/eli/lov/2019/12/20/85/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "utvalget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/85/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arkivverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/12/20/85/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2019/12/20/85/nor/§6/ledd-1",
+      "sitat": "Materiale som ikke skal avleveres til Arkivverket",
+      "kategori": "relasjon",
+      "type": "annet:avleveres_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet sier at materiale skal avleveres til Arkivverket, men det er ikke en myndighetsutøvelse; det er en plikt for utvalget, men ikke overfor en motpart som aktør i strukturell forstand her.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

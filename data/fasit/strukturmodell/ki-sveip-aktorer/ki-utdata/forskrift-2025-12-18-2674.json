@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet etter skattebetalingsloven til Innkrevingsmyndigheten",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/18/2674/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens partsstilling",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-2",
+      "sitat": "Ved rettslig prøving av avgjørelser fattet av Innkrevingsmyndigheten, er det Innkrevingsmyndigheten som utøver Statens partsstilling etter skattebetalingsloven § 17-1.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Statens partsstilling etter skattebetalingsloven § 17-1",
+      "polaritet": "positiv",
+      "avgrensning": "ved rettslig prøving av avgjørelser fattet av Innkrevingsmyndigheten",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Innkrevingsmyndigheten utøver Statens partsstilling ved rettslig prøving av egne avgjørelser.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

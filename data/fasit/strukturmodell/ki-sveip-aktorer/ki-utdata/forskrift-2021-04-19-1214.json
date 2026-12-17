@@ -1,0 +1,127 @@
+{
+  "rettskilde": "Forskrift om fartsgrenser på sjøen",
+  "eli": "https://lovdata.no/eli/forskrift/2021/04/19/1214/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/04/19/1214/nor/§1/ledd-2",
+        "https://lovdata.no/eli/forskrift/2021/04/19/1214/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kartverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/04/19/1214/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/04/19/1214/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/04/19/1214/nor/§1/ledd-2",
+      "sitat": "lokale forskrifter om fartsgrenser fastsatt av kommunen i medhold av havne- og farvannsloven § 8",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fartsgrenser",
+      "polaritet": "positiv",
+      "avgrensning": "havne- og farvannsloven § 8",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/04/19/1214/nor/§4/ledd-1",
+      "sitat": "Kommunen skal sende melding om forskrifter gitt i medhold av havne- og farvannsloven § 8 til Kartverket",
+      "kategori": "relasjon",
+      "type": "rapporterer_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Melding om forskrifter er en rapporteringsplikt som indikerer en strukturell relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/04/19/1214/nor/§4/ledd-2",
+      "sitat": "Kystverket fastsetter skiltenes utforming og utførelse og godkjenner plasseringen",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "skiltenes utforming og utførelse",
+      "polaritet": "positiv",
+      "avgrensning": "i samsvar med bestemmelser gitt i eller i medhold av havne- og farvannsloven § 10",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsetter utforming og utførelse er normgivningskompetanse, selv om normformen ikke er eksplisitt angitt som forskrift.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/04/19/1214/nor/§4/ledd-2",
+      "sitat": "godkjenner plasseringen i samsvar med bestemmelser gitt i eller i medhold av havne- og farvannsloven § 10",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "plasseringen",
+      "polaritet": "positiv",
+      "avgrensning": "i samsvar med bestemmelser gitt i eller i medhold av havne- og farvannsloven § 10",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

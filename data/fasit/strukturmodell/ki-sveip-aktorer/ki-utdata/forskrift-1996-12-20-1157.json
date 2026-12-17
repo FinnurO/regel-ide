@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Omorganisering av departementsstrukturen fra 1. januar 1997 – overføring av forskrifter og fullmakter m.v. fra Nærings- og energidepartementet og Utenriksdepartementet til Nærings- og handelsdepartementet.",
+  "eli": "https://lovdata.no/eli/forskrift/1996/12/20/1157/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nærings- og handelsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-statlige-utvalg-styrer-og-rad-m-v-under-utenriksdepartementet-som-skal-overfores-til-naerings-og-handelsdepartementet-pr-1-januar-1997/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-statlige-utvalg-styrer-og-rad-m-v-under-utenriksdepartementet-som-skal-overfores-til-naerings-og-handelsdepartementet-pr-1-januar-1997/ledd-1",
+      "sitat": "ansvaret for Garantiinstituttet for Eksportkreditt og for AS Garantiinstituttet for skip og borerigger samt forholdet til Norges Eksportråd overføres fra UD til Nærings- og handelsdepartementet",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Garantiinstituttet for Eksportkreditt, AS Garantiinstituttet for skip og borerigger, Norges Eksportråd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-statlige-utvalg-styrer-og-rad-m-v-under-utenriksdepartementet-som-skal-overfores-til-naerings-og-handelsdepartementet-pr-1-januar-1997/ledd-1",
+      "sitat": "Ansvaret for å oppnevne Norges Eksportråds styre og råd går også over til Nærings- og handelsdepartementet",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Norges Eksportråds styre og råd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    }
+  ]
+}

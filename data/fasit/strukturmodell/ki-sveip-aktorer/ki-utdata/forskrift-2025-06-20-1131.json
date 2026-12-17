@@ -1,0 +1,438 @@
+{
+  "rettskilde": "Forskrift om digital sikkerhet (digitalsikkerhetsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§1/ledd-1/punkt-28"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "foretak som Finanstilsynet vurderer at har vesentlig betydning for det norske kapitalmarkedet.",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§1/ledd-1/punkt-28"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:foretak",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "det norske kapitalmarkedet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§1/ledd-1/punkt-28"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Tilbydere av en samfunnsviktig tjeneste",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§16/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Nasjonal sikkerhetsmyndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§16/ledd-2",
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§18/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "tilsynsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "responsmiljøer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§16/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:responsmiljo",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Ansvarlig departement",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§16/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "relevante nasjonale og internasjonale aktører",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§18/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a10",
+      "tekstform": "nasjonalt felles kontaktpunkt",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a11",
+      "tekstform": "Nasjonalt kontaktpunkt",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a12",
+      "tekstform": "nasjonale kontaktpunkter i andre berørte medlemsstater",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a13",
+      "tekstform": "samarbeidsgruppen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a14",
+      "tekstform": "myndigheten etter personopplysningsloven",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§1/ledd-1/punkt-28",
+      "sitat": "foretak som Finanstilsynet vurderer at har vesentlig betydning for det norske kapitalmarkedet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "foretak som har vesentlig betydning for det norske kapitalmarkedet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Finanstilsynet vurderer vesentlig betydning, noe som innebærer en beslutning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§1/ledd-1/punkt-28",
+      "sitat": "foretak som Finanstilsynet vurderer at har vesentlig betydning for det norske kapitalmarkedet.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Finanstilsynet vurderer foretakets betydning for det norske kapitalmarkedet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§5/ledd-1",
+      "sitat": "skal snarest melde inn til Nasjonal sikkerhetsmyndighet og tilsynsmyndigheten opplysninger om",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a4",
+      "til": "a5",
+      "objekt": "opplysninger om hendelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§5/ledd-1",
+      "sitat": "skal snarest melde inn til Nasjonal sikkerhetsmyndighet og tilsynsmyndigheten opplysninger om",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a4",
+      "til": "a6",
+      "objekt": "opplysninger om hendelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§16/ledd-2",
+      "sitat": "responsmiljøer som kan bistå en tilbyder av en samfunnsviktig tjeneste med å håndtere hendelser",
+      "kategori": "oppgave",
+      "type": "bistandsoppgave",
+      "fra": "a7",
+      "til": "a4",
+      "objekt": "bistå en tilbyder av en samfunnsviktig tjeneste med å håndtere hendelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§16/ledd-2",
+      "sitat": "Nasjonal sikkerhetsmyndighet skal orienteres om utpekingen",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a8",
+      "til": "a5",
+      "objekt": "orienteres om utpekingen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§18/ledd-2",
+      "sitat": "Ved fare for alvorlige hendelser skal Nasjonal sikkerhetsmyndighet informere relevante nasjonale og internasjonale aktører",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a5",
+      "til": "a9",
+      "objekt": "risiko og mulige tiltak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1",
+      "sitat": "Det nasjonale kontaktpunktet skal sikre samarbeid mellom norske myndigheter og relevante myndigheter i andre EU/EØS-land",
+      "kategori": "oppgave",
+      "type": "samordningsoppgave",
+      "fra": "a10",
+      "til": null,
+      "objekt": "samarbeid mellom norske myndigheter og relevante myndigheter i andre EU/EØS-land",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u9",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1",
+      "sitat": "og delta i samarbeidsgruppen og CSIRT-nettverket etablert etter direktivet",
+      "kategori": "oppgave",
+      "type": "samordningsoppgave",
+      "fra": "a10",
+      "til": null,
+      "objekt": "delta i samarbeidsgruppen og CSIRT-nettverket",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u10",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1",
+      "sitat": "Nasjonalt kontaktpunkt bør videreformidle meldinger om hendelser til nasjonale kontaktpunkter",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a11",
+      "til": "a12",
+      "objekt": "meldinger om hendelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "bor"
+    },
+    {
+      "id": "u11",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1",
+      "sitat": "Nasjonalt kontaktpunkt skal rutinemessig sende en kvartalsvis sammenfattende rapport til samarbeidsgruppen",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a11",
+      "til": "a13",
+      "objekt": "kvartalsvis sammenfattende rapport",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u12",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1131/nor/§20/ledd-1",
+      "sitat": "Når det er hensiktsmessig bør nasjonalt kontaktpunkt rådføre seg med myndigheten etter personopplysningsloven.",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a11",
+      "til": "a14",
+      "objekt": "rådføre seg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "bor"
+    }
+  ]
+}

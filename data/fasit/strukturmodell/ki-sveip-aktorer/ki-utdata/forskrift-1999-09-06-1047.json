@@ -1,0 +1,137 @@
+{
+  "rettskilde": "Forskrift om opptelling og registrering av ombordværende på passasjerskip",
+  "eli": "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-1",
+        "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-2",
+        "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-3",
+        "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-4",
+        "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-5"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Overvåkingsorgan (ESA)",
+      "varianter": [
+        "ESA"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-3",
+        "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-4",
+        "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-5"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-1",
+      "sitat": "Sjøfartsdirektoratet kan etter søknad unnta et passasjerskip",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unnta passasjerskip fra rapporteringsplikt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-2",
+      "sitat": "Sjøfartsdirektoratet kan etter søknad unnta et passasjerskip",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unnta passasjerskip fra pliktene i § 6 første og annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-3",
+      "sitat": "Sjøfartsdirektoratet skal straks underrette EFTAs Overvåkingsorgan (ESA) om unntak",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-4",
+      "sitat": "kan ESA senest innen seks måneder kreve at Sjøfartsdirektoratet endrer eller opphever unntaket",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "kreve endring eller opphevelse av unntak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/1999/09/06/1047/nor/§8/ledd-5",
+      "sitat": "Sjøfartsdirektoratet kan etter søknad fra rederiet be ESA om helt eller delvis å unnta",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "anmode om unntak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    }
+  ]
+}

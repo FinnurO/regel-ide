@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Delegering av myndighet til Kystverket etter forskrift om adgang til og opphold på norsk territorium under fredsforhold for fremmede militære og sivile statsfartøyer",
+  "eli": "https://lovdata.no/eli/forskrift/2014/12/01/1499/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Samferdselsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kystverkets hovedkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "delegerer Samferdselsdepartementet myndighet til Kystverkets hovedkontor til å fatte enkeltvedtak, overfor fremmede militære og sivile statsfartøyer, om plikt til å bruke los, av hensyn til trygg ferdsel, ved seilas i norske indre farvann og i sjøterritoriet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å fatte enkeltvedtak om plikt til å bruke los overfor fremmede militære og sivile statsfartøyer",
+      "polaritet": "positiv",
+      "avgrensning": "ved seilas i norske indre farvann og i sjøterritoriet",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Kystverkets hovedkontor kan delegere myndigheten videre.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "myndigheten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

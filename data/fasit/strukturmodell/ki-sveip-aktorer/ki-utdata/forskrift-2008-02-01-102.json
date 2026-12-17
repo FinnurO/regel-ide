@@ -1,0 +1,128 @@
+{
+  "rettskilde": "Forskrift om støyemisjon fra luftfartøy",
+  "eli": "https://lovdata.no/eli/forskrift/2008/02/01/102/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/02/01/102/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/02/01/102/nor/§4/ledd-2",
+        "https://lovdata.no/eli/forskrift/2008/02/01/102/nor/§4/ledd-4"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "EFTA Surveillance Authority (ESA)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/02/01/102/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "de ansvarlige myndigheter i EØS-området",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/02/01/102/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/02/01/102/nor/§4/ledd-1",
+      "sitat": "Luftfartøy av historisk interesse kan etter søknad til Luftfartstilsynet unntas fra hovedregelen i § 3.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak for luftfartøy av historisk interesse fra hovedregelen i § 3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/02/01/102/nor/§4/ledd-2",
+      "sitat": "underretter Luftfartstilsynet EFTA Surveillance Authority (ESA) samt de ansvarlige myndigheter i EØS-området",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2008/02/01/102/nor/§4/ledd-2",
+      "sitat": "underretter Luftfartstilsynet EFTA Surveillance Authority (ESA) samt de ansvarlige myndigheter i EØS-området",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2008/02/01/102/nor/§4/ledd-4",
+      "sitat": "Luftfartstilsynet kan, etter søknad, i enkelttilfeller gi tillatelse til at luftfartøy som ikke kan opereres på grunnlag av bestemmelser i denne forskriften, likevel opereres fra norske lufthavner.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til operasjon av luftfartøy som ikke kan opereres etter forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

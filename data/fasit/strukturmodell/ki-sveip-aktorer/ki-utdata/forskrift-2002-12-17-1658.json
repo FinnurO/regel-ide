@@ -1,0 +1,136 @@
+{
+  "rettskilde": "Delegering av myndighet til Avinor AS etter luftfartsloven.",
+  "eli": "https://lovdata.no/eli/forskrift/2002/12/17/1658/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Avinor AS",
+      "varianter": [
+        "selskapet"
+      ],
+      "eid_eksempler": [
+        "kap-I/ledd-2",
+        "kap-I/ledd-3",
+        "kap-I/ledd-4",
+        "kap-I/ledd-5"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-2",
+      "sitat": "delegeres Avinor AS myndighet til å treffe vedtak om dispensasjon fra flyforbud når forskrift om restriksjonsområde fastsatt av Luftfartstilsynet hjemler slik dispensasjonsadgang",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "treffe vedtak om dispensasjon fra flyforbud",
+      "polaritet": "positiv",
+      "avgrensning": "når forskrift om restriksjonsområde fastsatt av Luftfartstilsynet hjemler slik dispensasjonsadgang",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-2",
+      "sitat": "forskrift om restriksjonsområde fastsatt av Luftfartstilsynet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "om restriksjonsområde",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/ledd-3",
+      "sitat": "delegeres Avinor AS myndighet til å pålegge et luftfartøy å lande",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "å pålegge et luftfartøy å lande",
+      "polaritet": "positiv",
+      "avgrensning": "i den grad hensynet til sikkerhet krever det",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-I/ledd-4",
+      "sitat": "delegeres Avinor AS myndighet til å holde tilbake luftfartøy som ikke har betalt avgifter knyttet til bruk av selskapets anlegg og andre tjenester",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "å holde tilbake luftfartøy",
+      "polaritet": "positiv",
+      "avgrensning": "som ikke har betalt avgifter knyttet til bruk av selskapets anlegg og andre tjenester",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-I/ledd-5",
+      "sitat": "delegeres Avinor AS myndighet til å treffe vedtak om innhenting av informasjon til statistiske formål",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "å treffe vedtak om innhenting av informasjon til statistiske formål",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig"
+    }
+  ]
+}

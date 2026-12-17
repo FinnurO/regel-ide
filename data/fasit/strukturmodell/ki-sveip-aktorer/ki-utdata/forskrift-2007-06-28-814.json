@@ -1,0 +1,144 @@
+{
+  "rettskilde": "Forskrift om stønad til dekning av utgifter til viktige legemidler mv. (blåreseptforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for medisinske produkter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§3/ledd-2",
+        "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§3/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Nasjonalt klageorgan for helsetjenesten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§20/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§3/ledd-1",
+      "sitat": "Direktoratet for medisinske produkter har vurdert at det foreligger betydelig risiko for rekvirering utenfor refusjonsvilkårene",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "legemidler etter individuell søknad der det foreligger betydelig risiko for rekvirering utenfor refusjonsvilkårene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": "Vurderingen er en forutsetning for stønad, men gir ikke eksplisitt myndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§3/ledd-2",
+      "sitat": "uten at Direktoratet for medisinske produkter har fattet vedtak om refusjon etter legemiddelforskriften § 14-8",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "refusjon etter legemiddelforskriften § 14-8",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Vedtak om refusjon er en forutsetning for individuell stønad.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§3/ledd-3",
+      "sitat": "Direktoratet for medisinske produkter har vurdert prioriteringskriteriene nytte, ressursbruk og alvorlighet etter legemiddelforskriften § 14-3",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "prioriteringskriteriene nytte, ressursbruk og alvorlighet etter legemiddelforskriften § 14-3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": "Vurderingen er en forutsetning for stønad, men gir ikke eksplisitt myndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§8/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet kan fastsette retningslinjer for hvilke personer som regnes som minstepensjonister",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "hvilke personer som regnes som minstepensjonister",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§20/ledd-1",
+      "sitat": "Enkeltvedtak truffet etter dette kapitlet kan påklages til Nasjonalt klageorgan for helsetjenesten",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": "a3",
+      "objekt": "enkeltvedtak truffet etter dette kapitlet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

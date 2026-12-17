@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Forskrift om tilskudd til utvikling, lansering og formidling av dataspill",
+  "eli": "https://lovdata.no/eli/forskrift/2021/02/23/557/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Tilskuddsforvalter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/02/23/557/nor/§1-3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/02/23/557/nor/§1-3/ledd-2",
+      "sitat": "Tilskuddsforvalter kan fastsette det nærmere innholdet av bestemmelsene i denne forskriften i veiledere.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "det nærmere innholdet av bestemmelsene i denne forskriften i veiledere",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Veiledere er ikke en klassisk normform, men anses som forskriftslignende her.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

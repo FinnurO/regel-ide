@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Merverdiavgiftsloven § 6-37 og § 7-10 – Lockheed Martin – Vedtak om fritak fra merverdiavgift for omsetning og innførsel tilknyttet vedlikeholdsprogrammet for våpensystemet F-35",
+  "eli": "https://lovdata.no/eli/forskrift/2017/01/30/104/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/30/104/nor/ledd-15"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/30/104/nor/ledd-15",
+        "https://lovdata.no/eli/forskrift/2017/01/30/104/nor/ledd-16"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/30/104/nor/ledd-15",
+      "sitat": "Finansdepartementet har i delegeringsvedtak 23. desember 2016 nr. 1882 delegert kompetansen til å gi enkeltvedtak til Skattedirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "kompetansen til å gi enkeltvedtak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/30/104/nor/ledd-15",
+      "sitat": "Finansdepartementet har i delegeringsvedtak 23. desember 2016 nr. 1882 delegert kompetansen til å gi enkeltvedtak til Skattedirektoratet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "kompetansen til å gi enkeltvedtak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/30/104/nor/ledd-16",
+      "sitat": "Skattedirektoratet antar at kjerneområdet til dispensasjonshjemlene vil være de løpende ytelsene av reservedeler og reparasjonstjenester under vedlikeholdsprogrammet.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "anta kjerneområdet til dispensasjonshjemlene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

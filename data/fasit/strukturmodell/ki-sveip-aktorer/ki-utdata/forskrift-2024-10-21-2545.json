@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om delvis allmenngjøring av tariffavtale for renholdsbedrifter",
+  "eli": "https://lovdata.no/eli/forskrift/2024/10/21/2545/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Tariffnemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/10/21/2545/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2024/10/21/2545/nor/§9/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/10/21/2545/nor/§4/ledd-1",
+      "sitat": "Tariffnemnda kan endre satsene i § 3",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "satsene i § 3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Endring av satser er et enkeltvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/10/21/2545/nor/§9/ledd-2",
+      "sitat": "Forskriften gjelder inntil Tariffnemnda treffer nytt vedtak",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "nytt vedtak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Forskriftens gyldighet er avhengig av at nemnda treffer nytt vedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

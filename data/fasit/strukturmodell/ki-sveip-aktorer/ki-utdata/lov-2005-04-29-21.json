@@ -1,0 +1,92 @@
+{
+  "rettskilde": "Lov om supplerande stønad til personar med kort butid i Noreg",
+  "eli": "https://lovdata.no/eli/lov/2005/04/29/21/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "statskassa",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2005/04/29/21/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeids- og velferdsetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2005/04/29/21/nor/§14/ledd-1",
+        "https://lovdata.no/eli/lov/2005/04/29/21/nor/§19/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Skatteetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2005/04/29/21/nor/§19/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2005/04/29/21/nor/§14/ledd-1",
+      "sitat": "Utgiftene som Arbeids- og velferdsetaten har til supplerande stønad og til administrasjon av ordninga vert dekte av statskassa.",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "utgiftene til supplerande stønad og administrasjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2005/04/29/21/nor/§19/ledd-1",
+      "sitat": "Arbeids- og velferdsetaten kan krevje at Skatteetaten gir opplysningar om inntekts- og formuestilhøva for ein person som søkjer om eller har fått supplerande stønad.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "opplysningar om inntekts- og formuestilhøva",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    }
+  ]
+}

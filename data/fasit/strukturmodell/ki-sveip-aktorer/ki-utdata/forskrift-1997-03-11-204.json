@@ -1,0 +1,127 @@
+{
+  "rettskilde": "Forskrift om godskriving av pensjonspoeng (omsorgspoeng) for omsorgsarbeid for en syk, en funksjonshemmet eller en eldre person",
+  "eli": "https://lovdata.no/eli/forskrift/1997/03/11/204/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/03/11/204/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/03/11/204/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/03/11/204/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/03/11/204/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/03/11/204/nor/§4/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet kan bestemme at også annet omsorgsarbeid skal falle utenfor retten til omsorgspoeng.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at annet omsorgsarbeid skal falle utenfor retten til omsorgspoeng",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/03/11/204/nor/§7/ledd-2",
+      "sitat": "For kommunens arbeid med attestasjon av omsorgsforhold ytes det en godtgjørelse etter satser som fastsettes av departementet.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "godtgjørelsens satser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Satser fastsettes av departementet, men normformen er ikke eksplisitt angitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1997/03/11/204/nor/§7/ledd-2",
+      "sitat": "Godtgjørelsen utbetales av det organ som Arbeids- og velferdsdirektoratet bestemmer.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "hvilket organ som skal utbetale godtgjørelsen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1997/03/11/204/nor/§7/ledd-2",
+      "sitat": "For kommunens arbeid med attestasjon av omsorgsforhold ytes det en godtgjørelse",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a3",
+      "til": null,
+      "objekt": "godtgjørelse for arbeid med attestasjon av omsorgsforhold",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier at godtgjørelse ytes for kommunens arbeid, men ikke hvem som betaler eller hvem som mottar.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

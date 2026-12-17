@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Delegering av myndighet etter forskrift om Norsk Pasientskadeerstatning og Pasientskadenemnda til Helse- og omsorgsdepartementet",
+  "eli": "https://lovdata.no/eli/forskrift/2009/03/20/334/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Helse- og omsorgsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/03/20/334/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/03/20/334/nor/ledd-1",
+      "sitat": "Delegering av Kongens myndighet etter § 5 i forskrift 20. desember 2002 nr. 1625 om Norsk Pasientskadeserstatning og Pasientskadenemnda til Helse- og omsorgsdepartementet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Kongens myndighet etter § 5 i forskrift 20. desember 2002 nr. 1625 om Norsk Pasientskadeserstatning og Pasientskadenemnda",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Tittelen angir at Kongens myndighet delegeres til Helse- og omsorgsdepartementet, men selve teksten er en overskrift/henvisning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

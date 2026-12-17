@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Lov om krav til kassasystem (kassasystemlova)",
+  "eli": "https://lovdata.no/eli/lov/2015/06/19/58/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2015/06/19/58/nor/§7/ledd-5",
+        "https://lovdata.no/eli/lov/2015/06/19/58/nor/§8/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2015/06/19/58/nor/§7/ledd-5",
+      "sitat": "Vedtak om tvangsmulkt kan klagast inn til Skattedirektoratet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak om tvangsmulkt",
+      "polaritet": "positiv",
+      "avgrensning": "klage innen tre uker",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2015/06/19/58/nor/§8/ledd-4",
+      "sitat": "Vedtak om brotsgebyr kan klagast inn til Skattedirektoratet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak om brotsgebyr",
+      "polaritet": "positiv",
+      "avgrensning": "klage innen tre uker",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "rettskilde": "Forskrift om adgang til å drive fiske og fangst i farvann underlagt annen stats fiskerijurisdiksjon",
+  "eli": "https://lovdata.no/eli/forskrift/2016/07/25/943/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/07/25/943/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "fartøy",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/07/25/943/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "norske fiskerimyndigheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/07/25/943/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "fartøyets eier",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/07/25/943/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/07/25/943/nor/§2/ledd-2",
+      "sitat": "fartøy som gjennom Fiskeridirektoratet får tillatelse til å fiske i farvann underlagt annen stats fiskerijurisdiksjon",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tillatelse til å fiske i farvann underlagt annen stats fiskerijurisdiksjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fiskeridirektoratet gir tillatelse til fartøy; grunnlaget er ikke eksplisitt privat, men tillatelsen gis gjennom direktoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/07/25/943/nor/§2/ledd-2",
+      "sitat": "etter avtale mellom kyststaten og fartøyets eier som er godkjent av norske fiskerimyndigheter",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "avtale mellom kyststaten og fartøyets eier",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Norske fiskerimyndigheter godkjenner avtalen; kyststaten er ikke spesifisert som egen aktør.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

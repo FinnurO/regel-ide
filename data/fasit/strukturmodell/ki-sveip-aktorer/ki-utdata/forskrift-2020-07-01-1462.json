@@ -1,0 +1,97 @@
+{
+  "rettskilde": "Forskrift om midlertidig støtte til aktivitet for utøvende kunstnere rammet av oppdrags- eller inntektsbortfall som følge av covid-19-utbruddet",
+  "eli": "https://lovdata.no/eli/forskrift/2020/07/01/1462/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fond for utøvende kunstnere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/07/01/1462/nor/§6/ledd-2",
+        "https://lovdata.no/eli/forskrift/2020/07/01/1462/nor/§8/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/07/01/1462/nor/§8/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kulturdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/07/01/1462/nor/§8/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/07/01/1462/nor/§6/ledd-2",
+      "sitat": "Fond for utøvende kunstnere kan be om ytterligere opplysninger",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "be om ytterligere opplysninger nødvendige for behandling av søknader etter forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/07/01/1462/nor/§8/ledd-1",
+      "sitat": "Søknadsfrist og søknadsskjema fastsettes av Fond for utøvende kunstnere",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknadsfrist og søknadsskjema",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/07/01/1462/nor/§8/ledd-2",
+      "sitat": "Kulturdepartementet er klageinstans for Fond for utøvende kunstneres vedtak etter forskriften",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "vedtak etter forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

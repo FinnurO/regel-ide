@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Forskrift for graden doctor philosophiae (dr.philos.) ved Universitetet i Oslo",
+  "eli": "https://lovdata.no/eli/forskrift/2011/01/05/841/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Universitetet i Oslo",
+      "varianter": [
+        "UiO"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/01/05/841/nor/§5/ledd-14"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "bedømmelseskomiteen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/01/05/841/nor/§12/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/01/05/841/nor/§5/ledd-14",
+      "sitat": "En avhandling kan leveres til bedømmelse ved kun én institusjon. Dersom avhandlingen også leveres til bedømmelse ved en annen institusjon, skal saksbehandlingen ved Universitetet i Oslo stanses.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "saksbehandlingen ved Universitetet i Oslo",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "UiO skal stanse saksbehandlingen dersom avhandlingen også leveres til en annen institusjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/01/05/841/nor/§12/ledd-6",
+      "sitat": "Prøveforelesningene skjer på avhandlingsspråket med mindre bedømmelseskomiteen godkjenner et annet språk.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "et annet språk for prøveforelesningene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2011/01/05/841/nor/§17/ledd-1",
+      "sitat": "Forskriften trer i kraft straks og samtidig oppheves forskrift 8.april 1997 om graden doctor philosophiae (dr.philos.) ved Universitetet i Oslo.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": null,
+      "til": null,
+      "objekt": "forskrift 8.april 1997 om graden doctor philosophiae (dr.philos.) ved Universitetet i Oslo",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Den nye forskriften opphever den gamle forskriften av 8. april 1997.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

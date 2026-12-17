@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om fiske etter reker med fartøy fra Canada i Svalbards territorialfarvann og indre farvann.",
+  "eli": "https://lovdata.no/eli/forskrift/1996/07/19/736/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/07/19/736/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/1996/07/19/736/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/736/nor/§2/ledd-1",
+      "sitat": "må på forhånd være registrert gjennom melding til Fiskeridirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Teksten krever at fartøy meldes til direktoratet; direktoratet mottar meldingen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/736/nor/§2/ledd-2",
+      "sitat": "Slik melding om utskiftning av fartøy må sendes Fiskeridirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Melding om utskiftning sendes til direktoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

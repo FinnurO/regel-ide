@@ -1,0 +1,163 @@
+{
+  "rettskilde": "Forskrift om lokale opptak til Universitetet i Oslo",
+  "eli": "https://lovdata.no/eli/forskrift/2014/02/12/130/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Universitetet i Oslo",
+      "varianter": [
+        "UiO"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§3/ledd-1/punkt-2",
+        "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§16/ledd-3",
+        "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§16/ledd-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fakultetet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "forskrift 17. mars 2009 nr. 388 om opptak til 1–2-årige masterprogrammer ved Universitetet i Oslo",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§18/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:forskrift",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§3/ledd-1/punkt-2",
+      "sitat": "Engelsk språktest fra testtilbydere som Universitetet i Oslo godkjenner.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "testtilbydere",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Universitetet godkjenner testtilbydere.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§8/ledd-1",
+      "sitat": "Fakultetet selv fastsetter rangeringsgrunnlag og rangeringsmetode i programbeskrivelsen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "rangeringsgrunnlag og rangeringsmetode",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fakultetet fastsetter rangeringsgrunnlag og metode.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§8/ledd-1",
+      "sitat": "Opptakskrav til praktisk-pedagogisk utdanning ved Universitetet i Oslo skal være i tråd med kravene i forskrift 21. desember 2015 nr. 1771 om rammeplan for praktisk-pedagogisk utdanning.",
+      "kategori": "annet:referanse",
+      "type": "annet:referanse",
+      "fra": null,
+      "til": null,
+      "objekt": "forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Setningen refererer til en annen forskrift som fastsetter krav, men angir ingen aktør- struktur her.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§16/ledd-3",
+      "sitat": "For utdanning avlagt ved Universitetet i Oslo, kan det benyttes fastsatte standardiserte snittkalkulatorer for beregning av rangeringspoeng for søkere med tallkarakterer.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "standardiserte snittkalkulatorer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Setter standardiserte kalkulatorer; implisitt vedtak myndighet for UiO.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§16/ledd-4",
+      "sitat": "For rangering av søkere med en blanding av bokstav- og tallkarakterer eller søkere med tallkarakterer fra andre institusjoner enn Universitetet i Oslo, må det foretas en individuell skjønnsmessig vurdering.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "individuell skjønnsmessig vurdering",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "UiO må foreta vurdering; indirekte oppgave.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2014/02/12/130/nor/§18/ledd-4",
+      "sitat": "Samtidig oppheves forskrift 17. mars 2009 nr. 388 om opptak til 1–2-årige masterprogrammer ved Universitetet i Oslo.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": null,
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphever en forskrift.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

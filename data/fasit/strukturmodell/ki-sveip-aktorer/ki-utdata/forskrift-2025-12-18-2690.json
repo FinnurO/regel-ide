@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om bytte av vassildkvote for årene 2026 og 2027 for fartøy med vassildtråltillatelse",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/18/2690/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/18/2690/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/18/2690/nor/§2/ledd-2",
+      "sitat": "begge fartøyeierne har gitt bindende og signert melding til Fiskeridirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

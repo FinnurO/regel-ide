@@ -1,0 +1,108 @@
+{
+  "rettskilde": "Delegering av myndighet til å tildele vedtakskompetanse",
+  "eli": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Utlendingsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Politidirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4",
+      "sitat": "delegerer Justis- og beredskapsdepartementet med dette myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell til Utlendingsdirektoratet og Politidirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtakskompetanse til Tolletaten og Forsvarets personell",
+      "polaritet": "positiv",
+      "avgrensning": "n2",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering fra Justis- og beredskapsdepartementet til Utlendingsdirektoratet og Politidirektoratet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4",
+      "sitat": "delegerer Justis- og beredskapsdepartementet med dette myndigheten til å tildele vedtakskompetanse til Tolletaten og Forsvarets personell til Utlendingsdirektoratet og Politidirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "vedtakskompetanse til Tolletaten og Forsvarets personell",
+      "polaritet": "positiv",
+      "avgrensning": "n2",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering fra Justis- og beredskapsdepartementet til Utlendingsdirektoratet og Politidirektoratet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/17/381/nor/ledd-4",
+      "sitat": "Politidirektoratet kan delegere sin myndighet til å tildele vedtakskompetanse til politimestrene og Sysselmannen på Svalbard",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "myndighet til å tildele vedtakskompetanse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Politidirektoratet kan delegere sin myndighet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

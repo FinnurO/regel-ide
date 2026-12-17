@@ -1,0 +1,96 @@
+{
+  "rettskilde": "Delegering av myndighet etter politiloven § 20 tredje ledd",
+  "eli": "https://lovdata.no/eli/forskrift/2023/10/26/1703/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/10/26/1703/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Politiets sikkerhetstjeneste",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/10/26/1703/nor/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/10/26/1703/nor/ledd-1",
+      "sitat": "delegerer Justis- og beredskapsdepartementet myndighet etter politiloven § 20 tredje ledd til Politiets sikkerhetstjeneste",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter politiloven § 20 tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Gjennomført delegering i et delegeringsvedtak; kompetansen som delegeres er normgivningskompetanse til å gi bestemmelser.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2023/10/26/1703/nor/ledd-1",
+      "sitat": "til å gi nærmere bestemmelser om tildeling og anvendelse av begrenset politimyndighet for ansatte i Politiets sikkerhetstjeneste, Den sentrale enhet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "nærmere bestemmelser om tildeling og anvendelse av begrenset politimyndighet for ansatte i Politiets sikkerhetstjeneste, Den sentrale enhet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Bestemmelser etter delegert myndighet; normform antatt forskrift da det er nærmere bestemmelser etter politiloven.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2023/10/26/1703/nor/ledd-1",
+      "sitat": "delegerer Justis- og beredskapsdepartementet myndighet etter politiloven § 20 tredje ledd til Politiets sikkerhetstjeneste",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "nærmere bestemmelser om tildeling og anvendelse av begrenset politimyndighet for ansatte i Politiets sikkerhetstjeneste, Den sentrale enhet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegeringen overfører normgivningskompetansen til PST.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

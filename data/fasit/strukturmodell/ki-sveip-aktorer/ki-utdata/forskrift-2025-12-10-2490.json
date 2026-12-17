@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om tilskudd til samiske nyhets- og aktualitetsmedier",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/10/2490/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 13,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Medietilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/10/2490/nor/§20/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/10/2490/nor/§20/ledd-2",
+      "sitat": "Medietilsynet kan ikke gjøre unntak fra § 1, § 2, § 5 første ledd a til c, § 6, og § 7, kapittel 4 og kapittel 6.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra § 1, § 2, § 5 første ledd a til c, § 6, og § 7, kapittel 4 og kapittel 6",
+      "polaritet": "negativ",
+      "avgrensning": "kan ikke gjøre unntak",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

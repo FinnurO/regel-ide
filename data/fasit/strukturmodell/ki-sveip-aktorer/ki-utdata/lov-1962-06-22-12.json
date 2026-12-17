@@ -1,0 +1,145 @@
+{
+  "rettskilde": "Lov om pensjonsordning for sykepleiere [sykepleierpensjonsloven]",
+  "eli": "https://lovdata.no/eli/lov/1962/06/22/12/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1962/06/22/12/nor/§10a/ledd-1/punkt-1",
+        "https://lovdata.no/eli/lov/1962/06/22/12/nor/§10a/ledd-1/punkt-2",
+        "https://lovdata.no/eli/lov/1962/06/22/12/nor/§11h/ledd-5",
+        "https://lovdata.no/eli/lov/1962/06/22/12/nor/§11k/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens pensjonskasse",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1962/06/22/12/nor/§40/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Pensjonsordningen for sykepleiere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1962/06/22/12/nor/§40/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1962/06/22/12/nor/§10a/ledd-1/punkt-1",
+      "sitat": "justeringstallene de forholdstallene som fastsettes av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forholdstall for justering av alderspensjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av forholdstall er en avgjørelse som binder pensjonsberegningen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1962/06/22/12/nor/§10a/ledd-1/punkt-2",
+      "sitat": "delingstall fastsatt av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "delingstall for justering av alderspensjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av delingstall er en avgjørelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1962/06/22/12/nor/§11h/ledd-5",
+      "sitat": "delingstall fastsatt av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "delingstall for levealdersjustering",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av delingstall er en avgjørelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1962/06/22/12/nor/§11k/ledd-1",
+      "sitat": "delingstall fastsatt av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "delingstall for levealdersjustering",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av delingstall er en avgjørelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/1962/06/22/12/nor/§40/ledd-4",
+      "sitat": "Statens pensjonskasse foretar et engangsoppgjør med pensjonsordningen for sykepleiere",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "engangsoppgjør svarende til kapitalverdien på overføringsdagen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Statens pensjonskasse har plikt til å betale et engangsoppgjør til pensjonsordningen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

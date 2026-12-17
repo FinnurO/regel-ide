@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Forskrift om kompetansetilskudd til bærekraftig bolig- og byggkvalitet fra Husbanken",
+  "eli": "https://lovdata.no/eli/forskrift/2011/02/23/194/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Husbanken",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/02/23/194/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2011/02/23/194/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/02/23/194/nor/§4/ledd-1",
+      "sitat": "Husbanken skal i tilskuddsbrev sette vilkår om bruk av tildelte midler. Husbanken skal kunne hente inn og kontrollere opplysninger",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bruk av tildelte midler",
+      "polaritet": "positiv",
+      "avgrensning": "i tilskuddsbrev",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/02/23/194/nor/§5/ledd-1",
+      "sitat": "Husbanken kan gi nærmere retningslinjer for tildeling og utmåling av tilskudd.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tildeling og utmåling av tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

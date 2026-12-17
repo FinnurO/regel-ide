@@ -1,0 +1,109 @@
+{
+  "rettskilde": "Lov om utlevering av lovbrytere m.v. [utleveringsloven]",
+  "eli": "https://lovdata.no/eli/lov/1975/06/13/39/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "den stedlige statsadvokat",
+      "varianter": [
+        "statsadvokaten"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1975/06/13/39/nor/§17a/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1975/06/13/39/nor/§17a/punkt-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Riksadvokaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1975/06/13/39/nor/§17a/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1975/06/13/39/nor/§17a/punkt-1",
+      "sitat": "kan utleveringsbegjæringen behandles og avgjøres av den stedlige statsadvokat.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utleveringsbegjæringen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Statsadvokaten kan avgjøre utleveringsbegjæringen i samtykketilfelle.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1975/06/13/39/nor/§17a/punkt-1",
+      "sitat": "Finner statsadvokaten at begjæringen må avslås, eller det er tvil om utleveringsbegjæringen skal etterkommes, eller det foreligger konkurrerende begjæringer om utlevering, skal saken sendes via Riksadvokaten til departementet for avgjørelse.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "utleveringsbegjæringen i nærmere angitte tilfeller",
+      "polaritet": "positiv",
+      "avgrensning": "når begjæringen må avslås, tvil om den skal etterkommes, eller konkurrerende begjæringer",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Departementet avgjør saken i de angitte tilfellene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1975/06/13/39/nor/§17a/punkt-1",
+      "sitat": "skal saken sendes via Riksadvokaten til departementet for avgjørelse.",
+      "kategori": "relasjon",
+      "type": "sekretariat_for",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Riksadvokaten er mellomledd ved oversendelse av saken til departementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

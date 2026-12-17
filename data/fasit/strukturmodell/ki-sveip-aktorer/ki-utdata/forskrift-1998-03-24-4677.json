@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Delegering av myndighet til Direktoratet for arbeidstilsynet etter lov om arbeidervern og arbeidsmiljø m.v.",
+  "eli": "https://lovdata.no/eli/forskrift/1998/03/24/4677/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/03/24/4677/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1998/03/24/4677/nor/ledd-1",
+      "sitat": "Direktoratet for arbeidstilsynet delegeres herved myndighet til å fastsette endringer i forskrift av 30. november 1990 nr. 944 om dykking som er hjemlet i lov 4. februar 1977 nr. 4 om arbeidervern og arbeidsmiljø m.v.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "endringer i forskrift av 30. november 1990 nr. 944 om dykking som er hjemlet i lov 4. februar 1977 nr. 4 om arbeidervern og arbeidsmiljø m.v.",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet beskriver en delegering av myndighet til Direktoratet for arbeidstilsynet; delegeringskilden er ikke eksplisitt angitt i teksten, så 'fra' settes til null.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

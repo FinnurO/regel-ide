@@ -1,0 +1,96 @@
+{
+  "rettskilde": "Forskrift om barnesikring av lightere og om forbud mot lightere med forvekslingsfare",
+  "eli": "https://lovdata.no/eli/forskrift/2007/06/21/687/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+      "varianter": [
+        "Direktoratet for samfunnssikkerhet og beredskap"
+      ],
+      "eid_eksempler": [
+        "kap-forord/ledd-8",
+        "https://lovdata.no/eli/forskrift/2007/06/21/687/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/06/21/687/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Justis- og politidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/21/687/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-forord/ledd-8",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap (DSB) er tilsynsmyndighet etter produktkontrolloven og håndhever denne forskriften.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "produktkontrolloven og håndhever denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/21/687/nor/§9/ledd-1",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap fører tilsyn etter denne forskriften.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "etter denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/21/687/nor/§10/ledd-1",
+      "sitat": "Enkeltvedtak truffet av Direktoratet for samfunnssikkerhet og beredskap i medhold av forskriften kan påklages til Justis- og politidepartementet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "Enkeltvedtak truffet av Direktoratet for samfunnssikkerhet og beredskap i medhold av forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

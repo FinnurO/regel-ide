@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Lov om statstilskott til arbeidstakere som tar ut avtalefestet pensjon i privat sektor (AFP-tilskottsloven)",
+  "eli": "https://lovdata.no/eli/lov/2010/02/19/5/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "felles organet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2010/02/19/5/nor/§18/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2010/02/19/5/nor/§18/ledd-4",
+      "sitat": "Det felles organet plikter å gi opplysninger",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a1",
+      "objekt": "opplysninger som gjør det mulig å vurdere om vilkårene i lov om avtalefestet pensjon for medlemmer av Statens pensjonskasse § 7 andre ledd, § 8 første ledd bokstav a eller § 9 fjerde ledd, eller tilsvarende ordning, er oppfylt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Angir en plikt for det felles organet. til er satt til samme aktør fordi motparten ikke er spesifisert i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

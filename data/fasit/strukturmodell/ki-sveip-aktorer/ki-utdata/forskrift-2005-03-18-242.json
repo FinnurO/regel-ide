@@ -1,0 +1,106 @@
+{
+  "rettskilde": "Forskrift om forvaltning av rovvilt",
+  "eli": "https://lovdata.no/eli/forskrift/2005/03/18/242/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/03/18/242/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/03/18/242/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/03/18/242/nor/§18/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Rovviltnemnden",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/03/18/242/nor/§18/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/03/18/242/nor/§9/ledd-1",
+      "sitat": "Statsforvalteren kan delegere sin myndighet til iverksetting av slik felling til kommunen i særskilte tilfeller.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "iverksetting av slik felling",
+      "polaritet": "positiv",
+      "avgrensning": "i særskilte tilfeller",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/03/18/242/nor/§18/ledd-1",
+      "sitat": "Rovviltnemndens vedtak om kvote for betinget skadefellingstillatelse og kvote for lisensfelling, jf. forskriften § 8 og § 10 eller kvotejakt på gaupe, jf. forskriften § 11, kan påklages til Klima- og miljødepartementet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "Rovviltnemndens vedtak om kvote for betinget skadefellingstillatelse og kvote for lisensfelling, jf. forskriften § 8 og § 10 eller kvotejakt på gaupe, jf. forskriften § 11",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

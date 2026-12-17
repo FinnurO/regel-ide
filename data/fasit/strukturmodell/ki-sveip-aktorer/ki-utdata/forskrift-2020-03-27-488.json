@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Mandat for forvaltningen av Statens obligasjonsfond",
+  "eli": "https://lovdata.no/eli/forskrift/2020/03/27/488/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 42,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Folketrygdfondet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/27/488/nor/§1-2/ledd-3",
+        "https://lovdata.no/eli/forskrift/2020/03/27/488/nor/§4-7/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/27/488/nor/§1-2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/27/488/nor/§1-2/ledd-3",
+      "sitat": "uavhengig av departementet",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Folketrygdfondet skal ikke instrueres av departementet i investeringsbeslutninger",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/27/488/nor/§4-7/ledd-1",
+      "sitat": "Folketrygdfondet har ikke anledning til innlån og utlån av verdipapirer eller salg av verdipapirer Folketrygdfondet ikke eier (short-salg)",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "innlån og utlån av verdipapirer eller short-salg",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forbud mot visse investeringsformer",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

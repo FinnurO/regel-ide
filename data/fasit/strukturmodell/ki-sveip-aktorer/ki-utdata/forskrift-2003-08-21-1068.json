@@ -1,0 +1,115 @@
+{
+  "rettskilde": "Forskrift om bruk av system for sikkerhetsstyring innen bakketjenesten",
+  "eli": "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor/§4/ledd-3",
+        "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor/§6/ledd-3",
+        "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor/§13/ledd-2",
+        "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor/§18/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Den personen som utøver sikkerhetsstyringsfunksjonen",
+      "varianter": [
+        "person som utøver sikkerhetsstyringsfunksjonen",
+        "Vedkommende"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor/§6/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor/§4/ledd-3",
+      "sitat": "Systemet, samt senere endringer, skal aksepteres av Luftfartstilsynet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Systemet, samt senere endringer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor/§6/ledd-3",
+      "sitat": "Vedkommende skal være akseptert av Luftfartstilsynet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "person som utøver sikkerhetsstyringsfunksjonen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor/§13/ledd-2",
+      "sitat": "Luftfartstilsynet kan til enhver tid kreve å få utlevert all dokumentasjon.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "all dokumentasjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2003/08/21/1068/nor/§18/ledd-1",
+      "sitat": "Luftfartstilsynet kan, når særlige grunner tilsier det, dispensere fra bestemmelsene i denne forskrift.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bestemmelsene i denne forskrift",
+      "polaritet": "positiv",
+      "avgrensning": "når særlige grunner tilsier det",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

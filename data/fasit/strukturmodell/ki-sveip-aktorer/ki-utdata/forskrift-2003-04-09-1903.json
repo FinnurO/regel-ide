@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Kredittilsynet etter lov om eiendomsmegling § 2-5 første ledd annet punktum.",
+  "eli": "https://lovdata.no/eli/forskrift/2003/04/09/1903/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/04/09/1903/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kredittilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/04/09/1903/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/04/09/1903/nor/ledd-1",
+      "sitat": "Departementets myndighet etter lov 16. juni 1989 nr. 53 om eiendomsmegling § 2-5 første ledd annet punktum til å gi nærmere forskrifter om forsikring etter bestemmelsens første punktum, herunder om minstebeløp pr. skadetilfelle, delegeres til Kredittilsynet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å gi nærmere forskrifter om forsikring etter § 2-5 første ledd annet punktum",
+      "polaritet": "positiv",
+      "avgrensning": "forskrifter om forsikring, herunder om minstebeløp pr. skadetilfelle",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

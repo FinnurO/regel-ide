@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Delegering av forskriftskompetanse til Miljødirektoratet etter forurensningsloven",
+  "eli": "https://lovdata.no/eli/forskrift/2020/03/30/553/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/30/553/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/30/553/nor/ledd-1",
+      "sitat": "Miljødirektoratet delegeres myndighet etter forurensningsloven til å fastsette forskrifter",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forskrifter med hjemmel i forurensningsloven § 9 første ledd nr. 3 og andre ledd om midlertidig endring av vilkår i og rammer for tillatelser gitt til avfallsanlegg i medhold av forurensningsloven § 11",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "rettskilde": "Forskrift om dagpenger under arbeidsløshet",
+  "eli": "https://lovdata.no/eli/forskrift/1998/09/16/890/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/09/16/890/nor/§5-1/ledd-3",
+        "https://lovdata.no/eli/forskrift/1998/09/16/890/nor/§6-4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeids- og velferdsetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/09/16/890/nor/§5-1/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1998/09/16/890/nor/§5-1/ledd-3",
+      "sitat": "Arbeids- og velferdsdirektoratet kan bestemme at slik uttalelse kan innhentes fra annen faglig kompetent instans.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at slik uttalelse kan innhentes fra annen faglig kompetent instans",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1998/09/16/890/nor/§5-1/ledd-3",
+      "sitat": "Utgifter til innhenting av næringsfaglig vurdering dekkes ikke av Arbeids- og velferdsetaten.",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Utgifter til innhenting av næringsfaglig vurdering",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1998/09/16/890/nor/§6-4/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet kan i spesielle tilfelle samtykke i at stående anvisning nyttes",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at stående anvisning nyttes",
+      "polaritet": "positiv",
+      "avgrensning": "i spesielle tilfelle",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

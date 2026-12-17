@@ -1,0 +1,95 @@
+{
+  "rettskilde": "Forskrift om sjøfartskort og andre identitetsbevis på skip og flyttbare innretninger (sjøfartskortforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2026/05/13/827/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/13/827/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2026/05/13/827/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "andre enn Sjøfartsdirektoratet",
+      "varianter": [
+        "andre"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/05/13/827/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/13/827/nor/§3/ledd-1",
+      "sitat": "Sjøfartsdirektoratet er ansvarlig myndighet for utstedelse av sjøfartskort",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utstedelse av sjøfartskort",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Ansvarlig myndighet for utstedelse",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/13/827/nor/§3/ledd-1",
+      "sitat": "Sjøfartsdirektoratet er ansvarlig myndighet for utstedelse av sjøfartskort og bestemmer form og innhold for sjøfartskortet.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bestemme form og innhold for sjøfartskortet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2026/05/13/827/nor/§3/ledd-2",
+      "sitat": "Sjøfartskortets utseende eller innhold skal ikke endres av andre enn Sjøfartsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "endre sjøfartskortets utseende eller innhold",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Eksklusiv rett for Sjøfartsdirektoratet til å endre",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

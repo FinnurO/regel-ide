@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Delegering av myndighet til endring i forskrift 1. september 2023 nr. 1388 om tilskudd til nitrogenfjerning ved avløpsrenseanlegg",
+  "eli": "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor/ledd-3",
+        "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor/ledd-3",
+      "sitat": "Klima- og miljødepartementet delegerer med dette myndighet til å fastsette endring i vedlegg I til forskrift om tilskudd til nitrogenfjerning ved avløpsrenseanlegg til Miljødirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å fastsette endring i vedlegg I til forskrift om tilskudd til nitrogenfjerning ved avløpsrenseanlegg",
+      "polaritet": "positiv",
+      "avgrensning": "gjelder utelukkende denne endringen",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegeringen er gjennomført i vedtaket, jf. mønsteret 'X delegerer myndighet ... til Y'.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2023/11/03/2426/nor/ledd-4",
+      "sitat": "Myndighet til å endre forskriften gjelder utelukkende denne endringen, og kan ikke delegeres videre fra Miljødirektoratet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "myndighet til å endre forskriften",
+      "polaritet": "negativ",
+      "avgrensning": "videre delegering fra Miljødirektoratet",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Miljødirektoratet har mottatt delegeringen, men har ikke adgang til å delegere videre; dette er uttrykkelig forbudt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

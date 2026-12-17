@@ -1,0 +1,90 @@
+{
+  "rettskilde": "Instruks om Kystvakten (kystvaktinstruksen).",
+  "eli": "https://lovdata.no/eli/forskrift/1999/11/05/1145/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystvakten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1999/11/05/1145/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "stedlig påtalemyndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1999/11/05/1145/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "påtalemyndighet utpekt av Riksadvokaten eller vedkommende statsadvokat",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1999/11/05/1145/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1999/11/05/1145/nor/§12/ledd-1",
+      "sitat": "Ved etterforskning og anvendelse av straffeprosessuelle tvangsmidler innenfor territorialgrensen er Kystvakten underlagt stedlig påtalemyndighet.",
+      "kategori": "relasjon",
+      "type": "administrativt_underordnet",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "innenfor territorialgrensen, ved etterforskning og anvendelse av straffeprosessuelle tvangsmidler",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1999/11/05/1145/nor/§12/ledd-1",
+      "sitat": "Utenfor territorialgrensen er Kystvakten for saker som ikke omfattes av påtaleinstruksens kapittel 33 underlagt påtalemyndighet utpekt av Riksadvokaten eller vedkommende statsadvokat.",
+      "kategori": "relasjon",
+      "type": "administrativt_underordnet",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "utenfor territorialgrensen, saker som ikke omfattes av påtaleinstruksens kapittel 33",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

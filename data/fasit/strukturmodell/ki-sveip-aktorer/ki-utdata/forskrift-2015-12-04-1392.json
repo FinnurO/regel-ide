@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Forskrift om slepearrangement og forflytning av flyttbare innretninger (slepeforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2015/12/04/1392/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/12/04/1392/nor/§10/ledd-5",
+        "https://lovdata.no/eli/forskrift/2015/12/04/1392/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/04/1392/nor/§10/ledd-5",
+      "sitat": "Når en ved aktiv bruk av langtidsværmelding kan forutse eventuelle ekstreme værkondisjoner innenfor TR, kan miljøkriteriene reduseres i samråd med Sjøfartsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "reduksjon av miljøkriterier",
+      "polaritet": "positiv",
+      "avgrensning": "ved ubegrenset operasjon, når ekstreme værkondisjoner kan forutses innenfor TR ved aktiv bruk av langtidsværmelding",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Sjøfartsdirektoratet må gi sin tilslutning i samråd; dette gir direktoratet godkjenningskompetanse for reduksjonen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/04/1392/nor/§14/ledd-1",
+      "sitat": "Sjøfartsdirektoratet kan unnta en flyttbar innretning fra ett eller flere av kravene i forskriften når rederiet søker skriftlig om unntak og ett av følgende krav er oppfylt:",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra kravene i forskriften for en flyttbar innretning",
+      "polaritet": "positiv",
+      "avgrensning": "når rederiet søker skriftlig og ett av de angitte kravene er oppfylt",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Unntakskompetanse; under typen vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

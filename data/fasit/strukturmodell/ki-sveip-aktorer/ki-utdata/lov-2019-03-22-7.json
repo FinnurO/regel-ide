@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Lov om mineralvirksomhet på kontinentalsokkelen (havbunnsmineralloven)",
+  "eli": "https://lovdata.no/eli/lov/2019/03/22/7/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Rettighetshaveren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2019/03/22/7/nor/§3-3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2019/03/22/7/nor/§3-3/ledd-1",
+      "sitat": "Rettighetshaveren skal senest fem uker før aktiviteten etter en undersøkelsestillatelse påbegynnes sende en melding til departementet, Sokkeldirektoratet, Sjøfartsdirektoratet, Fiskeridirektoratet, Havforskningsinstituttet, Kystverket og Forsvarsdepartementet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "opplysninger om aktiviteten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Rettighetshaveren har plikt til å sende melding til flere aktører; forholdet til hver mottaker er ikke individuelt angitt, derfor til=null.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift om internasjonalt samarbeid i straffesaker",
+  "eli": "https://lovdata.no/eli/forskrift/2012/12/14/1227/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "vedkommende utenriksstasjon",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/12/14/1227/nor/§14/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/12/14/1227/nor/§14/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/12/14/1227/nor/§14/ledd-3",
+      "sitat": "Begjæring om dette kan sendes direkte til vedkommende utenriksstasjon.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": null,
+      "til": "a1",
+      "objekt": "begjæring om bevisopptak for konsulrett",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier at en begjæring kan sendes direkte til utenriksstasjonen, men ikke hvem som kan sende den.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/12/14/1227/nor/§14/ledd-3",
+      "sitat": "Sjøfartsdirektoratet skal orienteres om begjæringen.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a2",
+      "objekt": "begjæringen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier at Sjøfartsdirektoratet skal orienteres, men ikke hvem som har plikten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

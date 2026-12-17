@@ -1,0 +1,182 @@
+{
+  "rettskilde": "Forskrift om tilskudd til forsøk med nye boligmodeller fra Husbanken",
+  "eli": "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Husbanken",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§8/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "kommuner, selskaper og andre",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "andre myndigheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "tilskuddsmottaker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§12/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§3/ledd-1",
+      "sitat": "Husbanken kan gi tilskudd til kommuner, selskaper og andre",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tilskudd til forsøk med nye boligmodeller",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§6/ledd-1",
+      "sitat": "Husbanken kan be om opplysninger og dokumentasjon som er nødvendig for å kunne avgjøre søknaden, og innhente opplysninger fra andre myndigheter",
+      "kategori": "oppgave",
+      "type": "bistandsoppgave",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "innhente opplysninger og dokumentasjon fra andre myndigheter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§8/ledd-1",
+      "sitat": "Husbanken kan innhente opplysninger og dokumentasjon som er nødvendig for å kontrollere at vilkårene for tilskuddet er oppfylt.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "innhente opplysninger og dokumentasjon for å kontrollere at vilkårene er oppfylt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§8/ledd-1",
+      "sitat": "Husbanken kan gjennomføre stedlig tilsyn underveis eller etter ferdigstillelse ved behov.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "stedlig tilsyn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§9/ledd-1",
+      "sitat": "Husbanken fastsetter tilskuddsbeløpets størrelse etter en skjønnsmessig vurdering.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsette tilskuddsbeløpets størrelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2021/12/20/3779/nor/§12/ledd-1",
+      "sitat": "Prosjekter som har fått tilskudd skal evalueres av tilskuddsmottaker.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a4",
+      "til": null,
+      "objekt": "evaluere prosjekter som har fått tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

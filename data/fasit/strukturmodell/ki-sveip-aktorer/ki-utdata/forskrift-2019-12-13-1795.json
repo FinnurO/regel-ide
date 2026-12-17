@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Bestemmelser om årsregnskap mv. for Folketrygdfondet (regnskapsinstruksen)",
+  "eli": "https://lovdata.no/eli/forskrift/2019/12/13/1795/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 24,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Folketrygdfondet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/12/13/1795/nor/§4-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/12/13/1795/nor/§4-1/ledd-1",
+      "sitat": "Folketrygdfondet skal utarbeide delårsregnskap som minst skal omfatte regnskapsrapportering for første halvår for investeringsportefølje SPN, investeringsportefølje SOF og investeringsportefølje SFT.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utarbeide delårsregnskap for investeringsportefølje SPN, SOF og SFT",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "rettskilde": "Forskrift om innkjøpsregler i forsyningssektorene (forsyningsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2016/08/12/975/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/08/12/975/nor/§7-16/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Havindustritilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/08/12/975/nor/§7-16/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/08/12/975/nor/§7-16/ledd-1",
+      "sitat": "Arbeidstilsynet fører innenfor sitt myndighetsområde tilsyn med at pliktene etter §§ 7-11, 7-12 og 7-15 overholdes.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "pliktene etter §§ 7-11, 7-12 og 7-15",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor sitt myndighetsområde",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/08/12/975/nor/§7-16/ledd-1",
+      "sitat": "Tilsynet gir pålegg og treffer enkeltvedtak som er nødvendige for gjennomføring av bestemmelsen.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "pålegg og enkeltvedtak som er nødvendige for gjennomføring av bestemmelsen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2016/08/12/975/nor/§7-16/ledd-2",
+      "sitat": "Havindustritilsynet har innenfor sitt myndighetsområde tilsvarende tilsynsansvar og myndighet.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "pliktene etter §§ 7-11, 7-12 og 7-15",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor sitt myndighetsområde",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2016/08/12/975/nor/§7-16/ledd-2",
+      "sitat": "Havindustritilsynet har innenfor sitt myndighetsområde tilsvarende tilsynsansvar og myndighet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "pålegg og enkeltvedtak som er nødvendige for gjennomføring av bestemmelsen",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor sitt myndighetsområde",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

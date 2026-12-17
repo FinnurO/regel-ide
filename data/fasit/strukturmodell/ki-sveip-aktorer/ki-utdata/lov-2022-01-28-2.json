@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Lov om lønnsstøtte (økonomiske tiltak i møte med pandemien)",
+  "eli": "https://lovdata.no/eli/lov/2022/01/28/2/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2022/01/28/2/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2022/01/28/2/nor/§17/ledd-1",
+      "sitat": "Krav på tilbakebetaling av uriktig utbetalt støtte og administrative sanksjoner betales til og innkreves av Innkrevingsmyndigheten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tilbakebetaling av uriktig utbetalt støtte og administrative sanksjoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Innkrevingsmyndigheten har myndighet til å innkreve krav, noe som er en form for vedtakskompetanse/innkrevingskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

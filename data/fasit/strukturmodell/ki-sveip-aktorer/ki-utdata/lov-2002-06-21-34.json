@@ -1,0 +1,27 @@
+{
+  "rettskilde": "Lov om forbrukerkjøp (forbrukerkjøpsloven)",
+  "eli": "https://lovdata.no/eli/lov/2002/06/21/34/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2002/06/21/34/nor/§61a/ledd-1",
+      "sitat": "Tilsyn utføres i samsvar med reglene i markedsføringsloven §§ 32 til 41, § 42 første ledd annet punktum og §§ 43 til 43 c.",
+      "kategori": "annet:utføres_i_samsvar_med",
+      "type": "annet:utføres_i_samsvar_med",
+      "fra": null,
+      "til": null,
+      "objekt": "reglene i markedsføringsloven §§ 32 til 41, § 42 første ledd annet punktum og §§ 43 til 43 c",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet angir at tilsynet utføres i samsvar med reglene i markedsføringsloven, noe som viser til eksterne regler for tilsynsutførelsen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

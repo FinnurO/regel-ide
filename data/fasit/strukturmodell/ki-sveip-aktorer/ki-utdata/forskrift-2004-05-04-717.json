@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Avinor AS etter luftfartsloven § 15-3.",
+  "eli": "https://lovdata.no/eli/forskrift/2004/05/04/717/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Samferdselsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Avinor AS",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Samferdselsdepartementet har den 4. mai 2004 med hjemmel i lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) § 15-3, jf. forskrift 10. desember 1999 nr. 1272 om hvem som er luftfartsmyndighet etter luftfartsloven, delegert myndighet til Avinor AS, for så vidt gjelder utstedelse av ID-kort som gir adgang til lufthavnens flyside",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "utstedelse av ID-kort som gir adgang til lufthavnens flyside jf. kapittel 2.3 i forskrift 30. april 2004 nr. 715 om forebyggelse av anslag mot sikkerheten i luftfarten (BSL A 2-1)",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Gjennomført delegering i delegeringsvedtak",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

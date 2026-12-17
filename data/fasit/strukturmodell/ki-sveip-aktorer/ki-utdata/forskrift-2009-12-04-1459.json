@@ -1,0 +1,92 @@
+{
+  "rettskilde": "Delegering av myndighet til Kystverket etter lov 17. april 2009 nr. 19 om havner og farvann",
+  "eli": "https://lovdata.no/eli/forskrift/2009/12/04/1459/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeri- og kystdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/04/1459/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kystverkets hovedkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/04/1459/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/12/04/1459/nor/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kystverkets regionkontorer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/04/1459/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/04/1459/nor/ledd-1",
+      "sitat": "Fiskeri- og kystdepartementets myndighet til å treffe enkeltvedtak etter lov 17. april 2009 nr. 19 om havner og farvann delegeres til Kystverkets hovedkontor",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "Unntatt: § 4 siste ledd, § 8, § 9 tredje ledd, § 10 annet ledd, § 17, § 28 annet punktum, § 30, § 32 tredje ledd, § 39 annet ledd, § 42 sjette ledd, § 44 annet ledd, § 46 første ledd, § 48 tredje ledd, § 50 og § 52.",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/04/1459/nor/ledd-2",
+      "sitat": "kan delegeres videre til Kystverkets regionkontorer",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "Myndighet til å fatte enkeltvedtak etter lov 17. april 2009 nr. 19 som her er delegert til Kystverkets hovedkontor",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegeringskompetansen i n2 er avledet fra den opprinnelige delegasjonen i n1, og gjelder videre delegering til Kystverkets regionkontorer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

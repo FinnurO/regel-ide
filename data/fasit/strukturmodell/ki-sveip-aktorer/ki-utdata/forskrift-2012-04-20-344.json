@@ -1,0 +1,110 @@
+{
+  "rettskilde": "Forskrift om trafikkflytstyring",
+  "eli": "https://lovdata.no/eli/forskrift/2012/04/20/344/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "STS/HOSP",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/04/20/344/nor/§3/ledd-1/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/04/20/344/nor/§3/ledd-1/punkt-3",
+        "https://lovdata.no/eli/forskrift/2012/04/20/344/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "operatøren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/04/20/344/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/04/20/344/nor/§3/ledd-1/punkt-3",
+      "sitat": "Det kreves godkjenning av medisinsk sakkyndig.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": null,
+      "til": "a1",
+      "objekt": "STS/HOSP",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/04/20/344/nor/§3/ledd-1/punkt-3",
+      "sitat": "Luftfartstilsynet anser vilkåret som oppfylt når Flykoordineringssentralen (AMK) har sendt en skriftlig rekvisisjon",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "vilkåret om godkjenning av medisinsk sakkyndig",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2012/04/20/344/nor/§3/ledd-2",
+      "sitat": "Luftfartstilsynet kan til enhver tid kontrollere operatørens dokumentasjon vedrørende den enkelte flyging",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "operatørens dokumentasjon vedrørende den enkelte flyging når det gjelder bruk av ulike statusindikatorer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

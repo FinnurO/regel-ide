@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Forskrift for opptak, studier og eksamen ved Høyskolen for yrkesfag AS",
+  "eli": "https://lovdata.no/eli/forskrift/2020/01/08/906/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nasjonalt organ for kvalitet i utdanningen (NOKUT)",
+      "varianter": [
+        "NOKUT"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/01/08/906/nor/§35/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/01/08/906/nor/§35/ledd-3",
+      "sitat": "Nasjonalt organ for kvalitet i utdanningen (NOKUT) avgjør slike søknader",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknader om generell godkjenning som jevngod med grad, del av grad eller utdanning som gis ved institusjoner under universitets- og høyskoleloven",
+      "polaritet": "positiv",
+      "avgrensning": "jf. lov om universiteter og høyskoler § 3-4",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

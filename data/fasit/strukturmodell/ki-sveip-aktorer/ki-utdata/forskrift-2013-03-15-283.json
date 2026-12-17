@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av myndighet til Miljødirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2013/03/15/283/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/03/15/283/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/03/15/283/nor/ledd-1",
+      "sitat": "Miljødirektoratet skal fra 1. juli 2013 utøve den myndighet som i tidligere delegeringer er lagt til Direktoratet for naturforvaltning og Klima- og forurensningsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "den myndighet som i tidligere delegeringer er lagt til Direktoratet for naturforvaltning og Klima- og forurensningsdirektoratet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet gir Miljødirektoratet myndighet som tidligere var tillagt to andre direktorater.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

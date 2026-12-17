@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Forskrift om transport av akvakulturdyr",
+  "eli": "https://lovdata.no/eli/forskrift/2008/06/17/820/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/06/17/820/nor/§9a/ledd-2",
+        "https://lovdata.no/eli/forskrift/2008/06/17/820/nor/§9a/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/17/820/nor/§9a/ledd-2",
+      "sitat": "Brønnbåter som nevnt i første ledd skal en gang hver halvtime automatisk sende melding om fartøyets posisjon til Fiskeridirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "melding om fartøyets posisjon",
+      "polaritet": "positiv",
+      "avgrensning": "Brønnbåter som nevnt i første ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/17/820/nor/§9a/ledd-4",
+      "sitat": "skal posisjonsrapportene føres manuelt og sendes via e-post eller telefaks til Fiskeridirektoratet minst en gang hver fjerde time",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "posisjonsrapporter",
+      "polaritet": "positiv",
+      "avgrensning": "Dersom det oppstår tekniske feil i de elektroniske rapporteringssystemene",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

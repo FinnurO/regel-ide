@@ -1,0 +1,125 @@
+{
+  "rettskilde": "Forskrift om vedtekter for Norges forskningsråd",
+  "eli": "https://lovdata.no/eli/forskrift/2016/06/10/658/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forskningsrådet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/06/10/658/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Norges forskningsråd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/06/10/658/nor/§6/ledd-3",
+        "https://lovdata.no/eli/forskrift/2016/06/10/658/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "forskrift 17. desember 2010 nr. 1928 om vedtekter for Norges forskningsråd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/06/10/658/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:rettsakt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/06/10/658/nor/§1/ledd-1",
+      "sitat": "Norges forskningsråd skal være et nasjonalt utøvende forskningsstrategisk organ.",
+      "kategori": "konstituerende",
+      "type": "skal_finnes",
+      "fra": null,
+      "til": null,
+      "objekt": "Norges forskningsråd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Etablerer Forskningsrådet som et organ.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/06/10/658/nor/§1/ledd-1",
+      "sitat": "Forskningsrådet har ansvar for å øke kunnskapsgrunnlaget og bidra til å dekke samfunnets behov for forskning",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "øke kunnskapsgrunnlaget og bidra til å dekke samfunnets behov for forskning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2016/06/10/658/nor/§6/ledd-3",
+      "sitat": "For Forskningsrådet gjelder de fullmakter og retningslinjer som er fastsatt i den til enhver tid gjeldende virksomhets- og økonomiinstruks for Norges forskningsråd.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a2",
+      "til": "a2",
+      "objekt": "fullmakter og retningslinjer i virksomhets- og økonomiinstruks",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Henviser til en instruks som gir fullmakter, men instruksen er utenfor korpus.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2016/06/10/658/nor/§9/ledd-1",
+      "sitat": "Samtidig oppheves forskrift 17. desember 2010 nr. 1928 om vedtekter for Norges forskningsråd.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "forskrift 17. desember 2010 nr. 1928",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

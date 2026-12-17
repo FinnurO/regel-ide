@@ -710,6 +710,55 @@
       "merknad": "Mot strukturfasiten, ikke en juristmåling; én kjøring (KI-svar varierer). Kjørt 2026-10-07 med systeminstruks-avtrykk 64071f24989f; rapporten er sist regenerert fra lagrede utdata i commit 2026-10-16. KiStrukturkonverterer.cs er endret etter kjøringen (commits til 2026-10-29), så dagens instruks er ikke målt. Store forskjeller per kategori (K forskriftskompetanse 90,3 %, K vedtakskompetanse 27,0 %, M 4,5 %; maling-ki.md). Samme nøkkel skrives også av KI-oppdagelsen i VirksomhetOgGruppeKiOppdagelseTjeneste (#285, «ki:<modell>») og av pilotlastingene (#375/#418); de er ikke målt. Bare presisjon; gjenfinningen er 21,8 %."
     },
     {
+      "id": "ki-sveip-aktorer-uten-hjemmel",
+      "navn": "KI-sveipet for aktører uten hjemmel: KI-forslag til strukturkanter (DeepSeek-V4-Flash, lagrede utdata) (docs/37 §12)",
+      "art": "ki",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "ki:deepseek-ai/DeepSeek-V4-Flash:aktorer-uten-hjemmel"
+        }
+      ],
+      "maling": {
+        "riktige": 25,
+        "n": 40,
+        "presisjon": 0.625,
+        "wilson95": [
+          0.47,
+          0.76
+        ],
+        "dato": "2026-12-16",
+        "kilde": "data/fasit/strukturmodell/ki-sveip-aktorer/runde1/sammendrag.md",
+        "utvalg": "Utvalg per lag (utvalg_jurist.py, md5 på seed ki-sveip-aktorer-2026-12-16 + kant-id) av kantene sveipet skrev i regelide_test 2026-12-16: 40 av 5 651 KI-kanter. Ikke stratifisert på kategori.",
+        "sak": "KI-sveipet for aktører uten hjemmel",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Hele kanten: 25 av 40. Aktørkoblingen (rett fra-aktør med rett hjemmel) er riktig på alle 40. Feilene gjelder type eller kategori: gjennomført delegering lest som K delegering eller K vedtak (3), normgivning lest som vedtak eller godkjenning (3), partsadgang lest som vedtak (a53, høy), en styringslinje som ikke står i teksten (a39, høy) og fem andre typefeil. Samme mønster som ki-sveip-prioriterte-lover (0,59)."
+    },
+    {
+      "id": "ki-sveip-aktorer-uten-hjemmel-monsterlag",
+      "navn": "KI-sveipet for aktører uten hjemmel: mønsterlaget (monster:<id>) på leddene der aktøren er nevnt (docs/37 §12)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 24,
+        "n": 30,
+        "presisjon": 0.8,
+        "wilson95": [
+          0.63,
+          0.9
+        ],
+        "dato": "2026-12-16",
+        "kilde": "data/fasit/strukturmodell/ki-sveip-aktorer/runde1/sammendrag.md",
+        "utvalg": "Utvalg per lag (utvalg_jurist.py, md5 på seed ki-sveip-aktorer-2026-12-16 + kant-id) av kantene sveipet skrev i regelide_test 2026-12-16: 30 av 1 755 mønsterkanter, etter runde 2 (a11 godtatt som riktig). Én usikker (a13) regnet som ikke riktig.",
+        "sak": "KI-sveipet for aktører uten hjemmel",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ingen egen nøkkel: kantene har oppdagelseskilde monster:<id>, og hvert mønster har sin egen måling her. Hele kanten: 24 av 30. Aktørkoblingen er riktig på alle 30. Tre av fem feil er manglende motpart (a5, a23, a27); modellereren mener de er ufullstendige, juristen fastholder feil (uenighet til prosjekteier, docs/37 §12). Slik Johann avgjør: med de tre som riktige blir det 27 av 30."
+    },
+    {
       "id": "ki-sveip-prioriterte-lover",
       "navn": "KI-sveipet på de prioriterte lovene: KI-forslag til strukturkanter (DeepSeek-V4-Flash, lagrede utdata) (docs/37 §10)",
       "art": "ki",
@@ -804,6 +853,20 @@
       },
       "tidligere": [],
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=1)."
+    },
+    {
+      "id": "monster-beslutning-kan-inngaa-avtale",
+      "navn": "Tekstmønster «beslutning-kan-inngaa-avtale» → beslutningskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:beslutning-kan-inngaa-avtale"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt. Skilt ut fra plikt-inngaa-avtale etter prosjekteierens avgjørelse 2026-12-17 (docs/37 §12.5, a13): «kan inngå avtale» er K beslutning, ikke P avtale. Juristen vurderte ett tilfelle (a13, NTNU) og anbefalte K beslutning."
     },
     {
       "id": "monster-delegerer-delegeres-til",

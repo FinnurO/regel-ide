@@ -1,0 +1,90 @@
+{
+  "rettskilde": "Forskrift om unntak fra pålegg om elektronisk kommunikasjon ved innsending av erklæringer og uttalelser til Arbeids- og velferdsetaten (NAV)",
+  "eli": "https://lovdata.no/eli/forskrift/2009/12/07/1480/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "aktuelt regionskontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/07/1480/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Helseøkonomiforvaltningen (HELFO)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/07/1480/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "legen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/07/1480/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/07/1480/nor/§3/ledd-1",
+      "sitat": "Dersom legen er i tvil om han/hun omfattes av unntakene i § 1 kan søknad om unntak fremsettes skriftlig til Helseøkonomiforvaltningen (HELFO) ved aktuelt regionskontor.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknad om unntak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Forespørsel om veiledning/omgjøringsanliggende, men tekstlig fremgår at søknad kan fremsettes til regionskontoret; dette indikerer mottak og saksbehandling.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/07/1480/nor/§4/ledd-1",
+      "sitat": "Helseøkonomiforvaltningen (HELFO) vil i slike tilfeller gi en rimelig frist til at legen skal kunne tilpasse seg dette.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "gi en rimelig frist",
+      "polaritet": "positiv",
+      "avgrensning": "i tilfeller hvor legens praksis endres slik at vedkommende likevel omfattes av kravet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fristfastsettelse er en beslutning overfor legen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

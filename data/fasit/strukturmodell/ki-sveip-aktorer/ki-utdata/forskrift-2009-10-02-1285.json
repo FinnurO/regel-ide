@@ -1,0 +1,47 @@
+{
+  "rettskilde": "Forskrift om elektronisk kommunikasjon med Arbeids- og velferdsetaten",
+  "eli": "https://lovdata.no/eli/forskrift/2009/10/02/1285/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [
+        "direktoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/10/02/1285/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/10/02/1285/nor/§5/ledd-2",
+      "sitat": "Nærmere bestemmelser fastsettes av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "nærmere bestemmelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

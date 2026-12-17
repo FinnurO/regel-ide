@@ -1,0 +1,98 @@
+{
+  "rettskilde": "Forskrift om avgift på enkelte farlige stoffer, anlegg og innretninger som omfattes av lov om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver",
+  "eli": "https://lovdata.no/eli/forskrift/1995/07/10/684/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1995/07/10/684/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/1995/07/10/684/nor/§8/punkt-2",
+        "https://lovdata.no/eli/forskrift/1995/07/10/684/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1995/07/10/684/nor/§3/ledd-1",
+      "sitat": "Virksomhetene plikter å oppgi til Direktoratet for samfunnssikkerhet og beredskap de mengder brannfarlige og eksplosive varer, og hvilke trykksatt utstyr med nødvendige spesifikasjoner som anvendes, som danner grunnlaget for avgiftsberegningen etter § 4, § 5, § 6 og § 7.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "de mengder brannfarlige og eksplosive varer, og hvilke trykksatt utstyr med nødvendige spesifikasjoner som anvendes",
+      "polaritet": "positiv",
+      "avgrensning": "som danner grunnlaget for avgiftsberegningen etter § 4, § 5, § 6 og § 7",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1995/07/10/684/nor/§8/punkt-2",
+      "sitat": "Vedtak om at en virksomhet skal betale avgift etter denne bestemmelse, fattes av Direktoratet for samfunnssikkerhet og beredskap",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak om at en virksomhet skal betale avgift etter denne bestemmelse",
+      "polaritet": "positiv",
+      "avgrensning": "så snart man har grunnlag for å vurdere omfanget av kontroll og tilsyn med virksomheten",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1995/07/10/684/nor/§9/ledd-1",
+      "sitat": "Utgifter i forbindelse med eksterne konsulenttjenester som Direktoratet for samfunnssikkerhet og beredskap har benyttet under utøvelse av tilsynsmyndigheten, skal betales av den tilsynspliktige virksomhet.",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": null,
+      "til": null,
+      "objekt": "Utgifter i forbindelse med eksterne konsulenttjenester som Direktoratet for samfunnssikkerhet og beredskap har benyttet under utøvelse av tilsynsmyndigheten",
+      "polaritet": "positiv",
+      "avgrensning": "Dette gjelder også i forbindelse med undersøkelser, kontroller og prøver i henhold til lov om brannfarlige varer samt væsker og gasser under trykk § 6 og § 7, og lov om eksplosive varer § 5, med mindre Direktoratet for samfunnssikkerhet og beredskap i medhold av henholdsvis § 43 og § 40 i de respektive lover bestemmer at utgiftene skal fordeles på flere.",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1995/07/10/684/nor/§10/ledd-1",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap fastsetter betalingsbetingelser for tjenester",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "betalingsbetingelser for tjenester i forbindelse med sertifisering og tilstandskontroll av kjeler og beholdere m.v., og sertifisering av sveisere",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

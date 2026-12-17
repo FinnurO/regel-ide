@@ -1,0 +1,137 @@
+{
+  "rettskilde": "Forskrift om turistfiskevirksomheter",
+  "eli": "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§3/ledd-2",
+        "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "forskningsinstitusjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "turistfiskevirksomheter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§3/ledd-2",
+      "sitat": "Fiskeridirektoratet kan også for korte perioder gi forskningsinstitusjoner tillatelse til å pålegge et begrenset antall turistfiskevirksomheter å delta i representative utvalgsundersøkelser",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "pålegge et begrenset antall turistfiskevirksomheter å delta i representative utvalgsundersøkelser",
+      "polaritet": "positiv",
+      "avgrensning": "for korte perioder",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fiskeridirektoratet gir forskningsinstitusjoner tillatelse til å pålegge turistfiskevirksomheter å delta i undersøkelser – dette er en godkjenningskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§6/ledd-1",
+      "sitat": "Fiskeridirektoratet kan slette en turistfiskevirksomhet fra registeret over turistfiskevirksomheter",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "sletting fra registeret",
+      "polaritet": "positiv",
+      "avgrensning": "dersom virksomheten grovt eller gjentatte ganger ikke overholder pliktene etter § 2–§ 4, eller dersom virksomheten ikke har drevet turistfiskevirksomhet i henhold til § 1 i de to foregående årene",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Sletting fra registeret er et enkeltvedtak med innhold som kan likestilles med tilbakekall av registrering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§6/ledd-2",
+      "sitat": "Vedtak om slik sletting fra registeret kan gjøres midlertidig.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "midlertidig sletting fra registeret",
+      "polaritet": "positiv",
+      "avgrensning": "vedtak om sletting",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Dette er et vedtak om midlertidig sletting, som er en form for enkeltvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2017/07/05/1141/nor/§6/ledd-2",
+      "sitat": "Fiskeridirektoratet kan i tilfeller hvor sletting fra registeret ikke gjøres midlertidig, fastsette en dato for når virksomheten tidligst kan søke om å bli registrert på nytt.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "fastsette en dato for når virksomheten tidligst kan søke om å bli registrert på nytt",
+      "polaritet": "positiv",
+      "avgrensning": "i tilfeller hvor sletting fra registeret ikke gjøres midlertidig",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

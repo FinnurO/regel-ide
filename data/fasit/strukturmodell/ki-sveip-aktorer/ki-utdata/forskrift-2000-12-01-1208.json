@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om prioritering av helsetjenester, rett til nødvendig helsehjelp fra spesialisthelsetjenesten og rett til behandling i utlandet (prioriteringsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2000/12/01/1208/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nasjonalt klageorgan for helsetjenesten (Helseklage)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/12/01/1208/nor/§7/ledd-2",
+        "https://lovdata.no/eli/forskrift/2000/12/01/1208/nor/§7/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/12/01/1208/nor/§7/ledd-2",
+      "sitat": "Vedtak fattet etter § 3, kan påklages til Nasjonalt klageorgan for helsetjenesten (Helseklage)",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Vedtak fattet etter § 3",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2000/12/01/1208/nor/§7/ledd-3",
+      "sitat": "Vedtak etter rådsforordning (EF) nr. 883/2004 artikkel 20 eller forskrift 22. november 2010 nr. 1466 om stønad til helsetjenester mottatt i et annet EØS-land, kan påklages til Nasjonalt klageorgan for helsetjenesten (Helseklage)",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Vedtak etter rådsforordning (EF) nr. 883/2004 artikkel 20 eller forskrift 22. november 2010 nr. 1466 om stønad til helsetjenester mottatt i et annet EØS-land",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om dispensasjon fra krav om at dagsprøvekjennemerke kun kan brukes på uregistrert kjøretøy i forskrift 25. januar 1990 nr. 92 om bruk av kjøretøy § 2-19 (1) for kjøretøy der kjennemerker er bestilt for levering per post",
+  "eli": "https://lovdata.no/eli/forskrift/2021/03/23/990/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens vegvesen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/23/990/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/23/990/nor/§1/ledd-1",
+      "sitat": "Statens vegvesen kan gjøre unntak fra krav i forskrift 25. januar 1990 nr. 92 om bruk av kjøretøy § 2-19 første ledd første punktum og utstede dagsprøvekjennemerker til flytting av registrert kjøretøy",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra krav i forskrift 25. januar 1990 nr. 92 om bruk av kjøretøy § 2-19 første ledd første punktum og utstede dagsprøvekjennemerker til flytting av registrert kjøretøy",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

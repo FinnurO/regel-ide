@@ -1,0 +1,82 @@
+{
+  "rettskilde": "Delegering av utøvelsen av statens partsstilling i prosesser på Skattedirektoratets område.",
+  "eli": "https://lovdata.no/eli/forskrift/2005/09/26/1093/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-omrader-hvor-ny-myndighet-delegeres-til-skattedirektoratet/ledd-1",
+        "kap-omrader-hvor-ny-myndighet-delegeres-til-skattedirektoratet/ledd-2",
+        "kap-omrader-hvor-ny-myndighet-delegeres-til-skattedirektoratet/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-omrader-hvor-ny-myndighet-delegeres-til-skattedirektoratet/ledd-1",
+      "sitat": "Skattedirektoratet delegeres fullmakt etter skattebetalingsloven § 48 nr. 4",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fullmakt etter skattebetalingsloven § 48 nr. 4",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-omrader-hvor-ny-myndighet-delegeres-til-skattedirektoratet/ledd-2",
+      "sitat": "Skattedirektoratet delegeres alminnelig partsstilling (full prosessuell handleevne) i saker om fastsettelse av merverdiavgift (og investeringsavgift), herunder kompetanse til å motta og vedta forkynnelse av stevning etter domstolloven § 191.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "alminnelig partsstilling (full prosessuell handleevne) i saker om fastsettelse av merverdiavgift (og investeringsavgift), herunder kompetanse til å motta og vedta forkynnelse av stevning etter domstolloven § 191",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-omrader-hvor-ny-myndighet-delegeres-til-skattedirektoratet/ledd-3",
+      "sitat": "Skattedirektoratet delegeres full prosessuell handleevne i saker om fastsettelse av arveavgift, herunder saker der verdsettelse av avgiftspliktige midler eller fradragsposter prøves ved rettslig skjønn, samt kompetanse til å motta og vedta forkynnelse av stevning etter domstolloven § 191.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "full prosessuell handleevne i saker om fastsettelse av arveavgift, herunder saker der verdsettelse av avgiftspliktige midler eller fradragsposter prøves ved rettslig skjønn, samt kompetanse til å motta og vedta forkynnelse av stevning etter domstolloven § 191",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

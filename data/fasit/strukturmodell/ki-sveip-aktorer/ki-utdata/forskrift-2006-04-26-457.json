@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av myndighet til Direktoratet for arbeidstilsynet til å fastsette forskrift om vern mot støy på arbeidsplassen.",
+  "eli": "https://lovdata.no/eli/forskrift/2006/04/26/457/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/04/26/457/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/04/26/457/nor/ledd-1",
+      "sitat": "Direktoratet for arbeidstilsynet delegeres myndighet til å fastsette forskrift",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "forskrift om vern mot støy på arbeidsplassen",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Teksten sier at direktoratet delegeres myndighet til å fastsette forskrift; hvem som delegerer fremgår ikke av teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

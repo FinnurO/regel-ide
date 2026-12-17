@@ -1,0 +1,132 @@
+{
+  "rettskilde": "Forskrift om vaktvirksomhet (vaktvirksomhetsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2011/03/28/337/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§3/ledd-3",
+        "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§12/ledd-2",
+        "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§21/ledd-2",
+        "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§42/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Politidirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§21/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§3/ledd-3",
+      "sitat": "godkjenning fra Luftfartstilsynet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "virksomhet som bare driver opplæring av sikkerhetskontrollør på lufthavn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§12/ledd-2",
+      "sitat": "tilleggsopplæring som fastsatt av Luftfartstilsynet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tilleggsopplæring for sikkerhetskontrollør på lufthavn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§21/ledd-2",
+      "sitat": "Godkjenning av yrkeskvalifikasjoner fra annen stat gis av Politidirektoratet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "godkjenning av yrkeskvalifikasjoner fra annen stat",
+      "polaritet": "positiv",
+      "avgrensning": "unntatt godkjenning for sikkerhetskontrollør på lufthavn",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§21/ledd-2",
+      "sitat": "godkjenning av yrkeskvalifikasjoner fra annen EØS-stat for å utføre tjeneste som sikkerhetskontrollør på lufthavn gis av Luftfartstilsynet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godkjenning av yrkeskvalifikasjoner fra annen EØS-stat for sikkerhetskontrollør på lufthavn",
+      "polaritet": "positiv",
+      "avgrensning": "unntak fra Politidirektoratets myndighet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§42/ledd-2",
+      "sitat": "Kontroll med foretak som utøver vaktvirksomhet på lufthavn skal planlegges i samråd med Luftfartstilsynet",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "planlegging av kontroll med foretak på lufthavn",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Subjektet for samrådsplikten er ikke eksplisitt angitt i teksten, men konteksten indikerer at det er kontrollmyndigheten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

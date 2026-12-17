@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om reduksjon av tidligpensjon og livsvarig reduksjon av særalderspåslag på grunn av inntekt",
+  "eli": "https://lovdata.no/eli/forskrift/2025/10/23/2080/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens pensjonskasse",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/23/2080/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": "Statens pensjonskasse",
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/23/2080/nor/§3/ledd-1",
+      "sitat": "Tidligpensjonen reduseres når inntekten i et kalenderår overstiger inntektsgrensen fastsatt etter lov om Statens pensjonskasse § 26q",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "reduksjon av tidligpensjon",
+      "polaritet": "positiv",
+      "avgrensning": "når inntekten overstiger inntektsgrensen fastsatt etter lov om Statens pensjonskasse § 26q",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Implisitt: Statens pensjonskasse gjennomfører reduksjonen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

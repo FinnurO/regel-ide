@@ -1,0 +1,181 @@
+{
+  "rettskilde": "Forskrift om parkeringstillatelse for forflytningshemmede",
+  "eli": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "kommunestyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "særskilt klagenemnd oppnevnt av dette",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": "refererer til kommunestyret via \"dette\""
+    },
+    {
+      "id": "a3",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3/ledd-3",
+        "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§6/ledd-2",
+        "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§6/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Den enkelte kommune",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3/ledd-3",
+      "sitat": "Avslag på søknad om parkeringstillatelse kan påklages til kommunestyret eller særskilt klagenemnd oppnevnt av dette.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Avslag på søknad om parkeringstillatelse",
+      "polaritet": "positiv",
+      "avgrensning": "avslag på søknad om parkeringstillatelse",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3/ledd-3",
+      "sitat": "særskilt klagenemnd oppnevnt av dette",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "særskilt klagenemnd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3/ledd-3",
+      "sitat": "Vegdirektoratet er likevel klageinstans når førsteinstansvedtak om avslag er truffet i kommunestyret.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "førsteinstansvedtak om avslag",
+      "polaritet": "positiv",
+      "avgrensning": "når førsteinstansvedtak om avslag er truffet i kommunestyret",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§6/ledd-2",
+      "sitat": "Vegdirektoratet er ansvarlig for å opprette registeret",
+      "kategori": "konstituerende",
+      "type": "oppretter",
+      "fra": "a3",
+      "til": null,
+      "objekt": "registeret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Oppretter registeret innen 1. januar 2018",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§6/ledd-2",
+      "sitat": "Den enkelte kommune er ansvarlig for å legge inn informasjon i registeret.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a4",
+      "til": null,
+      "objekt": "legge inn informasjon i registeret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§6/ledd-3",
+      "sitat": "Vegdirektoratet kan fastsette gebyr for bruk av registeret.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "gebyr for bruk av registeret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

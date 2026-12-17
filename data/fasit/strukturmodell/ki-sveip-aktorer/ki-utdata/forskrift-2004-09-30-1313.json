@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Barne-, ungdoms- og familiedirektoratet etter lov om ekteskap § 12 første ledd bokstav a og forskrift om tildeling og tilbaketrekking av vigselsrett for seremonileder eller tilsvarende i livssynssamfunn § 2 og § 4.",
+  "eli": "https://lovdata.no/eli/forskrift/2004/09/30/1313/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Barne- og familiedepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2004/09/30/1313/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Barne-, ungdoms- og familiedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2004/09/30/1313/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2004/09/30/1313/nor/ledd-1",
+      "sitat": "Barne- og familiedepartementets myndighet etter lov 4. juli 1991 nr. 47 om ekteskap § 12 første ledd bokstav a og forskrift 27. september 2004 nr. 1296 om tildeling og tilbaketrekking av vigselsrett for seremonileder eller tilsvarende i livssynssamfunn § 2 og § 4 delegeres til Barne-, ungdoms- og familiedirektoratet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter ekteskapsloven § 12 første ledd bokstav a og forskrift om tildeling og tilbaketrekking av vigselsrett § 2 og § 4",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Myndighet delegeres fra departementet til direktoratet, jf. relasjon/har_delegert_til; her uttrykt som delegeringskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "rettskilde": "Lov om likestilling og forbud mot diskriminering (likestillings- og diskrimineringsloven)",
+  "eli": "https://lovdata.no/eli/lov/2017/06/16/51/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Digitaliseringsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/51/nor/§36/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "klageinstansen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/51/nor/§36/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "en organisasjon",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/51/nor/§40/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/51/nor/§36/ledd-3",
+      "sitat": "Digitaliseringsdirektoratet kan kreve de opplysningene som er nødvendige for å gjennomføre sine oppgaver etter loven, og kreve adgang til IKT-løsninger",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "opplysninger og adgang til IKT-løsninger",
+      "polaritet": "positiv",
+      "avgrensning": "nødvendige for å gjennomføre sine oppgaver etter loven",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Kompetansen kan være en form for innsynskompetanse eller etterforskningskompetanse, men dette er ikke tydelig i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/51/nor/§36/ledd-3",
+      "sitat": "Det samme gjelder klageinstansen ved klage over vedtak etter andre ledd.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "klage over vedtak etter andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": "ved klage over vedtak etter andre ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Klageinstansen har samme kompetanse som Digitaliseringsdirektoratet til å kreve opplysninger og adgang i forbindelse med klagebehandling.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/51/nor/§40/ledd-1",
+      "sitat": "I saker som behandles av Diskrimineringsnemnda, kan en organisasjon som helt eller delvis har til formål å arbeide mot diskriminering, brukes som fullmektig.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "å brukes som fullmektig",
+      "polaritet": "positiv",
+      "avgrensning": "i saker som behandles av Diskrimineringsnemnda",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Kompetansen er en rettighet for organisasjonen, men det er ikke en myndighet i forvaltningssammenheng; derfor usikker type.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

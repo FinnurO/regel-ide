@@ -86,7 +86,7 @@ public sealed record KiSveipRapport(bool Skrevet, bool KiKall, string Utdatamapp
 /// ikke inn (CLAUDE.md §8).
 /// </para>
 /// </summary>
-public sealed class KiSveipPrioriterteTjeneste(RegelIdeDbContext db, StrukturforslagTjeneste laster, HjemmelsstatusRegel hjemmelsstatus,
+public sealed partial class KiSveipPrioriterteTjeneste(RegelIdeDbContext db, StrukturforslagTjeneste laster, HjemmelsstatusRegel hjemmelsstatus,
     UtgattAktorFunnregel utgattAktor, HjemmelOpphevetFunnregel hjemmelOpphevet, KiAktorsveipTjeneste aktorsveip)
 {
     public const string Bruk = "KI-sveipene på de prioriterte lovene (prosjekteierens avgjørelse 2026-12-08, docs/37 §10). Skriver bare maskinelle "

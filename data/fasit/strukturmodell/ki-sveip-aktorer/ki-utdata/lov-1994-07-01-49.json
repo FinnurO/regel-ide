@@ -1,0 +1,124 @@
+{
+  "rettskilde": "Lov om avtalefestet pensjon for arbeidstakere med rett til medlemskap i Pensjonsordning for apotekvirksomhet mv.",
+  "eli": "https://lovdata.no/eli/lov/1994/07/01/49/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "styret i pensjonsordningen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/07/01/49/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeids- og velferdsetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/07/01/49/nor/§3/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Statens pensjonskasse",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/07/01/49/nor/§3/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1994/07/01/49/nor/§3/ledd-1",
+      "sitat": "styret i pensjonsordningen har akseptert",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tariffavtale",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1994/07/01/49/nor/§3/ledd-1",
+      "sitat": "Pensjonen beregnes etter tariffavtale som styret i pensjonsordningen har akseptert, og i samsvar med bestemmelsene i lov om avtalefestet pensjon for medlemmer av Statens pensjonskasse kapittel 1.",
+      "kategori": "annet:refererer_til",
+      "type": "annet:refererer_til",
+      "fra": null,
+      "til": null,
+      "objekt": "lov om avtalefestet pensjon for medlemmer av Statens pensjonskasse kapittel 1",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Bestemmelsen viser til en annen lov som regulerer beregningen, men sier ikke noe om struktur her.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1994/07/01/49/nor/§3/ledd-3",
+      "sitat": "Pensjonsordningen administreres av Arbeids- og velferdsetaten for så vidt gjelder innvilgelse, beregning og utbetaling av pensjoner.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "administrasjon av pensjonsordningen",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt gjelder innvilgelse, beregning og utbetaling av pensjoner",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1994/07/01/49/nor/§3/ledd-3",
+      "sitat": "For øvrig administreres pensjonsordningen av Statens pensjonskasse.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a3",
+      "til": null,
+      "objekt": "administrasjon av pensjonsordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

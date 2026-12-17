@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Endring av forvaltningsansvar for høstbare, fremmede viltarter og opphør av Landbruks- og matdepartementets ansvar for etatsstyring av Miljødirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2025/04/10/635/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/04/10/635/nor/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruks- og matdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/04/10/635/nor/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/04/10/635/nor/punkt-2",
+      "sitat": "Landbruks- og matdepartementets ansvar for etatsstyring av Miljødirektoratet i saker som gjelder forvaltningen av høstbare viltressurser opphører.",
+      "kategori": "relasjon",
+      "type": "rapporterer_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "i saker som gjelder forvaltningen av høstbare viltressurser",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Etatsstyringsansvaret opphører, dvs. Miljødirektoratet er ikke lenger underlagt Landbruks- og matdepartementet i disse sakene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Kunsthøgskolen i Oslo",
+  "eli": "https://lovdata.no/eli/forskrift/2018/02/06/177/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kunsthøgskolen i Oslo",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/02/06/177/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/02/06/177/nor/§1/ledd-1",
+      "sitat": "Denne forskriften gjelder all utdanning som fører frem til graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Kunsthøgskolen i Oslo.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utdanning som fører frem til graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid",
+      "polaritet": "positiv",
+      "avgrensning": "all utdanning",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forskriften gjelder ved Kunsthøgskolen i Oslo, noe som angir skolens ansvarsområde for denne utdanningen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

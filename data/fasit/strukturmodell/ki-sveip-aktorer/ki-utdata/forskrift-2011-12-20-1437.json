@@ -1,0 +1,139 @@
+{
+  "rettskilde": "Forskrift om bruk av tvangsmulkt og overtredelsesgebyr ved brudd på havressurslova og deltakerloven",
+  "eli": "https://lovdata.no/eli/forskrift/2011/12/20/1437/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/12/20/1437/nor/§2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/12/20/1437/nor/§7/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "staten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/12/20/1437/nor/§7/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "salgslaget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/12/20/1437/nor/§7/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/12/20/1437/nor/§2/ledd-3",
+      "sitat": "Fiskeridirektoratet kan i særlige tilfeller, etter søknad, helt eller delvis ettergi oppsamlet tvangsmulkt.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ettergi oppsamlet tvangsmulkt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/12/20/1437/nor/§7/ledd-3",
+      "sitat": "Tvangsmulkt og overtredelsesgebyr kreves inn av Innkrevingsmyndigheten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "innkreving av tvangsmulkt og overtredelsesgebyr",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Innkreving er en form for vedtak/forvaltningshandling som binder den pålagte",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2011/12/20/1437/nor/§7/ledd-3",
+      "sitat": "og tilfaller staten.",
+      "kategori": "relasjon",
+      "type": "eies_av",
+      "fra": "a3",
+      "til": null,
+      "objekt": "tvangsmulkt og overtredelsesgebyr",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilfaller staten = staten har krav på beløpene",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2011/12/20/1437/nor/§7/ledd-3",
+      "sitat": "Overtredelsesgebyr kan også kreves inn gjennom salgslaget ved motregning i fangstoppgjør.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "innkreving av overtredelsesgebyr ved motregning i fangstoppgjør",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Salgslaget gis kompetanse til å kreve inn gebyret ved motregning",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

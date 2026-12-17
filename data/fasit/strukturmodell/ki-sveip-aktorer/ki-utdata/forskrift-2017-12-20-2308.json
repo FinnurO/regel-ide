@@ -1,0 +1,97 @@
+{
+  "rettskilde": "Forskrift om forsøk med å gi kommunen ansvar for å arrangere tilrettelagt arbeid for personer med varig nedsatt arbeidsevne",
+  "eli": "https://lovdata.no/eli/forskrift/2017/12/20/2308/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/12/20/2308/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2017/12/20/2308/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Forsøkskommunene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/12/20/2308/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/12/20/2308/nor/§2/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet velger hvor mange og hvilke kommuner som deltar i forsøket.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "hvor mange og hvilke kommuner som deltar i forsøket",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/12/20/2308/nor/§7/ledd-2",
+      "sitat": "Forsøkskommunene skal rapportere til Arbeids- og velferdsdirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2017/12/20/2308/nor/§7/ledd-2",
+      "sitat": "Arbeids- og velferdsdirektoratet kan gi nærmere retningslinjer om innholdet i rapporten og kravene til regnskapet.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "nærmere retningslinjer om innholdet i rapporten og kravene til regnskapet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "instruks",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

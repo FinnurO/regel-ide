@@ -1,0 +1,27 @@
+{
+  "rettskilde": "Lov om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterloven)",
+  "eli": "https://lovdata.no/eli/lov/2010/05/28/16/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 23,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2010/05/28/16/nor/§55/ledd-2",
+      "sitat": "Riksadvokatens avgjørelser kan ikke påklages.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "Riksadvokatens avgjørelser",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

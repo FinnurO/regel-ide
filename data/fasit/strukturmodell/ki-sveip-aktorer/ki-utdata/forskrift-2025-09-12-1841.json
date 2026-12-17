@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Fastsettelse av Sivilt beredskapssystem (SBS) og delegering av fullmakter",
+  "eli": "https://lovdata.no/eli/forskrift/2025/09/12/1841/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/09/12/1841/nor/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statsministerens kontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/09/12/1841/nor/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/09/12/1841/nor/punkt-2",
+      "sitat": "Departementene og Statsministerens kontor delegeres myndighet til å foreta nødvendige endringer og oppdateringer i beredskapstiltakene i Sivilt beredskapssystem",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "nødvendige endringer og oppdateringer i beredskapstiltakene i Sivilt beredskapssystem",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor sine ansvarsområder, med mindre endringene er vesentlige",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Myndighet delegeres til flere aktører; fra er satt til null fordi delegerende organ ikke er nevnt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

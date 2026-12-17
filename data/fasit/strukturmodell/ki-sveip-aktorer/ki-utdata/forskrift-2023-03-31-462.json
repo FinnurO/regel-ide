@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet etter lakse- og innlandsfiskloven § 7 annet og tredje ledd til Miljødirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2023/03/31/462/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/03/31/462/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/03/31/462/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/03/31/462/nor/ledd-1",
+      "sitat": "Klima- og miljødepartementet finner det hensiktsmessig at myndigheten etter lakse- og innlandsfiskloven § 7 annet og tredje ledd skal tilligge Miljødirektoratet, og gir med dette Miljødirektoratet myndighet til å treffe vedtak etter lakse- og innlandsfiskloven § 7.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak etter lakse- og innlandsfiskloven § 7",
+      "polaritet": "positiv",
+      "avgrensning": "etter § 7 annet og tredje ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

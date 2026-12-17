@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av myndighet etter naturmangfoldloven til statsforvalterne og nasjonalpark- og verneområdestyrer",
+  "eli": "https://lovdata.no/eli/forskrift/2025/03/10/399/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/03/10/399/nor/punkt-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/03/10/399/nor/punkt-5",
+      "sitat": "Miljødirektoratets vedtak 29. april 2022 nr. 2592 om delegering av myndighet etter naturmangfoldloven § 73 fjerde ledd til statsforvalteren og nasjonalpark- og verneområdestyrene oppheves.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak 29. april 2022 nr. 2592 om delegering av myndighet etter naturmangfoldloven § 73 fjerde ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelse av et tidligere delegeringsvedtak; dette er en avvikling av den gjeldende delegeringsordningen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

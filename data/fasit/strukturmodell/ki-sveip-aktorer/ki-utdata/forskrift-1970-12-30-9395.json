@@ -1,0 +1,168 @@
+{
+  "rettskilde": "Forskrifter om innbetaling av medlemspremie og om fritak for å betale premie.",
+  "eli": "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Garantikassen for fiskere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "pliktig medlem av pensjonstrygden",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "medlemmet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§1/ledd-1",
+      "sitat": "Medlemspremie til pensjonstrygden for fiskere skal innbetales til Garantikassen for fiskere.",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "Medlemspremie til pensjonstrygden for fiskere",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§3/ledd-1",
+      "sitat": "Garantikassen for fiskere skal gi pliktig medlem av pensjonstrygden skriftlig varsel om premieforfall med angivelse av betalingsmåter og betalingssted.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "skriftlig varsel om premieforfall med angivelse av betalingsmåter og betalingssted",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§4/ledd-1",
+      "sitat": "Rett til frivillig medlemskap skal legitimeres etter nærmere regler som gis av Arbeids- og velferdsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "legitimering av rett til frivillig medlemskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier reglene gis av direktoratet, uten at 'forskrift' brukes eksplisitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§5/ledd-1",
+      "sitat": "Garantikassen for fiskere skal gi medlemmet kvittering for innbetalt premie og oppgave over opptjente premieuker etter nærmere regler som gis av Arbeids- og velferdsdirektoratet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "kvittering for innbetalt premie og oppgave over opptjente premieuker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/1970/12/30/9395/nor/§5/ledd-1",
+      "sitat": "etter nærmere regler som gis av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "nærmere regler om kvittering og oppgave",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

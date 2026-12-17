@@ -1,0 +1,247 @@
+{
+  "rettskilde": "Forskrift om sikkerhetsbestemmelser til lov om organisert kampaktivitet som tillater knockout",
+  "eli": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 22,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "medlemmer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-3/ledd-4",
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§4-3/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Godkjenningsnemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-3/ledd-3",
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§4-1/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "søker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-3/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Kultur- og likestillingsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-3/ledd-4",
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§4-3/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Kampaktivitetslisten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "formelle sammenslutninger",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§4-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Klagenemnda for organisert kampaktivitet som tillater knockout",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§4-3/ledd-2",
+        "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§4-3/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-3/ledd-1",
+      "sitat": "Alle Godkjenningsnemndas medlemmer skal delta i avgjørelser om godkjenning",
+      "kategori": "plikt",
+      "type": "samarbeidsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "delta i avgjørelser om godkjenning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-3/ledd-3",
+      "sitat": "Godkjenningsnemnda skal meddele søker og Kultur- og likestillingsdepartementet sine vedtak",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "meddele vedtak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-3/ledd-4",
+      "sitat": "Godkjenningsnemndas medlemmer godtgjøres etter satser for statlige utvalg",
+      "kategori": "relasjon",
+      "type": "annet:godtgjøres_etter",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "satser for statlige utvalg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§1-5/ledd-1",
+      "sitat": "Kampaktivitetslisten fastsettes av Godkjenningsnemnda",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a5",
+      "objekt": "Kampaktivitetslisten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§4-1/ledd-1",
+      "sitat": "Formelle sammenslutninger som har godkjenning etter § 1-2, skal rapportere årlig eller innen en fastsatt frist til Godkjenningsnemnda",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a6",
+      "til": "a2",
+      "objekt": "rapportere årlig",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§4-3/ledd-2",
+      "sitat": "Alle Klagenemndas medlemmer skal delta i avgjørelser om klager på vedtak fattet av Godkjenningsnemnda",
+      "kategori": "plikt",
+      "type": "samarbeidsplikt",
+      "fra": "a1",
+      "til": "a7",
+      "objekt": "delta i avgjørelser om klager",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/06/2944/nor/§4-3/ledd-5",
+      "sitat": "Alle vedtak som fattes av Klagenemnda, skal offentliggjøres på Kultur- og likestillingsdepartementets internettsider",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a4",
+      "til": "a7",
+      "objekt": "offentliggjøre vedtak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

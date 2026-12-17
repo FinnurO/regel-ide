@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Delegering av myndighet til Kystverket etter forskrift om adgang til og opphold på norsk territorium under fredsforhold for fremmede militære og sivile statsfartøyer",
+  "eli": "https://lovdata.no/eli/forskrift/2013/02/25/231/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeri- og kystdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/02/25/231/nor/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kystverkets hovedkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/02/25/231/nor/punkt-1",
+        "https://lovdata.no/eli/forskrift/2013/02/25/231/nor/punkt-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kystverkets regionkontorer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/02/25/231/nor/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/02/25/231/nor/punkt-1",
+      "sitat": "Fiskeri- og kystdepartementets myndighet etter § 6 tredje punktum til å fatte enkeltvedtak om plikt til å bruke los ved seilas i norske indre farvann og på sjøterritoriet overfor fremmede militære og sivile statsfartøyer av hensyn til trygg ferdsel, delegeres til Kystverkets hovedkontor.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "enkeltvedtak om plikt til å bruke los ved seilas i norske indre farvann og på sjøterritoriet overfor fremmede militære og sivile statsfartøyer",
+      "polaritet": "positiv",
+      "avgrensning": "etter § 6 tredje punktum",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Gjennomført delegering",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2013/02/25/231/nor/punkt-2",
+      "sitat": "Myndigheten kan delegeres videre til Kystverkets regionkontorer.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "myndigheten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

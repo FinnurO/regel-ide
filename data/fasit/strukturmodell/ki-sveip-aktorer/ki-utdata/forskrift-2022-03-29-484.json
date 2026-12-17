@@ -1,0 +1,92 @@
+{
+  "rettskilde": "Vedtak om delegering av myndighet fra Finansdepartementet til Finanstilsynet",
+  "eli": "https://lovdata.no/eli/forskrift/2022/03/29/484/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/03/29/484/nor/§1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/03/29/484/nor/§1/ledd-2",
+        "https://lovdata.no/eli/forskrift/2022/03/29/484/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/03/29/484/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/03/29/484/nor/§1/ledd-2",
+      "sitat": "Finanstilsynet skal på halvårlig basis oversende Finansdepartementet en rapport om utøvelse av delegert myndighet innenfor de ulike områdene",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/03/29/484/nor/§7/ledd-1",
+      "sitat": "jf. kgl.res. 13. november 2015 nr. 1309 om delegering av Kongens myndighet etter forsikringsvirksomhetsloven til Finansdepartementet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "Kongens myndighet etter forsikringsvirksomhetsloven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "I henvisningen til kgl.res. ligger at Kongen har delegert sin myndighet til Finansdepartementet. Teksten alene sier ikke direkte 'Kongen kan delegere', men viser til en gjennomført delegering. Dette er utsagn om en delegert kompetanse, men det er en relasjon av typen har_delegert_til.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

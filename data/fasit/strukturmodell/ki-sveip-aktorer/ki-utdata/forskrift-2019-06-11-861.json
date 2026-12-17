@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om gjennomføring av Europaparlaments- og rådsforordning (EU) 2017/352 av 15. februar 2017 om opprettelse av en ramme for levering av havnetjenester og felles regler om økonomisk innsyn i havner",
+  "eli": "https://lovdata.no/eli/forskrift/2019/06/11/861/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/06/11/861/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/06/11/861/nor/§3/ledd-1",
+      "sitat": "Enhver med rettmessig klageinteresse som mener at havneadministrasjonen eller leverandører av havnetjenester har overtrådt artiklene 3, 4, 5, 6, 12, 13 eller 15 i forordningen, kan klage til Kystverket.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "klager etter forordningens artikler 3, 4, 5, 6, 12, 13 eller 15",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

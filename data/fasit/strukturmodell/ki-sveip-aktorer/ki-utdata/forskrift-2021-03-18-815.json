@@ -1,0 +1,160 @@
+{
+  "rettskilde": "Forskrift om helikopterdekk på flyttbare innretninger",
+  "eli": "https://lovdata.no/eli/forskrift/2021/03/18/815/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "rederiet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/18/815/nor/§44/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/03/18/815/nor/§44/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedleggII/ledd-50"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedleggII/ledd-83"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/03/18/815/nor/§44/ledd-1",
+      "sitat": "rederiet søker skriftlig om unntak",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "skriftlig søknad om unntak",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-vedleggII/ledd-50",
+      "sitat": "For regler om flyværtjeneste vises det til Luftfartstilsynets forskrift 26. oktober 2007 nr. 1181",
+      "kategori": "annet:henvisning",
+      "type": "annet:henvisning",
+      "fra": null,
+      "til": "a3",
+      "objekt": "regler om flyværtjeneste",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Viser til forskrifter fastsatt av Luftfartstilsynet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-vedleggII/ledd-50",
+      "sitat": "forskrift 28. januar 2008 nr. 81 om flyværtjeneste",
+      "kategori": "annet:henvisning",
+      "type": "annet:henvisning",
+      "fra": null,
+      "til": "a3",
+      "objekt": "regler om flyværtjeneste",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-vedleggII/ledd-83",
+      "sitat": "forskrift om elektrisk utstyr fastsatt av Direktoratet for samfunnssikkerhet og beredskap",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "forskrift om elektrisk utstyr",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-vedleggII/ledd-83",
+      "sitat": "gjeldende forskrifter for elektriske anlegg, maritime installasjoner og forskrift om elektrisk utstyr",
+      "kategori": "annet:henvisning",
+      "type": "annet:henvisning",
+      "fra": null,
+      "til": null,
+      "objekt": "forskrifter for elektriske anlegg, maritime installasjoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "lav",
+      "kommentar": "Henviser til gjeldende forskrifter fastsatt av andre enn Direktoratet for samfunnssikkerhet og beredskap.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "rettskilde": "Delegering av myndighet til Fiskeridirektoratet og Fiskeridirektoratets regionkontor etter lov om forbud mot at utlendinger driver fiske m.v. i Norges territorialfarvann § 3 andre ledd.",
+  "eli": "https://lovdata.no/eli/forskrift/2006/12/22/1603/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeri- og kystdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fiskeridirektoratets regionkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Fiskeridirektoratet sentralt",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Fiskeri- og kystdepartementets myndighet til å avgjøre søknader om dispensasjon fra bostedskravet for fartøyførere etter lov 17. juni 1966 nr. 19 om forbud mot at utlendinger driver fiske m.v. i Norges territorialfarvann § 3 andre ledd delegeres til Fiskeridirektoratets regionkontor.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å avgjøre søknader om dispensasjon fra bostedskravet for fartøyførere",
+      "polaritet": "positiv",
+      "avgrensning": "lov 17. juni 1966 nr. 19 § 3 andre ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Fiskeridirektoratet sentralt skal være klageinstans.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "vedtak etter delegert myndighet fra Fiskeri- og kystdepartementet til Fiskeridirektoratets regionkontor",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

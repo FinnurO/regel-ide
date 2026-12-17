@@ -1,0 +1,128 @@
+{
+  "rettskilde": "Forskrift om kommunalt rapporteringsregister (KOR-forskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2019/11/18/1521/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/18/1521/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Brønnøysundregistrene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/18/1521/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "organet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/11/18/1521/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/18/1521/nor/§4/ledd-1",
+      "sitat": "Departementet eller organet som forvalter rapporteringsplikten skal sende melding til Brønnøysundregistrene",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "melding om rapporteringsplikten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/18/1521/nor/§4/ledd-1",
+      "sitat": "Departementet eller organet som forvalter rapporteringsplikten skal sende melding til Brønnøysundregistrene",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "melding om rapporteringsplikten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/18/1521/nor/§4/ledd-1",
+      "sitat": "Hvis det skjer endringer i opplysningene, eller en innmeldt rapporteringsplikt oppheves, skal det sendes ny melding.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "ny melding ved endringer eller opphevelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/18/1521/nor/§4/ledd-1",
+      "sitat": "Hvis det skjer endringer i opplysningene, eller en innmeldt rapporteringsplikt oppheves, skal det sendes ny melding.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "ny melding ved endringer eller opphevelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "rettskilde": "Lov om laksefisk og innlandsfisk mv. (lakse- og innlandsfiskloven)",
+  "eli": "https://lovdata.no/eli/lov/1992/05/15/47/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "staten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1992/05/15/47/nor/§19/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finnmarkseiendommen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1992/05/15/47/nor/§19/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "fiskeberettiget eier eller bruker av fiskerett",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "det lokale fiskeorgan",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "politimesteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1992/05/15/47/nor/§19/ledd-3",
+      "sitat": "Ved salg av fast eiendom i Finnmark fra staten eller Finnmarkseiendommen kan fiskeretten holdes tilbake til fordel for allmennheten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fiskeretten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Staten kan ved salg holde tilbake fiskerett, men det er en mulighet, ikke myndighet overfor en annen part.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1992/05/15/47/nor/§19/ledd-3",
+      "sitat": "Ved salg av fast eiendom i Finnmark fra staten eller Finnmarkseiendommen kan fiskeretten holdes tilbake til fordel for allmennheten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "fiskeretten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Finnmarkseiendommen kan også holde tilbake fiskerett ved salg.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1",
+      "sitat": "Fiskeberettiget eier eller bruker av fiskerett i sjø eller vassdrag, det lokale fiskeorgan, statsforvalteren, politimesteren eller Miljødirektoratet kan kreve at departementet avgjør:",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "avgjørelse av saker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Usikkert om dette er klage eller annen avgjørelse; teksten sier bare at de kan kreve at departementet avgjør.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1",
+      "sitat": "Fiskeberettiget eier eller bruker av fiskerett i sjø eller vassdrag, det lokale fiskeorgan, statsforvalteren, politimesteren eller Miljødirektoratet kan kreve at departementet avgjør:",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a5",
+      "til": "a4",
+      "objekt": "avgjørelse av saker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Samme som ovenfor, men for fiskeberettiget eier/bruker.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1",
+      "sitat": "Fiskeberettiget eier eller bruker av fiskerett i sjø eller vassdrag, det lokale fiskeorgan, statsforvalteren, politimesteren eller Miljødirektoratet kan kreve at departementet avgjør:",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a6",
+      "til": "a4",
+      "objekt": "avgjørelse av saker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Samme som ovenfor, men for lokalt fiskeorgan.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1",
+      "sitat": "Fiskeberettiget eier eller bruker av fiskerett i sjø eller vassdrag, det lokale fiskeorgan, statsforvalteren, politimesteren eller Miljødirektoratet kan kreve at departementet avgjør:",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a7",
+      "til": "a4",
+      "objekt": "avgjørelse av saker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Samme som ovenfor, men for statsforvalteren.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1",
+      "sitat": "Fiskeberettiget eier eller bruker av fiskerett i sjø eller vassdrag, det lokale fiskeorgan, statsforvalteren, politimesteren eller Miljødirektoratet kan kreve at departementet avgjør:",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a8",
+      "til": "a4",
+      "objekt": "avgjørelse av saker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Samme som ovenfor, men for politimesteren.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

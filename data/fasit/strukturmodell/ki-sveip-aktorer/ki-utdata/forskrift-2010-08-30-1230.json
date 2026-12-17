@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om rapportering (posisjon, fangst og aktivitet) og kontroll mv. ved fiske og fangst i Svalbards territorialfarvann",
+  "eli": "https://lovdata.no/eli/forskrift/2010/08/30/1230/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 9,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/08/30/1230/nor/§3/ledd-3",
+        "https://lovdata.no/eli/forskrift/2010/08/30/1230/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2010/08/30/1230/nor/§3/ledd-3",
+      "sitat": "Fartøyet kan ikke påbegynne fiske i territorialfarvannet før melding om fiskestart (COE) er bekreftet mottatt av Fiskeridirektoratet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "melding om fiskestart (COE)",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2010/08/30/1230/nor/§10/ledd-1",
+      "sitat": "Meldingen anses ikke som mottatt av Fiskeridirektoratet før fartøyet har mottatt bekreftende mottakskvittering",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "mottak av melding",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

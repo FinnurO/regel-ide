@@ -1,0 +1,124 @@
+{
+  "rettskilde": "Forskrift om gradvis anvendelse av nytt regelverk om utlegg mv. (utrullingsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2025/12/12/2508/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "alminnelig namsmann",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/12/2508/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/12/2508/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "kommunal namsmyndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/12/12/2508/nor/§1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/12/2508/nor/§1/ledd-1",
+      "sitat": "gjelder i saker om utlegg når skyldner oppfyller kriteriene i bokstav a til e",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "saker om utlegg",
+      "polaritet": "positiv",
+      "avgrensning": "når skyldner oppfyller kriteriene i bokstav a til e",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Alminnelig namsmann behandler utleggssaker i dette regelverket.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/12/2508/nor/§1/ledd-1",
+      "sitat": "For Innkrevingsmyndigheten er tilsvarende tidspunkt utsendelse av varsel om utlegg",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a2",
+      "til": null,
+      "objekt": "saker om utlegg",
+      "polaritet": "positiv",
+      "avgrensning": "tilsvarende tidspunkt",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Innkrevingsmyndigheten behandler utleggssaker i dette regelverket.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/12/2508/nor/§1/ledd-1",
+      "sitat": "For Innkrevingsmyndigheten er tilsvarende tidspunkt utsendelse av varsel om utlegg",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "beslutning om utlegg",
+      "polaritet": "positiv",
+      "avgrensning": "når Innkrevingsmyndigheten skal ta beslutning om utlegg",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Innkrevingsmyndigheten beslutter utlegg.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/12/12/2508/nor/§1/ledd-2",
+      "sitat": "For saker hos kommunal namsmyndighet gjelder nytt regelverk om utlegg mv. først fra det tidspunkt alminnelig namsmann eller Innkrevingsmyndigheten har etablert ett utleggstrekk mot skyldner etter nytt regelverk",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a3",
+      "til": null,
+      "objekt": "saker om utlegg",
+      "polaritet": "positiv",
+      "avgrensning": "fra det tidspunkt alminnelig namsmann eller Innkrevingsmyndigheten har etablert ett utleggstrekk",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Kommunal namsmyndighet behandler utleggssaker under nytt regelverk når vilkåret er oppfylt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

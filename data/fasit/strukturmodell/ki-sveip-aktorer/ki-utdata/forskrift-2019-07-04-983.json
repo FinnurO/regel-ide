@@ -1,0 +1,95 @@
+{
+  "rettskilde": "Forskrift om tilskudd til tiltak for å gi barn og unge økt forståelse for bruk av utmarksressursene",
+  "eli": "https://lovdata.no/eli/forskrift/2019/07/04/983/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/07/04/983/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2019/07/04/983/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2019/07/04/983/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Mottaker av tilskudd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/07/04/983/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/07/04/983/nor/§4/ledd-1",
+      "sitat": "Landbruksdirektoratet kunngjør årlig en søknadsfrist på sine nettsider",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknadsfrist",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2019/07/04/983/nor/§5/ledd-1",
+      "sitat": "Søknad om tilskudd skal sendes til Landbruksdirektoratet innen fastsatt søknadsfrist. Landbruksdirektoratet kan be om utfyllende opplysninger som er nødvendige for å behandle søknaden.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "behandle søknader om tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forvaltningsoppgaven er implisert av at søknad skal sendes til direktoratet og at direktoratet kan be om opplysninger for å behandle søknaden.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2019/07/04/983/nor/§6/ledd-1",
+      "sitat": "Mottaker av tilskudd skal levere sluttrapport og sluttregnskap til Landbruksdirektoratet innen fristen fastsatt i vedtaksbrevet om tildeling av tilskudd",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "levere sluttrapport og sluttregnskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

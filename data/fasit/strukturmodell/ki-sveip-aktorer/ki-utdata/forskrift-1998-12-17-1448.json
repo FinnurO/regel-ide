@@ -1,0 +1,84 @@
+{
+  "rettskilde": "Forskrift om økning i tollavgift – beskyttelsestollavgift – på landbruksvarer",
+  "eli": "https://lovdata.no/eli/forskrift/1998/12/17/1448/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/12/17/1448/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/1998/12/17/1448/nor/§7/ledd-4",
+        "https://lovdata.no/eli/forskrift/1998/12/17/1448/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1998/12/17/1448/nor/§3/ledd-1",
+      "sitat": "Landbruksdirektoratet gis myndighet til å fastsette beskyttelsestoll etter denne forskrift.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "beskyttelsestoll etter denne forskrift",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1998/12/17/1448/nor/§7/ledd-4",
+      "sitat": "Søknad om fritak sendes Landbruksdirektoratet som skal utstede tillatelse på bakgrunn av framlagt dokumentasjon.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fritak fra økning i tollavgiftssats",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1998/12/17/1448/nor/§9/ledd-1",
+      "sitat": "Når det fattes vedtak om beskyttelsestollavgift skal Landbruksdirektoratet umiddelbart kunngjøre dette gjennom forskrift.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kunngjøring av vedtak om beskyttelsestollavgift",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

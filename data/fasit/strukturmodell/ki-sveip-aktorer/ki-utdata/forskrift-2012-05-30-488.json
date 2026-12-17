@@ -1,0 +1,106 @@
+{
+  "rettskilde": "Forskrift om miljømessig sikkerhet for skip og flyttbare innretninger",
+  "eli": "https://lovdata.no/eli/forskrift/2012/05/30/488/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skipsfører på skip som fører skadelige flytende stoffer i bulk og som enten skal kontrollere restmengder i lastetanker etter utlossing, eller plikter å foreta forvask eller konsentrasjonsmåling etter lossing",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/05/30/488/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/05/30/488/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Riksantikvaren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/05/30/488/nor/§10/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "den Riksantikvaren bemyndiger",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/05/30/488/nor/§10/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/05/30/488/nor/§7/ledd-2",
+      "sitat": "Skipsfører på skip som fører skadelige flytende stoffer i bulk og som enten skal kontrollere restmengder i lastetanker etter utlossing, eller plikter å foreta forvask eller konsentrasjonsmåling etter lossing, skal sørge for at melding om dette blir sendt til Sjøfartsdirektoratet før ankomst til lossehavn.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "melding om kontroll av restmengder, forvask eller konsentrasjonsmåling",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikt til å sende melding til Sjøfartsdirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/05/30/488/nor/§10/ledd-5",
+      "sitat": "den Riksantikvaren bemyndiger",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "beslutning om status som vernet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Riksantikvaren kan bemyndige noen til å gi status som vernet; dette uttrykker delegeringskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

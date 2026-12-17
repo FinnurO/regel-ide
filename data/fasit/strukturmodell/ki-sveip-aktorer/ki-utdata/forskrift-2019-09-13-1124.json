@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Delegering av myndighet etter viltloven § 26 nr. 8, § 49 første ledd og § 49a",
+  "eli": "https://lovdata.no/eli/forskrift/2019/09/13/1124/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongens",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/09/13/1124/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/09/13/1124/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/09/13/1124/nor/ledd-1",
+      "sitat": "Delegering av Kongens myndighet etter lov 29. mai 1981 nr. 38 om jakt og fangst av vilt (viltloven) § 26 nr. 8, § 49 første ledd og § 49a til Miljødirektoratet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter viltloven § 26 nr. 8, § 49 første ledd og § 49a",
+      "polaritet": "positiv",
+      "avgrensning": "viltloven § 26 nr. 8, § 49 første ledd og § 49a",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten uttrykker en gjennomført delegering av Kongens myndighet til Miljødirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

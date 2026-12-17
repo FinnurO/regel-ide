@@ -1,0 +1,145 @@
+{
+  "rettskilde": "Forskrift om opphevelse av forskrift om avgift til fremme av fellestiltak for skogbruket mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skogtiltaksfondet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Skogtiltaksfondets styre",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§2/ledd-2",
+        "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§3/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Landbruks- og matdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§3/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§1/ledd-1",
+      "sitat": "Skogtiltaksfondets midler skal i avviklingsperioden brukes i samsvar med vedtektene for Skogtiltaksfondet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bruk av midler i avviklingsperioden",
+      "polaritet": "positiv",
+      "avgrensning": "i samsvar med vedtektene",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§2/ledd-1",
+      "sitat": "Skogtiltaksfondet tildeler midler til tiltak som nevnt i § 1.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tildeling av midler til tiltak",
+      "polaritet": "positiv",
+      "avgrensning": "tiltak som nevnt i § 1",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§2/ledd-2",
+      "sitat": "som departementet når som helst kan be om å få kontrollere",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "regnskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3049/nor/§3/ledd-5",
+      "sitat": "Vedtak som treffes av Skogtiltaksfondets styre overfor den enkelte kjøper i tilknytning til innkreving av avgift kan påklages til Landbruks- og matdepartementet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a4",
+      "til": "a3",
+      "objekt": "vedtak om innkreving av avgift",
+      "polaritet": "positiv",
+      "avgrensning": "etter bestemmelsene om klage i forvaltningsloven",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

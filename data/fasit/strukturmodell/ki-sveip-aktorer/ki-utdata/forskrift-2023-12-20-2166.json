@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Endringer i departementsstrukturen og ansvarsdelingen mellom departementene",
+  "eli": "https://lovdata.no/eli/forskrift/2023/12/20/2166/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-vedlegg-til-kongelig-resolusjon-20-desember-2023-om-endringer-i-departementsstrukturen-og-ansvarsdelingen-mellom-departementene/ledd-1/punkt-11",
+      "sitat": "Lov 9. juni 2023 nr. 29 om Digitaliseringsdirektoratets tilgang til taushetsbelagte opplysninger i Folkeregisteret",
+      "kategori": "annet:lovhenvisning",
+      "type": "annet:tittel",
+      "fra": null,
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Lovtittel angir et rettsforhold mellom Digitaliseringsdirektoratet og Folkeregisteret, men uten konkret strukturinformasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-vedlegg-til-kongelig-resolusjon-20-desember-2023-om-endringer-i-departementsstrukturen-og-ansvarsdelingen-mellom-departementene/ledd-2/punkt-16",
+      "sitat": "Lov 29. mai 2009 nr. 30 om Husbanken",
+      "kategori": "annet:lovhenvisning",
+      "type": "annet:tittel",
+      "fra": null,
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Lovtittel refererer til Husbanken som aktør, men uten ytterligere struktur.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

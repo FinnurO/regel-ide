@@ -1,0 +1,130 @@
+{
+  "rettskilde": "Forskrift om innkreving av statlige krav mv. (innkrevingsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 68,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§25-2/ledd-2",
+        "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§34-2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§36-1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§36-1/ledd-2",
+        "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§40-2/ledd-1"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": null,
+      "navngitt": null,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": "Motstridende entitetstype fra ulike KI-kall — satt til null. Motstridende navngitt fra ulike KI-kall — satt til null."
+    },
+    {
+      "id": "a2",
+      "tekstform": "skyldner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§25-2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§25-2/ledd-2",
+      "sitat": "kan Innkrevingsmyndigheten unnlate å gi skyldner opplysninger som følger av § 25-1 andre ledd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "unnlate å gi skyldner opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§34-2/ledd-1",
+      "sitat": "Innkrevingsmyndigheten kan beslutte at et utleggstrekk som er foretatt i en utbetaling til skyldneren ikke skal ha frigjørende virkning",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utleggstrekk og frigjørende virkning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§36-1/ledd-1",
+      "sitat": "Innkrevingsmyndigheten utøver partsstillingen til staten og privat kreditor i saker for domstolene og de alminnelige namsmyndighetene om tvangsfullbyrdelse, avregning, motregning, konkurs, gjeldsforhandling, gjeldsordning, midlertidig sikring, dødsboskifte, tvangsakkord og rekonstruksjon.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "partsstillingen til staten og privat kreditor i saker for domstolene og de alminnelige namsmyndighetene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utøvelse av partsstillingen er en myndighetsutøvelse, men her ligger nok også en kompetanse til å opptre i saker; kategorisert som vedtakskompetanse da det innebærer å handle på vegne av staten i rettslige prosesser.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§36-1/ledd-2",
+      "sitat": "Innkrevingsmyndigheten utøver partsstillingen til staten ved søksmål for domstolene i forbindelse med innkrevingen, og kan herunder reise og ta imot søksmål.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "partsstillingen til staten ved søksmål i forbindelse med innkrevingen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Dette innebærer prosessuell myndighet i søksmål.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2025/07/01/1396/nor/§40-2/ledd-1",
+      "sitat": "Innkrevingsmyndigheten unnlate å fatte beslutning etter innkrevingsloven § 26 når den melder inn krav i trekket etter innkrevingsforskriften § 27-1 første ledd.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unnlate å fatte beslutning etter innkrevingsloven § 26 ved melding av krav",
+      "polaritet": "positiv",
+      "avgrensning": "frem til 1. januar 2027; melding av krav etter innkrevingsforskriften § 27-1 første ledd",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Dette er en kompetanse til å unnlate å fatte beslutning i et bestemt tilfelle.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

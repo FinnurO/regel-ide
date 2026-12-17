@@ -1,0 +1,108 @@
+{
+  "rettskilde": "Forskrift om tilskudd til produsenter og slakterier som gjennomfører tiltak om økt slakting av kalv av storfe i 2025",
+  "eli": "https://lovdata.no/eli/forskrift/2024/10/24/2637/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 15,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kjøtt- og fjørfebransjens Landsforbund (KLF)",
+      "varianter": [
+        "KLF"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/10/24/2637/nor/§2/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "uavhengige slakterier",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/10/24/2637/nor/§2/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Omsetningsrådet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/10/24/2637/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/10/24/2637/nor/§9/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/10/24/2637/nor/§2/ledd-4",
+      "sitat": "Kjøtt- og fjørfebransjens Landsforbund (KLF) fordeler rammen mellom de interesserte uavhengige slakteriene",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fordele rammen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/10/24/2637/nor/§9/ledd-3",
+      "sitat": "Omsetningsrådet delegerer myndigheten til å behandle klager når det gjelder produsentene, Nortura, KLF og slakteriene til Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "behandle klager når det gjelder produsentene, Nortura, KLF og slakteriene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

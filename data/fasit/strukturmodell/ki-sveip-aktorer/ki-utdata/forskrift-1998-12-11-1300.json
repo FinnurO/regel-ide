@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om alkoholordningen for Svalbard",
+  "eli": "https://lovdata.no/eli/forskrift/1998/12/11/1300/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sysselmesteren på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/12/11/1300/nor/§2-4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1998/12/11/1300/nor/§2-4/ledd-1",
+      "sitat": "Sysselmesteren på Svalbard kan gi personer som bor på Svalbard eller oppholder seg der mer enn 30 dager, og som ikke har rett til kjøp etter § 2-3, tillatelse til kjøp etter samme kvoteregler.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til kjøp etter samme kvoteregler",
+      "polaritet": "positiv",
+      "avgrensning": "personer som bor på Svalbard eller oppholder seg der mer enn 30 dager, og som ikke har rett til kjøp etter § 2-3; unntatt passasjerer og mannskap på passasjerfartøy, fiske- og fangstfartøy, forskningsfartøy og marinefartøy",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

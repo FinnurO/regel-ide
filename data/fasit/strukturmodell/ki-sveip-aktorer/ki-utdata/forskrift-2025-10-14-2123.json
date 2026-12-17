@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om rett til eksamen som privatist ved Universitetet i Stavanger (privatistforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2025/10/14/2123/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Universitetet i Stavanger",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/14/2123/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/14/2123/nor/§6/ledd-1",
+      "sitat": "Klage på vedtak etter denne forskriften sendes til Universitetet i Stavanger.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak etter denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "etter denne forskriften",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

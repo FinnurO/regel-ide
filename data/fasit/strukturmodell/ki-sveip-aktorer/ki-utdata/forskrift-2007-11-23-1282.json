@@ -1,0 +1,97 @@
+{
+  "rettskilde": "Forskrift om overgangsregler til lov 29. juni 2007 nr. 73 om eiendomsmegling",
+  "eli": "https://lovdata.no/eli/forskrift/2007/11/23/1282/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/11/23/1282/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/11/23/1282/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/11/23/1282/nor/§5/ledd-1/punkt-2",
+        "https://lovdata.no/eli/forskrift/2007/11/23/1282/nor/§5/ledd-3"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/11/23/1282/nor/§2/ledd-1",
+      "sitat": "Eiendomsmeglingsforetak som etter dispensasjon fra Finanstilsynet driver slik virksomhet som omtalt i eiendomsmeglingsforskriften § 5-1 annet ledd bokstav b, kan uten hinder av loven § 5-1 første ledd drive slik virksomhet i opptil ett år fra lovens ikrafttredelse.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dispensasjon for eiendomsmeglingsforetak til å drive virksomhet etter eiendomsmeglingsforskriften § 5-1 annet ledd bokstav b",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier at foretak kan drive virksomhet 'etter dispensasjon fra Finanstilsynet', noe som impliserer Finanstilsynets kompetanse til å gi dispensasjon, men formulerer det som en betingelse for virksomheten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/11/23/1282/nor/§5/ledd-1",
+      "sitat": "Personer uten eiendomsmeglerbrev, jf. eiendomsmeglingsloven § 4-2, kan etter søknad til Finanstilsynet gis tillatelse til å være ansvarlig megler, jf. eiendomsmeglingsloven § 6-2, dersom vedkommende på søknadstidspunktet:",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til å være ansvarlig megler for personer uten eiendomsmeglerbrev",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier at tillatelse kan gis 'etter søknad til Finanstilsynet', noe som impliserer Finanstilsynets vedtakskompetanse, men formulerer det som en mulighet for personen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2007/11/23/1282/nor/§5/ledd-1/punkt-2",
+      "sitat": "har bestått prøve godkjent av Finanstilsynet,",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "prøve for personer uten eiendomsmeglerbrev som søker tillatelse til å være ansvarlig megler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Finanstilsynet godkjenner prøven som er et vilkår for tillatelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2007/11/23/1282/nor/§5/ledd-3",
+      "sitat": "Finanstilsynet kan i særlige tilfeller gjøre unntak fra kravet om at minst to års praktisk erfaring med eiendomsmegling skal være opparbeidet de siste fem år før lovens ikrafttredelse.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra kravet om minst to års praktisk erfaring med eiendomsmegling de siste fem år før lovens ikrafttredelse",
+      "polaritet": "positiv",
+      "avgrensning": "i særlige tilfeller",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Finanstilsynet kan gjøre unntak, noe som er en beslutningskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "rettskilde": "Forskrift om tilskudd til kollektiv kompetanseutvikling i barnehage og grunnskole",
+  "eli": "https://lovdata.no/eli/forskrift/2026/01/12/23/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/01/12/23/nor/§8/ledd-2",
+      "sitat": "Andre aktører kan inviteres til å delta",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": null,
+      "til": null,
+      "objekt": "delta",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet gir ingen bestemt aktør som inviterer; det er en generell adgang for andre aktører til å delta.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    }
+  ]
+}

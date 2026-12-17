@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Forskrift til tolkeloven (tolkeforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2021/09/13/2744/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Integrerings- og mangfoldsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/13/2744/nor/§15/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/09/13/2744/nor/§18/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/09/13/2744/nor/§19/ledd-5"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/13/2744/nor/§15/ledd-1",
+      "sitat": "Integrerings- og mangfoldsdirektoratet skal slette opplysninger om den enkelte tolk",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "opplysninger om den enkelte tolk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/13/2744/nor/§18/ledd-1",
+      "sitat": "Integrerings- og mangfoldsdirektoratet bestemmer hvilke språk prøven skal omfatte i samarbeid med den administrative myndigheten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "hvilke språk prøven skal omfatte",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/13/2744/nor/§19/ledd-5",
+      "sitat": "Integrerings- og mangfoldsdirektoratet som deretter kan gi bevilling som statsautorisert tolk",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gi bevilling som statsautorisert tolk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

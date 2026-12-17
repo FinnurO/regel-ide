@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Fullmakt for Kommunal- og moderniseringsdepartementet til å fastsette og vedlikeholde designprogrammet for departementene",
+  "eli": "https://lovdata.no/eli/forskrift/2015/06/12/649/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kommunal- og moderniseringsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/12/649/nor/punkt-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statsministerens kontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/12/649/nor/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/12/649/nor/punkt-2",
+      "sitat": "Kommunal- og moderniseringsdepartementet gis fullmakt til å fastsatte et revidert designprogram for departementene, samt gjøre nødvendige tilpasninger i fremtiden.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "revidert designprogram for departementene, samt nødvendige tilpasninger i fremtiden",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/12/649/nor/punkt-2",
+      "sitat": "Prinsipielle spørsmål vedrørende utforming av regjeringens dokumenter til Stortinget skal forelegges Statsministerens kontor før beslutning.",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "prinsipielle spørsmål vedrørende utforming av regjeringens dokumenter til Stortinget",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Forelegging av prinsipielle spørsmål for Statsministerens kontor før beslutning innebærer en konsultasjonsplikt for Kommunal- og moderniseringsdepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

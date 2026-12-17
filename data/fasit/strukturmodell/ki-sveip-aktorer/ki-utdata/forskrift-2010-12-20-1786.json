@@ -1,0 +1,81 @@
+{
+  "rettskilde": "Forskrift om bruk av sorteringsristsystem i fiske med stormasket trål",
+  "eli": "https://lovdata.no/eli/forskrift/2010/12/20/1786/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/12/20/1786/nor/§6/ledd-4",
+        "https://lovdata.no/eli/forskrift/2010/12/20/1786/nor/§9/ledd-21"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2010/12/20/1786/nor/§6/ledd-4",
+      "sitat": "Fiskeridirektoratet kan gi tillatelse til at det kan benyttes andre risttyper enn de risttyper som er beskrevet i denne forskrift.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til bruk av andre risttyper",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2010/12/20/1786/nor/§6/ledd-4",
+      "sitat": "Adgangen til å benytte andre risttyper kan bare gis etter søknad til Fiskeridirektoratet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til bruk av andre risttyper",
+      "polaritet": "positiv",
+      "avgrensning": "etter søknad",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2010/12/20/1786/nor/§9/ledd-21",
+      "sitat": "Fiskeridirektoratet kan i særlige tilfeller gi tillatelse til bruk av sorteringsristsystem som nevnt i § 10 for fartøy på 30 meter største lengde og over.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til bruk av sorteringsristsystem som nevnt i § 10",
+      "polaritet": "positiv",
+      "avgrensning": "i særlige tilfeller; for fartøy på 30 meter største lengde og over",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

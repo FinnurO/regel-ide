@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om godkjenning og registrering av utrykningskjøretøy",
+  "eli": "https://lovdata.no/eli/forskrift/2002/01/18/55/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "politimesteren ved Oslo politidistrikt",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/01/18/55/nor/§2/ledd-1/punkt-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2002/01/18/55/nor/§2/ledd-1/punkt-7",
+      "sitat": "politimesteren ved Oslo politidistrikt når kjøretøyet disponeres av Regjeringens biltjeneste eller Stortinget.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godkjenning av utrykningskjøretøy disponert av Regjeringens biltjeneste eller Stortinget",
+      "polaritet": "positiv",
+      "avgrensning": "§ 2",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Konteksten mangler, men utsagnet indikerer politimesterens rolle for kjøretøy disponert av disse aktørene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

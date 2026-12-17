@@ -1,0 +1,209 @@
+{
+  "rettskilde": "Forskrift om maskiner",
+  "eli": "https://lovdata.no/eli/forskrift/2009/05/20/544/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Havindustritilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "den de gir myndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "tilsynsmyndighetene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1",
+      "sitat": "Innenfor sine respektive ansvarsområder fører Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap og Havindustritilsynet eller den de gir myndighet, tilsyn med at forskriften overholdes.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forskriften overholdes",
+      "polaritet": "positiv",
+      "avgrensning": "Innenfor sine respektive ansvarsområder",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1",
+      "sitat": "Innenfor sine respektive ansvarsområder fører Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap og Havindustritilsynet eller den de gir myndighet, tilsyn med at forskriften overholdes.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "forskriften overholdes",
+      "polaritet": "positiv",
+      "avgrensning": "Innenfor sine respektive ansvarsområder",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1",
+      "sitat": "Innenfor sine respektive ansvarsområder fører Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap og Havindustritilsynet eller den de gir myndighet, tilsyn med at forskriften overholdes.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "forskriften overholdes",
+      "polaritet": "positiv",
+      "avgrensning": "Innenfor sine respektive ansvarsområder",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1",
+      "sitat": "eller den de gir myndighet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "tilsyn med at forskriften overholdes",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1",
+      "sitat": "eller den de gir myndighet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "tilsyn med at forskriften overholdes",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1",
+      "sitat": "eller den de gir myndighet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "tilsyn med at forskriften overholdes",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2009/05/20/544/nor/§15/ledd-1",
+      "sitat": "Tilsynsmyndighetene kan på sine respektive ansvarsområder fatte de vedtak som tilsynslovene gir hjemmel til.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "de vedtak som tilsynslovene gir hjemmel til",
+      "polaritet": "positiv",
+      "avgrensning": "på sine respektive ansvarsområder",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "rettskilde": "Forskrift om varsling av akutt forurensning eller fare for akutt forurensning.",
+  "eli": "https://lovdata.no/eli/forskrift/1992/07/09/1269/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/07/09/1269/nor/§4/ledd-4",
+        "https://lovdata.no/eli/forskrift/1992/07/09/1269/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fiskeri- og kystdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/07/09/1269/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1992/07/09/1269/nor/§4/ledd-4",
+      "sitat": "Kystverket kan utarbeide et system for viderevarsling.",
+      "kategori": "kompetanse",
+      "type": "opprettingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "et system for viderevarsling",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1992/07/09/1269/nor/§6/ledd-1",
+      "sitat": "Kystverket, eller den Fiskeri- og kystdepartementet bemyndiger, fører tilsyn med at denne forskrift blir overholdt.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "denne forskrift",
+      "polaritet": "positiv",
+      "avgrensning": "denne forskrift",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1992/07/09/1269/nor/§6/ledd-1",
+      "sitat": "Kystverket, eller den Fiskeri- og kystdepartementet bemyndiger, fører tilsyn med at denne forskrift blir overholdt.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "denne forskrift",
+      "polaritet": "positiv",
+      "avgrensning": "den Fiskeri- og kystdepartementet bemyndiger",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fiskeri- og kystdepartementet har bemyndigelseskompetanse, men er ikke selv tilsynsorgan.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

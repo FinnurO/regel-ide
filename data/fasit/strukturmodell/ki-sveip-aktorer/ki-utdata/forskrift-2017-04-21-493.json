@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift om etablering, drift og bruk av jordstasjon for satellitt på Svalbard",
+  "eli": "https://lovdata.no/eli/forskrift/2017/04/21/493/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sysselmesteren på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/04/21/493/nor/§9/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "andre myndigheter og forvaltningsorgan",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/04/21/493/nor/§9/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/04/21/493/nor/§9/ledd-2",
+      "sitat": "Nasjonal kommunikasjonsmyndighet kan uten hinder av lovbestemt taushetsplikt kreve bistand fra Sysselmesteren på Svalbard samt andre myndigheter og forvaltningsorgan",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utstedelse av tillatelse og ved tilsynet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet uttrykker at Nasjonal kommunikasjonsmyndighet kan kreve bistand, men ettersom det er en plikt for motparten, settes 'fra' til Sysselmesteren og andre myndigheter, 'til' null.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/04/21/493/nor/§9/ledd-2",
+      "sitat": "Nasjonal kommunikasjonsmyndighet kan uten hinder av lovbestemt taushetsplikt kreve bistand fra Sysselmesteren på Svalbard samt andre myndigheter og forvaltningsorgan",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a2",
+      "til": null,
+      "objekt": "utstedelse av tillatelse og ved tilsynet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet omfatter også 'andre myndigheter og forvaltningsorgan', som er en klasse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    }
+  ]
+}

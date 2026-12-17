@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Instruks om sikkerhetstjeneste i Forsvaret",
+  "eli": "https://lovdata.no/eli/forskrift/2010/04/29/695/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 13,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "militær sjef",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/04/29/695/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2010/04/29/695/nor/§3/ledd-2",
+      "sitat": "Militær sjef kan ikke overlate dette ansvaret til FSA eller andre",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "overlate ansvar",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forbud mot å delegere ansvar.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

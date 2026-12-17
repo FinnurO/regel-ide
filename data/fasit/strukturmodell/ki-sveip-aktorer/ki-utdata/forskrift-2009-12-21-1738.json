@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om gebyr for tjenester som utføres av Sjøfartsdirektoratet (Sjøfartsdirektoratets gebyrtariff)",
+  "eli": "https://lovdata.no/eli/forskrift/2009/12/21/1738/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nærings- og fiskeridepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/21/1738/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/21/1738/nor/§10/ledd-1",
+      "sitat": "oppheves forskrift 13. januar 2004 nr. 252 om gebyr for tjenester som utføres av Sjøfartsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forskrift 13. januar 2004 nr. 252",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphevelsen skjer ved ikrafttredelsen av denne forskriften; departementet er den som fastsatte den gamle forskriften.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om cybersikkerhetssertifisering",
+  "eli": "https://lovdata.no/eli/forskrift/2026/06/23/1250/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nasjonal sikkerhetsmyndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/06/23/1250/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2026/06/23/1250/nor/§4/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "cybersikkerhetssertifiseringsmyndigheter etter andre ledd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/06/23/1250/nor/§4/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/06/23/1250/nor/§4/ledd-1",
+      "sitat": "Nasjonal sikkerhetsmyndighet er nasjonal cybersikkerhetssertifiseringsmyndighet etter cybersikkerhetsforordningen",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "cybersikkerhetsforordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Skiller ikke mellom ulike typer myndighet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2026/06/23/1250/nor/§4/ledd-3",
+      "sitat": "Nasjonal sikkerhetsmyndighet og cybersikkerhetssertifiseringsmyndigheter etter andre ledd har innenfor sine ansvarsområder myndighet til å iverksette tiltakene angitt i cybersikkerhetsforordningen artikkel 58 nr. 8",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tiltakene angitt i cybersikkerhetsforordningen artikkel 58 nr. 8",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor sine ansvarsområder",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2026/06/23/1250/nor/§4/ledd-3",
+      "sitat": "Nasjonal sikkerhetsmyndighet og cybersikkerhetssertifiseringsmyndigheter etter andre ledd har innenfor sine ansvarsområder myndighet til å iverksette tiltakene angitt i cybersikkerhetsforordningen artikkel 58 nr. 8",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "tiltakene angitt i cybersikkerhetsforordningen artikkel 58 nr. 8",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor sine ansvarsområder",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

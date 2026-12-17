@@ -1,0 +1,114 @@
+{
+  "rettskilde": "Delegering av myndighet etter naturmangfoldloven § 62 andre ledd tredje punktum fra Miljøverndepartementet til Miljødirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2013/10/14/1223/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljøverndepartementet",
+      "varianter": [
+        "Miljøverndepartementets"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/10/14/1223/nor/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [
+        "direktoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/10/14/1223/nor/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/10/14/1223/nor/ledd-1",
+      "sitat": "Myndigheten etter naturmangfoldloven § 62 andre ledd tredje punktum til å bestemme at et særskilt oppnevnt organ er forvaltningsmyndighet for et område vernet med hjemmel i naturmangfoldloven kapittel V, er ved kongelig resolusjon 4. juni 2010 nr. 772 lagt til Miljøverndepartementet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bestemme at et særskilt oppnevnt organ er forvaltningsmyndighet for et område vernet med hjemmel i naturmangfoldloven kapittel V",
+      "polaritet": "positiv",
+      "avgrensning": "naturmangfoldloven § 62 andre ledd tredje punktum",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Ved kongelig resolusjon lagt til Miljøverndepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2013/10/14/1223/nor/ledd-1",
+      "sitat": "Miljøverndepartementets myndighet delegeres med dette til Miljødirektoratet med virkning fra 14. oktober 2013.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter naturmangfoldloven § 62 andre ledd tredje punktum",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2013/10/14/1223/nor/ledd-1",
+      "sitat": "Myndigheten gjelder i tillegg til oppnevning av eventuelle nye styrer også reoppnevning av styremedlemmer til eksisterende styrer.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "styremedlemmer",
+      "polaritet": "positiv",
+      "avgrensning": "eventuelle nye styrer og eksisterende styrer",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegert myndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2013/10/14/1223/nor/ledd-1",
+      "sitat": "Myndigheten til å godkjenne lokalisering av nye forvaltningsknutepunkt for verneområder omfattet av forvaltningsmodellen for lokal forvaltning delegeres tilsvarende til direktoratet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "lokalisering av nye forvaltningsknutepunkt for verneområder omfattet av forvaltningsmodellen for lokal forvaltning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

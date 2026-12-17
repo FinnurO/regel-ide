@@ -1,0 +1,131 @@
+{
+  "rettskilde": "Lov om røystingsrådgjevarar",
+  "eli": "https://lovdata.no/eli/lov/2021/06/18/136/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2021/06/18/136/nor/§6/ledd-1",
+        "https://lovdata.no/eli/lov/2021/06/18/136/nor/§7/ledd-1",
+        "https://lovdata.no/eli/lov/2021/06/18/136/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "røystingsrådgjevar",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2021/06/18/136/nor/§6/ledd-1",
+        "https://lovdata.no/eli/lov/2021/06/18/136/nor/§7/ledd-1",
+        "https://lovdata.no/eli/lov/2021/06/18/136/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2021/06/18/136/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2021/06/18/136/nor/§6/ledd-1",
+      "sitat": "Finanstilsynet fører tilsyn etter finanstilsynsloven med verksemd som røystingsrådgjevarar driv etter lova her.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "verksemd som røystingsrådgjevarar driv etter lova her",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2021/06/18/136/nor/§6/ledd-2",
+      "sitat": "Departementet kan gje forskrift med utfyllande føresegner om plikt til å registrere seg for å drive verksemd som røystingsrådgjevar og opplysningsplikta røystingsrådgjevarar har overfor Finanstilsynet.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "plikt til å registrere seg for å drive verksemd som røystingsrådgjevar og opplysningsplikta røystingsrådgjevarar har overfor Finanstilsynet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2021/06/18/136/nor/§7/ledd-1",
+      "sitat": "kan Finanstilsynet påleggje rådgjevaren å rette brota innan ei viss tid.",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "å rette brota innan ei viss tid",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2021/06/18/136/nor/§7/ledd-2",
+      "sitat": "Finanstilsynet kan gje lovbrotsgebyr ved brot på føresegnene i lova her eller føresegner gjevne i medhald av lova her.",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "lovbrotsgebyr ved brot på føresegnene i lova her eller føresegner gjevne i medhald av lova her",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om unntak fra arbeidsmiljøloven for visse typer arbeid og arbeidstakergrupper.",
+  "eli": "https://lovdata.no/eli/forskrift/2005/12/16/1567/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/16/1567/nor/§2/ledd-3",
+        "https://lovdata.no/eli/forskrift/2005/12/16/1567/nor/§3/ledd-8"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Forsvarsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/16/1567/nor/§3/ledd-8"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1567/nor/§2/ledd-3",
+      "sitat": "Tilsynet med at arbeidsmiljøloven og bestemmelsene gitt i medhold av denne blir overholdt ved utenriksstasjonene, skal gjennomføres på den måte som blir fastsatt ved skriftlig avtale mellom Direktoratet for arbeidstilsynet og Utenriksdepartementet.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "arbeidsmiljøloven og bestemmelsene gitt i medhold av denne ved utenriksstasjonene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1567/nor/§3/ledd-8",
+      "sitat": "Tilsynet med at arbeidsmiljøloven og bestemmelser gitt i medhold av denne blir overholdt i Forsvaret, gjennomføres på den måte som blir fastsatt i skriftlig avtale mellom Direktoratet for arbeidstilsynet og Forsvarsdepartementet.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "arbeidsmiljøloven og bestemmelser gitt i medhold av denne i Forsvaret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1567/nor/§3/ledd-8",
+      "sitat": "Herunder kan det også avtales unntak fra arbeidsmiljøloven § 18-9.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "unntak fra arbeidsmiljøloven § 18-9",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Avtalen mellom partene kan fastsette unntak fra § 18-9. Dette er en felles beslutningskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Delegering av forskriftskompetanse etter forurensningsloven § 52c (EMAS) til Miljødirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2018/08/07/1226/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/08/07/1226/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/08/07/1226/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/08/07/1226/nor/ledd-1",
+      "sitat": "Miljødirektoratet delegeres Klima- og miljødepartementets myndighet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "etter forurensningsloven § 52c",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/08/07/1226/nor/ledd-1",
+      "sitat": "til å endre forskrift 1. juni 2004 nr. 931 om begrensning av forurensning § 38-1 for å gjennomføre EU-rettsakter om frivillig deltaking for organisasjoner i en fellesskapsordning for miljøstyring og miljørevisjon (EMAS)",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forskrift 1. juni 2004 nr. 931 om begrensning av forurensning § 38-1",
+      "polaritet": "positiv",
+      "avgrensning": "for å gjennomføre EU-rettsakter om frivillig deltaking for organisasjoner i en fellesskapsordning for miljøstyring og miljørevisjon (EMAS)",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "rettskilde": "Delegering av myndighet til Forsvarsstaben, Forsvarsbygg, Forsvarets forskningsinstitutt og Nasjonal sikkerhetsmyndighet etter straffeloven § 79 fjerde ledd 1. punktum",
+  "eli": "https://lovdata.no/eli/forskrift/2007/06/13/611/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forsvarsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/13/611/nor/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Forsvarsstaben",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/13/611/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Forsvarsbygg",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/13/611/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Forsvarets forskningsinstitutt",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/13/611/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Nasjonal sikkerhetsmyndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/13/611/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/13/611/nor/ledd-1",
+      "sitat": "Forsvarsdepartementets myndighet etter straffeloven § 79 fjerde ledd 1. punktum til å begjære påtale på statens vegne og Forsvarsdepartementets myndighet til overfor påtalemyndigheten å begjære borgerlige rettskrav oppstått ved den straffbare handling medtatt til pådømmelse, delegeres til Forsvarsstaben, Forsvarsbygg, Forsvarets forskningsinstitutt og Nasjonal sikkerhetsmyndighet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter straffeloven § 79 fjerde ledd 1. punktum til å begjære påtale på statens vegne og myndighet til å begjære borgerlige rettskrav",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt gjelder verdier eller interesser som vedkommende institusjon forvalter eller fører tilsyn med",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/13/611/nor/ledd-1",
+      "sitat": "Forsvarsdepartementets myndighet etter straffeloven § 79 fjerde ledd 1. punktum til å begjære påtale på statens vegne og Forsvarsdepartementets myndighet til overfor påtalemyndigheten å begjære borgerlige rettskrav oppstått ved den straffbare handling medtatt til pådømmelse, delegeres til Forsvarsstaben, Forsvarsbygg, Forsvarets forskningsinstitutt og Nasjonal sikkerhetsmyndighet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "myndighet etter straffeloven § 79 fjerde ledd 1. punktum til å begjære påtale på statens vegne og myndighet til å begjære borgerlige rettskrav",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt gjelder verdier eller interesser som vedkommende institusjon forvalter eller fører tilsyn med",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/13/611/nor/ledd-1",
+      "sitat": "Forsvarsdepartementets myndighet etter straffeloven § 79 fjerde ledd 1. punktum til å begjære påtale på statens vegne og Forsvarsdepartementets myndighet til overfor påtalemyndigheten å begjære borgerlige rettskrav oppstått ved den straffbare handling medtatt til pådømmelse, delegeres til Forsvarsstaben, Forsvarsbygg, Forsvarets forskningsinstitutt og Nasjonal sikkerhetsmyndighet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "myndighet etter straffeloven § 79 fjerde ledd 1. punktum til å begjære påtale på statens vegne og myndighet til å begjære borgerlige rettskrav",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt gjelder verdier eller interesser som vedkommende institusjon forvalter eller fører tilsyn med",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/13/611/nor/ledd-1",
+      "sitat": "Forsvarsdepartementets myndighet etter straffeloven § 79 fjerde ledd 1. punktum til å begjære påtale på statens vegne og Forsvarsdepartementets myndighet til overfor påtalemyndigheten å begjære borgerlige rettskrav oppstått ved den straffbare handling medtatt til pådømmelse, delegeres til Forsvarsstaben, Forsvarsbygg, Forsvarets forskningsinstitutt og Nasjonal sikkerhetsmyndighet",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a5",
+      "objekt": "myndighet etter straffeloven § 79 fjerde ledd 1. punktum til å begjære påtale på statens vegne og myndighet til å begjære borgerlige rettskrav",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt gjelder verdier eller interesser som vedkommende institusjon forvalter eller fører tilsyn med",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

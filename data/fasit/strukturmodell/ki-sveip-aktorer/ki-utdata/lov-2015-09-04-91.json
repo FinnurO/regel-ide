@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Lov om posttjenester (postloven)",
+  "eli": "https://lovdata.no/eli/lov/2015/09/04/91/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "registrerte tilbydere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2015/09/04/91/nor/§35a/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2015/09/04/91/nor/§35a/ledd-3",
+      "sitat": "skal registrerte tilbydere, Statens kartverk, berørte kommuner og særlig berørte postmottakere varsles og gis anledning til å uttale seg",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet kan også leses som en plikt for de nevnte aktørene til å varsles, men siden det ikke er klart hvem som har varslingsplikten, er fra satt til null.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2015/09/04/91/nor/§35a/ledd-3",
+      "sitat": "skal registrerte tilbydere, Statens kartverk, berørte kommuner og særlig berørte postmottakere varsles og gis anledning til å uttale seg",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet kan også leses som en plikt for de nevnte aktørene til å uttale seg, men siden det ikke er klart hvem som har plikten til å gi anledning, er fra satt til null.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

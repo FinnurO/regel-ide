@@ -1,0 +1,80 @@
+{
+  "rettskilde": "Forskrift om restriktive tiltak i lys av situasjonen i Burundi",
+  "eli": "https://lovdata.no/eli/forskrift/2016/02/05/104/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for eksportkontroll og sanksjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/02/05/104/nor/§2/ledd-3",
+        "https://lovdata.no/eli/forskrift/2016/02/05/104/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/02/05/104/nor/§2/ledd-3",
+      "sitat": "Henvisningene til «kompetente myndigheter», også i enkelte tilfeller med referanser til nettsidene oppført i vedlegg II, skal forstås som «Direktoratet for eksportkontroll og sanksjoner»",
+      "kategori": "annet:identifikasjon",
+      "type": "annet:identifikasjon",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kompetente myndigheter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Identifiserer kompetente myndigheter som Direktoratet for eksportkontroll og sanksjoner.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/02/05/104/nor/§4/ledd-1",
+      "sitat": "Direktoratet for eksportkontroll og sanksjoner kan dispensere fra forskriften på grunnlag av vedlagte forordnings dispensasjonsbestemmelser.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dispensasjon fra forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "på grunnlag av vedlagte forordnings dispensasjonsbestemmelser",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2016/02/05/104/nor/§4/ledd-1",
+      "sitat": "Direktoratet for eksportkontroll og sanksjoner kan også i særskilte tilfeller dispensere fra forskriften dersom den får en klart utilsiktet virkning, og forutsatt at det ikke strider mot Norges folkerettslige forpliktelser eller hensynene bak restriktive tiltak i lys av situasjonen i Burundi.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dispensasjon fra forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "i særskilte tilfeller dersom den får en klart utilsiktet virkning, og forutsatt at det ikke strider mot Norges folkerettslige forpliktelser eller hensynene bak restriktive tiltak i lys av situasjonen i Burundi",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

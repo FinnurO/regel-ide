@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Delegering av myndighet etter forvaltningsloven § 13d første ledd til Skattedirektoratet",
+  "eli": "https://lovdata.no/eli/forskrift/2025/10/16/2046/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Finansdepartementets myndighet etter forvaltningsloven § 13d første ledd til å bestemme at opplysninger kan eller skal gis til bruk for forskning uten hinder av taushetsplikt etter forvaltningsloven § 13, eller annen lov, jf. § 13f, delegeres i samsvar med forvaltningslovforskriften § 8 til Skattedirektoratet for så vidt gjelder opplysninger i saker om innkreving på direktoratets ansvarsområde.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter forvaltningsloven § 13d første ledd til å bestemme at opplysninger kan eller skal gis til bruk for forskning uten hinder av taushetsplikt",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt gjelder opplysninger i saker om innkreving på direktoratets ansvarsområde",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegeringen er gjennomført i et delegeringsvedtak, jf. kompetanse/delegeringskompetanse og relasjon/har_delegert_til; utsagnet er registrert som delegeringskompetanse fordi teksten uttrykker en overføring av myndighet fra Finansdepartementet til Skattedirektoratet. Delegeringen skjer i samsvar med forskrift, men selve overføringen skjer i denne bestemmelsen, så den er ikke kilde_utenfor_korpus.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    }
+  ]
+}

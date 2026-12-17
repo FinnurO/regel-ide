@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Forskrift om nasjonal løsning for tilgjengeliggjøring av helsedata",
+  "eli": "https://lovdata.no/eli/forskrift/2023/01/11/48/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Databrukeren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/01/11/48/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": null,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Nasjonalt klageorgan for helsetjenesten (Helseklage)",
+      "varianter": [
+        "Helseklage"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/01/11/48/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/01/11/48/nor/§9/ledd-1",
+      "sitat": "Databrukeren kan klage på Folkehelseinstituttets avgjørelser om tilgjengeliggjøring etter § 4 og § 5 og Folkehelseinstituttets og Helsedirektoratets vedtak om dispensasjon fra taushetsplikten etter § 7",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "avgjørelser om tilgjengeliggjøring etter § 4 og § 5 og vedtak om dispensasjon fra taushetsplikten etter § 7",
+      "polaritet": "positiv",
+      "avgrensning": "etter § 4 og § 5 og etter § 7",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

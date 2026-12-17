@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Delegering av myndighet til Sjøfartsdirektoratet etter lov om Statskontrol med Skibes Sjødygtighed m.v. § 3a.",
+  "eli": "https://lovdata.no/eli/forskrift/2003/06/20/1913/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/06/20/1913/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/06/20/1913/nor/ledd-1",
+      "sitat": "Sjøfartsdirektoratet bemyndiges herved til å utøve de funksjoner som i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. § 3a",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "funksjoner etter lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. § 3a",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet fra departementet til Sjøfartsdirektoratet; relasjonen er et resultat av et delegeringsvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "rettskilde": "Forskrift for oppnevnelse av stedfortredere for en del embets- og tjenestemenn ved domstolene og påtalemyndigheten, statsforvaltere m.m.",
+  "eli": "https://lovdata.no/eli/forskrift/1954/07/08/3/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Riksadvokaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-del1/rom-VI/punkt-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "statsadvokatene",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-del1/rom-VI/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "stedfortreder",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-del1/rom-VI/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-del1/rom-VI/punkt-2",
+      "sitat": "Riksadvokaten bemyndiges til å meddele statsadvokatene tjenestefrihet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tjenestefrihet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-del1/rom-VI/punkt-2",
+      "sitat": "samt for denne tid å konstituere en stedfortreder som bestyrer embetet",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "stedfortreder som bestyrer embetet",
+      "polaritet": "positiv",
+      "avgrensning": "for denne tid",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "konstitusjon",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

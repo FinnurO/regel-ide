@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Instruks for Sivilforsvarets distriktssjefer og om inndeling av Sivilforsvarets distrikter.",
+  "eli": "https://lovdata.no/eli/forskrift/2004/06/21/921/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "distriktssjefen",
+      "varianter": [
+        "Distriktssjefen"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2004/06/21/921/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2004/06/21/921/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "industrivernet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2004/06/21/921/nor/§15/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2004/06/21/921/nor/§6/ledd-1",
+      "sitat": "utøver distriktssjefen på eget ansvar og i samarbeid med sivile og militære myndigheter nødvendig myndighet",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Sivilforsvarets oppgaver",
+      "polaritet": "positiv",
+      "avgrensning": "Blir forbindelsen med DSB brutt i krig",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Nødvendig myndighet for å ivareta Sivilforsvarets oppgaver når forbindelsen med DSB er brutt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2004/06/21/921/nor/§15/ledd-1",
+      "sitat": "Distriktssjefen har inspeksjonsrett overfor industrivernet.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "industrivernet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

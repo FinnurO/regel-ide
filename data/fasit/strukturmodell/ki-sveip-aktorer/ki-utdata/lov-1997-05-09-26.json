@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Lov om Statens investeringsfond for næringsvirksomhet i utviklingsland (Norfundloven)",
+  "eli": "https://lovdata.no/eli/lov/1997/05/09/26/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1997/05/09/26/nor/§27/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1997/05/09/26/nor/§27/ledd-1",
+      "sitat": "Riksrevisjonen fører kontroll med forvaltningen av statens interesser",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forvaltningen av statens interesser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1997/05/09/26/nor/§27/ledd-1",
+      "sitat": "kan foreta undersøkelser mv. i fondet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "undersøkelser mv.",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Undersøkelser er en form for beslutning, men det er ikke et enkeltvedtak; bruker vedtakskompetanse som nærmeste type.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1997/05/09/26/nor/§23/ledd-2",
+      "sitat": "Til møtet innkalles de som etter § 20 annet ledd har rett til å være til stede på generalforsamlingen",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": null,
+      "til": null,
+      "objekt": "innkalling til møtet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Hvem som har innkallingsplikten er ikke klart fra teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

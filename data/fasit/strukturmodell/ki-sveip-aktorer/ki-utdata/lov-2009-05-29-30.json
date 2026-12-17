@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Lov om Husbanken",
+  "eli": "https://lovdata.no/eli/lov/2009/05/29/30/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 24,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Husbanken",
+      "varianter": [
+        "Husbanken eller kommunen",
+        "Husbanken og kommunane"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2009/05/29/30/nor/§10/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2009/05/29/30/nor/§10/ledd-3",
+      "sitat": "Søkjaren skal likevel ha rett til å velja å skaffa opplysningar frå arbeidsgjevar og bank sjølv.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "rett til å velge å skaffe opplysninger selv",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Søkerens rett begrenser Husbankens rett til å hente inn direkte.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

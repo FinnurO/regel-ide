@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Delegering av myndighet som eksamensadministrator for sikkerhetsrådgivere etter forskrift 1. april 2009 nr. 384 om landtransport av farlig gods § 33",
+  "eli": "https://lovdata.no/eli/forskrift/2010/03/02/353/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+      "varianter": [
+        "DSB"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/03/02/353/nor/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Direktoratet for samfunnssikkerhet og beredskap",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Justis- og politidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/03/02/353/nor/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Justis- og politidepartementet",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2010/03/02/353/nor/ledd-4",
+      "sitat": "kan DSB oppheve delegeringsvedtaket med øyeblikkelig virkning",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "delegeringsvedtaket",
+      "polaritet": "positiv",
+      "avgrensning": "ved alvorlige brudd på den delegerte myndighet og tilhørende vilkår, jf. brann- og eksplosjonsvernloven § 37 første ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2010/03/02/353/nor/ledd-6",
+      "sitat": "Vedtaket kan påklages til Justis- og politidepartementet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "delegeringsvedtaket",
+      "polaritet": "positiv",
+      "avgrensning": "jf. forvaltningsloven § 28 første ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

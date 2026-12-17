@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Forskrift om forsterkning av gaver til forskning (gaveforsterkningsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2013/12/20/1662/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 14,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/12/20/1662/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/12/20/1662/nor/§8/ledd-1",
+      "sitat": "Departementet kan ikke overprøve vurderingen av om gaven er gitt til langsiktig, grunnleggende forskning etter § 1.",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vurderingen av om gaven er gitt til langsiktig, grunnleggende forskning etter § 1",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2013/12/20/1662/nor/§8/ledd-1",
+      "sitat": "Departementet kan ikke overprøve vurderingen av om gaven er gitt til langsiktig, grunnleggende forskning etter § 1.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "avgjørelse",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

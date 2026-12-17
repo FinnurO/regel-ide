@@ -1,0 +1,200 @@
+{
+  "rettskilde": "Forskrift om faglig utvalg for førerhundspørsmål.",
+  "eli": "https://lovdata.no/eli/forskrift/1997/04/15/322/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§2/ledd-2",
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§13/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "medlemmer",
+      "varianter": [
+        "medlem"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "leder",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "rådgivere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Førerhundutvalget",
+      "varianter": [
+        "førerhundutvalget",
+        "førerhundutvalgets"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§13/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§13/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "trygdekyndig kontaktperson",
+      "varianter": [
+        "kontaktpersonen"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§13/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§2/ledd-1",
+      "sitat": "som oppnevnes av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "medlemmer (med personlige varamedlemmer) av Førerhundutvalget",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§2/ledd-2",
+      "sitat": "Arbeids- og velferdsdirektoratet utpeker førerhundutvalgets leder.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "leder av førerhundutvalget",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§4/ledd-1",
+      "sitat": "Som rådgivere for førerhundutvalget oppnevner Arbeids- og velferdsdirektoratet en representant (med varamedlem) fra hver av de førerhundskoler som Arbeids- og velferdsdirektoratet har inngått pris- og leveringsavtale med.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "en representant (med varamedlem) fra hver førerhundskole med pris- og leveringsavtale",
+      "polaritet": "positiv",
+      "avgrensning": "fra hver av de førerhundskoler som Arbeids- og velferdsdirektoratet har inngått pris- og leveringsavtale med",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§13/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet fungerer som sekretariat for førerhundutvalget.",
+      "kategori": "relasjon",
+      "type": "sekretariat_for",
+      "fra": "a1",
+      "til": "a5",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/1997/04/15/322/nor/§13/ledd-2",
+      "sitat": "Kontaktpersonen plikter å holde førerhundutvalget underrettet om gjeldende regler og praksis for stønad til anskaffelse av førerhund, og om andre bestemmelser av betydning for førerhundutvalgets virksomhet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a6",
+      "til": "a5",
+      "objekt": "om gjeldende regler og praksis for stønad til anskaffelse av førerhund, og om andre bestemmelser av betydning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift om skredmjelt (Oxytropis campestris ssp. scotica) som prioritert art",
+  "eli": "https://lovdata.no/eli/forskrift/2015/05/29/561/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statsforvaltaren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/05/29/561/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/05/29/561/nor/§8/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/05/29/561/nor/§8/ledd-1",
+      "sitat": "Statsforvaltaren kan, etter søknad, gjere unntak frå forboda i § 3, § 4 andre ledd andre punktum, og § 4 tredje ledd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra forbudene i § 3, § 4 andre ledd andre punktum og § 4 tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": "etter søknad",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Unntak er et enkeltvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/05/29/561/nor/§8/ledd-1",
+      "sitat": "Gjeld søknaden fleire fylke, blir han handsama av Miljødirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "søknad om unntak som gjelder flere fylker",
+      "polaritet": "positiv",
+      "avgrensning": "når søknaden gjelder flere fylker",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

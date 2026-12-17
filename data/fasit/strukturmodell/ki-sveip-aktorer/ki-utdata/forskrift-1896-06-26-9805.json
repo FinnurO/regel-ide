@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Forskrifter angaaende Fremgangsmaaden ved Salg af Leilændingsgods tilhørende Stamhuse m.V.",
+  "eli": "https://lovdata.no/eli/forskrift/1896/06/26/9805/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Stamhusbesidderen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1896/06/26/9805/nor/§14/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1896/06/26/9805/nor/§14/ledd-1",
+      "sitat": "Stamhusbesidderen har at drage Omsorg for, at de i Henhold til Bestemmelserne i foranstaaende §§ 12 og 13 indkomne Midler, saasnart dertil er Anledning, bliver forsikrede paa den i Lovens § 8 bestemte Maade",
+      "kategori": "oppgave",
+      "type": "sorge_for_ansvar",
+      "fra": "a1",
+      "til": null,
+      "objekt": "de i Henhold til Bestemmelserne i foranstaaende §§ 12 og 13 indkomne Midler bliver forsikrede paa den i Lovens § 8 bestemte Maade",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Stamhusbesidderen har ansvar for at midlene forsikres, men dette er en plikt/oppgave knyttet til midlene, ikke en myndighetsstruktur.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1896/06/26/9805/nor/§14/ledd-1",
+      "sitat": "Midlerne at indsætte i Norges Bank eller i autoriseret Sparebank",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Midlerne",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Plikten til å innsette midlene i bank er en betalingsplikt/innskuddsplikt, men det er ikke en strukturell relasjon mellom aktørene. Det er en plikt for stamhusbesidderen, men til er ukjent fordi det ikke er en motpart som mottar noe.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

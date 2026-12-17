@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Forskrift om oppheving av forskrifter og delegeringsvedtak hjemlet i opphevet lov 28. februar 1986 nr. 8 om adopsjon (adopsjonsloven)",
+  "eli": "https://lovdata.no/eli/forskrift/2018/12/14/1920/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementets",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Barne-, ungdoms- og familieetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-II/ledd-1/punkt-1",
+      "sitat": "Delegering 11. september 2014 nr. 1192 av departementets myndighet til å utrede adopsjonssøkere til utenlandsadopsjon til Barne-, ungdoms- og familieetaten og overgangsregler.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å utrede adopsjonssøkere til utenlandsadopsjon",
+      "polaritet": "positiv",
+      "avgrensning": "Delegering 11. september 2014 nr. 1192",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet refererer til en konkret delegeringsvedtak, men teksten sier ikke direkte at delegeringen er gjennomført; den nevner bare vedtakets tittel. Antar at dette er en relasjon av gjennomført delegering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Delegering av tilsynsmyndighet for aktiviteter knyttet til oppskyting av gjenstander fra norsk territorium ut i verdensrommet",
+  "eli": "https://lovdata.no/eli/forskrift/2024/05/31/913/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/05/31/913/nor/punkt-1",
+        "https://lovdata.no/eli/forskrift/2024/05/31/913/nor/punkt-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/05/31/913/nor/punkt-1",
+      "sitat": "Myndigheten etter lov 13. juni 1969 nr. 38 om oppskyting av gjenstander fra norsk territorium m.m. ut i verdensrommet § 1 til å gi tillatelser til å skyte opp bæreraketter for satellitter delegeres til Luftfartstilsynet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelser til å skyte opp bæreraketter for satellitter etter lov 13. juni 1969 nr. 38 § 1",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/05/31/913/nor/punkt-2",
+      "sitat": "Myndigheten og ansvaret som Norge har etter konvensjon 12. november 1974 om registrering av gjenstander som er skutt ut i det ytre verdensrom, delegeres til Luftfartstilsynet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "myndighet og ansvar etter konvensjon 12. november 1974 om registrering av gjenstander som er skutt ut i det ytre verdensrom",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

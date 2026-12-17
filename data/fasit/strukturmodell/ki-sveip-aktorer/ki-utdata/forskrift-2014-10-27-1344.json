@@ -1,0 +1,108 @@
+{
+  "rettskilde": "Forskrift om en felles sikkerhetsmetode for risikoevaluering og -vurdering (CSM RA-forskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2014/10/27/1344/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norsk akkreditering",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/10/27/1344/nor/§2/ledd-1/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "en slik assesserende enhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/10/27/1344/nor/§2/ledd-1/punkt-1",
+        "https://lovdata.no/eli/forskrift/2014/10/27/1344/nor/§2/ledd-1/punkt-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Statens jernbanetilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/10/27/1344/nor/§2/ledd-1/punkt-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/10/27/1344/nor/§2/ledd-1/punkt-1",
+      "sitat": "være akkreditert av Norsk akkreditering eller annet akkrediteringsorgan som er signatar til den multilaterale avtalen til samarbeidsorganet for alle akkrediteringsorgan i Europa (EAs MLA)",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Norsk akkreditering eller annet akkrediteringsorgan godkjenner (akkrediterer) den assesserende enheten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2014/10/27/1344/nor/§2/ledd-1/punkt-2",
+      "sitat": "være godkjent av Statens jernbanetilsyn. Statens jernbanetilsyn godkjenner en slik assesserende enhet hos et jernbaneforetak eller infrastrukturforvalter",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "assesserende enhet hos et jernbaneforetak eller infrastrukturforvalter iht. artikkel 9. pkt. 1b",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2014/10/27/1344/nor/§2/ledd-1/punkt-2",
+      "sitat": "Statens jernbanetilsyn godkjenner en slik assesserende enhet hos et jernbaneforetak eller infrastrukturforvalter iht. artikkel 9. pkt. 1b ved å vurdere og føre tilsyn med sikkerhetsstyringssystemet, jf. artikkel 10 pkt. 2.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "sikkerhetsstyringssystemet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Tilsynet er en del av godkjenningsprosessen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

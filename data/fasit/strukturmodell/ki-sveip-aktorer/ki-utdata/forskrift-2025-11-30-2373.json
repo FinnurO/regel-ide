@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner",
+  "eli": "https://lovdata.no/eli/forskrift/2025/11/30/2373/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Tilskuddsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/11/30/2373/nor/§3-5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/11/30/2373/nor/§3-5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/11/30/2373/nor/§3-5/ledd-1",
+      "sitat": "Tilskuddsforvalteren og Riksrevisjonen har adgang til å kontrollere",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tilskuddet",
+      "polaritet": "positiv",
+      "avgrensning": "at tilskuddet brukes i samsvar med kravene i forskriften og tilskuddsbrevet",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Adgangen gjelder både tilskuddsforvalteren og Riksrevisjonen, men de kontrollerer uavhengig av hverandre; derfor markeres forvalteren som fra og Riksrevisjonen som til.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

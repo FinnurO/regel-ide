@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Forskrift om tilskudd til å styrke kunnskapen om og formidlingen av naturmangfoldet",
+  "eli": "https://lovdata.no/eli/forskrift/2023/11/15/1887/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Artsdatabanken",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/11/15/1887/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2023/11/15/1887/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/11/15/1887/nor/§5/ledd-1",
+      "sitat": "Artsdatabanken gjør kjent prioriteringene gjennom de enkelte utlysningene",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "prioriteringene gjennom de enkelte utlysningene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2023/11/15/1887/nor/§6/ledd-1",
+      "sitat": "Søknad om tilskudd skal sendes Artsdatabanken",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Søknad om tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

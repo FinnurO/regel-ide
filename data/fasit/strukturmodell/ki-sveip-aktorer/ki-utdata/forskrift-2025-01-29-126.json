@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Forskrift for graden philosophiae doctor (ph.d.) ved Norges Handelshøyskole",
+  "eli": "https://lovdata.no/eli/forskrift/2025/01/29/126/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/01/29/126/nor/§11-2/ledd-3",
+      "sitat": "Ved klage over annullering av eksamen og/eller utestenging, sendes begrunnet klage til Nemnd for studentsaker ved NHH, som kan endre vedtaket",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "vedtak om annullering av eksamen og/eller utestenging",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klagen sendes til nemnda, som behandler og kan endre vedtaket.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/01/29/126/nor/§11-2/ledd-3",
+      "sitat": "Blir avslaget opprettholdt, sendes klagen til Felles klagenemnd for studentsaker for endelig avgjørelse",
+      "kategori": "kompetanse",
+      "type": "overprovingskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "klage over avslag på annullering av eksamen og/eller utestenging",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Felles klagenemnd er endelig klageinstans i saken.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "anke"
+    }
+  ]
+}

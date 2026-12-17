@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av Skattedirektoratets myndighet etter lov 19. juni 2009 nr. 58 om merverdiavgift (merverdiavgiftsloven) til skattekontorene",
+  "eli": "https://lovdata.no/eli/forskrift/2010/07/06/1068/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "skattekontorene",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Skattedirektoratets myndighet etter lov 19. juni 2009 nr. 58 om merverdiavgift (merverdiavgiftsloven) § 19-3 (2) til å fatte vedtak om nedsettelse eller ettergivelse delegeres til skattekontorene.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter lov 19. juni 2009 nr. 58 om merverdiavgift (merverdiavgiftsloven) § 19-3 (2) til å fatte vedtak om nedsettelse eller ettergivelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Selv om normen er delegering av vedtakskompetanse, er dette en gjennomført delegering, så det annoteres som relasjon har_delegert_til.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

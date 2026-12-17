@@ -1,0 +1,130 @@
+{
+  "rettskilde": "Lov om pensjonsordning for apotekvirksomhet mv. [apotekpensjonsloven]",
+  "eli": "https://lovdata.no/eli/lov/1953/06/26/11/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1953/06/26/11/nor/§8a/ledd-1/punkt-1",
+        "https://lovdata.no/eli/lov/1953/06/26/11/nor/§8a/ledd-1/punkt-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1953/06/26/11/nor/§30/ledd-2",
+        "https://lovdata.no/eli/lov/1953/06/26/11/nor/§30/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1953/06/26/11/nor/§8a/ledd-1/punkt-1",
+      "sitat": "justeringstallene de forholdstallene som fastsettes av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forholdstallene",
+      "polaritet": "positiv",
+      "avgrensning": "for årskull fra og med 1943-kullet til og med 1953-kullet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1953/06/26/11/nor/§8a/ledd-1/punkt-2",
+      "sitat": "delingstall fastsatt av Arbeids- og velferdsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "delingstallene",
+      "polaritet": "positiv",
+      "avgrensning": "for årskull fra og med 1963-kullet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1953/06/26/11/nor/§30/ledd-2",
+      "sitat": "Departementet fastsetter godtgjørelsen til styrets medlemmer.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "godtgjørelsen til styrets medlemmer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1953/06/26/11/nor/§30/ledd-3",
+      "sitat": "Departementet gir de nødvendige regler om administreringen av pensjonsordningen",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "administreringen av pensjonsordningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/1953/06/26/11/nor/§30/ledd-3",
+      "sitat": "fastsetter det beløp som pensjonsordningen skal betale Statens pensjonskasse til dekning av administrasjonsutgiftene",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "det beløp som pensjonsordningen skal betale Statens pensjonskasse til dekning av administrasjonsutgiftene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

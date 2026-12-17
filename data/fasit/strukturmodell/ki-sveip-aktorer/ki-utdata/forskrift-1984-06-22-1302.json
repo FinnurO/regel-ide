@@ -1,0 +1,131 @@
+{
+  "rettskilde": "Forskrift om seter og tilleggsjord m.m. i statsallmenning",
+  "eli": "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§26/ledd-4",
+        "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§29/ledd-1",
+        "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§30/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "fjellstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§26/ledd-4",
+        "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§29/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Statskog SF",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§30/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§26/ledd-4",
+      "sitat": "Vedtak fjellstyret har gjort i medhald av denne forskrifta kan bli klaga over til og omgjerast av Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak gjort i medhald av denne forskrifta",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§26/ledd-4",
+      "sitat": "Vedtak fjellstyret har gjort i medhald av denne forskrifta kan bli klaga over til og omgjerast av Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "omgjoringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak gjort i medhald av denne forskrifta",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§29/ledd-1",
+      "sitat": "Dei delar av eit vedtak om utvising av tilleggsjord som ikkje blir avgjort ved skjøn, kan bli klaga over til Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak om utvising av tilleggsjord",
+      "polaritet": "positiv",
+      "avgrensning": "delar som ikkje blir avgjort ved skjøn",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1984/06/22/1302/nor/§30/ledd-1",
+      "sitat": "Enkeltvedtak gjort av Statskog SF i medhald av denne forskrifta, og som ikkje skal avgjerast ved skjøn, kan bli klaga over til Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "enkeltvedtak gjort i medhald av denne forskrifta",
+      "polaritet": "positiv",
+      "avgrensning": "vedtak som ikkje skal avgjerast ved skjøn",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om tilskudd til ekspertbistand",
+  "eli": "https://lovdata.no/eli/forskrift/2019/08/29/1105/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/08/29/1105/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/08/29/1105/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2019/08/29/1105/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/08/29/1105/nor/§7/ledd-1",
+      "sitat": "Hvem som får tilbud om tilskudd, avgjøres av Arbeids- og velferdsetaten etter Arbeids- og velferdsdirektoratets nærmere bestemmelse.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "hvem som får tilbud om tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": "etter Arbeids- og velferdsdirektoratets nærmere bestemmelse",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2019/08/29/1105/nor/§7/ledd-1",
+      "sitat": "etter Arbeids- og velferdsdirektoratets nærmere bestemmelse",
+      "kategori": "relasjon",
+      "type": "annet:bestemmer_nærmere",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Direktoratet har instruksjonsmyndighet over etaten i denne saken.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2019/08/29/1105/nor/§7/ledd-2",
+      "sitat": "Arbeids- og velferdsdirektoratet bestemmer også kompetent organ for anvisning og utbetaling av ytelser etter denne forskriften.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "kompetent organ for anvisning og utbetaling av ytelser etter denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

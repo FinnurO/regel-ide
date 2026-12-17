@@ -1,0 +1,99 @@
+{
+  "rettskilde": "Forskrift om merking av og etablering av sikkerhetssoner tilknyttet innretning for fornybar energiproduksjon",
+  "eli": "https://lovdata.no/eli/forskrift/2016/09/15/1066/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 11,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/09/15/1066/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2016/09/15/1066/nor/§2/ledd-3",
+        "kap-vedlegg1/rom-4/rom-4.2/ledd-3",
+        "kap-vedlegg1/rom-5/rom-5.1/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/09/15/1066/nor/§2/ledd-1",
+      "sitat": "Kystverket kan i enkelt tilfeller stille andre krav til merkingen enn de som fremgår av vedlegg 1.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "andre krav til merkingen enn de som fremgår av vedlegg 1",
+      "polaritet": "positiv",
+      "avgrensning": "enkelt tilfeller",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2016/09/15/1066/nor/§2/ledd-3",
+      "sitat": "Kystverket kan endre vedlegg 1 ved forskrift.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedlegg 1",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-vedlegg1/rom-4/rom-4.2/ledd-3",
+      "sitat": "Ved etablering av flere vindenergiinnretninger som utgjør en vindpark kan Kystverket godkjenne at kun vindenergiinnretninger som utgjør vindparkens perimeter merkes med lyssignal.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at kun vindenergiinnretninger som utgjør vindparkens perimeter merkes med lyssignal",
+      "polaritet": "positiv",
+      "avgrensning": "Ved etablering av flere vindenergiinnretninger som utgjør en vindpark",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-vedlegg1/rom-5/rom-5.1/ledd-2",
+      "sitat": "Der hvor en bølge- eller tidevannsinnretning er under vann, eller hvor merking etter punkt 4 ikke praktisk lar seg gjennomføre, skal Kystverket godkjenne merking og herunder vurdere behov for merking ved hjelp av navigasjonsinnretninger som nevnt i punkt 7.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "merking og herunder vurdere behov for merking ved hjelp av navigasjonsinnretninger som nevnt i punkt 7",
+      "polaritet": "positiv",
+      "avgrensning": "Der hvor en bølge- eller tidevannsinnretning er under vann, eller hvor merking etter punkt 4 ikke praktisk lar seg gjennomføre",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

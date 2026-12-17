@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Forskrift om registrering av fartøy som skal delta i fiske etter reker i fiskevernsonen ved Svalbard, i Svalbards territorialfarvann og indre farvann.",
+  "eli": "https://lovdata.no/eli/forskrift/1997/07/11/784/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/07/11/784/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/1997/07/11/784/nor/§3/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/07/11/784/nor/§2/ledd-1",
+      "sitat": "skal på forhånd være registrert gjennom melding til Fiskeridirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "registrering av fartøy som skal delta i fiske etter reker i farvann som nevnt i § 1",
+      "polaritet": "positiv",
+      "avgrensning": "farvann som nevnt i § 1",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Fiskeridirektoratet mottar meldingen og foretar registreringen, noe som utgjør en vedtakskompetanse for registrering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/07/11/784/nor/§3/ledd-2",
+      "sitat": "Melding om utskiftning av fartøy må sendes som registreringsmelding til Fiskeridirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "registrering av erstatningsfartøy ved utskiftning",
+      "polaritet": "positiv",
+      "avgrensning": "før erstatningsfartøyet starter å fiske",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Fiskeridirektoratet mottar registreringsmeldingen for utskiftet fartøy, som er en del av registreringskompetansen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

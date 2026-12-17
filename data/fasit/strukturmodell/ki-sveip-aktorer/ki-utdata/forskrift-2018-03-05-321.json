@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om forskningsetiske komiteer og utvalg (forskningsetikkforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2018/03/05/321/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "De nasjonale forskningsetiske komiteene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/03/05/321/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/03/05/321/nor/§3/ledd-1",
+      "sitat": "De nasjonale forskningsetiske komiteene skal ha åtte til tretten medlemmer og inntil tre varamedlemmer",
+      "kategori": "organsammensetning",
+      "type": "har_medlemmer",
+      "fra": "a1",
+      "til": null,
+      "objekt": "åtte til tretten medlemmer og inntil tre varamedlemmer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

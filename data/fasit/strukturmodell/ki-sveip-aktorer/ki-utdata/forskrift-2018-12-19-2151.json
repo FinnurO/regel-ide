@@ -1,0 +1,113 @@
+{
+  "rettskilde": "Bestemmelser om sikkerhetslovens anvendelse for Stortingets administrasjon",
+  "eli": "https://lovdata.no/eli/forskrift/2018/12/19/2151/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Stortingets administrasjon",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/12/19/2151/nor/§7/ledd-5",
+        "https://lovdata.no/eli/forskrift/2018/12/19/2151/nor/§7/ledd-6"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Nasjonal sikkerhetsmyndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/12/19/2151/nor/§7/ledd-5",
+        "https://lovdata.no/eli/forskrift/2018/12/19/2151/nor/§7/ledd-6"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/12/19/2151/nor/§7/ledd-5",
+      "sitat": "Stortingets administrasjon kan be Nasjonal sikkerhetsmyndighet om tekniske sikkerhetsundersøkelser",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tekniske sikkerhetsundersøkelser etter forskriften § 46 tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Stortingets administrasjon kan anmode, men dette er ikke en bindende kompetanse overfor Nasjonal sikkerhetsmyndighet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/12/19/2151/nor/§7/ledd-6",
+      "sitat": "Stortingets administrasjon er godkjenningsmyndighet for skjermingsverdige informasjonssystemer",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "skjermingsverdige informasjonssystemer etter forskriften § 51",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2018/12/19/2151/nor/§7/ledd-6",
+      "sitat": "Uttalelse fra Nasjonal sikkerhetsmyndighet skal innhentes før godkjenning av informasjonssystemer",
+      "kategori": "plikt",
+      "type": "konsultasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "informasjonssystemer omfattet av § 51 første og annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2018/12/19/2151/nor/§7/ledd-6",
+      "sitat": "Nasjonal sikkerhetsmyndighet skal informeres om alle skjermingsverdige informasjonssystemer",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "alle skjermingsverdige informasjonssystemer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

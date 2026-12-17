@@ -1,0 +1,159 @@
+{
+  "rettskilde": "Lov om Etterretningstjenesten (etterretningstjenesteloven)",
+  "eli": "https://lovdata.no/eli/lov/2020/06/19/77/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2020/06/19/77/nor/§2-6/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Etterretningstjenesten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2020/06/19/77/nor/§2-6/ledd-2",
+        "https://lovdata.no/eli/lov/2020/06/19/77/nor/§4-3/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Koordineringsutvalget for Etterretningstjenesten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2020/06/19/77/nor/§2-6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Politiets sikkerhetstjeneste",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2020/06/19/77/nor/§4-3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2020/06/19/77/nor/§2-6/ledd-2",
+      "sitat": "Etterretningstjenesten er underlagt revisjon og kontroll av Riksrevisjonen",
+      "kategori": "kompetanse",
+      "type": "revisjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "revisjon og kontroll av Etterretningstjenesten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2020/06/19/77/nor/§2-6/ledd-2",
+      "sitat": "Riksrevisjonen skal utpeke bestemte tjenestepersoner til å ivareta revisjon og kontroll",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tjenestepersoner",
+      "polaritet": "positiv",
+      "avgrensning": "for å ivareta revisjon og kontroll av tjenesten",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2020/06/19/77/nor/§2-6/ledd-2",
+      "sitat": "Riksrevisjonen skal være representert i Koordineringsutvalget for Etterretningstjenesten",
+      "kategori": "medlemskap",
+      "type": "medlem_av",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2020/06/19/77/nor/§4-3/ledd-1",
+      "sitat": "Etterretningstjenesten skal be Politiets sikkerhetstjeneste om samtykke til innhenting",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a4",
+      "til": "a2",
+      "objekt": "innhenting etter § 4-2 første ledd",
+      "polaritet": "positiv",
+      "avgrensning": "forhold som faller inn under beskrivelsen av oppgavene til Politiets sikkerhetstjeneste i politiloven § 17 b første ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2020/06/19/77/nor/§4-3/ledd-1",
+      "sitat": "Ved annen innhenting etter § 4-2 første ledd skal Politiets sikkerhetstjeneste informeres",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "ved annen innhenting etter § 4-2 første ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

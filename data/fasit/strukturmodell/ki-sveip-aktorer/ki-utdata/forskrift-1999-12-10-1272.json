@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift om hvem som er luftfartsmyndighet etter luftfartsloven.",
+  "eli": "https://lovdata.no/eli/forskrift/1999/12/10/1272/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Luftfartsverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-2",
+      "sitat": "Luftfartstilsynet og Luftfartsverket har hjemmel til å treffe vedtak om dispensasjon etter § 9-1, pålegge et luftfartøy å lande etter § 9-3, treffe vedtak om tilbakeholdsrett mv. etter § 13-2 første ledd og annet ledd nr. 1 og til å treffe vedtak om statistikk og lignende etter § 13-4.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dispensasjon etter § 9-1, pålegg om landing etter § 9-3, tilbakeholdsrett etter § 13-2 første ledd og annet ledd nr. 1, statistikk og lignende etter § 13-4",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-2",
+      "sitat": "Luftfartstilsynet og Luftfartsverket har hjemmel til å treffe vedtak om dispensasjon etter § 9-1, pålegge et luftfartøy å lande etter § 9-3, treffe vedtak om tilbakeholdsrett mv. etter § 13-2 første ledd og annet ledd nr. 1 og til å treffe vedtak om statistikk og lignende etter § 13-4.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "dispensasjon etter § 9-1, pålegg om landing etter § 9-3, tilbakeholdsrett etter § 13-2 første ledd og annet ledd nr. 1, statistikk og lignende etter § 13-4",
+      "polaritet": "positiv",
+      "avgrensning": "for Luftfartsverkets del: vilkårene for myndighet etter § 9-1 fremgår av delegeringsvedtak av 5. januar 2001 nr. 9",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

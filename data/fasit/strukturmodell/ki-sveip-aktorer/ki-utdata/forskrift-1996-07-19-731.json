@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om fiske etter reker med fartøy fra Grønland i fiskevernsonen ved Svalbard.",
+  "eli": "https://lovdata.no/eli/forskrift/1996/07/19/731/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/07/19/731/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/1996/07/19/731/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/731/nor/§2/ledd-1",
+      "sitat": "Fartøy som skal delta i fiske etter reker i fiskevernsonen ved Svalbard, må på forhånd være registrert gjennom melding til Fiskeridirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "registrering av fartøy for deltakelse i fiske etter reker i fiskevernsonen ved Svalbard",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fiskeridirektoratet mottar registreringer, men teksten sier ikke eksplisitt at direktoratet har vedtakskompetanse; kun at fartøy må melde seg. Dette er en registreringsordning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/731/nor/§2/ledd-2",
+      "sitat": "Fartøy som er registrert for deltakelse etter første ledd, kan skiftes ut med et annet registrert fartøy. Slik melding om utskiftning av fartøy må sendes Fiskeridirektoratet før erstatningsfartøyet starter å fiske.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "melding om utskiftning av fartøy i fiske etter reker i fiskevernsonen ved Svalbard",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Fiskeridirektoratet mottar melding om utskiftning, men teksten sier ikke eksplisitt at direktoratet har vedtakskompetanse; kun at melding må sendes direktoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

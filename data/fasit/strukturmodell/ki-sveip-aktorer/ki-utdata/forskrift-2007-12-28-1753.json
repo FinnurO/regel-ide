@@ -1,0 +1,143 @@
+{
+  "rettskilde": "Forskrift om krav til elektrisitetsmålere",
+  "eli": "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justervesenet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§49/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§54/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§56/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Laboratorier",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§54/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "brukere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§56/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "andre som er involvert i å gjennomføre kontrollen i henhold til kapittel 4",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§56/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§49/ledd-1",
+      "sitat": "En gruppe eller et parti ensartede målere defineres ved samme målertype-ID fastsatt av Justervesenet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "målertype-ID for grupper eller partier av ensartede målere",
+      "polaritet": "positiv",
+      "avgrensning": "fastsettelse av målertype-ID for statistisk kontroll i grupper",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§54/ledd-1",
+      "sitat": "laboratorier som har blitt godkjent av Justervesenet til å gjennomføre slik kontroll",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "laboratorier som skal gjennomføre kontroll av elektrisitetsmålere, før 1. januar 2019",
+      "polaritet": "positiv",
+      "avgrensning": "gjelder frem til 1. januar 2019, unntak fra krav om akkreditering",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§56/ledd-1",
+      "sitat": "På Justervesenets forespørsel skal brukere og andre som er involvert i å gjennomføre kontrollen i henhold til kapittel 4, rapportere om dette til Justervesenet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "kontrollen gjennomført i henhold til kapittel 4, resultater og beslutninger",
+      "polaritet": "positiv",
+      "avgrensning": "på Justervesenets forespørsel",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2007/12/28/1753/nor/§56/ledd-1",
+      "sitat": "På Justervesenets forespørsel skal brukere og andre som er involvert i å gjennomføre kontrollen i henhold til kapittel 4, rapportere om dette til Justervesenet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a4",
+      "til": "a1",
+      "objekt": "kontrollen gjennomført i henhold til kapittel 4, resultater og beslutninger",
+      "polaritet": "positiv",
+      "avgrensning": "på Justervesenets forespørsel",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

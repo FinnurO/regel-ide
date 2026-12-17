@@ -1,0 +1,189 @@
+{
+  "rettskilde": "Forskrift om tildeling av rekrutteringskvotebonus",
+  "eli": "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "kvinnelige fiskere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "mannlige fiskere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "søker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Fiskeridirektoratets klagesaksenhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-1",
+      "sitat": "Fiskeridirektoratet kan nytildele inntil 6 rekrutteringskvotebonuser per år",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "inntil 6 rekrutteringskvotebonuser per år",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-1",
+      "sitat": "Tre av rekrutteringskvotebonusene tildeles kvinnelige fiskere og tre kvoter tildeles mannlige fiskere",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "tre rekrutteringskvotebonuser",
+      "polaritet": "positiv",
+      "avgrensning": "forutsatt at det er mange nok kvalifiserte søkere av hvert kjønn",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Tildeling til hver klasse; samme type som første utsagn.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-1",
+      "sitat": "Tre av rekrutteringskvotebonusene tildeles kvinnelige fiskere og tre kvoter tildeles mannlige fiskere",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "tre rekrutteringskvotebonuser",
+      "polaritet": "positiv",
+      "avgrensning": "forutsatt at det er mange nok kvalifiserte søkere av hvert kjønn",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Tildeling til hver klasse; samme type som første utsagn.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-1",
+      "sitat": "Det kan bare tildeles én rekrutteringskvotebonus pr. søker",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "tildeling av én rekrutteringskvotebonus",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Begrenser tildelingskompetansen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§2/ledd-3",
+      "sitat": "Fiskeridirektoratets klagesaksenhet er klageinstans",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "klager over tildeling av rekrutteringskvotebonuser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2022/11/29/2042/nor/§5/ledd-2",
+      "sitat": "Det tildeles rekrutteringskvotebonus i alle fiskeriene som fremkommer av § 2 andre ledd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tildeling av rekrutteringskvotebonus i alle fiskeriene etter § 2 andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": "fiskeriene som fremkommer av § 2 andre ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Ansvarsområde; tildelingen skjer i disse fiskeriene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

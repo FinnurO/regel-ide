@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Kvalitetsnorm for ville bestander av atlantisk laks (Salmo salar)",
+  "eli": "https://lovdata.no/eli/forskrift/2013/09/20/1109/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/09/20/1109/nor/a4/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/09/20/1109/nor/a4/ledd-3",
+      "sitat": "skal publisere oppdaterte oversikter over kvaliteten for de enkelte bestandene",
+      "kategori": "oppgave",
+      "type": "oversiktsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "publisere oppdaterte oversikter over kvaliteten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

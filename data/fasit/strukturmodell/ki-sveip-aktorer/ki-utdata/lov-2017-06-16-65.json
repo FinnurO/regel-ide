@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Lov om eierseksjoner (eierseksjonsloven)",
+  "eli": "https://lovdata.no/eli/lov/2017/06/16/65/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/65/nor/§7/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kartverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/65/nor/§7/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Kartverket",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/65/nor/§7/ledd-4",
+      "sitat": "Kommunen kan gjøre unntak fra vilkåret i første ledd bokstav f",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vilkåret i første ledd bokstav f",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/65/nor/§7/ledd-4",
+      "sitat": "Kommunen kan ikke gjøre unntak uten skriftlig samtykke fra Kartverket.",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "unntak fra vilkåret i første ledd bokstav f",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kartverkets samtykke er en forutsetning for kommunens unntak; dette gir Kartverket samtykkekompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Forskrift om restriktive tiltak i lys av situasjonen i Russland",
+  "eli": "https://lovdata.no/eli/forskrift/2025/03/14/472/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for eksportkontroll og sanksjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/03/14/472/nor/§1/ledd-3",
+        "https://lovdata.no/eli/forskrift/2025/03/14/472/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/03/14/472/nor/§1/ledd-3",
+      "sitat": "Henvisningene til medlemsstatenes kompetente myndigheter skal forstås som «Direktoratet for eksportkontroll og sanksjoner»",
+      "kategori": "relasjon",
+      "type": "del_av",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Henvisninger til medlemsstatenes kompetente myndigheter skal forstås som direktoratet, noe som indikerer at direktoratet inngår i denne kategorien.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/03/14/472/nor/§3/ledd-1",
+      "sitat": "Direktoratet for eksportkontroll og sanksjoner kan gjøre unntak fra forskriften på grunnlag av vedlagte forordnings unntaksbestemmelser.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "unntak fra forskriften på grunnlag av vedlagte forordnings unntaksbestemmelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktoratet kan gjøre unntak fra forskriften, noe som er en beslutning om enkeltvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

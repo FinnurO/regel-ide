@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Skattedirektoratet etter selskapsskatteloven § 9-2 til å gi forskrift til selskapsskatteloven § 1-7 til § 1-9.",
+  "eli": "https://lovdata.no/eli/forskrift/1997/09/08/964/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/09/08/964/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/09/08/964/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/09/08/964/nor/ledd-1",
+      "sitat": "Finansdepartementet delegerer myndighet etter selskapsskatteloven § 9-2 til å gi forskrift til selskapsskatteloven §§ 1-7 til 1-9 til Skattedirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter selskapsskatteloven § 9-2",
+      "polaritet": "positiv",
+      "avgrensning": "selskapsskatteloven §§ 1-7 til 1-9",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Gjennomført delegering i vedtaket",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

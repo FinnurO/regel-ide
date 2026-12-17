@@ -1,0 +1,86 @@
+{
+  "rettskilde": "Forskrift til lov av 24. mars 2000 nr. 16 om foretakspensjon",
+  "eli": "https://lovdata.no/eli/forskrift/2000/12/01/1212/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2000/12/01/1212/nor/§3-4/ledd-3",
+        "https://lovdata.no/eli/forskrift/2000/12/01/1212/nor/§4-1/ledd-6",
+        "https://lovdata.no/eli/forskrift/2000/12/01/1212/nor/§6-1/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2000/12/01/1212/nor/§3-4/ledd-3",
+      "sitat": "Finanstilsynet i medhold av § 16 punkt 7 første ledd fjerde punktum i 1968-forskriften har gitt samtykke til annen bruk av fondet",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "annen bruk av fondet",
+      "polaritet": "positiv",
+      "avgrensning": "§ 16 punkt 7 første ledd fjerde punktum i 1968-forskriften",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2000/12/01/1212/nor/§4-1/ledd-6",
+      "sitat": "Finanstilsynet avgjør ved enkeltvedtak om en pensjonsordning etter annet ledd gir ytelser av minst tilsvarende verdi",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "en pensjonsordning etter annet ledd gir ytelser av minst tilsvarende verdi",
+      "polaritet": "positiv",
+      "avgrensning": "annet ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2000/12/01/1212/nor/§6-1/ledd-3",
+      "sitat": "Finanstilsynet kan gi nærmere regler og retningslinjer om utforming og presentasjon av de opplysninger og eksempler som skal gis etter første og annet ledd",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "de opplysninger og eksempler som skal gis etter første og annet ledd og foretakspensjonsloven § 4-7a femte og sjette ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "rettskilde": "Delegering av myndighet til Nordisk Emballasje Testing (NET) vedrørende testing, godkjenning og sertifisering av emballasje, inklusiv IBC-er og storemballasje for transport av farlig gods",
+  "eli": "https://lovdata.no/eli/forskrift/2008/06/26/983/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-3",
+        "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-4"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "NET",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-3",
+        "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "NHD",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-1",
+      "sitat": "har Sjøfartsdirektoratet fattet vedtak om delegering av myndighet til NET",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "testing, godkjenning og sertifisering av emballasje, inklusiv IBC-er og storemballasje for pakket farlig gods",
+      "polaritet": "positiv",
+      "avgrensning": "forskrift 21. mai 1987 nr. 406 § 5-3 og forskrift 29. juni 2006 nr. 786 § 7 annet ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Sjøfartsdirektoratet delegerer sin myndighet til NET, med hjemmel i skipssikkerhetsloven og NHDs delegering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-1",
+      "sitat": "jf. NHDs delegering til Sjøfartsdirektoratet datert 31. mai 2007",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "myndighet etter skipssikkerhetsloven § 41 tredje ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "NHD har delegert myndighet til Sjøfartsdirektoratet, som grunnlag for den videre delegeringen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-3",
+      "sitat": "avtale om Sjøfartsdirektoratets delegering til NET ble undertegnet",
+      "kategori": "konstituerende",
+      "type": "oppretter",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "avtale",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Avtalen som ligger til grunn for delegeringen ble undertegnet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-4",
+      "sitat": "Forlengelse av avtalen betinger at vilkårene som ligger til grunn for delegeringen kan dokumenteres",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "forlengelse av avtalen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Forlengelse er betinget av dokumentasjon av vilkår, men det er ikke klart hvem som har godkjenningskompetansen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/26/983/nor/ledd-4",
+      "sitat": "Sjøfartsdirektoratet gjennom egen revisjon finner NETs kvalitetssikringssystem operativt og formålstjenlig",
+      "kategori": "kompetanse",
+      "type": "revisjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "NETs kvalitetssikringssystem",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Sjøfartsdirektoratet har kompetanse til å revidere NETs kvalitetssikringssystem som vilkår for forlengelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

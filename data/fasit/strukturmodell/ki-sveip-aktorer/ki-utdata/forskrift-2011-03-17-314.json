@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Vedtak om fritak fra plikt til å beregne merverdiavgift",
+  "eli": "https://lovdata.no/eli/forskrift/2011/03/17/314/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-4",
+        "kap-1/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-1/ledd-4",
+      "sitat": "Skattedirektoratet er ved Finansdepartementets delegeringsvedtak 23. september 2009 nr. 1214 gitt kompetanse til å videreføre tidligere gitte avgiftsfritak",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "videreføre tidligere gitte avgiftsfritak",
+      "polaritet": "positiv",
+      "avgrensning": "merverdiavgiftsloven § 22-2 annet ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Skattedirektoratet er gitt kompetanse til å videreføre avgiftsfritak, delegeringskompetanse fra Finansdepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-1/ledd-5",
+      "sitat": "Skattedirektoratet finner med hjemmel i merverdiavgiftsloven § 19-3 første ledd, jf. § 22-2 annet ledd å kunne gi merverdiavgiftsfritak for varer anskaffet til beredskapslageret",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gi merverdiavgiftsfritak for varer anskaffet til beredskapslageret",
+      "polaritet": "positiv",
+      "avgrensning": "merverdiavgiftsloven § 19-3 første ledd, jf. § 22-2 annet ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Delegering av myndighet til Petroleumstilsynet og Arbeids- og administrasjonsdepartementet etter lov om arbeidervern og arbeidsmiljø m.v. § 74 nr. 1 første ledd siste punktum og brann- og eksplosjonsvernloven § 31 første ledd.",
+  "eli": "https://lovdata.no/eli/forskrift/2003/12/19/1593/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Petroleumstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/12/19/1593/nor/punkt-1",
+        "https://lovdata.no/eli/forskrift/2003/12/19/1593/nor/punkt-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/12/19/1593/nor/punkt-1",
+      "sitat": "Petroleumstilsynet gis myndighet til å føre tilsyn med at bestemmelsene gitt i eller i medhold av arbeidsmiljøloven blir overholdt for landanleggene på Kårstø, Kollsnes, Sture, Tjeldbergodden, Mongstad, Melkøya og Slagentangen",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bestemmelsene gitt i eller i medhold av arbeidsmiljøloven",
+      "polaritet": "positiv",
+      "avgrensning": "landanleggene på Kårstø, Kollsnes, Sture, Tjeldbergodden, Mongstad, Melkøya og Slagentangen",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2003/12/19/1593/nor/punkt-2",
+      "sitat": "Petroleumstilsynet er sentral tilsynsmyndighet i henhold til lov av 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) § 31 første ledd i forhold til petroleumsvirksomheten på anleggene Kårstø, Kollsnes, Sture, Tjeldbergodden, Mongstad, Melkøya og Slagentangen.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "petroleumsvirksomheten på anleggene Kårstø, Kollsnes, Sture, Tjeldbergodden, Mongstad, Melkøya og Slagentangen",
+      "polaritet": "positiv",
+      "avgrensning": "brann- og eksplosjonsvernloven § 31 første ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

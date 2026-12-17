@@ -1,0 +1,91 @@
+{
+  "rettskilde": "Lov om sivil beskyttelse og beredskap (sivilbeskyttelsesloven)",
+  "eli": "https://lovdata.no/eli/lov/2010/06/25/45/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2010/06/25/45/nor/§15a/ledd-2",
+        "https://lovdata.no/eli/lov/2010/06/25/45/nor/§15a/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "forsikringsselskaper",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2010/06/25/45/nor/§15a/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "andre offentlige organer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2010/06/25/45/nor/§15a/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2010/06/25/45/nor/§15a/ledd-2",
+      "sitat": "Etter pålegg fra Direktoratet for samfunnssikkerhet og beredskap plikter forsikringsselskaper og organer som administrerer offentlige forsikringsordninger uten hinder av taushetsplikt å gi Direktoratet for samfunnssikkerhet og beredskap personopplysninger og andre opplysninger om skader og skadeoppgjør",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "å gi personopplysninger og andre opplysninger om skader og skadeoppgjør som følge av uønskede hendelser",
+      "polaritet": "positiv",
+      "avgrensning": "uten hinder av taushetsplikt; opplysningsplikten gjelder bare opplysninger som er nødvendige for formålet angitt i første ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Direktoratet har myndighet til å pålegge forsikringsselskaper og organer som administrerer offentlige forsikringsordninger å gi opplysninger, men dette er ikke i leksikonet. Videre er 'til' satt til a2, men gjelder også a3.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2010/06/25/45/nor/§15a/ledd-3",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap kan tilgjengeliggjøre opplysninger innhentet etter andre ledd for andre offentlige organer uten hinder av lovbestemt taushetsplikt",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "tilgjengeliggjøre opplysninger innhentet etter andre ledd",
+      "polaritet": "positiv",
+      "avgrensning": "uten hinder av lovbestemt taushetsplikt; når dette er nødvendig for formålet angitt i første ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Uttrykket 'kan tilgjengeliggjøre' er ikke i leksikonet, men er en myndighet til å beslutte tilgjengeliggjøring av opplysninger.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

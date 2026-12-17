@@ -1,0 +1,144 @@
+{
+  "rettskilde": "Forskrift om klagerett for den som har sitt arbeid på skip",
+  "eli": "https://lovdata.no/eli/forskrift/2013/08/19/998/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§3/ledd-7",
+        "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§4/ledd-6",
+        "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§5/ledd-5"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "den Sjøfartsdirektoratet bemyndiger",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§3/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "utenriksstasjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§5/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Skipsføreren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§5/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§3/ledd-7",
+      "sitat": "den Sjøfartsdirektoratet bemyndiger",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Sjøfartsdirektoratet bemyndiger noen i forbindelse med inspeksjon, noe som er en gjennomført delegering.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§4/ledd-6",
+      "sitat": "Prosedyrene skal inneholde Sjøfartsdirektoratets kontaktinformasjon og navn på kontaktpersonen eller kontaktpersonene som er oppnevnt etter femte ledd.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kontaktpersoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Sjøfartsdirektoratet oppnevner kontaktpersoner etter femte ledd, men det er uklart hvem som oppnevner.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§5/ledd-5",
+      "sitat": "Når tilsyn etter denne bestemmelsen utføres utenfor Norge, skal utenriksstasjonen uten opphold sende melding til Sjøfartsdirektoratet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utenriksstasjonen skal sende melding til Sjøfartsdirektoratet ved tilsyn utenfor Norge. Dette er informasjonsplikt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2013/08/19/998/nor/§5/ledd-5",
+      "sitat": "Skipsføreren skal sende melding når ingen utenriksstasjon har vært involvert i saken.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a4",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Skipsføreren skal sende melding til Sjøfartsdirektoratet, som er mottaker, men dette er ikke eksplisitt nevnt i sitatet; det er underforstått at meldingen går til Sjøfartsdirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

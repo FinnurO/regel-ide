@@ -1,0 +1,112 @@
+{
+  "rettskilde": "Delegering av myndighet til Vegdirektoratet etter vegtrafikkloven § 13b",
+  "eli": "https://lovdata.no/eli/forskrift/2018/12/21/2245/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/12/21/2245/nor/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Vegdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/12/21/2245/nor/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "direktoratet",
+      "varianter": [
+        "Vegdirektoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/12/21/2245/nor/ledd-4",
+        "https://lovdata.no/eli/forskrift/2018/12/21/2245/nor/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/12/21/2245/nor/ledd-3",
+      "sitat": "Departementets myndighet til å gi forskrifter etter vegtrafikkloven § 13b delegeres med dette til Vegdirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å gi forskrifter etter vegtrafikkloven § 13b",
+      "polaritet": "positiv",
+      "avgrensning": "med virkning f.o.m. 1. januar 2019",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/12/21/2245/nor/ledd-4",
+      "sitat": "Vi ber om at Vegdirektoratet så snart som mulig vedtar forskrift",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "forskrift for å gjennomføre i norsk rett forordning (EF) nr. 443/2009 og forordning (EU) nr. 510/2011 med tilknyttede rettsakter",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet 'Vi ber om' er ikke en eksplisitt tildeling, men konteksten (delegert myndighet) gjør at Vegdirektoratet har kompetansen. 'Vi' refererer trolig til departementet, men navngis ikke.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2018/12/21/2245/nor/ledd-5",
+      "sitat": "ber vi videre om at direktoratet fortløpende reviderer forskriften",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a3",
+      "til": null,
+      "objekt": "fortløpende revidere forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "innenfor rammene av Generell delegering av oppgaver til Vegdirektoratet – EØS-avtalen vedlegg XX (Miljø) av 25. august 2017",
+      "betinget": true,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "'Ber om' indikerer en oppfordring, ikke en eksplisitt plikt. Delegeringen forutsetter eksisterende rammer utenfor teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "rettskilde": "Forskrift om bustøtte",
+  "eli": "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Husbanken",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§5/ledd-3",
+        "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§5/ledd-4",
+        "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§5/ledd-9",
+        "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§12/ledd-1",
+        "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§13/ledd-2"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "kommunane",
+      "varianter": [
+        "kommunar"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§12/ledd-1",
+        "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§13/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§5/ledd-3",
+      "sitat": "kan Husbanken stipulere tal",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "stipulere inntekt og formue",
+      "polaritet": "positiv",
+      "avgrensning": "hvis søker ikke gir opplysninger",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§5/ledd-4",
+      "sitat": "Husbanken kan sjå bort i frå opplysningar etter a-ordninga, dersom dei openbert ikkje er korrekte.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "se bort fra opplysninger fra a-ordningen",
+      "polaritet": "positiv",
+      "avgrensning": "åpenbart uriktige opplysninger",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§5/ledd-9",
+      "sitat": "kan Husbanken sjå bort frå desse etterbetalingane",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "etterbetalinger fra trygdeoppgjøret",
+      "polaritet": "positiv",
+      "avgrensning": "i klagesak",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§12/ledd-1",
+      "sitat": "hindrar ikkje Husbanken og kommunane i å gje ut opplysningar",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Unntak fra taushetsplikt — gir rett til å utlevere, ikke en plikt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§12/ledd-1",
+      "sitat": "hindrar ikkje Husbanken og kommunane i å gje ut opplysningar",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Unntak fra taushetsplikt for kommunene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2012/11/29/1283/nor/§13/ledd-2",
+      "sitat": "Utbetalinga skal skje direkte til kommunen dersom søkjaren og kommunen har inngått avtale om det",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "avtale mellom søker og kommune",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

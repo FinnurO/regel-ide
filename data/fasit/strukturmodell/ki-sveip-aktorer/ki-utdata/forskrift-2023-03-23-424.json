@@ -1,0 +1,62 @@
+{
+  "rettskilde": "Delegering av myndighet til Statens sivilrettsforvaltning etter forvaltningslovens § 13d",
+  "eli": "https://lovdata.no/eli/forskrift/2023/03/23/424/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens sivilrettsforvaltning (SRF)",
+      "varianter": [
+        "Sivilrettsforvaltningens"
+      ],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Departementets myndighet etter forvaltningsloven § 13d første ledd til å bestemme at opplysninger kan eller skal gis til bruk for forskning uten hinder av taushetsplikt etter § 13, delegeres i samsvar med forvaltningslovforskriften § 8 til Statens sivilrettsforvaltning (SRF)",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "forvaltningsloven § 13d første ledd",
+      "polaritet": "positiv",
+      "avgrensning": "for så vidt gjelder opplysninger i saker på Sivilrettsforvaltningens ansvarsområde",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "rettskilde": "Forskrift om behandling av forbrukerklager i Forbrukertilsynet og Forbrukerklageutvalget (forbrukerklageforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2020/12/21/3084/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 38,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forbrukertilsynet",
+      "varianter": [
+        "Forbrukertilsynets"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/21/3084/nor/§1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Forbrukerklageutvalget",
+      "varianter": [
+        "Forbrukerklageutvalgets"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/21/3084/nor/§2/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3084/nor/§1/ledd-2",
+      "sitat": "Forbrukertilsynet skal ikke mekle i klagesaker om",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "mekling",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet er negativt; teksten angir ikke hvilke saker, men viser til at det gjelder bestemte saker.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/21/3084/nor/§2/ledd-3",
+      "sitat": "Forbrukerklageutvalget skal ikke behandle klagesaker om kjøp av elektrisk energi og krav som klagerens motpart har erkjent.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "behandle klagesaker om kjøp av elektrisk energi og erkjente krav",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

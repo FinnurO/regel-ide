@@ -1,0 +1,114 @@
+{
+  "rettskilde": "Forskrift om tilskudd til utvikling av de sosiale tjenestene i NAV-kontoret, kap. 0621, post 63",
+  "eli": "https://lovdata.no/eli/forskrift/2020/12/15/2787/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 8,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/15/2787/nor/§10/ledd-3",
+        "https://lovdata.no/eli/forskrift/2020/12/15/2787/nor/§10/ledd-4/punkt-1",
+        "https://lovdata.no/eli/forskrift/2020/12/15/2787/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/15/2787/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/15/2787/nor/§10/ledd-3",
+      "sitat": "For mye utbetalt tilskudd skal uten unødig opphold returneres til Arbeids- og velferdsdirektoratet med referanse til kapittel, post og ordning.",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "returnere for mye utbetalt tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/15/2787/nor/§10/ledd-4/punkt-1",
+      "sitat": "Tilskuddet utbetales av Arbeids- og velferdsdirektoratet.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utbetale tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/15/2787/nor/§11/ledd-1",
+      "sitat": "Det skal rapporteres om lokal måloppnåelse i henhold til relevante kriterier for måloppnåelse til den respektive statsforvalteren med kopi til Arbeids- og velferdsdirektoratet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a2",
+      "objekt": "rapportere om lokal måloppnåelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikten er rapportering til statsforvalteren, med kopi til direktoratet; til er statsforvalteren.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/15/2787/nor/§11/ledd-1",
+      "sitat": "med kopi til Arbeids- og velferdsdirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": "rapportere om lokal måloppnåelse (kopi)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Kopi til direktoratet er en form for informasjonsplikt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

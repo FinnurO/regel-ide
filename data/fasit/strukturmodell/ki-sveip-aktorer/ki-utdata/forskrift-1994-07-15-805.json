@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Luftfartstilsynet til å håndheve forskrift om gjennomføring og håndheving av EØS-avtalen på luftfartens område § 1 nr. 1, nr. 3, nr. 4 forsåvidt gjelder internasjonal trafikk, nr. 5 og 7 -9.",
+  "eli": "https://lovdata.no/eli/forskrift/1994/07/15/805/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Samferdselsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1994/07/15/805/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1994/07/15/805/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1994/07/15/805/nor/ledd-1",
+      "sitat": "Samferdselsdepartementet delegerer myndighet til å håndheve forskrift av 15. juli 1994 nr. 691 om gjennomføring og håndheving av EØS-avtalen på luftfartens område § 1 nr. 1, nr. 3, nr. 4 forsåvidt gjelder internasjonal trafikk, nr. 5 og 7-9 til Luftfartstilsynet.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "håndheve forskrift av 15. juli 1994 nr. 691 om gjennomføring og håndheving av EØS-avtalen på luftfartens område § 1 nr. 1, nr. 3, nr. 4 forsåvidt gjelder internasjonal trafikk, nr. 5 og 7-9",
+      "polaritet": "positiv",
+      "avgrensning": "§ 1 nr. 1, nr. 3, nr. 4 forsåvidt gjelder internasjonal trafikk, nr. 5 og 7-9",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegeringen er gjennomført, og teksten beskriver konkret hva som delegeres.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

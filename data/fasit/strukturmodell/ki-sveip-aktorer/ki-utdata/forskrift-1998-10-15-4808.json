@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Delegering av myndighet til Oljedirektoratet til å innhente data for bruk i forbindelse med nasjonalbudsjettet",
+  "eli": "https://lovdata.no/eli/forskrift/1998/10/15/4808/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Oljedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/10/15/4808/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1998/10/15/4808/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1998/10/15/4808/nor/ledd-1",
+      "sitat": "ble i telefaks 15. oktober 1998 opprettholdt",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "innhente data fra operatørselskapene for bruk i forbindelse med nasjonalbudsjettet",
+      "polaritet": "positiv",
+      "avgrensning": "myndighet som ved lov 29. november 1996 nr. 72 om petroleumsvirksomhet § 10-4 første ledd er lagt til departementet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier at delegeringen ble opprettholdt i telefaksen, noe som innebærer en gjennomført delegering fra departementet til Oljedirektoratet. Utsagnet er kompetanse, ikke relasjon, fordi det gjelder myndigheten til å innhente data.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

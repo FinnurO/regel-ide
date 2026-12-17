@@ -1,0 +1,82 @@
+{
+  "rettskilde": "Forskrift om våpen, skytevåpen, våpendelar og ammunisjon (våpenforskrifta)",
+  "eli": "https://lovdata.no/eli/forskrift/2021/05/07/1452/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Tolletaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/05/07/1452/nor/§10-4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/05/07/1452/nor/§10-8/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/05/07/1452/nor/§10-17/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/05/07/1452/nor/§10-4/ledd-1",
+      "sitat": "Tolletaten kan berre levere ut skytevåpen, våpendelar og ammunisjon som krev løyve etter § 10-3 til personar som har løyve",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utlevering av skytevåpen, våpendelar og ammunisjon",
+      "polaritet": "positiv",
+      "avgrensning": "til personar med løyve etter § 10-3",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utleveringsbegrensning, myndighet til å utlevere kun til løyvehavere.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/05/07/1452/nor/§10-8/ledd-1",
+      "sitat": "Tolletaten kan berre levere ut skytevåpen, våpendelar og ammunisjon til personar som har løyve etter § 10-7",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utlevering av skytevåpen, våpendelar og ammunisjon",
+      "polaritet": "positiv",
+      "avgrensning": "til personar med løyve etter § 10-7",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utleveringsbegrensning, myndighet til å utlevere kun til løyvehavere.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/05/07/1452/nor/§10-17/ledd-3",
+      "sitat": "skal Tolletaten føre kontroll med dei skytevåpen eller våpendelar som gjeninnførast.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gjeninnførte skytevåpen og våpendelar",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kontroll ved gjeninnførsel.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

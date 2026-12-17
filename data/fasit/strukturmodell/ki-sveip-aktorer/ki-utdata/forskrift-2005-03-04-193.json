@@ -1,0 +1,81 @@
+{
+  "rettskilde": "Forskrift om strukturkvoteordning mv. for havfiskeflåten",
+  "eli": "https://lovdata.no/eli/forskrift/2005/03/04/193/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/03/04/193/nor/§3/ledd-2",
+        "https://lovdata.no/eli/forskrift/2005/03/04/193/nor/§15/ledd-1",
+        "https://lovdata.no/eli/forskrift/2005/03/04/193/nor/§15/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/03/04/193/nor/§3/ledd-2",
+      "sitat": "Fiskeridirektoratet fastsetter kvotefaktoren",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kvotefaktoren for det enkelte fartøy",
+      "polaritet": "positiv",
+      "avgrensning": "i samsvar med reguleringene for det enkelte fiskeslag",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/03/04/193/nor/§15/ledd-1",
+      "sitat": "Fiskeridirektoratet kan gi tillatelse",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til å fiske inntil 20 % av kvoten med et annet fartøy",
+      "polaritet": "positiv",
+      "avgrensning": "kvote av fiskeslag nevnt i § 3, fartøy tilhører samme fartøygruppe",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2005/03/04/193/nor/§15/ledd-3",
+      "sitat": "Fiskeridirektoratet kan suspendere ordningen som nevnt i første ledd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "ordningen i § 4 første ledd",
+      "polaritet": "positiv",
+      "avgrensning": "dersom hensynet til gjennomføring av fisket tilsier det",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Suspensjon er en form for tilbakekall av tillatelsen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

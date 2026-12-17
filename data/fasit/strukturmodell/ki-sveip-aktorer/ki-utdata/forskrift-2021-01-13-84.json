@@ -1,0 +1,111 @@
+{
+  "rettskilde": "Forskrift om tilskudd til brukerstyrte organisasjoner som arbeider mot fattigdom",
+  "eli": "https://lovdata.no/eli/forskrift/2021/01/13/84/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 13,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/01/13/84/nor/§5/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/01/13/84/nor/§6-2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2021/01/13/84/nor/§6-4/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeids- og sosialdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/01/13/84/nor/§6-4/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/01/13/84/nor/§5/ledd-1",
+      "sitat": "Arbeids- og velferdsdirektoratet står fritt til å utøve skjønn innenfor rammen av regelverket, herunder foreta en prioritering og utvelgelse blant søknadene, samt å fastsette størrelse på tilskuddet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "prioritering, utvelgelse og fastsettelse av størrelse på tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktoratet har skjønnsmyndighet til å prioritere søknader og fastsette tilskuddsstørrelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2021/01/13/84/nor/§6-2/ledd-1",
+      "sitat": "Søknadene behandles av Arbeids- og velferdsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknader",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2021/01/13/84/nor/§6-2/ledd-1",
+      "sitat": "Direktoratet fatter vedtak om tilskudd, eventuelt avslag.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tilskudd eller avslag",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2021/01/13/84/nor/§6-4/ledd-2",
+      "sitat": "Dersom klagen ikke blir tatt til følge, blir den oversendt Arbeids- og sosialdepartementet for endelig avgjørelse.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "klager som ikke tas til følge",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Departementet er klageinstans når direktoratet ikke tar klagen til følge.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

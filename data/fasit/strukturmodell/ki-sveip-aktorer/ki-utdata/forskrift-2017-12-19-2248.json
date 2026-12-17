@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av myndighet til Finanstilsynet etter lov om EØS-finanstilsyn § 6",
+  "eli": "https://lovdata.no/eli/forskrift/2017/12/19/2248/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/12/19/2248/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/12/19/2248/nor/ledd-2",
+      "sitat": "delegeres myndighet til Finanstilsynet til å treffe vedtak, fastsette, oppheve eller endre forskrift med hjemmel i lov 17. juni 2016 nr. 30 om EØS-finanstilsyn § 6",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": null,
+      "til": "a1",
+      "objekt": "myndighet til å treffe vedtak, fastsette, oppheve eller endre forskrift med hjemmel i lov 17. juni 2016 nr. 30 om EØS-finanstilsyn § 6",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Delegeringen refererer til et delegeringsbrev som ikke er i korpuset; aktøren som delegerer er ikke angitt i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

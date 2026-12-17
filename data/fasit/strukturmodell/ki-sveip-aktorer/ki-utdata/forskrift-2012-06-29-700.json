@@ -1,0 +1,141 @@
+{
+  "rettskilde": "Delegering av myndighet til Landbruksdirektoratet og statsforvalterne til å begjære påtale på statens vegne etter straffeloven § 79 fjerde ledd",
+  "eli": "https://lovdata.no/eli/forskrift/2012/06/29/700/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruks- og matdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1",
+        "kap-II/ledd-2"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "landbruksforvaltningen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Landbruks- og matdepartementets myndighet etter straffeloven § 79 fjerde ledd til å begjære påtale på statens vegne delegeres med dette til Landbruksdirektoratet og statsforvalterne",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter straffeloven § 79 fjerde ledd til å begjære påtale på statens vegne",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering av myndighet; en gjennomført delegering i vedtaket er relasjon har_delegert_til, men her er det delegeringskompetanse utøvd i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/ledd-1",
+      "sitat": "for så vidt gjelder forhold som ligger under de ordninger som landbruksforvaltningen forvalter på vegne av departementet",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "de ordninger som landbruksforvaltningen forvalter på vegne av departementet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Beskriver landbruksforvaltningens forvaltningsoppgave for departementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Landbruksdirektoratet og statsforvalterne gis også fullmakt til å utøve de beføyelser som tilligger fornærmede etter straffeprosesslovens kapittel 29 (borgerlige rettskrav).",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "de beføyelser som tilligger fornærmede etter straffeprosesslovens kapittel 29 (borgerlige rettskrav)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Fullmakt til å utøve beføyelser – vedtakskompetanse som gjelder borgerlige rettskrav.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-II/ledd-2",
+      "sitat": "Fra samme tid oppheves delegering 15. oktober 1999 nr. 1088 av myndighet til Statens landbruksforvaltning til å begjære påtale på statens vegne etter straffeloven § 79 fjerde ledd.",
+      "kategori": "relasjon",
+      "type": "etterfolger",
+      "fra": "a2",
+      "til": null,
+      "objekt": "delegering 15. oktober 1999 nr. 1088 av myndighet til Statens landbruksforvaltning",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Opphever tidligere delegering – relasjon etterfolger med negativ polaritet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

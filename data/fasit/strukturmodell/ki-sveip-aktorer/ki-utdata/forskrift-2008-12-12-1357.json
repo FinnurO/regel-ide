@@ -1,0 +1,142 @@
+{
+  "rettskilde": "Forskrift til lov 29. november 1996 nr. 72 om petroleumsvirksomhet kapittel 8 om erstatning til fiskere",
+  "eli": "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "nemnd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "klagenemnd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor/§2/ledd-1",
+      "sitat": "Krav som følge av beslagleggelse av fiskefelt etter loven § 8-2 behandles av en nemnd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Krav som følge av beslagleggelse av fiskefelt etter loven § 8-2",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Behandling av krav er en form for vedtakskompetanse, selv om typen ikke er enkeltvedtak i klassisk forstand.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor/§2/ledd-1",
+      "sitat": "en nemnd bestående av en representant fra Fiskeridirektoratet, en representant fra Sokkeldirektoratet og et medlem som fyller kvalifikasjonene til dommer",
+      "kategori": "organsammensetning",
+      "type": "settes_med",
+      "fra": "a1",
+      "til": null,
+      "objekt": "en representant fra Fiskeridirektoratet, en representant fra Sokkeldirektoratet og et medlem som fyller kvalifikasjonene til dommer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Sammensetning av nemnda i den enkelte sak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor/§3/ledd-1",
+      "sitat": "Vedtak fattet av nemnd som nevnt i § 2 kan påklages innen 2 måneder til en klagenemnd",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "Vedtak fattet av nemnd som nevnt i § 2",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor/§3/ledd-1",
+      "sitat": "en klagenemnd bestående av en representant for henholdsvis Fiskeridirektoratet, Sokkeldirektoratet, fiskeriorganisasjonene og selskaper med tillatelse etter loven § 3-3 samt et medlem som fyller kravene til dommer",
+      "kategori": "organsammensetning",
+      "type": "settes_med",
+      "fra": "a2",
+      "til": null,
+      "objekt": "en representant for henholdsvis Fiskeridirektoratet, Sokkeldirektoratet, fiskeriorganisasjonene og selskaper med tillatelse etter loven § 3-3 samt et medlem som fyller kravene til dommer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Sammensetning av klagenemnda.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2008/12/12/1357/nor/§7/ledd-1",
+      "sitat": "Sekretariatet for nemndene tilligger Fiskeridirektoratet",
+      "kategori": "oppgave",
+      "type": "sekretariatsfunksjon",
+      "fra": "a3",
+      "til": null,
+      "objekt": "Sekretariatet for nemndene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

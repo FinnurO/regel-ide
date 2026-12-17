@@ -1,0 +1,132 @@
+{
+  "rettskilde": "Forskrift om arbeidsmaskiner på jernbanenettet og infrastruktur for sporvei, tunnelbane og forstadsbane (arbeidsmaskinforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2022/05/25/924/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens jernbanetilsyn",
+      "varianter": [
+        "Statens jernbanetilsyns"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§3-1/ledd-4",
+        "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§4-1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§4-1/ledd-3",
+        "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§4-3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§4-3/ledd-2"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "virksomheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§3-1/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§3-1/ledd-4",
+      "sitat": "Statens jernbanetilsyn kan kreve at virksomheten benytter uavhengig organ til verifisering",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "benytte uavhengig organ til verifisering av om nødvendig sikkerhet er ivaretatt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§4-1/ledd-1",
+      "sitat": "Før kjøretøy tas i bruk skal Statens jernbanetilsyn gi tillatelse",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tillatelse til å ta i bruk kjøretøy",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§4-1/ledd-3",
+      "sitat": "Statens jernbanetilsyn skal fatte sin beslutning",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "beslutning om tillatelse",
+      "polaritet": "positiv",
+      "avgrensning": "Slik ny tillatelse skal kreves når det allmenne sikkerhetsnivået kan påvirkes negativt av det planlagte arbeidet",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§4-3/ledd-1",
+      "sitat": "referanse til Statens jernbanetilsyns vedtak om tillatelse for identisk individ",
+      "kategori": "relasjon",
+      "type": "annet:viser_til_vedtak",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak om tillatelse for identisk individ",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2022/05/25/924/nor/§4-3/ledd-2",
+      "sitat": "kan Statens jernbanetilsyn kreve at det søkes på vanlig måte",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at det søkes på vanlig måte når forutsetningene for den opprinnelige tillatelsen er endret",
+      "polaritet": "positiv",
+      "avgrensning": "Hvis forutsetningene for å gi den opprinnelige tillatelsen har blitt endret",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

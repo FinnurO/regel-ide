@@ -1,0 +1,173 @@
+{
+  "rettskilde": "Lov om anke til Trygderetten (trygderettsloven)",
+  "eli": "https://lovdata.no/eli/lov/1966/12/16/9/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Trygderetten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1966/12/16/9/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "den institusjon som har fattet vedtaket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1966/12/16/9/nor/§11/ledd-1",
+        "https://lovdata.no/eli/lov/1966/12/16/9/nor/§26/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1966/12/16/9/nor/§11/ledd-1",
+        "https://lovdata.no/eli/lov/1966/12/16/9/nor/§26/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "den enheten som Arbeids- og velferdsdirektoratet bestemmer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1966/12/16/9/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "forskrift_utenfor",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "offentlig myndighet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1966/12/16/9/nor/§26/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "det organ som var ankemotpart ved sakens behandling for Trygderetten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1966/12/16/9/nor/§26/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1966/12/16/9/nor/§11/ledd-1",
+      "sitat": "Anke til Trygderetten skal settes fram for den institusjon som har fattet vedtaket",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1966/12/16/9/nor/§11/ledd-1",
+      "sitat": "Anke over vedtak etter lovgivning som hører under Arbeids- og velferdsdirektoratet skal settes fram for den enheten som Arbeids- og velferdsdirektoratet bestemmer",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "den enheten som anker over vedtak etter lovgivning som hører under direktoratet skal settes fram for",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Direktoratet bestemmer enheten for framsetting av anke – en organisatorisk beslutning, ikke en overprøving.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1966/12/16/9/nor/§26/ledd-4",
+      "sitat": "Når søksmålet reises mot offentlig myndighet, skal det reises mot det organ som var ankemotpart ved sakens behandling for Trygderetten",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a5",
+      "til": "a6",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Søksmål skal rettes mot riktig organ – en prosessuell plikt for parten, ikke en strukturell aktør-relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1966/12/16/9/nor/§26/ledd-4",
+      "sitat": "Direktoratet skal også anses som part etter bestemmelsen i første ledd",
+      "kategori": "relasjon",
+      "type": "representerer",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktoratet anses som part i saken der ankemotpart er den institusjonen som fattet vedtaket.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

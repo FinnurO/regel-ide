@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av politimyndighet etter politiloven § 20 annet ledd",
+  "eli": "https://lovdata.no/eli/forskrift/2024/06/03/936/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/03/936/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Politidirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/03/936/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/03/936/nor/ledd-1",
+      "sitat": "delegeres myndighet etter politiloven § 20 annet ledd til å gi nærmere bestemmelser om tildeling av politimyndighet til studenter ved Politihøgskolen fra Justis- og beredskapsdepartementet til Politidirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter politiloven § 20 annet ledd til å gi nærmere bestemmelser om tildeling av politimyndighet til studenter ved Politihøgskolen",
+      "polaritet": "positiv",
+      "avgrensning": "myndigheten er avgrenset til tildeling av politimyndighet til studenter ved Politihøgskolen",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegeringen er en gjennomført delegering i et delegeringsvedtak, derfor relasjon.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Lov om inkassovirksomhet og annen inndriving av forfalte pengekrav (inkassoloven)",
+  "eli": "https://lovdata.no/eli/lov/1988/05/13/26/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 9,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "en eller flere nemnder",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1988/05/13/26/nor/§28/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Økokrim",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1988/05/13/26/nor/§28/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1988/05/13/26/nor/§28/ledd-3",
+      "sitat": "Første ledd er ikke til hinder for å gi opplysninger til Økokrim om forhold som gir mistanke om at det foreligger hvitvasking eller terrorfinansiering.",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "opplysninger om forhold som gir mistanke om hvitvasking eller terrorfinansiering",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Dette er en unntaksbestemmelse som tillater oversendelse; kompetanse-type er ikke spesifisert.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

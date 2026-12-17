@@ -1,0 +1,113 @@
+{
+  "rettskilde": "Forskrift om Akvakulturregisteret (A-registerforskriften).",
+  "eli": "https://lovdata.no/eli/forskrift/2005/12/28/1706/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/28/1706/nor/§5/ledd-2",
+        "https://lovdata.no/eli/forskrift/2005/12/28/1706/nor/§14/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Fiskeridirektoratet",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Brønnøysundregistrene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2005/12/28/1706/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2005/12/28/1706/nor/§11/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Brønnøysundregistrene",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/28/1706/nor/§5/ledd-2",
+      "sitat": "retningslinjer fastsatt av Fiskeridirektoratet",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "retningslinjer for registrering og kontroll av innførte opplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Retningslinjer fastsatt av Fiskeridirektoratet anses som normgivning, men da det ikke eksplisitt kalles forskrift, er dette en tolkning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/28/1706/nor/§6/ledd-1",
+      "sitat": "skal tinglyse dokumenter som omhandler rettsforhold til eller i akvakulturtillatelsen etter § 4 bokstav b, c og d.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "tinglyse dokumenter som omhandler rettsforhold til eller i akvakulturtillatelsen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Tinglysing er en myndighetsutøvelse, men er det enkeltvedtak? Muligens tilsyn. Bruker vedtakskompetanse med lav sikkerhet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/28/1706/nor/§11/ledd-1",
+      "sitat": "godkjent blankett fastsatt av Brønnøysundregistrene",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "godkjent blankett for dokumenttyper som skal registreres og tinglyses",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/28/1706/nor/§14/ledd-4",
+      "sitat": "kan overføres etter særskilt godkjenning fra Fiskeridirektoratet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "overføring av akvakulturtillatelser N-TF-11 og N-TF-12",
+      "polaritet": "positiv",
+      "avgrensning": "særskilt godkjenning",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

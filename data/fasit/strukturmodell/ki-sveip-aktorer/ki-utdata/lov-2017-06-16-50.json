@@ -1,0 +1,503 @@
+{
+  "rettskilde": "Lov om Likestillings- og diskrimineringsombudet og Diskrimineringsnemnda (diskrimineringsombudsloven)",
+  "eli": "https://lovdata.no/eli/lov/2017/06/16/50/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Diskrimineringsnemnda (nemnda)",
+      "varianter": [
+        "nemnda",
+        "Diskrimineringsnemnda"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5",
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§7/ledd-2",
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§15/ledd-4"
+      ],
+      "antall_forekomster": 10,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Stortinget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Sivilombudet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "andre organer for Stortinget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "domstolene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Domstoladministrasjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Innstillingsrådet for dommere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "Tilsynsutvalget for dommere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a10",
+      "tekstform": "Kongen i statsråd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a11",
+      "tekstform": "Likestillings- og diskrimineringsombudet (ombudet)",
+      "varianter": [
+        "ombudet",
+        "Likestillings- og diskrimineringsombudet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a12",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§13/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a13",
+      "tekstform": "Arbeidsretten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§15/ledd-1",
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§15/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a14",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2017/06/16/50/nor/§23/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5",
+      "sitat": "Nemndas håndheving, jf. § 7, omfatter ikke virksomheten til Stortinget, Riksrevisjonen, Sivilombudet og andre organer for Stortinget.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "virksomheten til Stortinget",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Nemndas håndheving omfatter ikke virksomheten til Stortinget m.fl.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5",
+      "sitat": "Nemndas håndheving, jf. § 7, omfatter ikke virksomheten til Stortinget, Riksrevisjonen, Sivilombudet og andre organer for Stortinget.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "virksomheten til Riksrevisjonen",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5",
+      "sitat": "Nemndas håndheving, jf. § 7, omfatter ikke virksomheten til Stortinget, Riksrevisjonen, Sivilombudet og andre organer for Stortinget.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "virksomheten til Sivilombudet",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5",
+      "sitat": "Nemndas håndheving, jf. § 7, omfatter ikke virksomheten til Stortinget, Riksrevisjonen, Sivilombudet og andre organer for Stortinget.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a5",
+      "objekt": "virksomheten til andre organer for Stortinget",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5",
+      "sitat": "Den omfatter heller ikke virksomheten til domstolene, Domstoladministrasjonen, Innstillingsrådet for dommere og Tilsynsutvalget for dommere.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a6",
+      "objekt": "virksomheten til domstolene",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5",
+      "sitat": "Den omfatter heller ikke virksomheten til domstolene, Domstoladministrasjonen, Innstillingsrådet for dommere og Tilsynsutvalget for dommere.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a7",
+      "objekt": "virksomheten til Domstoladministrasjonen",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5",
+      "sitat": "Den omfatter heller ikke virksomheten til domstolene, Domstoladministrasjonen, Innstillingsrådet for dommere og Tilsynsutvalget for dommere.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a8",
+      "objekt": "virksomheten til Innstillingsrådet for dommere",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§1/ledd-5",
+      "sitat": "Den omfatter heller ikke virksomheten til domstolene, Domstoladministrasjonen, Innstillingsrådet for dommere og Tilsynsutvalget for dommere.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a9",
+      "objekt": "virksomheten til Tilsynsutvalget for dommere",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u9",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§4/ledd-1",
+      "sitat": "Likestillings- og diskrimineringsombudet utnevnes på åremål av Kongen i statsråd for en periode på seks år uten adgang til gjenoppnevning.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a10",
+      "til": "a11",
+      "objekt": "Likestillings- og diskrimineringsombudet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kongen i statsråd utnevner ombudet på åremål.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utnevning"
+    },
+    {
+      "id": "u10",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§7/ledd-2",
+      "sitat": "Diskrimineringsnemnda skal ikke håndheve likestillings- og diskrimineringslovens forbud mot diskriminering, trakassering og seksuell trakassering i familieliv og andre rent personlige forhold.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forbudene i familieliv og andre rent personlige forhold",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Nemnda skal ikke håndheve forbudene i disse forholdene – avgrensning av tilsynskompetansen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u11",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§13/ledd-3",
+      "sitat": "Tvangsmulkten tilfaller staten, og den kreves inn av Innkrevingsmyndigheten.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a12",
+      "til": null,
+      "objekt": "innkreving av tvangsmulkt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Innkrevingsmyndigheten har innkrevingsansvar for tvangsmulkt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u12",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§15/ledd-1",
+      "sitat": "kan hver av partene i tariffavtalen få dette spørsmålet avgjort av Arbeidsretten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a13",
+      "til": null,
+      "objekt": "spørsmål om tariffavtales eksistens, gyldighet eller forståelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Arbeidsretten kan avgjøre slike spørsmål når partene bringer det inn.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u13",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§15/ledd-2",
+      "sitat": "Partene i tariffavtalen kan i slike tilfeller bringe spørsmålet om avtalens forhold til en bestemmelse nevnt i § 1 annet eller fjerde ledd inn for Arbeidsretten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a13",
+      "til": null,
+      "objekt": "spørsmålet om avtalens forhold til bestemmelsen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Arbeidsretten kan avgjøre spørsmålet når partene bringer det inn.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u14",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§15/ledd-4",
+      "sitat": "Nemnda kan ikke treffe avgjørelser som hører under Arbeidsretten etter lov 27. januar 2012 nr. 9 om arbeidstvister og lov 18. juli 1958 nr. 2 om offentlige tjenestetvister.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "avgjørelser som hører under Arbeidsretten etter de to angitte lover",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u15",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§23/ledd-1",
+      "sitat": "Loven trer i kraft fra den tid Kongen bestemmer.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a14",
+      "til": null,
+      "objekt": "ikrafttredelsestidspunkt",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Kongen bestemmer ikrafttredelsen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u16",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/50/nor/§23/ledd-1",
+      "sitat": "Fra samme tid oppheves lov 10. juni 2005 nr. 40 om Likestillings- og diskrimineringsombudet og Likestillings- og diskrimineringsnemnda.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": "a14",
+      "til": null,
+      "objekt": "lov 10. juni 2005 nr. 40",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Den gamle loven oppheves ved ikrafttredelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

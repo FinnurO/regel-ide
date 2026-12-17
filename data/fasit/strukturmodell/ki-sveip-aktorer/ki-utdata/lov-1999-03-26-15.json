@@ -1,0 +1,78 @@
+{
+  "rettskilde": "Lov om retten til å delta i fiske og fangst (deltakerloven)",
+  "eli": "https://lovdata.no/eli/lov/1999/03/26/15/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1999/03/26/15/nor/§3/ledd-2",
+        "https://lovdata.no/eli/lov/1999/03/26/15/nor/§30a/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1999/03/26/15/nor/§3/ledd-2",
+      "sitat": "Vitenskapelige undersøkelser eller praktiske fiskeforsøk som gjennomføres etter tillatelse av Fiskeridirektoratet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vitenskapelige undersøkelser eller praktiske fiskeforsøk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Fiskeridirektoratet gir tillatelse til vitenskapelige undersøkelser eller praktiske fiskeforsøk.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1999/03/26/15/nor/§30a/ledd-1",
+      "sitat": "Fiskeridirektoratet skal, uten hinder av taushetsplikt, ha tilgang til opplysninger i Folkeregisteret som er nødvendige for utførelsen av oppgaver etter denne loven",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "opplysninger i Folkeregisteret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": "Tilgang til opplysninger er en rettighet, men ikke klart en myndighet som binder andre; kan være en forvaltningsoppgave.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1999/03/26/15/nor/§30a/ledd-1",
+      "sitat": "Direktoratet skal også ha tilgang til opplysninger i Folkeregisteret til utredning og produksjon av statistikk",
+      "kategori": "kompetanse",
+      "type": "ukjent",
+      "fra": "a1",
+      "til": null,
+      "objekt": "opplysninger i Folkeregisteret til utredning og produksjon av statistikk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "lav",
+      "kommentar": "Samme type tilgang for utredning og statistikk.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

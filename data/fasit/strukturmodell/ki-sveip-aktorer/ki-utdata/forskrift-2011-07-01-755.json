@@ -1,0 +1,146 @@
+{
+  "rettskilde": "Forskrift om regulering av fiske for å beskytte sårbare marine økosystemer",
+  "eli": "https://lovdata.no/eli/forskrift/2011/07/01/755/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§4/ledd-5",
+        "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "fartøy",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§4/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "fartøyeier",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§4/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§4/ledd-1",
+      "sitat": "Fartøy må ha en spesialtillatelse fra Fiskeridirektoratet for å fiske i nye fiskeområder.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "spesialtillatelse for fiske i nye fiskeområder",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§4/ledd-5",
+      "sitat": "Fiskeridirektoratet kan stille krav om at fartøyet ved fiske i nye fiskeområder skal ha observatør om bord.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "krav om observatør om bord ved fiske i nye fiskeområder",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§4/ledd-5",
+      "sitat": "Kostnadene ved å ha observatør om bord, herunder utgifter til lønn, inklusive renter ved forsinket betaling, transport til og fra fartøy, kost og losji til havs skal dekkes av fartøyeier.",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a3",
+      "til": null,
+      "objekt": "kostnader ved å ha observatør om bord, herunder utgifter til lønn, inklusive renter ved forsinket betaling, transport til og fra fartøy, kost og losji til havs",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§6/ledd-1",
+      "sitat": "Fiskeridirektoratet kan endre denne forskriften og fastsette nærmere bestemmelser for å beskytte sårbare marine økosystemer eller for å oppnå en rasjonell og hensiktsmessig utøvelse eller gjennomføring av fisket.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "endre denne forskriften og fastsette nærmere bestemmelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Kan endre forskriften og fastsette nærmere bestemmelser. Normform ikke spesifisert for de nærmere bestemmelsene, men endre forskriften er klart normgivning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2011/07/01/755/nor/§6/ledd-1",
+      "sitat": "Fiskeridirektoratet kan endre denne forskriften og fastsette nærmere bestemmelser for å beskytte sårbare marine økosystemer eller for å oppnå en rasjonell og hensiktsmessig utøvelse eller gjennomføring av fisket.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsette nærmere bestemmelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Kan være normgivningskompetanse, men usikkert om det er enkeltvedtak. Gitt konteksten, annoteres som vedtakskompetanse med middels sikkerhet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

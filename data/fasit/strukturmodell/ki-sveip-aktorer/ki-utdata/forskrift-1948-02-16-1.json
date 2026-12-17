@@ -1,0 +1,90 @@
+{
+  "rettskilde": "Instruks om regnskap som avlegges av regnskapsførere ved statsforvalterne, dommerembetene, tinghusene og politiet",
+  "eli": "https://lovdata.no/eli/forskrift/1948/02/16/1/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "regnskapsførere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1948/02/16/1/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1948/02/16/1/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1948/02/16/1/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1948/02/16/1/nor/ledd-1",
+      "sitat": "Regnskaper med bilag, antegnelser, besvarelser og desisjoner til regnskaper som avlegges av regnskapsførere ved statsforvalterne, dommerembetene, påtalemyndigheten, politiet og ved tinghusene, skal sendes direkte til eller fra Riksrevisjonen uten å sendes gjennom departementet.",
+      "kategori": "relasjon",
+      "type": "rapporterer_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "regnskaper",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Regnskapsførere sender regnskaper direkte til Riksrevisjonen, utenom departementet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1948/02/16/1/nor/ledd-2",
+      "sitat": "Hvor departementet har gitt sitt skriftlige samtykke",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "utgifter som regnskapsførere pådrar staten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Departementet har samtykkekompetanse til at det pådras staten utgifter",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

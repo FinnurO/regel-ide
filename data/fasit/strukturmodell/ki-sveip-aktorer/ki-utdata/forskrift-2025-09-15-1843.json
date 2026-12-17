@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om høyere yrkesfaglig utdanning ved Fagskolen Tirna",
+  "eli": "https://lovdata.no/eli/forskrift/2025/09/15/1843/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Styret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/09/15/1843/nor/§11-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/09/15/1843/nor/§11-1/ledd-1",
+      "sitat": "Styret har rett til å gjøre mindre endringer i denne forskriften",
+      "kategori": "kompetanse",
+      "type": "omgjoringskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "mindre endringer i denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Styrets rett til å endre forskriften er en omgjørings-/endringskompetanse, ikke normgivningskompetanse i ordets vanlige betydning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

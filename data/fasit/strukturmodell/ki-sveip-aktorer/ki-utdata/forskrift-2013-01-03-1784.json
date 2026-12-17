@@ -1,0 +1,92 @@
+{
+  "rettskilde": "Vedtak etter merverdiavgiftsloven § 19-3 om unntak fra plikten til å beregne merverdiavgift på inngangsbilletter til Hallingmarken",
+  "eli": "https://lovdata.no/eli/forskrift/2013/01/03/1784/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/01/03/1784/nor/ledd-5",
+        "https://lovdata.no/eli/forskrift/2013/01/03/1784/nor/ledd-8"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "HM",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/01/03/1784/nor/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:arrangor",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/01/03/1784/nor/ledd-8"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/01/03/1784/nor/ledd-5",
+      "sitat": "HM ble ved Skattedirektoratets avgjørelse 21. januar 2003 innvilget unntak for merverdiavgift",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "unntak for merverdiavgift på omsetning av inngangsbilletter",
+      "polaritet": "positiv",
+      "avgrensning": "etter merverdiavgiftsloven 1969 § 70",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2013/01/03/1784/nor/ledd-8",
+      "sitat": "Skattedirektoratets brev 14. november 2011 til Finansdepartementet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "Skattedirektoratets konklusjon om vilkårene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Brev kan antyde en rapporterings- eller informasjonsplikt, men dette er usikkert.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

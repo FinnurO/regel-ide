@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Forskrift om utforming av små flyplasser (BSL E 3-3).",
+  "eli": "https://lovdata.no/eli/forskrift/2002/12/03/1382/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/12/03/1382/nor/§8/ledd-1/punkt-3",
+        "https://lovdata.no/eli/forskrift/2002/12/03/1382/nor/§13/ledd-7/punkt-1/punkt-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2002/12/03/1382/nor/§8/ledd-1/punkt-3",
+      "sitat": "Kompenserende tiltak fastsettes av Luftfartstilsynet i forbindelse med godkjenningen av flyplassen",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kompenserende tiltak",
+      "polaritet": "positiv",
+      "avgrensning": "i forbindelse med godkjenningen av flyplassen",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2002/12/03/1382/nor/§13/ledd-7/punkt-1/punkt-1",
+      "sitat": "Hvorvidt flyplassen har Luftfartstilsynets godkjenning.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "flyplassen",
+      "polaritet": "positiv",
+      "avgrensning": "godkjenning av flyplassen",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet bekrefter Luftfartstilsynets godkjenningsmyndighet for flyplasser.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

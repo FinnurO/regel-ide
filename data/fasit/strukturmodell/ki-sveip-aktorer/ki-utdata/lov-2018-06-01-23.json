@@ -1,0 +1,324 @@
+{
+  "rettskilde": "Lov om tiltak mot hvitvasking og terrorfinansiering (hvitvaskingsloven)",
+  "eli": "https://lovdata.no/eli/lov/2018/06/01/23/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 23,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1",
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§43/ledd-3"
+      ],
+      "antall_forekomster": 7,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "rapporteringspliktige",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "advokater",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "statsautoriserte regnskapsførere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "regnskapsselskaper",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "statsautoriserte og registrerte revisorer",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "godkjente revisjonsselskaper",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Advokattilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§43/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "tilsynsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§46/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a10",
+      "tekstform": "Økokrim",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2018/06/01/23/nor/§46/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1",
+      "sitat": "Virksomhetstjenester kan bare tilbys av fysiske og juridiske personer som er autorisert av Finanstilsynet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "autorisasjon til å tilby virksomhetstjenester",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1",
+      "sitat": "Autorisasjon fra Finanstilsynet er likevel ikke nødvendig for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "autorisasjon til å tilby virksomhetstjenester",
+      "polaritet": "negativ",
+      "avgrensning": "unntak for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Unntak fra autorisasjonskravet for advokater.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1",
+      "sitat": "Autorisasjon fra Finanstilsynet er likevel ikke nødvendig for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": "autorisasjon til å tilby virksomhetstjenester",
+      "polaritet": "negativ",
+      "avgrensning": "unntak for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Unntak fra autorisasjonskravet for statsautoriserte regnskapsførere.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1",
+      "sitat": "Autorisasjon fra Finanstilsynet er likevel ikke nødvendig for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a5",
+      "objekt": "autorisasjon til å tilby virksomhetstjenester",
+      "polaritet": "negativ",
+      "avgrensning": "unntak for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Unntak fra autorisasjonskravet for regnskapsselskaper.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1",
+      "sitat": "Autorisasjon fra Finanstilsynet er likevel ikke nødvendig for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a6",
+      "objekt": "autorisasjon til å tilby virksomhetstjenester",
+      "polaritet": "negativ",
+      "avgrensning": "unntak for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Unntak fra autorisasjonskravet for statsautoriserte og registrerte revisorer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§42/ledd-1",
+      "sitat": "Autorisasjon fra Finanstilsynet er likevel ikke nødvendig for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": "a7",
+      "objekt": "autorisasjon til å tilby virksomhetstjenester",
+      "polaritet": "negativ",
+      "avgrensning": "unntak for advokater, statsautoriserte regnskapsførere, regnskapsselskaper, statsautoriserte og registrerte revisorer og godkjente revisjonsselskaper",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Unntak fra autorisasjonskravet for godkjente revisjonsselskaper.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§43/ledd-3",
+      "sitat": "Regler om Finanstilsynets og Advokattilsynets gjennomføring av tilsyn følger av finanstilsynsloven og advokatloven.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "gjennomføring av tilsyn",
+      "polaritet": "positiv",
+      "avgrensning": "følger av finanstilsynsloven og advokatloven",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Tilsynskompetansen er gitt ved henvisning til andre lover.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§43/ledd-3",
+      "sitat": "Regler om Finanstilsynets og Advokattilsynets gjennomføring av tilsyn følger av finanstilsynsloven og advokatloven.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a8",
+      "til": null,
+      "objekt": "gjennomføring av tilsyn",
+      "polaritet": "positiv",
+      "avgrensning": "følger av finanstilsynsloven og advokatloven",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Tilsynskompetansen er gitt ved henvisning til andre lover.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u9",
+      "eid": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§46/ledd-1",
+      "sitat": "Dersom tilsynsmyndigheten får mistanke om at det foreligger forhold med tilknytning til hvitvasking eller terrorfinansiering, skal opplysninger om dette oversendes Økokrim.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a9",
+      "til": "a10",
+      "objekt": "opplysninger om mistanke om hvitvasking eller terrorfinansiering",
+      "polaritet": "positiv",
+      "avgrensning": "ved mistanke om forhold med tilknytning til hvitvasking eller terrorfinansiering",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Tilsynsmyndigheten omfatter Finanstilsynet, Lotteritilsynet, og Advokattilsynet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

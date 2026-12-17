@@ -1,0 +1,145 @@
+{
+  "rettskilde": "Forskrift til mesterbrevloven",
+  "eli": "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Industridepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor/§4/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "mesterbrevnemnda",
+      "varianter": [
+        "Mesterbrevnemndas",
+        "Mesterbrevnemnda"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor/§4/ledd-4",
+        "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Riksrevisjonen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor/§4/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor/§4/ledd-4",
+      "sitat": "Gebyrene etter første og annet ledd fastsettes av Industridepartementet etter forslag fra mesterbrevnemnda.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Gebyrene etter første og annet ledd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av gebyrer er enkeltvedtak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor/§4/ledd-4",
+      "sitat": "Til å dekke kostnadene med mesterbrevordningen gis mesterbrevnemnda fullmakt til å innkreve og disponere gebyrene.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "innkreve og disponere gebyrene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fullmakt til å innkreve og disponere gebyrer.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor/§4/ledd-4",
+      "sitat": "Industridepartementet og/eller Riksrevisjonen har adgang til å iverksette kontroll med at midlene nyttes etter forutsetningene.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kontroll med at midlene nyttes etter forutsetningene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor/§4/ledd-4",
+      "sitat": "Industridepartementet og/eller Riksrevisjonen har adgang til å iverksette kontroll med at midlene nyttes etter forutsetningene.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "kontroll med at midlene nyttes etter forutsetningene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/1986/12/12/2187/nor/§5/ledd-1",
+      "sitat": "Søknad om mesterbrev, innbetaling av gebyrer og eventuelle klager sendes Mesterbrevnemnda.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "klager",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Klager sendes til nemnda, men det er ikke klart at nemnda er klageinstans. Mönsteret for klagekompetanse krever tydelig klageinstans; her er det kun mottak. Derfor lav sikkerhet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

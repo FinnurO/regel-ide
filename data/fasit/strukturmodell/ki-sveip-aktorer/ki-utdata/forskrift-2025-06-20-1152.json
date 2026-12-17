@@ -1,0 +1,27 @@
+{
+  "rettskilde": "Forskrift om HMS-kort i virksomheter som transporterer andres varer med bil",
+  "eli": "https://lovdata.no/eli/forskrift/2025/06/20/1152/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/06/20/1152/nor/§2-6/ledd-2",
+      "sitat": "Den som er omfattet av oppregningen i § 2-3 tredje ledd, kan gjøre oppslag",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "kontrollere om HMS-kort er gyldig",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

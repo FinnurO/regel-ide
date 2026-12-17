@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Regulations on observation flights conducted under the Treaty on Open Skies",
+  "eli": "https://lovdata.no/eli/forskrift/2017/12/20/2329/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/12/20/2329/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/12/20/2329/nor/ledd-1",
+      "sitat": "Adopted by Luftfartstilsynet 20 December 2017 pursuant to Act of 11 June 1993 No 101 on aviation § 9-1, § 9-2 and § 9-7, cf. Royal Decree of 10 December 1999 No 1265; cf. the Ministry of Transport and Communications' Delegation Decision of 10 December 1999 No 1273.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Regulations on observation flights conducted under the Treaty on Open Skies",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Luftfartstilsynet har vedtatt forskriften, noe som indikerer vedtakskompetanse for denne type regelverk.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

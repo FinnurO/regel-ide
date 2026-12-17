@@ -1,0 +1,80 @@
+{
+  "rettskilde": "Gebyrforskrift for fornøyelsesinnretninger",
+  "eli": "https://lovdata.no/eli/forskrift/2017/01/17/41/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens jernbanetilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2017/01/17/41/nor/§1/ledd-1",
+        "https://lovdata.no/eli/forskrift/2017/01/17/41/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2017/01/17/41/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/17/41/nor/§1/ledd-1",
+      "sitat": "Forskriften fastsetter Statens jernbanetilsyns gebyrer for tilsynsoppgaver med fornøyelsesinnretninger.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "tilsynsoppgaver med fornøyelsesinnretninger",
+      "polaritet": "positiv",
+      "avgrensning": "fornøyelsesinnretninger",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/17/41/nor/§2/ledd-1",
+      "sitat": "Den som har driftstillatelse fra Statens jernbanetilsyn for fornøyelsesinnretninger per 1. januar, skal betale et årlig gebyr per fornøyelsesinnretning.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "driftstillatelse for fornøyelsesinnretninger",
+      "polaritet": "positiv",
+      "avgrensning": "per 1. januar",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2017/01/17/41/nor/§5/ledd-1",
+      "sitat": "Statens jernbanetilsyn skal kreve inn gebyr etter denne forskrift.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kreve inn gebyr etter denne forskrift",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

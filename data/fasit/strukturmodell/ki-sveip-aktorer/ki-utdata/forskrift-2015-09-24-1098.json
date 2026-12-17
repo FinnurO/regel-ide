@@ -1,0 +1,45 @@
+{
+  "rettskilde": "Forskrift om avhør av barn og andre særlig sårbare fornærmede og vitner (tilrettelagte avhør)",
+  "eli": "https://lovdata.no/eli/forskrift/2015/09/24/1098/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Avhørslederen",
+      "varianter": [
+        "avhørsleder"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/09/24/1098/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/09/24/1098/nor/§4/ledd-1",
+      "sitat": "Er det ikke mulig at en politietterforsker med slik spesialutdanning tar avhøret uten at det blir vesentlig forsinket, og avhørsleder etter en samlet vurdering av hensynet til vitnet, siktede og etterforskingen vurderer forsinkelsen som særlig uheldig, kan avhøret tas av en politietterforsker uten slik spesialutdanning.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "avhør",
+      "polaritet": "positiv",
+      "avgrensning": "når avhøret tas av en politietterforsker uten spesialutdanning",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Avhørslederen har kompetanse til å tillate avhør uten spesialutdanning under nærmere vilkår.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

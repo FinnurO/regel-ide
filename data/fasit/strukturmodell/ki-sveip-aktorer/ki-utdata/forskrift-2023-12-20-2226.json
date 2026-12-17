@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av myndighet til Skattedirektoratet til å gi vedtak etter skatteforvaltningsloven og utforme meldinger",
+  "eli": "https://lovdata.no/eli/forskrift/2023/12/20/2226/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "vedtak 16. september 2016 nr. 1067",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:delegeringsvedtak",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-II/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-II/ledd-1",
+      "sitat": "Vedtaket under I trer i kraft straks. Fra samme tid oppheves vedtak 16. september 2016 nr. 1067 om delegering av myndighet til Skattedirektoratet til å fastsette forskrift til skatteforvaltningsloven og utforme meldinger.",
+      "kategori": "relasjon",
+      "type": "etterfolger",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å fastsette forskrift til skatteforvaltningsloven og utforme meldinger",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Utsagnet sier at det tidligere vedtaket oppheves, ikke at det nye vedtaket er en etterfølger, men i konteksten av delegeringsvedtak er dette en avløsning.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Forskrift om konsesjon for landingsplasser (BSL E 1-1).",
+  "eli": "https://lovdata.no/eli/forskrift/2007/01/11/40/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/01/11/40/nor/§4/ledd-2",
+        "https://lovdata.no/eli/forskrift/2007/01/11/40/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/01/11/40/nor/§11/ledd-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/01/11/40/nor/§4/ledd-2",
+      "sitat": "Luftfartstilsynet kan likevel kreve konsesjon for disse landingsplassene",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "konsesjon for landingsplasser som ellers er unntatt",
+      "polaritet": "positiv",
+      "avgrensning": "dersom støymessige eller flysikkerhetsmessige hensyn tilsier det",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/01/11/40/nor/§6/ledd-1",
+      "sitat": "Søknad om første gangs utstedelse av konsesjon eller endringer i konsesjonen skal sendes Luftfartstilsynet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utstedelse av konsesjon eller endringer i konsesjonen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Søknaden sendes til Luftfartstilsynet, som følgelig mottar søknaden og behandler den.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2007/01/11/40/nor/§11/ledd-4",
+      "sitat": "Luftfartstilsynet kan bestemme at slik analyse også skal utføres for andre landingsplasser.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at risiko- og sårbarhetsanalyse skal utføres for andre landingsplasser",
+      "polaritet": "positiv",
+      "avgrensning": "for andre landingsplasser enn helikopterplasser på bygninger",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "rettskilde": "Midlertidig forskrift om tilskudd til kraftfôrprodusenter – kompensasjon for økt bruk av norsk bygg",
+  "eli": "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Omsetningsrådet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§8/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§8/ledd-3",
+        "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§9/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§10/ledd-1",
+        "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§12/ledd-2"
+      ],
+      "antall_forekomster": 6,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kraftfôrprodusenten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Felleskjøpet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "mottaker av tilskudd",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§8/ledd-3",
+      "sitat": "Omsetningsrådet delegerer myndigheten til å behandle klager fra kraftfôrprodusenten til Landbruksdirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "behandle klager, jf. omsetningsloven § 3 femte ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering i forskriften (ikke et vedtak), men relasjonstypen passer",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§9/ledd-1",
+      "sitat": "Landbruksdirektoratet kan kontrollere at bestemmelsene i denne forskriften blir overholdt",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "overholdelse av bestemmelser i forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§9/ledd-1",
+      "sitat": "Kraftfôrprodusenten plikter å yte bistand ved slik kontroll",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§9/ledd-1",
+      "sitat": "Det samme gjelder Felleskjøpet",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a4",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kraftfôrprodusenten og Felleskjøpet behandles som to pliktsubjekt",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§10/ledd-1",
+      "sitat": "kan Landbruksdirektoratet helt eller delvis kreve det feilutbetalte beløpet tilbakebetalt fra mottaker eller motregnet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a5",
+      "objekt": "kreve feilutbetalt beløp tilbakebetalt eller motregnet",
+      "polaritet": "positiv",
+      "avgrensning": "navhengig av grunn",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilbakebetalingskrav er en form for tilbakekall av tilskuddsvedtak",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2025/10/29/2136/nor/§12/ledd-2",
+      "sitat": "Forskriften kan oppheves av Landbruksdirektoratet",
+      "kategori": "kompetanse",
+      "type": "avviklingskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "oppheve forskriften",
+      "polaritet": "positiv",
+      "avgrensning": "når tiltaket er gjennomført",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Forskrift om sertifisering av flyplasser mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2015/08/25/1000/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/08/25/1000/nor/§6/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/08/25/1000/nor/§6/ledd-2",
+      "sitat": "Luftfartstilsynet kan gi varig eller midlertidig dispensasjon fra kravene fastsatt i denne forskrift for flyplasser som er operert og kontrollert av Forsvaret",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "dispensasjon fra kravene fastsatt i denne forskrift",
+      "polaritet": "positiv",
+      "avgrensning": "for flyplasser som er operert og kontrollert av Forsvaret",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Dispensasjon er en form for vedtakskompetanse; undertypen er ikke eksplisitt.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

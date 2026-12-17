@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Delegering av myndighet til Luftfartstilsynet etter luftfartsloven § 8-1 annet ledd.",
+  "eli": "https://lovdata.no/eli/forskrift/2002/02/12/161/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2002/02/12/161/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2002/02/12/161/nor/ledd-1",
+      "sitat": "Luftfartstilsynet delegeres myndighet",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "all internasjonal rutefart innenfor norsk område som er hjemlet i en bilateral luftfartsavtale",
+      "polaritet": "positiv",
+      "avgrensning": "luftfartsloven § 8-1 annet ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

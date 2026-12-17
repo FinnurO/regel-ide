@@ -1,0 +1,276 @@
+{
+  "rettskilde": "Lov om sjøfarten (sjøloven)",
+  "eli": "https://lovdata.no/eli/lov/1994/06/24/39/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "den myndighet som har innført skipet i skipsregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§5/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§5/ledd-3",
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§13/ledd-4",
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§182b/ledd-1",
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§199/ledd-1"
+      ],
+      "antall_forekomster": 6,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "vedkommende norske utenrikstjenesteansatt",
+      "varianter": [
+        "vedkommende utenrikstjenesteansatt"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§5/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "ukjent",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Folkeregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§13/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "annet:register",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "den øverste av styrmennene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§136/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "skipsføreren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§136/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Rederen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1994/06/24/39/nor/§136/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§5/ledd-3",
+      "sitat": "Nasjonalitetsbevis utstedes av den myndighet som har innført skipet i skipsregisteret",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Nasjonalitetsbevis",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utstedelse av nasjonalitetsbevis",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§5/ledd-3",
+      "sitat": "Midlertidig nasjonalitetsbevis kan i særlige tilfelle utstedes av Sjøfartsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Midlertidig nasjonalitetsbevis",
+      "polaritet": "positiv",
+      "avgrensning": "i særlige tilfelle",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utstedelse av midlertidig nasjonalitetsbevis",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§5/ledd-3",
+      "sitat": "som har fått fullmakt av Sjøfartsdirektoratet",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Fullmakt gitt av Sjøfartsdirektoratet til utenrikstjenesteansatt",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§13/ledd-4",
+      "sitat": "Sjøfartsdirektoratet skal, uten hinder av taushetsplikt, ha tilgang til opplysninger i Folkeregisteret",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "opplysninger i Folkeregisteret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilgang til opplysninger i Folkeregisteret",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§136/ledd-4",
+      "sitat": "trer den øverste av styrmennene i skipsførerens sted",
+      "kategori": "relasjon",
+      "type": "representerer",
+      "fra": "a5",
+      "til": "a6",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Styrmann trer i skipsførerens sted under gitte omstendigheter",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§136/ledd-4",
+      "sitat": "Rederen skal i disse tilfeller underrettes uten opphold.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a5",
+      "til": "a7",
+      "objekt": "underretning om skipsførerens avgang",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Underretning til rederen når styrmannen trer i skipsførerens sted",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§182b/ledd-1",
+      "sitat": "kan bortvises fra norske havner av Sjøfartsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "bortvisning av utenlandsk skip",
+      "polaritet": "positiv",
+      "avgrensning": "Utenlandsk skip som ikke har slikt sertifikat som nevnt i § 182 a",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Bortvisning av utenlandsk skip",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§182b/ledd-1",
+      "sitat": "Blir et utenlandsk skip bortvist, skal Sjøfartsdirektoratet foreta notifikasjon om bortvisningen",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "notifikasjon om bortvisningen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u9",
+      "eid": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§199/ledd-1",
+      "sitat": "kan Sjøfartsdirektoratet nekte skipet adgang til eller forby det å forlate havn eller annen laste- eller losseplass i Norge eller på den norske del av kontinentalsokkelen, eller påby at det blir losset eller flyttet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "nekte adgang, forby forlate havn, påby lossing eller flytting",
+      "polaritet": "positiv",
+      "avgrensning": "Dersom et skip ikke har påbudt forsikring eller annen sikkerhet eller påbudt sertifikat, jf §§ 197 og 198",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Flere vedtakstyper: nekte adgang, forby forlate, påby lossing/flytting",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

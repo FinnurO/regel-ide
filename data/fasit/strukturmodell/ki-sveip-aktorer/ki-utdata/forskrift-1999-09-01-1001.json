@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av Fiskeridepartementets myndighet etter forskrift om fiskevernsone ved Svalbard § 3 nr. 1 og forskrift om regulering av fiske i Svalbards territorialfarvann og indre farvann § 1 nr. 1.",
+  "eli": "https://lovdata.no/eli/forskrift/1999/09/01/1001/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1",
+      "sitat": "Fiskeridepartementets myndighet til å fastsette forbud mot å drive fiske i nærmere bestemte områder for å beskytte oppveksten av ungfisk og sikre rekruttering til bestandene etter forskrift av 3. juni 1977 nr. 6 om fiskevernsone ved Svalbard § 3 nr. 1 og forskrift av 28. april 1978 nr. 20 om regulering av fiske i Svalbards territorialfarvann og indre farvann § 1 nr. 1 delegeres til Fiskeridirektoratet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å fastsette forbud mot å drive fiske i nærmere bestemte områder for å beskytte oppveksten av ungfisk og sikre rekruttering til bestandene etter forskrift av 3. juni 1977 nr. 6 om fiskevernsone ved Svalbard § 3 nr. 1 og forskrift av 28. april 1978 nr. 20 om regulering av fiske i Svalbards territorialfarvann og indre farvann § 1 nr. 1",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Retningslinjer for statlig grunnbevilgning til forskningsinstitutter og forskningskonsern",
+  "eli": "https://lovdata.no/eli/forskrift/2008/12/19/1579/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "departementene",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Norges forskningsråd (heretter Forskningsrådet)",
+      "varianter": [
+        "Forskningsrådet"
+      ],
+      "eid_eksempler": [
+        "kap-1/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-1/ledd-3",
+      "sitat": "Grunnbevilgningen tildeles og fordeles etter krav og bestemmelser fastsatt i disse retningslinjene og styres og forvaltes etter en fastsatt arbeidsdeling mellom departementene og Norges forskningsråd (heretter Forskningsrådet)",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "grunnbevilgningen",
+      "polaritet": "positiv",
+      "avgrensning": "arbeidsdeling",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Angir at både departementene og Forskningsrådet har oppgaver/kompetanse knyttet til styring og forvaltning av grunnbevilgningen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

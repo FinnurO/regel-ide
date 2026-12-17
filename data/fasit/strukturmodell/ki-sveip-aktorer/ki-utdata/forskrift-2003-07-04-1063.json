@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Forskrift om handel med gjødsel og kalkingsmidler mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2003/07/04/1063/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/07/04/1063/nor/§27/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Enhver som importerer ammoniumnitratgjødsel med høyt nitrogeninnhold fra land utenfor EØS-området",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2003/07/04/1063/nor/§27/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2003/07/04/1063/nor/§27/ledd-2",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap fører tilsyn og kan fatte nødvendige enkeltvedtak",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "etterlevelse av bestemmelsene gitt i eller i medhold av i forskriften § 13a andre ledd til § 13d",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Tilsynskompetanse overfor importører av ammoniumnitratgjødsel, med hjemmel i brann- og eksplosjonsvernloven § 37–§ 40.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2003/07/04/1063/nor/§27/ledd-2",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap fører tilsyn og kan fatte nødvendige enkeltvedtak",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "nødvendige enkeltvedtak i henhold til brann- og eksplosjonsvernloven § 37 til § 40",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Kan fatte enkeltvedtak for å oppnå etterlevelse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

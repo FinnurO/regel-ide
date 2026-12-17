@@ -1,0 +1,76 @@
+{
+  "rettskilde": "Overføring av myndighet fra Nærings- og handelsdepartementet til Barne- og familiedepartementet etter pakkereiseloven kapittel 11.",
+  "eli": "https://lovdata.no/eli/forskrift/2001/06/22/703/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nærings- og handelsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/22/703/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Barne- og familiedepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/06/22/703/nor/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/22/703/nor/ledd-1",
+      "sitat": "Myndighet etter lov av 25. august 1995 nr. 57 om pakkereiser (pakkereiseloven) kapittel 11 overføres fra Nærings- og handelsdepartementet til Barne- og familiedepartementet med virkning fra 1. juli 2001.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Myndighet etter pakkereiseloven kapittel 11",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Overføring av myndighet fra et departement til et annet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2001/06/22/703/nor/ledd-1",
+      "sitat": "Overføringen omfatter også forskrift av 10. mai 1996 nr. 422 om reisegaranti og stiftelsen Reisegarantifondet (Reisegarantiforskriften) og forskrift av 18. mars 1977 nr. 3387 om reisebyrådrift på Svalbard.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Reisegarantiforskriften og forskrift om reisebyrådrift på Svalbard",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Overføringen omfatter også forskriftene, dermed får Barne- og familiedepartementet myndighet etter disse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

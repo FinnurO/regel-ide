@@ -1,0 +1,165 @@
+{
+  "rettskilde": "Forskrift til integreringsloven (integreringsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Integrerings- og mangfoldsdirektoratet",
+      "varianter": [
+        "Integrerings- og mangfoldsdirektoratet (IMDi)",
+        "Direktoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§44/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§56/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§59/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Utlendingsnemnda (UNE)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§44/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Direktoratet for høyere utdanning og kompetanse",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§44/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Fylkeskommunene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§59/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§44/ledd-1",
+      "sitat": "Integrerings- og mangfoldsdirektoratet og Direktoratet for høyere utdanning og kompetanse kan innhente nødvendige personopplysninger til de etablerte personregistrene etter integreringsloven § 43 første ledd fra følgende aktører",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "innhente personopplysninger til personregistrene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§44/ledd-1",
+      "sitat": "Integrerings- og mangfoldsdirektoratet og Direktoratet for høyere utdanning og kompetanse kan innhente nødvendige personopplysninger til de etablerte personregistrene etter integreringsloven § 43 første ledd fra følgende aktører",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "innhente personopplysninger til personregistrene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§56/ledd-1",
+      "sitat": "Integrerings- og mangfoldsdirektoratet er behandlingsansvarlig for registre og saksbehandlingsverktøy om kompetanse, kvalifisering, bosetting og tilskudd som opprettes i medhold av integreringsloven § 43",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "behandlingsansvar for registre og saksbehandlingsverktøy",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§56/ledd-1",
+      "sitat": "Direktoratet skal sørge for at personopplysninger slettes når lagringstiden etter § 60 er ute",
+      "kategori": "oppgave",
+      "type": "sorge_for_ansvar",
+      "fra": "a1",
+      "til": null,
+      "objekt": "sørge for sletting av personopplysninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/15/2912/nor/§59/ledd-2",
+      "sitat": "Fylkeskommunene skal registrere personopplysninger nevnt i § 47 andre ledd i registrene til Integrerings- og mangfoldsdirektoratet",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a4",
+      "til": "a1",
+      "objekt": "registrere personopplysninger i registrene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

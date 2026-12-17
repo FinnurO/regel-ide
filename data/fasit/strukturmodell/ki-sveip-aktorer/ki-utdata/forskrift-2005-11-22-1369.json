@@ -1,0 +1,163 @@
+{
+  "rettskilde": "Instruks fra det sentrale Mattilsynet til Debio og det lokale og regionale Mattilsynet for utøving av delegert myndighet etter økologiforskriften § 17 mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2005/11/22/1369/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 7,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Debio",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-3",
+        "kap-I/punkt-7"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Mattilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Mattilsynets distriktskontorer",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/punkt-5",
+        "kap-I/punkt-6",
+        "kap-I/punkt-7"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/punkt-3",
+      "sitat": "Når Debio fører tilsyn og fatter vedtak etter økologiforskriften er Debio å anse som et forvaltningsorgan",
+      "kategori": "relasjon",
+      "type": "annet:forvaltningsorgan",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Debio anses som forvaltningsorgan når de utfører tilsyn og vedtak",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/punkt-3",
+      "sitat": "Ved usikkerhet om tolkningen av økologiregelverket, delegeringsvedtaket med eventuelle tilhørende instrukser og avtaler skal Debio ta kontakt med Mattilsynet.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/punkt-5",
+      "sitat": "Mattilsynets distriktskontorer skal i så fall følge opp slike saker etter merkeforskriften § 5 og forbudet mot villedende merking.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "saker der Debios bruk av sanksjoner og virkemidler ikke etterkommes",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-I/punkt-5",
+      "sitat": "Mattilsynets distriktskontorer skal også etter anmodning fra Debio ta stilling til om en virksomhet skal anmeldes til politiet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "anmeldelse til politiet for spesielt grove overtredelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-I/punkt-6",
+      "sitat": "Mattilsynets distriktskontorer skal også følge opp saker om uriktig henvisning til økologisk produksjonsmetode etter merkeforskriften § 5",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "saker om uriktig henvisning til økologisk produksjonsmetode",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "kap-I/punkt-7",
+      "sitat": "Mattilsynets distriktskontorer skal etter anmodning fra Debio gi nødvendige opplysninger og yte nødvendig bistand",
+      "kategori": "plikt",
+      "type": "bistandsplikt",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

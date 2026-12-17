@@ -1,0 +1,143 @@
+{
+  "rettskilde": "Forskrift til lov om statlig garantiordning for lån til små og mellomstore bedrifter",
+  "eli": "https://lovdata.no/eli/forskrift/2020/03/27/490/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Eksportfinansiering Norge (Eksfin)",
+      "varianter": [
+        "Eksfin"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/27/490/nor/§7/ledd-2",
+        "https://lovdata.no/eli/forskrift/2020/03/27/490/nor/§24/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "finansforetak",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/27/490/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/27/490/nor/§7/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Brønnøysundregistrene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/03/27/490/nor/§24/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/27/490/nor/§7/ledd-2",
+      "sitat": "Ubenyttede andeler av garantirammen kan fordeles av Eksfin mellom øvrige finansforetak",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Ubenyttede andeler av garantirammen",
+      "polaritet": "positiv",
+      "avgrensning": "mellom øvrige finansforetak forholdsmessig eller til finansforetak som har særlig behov",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/27/490/nor/§7/ledd-2",
+      "sitat": "Eksfin kan etter anmodning fra finansforetak inndra andeler",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "andeler",
+      "polaritet": "positiv",
+      "avgrensning": "etter anmodning fra finansforetak, når finansforetaket ikke har ønske om eller evne til å benytte sin andel",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/27/490/nor/§7/ledd-2",
+      "sitat": "Departementet kan treffe vedtak om omfordeling av garantirammen som innebærer at tildelte andeler inndras eller reduseres.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "omfordeling av garantirammen som innebærer at tildelte andeler inndras eller reduseres",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2020/03/27/490/nor/§24/ledd-1",
+      "sitat": "Registrering skal foregå på den måten som Brønnøysundregistrene krever.",
+      "kategori": "relasjon",
+      "type": "rapporterer_til",
+      "fra": "a1",
+      "til": "a4",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Krav fra Brønnøysundregistrene gjelder registrering, men Eksfin står for registreringen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

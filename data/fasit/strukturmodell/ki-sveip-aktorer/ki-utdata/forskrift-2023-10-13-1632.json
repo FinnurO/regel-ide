@@ -1,0 +1,112 @@
+{
+  "rettskilde": "Forskrift om fosterhjem",
+  "eli": "https://lovdata.no/eli/forskrift/2023/10/13/1632/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Barne-, ungdoms- og familieetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/10/13/1632/nor/§9/ledd-4",
+        "https://lovdata.no/eli/forskrift/2023/10/13/1632/nor/§10/ledd-4"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "omsorgskommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/10/13/1632/nor/§9/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/10/13/1632/nor/§9/ledd-4",
+      "sitat": "Barne-, ungdoms- og familieetaten har ansvar for å følge opp fosterfamilier som etaten har ansvar for etter barnevernsloven § 16-3 annet ledd bokstav a og c, jf. barnevernsloven § 9-6 annet ledd annet punktum.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Følge opp fosterfamilier",
+      "polaritet": "positiv",
+      "avgrensning": "etter barnevernsloven § 16-3 annet ledd bokstav a og c, jf. barnevernsloven § 9-6 annet ledd annet punktum",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2023/10/13/1632/nor/§9/ledd-4",
+      "sitat": "Barne-, ungdoms- og familieetaten må gi nødvendig informasjon til omsorgskommunen, som har ansvaret for å følge opp barnet, jf. § 8.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "gi nødvendig informasjon",
+      "polaritet": "positiv",
+      "avgrensning": "som har ansvaret for å følge opp barnet, jf. § 8",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2023/10/13/1632/nor/§9/ledd-4",
+      "sitat": "som har ansvaret for å følge opp barnet, jf. § 8.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a2",
+      "til": null,
+      "objekt": "Følge opp barnet",
+      "polaritet": "positiv",
+      "avgrensning": "jf. § 8",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2023/10/13/1632/nor/§10/ledd-4",
+      "sitat": "Bestemmelsen gjelder tilsvarende for Barne-, ungdoms- og familieetaten for å ivareta sitt ansvar etter § 9 fjerde ledd.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Ivareta sitt ansvar",
+      "polaritet": "positiv",
+      "avgrensning": "etter § 9 fjerde ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

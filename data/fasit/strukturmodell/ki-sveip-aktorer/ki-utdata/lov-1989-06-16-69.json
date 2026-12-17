@@ -1,0 +1,128 @@
+{
+  "rettskilde": "Lov om forsikringsavtaler (forsikringsavtaleloven)",
+  "eli": "https://lovdata.no/eli/lov/1989/06/16/69/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forbrukertilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1989/06/16/69/nor/§22-3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "forsikringsforetaket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1989/06/16/69/nor/§22-3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1989/06/16/69/nor/§22-3/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Finanstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1989/06/16/69/nor/§22-3/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1989/06/16/69/nor/§22-3/ledd-1",
+      "sitat": "Forbrukertilsynet og Markedsrådet fører ut fra hensyn til forbrukerne tilsyn med at bestemmelsene gitt i eller i medhold av denne loven følges av forsikringsforetaket.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "bestemmelsene gitt i eller i medhold av denne loven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Felles tilsynskompetanse for Forbrukertilsynet og Markedsrådet overfor forsikringsforetaket.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1989/06/16/69/nor/§22-3/ledd-4",
+      "sitat": "Kongen kan i forskrift fastsette nærmere regler om Forbrukertilsynets og Markedsrådets tilsynskompetanse, om forholdet til andre tilsynsorgan",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "nærmere regler om Forbrukertilsynets og Markedsrådets tilsynskompetanse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1989/06/16/69/nor/§22-3/ledd-5",
+      "sitat": "Reglene i denne paragrafen medfører ingen begrensninger for Finanstilsynets tilsyn etter ellers gjeldende regler.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "tilsyn etter ellers gjeldende regler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Bekrefter at Finanstilsynets tilsyn ikke begrenses av reglene i paragrafen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

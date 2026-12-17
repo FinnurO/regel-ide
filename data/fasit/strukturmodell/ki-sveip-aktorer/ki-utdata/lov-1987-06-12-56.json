@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Lov om Sametinget og andre samiske rettsforhold (sameloven)",
+  "eli": "https://lovdata.no/eli/lov/1987/06/12/56/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Husleietvistutvalget",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "en part",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1",
+      "sitat": "Husleietvistutvalget skal sørge for at vedtak eller forlik skrevet på norsk, oversettes til samisk når en part krever det.",
+      "kategori": "oppgave",
+      "type": "sorge_for_ansvar",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "oversettelse av vedtak og forlik til samisk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Oppgaven er å sørge for oversettelse, ikke en myndighet eller plikt overfor en bestemt motpart. 'en part' er mottakeren av oversettelsen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

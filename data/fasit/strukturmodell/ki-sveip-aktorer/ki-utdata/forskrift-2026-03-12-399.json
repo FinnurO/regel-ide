@@ -1,0 +1,108 @@
+{
+  "rettskilde": "Forskrift om krav til internkontrollsystem for måleredskaper og målinger",
+  "eli": "https://lovdata.no/eli/forskrift/2026/03/12/399/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justervesenet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/03/12/399/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2026/03/12/399/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "bruker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/03/12/399/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "servicefirma",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2026/03/12/399/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2026/03/12/399/nor/§3/ledd-1",
+      "sitat": "Justervesenet",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "krav til internkontroll",
+      "polaritet": "positiv",
+      "avgrensning": "når dette er bestemt av Justervesenet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2026/03/12/399/nor/§1/ledd-1",
+      "sitat": "Justervesenet har pålagt bruker eller servicefirma krav til internkontroll for måleredskaper og målinger § 5-4.",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "krav til internkontroll",
+      "polaritet": "positiv",
+      "avgrensning": "for måleredskaper og målinger, jf. § 5-4 i lov om målenheter, måling og normaltid",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2026/03/12/399/nor/§1/ledd-1",
+      "sitat": "Justervesenet har pålagt bruker eller servicefirma krav til internkontroll for måleredskaper og målinger § 5-4.",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "krav til internkontroll",
+      "polaritet": "positiv",
+      "avgrensning": "for måleredskaper og målinger, jf. § 5-4 i lov om målenheter, måling og normaltid",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

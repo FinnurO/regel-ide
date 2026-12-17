@@ -1,0 +1,59 @@
+{
+  "rettskilde": "Forskrift om registrering av og tilskudd til tros- og livssynssamfunn (trossamfunnsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2020/12/18/2825/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Tros- og livssynssamfunn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/18/2825/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arkivverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/12/18/2825/nor/§17/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/12/18/2825/nor/§17/ledd-1",
+      "sitat": "Tros- og livssynssamfunn skal avlevere til Arkivverket arkivmateriale",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "arkivmateriale skapt før 2005 omfattet av bevaringsplikt",
+      "polaritet": "positiv",
+      "avgrensning": "arkivert materiale skapt før 2005",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet etablerer en plikt for tros- og livssynssamfunn overfor Arkivverket, men siden det er en plikt for private og ikke en strukturell kompetanse eller oppgave for en forvaltningsaktør, vurderes det som en oppgave her.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

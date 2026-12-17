@@ -1,0 +1,75 @@
+{
+  "rettskilde": "Endring i departementsstrukturen. Endringer i oppgaver, ansvarsområder og ressursfordeling.",
+  "eli": "https://lovdata.no/eli/forskrift/1990/12/21/1022/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statsministerens kontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedlegg4/rom-II/ledd-1/punkt-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Regjeringens informasjonsutvalg",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-vedlegg4/rom-II/ledd-1/punkt-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-vedlegg4/rom-II/ledd-1/punkt-3",
+      "sitat": "Sekretariat for Regjeringens informasjonsutvalg opprettet 1987 og underlagt Statsministerens kontor",
+      "kategori": "konstituerende",
+      "type": "oppretter",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Sekretariat for Regjeringens informasjonsutvalg",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-vedlegg4/rom-II/ledd-1/punkt-3",
+      "sitat": "Sekretariat for Regjeringens informasjonsutvalg opprettet 1987 og underlagt Statsministerens kontor",
+      "kategori": "relasjon",
+      "type": "administrativt_underordnet",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

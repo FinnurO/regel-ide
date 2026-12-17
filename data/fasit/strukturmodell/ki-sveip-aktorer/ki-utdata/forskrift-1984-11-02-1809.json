@@ -1,0 +1,111 @@
+{
+  "rettskilde": "Forskrift om fysisk beskyttelse av nukleært materiale og nukleære anlegg",
+  "eli": "https://lovdata.no/eli/forskrift/1984/11/02/1809/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 12,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for strålevern og atomsikkerhet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1984/11/02/1809/nor/§12/ledd-3",
+        "https://lovdata.no/eli/forskrift/1984/11/02/1809/nor/§16/ledd-12",
+        "https://lovdata.no/eli/forskrift/1984/11/02/1809/nor/§17/ledd-1/punkt-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "politiet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1984/11/02/1809/nor/§18/punkt-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1984/11/02/1809/nor/§12/ledd-3",
+      "sitat": "Rapporten skal godkjennes av Direktoratet for strålevern og atomsikkerhet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "sikkerhetsrapport vedrørende den fysiske beskyttelse",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1984/11/02/1809/nor/§16/ledd-12",
+      "sitat": "Beskyttelses- og alarmsystemer samt vaktrutiner skal godkjennes av Direktoratet for strålevern og atomsikkerhet etter råd fra Nasjonal sikkerhetsmyndighet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "beskyttelses- og alarmsystemer samt vaktrutiner",
+      "polaritet": "positiv",
+      "avgrensning": "etter råd fra Nasjonal sikkerhetsmyndighet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1984/11/02/1809/nor/§17/ledd-1/punkt-3",
+      "sitat": "Den fysiske beskyttelse av alle transporter som kommer inn under disse forskrifter, skal godkjennes av Direktoratet for strålevern og atomsikkerhet.",
+      "kategori": "kompetanse",
+      "type": "godkjenningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fysisk beskyttelse av transporter",
+      "polaritet": "positiv",
+      "avgrensning": "transporter som kommer inn under disse forskrifter",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/1984/11/02/1809/nor/§18/punkt-1",
+      "sitat": "Transporten skal ha politieskorte hvis styrke skal avgjøres av politiet i samarbeid med Direktoratet for strålevern og atomsikkerhet for den enkelte transport.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "styrken på politieskorte",
+      "polaritet": "positiv",
+      "avgrensning": "i samarbeid med Direktoratet for strålevern og atomsikkerhet",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om fiske etter reker med fartøy fra Færøyene i fiskevernsonen ved Svalbard.",
+  "eli": "https://lovdata.no/eli/forskrift/1996/07/19/730/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/07/19/730/nor/§2/ledd-1",
+        "https://lovdata.no/eli/forskrift/1996/07/19/730/nor/§2/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/730/nor/§2/ledd-1",
+      "sitat": "Fartøy som skal delta i fiske etter reker i fiskevernsonen ved Svalbard, må på forhånd være registrert gjennom melding til Fiskeridirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "registrering av fartøy som skal delta i rekefiske i fiskevernsonen ved Svalbard",
+      "polaritet": "positiv",
+      "avgrensning": "fiske etter reker i fiskevernsonen ved Svalbard; registrering på forhånd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1996/07/19/730/nor/§2/ledd-2",
+      "sitat": "Slik melding om utskiftning av fartøy må sendes Fiskeridirektoratet før erstatningsfartøyet starter å fiske.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "melding om utskiftning av fartøy",
+      "polaritet": "positiv",
+      "avgrensning": "registrert fartøy kan skiftes ut med et annet registrert fartøy; melding før erstatningsfartøyet starter å fiske",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om arbeids- og hviletid på norske passasjer- og lasteskip mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2007/06/26/705/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/26/705/nor/§11/ledd-1",
+        "https://lovdata.no/eli/forskrift/2007/06/26/705/nor/§12/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/26/705/nor/§11/ledd-1",
+      "sitat": "skjema for arbeidsordningen og skjema for registrering av hviletid fastsettes av Sjøfartsdirektoratet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "innholdet på skjema for arbeidsordningen og skjema for registrering av hviletid",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/26/705/nor/§12/ledd-3",
+      "sitat": "Sjøfartsdirektoratet kan alltid kreve at kopi av skjemaer for registrering av hviletiden skal innsendes for kontroll og påtegning",
+      "kategori": "kompetanse",
+      "type": "paleggskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "kopi av skjemaer for registrering av hviletiden",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

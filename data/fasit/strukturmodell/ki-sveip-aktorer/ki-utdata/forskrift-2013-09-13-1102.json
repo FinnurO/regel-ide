@@ -1,0 +1,360 @@
+{
+  "rettskilde": "Instruks for redningstjenesten",
+  "eli": "https://lovdata.no/eli/forskrift/2013/09/13/1102/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 36,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "lokal redningssentral",
+      "varianter": [
+        "lokale redningssentraler",
+        "lokale redningssentralene"
+      ],
+      "eid_eksempler": [
+        "kap-1/rom-1-5/punkt-2",
+        "kap-4/rom-4-4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Hovedredningssentralen",
+      "varianter": [
+        "Hovedredningssentralens"
+      ],
+      "eid_eksempler": [
+        "kap-1/rom-1-5/ledd-2",
+        "kap-2/rom-2-3/ledd-2",
+        "kap-2/rom-2-7/ledd-1",
+        "kap-3/rom-3-2/ledd-5",
+        "kap-4/rom-4-4/ledd-1"
+      ],
+      "antall_forekomster": 5,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "offentlige organer",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-1/rom-1-5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-2/rom-2-6/ledd-5/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "brannvesen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-2/rom-2-6/ledd-5/punkt-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-2/rom-2-7/ledd-1",
+        "kap-3/rom-3-8/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "leder",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-3/rom-3-2/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "redningsledelsen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-3/rom-3-2/ledd-5",
+        "kap-3/rom-3-8/ledd-2"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "et medlem av redningsledelsen",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-3/rom-3-2/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a10",
+      "tekstform": "private virksomheter, privatpersoner og frivillige organisasjoner",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-4/rom-4-4/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-1/rom-1-5/punkt-2",
+      "sitat": "Lokale redningssentraler leder og koordinerer redningsaksjoner på land.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "redningsaksjoner på land",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-1/rom-1-5/ledd-2",
+      "sitat": "Hovedredningssentralen overtar ikke fullmaktene til andre offentlige organer under redningsaksjoner.",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "fullmaktene til andre offentlige organer",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-2/rom-2-3/ledd-2",
+      "sitat": "Hovedredningssentralen leder og koordinerer alle sjø- og luftredningsaksjoner.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "alle sjø- og luftredningsaksjoner",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-2/rom-2-6/ledd-5/punkt-2",
+      "sitat": "Behov for korrigerende tiltak hos brannvesen følges opp av Justis- og beredskapsdepartementet gjennom Direktoratet for samfunnssikkerhet og beredskap.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a4",
+      "til": "a5",
+      "objekt": "korrigerende tiltak hos brannvesen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Direktoratet følger opp på vegne av departementet",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-2/rom-2-7/ledd-1",
+      "sitat": "Justis- og beredskapsdepartementet kan bestemme andre oppgaver for Hovedredningssentralen som har tilknytning til redningstjenesten.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a6",
+      "til": "a2",
+      "objekt": "andre oppgaver for Hovedredningssentralen som har tilknytning til redningstjenesten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "kap-3/rom-3-2/ledd-5",
+      "sitat": "Medlemmene av redningsledelsen varsles og innkalles etter bestemmelse av leder, et medlem av redningsledelsen eller av Hovedredningssentralen.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a7",
+      "til": "a8",
+      "objekt": "varsling og innkalling av medlemmene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Leder har myndighet til å bestemme innkalling",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "kap-3/rom-3-2/ledd-5",
+      "sitat": "Medlemmene av redningsledelsen varsles og innkalles etter bestemmelse av leder, et medlem av redningsledelsen eller av Hovedredningssentralen.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a9",
+      "til": "a8",
+      "objekt": "varsling og innkalling av medlemmene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u8",
+      "eid": "kap-3/rom-3-2/ledd-5",
+      "sitat": "Medlemmene av redningsledelsen varsles og innkalles etter bestemmelse av leder, et medlem av redningsledelsen eller av Hovedredningssentralen.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": "a8",
+      "objekt": "varsling og innkalling av medlemmene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u9",
+      "eid": "kap-3/rom-3-8/ledd-2",
+      "sitat": "Justis- og beredskapsdepartementet kan endre sammensetningen av redningsledelsen ved behov.",
+      "kategori": "kompetanse",
+      "type": "organisasjonskompetanse",
+      "fra": "a6",
+      "til": "a8",
+      "objekt": "sammensetningen av redningsledelsen",
+      "polaritet": "positiv",
+      "avgrensning": "ved behov",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u10",
+      "eid": "kap-4/rom-4-4/ledd-1",
+      "sitat": "Et vilkår for refusjon er at innsatsen har skjedd etter beslutning fra Hovedredningssentralen eller lokal redningssentral.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": "a10",
+      "objekt": "beslutning om redningsinnsats",
+      "polaritet": "positiv",
+      "avgrensning": "vilkår for refusjon",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u11",
+      "eid": "kap-4/rom-4-4/ledd-1",
+      "sitat": "Et vilkår for refusjon er at innsatsen har skjedd etter beslutning fra Hovedredningssentralen eller lokal redningssentral.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": "a10",
+      "objekt": "beslutning om redningsinnsats",
+      "polaritet": "positiv",
+      "avgrensning": "vilkår for refusjon",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

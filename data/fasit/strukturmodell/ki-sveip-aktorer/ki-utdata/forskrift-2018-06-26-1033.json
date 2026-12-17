@@ -1,0 +1,193 @@
+{
+  "rettskilde": "Forskrift om innovasjons- og utviklingstilskudd til nyhets- og aktualitetsmedier",
+  "eli": "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 10,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Klagenemnda for mediesaker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§5/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Medietilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§5/ledd-4",
+        "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§5/ledd-5",
+        "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Medieklagenemnda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§5/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Fagutvalget for innovasjons- og utviklingstilskudd til nyhets- og aktualitetsmedier",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Tilskuddsmottaker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§5/ledd-4",
+      "sitat": "Enkeltvedtak truffet av Medietilsynet i henhold til denne forskriften kan påklages til Klagenemnda for mediesaker.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "Enkeltvedtak truffet av Medietilsynet i henhold til denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§5/ledd-5",
+      "sitat": "Departementet kan ikke instruere Medietilsynet eller Medieklagenemnda i enkeltsaker",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": null,
+      "til": "a2",
+      "objekt": "Departementet",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Utsagnet er formulert som en negativ kompetanse for departementet overfor Medietilsynet og Medieklagenemnda.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§5/ledd-5",
+      "sitat": "Departementet kan ikke instruere Medietilsynet eller Medieklagenemnda i enkeltsaker",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": null,
+      "til": "a3",
+      "objekt": "Departementet",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Samme utsagn, men med Medieklagenemnda som til.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§5/ledd-5",
+      "sitat": "Medietilsynet kan gi forskrift om vurdering av og prioritering mellom søknader.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "vurdering av og prioritering mellom søknader",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§7/ledd-1",
+      "sitat": "Fagutvalget for innovasjons- og utviklingstilskudd til nyhets- og aktualitetsmedier oppnevnes av Medietilsynet.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "Fagutvalget for innovasjons- og utviklingstilskudd til nyhets- og aktualitetsmedier",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§10/ledd-1",
+      "sitat": "Medietilsynet kan kreve hele eller deler av et tilskudd tilbakebetalt",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": null,
+      "til": "a5",
+      "objekt": "hele eller deler av et tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "tilbakekall"
+    }
+  ]
+}

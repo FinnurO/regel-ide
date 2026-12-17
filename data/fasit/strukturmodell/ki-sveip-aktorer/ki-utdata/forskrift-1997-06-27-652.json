@@ -1,0 +1,109 @@
+{
+  "rettskilde": "Forskrift om sektoravgift og refusjon av utgifter for tilsyn med ressursforvaltningen i petroleumsvirksomheten og virksomhet etter CO2-lagringsforskriften",
+  "eli": "https://lovdata.no/eli/forskrift/1997/06/27/652/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sokkeldirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/06/27/652/nor/§9/ledd-3",
+        "https://lovdata.no/eli/forskrift/1997/06/27/652/nor/§9/ledd-5"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "staten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/06/27/652/nor/§9/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Operatør for utvinningstillatelsen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1997/06/27/652/nor/§9/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1997/06/27/652/nor/§9/ledd-3",
+      "sitat": "Sokkeldirektoratet skal hvert år i forbindelse med innkreving av sektoravgift utarbeide et beregningsgrunnlag for sektoravgiften",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utarbeide et beregningsgrunnlag for sektoravgiften",
+      "polaritet": "positiv",
+      "avgrensning": "basert på kostnader som nevnt i første ledd i foregående år",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1997/06/27/652/nor/§9/ledd-5",
+      "sitat": "Sektoravgift innbetales til staten ved Sokkeldirektoratet",
+      "kategori": "relasjon",
+      "type": "forvaltes_av",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "innbetaling av sektoravgift",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/1997/06/27/652/nor/§9/ledd-5",
+      "sitat": "Operatør for utvinningstillatelsen er ansvarlig for innbetalingen",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": "a3",
+      "til": null,
+      "objekt": "innbetalingen av sektoravgift",
+      "polaritet": "positiv",
+      "avgrensning": "for utvinningstillatelsen",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

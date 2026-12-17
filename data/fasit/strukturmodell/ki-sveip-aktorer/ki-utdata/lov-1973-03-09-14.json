@@ -1,0 +1,252 @@
+{
+  "rettskilde": "Lov om vern mot tobakksskader (tobakksskadeloven)",
+  "eli": "https://lovdata.no/eli/lov/1973/03/09/14/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kommunen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1973/03/09/14/nor/§29/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1973/03/09/14/nor/§29/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1973/03/09/14/nor/§37a/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Sysselmesteren på Svalbard",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1973/03/09/14/nor/§37a/ledd-3"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Sysselmesteren på Svalbard",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Longyearbyen lokalstyre",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1973/03/09/14/nor/§37a/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Tolletaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1973/03/09/14/nor/§40/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Helsedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1973/03/09/14/nor/§40/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Skatteetaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1973/03/09/14/nor/§40/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1973/03/09/14/nor/§29/ledd-1",
+      "sitat": "Kommunen skal føre tilsyn med at reglene i og i medhold av §§ 25, 26 første ledd, § 27 første og annet ledd, § 28 annet ledd bokstav a og b og § 28 a overholdes.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "reglene i og i medhold av §§ 25, 26 første ledd, § 27 første og annet ledd, § 28 annet ledd bokstav a og b og § 28 a",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1973/03/09/14/nor/§29/ledd-1",
+      "sitat": "Dreier det seg om arbeidslokaler, føres tilsynet av Arbeidstilsynet.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "reglene i og i medhold av §§ 25, 26 første ledd, § 27 første og annet ledd, § 28 annet ledd bokstav a og b og § 28 a",
+      "polaritet": "positiv",
+      "avgrensning": "arbeidslokaler",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1973/03/09/14/nor/§37a/ledd-3",
+      "sitat": "Enkeltvedtak fattet av Sysselmesteren på Svalbard etter §§ 36, 36 a og 36 b kan påklages til departementet.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": "a4",
+      "objekt": "enkelvedtak etter §§ 36, 36 a og 36 b",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1973/03/09/14/nor/§37a/ledd-3",
+      "sitat": "Hvis Sysselmesteren har delegert myndighet til Longyearbyen lokalstyre, er Sysselmesteren klageinstans for lokalstyrets vedtak.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a4",
+      "til": "a5",
+      "objekt": "vedtak fattet av Longyearbyen lokalstyre",
+      "polaritet": "positiv",
+      "avgrensning": "ved delegasjon av myndighet fra Sysselmesteren til Longyearbyen lokalstyre",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/1973/03/09/14/nor/§37a/ledd-3",
+      "sitat": "Hvis Sysselmesteren har delegert myndighet til Longyearbyen lokalstyre,",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a4",
+      "til": "a5",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/1973/03/09/14/nor/§40/ledd-1",
+      "sitat": "Tolletaten og Skatteetaten skal uten hinder av lovbestemt taushetsplikt på forespørsel fra Helsedirektoratet gi de opplysninger som er nødvendige for at direktoratet skal kunne holde oversikt over hvem som driver import av tobakksvarer, tobakksimitasjoner, tobakkssurrogater og gjenoppfyllingsbeholdere, herunder opplysninger om kvantum og type produkter.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a6",
+      "til": "a7",
+      "objekt": "opplysninger nødvendige for oversikt over importører av tobakksvarer mv.",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/1973/03/09/14/nor/§40/ledd-1",
+      "sitat": "Tolletaten og Skatteetaten skal uten hinder av lovbestemt taushetsplikt på forespørsel fra Helsedirektoratet gi de opplysninger som er nødvendige for at direktoratet skal kunne holde oversikt over hvem som driver import av tobakksvarer, tobakksimitasjoner, tobakkssurrogater og gjenoppfyllingsbeholdere, herunder opplysninger om kvantum og type produkter.",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a8",
+      "til": "a7",
+      "objekt": "opplysninger nødvendige for oversikt over importører av tobakksvarer mv.",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

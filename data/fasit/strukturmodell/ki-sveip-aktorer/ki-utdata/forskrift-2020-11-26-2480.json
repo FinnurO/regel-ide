@@ -1,0 +1,87 @@
+{
+  "rettskilde": "Forskrift om satser mv. til bruk for forskudd og skattefastsetting for 2021",
+  "eli": "https://lovdata.no/eli/forskrift/2020/11/26/2480/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/11/26/2480/nor/§2/ledd-8",
+        "https://lovdata.no/eli/forskrift/2020/11/26/2480/nor/§5/ledd-6"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/11/26/2480/nor/§2/ledd-8",
+      "sitat": "Skattedirektoratets forskrift 22. november 1999 nr. 1160 § 6-13",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "krav til legitimasjon vedrørende fradrag for merkostnader til kost og losji ved arbeidsopphold utenfor hjemmet",
+      "polaritet": "positiv",
+      "avgrensning": "forskrift 22. november 1999 nr. 1160 § 6-13",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Henvisningen til Skattedirektoratets forskrift etablerer at Skattedirektoratet har normgivningskompetanse for dette emnet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/11/26/2480/nor/§5/ledd-6",
+      "sitat": "forskrift 22. november 1999 nr. 1160 fastsatt av Skattedirektoratet til utfylling og gjennomføring mv. av skatteloven § 5-13-1 og skattebetalingsforskriften § 5-8-11",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utfylling og gjennomføring mv. av skatteloven § 5-13-1 og skattebetalingsforskriften § 5-8-11",
+      "polaritet": "positiv",
+      "avgrensning": "forskrift 22. november 1999 nr. 1160",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2020/11/26/2480/nor/§5/ledd-6",
+      "sitat": "forskrift 22. november 1999 nr. 1160 fastsatt av Skattedirektoratet til utfylling og gjennomføring mv. av skatteloven § 5-13-2",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utfylling og gjennomføring mv. av skatteloven § 5-13-2",
+      "polaritet": "positiv",
+      "avgrensning": "forskrift 22. november 1999 nr. 1160",
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

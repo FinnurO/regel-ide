@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Delegering av myndighet etter jernbaneloven § 8 tredje punktum til Samferdselsdepartementet og utpeking av Statens jernbanetilsyn som markedsovervåkningsorgan til Samferdselsdepartementet",
+  "eli": "https://lovdata.no/eli/forskrift/2016/12/16/1590/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Statens jernbanetilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2016/12/16/1590/nor/punkt-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2016/12/16/1590/nor/punkt-4",
+      "sitat": "Statens jernbanetilsyn utpekes som markedsovervåkingsorgan etter § 11b i jernbaneloven.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "markedsovervåkingsorgan etter § 11b i jernbaneloven",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Utpekingen skjer, men hvem som utpeker er ikke angitt i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking"
+    }
+  ]
+}

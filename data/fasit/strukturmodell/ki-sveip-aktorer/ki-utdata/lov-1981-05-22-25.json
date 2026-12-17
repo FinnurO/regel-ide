@@ -1,0 +1,270 @@
+{
+  "rettskilde": "Lov om rettergangsmåten i straffesaker (Straffeprosessloven)",
+  "eli": "https://lovdata.no/eli/lov/1981/05/22/25/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 14,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjefen for Politiets sikkerhetstjeneste",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1981/05/22/25/nor/§67/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1981/05/22/25/nor/§67/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Lederen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1981/05/22/25/nor/§67/ledd-6"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Riksadvokaten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1981/05/22/25/nor/§68/ledd-4",
+        "https://lovdata.no/eli/lov/1981/05/22/25/nor/§466/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Kommisjonen for gjenopptakelse av straffesaker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1981/05/22/25/nor/§239a/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1981/05/22/25/nor/§456/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Konfliktrådet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1981/05/22/25/nor/§461/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "tjenestepersoner i påtalemyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1981/05/22/25/nor/§466/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§67/ledd-5",
+      "sitat": "Sjefen for Politiets sikkerhetstjeneste har den myndighet som er nevnt i første ledd i de saker Kongen bestemmer.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "den myndighet som er nevnt i første ledd",
+      "polaritet": "positiv",
+      "avgrensning": "i de saker Kongen bestemmer",
+      "betinget": true,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§67/ledd-5",
+      "sitat": "i de saker Kongen bestemmer.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "saker",
+      "polaritet": "positiv",
+      "avgrensning": "for Sjefen for Politiets sikkerhetstjenestes myndighet",
+      "betinget": true,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": "Kongen avgjør hvilke saker sjefen har myndighet i.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§67/ledd-6",
+      "sitat": "Lederen eller en annen i organet med juridisk embetseksamen eller mastergrad i rettsvitenskap som lederen gir fullmakt i henhold til generelle retningslinjer gitt av riksadvokaten, avgjør spørsmålet om tiltale når påtalespørsmålet ikke hører under riksadvokaten.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "spørsmålet om tiltale",
+      "polaritet": "positiv",
+      "avgrensning": "når påtalespørsmålet ikke hører under riksadvokaten",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§68/ledd-4",
+      "sitat": "Riksadvokaten gjør vedtak om å begjære gjenåpning.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "å begjære gjenåpning",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§239a/ledd-4",
+      "sitat": "Ved avhør i forbindelse med en gjenåpningssak etter straffeprosessloven kapittel 27 ledes avhøret av en jurist utpekt av Kommisjonen for gjenopptakelse av straffesaker.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": "jurist",
+      "polaritet": "positiv",
+      "avgrensning": "avhør i forbindelse med en gjenåpningssak etter straffeprosessloven kapittel 27",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§456/ledd-1",
+      "sitat": "med mindre departementet bestemmer annet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a6",
+      "til": null,
+      "objekt": "bestemme annet om innkreving",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§461/ledd-3",
+      "sitat": "Konfliktrådet meddeler en domfelt som er idømt ungdomsstraff pålegg om å møte til fastsatt tid og sted for at fullbyrdingen kan påbegynnes.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a7",
+      "til": null,
+      "objekt": "pålegg om å møte til fastsatt tid og sted",
+      "polaritet": "positiv",
+      "avgrensning": "domfelt som er idømt ungdomsstraff",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§466/ledd-1",
+      "sitat": "Riksadvokaten utpeker et antall tjenestepersoner i påtalemyndigheten som skal ha ansvar for å behandle straffesaker med tilknytning til Forsvaret når riket er i krig eller krig truer eller rikets selvstendighet eller sikkerhet er i fare.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a4",
+      "til": "a8",
+      "objekt": "tjenestepersoner i påtalemyndigheten",
+      "polaritet": "positiv",
+      "avgrensning": "når riket er i krig eller krig truer eller rikets selvstendighet eller sikkerhet er i fare",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking"
+    }
+  ]
+}

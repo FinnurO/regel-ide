@@ -1,0 +1,3076 @@
+{
+ "beskrivelse": "Kaldkjøringen av POST /api/ki-sporet/aktorer-uten-hjemmel i testkopien regelide_test (pg_dump av delt regelide 2026-12-17, etter prosjekteierens avgjørelse i docs/37 §12.5), API på 5387. KI-utdataene var laget på forhånd (ki-utdata/). torr = tørrkjøring, skriv1 = ?skriv=true, skriv2 = ?skriv=true én gang til. Aktørlista per aktør står bare for torr. Forrige kjøring (2026-12-16) ga de samme tallene, bortsett fra mønster K 1 604 og P 14 (a13).",
+ "dato": "2026-12-17",
+ "torr": {
+  "skrevet": false,
+  "perRegel": {
+   "M1": 208,
+   "X1": 31,
+   "X2": 2,
+   "X3": 371,
+   "X4": 94,
+   "X5": 36
+  },
+  "korpusKilder": 6276,
+  "korpusNoder": 406679,
+  "noderMedTreff": 19959,
+  "monster": {
+   "utsagn": 1995,
+   "nyePerKategori": {
+    "F": 33,
+    "K": 1605,
+    "P": 13,
+    "R": 104
+   },
+   "utfall": {
+    "dublett_i_kjoringen": 1,
+    "ikke_lastet": 239,
+    "ny": 1755
+   },
+   "ikkeLastetPerArsak": {
+    "aktor_flertydig": 1,
+    "aktor_generisk_uten_binding": 5,
+    "aktor_ikke_i_katalogen": 139,
+    "fra_ikke_i_teksten": 94
+   },
+   "aktorerPerStatus": {
+    "flertydig": 1,
+    "generisk": 5,
+    "kjent": 1255,
+    "ny_aktor": 116,
+    "ny_navneform_for_kjent_aktor": 15
+   },
+   "aktoridentitet": {
+    "navneformForslag": 1,
+    "kilderSatt": 40,
+    "taggerOpprettet": 2396,
+    "taggerFantes": 2,
+    "taggerUtenEier": 20,
+    "taggerKolliderer": 0,
+    "ulikSkrivemaate": 14,
+    "aktortypeForslag": 0,
+    "ordsperre": 0
+   },
+   "kiInputTokens": null,
+   "kiOutputTokens": null,
+   "kiKastedeRader": null
+  },
+  "ki": {
+   "utsagn": 8801,
+   "nyePerKategori": {
+    "A": 1,
+    "F": 427,
+    "G": 2,
+    "K": 4866,
+    "P": 236,
+    "R": 119
+   },
+   "utfall": {
+    "dublett_i_kjoringen": 27,
+    "ikke_lastet": 3123,
+    "ny": 5651
+   },
+   "ikkeLastetPerArsak": {
+    "aktor_flertydig": 14,
+    "aktor_generisk_uten_binding": 9,
+    "aktor_ikke_i_katalogen": 2506,
+    "avvist_av_valideringen": 171,
+    "fra_ikke_i_teksten": 225,
+    "ki_medlemskap_sendes_ikke": 4,
+    "type_uten_typekode": 194
+   },
+   "aktorerPerStatus": {
+    "flertydig": 6,
+    "generisk": 8,
+    "kjent": 2372,
+    "ny_aktor": 1527,
+    "ny_navneform_for_kjent_aktor": 30
+   },
+   "aktoridentitet": {
+    "navneformForslag": 9,
+    "kilderSatt": 28,
+    "taggerOpprettet": 8846,
+    "taggerFantes": 158,
+    "taggerUtenEier": 29,
+    "taggerKolliderer": 0,
+    "ulikSkrivemaate": 92,
+    "aktortypeForslag": 191,
+    "ordsperre": 0
+   },
+   "kiInputTokens": null,
+   "kiOutputTokens": null,
+   "kiKastedeRader": null
+  },
+  "anslag": {
+   "kilder": 2503,
+   "kilderMedFil": 2503,
+   "kilderUtenFil": 0,
+   "noder": 18306,
+   "tegn": 4510562,
+   "kall": 2809,
+   "kallUtenFil": 0,
+   "innTokens": 0,
+   "utTokens": 0,
+   "kostnadEur": 0.0,
+   "grunnlag": "Kall: KiStrukturkonverterer.DelOpp (6000 tegn). Tokens inn: instruksen (4540 tokens) per kall pluss teksten, 3 tegn per token. Ut: som teksten. Pris: 0,29 €/M inn og 0,35 €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil."
+  },
+  "malgruppe": 208,
+  "aktorer": [
+   {
+    "id": "9b686740-3290-44f7-bf70-502b9f508484",
+    "navn": "22. JULI-SENTERET",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "65dcf309-30dc-49dc-8f17-c98583d8605a",
+    "navn": "AGDER POLITIDISTRIKT",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "522d7a0c-f2fd-48b3-9db2-bc7ff5f7c7f6",
+    "navn": "ARBEIDSRETTEN",
+    "noderMedTreff": 50,
+    "rettskilder": 13,
+    "nyeMonster": 0,
+    "nyeKi": 12,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 9,
+     "aktor_ikke_i_katalogen": 5,
+     "type_uten_typekode": 4,
+     "fra_ikke_i_teksten": 2,
+     "aktor_flertydig": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
+    "navn": "ARBEIDSTILSYNET",
+    "noderMedTreff": 394,
+    "rettskilder": 78,
+    "nyeMonster": 34,
+    "nyeKi": 110,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 79,
+     "fra_ikke_i_teksten": 5,
+     "avvist_av_valideringen": 3,
+     "type_uten_typekode": 3,
+     "aktor_generisk_uten_binding": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c014dca6-7159-4048-8613-b15844382dd2",
+    "navn": "ARKITEKTUR- OG DESIGNHØGSKOLEN I OSLO",
+    "noderMedTreff": 12,
+    "rettskilder": 6,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "27ef36dc-371c-45a9-a5c4-8c358f41e39e",
+    "navn": "ARTSDATABANKEN",
+    "noderMedTreff": 12,
+    "rettskilder": 2,
+    "nyeMonster": 1,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "466bacbd-63ef-4329-90d4-5bcd944a8ebb",
+    "navn": "AVINOR AS",
+    "noderMedTreff": 98,
+    "rettskilder": 13,
+    "nyeMonster": 2,
+    "nyeKi": 28,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 6,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "0c5abcfd-2a8a-474e-9704-d8715ddaaf32",
+    "navn": "Abortklagenemnda",
+    "noderMedTreff": 10,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": "Utsagn med aktøren, men ingen lastet: aktor_ikke_i_katalogen (1)"
+   },
+   {
+    "id": "8294d7e1-dce8-45e8-8dc6-b0c92d7fb1f2",
+    "navn": "Arbeids- og velferdsdirektoratet",
+    "noderMedTreff": 343,
+    "rettskilder": 115,
+    "nyeMonster": 27,
+    "nyeKi": 160,
+    "fantes": 2,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 54,
+     "fra_ikke_i_teksten": 12,
+     "type_uten_typekode": 3
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "aaf4157f-99d1-42f3-9e6c-d53e553db090",
+    "navn": "BARNE-, UNGDOMS- OG FAMILIEDIREKTORATET",
+    "noderMedTreff": 47,
+    "rettskilder": 20,
+    "nyeMonster": 0,
+    "nyeKi": 20,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 9
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "db0dd4e3-eca9-4242-aac4-5671aeea8586",
+    "navn": "BARNEOMBUDET",
+    "noderMedTreff": 11,
+    "rettskilder": 8,
+    "nyeMonster": 1,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "e2f89b12-5c9b-4326-981b-5bbb2469b233",
+    "navn": "BILDENDE KUNSTNERES HJELPEFOND",
+    "noderMedTreff": 3,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "ab6ccca0-bc74-4856-8eba-4d826405bc26",
+    "navn": "BIOTEKNOLOGIRÅDET",
+    "noderMedTreff": 5,
+    "rettskilder": 4,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "a4925972-dd7c-4095-8aac-18d224662f98",
+    "navn": "Barne-, ungdoms- og familieetaten",
+    "noderMedTreff": 86,
+    "rettskilder": 22,
+    "nyeMonster": 0,
+    "nyeKi": 24,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 10,
+     "avvist_av_valideringen": 1,
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "377131bb-62ae-40fc-b365-bc54698b4092",
+    "navn": "Brann- og redningsskolen",
+    "noderMedTreff": 40,
+    "rettskilder": 4,
+    "nyeMonster": 2,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "ff8ad2ab-afb7-4a2d-8b71-decd12529996",
+    "navn": "DATATILSYNET",
+    "noderMedTreff": 110,
+    "rettskilder": 42,
+    "nyeMonster": 22,
+    "nyeKi": 32,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 9,
+     "fra_ikke_i_teksten": 3,
+     "aktor_generisk_uten_binding": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c54797ce-bb94-45e5-8a57-0bde4ca62dd3",
+    "navn": "DE NASJONALE FORSKNINGSETISKE KOMITEENE",
+    "noderMedTreff": 3,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": "Utsagn med aktøren, men ingen lastet: avvist_av_valideringen (1)"
+   },
+   {
+    "id": "6b0121ca-9bff-45d3-9bb6-b13e52f62eb0",
+    "navn": "DEBIO",
+    "noderMedTreff": 66,
+    "rettskilder": 9,
+    "nyeMonster": 15,
+    "nyeKi": 38,
+    "fantes": 5,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 5,
+     "type_uten_typekode": 4,
+     "ki_medlemskap_sendes_ikke": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "22aee51b-58e7-4373-a4e3-b72ac3857b7c",
+    "navn": "DEN HØYERE PÅTALEMYNDIGHET",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "59780af7-2c9d-41b3-9f59-8cf1e96e1194",
+    "navn": "DEPARTEMENTENES SIKKERHETS- OG SERVICEORGANISASJON (DSS)",
+    "noderMedTreff": 7,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "eba444db-eff1-4953-890d-6e3ac0c58516",
+    "navn": "DIGITALISERINGSDIREKTORATET",
+    "noderMedTreff": 38,
+    "rettskilder": 14,
+    "nyeMonster": 6,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2,
+     "fra_ikke_i_teksten": 1,
+     "type_uten_typekode": 1,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
+    "navn": "DIREKTORATET FOR BYGGKVALITET",
+    "noderMedTreff": 36,
+    "rettskilder": 9,
+    "nyeMonster": 1,
+    "nyeKi": 6,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 5
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "31e02929-9eaf-4c6d-bc51-6bb1ec1f9c69",
+    "navn": "DIREKTORATET FOR EKSPORTKONTROLL OG SANKSJONER",
+    "noderMedTreff": 308,
+    "rettskilder": 36,
+    "nyeMonster": 0,
+    "nyeKi": 90,
+    "fantes": 4,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 33,
+     "fra_ikke_i_teksten": 11,
+     "type_uten_typekode": 8,
+     "avvist_av_valideringen": 5
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "f4032e4e-5c55-4efc-a05b-d2c589869077",
+    "navn": "DIREKTORATET FOR FORVALTNING OG ØKONOMISTYRING",
+    "noderMedTreff": 11,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "64108f17-0101-4ac3-a760-b9df897257b7",
+    "navn": "DIREKTORATET FOR MEDISINSKE PRODUKTER",
+    "noderMedTreff": 590,
+    "rettskilder": 41,
+    "nyeMonster": 28,
+    "nyeKi": 252,
+    "fantes": 2,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 111,
+     "fra_ikke_i_teksten": 9,
+     "type_uten_typekode": 5
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
+    "navn": "DIREKTORATET FOR MINERALFORVALTNING MED BERGMESTEREN FOR SVALBARD",
+    "noderMedTreff": 77,
+    "rettskilder": 4,
+    "nyeMonster": 0,
+    "nyeKi": 40,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 15,
+     "avvist_av_valideringen": 2,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "a6cfde49-d986-4f9f-90c7-fd2fa3ab817f",
+    "navn": "DIREKTORATET FOR ROMVIRKSOMHET",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "985627ce-7590-4854-94e8-be7857b33737",
+    "navn": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+    "noderMedTreff": 455,
+    "rettskilder": 95,
+    "nyeMonster": 8,
+    "nyeKi": 169,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 74,
+     "fra_ikke_i_teksten": 10,
+     "type_uten_typekode": 4,
+     "aktor_flertydig": 3,
+     "avvist_av_valideringen": 2,
+     "ki_medlemskap_sendes_ikke": 1,
+     "aktor_generisk_uten_binding": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "50de44c1-f2c1-42a7-ab75-22f3bfc20b0e",
+    "navn": "DIREKTORATET FOR STRÅLEVERN OG ATOMSIKKERHET",
+    "noderMedTreff": 153,
+    "rettskilder": 23,
+    "nyeMonster": 0,
+    "nyeKi": 68,
+    "fantes": 2,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 22,
+     "fra_ikke_i_teksten": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "ac3af852-9707-4ed5-a7b6-e2122f00d102",
+    "navn": "DIREKTORATET FOR UTVIKLINGSSAMARBEID (NORAD)",
+    "noderMedTreff": 5,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "3fc379e1-a4cc-4a39-8bdf-5ee38e505733",
+    "navn": "DISKRIMINERINGSNEMNDA",
+    "noderMedTreff": 14,
+    "rettskilder": 8,
+    "nyeMonster": 0,
+    "nyeKi": 8,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "ba4ab29c-4eda-4699-b47f-b7a99264f882",
+    "navn": "DOMSTOLENE I NORGE",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "54571afc-8206-45a7-bd19-ccb45b97ac95",
+    "navn": "Det nasjonale statsadvokatembetet",
+    "noderMedTreff": 15,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 6,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "607492f7-1049-42a1-b02f-81d2cebce20b",
+    "navn": "Direktoratet for arbeidstilsynet",
+    "noderMedTreff": 41,
+    "rettskilder": 29,
+    "nyeMonster": 4,
+    "nyeKi": 20,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3,
+     "aktor_flertydig": 3,
+     "type_uten_typekode": 1,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "ffad7e8e-40b7-4650-97dd-7e366c8eb6d0",
+    "navn": "EKSPORTFINANSIERING NORGE",
+    "noderMedTreff": 5,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "cafa7410-558c-456d-b638-7b7d7e6e763b",
+    "navn": "ENOVA SF",
+    "noderMedTreff": 24,
+    "rettskilder": 14,
+    "nyeMonster": 0,
+    "nyeKi": 10,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
+    "navn": "FINANSTILSYNET",
+    "noderMedTreff": 2066,
+    "rettskilder": 172,
+    "nyeMonster": 224,
+    "nyeKi": 453,
+    "fantes": 2,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 644,
+     "fra_ikke_i_teksten": 30,
+     "type_uten_typekode": 19,
+     "avvist_av_valideringen": 8
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "0cb44987-b650-46a7-9f5c-c0843987b2b1",
+    "navn": "FINNMARK POLITIDISTRIKT",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "f6616b98-0ba2-48aa-bd26-ad13a6d35594",
+    "navn": "FINNMARKSEIENDOMMEN",
+    "noderMedTreff": 75,
+    "rettskilder": 8,
+    "nyeMonster": 3,
+    "nyeKi": 7,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3,
+     "avvist_av_valideringen": 3
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "4979b74c-d2c4-4b62-a900-d3c6b8d3a835",
+    "navn": "FINNMARKSKOMMISJONEN",
+    "noderMedTreff": 30,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 10,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 5,
+     "aktor_ikke_i_katalogen": 2,
+     "fra_ikke_i_teksten": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "5c729015-cee5-4b08-a01c-0cd0d49b121b",
+    "navn": "FISKERIDIREKTORATET",
+    "noderMedTreff": 1257,
+    "rettskilder": 235,
+    "nyeMonster": 204,
+    "nyeKi": 366,
+    "fantes": 1,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 110,
+     "fra_ikke_i_teksten": 35,
+     "aktor_generisk_uten_binding": 6,
+     "type_uten_typekode": 5,
+     "avvist_av_valideringen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c1ac9cfe-b8b3-44a0-9eef-d6da6add4f8a",
+    "navn": "FOLKETRYGDFONDET",
+    "noderMedTreff": 227,
+    "rettskilder": 17,
+    "nyeMonster": 3,
+    "nyeKi": 50,
+    "fantes": 1,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3,
+     "type_uten_typekode": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "97fed58b-286e-4b6f-a385-c6ce36fe2d37",
+    "navn": "FOND FOR UTØVENDE KUNSTNERE",
+    "noderMedTreff": 4,
+    "rettskilder": 1,
+    "nyeMonster": 1,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "37a3d407-548e-4c8e-b247-e07d891599f3",
+    "navn": "FORBRUKERRÅDET",
+    "noderMedTreff": 19,
+    "rettskilder": 12,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 4
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "8444d64c-5809-4a19-8aad-90c9f290b522",
+    "navn": "FORBRUKERTILSYNET",
+    "noderMedTreff": 154,
+    "rettskilder": 30,
+    "nyeMonster": 9,
+    "nyeKi": 35,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 4,
+     "type_uten_typekode": 3,
+     "fra_ikke_i_teksten": 1,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "658667da-a5c1-4e6e-baeb-8f9741e9d1aa",
+    "navn": "FORELDREUTVALGET FOR GRUNNOPPLÆRINGEN",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "a78a77c7-6e94-4fce-aa24-553988ba398e",
+    "navn": "FORSVARETS FORSKNINGSINSTITUTT",
+    "noderMedTreff": 11,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "ea9074e4-5f28-421a-aac1-dd16cbd2021e",
+    "navn": "FORSVARETS HØGSKOLE FHS",
+    "noderMedTreff": 92,
+    "rettskilder": 6,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "6172cf01-8a09-4bcc-ab06-05f6c559cad5",
+    "navn": "FORSVARSBYGG",
+    "noderMedTreff": 7,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "d92205ec-03ec-4a28-8c3f-3f6f491a01f8",
+    "navn": "FORSVARSHISTORISK MUSEUM",
+    "noderMedTreff": 4,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "8ff8d16a-37ac-487e-820d-7b434b37593b",
+    "navn": "FORSVARSMATERIELL",
+    "noderMedTreff": 3,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "6d985f6b-744d-4931-b2e8-8e4c33dfafb5",
+    "navn": "Finansfondet",
+    "noderMedTreff": 23,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 10,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 3,
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "e7a7df67-f167-459f-aa6a-019a71d33e26",
+    "navn": "Finanstilsynsklagenemnda",
+    "noderMedTreff": 26,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 14,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 1,
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "80338b7e-989e-427a-9e06-77fe2819fd66",
+    "navn": "Forbrukerklageutvalget",
+    "noderMedTreff": 64,
+    "rettskilder": 4,
+    "nyeMonster": 1,
+    "nyeKi": 5,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 1,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "573af99e-5e35-484a-a86c-0d3f3652275e",
+    "navn": "Fordelingsutvalget",
+    "noderMedTreff": 32,
+    "rettskilder": 1,
+    "nyeMonster": 3,
+    "nyeKi": 10,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 7
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "2ba8292d-0101-430a-99c5-db09742e413f",
+    "navn": "Frivillighetsregisternemnda",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "27916695-d930-4adb-b32d-a129d86255d8",
+    "navn": "GARANTIKASSEN FOR FISKERE",
+    "noderMedTreff": 42,
+    "rettskilder": 15,
+    "nyeMonster": 2,
+    "nyeKi": 18,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3,
+     "fra_ikke_i_teksten": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "88402cee-ab37-4c3d-a326-062c53997972",
+    "navn": "Godkjenningsnemnda",
+    "noderMedTreff": 27,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 5
+    },
+    "utenKoblingFordi": "Utsagn med aktøren, men ingen lastet: aktor_ikke_i_katalogen (5)"
+   },
+   {
+    "id": "6efae9ee-e791-423b-9f83-0221cd9a380b",
+    "navn": "HAVFORSKNINGSINSTITUTTET",
+    "noderMedTreff": 38,
+    "rettskilder": 17,
+    "nyeMonster": 0,
+    "nyeKi": 13,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 2,
+     "aktor_ikke_i_katalogen": 2,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "7cd7c134-814e-4c50-bfe9-6f5500395d28",
+    "navn": "HAVINDUSTRITILSYNET",
+    "noderMedTreff": 246,
+    "rettskilder": 58,
+    "nyeMonster": 27,
+    "nyeKi": 89,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 39,
+     "fra_ikke_i_teksten": 10,
+     "type_uten_typekode": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "ba70388c-2ab9-492b-9a0f-371a8322bd24",
+    "navn": "HELFO",
+    "noderMedTreff": 44,
+    "rettskilder": 24,
+    "nyeMonster": 1,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 11,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "9e1ca6b6-9575-4ece-9d09-0c43df0fb098",
+    "navn": "HOVEDREDNINGSSENTRALEN",
+    "noderMedTreff": 74,
+    "rettskilder": 10,
+    "nyeMonster": 2,
+    "nyeKi": 4,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 6,
+     "type_uten_typekode": 1,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "3dc1c0a5-d369-4298-8411-7a202455acb2",
+    "navn": "HUSBANKEN",
+    "noderMedTreff": 222,
+    "rettskilder": 34,
+    "nyeMonster": 4,
+    "nyeKi": 97,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 18,
+     "avvist_av_valideringen": 2,
+     "aktor_flertydig": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "76721793-b6d3-4acd-b32d-b3f4f18f23e3",
+    "navn": "Husleietvistutvalget",
+    "noderMedTreff": 50,
+    "rettskilder": 5,
+    "nyeMonster": 3,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 2,
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "3a77600c-b017-4416-9080-6e53a24a060a",
+    "navn": "HØGSKOLEN I MOLDE",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "40f5835a-aaa3-4fb7-9526-5e0bd1abaa81",
+    "navn": "HØGSKOLEN I ØSTFOLD",
+    "noderMedTreff": 70,
+    "rettskilder": 6,
+    "nyeMonster": 0,
+    "nyeKi": 8,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 8,
+     "avvist_av_valideringen": 3
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "517a18bd-2f1a-4fc7-9464-d288fd3222bd",
+    "navn": "HØGSKULEN I VOLDA",
+    "noderMedTreff": 57,
+    "rettskilder": 4,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "cef9852a-5d05-4066-878c-b9eb918b69be",
+    "navn": "HØGSKULEN PÅ VESTLANDET",
+    "noderMedTreff": 91,
+    "rettskilder": 8,
+    "nyeMonster": 0,
+    "nyeKi": 22,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c7b74dea-3ba6-4d34-babd-9e087e69931b",
+    "navn": "INNKREVINGSMYNDIGHETEN",
+    "noderMedTreff": 281,
+    "rettskilder": 89,
+    "nyeMonster": 2,
+    "nyeKi": 75,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 11,
+     "type_uten_typekode": 6,
+     "fra_ikke_i_teksten": 2,
+     "avvist_av_valideringen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "4057c0cb-32c3-4a5a-8513-862141ef63c2",
+    "navn": "INNLANDET POLITIDISTRIKT",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "bd70cc5b-274d-4b71-ad9e-364587cbf3e3",
+    "navn": "INTEGRERINGS- OG MANGFOLDSDIREKTORATET",
+    "noderMedTreff": 29,
+    "rettskilder": 8,
+    "nyeMonster": 1,
+    "nyeKi": 9,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "aa430b9b-6a31-40d7-a02d-73e9982925ea",
+    "navn": "INTERNASJONALT REINDRIFTSSENTER",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "61bbe2e8-e70e-4bf6-b4f7-ffe6b737506a",
+    "navn": "JERNBANEDIREKTORATET",
+    "noderMedTreff": 82,
+    "rettskilder": 11,
+    "nyeMonster": 2,
+    "nyeKi": 36,
+    "fantes": 1,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 22,
+     "type_uten_typekode": 5
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "43c8291b-9cfb-4e65-8c87-b51a31b01e0e",
+    "navn": "JUSTERVESENET",
+    "noderMedTreff": 141,
+    "rettskilder": 28,
+    "nyeMonster": 33,
+    "nyeKi": 33,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 9,
+     "fra_ikke_i_teksten": 1,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "aeac7b70-f087-4f9b-a2fe-3789d8da543b",
+    "navn": "KLAGENEMNDA FOR INDUSTRIELLE RETTAR",
+    "noderMedTreff": 8,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "1ce6e7cf-316a-4772-96b3-05b3506760c3",
+    "navn": "KOMMISJONEN FOR GJENOPPTAKELSE AV STRAFFESAKER",
+    "noderMedTreff": 6,
+    "rettskilder": 6,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "67b2e9ef-86c1-4f42-b98b-7329c382af63",
+    "navn": "KOMPETANSESENTER FOR DISTRIKTSUTVIKLING",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "34e9e6df-6ea2-4859-b29e-fc4133af3b44",
+    "navn": "KONFLIKTRÅDET",
+    "noderMedTreff": 27,
+    "rettskilder": 3,
+    "nyeMonster": 3,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 4,
+     "type_uten_typekode": 1,
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "3d3bfe34-3592-4363-a786-e84fd530c3db",
+    "navn": "KONTORET FOR VOLDSOFFERERSTATNING",
+    "noderMedTreff": 15,
+    "rettskilder": 3,
+    "nyeMonster": 4,
+    "nyeKi": 5,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3,
+     "ki_medlemskap_sendes_ikke": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "3255f3b4-5a1e-4bb9-b6da-867ef4840c43",
+    "navn": "KRIMINALOMSORGSDIREKTORATET",
+    "noderMedTreff": 44,
+    "rettskilder": 15,
+    "nyeMonster": 3,
+    "nyeKi": 8,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "9be7d9ed-7daa-448e-8a29-87622bffb1d5",
+    "navn": "KRIPOS",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "2adcac30-9d78-467c-86a3-6a53628a9e13",
+    "navn": "KULTURDIREKTORATET",
+    "noderMedTreff": 73,
+    "rettskilder": 9,
+    "nyeMonster": 10,
+    "nyeKi": 12,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 13
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "fa7a953c-dcfe-495f-84e3-1aa756802973",
+    "navn": "KULTURTANKEN - DEN KULTURELLE SKOLESEKKEN NORGE",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "bfa14433-ae69-4767-bbe9-d5f4945cd87c",
+    "navn": "KUNST I OFFENTLIGE ROM KORO",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "92e6caa2-2958-4396-8ac4-e5aeab655f1b",
+    "navn": "KUNSTHØGSKOLEN I OSLO",
+    "noderMedTreff": 8,
+    "rettskilder": 6,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "3bd9e303-7917-42de-8f3b-bd4f011066f2",
+    "navn": "KYSTVERKET",
+    "noderMedTreff": 290,
+    "rettskilder": 67,
+    "nyeMonster": 31,
+    "nyeKi": 62,
+    "fantes": 1,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 15,
+     "fra_ikke_i_teksten": 4,
+     "avvist_av_valideringen": 3,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "d8b4efa1-5265-46d3-922b-a80ff2f8b95a",
+    "navn": "Klagenemnda for offentlige anskaffelser",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "2d0f96ba-661e-469a-84bb-d82a2235d5da",
+    "navn": "Kriminalomsorgens høgskole og utdanningssenter KRUS",
+    "noderMedTreff": 26,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 6,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "39443cc1-8255-477e-9927-4e20d441d332",
+    "navn": "Kriminalomsorgsetaten",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
+    "navn": "LANDBRUKSDIREKTORATET",
+    "noderMedTreff": 734,
+    "rettskilder": 139,
+    "nyeMonster": 162,
+    "nyeKi": 232,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 118,
+     "fra_ikke_i_teksten": 4,
+     "type_uten_typekode": 3,
+     "aktor_generisk_uten_binding": 2,
+     "avvist_av_valideringen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c1d94554-977d-49b4-98e7-0714842e2dd1",
+    "navn": "LIKESTILLINGS- OG DISKRIMINERINGSOMBUDET",
+    "noderMedTreff": 16,
+    "rettskilder": 12,
+    "nyeMonster": 0,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "2c5bf270-883a-4d8a-80de-04e934ad59f8",
+    "navn": "LOTTERI-  OG STIFTELSESTILSYNET",
+    "noderMedTreff": 145,
+    "rettskilder": 22,
+    "nyeMonster": 10,
+    "nyeKi": 42,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 34,
+     "fra_ikke_i_teksten": 3,
+     "type_uten_typekode": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
+    "navn": "LUFTFARTSTILSYNET",
+    "noderMedTreff": 1048,
+    "rettskilder": 138,
+    "nyeMonster": 151,
+    "nyeKi": 355,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 176,
+     "fra_ikke_i_teksten": 14,
+     "avvist_av_valideringen": 11,
+     "type_uten_typekode": 9
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "34f83907-1903-42ea-947f-8ec9cac23277",
+    "navn": "Lotterinemnda",
+    "noderMedTreff": 10,
+    "rettskilder": 4,
+    "nyeMonster": 2,
+    "nyeKi": 5,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3,
+     "fra_ikke_i_teksten": 2,
+     "avvist_av_valideringen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "fbd69b93-6dd6-4127-be06-aab903c0711b",
+    "navn": "MARITIM PENSJONSKASSE",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "713f0733-ef4d-45e2-b30e-f2f19a449d37",
+    "navn": "MEDIETILSYNET",
+    "noderMedTreff": 232,
+    "rettskilder": 23,
+    "nyeMonster": 38,
+    "nyeKi": 36,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 39,
+     "fra_ikke_i_teksten": 4,
+     "avvist_av_valideringen": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "a2e456f5-1e84-4ee1-aff5-65b5bb49fc52",
+    "navn": "MESTERBREVNEMNDA",
+    "noderMedTreff": 22,
+    "rettskilder": 8,
+    "nyeMonster": 4,
+    "nyeKi": 11,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 4
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "b48bc94f-2c78-41a0-918f-f853ed9f48f1",
+    "navn": "METEOROLOGISK INSTITUTT",
+    "noderMedTreff": 11,
+    "rettskilder": 8,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": "Utsagn med aktøren, men ingen lastet: aktor_ikke_i_katalogen (2)"
+   },
+   {
+    "id": "6a51c086-9d8e-42f3-843a-8c1414547a5d",
+    "navn": "MILJØDIREKTORATET",
+    "noderMedTreff": 912,
+    "rettskilder": 166,
+    "nyeMonster": 127,
+    "nyeKi": 275,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 74,
+     "fra_ikke_i_teksten": 13,
+     "type_uten_typekode": 10,
+     "avvist_av_valideringen": 9,
+     "aktor_generisk_uten_binding": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "2aefd588-4cf7-4752-8878-f193ede795c5",
+    "navn": "Medieklagenemnda",
+    "noderMedTreff": 27,
+    "rettskilder": 12,
+    "nyeMonster": 4,
+    "nyeKi": 8,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 2,
+     "avvist_av_valideringen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "3631bc2a-e4ac-4c81-b9c8-e9dfc0c613b6",
+    "navn": "MØRE OG ROMSDAL POLITIDISTRIKT",
+    "noderMedTreff": 6,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "a7b80f64-047b-4e3c-845b-4a69884940ad",
+    "navn": "NASJONAL SIKKERHETSMYNDIGHET (NSM)",
+    "noderMedTreff": 204,
+    "rettskilder": 29,
+    "nyeMonster": 15,
+    "nyeKi": 35,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 29,
+     "type_uten_typekode": 3,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "d619c986-79d8-45bb-a9f6-9700d01db279",
+    "navn": "NASJONALARKIVET",
+    "noderMedTreff": 108,
+    "rettskilder": 18,
+    "nyeMonster": 4,
+    "nyeKi": 34,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 25,
+     "type_uten_typekode": 3
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "599cc186-1c7e-4c7a-b714-512b6a6bf5d5",
+    "navn": "NASJONALT KLAGEORGAN FOR HELSETJENESTEN",
+    "noderMedTreff": 54,
+    "rettskilder": 31,
+    "nyeMonster": 8,
+    "nyeKi": 26,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_generisk_uten_binding": 1,
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "423b6468-820e-4e9f-8633-fe68d303f366",
+    "navn": "NASJONALT ORGAN FOR KVALITET I UTDANNINGEN NOKUT",
+    "noderMedTreff": 16,
+    "rettskilder": 16,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "43b97cd7-b76c-4ccb-89af-5a5de6803878",
+    "navn": "NIBIO - NORSK INSTITUTT FOR BIOØKONOMI",
+    "noderMedTreff": 4,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "a611b50f-156e-4319-88ff-5c34ddf4db67",
+    "navn": "NIDAROS DOMKIRKES RESTAURERINGSARBEIDER",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "4182041c-eee3-4569-a7d1-f4d59766700f",
+    "navn": "NORD UNIVERSITET",
+    "noderMedTreff": 80,
+    "rettskilder": 9,
+    "nyeMonster": 0,
+    "nyeKi": 10,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 7
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "ba71c12b-92cf-457e-ad4b-be15ac9c5c53",
+    "navn": "NORDLAND POLITIDISTRIKT",
+    "noderMedTreff": 5,
+    "rettskilder": 4,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
+    "navn": "NORGES BANK",
+    "noderMedTreff": 396,
+    "rettskilder": 106,
+    "nyeMonster": 9,
+    "nyeKi": 80,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 29,
+     "type_uten_typekode": 8,
+     "avvist_av_valideringen": 4,
+     "fra_ikke_i_teksten": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "f48b4e0e-a928-4e1c-8c29-a9c5a24970e8",
+    "navn": "NORGES FORSKNINGSRÅD",
+    "noderMedTreff": 50,
+    "rettskilder": 16,
+    "nyeMonster": 2,
+    "nyeKi": 4,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 4,
+     "type_uten_typekode": 2,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "fef50e4f-5e94-46f5-8d26-22c03dd51a24",
+    "navn": "NORGES GEOLOGISKE UNDERSØKELSE",
+    "noderMedTreff": 16,
+    "rettskilder": 8,
+    "nyeMonster": 0,
+    "nyeKi": 5,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 4,
+     "type_uten_typekode": 1,
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "baf82570-9375-4570-87bd-6d7cac058757",
+    "navn": "NORGES GRØNNE FAGSKOLE - VEA",
+    "noderMedTreff": 9,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "9313380d-0c20-4d13-b386-06964d4ad264",
+    "navn": "NORGES HANDELSHØYSKOLE",
+    "noderMedTreff": 7,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 4,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "da59aa06-9f66-4b6e-a4cc-a9c0ca066929",
+    "navn": "NORGES HØYESTERETT",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "7c0fe658-9291-4e98-b110-75b87e71a199",
+    "navn": "NORGES IDRETTSHØGSKOLE",
+    "noderMedTreff": 9,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "e45f83ec-d684-4b54-b131-d0f797779661",
+    "navn": "NORGES INSTITUSJON FOR MENNESKERETTIGHETER",
+    "noderMedTreff": 10,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "727d40ed-18cb-4e5d-80e5-ca818fb0b840",
+    "navn": "NORGES MILJØ- OG BIOVITENSKAPELIGE UNIVERSITET (NMBU)",
+    "noderMedTreff": 13,
+    "rettskilder": 8,
+    "nyeMonster": 0,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 1,
+     "type_uten_typekode": 1,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "4760d9df-cf1b-435c-a805-efad7d536adc",
+    "navn": "NORGES MUSIKKHØGSKOLE",
+    "noderMedTreff": 22,
+    "rettskilder": 6,
+    "nyeMonster": 0,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "72dc2d24-ebd4-443f-b958-efae0434ea06",
+    "navn": "NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET NTNU",
+    "noderMedTreff": 100,
+    "rettskilder": 10,
+    "nyeMonster": 2,
+    "nyeKi": 8,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 5,
+     "type_uten_typekode": 4
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "336cc294-4cc7-43e0-b7fe-03f0c043dcb7",
+    "navn": "NORSK AKKREDITERING",
+    "noderMedTreff": 38,
+    "rettskilder": 19,
+    "nyeMonster": 0,
+    "nyeKi": 7,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 4
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "2e13811a-531e-40f1-8856-f623d711e7bb",
+    "navn": "NORSK FILMINSTITUTT",
+    "noderMedTreff": 72,
+    "rettskilder": 11,
+    "nyeMonster": 3,
+    "nyeKi": 15,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 6,
+     "fra_ikke_i_teksten": 1,
+     "type_uten_typekode": 1,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "7f022f3d-d28f-4024-82c4-2d6bcb3914b7",
+    "navn": "NORSK KULTURMINNEFOND",
+    "noderMedTreff": 3,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": "Utsagn med aktøren, men ingen lastet: type_uten_typekode (1)"
+   },
+   {
+    "id": "9ef4341e-4454-496e-8b3e-684bee9945a6",
+    "navn": "NORSK NUKLEÆR DEKOMMISJONERING",
+    "noderMedTreff": 19,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 9,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "type_uten_typekode": 3,
+     "aktor_ikke_i_katalogen": 2,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c78b4ff2-b439-41a6-b5b5-92130f875466",
+    "navn": "NORSK PASIENTSKADEERSTATNING",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "0877ee94-5f87-4b6b-a1b7-e210ae0b6ec2",
+    "navn": "NORSK POLARINSTITUTT",
+    "noderMedTreff": 49,
+    "rettskilder": 8,
+    "nyeMonster": 5,
+    "nyeKi": 13,
+    "fantes": 1,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 20
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "1eee59f7-437b-4c6a-b724-8d0692c393d0",
+    "navn": "NORSK SENTER FOR UTVEKSLINGSSAMARBEID (NOREC)",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "29eeeeef-7d5f-41ea-9b3f-7e99eaf56179",
+    "navn": "NORSK UTENRIKSPOLITISK INSTITUTT",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "aa196ce8-9d42-45fd-9e78-dfc00c686470",
+    "navn": "Nasjonalbiblioteket",
+    "noderMedTreff": 66,
+    "rettskilder": 12,
+    "nyeMonster": 4,
+    "nyeKi": 7,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 5,
+     "avvist_av_valideringen": 3
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "88e8a46f-c186-46ec-8e11-243de6dfbb65",
+    "navn": "Norges vassdrags- og energiverk",
+    "noderMedTreff": 6,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 1,
+    "ikkeLastetPerArsak": {
+     "type_uten_typekode": 1,
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "d99f3c95-d57f-4cc3-b805-ff06d20eded2",
+    "navn": "OSLO POLITIDISTRIKT",
+    "noderMedTreff": 6,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": "Utsagn med aktøren, men ingen lastet: avvist_av_valideringen (1)"
+   },
+   {
+    "id": "eccfbd08-568a-4c27-ac29-07245b1f1577",
+    "navn": "OSLOMET - STORBYUNIVERSITETET",
+    "noderMedTreff": 13,
+    "rettskilder": 7,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
+    "navn": "PATENTSTYRET",
+    "noderMedTreff": 628,
+    "rettskilder": 29,
+    "nyeMonster": 12,
+    "nyeKi": 131,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 57,
+     "fra_ikke_i_teksten": 11,
+     "type_uten_typekode": 3,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "0427febc-8023-4ff6-9885-e05981e2115d",
+    "navn": "POLITIET",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 2,
+    "nyeKi": 36,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "7e95ab26-568e-4565-aaee-969f5fea8ed7",
+    "navn": "POLITIETS SIKKERHETSTJENESTE DEN SENTRALE ENHET",
+    "noderMedTreff": 135,
+    "rettskilder": 39,
+    "nyeMonster": 2,
+    "nyeKi": 18,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 10,
+     "fra_ikke_i_teksten": 2,
+     "avvist_av_valideringen": 2,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "d3756d60-dc4c-4991-97ca-0425119b22ac",
+    "navn": "POLITIETS UTLENDINGSENHET",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "92ca3e6b-6a3f-4930-af04-f07d88fca822",
+    "navn": "POLITIHØGSKOLEN",
+    "noderMedTreff": 102,
+    "rettskilder": 22,
+    "nyeMonster": 5,
+    "nyeKi": 12,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 5,
+     "type_uten_typekode": 3,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "917fbec4-8c13-4ebd-bf0e-5525487aadc1",
+    "navn": "Partilovnemnda",
+    "noderMedTreff": 29,
+    "rettskilder": 2,
+    "nyeMonster": 5,
+    "nyeKi": 8,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "09cf3053-b990-418f-9b0b-925af76ad3c6",
+    "navn": "Pasientskadenemnda",
+    "noderMedTreff": 42,
+    "rettskilder": 11,
+    "nyeMonster": 5,
+    "nyeKi": 7,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 3,
+     "aktor_ikke_i_katalogen": 2,
+     "type_uten_typekode": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "69393399-f1dc-47aa-925c-17bca0f52456",
+    "navn": "Personvernnemnda",
+    "noderMedTreff": 22,
+    "rettskilder": 7,
+    "nyeMonster": 4,
+    "nyeKi": 10,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 5,
+     "fra_ikke_i_teksten": 2,
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c1204318-deb6-48dc-ab73-5abee8eedeb5",
+    "navn": "Polarutvalget",
+    "noderMedTreff": 7,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
+    "navn": "REGISTERENHETEN I BRØNNØYSUND",
+    "noderMedTreff": 139,
+    "rettskilder": 64,
+    "nyeMonster": 0,
+    "nyeKi": 9,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 10,
+     "type_uten_typekode": 3,
+     "fra_ikke_i_teksten": 1,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "0280ebf4-f454-4efb-9146-83e4dc1d2e68",
+    "navn": "REGJERINGSADVOKATEN",
+    "noderMedTreff": 16,
+    "rettskilder": 8,
+    "nyeMonster": 1,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "069a4039-d481-4614-a342-37446ee009f6",
+    "navn": "REISEGARANTIFONDET STI",
+    "noderMedTreff": 15,
+    "rettskilder": 4,
+    "nyeMonster": 1,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 1,
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "176289b3-88cf-4368-9a63-833dd69b5d18",
+    "navn": "RIKSADVOKATEN",
+    "noderMedTreff": 58,
+    "rettskilder": 23,
+    "nyeMonster": 12,
+    "nyeKi": 9,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 6,
+     "aktor_ikke_i_katalogen": 6
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "b645497a-d647-4fe3-9b4b-3d1bec4aba1b",
+    "navn": "RIKSANTIKVAREN",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "1757cf80-9071-4708-9078-791fb458c90b",
+    "navn": "RIKSMEKLEREN",
+    "noderMedTreff": 9,
+    "rettskilder": 4,
+    "nyeMonster": 0,
+    "nyeKi": 4,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "79a3397e-2033-4513-aa91-d0cee2d7dc7f",
+    "navn": "RIKSREVISJONEN",
+    "noderMedTreff": 258,
+    "rettskilder": 96,
+    "nyeMonster": 5,
+    "nyeKi": 59,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 28,
+     "type_uten_typekode": 3,
+     "avvist_av_valideringen": 1,
+     "ki_medlemskap_sendes_ikke": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "31a5a049-fbbe-4ef2-a5c0-06a6ea44b9da",
+    "navn": "RIKSTEATRET",
+    "noderMedTreff": 13,
+    "rettskilder": 6,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "1395886c-f9ae-4f90-996f-554df073712c",
+    "navn": "Reindriftsstyret",
+    "noderMedTreff": 24,
+    "rettskilder": 6,
+    "nyeMonster": 6,
+    "nyeKi": 17,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "d4095619-a6a8-4980-a488-7a5601316218",
+    "navn": "Riksvalgstyret",
+    "noderMedTreff": 12,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+    "navn": "SAMEDIGGI / SAMETINGET",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "8b7f16f1-2704-45fd-80b4-edd939ac6036",
+    "navn": "SIKT - KUNNSKAPSSEKTORENS TJENESTELEVERANDØR",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "b78936f5-a141-4499-b7fa-78338a7b7949",
+    "navn": "SIVIL KLARERINGSMYNDIGHET",
+    "noderMedTreff": 10,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "7a63f46a-8475-497a-b528-8e6b5e9a8c31",
+    "navn": "SIVILOMBUDET STORTINGETS OMBUD FOR KONTROLL MED FORVALTNINGEN",
+    "noderMedTreff": 55,
+    "rettskilder": 12,
+    "nyeMonster": 2,
+    "nyeKi": 16,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 13,
+     "type_uten_typekode": 6,
+     "avvist_av_valideringen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "07f4cf9b-d6c6-4258-a764-c0582dd63db0",
+    "navn": "SJØFARTSDIREKTORATET",
+    "noderMedTreff": 1205,
+    "rettskilder": 195,
+    "nyeMonster": 60,
+    "nyeKi": 454,
+    "fantes": 1,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 138,
+     "fra_ikke_i_teksten": 34,
+     "avvist_av_valideringen": 5,
+     "type_uten_typekode": 3,
+     "aktor_flertydig": 3
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "5e69bca7-fd4a-4c6c-9d2e-3dcaf9cca1bb",
+    "navn": "SKATTEETATEN",
+    "noderMedTreff": 60,
+    "rettskilder": 45,
+    "nyeMonster": 0,
+    "nyeKi": 16,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2,
+     "type_uten_typekode": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "719af9b2-1527-4980-a561-96e98b031876",
+    "navn": "SKOGTILTAKSFONDET",
+    "noderMedTreff": 5,
+    "rettskilder": 1,
+    "nyeMonster": 1,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "bb6f8bbf-c377-4751-8bde-caa8ef80291c",
+    "navn": "SOKKELDIREKTORATET",
+    "noderMedTreff": 344,
+    "rettskilder": 37,
+    "nyeMonster": 28,
+    "nyeKi": 103,
+    "fantes": 1,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 31,
+     "fra_ikke_i_teksten": 11,
+     "avvist_av_valideringen": 7,
+     "aktor_flertydig": 7,
+     "type_uten_typekode": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "5d24b480-fc26-4df2-b2bf-85dd88fa300f",
+    "navn": "SPESIALENHETEN FOR POLITISAKER",
+    "noderMedTreff": 5,
+    "rettskilder": 4,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "98e3c57c-f3ea-4f7a-a843-ec324b78f96d",
+    "navn": "SPRÅKRÅDET",
+    "noderMedTreff": 16,
+    "rettskilder": 7,
+    "nyeMonster": 1,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "e0c8afb6-1164-48a9-8c48-62b5caccc190",
+    "navn": "STATENS ARBEIDSMILJØINSTITUTT",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "0fdc3190-dca1-4b5f-b27a-441768a41028",
+    "navn": "STATENS GRADERTE PLATTFORMTJENESTER",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "f3e769d2-5410-4d0a-8bfb-6e174b3b3e7c",
+    "navn": "STATENS HAVARIKOMMISJON",
+    "noderMedTreff": 18,
+    "rettskilder": 16,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "f304dbf3-d4c0-4cbe-8475-82e9b022e272",
+    "navn": "STATENS JERNBANETILSYN",
+    "noderMedTreff": 413,
+    "rettskilder": 63,
+    "nyeMonster": 28,
+    "nyeKi": 93,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 33,
+     "avvist_av_valideringen": 5,
+     "fra_ikke_i_teksten": 3,
+     "type_uten_typekode": 3
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c76e2f3a-a030-4002-8da8-07fef0e9f72c",
+    "navn": "STATENS KARTVERK",
+    "noderMedTreff": 135,
+    "rettskilder": 33,
+    "nyeMonster": 5,
+    "nyeKi": 40,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 9,
+     "type_uten_typekode": 2,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c169972e-9ce3-403f-b86f-55586f5636f5",
+    "navn": "STATENS LÅNEKASSE FOR UTDANNING",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "0c12319f-2173-4a78-b205-a4a97f6f6acd",
+    "navn": "STATENS PENSJONSKASSE",
+    "noderMedTreff": 234,
+    "rettskilder": 70,
+    "nyeMonster": 0,
+    "nyeKi": 27,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 14,
+     "avvist_av_valideringen": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
+    "navn": "STATENS SIVILRETTSFORVALTNING",
+    "noderMedTreff": 34,
+    "rettskilder": 18,
+    "nyeMonster": 10,
+    "nyeKi": 6,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 1,
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "d63a74f4-db76-4fc1-89f7-227581525e77",
+    "navn": "STATENS UNDERSØKELSESKOMMISJON FOR HELSE- OG OMSORGSTJENESTEN",
+    "noderMedTreff": 9,
+    "rettskilder": 7,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "932bdde4-49f8-4e1d-b1d6-a7b352e6f616",
+    "navn": "STATENS VEGVESEN",
+    "noderMedTreff": 1114,
+    "rettskilder": 118,
+    "nyeMonster": 100,
+    "nyeKi": 394,
+    "fantes": 1,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 117,
+     "fra_ikke_i_teksten": 19,
+     "avvist_av_valideringen": 8,
+     "type_uten_typekode": 8
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "f49599f6-d911-427f-a856-463ff0059840",
+    "navn": "STATPED",
+    "noderMedTreff": 3,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "710f865a-a782-4b8a-bf4b-0556799f9b43",
+    "navn": "STATSBYGG",
+    "noderMedTreff": 21,
+    "rettskilder": 12,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 4
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "b93debee-4c4e-44b4-b934-c27c881bcfaf",
+    "navn": "STATSFORVALTERENS FELLESTJENESTER",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "07c26b90-5eaa-4646-a111-5dc9c706df52",
+    "navn": "STORTINGETS OMBUDSNEMND FOR FORSVARET",
+    "noderMedTreff": 33,
+    "rettskilder": 2,
+    "nyeMonster": 3,
+    "nyeKi": 6,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 4,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "96a44df5-1301-454c-89eb-bfee870c3a92",
+    "navn": "SYSSELMESTEREN PÅ SVALBARD",
+    "noderMedTreff": 86,
+    "rettskilder": 44,
+    "nyeMonster": 0,
+    "nyeKi": 35,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 12,
+     "type_uten_typekode": 3,
+     "avvist_av_valideringen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "e0642275-27a1-4a86-a590-d8d2956d8e4c",
+    "navn": "Samisk videregående skole og reindriftsskole, Kautokeino",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "7b6f9610-4826-4425-849c-2da2b9a891dc",
+    "navn": "Samisk videregående skole, Karasjok",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "441589be-7b61-4aba-b236-75a9081b0a80",
+    "navn": "Samordningsrådet",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "5043c262-c5b9-401f-af7f-29a667e85356",
+    "navn": "Sentralenheten for barneverns- og helsenemnda",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "ee26e251-acfd-434c-bc89-5b5746037793",
+    "navn": "Sjøfartsdirektoratet med Skipskontrollen",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "691e7ab6-35a1-4373-b091-f6496409ede8",
+    "navn": "Skattedirektoratet",
+    "noderMedTreff": 516,
+    "rettskilder": 203,
+    "nyeMonster": 120,
+    "nyeKi": 182,
+    "fantes": 2,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 55,
+     "fra_ikke_i_teksten": 15,
+     "type_uten_typekode": 5
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "a401abe6-a14d-49d2-a113-7a99857e8e09",
+    "navn": "Statsministerens kontor",
+    "noderMedTreff": 46,
+    "rettskilder": 29,
+    "nyeMonster": 1,
+    "nyeKi": 5,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 3,
+     "avvist_av_valideringen": 2,
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "4a67c327-3dfe-44f9-bcc9-4832b12afbb9",
+    "navn": "SÁMI ALLASKUVLA SAMISK HØGSKOLE",
+    "noderMedTreff": 1,
+    "rettskilder": 1,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "483ed6e0-d622-4010-a2fd-d2200d693e28",
+    "navn": "SØR-VEST POLITIDISTRIKT",
+    "noderMedTreff": 4,
+    "rettskilder": 3,
+    "nyeMonster": 0,
+    "nyeKi": 1,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "c8d43e87-5e24-476b-a5ad-cdc9d90c440a",
+    "navn": "SØR-ØST POLITIDISTRIKT",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
+    "navn": "TOLLETATEN",
+    "noderMedTreff": 51,
+    "rettskilder": 24,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 2,
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": "Utsagn med aktøren, men ingen lastet: avvist_av_valideringen (2), fra_ikke_i_teksten (1)"
+   },
+   {
+    "id": "1b2887e5-68bd-4967-9dee-4be8c9896f6f",
+    "navn": "TROMS POLITIDISTRIKT",
+    "noderMedTreff": 6,
+    "rettskilder": 4,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "462f22fe-05fb-45e5-84a8-419e7746b851",
+    "navn": "TRØNDELAG POLITIDISTRIKT",
+    "noderMedTreff": 6,
+    "rettskilder": 5,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 2
+    },
+    "utenKoblingFordi": "Utsagn med aktøren, men ingen lastet: avvist_av_valideringen (2)"
+   },
+   {
+    "id": "4b1085c0-c947-47af-8d30-ee6e6d822962",
+    "navn": "Tariffnemnda",
+    "noderMedTreff": 32,
+    "rettskilder": 10,
+    "nyeMonster": 1,
+    "nyeKi": 16,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "avvist_av_valideringen": 2,
+     "aktor_ikke_i_katalogen": 2
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "fad7e5fd-2f18-4990-81c0-c16dc289d9e2",
+    "navn": "Testkommunen",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "87779a0a-2308-4b6d-a7b5-75243ce76880",
+    "navn": "UNIVERSITETET I AGDER",
+    "noderMedTreff": 62,
+    "rettskilder": 9,
+    "nyeMonster": 0,
+    "nyeKi": 3,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "63774183-dc35-4b37-8e9e-37746b41d010",
+    "navn": "UNIVERSITETET I BERGEN",
+    "noderMedTreff": 107,
+    "rettskilder": 13,
+    "nyeMonster": 0,
+    "nyeKi": 6,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2,
+     "fra_ikke_i_teksten": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "239f6597-d654-47ae-b08c-67418da22797",
+    "navn": "UNIVERSITETET I INNLANDET",
+    "noderMedTreff": 60,
+    "rettskilder": 6,
+    "nyeMonster": 0,
+    "nyeKi": 10,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 5,
+     "avvist_av_valideringen": 1,
+     "type_uten_typekode": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "90e81842-09ee-4f46-a4ec-2467ba27da73",
+    "navn": "UNIVERSITETET I OSLO",
+    "noderMedTreff": 107,
+    "rettskilder": 16,
+    "nyeMonster": 0,
+    "nyeKi": 5,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "77fa8bc7-caad-4a01-a59c-6d67f50b4271",
+    "navn": "UNIVERSITETET I STAVANGER",
+    "noderMedTreff": 67,
+    "rettskilder": 13,
+    "nyeMonster": 0,
+    "nyeKi": 8,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "8f9178ec-8d98-45df-aabc-73bff6fd62f1",
+    "navn": "UNIVERSITETET I SØRØST-NORGE",
+    "noderMedTreff": 25,
+    "rettskilder": 6,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "aa425950-9d3c-4e47-a86c-3a1bb271a86a",
+    "navn": "UNIVERSITETET I TROMSØ - NORGES ARKTISKE UNIVERSITET",
+    "noderMedTreff": 13,
+    "rettskilder": 8,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "b1eb335c-8a0a-4eab-bc18-458f4f00a893",
+    "navn": "UTLENDINGSNEMNDA",
+    "noderMedTreff": 116,
+    "rettskilder": 13,
+    "nyeMonster": 7,
+    "nyeKi": 39,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "fra_ikke_i_teksten": 4,
+     "aktor_ikke_i_katalogen": 3,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "bb6f2d41-1949-4153-b0e5-b6e8ff245ec8",
+    "navn": "UTRYKNINGSPOLITIET",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "7ac592da-44ee-4624-84ba-6560615bacda",
+    "navn": "VALGDIREKTORATET",
+    "noderMedTreff": 29,
+    "rettskilder": 7,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "2331338e-34c0-4820-99cf-2b22997e7263",
+    "navn": "VEGTILSYNET",
+    "noderMedTreff": 39,
+    "rettskilder": 5,
+    "nyeMonster": 2,
+    "nyeKi": 22,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 5,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "cdc57eb4-8337-4a1d-a2ff-de579853adc0",
+    "navn": "VEST POLITIDISTRIKT",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   },
+   {
+    "id": "85104589-0b74-489c-9eb2-e9879fe3274c",
+    "navn": "VETERINÆRINSTITUTTET",
+    "noderMedTreff": 25,
+    "rettskilder": 12,
+    "nyeMonster": 0,
+    "nyeKi": 6,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2,
+     "fra_ikke_i_teksten": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "8cb729e5-ecf0-4b3f-b7f2-d58e039a04e9",
+    "navn": "Vegdirektoratet",
+    "noderMedTreff": 308,
+    "rettskilder": 86,
+    "nyeMonster": 57,
+    "nyeKi": 94,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 51,
+     "fra_ikke_i_teksten": 8,
+     "type_uten_typekode": 2,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "d5e4a287-c702-4c1a-ba28-7ca18ab17e51",
+    "navn": "ÅARJELSAEMIEN VIERHTIESÅAFOE - SØRSAMISK KUNNSKAPSPARK",
+    "noderMedTreff": 0,
+    "rettskilder": 0,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Navnet står ikke i noe gjeldende ledd i lover og forskrifter (ingen treff på navneformene)"
+   },
+   {
+    "id": "7bce4a04-9cdf-4f54-bdca-cb9eae6ba449",
+    "navn": "ØKOKRIM",
+    "noderMedTreff": 40,
+    "rettskilder": 18,
+    "nyeMonster": 0,
+    "nyeKi": 2,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {
+     "aktor_ikke_i_katalogen": 2,
+     "type_uten_typekode": 2,
+     "avvist_av_valideringen": 1
+    },
+    "utenKoblingFordi": null
+   },
+   {
+    "id": "ecb8a097-1465-47d0-bdef-5a90b77be9ac",
+    "navn": "ØST POLITIDISTRIKT",
+    "noderMedTreff": 2,
+    "rettskilder": 2,
+    "nyeMonster": 0,
+    "nyeKi": 0,
+    "fantes": 0,
+    "ikkeLastetPerArsak": {},
+    "utenKoblingFordi": "Nevnt, men verken mønsterlaget eller KI-laget fant en rolle for aktøren i leddene"
+   }
+  ]
+ },
+ "skriv1": {
+  "skrevet": true,
+  "perRegel": {
+   "M1": 208,
+   "X1": 31,
+   "X2": 2,
+   "X3": 371,
+   "X4": 94,
+   "X5": 36
+  },
+  "korpusKilder": 6276,
+  "korpusNoder": 406679,
+  "noderMedTreff": 19959,
+  "monster": {
+   "utsagn": 1995,
+   "nyePerKategori": {
+    "F": 33,
+    "K": 1605,
+    "P": 13,
+    "R": 104
+   },
+   "utfall": {
+    "dublett_i_kjoringen": 1,
+    "ikke_lastet": 239,
+    "ny": 1755
+   },
+   "ikkeLastetPerArsak": {
+    "aktor_flertydig": 1,
+    "aktor_generisk_uten_binding": 5,
+    "aktor_ikke_i_katalogen": 139,
+    "fra_ikke_i_teksten": 94
+   },
+   "aktorerPerStatus": {
+    "flertydig": 1,
+    "generisk": 5,
+    "kjent": 1255,
+    "ny_aktor": 116,
+    "ny_navneform_for_kjent_aktor": 15
+   },
+   "aktoridentitet": {
+    "navneformForslag": 1,
+    "kilderSatt": 40,
+    "taggerOpprettet": 2396,
+    "taggerFantes": 2,
+    "taggerUtenEier": 20,
+    "taggerKolliderer": 0,
+    "ulikSkrivemaate": 14,
+    "aktortypeForslag": 0,
+    "ordsperre": 0
+   },
+   "kiInputTokens": null,
+   "kiOutputTokens": null,
+   "kiKastedeRader": null
+  },
+  "ki": {
+   "utsagn": 8801,
+   "nyePerKategori": {
+    "A": 1,
+    "F": 427,
+    "G": 2,
+    "K": 4866,
+    "P": 236,
+    "R": 119
+   },
+   "utfall": {
+    "dublett_i_kjoringen": 27,
+    "ikke_lastet": 3123,
+    "ny": 5651
+   },
+   "ikkeLastetPerArsak": {
+    "aktor_flertydig": 14,
+    "aktor_generisk_uten_binding": 9,
+    "aktor_ikke_i_katalogen": 2506,
+    "avvist_av_valideringen": 171,
+    "fra_ikke_i_teksten": 225,
+    "ki_medlemskap_sendes_ikke": 4,
+    "type_uten_typekode": 194
+   },
+   "aktorerPerStatus": {
+    "flertydig": 6,
+    "generisk": 8,
+    "kjent": 2372,
+    "ny_aktor": 1527,
+    "ny_navneform_for_kjent_aktor": 30
+   },
+   "aktoridentitet": {
+    "navneformForslag": 9,
+    "kilderSatt": 28,
+    "taggerOpprettet": 8846,
+    "taggerFantes": 158,
+    "taggerUtenEier": 29,
+    "taggerKolliderer": 0,
+    "ulikSkrivemaate": 92,
+    "aktortypeForslag": 191,
+    "ordsperre": 0
+   },
+   "kiInputTokens": null,
+   "kiOutputTokens": null,
+   "kiKastedeRader": null
+  },
+  "anslag": {
+   "kilder": 2503,
+   "kilderMedFil": 2503,
+   "kilderUtenFil": 0,
+   "noder": 18306,
+   "tegn": 4510562,
+   "kall": 2809,
+   "kallUtenFil": 0,
+   "innTokens": 0,
+   "utTokens": 0,
+   "kostnadEur": 0.0,
+   "grunnlag": "Kall: KiStrukturkonverterer.DelOpp (6000 tegn). Tokens inn: instruksen (4540 tokens) per kall pluss teksten, 3 tegn per token. Ut: som teksten. Pris: 0,29 €/M inn og 0,35 €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil."
+  },
+  "malgruppe": 208
+ },
+ "skriv2": {
+  "skrevet": true,
+  "perRegel": {
+   "M1": 55,
+   "X1": 31,
+   "X2": 2,
+   "X3": 371,
+   "X4": 247,
+   "X5": 36
+  },
+  "korpusKilder": 6276,
+  "korpusNoder": 406679,
+  "noderMedTreff": 263,
+  "monster": {
+   "utsagn": 2,
+   "nyePerKategori": {},
+   "utfall": {
+    "ikke_lastet": 2
+   },
+   "ikkeLastetPerArsak": {
+    "aktor_ikke_i_katalogen": 2
+   },
+   "aktorerPerStatus": {
+    "flertydig": 0,
+    "generisk": 0,
+    "kjent": 2,
+    "ny_aktor": 1,
+    "ny_navneform_for_kjent_aktor": 1
+   },
+   "aktoridentitet": {
+    "navneformForslag": 0,
+    "kilderSatt": 0,
+    "taggerOpprettet": 0,
+    "taggerFantes": 1,
+    "taggerUtenEier": 0,
+    "taggerKolliderer": 0,
+    "ulikSkrivemaate": 0,
+    "aktortypeForslag": 0,
+    "ordsperre": 0
+   },
+   "kiInputTokens": null,
+   "kiOutputTokens": null,
+   "kiKastedeRader": null
+  },
+  "ki": {
+   "utsagn": 34,
+   "nyePerKategori": {},
+   "utfall": {
+    "fantes_som_forslag": 20,
+    "ikke_lastet": 14
+   },
+   "ikkeLastetPerArsak": {
+    "aktor_ikke_i_katalogen": 6,
+    "avvist_av_valideringen": 6,
+    "fra_ikke_i_teksten": 1,
+    "type_uten_typekode": 1
+   },
+   "aktorerPerStatus": {
+    "flertydig": 0,
+    "generisk": 0,
+    "kjent": 25,
+    "ny_aktor": 6,
+    "ny_navneform_for_kjent_aktor": 0
+   },
+   "aktoridentitet": {
+    "navneformForslag": 0,
+    "kilderSatt": 0,
+    "taggerOpprettet": 0,
+    "taggerFantes": 38,
+    "taggerUtenEier": 0,
+    "taggerKolliderer": 0,
+    "ulikSkrivemaate": 1,
+    "aktortypeForslag": 0,
+    "ordsperre": 0
+   },
+   "kiInputTokens": null,
+   "kiOutputTokens": null,
+   "kiKastedeRader": null
+  },
+  "anslag": {
+   "kilder": 88,
+   "kilderMedFil": 88,
+   "kilderUtenFil": 0,
+   "noder": 263,
+   "tegn": 51896,
+   "kall": 89,
+   "kallUtenFil": 0,
+   "innTokens": 0,
+   "utTokens": 0,
+   "kostnadEur": 0.0,
+   "grunnlag": "Kall: KiStrukturkonverterer.DelOpp (6000 tegn). Tokens inn: instruksen (4540 tokens) per kall pluss teksten, 3 tegn per token. Ut: som teksten. Pris: 0,29 €/M inn og 0,35 €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil."
+  },
+  "malgruppe": 55
+ }
+}

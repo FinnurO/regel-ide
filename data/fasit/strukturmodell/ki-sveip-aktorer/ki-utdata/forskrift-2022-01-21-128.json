@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Forskrift om jakt- og fangsttider samt sanking av egg og dun for jaktsesongene fra og med 1. april 2022 til og med 31. mars 2028",
+  "eli": "https://lovdata.no/eli/forskrift/2022/01/21/128/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/01/21/128/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/01/21/128/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Rovviltnemnden",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/01/21/128/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/01/21/128/nor/§7/ledd-1",
+      "sitat": "Miljødirektoratet kan i særlige tilfeller gjøre unntak fra bestemmelsene i denne forskriften.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "bestemmelsene i denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/01/21/128/nor/§2/ledd-1",
+      "sitat": "Rovviltnemnden kan fastsette en kortere jakttid dersom særlige forhold tilsier det.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "jakttid for gaupe",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2022/01/21/128/nor/§2/ledd-1",
+      "sitat": "Jakt er kun tillatt i de områdene der rovviltnemnden/Miljødirektoratet har fastsatt kvote eller tillatt kvotefri jakt på gaupe (jf. forskrift 18. mars 2005 nr. 242 om forvaltning av rovvilt).",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "kvote for jakt på gaupe",
+      "polaritet": "positiv",
+      "avgrensning": "områder for gaupejakt",
+      "betinget": null,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten angir at rovviltnemnden/Miljødirektoratet sammen fastsetter kvoter, men hvem av dem er uklart; fra settes til rovviltnemnden, til til Miljødirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

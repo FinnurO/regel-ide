@@ -1,0 +1,157 @@
+{
+  "rettskilde": "Forskrift til utfylling og gjennomføring mv. av regnskapsloven av 17. juli 1998 nr. 56",
+  "eli": "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Innkrevingsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Regnskapsregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-2/ledd-1",
+        "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-3/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Enhetsregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Foretaksregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Skattedirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-2/ledd-1",
+      "sitat": "Innkreving av forsinkelsesgebyr foretas av Innkrevingsmyndigheten",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Innkreving av forsinkelsesgebyr",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-2/ledd-1",
+      "sitat": "Regnskapsregisteret skal innhente opplysninger om styremedlemmer mv. hos den regnskapspliktige, jf. regnskapsloven § 8-3 annet ledd, fra Enhetsregisteret og Foretaksregisteret",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a3",
+      "objekt": "opplysninger om styremedlemmer mv. hos den regnskapspliktige",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikten er til både Enhetsregisteret og Foretaksregisteret; representert med ett utsagn.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-2/ledd-1",
+      "sitat": "Regnskapsregisteret skal innhente opplysninger om styremedlemmer mv. hos den regnskapspliktige, jf. regnskapsloven § 8-3 annet ledd, fra Enhetsregisteret og Foretaksregisteret",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a2",
+      "til": "a4",
+      "objekt": "opplysninger om styremedlemmer mv. hos den regnskapspliktige",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Plikten er til både Enhetsregisteret og Foretaksregisteret; representert med ett utsagn per mottaker.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2006/09/07/1062/nor/§8-3-3/ledd-1",
+      "sitat": "Regnskapsregisterets vedtak i sak om ettergivelse av forsinkelsesgebyr, jf. regnskapsloven § 8-3 tredje ledd, kan påklages til Skattedirektoratet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a5",
+      "til": "a2",
+      "objekt": "vedtak i sak om ettergivelse av forsinkelsesgebyr",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

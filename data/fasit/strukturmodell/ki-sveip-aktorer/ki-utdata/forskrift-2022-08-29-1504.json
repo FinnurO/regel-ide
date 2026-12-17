@@ -1,0 +1,306 @@
+{
+  "rettskilde": "Forskrift om reinmerker",
+  "eli": "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Reindriftsstyret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "klagenemnd for merkesaker",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Klagenemnden",
+      "varianter": [
+        "klagenemnden"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "et sekretariat",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organisatorisk_enhet",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "nemndene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Statsforvalteren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "sekretær for de regionale merkenemndene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§5/ledd-2",
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§7/ledd-1",
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§18/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "statsforvalteren i reinbeiteområdet søker tilhører",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§7/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "omrade",
+      "distributiv": true,
+      "kommentar": null
+    },
+    {
+      "id": "a10",
+      "tekstform": "det nasjonale merkeregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§18/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§4/ledd-1",
+      "sitat": "Reindriftsstyret skal oppnevne medlemmer til en klagenemnd for merkesaker",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "en klagenemnd for merkesaker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§4/ledd-1",
+      "sitat": "Klagenemnden skal ha fem medlemmer med personlige varamedlemmer.",
+      "kategori": "organsammensetning",
+      "type": "har_medlemmer",
+      "fra": "a3",
+      "til": null,
+      "objekt": "fem medlemmer med personlige varamedlemmer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§5/ledd-2",
+      "sitat": "Sakene i nemndene skal forberedes av et sekretariat.",
+      "kategori": "oppgave",
+      "type": "sekretariatsfunksjon",
+      "fra": "a4",
+      "til": "a5",
+      "objekt": "forberedelse av sakene i nemndene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§5/ledd-2",
+      "sitat": "Statsforvalteren oppnevner sekretær for de regionale merkenemndene",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a6",
+      "til": "a7",
+      "objekt": "sekretær for de regionale merkenemndene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§5/ledd-2",
+      "sitat": "Landbruksdirektoratet er sekretariat for klagenemnda.",
+      "kategori": "oppgave",
+      "type": "sekretariatsfunksjon",
+      "fra": "a8",
+      "til": "a3",
+      "objekt": "sekretariat for klagenemnda",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§7/ledd-1",
+      "sitat": "Søknad om reinmerke skal sendes til statsforvalteren i reinbeiteområdet søker tilhører.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a9",
+      "til": null,
+      "objekt": "søknad om reinmerke",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Teksten sier at søknad skal sendes dit, men ikke hvilken myndighet statsforvalteren har i saken. Antar de tar imot og behandler søknadene.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§7/ledd-1",
+      "sitat": "Søker skal benytte søknadskjema fastsatt av Landbruksdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a8",
+      "til": null,
+      "objekt": "søknadsskjema",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Søknadsskjema er ikke en forskrift i vanlig forstand, men fastsettelsen er normgivning. Alternativt vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/forskrift/2022/08/29/1504/nor/§18/ledd-1",
+      "sitat": "Landbruksdirektoratet kan gjøre følgende opplysninger i det nasjonale merkeregisteret tilgjengelig elektronisk",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a8",
+      "til": "a10",
+      "objekt": "gjøre opplysninger i det nasjonale merkeregisteret tilgjengelig elektronisk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "kan"
+    }
+  ]
+}

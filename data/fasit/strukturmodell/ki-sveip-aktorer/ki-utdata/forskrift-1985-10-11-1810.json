@@ -1,0 +1,46 @@
+{
+  "rettskilde": "Forskrift om postforkynning",
+  "eli": "https://lovdata.no/eli/forskrift/1985/10/11/1810/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forliksrådet",
+      "varianter": [
+        "forliksrådet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1985/10/11/1810/nor/§4/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": true,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1985/10/11/1810/nor/§4/ledd-2",
+      "sitat": "Forliksrådet kan forkynne ved rekommandert brev eller ved vanlig brev vedlagt mottakskvittering dersom særlige hensyn tilsier det.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forkynning ved rekommandert brev eller vanlig brev vedlagt mottakskvittering",
+      "polaritet": "positiv",
+      "avgrensning": "dersom særlige hensyn tilsier det",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

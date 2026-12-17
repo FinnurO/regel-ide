@@ -1,0 +1,165 @@
+{
+  "rettskilde": "Instruks om koordinering av tilsynet med helse, miljø og sikkerhet i petroleumsvirksomheten på norsk kontinentalsokkel, og på enkelte anlegg på land.",
+  "eli": "https://lovdata.no/eli/forskrift/2003/12/19/1594/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 18,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Petroleumstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/rom-1/rom-1.1/ledd-1",
+        "kap-I/rom-2/ledd-2",
+        "kap-I/rom-2/ledd-7"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "norsk kontinentalsokkel",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/rom-1/rom-1.1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "omrade",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/rom-1/rom-1.1/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+      "varianter": [
+        "DSB"
+      ],
+      "eid_eksempler": [
+        "kap-I/rom-1/rom-1.1/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "DSB",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/rom-1/rom-1.1/ledd-1",
+      "sitat": "Petroleumstilsynet skal ved eget tilsyn, og i samarbeid med andre myndigheter, koordinere HMS-myndighetenes oppfølging av virksomheten på norsk kontinentalsokkel og på de nedenfor nevnte anleggene på land.",
+      "kategori": "kompetanse",
+      "type": "samordningskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "HMS-myndighetenes oppfølging av virksomheten",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "kap-I/rom-1/rom-1.1/ledd-2",
+      "sitat": "samt eventuelle fremtidige integrerte anlegg eller andre anlegg av slik type som departementet senere bestemmer.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "hvilke anlegg som skal omfattes",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Departementet bestemmer hvilke anlegg som skal omfattes av koordineringen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "kap-I/rom-1/rom-1.1/ledd-7",
+      "sitat": "Direktoratet for samfunnssikkerhet og beredskap (DSB) er nasjonal koordinerende myndighet etter denne forskriften.",
+      "kategori": "kompetanse",
+      "type": "samordningskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": "etter denne forskriften",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "kap-I/rom-2/ledd-2",
+      "sitat": "Petroleumstilsynet er tillagt en koordinerende rolle i forbindelse med utarbeidelse, videreutvikling og vedlikehold av et helhetlig regelverk",
+      "kategori": "kompetanse",
+      "type": "samordningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "utarbeidelse, videreutvikling og vedlikehold av et helhetlig regelverk",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "kap-I/rom-2/ledd-7",
+      "sitat": "når vedtak treffes samtidig av flere myndigheter, og vedtakene berører hverandre, skal vedtakene koordineres av Petroleumstilsynet.",
+      "kategori": "kompetanse",
+      "type": "samordningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak som treffes samtidig og berører hverandre",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

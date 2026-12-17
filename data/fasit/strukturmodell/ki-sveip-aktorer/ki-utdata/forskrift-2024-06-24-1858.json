@@ -1,0 +1,110 @@
+{
+  "rettskilde": "Forskrift om opptak til Høgskulen på Vestlandet",
+  "eli": "https://lovdata.no/eli/forskrift/2024/06/24/1858/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 16,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "utdanningsutvalet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/24/1858/nor/§4-3/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "nemnd for studentsaker Høgskulen på Vestlandet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/24/1858/nor/§7-8/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "nemnd for studentsaker ved Høgskulen på Vestlandet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/24/1858/nor/§7-8/ledd-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/24/1858/nor/§4-3/ledd-5",
+      "sitat": "fastsett av utdanningsutvalet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "omrekningstabellar",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/24/1858/nor/§7-8/ledd-3",
+      "sitat": "Klage som gjeld opptak etter universitets- og høyskoleloven § 8-1 fjerde ledd og § 8-2, vert vurdert av nemnd for studentsaker Høgskulen på Vestlandet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "klage som gjeld opptak",
+      "polaritet": "positiv",
+      "avgrensning": "etter universitets- og høyskoleloven § 8-1 fjerde ledd og § 8-2",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/24/1858/nor/§7-8/ledd-4",
+      "sitat": "Klage på enkeltvedtak i samband med opptak til studium som ikkje inngår i samordna opptak, vert vurdert av nemnd for studentsaker ved Høgskulen på Vestlandet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "klage på enkeltvedtak i samband med opptak",
+      "polaritet": "positiv",
+      "avgrensning": "studium som ikkje inngår i samordna opptak",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

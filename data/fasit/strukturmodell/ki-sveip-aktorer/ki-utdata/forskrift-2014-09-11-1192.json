@@ -1,0 +1,58 @@
+{
+  "rettskilde": "Delegering av departementets myndighet til å utrede adopsjonssøkere til utenlandsadopsjon til Barne-, ungdoms- og familieetaten og overgangsregler",
+  "eli": "https://lovdata.no/eli/forskrift/2014/09/11/1192/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Barne-, likestillings- og inkluderingsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/09/11/1192/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Barne-, ungdoms- og familieetaten (Bufetat)",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2014/09/11/1192/nor/§1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Bufetat",
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/09/11/1192/nor/§1/ledd-1",
+      "sitat": "Barne-, likestillings- og inkluderingsdepartementets myndighet til å utrede søkere etter adopsjonsloven § 16e andre ledd første punktum før det gis forhåndssamtykke til å adoptere barn fra fremmed stat, legges til Barne-, ungdoms- og familieetaten (Bufetat).",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet til å utrede søkere etter adopsjonsloven § 16e andre ledd første punktum før forhåndssamtykke til adopsjon fra fremmed stat",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

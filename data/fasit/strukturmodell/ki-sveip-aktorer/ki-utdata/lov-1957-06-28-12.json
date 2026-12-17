@@ -1,0 +1,233 @@
+{
+  "rettskilde": "Lov om pensjonstrygd for fiskere [fiskerpensjonsloven]",
+  "eli": "https://lovdata.no/eli/lov/1957/06/28/12/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1957/06/28/12/nor/§22/ledd-1",
+        "https://lovdata.no/eli/lov/1957/06/28/12/nor/§24/ledd-1",
+        "https://lovdata.no/eli/lov/1957/06/28/12/nor/§30/ledd-3",
+        "https://lovdata.no/eli/lov/1957/06/28/12/nor/§33/ledd-2"
+      ],
+      "antall_forekomster": 6,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Pensjonstrygden",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1957/06/28/12/nor/§22/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "ordning",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Departementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1957/06/28/12/nor/§22/ledd-1",
+        "https://lovdata.no/eli/lov/1957/06/28/12/nor/§30/ledd-3"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Garantikassen for fiskere",
+      "varianter": [
+        "Garantikassen"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1957/06/28/12/nor/§29/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Folkeregisteret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1957/06/28/12/nor/§29/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1957/06/28/12/nor/§22/ledd-1",
+      "sitat": "Pensjonstrygden administreres sentralt av Arbeids- og velferdsdirektoratet.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "administrasjon av Pensjonstrygden",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1957/06/28/12/nor/§22/ledd-1",
+      "sitat": "Departementet gir forskrift med nærmere bestemmelser om trygdens administrasjon.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": "trygdens administrasjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/1957/06/28/12/nor/§24/ledd-1",
+      "sitat": "Krav om pensjon etter denne lov skal settes fram skriftlig og på skjema fastsatt av Arbeids- og velferdsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "fastsetting av skjema for krav om pensjon",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Fastsettelse av skjema er en beslutning, men ikke et enkeltvedtak; bruker vedtakskompetanse som nærmeste kategori.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/lov/1957/06/28/12/nor/§29/ledd-2",
+      "sitat": "Garantikassen for fiskere kan, uten hinder av taushetsplikt, innhente fra Folkeregisteret de opplysninger som er nødvendige for å utføre oppgaver etter denne loven.",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a4",
+      "til": "a5",
+      "objekt": "innhenting av nødvendige opplysninger fra Folkeregisteret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": "Innhenting av opplysninger fra et annet organ er en kompetanse, men ikke en av de opplistede typene; nærmeste er beslutningskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/lov/1957/06/28/12/nor/§30/ledd-3",
+      "sitat": "Med samtykke av departementet kan Arbeids- og velferdsdirektoratet treffe overenskomst med annen pensjonsordning om overføring av trygdede og pensjonister.",
+      "kategori": "kompetanse",
+      "type": "samtykkekompetanse",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "overenskomst med annen pensjonsordning om overføring av trygdede og pensjonister",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/lov/1957/06/28/12/nor/§30/ledd-3",
+      "sitat": "Med samtykke av departementet kan Arbeids- og velferdsdirektoratet treffe overenskomst med annen pensjonsordning om overføring av trygdede og pensjonister.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "overenskomst med annen pensjonsordning om overføring av trygdede og pensjonister",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/lov/1957/06/28/12/nor/§33/ledd-2",
+      "sitat": "kan Arbeids- og velferdsdirektoratet likevel godskrive ham premieuker hvor forholdene tilsier det.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godskriving av premieuker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/lov/1957/06/28/12/nor/§33/ledd-2",
+      "sitat": "Arbeids- og velferdsdirektoratet kan også ellers godskrive premieuker når særlige grunner foreligger.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "godskriving av premieuker",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

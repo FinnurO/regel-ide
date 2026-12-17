@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Delegering av myndighet til Kommunal- og regionaldepartementet til å gi permisjoner, frita og oppnevne medlemmer og varemedlemmer av Arbeidsretten.",
+  "eli": "https://lovdata.no/eli/forskrift/1999/08/20/951/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1999/08/20/951/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/1999/08/20/951/nor/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kommunal- og regionaldepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1999/08/20/951/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Arbeidsretten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1999/08/20/951/nor/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1999/08/20/951/nor/ledd-1",
+      "sitat": "Kongens myndighet etter lov av 5. mai 1927 nr. 1 om arbeidstvister § 10 til å gi permisjoner, frita og oppnevne medlemmer og varamedlemmer av Arbeidsretten delegeres til Kommunal- og regionaldepartementet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter lov av 5. mai 1927 nr. 1 om arbeidstvister § 10 til å gi permisjoner, frita og oppnevne medlemmer og varamedlemmer av Arbeidsretten",
+      "polaritet": "positiv",
+      "avgrensning": "tiltak som gjelder enkeltmedlemmer",
+      "betinget": false,
+      "kilde_utenfor_korpus": true,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/1999/08/20/951/nor/ledd-2",
+      "sitat": "Oppnevning av hele Arbeidsretten hvert tredje år skal fortsatt foretas av Kongen i statsråd.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a1",
+      "til": "a3",
+      "objekt": "hele Arbeidsretten hvert tredje år",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "oppnevning",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    }
+  ]
+}

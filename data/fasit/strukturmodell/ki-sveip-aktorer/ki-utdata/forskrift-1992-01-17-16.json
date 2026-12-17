@@ -1,0 +1,60 @@
+{
+  "rettskilde": "Delegering av myndighet til Finans- og tolldepartementet til å gi regler om Folketrygdfondets fondsforvaltning m.v.",
+  "eli": "https://lovdata.no/eli/forskrift/1992/01/17/16/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finans- og tolldepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/01/17/16/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Finans- og tolldepartementet",
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1992/01/17/16/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": "Kongen",
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1992/01/17/16/nor/ledd-1",
+      "sitat": "Finans- og tolldepartementet får fullmakt til på vegne av Kongen å gi nærmere regler om Folketrygdfondets fondsforvaltning og treffe nærmere bestemmelser til utfylling og gjennomføring av reglene.",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "gi nærmere regler om Folketrygdfondets fondsforvaltning og treffe nærmere bestemmelser til utfylling og gjennomføring av reglene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "uttrykkelig_tillatt"
+    }
+  ]
+}

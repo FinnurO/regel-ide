@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Forskrift til arveloven",
+  "eli": "https://lovdata.no/eli/forskrift/2020/11/09/2327/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/11/09/2327/nor/§11/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/11/09/2327/nor/§11/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Statens sivilrettsforvaltning",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2020/11/09/2327/nor/§11/ledd-1",
+        "https://lovdata.no/eli/forskrift/2020/11/09/2327/nor/§11/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2020/11/09/2327/nor/§11/ledd-1",
+      "sitat": "Justis- og beredskapsdepartementets kompetanse til å stadfeste testament etter arveloven § 41 første ledd annet punktum, § 55 første ledd annet punktum og § 72 sjette ledd annet punktum, jf. kgl. res. 28. februar 2020 nr. 201, delegeres til Statens sivilrettsforvaltning.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "kompetanse til å stadfeste testament etter arveloven § 41 første ledd annet punktum, § 55 første ledd annet punktum og § 72 sjette ledd annet punktum",
+      "polaritet": "positiv",
+      "avgrensning": "jf. kgl. res. 28. februar 2020 nr. 201",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2020/11/09/2327/nor/§11/ledd-2",
+      "sitat": "Justis- og beredskapsdepartementet er klageorgan for Statens sivilrettsforvaltnings vedtak om stadfestelse av testament etter de nevnte bestemmelsene.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "vedtak om stadfestelse av testament etter de nevnte bestemmelsene",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

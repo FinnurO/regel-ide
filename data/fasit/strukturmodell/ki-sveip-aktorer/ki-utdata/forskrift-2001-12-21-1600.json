@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Forskrift om innesluttet bruk av genmodifiserte mikroorganismer.",
+  "eli": "https://lovdata.no/eli/forskrift/2001/12/21/1600/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Godkjenningsmyndigheten",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2001/12/21/1600/nor/§12/ledd-5"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2001/12/21/1600/nor/§12/ledd-5",
+      "sitat": "kan den bestemme at offentligheten skal rådspørres",
+      "kategori": "kompetanse",
+      "type": "beslutningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at offentligheten skal rådspørres om sider ved den planlagte innesluttede bruken",
+      "polaritet": "positiv",
+      "avgrensning": "dersom godkjenningsmyndigheten finner det hensiktsmessig",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

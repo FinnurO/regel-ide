@@ -4533,6 +4533,27 @@ app.MapPost("/api/ki-sporet/prioriterte-lover", async (bool? skriv, bool? kiKall
         "idempotent. ?kiKall=true kaller KI for kilder uten lagrede utdata. ?lovtidend=false hopper over Lovtidend-arkivet i hjemmelsstatusen. " +
         "?flereHjemmelslover=true tar med forskrifter som også har hjemmel i andre lover (standard: bare loven som eneste hjemmelslov, docs/37 §6).");
 
+// [Ny, oppdraget 2026-12-16] KI-sveipet for aktører uten hjemmel (docs/37 §12): aktører uten egen hjemmelskant som ikke er dekket gjennom en klasse,
+// koblet til lovene og forskriftene der de er nevnt med navn. Mønsterlaget først, KI-laget på resten, bare i leddene med navnet. Alt er maskinelle
+// forslag. Tørrkjøring er standard (én transaksjon som rulles tilbake); ?skriv=true skriver. KI-laget leser lagrede utdata; ?kiKall=true kaller KI
+// for kilder uten fil og lagrer svaret (?kiMaks=N begrenser, ?kiParallelle=N styrer samtidige kall). ?medKanter=true tar med de nye kantene.
+app.MapPost("/api/ki-sporet/aktorer-uten-hjemmel", async (bool? skriv, bool? kiKall, int? kiMaks, int? kiParallelle, bool? medKanter, HttpRequest request,
+        RegelIdeDbContext db, KiSveipPrioriterteTjeneste tjeneste, IServiceProvider tjenester, IConfiguration konfig, IWebHostEnvironment miljo,
+        CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        if (kiMaks is < 0 || kiParallelle is < 1 or > 16) return Results.BadRequest(new { feil = "kiMaks må være minst 0, og kiParallelle mellom 1 og 16." });
+        var mappe = konfig["RegelIde:KiSveipAktorer:Utdatamappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "strukturmodell", "ki-sveip-aktorer", "ki-utdata"));
+        var ki = kiKall == true ? tjenester.GetRequiredService<RegelIde.Data.Strukturkonvertering.KiStrukturkonverterer>() : null;
+        return Results.Ok(await tjeneste.KjorAktorerAsync(skriv == true, mappe, bruker.Navn, ki, medKanter == true, kiParallelle ?? 4, kiMaks, ct));
+    })
+    .WithName("KiSporetAktorerUtenHjemmel")
+    .WithSummary("KI-sveipet for aktører uten hjemmel (docs/37 §12): målgruppen (med regel og grunn for hver aktør), mønsterlaget og så KI-laget i " +
+        "leddene der aktøren er nevnt med navn, avgrenset til utsagnene med aktøren, og resultatet per aktør. Bare maskinelle forslag. Tørrkjøring er " +
+        "standard, ?skriv=true skriver; idempotent. ?kiKall=true kaller KI for kilder uten lagrede utdata, med anslaget i svaret.");
+
 // [Ny, prosjekteierens avgjørelse 2026-12-08] Komplett aktørbilde for aktive statlige virksomheter fra Forvaltningsdatabasen (Sikt): utvalget fra
 // uttaket bak «Lag tabell» (åpent), avstemming mot katalogen (a finnes, b mangler, c tvetydig), nye aktører og koblinger som maskinelle forslag i
 // KI-sporet. Databasen er aldri hjemmel (CLAUDE.md §24). Tørrkjøring er standard; ?skriv=true skriver. Idempotent. Svarer Sikt ikke: 502.

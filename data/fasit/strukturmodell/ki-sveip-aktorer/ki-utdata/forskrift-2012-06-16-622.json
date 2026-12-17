@@ -1,0 +1,309 @@
+{
+  "rettskilde": "Forskrift om klassifisering, merking og emballering av stoffer og stoffblandinger (CLP-forskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeidstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Direktoratet for samfunnssikkerhet og beredskap",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a4",
+      "tekstform": "Mattilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a5",
+      "tekstform": "Havindustritilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a6",
+      "tekstform": "Arbeidsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a7",
+      "tekstform": "Justis- og beredskapsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a8",
+      "tekstform": "Landbruks- og matdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a9",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1",
+      "sitat": "Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap, Mattilsynet, Havindustritilsynet, Miljødirektoratet eller den henholdsvis Arbeidsdepartementet, Justis- og beredskapsdepartementet, Landbruks- og matdepartementet eller Klima- og miljødepartementet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Opplistet som ansvarlig myndighet med tilsyn; henvisning til departementenes bemyndigelse er gjenstand for eget utsagn",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1",
+      "sitat": "Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap, Mattilsynet, Havindustritilsynet, Miljødirektoratet eller den henholdsvis Arbeidsdepartementet, Justis- og beredskapsdepartementet, Landbruks- og matdepartementet eller Klima- og miljødepartementet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1",
+      "sitat": "Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap, Mattilsynet, Havindustritilsynet, Miljødirektoratet eller den henholdsvis Arbeidsdepartementet, Justis- og beredskapsdepartementet, Landbruks- og matdepartementet eller Klima- og miljødepartementet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a3",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1",
+      "sitat": "Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap, Mattilsynet, Havindustritilsynet, Miljødirektoratet eller den henholdsvis Arbeidsdepartementet, Justis- og beredskapsdepartementet, Landbruks- og matdepartementet eller Klima- og miljødepartementet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a4",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1",
+      "sitat": "Arbeidstilsynet, Direktoratet for samfunnssikkerhet og beredskap, Mattilsynet, Havindustritilsynet, Miljødirektoratet eller den henholdsvis Arbeidsdepartementet, Justis- og beredskapsdepartementet, Landbruks- og matdepartementet eller Klima- og miljødepartementet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a5",
+      "til": null,
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "grunnlag": "privatrettslig",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u6",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1",
+      "sitat": "Arbeidsdepartementet, Justis- og beredskapsdepartementet, Landbruks- og matdepartementet eller Klima- og miljødepartementet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a6",
+      "til": null,
+      "objekt": "bemyndigelse til tilsyn og forvaltningsmyndighet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Departementene kan bemyndige, men teksten angir ikke hvem; angitt som del av setningen.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u7",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1",
+      "sitat": "Arbeidsdepartementet, Justis- og beredskapsdepartementet, Landbruks- og matdepartementet eller Klima- og miljødepartementet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a7",
+      "til": null,
+      "objekt": "bemyndigelse til tilsyn og forvaltningsmyndighet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u8",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1",
+      "sitat": "Arbeidsdepartementet, Justis- og beredskapsdepartementet, Landbruks- og matdepartementet eller Klima- og miljødepartementet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a8",
+      "til": null,
+      "objekt": "bemyndigelse til tilsyn og forvaltningsmyndighet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u9",
+      "eid": "https://lovdata.no/eli/forskrift/2012/06/16/622/nor/§5/ledd-1",
+      "sitat": "Arbeidsdepartementet, Justis- og beredskapsdepartementet, Landbruks- og matdepartementet eller Klima- og miljødepartementet bemyndiger",
+      "kategori": "kompetanse",
+      "type": "delegeringskompetanse",
+      "fra": "a9",
+      "til": null,
+      "objekt": "bemyndigelse til tilsyn og forvaltningsmyndighet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

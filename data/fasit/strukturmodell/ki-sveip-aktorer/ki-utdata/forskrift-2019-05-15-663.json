@@ -1,0 +1,94 @@
+{
+  "rettskilde": "Forskrift om luftfart med seilfly",
+  "eli": "https://lovdata.no/eli/forskrift/2019/05/15/663/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norsk luftsportstilsyn",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/05/15/663/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Luftfartstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2019/05/15/663/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2019/05/15/663/nor/§6/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2019/05/15/663/nor/§3/ledd-1",
+      "sitat": "Norsk luftsportstilsyn er ansvarlig myndighet etter forordning (EU) 2018/1976 så langt det gjelder bestemmelsene om sertifikat og trening.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forordning (EU) 2018/1976 – bestemmelsene om sertifikat og trening",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2019/05/15/663/nor/§3/ledd-1",
+      "sitat": "Luftfartstilsynet er ansvarlig myndighet for forordning (EU) 2018/1976 så langt det gjelder operative bestemmelser.",
+      "kategori": "ansvarsomrade",
+      "type": "har_ansvarsomrade",
+      "fra": "a2",
+      "til": null,
+      "objekt": "forordning (EU) 2018/1976 – operative bestemmelser",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2019/05/15/663/nor/§6/ledd-1",
+      "sitat": "kan Luftfartstilsynet pålegge luftfartsoperatører som driver etter en selverklæring, jf. forordning (EU) 2018/1976, SAO.DEC.100, å stanse eller begrense sine flyginger.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "pålegg om å stanse eller begrense flyginger ved brudd på bestemmelser",
+      "polaritet": "positiv",
+      "avgrensning": "luftfartsoperatører som driver etter en selverklæring, jf. forordning (EU) 2018/1976, SAO.DEC.100",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

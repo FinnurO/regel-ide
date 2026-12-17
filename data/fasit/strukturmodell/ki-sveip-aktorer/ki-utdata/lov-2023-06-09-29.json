@@ -1,0 +1,87 @@
+{
+  "rettskilde": "Lov om Digitaliseringsdirektoratets tilgang til taushetsbelagte opplysninger i Folkeregisteret",
+  "eli": "https://lovdata.no/eli/lov/2023/06/09/29/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/2023/06/09/29/nor/§1/ledd-1",
+        "https://lovdata.no/eli/lov/2023/06/09/29/nor/§2/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/29/nor/§1/ledd-1",
+      "sitat": "Kongen kan gi forskrift om at Digitaliseringsdirektoratet uten hinder av taushetsplikt kan innhente og behandle opplysninger fra Folkeregisteret",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at Digitaliseringsdirektoratet kan innhente og behandle opplysninger fra Folkeregisteret",
+      "polaritet": "positiv",
+      "avgrensning": "uten hinder av taushetsplikt; opplysninger nødvendige for å løse direktoratets oppgaver",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/29/nor/§1/ledd-1",
+      "sitat": "Kongen kan gi forskrift om at Digitaliseringsdirektoratet uten hinder av taushetsplikt kan innhente og behandle opplysninger fra Folkeregisteret, også opplysninger som nevnt i personvernforordningen artiklene 9 og 10",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at Digitaliseringsdirektoratet kan innhente og behandle opplysninger fra Folkeregisteret, også opplysninger nevnt i personvernforordningen artiklene 9 og 10",
+      "polaritet": "positiv",
+      "avgrensning": "uten hinder av taushetsplikt; opplysninger nødvendige for å løse direktoratets oppgaver",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/29/nor/§2/ledd-1",
+      "sitat": "Kongen kan gi forskrift om at loven helt eller delvis skal gjelde for Svalbard",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "at loven helt eller delvis skal gjelde for Svalbard",
+      "polaritet": "positiv",
+      "avgrensning": "Svalbard",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_ikke_delegerbar"
+    }
+  ]
+}

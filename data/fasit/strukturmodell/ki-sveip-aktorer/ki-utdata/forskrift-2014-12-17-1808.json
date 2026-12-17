@@ -1,0 +1,28 @@
+{
+  "rettskilde": "Forskrift om losplikt og bruk av farledsbevis (lospliktforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2014/12/17/1808/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 40,
+  "aktorer": [],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2014/12/17/1808/nor/§25/ledd-1",
+      "sitat": "Enkeltvedtak fattet av Kystverket i medhold av denne forskriften, kan påklages etter bestemmelsene i forvaltningsloven",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "enkeltvedtak fattet av Kystverket",
+      "polaritet": "positiv",
+      "avgrensning": "etter bestemmelsene i forvaltningsloven",
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Klagekompetanse utledes av at vedtak kan påklages; klageinstans ikke angitt i teksten",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    }
+  ]
+}

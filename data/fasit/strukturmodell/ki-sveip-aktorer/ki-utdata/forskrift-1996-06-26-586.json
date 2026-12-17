@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om ikrafttredelse og overgangsbestemmelser til lov 7. juni 1996 nr. 25 om endringer i lov 14. juni 1985 nr. 61 om verdipapirhandel m.v.",
+  "eli": "https://lovdata.no/eli/forskrift/1996/06/26/586/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kredittilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/1996/06/26/586/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/1996/06/26/586/nor/§4/ledd-1",
+      "sitat": "Kompetansen til å gi tillatelse etter § 3-2, jf. §§ 3-3 og 3-4, § 3-9, § 3-10 tredje ledd og § 4-2 delegeres til Kredittilsynet.",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": null,
+      "til": "a1",
+      "objekt": "Kompetansen til å gi tillatelse etter § 3-2, jf. §§ 3-3 og 3-4, § 3-9, § 3-10 tredje ledd og § 4-2",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Delegering skjer til Kredittilsynet; fra-aktør er ikke angitt i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

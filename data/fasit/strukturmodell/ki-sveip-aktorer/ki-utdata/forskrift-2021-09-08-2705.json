@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Forskrift om meldermyndighet og samsvarsvurderingsorganer for jernbanen",
+  "eli": "https://lovdata.no/eli/forskrift/2021/09/08/2705/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 21,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "medlemsstatene",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2021/09/08/2705/nor/§5-1/ledd-3"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "klasse",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2021/09/08/2705/nor/§5-1/ledd-3",
+      "sitat": "Et akkreditert internt organ skal ikke meldes til medlemsstatene eller ESA",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "melding av akkreditert internt organ",
+      "polaritet": "negativ",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

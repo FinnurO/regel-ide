@@ -1,0 +1,80 @@
+{
+  "rettskilde": "Mandat for forvaltningen av statsgjeld",
+  "eli": "https://lovdata.no/eli/forskrift/2023/01/02/24/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norges Bank",
+      "varianter": [
+        "banken"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/01/02/24/nor/§1-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Finansdepartementet",
+      "varianter": [
+        "departements"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/01/02/24/nor/§1-1/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "lovens_departement",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/01/02/24/nor/§1-1/ledd-1",
+      "sitat": "Norges Bank (banken) skal forvalte porteføljen av alle utestående gjeldsinstrumenter og inngåtte finansielle kontrakter (låneporteføljen) for Finansdepartementets (departements) regning og risiko",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "porteføljen av alle utestående gjeldsinstrumenter og inngåtte finansielle kontrakter (låneporteføljen)",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Norges Bank har forvaltningsoppgave for departementets regning og risiko.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2023/01/02/24/nor/§9-2/ledd-1",
+      "sitat": "Mandat 19. desember 2019 nr. 2057 for forvaltningen av statsgjeld, utfyllende bestemmelser 19. desember 2019 nr. 2058 til mandat for forvaltningen av statsgjeld og fullmakter 19. desember 2019 nr. 2059 til Norges Bank for forvaltningen av statsgjeld oppheves fra samme tidspunkt.",
+      "kategori": "konstituerende",
+      "type": "avvikler",
+      "fra": null,
+      "til": null,
+      "objekt": "Mandat 19. desember 2019 nr. 2057, utfyllende bestemmelser 19. desember 2019 nr. 2058, fullmakter 19. desember 2019 nr. 2059",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Tidligere mandater oppheves, men ikke eksplisitt hvem som opphever.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Vedtak etter merverdiavgiftsloven § 19-3 om unntak fra plikten til å beregne merverdiavgift på inngangsbilletter til Risør Trebåtfestival",
+  "eli": "https://lovdata.no/eli/forskrift/2013/01/03/1782/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Finansdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2013/01/03/1782/nor/ledd-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2013/01/03/1782/nor/ledd-7",
+      "sitat": "har direktoratet konkludert med at det ikke vil tilrå at det blir fattet vedtak etter merverdiavgiftsloven § 19-3 første ledd",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak etter merverdiavgiftsloven § 19-3 første ledd",
+      "polaritet": "negativ",
+      "avgrensning": "merverdiavgiftsloven § 19-3 første ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet viser at Finansdepartementet har kompetanse til å fatte vedtak etter § 19-3, men at Skattedirektoratet ikke vil tilrå dette. Skattedirektoratet er her i en rådgivende rolle overfor Finansdepartementet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

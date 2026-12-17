@@ -1,0 +1,80 @@
+{
+  "rettskilde": "Forskrift om graden philosophiae doctor (ph.d.) ved Norges musikkhøgskole",
+  "eli": "https://lovdata.no/eli/forskrift/2024/06/06/969/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Norges musikkhøgskole",
+      "varianter": [
+        "NMH"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/06/969/nor/§6-2/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "ekstern part",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/06/06/969/nor/§6-2/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rettssubjekt",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/06/969/nor/§6-2/ledd-1",
+      "sitat": "Avgjørelsen av hva som anses som nødvendig infrastruktur for gjennomføring avgjøres av NMH",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "avgjørelse av hva som anses som nødvendig infrastruktur",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/06/06/969/nor/§6-2/ledd-1",
+      "sitat": "inngås det avtale mellom Norges musikkhøgskole og ekstern part i forbindelse med det enkelte forskningsprosjekt",
+      "kategori": "plikt",
+      "type": "avtaleplikt",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Plikten gjelder for kandidater med ekstern finansiering eller arbeidsplass; avtale skal inngås som hovedregel før opptak.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    }
+  ]
+}

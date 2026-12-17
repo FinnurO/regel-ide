@@ -1,0 +1,77 @@
+{
+  "rettskilde": "Delegering av myndighet til Kystverkets beredskapssenter etter forurensningsloven ved akutt forurensning eller fare for akutt forurensning",
+  "eli": "https://lovdata.no/eli/forskrift/2012/04/27/369/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverkets hovedkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/04/27/369/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/2012/04/27/369/nor/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kystverkets beredskapssenter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2012/04/27/369/nor/ledd-1",
+        "https://lovdata.no/eli/forskrift/2012/04/27/369/nor/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2012/04/27/369/nor/ledd-1",
+      "sitat": "Kystverkets hovedkontor delegerer til Kystverkets beredskapssenter myndighet etter følgende bestemmelser i lov 13. mars 1981 nr. 6 om vern mot forurensning og om avfall",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "myndighet etter følgende bestemmelser i lov 13. mars 1981 nr. 6 om vern mot forurensning og om avfall",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2012/04/27/369/nor/ledd-4",
+      "sitat": "Kystverkets beredskapssenter er ikke delegert myndighet etter forurensningsloven § 43 annet og tredje ledd, § 46 tredje og fjerde ledd, § 47 annet, tredje og fjerde ledd, § 75 fjerde ledd og etter svalbardmiljøloven § 70 fjerde ledd",
+      "kategori": "relasjon",
+      "type": "har_delegert_til",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": null,
+      "polaritet": "negativ",
+      "avgrensning": "forurensningsloven § 43 annet og tredje ledd, § 46 tredje og fjerde ledd, § 47 annet, tredje og fjerde ledd, § 75 fjerde ledd og etter svalbardmiljøloven § 70 fjerde ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

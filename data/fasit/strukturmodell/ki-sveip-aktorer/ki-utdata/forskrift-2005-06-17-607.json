@@ -1,0 +1,43 @@
+{
+  "rettskilde": "Delegering av myndighet til Fiskeridirektoratet etter deltakerloven",
+  "eli": "https://lovdata.no/eli/forskrift/2005/06/17/607/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Fiskeridirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "kap-I/ledd-1/punkt-4"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "kap-I/ledd-1/punkt-4",
+      "sitat": "Delegeringen forutsetter at samtykket til eierendringen ikke avhenger av at det blir gitt dispensasjon i medhold av § 6 tredje ledd.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "samtykke til eierendring i selskap eller sammenslutning som eier fiskefartøy",
+      "polaritet": "negativ",
+      "avgrensning": "unntatt: når samtykket avhenger av dispensasjon i medhold av § 6 tredje ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

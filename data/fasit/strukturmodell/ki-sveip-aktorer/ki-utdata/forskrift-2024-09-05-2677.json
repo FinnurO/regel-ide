@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om graden philosophiae doctor (ph.d.) ved Høgskulen i Volda",
+  "eli": "https://lovdata.no/eli/forskrift/2024/09/05/2677/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 6,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Nemnd for studentsaker ved Høgskulen i Volda",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/09/05/2677/nor/§6-2/ledd-2",
+        "https://lovdata.no/eli/forskrift/2024/09/05/2677/nor/§23-1/ledd-1"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/09/05/2677/nor/§6-2/ledd-2",
+      "sitat": "Klage over vedtak om tvungen avslutting ved forseinkingar eller manglande framdrift går til Nemnd for studentsaker ved Høgskulen i Volda.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vedtak om tvungen avslutting ved forseinkingar eller manglande framdrift",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klageinstans er Nemnd for studentsaker ved Høgskulen i Volda.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/09/05/2677/nor/§23-1/ledd-1",
+      "sitat": "Vert avslaget ståande, skal klagen sendast til Nemnd for studentsaker ved Høgskulen i Volda for endeleg avgjerd.",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "avslag på søknad om opptak, vedtak om avslutting av studierett og avslag på søknad om godkjenning av element i opplæringsdelen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Endeleg klageinstans for desse vedtaka.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

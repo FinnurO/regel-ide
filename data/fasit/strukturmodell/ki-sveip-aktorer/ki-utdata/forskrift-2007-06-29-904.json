@@ -1,0 +1,63 @@
+{
+  "rettskilde": "Forskrift om satser i prisutjevningsordningen for melk og satser for produksjonsfløte og tilvirkningsverdi på smør",
+  "eli": "https://lovdata.no/eli/forskrift/2007/06/29/904/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Landbruksdirektoratet",
+      "varianter": [
+        "direktoratet"
+      ],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2007/06/29/904/nor/§2/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/29/904/nor/§2/ledd-4",
+      "sitat": "Endelig fastsettelse av utbetaling av særskilt distribusjonstillegg foretas etter periodens slutt og etter at meieriselskaper som mottar dette tilskuddet har levert inn særskilt revisorattest for dette distribusjonstilskuddet",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Endelig fastsettelse av utbetaling av særskilt distribusjonstillegg",
+      "polaritet": "positiv",
+      "avgrensning": "etter periodens slutt og etter at meieriselskaper har levert revisorattest",
+      "betinget": true,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "middels",
+      "kommentar": "Det er direktoratet som mottar attesten og som har ansvaret for utbetalingen, derfor er vedtakskompetansen subsidiært tillagt det.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "delegeringsadgang": "ikke_regulert"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2007/06/29/904/nor/§2/ledd-4",
+      "sitat": "Slik attest må være mottatt av direktoratet",
+      "kategori": "annet:betingelse_for_behandling",
+      "type": "annet:betingelse_for_behandling",
+      "fra": null,
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": true,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Dette er en betingelse for behandling, ikke en plikt overfor en motpart.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "rettskilde": "Lov om domstolene (domstolloven)",
+  "eli": "https://lovdata.no/eli/lov/1915/08/13/5/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kongen",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1915/08/13/5/nor/§33a/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "styret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/lov/1915/08/13/5/nor/§33a/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "foregaende_ledd",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§33a/ledd-4",
+      "sitat": "Kongen kan avsette styret",
+      "kategori": "kompetanse",
+      "type": "avsettingskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "styret",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "avsetting",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§33a/ledd-4",
+      "sitat": "Styret kan også avsettes",
+      "kategori": "kompetanse",
+      "type": "avsettingskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "styret",
+      "polaritet": "positiv",
+      "avgrensning": "hvis det kan bebreides for ikke å følge opp retningslinjer etter § 33 annet ledd eller vedtak av Kongen i statsråd etter § 33 tredje ledd",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "avsetting",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    }
+  ]
+}

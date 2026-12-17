@@ -1,0 +1,108 @@
+[
+ {
+  "id": "a5",
+  "replikk": "fastholder",
+  "tekst": "Nytt argument: til = null er ikke et tomt felt, men et utsagn. Etter FORMAT og instruksen betyr null «ikke angitt i teksten». Klagesetningen angir selv førsteinstansen gjennom en intern henvisning («Vedtak som nevnt i første og annet ledd»), og den skal følges (bevisrekkefølgen trinn 4). Uten motpart og uten avgrensning sier kanten dessuten mer enn teksten: at Utlendingsnemnda er klageinstans for alle vedtak etter loven. Annet og fjerde punktum sier det motsatte for vedtak etter § 7 annet ledd og § 26 b (kan ikke påklages) og for saker der departementet har instruert (Kongen i statsråd). Kanten er derfor for vid, ikke bare ufullstendig. Om målingen: aktørkoblingen (Utlendingsnemnda knyttet til statsborgerloven § 27 tredje ledd som klageinstans) er riktig. Hele kanten er feil.",
+  "maling_etter": "feil",
+  "maling_aktorkobling": "riktig",
+  "kilder": [
+   {
+    "ref": "statsborgerloven § 27 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "statsborgerloven § 27 første og annet ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "sluttreplikk": "Kanten sier riktig at Utlendingsnemnda er klageinstans. Den sier ikke hvem den overprøver (Utlendingsdirektoratet), og ikke at noen vedtak ikke kan påklages. Slik den står, ser det ut som nemnda er klageinstans for alt etter loven, og det stemmer ikke. Rett aktør og rett lov, men kanten som helhet gir et feil bilde."
+ },
+ {
+  "id": "a11",
+  "replikk": "godtar",
+  "tekst": "Jeg godtar at kanten kan måles som riktig, men på et annet grunnlag enn modellererens. Motparten, Fiskeridirektoratets regionkontor, er en enhet i Fiskeridirektoratet selv. Klagen går internt i samme virksomhet, og det strukturelt viktige er at direktoratet, ikke departementet, er klageinstans. Det sier kanten, og hjemmel-eId peker på punkt 7, der saken står. Jeg bruker samme vurdering som i a6, der jeg godtok til = null fordi motparten var aktørens eget organ. Innvendingen senkes til lav: objekt og avgrensning bør fylles («tilbakekall av ervervstillatelse etter deltakerloven § 11, fartøy utenfor konsesjonspliktig fiske»), ellers blir de tre kantene fra punkt 1, 5 og 7 like bortsett fra hjemmelen. Aktørkoblingen og hele kanten er riktige.",
+  "maling_etter": "riktig",
+  "maling_aktorkobling": "riktig",
+  "kilder": [
+   {
+    "ref": "FOR-2003-01-22-58 kap. I punkt 7",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "sluttreplikk": null
+ },
+ {
+  "id": "a13",
+  "replikk": "presiserer",
+  "tekst": "Enig i at dette er et modellspørsmål for prosjekteier. Min anbefaling er K beslutning med til = null og motpartene i objektet. Begrunnelse: docs/33 §4.5 punkt 1 beskriver K som det normative «kan» og P som motstykket, det en aktør SKAL overfor en motpart. P avtale er definert som plikten til å inngå avtale (#353 punkt 7). En adgang til å inngå avtale er myndighet, og #356 har alt valgt beslutning for avtaleinngåelse mellom offentlige rettssubjekter. At noen motparter er private eller utenlandske, endrer ikke at NTNU får en kompetanse. «Kan» på P er brukt for rådgivende konsultasjon (#355), der mottakeren ikke binder noen. Det passer ikke her, for avtalen binder begge parter. Aktørkoblingen (NTNU til § 24-1) er riktig uansett.",
+  "maling_etter": "usikker",
+  "maling_aktorkobling": "riktig",
+  "kilder": [
+   {
+    "ref": "FOR-2026-02-03-387 § 24-1 første ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.5 punkt 1 og 7",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md (#356)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "sluttreplikk": "Forskriften sier at NTNU KAN inngå avtaler med andre universiteter om felles doktorgrader. Spørsmålet er om det skal registreres som en «plikt overfor en annen» (P) eller som en «myndighet» (K). Vi bruker P for det en aktør MÅ gjøre, og K for det den KAN bestemme. Jeg anbefaler K (beslutning). Modellereren mener P er nærmest det som er bygget. Valget avgjør hvor slike avtaleadganger dukker opp i oppslagene. At NTNU er riktig aktør, er det ingen tvil om."
+ },
+ {
+  "id": "a23",
+  "replikk": "fastholder",
+  "tekst": "Nytt argument: mottakeren er ikke en slutning, men står i korpuset. Finanstilsynsloven § 5-1 første ledd sier: «Klage over vedtak truffet av Finanstilsynet skal behandles av Finanstilsynsklagenemnda» (trinn 7, annen lov i korpuset). Da er klagenemnda etter revisorloven § 15-1 Finanstilsynsklagenemnda, og min reservasjon fra runde 1 faller bort. At til er null når teksten sier «Klagenemndens utgifter», bryter genitivregelen i FORMAT (#353, juristgjennomgangen 2026-10-09), og null betyr «ikke angitt i teksten». Relasjonen er dessuten strukturelt viktig: organet hvis vedtak påklages, finansierer klageinstansen. Uten mottaker forsvinner nettopp den opplysningen. Aktørkoblingen (Finanstilsynet som betaler etter § 15-1 tredje ledd) er riktig. Hele kanten er feil.",
+  "maling_etter": "feil",
+  "maling_aktorkobling": "riktig",
+  "kilder": [
+   {
+    "ref": "revisorloven § 15-1 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "finanstilsynsloven § 5-1 første ledd",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "sluttreplikk": "Loven sier at Finanstilsynet betaler klagenemndas utgifter. Kanten har med at Finanstilsynet betaler, men ikke til hvem. Hvem det er, står i en annen lov i samlingen (Finanstilsynsklagenemnda). Poenget med bestemmelsen er at tilsynet betaler for organet som overprøver det, og det forsvinner når mottakeren mangler. Rett aktør, men kanten er ikke riktig som helhet."
+ },
+ {
+  "id": "a27",
+  "replikk": "fastholder",
+  "tekst": "Nytt argument mot «pålegg er en undertype av enkeltvedtak»: i modellen er palegg ikke en undertype av vedtak. Det er en egen K-type i familien styring, og undertypefeltet på vedtak tillater bare tilbakekall (docs/33 §4.3, FORMAT #355). Ordene «i enkeltvedtak» skiller ikke mellom de to, fordi fvl-kategorien står på typen, og både vedtak og pålegg har fvl-kategori enkeltvedtak (docs/33 #341: «vedtak, pålegg og ansettelse = enkeltvedtak»). Ordlyden «gi utfyllende krav til kommunens beredskap» avgjør da typen: et krav rettet mot en bestemt mottaker er pålegg. Motparten er en offentlig aktør (klassen kommune, #418), og en statlig etats myndighet til å styre kommunene er strukturopplysningen leddet gir. Med til = null («ikke angitt i teksten») blir det borte. Aktørkoblingen (Kystverket til § 3 tredje ledd) er riktig. Hele kanten er feil.",
+  "maling_etter": "feil",
+  "maling_aktorkobling": "riktig",
+  "kilder": [
+   {
+    "ref": "FOR-2022-01-04-10 § 3 tredje ledd",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "docs/33-strukturmodell-aktor-omrade-kompetanse.md §4.3 (#341 fvl-kategori, #418)",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md (#355 undertype)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "sluttreplikk": "Forskriften lar Kystverket stille krav til kommunenes oljevernberedskap. Kanten sier at Kystverket kan treffe «et vedtak», men ikke at det er kommunene kravene rettes mot, eller at det er et pålegg. Modellen har en egen type for pålegg, så den som spør «hvilke statlige etater kan styre kommunene?», finner ikke denne kanten. Rett etat, men kanten som helhet er feil."
+ }
+]

@@ -1,0 +1,112 @@
+{
+  "rettskilde": "Forskrift om godkjenning og bruk av desinfeksjonsmidler i akvakulturanlegg og transportenheter",
+  "eli": "https://lovdata.no/eli/forskrift/2008/06/17/821/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 5,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Direktoratet for medisinske produkter",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§4/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§6/ledd-1",
+        "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§9/ledd-2",
+        "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§10/ledd-1"
+      ],
+      "antall_forekomster": 4,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Helse- og omsorgsdepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§9/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§4/ledd-1",
+      "sitat": "Direktoratet for medisinske produkter kan etter søknad godkjenne desinfeksjonsmidler",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "desinfeksjonsmidler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§6/ledd-1",
+      "sitat": "Direktoratet for medisinske produkter kan midlertidig forby salg av et godkjent desinfeksjonsmiddel",
+      "kategori": "kompetanse",
+      "type": "sanksjonskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "salg av et godkjent desinfeksjonsmiddel",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§9/ledd-2",
+      "sitat": "kan påklages til Helse- og omsorgsdepartementet",
+      "kategori": "kompetanse",
+      "type": "klagekompetanse",
+      "fra": "a2",
+      "til": "a1",
+      "objekt": "vedtak etter § 4, § 5, § 6 og § 10 første ledd",
+      "polaritet": "positiv",
+      "avgrensning": "§ 4, § 5, § 6 og § 10 første ledd",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§10/ledd-1",
+      "sitat": "sette vilkår for dispensasjonen",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "vilkår",
+      "polaritet": "positiv",
+      "avgrensning": "dispensasjon",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

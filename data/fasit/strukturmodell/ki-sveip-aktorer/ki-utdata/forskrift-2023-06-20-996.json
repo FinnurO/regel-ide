@@ -1,0 +1,93 @@
+{
+  "rettskilde": "Overføring av ansvaret for Petroleumstilsynet fra Arbeids- og inkluderingsdepartementet til Energidepartementet",
+  "eli": "https://lovdata.no/eli/forskrift/2023/06/20/996/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 3,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Energidepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/06/20/996/nor/punkt-1",
+        "https://lovdata.no/eli/forskrift/2023/06/20/996/nor/punkt-7"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Petroleumstilsynet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2023/06/20/996/nor/punkt-7"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2023/06/20/996/nor/punkt-1",
+      "sitat": "Ansvar for virksomhetsstyring av Petroleumstilsynet overføres fra Arbeids- og inkluderingsdepartementet til Energidepartementet.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "virksomhetsstyring av Petroleumstilsynet",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Overføring av ansvar er struktur som endrer hvilken aktør som har oppgaven.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2023/06/20/996/nor/punkt-7",
+      "sitat": "Forvaltningsansvaret for el-tilsynsloven og brann- og eksplosjonsvernloven for petroleumsanleggene på Kårstø, Sture, Kollsnes, Mongstad, Tjeldbergodden, Melkøya, Nyhamna og tilknyttede rørledningssystemer, samt annen virksomhet tilknyttet disse anleggene med rørledning og tilknyttede rørledningssystemer, overføres til Energidepartementet.",
+      "kategori": "oppgave",
+      "type": "forvaltningsoppgave",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forvaltningsansvar for el-tilsynsloven og brann- og eksplosjonsvernloven for petroleumsanleggene på Kårstø, Sture, Kollsnes, Mongstad, Tjeldbergodden, Melkøya, Nyhamna og tilknyttede rørledningssystemer, samt annen virksomhet tilknyttet disse anleggene med rørledning og tilknyttede rørledningssystemer",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2023/06/20/996/nor/punkt-7",
+      "sitat": "Petroleumstilsynet er sentral tilsynsmyndighet etter el-tilsynsloven § 3 og brann- og eksplosjonsvernloven § 31 første ledd for slike anlegg.",
+      "kategori": "kompetanse",
+      "type": "tilsynskompetanse",
+      "fra": "a2",
+      "til": null,
+      "objekt": "el-tilsynsloven § 3 og brann- og eksplosjonsvernloven § 31 første ledd",
+      "polaritet": "positiv",
+      "avgrensning": "for slike anlegg",
+      "betinget": false,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

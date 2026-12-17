@@ -1,0 +1,61 @@
+{
+  "rettskilde": "Forskrift om vilkår for statstilskott til arbeidstakere som tar ut avtalefestet pensjon i privat sektor – ny ordning (AFP-tilskottsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2010/11/30/1496/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 2,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Arbeids- og velferdsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2010/11/30/1496/nor/§3-2/ledd-4",
+        "https://lovdata.no/eli/forskrift/2010/11/30/1496/nor/§4-1/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2010/11/30/1496/nor/§3-2/ledd-4",
+      "sitat": "Justeringsbeløpene fastsettes av Arbeids- og velferdsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "justeringsbeløpene",
+      "polaritet": "positiv",
+      "avgrensning": "§ 1",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2010/11/30/1496/nor/§4-1/ledd-4",
+      "sitat": "Forholdstallene fastsettes av Arbeids- og velferdsdirektoratet.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "forholdstallene",
+      "polaritet": "positiv",
+      "avgrensning": "§ 2",
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "rettskilde": "Forskrift om Kystverkets støtte til Forsvaret (krigsnavigasjonsforskriften)",
+  "eli": "https://lovdata.no/eli/forskrift/2024/12/13/3092/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 9,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Forsvaret",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/13/3092/nor/§3/ledd-4",
+        "https://lovdata.no/eli/forskrift/2024/12/13/3092/nor/§4/ledd-4"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Kystverket",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/13/3092/nor/§3/ledd-4",
+        "https://lovdata.no/eli/forskrift/2024/12/13/3092/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 2,
+      "entitetstype": "rettssubjekt",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Kystdirektøren",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2024/12/13/3092/nor/§5/ledd-2"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/13/3092/nor/§3/ledd-4",
+      "sitat": "Kystverket skal etter pålegg fra Forsvaret deaktivere, endre eller iverksette andre tiltak",
+      "kategori": "kompetanse",
+      "type": "instruksjonskompetanse",
+      "fra": "a1",
+      "til": "a2",
+      "objekt": "fyr, lykter og andre navigasjonshjelpemidler",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Forsvaret kan gi pålegg, Kystverket plikter å følge.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/13/3092/nor/§4/ledd-4",
+      "sitat": "Eventuelle militære grader for annet personell i Kystverket fastsettes av Forsvaret.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "militære grader for annet personell",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2024/12/13/3092/nor/§5/ledd-2",
+      "sitat": "Kystdirektøren utpeker forbindelsespersonell fra Kystverket til Forsvarets kommandoapparat.",
+      "kategori": "kompetanse",
+      "type": "oppnevningskompetanse",
+      "fra": "a3",
+      "til": "a2",
+      "objekt": "forbindelsespersonell",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "undertype": "utpeking"
+    }
+  ]
+}

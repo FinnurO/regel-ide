@@ -1,0 +1,44 @@
+{
+  "rettskilde": "Delegering av myndighet etter havne- og farvannsloven § 6 første ledd til å fastsette forskrift om midlertidige farvannsrestriksjoner",
+  "eli": "https://lovdata.no/eli/forskrift/2009/04/24/1010/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 1,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Kystverkets hovedkontor",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/04/24/1010/nor/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": false,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/04/24/1010/nor/ledd-1",
+      "sitat": "Kystverkets hovedkontor gis myndighet til å fastsette forskrifter",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "lov 8. juni 1984 nr. 51 om havner og farvann m.v. § 6 første ledd om midlertidig bruk eller forbud mot bruk av avgrensede farvann",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": false,
+      "kilde_utenfor_korpus": false,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "forskrift"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "rettskilde": "Forskrift om gebyr for utstedelse av sertifikater og påtegninger til maritimt personell og for utstedelse av båtførerbevis til båtførere mv.",
+  "eli": "https://lovdata.no/eli/forskrift/2009/12/21/1739/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Sjøfartsdirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2009/12/21/1739/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2009/12/21/1739/nor/§4/ledd-1/punkt-1",
+        "https://lovdata.no/eli/forskrift/2009/12/21/1739/nor/§9/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": null,
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/21/1739/nor/§3/ledd-1",
+      "sitat": "Gebyr for behandling av søknad om bevis, sertifikat eller påtegning betales til Sjøfartsdirektoratet",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Subjektet for betalingsplikten er den som søker, men er ikke eksplisitt angitt; plikten er overfor Sjøfartsdirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/21/1739/nor/§4/ledd-1/punkt-1",
+      "sitat": "Dekk- og maskinoffisersertifikater og kompetansesertifikat som utstedes av Sjøfartsdirektoratet kr 1\u00A0059,–",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "Dekk- og maskinoffisersertifikater og kompetansesertifikat",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "middels",
+      "kommentar": "Utsagnet fastsetter gebyrsats, men impliserer at Sjøfartsdirektoratet utsteder sertifikatene; dette er vedtakskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2009/12/21/1739/nor/§9/ledd-1",
+      "sitat": "Gebyr for behandling av søknad om sjøfartskort betales til Sjøfartsdirektoratet",
+      "kategori": "plikt",
+      "type": "betalingsplikt",
+      "fra": null,
+      "til": "a1",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Subjektet for betalingsplikten er den som søker, men er ikke eksplisitt angitt; plikten er overfor Sjøfartsdirektoratet.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    }
+  ]
+}

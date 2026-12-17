@@ -1,0 +1,146 @@
+{
+  "rettskilde": "Forskrift om tilskudd til oppryddingstiltak i forurenset grunn og forurenset bunn i sjø og ferskvann",
+  "eli": "https://lovdata.no/eli/forskrift/2015/06/26/808/nor",
+  "ledsagende": [],
+  "annotert_av": "KiStrukturkonverterer (ki:deepseek-ai/DeepSeek-V4-Flash, #308) — maskinelt, ikke verifisert",
+  "noder_lest": 4,
+  "aktorer": [
+    {
+      "id": "a1",
+      "tekstform": "Miljødirektoratet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§3/ledd-1",
+        "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§3/ledd-3",
+        "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 3,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a2",
+      "tekstform": "Klima- og miljødepartementet",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§3/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "organ",
+      "navngitt": true,
+      "referent": null,
+      "oppløsning": "tekstlig",
+      "distributiv": null,
+      "kommentar": null
+    },
+    {
+      "id": "a3",
+      "tekstform": "Tilskuddsmottakere",
+      "varianter": [],
+      "eid_eksempler": [
+        "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§4/ledd-1"
+      ],
+      "antall_forekomster": 1,
+      "entitetstype": "rolle",
+      "navngitt": false,
+      "referent": null,
+      "oppløsning": "saksforhold",
+      "distributiv": null,
+      "kommentar": null
+    }
+  ],
+  "utsagn": [
+    {
+      "id": "u1",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§3/ledd-1",
+      "sitat": "Søknad om tilskudd skal sendes til Miljødirektoratet",
+      "kategori": "oppgave",
+      "type": "annet:mottar_søknader",
+      "fra": "a1",
+      "til": null,
+      "objekt": "søknader om tilskudd",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Miljødirektoratet mottar søknader om tilskudd.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u2",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§3/ledd-1",
+      "sitat": "søknadsfristene som blir kunngjort i Klima- og miljødepartementets årlige rundskriv for tilskuddsordninger",
+      "kategori": "oppgave",
+      "type": "annet:kunngjøring",
+      "fra": "a2",
+      "til": null,
+      "objekt": "søknadsfrister for tilskuddsordninger",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Klima- og miljødepartementet kunngjør søknadsfrister i årlig rundskriv.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u3",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§3/ledd-3",
+      "sitat": "Miljødirektoratet kan be om utfyllende opplysninger som er nødvendige for å behandle søknaden.",
+      "kategori": "kompetanse",
+      "type": "vedtakskompetanse",
+      "fra": "a1",
+      "til": null,
+      "objekt": "be om utfyllende opplysninger som er nødvendige for å behandle søknaden",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": "Kompetanse til å be om opplysninger i forbindelse med søknadsbehandling, anses som en beslutningskompetanse.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "id": "u4",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§4/ledd-1",
+      "sitat": "Tilskuddsmottakere skal levere sluttrapport og sluttregnskap til Miljødirektoratet",
+      "kategori": "plikt",
+      "type": "informasjonsplikt",
+      "fra": "a3",
+      "til": "a1",
+      "objekt": "sluttrapport og sluttregnskap",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "hoy",
+      "kommentar": null,
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "modalitet": "skal"
+    },
+    {
+      "id": "u5",
+      "eid": "https://lovdata.no/eli/forskrift/2015/06/26/808/nor/§4/ledd-1",
+      "sitat": "Nærmere krav til rapporteringen kan gis i tildelingsbrevet.",
+      "kategori": "kompetanse",
+      "type": "normgivningskompetanse",
+      "fra": null,
+      "til": null,
+      "objekt": "nærmere krav til rapporteringen",
+      "polaritet": "positiv",
+      "avgrensning": null,
+      "betinget": null,
+      "kilde_utenfor_korpus": null,
+      "sikkerhet": "lav",
+      "kommentar": "Tildelingsbrevet nevnes som kilde til krav, men aktøren som gir tildelingsbrevet er ikke spesifisert i teksten.",
+      "oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash",
+      "normform": "instruks"
+    }
+  ]
+}
