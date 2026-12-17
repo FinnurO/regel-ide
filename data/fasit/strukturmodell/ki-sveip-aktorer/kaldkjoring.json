@@ -1,6 +1,6 @@
 {
- "beskrivelse": "Kaldkjøringen av POST /api/ki-sporet/aktorer-uten-hjemmel i testkopien regelide_test (pg_dump av delt regelide 2026-12-16), API på 5387. KI-utdataene var laget på forhånd (ki-utdata/, kiKall=true). torr = tørrkjøring, skriv1 = ?skriv=true, skriv2 = ?skriv=true én gang til. Aktørlista per aktør står bare for torr.",
- "dato": "2026-12-16",
+ "beskrivelse": "Kaldkjøringen av POST /api/ki-sporet/aktorer-uten-hjemmel i testkopien regelide_test (pg_dump av delt regelide 2026-12-17, etter prosjekteierens avgjørelse i docs/37 §12.5), API på 5387. KI-utdataene var laget på forhånd (ki-utdata/). torr = tørrkjøring, skriv1 = ?skriv=true, skriv2 = ?skriv=true én gang til. Aktørlista per aktør står bare for torr. Forrige kjøring (2026-12-16) ga de samme tallene, bortsett fra mønster K 1 604 og P 14 (a13).",
+ "dato": "2026-12-17",
  "torr": {
   "skrevet": false,
   "perRegel": {
@@ -18,8 +18,8 @@
    "utsagn": 1995,
    "nyePerKategori": {
     "F": 33,
-    "K": 1604,
-    "P": 14,
+    "K": 1605,
+    "P": 13,
     "R": 104
    },
    "utfall": {
@@ -112,7 +112,7 @@
    "innTokens": 0,
    "utTokens": 0,
    "kostnadEur": 0.0,
-   "grunnlag": "Kall: KiStrukturkonverterer.DelOpp (6000 tegn). Tokens inn: instruksen (4505 tokens) per kall pluss teksten, 3 tegn per token. Ut: som teksten. Pris: 0,29 €/M inn og 0,35 €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil."
+   "grunnlag": "Kall: KiStrukturkonverterer.DelOpp (6000 tegn). Tokens inn: instruksen (4540 tokens) per kall pluss teksten, 3 tegn per token. Ut: som teksten. Pris: 0,29 €/M inn og 0,35 €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil."
   },
   "malgruppe": 208,
   "aktorer": [
@@ -2881,8 +2881,8 @@
    "utsagn": 1995,
    "nyePerKategori": {
     "F": 33,
-    "K": 1604,
-    "P": 14,
+    "K": 1605,
+    "P": 13,
     "R": 104
    },
    "utfall": {
@@ -2975,7 +2975,7 @@
    "innTokens": 0,
    "utTokens": 0,
    "kostnadEur": 0.0,
-   "grunnlag": "Kall: KiStrukturkonverterer.DelOpp (6000 tegn). Tokens inn: instruksen (4505 tokens) per kall pluss teksten, 3 tegn per token. Ut: som teksten. Pris: 0,29 €/M inn og 0,35 €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil."
+   "grunnlag": "Kall: KiStrukturkonverterer.DelOpp (6000 tegn). Tokens inn: instruksen (4540 tokens) per kall pluss teksten, 3 tegn per token. Ut: som teksten. Pris: 0,29 €/M inn og 0,35 €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil."
   },
   "malgruppe": 208
  },
@@ -3069,7 +3069,7 @@
    "innTokens": 0,
    "utTokens": 0,
    "kostnadEur": 0.0,
-   "grunnlag": "Kall: KiStrukturkonverterer.DelOpp (6000 tegn). Tokens inn: instruksen (4505 tokens) per kall pluss teksten, 3 tegn per token. Ut: som teksten. Pris: 0,29 €/M inn og 0,35 €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil."
+   "grunnlag": "Kall: KiStrukturkonverterer.DelOpp (6000 tegn). Tokens inn: instruksen (4540 tokens) per kall pluss teksten, 3 tegn per token. Ut: som teksten. Pris: 0,29 €/M inn og 0,35 €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil."
   },
   "malgruppe": 55
  }

@@ -910,7 +910,8 @@ cirka 5,9 € til listepris (HostYourAI, DeepSeek-V4-Flash). KI svarte lenger en
 
 ### 12.3 Kjøringen i testkopien (`regelide_test`, 2026-12-16)
 
-pg_dump av delt `regelide` (30 GB ledig på C: før kopien), API på 5387. Rapportene står i `ki-sveip-aktorer/kaldkjoring.json`.
+pg_dump av delt `regelide` (30 GB ledig på C: før kopien), API på 5387. Kjørt på nytt 2026-12-17 i en ny kopi etter avgjørelsen i §12.5: alle
+tallene er de samme, bortsett fra at én mønsterkant (a13) er K i stedet for P. Rapportene står i `ki-sveip-aktorer/kaldkjoring.json`.
 
 | Kjøring | Målgruppe | Nye kanter mønster | Nye kanter KI | Nye tagger | Aktører med kobling |
 |---|---:|---:|---:|---:|---|
@@ -918,7 +919,7 @@ pg_dump av delt `regelide` (30 GB ledig på C: før kopien), API på 5387. Rappo
 | `?skriv=true` | 208 | 1 755 | 5 651 | 2 396 + 8 846 | 153 av 208 |
 | `?skriv=true` igjen | 55 | 0 | 0 | 0 | (de 153 er nå X4) |
 
-- **Mønster per kategori:** K 1 604, R 104, F 33, P 14. Flest fra `vedtak-forvaltningsverb`, `vedtak-treffe`, `vedtak-godkjennes-av` og
+- **Mønster per kategori:** K 1 605, R 104, F 33, P 13 (kjørt på nytt 2026-12-17 med mønsteret fra §12.5; 2026-12-16 var det K 1 604 og P 14). Flest fra `vedtak-forvaltningsverb`, `vedtak-treffe`, `vedtak-godkjennes-av` og
   `forskrift-naermere-regler`.
 - **KI per kategori:** K 4 866, F 427, P 236, R 119, G 2, A 1.
 - **Ikke lastet:** 239 mønsterutsagn og 3 123 KI-utsagn, mest fordi den andre aktøren ikke er i katalogen (2 506 i KI-laget), fra-aktøren
@@ -950,6 +951,17 @@ pålegg som vedtak, partsadgang som vedtak (a53, som p52 og p67 i §10.7) og én
    betyr «ikke angitt i teksten», og her angir teksten motparten. Regnes de som riktige, blir mønsterlaget 27 av 30 (0,90).
 2. **Adgang til å inngå avtale** (a13, NTNU). Juristen anbefaler K beslutning, modellereren lastet P avtale. Modellspørsmål.
 
+**Prosjekteierens avgjørelse 2026-12-17:**
+- **Sveipet kjøres mot delt base** (flettes og kjøres etter §12.7).
+- **Punkt 1: juristen har rett.** En kant uten motpart der teksten angir motparten, teller som feil. Mønsterlaget står på 24 av 30 (0,80).
+  Lasteren henter ikke motparten nå. Det er ikke en enkel retting: a5 krever å følge en intern henvisning («vedtak som nevnt i første og
+  annet ledd»), a23 en genitiv etter leddnummeret «(3)», og a27 en genitiv inne i objektet («kommunens beredskap»). En motpart som ikke
+  finnes i katalogen, gjør dessuten at hele utsagnet ikke lastes, så en slik retting kan koste kanter.
+- **Punkt 2: juristen har rett.** «kan inngå avtale» er K beslutning. Mønsteret `plikt-inngaa-avtale` tar nå bare «skal», «bør» og
+  «plikter å», og det nye mønsteret `beslutning-kan-inngaa-avtale` gir K beslutningskompetanse for «kan» (kompetanseleksikonet,
+  `Monsterkatalog`, test i `KompetanseleksikonTests`). I dette sveipet gjelder det bare a13. Endringen gjelder alle senere mønsterkjøringer;
+  eksisterende P avtale-kanter med «kan» i delt base er ikke endret.
+
 ### 12.6 Aktørene som fortsatt ikke har kobling (55)
 
 - **21: navnet står ikke i noe gjeldende ledd.** Fire av dem mangler navneform og har bare registernavnet i versaler, som ikke treffer
@@ -967,14 +979,19 @@ Per aktør står årsaken i `kaldkjoring.json` (`torr.aktorer[].utenKoblingFordi
 ### 12.7 Kjøreplan mot delt base
 
 Etter fletting og omstart av API-et på master. KI-laget leser de lagrede filene, så `kiKall` trengs ikke. Alle kall med `X-Bruker-Id`:
-1. `POST /api/ki-sporet/aktorer-uten-hjemmel` (tørr). Forventet: målgruppe 208, 1 755 mønster og 5 651 KI nye, 153 av 208 med kobling.
-   Sammenlign med `kaldkjoring.json` (`torr`). Avvik betyr at basen eller teksten er endret siden 2026-12-16; skriv ikke før det er forklart.
+1. `POST /api/ki-sporet/aktorer-uten-hjemmel` (tørr). Forventet: målgruppe 208, 1 755 mønster (K 1 605, P 13) og 5 651 KI nye, 153 av 208
+   med kobling.
+   Sammenlign med `kaldkjoring.json` (`torr`, kjørt 2026-12-17). Avvik betyr at basen eller teksten er endret; skriv ikke før det er forklart.
 2. `POST /api/ki-sporet/aktorer-uten-hjemmel?skriv=true`.
 3. `POST /api/ki-sporet/aktorer-uten-hjemmel?skriv=true` én gang til. Forventet: målgruppe 55, 0 nye.
 4. Hvis prosjekteieren følger juristen på de høye feilene: avvis de to KI-kantene med `POST /api/strukturkanter/{id}/avvis`. Kant-id-ene i
    kopien gjelder ikke i delt base; finn dem på hjemmelen:
-   - a39: `…/lov/1980/06/13/35/nor/§8/ledd-2`, K instruksjon fra Justis- og beredskapsdepartementet;
-   - a53: `…/lov/1981/04/08/7/nor/§6/ledd-1`, K vedtak fra Arbeids- og velferdsdirektoratet.
+   - a39: hjemmel `https://lovdata.no/eli/lov/1980/06/13/35/nor/§8/ledd-2`, K `instruksjon` fra Justis- og beredskapsdepartementet til
+     Innkrevingsmyndigheten;
+   - a53: hjemmel `https://lovdata.no/eli/lov/1981/04/08/7/nor/§6/ledd-1`, K `vedtak` fra Arbeids- og velferdsdirektoratet, uten motpart.
+
+   Begge har oppdagelseskilden `ki:deepseek-ai/DeepSeek-V4-Flash:aktorer-uten-hjemmel` og er de eneste KI-kantene fra sveipet på sitt ledd
+   (kontrollert i tørrkjøringen 2026-12-17).
 
 ## Vedlegg: prioriteringslista 2026-12-10
 

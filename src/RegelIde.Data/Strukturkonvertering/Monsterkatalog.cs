@@ -55,6 +55,10 @@ internal static class Monsterkatalog
 
     // [Ny, issue #353] Modalverbet i en plikt, fanget i gruppen «modal» (L14: modaliteten bevares). «plikter å» og «har plikt
     // til å» er «skal». Valgfritt «selv» før og et adverb/«uten hinder av taushetsplikt» etter.
+    // [Ny, docs/37 §12.5] Som PliktModal, men uten «kan»: for plikter der «kan» er en adgang (K), ikke en plikt med modalitet kan.
+    private const string PliktUtenKan =
+        @"\s+(?:selv\s+)?(?<modal>skal|bør|plikter\s+å|har\s+plikt\s+til\s+å)\s+(?:også\s+|dessuten\s+|likevel\s+|uten\s+hinder\s+av\s+(?:lovbestemt\s+)?taushetsplikt,?\s+)?";
+
     private const string PliktModal =
         @"\s+(?:selv\s+)?(?<modal>skal|kan|bør|plikter\s+å|har\s+plikt\s+til\s+å)\s+(?:også\s+|dessuten\s+|likevel\s+|uten\s+hinder\s+av\s+(?:lovbestemt\s+)?taushetsplikt,?\s+)?";
 
@@ -247,12 +251,24 @@ internal static class Monsterkatalog
             Start + Subjekt + PliktModal + @"samarbeide\s+med\s+" + Frase("til"),
             @"\b(?<modal>skal|kan|bør)\s+" + SubjektOmvendt + @"\s+(?:også\s+)?samarbeide\s+med\s+" + Frase("til")),
 
+        // [ENDRET, prosjekteierens avgjørelse 2026-12-17, docs/37 §12.5] Bare plikt («skal/bør/plikter å»). «kan inngå avtale» er
+        // en adgang, ikke en plikt, og går til beslutning-kan-inngaa-avtale (K beslutning, a13 i juristrunden for aktørsveipet).
         Regex("plikt-inngaa-avtale",
-            "«X skal inngå (samarbeids)avtale med Y», og omvendt ordstilling.",
+            "«X skal inngå (samarbeids)avtale med Y», og omvendt ordstilling. Ikke «kan» (se beslutning-kan-inngaa-avtale).",
             "Ikke målt i docs/33 §1. Tatt inn etter Johanns godkjenning av #353 (helse- og omsorgstjenesteloven § 6-1, a44): avtaleplikten er en P-kant; den inngåtte avtalen er en ekstern kilde (#340).",
             new RegexMonsteroppsett(KreverFra: true),
-            Start + Subjekt + PliktModal + @"inngå\s+(?:en\s+)?\p{L}*avtaler?\s+med\s+" + Frase("til"),
-            @"\b(?<modal>skal|kan|bør)\s+" + SubjektOmvendt + @"\s+inngå\s+(?:en\s+)?\p{L}*avtaler?\s+med\s+" + Frase("til")),
+            Start + Subjekt + PliktUtenKan + @"inngå\s+(?:en\s+)?\p{L}*avtaler?\s+med\s+" + Frase("til"),
+            @"\b(?<modal>skal|bør)\s+" + SubjektOmvendt + @"\s+inngå\s+(?:en\s+)?\p{L}*avtaler?\s+med\s+" + Frase("til")),
+
+        // [Ny, prosjekteierens avgjørelse 2026-12-17, docs/37 §12.5] «X kan inngå avtale med Y» er kompetanse (K beslutning), ikke
+        // avtaleplikt: K er «kan», P er «skal» (docs/33 §4.5), og #356 bruker beslutning for avtaleinngåelse. Juristrunden for
+        // aktørsveipet, a13 (ph.d.-forskriften for NTNU: «NTNU kan inngå avtale med en eller flere … institusjoner»).
+        Regex("beslutning-kan-inngaa-avtale",
+            "«X kan inngå (samarbeids)avtale med Y», og omvendt ordstilling («kan departementet inngå avtale med …»).",
+            "Ikke målt i docs/33 §1. Tatt inn etter prosjekteierens avgjørelse 2026-12-17 (docs/37 §12.5, a13).",
+            new RegexMonsteroppsett(KreverFra: true),
+            Start + Subjekt + @"\s+(?:selv\s+)?kan\s+(?:også\s+|dessuten\s+|likevel\s+)?inngå\s+(?:en\s+)?\p{L}*avtaler?\s+med\s+" + Frase("til"),
+            @"\bkan\s+" + SubjektOmvendt + @"\s+inngå\s+(?:en\s+)?\p{L}*avtaler?\s+med\s+" + Frase("til")),
 
         Etterbehandlet("plikt-dekkes-av",
             "«(Utgiftene til …) skal dekkes av X», «… dekkes av X» (normativ presens = skal). [ENDRET, juristgjennomgangen 2026-10-09] Betalingsmottakeren settes når teksten sier HVEM utgiftene er sine: genitiv først i setningen («Det regionale helseforetakets … utgifter») eller «som påføres Y» — ellers (formål: «utgiftene til X») null.",

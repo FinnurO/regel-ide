@@ -855,6 +855,20 @@
       "merknad": "Mot strukturfasiten, ikke en juristmåling; fasiten var KI-annotert og ikke menneskelig verifisert. Dato er commit-datoen til rapporten. Mønsteret kan være endret etter målingen. Bare presisjon, ikke gjenfinning. Lite grunnlag (n=1)."
     },
     {
+      "id": "monster-beslutning-kan-inngaa-avtale",
+      "navn": "Tekstmønster «beslutning-kan-inngaa-avtale» → beslutningskompetanse",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "monster:beslutning-kan-inngaa-avtale"
+        }
+      ],
+      "maling": null,
+      "tidligere": [],
+      "merknad": "Ikke målt. Skilt ut fra plikt-inngaa-avtale etter prosjekteierens avgjørelse 2026-12-17 (docs/37 §12.5, a13): «kan inngå avtale» er K beslutning, ikke P avtale. Juristen vurderte ett tilfelle (a13, NTNU) og anbefalte K beslutning."
+    },
+    {
       "id": "monster-delegerer-delegeres-til",
       "navn": "Tekstmønster «delegerer-delegeres-til» → har delegert til",
       "art": "monster",

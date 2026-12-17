@@ -52,3 +52,13 @@ presiserte a13 og fastholdt a5, a23 og a27.
    P avtale, den nærmeste bygde typen. Står som usikker til det er avgjort.
 
 De to høye feilene (a39, a53) er akseptert og er ikke uenighet. Forslag: avvis de to kantene i delt base etter skrivingen (docs/37 §12.7).
+
+## Prosjekteierens avgjørelse 2026-12-17
+
+1. **Juristen har rett på a5, a23 og a27.** En kant uten motpart der teksten angir motparten, teller som feil. Mønsterlaget står på
+   24 av 30 (0,80). Lasteren er ikke endret for dette: å hente motparten fra en intern henvisning (a5), en genitiv etter leddnummeret
+   (a23) eller en genitiv i objektet (a27) er ikke en enkel retting, og en motpart som ikke finnes i katalogen ville gjort at hele
+   kanten ikke ble lastet.
+2. **Juristen har rett på a13.** «kan inngå avtale» er K beslutning, ikke P avtale. Mønsteret `plikt-inngaa-avtale` tar nå bare
+   «skal/bør/plikter å», og det nye mønsteret `beslutning-kan-inngaa-avtale` gir K beslutningskompetanse for «kan». Målingen over er
+   ikke regnet om: a13 står som usikker, slik den ble vurdert.

@@ -199,6 +199,20 @@ public class KompetanseleksikonTests
         Assert.DoesNotContain(d.Utsagn, u => u.Kategori == "plikt" && u.Fra is not null && d.Aktorer.Single(a => a.Id == u.Fra).Tekstform != fra);
     }
 
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-17, docs/37 §12.5, a13] «kan inngå avtale» er en adgang: K beslutning,
+    /// aldri P avtaleplikt med modalitet kan. «skal inngå avtale» er fortsatt avtaleplikt.</summary>
+    [Theory]
+    [InlineData("NTNU kan inngå avtale med en eller flere norske eller utenlandske institusjoner om samarbeid i form av fellesgrader.", "NTNU")]
+    [InlineData("I slike saker kan departementet inngå samarbeidsavtale med Sametinget.", "departementet")]
+    public void Kan_innga_avtale_er_beslutning_ikke_avtaleplikt(string tekst, string fra)
+    {
+        var d = Konverter(tekst);
+        Assert.DoesNotContain(d.Utsagn, u => u.Kategori == "plikt");
+        var u = Assert.Single(d.Utsagn, u => u.Oppdagelseskilde == "monster:beslutning-kan-inngaa-avtale");
+        Assert.Equal(("kompetanse", "beslutningskompetanse", null), (u.Kategori, u.Type, u.Modalitet));
+        Assert.Equal(fra, d.Aktorer.Single(a => a.Id == u.Fra).Tekstform);
+    }
+
     [Fact]
     public void Innhente_uttalelse_uten_fra_er_saksforberedelse_og_gir_ingen_plikt()
     {
