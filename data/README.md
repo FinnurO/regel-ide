@@ -20,6 +20,19 @@ virksomhets-, gruppe-, rettskilde- og begrepsdata (se «Personvern» nederst).
 Disse to brukes av `rettskilder/index.html` og `virksomheter/index.html` til søk/filter/telling over
 *hele* katalogen — de skal aldri kuttes ned til et utvalg.
 
+**Aktørlista med lovkoblinger** (`aktorer/`, oppdraget 2026-12-17, docs/37 §13.5) er også komplett: én fil per aktør, ingen utvalg.
+Den deles opp fordi alt i én fil ville vært cirka 12 MB.
+
+| Fil | Kilde | Innhold |
+|---|---|---|
+| `aktorer/register.json` | `GET /api/aktorer/lovkoblinger` (steg 9, eller `-BareAktorliste`) | Lista: én rad per aktør som ikke er avvist (navn, orgnr, forvaltningsnivå, merke, antall egne koblinger per kategori, antall via klasse, klassene, antall rettskilder, og tallene i «Kvalitetssikret»), klassene med antall medlemmer og koblinger, og presisjonsregisteret (`regler`) for reglene koblingene er laget med. |
+| `aktorer/<id>.json` | samme kall | Én aktør: `egne` (gjeldende kanter med hjemmel i lov eller forskrift der aktøren er fra eller til), `klasser` (veien til hver klasse eller rolle aktøren er medlem av eller innehar, med premissene og kunnskapsstatus), `premisser` (kantene veien bygger på, også de med kilde utenfor korpus) og `rettskilder` (tittel, kildetype og ELI for kildene som brukes). |
+| `aktorer/klasser/<id>.json` | samme kall | Én klasse eller rolle: koblingene medlemmene arver (alle kategorier unntatt medlemskap og rolleinnehav), og hvor mange aktører den gjelder. Lastes én gang og deles av alle medlemmene, så kommunenes 213 koblinger ikke står 357 ganger. |
+
+Hver kobling har eId (Lovdata-lenken), kategori, typekode, utsagnet, fra og til, sitatet fra leddet når det finnes, kunnskapsstatus og
+`merke` (godkjenning, kilde, maskinelt, `regelId` inn i `regler`). Avviste kanter er ikke med. Forvaltningsdatabasen er aldri en kobling;
+den kan stå som premiss for et medlemskap (kilde utenfor korpus). Lisens: NLOD, som resten.
+
 `grupper/register.json` er et tredje, lite støtteregister (alle gruppebegrep — `GET
 /api/gruppebegrep`, ~11 rader) som `grupper/index.html` og `koblinger/index.html` bruker til å slå
 opp navn/hjemmel for en gruppe-id uten et eget API-kall per gruppe. Det er ikke en av de to
@@ -103,6 +116,9 @@ enkeltpersoners kontaktinformasjon. Konkret sjekket før eksport:
 - `funn/register.json` (issue #429) inneholder tittel, påstand, vurdering, bestemmelser (ELI/eId), aktørnavn slik vurderingen skriver
   dem, prøvde bortforklaringer, kilder og godkjent-dato. Hvem som juristvurderte og godkjente, er bevisst ikke med; bare et merke om at
   vurderingen er gjort av KI-agenten.
+- `aktorer/*.json` (2026-12-17) inneholder organisasjonsnavn, orgnr, utsagn, sitat fra lov og forskrift og merket. Hvem som opprettet eller
+  godkjente en kant, er ikke med. Kommentarer på kantene kan nevne prosjekteieren med fornavn («Bekreftet som regel av …»); scriptet
+  bytter navnet med rollen, og personnavnsperren sletter hele `aktorer/` hvis et navn står igjen.
 - `rettskilder/<id>.json` (issue #286) inneholder KUN tre heltall (antall virksomheter/begrep/
   tjenester) pluss id/tittel/eli — ingen navn, ingen liste over hvilke konkrete virksomheter/
   tjenester det gjelder.
