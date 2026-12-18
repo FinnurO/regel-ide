@@ -33,6 +33,14 @@ Hver kobling har eId (Lovdata-lenken), kategori, typekode, utsagnet, fra og til,
 `merke` (godkjenning, kilde, maskinelt, `regelId` inn i `regler`). Avviste kanter er ikke med. Forvaltningsdatabasen er aldri en kobling;
 den kan stå som premiss for et medlemskap (kilde utenfor korpus). Lisens: NLOD, som resten.
 
+**Lovtekst med tagger** (`rettskilder/tagg-eksempler.json`, oppdraget 2026-12-18) er et lite, kuratert utvalg, ikke en katalogfil.
+
+| Fil | Kilde | Innhold |
+|---|---|---|
+| `rettskilder/tagg-eksempler.json` | SELECT mot den delte basen med [`nettside/tools/eksporter-taggeksempel.py`](../tools/eksporter-taggeksempel.py) (bare lesing, i en skrivebeskyttet transaksjon) | To rettskilder valgt med ELI (forskriften om forvaltningsområdet for samiske språk og sameloven): nodene med lovteksten, alle gjeldende tagger (spenn, sitat, navneform eller begrep, aktøren, eier-virksomheten og datoen), koblingene med hjemmel i rettskilden (kategori, type, fra, til, status og oppdagelseskilde), hvilke koblinger i samme ledd hver tagg støtter, og tallene for hvor godt taggingen dekker korpuset (`dekning`). Fargene kommer fra `taggkind_konfigurasjon`. Hvem som opprettet en tagg eller en kant, er ikke med. Lovteksten er fra Lovdata; lisens NLOD 2.0. Brukes av `rettskilder/eksempel/`. |
+
+Scriptet leser basen direkte fordi `GET /api/rettskilder/{id}/tagger` bare gir taggene til den innloggede brukerens virksomhet, og fordi ingen endepunkt gir taggen sammen med koblingene i leddet. Taggen lagrer ikke selv hvor den kom fra; siden viser derfor kilden til koblingene den støtter (manuell, fasit, mønster eller KI). Aktørlenkene og lenkene til gruppesiden settes bare når aktøren står i `aktorer/register.json` eller gruppen har en fil i `grupper/`.
+
 `grupper/register.json` er et tredje, lite støtteregister (alle gruppebegrep — `GET
 /api/gruppebegrep`, ~11 rader) som `grupper/index.html` og `koblinger/index.html` bruker til å slå
 opp navn/hjemmel for en gruppe-id uten et eget API-kall per gruppe. Det er ikke en av de to
