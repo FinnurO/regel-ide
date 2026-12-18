@@ -1704,7 +1704,7 @@ public sealed class NavnekandidatOppdagelseTjeneste(
 
         var tagg = await tekstTaggTjeneste.OpprettAsync(
             kandidat.RettskildeId, departementVirksomhetId.Value, behandletAv, kandidat.NodeEid,
-            kandidat.StartOffset, kandidat.EndOffset, quotePrefix, quoteExact, quoteSuffix, "begrep", ct);
+            kandidat.StartOffset, kandidat.EndOffset, quotePrefix, quoteExact, quoteSuffix, "begrep", ct, TaggKilder.Manuell);
         if (tagg is null) return null; // racy sletting av node mellom sjekkene over — samme "degrader" som over.
 
         if (refId is not null)
@@ -2478,7 +2478,7 @@ public sealed class NavnekandidatOppdagelseTjeneste(
 
         var tagg = await tekstTaggTjeneste.OpprettAsync(
             kandidat.RettskildeId, eierVirksomhetId.Value, behandletAv, kandidat.NodeEid,
-            kandidat.StartOffset, kandidat.EndOffset, quotePrefix, quoteExact, quoteSuffix, "virksomhet", ct);
+            kandidat.StartOffset, kandidat.EndOffset, quotePrefix, quoteExact, quoteSuffix, "virksomhet", ct, TaggKilder.Manuell);
         if (tagg is null) return null;
 
         await tekstTaggTjeneste.KobleTilEntitetAsync(tagg.Id, navneformId, behandletAv, ct);

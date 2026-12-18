@@ -264,11 +264,12 @@ public sealed record RettskildeEndringDto(Guid Id, string EndringEid, Guid Endri
 public sealed record TekstTaggDto(
     Guid Id, Guid RettskildeId, string NodeEid, int StartOffset, int EndOffset,
     string QuotePrefix, string QuoteExact, string QuoteSuffix, string Kind, Guid? RefId, string OpprettetAv,
-    bool KreverGjennomgang)
+    bool KreverGjennomgang, string? Kilde = null, string? KildeDetalj = null, Guid? EierId = null)
 {
+    /// <summary>[ENDRET, docs/39 §3] Med kilden (NULL = ikke registrert) og eieren, så visningen kan si hvor taggen kom fra.</summary>
     public static TekstTaggDto FraEntitet(TekstTaggEntitet t) => new(
         t.Id, t.RettskildeId, t.NodeEid, t.StartOffset, t.EndOffset,
-        t.QuotePrefix, t.QuoteExact, t.QuoteSuffix, t.Kind, t.RefId, t.OpprettetAv, t.KreverGjennomgang);
+        t.QuotePrefix, t.QuoteExact, t.QuoteSuffix, t.Kind, t.RefId, t.OpprettetAv, t.KreverGjennomgang, t.Kilde, t.KildeDetalj, t.VirksomhetId);
 }
 
 /// <summary>Forespørsel for POST /api/rettskilder/{id}/tagger.</summary>
