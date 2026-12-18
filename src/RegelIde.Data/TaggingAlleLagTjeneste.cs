@@ -219,7 +219,9 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
 
     private sealed record Reservert(int Start, int Slutt, Guid? RefId, string? Kategori);
 
-    public async Task<TaggingRapport> KjorAsync(bool skriv, string bruker, int utvalgPerLag = 0, int fro = 572, CancellationToken ct = default)
+    /// <param name="rettskildeIder">Bare disse kildene (tester, eller én lov om gangen). NULL = hele korpuset.</param>
+    public async Task<TaggingRapport> KjorAsync(bool skriv, string bruker, int utvalgPerLag = 0, int fro = 572, CancellationToken ct = default,
+        IReadOnlyCollection<Guid>? rettskildeIder = null)
     {
         // ---------- Registeret: formene per lag ----------
         var begreper = await db.Begreper.AsNoTracking()
@@ -293,7 +295,7 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
         // ---------- Korpuset ----------
         var kilder = await db.Rettskilder.AsNoTracking()
             .Where(r => (r.Kildetype == "Lov" || r.Kildetype == "Forskrift") && r.Importrolle == "primaer" && r.Entitetsstatus == "gjeldende"
-                        && r.RentEndringsvedtak != true)
+                        && r.RentEndringsvedtak != true && (rettskildeIder == null || rettskildeIder.Contains(r.Id)))
             .Select(r => new { r.Id, Tittel = r.Kortnavn ?? r.Tittel, r.Eli, r.Kildetype, r.AnsvarligDepartement })
             .OrderBy(r => r.Kildetype == "Lov" ? 0 : 1).ThenBy(r => r.Eli)
             .ToListAsync(ct);
