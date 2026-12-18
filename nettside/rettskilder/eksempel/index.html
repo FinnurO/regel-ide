@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lovtekst med tagger for aktører og begreper — DigRett showcase</title>
+<meta name="description" content="Eksempel: lovteksten i sameloven og forskriften om forvaltningsområdet for samiske språk med taggene for aktører og begreper, hvor taggene kommer fra og hvilke koblinger de støtter.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/rettskilder/eksempel/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../../">Forside</a>
+      <a href="../" aria-current="page">Rettskilder</a>
+      <a href="../../virksomheter/">Virksomheter</a>
+      <a href="../../aktorer/">Aktører</a>
+      <a href="../../grupper/">Grupper</a>
+      <a href="../../koblinger/">Koblinger</a>
+      <a href="../../kjeden/">Kjeden</a>
+      <a href="../../strukturmodell/">Strukturmodellen</a>
+      <a href="../../funn/">Funn til vurdering</a>
+      <a href="../../profil/">Profilforslag</a>
+      <a href="../../pilot-barnehageloven/">Pilot</a>
+      <a href="../../begreper/">Begreper</a>
+      <a href="../../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap page-head">
+    <span class="eyebrow">Rettskilder · eksempel</span>
+    <h1>Lovtekst med tagger: hvem og hva teksten handler om</h1>
+    <p class="lead">En tagg binder et ord i lovteksten til en aktør eller et begrep i DigRett. Når forskriften sier «Karasjok», er det Karasjok kommune. Når den sier «språkutviklingskommuner», er det en klasse med egne medlemmer og plikter. Her er to rettskilder med taggene uthevet. Klikk på et uthevet ord for å se hva det peker på, hvor taggen kommer fra, og hvilke koblinger den bygger på.</p>
+  </div>
+
+  <!-- [Ny, oppdraget 2026-12-18 «eksempel der flere aktører er tagget og med begreper»] Data: nettside/data/rettskilder/tagg-eksempler.json,
+       eksportert med nettside/tools/eksporter-taggeksempel.py (bare SELECT mot den delte basen). Fargene kommer fra taggkind_konfigurasjon
+       (aktør = brand1, begrep = accent), samme som i appen (docs/09 §16 og §64). Aktørlenken bruker aktørsidens adresse (#<id>, og ?id=<id>). -->
+  <div class="wrap">
+    <p class="fine" id="eksportert">Laster eksporten …</p>
+  </div>
+
+  <div class="wrap">
+    <div class="purpose-box">
+      <span class="purpose-box__label">Spørsmålene taggene hjelper å svare på</span>
+      <div class="purpose-box__pills"><span class="pill" data-tone="accent">S1 — Hvem forvalter?</span><span class="pill" data-tone="accent">S2 — Hvilke plikter og oppgaver har aktøren?</span><span class="pill" data-tone="accent">S6 — Hva gjelder for denne aktøren?</span></div>
+      <p>En <strong>tagg</strong> er sporbarhetsleddet mellom teksten og modellen. Den sier at akkurat disse ordene i akkurat dette leddet viser til en bestemt aktør eller et bestemt begrep. Taggen sier ikke selv hva aktøren har ansvar for. Det gjør <strong>koblingen</strong> (kompetanse, plikt, oppgave, medlemskap og så videre), som har hjemmel i samme ledd. Derfor viser oppslaget begge deler.</p>
+      <p><span class="tagg-forklaring" data-kind="virksomhet">Aktør</span> er en virksomhet eller et organ, for eksempel en kommune, Sametinget eller Kongen i statsråd. Generiske ord som «regjeringen» og «kommunen» er også aktørtagger, men må leses for hver forekomst. <span class="tagg-forklaring" data-kind="begrep">Begrep</span> er et begrep i begrepsregisteret, her klasser som «språkutviklingskommuner» og området «forvaltningsområdet for samiske språk». En stiplet ramme betyr at koblingen bak taggen bare er et maskinelt forslag, eller at taggen ikke har noen kobling i leddet.</p>
+      <p><strong>Kilde</strong> er hvordan koblingen i leddet ble funnet: <em>manuell</em> (registrert av et menneske i appen), <em>fasit</em> (fra den KI-annoterte fasiten, faglig vurdert), <em>mønster</em> (en ordlydsregel i KI-sveipet) eller <em>KI</em> (språkmodellen i KI-sveipet). Taggen lagrer ikke kilden selv, så en tagg uten kobling har ingen kjent kilde. Da står datoen den ble laget. <strong>Status</strong> er godkjenningen av koblingen: godkjent, faglig vurdert eller maskinelt forslag.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hvor godt taggingen dekker</span>
+        <h2>Aktører er tagget i en tredel av lovene og forskriftene, begreper i ni</h2>
+        <p id="dekning-tekst">Laster tallene …</p>
+      </div>
+      <div class="stat-row" id="stat-row">
+        <div class="stat-tile is-loading" data-stat="rettskilderMedAktor"><span class="n">–</span><span class="l">rettskilder med aktørtagger</span></div>
+        <div class="stat-tile is-loading" data-stat="leddMedAktor"><span class="n">–</span><span class="l">ledd og punkter med aktørtagger</span></div>
+        <div class="stat-tile is-loading" data-stat="rettskilderMedBegrep"><span class="n">–</span><span class="l">rettskilder med begrepstagger</span></div>
+        <div class="stat-tile is-loading" data-stat="leddMedBegge"><span class="n">–</span><span class="l">ledd med både aktør og begrep</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="eksempel" style="border-bottom:none;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">To eksempler</span>
+        <h2 id="eksempel-tittel">Velg en rettskilde</h2>
+        <div class="eksempler" id="eksempelvalg" role="group" aria-label="Velg eksempel"></div>
+        <p id="eksempel-hvorfor"></p>
+      </div>
+      <div id="eksempel-innhold" class="loading-note">Laster …</div>
+    </div>
+  </section>
+
+  <style>
+    .eksempler{ display:flex; flex-wrap:wrap; gap: var(--ds-size-2); margin: var(--ds-size-3) 0 var(--ds-size-4); }
+    .tagg, .tagg-forklaring{ font: inherit; color: inherit; border-radius: 3px; padding: 0 .15em; border: 1px solid transparent; }
+    .tagg{ cursor: pointer; line-height: inherit; text-align: inherit; }
+    .tagg:hover{ filter: brightness(.95); }
+    .tagg:focus-visible{ outline: 2px solid var(--ds-color-focus-outer, #000); outline-offset: 1px; }
+    .tagg[aria-expanded="true"]{ outline: 2px solid var(--ds-color-text-default); outline-offset: 1px; }
+    .tagg[data-forslag="true"]{ border: 1px dashed var(--ds-color-text-subtle); }
+    .lovtekst{ max-width: 52rem; }
+    .lovtekst h3{ font-family: var(--site-font-display); font-size: var(--ds-heading-sm-font-size); margin: var(--ds-size-8) 0 var(--ds-size-2); }
+    .lovtekst h4{ font-size: var(--ds-body-md-font-size); margin: var(--ds-size-5) 0 var(--ds-size-1); }
+    .lovtekst h4 .lovdata{ font-weight: 400; font-size: var(--ds-body-xs-font-size); margin-left: var(--ds-size-2); }
+    .lovtekst p.ledd{ margin: var(--ds-size-2) 0; line-height: 1.9; }
+    .lovtekst p.punkt{ margin: var(--ds-size-1) 0 var(--ds-size-1) var(--ds-size-6); line-height: 1.9; }
+    .lovtekst .opphevet{ color: var(--ds-color-text-subtle); font-style: italic; }
+    .lovtekst .utelatt{ color: var(--ds-color-text-subtle); font-size: var(--ds-body-xs-font-size); margin: var(--ds-size-1) 0; }
+    .oppslag{ border: 1px solid var(--ds-color-border-default); border-left-width: 4px; border-radius: var(--ds-border-radius-md); background: var(--ds-color-background-default);
+      padding: var(--ds-size-3) var(--ds-size-4); margin: var(--ds-size-2) 0 var(--ds-size-4); font-size: var(--ds-body-sm-font-size); }
+    .oppslag h5{ margin: 0 0 var(--ds-size-2); font-size: var(--ds-body-md-font-size); }
+    .oppslag p{ margin: var(--ds-size-1) 0; }
+    .oppslag ul{ margin: var(--ds-size-1) 0; padding-left: var(--ds-size-5); }
+    .oppslag .pill{ margin-right: var(--ds-size-1); }
+    .verktoy{ display:flex; flex-wrap:wrap; gap: var(--ds-size-4); align-items:center; margin: var(--ds-size-4) 0; font-size: var(--ds-body-sm-font-size); }
+    .verktoy label{ display:inline-flex; gap: var(--ds-size-2); align-items:center; }
+    .referent-tabell td .tagg-forklaring{ white-space: nowrap; }
+    .kildelinje{ margin-top: var(--ds-size-8); }
+  </style>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../../">Forside</a></li>
+        <li><a href="../">Rettskilder</a></li>
+        <li><a href="../../virksomheter/">Virksomheter</a></li>
+        <li><a href="../../aktorer/">Aktører</a></li>
+        <li><a href="../../grupper/">Grupper</a></li>
+        <li><a href="../../koblinger/">Koblinger</a></li>
+        <li><a href="../../kjeden/">Kjeden</a></li>
+        <li><a href="../../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../../funn/">Funn til vurdering</a></li>
+        <li><a href="../../profil/">Profilforslag</a></li>
+        <li><a href="../../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../../begreper/">Begreper</a></li>
+        <li><a href="../../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/nettside/data/README.md" target="_blank" rel="noopener">Datakontrakt</a></li>
+      </ul>
+    </div>
+    <p class="fine">Data eksportert fra den delte basen på et gitt tidspunkt — ikke sanntid. Lovteksten er fra Lovdata, under NLOD 2.0.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/feedback.js"></script>
+<script>
+(function () {
+  var S = DigRettSite;
+  var KATEGORI = { K: 'Kompetanse', P: 'Plikt', F: 'Oppgave', R: 'Relasjon', M: 'Medlemskap', O: 'Områdesammensetning', A: 'Ansvarsområde',
+    G: 'Organtilhørighet', I: 'Rolleinnehav', T: 'Klassenivå' };
+  var LAG = { manuell: 'Manuell', fasit: 'Fasit', monster: 'Mønster', ki: 'KI', annet: 'Annen kilde' };
+  var LAG_FORKLARING = { manuell: 'Registrert av et menneske i appen.', fasit: 'Fra den KI-annoterte fasiten, faglig vurdert (docs/09 §46).',
+    monster: 'En ordlydsregel (mønster) i KI-sveipet.', ki: 'Språkmodellen i KI-sveipet.', annet: '' };
+  var STATUS = { godkjent: 'Godkjent', faglig_vurdert: 'Faglig vurdert', maskinelt_foreslatt: 'Maskinelt forslag', manuelt_foreslatt: 'Manuelt forslag' };
+  var BEGREPSKATEGORI = { klasse: 'Klasse', omrade: 'Område', rolle: 'Rolle', gruppe: 'Gruppe' };
+  var NAVNEFORMGRUNN = { gjeldende: 'gjeldende navn', kortform: 'kortform', generisk: 'generisk omtale', tidligere: 'tidligere navn' };
+  var LESNING = { slutning: 'slutning, ikke avklart', ikke_aktor: 'ikke en aktør her', fremmed_stat: 'fremmed stat', rolle_statsrad: 'rollen statsråd',
+    funksjon: 'funksjonen', kongen_i_statsrad: 'Kongen i statsråd', statsradet: 'organet statsrådet', regjeringens_resolusjon: 'regjeringens resolusjon',
+    generisk_konvensjonsstat: 'generisk konvensjonsstat' };
+
+  var data, farge = {}, valgt = null, bareTaggede = {}, GRUPPESIDE = [];
+
+  function fmt(n) { return Number(n).toLocaleString('nb-NO'); }
+  function pill(t, tone, title) {
+    return '<span class="pill" data-tone="' + (tone || 'neutral') + '"' + (title ? ' title="' + S.esc(title) + '"' : '') + '>' + S.esc(t) + '</span>';
+  }
+  function dato(d) {
+    if (!d) return '';
+    return new Date(d + 'T12:00:00').toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' });
+  }
+  function kort(eid) { return String(eid || '').replace(/^.*\/nor\//, ''); }
+  function paragrafTekst(eid) {
+    // «§3-1/ledd-1/punkt-1» → «§ 3-1 første ledd nr. 1»
+    var k = kort(eid), m = /^§([^/]+)(?:\/ledd-(\d+))?(?:\/punkt-(\d+))?/.exec(k);
+    if (!m) return k;
+    var ord = ['', 'første', 'andre', 'tredje', 'fjerde', 'femte', 'sjette', 'sjuende', 'åttende', 'niende', 'tiende'];
+    return '§ ' + m[1] + (m[2] ? ' ' + (ord[+m[2]] || m[2] + '.') + ' ledd' : '') + (m[3] ? ' nr. ' + m[3] : '');
+  }
+  function aktorLenke(id) { return '../../aktorer/?id=' + encodeURIComponent(id) + '#' + encodeURIComponent(id); }
+  function kindStil(kind) {
+    var f = farge[kind] || 'neutral';
+    return 'background: var(--ds-color-' + f + '-surface-tinted); border-bottom: 2px solid var(--ds-color-' + f + '-base-default);';
+  }
+
+  // ------------------------------------------------------------------ Én tagg
+  function referentNokkel(t) {
+    if (t.aktor) return 'a:' + t.aktor.id;
+    if (t.ref) return 'b:' + t.ref.id;
+    return 't:' + t.id;
+  }
+  function referentNavn(t) {
+    if (t.aktor) return t.aktor.navn;
+    if (t.ref) return t.ref.term;
+    return t.sitat;
+  }
+  function referentType(t) {
+    if (t.kind === 'virksomhet') return t.ref && t.ref.navneformgrunn === 'generisk' ? 'Aktør, generisk omtale' : 'Aktør';
+    if (t.kind === 'begrep') return BEGREPSKATEGORI[t.ref && t.ref.kategori] || 'Begrep';
+    return (data.taggtyper.filter(function (k) { return k.kode === t.kind; })[0] || {}).navn || t.kind;
+  }
+  function koblingerFor(t, eks) { return t.koblinger.map(function (id) { return eks.kantPerId[id]; }).filter(Boolean); }
+  function erForslag(t, eks) {
+    var k = koblingerFor(t, eks);
+    if (!k.length) return true;
+    return k.every(function (x) { return x.status === 'maskinelt_foreslatt' || x.status === 'manuelt_foreslatt'; });
+  }
+  function kildePiller(t, eks) {
+    var k = koblingerFor(t, eks);
+    if (!k.length) return pill('Ingen kobling i leddet', 'warning', 'Ingen kobling med hjemmel i dette leddet har denne aktøren eller dette begrepet som avsender eller motpart. Taggen lagrer ikke kilden selv.');
+    var lag = {}, st = {};
+    k.forEach(function (x) { lag[x.lag] = 1; st[x.status] = 1; });
+    return Object.keys(lag).map(function (l) { return pill('Kilde: ' + (LAG[l] || l), 'neutral', LAG_FORKLARING[l]); }).join('') +
+      Object.keys(st).map(function (s) { return pill(STATUS[s] || s, (s === 'godkjent' || s === 'faglig_vurdert') ? 'success' : 'accent'); }).join('');
+  }
+  function nodeNavn(n) {
+    if (!n) return 'ikke angitt';
+    var navn = S.esc(n.navn || '');
+    if (n.aktorId && n.aktorside) return '<a href="' + aktorLenke(n.aktorId) + '">' + navn + '</a>';
+    if (n.begrepId && n.kategori) {
+      // Gruppesiden har bare de samiske språkklassene og forvaltningsområdet (data/grupper/); lenke bare dit.
+      var gruppe = GRUPPESIDE.indexOf(n.begrepId) !== -1;
+      return (gruppe ? '<a href="../../grupper/">' + navn + '</a>' : navn) + ' <span class="meta" style="display:inline">(' + S.esc(BEGREPSKATEGORI[n.kategori] || n.kategori) + ')</span>';
+    }
+    return navn;
+  }
+  function kantLinje(k) {
+    return '<li><strong>' + S.esc(KATEGORI[k.kategori] || k.kategori) + '</strong> (' + S.esc(k.typekode) + '): ' + nodeNavn(k.fra) +
+      (k.til ? ' → ' + nodeNavn(k.til) : '') + (k.objekt ? ' <span class="meta" style="display:inline">· ' + S.esc(k.objekt) + '</span>' : '') +
+      ' ' + pill(LAG[k.lag] || k.lag, 'neutral', k.oppdagelsesKilde) +
+      pill(STATUS[k.status] || k.status, (k.status === 'godkjent' || k.status === 'faglig_vurdert') ? 'success' : 'accent') +
+      (kort(k.eid) !== '' ? ' <span class="meta" style="display:inline">hjemmel ' + S.esc(paragrafTekst(k.eid)) + '</span>' : '') + '</li>';
+  }
+
+  function oppslagHtml(t, eks) {
+    var f = farge[t.kind] || 'neutral';
+    var html = '<div class="oppslag" style="border-left-color: var(--ds-color-' + f + '-base-default);">';
+    var ref = t.ref || {};
+    if (t.aktor) {
+      html += '<h5>' + S.esc(referentType(t)) + ': ' + (t.aktor.aktorside ? '<a href="' + aktorLenke(t.aktor.id) + '">' + S.esc(t.aktor.navn) + '</a>' : S.esc(t.aktor.navn)) + '</h5>';
+      html += '<p>Ordet «' + S.esc(t.sitat) + '» i ' + S.esc(paragrafTekst(t.eid)) + ' er tagget mot navneformen «' + S.esc(ref.term) + '»' +
+        (ref.navneformgrunn ? ' (' + S.esc(NAVNEFORMGRUNN[ref.navneformgrunn] || ref.navneformgrunn) + ')' : '') + '.' +
+        (t.aktor.registernavn && t.aktor.registernavn !== t.aktor.navn ? ' Registernavn: ' + S.esc(t.aktor.registernavn) + '.' : '') +
+        (t.aktor.orgnr ? ' Org.nr ' + S.esc(t.aktor.orgnr) + '.' : '') + '</p>';
+      if (t.aktor.aktorside) html += '<p><a href="' + aktorLenke(t.aktor.id) + '">Se alle lovkoblingene til ' + S.esc(t.aktor.navn) + ' i aktørlista →</a></p>';
+      if (t.aktor.godkjenning && t.aktor.godkjenning !== 'godkjent') html += '<p>' + pill('Aktøren er et ' + (STATUS[t.aktor.godkjenning] || t.aktor.godkjenning).toLowerCase(), 'accent') + '</p>';
+    } else if (t.kind === 'virksomhet') {
+      html += '<h5>' + S.esc(referentType(t)) + ': «' + S.esc(ref.term) + '»</h5>';
+      html += '<p>Et generisk ord viser til forskjellige aktører fra ledd til ledd. Det må leses for hver forekomst.</p>';
+      if (t.binding) {
+        html += '<p>Lesningen her: ' + pill('Forekomst: ' + (LESNING[t.binding.lesning] || t.binding.lesning || 'bundet'), 'neutral') +
+          pill(STATUS[t.binding.status] || t.binding.status, t.binding.status === 'godkjent' ? 'success' : 'accent', t.binding.oppdagelsesKilde) +
+          (t.binding.lesning === 'slutning' ? ' Et menneske må avgjøre hva ordet viser til her.' : '') + '</p>';
+      } else {
+        html += '<p>' + pill('Ikke lest for denne forekomsten', 'warning') + '</p>';
+      }
+    } else {
+      html += '<h5>' + S.esc(referentType(t)) + ': ' + S.esc(ref.term || t.sitat) + '</h5>';
+      html += '<p>Ordet «' + S.esc(t.sitat) + '» i ' + S.esc(paragrafTekst(t.eid)) + ' er tagget mot begrepet «' + S.esc(ref.term) + '».</p>';
+      if (ref.gruppeside) html += '<p><a href="../../grupper/">Se gruppen, medlemmene og hjemmelen på gruppesiden →</a></p>';
+    }
+    var k = koblingerFor(t, eks);
+    html += '<p>' + kildePiller(t, eks) + '</p>';
+    if (k.length) {
+      html += '<p>Koblingene i leddet som taggen støtter:</p><ul>' + k.map(kantLinje).join('') + '</ul>';
+    } else {
+      html += '<p>Ingen kobling med hjemmel i dette leddet bruker taggen. Den viser at ' + (t.kind === 'begrep' ? 'begrepet' : 'aktøren') +
+        ' er nevnt her, men ikke hva ' + (t.kind === 'begrep' ? 'det' : 'den') + ' har ansvar for.' +
+        (t.kind === 'begrep' && ref.gruppeside ? ' Medlemskapene i klassen har hjemmel i forskriften om forvaltningsområdet, ikke her.' : '') + '</p>';
+    }
+    html += '<p class="meta">Taggen ble laget ' + S.esc(dato(t.opprettet)) + (t.eier ? ' og eies av ' + S.esc(t.eier) : '') + '.</p>';
+    return html + '</div>';
+  }
+
+  // ------------------------------------------------------------------ Teksten
+  function merkTekst(tekst, tagger, eks) {
+    var ut = '', pos = 0;
+    tagger.slice().sort(function (a, b) { return a.start - b.start; }).forEach(function (t) {
+      if (t.start < pos) return; // overlapp: målt til 0 i eksporten, men vis heller umerket enn feil
+      ut += S.esc(tekst.slice(pos, t.start));
+      var tittel = referentType(t) + ': ' + referentNavn(t) + '. Klikk for oppslag.';
+      ut += '<button type="button" class="tagg" data-kind="' + S.esc(t.kind) + '" data-tagg="' + S.esc(t.id) + '" aria-expanded="false"' +
+        ' data-forslag="' + (erForslag(t, eks) ? 'true' : 'false') + '" style="' + kindStil(t.kind) + '" title="' + S.esc(tittel) + '">' +
+        S.esc(tekst.slice(t.start, t.slutt)) + '</button>';
+      pos = t.slutt;
+    });
+    return ut + S.esc(tekst.slice(pos));
+  }
+
+  function tekstHtml(eks) {
+    var perEid = {};
+    eks.tagger.forEach(function (t) { (perEid[t.eid] = perEid[t.eid] || []).push(t); });
+    var bare = !!bareTaggede[eks.nokkel];
+    // Hvilke overskrifter trengs når bare taggede ledd vises: kapitlet og paragrafen over et tagget ledd.
+    var trengs = {}, kap = null, utelatt = 0, html = '';
+    eks.noder.forEach(function (n) {
+      if (n.type === 'kapittel') kap = n.eid;
+      if (perEid[n.eid]) { trengs[kap] = 1; trengs[n.eid.replace(/\/ledd-.*$/, '')] = 1; }
+    });
+    function flushUtelatt() {
+      if (utelatt) html += '<p class="utelatt">… ' + fmt(utelatt) + (utelatt === 1 ? ' ledd' : ' ledd og punkter') + ' uten tagger er skjult.</p>';
+      utelatt = 0;
+    }
+    eks.noder.forEach(function (n) {
+      if (n.merknad) return;
+      var tagget = !!perEid[n.eid];
+      if (n.type === 'kapittel') {
+        if (bare && !trengs[n.eid]) return;
+        flushUtelatt();
+        html += '<h3>Kapittel ' + S.esc(n.nummer || '') + (n.overskrift ? '. ' + S.esc(n.overskrift.replace(/\.$/, '')) : '') + '</h3>';
+      } else if (n.type === 'paragraf') {
+        if (bare && !trengs[n.eid]) return;
+        flushUtelatt();
+        var lenke = S.lovdataLenke(n.eid);
+        html += '<h4>' + S.esc(n.nummer || '') + (n.overskrift ? ' ' + S.esc(n.overskrift) : '') + (n.opphevet ? ' <span class="opphevet">(opphevet)</span>' : '') +
+          (lenke ? '<a class="lovdata" href="' + S.esc(lenke) + '" target="_blank" rel="noopener">Lovdata ↗</a>' : '') + '</h4>';
+      } else if (n.tekst) {
+        if (bare && !tagget) { utelatt++; return; }
+        flushUtelatt();
+        html += '<p class="' + (n.type === 'punkt' ? 'punkt' : 'ledd') + '" data-eid="' + S.esc(n.eid) + '">' +
+          (n.type === 'punkt' && n.nummer ? S.esc(n.nummer) + (/\d$/.test(n.nummer) ? '. ' : ' ') : '') +
+          (tagget ? merkTekst(n.tekst, perEid[n.eid], eks) : S.esc(n.tekst)) + '</p>' +
+          (tagget ? '<div class="oppslag-plass" data-for="' + S.esc(n.eid) + '"></div>' : '');
+      }
+    });
+    flushUtelatt();
+    return html;
+  }
+
+  // ------------------------------------------------------------------ Oversikten
+  function referentTabell(eks) {
+    var grupper = {}, rekke = [];
+    eks.tagger.forEach(function (t) {
+      var n = referentNokkel(t);
+      if (!grupper[n]) { grupper[n] = { t: t, tagger: [], ord: {}, ledd: {}, lag: {}, uten: 0 }; rekke.push(n); }
+      var g = grupper[n];
+      g.tagger.push(t); g.ord[t.sitat] = 1; g.ledd[t.eid] = 1;
+      var k = koblingerFor(t, eks);
+      if (!k.length) g.uten++;
+      k.forEach(function (x) { g.lag[x.lag] = 1; });
+    });
+    rekke.sort(function (a, b) {
+      var ga = grupper[a].t, gb = grupper[b].t;
+      if (ga.kind !== gb.kind) return ga.kind === 'begrep' ? -1 : 1;
+      return 0;
+    });
+    var rader = rekke.map(function (n) {
+      var g = grupper[n], t = g.t, navn = S.esc(referentNavn(t));
+      if (t.aktor && t.aktor.aktorside) navn = '<a href="' + aktorLenke(t.aktor.id) + '">' + navn + '</a>';
+      else if (t.kind === 'begrep' && t.ref && t.ref.gruppeside) navn = '<a href="../../grupper/">' + navn + '</a>';
+      var lag = Object.keys(g.lag).map(function (l) { return pill(LAG[l] || l, 'neutral', LAG_FORKLARING[l]); }).join(' ');
+      if (g.uten) lag += ' ' + pill(g.uten === g.tagger.length ? 'Ingen kobling' : g.uten + ' uten kobling', 'warning');
+      return '<tr><td>' + navn + '</td><td><span class="tagg-forklaring" data-kind="' + S.esc(t.kind) + '" style="' + kindStil(t.kind) + '">' + S.esc(referentType(t)) + '</span></td>' +
+        '<td>' + Object.keys(g.ord).map(function (o) { return '«' + S.esc(o) + '»'; }).join(', ') + '</td>' +
+        '<td class="num">' + fmt(g.tagger.length) + '</td><td style="white-space:nowrap;">' + Object.keys(g.ledd).map(function (e) { return S.esc(paragrafTekst(e)); }).join('<br>') + '</td>' +
+        '<td>' + lag + '</td></tr>';
+    }).join('');
+    return '<div class="table-scroll"><table class="ds-table data-table referent-tabell"><thead><tr><th scope="col">Peker på</th><th scope="col">Type</th>' +
+      '<th scope="col">Ord i teksten</th><th scope="col">Tagger</th><th scope="col">Hvor</th><th scope="col">Kilde</th></tr></thead><tbody>' + rader + '</tbody></table></div>';
+  }
+
+  // ------------------------------------------------------------------ Ett eksempel
+  function visEksempel(nokkel) {
+    var eks = data.eksempler.filter(function (e) { return e.nokkel === nokkel; })[0] || data.eksempler[0];
+    valgt = eks.nokkel;
+    if (!eks.kantPerId) { eks.kantPerId = {}; eks.kanter.forEach(function (k) { eks.kantPerId[k.id] = k; }); }
+    Array.prototype.forEach.call(document.querySelectorAll('#eksempelvalg button'), function (b) {
+      var p = b.getAttribute('data-eksempel') === eks.nokkel;
+      b.setAttribute('aria-pressed', p ? 'true' : 'false');
+      b.setAttribute('data-variant', p ? 'primary' : 'secondary');
+    });
+    var r = eks.rettskilde;
+    document.getElementById('eksempel-tittel').textContent = r.tittel;
+    document.getElementById('eksempel-hvorfor').textContent = eks.hvorfor;
+    var aktorer = {}, begreper = {};
+    eks.tagger.forEach(function (t) { if (t.kind === 'virksomhet') aktorer[referentNokkel(t)] = 1; else if (t.kind === 'begrep') begreper[referentNokkel(t)] = 1; });
+    var lenke = S.lovdataLenke(r.eli);
+    var html = '<p class="meta">' + pill(r.kildetype, 'neutral') + (r.departement && r.departement.length ? pill(r.departement.join(', '), 'neutral', 'Ansvarlig departement') : '') +
+      (r.konsolidertDato ? pill('Konsolidert ' + dato(r.konsolidertDato), 'neutral') : '') +
+      (lenke ? ' <a href="' + S.esc(lenke) + '" target="_blank" rel="noopener">Les hele teksten på Lovdata ↗</a>' : '') + '</p>';
+    html += '<p>' + fmt(eks.tagger.length) + ' tagger: ' + fmt(Object.keys(aktorer).length) + ' aktører og ' + fmt(Object.keys(begreper).length) + ' begreper. ' +
+      fmt(eks.kanter.length) + ' koblinger har hjemmel i ' + (r.kildetype === 'Lov' ? 'loven' : 'forskriften') + '.</p>';
+    html += '<h3 style="margin-top:var(--ds-size-6);">Tagget i teksten</h3>' + referentTabell(eks);
+    var antallTekst = eks.noder.filter(function (n) { return n.tekst; }).length;
+    html += '<h3 style="margin-top:var(--ds-size-8);">Teksten</h3><div class="verktoy">' +
+      '<span><span class="tagg-forklaring" data-kind="virksomhet" style="' + kindStil('virksomhet') + '">Aktør</span> ' +
+      '<span class="tagg-forklaring" data-kind="begrep" style="' + kindStil('begrep') + '">Begrep</span> ' +
+      '<span class="tagg-forklaring" style="border:1px dashed var(--ds-color-text-subtle);">Forslag eller ingen kobling</span></span>' +
+      (antallTekst > 12 ? '<label><input type="checkbox" id="bare-taggede"' + (bareTaggede[eks.nokkel] ? ' checked' : '') + '> Vis bare ledd med tagger</label>' : '') + '</div>';
+    html += '<div class="lovtekst" id="lovtekst">' + tekstHtml(eks) + '</div>';
+    html += '<p class="fine kildelinje">Lovteksten er hentet fra Lovdata (<a href="' + S.esc(lenke || r.eli) + '" target="_blank" rel="noopener">lovdata.no</a>)' +
+      (r.konsolidertDato ? ', konsolidert ' + S.esc(dato(r.konsolidertDato)) : '') + ', og gjengis under Norsk lisens for offentlige data (NLOD 2.0). ' +
+      'Taggene og koblingene er DigRetts arbeid, også under NLOD. Lovdata er den autoritative kilden til teksten.</p>';
+    var el = document.getElementById('eksempel-innhold');
+    el.className = '';
+    el.innerHTML = html;
+    var boks = document.getElementById('bare-taggede');
+    if (boks) boks.addEventListener('change', function () { bareTaggede[eks.nokkel] = boks.checked; document.getElementById('lovtekst').innerHTML = tekstHtml(eks); });
+  }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('button.tagg');
+    if (!b) return;
+    var eks = data.eksempler.filter(function (x) { return x.nokkel === valgt; })[0];
+    var t = eks.tagger.filter(function (x) { return x.id === b.getAttribute('data-tagg'); })[0];
+    var p = b.closest('p'), plass = p && p.nextElementSibling;
+    if (!t || !plass || !plass.classList.contains('oppslag-plass')) return;
+    var varApen = b.getAttribute('aria-expanded') === 'true';
+    Array.prototype.forEach.call(p.querySelectorAll('button.tagg'), function (x) { x.setAttribute('aria-expanded', 'false'); });
+    if (varApen) { plass.innerHTML = ''; return; }
+    b.setAttribute('aria-expanded', 'true');
+    plass.innerHTML = oppslagHtml(t, eks);
+  });
+
+  S.fetchData('rettskilder/tagg-eksempler.json').then(function (d) {
+    data = d;
+    (d.taggtyper || []).forEach(function (k) { farge[k.kode] = k.farge; });
+    d.eksempler.forEach(function (e) { e.tagger.forEach(function (t) { if (t.ref && t.ref.gruppeside) GRUPPESIDE.push(t.ref.id); }); });
+    Array.prototype.forEach.call(document.querySelectorAll('.purpose-box .tagg-forklaring'), function (el) { el.setAttribute('style', kindStil(el.getAttribute('data-kind'))); });
+    document.getElementById('eksportert').innerHTML = 'Eksportert ' + S.esc(new Date(d.generert).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' })) +
+      ' fra den delte basen med <code>nettside/tools/eksporter-taggeksempel.py</code> (bare lesing). Lisens: NLOD, som resten av dataene. Lovteksten er fra Lovdata.';
+    var dk = d.dekning;
+    ['rettskilderMedAktor', 'leddMedAktor', 'rettskilderMedBegrep', 'leddMedBegge'].forEach(function (key) {
+      var t = document.querySelector('.stat-tile[data-stat="' + key + '"]');
+      t.classList.remove('is-loading'); t.querySelector('.n').textContent = fmt(dk[key]);
+    });
+    document.getElementById('dekning-tekst').innerHTML =
+      fmt(dk.taggerAktor) + ' aktørtagger peker på ' + fmt(dk.aktorerTagget) + ' aktører. De står i ' + fmt(dk.rettskilderMedAktor) + ' av ' + fmt(dk.primaereLoverOgForskrifter) +
+      ' gjeldende lover og forskrifter (' + Math.round(100 * dk.rettskilderMedAktor / dk.primaereLoverOgForskrifter) + ' %), men bare i ' + fmt(dk.leddMedAktor) + ' av ' + fmt(dk.primaereLedd) +
+      ' ledd og punkter (' + (100 * dk.leddMedAktor / dk.primaereLedd).toLocaleString('nb-NO', { maximumFractionDigits: 1 }) + ' %). De fleste kom fra KI-sveipet 17. desember, som tagger en aktør der en kobling nevner den. ' +
+      fmt(dk.taggerAktorGenerisk) + ' av dem er generiske ord som «kommunen» og «departementet». Begrepstaggene er få: ' + fmt(dk.taggerBegrep) + ' tagger for ' + fmt(dk.begreperTagget) +
+      ' begreper i ' + fmt(dk.rettskilderMedBegrep) + ' rettskilder. Bare ' + fmt(dk.rettskilderMedBegge) + ' rettskilder og ' + fmt(dk.leddMedBegge) + ' ledd har begge deler. Ingen tagger overlapper, og alle sitatene stemmer med teksten (' +
+      fmt(dk.taggerOverlapper) + ' og ' + fmt(dk.taggerMedFeilSitat) + ' avvik).';
+    document.getElementById('eksempelvalg').innerHTML = d.eksempler.map(function (e) {
+      return '<button type="button" class="ds-button" data-size="sm" data-color="accent" data-variant="secondary" aria-pressed="false" data-eksempel="' + S.esc(e.nokkel) + '">' + S.esc(e.kortnavn) + '</button>';
+    }).join('');
+    d.eksempler.forEach(function (e) { bareTaggede[e.nokkel] = e.noder.filter(function (n) { return n.tekst; }).length > 12; });
+    Array.prototype.forEach.call(document.querySelectorAll('#eksempelvalg button'), function (b) {
+      b.addEventListener('click', function () { location.hash = b.getAttribute('data-eksempel'); });
+    });
+    function fraHash() { visEksempel(decodeURIComponent(location.hash.slice(1))); }
+    window.addEventListener('hashchange', fraHash);
+    fraHash();
+  }).catch(function (err) { S.renderError(document.getElementById('eksempel-innhold'), err); });
+})();
+</script>
+</body>
+</html>

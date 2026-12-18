@@ -1815,3 +1815,19 @@ egen variant.
   teksten ikke angir eller lasteren ikke fant, står som «ikke angitt», ikke tom.
 - **Eksemplene** velges med organisasjonsnummer (Oslo kommune er standard), ikke database-id, så de virker etter en ny eksport fra en annen
   base.
+
+## 64. Lovtekst med tagger på nettsiden (oppdraget 2026-12-18)
+
+`nettside/rettskilder/eksempel/` viser lovteksten i to rettskilder med taggene uthevet (data: `rettskilder/tagg-eksempler.json`, se datakontrakten).
+- **Fargene er appens.** Aktør er `brand1` og begrep `accent`, lest fra `taggkind_konfigurasjon` i eksporten, ikke skrevet inn i siden. Klasser, roller og
+  områder er begrepstagger (§16). Ingen nye farger.
+- **Markeringen er en knapp**, ikke en lenke: et klikk åpner et oppslag under leddet. Oppslaget har navnet på aktøren eller begrepet, navneformen
+  (gjeldende navn, kortform eller generisk omtale), lenke til aktørsiden (`aktorer/?id=<id>#<id>`, så både dagens `#id` og en framtidig `?id=` virker)
+  eller gruppesiden, kilden og statusen, og koblingene i leddet som taggen støtter.
+- **Kilde er kilden til koblingen, ikke til taggen.** Taggen lagrer ikke hvor den kom fra. Kilden er oppdagelseskilden på kantene i samme ledd der
+  referenten er avsender eller motpart: manuell, fasit, mønster eller KI. Uten slik kant står «Ingen kobling i leddet» (`warning`) og datoen taggen ble
+  laget. Det er et synlig hull, ikke en gjetning (§59).
+- **Stiplet ramme** betyr at alle koblingene bak taggen er forslag, eller at taggen ikke har noen kobling.
+- **Generisk omtale** («regjeringen») viser lesningen per forekomst med samme ord som §57 («Forekomst: slutning, ikke avklart»).
+- **Lange tekster** viser bare ledd med tagger som standard (over 12 ledd), med en avkrysning for hele teksten. Overskriftene over et tagget ledd står.
+- **Kilden til lovteksten** står under teksten: Lovdata, konsolidert dato og NLOD 2.0.
