@@ -114,12 +114,14 @@ public sealed record EierskapRapport(bool Skrevet, int Vurdert, IReadOnlyDiction
 /// </summary>
 public sealed class TaggEierskapTjeneste(RegelIdeDbContext db, VirksomhetOppslagTjeneste virksomhetOppslag)
 {
-    public async Task<EierskapRapport> RettAsync(bool skriv, string bruker, CancellationToken ct = default)
+    /// <param name="rettskildeIder">Bare taggene i disse kildene (tester). NULL = alle.</param>
+    public async Task<EierskapRapport> RettAsync(bool skriv, string bruker, CancellationToken ct = default, IReadOnlyCollection<Guid>? rettskildeIder = null)
     {
         var navn = await new VirksomhetVisningsnavnTjeneste(db).AlleAsync(ct);
         var kilder = await db.Rettskilder.AsNoTracking().Where(r => r.Entitetsstatus == "gjeldende")
             .Select(r => new { r.Id, Tittel = r.Kortnavn ?? r.Tittel, r.AnsvarligDepartement }).ToDictionaryAsync(r => r.Id, ct);
-        var tagger = await db.TekstTagger.Where(t => t.Entitetsstatus == "gjeldende").ToListAsync(ct);
+        var tagger = await db.TekstTagger.Where(t => t.Entitetsstatus == "gjeldende" && (rettskildeIder == null || rettskildeIder.Contains(t.RettskildeId)))
+            .ToListAsync(ct);
         var refIder = tagger.Where(t => t.Kind == "begrep" && t.RefId != null).Select(t => t.RefId!.Value).Distinct().ToList();
         var kategori = await db.Begreper.AsNoTracking().Where(b => refIder.Contains(b.Id))
             .Select(b => new { b.Id, b.Begrepskategori }).ToDictionaryAsync(b => b.Id, b => b.Begrepskategori, ct);
