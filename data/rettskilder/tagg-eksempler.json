@@ -1,0 +1,4445 @@
+{
+ "_kilde": "SELECT mot den delte basen (tekst_tagger, rettskilde_noder, strukturkanter, begreper, virksomheter, navneform_bindinger, taggkind_konfigurasjon) med nettside/tools/eksporter-taggeksempel.py — eksportert 2026-12-18T07:39:05Z",
+ "_merk": "Lovteksten med taggene for aktører og begreper i to utvalgte rettskilder, koblingene med hjemmel i dem, og tallene for hvor godt taggingen dekker korpuset. Også maskinelle forslag. Hvem som opprettet en tagg, er ikke med (personvern).",
+ "lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0). Lovteksten er fra Lovdata (lovdata.no), som gjør lover og sentrale forskrifter fritt tilgjengelig under NLOD.",
+ "generert": "2026-12-18T07:39:05+00:00",
+ "taggtyper": [
+  {
+   "kode": "begrep",
+   "navn": "Begrep",
+   "farge": "accent"
+  },
+  {
+   "kode": "tjeneste",
+   "navn": "Tjeneste",
+   "farge": "info"
+  },
+  {
+   "kode": "vilkar",
+   "navn": "Vilkår",
+   "farge": "warning"
+  },
+  {
+   "kode": "regel",
+   "navn": "Regel",
+   "farge": "success"
+  },
+  {
+   "kode": "virksomhet",
+   "navn": "Virksomhet",
+   "farge": "brand1"
+  }
+ ],
+ "dekning": {
+  "primaereLoverOgForskrifter": 6682,
+  "primaereLedd": 409384,
+  "taggerAktor": 13293,
+  "taggerAktorGenerisk": 979,
+  "aktorerTagget": 273,
+  "taggerBegrep": 48,
+  "begreperTagget": 12,
+  "taggerAndre": 12,
+  "rettskilderMedAktor": 2167,
+  "leddMedAktor": 10535,
+  "rettskilderMedBegrep": 9,
+  "leddMedBegrep": 39,
+  "rettskilderMedBegge": 8,
+  "leddMedBegge": 8,
+  "taggerOverlapper": 0,
+  "taggerMedFeilSitat": 0
+ },
+ "eksempler": [
+  {
+   "nokkel": "samisk-forvaltningsomrade",
+   "kortnavn": "Forskrift om forvaltningsområdet for samiske språk",
+   "hvorfor": "Kommunene og fylkeskommunene er nevnt med navn, og de tre klassene og forvaltningsområdet er tagget som begreper. Her ser du hvordan en tagg binder et navn i teksten til en bestemt aktør, og hvordan aktøren blir medlem av en klasse.",
+   "rettskilde": {
+    "id": "894b7cc1-5297-4181-ac92-f2d756ccc75d",
+    "tittel": "Forskrift om forvaltningsområdet for samiske språk",
+    "kortnavn": null,
+    "eli": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor",
+    "kildetype": "Forskrift",
+    "konsolidertDato": "2026-01-01",
+    "ikrafttredelse": "2006-01-01",
+    "departement": [
+     "Kommunal- og distriktsdepartementet"
+    ],
+    "url": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor"
+   },
+   "noder": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1",
+     "type": "paragraf",
+     "nummer": "§ 1",
+     "overskrift": "",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Forvaltningsområdet for samiske språk består av alle språkutviklingskommuner, språkvitaliseringskommuner og språkstimuleringskommuner. Karasjok, Kautokeino, Nesseby og Tana er språkutviklingskommuner. Porsanger, Kåfjord, Lavangen, Tjeldsund, Hattfjelldal, Hamarøy, Røyrvik, Røros og Snåsa er språkvitaliseringskommuner. Saltdal er språkstimuleringskommune.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Forvaltningsområdet for samiske språk består i tillegg av Troms fylkeskommune, Finnmark fylkeskommune, Nordland fylkeskommune og Trøndelag fylkeskommune.",
+     "opphevet": false,
+     "merknad": false
+    }
+   ],
+   "tagger": [
+    {
+     "id": "ec347f9f-a51d-4441-82bf-41b46e5e9c03",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 0,
+     "slutt": 37,
+     "sitat": "Forvaltningsområdet for samiske språk",
+     "kind": "begrep",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+      "term": "forvaltningsområdet for samiske språk",
+      "kategori": "omrade",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": [
+      "72c95ad2-b5a7-4149-bf88-02745de09f9e",
+      "b669938d-0070-4a4e-9a70-89c2e4d51a6a",
+      "757aa3ac-191e-4081-96f2-0dc54f63f71f"
+     ]
+    },
+    {
+     "id": "a7cfa385-37b8-4047-9820-f5a0edcd092a",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 53,
+     "slutt": 76,
+     "sitat": "språkutviklingskommuner",
+     "kind": "begrep",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+      "term": "språkutviklingskommuner",
+      "kategori": "klasse",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": [
+      "4613f00f-0c07-462d-ae43-ddb33cd26509",
+      "6f809260-a975-428c-8fd5-ce9e5111988f",
+      "72c95ad2-b5a7-4149-bf88-02745de09f9e",
+      "73faabd8-2f47-4346-8285-ff7ddfeb84c5",
+      "050c0f9e-9efb-4b73-a529-93e9dbb41ad6"
+     ]
+    },
+    {
+     "id": "1e1bbe74-ee79-434e-a0fe-e8ae58948c0d",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 78,
+     "slutt": 104,
+     "sitat": "språkvitaliseringskommuner",
+     "kind": "begrep",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "term": "språkvitaliseringskommuner",
+      "kategori": "klasse",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": [
+      "170e8aa0-9f3e-4b12-9d51-11b4b11ebe6c",
+      "fbb699b8-bf81-44bb-a49a-ec10d57e3693",
+      "11c7a344-daf2-4983-b9ee-cd11b6aa846a",
+      "b669938d-0070-4a4e-9a70-89c2e4d51a6a",
+      "ed72414b-ebf3-4e98-b57d-491c4a48fdad",
+      "9ba7f6c8-534f-4bc6-8444-1638676ce19f",
+      "e002befb-a46f-4b20-9724-ad6eff83a571",
+      "3a301a9c-d205-49c2-997e-e79281928096",
+      "ffe65642-9aa1-4f29-ae8d-e809a37cb73a",
+      "d6c961da-08c9-462c-8f2c-417bbaedca6f"
+     ]
+    },
+    {
+     "id": "d62534a0-3ad4-48e1-a7e4-2ab85070d937",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 108,
+     "slutt": 133,
+     "sitat": "språkstimuleringskommuner",
+     "kind": "begrep",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8",
+      "term": "språkstimuleringskommuner",
+      "kategori": "klasse",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": [
+      "92ff8aa0-3561-434f-9f4c-52c1e38301c9",
+      "757aa3ac-191e-4081-96f2-0dc54f63f71f"
+     ]
+    },
+    {
+     "id": "1186af4b-c6e2-46b6-9e44-fb4484db257e",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 135,
+     "slutt": 143,
+     "sitat": "Karasjok",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "9ea6cbe2-0614-4bea-81d6-201b8a8b1c42",
+      "term": "Karasjok",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "455d90bf-3b8e-4d75-a735-b6b2768d17fa"
+     },
+     "aktor": {
+      "id": "455d90bf-3b8e-4d75-a735-b6b2768d17fa",
+      "registernavn": "KARASJOGA GIELDA / KARASJOK KOMMUNE",
+      "orgnr": "963376030",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Karasjok kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "73faabd8-2f47-4346-8285-ff7ddfeb84c5"
+     ]
+    },
+    {
+     "id": "31521043-29af-48dc-b600-0144b0947bb5",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 145,
+     "slutt": 155,
+     "sitat": "Kautokeino",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "fd9b9a8e-ec95-408b-a9ca-8a6caad12a59",
+      "term": "Kautokeino",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "bfe9e8a7-1145-4c8a-a0a7-e4747e23a5bc"
+     },
+     "aktor": {
+      "id": "bfe9e8a7-1145-4c8a-a0a7-e4747e23a5bc",
+      "registernavn": "GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE",
+      "orgnr": "945475056",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kautokeino kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "4613f00f-0c07-462d-ae43-ddb33cd26509"
+     ]
+    },
+    {
+     "id": "f844f27f-9a6b-46db-ba35-20372e142fb0",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 157,
+     "slutt": 164,
+     "sitat": "Nesseby",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "50712e69-2f5c-4023-a845-add013d8fa25",
+      "term": "Nesseby",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "f4ef9f0d-a0e4-4fb5-9091-71da773de7be"
+     },
+     "aktor": {
+      "id": "f4ef9f0d-a0e4-4fb5-9091-71da773de7be",
+      "registernavn": "UNJARGGA GIELDA / NESSEBY KOMMUNE",
+      "orgnr": "839953062",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Nesseby kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "6f809260-a975-428c-8fd5-ce9e5111988f"
+     ]
+    },
+    {
+     "id": "3ed9f133-cbe5-4377-8a86-d3f5d913bdb7",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 168,
+     "slutt": 172,
+     "sitat": "Tana",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "7122dd05-722b-4da1-9a91-414afe5988ed",
+      "term": "Tana",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "dc3e1ec7-45f6-4edb-99a5-cc6df1faa66f"
+     },
+     "aktor": {
+      "id": "dc3e1ec7-45f6-4edb-99a5-cc6df1faa66f",
+      "registernavn": "DEANU GIELDA / TANA KOMMUNE",
+      "orgnr": "943505527",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Tana kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "050c0f9e-9efb-4b73-a529-93e9dbb41ad6"
+     ]
+    },
+    {
+     "id": "ee3f9c4d-32a0-4e84-a54d-d754f8bd228d",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 176,
+     "slutt": 199,
+     "sitat": "språkutviklingskommuner",
+     "kind": "begrep",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+      "term": "språkutviklingskommuner",
+      "kategori": "klasse",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": [
+      "4613f00f-0c07-462d-ae43-ddb33cd26509",
+      "6f809260-a975-428c-8fd5-ce9e5111988f",
+      "72c95ad2-b5a7-4149-bf88-02745de09f9e",
+      "73faabd8-2f47-4346-8285-ff7ddfeb84c5",
+      "050c0f9e-9efb-4b73-a529-93e9dbb41ad6"
+     ]
+    },
+    {
+     "id": "85bff6fa-efba-450f-9042-428860349f87",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 201,
+     "slutt": 210,
+     "sitat": "Porsanger",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "536f51fc-d0ab-483e-9e3a-495e25167500",
+      "term": "Porsanger",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "20f81372-7e60-4584-b5d6-134ed9cd40bb"
+     },
+     "aktor": {
+      "id": "20f81372-7e60-4584-b5d6-134ed9cd40bb",
+      "registernavn": "PORSANGER KOMMUNE",
+      "orgnr": "959411735",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Porsanger kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "3a301a9c-d205-49c2-997e-e79281928096"
+     ]
+    },
+    {
+     "id": "6b3e1d47-802a-47b2-b1ae-7c50d244a537",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 212,
+     "slutt": 219,
+     "sitat": "Kåfjord",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "5eae1844-652c-4a98-b00d-fd57e2eb944d",
+      "term": "Kåfjord",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "0f20d5ca-0b81-434f-b4db-0b627d63a9b2"
+     },
+     "aktor": {
+      "id": "0f20d5ca-0b81-434f-b4db-0b627d63a9b2",
+      "registernavn": "GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI",
+      "orgnr": "940363586",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kåfjord kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "170e8aa0-9f3e-4b12-9d51-11b4b11ebe6c"
+     ]
+    },
+    {
+     "id": "6ca81e9b-6e4b-4b27-bec8-60d1a888e5c5",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 221,
+     "slutt": 229,
+     "sitat": "Lavangen",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "0bebf24c-77b5-49b7-81a7-1f860a91d57c",
+      "term": "Lavangen",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "08188eaf-273c-4b9b-b726-be921a958270"
+     },
+     "aktor": {
+      "id": "08188eaf-273c-4b9b-b726-be921a958270",
+      "registernavn": "LAVANGEN KOMMUNE LOABÁGA SUOHKAN",
+      "orgnr": "959469881",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Lavangen kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "ffe65642-9aa1-4f29-ae8d-e809a37cb73a"
+     ]
+    },
+    {
+     "id": "28e989ca-950d-4247-aeb5-da3978f413ea",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 231,
+     "slutt": 240,
+     "sitat": "Tjeldsund",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "7e90c5ef-c95d-4144-a283-d9740c8be5cf",
+      "term": "Tjeldsund",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "8883e223-ba1b-400f-bf8b-0b37bde7deb7"
+     },
+     "aktor": {
+      "id": "8883e223-ba1b-400f-bf8b-0b37bde7deb7",
+      "registernavn": "DIELDDANUORI SUOHKAN - TJELDSUND KOMMUNE",
+      "orgnr": "959469326",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Tjeldsund kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "11c7a344-daf2-4983-b9ee-cd11b6aa846a"
+     ]
+    },
+    {
+     "id": "87406532-12a9-49a3-ace7-09ed6f8952b1",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 242,
+     "slutt": 254,
+     "sitat": "Hattfjelldal",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "55752cac-8a1b-4000-be85-e9e5470a4218",
+      "term": "Hattfjelldal",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "31e9c975-b931-4f1a-83ef-7bd6fe1c1392"
+     },
+     "aktor": {
+      "id": "31e9c975-b931-4f1a-83ef-7bd6fe1c1392",
+      "registernavn": "HATTFJELLDAL KOMMUNE",
+      "orgnr": "944716904",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Hattfjelldal kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "ed72414b-ebf3-4e98-b57d-491c4a48fdad"
+     ]
+    },
+    {
+     "id": "744765cc-0b52-4632-82be-5d1656a2d282",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 256,
+     "slutt": 263,
+     "sitat": "Hamarøy",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "d0a9b648-3b8a-4f2f-a1aa-bb99b1ec9e7e",
+      "term": "Hamarøy",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "a1392576-d098-4f9c-9df8-5ca77c0392e9"
+     },
+     "aktor": {
+      "id": "a1392576-d098-4f9c-9df8-5ca77c0392e9",
+      "registernavn": "HAMARØY KOMMUNE",
+      "orgnr": "970542507",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Hamarøy kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "9ba7f6c8-534f-4bc6-8444-1638676ce19f"
+     ]
+    },
+    {
+     "id": "d5319a1b-5304-403c-937a-11e812e139f7",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 265,
+     "slutt": 272,
+     "sitat": "Røyrvik",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "b12a6442-8cb3-4cad-a4ad-2b6e31ca6a60",
+      "term": "Røyrvik",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "6344028d-3b2e-4cd3-b6a9-85bf339a3299"
+     },
+     "aktor": {
+      "id": "6344028d-3b2e-4cd3-b6a9-85bf339a3299",
+      "registernavn": "RØYRVIK KOMMUNE",
+      "orgnr": "964982120",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Røyrvik kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "d6c961da-08c9-462c-8f2c-417bbaedca6f"
+     ]
+    },
+    {
+     "id": "0340d81f-9a39-40aa-b67b-bc8a527a0030",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 274,
+     "slutt": 279,
+     "sitat": "Røros",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "4f216981-88a4-4c89-9099-9416be55e164",
+      "term": "Røros",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "cbbc2bc0-346f-451f-acba-334c94e5a08c"
+     },
+     "aktor": {
+      "id": "cbbc2bc0-346f-451f-acba-334c94e5a08c",
+      "registernavn": "RØROS KOMMUNE",
+      "orgnr": "939898743",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Røros kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "fbb699b8-bf81-44bb-a49a-ec10d57e3693"
+     ]
+    },
+    {
+     "id": "cffe8be9-ca71-4f1a-bd44-b8da8add1637",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 283,
+     "slutt": 288,
+     "sitat": "Snåsa",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "c2eedd1b-b9a0-4df7-845f-107bdff1f17c",
+      "term": "Snåsa",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "49f2dd96-b403-48e0-9658-8b8650ba0564"
+     },
+     "aktor": {
+      "id": "49f2dd96-b403-48e0-9658-8b8650ba0564",
+      "registernavn": "SNÅSA KOMMUNE",
+      "orgnr": "964982031",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Snåsa kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "e002befb-a46f-4b20-9724-ad6eff83a571"
+     ]
+    },
+    {
+     "id": "db131e77-b5b1-4ef3-a3f7-9fd199794086",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 292,
+     "slutt": 318,
+     "sitat": "språkvitaliseringskommuner",
+     "kind": "begrep",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "term": "språkvitaliseringskommuner",
+      "kategori": "klasse",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": [
+      "170e8aa0-9f3e-4b12-9d51-11b4b11ebe6c",
+      "fbb699b8-bf81-44bb-a49a-ec10d57e3693",
+      "11c7a344-daf2-4983-b9ee-cd11b6aa846a",
+      "b669938d-0070-4a4e-9a70-89c2e4d51a6a",
+      "ed72414b-ebf3-4e98-b57d-491c4a48fdad",
+      "9ba7f6c8-534f-4bc6-8444-1638676ce19f",
+      "e002befb-a46f-4b20-9724-ad6eff83a571",
+      "3a301a9c-d205-49c2-997e-e79281928096",
+      "ffe65642-9aa1-4f29-ae8d-e809a37cb73a",
+      "d6c961da-08c9-462c-8f2c-417bbaedca6f"
+     ]
+    },
+    {
+     "id": "a123c6e2-cb8a-47ec-aa2f-835fe1eb5bbb",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 320,
+     "slutt": 327,
+     "sitat": "Saltdal",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "352d87eb-b409-47f3-ac12-09139d0b7457",
+      "term": "Saltdal",
+      "kategori": "virksomhet",
+      "navneformgrunn": "kortform",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "9da2c92e-1de5-4ab5-b064-89c6faf0b8c6"
+     },
+     "aktor": {
+      "id": "9da2c92e-1de5-4ab5-b064-89c6faf0b8c6",
+      "registernavn": "SALTDAL KOMMUNE",
+      "orgnr": "972417734",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Saltdal kommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "92ff8aa0-3561-434f-9f4c-52c1e38301c9"
+     ]
+    },
+    {
+     "id": "bcbb1d7c-364e-4d20-8bdf-4a455d8a856b",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "start": 331,
+     "slutt": 355,
+     "sitat": "språkstimuleringskommune",
+     "kind": "begrep",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8",
+      "term": "språkstimuleringskommuner",
+      "kategori": "klasse",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": [
+      "92ff8aa0-3561-434f-9f4c-52c1e38301c9",
+      "757aa3ac-191e-4081-96f2-0dc54f63f71f"
+     ]
+    },
+    {
+     "id": "d37b06d9-5bb9-41c9-9f44-17c3e19bed0f",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+     "start": 0,
+     "slutt": 37,
+     "sitat": "Forvaltningsområdet for samiske språk",
+     "kind": "begrep",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+      "term": "forvaltningsområdet for samiske språk",
+      "kategori": "omrade",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": [
+      "ede846d5-9b70-472a-ab62-d59a04da4e2e"
+     ]
+    },
+    {
+     "id": "4d83b686-8727-4585-b397-977d1437c19c",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+     "start": 58,
+     "slutt": 77,
+     "sitat": "Troms fylkeskommune",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "070f140d-d1b1-4794-a8fe-aeaf5e82ad9d",
+      "term": "Troms fylkeskommune",
+      "kategori": "virksomhet",
+      "navneformgrunn": "gjeldende",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "bc6cdba6-bcd5-4d79-ba98-7a3657c4de2b"
+     },
+     "aktor": {
+      "id": "bc6cdba6-bcd5-4d79-ba98-7a3657c4de2b",
+      "registernavn": "TROMS FYLKESKOMMUNE",
+      "orgnr": "930068128",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Troms fylkeskommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "ede846d5-9b70-472a-ab62-d59a04da4e2e"
+     ]
+    },
+    {
+     "id": "79b0ff8f-d935-4920-abee-a918af665a22",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+     "start": 79,
+     "slutt": 101,
+     "sitat": "Finnmark fylkeskommune",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "85ad9aa1-10c1-4228-847f-66de739b40af",
+      "term": "Finnmark fylkeskommune",
+      "kategori": "virksomhet",
+      "navneformgrunn": "gjeldende",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "86132c42-63a4-432c-a93e-2592412a1ae2"
+     },
+     "aktor": {
+      "id": "86132c42-63a4-432c-a93e-2592412a1ae2",
+      "registernavn": "FINNMARK FYLKESKOMMUNE",
+      "orgnr": "830090282",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Finnmark fylkeskommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "5dc36213-9cb2-4c67-9718-665427d52e85",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+     "start": 103,
+     "slutt": 125,
+     "sitat": "Nordland fylkeskommune",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "cbbc2eb6-aa86-4e55-a672-2ae3f7e49f3e",
+      "term": "Nordland fylkeskommune",
+      "kategori": "virksomhet",
+      "navneformgrunn": "gjeldende",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "774a0183-b131-4741-b088-2768e7cf0c27"
+     },
+     "aktor": {
+      "id": "774a0183-b131-4741-b088-2768e7cf0c27",
+      "registernavn": "NORDLAND FYLKESKOMMUNE",
+      "orgnr": "964982953",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Nordland fylkeskommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "7f4d87be-cedd-447a-82f2-43147a2ffba7",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+     "start": 129,
+     "slutt": 152,
+     "sitat": "Trøndelag fylkeskommune",
+     "kind": "virksomhet",
+     "opprettet": "2026-09-09",
+     "eier": "Testkommunen",
+     "ref": {
+      "id": "23236d73-afa0-4da0-b540-2c121e5954f9",
+      "term": "Trøndelag fylkeskommune",
+      "kategori": "virksomhet",
+      "navneformgrunn": "gjeldende",
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "3437ef53-87ce-40c6-beb7-9d19994ef616"
+     },
+     "aktor": {
+      "id": "3437ef53-87ce-40c6-beb7-9d19994ef616",
+      "registernavn": "TRØNDELAG FYLKESKOMMUNE",
+      "orgnr": "817920632",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Trøndelag fylkeskommune",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": []
+    }
+   ],
+   "kanter": [
+    {
+     "id": "170e8aa0-9f3e-4b12-9d51-11b4b11ebe6c",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "0f20d5ca-0b81-434f-b4db-0b627d63a9b2",
+      "begrepId": null,
+      "navn": "Kåfjord kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "fbb699b8-bf81-44bb-a49a-ec10d57e3693",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "cbbc2bc0-346f-451f-acba-334c94e5a08c",
+      "begrepId": null,
+      "navn": "Røros kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "4613f00f-0c07-462d-ae43-ddb33cd26509",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "bfe9e8a7-1145-4c8a-a0a7-e4747e23a5bc",
+      "begrepId": null,
+      "navn": "Kautokeino kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+      "navn": "språkutviklingskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "6f809260-a975-428c-8fd5-ce9e5111988f",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "f4ef9f0d-a0e4-4fb5-9091-71da773de7be",
+      "begrepId": null,
+      "navn": "Nesseby kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+      "navn": "språkutviklingskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "11c7a344-daf2-4983-b9ee-cd11b6aa846a",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "8883e223-ba1b-400f-bf8b-0b37bde7deb7",
+      "begrepId": null,
+      "navn": "Tjeldsund kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "72c95ad2-b5a7-4149-bf88-02745de09f9e",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+      "navn": "språkutviklingskommuner",
+      "kategori": "klasse"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+      "navn": "forvaltningsområdet for samiske språk",
+      "kategori": "omrade"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "b669938d-0070-4a4e-9a70-89c2e4d51a6a",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+      "navn": "forvaltningsområdet for samiske språk",
+      "kategori": "omrade"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "ed72414b-ebf3-4e98-b57d-491c4a48fdad",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "31e9c975-b931-4f1a-83ef-7bd6fe1c1392",
+      "begrepId": null,
+      "navn": "Hattfjelldal kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "9ba7f6c8-534f-4bc6-8444-1638676ce19f",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "a1392576-d098-4f9c-9df8-5ca77c0392e9",
+      "begrepId": null,
+      "navn": "Hamarøy kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "e002befb-a46f-4b20-9724-ad6eff83a571",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "49f2dd96-b403-48e0-9658-8b8650ba0564",
+      "begrepId": null,
+      "navn": "Snåsa kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "92ff8aa0-3561-434f-9f4c-52c1e38301c9",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "9da2c92e-1de5-4ab5-b064-89c6faf0b8c6",
+      "begrepId": null,
+      "navn": "Saltdal kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8",
+      "navn": "språkstimuleringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "3a301a9c-d205-49c2-997e-e79281928096",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "20f81372-7e60-4584-b5d6-134ed9cd40bb",
+      "begrepId": null,
+      "navn": "Porsanger kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "757aa3ac-191e-4081-96f2-0dc54f63f71f",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8",
+      "navn": "språkstimuleringskommuner",
+      "kategori": "klasse"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+      "navn": "forvaltningsområdet for samiske språk",
+      "kategori": "omrade"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "73faabd8-2f47-4346-8285-ff7ddfeb84c5",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "455d90bf-3b8e-4d75-a735-b6b2768d17fa",
+      "begrepId": null,
+      "navn": "Karasjok kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+      "navn": "språkutviklingskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "ffe65642-9aa1-4f29-ae8d-e809a37cb73a",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "08188eaf-273c-4b9b-b726-be921a958270",
+      "begrepId": null,
+      "navn": "Lavangen kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "050c0f9e-9efb-4b73-a529-93e9dbb41ad6",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "dc3e1ec7-45f6-4edb-99a5-cc6df1faa66f",
+      "begrepId": null,
+      "navn": "Tana kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+      "navn": "språkutviklingskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "d6c961da-08c9-462c-8f2c-417bbaedca6f",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "6344028d-3b2e-4cd3-b6a9-85bf339a3299",
+      "begrepId": null,
+      "navn": "Røyrvik kommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "navn": "språkvitaliseringskommuner",
+      "kategori": "klasse"
+     },
+     "lag": "manuell"
+    },
+    {
+     "id": "ede846d5-9b70-472a-ab62-d59a04da4e2e",
+     "eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+     "kategori": "M",
+     "typekode": "medlem_av",
+     "status": "godkjent",
+     "oppdagelsesKilde": "manuell",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": "bc6cdba6-bcd5-4d79-ba98-7a3657c4de2b",
+      "begrepId": null,
+      "navn": "Troms fylkeskommune",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+      "navn": "forvaltningsområdet for samiske språk",
+      "kategori": "omrade"
+     },
+     "lag": "manuell"
+    }
+   ]
+  },
+  {
+   "nokkel": "sameloven",
+   "kortnavn": "Sameloven",
+   "hvorfor": "Loven viser flest typer tagger og flest kilder: begreper i § 3-1, Kongen fra fasiten, Sametinget fra mønstrene i KI-sveipet, Husleietvistutvalget fra Forvaltningsdatabasen-sveipet og «regjeringen» som generisk omtale. Den viser også hullene: ord som ikke er tagget ennå, og tagger uten kobling.",
+   "rettskilde": {
+    "id": "b2b2bc4b-f2a3-44e8-a665-ea491a2185b7",
+    "tittel": "Lov om Sametinget og andre samiske rettsforhold (sameloven)",
+    "kortnavn": "Sameloven – samel",
+    "eli": "https://lovdata.no/eli/lov/1987/06/12/56/nor",
+    "kildetype": "Lov",
+    "konsolidertDato": "2024-08-01",
+    "ikrafttredelse": "1989-02-24",
+    "departement": [
+     "Kommunal- og distriktsdepartementet"
+    ],
+    "url": "https://lovdata.no/eli/lov/1987/06/12/56/nor"
+   },
+   "noder": [
+    {
+     "eid": "kap-1",
+     "type": "kapittel",
+     "nummer": "1",
+     "overskrift": "Allmenne bestemmelser.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-1",
+     "type": "paragraf",
+     "nummer": "§ 1-1",
+     "overskrift": "Lovens formål. Forholdet til folkeretten",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-1/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Lovens formål er å legge forholdene til rette for at den samiske folkegruppe i Norge kan sikre og utvikle sitt språk, sin kultur og sitt samfunnsliv.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-1/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Loven gjelder med de begrensninger som følger av ILO-konvensjon nr. 169 om urfolk og stammefolk i selvstendige stater. Loven skal anvendes i samsvar med folkerettens regler om urfolk og minoriteter.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-2",
+     "type": "paragraf",
+     "nummer": "§ 1-2",
+     "overskrift": "Sametinget.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-2/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Den samiske folkegruppe skal ha et eget landsomfattende sameting valgt av og blant samene.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-3",
+     "type": "paragraf",
+     "nummer": "§ 1-3",
+     "overskrift": "Sametingets årsmelding.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-3/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Sametingets årsmelding sendes til Kongen.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-4",
+     "type": "paragraf",
+     "nummer": "§ 1-4",
+     "overskrift": "Statens økonomiske ansvar.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-4/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "De særlige utgifter som påføres fylkeskommuner og kommuner ved valg til Sametinget dekkes av staten.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-4/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Kongen gir forskrift om gjennomføring av første ledd.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-5",
+     "type": "paragraf",
+     "nummer": "§ 1-5",
+     "overskrift": "Samiske språk",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-5/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "De samiske språkene og norsk er likeverdige språk. Sørsamisk, lulesamisk og nordsamisk skal være likestilte med norsk etter bestemmelsene i kapittel 3.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-6",
+     "type": "paragraf",
+     "nummer": "§ 1-6",
+     "overskrift": "Det samiske flagget",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-6/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Det samiske flagget er flagget godkjent av den 13. nordiske samekonferansen 15. august 1986.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-6/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Sametinget kan ved forskrift gi nærmere bestemmelser om bruken av det samiske flagget.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "kap-2",
+     "type": "kapittel",
+     "nummer": "2",
+     "overskrift": "Sametinget.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1",
+     "type": "paragraf",
+     "nummer": "§ 2-1",
+     "overskrift": "Sametingets arbeidsområde og myndighet.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Sametingets arbeidsområde er alle saker som etter tingets oppfatning særlig berører den samiske folkegruppe.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Sametinget kan av eget tiltak reise og avgi uttalelse om alle saker innenfor sitt arbeidsområde. Det kan av eget tiltak også legge fram saker for offentlige myndigheter og private institusjoner m.v.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Sametinget kan delegeres myndighet til å forvalte de bevilgninger som bevilges til samiske formål over det årlige statsbudsjett. Departementet fastsetter reglement for Sametingets økonomiforvaltning. Sametinget kan gi forskrift om fordeling og bruk av tilskudd.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-4",
+     "type": "ledd",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Sametinget har beslutningsmyndighet når dette følger av andre bestemmelser i loven eller fastsatt på annen måte.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-2",
+     "type": "paragraf",
+     "nummer": "§ 2-2",
+     "overskrift": "Innhenting av uttalelse fra Sametinget.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-2/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Andre offentlige organer bør gi Sametinget anledning til å uttale seg før de treffer avgjørelse i saker på Sametingets arbeidsområde.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-3",
+     "type": "paragraf",
+     "nummer": "§ 2-3",
+     "overskrift": "Valgmåte, valgtidspunkt og valgperiode.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-3/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Valg til Sametinget holdes som direkte valg.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-3/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Valget holdes som forholdsvalg når mer enn ett forslag til valgliste blir godkjent i en valgkrets. I andre tilfelle holdes valget som flertallsvalg.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-3/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Valget holdes på samme dag som stortingsvalg. I kommuner med mindre enn 30 manntallsførte er det kun adgang til å avlegge forhåndsstemme ved sametingsvalget.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-3/ledd-4",
+     "type": "ledd",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Sametinget velges for et tidsrom av fire år. Valgperioden reknes fra første oktober i valgåret.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4",
+     "type": "paragraf",
+     "nummer": "§ 2-4",
+     "overskrift": "Valgkretser og mandatfordeling.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Ved valg til Sametinget velges medlemmer med varamedlemmer fra følgende valgkretser:",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
+     "type": "punkt",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Østre valgkrets/Nuortaguovllu válgabiire: kommunene Sør-Varanger, Nesseby, Vadsø, Vardø, Båtsfjord, Tana, Berlevåg, Lebesby og Gamvik i Finnmark fylke",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-2",
+     "type": "punkt",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Ávjovári valgkrets/Ávjovári válgabiire: kommunene Karasjok, Kautokeino og Porsanger i Finnmark fylke",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
+     "type": "punkt",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Nordre valgkrets/Davveguovllu válgabiire: kommunene Nordkapp, Måsøy, Hammerfest, Alta, Hasvik og Loppa i Finnmark fylke og kommunene Skjervøy, Kvænangen og Nordreisa i Troms fylke",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
+     "type": "punkt",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Gáisi valgkrets/Gáiseguovllu válgabiire: kommunene Kåfjord, Storfjord, Lyngen, Karlsøy, Tromsø, Balsfjord, Målselv, Bardu, Senja og Sørreisa i Troms fylke",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
+     "type": "punkt",
+     "nummer": "5",
+     "overskrift": null,
+     "tekst": "Vesthavet valgkrets/Viestarmera válggabijrra/Viesttarmeara válgabiire: kommunene Dyrøy, Salangen, Lavangen, Gratangen, Tjeldsund, Ibestad, Harstad og Kvæfjord i Troms fylke og kommunene fra og med Saltdal, Beiarn og Meløy og nordover i Nordland fylke",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+     "type": "punkt",
+     "nummer": "6",
+     "overskrift": null,
+     "tekst": "Sørsamisk valgkrets/Åarjel-Saepmie veeljemegievlie: kommunene fra og med Rana og Rødøy og sørover i Nordland fylke, Trøndelag fylke, kommunene Surnadal og Sunndal i Møre og Romsdal fylke og kommunene Engerdal, Rendalen, Os, Tolga, Tynset og Folldal i Innlandet fylke",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
+     "type": "punkt",
+     "nummer": "7",
+     "overskrift": null,
+     "tekst": "Sør-Norge valgkrets/Lulli-Norgga válgabiire: de kommunene i Møre og Romsdal og Innlandet fylker som ikke tilhører valgkrets 6, samt fylkene Vestland, Rogaland, Agder, Telemark, Buskerud, Vestfold, Akershus, Østfold og Oslo.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Det skal velges 39 representanter til Sametinget. Valgkretsene tildeles først to mandater hver. Deretter fordeles de øvrige 25 mandatene forholdsmessig mellom valgkretsene på grunnlag av antall manntallsførte etter fordelingsmåten fastsatt i valgloven § 11-3 tredje og fjerde ledd. Sør-Norge valgkrets skal likevel ikke tildeles flere mandater enn valgkretsen ville fått dersom alle 39 mandater var fordelt forholdsmessig mellom valgkretsene.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Kongen gir forskrift med utfyllende bestemmelser om mandatfordelingen og kandidatkåring.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-5",
+     "type": "paragraf",
+     "nummer": "§ 2-5",
+     "overskrift": "Stemmerett.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-5/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Stemmerett ved valg til Sametinget har alle som har stemmerett ved kommunestyrevalg i kretsen, og som på valgdagen står innført i Sametingets valgmanntall i kretsen (jf. § 2-6).",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6",
+     "type": "paragraf",
+     "nummer": "§ 2-6",
+     "overskrift": "Sametingets valgmanntall.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Alle som avgir erklæring om at de oppfatter seg selv som same, og som enten",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-1/punkt-1",
+     "type": "punkt",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "har samisk som hjemmespråk, eller",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-1/punkt-2",
+     "type": "punkt",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "har eller har hatt forelder, besteforelder eller oldeforelder med samisk som hjemmespråk, eller",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-1/punkt-3",
+     "type": "punkt",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "er barn av person som står eller har stått i Sametingets valgmanntall, kan kreve seg innført i Sametingets valgmanntall.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Begjæring om innføring i Sametingets valgmanntall rettes til Sametinget.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Sametingets valgmanntall utarbeides av Sametinget på grunnlag av folkeregisteret, valgmanntallet ved siste sametingsvalg og de krav om innføring eller strykning som er kommet i løpet av valgperioden. Sametingets valgmanntall skal føres kommunevis.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-4",
+     "type": "ledd",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Når en person er innført i Sametingets valgmanntall, kan dette registreres i folkeregisteret. Denne registrering skal være tilgjengelig kun for den myndighet som har ansvaret for gjennomføring av valg til Sameting, eller etter samtykke fra Sametinget.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-5",
+     "type": "ledd",
+     "nummer": "5",
+     "overskrift": null,
+     "tekst": "Sametingets valgmanntall kan føres ved hjelp av EDB.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7",
+     "type": "paragraf",
+     "nummer": "§ 2-7",
+     "overskrift": "Valgbarhet og forslagsrett.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Valgbar til Sametinget er alle som er innført i Sametingets valgmanntall i kretsen. De som skal velges, må dessuten være innført i folkeregisteret som bosatt i kretsen på valgdagen. Personale ved Sametingets administrasjon er likevel ikke valgbare.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Forslagsrett i valgkretsene har alle som er innført i Sametingets valgmanntall i kretsen. Et forslag til valgliste må være underskrevet av minst 30 samer med forslagsrett.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "En gruppe, parti eller liknende sammenslutning kan søke Sametinget om å bli registrert med et bestemt partinavn. Begjæring om registrering skal være ledsaget av underskrifter fra minst 200 personer som har stemme- og forslagsrett ved valg til Sametinget. Vedtak om registrering kan ikke påklages. Kongen kan gi nærmere bestemmelser om vilkårene og framgangsmåten ved registrering.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7a",
+     "type": "paragraf",
+     "nummer": "§ 2-7 a",
+     "overskrift": "(Opphevet)",
+     "tekst": null,
+     "opphevet": true,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8",
+     "type": "paragraf",
+     "nummer": "§ 2-8",
+     "overskrift": "Plikt til å motta valg, fritaksgrunner og møteplikt.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Alle som har rett til å stille til valg til Sametinget, har plikt til å motta valget med mindre de blir fritatt etter reglene i andre ledd.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Rett til å kreve seg fritatt for valg har alle som",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-2/punkt-1",
+     "type": "punkt",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "har fylt seksti år innen valgårets utløp, eller",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-2/punkt-2",
+     "type": "punkt",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "har gjort tjeneste som medlem av Sametinget de siste fire år, eller",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-2/punkt-3",
+     "type": "punkt",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "overfor Sametingets valgnemnd godtgjør at de ikke vil kunne skjøtte sine plikter som medlem av Sametinget uten uforholdsmessig vanskelighet.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Person som er valgt som medlem av Sametinget eller organ nedsatt av Sametinget, plikter å delta i Sametingets eller respektive organs møter med mindre det foreligger gyldig forfall.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-4",
+     "type": "ledd",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Arbeidstaker har krav på fri fra arbeid i det omfang det er nødvendig på grunn av pliktene i Sametinget eller i det organ vedkommende er oppnevnt medlem i.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-9",
+     "type": "paragraf",
+     "nummer": "§ 2-9",
+     "overskrift": "Fritak og uttreden i valgperioden.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-9/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Medlemmer av Sametinget som ikke kan skjøtte sine plikter i vervet uten uforholdsmessig vanskelighet, kan av Sametinget etter søknad fritas fra vervet for en bestemt tid eller for resten av valgperioden.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-9/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Medlemmer som blir ansatt i Sametingets administrasjon, trer ut av Sametinget for resten av valgperioden.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-10",
+     "type": "paragraf",
+     "nummer": "§ 2-10",
+     "overskrift": "Valgmyndighet.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-10/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Sametinget er øverste valgmyndighet ved valg til Sametinget.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-11",
+     "type": "paragraf",
+     "nummer": "§ 2-11",
+     "overskrift": "Utfyllende bestemmelser om valget.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-11/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Kongen gir utfyllende bestemmelser om valg til Sametinget.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12",
+     "type": "paragraf",
+     "nummer": "§ 2-12",
+     "overskrift": "Sametingets administrasjon, organisering og saksbehandling.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Sametinget skal ha en egen administrasjon. Personalet ved administrasjonen ansettes av Sametinget.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Sametingets ansatte personell skal være underlagt den lovgivning som gjelder for statens tjenestemenn så langt det passer.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Sametinget kan opprette de styrer, råd eller utvalg som Sametinget finner hensiktsmessig og, såfremt ikke annet fremgår, delegere myndighet til disse.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-4",
+     "type": "ledd",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Beslutningsmyndighet i henhold til §§ 2-9, 2-10 og 2-14 kan ikke delegeres.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-5",
+     "type": "ledd",
+     "nummer": "5",
+     "overskrift": null,
+     "tekst": "Enkeltvedtak fattet av styre, råd eller utvalg oppnevnt av Sametinget, kan i samsvar med forvaltningslovens bestemmelser påklages til Sametinget eller særskilt klagenemnd oppnevnt av Sametinget.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-13",
+     "type": "paragraf",
+     "nummer": "§ 2-13",
+     "overskrift": "Forhandlingsspråk.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-13/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Under møter i Sametinget har alle rett til å tale samisk eller norsk etter eget ønske.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-14",
+     "type": "paragraf",
+     "nummer": "§ 2-14",
+     "overskrift": "Forretningsorden.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-14/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Sametinget gir bestemmelser om sammenkalling og arbeidsordningen i Sametinget.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-15",
+     "type": "paragraf",
+     "nummer": "§ 2-15",
+     "overskrift": "Pensjonsordning",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-15/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Medlemmer av Sametinget som utøver sitt verv på fulltid, har rett til pensjon etter en egen pensjonsordning. Kongen kan i forskrift bestemme at også andre medlemmer av Sametinget skal ha rett til pensjon.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-15/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Kongen gir nærmere forskrift om beregningen av pensjonsrettighetene og om gjennomføringen av pensjonsordningen.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "kap-3",
+     "type": "kapittel",
+     "nummer": "3",
+     "overskrift": "Samiske språk",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1",
+     "type": "paragraf",
+     "nummer": "§ 3-1",
+     "overskrift": "Definisjoner",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "I dette kapitlet menes med:",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
+     "type": "punkt",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "forvaltningsområdet for samiske språk: kommuner inndelt i kategoriene språkutviklingskommuner, språkvitaliseringskommuner og språkstimuleringskommuner, og fylkeskommuner, som Kongen i forskrift har fastsatt at skal inngå i forvaltningsområdet for samiske språk,",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2",
+     "type": "punkt",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "offentlig organ: ethvert organ for stat og kommune som har en tjenestekrets som helt eller delvis omfatter en av kommunene i forvaltningsområdet for samiske språk, og fylkeskommuner som Kongen i forskrift har fastsatt at skal inngå i forvaltningsområdet for samiske språk.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2",
+     "type": "paragraf",
+     "nummer": "§ 3-2",
+     "overskrift": "Oversettelse av regler. Kunngjøringer og skjema",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Lover og forskrifter av særlig interesse for hele eller deler av den samiske befolkning, skal oversettes til samiske språk av det departementet som har ansvaret for loven eller forskriften. Kommunene og fylkeskommunene har ansvaret for å oversette lokale forskrifter av særlig interesse for hele eller deler av den samiske befolkning til samiske språk.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Kunngjøringer fra offentlige organer som særlig retter seg mot hele eller deler av befolkningen i forvaltningsområdet for samiske språk, skal skje både på samisk og norsk. Ansvaret ligger hos det organet som offentliggjør kunngjøringen.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Papirbaserte og digitale skjema til bruk overfor et offentlig organ i forvaltningsområdet for samiske språk skal foreligge både på samisk og norsk. Dette gjelder likevel ikke landsomfattende organer. Ansvaret ligger hos det organet som utarbeider skjemaet.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-4",
+     "type": "ledd",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Det offentlige organet skal vurdere hvilket eller hvilke språk det skal oversettes til. I vurderingen skal det tas hensyn til hvem informasjonen retter seg mot og hva informasjonen dreier seg om.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3",
+     "type": "paragraf",
+     "nummer": "§ 3-3",
+     "overskrift": "Rett til svar på samisk",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Den som henvender seg skriftlig på samisk til en språkutviklingskommune, språkvitaliseringskommune eller fylkeskommune i forvaltningsområdet for samiske språk, har rett til skriftlig svar på samisk. Det samme gjelder ved skriftlige henvendelser til et statlig organ som har en språkutviklingskommune eller en språkvitaliseringskommune i sin tjenestekrets.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Den som henvender seg muntlig på samisk til en språkutviklingskommune, har rett til samtidig muntlig svar på samisk. Det samme gjelder ved muntlige henvendelser på samisk til en fylkeskommunal tannklinikk eller til et lokalt statlig organ, som har tjenestekrets i en språkutviklingskommune. Retten gjelder likevel ikke ved muntlige henvendelser til offentlig ansatte som utfører oppdrag utenfor organets kontor.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Den som henvender seg muntlig på samisk til en språkvitaliseringskommune, har rett til muntlig svar på samisk. Det samme gjelder ved muntlige henvendelser på samisk til en fylkeskommunal tannklinikk eller til et lokalt statlig organ, som har tjenestekrets i en språkvitaliseringskommune. Retten gjelder likevel ikke ved muntlige henvendelser til offentlig ansatte som utfører oppdrag utenfor organets kontor.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-4",
+     "type": "ledd",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Den enkelte har rett til svar på samisk på det eller de samiske språkene som er i bruk og som har tradisjonell geografisk tilknytning til det offentlige organets tjenestekrets.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-5",
+     "type": "ledd",
+     "nummer": "5",
+     "overskrift": null,
+     "tekst": "Rett til svar på samisk gjelder ikke overfor offentlige organer som er landsomfattende, med mindre annet følger av forskrift fastsatt av Kongen.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a",
+     "type": "paragraf",
+     "nummer": "§ 3-3a",
+     "overskrift": "Informasjon om språkrettigheter",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4",
+     "type": "paragraf",
+     "nummer": "§ 3-4",
+     "overskrift": "Domstoler",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "For domstoler med embetskrets som helt eller delvis omfatter forvaltningsområdet for samiske språk, gjelder i tillegg følgende regler om bruk av samisk:",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-1",
+     "type": "punkt",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Enhver har rett til å inngi prosesskriv med bilag, skriftlige bevis eller andre skriftlige henvendelser på samisk. Skal domstolen formidle henvendelsen til en motpart, sørger den for oversettelse til norsk. Oversettelse kan unnlates dersom motparten samtykker.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-2",
+     "type": "punkt",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Enhver har rett til å henvende seg muntlig til domstolen på samisk dersom rettergangslovgivningen gir adgang til muntlig istedenfor skriftlig henvendelse. Har domstolen plikt til å nedtegne henvendelsen, kan den som fremmer henvendelsen, kreve at nedtegnelsen skjer på samisk. Et slikt krav bryter ingen frist. Nr. 1 andre og tredje punktum gjelder tilsvarende.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-3",
+     "type": "punkt",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Enhver har rett til å tale samisk i rettsmøter. Skal noen som ikke kan samisk delta i forhandlingene, brukes en tolk som retten har oppnevnt eller godkjent.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-4",
+     "type": "punkt",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Når en part begjærer det, kan rettens leder bestemme at forhandlingsspråket skal være samisk. Nr. 3 andre punktum gjelder tilsvarende.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-5",
+     "type": "punkt",
+     "nummer": "5",
+     "overskrift": null,
+     "tekst": "Er forhandlingsspråket samisk, kan rettens leder bestemme at også rettsboken skal føres på samisk. Domstolen sørger for oversettelse til norsk.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-6",
+     "type": "punkt",
+     "nummer": "6",
+     "overskrift": null,
+     "tekst": "Domstolen sørger for at rettsbøker som er skrevet på norsk, oversettes til samisk når en part krever det. Et slikt krav bryter ingen frist.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a",
+     "type": "paragraf",
+     "nummer": "§ 3-4 a",
+     "overskrift": "Husleietvistutvalget",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Reglene i § 3-4 første ledd nr. 1 og nr. 2 gjelder også i Husleietvistutvalget. Reglene i § 3-4 første ledd nr. 3 og nr. 4 gjelder så langt de passer for saker som er gjenstand for muntlig behandling eller mekling i Husleietvistutvalget. Husleietvistutvalget skal sørge for at vedtak eller forlik skrevet på norsk, oversettes til samisk når en part krever det. For kostnader til oversettelser gjelder rettsgebyrloven § 2 andre ledd tredje punktum.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4b",
+     "type": "paragraf",
+     "nummer": "§ 3-4 b",
+     "overskrift": "Politi og påtalemyndighet",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4b/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "For politi og påtalemyndighet med tjenestekrets som helt eller delvis omfatter forvaltningsområdet for samiske språk, gjelder i tillegg følgende regler om bruk av samisk:",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4b/ledd-1/punkt-1",
+     "type": "punkt",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Enhver har rett til å tale samisk i avhør på organets kontor.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4b/ledd-1/punkt-2",
+     "type": "punkt",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Enhver har rett til å bruke samisk ved muntlig anmeldelse og rettsmiddelerklæring.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c",
+     "type": "paragraf",
+     "nummer": "§ 3-4 c",
+     "overskrift": "Kriminalomsorgen",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "For kriminalomsorgens anstalter i Troms og Finnmark gjelder i tillegg følgende regler om bruk av samisk:",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c/ledd-1/punkt-1",
+     "type": "punkt",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Innsatte har rett til å bruke samisk ved muntlig rettsmiddelerklæring til fengselsmyndigheten.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c/ledd-1/punkt-2",
+     "type": "punkt",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Innsatte har rett til å bruke samisk overfor hverandre og overfor sine pårørende.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c/ledd-1/punkt-3",
+     "type": "punkt",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "§ 3-5 gjelder tilsvarende for innsatte.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5",
+     "type": "paragraf",
+     "nummer": "§ 3-5",
+     "overskrift": "Utvidet rett til bruk av samisk i helse- og omsorgsinstitusjoner",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Den som ønsker å bruke samisk for å ivareta egne interesser overfor offentlige helse- og omsorgsinstitusjoner og barnevernsinstitusjoner i språkutviklingskommuner og i språkvitaliseringskommuner, har rett til å bli betjent på samisk.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Retten gjelder ikke overfor landsomfattende offentlige helse- og omsorgsinstitusjoner og barnevernsinstitusjoner, med mindre det følger av forskrift fastsatt av Kongen.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-6",
+     "type": "paragraf",
+     "nummer": "§ 3-6",
+     "overskrift": "Individuelle kirkelige tjenester",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-6/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Enhver har rett til individuelle kirkelige tjenester på samisk i Den norske kirkes menigheter i språkutviklingskommuner og språkvitaliseringskommuner.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-7",
+     "type": "paragraf",
+     "nummer": "§ 3-7",
+     "overskrift": "Rett til utdanningspermisjon",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-7/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Ansatte i offentlige organer har rett til permisjon med lønn for å skaffe seg kunnskap i samisk dersom organet har behov for slik kompetanse. Retten kan gjøres betinget av at den ansatte forplikter seg til å arbeide for organet en viss tid etter utdanningen.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-8",
+     "type": "paragraf",
+     "nummer": "§ 3-8",
+     "overskrift": "Rett til opplæring i samisk",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-8/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Enhver har rett til opplæring i samisk. Kongen kan gi nærmere regler om gjennomføringen av denne bestemmelsen.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-8/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "For opplæring i og på samisk gjelder reglene i og i medhold av lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova).",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-9",
+     "type": "paragraf",
+     "nummer": "§ 3-9",
+     "overskrift": "Samisk i kommuneadministrasjonen og folkevalgte organer",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-9/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "I språkutviklingskommuner skal samisk være likestilt med norsk internt i den kommunale administrasjonen og i kommunestyret. Kommunestyret kan selv bestemme at samisk skal være likestilt med norsk i andre folkevalgte organer, med unntak av direkte valgte kommunedelsutvalg og interkommunale folkevalgte organer.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-9/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "I øvrige kommuner kan kommunestyret selv bestemme at samisk skal være likestilt med norsk i hele eller deler av den interne kommunale administrasjonen, og i folkevalgte organer med unntak av direkte valgte kommunedelsutvalg og interkommunale folkevalgte organer.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-10",
+     "type": "paragraf",
+     "nummer": "§ 3-10",
+     "overskrift": "Samisk språk- og kulturtilbud",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-10/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Språkstimuleringskommuner skal sørge for et samisk språk- og kulturtilbud til barn, unge og eldre.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-11",
+     "type": "paragraf",
+     "nummer": "§ 3-11",
+     "overskrift": "Klage",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-11/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Dersom et offentlig organ ikke følger bestemmelsene i dette kapitlet, kan den som saken direkte gjelder, klage til det organet som er nærmest overordnet det organet klagen angår. Statsforvalteren er klageinstans når klagen angår kommunale eller fylkeskommunale organ.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-11/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Også landsomfattende samiske organisasjoner og landsomfattende offentlige organer med oppgaver av særlig betydning for hele eller deler av den samiske befolkningen, har klagerett i slike saker. Det samme gjelder i saker hvor ingen enkeltperson er særskilt berørt.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12",
+     "type": "paragraf",
+     "nummer": "§ 3-12",
+     "overskrift": "Organisering av samisk språkarbeid",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Sametinget skal arbeide for vern og videre utvikling av samiske språk i Norge.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Sametinget tildeler midler til kommuner og fylkeskommuner for gjennomføringen av reglene i kapittelet her.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13",
+     "type": "paragraf",
+     "nummer": "§ 3-13",
+     "overskrift": "Kommunal og fylkeskommunal planlegging",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Fylkeskommuner og kommuner i forvaltningsområdet for samiske språk skal drøfte utfordringer for samisk språk i regional planstrategi og kommunens planstrategi, jf. plan- og bygningsloven §§ 7-1 og 10-1. Overordnede mål for å styrke samisk språk skal fastsettes i regional plan etter plan- og bygningsloven § 8-1. Kommunen skal fastsette sine mål for å styrke samisk språk som en tematisk kommunedelplan eller i kommuneplanens samfunnsdel, jf. plan- og bygningsloven § 11-1 tredje ledd og § 11-2.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-14",
+     "type": "paragraf",
+     "nummer": "§ 3-14",
+     "overskrift": "Rekruttering av ansatte med samiskspråklig kompetanse",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-14/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Kommuner, fylkeskommuner og statlige offentlige organer som har behov for ansatte med samisk språkkunnskap for å kunne utføre sine oppgaver, kan etterspørre samisk språkkunnskap som en ønsket eller nødvendig kvalifikasjon når det lyses ut stillinger.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15",
+     "type": "paragraf",
+     "nummer": "§ 3-15",
+     "overskrift": "Forskriftshjemler",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Kongen gir forskrift om hvilke kommuner og fylkeskommuner som skal inngå i forvaltningsområdet for samiske språk, og hvilke kommuner som skal regnes som språkutviklingskommuner, språkvitaliseringskommuner og språkstimuleringskommuner.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Kongen kan gi forskrift om at bestemmelsene i dette kapittelet også skal gjelde helt eller delvis for andre statlige offentlige organer, fylkeskommunale enheter eller for privat rettssubjekt når det treffer enkeltvedtak eller utferdiger forskrift på vegne av stat, fylkeskommune eller kommune.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "kap-4",
+     "type": "kapittel",
+     "nummer": "4",
+     "overskrift": "Konsultasjoner",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-1",
+     "type": "paragraf",
+     "nummer": "§ 4-1",
+     "overskrift": "Saker som er gjenstand for konsultasjoner",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-1/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Bestemmelsene i kapitlet her gjelder for lovgivning, forskrifter og andre beslutninger eller tiltak som vil kunne påvirke samiske interesser direkte. Bestemmelsene gjelder ikke for saker om statsbudsjettet.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-1/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Bestemmelsene i kapitlet her gjelder ikke for saker av generell karakter som må antas å ville påvirke hele samfunnet på samme måte.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-1/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "I saker som er knyttet til naturgrunnlaget for samisk kultur, gjelder bestemmelsene i kapitlet her for tiltak og beslutninger som planlegges iverksatt i tradisjonelle samiske områder, eller som kan få virkning på samisk materiell kulturutøvelse i tradisjonelle samiske områder.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-1/ledd-4",
+     "type": "ledd",
+     "nummer": "4",
+     "overskrift": null,
+     "tekst": "Bestemmelsene i kapitlet her gjelder ikke for Sametinget i saker hvor Sametinget har innsigelsesadgang etter plan- og bygningsloven § 5-4.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-2",
+     "type": "paragraf",
+     "nummer": "§ 4-2",
+     "overskrift": "Rett til å bli konsultert",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-2/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "I saker nevnt i § 4-1, har Sametinget og andre representanter for berørte samiske interesser rett til å bli konsultert.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-3",
+     "type": "paragraf",
+     "nummer": "§ 4-3",
+     "overskrift": "Plikt til å konsultere",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-3/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Plikten til å konsultere etter bestemmelsene i kapitlet her gjelder for",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-3/ledd-1/punkt-1",
+     "type": "punkt",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "regjeringen, departementer, direktorater og andre underliggende virksomheter,",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-3/ledd-1/punkt-2",
+     "type": "punkt",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "statsforetak og private rettssubjekter når de utøver myndighet på vegne av staten.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-4",
+     "type": "paragraf",
+     "nummer": "§ 4-4",
+     "overskrift": "Konsultasjonsplikt for fylkeskommuner og kommuner",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-4/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Fylkeskommuner og kommuner har plikt til å konsultere representanter for berørte samiske interesser i saker om lokale forskrifter og andre beslutninger eller tiltak som vil kunne påvirke samiske interesser direkte.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-4/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Bestemmelsene i kapitlet her gjelder for øvrig så langt de passer.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-5",
+     "type": "paragraf",
+     "nummer": "§ 4-5",
+     "overskrift": "Varsling om saker som kan bli gjenstand for konsultasjoner",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-5/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Den som har konsultasjonsplikt, skal varsle Sametinget og andre med konsultasjonsrett om saker som kan bli gjenstand for konsultasjoner, jf. § 4-1. Er varsling ikke gitt, kan Sametinget på eget initiativ anmode om konsultasjoner i slike saker.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-5/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Sametinget og andre med konsultasjonsrett skal innen rimelig tid svare på om de ønsker konsultasjoner i den aktuelle saken. Sametinget kan også gi sin vurdering av om andre enn Sametinget bør konsulteres i saken.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-6",
+     "type": "paragraf",
+     "nummer": "§ 4-6",
+     "overskrift": "Innholdet i og formålet med konsultasjonene",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-6/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Konsultasjonene skal gjennomføres i god tro og med formål om å oppnå enighet. Det organet som har konsultasjonsplikt, skal gi full informasjon om relevante forhold på alle stadier i behandlingen av saken.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-6/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Konsultasjonene skal begynne så tidlig at partene har reell mulighet til å oppnå enighet om beslutningen.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-6/ledd-3",
+     "type": "ledd",
+     "nummer": "3",
+     "overskrift": null,
+     "tekst": "Konsultasjonene skal ikke avsluttes så lenge partene antar at det er mulig å oppnå enighet om saken.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-7",
+     "type": "paragraf",
+     "nummer": "§ 4-7",
+     "overskrift": "Protokoll",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-7/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Det skal føres protokoll fra konsultasjonene. I protokollen skal det redegjøres for hva saken gjelder, partenes vurderinger og standpunkter og konklusjonene i saken. Det skal tydelig framgå om det er oppnådd enighet.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-7/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Den samiske partens vurderinger i saken skal følge saken fram til endelig beslutning.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-8",
+     "type": "paragraf",
+     "nummer": "§ 4-8",
+     "overskrift": "Forskrifter",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-8/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Kongen kan gi forskrift med nærmere bestemmelser om hvem som har rett og plikt til konsultasjoner, og om gjennomføringen av konsultasjoner for organer og rettssubjekter som nevnt i § 4-3.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-9",
+     "type": "paragraf",
+     "nummer": "§ 4-9",
+     "overskrift": "Virkning av brudd på konsultasjonsregler",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-9/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Brudd på reglene om konsultasjoner i kapitlet her kan gi grunnlag for ugyldighet i samsvar med alminnelige forvaltningsrettslige prinsipper.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-10",
+     "type": "paragraf",
+     "nummer": "§ 4-10",
+     "overskrift": "Forholdet til forvaltningsloven og annen lovgivning",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-10/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Reglene om konsultasjoner i loven her gjelder ved siden av saksbehandlingsreglene i forvaltningsloven og regler om samiske interesser i andre lover, med de unntakene som følger av § 4-1 fjerde ledd.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "kap-5",
+     "type": "kapittel",
+     "nummer": "5",
+     "overskrift": "Overgangsregler og ikrafttredelse.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-1",
+     "type": "paragraf",
+     "nummer": "§ 5-1",
+     "overskrift": "Overgangsregler.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-1/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Sametinget er en videreføring av Norsk sameråd. Sametinget trer inn i alle funksjoner, rettigheter og plikter til Norsk sameråd.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-1/ledd-2",
+     "type": "ledd",
+     "nummer": "2",
+     "overskrift": null,
+     "tekst": "Kongen gir regler om sammenkalling av og arbeidsordningen i Sametinget. Disse regler gjelder inntil Sametinget fastsetter forretningsorden i medhold av § 2-14.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-2",
+     "type": "paragraf",
+     "nummer": "§ 5-2",
+     "overskrift": "Ikrafttredelse.",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-2/ledd-1",
+     "type": "ledd",
+     "nummer": "1",
+     "overskrift": null,
+     "tekst": "Loven trer i kraft fra det tidspunkt Kongen bestemmer.",
+     "opphevet": false,
+     "merknad": false
+    },
+    {
+     "eid": "kap-vedlegg",
+     "type": "kapittel",
+     "nummer": "vedlegg",
+     "overskrift": "Vedlegg. Samisk oversettelse",
+     "tekst": null,
+     "opphevet": false,
+     "merknad": false
+    }
+   ],
+   "tagger": [
+    {
+     "id": "71d2fe77-696b-4a4c-b20e-a16633b8109f",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-4/ledd-2",
+     "start": 0,
+     "slutt": 6,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "f423a5ed-5fd1-43f6-b080-b711d7704ff6"
+     ]
+    },
+    {
+     "id": "d25d4b3f-fee6-4fd6-a97f-00e54a34d949",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-6/ledd-2",
+     "start": 0,
+     "slutt": 10,
+     "sitat": "Sametinget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "69381d71-a494-4c0e-a3b7-7fa161256d79",
+      "term": "Sametinget",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959"
+     },
+     "aktor": {
+      "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "registernavn": "SAMEDIGGI / SAMETINGET",
+      "orgnr": "974760347",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "14fb3cb6-29b4-4d7d-b69b-b790d4854f56"
+     ]
+    },
+    {
+     "id": "34c2f396-1d42-457e-9f91-fe854dceddd0",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-11/ledd-1",
+     "start": 0,
+     "slutt": 6,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "dd219000-983e-4a8b-9e47-ff5bb77796e4"
+     ]
+    },
+    {
+     "id": "95efa463-476b-4662-baf9-5f386604a39a",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-5",
+     "start": 59,
+     "slutt": 69,
+     "sitat": "Sametinget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "69381d71-a494-4c0e-a3b7-7fa161256d79",
+      "term": "Sametinget",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959"
+     },
+     "aktor": {
+      "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "registernavn": "SAMEDIGGI / SAMETINGET",
+      "orgnr": "974760347",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "ee3f6f84-af54-4234-a292-a6eab6074c78",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-5",
+     "start": 134,
+     "slutt": 144,
+     "sitat": "Sametinget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "69381d71-a494-4c0e-a3b7-7fa161256d79",
+      "term": "Sametinget",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959"
+     },
+     "aktor": {
+      "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "registernavn": "SAMEDIGGI / SAMETINGET",
+      "orgnr": "974760347",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "b305b913-7fc8-446d-af2c-38422bd1d457",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-5",
+     "start": 183,
+     "slutt": 193,
+     "sitat": "Sametinget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "69381d71-a494-4c0e-a3b7-7fa161256d79",
+      "term": "Sametinget",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959"
+     },
+     "aktor": {
+      "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "registernavn": "SAMEDIGGI / SAMETINGET",
+      "orgnr": "974760347",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "484441a5-1dc3-4168-8249-30e1eb70d8c1",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-14/ledd-1",
+     "start": 0,
+     "slutt": 10,
+     "sitat": "Sametinget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "69381d71-a494-4c0e-a3b7-7fa161256d79",
+      "term": "Sametinget",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959"
+     },
+     "aktor": {
+      "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "registernavn": "SAMEDIGGI / SAMETINGET",
+      "orgnr": "974760347",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "cc31e603-3356-4ac7-95e9-8d023bb8fa8e"
+     ]
+    },
+    {
+     "id": "4e3c0ada-5d03-450d-bd2a-f7b3376a8185",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-14/ledd-1",
+     "start": 67,
+     "slutt": 77,
+     "sitat": "Sametinget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "69381d71-a494-4c0e-a3b7-7fa161256d79",
+      "term": "Sametinget",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959"
+     },
+     "aktor": {
+      "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "registernavn": "SAMEDIGGI / SAMETINGET",
+      "orgnr": "974760347",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "cc31e603-3356-4ac7-95e9-8d023bb8fa8e"
+     ]
+    },
+    {
+     "id": "15273423-ccf8-4cce-8ee6-e5112b957f61",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-15/ledd-1",
+     "start": 109,
+     "slutt": 115,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "ca546da6-d508-4f38-a7a2-4409ba708348"
+     ]
+    },
+    {
+     "id": "a9a3301c-37d8-4361-8107-ab447e42b94e",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-15/ledd-2",
+     "start": 0,
+     "slutt": 6,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "060e16f9-1b18-4baa-b57e-a9244a43c55e"
+     ]
+    },
+    {
+     "id": "4992fa46-2e33-42bf-8c05-dcae564e1893",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-3",
+     "start": 0,
+     "slutt": 10,
+     "sitat": "Sametinget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "69381d71-a494-4c0e-a3b7-7fa161256d79",
+      "term": "Sametinget",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959"
+     },
+     "aktor": {
+      "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "registernavn": "SAMEDIGGI / SAMETINGET",
+      "orgnr": "974760347",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "9c9bb0f4-048e-4a08-a77a-ed6b5873c842"
+     ]
+    },
+    {
+     "id": "cdb55f14-ec9d-45c5-bff8-d34e8fdfe739",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-3",
+     "start": 200,
+     "slutt": 210,
+     "sitat": "Sametinget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "69381d71-a494-4c0e-a3b7-7fa161256d79",
+      "term": "Sametinget",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959"
+     },
+     "aktor": {
+      "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "registernavn": "SAMEDIGGI / SAMETINGET",
+      "orgnr": "974760347",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "9c9bb0f4-048e-4a08-a77a-ed6b5873c842"
+     ]
+    },
+    {
+     "id": "412036d6-0551-41b0-b6ac-d9f74d526e83",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-4",
+     "start": 0,
+     "slutt": 10,
+     "sitat": "Sametinget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "69381d71-a494-4c0e-a3b7-7fa161256d79",
+      "term": "Sametinget",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959"
+     },
+     "aktor": {
+      "id": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "registernavn": "SAMEDIGGI / SAMETINGET",
+      "orgnr": "974760347",
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "78c4ff59-b62b-4a58-8978-d260e454bb7b"
+     ]
+    },
+    {
+     "id": "2355c39e-4ef0-499e-9491-956d90ca001a",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-3",
+     "start": 0,
+     "slutt": 6,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "583fa2a4-6326-4439-af06-a8a0db76e5f0"
+     ]
+    },
+    {
+     "id": "0b3cd5a9-d4c1-4eb0-a236-a7965f5cc1bf",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-3",
+     "start": 297,
+     "slutt": 303,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "eac3eb93-a92b-4b15-b9b3-0b7171d6f34b"
+     ]
+    },
+    {
+     "id": "5c31f7a4-4075-459a-be5e-1d60041c1f97",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
+     "start": 0,
+     "slutt": 37,
+     "sitat": "forvaltningsområdet for samiske språk",
+     "kind": "begrep",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+      "term": "forvaltningsområdet for samiske språk",
+      "kategori": "omrade",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "89dc0669-2b6a-40d2-9b21-a372f190ed9e",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
+     "start": 70,
+     "slutt": 93,
+     "sitat": "språkutviklingskommuner",
+     "kind": "begrep",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+      "term": "språkutviklingskommuner",
+      "kategori": "klasse",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "83b940ce-242f-4281-bbbd-c6929c6eced8",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
+     "start": 95,
+     "slutt": 121,
+     "sitat": "språkvitaliseringskommuner",
+     "kind": "begrep",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "term": "språkvitaliseringskommuner",
+      "kategori": "klasse",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "8b5446c7-09c5-47ef-bcf1-ac0c531d4387",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
+     "start": 125,
+     "slutt": 150,
+     "sitat": "språkstimuleringskommuner",
+     "kind": "begrep",
+     "opprettet": "2026-09-08",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8",
+      "term": "språkstimuleringskommuner",
+      "kategori": "klasse",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": null,
+      "gruppeside": true,
+      "klasseIAktorlista": false
+     },
+     "aktor": null,
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "f84da002-c042-4bd9-bb6f-805c2aa7a6cb",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-5",
+     "start": 137,
+     "slutt": 143,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "49023f5f-ec82-464b-9380-ccbaf06acf73"
+     ]
+    },
+    {
+     "id": "b174d8e8-8151-4f87-9f9d-4be5bee44b8f",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1",
+     "start": 58,
+     "slutt": 78,
+     "sitat": "Husleietvistutvalget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "fcf980b0-2747-4895-a46f-2e0d37912289",
+      "term": "Husleietvistutvalget",
+      "kategori": "virksomhet",
+      "navneformgrunn": "gjeldende",
+      "godkjenning": "maskinelt_foreslatt",
+      "oppdagelsesKilde": "monster:fdb-statlige",
+      "aktorId": "76721793-b6d3-4acd-b32d-b3f4f18f23e3"
+     },
+     "aktor": {
+      "id": "76721793-b6d3-4acd-b32d-b3f4f18f23e3",
+      "registernavn": "Husleietvistutvalget",
+      "orgnr": null,
+      "godkjenning": "maskinelt_foreslatt",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Husleietvistutvalget",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "debfd53c-6069-4591-83ee-6654dbd3a529",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1",
+     "start": 216,
+     "slutt": 236,
+     "sitat": "Husleietvistutvalget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "fcf980b0-2747-4895-a46f-2e0d37912289",
+      "term": "Husleietvistutvalget",
+      "kategori": "virksomhet",
+      "navneformgrunn": "gjeldende",
+      "godkjenning": "maskinelt_foreslatt",
+      "oppdagelsesKilde": "monster:fdb-statlige",
+      "aktorId": "76721793-b6d3-4acd-b32d-b3f4f18f23e3"
+     },
+     "aktor": {
+      "id": "76721793-b6d3-4acd-b32d-b3f4f18f23e3",
+      "registernavn": "Husleietvistutvalget",
+      "orgnr": null,
+      "godkjenning": "maskinelt_foreslatt",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Husleietvistutvalget",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "2f0f3050-dc86-436b-9486-2cf4810e4348",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1",
+     "start": 238,
+     "slutt": 258,
+     "sitat": "Husleietvistutvalget",
+     "kind": "virksomhet",
+     "opprettet": "2026-12-17",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "fcf980b0-2747-4895-a46f-2e0d37912289",
+      "term": "Husleietvistutvalget",
+      "kategori": "virksomhet",
+      "navneformgrunn": "gjeldende",
+      "godkjenning": "maskinelt_foreslatt",
+      "oppdagelsesKilde": "monster:fdb-statlige",
+      "aktorId": "76721793-b6d3-4acd-b32d-b3f4f18f23e3"
+     },
+     "aktor": {
+      "id": "76721793-b6d3-4acd-b32d-b3f4f18f23e3",
+      "registernavn": "Husleietvistutvalget",
+      "orgnr": null,
+      "godkjenning": "maskinelt_foreslatt",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Husleietvistutvalget",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": []
+    },
+    {
+     "id": "008077ac-d19a-46fe-8dce-98b76285538c",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-2",
+     "start": 161,
+     "slutt": 167,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "58712a93-1361-45c9-bcf9-a18384ceabc7"
+     ]
+    },
+    {
+     "id": "1ece48ed-e2e0-4d7b-b675-32fdb9ad0c9d",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-8/ledd-1",
+     "start": 40,
+     "slutt": 46,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "55f3e765-7465-48a7-9569-55906e6a6154"
+     ]
+    },
+    {
+     "id": "cc7511c0-2c74-4086-bd0e-33335ab612aa",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-3/ledd-1/punkt-1",
+     "start": 0,
+     "slutt": 11,
+     "sitat": "regjeringen",
+     "kind": "virksomhet",
+     "opprettet": "2026-11-20",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "d4f50558-4bff-4179-97bd-71a5c214d0ed",
+      "term": "regjeringen",
+      "kategori": "virksomhet",
+      "navneformgrunn": "generisk",
+      "godkjenning": "manuelt_foreslatt",
+      "oppdagelsesKilde": "manuell",
+      "aktorId": null
+     },
+     "aktor": null,
+     "binding": {
+      "status": "maskinelt_foreslatt",
+      "lesning": "slutning",
+      "tilAktorId": null,
+      "tilBegrepId": null,
+      "tilBegrep": null,
+      "kunnskapsstatus": "uavklart",
+      "oppdagelsesKilde": "monster:regjeringen-slutning"
+     },
+     "koblinger": []
+    },
+    {
+     "id": "3311b8c9-1e07-48e7-bd0e-10e5276c2579",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-8/ledd-1",
+     "start": 0,
+     "slutt": 6,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "577dfd5d-36cc-49d7-8a7d-ba2a3f8a40f3"
+     ]
+    },
+    {
+     "id": "d5973a38-4dc3-4300-bac4-2fec216520a8",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-1/ledd-2",
+     "start": 0,
+     "slutt": 6,
+     "sitat": "Kongen",
+     "kind": "virksomhet",
+     "opprettet": "2026-10-26",
+     "eier": "Kommunal- og distriktsdepartementet",
+     "ref": {
+      "id": "81e4f271-27cc-4be5-979d-91749c4f4482",
+      "term": "Kongen",
+      "kategori": "virksomhet",
+      "navneformgrunn": null,
+      "godkjenning": null,
+      "oppdagelsesKilde": null,
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed"
+     },
+     "aktor": {
+      "id": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "registernavn": "Kongen i statsråd",
+      "orgnr": null,
+      "godkjenning": "godkjent",
+      "livsstatus": null,
+      "erstattetAvId": null,
+      "navn": "Kongen i statsråd",
+      "aktorside": true
+     },
+     "binding": null,
+     "koblinger": [
+      "ba249746-0206-45b8-9c3c-1feffba3df88"
+     ]
+    }
+   ],
+   "kanter": [
+    {
+     "id": "f423a5ed-5fd1-43f6-b080-b711d7704ff6",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-4/ledd-2",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u7",
+     "kunnskapsstatus": "normalisering",
+     "objekt": "forskrift om dekning av utgifter ved sametingsvalg (§ 1-4 første ledd)",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "14fb3cb6-29b4-4d7d-b69b-b790d4854f56",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-6/ledd-2",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "maskinelt_foreslatt",
+     "oppdagelsesKilde": "monster:forskrift-i-ved",
+     "kunnskapsstatus": "normalisering",
+     "objekt": "ved forskrift gi nærmere bestemmelser om bruken av det samiske flagget",
+     "fra": {
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "begrepId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "monster"
+    },
+    {
+     "id": "dd219000-983e-4a8b-9e47-ff5bb77796e4",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-11/ledd-1",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u164",
+     "kunnskapsstatus": null,
+     "objekt": "utfyllende bestemmelser om valg til Sametinget",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "cc31e603-3356-4ac7-95e9-8d023bb8fa8e",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-14/ledd-1",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "maskinelt_foreslatt",
+     "oppdagelsesKilde": "monster:forskrift-naermere-regler",
+     "kunnskapsstatus": "normalisering",
+     "objekt": "bestemmelser om sammenkalling og arbeidsordningen i Sametinget",
+     "fra": {
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "begrepId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "monster"
+    },
+    {
+     "id": "ca546da6-d508-4f38-a7a2-4409ba708348",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-15/ledd-1",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u177",
+     "kunnskapsstatus": "normalisering",
+     "objekt": "pensjonsrett for andre medlemmer av Sametinget",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "060e16f9-1b18-4baa-b57e-a9244a43c55e",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-15/ledd-2",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u178",
+     "kunnskapsstatus": null,
+     "objekt": "forskrift om Sametingets pensjonsordning",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "6e2f0d36-c873-4293-b753-2f3de560c251",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-3",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u12",
+     "kunnskapsstatus": null,
+     "objekt": "reglement for Sametingets økonomiforvaltning",
+     "fra": {
+      "aktorId": "28b7a7a4-b1e7-4a9f-a106-ad2acbad19be",
+      "begrepId": null,
+      "navn": "Kommunal- og distriktsdepartementet",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "9c9bb0f4-048e-4a08-a77a-ed6b5873c842",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-3",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "maskinelt_foreslatt",
+     "oppdagelsesKilde": "monster:forskrift-gi",
+     "kunnskapsstatus": "normalisering",
+     "objekt": "forskrift om fordeling og bruk av tilskudd",
+     "fra": {
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "begrepId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "monster"
+    },
+    {
+     "id": "78c4ff59-b62b-4a58-8978-d260e454bb7b",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-4",
+     "kategori": "K",
+     "typekode": "beslutning",
+     "status": "maskinelt_foreslatt",
+     "oppdagelsesKilde": "monster:beslutning-beslutningsmyndighet",
+     "kunnskapsstatus": "normalisering",
+     "objekt": "beslutningsmyndighet når dette følger av andre bestemmelser i loven eller fastsatt på annen måte",
+     "fra": {
+      "aktorId": "e0a41e43-744b-4aa1-8e54-d660c478e959",
+      "begrepId": null,
+      "navn": "SAMEDIGGI / SAMETINGET",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "monster"
+    },
+    {
+     "id": "47c4582e-310c-4368-8ee2-9ea8f79d3291",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+     "kategori": "O",
+     "typekode": "bestar_av",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u128",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "6ab58594-9255-4e6f-b8d0-9b91057e119c",
+      "navn": "Innlandet",
+      "kategori": "omrade"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "c8d6a1cc-fcde-4bf6-8e1d-015d3aa83f7b",
+      "navn": "Tynset",
+      "kategori": "omrade"
+     },
+     "lag": "fasit"
+    },
+    {
+     "id": "6da7224a-791f-407d-8397-5069f5133936",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+     "kategori": "O",
+     "typekode": "bestar_av",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u130",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "6ab58594-9255-4e6f-b8d0-9b91057e119c",
+      "navn": "Innlandet",
+      "kategori": "omrade"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "b4a28f47-71c6-44f1-a4b8-0585ebc75d21",
+      "navn": "Folldal",
+      "kategori": "omrade"
+     },
+     "lag": "fasit"
+    },
+    {
+     "id": "00fba175-d298-4bce-b0a4-2ca2ae2f3bf5",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+     "kategori": "O",
+     "typekode": "bestar_av",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u120",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "6ab58594-9255-4e6f-b8d0-9b91057e119c",
+      "navn": "Innlandet",
+      "kategori": "omrade"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "a967477f-c0bd-4154-afca-d718a536d7ac",
+      "navn": "Engerdal",
+      "kategori": "omrade"
+     },
+     "lag": "fasit"
+    },
+    {
+     "id": "9b25b1ab-c483-4913-b673-b6b2a5e52975",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+     "kategori": "O",
+     "typekode": "bestar_av",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u118",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "21254234-b65f-4733-8a5c-cfb9d96ceeaf",
+      "navn": "Møre og Romsdal",
+      "kategori": "omrade"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "7cdcd1ea-0e35-4c85-b6ae-3cef048d67bd",
+      "navn": "Sunndal",
+      "kategori": "omrade"
+     },
+     "lag": "fasit"
+    },
+    {
+     "id": "8e478e7b-9236-48aa-b390-90c86311353f",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+     "kategori": "O",
+     "typekode": "bestar_av",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u122",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "6ab58594-9255-4e6f-b8d0-9b91057e119c",
+      "navn": "Innlandet",
+      "kategori": "omrade"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "6d6d3c58-e7bf-48ba-a030-1b52570361fb",
+      "navn": "Rendalen",
+      "kategori": "omrade"
+     },
+     "lag": "fasit"
+    },
+    {
+     "id": "a8eb8e4a-9094-44a3-8fb9-41b9e4149e70",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+     "kategori": "O",
+     "typekode": "bestar_av",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u124",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "6ab58594-9255-4e6f-b8d0-9b91057e119c",
+      "navn": "Innlandet",
+      "kategori": "omrade"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "9f2a8180-b996-4a43-97e9-8f79abf5b338",
+      "navn": "Os",
+      "kategori": "omrade"
+     },
+     "lag": "fasit"
+    },
+    {
+     "id": "2e7379fa-0844-4e55-93b2-83f4bf54a8ab",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+     "kategori": "O",
+     "typekode": "bestar_av",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u126",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "6ab58594-9255-4e6f-b8d0-9b91057e119c",
+      "navn": "Innlandet",
+      "kategori": "omrade"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "b71c3ec8-94fa-4d9c-b98f-3e846a78911b",
+      "navn": "Tolga",
+      "kategori": "omrade"
+     },
+     "lag": "fasit"
+    },
+    {
+     "id": "54685f80-d1e7-429b-9235-5c09204b5e53",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+     "kategori": "O",
+     "typekode": "bestar_av",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u116",
+     "kunnskapsstatus": null,
+     "objekt": null,
+     "fra": {
+      "aktorId": null,
+      "begrepId": "21254234-b65f-4733-8a5c-cfb9d96ceeaf",
+      "navn": "Møre og Romsdal",
+      "kategori": "omrade"
+     },
+     "til": {
+      "aktorId": null,
+      "begrepId": "ff49832c-e201-45da-a606-0d18eeca63ad",
+      "navn": "Surnadal",
+      "kategori": "omrade"
+     },
+     "lag": "fasit"
+    },
+    {
+     "id": "583fa2a4-6326-4439-af06-a8a0db76e5f0",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-3",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u148",
+     "kunnskapsstatus": null,
+     "objekt": "forskrift om mandatfordeling og kandidatkåring ved sametingsvalg",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "eac3eb93-a92b-4b15-b9b3-0b7171d6f34b",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-3",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u156",
+     "kunnskapsstatus": null,
+     "objekt": "vilkår og framgangsmåte ved registrering av partinavn",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "6d67ddc9-84bc-471c-a4c1-c8fdc36147ea",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-1",
+     "kategori": "F",
+     "typekode": "sorge_for",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u287",
+     "kunnskapsstatus": "fortolkning",
+     "objekt": "å oversette lokale forskrifter av særlig interesse for hele eller deler av den samiske befolkning til samiske språk",
+     "fra": {
+      "aktorId": null,
+      "begrepId": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "navn": "kommune",
+      "kategori": "klasse"
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "49023f5f-ec82-464b-9380-ccbaf06acf73",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-5",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u199",
+     "kunnskapsstatus": "normalisering",
+     "objekt": "utvide svarretten til landsomfattende offentlige organer",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "58712a93-1361-45c9-bcf9-a18384ceabc7",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-2",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u210",
+     "kunnskapsstatus": "normalisering",
+     "objekt": "utvide retten til landsomfattende helse- og omsorgsinstitusjoner og barnevernsinstitusjoner",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "55f3e765-7465-48a7-9569-55906e6a6154",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-8/ledd-1",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u214",
+     "kunnskapsstatus": null,
+     "objekt": "gjennomføring av retten til opplæring i samisk (§ 3-8)",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "577dfd5d-36cc-49d7-8a7d-ba2a3f8a40f3",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-8/ledd-1",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u244",
+     "kunnskapsstatus": "normalisering",
+     "objekt": "hvem som har rett og plikt til konsultasjoner, og gjennomføringen",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    },
+    {
+     "id": "ba249746-0206-45b8-9c3c-1feffba3df88",
+     "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-1/ledd-2",
+     "kategori": "K",
+     "typekode": "normgivning",
+     "status": "faglig_vurdert",
+     "oppdagelsesKilde": "fasit:sameloven:u247",
+     "kunnskapsstatus": null,
+     "objekt": "sammenkalling og arbeidsordning i Sametinget",
+     "fra": {
+      "aktorId": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "begrepId": null,
+      "navn": "Kongen i statsråd",
+      "kategori": null,
+      "aktorside": true
+     },
+     "til": null,
+     "lag": "fasit"
+    }
+   ]
+  }
+ ]
+}
