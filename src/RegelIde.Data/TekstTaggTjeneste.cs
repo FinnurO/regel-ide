@@ -25,12 +25,21 @@ public sealed class TekstTaggTjeneste(RegelIdeDbContext db, VirksomhetOppslagTje
     /// en departement-virksomhet som selv kaller dette endepunktet for SIN EGEN VirksomhetId får
     /// nøyaktig samme (allerede dekkede) rader fra begge leddene i OR-en, ingen dobling.
     /// </summary>
+    /// <para>
+    /// [ENDRET, oppdraget 2026-12-18 «tagg alt», docs/39 §3.3, modellbeslutning] Også alle tagger som er opplysninger om selve teksten, ikke en
+    /// virksomhets arbeid: aktørlaget (<c>kind = 'virksomhet'</c>, navneformene er et delt register) og tagger fra en delt prosess (kilde fasit,
+    /// mønster, KI eller forekomst, <see cref="TaggKilder.ErDelt"/>). Før så en bruker bare egne tagger og ansvarlig departements, så tagger som
+    /// sveipene hadde lagt på en annen eier (Testkommunen, et departement som ikke er ansvarlig for kilden), var usynlige for alle andre. Manuelle
+    /// vilkår-, tjeneste- og regeltagger er fortsatt virksomhetens egne (§0.1).
+    /// </para>
     public async Task<List<TekstTaggEntitet>> ListerForAsync(Guid rettskildeId, Guid virksomhetId, CancellationToken ct = default)
     {
         var departementVirksomhetIder = await FinnDepartementVirksomhetIderAsync(rettskildeId, ct);
+        var delteKilder = new[] { TaggKilder.Fasit, TaggKilder.Monster, TaggKilder.Ki, TaggKilder.Forekomst };
         return await db.TekstTagger
             .Where(t => t.RettskildeId == rettskildeId && t.Entitetsstatus == "gjeldende"
-                        && (t.VirksomhetId == virksomhetId || departementVirksomhetIder.Contains(t.VirksomhetId)))
+                        && (t.VirksomhetId == virksomhetId || departementVirksomhetIder.Contains(t.VirksomhetId)
+                            || t.Kind == "virksomhet" || (t.Kilde != null && delteKilder.Contains(t.Kilde))))
             .OrderBy(t => t.NodeEid).ThenBy(t => t.StartOffset)
             .ToListAsync(ct);
     }
@@ -72,8 +81,13 @@ public sealed class TekstTaggTjeneste(RegelIdeDbContext db, VirksomhetOppslagTje
     public async Task<TekstTaggEntitet?> OpprettAsync(
         Guid rettskildeId, Guid virksomhetId, string opprettetAv, string nodeEid,
         int startOffset, int endOffset, string quotePrefix, string quoteExact, string quoteSuffix, string kind,
-        CancellationToken ct = default)
+        CancellationToken ct = default, string? kilde = null, string? kildeDetalj = null)
     {
+        // [Ny, docs/39 §3] Kilden lagres når kalleren kjenner den. NULL = ukjent (kallere som ikke er oppdatert); aldri en gjetning.
+        if (kilde is not null && !TaggKilder.Alle.Contains(kilde))
+        {
+            throw new ArgumentException($"Ukjent taggkilde '{kilde}'. Gyldige: {string.Join(", ", TaggKilder.Alle)}.");
+        }
         if (!await db.TaggKindKonfigurasjoner.AnyAsync(k => k.Kode == kind && k.Aktiv, ct))
         {
             throw new ArgumentException($"Ukjent eller inaktiv tag-type '{kind}'. Ingen gjettet fallback.");
@@ -118,6 +132,8 @@ public sealed class TekstTaggTjeneste(RegelIdeDbContext db, VirksomhetOppslagTje
             RefId = null, // nullable inntil byggesteg 2/4 gir taggen noe å peke på — se docs/06-veikart.md
             OpprettetAv = opprettetAv,
             OpprettetTidspunkt = DateTimeOffset.UtcNow,
+            Kilde = kilde,
+            KildeDetalj = kildeDetalj,
         };
         db.TekstTagger.Add(tagg);
         db.Proveniens.Add(new ProveniensEntitet

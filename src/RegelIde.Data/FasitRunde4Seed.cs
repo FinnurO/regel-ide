@@ -236,7 +236,7 @@ public static class FasitRunde4Seed
         var lengde = Math.Min(60, node.Tekst.Length);
         var tagg = await tekstTaggTjeneste.OpprettAsync(
             rettskilde.Id, virksomhetId, SeedBruker, node.Eid, 0, lengde,
-            "", node.Tekst[..lengde], node.Tekst[lengde..], "vilkar", ct);
+            "", node.Tekst[..lengde], node.Tekst[lengde..], "vilkar", ct, TaggKilder.Fasit, "fasit:runde4");
         if (tagg is not null)
         {
             await tekstTaggTjeneste.KobleTilEntitetAsync(tagg.Id, vilkarId, SeedBruker, ct);

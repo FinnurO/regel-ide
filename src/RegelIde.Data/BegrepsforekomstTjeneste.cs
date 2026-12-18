@@ -178,18 +178,48 @@ public sealed class BegrepsforekomstTjeneste(
         var quotePrefix = tekst[Math.Max(0, forekomst.StartOffset - kontekstLengde)..forekomst.StartOffset];
         var quoteSuffix = tekst[forekomst.EndOffset..Math.Min(tekst.Length, forekomst.EndOffset + kontekstLengde)];
 
-        var begrep = await begrepsregister.OpprettFraForekomstAsync(
-            virksomhetId, forekomst.Begrep, forekomst.Definisjon, forekomst.NodeEid, behandletAv, ct);
-
-        var tagg = await tekstTaggTjeneste.OpprettAsync(
-            forekomst.RettskildeId, virksomhetId, behandletAv, forekomst.NodeEid,
-            forekomst.StartOffset, forekomst.EndOffset, quotePrefix, faktiskUtdrag, quoteSuffix, "begrep", ct);
-        if (tagg is null)
+        // [ENDRET, docs/39 §4] Har taggingen av alle lag alt foreslått et begrep for forekomsten (BegrepId satt, status fortsatt Venter), er
+        // godkjenningen en godkjenning av det forslaget: samme rad, ikke en ny. Taggene finnes da også, og hoppes over nedenfor.
+        var foreslatt = forekomst.BegrepId is { } fid
+            ? await db.Begreper.FirstOrDefaultAsync(b => b.Id == fid && b.Entitetsstatus == "gjeldende", ct)
+            : null;
+        BegrepEntitet begrep;
+        if (foreslatt is not null)
         {
-            throw new ArgumentException(
-                $"Fant ikke noden '{forekomst.NodeEid}' ved oppretting av tagg (racy sletting?). Ingen gjettet fallback.");
+            begrep = foreslatt;
+            // Bare et begrep taggingen selv foreslo, godkjennes her. En forekomst som er knyttet til en klasse, rolle eller et område i registeret,
+            // endrer ikke godkjenningen av det.
+            if (begrep.Godkjenning == Strukturkanter.MaskineltForeslatt && begrep.Begrepskategori is null
+                && begrep.OppdagelsesKilde?.StartsWith(TaggingAlleLagTjeneste.ForekomstKildePrefiks, StringComparison.Ordinal) == true)
+            {
+                begrep.Godkjenning = Strukturkanter.Godkjent;
+                begrep.SistEndretAv = behandletAv;
+                begrep.SistEndretTidspunkt = DateTimeOffset.UtcNow;
+                db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", begrep.Id, begrep.VirksomhetId, "godkjent", behandletAv));
+            }
         }
-        await tekstTaggTjeneste.KobleTilEntitetAsync(tagg.Id, begrep.Id, behandletAv, ct);
+        else
+        {
+            begrep = await begrepsregister.OpprettFraForekomstAsync(
+                virksomhetId, forekomst.Begrep, forekomst.Definisjon, forekomst.NodeEid, behandletAv, ct);
+        }
+
+        var finnes = await db.TekstTagger.FirstOrDefaultAsync(t => t.RettskildeId == forekomst.RettskildeId && t.NodeEid == forekomst.NodeEid
+            && t.StartOffset == forekomst.StartOffset && t.EndOffset == forekomst.EndOffset && t.Entitetsstatus == "gjeldende"
+            && t.RefId == begrep.Id, ct);
+        if (finnes is null)
+        {
+            var tagg = await tekstTaggTjeneste.OpprettAsync(
+                forekomst.RettskildeId, virksomhetId, behandletAv, forekomst.NodeEid,
+                forekomst.StartOffset, forekomst.EndOffset, quotePrefix, faktiskUtdrag, quoteSuffix, "begrep", ct,
+                TaggKilder.Forekomst, $"forekomst:{forekomst.Id}");
+            if (tagg is null)
+            {
+                throw new ArgumentException(
+                    $"Fant ikke noden '{forekomst.NodeEid}' ved oppretting av tagg (racy sletting?). Ingen gjettet fallback.");
+            }
+            await tekstTaggTjeneste.KobleTilEntitetAsync(tagg.Id, begrep.Id, behandletAv, ct);
+        }
         await TaggAndreForekomsterISammeRettskildeAsync(forekomst, begrep, virksomhetId, behandletAv, ct);
 
         forekomst.BegrepId = begrep.Id;
@@ -261,7 +291,8 @@ public sealed class BegrepsforekomstTjeneste(
 
                 var nyTagg = await tekstTaggTjeneste.OpprettAsync(
                     forekomst.RettskildeId, virksomhetId, behandletAv, node.Eid,
-                    m.Index, m.Index + m.Length, quotePrefix, m.Value, quoteSuffix, "begrep", ct);
+                    m.Index, m.Index + m.Length, quotePrefix, m.Value, quoteSuffix, "begrep", ct,
+                    TaggKilder.Forekomst, $"forekomst:{forekomst.Id}");
                 if (nyTagg is null) continue; // noden ble fjernet mellom spørringen over og OpprettAsync — hopp over i stedet for å kaste.
                 await tekstTaggTjeneste.KobleTilEntitetAsync(nyTagg.Id, begrep.Id, behandletAv, ct);
             }
@@ -280,6 +311,24 @@ public sealed class BegrepsforekomstTjeneste(
         forekomst.Status = "Avvist";
         forekomst.BehandletAv = behandletAv;
         forekomst.BehandletTidspunkt = DateTimeOffset.UtcNow;
+        // [Ny, docs/39 §4] Et maskinelt forslag fra taggingen av alle lag avvises sammen med forekomsten, og taggene det la på (kilde forekomst,
+        // samme forekomst) arkiveres. Et begrep et menneske har godkjent, eller som forekomsten bare er knyttet til (registeret), røres ikke.
+        if (forekomst.BegrepId is { } bid
+            && await db.Begreper.FirstOrDefaultAsync(b => b.Id == bid && b.Godkjenning == Strukturkanter.MaskineltForeslatt
+                && b.OppdagelsesKilde != null && b.OppdagelsesKilde.StartsWith(TaggingAlleLagTjeneste.ForekomstKildePrefiks), ct) is { } forslag)
+        {
+            forslag.Godkjenning = Strukturkanter.Avvist;
+            forslag.AvvisningBegrunnelse = "Forekomsten ble avvist.";
+            forslag.SistEndretAv = behandletAv;
+            forslag.SistEndretTidspunkt = DateTimeOffset.UtcNow;
+            var detalj = $"forekomst:{forekomst.Id}";
+            foreach (var t in await db.TekstTagger.Where(t => t.RefId == bid && t.Kilde == TaggKilder.Forekomst && t.KildeDetalj == detalj
+                         && t.Entitetsstatus == "gjeldende").ToListAsync(ct))
+            {
+                t.Entitetsstatus = "arkivert";
+                db.Proveniens.Add(ProveniensHjelper.NyRad("tekst_tagg", t.Id, t.VirksomhetId, "arkivert", behandletAv));
+            }
+        }
         await db.SaveChangesAsync(ct);
         return forekomst;
     }
