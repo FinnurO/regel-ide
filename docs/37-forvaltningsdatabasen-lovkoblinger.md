@@ -1114,6 +1114,71 @@ Etter fletting og omstart av API-et på master. KI-laget leser de lagrede filene
 5. `pwsh nettside/tools/eksporter-data.ps1 -BaseUrl http://localhost:5187 -BrukerId <id> -BareAktorliste`, og sjekk inn
    `nettside/data/aktorer/`.
 
+## 14. «departementet», «retten» og «tingretten» (prosjekteierens avgjørelse 2026-12-18)
+
+Prosjekteierens avgjørelse: «departementet» i en rettskilde skal knyttes til det departementet som menes. «retten» skal knyttes til gruppen av
+domstoler, og «tingretten» er en gruppe av tingretter, på samme måte som «kommunen» og «statsforvalteren». Det som ikke kan avgjøres entydig, blir
+funn. Ingenting gjettes.
+
+### 14.1 Domstolene som klasser (`POST /api/klasser/domstoler`)
+
+- **Tingretter.** Klassen følger gruppen «Tingretter» (13611) i Forvaltningsdatabasen, under Domstoladministrasjonen. Termen er gruppens navn
+  (§11.9). Tingrettene står ikke enkeltvis i databasen. Medlemmene er derfor tingrettene som forskrift 22. januar 2021 nr. 163 om inndelingen av
+  rettskretser og lagdømmer navngir i §§ 2–9 (28 i testkopien 2026-12-18). Hvert medlem får M `medlem_av` med hjemmel i leddet (tekstfunn), og
+  R `administrativt_underordnet` Domstoladministrasjonen etter organiseringen i Forvaltningsdatabasen, med merknaden om domstolenes uavhengighet
+  (§11.13 punkt 1).
+- **Lagmannsrettene.** Klassen finnes fra #560. Her kontrolleres bare at de seks lagmannsrettene i forskriften §§ 11–16 er medlemmer.
+- **Alminnelige domstoler.** Klassen har hjemmel i domstolloven § 1 første ledd. Medlemmene er Høyesterett (nr. 1), klassen Lagmannsrettene (nr. 2)
+  og klassen Tingretter (nr. 3), som klasse i klasse. Særdomstolene i § 2 er ikke med.
+- **Navneformene** «tingrett», «tingretten», «tingrettene» med bøyningsformene, «lagmannsrett…» og «retten», «rettens» blir generiske navneformer
+  (`manuelt_foreslatt`) med standardregler (`klasse_tingrett`, `klasse_lagmannsrett`, `klasse_alminnelig_domstol`).
+  - «retten» betyr klassen Tingretter når loven selv legger behandlingen til tingretten («Det hører under tingretten å avgjøre:», konkursloven
+    § 145 første ledd), med den bestemmelsen som premiss. Ellers betyr det klassen alminnelige domstoler.
+  - Sperrer: kilden definerer ordet, kilden navngir en tingrett eller lagmannsrett, eller (for «retten») kilden nevner en særdomstol (lukket
+    liste: Arbeidsretten, Trygderetten, jordskifterett, Riksretten, Utmarksdomstolen, konsulrett, krigsrett, overordentlig domstol, voldgiftsrett).
+    Forliksrådet og skjønnsretten sperrer ikke.
+  - Regelen brukes bare på aktøromtaler fra mønster- og KI-laget. «retten til» (en rettighet) tagges ikke.
+
+### 14.2 «departementet» (`POST /api/navneformer/generiske/departementet-bindinger`)
+
+- For hver gjeldende lov og forskrift der ordet står, gir standardregelen «Ansvarlig departement» (#394) departementet: et vurdert ressortvedtak,
+  ellers Lovdatas felt (sekundær kilde), og et utgått navn følges gjennom navnehistorikken.
+- Bindingen er `maskinelt_foreslatt`. Med et ressortforslag som stemmer med Lovdata og har hjemmel i korpus, er hjemmelen ressortvedtaket
+  (`fortolkning`, `kontekst_system`). Ellers er kilden Lovdata (`register`, `sekundaer`, `eksternt_dokumentert`). Oppslaget bruker bare vurderte
+  bindinger, så standardregelen svarer som før til et menneske har vurdert dem (#394: svarene lagres ikke, bindingene er forslag).
+- Funn i stedet for binding (`departementet-binding:<ELI>`): `ikke_departement` (Stortingets skattevedtak, Statsministerens kontor),
+  `annet_departement_navngitt` (et annet departement er navngitt i et ledd med ordet, typisk delegerings- og ikrafttredelsesforskrifter; et
+  gammelt navn på det samme departementet teller ikke), `departementet_saken_horer_under` («vedkommende departement»),
+  `del_av_loven` (en del av loven er lagt til et annet departement), `kilden_definerer`, `nedlagt_departement`, `flere_departementer`,
+  `kildene_spriker`, `navnet_finnes_ikke` og `ingen_kilde`.
+- Et nedlagt departement følges ikke videre langs etterfølgerkantene: kjeden deler seg, og hvem som fikk ansvaret for akkurat denne loven,
+  avgjøres av ressortvedtaket.
+- Lovspesifikke roller «departementet» (helse- og omsorgstjenesteloven, 29 kanter fra fasit) får I `innehar` fra departementet, så kantene arves.
+- «departementet» tagges (generisk navneform) i leddene der det bundne departementet har en kant med hjemmel. En annen tagg på samme sted (rollen i
+  helse- og omsorgstjenesteloven) står.
+- «Kongen» og «statsråden» bindes ikke: Kongen er en egen aktør, og statsråden er en annen aktør enn departementet.
+
+### 14.3 Måling (testkopien 2026-12-19)
+
+- 1 544 kilder har ordet. 1 317 bindinger og 226 funn: 55 departementet saken hører under («vedkommende departement», «sitt overordnede
+  departement»), 52 ikke departement, 45 annet departement navngitt, 36 del av loven, 15 definerer, 11 nedlagt, 7 flere departementer,
+  2 spriker, 2 navnet finnes ikke og 1 ingen kilde. Én binding fantes fra før. En ny kjøring gir 0.
+- Per departement: Finansdepartementet 197, Justis- og beredskapsdepartementet 139, Helse- og omsorgsdepartementet 136, Nærings- og
+  fiskeridepartementet 134, Kunnskapsdepartementet 123, Arbeids- og inkluderingsdepartementet 108, Kultur- og likestillingsdepartementet 74,
+  Barne- og familiedepartementet 63, Klima- og miljødepartementet 62, Kommunal- og distriktsdepartementet 59, Landbruks- og matdepartementet 58,
+  Energidepartementet 56, Samferdselsdepartementet 55, Digitaliserings- og forvaltningsdepartementet 20, Forsvarsdepartementet 20 og
+  Utenriksdepartementet 13. Grunnlag: Lovdata 1 118, ressortvedtak 168, utgått navn i Lovdata 31.
+- Presisjon (jurist, nytt tilfeldig utvalg n = 50 etter vernet mot et annet navngitt departement): 45/50 = 90,0 % (Wilson 95 %: 78,6–95,7 %).
+  Fire av de fem feilene gjelder «det departementet saken hører under» (sikkerhetsloven, innførsle- og utførslereguleringslova, KOR-forskriften,
+  bevilgningsreglementet). Vernet `departementet_saken_horer_under` kom etter målingen. Det tar fire kilder ut av utvalget, én feil og tre
+  riktige (42/46 = 91,3 %, bare veiledende).
+- Første utvalg (før begge vernene): også 45/50. Tre av feilene var delegeringsforskrifter som navngir et annet departement, og de er nå funn.
+- KI-sveipet for prioriterte lover (lagrede utdata) laster 107 nye kanter: 64 i konkursloven og 15 i ekteskapsloven til klassen Tingretter, 15 til
+  klassen alminnelige domstoler, resten til andre aktører.
+- Ikke gjort (oppfølging): bindinger per paragraf der delegeringsvedtak definerer ordet eller en del av loven er lagt til et annet departement;
+  fullstendig navnehistorikk (Kommunal- og regionaldepartementet); Stortingets skattevedtak; forskrifter som arver tingrettspremisset fra
+  hjemmelsloven (forskrift om bostyrerens sikkerhetsstillelse); presisjon for domstolskantene.
+
 ## Vedlegg: prioriteringslista 2026-12-10
 
 Toppen av `GET /api/ki-sporet/prioritering` i kopien `regelide_test` 2026-12-10, 30 av 129 lover, med statsforvalterembetene som én aktør

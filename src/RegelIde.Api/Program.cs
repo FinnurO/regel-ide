@@ -5591,6 +5591,57 @@ app.MapPost("/api/navneformer/generiske/politidistrikt-former", async (bool? skr
         "politiloven § 16 første ledd) som generiske navneformer for klassen «Politi- og lensmannsdistrikter» fra Forvaltningsdatabasen, som forslag. " +
         "Navngitte distrikter sperrer regelen. ?skriv=true skriver; uten er det en tørrkjøring.");
 
+// [Ny, prosjekteierens avgjørelse 2026-12-18, docs/37 §14] «departementet» bundet til det bestemte departementet i hver lov og forskrift der ordet
+// står (standardregelen «Ansvarlig departement»), og funn der det ikke kan avgjøres. Tørrkjøring er standard; idempotent. Tjenesten lages her, ikke i
+// DI-oppsettet, så oppstarten er urørt (CLAUDE.md §4).
+app.MapPost("/api/navneformer/generiske/departementet-bindinger", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        try
+        {
+            return Results.Ok(await new DepartementetBindingTjeneste(db, new StrukturkantTjeneste(db)).KjorAsync(skriv ?? false, bruker.Navn, ct));
+        }
+        catch (InvalidOperationException ex)
+        {
+            return Results.Conflict(new { feil = ex.Message });
+        }
+    })
+    .WithOpenApi()
+    .WithName("DepartementetBindinger")
+    .WithSummary("Prosjekteierens avgjørelse 2026-12-18 — binder den generiske navneformen «departementet» i hver gjeldende lov og forskrift der ordet " +
+        "står, til departementet standardregelen «Ansvarlig departement» gir (ressortvedtak, ellers Lovdatas felt), som maskinelt forslag. Der det " +
+        "ikke kan avgjøres entydig (flere departementer, nedlagt departement, kilden definerer ordet, delt ansvar, kildene spriker), blir kilden et " +
+        "funn. Lovspesifikke roller «departementet» får I innehar fra departementet. ?skriv=true skriver; uten er det en tørrkjøring.");
+
+// [Ny, prosjekteierens avgjørelse 2026-12-18, docs/37 §14] Domstolene som klasser: «Tingretter» (gruppen i Forvaltningsdatabasen, medlemmene fra
+// forskriften om rettskretser), kontroll av «Lagmannsrettene» (#560), «alminnelige domstoler» (domstolloven § 1) og de generiske navneformene for
+// «tingretten», «lagmannsretten» og «retten». Tørrkjøring er standard; idempotent.
+app.MapPost("/api/klasser/domstoler", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, ForvaltningsdatabaseKlient fdb,
+        CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        try
+        {
+            return Results.Ok(await new DomstolKlasserTjeneste(db, fdb, new StrukturkantTjeneste(db)).KjorAsync(skriv ?? false, bruker.Navn, ct));
+        }
+        catch (InvalidOperationException ex)
+        {
+            return Results.Conflict(new { feil = ex.Message });
+        }
+        catch (FdbUtilgjengeligException ex)
+        {
+            return Results.Problem(ex.Message, statusCode: 502);
+        }
+    })
+    .WithOpenApi()
+    .WithName("Domstolklasser")
+    .WithSummary("Prosjekteierens avgjørelse 2026-12-18 — klassen «Tingretter» (gruppen 13611 i Forvaltningsdatabasen) med tingrettene forskriften om " +
+        "rettskretser navngir som medlemmer (M med hjemmel, R administrativt_underordnet Domstoladministrasjonen med merknad), kontroll av " +
+        "«Lagmannsrettene», klassen «alminnelige domstoler» (domstolloven § 1 første ledd) og de generiske navneformene «tingrett…», «lagmannsrett…» " +
+        "og «retten», «rettens» med standardregler. ?skriv=true skriver; uten er det en tørrkjøring.");
+
 navneformBindinger.MapGet("/", async (Guid? navneformId, Guid? rettskildeId, bool? visAvviste, bool? hjemmelEndret, GeneriskNavneformTjeneste generiske,
         CancellationToken ct) => Results.Ok(await generiske.HentBindingerAsync(navneformId, rettskildeId, visAvviste ?? false, ct,
             bareHjemmelEndret: hjemmelEndret ?? false)))
