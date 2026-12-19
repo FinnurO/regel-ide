@@ -158,6 +158,51 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
         "politidistrikts", "politidistriktets", "politidistrikters", "politidistriktenes", "politidistriktas",
     ];
 
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] «tingrett» med bøyningsformene → klassen fra gruppen «Tingretter» i Forvaltningsdatabasen
+    /// (docs/37 §14). Som «politidistrikt»: klassen, ikke én bestemt tingrett.</summary>
+    public const string KlasseTingrett = "klasse_tingrett";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] «lagmannsrett» med bøyningsformene → klassen fra gruppen «Lagmannsrettene» (#560).</summary>
+    public const string KlasseLagmannsrett = "klasse_lagmannsrett";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] «retten» → klassen «alminnelige domstoler» (domstolloven § 1 første ledd): den domstolen
+    /// som behandler saken, ikke én bestemt.</summary>
+    public const string KlasseDomstol = "klasse_alminnelig_domstol";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] Gruppene i Forvaltningsdatabasen klassene kommer fra. Begge står under
+    /// Domstoladministrasjonen (13658). Tingrettene står ikke enkeltvis i databasen; medlemmene leses av forskriften om rettskretser.</summary>
+    public const int TingrettGruppeFdbId = 13611;
+    public const int LagmannsrettGruppeFdbId = 55330;
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] Domstolloven § 1 første ledd: «De alminnelige domstoler er: Høyesterett,
+    /// lagmannsrettene, tingrettene». Grunnlaget for klassen «alminnelige domstoler» og lovens ord for de to gruppene.</summary>
+    public const string DomstollovenEli = "https://lovdata.no/eli/lov/1915/08/13/5/nor";
+    public const string AlminneligeDomstolerEid = DomstollovenEli + "/§1/ledd-1";
+    public const string AlminneligeDomstolerSitat = "De alminnelige domstoler er:";
+    public const string HoyesterettEid = AlminneligeDomstolerEid + "/punkt-1";
+    public const string LagmannsretteneEid = AlminneligeDomstolerEid + "/punkt-2";
+    public const string TingretteneEid = AlminneligeDomstolerEid + "/punkt-3";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] Termen for klassen «retten» peker på. Lovens ord (domstolloven § 1 første ledd).</summary>
+    public const string AlminneligeDomstolerTerm = "alminnelige domstoler";
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] Lovens ord og bøyningsformene, bokmål og nynorsk. «Lagmannsrettene» er ikke med: det er
+    /// termen til klassen selv, og lasteren treffer klassen direkte på den.</summary>
+    public static readonly string[] Tingrettformer =
+    [
+        "tingrett", "tingretten", "tingretter", "tingrettene", "tingrettane",
+        "tingretts", "tingrettens", "tingretters", "tingrettenes", "tingrettanes",
+    ];
+
+    public static readonly string[] Lagmannsrettformer =
+    [
+        "lagmannsrett", "lagmannsretten", "lagmannsretter", "lagmannsrettane",
+        "lagmannsretts", "lagmannsrettens", "lagmannsretters", "lagmannsrettenes", "lagmannsrettanes",
+    ];
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] «retten» og genitiven. Ubestemt «rett» er ikke med: det er like ofte «rett til».</summary>
+    public static readonly string[] Rettenformer = ["retten", "rettens"];
+
     /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] Den historiske klassen «fylkesmann» finnes på termen, som klassen statsforvalter.</summary>
     public const string FylkesmannKlasseTerm = "fylkesmann";
 
@@ -191,6 +236,39 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
             + "§ 16 første ledd: riket inndeles i politidistrikter, og Kongen fastsetter inndelingen.",
             Strukturkanter.Avledet) { Hjemler = [Politidistrikter] };
 
+    private static readonly StandardregelHjemmel Tingrettene = new(TingretteneEid, "domstolloven § 1 første ledd nr. 3", "tingrettene");
+    private static readonly StandardregelHjemmel Lagmannsrettene = new(LagmannsretteneEid, "domstolloven § 1 første ledd nr. 2", "lagmannsrettene");
+    private static readonly StandardregelHjemmel AlminneligeDomstoler = new(AlminneligeDomstolerEid, "domstolloven § 1 første ledd",
+        AlminneligeDomstolerSitat);
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] «tingrett» og bøyningsformene: klassen fra gruppen «Tingretter», som «politidistrikt».</summary>
+    private static GeneriskStandardregel Tingrettform(string term) =>
+        new(term, KlasseTingrett, "Klassen tingrett",
+            $"«{term}» betyr en tingrett — klassen, ikke én bestemt. Hvilken tingrett det er i en sak, avgjøres av saken (rettskretsen). Navngir kilden "
+            + "en tingrett («Oslo tingrett»), gir regelen ikke svar, og ordet bindes.",
+            "Klassen er gruppen «Tingretter» i Forvaltningsdatabasen (organiseringen, ikke hjemmel). Medlemmene er tingrettene forskriften om "
+            + "inndelingen av rettskretser og lagdømmer navngir. Lovens ord står i domstolloven § 1 første ledd nr. 3.",
+            Strukturkanter.Avledet) { Hjemler = [Tingrettene] };
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] «lagmannsrett» og bøyningsformene: klassen fra gruppen «Lagmannsrettene».</summary>
+    private static GeneriskStandardregel Lagmannsrettform(string term) =>
+        new(term, KlasseLagmannsrett, "Klassen lagmannsrett",
+            $"«{term}» betyr en lagmannsrett — klassen, ikke én bestemt. Hvilken lagmannsrett det er i en sak, avgjøres av saken (lagdømmet). "
+            + "Navngir kilden en lagmannsrett («Borgarting lagmannsrett»), gir regelen ikke svar, og ordet bindes.",
+            "Klassen er gruppen «Lagmannsrettene» i Forvaltningsdatabasen (organiseringen, ikke hjemmel). Lovens ord står i domstolloven § 1 første "
+            + "ledd nr. 2.",
+            Strukturkanter.Avledet) { Hjemler = [Lagmannsrettene] };
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] «retten»: klassen «alminnelige domstoler».</summary>
+    private static GeneriskStandardregel Rettenform(string term) =>
+        new(term, KlasseDomstol, "Klassen alminnelige domstoler",
+            $"«{term}» betyr den domstolen som behandler saken — klassen «alminnelige domstoler» (Høyesterett, lagmannsrettene og tingrettene), ikke "
+            + "én bestemt. Hvilken domstol det er, avgjøres av saken og instansen. Navngir kilden en særdomstol (Arbeidsretten, Trygderetten, "
+            + "jordskifteretten og andre), gir regelen ikke svar, og ordet bindes. Regelen gjelder bare når ordet står som aktør: «retten til» er en rettighet.",
+            "Domstolloven § 1 første ledd: de alminnelige domstoler er Høyesterett, lagmannsrettene og tingrettene. Organiseringen følger "
+            + "Forvaltningsdatabasen (Domstolsetaten), som ikke er hjemmel.",
+            Strukturkanter.Avledet) { Hjemler = [AlminneligeDomstoler] };
+
     /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-10] Nynorsk og genitiv av «statsforvalteren»: samme regel og samme klasse.</summary>
     private static GeneriskStandardregel Statsforvalterform(string term, string beskrivelse) =>
         new(term, KlasseStatsforvalter, "Klassen statsforvalter",
@@ -223,6 +301,10 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
             Strukturkanter.Avledet) { Hjemler = [Navnebytte, NavnebytteFra] },
         // [Ny, prosjekteierens avgjørelse 2026-12-11] Lovens ord for klassen fra gruppen «Politi- og lensmannsdistrikter» (docs/37 §11.13).
         .. Politidistriktformer.Select(Politidistriktform),
+        // [Ny, prosjekteierens avgjørelse 2026-12-18] Domstolene (docs/37 §14).
+        .. Tingrettformer.Select(Tingrettform),
+        .. Lagmannsrettformer.Select(Lagmannsrettform),
+        .. Rettenformer.Select(Rettenform),
         new("kommunen", KlasseKommune, "Klassen kommune",
             "«kommunen» betyr en kommune — klassen, ikke én bestemt. Hvilken kommune det er i en sak, avgjøres av saken. Eksempel: "
             + "«kommunen skal sørge for» gjelder hver kommune; medlemmene er utledet av områderegisteret.",
@@ -275,6 +357,9 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
                 b => b.Begrepskategori == Nodetyper.Klasse && b.Term == StatsforvalterKlasseTerm && b.LovkildeId == null
                      && b.Omradetype == null && b.Entitetsstatus == "gjeldende", ct), rettskildeId, dato, ct),
             KlassePolitidistrikt => await FastKlasseAsync(regel, await PolitidistriktKlasseAsync(ct), rettskildeId, dato, ct),
+            KlasseTingrett => await FastKlasseAsync(regel, await KlasseForFdbGruppeAsync(TingrettGruppeFdbId, ct), rettskildeId, dato, ct),
+            KlasseLagmannsrett => await FastKlasseAsync(regel, await KlasseForFdbGruppeAsync(LagmannsrettGruppeFdbId, ct), rettskildeId, dato, ct),
+            KlasseDomstol => await RettenAsync(regel, rettskildeId, dato, ct),
             KlasseFylkesmann => await FastKlasseAsync(regel, await db.Begreper.FirstOrDefaultAsync(
                 b => b.Begrepskategori == Nodetyper.Klasse && b.Term == FylkesmannKlasseTerm && b.LovkildeId == null
                      && b.Omradetype == null && b.Entitetsstatus == "gjeldende", ct), rettskildeId, dato, ct),
@@ -285,13 +370,109 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
     }
 
     /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Klassen fra gruppen «Politi- og lensmannsdistrikter» (lenken til gruppen), eller null.</summary>
-    public Task<BegrepEntitet?> PolitidistriktKlasseAsync(CancellationToken ct = default)
+    public Task<BegrepEntitet?> PolitidistriktKlasseAsync(CancellationToken ct = default) => KlasseForFdbGruppeAsync(PolitidistriktGruppeFdbId, ct);
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18; skilt ut av <see cref="PolitidistriktKlasseAsync"/>] Klassen for en gruppe i
+    /// Forvaltningsdatabasen, funnet på lenken til gruppen, eller null.</summary>
+    public Task<BegrepEntitet?> KlasseForFdbGruppeAsync(int fdbId, CancellationToken ct = default)
     {
-        var lenke = ForvaltningsdatabaseKlient.Lenke(PolitidistriktGruppeFdbId);
+        var lenke = ForvaltningsdatabaseKlient.Lenke(fdbId);
         return db.Begreper.Where(b => b.Begrepskategori == Nodetyper.Klasse && b.Entitetsstatus == "gjeldende" && b.Godkjenning != Strukturkanter.Avvist
                 && b.KildeUtenforKorpusLenker != null && b.KildeUtenforKorpusLenker.Contains(lenke))
             .OrderBy(b => b.OpprettetTidspunkt).FirstOrDefaultAsync(ct);
     }
+
+    /// <summary>[Ny, juristrunden 2026-12-18] En bestemmelse som legger behandlingen etter loven til tingretten («Det hører under tingretten å
+    /// avgjøre:», konkursloven § 145 første ledd). Da er «retten» i loven tingretten (konkursretten), ikke hvilken som helst alminnelig domstol:
+    /// Høyesterett og lagmannsrettene har bare ankekompetanse. Bokmål og nynorsk.</summary>
+    private static readonly Regex HorerUnderTingretten = new(@"^(Det|Dette) høyrer? under (den )?tingrett|^(Det|Dette) hører under (den )?tingrett",
+        RegexOptions.Compiled);
+
+    public static bool LeggerTilTingretten(string tekst) => HorerUnderTingretten.IsMatch(tekst);
+
+    /// <summary>[Ny, juristrunden 2026-12-18] «retten»: klassen «Tingretter» når loven selv legger behandlingen til tingretten (hjemmel i den
+    /// bestemmelsen), ellers klassen «alminnelige domstoler». Sperrene gjelder i begge tilfeller.</summary>
+    private async Task<StandardregelSvar> RettenAsync(GeneriskStandardregel r, Guid rettskildeId, DateOnly? dato, CancellationToken ct)
+    {
+        var egen = await TingrettPremissAsync(rettskildeId, ct);
+        var premisser = new List<StandardregelPremiss>();
+        string? grunn = null;
+        if (egen is { } e)
+        {
+            premisser.Add(new StandardregelPremiss("lovbestemmelse", $"«{e.Sitat}»", HjemmelRettskildeId: rettskildeId, HjemmelEid: e.Eid));
+            grunn = $"loven legger behandlingen til tingretten («{e.Sitat}», {e.Eid})";
+        }
+        else
+        {
+            // [Ny, prosjekteierens avgjørelse 2026-12-19] En forskrift arver premisset fra hjemmelsloven (forskrift om bostyrerens sikkerhetsstillelse
+            // med hjemmel i konkursloven). Alle lovene forskriften har hjemmel i, må ha premisset; ellers er instansen ikke gitt.
+            var hjemler = await db.RettskildeHjemler.Where(h => h.RettskildeId == rettskildeId)
+                .Join(db.Rettskilder.Where(x => x.Kildetype == "Lov"), h => h.HjemmelRettskildeId, x => x.Id, (h, x) => new { h.HjemmelEid, x.Eli })
+                .ToListAsync(ct);
+            var lover = hjemler.Where(h => h.Eli != null).GroupBy(h => h.Eli!).ToList();
+            var arvet = new List<(Guid LovId, string Eid, string Sitat, string HjemmelEid)>();
+            foreach (var lov in lover)
+            {
+                var lovId = await db.Rettskilder.Where(x => x.Eli == lov.Key && x.Entitetsstatus == "gjeldende" && x.Importrolle == "primaer")
+                    .Select(x => (Guid?)x.Id).FirstOrDefaultAsync(ct);
+                if (lovId is null || await TingrettPremissAsync(lovId.Value, ct) is not { } p) { arvet.Clear(); break; }
+                arvet.Add((lovId.Value, p.Eid, p.Sitat, lov.First().HjemmelEid));
+            }
+            if (arvet.Count > 0)
+            {
+                foreach (var a in arvet)
+                {
+                    premisser.Add(new StandardregelPremiss("hjemmel", $"Forskriften har hjemmel i {a.HjemmelEid}", HjemmelRettskildeId: a.LovId,
+                        HjemmelEid: a.HjemmelEid));
+                    premisser.Add(new StandardregelPremiss("lovbestemmelse", $"«{a.Sitat}»", HjemmelRettskildeId: a.LovId, HjemmelEid: a.Eid));
+                }
+                grunn = $"forskriften er gitt med hjemmel i en lov som legger behandlingen til tingretten ({string.Join(", ", arvet.Select(a => a.Eid))})";
+            }
+        }
+        if (grunn is null) return await FastKlasseAsync(r, await AlminneligeDomstolerKlasseAsync(ct), rettskildeId, dato, ct);
+        var svar = await FastKlasseAsync(r, await KlasseForFdbGruppeAsync(TingrettGruppeFdbId, ct), rettskildeId, dato, ct);
+        if (svar.Utfall != StandardregelUtfall.Lost) return svar;
+        return svar with
+        {
+            Forklaring = $"«{r.Term}» betyr klassen {svar.ReferentVisning!.Navn}: {grunn}. Høyesterett og lagmannsrettene har bare ankekompetanse "
+                + "(standardregel).",
+            Premisser = [.. svar.Premisser, .. premisser],
+        };
+    }
+
+    /// <summary>Leddet i kilden som legger behandlingen til tingretten (<see cref="LeggerTilTingretten"/>), eller null.</summary>
+    private async Task<(string Eid, string Sitat)?> TingrettPremissAsync(Guid rettskildeId, CancellationToken ct)
+    {
+        var kandidater = await db.RettskildeNoder.Where(n => n.RettskildeId == rettskildeId && n.Entitetsstatus == "gjeldende" && !n.ErMerknad
+                && n.Tekst != null && (n.Tekst.StartsWith("Det hører under") || n.Tekst.StartsWith("Det høyrer under")
+                    || n.Tekst.StartsWith("Dette hører under")))
+            .OrderBy(n => n.Sorteringsrekkefolge).Select(n => new { n.Eid, Tekst = n.Tekst! }).ToListAsync(ct);
+        var forste = kandidater.FirstOrDefault(n => n.Eid is not null && LeggerTilTingretten(n.Tekst));
+        return forste is null ? null : (forste.Eid!, forste.Tekst.Length > 60 ? forste.Tekst[..60] + "…" : forste.Tekst);
+    }
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] Klassen «alminnelige domstoler»: termen og hjemmelen i domstolloven § 1 første ledd.</summary>
+    public Task<BegrepEntitet?> AlminneligeDomstolerKlasseAsync(CancellationToken ct = default) =>
+        db.Begreper.Where(b => b.Begrepskategori == Nodetyper.Klasse && b.Entitetsstatus == "gjeldende" && b.Godkjenning != Strukturkanter.Avvist
+                && b.Term == AlminneligeDomstolerTerm && b.LovreferanseEid == AlminneligeDomstolerEid)
+            .OrderBy(b => b.OpprettetTidspunkt).FirstOrDefaultAsync(ct);
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] En navngitt tingrett eller lagmannsrett: et ord med stor forbokstav foran ordet
+    /// («Oslo tingrett», «Borgarting lagmannsretts»). Ord som ikke er navn («Hver tingrett», «Den lagmannsrett»), er utelatt (<see cref="IkkeNavn"/>,
+    /// <see cref="IkkeNavnIntetkjonn"/>). Samme regel som for politidistriktene.</summary>
+    public static IReadOnlyList<string> NavngitteDomstoler(string tekst, string ord) =>
+        Regex.Matches(tekst, $@"(?<![\p{{L}}\-])(?<navn>[A-ZÆØÅ][\p{{L}}\-]*) {Regex.Escape(ord)}s?(?![\p{{L}}])")
+            .Where(m => m.Groups["navn"].Value is var n && !IkkeNavn.Contains(n) && !IkkeNavnIntetkjonn.Contains(n))
+            .Select(m => m.Value.TrimEnd('s')).Distinct().ToList();
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] Særdomstoler og andre organer som kilden kan mene med «retten». Står ett av dem i kilden,
+    /// gir «retten» ikke svar (bind manuelt). Lukket liste.</summary>
+    public static IReadOnlyList<string> SardomstolerIKilden(string tekst) =>
+        Sardomstol.Matches(tekst).Select(m => m.Value).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+
+    private static readonly Regex Sardomstol = new(
+        @"(?<![\p{L}])(Arbeidsretten|Arbeidsrettens|Trygderetten|Trygderettens|[Jj]ordskifterett\p{L}*|Riksretten|Riksrettens|Utmarksdomstolen\p{L}*|"
+        + @"[Kk]onsulrett\p{L}*|[Kk]rigsrett\p{L}*|overordentlige? domstol\p{L}*|[Vv]oldgiftsrett\p{L}*)(?![\p{L}])", RegexOptions.Compiled);
 
     /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-11] Et navngitt politidistrikt: et ord med stor forbokstav foran «politidistrikt»
     /// («Oslo politidistrikt», «Sør-Øst politidistrikts»). Ord i <see cref="IkkeNavn"/> og <see cref="IkkeNavnIntetkjonn"/> («Hvert
@@ -330,6 +511,7 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
         var stamme = r.Regelkode switch
         {
             KlasseKommune => "kommun", KlasseFylkeskommune => "fylkeskommun", KlasseFylkesmann => "fylkesmann", KlassePolitidistrikt => "politidistrikt",
+            KlasseTingrett => "tingrett", KlasseLagmannsrett => "lagmannsrett", KlasseDomstol => "retten",
             _ => "statsforvalt",
         };
         // [ENDRET, issue #470] For «fylkeskommunen» tillates noen ord mellom ordet og «menes»: forskrift om regionale kulturfond § 3 andre ledd
@@ -370,6 +552,12 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
                     + $"«{r.Term}» kan vise til det — bind manuelt.";
             }
         }
+        if (r.Regelkode is KlasseTingrett or KlasseLagmannsrett or KlasseDomstol)
+        {
+            // [Ny, prosjekteierens avgjørelse 2026-12-18] Sperren for navngitte domstoler, som for politidistriktene. For «retten» også
+            // særdomstolene: Arbeidsretten, Trygderetten, jordskifteretten og de andre i den lukkede lista.
+            if (await NavngittDomstolSperreAsync(r, rettskildeId, ct) is { } domstolSperre) return domstolSperre;
+        }
         if (r.Regelkode == KlasseFylkeskommune && (await NavngitteFylkeskommunerAsync(rettskildeId, ct)) is { Count: > 0 } fylkeskommuner)
         {
             var navnene = fylkeskommuner.Select(f => f.Navn).Distinct().ToList();
@@ -388,6 +576,36 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
         }
         return null;
     }
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] Grunnen til at en domstolsregel ikke gir svar i kilden, eller null. «tingrett…» sperres av en
+    /// navngitt tingrett, «lagmannsrett…» av en navngitt lagmannsrett, og «retten» av begge og av en særdomstol.</summary>
+    private async Task<string?> NavngittDomstolSperreAsync(GeneriskStandardregel r, Guid rettskildeId, CancellationToken ct)
+    {
+        var ord = r.Regelkode switch
+        {
+            KlasseTingrett => new[] { "tingrett" },
+            KlasseLagmannsrett => ["lagmannsrett"],
+            _ => ["tingrett", "lagmannsrett"],
+        };
+        var noder = db.RettskildeNoder.Where(n => n.RettskildeId == rettskildeId && n.Entitetsstatus == "gjeldende" && n.Tekst != null);
+        var tekster = await noder.Where(n => n.Tekst!.Contains(" tingrett") || n.Tekst.Contains(" lagmannsrett")).Select(n => n.Tekst!).Take(400)
+            .ToListAsync(ct);
+        var navngitte = ord.SelectMany(o => tekster.SelectMany(t => NavngitteDomstoler(t, o))).Distinct().ToList();
+        if (navngitte.Count > 0)
+        {
+            return $"Kilden navngir en bestemt domstol ({string.Join(", ", navngitte.Take(3))}{(navngitte.Count > 3 ? " …" : "")}). "
+                + $"«{r.Term}» kan vise til den — bind manuelt.";
+        }
+        if (r.Regelkode != KlasseDomstol) return null;
+        var sar = await noder.Where(n => Regex.IsMatch(n.Tekst!, SardomstolPostgres)).Select(n => n.Tekst!).Take(50).ToListAsync(ct);
+        var treff = sar.SelectMany(SardomstolerIKilden).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+        return treff.Count == 0 ? null
+            : $"Kilden nevner en særdomstol eller et annet dømmende organ ({string.Join(", ", treff.Take(3))}). «{r.Term}» kan bety det — bind manuelt.";
+    }
+
+    /// <summary>Forfilteret i databasen for <see cref="SardomstolerIKilden"/> (Postgres-regex, uten skille på store og små bokstaver ikke nødvendig).</summary>
+    private const string SardomstolPostgres =
+        "(Arbeidsrett|Trygderett|ordskifterett|Riksrett|Utmarksdomstol|onsulrett|rigsrett|overordentlige? domstol|oldgiftsrett)";
 
     /// <summary>
     /// [Ny, issue #470] En navngitt fylkeskommune i teksten: ett eller to ord med stor forbokstav foran «fylkeskommune» eller «fylkeskommuner»

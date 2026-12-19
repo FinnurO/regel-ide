@@ -8,11 +8,45 @@ namespace RegelIde.Data;
 /// enn medlemskapet, rolleinnehavet eller K-kanten.</summary>
 public sealed record KompetanseViaKlasseTreff(
     StrukturkantVisning Kant, string Retning, IReadOnlyList<KantnodeVisning> Via, string Kunnskapsstatus, IReadOnlyList<Guid> Premisser,
-    Guid? SvakestePremissId, string? SvakestePremissStatus, bool Forslag);
+    Guid? SvakestePremissId, string? SvakestePremissStatus, bool Forslag)
+{
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-19] <see cref="Instansmerke.Kode"/> når treffet er arvet gjennom klassen «alminnelige
+    /// domstoler» uten å gå gjennom klassen Tingretter, ellers null.</summary>
+    public string? Instansmerke { get; init; }
+}
+
+/// <summary>
+/// [Ny, prosjekteierens avgjørelse 2026-12-19, docs/37 §14] Merket for kanter Høyesterett og lagmannsrettene arver fra «retten» gjennom klassen
+/// «alminnelige domstoler» (domstolloven § 1 første ledd). «retten» betyr den domstolen som behandler saken, og hvilken instans det er, er ikke
+/// bestemt: i praksis er det ofte tingretten i første instans, og Høyesterett og lagmannsrettene har da bare ankekompetanse. Et medlem som går
+/// gjennom klassen Tingretter, merkes ikke. Merket er avledet ved oppslag og lagres ikke (#345).
+/// </summary>
+public static class Instansmerke
+{
+    public const string Kode = "generisk_klasse_instans_ikke_bestemt";
+    public const string Tekst = "arvet fra generisk klasse, instans ikke bestemt";
+
+    /// <summary>Merket for en vei (nodene i rekkefølge), eller null.</summary>
+    public static string? For(IReadOnlyList<Guid> noder, Guid? alminneligeDomstoler, Guid? tingretter) =>
+        alminneligeDomstoler is { } a && noder.Contains(a) && !(tingretter is { } t && noder.Contains(t)) ? Kode : null;
+
+    /// <summary>Id-ene til klassene «alminnelige domstoler» og Tingretter (null når de ikke finnes).</summary>
+    public static async Task<(Guid? AlminneligeDomstoler, Guid? Tingretter)> KlasserAsync(RegelIdeDbContext db, CancellationToken ct)
+    {
+        var regler = new GeneriskStandardregelTjeneste(db);
+        return ((await regler.AlminneligeDomstolerKlasseAsync(ct))?.Id,
+            (await regler.KlasseForFdbGruppeAsync(GeneriskStandardregelTjeneste.TingrettGruppeFdbId, ct))?.Id);
+    }
+}
 
 /// <summary>[Ny, oppdraget 2026-12-17] Veien fra en aktør til én klasse eller rolle: nodene i rekkefølge (den siste er <see cref="NodeId"/>) og
 /// premissene (medlemskap, rolleinnehav eller territoriekanten for et utledet medlemskap).</summary>
-public sealed record Klassevei(Guid NodeId, IReadOnlyList<Guid> Noder, IReadOnlyList<Guid> Premisser);
+public sealed record Klassevei(Guid NodeId, IReadOnlyList<Guid> Noder, IReadOnlyList<Guid> Premisser)
+{
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-19] <see cref="Instansmerke.Kode"/> når veien går til klassen «alminnelige domstoler» uten å gå
+    /// gjennom klassen Tingretter (Høyesterett, lagmannsrettene), ellers null. Kantene klassen har, arves med dette merket.</summary>
+    public string? Instansmerke { get; init; }
+}
 
 /// <summary>[Ny, issue #418] Svaret på «hvilken kompetanse har aktøren via klasser og roller?». <see cref="Premisser"/> er alle kantene svarene
 /// bygger på, én gang hver. <see cref="Hull"/> sier hva som ikke er avgjort (klasser uten registrert eller utledet medlemskap).</summary>
@@ -84,6 +118,7 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
             }
         }
 
+        var (alm, ting) = await Instansmerke.KlasserAsync(db, ct);
         var visninger = (await kanttjeneste.ByggVisningerAsync(beste.Values.Select(b => b.Kant).DistinctBy(k => k.Id).ToList(), perspektiv: null, ct))
             .ToDictionary(x => x.Id);
         var treff = beste.Values.Select(b =>
@@ -91,7 +126,8 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
                 var svakest = SvakestePremiss.Finn(b.Premisser.Select(id => (id, kantPerId[id].Kunnskapsstatus)));
                 return new KompetanseViaKlasseTreff(visninger[b.Kant.Id], b.Retning, b.Noder.Select(n => noder[n]).ToList(),
                     SvakestePremiss.SvarStatus(svakest?.Kunnskapsstatus), b.Premisser, svakest?.Id, svakest?.Kunnskapsstatus,
-                    b.Premisser.Any(id => kantPerId[id].Status != Strukturkanter.Godkjent));
+                    b.Premisser.Any(id => kantPerId[id].Status != Strukturkanter.Godkjent))
+                { Instansmerke = Instansmerke.For(b.Noder, alm, ting) };
             })
             .OrderBy(t => t.Retning == "har" ? 0 : 1).ThenBy(t => t.Kant.Visningstekst, StringComparer.Ordinal).ToList();
 
@@ -193,10 +229,12 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
         var mi = await MiKanterAsync(ct);
         var kantPerId = mi.ToDictionary(k => k.Id);
         var ut = new Dictionary<Guid, List<Klassevei>>();
+        var (alm, ting) = await Instansmerke.KlasserAsync(db, ct);
         foreach (var id in virksomheter)
         {
             var vei = await VeierAsync(id, mi, kantPerId, ct);
-            ut[id] = vei.Select(x => new Klassevei(x.Key, x.Value.Noder, x.Value.Premisser)).ToList();
+            ut[id] = vei.Select(x => new Klassevei(x.Key, x.Value.Noder, x.Value.Premisser)
+                { Instansmerke = Instansmerke.For(x.Value.Noder, alm, ting) }).ToList();
         }
         var brukte = ut.Values.SelectMany(l => l.SelectMany(v => v.Premisser)).ToHashSet();
         return (ut, kantPerId.Where(k => brukte.Contains(k.Key)).ToDictionary(k => k.Key, k => k.Value));
