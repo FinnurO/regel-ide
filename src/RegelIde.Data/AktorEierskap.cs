@@ -63,7 +63,11 @@ public static class AktorEierskap
             if (levende.Count > 1) return null; // flertydig navn er ikke et svar
             if (medNavneformer && formPerNavn.TryGetValue(n, out var f) && f.Count == 1) return f[0];
             var nedlagte = treff.Where(a => !Lever(a)).ToList();
-            return nedlagte.Count == 1 ? nedlagte[0].Id : null;
+            if (nedlagte.Count == 1) return nedlagte[0].Id;
+            // Lovdata skriver selv det nye navnet i parentes: «Landbruksdepartementet (nå Landbruks- og matdepartementet)». Da brukes det, med
+            // samme regel (eksakt navn, én aktør som lever). Det er Lovdatas opplysning, ikke en gjetning.
+            var na = System.Text.RegularExpressions.Regex.Match(navn, @"^.+?\s*\(nå\s+(.+)\)\s*$");
+            return na.Success ? Finn(na.Groups[1].Value, medNavneformer) : null;
         }
 
         var ut = new List<Eierskap>();

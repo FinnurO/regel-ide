@@ -1227,6 +1227,8 @@ sogn der (tingretten, statsforvalteren).
 `ansvarlig_departement` og `fastsatt_av` (Lovdatas felt, metadata, ikke hjemmel) og `forvaltning` (F forvaltning med objekt-ELI,
 ressortfordelingen). Navnet kobles som i `VirksomhetOppslagTjeneste`: eksakt navn mot en aktør som lever; for «Fastsatt av» også vurderte
 navneformer. Treffer navnet ingen som lever, men nøyaktig én nedlagt aktør, eier den nedlagte rettskilden, og kjeden i §15.4 fører den videre.
+Skriver Lovdata selv det nye navnet i parentes («Landbruksdepartementet (nå Landbruks- og matdepartementet)»), brukes navnet i parentesen med
+samme regel; det er Lovdatas opplysning, ikke en gjetning (42 færre ukoblede navn i kopien).
 Flertydige navn kobles ikke (`ukobledeEiere` i registeret). Eierskap vises som egen seksjon og blandes ikke med kompetansekantene.
 
 ### 15.4 Arv fra nedlagte aktører
@@ -1265,6 +1267,29 @@ Prosjekteierens avgjørelse: når Høyesterett og lagmannsrettene arver kanter f
    endres i appen) og sameloven § 3-2 første ledd («Kommunene» og «fylkeskommunene» er ikke tagget).
 3. `POST /api/aktorer/etterfolgerkjeder?skriv=true`.
 4. `eksporter-data.ps1 -BareAktorliste`.
+
+Kallene er idempotente: andre kjøring lager ingen nye kanter (eksisterende medlemskap hoppes over) og ingen nye funn (ekstern nøkkel).
+
+### 15.7 Måling (testkopien 2026-12-19, etter #573)
+
+Kjørt mot `regelide_test`, tatt fra den delte basen etter at domstolsklassene og departementsbindingene i §14 var lagt inn.
+- **Kautokeino kommune:** 1 egen kobling (medlem av språkutviklingskommunene), 214 via klassen «kommune», 4 grupper (kommune,
+  språkutviklingskommuner, forvaltningsområdet for samiske språk, lokal barnehagemyndighet) og 4 områder (Kautokeino, Finnmark, Helseregion
+  Nord, Norge). 41 rettskilder. Gruppene har null kanter; forvaltningsområdet er nevnt med ordet i 12 bestemmelser, språkutviklingskommunene i 9.
+- **Oslo kommune:** 4 egne, 214 via klassen, 42 rettskilder, 4 områder (Oslo kommune, Oslo fylke, Helseregion Sør-Øst, Norge).
+- **Forvaltningsområdet for samiske språk:** 18 medlemmer etter skrivekallene (14 kommuner og 4 fylkeskommuner; før: 14 og Troms).
+- **Kommunal- og distriktsdepartementet:** 77 egne, eier 192 rettskilder (178 som ansvarlig departement, 78 fastsatt av, 44 forvaltning; én
+  rettskilde kan ha flere grunnlag), 1 forgjenger (Kommunal- og arbeidsdepartementet).
+- **Bergen kommune:** eier 25 lokale forskrifter. Stavanger eier 1.
+- **Eierskap i alt:** 7 512 rader for 101 aktører; 214 navn i Lovdatas felt kan ikke kobles (flertydige eller ukjente, `ukobledeEiere`).
+- **Nedlagte:** 31 nedlagte aktører, 20 med ansvar. 9 er ført helt videre, 6 delvis, og 11 har noe som ikke kan føres videre (11 funn).
+  230 eierskapsrader er arvet, fordelt på 10 aktører som lever. Ingen nedlagt aktør har K- eller P-kanter, så ingen koblinger er arvet ennå.
+- **Bundne kanter:** 33 (29 hos Helse- og omsorgsdepartementet). Bindingene i §14 er navneformbindinger; bare kanter med rollen «departementet»
+  som part vises som bundet.
+- **Instansmerket:** 7 aktører (Høyesterett og seks lagmannsretter) har «arvet fra generisk klasse, instans ikke bestemt»; Høyesterett arver 14
+  kanter fra «alminnelige domstoler».
+- **Filstørrelse:** 17,8 MB i alt (før: 11,8 MB). `register.json` er 565 kB (før: 437 kB); største aktørfil 644 kB. Siden henter aktørfila først
+  når aktøren åpnes.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 
