@@ -168,6 +168,9 @@ internal static class HistoriskSkjema
                 + "ALTER TABLE virksomheter ADD COLUMN IF NOT EXISTS erstattet_av_id uuid; "
                 // [Ny, issue #419] MerknadsnoderMerkes (samme IF NOT EXISTS-mønster): importen setter er_merknad på hver node.
                 + "ALTER TABLE rettskilde_noder ADD COLUMN IF NOT EXISTS er_merknad boolean NOT NULL DEFAULT false; "
+                // [Ny, oppdraget 2026-12-18 «tagg alt»] TaggProveniens (samme IF NOT EXISTS-mønster): testene skriver tagger med dagens modell.
+                + "ALTER TABLE tekst_tagger ADD COLUMN IF NOT EXISTS kilde text; "
+                + "ALTER TABLE tekst_tagger ADD COLUMN IF NOT EXISTS kilde_detalj text; "
                 // [Ny, issue #446 PR 1] VedtaksformOgIkraftstatus (samme IF NOT EXISTS-mønster).
                 + "ALTER TABLE rettskilder ADD COLUMN IF NOT EXISTS vedtaksform text; "
                 + "ALTER TABLE rettskilder ADD COLUMN IF NOT EXISTS vedtaksform_grunnlag text; "

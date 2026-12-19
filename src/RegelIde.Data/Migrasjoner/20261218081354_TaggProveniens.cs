@@ -12,17 +12,10 @@ namespace RegelIde.Data.Migrasjoner
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.AddColumn<string>(
-                name: "kilde",
-                table: "tekst_tagger",
-                type: "text",
-                nullable: true);
-
-            migrationBuilder.AddColumn<string>(
-                name: "kilde_detalj",
-                table: "tekst_tagger",
-                type: "text",
-                nullable: true);
+            // ADD COLUMN IF NOT EXISTS, samme mønster som #395/#446: testene mot et historisk skjema (HistoriskSkjema) legger kolonnene til
+            // før de skriver tagger med dagens modell, og migrerer videre etterpå.
+            migrationBuilder.Sql("ALTER TABLE tekst_tagger ADD COLUMN IF NOT EXISTS kilde text; "
+                + "ALTER TABLE tekst_tagger ADD COLUMN IF NOT EXISTS kilde_detalj text;");
 
             migrationBuilder.CreateIndex(
                 name: "ix_tekst_tagger_kilde",
