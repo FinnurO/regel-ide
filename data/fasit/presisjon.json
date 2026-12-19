@@ -1,5 +1,5 @@
 {
-  "versjon": "2026-12-10",
+  "versjon": "2026-12-19",
   "beskrivelse": "Presisjonsregisteret: målt presisjon per maskinell regel i Regel-IDE. Appen slår opp regelen bak et ledd (oppdagelseskilde, regel-id eller regelversjon) med lengste prefiks per felt og viser målingen, eller «ikke målt».",
   "metode": "Presisjon = riktige / vurderte i et juristutvalg (CLAUDE.md §23), eller treff / predikert mot strukturfasiten der art og kilde sier det. Intervall: Wilson 95 % (z = 1,96), regnet av k og n i presisjon.py. Bare målte tall; en regel uten måling har \"maling\": null. Hvem som har målt (malt_av): «ki-jurist» = juristagenten, en KI, på et utvalg (CLAUDE.md §23); «ki-fasit» = treff mot den KI-annoterte strukturfasiten. Ingen måling er gjort av en menneskelig jurist.",
   "regler": [
@@ -149,6 +149,70 @@
       },
       "tidligere": [],
       "merknad": "Aktør 24/24 og departement 24/24. Navneformen er ikke med i tallet: to av 24 var feil (H04 «Norsk kulturminnefond, Sekretariatet», S15 bindestrek for tankestrek), og to hadde hjemmel i en opphevet instruks som står som Gjeldende i korpuset (H03, H05). Hjemmelsfunnene (H1 instruks, H2 oppretting, H3 navnevedtak) lagres ikke og har ingen nøkkel: 9 av 19 funngrupper var et gjeldende grunnlag for aktøren av den oppgitte typen, 0,47 (0,27–0,68), 3 usikre; typen alene 16/22. Avstemmingen: 6 av 10 c-er var riktig holdt tilbake (C01–C04 kunne vært koblet: orgnr i Forvaltningsdatabasen er en underenhet av aktørens orgnr). Koblingene i virksomhet_eksterne_referanser (a) er ikke målt."
+    },
+    {
+      "id": "generisk-departementet-binding",
+      "navn": "«departementet» bundet til ansvarlig departement (docs/37 §14, #573)",
+      "art": "maskinregel",
+      "nokler": [
+        {
+          "felt": "navneform_bindinger.oppdagelses_kilde",
+          "prefiks": "monster:departementet-ansvarlig"
+        }
+      ],
+      "maling": {
+        "riktige": 45,
+        "n": 50,
+        "presisjon": 0.9,
+        "wilson95": [
+          0.79,
+          0.96
+        ],
+        "dato": "2026-12-19",
+        "kilde": "docs/37-forvaltningsdatabasen-lovkoblinger.md §14.3",
+        "utvalg": "50 tilfeldig trukne bindinger (frø 20261219) etter vernet mot et annet navngitt departement, før vernet departementet_saken_horer_under",
+        "sak": "#573",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 45,
+          "n": 50,
+          "presisjon": 0.9,
+          "wilson95": [
+            0.79,
+            0.96
+          ],
+          "dato": "2026-12-18",
+          "kilde": "docs/37-forvaltningsdatabasen-lovkoblinger.md §14.3",
+          "utvalg": "50 tilfeldig trukne bindinger (frø 20261218) før begge vernene",
+          "sak": "#573",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Fire av fem feil gjaldt «det departementet saken hører under»; vernet departementet_saken_horer_under kom etter målingen og tar ut én feil og tre riktige av utvalget (42/46 = 91,3 %, bare veiledende)."
+    },
+    {
+      "id": "generisk-domstolsregel",
+      "navn": "«retten» og «tingretten» som klassene Tingretter og alminnelige domstoler (docs/37 §14, #573)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 36,
+        "n": 40,
+        "presisjon": 0.9,
+        "wilson95": [
+          0.77,
+          0.96
+        ],
+        "dato": "2026-12-19",
+        "kilde": "docs/37-forvaltningsdatabasen-lovkoblinger.md §14.3",
+        "utvalg": "40 tilfeldig trukne KI-utsagn (frø 20261219) med «retten» eller «tingretten» som aktør i konkursloven, ekteskapsloven og forskrift om bostyrerens sikkerhetsstillelse (kildene der kantene lastes), med klassen regelen gir",
+        "sak": "#573",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Måler kanten som helhet (ordet er en domstol, utsagnet stemmer, klassen er riktig). Kantene har KI-sveipets oppdagelseskilde, så regelen har ingen egen nøkkel. Feilene: to passive setninger der KI satte inn retten for bostyreren, én nekting lest som kompetanse, og ett «retten» som KI gjorde til «tingretten» i ekteskapsloven (klassen ble for snever)."
     },
     {
       "id": "hjemmel-opphevet",

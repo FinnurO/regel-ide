@@ -74,6 +74,41 @@ public class DomstolerOgDepartementetTests(EmbeddedPostgresFixture fixture)
         Assert.StartsWith("Kilden navngir en bestemt domstol (Oslo tingrett)", sperret.Forklaring);
     }
 
+    [Fact]
+    public async Task En_forskrift_arver_tingrettspremisset_fra_hjemmelsloven()
+    {
+        await using var db = fixture.NyDbContext();
+        var ting = await KlasseAsync(db, "Tingretter", lenke: ForvaltningsdatabaseKlient.Lenke(GeneriskStandardregelTjeneste.TingrettGruppeFdbId));
+        var alm = await KlasseAsync(db, GeneriskStandardregelTjeneste.AlminneligeDomstolerTerm, eid: GeneriskStandardregelTjeneste.AlminneligeDomstolerEid);
+        var konkurs = await LovAsync(db, "Det hører under tingretten å avgjøre:", "Retten kan beslutte at boet skal innkalles.");
+        var prosess = await LovAsync(db, "Retten skal sørge for at saken blir forsvarlig behandlet.");
+        var forskrift = await LovAsync(db, "Retten kan kreve at bostyreren stiller sikkerhet.");
+        var blandet = await LovAsync(db, "Retten fastsetter sikkerheten.");
+        db.RettskildeHjemler.AddRange(
+            new RettskildeHjemmelEntitet { Id = Guid.NewGuid(), RettskildeId = forskrift.Id, HjemmelRettskildeId = konkurs.Id, HjemmelEid = $"{konkurs.Eli}/§1" },
+            new RettskildeHjemmelEntitet { Id = Guid.NewGuid(), RettskildeId = blandet.Id, HjemmelRettskildeId = konkurs.Id, HjemmelEid = $"{konkurs.Eli}/§1" },
+            new RettskildeHjemmelEntitet { Id = Guid.NewGuid(), RettskildeId = blandet.Id, HjemmelRettskildeId = prosess.Id, HjemmelEid = $"{prosess.Eli}/§1" });
+        await db.SaveChangesAsync();
+        var regler = new GeneriskStandardregelTjeneste(db);
+
+        var s = (await regler.LosAsync("retten", forskrift.Id))!;
+        Assert.Equal((StandardregelUtfall.Lost, ting.Id), (s.Utfall, s.Referent!.BegrepId!.Value));
+        Assert.Contains(s.Premisser, p => p.HjemmelRettskildeId == konkurs.Id && p.HjemmelEid == $"{konkurs.Eli}/§1/ledd-1");
+        // Hjemmel også i en lov uten premisset: instansen er ikke gitt, og «retten» er de alminnelige domstolene.
+        Assert.Equal(alm.Id, (await regler.LosAsync("retten", blandet.Id))!.Referent!.BegrepId!.Value);
+    }
+
+    [Fact]
+    public void Instansmerket_gjelder_hoyesterett_og_lagmannsrettene_ikke_tingrettene()
+    {
+        Guid alm = Guid.NewGuid(), ting = Guid.NewGuid(), lag = Guid.NewGuid();
+        Assert.Equal(Instansmerke.Kode, Instansmerke.For([alm], alm, ting));         // Høyesterett
+        Assert.Equal(Instansmerke.Kode, Instansmerke.For([lag, alm], alm, ting));    // en lagmannsrett
+        Assert.Null(Instansmerke.For([ting, alm], alm, ting));                       // en tingrett
+        Assert.Null(Instansmerke.For([lag], alm, ting));                             // klassen Lagmannsrettene selv
+        Assert.Null(Instansmerke.For([alm], null, ting));                            // klassen finnes ikke
+    }
+
     // ---- «departementet» ----
 
     [Fact]

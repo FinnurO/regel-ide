@@ -394,22 +394,61 @@ public sealed class GeneriskStandardregelTjeneste(RegelIdeDbContext db)
     /// bestemmelsen), ellers klassen «alminnelige domstoler». Sperrene gjelder i begge tilfeller.</summary>
     private async Task<StandardregelSvar> RettenAsync(GeneriskStandardregel r, Guid rettskildeId, DateOnly? dato, CancellationToken ct)
     {
+        var egen = await TingrettPremissAsync(rettskildeId, ct);
+        var premisser = new List<StandardregelPremiss>();
+        string? grunn = null;
+        if (egen is { } e)
+        {
+            premisser.Add(new StandardregelPremiss("lovbestemmelse", $"«{e.Sitat}»", HjemmelRettskildeId: rettskildeId, HjemmelEid: e.Eid));
+            grunn = $"loven legger behandlingen til tingretten («{e.Sitat}», {e.Eid})";
+        }
+        else
+        {
+            // [Ny, prosjekteierens avgjørelse 2026-12-19] En forskrift arver premisset fra hjemmelsloven (forskrift om bostyrerens sikkerhetsstillelse
+            // med hjemmel i konkursloven). Alle lovene forskriften har hjemmel i, må ha premisset; ellers er instansen ikke gitt.
+            var hjemler = await db.RettskildeHjemler.Where(h => h.RettskildeId == rettskildeId)
+                .Join(db.Rettskilder.Where(x => x.Kildetype == "Lov"), h => h.HjemmelRettskildeId, x => x.Id, (h, x) => new { h.HjemmelEid, x.Eli })
+                .ToListAsync(ct);
+            var lover = hjemler.Where(h => h.Eli != null).GroupBy(h => h.Eli!).ToList();
+            var arvet = new List<(Guid LovId, string Eid, string Sitat, string HjemmelEid)>();
+            foreach (var lov in lover)
+            {
+                var lovId = await db.Rettskilder.Where(x => x.Eli == lov.Key && x.Entitetsstatus == "gjeldende" && x.Importrolle == "primaer")
+                    .Select(x => (Guid?)x.Id).FirstOrDefaultAsync(ct);
+                if (lovId is null || await TingrettPremissAsync(lovId.Value, ct) is not { } p) { arvet.Clear(); break; }
+                arvet.Add((lovId.Value, p.Eid, p.Sitat, lov.First().HjemmelEid));
+            }
+            if (arvet.Count > 0)
+            {
+                foreach (var a in arvet)
+                {
+                    premisser.Add(new StandardregelPremiss("hjemmel", $"Forskriften har hjemmel i {a.HjemmelEid}", HjemmelRettskildeId: a.LovId,
+                        HjemmelEid: a.HjemmelEid));
+                    premisser.Add(new StandardregelPremiss("lovbestemmelse", $"«{a.Sitat}»", HjemmelRettskildeId: a.LovId, HjemmelEid: a.Eid));
+                }
+                grunn = $"forskriften er gitt med hjemmel i en lov som legger behandlingen til tingretten ({string.Join(", ", arvet.Select(a => a.Eid))})";
+            }
+        }
+        if (grunn is null) return await FastKlasseAsync(r, await AlminneligeDomstolerKlasseAsync(ct), rettskildeId, dato, ct);
+        var svar = await FastKlasseAsync(r, await KlasseForFdbGruppeAsync(TingrettGruppeFdbId, ct), rettskildeId, dato, ct);
+        if (svar.Utfall != StandardregelUtfall.Lost) return svar;
+        return svar with
+        {
+            Forklaring = $"«{r.Term}» betyr klassen {svar.ReferentVisning!.Navn}: {grunn}. Høyesterett og lagmannsrettene har bare ankekompetanse "
+                + "(standardregel).",
+            Premisser = [.. svar.Premisser, .. premisser],
+        };
+    }
+
+    /// <summary>Leddet i kilden som legger behandlingen til tingretten (<see cref="LeggerTilTingretten"/>), eller null.</summary>
+    private async Task<(string Eid, string Sitat)?> TingrettPremissAsync(Guid rettskildeId, CancellationToken ct)
+    {
         var kandidater = await db.RettskildeNoder.Where(n => n.RettskildeId == rettskildeId && n.Entitetsstatus == "gjeldende" && !n.ErMerknad
                 && n.Tekst != null && (n.Tekst.StartsWith("Det hører under") || n.Tekst.StartsWith("Det høyrer under")
                     || n.Tekst.StartsWith("Dette hører under")))
             .OrderBy(n => n.Sorteringsrekkefolge).Select(n => new { n.Eid, Tekst = n.Tekst! }).ToListAsync(ct);
         var forste = kandidater.FirstOrDefault(n => n.Eid is not null && LeggerTilTingretten(n.Tekst));
-        if (forste is null) return await FastKlasseAsync(r, await AlminneligeDomstolerKlasseAsync(ct), rettskildeId, dato, ct);
-        var svar = await FastKlasseAsync(r, await KlasseForFdbGruppeAsync(TingrettGruppeFdbId, ct), rettskildeId, dato, ct);
-        if (svar.Utfall != StandardregelUtfall.Lost) return svar;
-        var sitat = forste.Tekst.Length > 60 ? forste.Tekst[..60] + "…" : forste.Tekst;
-        return svar with
-        {
-            Forklaring = $"«{r.Term}» betyr klassen {svar.ReferentVisning!.Navn}: loven legger behandlingen til tingretten («{sitat}», {forste.Eid}). "
-                + "Høyesterett og lagmannsrettene har bare ankekompetanse (standardregel).",
-            Premisser = [.. svar.Premisser, new StandardregelPremiss("lovbestemmelse", $"«{sitat}»", HjemmelRettskildeId: rettskildeId,
-                HjemmelEid: forste.Eid)],
-        };
+        return forste is null ? null : (forste.Eid!, forste.Tekst.Length > 60 ? forste.Tekst[..60] + "…" : forste.Tekst);
     }
 
     /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18] Klassen «alminnelige domstoler»: termen og hjemmelen i domstolloven § 1 første ledd.</summary>

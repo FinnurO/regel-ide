@@ -1133,7 +1133,13 @@ funn. Ingenting gjettes.
 - **Navneformene** «tingrett», «tingretten», «tingrettene» med bøyningsformene, «lagmannsrett…» og «retten», «rettens» blir generiske navneformer
   (`manuelt_foreslatt`) med standardregler (`klasse_tingrett`, `klasse_lagmannsrett`, `klasse_alminnelig_domstol`).
   - «retten» betyr klassen Tingretter når loven selv legger behandlingen til tingretten («Det hører under tingretten å avgjøre:», konkursloven
-    § 145 første ledd), med den bestemmelsen som premiss. Ellers betyr det klassen alminnelige domstoler.
+    § 145 første ledd), med den bestemmelsen som premiss. En forskrift arver premisset fra hjemmelsloven (forskrift om bostyrerens
+    sikkerhetsstillelse), når alle lovene den har hjemmel i, har det (prosjekteierens avgjørelse 2026-12-19). Ellers betyr det klassen
+    alminnelige domstoler.
+  - **Instansmerket** (prosjekteierens avgjørelse 2026-12-19): det Høyesterett og lagmannsrettene arver gjennom klassen alminnelige domstoler,
+    merkes `generisk_klasse_instans_ikke_bestemt` («arvet fra generisk klasse, instans ikke bestemt»). Feltet heter `Instansmerke` og står på
+    `KompetanseViaKlasseTreff` og `Klassevei` (KompetanseViaKlasseTjeneste). Det er satt når veien går til klassen alminnelige domstoler uten å
+    gå gjennom klassen Tingretter, ellers null. Det regnes ut ved oppslag og lagres ikke.
   - Sperrer: kilden definerer ordet, kilden navngir en tingrett eller lagmannsrett, eller (for «retten») kilden nevner en særdomstol (lukket
     liste: Arbeidsretten, Trygderetten, jordskifterett, Riksretten, Utmarksdomstolen, konsulrett, krigsrett, overordentlig domstol, voldgiftsrett).
     Forliksrådet og skjønnsretten sperrer ikke.
@@ -1173,11 +1179,16 @@ funn. Ingenting gjettes.
   bevilgningsreglementet). Vernet `departementet_saken_horer_under` kom etter målingen. Det tar fire kilder ut av utvalget, én feil og tre
   riktige (42/46 = 91,3 %, bare veiledende).
 - Første utvalg (før begge vernene): også 45/50. Tre av feilene var delegeringsforskrifter som navngir et annet departement, og de er nå funn.
-- KI-sveipet for prioriterte lover (lagrede utdata) laster 107 nye kanter: 64 i konkursloven og 15 i ekteskapsloven til klassen Tingretter, 15 til
-  klassen alminnelige domstoler, resten til andre aktører.
+- KI-sveipet for prioriterte lover (lagrede utdata) laster 107 nye kanter: 64 i konkursloven, 15 i ekteskapsloven og 3 i forskrift om
+  bostyrerens sikkerhetsstillelse til klassen Tingretter, 12 til klassen alminnelige domstoler, resten til andre aktører.
+- Presisjon for domstolskantene (jurist, 40 tilfeldig trukne KI-utsagn med «retten» eller «tingretten» som aktør i konkursloven,
+  ekteskapsloven og bostyrerforskriften): 36/40 = 90,0 % (Wilson 95 %: 76,9–96,0 %). Feilene: to passive setninger der KI satte inn retten
+  for bostyreren, én nekting lest som kompetanse, og ett «retten» som KI gjorde til «tingretten» i ekteskapsloven. Juristen merker også at
+  noen ledd selv peker ut tingretten («Skjer oppgjøret ved tingretten»); der er instansmerket strengere enn nødvendig.
+- Begge målingene står i data/fasit/presisjon.json (`generisk-departementet-binding`, `generisk-domstolsregel`).
 - Ikke gjort (oppfølging): bindinger per paragraf der delegeringsvedtak definerer ordet eller en del av loven er lagt til et annet departement;
-  fullstendig navnehistorikk (Kommunal- og regionaldepartementet); Stortingets skattevedtak; forskrifter som arver tingrettspremisset fra
-  hjemmelsloven (forskrift om bostyrerens sikkerhetsstillelse); presisjon for domstolskantene.
+  fullstendig navnehistorikk (Kommunal- og regionaldepartementet); Stortingets skattevedtak; «retten» per ledd der leddet selv peker ut
+  tingretten.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 
