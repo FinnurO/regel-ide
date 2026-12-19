@@ -30,6 +30,11 @@ Tagger som alt finnes (alle eiere, alle kilder), holder av sine spenn. En form s
 - `stedsnavn_etter`: en klasse eller generisk form fulgt av «i» og et stedsnavn («Statsforvalteren i Vestland»).
 - `egennavn_etter`: et områdenavn fulgt av et ord med stor forbokstav («Norges Bank»).
 - `rettighet`: «retten» som en rettighet («retten til», «har retten», «miste retten»), ikke domstolen.
+- `omradebetydning`: et kommuneord i geografisk betydning: fulgt av en rekke navn («kommunene Sveio og Etne»), «deler av kommuner» og «i den
+  kommune der» (juristrunde 1).
+- `institusjon_foran`: et områdenavn i et institusjonsnavn («Høgskolen i Finnmark»). Først i en setning gjelder sperren bare når ordet foran «i»
+  er i bestemt form, så «Forskrifter i Norge» tagges.
+- `lovtittel`: ordet står i tittelen på en lov («lov … om helsetjenesten i kommunene»). Henvisningen gjelder loven.
 - Sperrene i `Ordsperrer` (fra #568) gjelder også.
 
 ## 2. Eier og synlighet
@@ -88,3 +93,20 @@ har noe å peke på:
 4. `POST /api/tagging/alle-lag?skriv=true`.
 5. `POST /api/tagging/alle-lag` igjen. Forventet: 0 nye tagger og 0 nye begreper.
 6. Eksporter nettsiden på nytt: `python -I nettside/tools/eksporter-taggeksempel.py --database regelide --api http://localhost:5187 --bruker-id <id>`.
+
+## 8. Presisjon
+
+Målt av juristagenten på 157 tilfeldige nye tagger fra kjøringen i testkopien 2026-12-19 (frø 572, `data/fasit/tagging-572/`). Usikre er telt
+som feil. Wilson 95 % står i `data/fasit/presisjon.json` (`tagging-alle-lag-*`).
+
+| Lag | Riktige | Presisjon | Wilson 95 % |
+|---|---|---|---|
+| aktør | 23/25 | 0,92 | 0,75–0,98 |
+| generisk omtale | 24/25 | 0,96 | 0,80–0,99 |
+| klasse | 19/25 | 0,76 | 0,57–0,89 |
+| rolle | 7/7 | 1,00 | 0,65–1,00 |
+| område | 19/25 | 0,76 | 0,57–0,89 |
+| begrepsforekomst (definisjon og bruk) | 49/50 | 0,98 | 0,90–1,00 |
+
+Sperrene `omradebetydning`, `institusjon_foran` og `lovtittel` kom etter målingen. De ville ha stoppet 9 av de 16 feilene og usikre i utvalget (klasse-03, -07, -09, -12, -18 og -24, aktor-25, omrade-21 og -24), og
+er ikke målt på nytt. Det åpne modellspørsmålet: dekker klassen «kommune» også kommunens territorium? Gjør den det, er 5 av klassefeilene riktige.

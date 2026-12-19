@@ -1,0 +1,362 @@
+{
+ "id": "940bc782-a402-4074-8ef4-9e46edb915af",
+ "term": "Buskerud",
+ "kategori": "omrade",
+ "omradetype": "fylke",
+ "omradekode": "33",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "4df00dba-8582-403a-9c43-4ed679f4c642",
+    "begrepId": null,
+    "navn": "Buskerud fylkeskommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-1/ledd-1",
+   "oppdagelsesKilde": "monster:fylkeskommune-navneregel"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "faglig_vurdert",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "742bb0f1-06ec-4c0c-aa26-955ee3516711",
+    "navn": "Borgarting lagdømme",
+    "kategori": "omrade",
+    "omradetype": "lagdomme"
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§15/ledd-1",
+   "oppdagelsesKilde": "fasit:domstolloven:u813"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "8a2827af-6370-41c1-8488-17339d514a7b",
+    "navn": "Ringerike",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "87cb8033-a445-4548-85ad-da3be16e6557",
+    "navn": "Krødsherad",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "2ec261f7-a9b9-4147-9f53-d0bf0f7140af",
+    "navn": "Hol",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "4470dcd0-97fc-47bc-8ec2-6dc0f5300190",
+    "navn": "Gol",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "add02f32-280f-44f1-80c1-09fc4c8d1ad5",
+    "navn": "Kongsberg",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "eed22c97-425f-4a17-8778-a7016a425e34",
+    "navn": "Ål",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "0f325172-a839-4be1-9fc3-b08ec31f304d",
+    "navn": "Flå",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "8511275e-71ec-4757-87cd-11194274349c",
+    "navn": "Sigdal",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "1cec4831-85b8-453b-92cb-1c51cfe247d1",
+    "navn": "Hole",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "afa4fff4-c2f8-4ebb-ac67-36ada164b209",
+    "navn": "Hemsedal",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c8d2c233-4313-4e9b-b14a-d4276e269068",
+    "navn": "Rollag",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "cfd5991d-95f0-45bd-a240-9b5f33089893",
+    "navn": "Modum",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "75c03fca-f875-45f3-bedb-3c70978f4887",
+    "navn": "Nore og Uvdal",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "44d83e0d-775c-43b2-b6c7-3d2eb9649cbf",
+    "navn": "Øvre Eiker",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "1c48cf96-c79b-45a7-83de-7bd0a83764b5",
+    "navn": "Flesberg",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "91474fa3-b5e0-4eb2-8aef-f62b6ddd639e",
+    "navn": "Drammen",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ab4545e8-2eb0-4f0e-81bf-a4d0f4905f8f",
+    "navn": "Lier",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "712937ce-c720-4ffd-bad6-dd8cafb5a786",
+    "navn": "Nesbyen",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "395c45ef-277b-4791-aa5c-62de314a8894",
+    "navn": "Helseregion Sør-Øst",
+    "kategori": "omrade",
+    "omradetype": "helseregion"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "4e6f7267-6500-4463-9001-000000000463",
+    "navn": "Norge",
+    "kategori": "omrade",
+    "omradetype": "rike",
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§2-1/ledd-1",
+   "oppdagelsesKilde": "monster:norge-fylkene"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

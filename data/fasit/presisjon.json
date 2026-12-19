@@ -2339,6 +2339,172 @@
       "merknad": "Ikke målt: fasiten er målestokken de andre målingene regnes mot, ikke målt selv. Den er KI-annotert og «ikke menneskelig verifisert» (data/fasit/strukturmodell/README.md); deler er rettet etter juristrunder og Johanns fasitkontroll (#309, #312, #356, #368). Prefikset «fasit:» er samlepost; tjenestefasiten og den kommunale fasiten har egne poster med lengre prefiks."
     },
     {
+      "id": "tagging-alle-lag-aktor",
+      "navn": "Tagging av alle lag: Aktørnavn (egennavn, kortform, tidligere navn) (#572)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "tekst_tagger.kilde_detalj",
+          "prefiks": "monster:tagging-aktor"
+        }
+      ],
+      "maling": {
+        "riktige": 23,
+        "n": 25,
+        "presisjon": 0.92,
+        "wilson95": [
+          0.75,
+          0.98
+        ],
+        "dato": "2026-12-19",
+        "kilde": "data/fasit/tagging-572/runde1-jurist.md",
+        "utvalg": "25 tilfeldige nye tagger i laget aktor fra kjøringen i testkopien 2026-12-19 (frø 572)",
+        "sak": "#572",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Feil: «Norges Banks pensjonskasse» (en annen enhet) og navnet i en lovtittel. Sperren lovtittel er lagt til etter målingen."
+    },
+    {
+      "id": "tagging-alle-lag-forekomst",
+      "navn": "Tagging av alle lag: begrepsforekomster, definisjon og bruk i samme kilde (#572)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "tekst_tagger.kilde_detalj",
+          "prefiks": "forekomst:"
+        },
+        {
+          "felt": "begreper.oppdagelses_kilde",
+          "prefiks": "forekomst:"
+        }
+      ],
+      "maling": {
+        "riktige": 49,
+        "n": 50,
+        "presisjon": 0.98,
+        "wilson95": [
+          0.9,
+          1.0
+        ],
+        "dato": "2026-12-19",
+        "kilde": "data/fasit/tagging-572/runde1-jurist.md",
+        "utvalg": "25 definisjoner og 25 bruksforekomster, tilfeldig fra kjøringen i testkopien 2026-12-19 (frø 572)",
+        "sak": "#572",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Definisjonene 25/25, bruken 24/25 (én usikker telt som feil). Sidefunn: lagret definisjonstekst er kuttet der en liste begynner (begrepsforekomstene, ikke taggingen)."
+    },
+    {
+      "id": "tagging-alle-lag-generisk",
+      "navn": "Tagging av alle lag: Generiske omtaler («kommunen», «departementet») (#572)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "tekst_tagger.kilde_detalj",
+          "prefiks": "monster:tagging-generisk"
+        }
+      ],
+      "maling": {
+        "riktige": 24,
+        "n": 25,
+        "presisjon": 0.96,
+        "wilson95": [
+          0.8,
+          0.99
+        ],
+        "dato": "2026-12-19",
+        "kilde": "data/fasit/tagging-572/runde1-jurist.md",
+        "utvalg": "25 tilfeldige nye tagger i laget generisk fra kjøringen i testkopien 2026-12-19 (frø 572)",
+        "sak": "#572",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Feil: «i kommunen» om kommunen som område."
+    },
+    {
+      "id": "tagging-alle-lag-klasse",
+      "navn": "Tagging av alle lag: Klasser («kommuner», «fylkeskommunene», «departementer») (#572)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "tekst_tagger.kilde_detalj",
+          "prefiks": "monster:tagging-klasse"
+        }
+      ],
+      "maling": {
+        "riktige": 19,
+        "n": 25,
+        "presisjon": 0.76,
+        "wilson95": [
+          0.57,
+          0.89
+        ],
+        "dato": "2026-12-19",
+        "kilde": "data/fasit/tagging-572/runde1-jurist.md",
+        "utvalg": "25 tilfeldige nye tagger i laget klasse fra kjøringen i testkopien 2026-12-19 (frø 572)",
+        "sak": "#572",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "5 av 6 feil er kommuneord i geografisk betydning («dekker kommunene X, Y», «deler av kommuner»). Sperren omradebetydning er lagt til etter målingen; målt før den. Bestemmer modellen at klassen også dekker territoriet, blir presisjonen 24/25."
+    },
+    {
+      "id": "tagging-alle-lag-omrade",
+      "navn": "Tagging av alle lag: Områder (riket, fylker, kommuner som område) (#572)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "tekst_tagger.kilde_detalj",
+          "prefiks": "monster:tagging-omrade"
+        }
+      ],
+      "maling": {
+        "riktige": 19,
+        "n": 25,
+        "presisjon": 0.76,
+        "wilson95": [
+          0.57,
+          0.89
+        ],
+        "dato": "2026-12-19",
+        "kilde": "data/fasit/tagging-572/runde1-jurist.md",
+        "utvalg": "25 tilfeldige nye tagger i laget omrade fra kjøringen i testkopien 2026-12-19 (frø 572)",
+        "sak": "#572",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Feil: del av institusjonsnavn (Høgskolen i Finnmark, Kriminalasylet i Trondheim) og staten som rettssubjekt («som Norge har akseptert»); 3 usikre telt som feil. Sperren institusjon_foran er lagt til etter målingen."
+    },
+    {
+      "id": "tagging-alle-lag-rolle",
+      "navn": "Tagging av alle lag: Roller (#572)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "tekst_tagger.kilde_detalj",
+          "prefiks": "monster:tagging-rolle"
+        }
+      ],
+      "maling": {
+        "riktige": 7,
+        "n": 7,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.65,
+          1.0
+        ],
+        "dato": "2026-12-19",
+        "kilde": "data/fasit/tagging-572/runde1-jurist.md",
+        "utvalg": "7 tilfeldige nye tagger i laget rolle fra kjøringen i testkopien 2026-12-19 (frø 572)",
+        "sak": "#572",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "6 av 7 rader gjelder forsvarsombudet; sier lite generelt."
+    },
+    {
       "id": "tjenestefasit",
       "navn": "Tjenestefasiten (mastertjenestene og premissene fra data/fasit/tjenester)",
       "art": "fasit",

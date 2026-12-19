@@ -1,0 +1,94 @@
+{
+ "id": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+ "term": "språkutviklingskommuner",
+ "kategori": "klasse",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
+ "kanter": [
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "dc3e1ec7-45f6-4edb-99a5-cc6df1faa66f",
+    "begrepId": null,
+    "navn": "Tana kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "bfe9e8a7-1145-4c8a-a0a7-e4747e23a5bc",
+    "begrepId": null,
+    "navn": "Kautokeino kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "455d90bf-3b8e-4d75-a735-b6b2768d17fa",
+    "begrepId": null,
+    "navn": "Karasjok kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+    "navn": "forvaltningsområdet for samiske språk",
+    "kategori": "omrade",
+    "omradetype": null,
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "f4ef9f0d-a0e4-4fb5-9091-71da773de7be",
+    "begrepId": null,
+    "navn": "Nesseby kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

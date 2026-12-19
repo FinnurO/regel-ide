@@ -1,0 +1,365 @@
+{
+ "id": "a4f24173-a2cf-440d-bcf5-e2a3c2bde2f2",
+ "term": "Finnmark",
+ "kategori": "omrade",
+ "omradetype": "fylke",
+ "omradekode": "56",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "86132c42-63a4-432c-a93e-2592412a1ae2",
+    "begrepId": null,
+    "navn": "Finnmark fylkeskommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-1/ledd-1",
+   "oppdagelsesKilde": "monster:fylkeskommune-navneregel"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Troms og Finnmark",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "df4a3013-511a-42e9-9f82-1c772184a39a",
+    "navn": "Sør-Varanger",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "62c8b70c-5535-4a8d-b2b5-85217cf3f4ad",
+    "navn": "Måsøy",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "657b22f6-394e-4409-ba1e-8e08a09c7d78",
+    "navn": "Kautokeino",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "15adc8ac-829b-4887-9654-6be454367339",
+    "navn": "Alta",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c28cdfb4-5e62-47a2-960a-f28ad4320ab6",
+    "navn": "Karasjok",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "b581d5a4-ab04-4b70-a363-135ae7c22f11",
+    "navn": "Tana",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "72836592-25a8-4c0a-817e-9bc9a682c0f5",
+    "navn": "Vardø",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ab78cd43-1ecf-4d4b-9790-ab63549378f1",
+    "navn": "Hammerfest",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "86361223-eb36-47ed-819e-2e40a15d00ff",
+    "navn": "Loppa",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "1c2dc2ba-1238-4b30-856b-4a60cbeaa08c",
+    "navn": "Lebesby",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "17ba257a-98ed-46cf-a89e-24525c181f92",
+    "navn": "Båtsfjord",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "fad66ec3-30a1-49b4-83e1-077005a8077f",
+    "navn": "Hasvik",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ca05d7f6-218e-4051-8037-6f045681d9b4",
+    "navn": "Porsanger",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "497b307d-14ba-4e5d-9420-a836ad0adcff",
+    "navn": "Nordkapp",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "265256c6-8ca2-4eb7-8ce5-a5de76c0ba55",
+    "navn": "Berlevåg",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "5570fcc4-6b11-4a18-93bc-826d0a92904c",
+    "navn": "Vadsø",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "e98985a5-81a5-44d4-8486-a1d9a71ef030",
+    "navn": "Gamvik",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "e38e17fc-2ee9-4e11-9567-837d75c3f433",
+    "navn": "Nesseby",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "02886613-f57a-4b47-942b-b3ec96b8cd51",
+    "navn": "Helseregion Nord",
+    "kategori": "omrade",
+    "omradetype": "helseregion"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "4e6f7267-6500-4463-9001-000000000463",
+    "navn": "Norge",
+    "kategori": "omrade",
+    "omradetype": "rike",
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§2-1/ledd-1",
+   "oppdagelsesKilde": "monster:norge-fylkene"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

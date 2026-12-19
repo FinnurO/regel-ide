@@ -1,0 +1,531 @@
+{
+ "id": "21254234-b65f-4733-8a5c-cfb9d96ceeaf",
+ "term": "Møre og Romsdal",
+ "kategori": "omrade",
+ "omradetype": "fylke",
+ "omradekode": "15",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "8d5a8693-fb12-4094-9f93-53ca131b8202",
+    "begrepId": null,
+    "navn": "Møre og Romsdal fylkeskommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-1/ledd-1",
+   "oppdagelsesKilde": "monster:fylkeskommune-navneregel"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "56af167f-2fa3-4097-9514-e6f885d2518f",
+    "begrepId": null,
+    "navn": "Statsforvaltaren i Møre og Romsdal",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "faglig_vurdert",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "4a659921-1a74-4caf-909b-7656ef92a313",
+    "navn": "Frostating lagdømme",
+    "kategori": "omrade",
+    "omradetype": "lagdomme"
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§12/ledd-1",
+   "oppdagelsesKilde": "fasit:domstolloven:u777"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ee62c46e-6915-4bc5-b0f8-fb94b8241b21",
+    "navn": "Helseregion Midt-Norge",
+    "kategori": "omrade",
+    "omradetype": "helseregion"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "412a68df-5e35-4c48-af1c-7c69add29657",
+    "navn": "Haram",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ae1c7b48-1238-47f0-bfad-2c82c1da3dab",
+    "navn": "Aure",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c8818b2d-9fc1-4479-b3e7-b1e339ad90ce",
+    "navn": "Tingvoll",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "a11248db-6a71-408e-8b67-b927f2fc138d",
+    "navn": "Giske",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "6c06768e-c6df-4dab-a4e7-eb0492bc500d",
+    "navn": "Ørsta",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "bb04a4f6-da6c-4ca0-a6a0-4fc644e93274",
+    "navn": "Hustadvika",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c86f9b38-3158-4c1a-9922-5b6155449fd6",
+    "navn": "Volda",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "244114b6-4467-4b9f-a280-05c1ca85a93c",
+    "navn": "Herøy",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "2b63ed65-caea-4c36-9aa3-595d88f594d7",
+    "navn": "Ålesund",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "28dbbe4b-13ac-49af-9437-c53847a1f9d8",
+    "navn": "Sykkylven",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "63d6764c-72a7-424f-a2e7-9d4cb01138f0",
+    "navn": "Smøla",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "8c03487b-12c1-4cb3-8041-3c30ed4d84d6",
+    "navn": "Vestnes",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "b7747986-eb46-4294-9cf4-fabd7ec818dc",
+    "navn": "Rauma",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "80510ff6-f874-4500-a6af-8c54eed9ee2a",
+    "navn": "Molde",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "95becd36-7285-4c56-8e88-74703fc85a65",
+    "navn": "Hareid",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "48249ce3-94a8-415d-959c-3de7260f42fd",
+    "navn": "Ulstein",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "7cdcd1ea-0e35-4c85-b6ae-3cef048d67bd",
+    "navn": "Sunndal",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ff49832c-e201-45da-a606-0d18eeca63ad",
+    "navn": "Surnadal",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "f1b19f35-e2da-41a2-8a0d-e3987a8c7a37",
+    "navn": "Gjemnes",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "a594f28c-f44e-4127-a388-8e1d114ce87b",
+    "navn": "Kristiansund",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ec5a5f8f-b608-4162-af38-9aa4643b1c0f",
+    "navn": "Aukra",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "7096f941-a8d9-45cb-aa6d-4b068838c869",
+    "navn": "Fjord",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "e220a515-0520-499a-accd-7692902a56bc",
+    "navn": "Sande",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "6212abf7-e898-44e7-8e45-96a3cfbf7246",
+    "navn": "Stranda",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "d08a75b9-37fe-4abb-b6e6-da1a13850a02",
+    "navn": "Averøy",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "0372495f-4397-454a-abe8-1303ab768ef8",
+    "navn": "Vanylven",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "5138e73b-3aff-4433-8d1f-ebe24ce3037a",
+    "navn": "Sula",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "faglig_vurdert",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ff49832c-e201-45da-a606-0d18eeca63ad",
+    "navn": "Surnadal",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+   "oppdagelsesKilde": "fasit:sameloven:u116"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "faglig_vurdert",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "7cdcd1ea-0e35-4c85-b6ae-3cef048d67bd",
+    "navn": "Sunndal",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+   "oppdagelsesKilde": "fasit:sameloven:u118"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "4e6f7267-6500-4463-9001-000000000463",
+    "navn": "Norge",
+    "kategori": "omrade",
+    "omradetype": "rike",
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§2-1/ledd-1",
+   "oppdagelsesKilde": "monster:norge-fylkene"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

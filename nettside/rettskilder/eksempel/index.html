@@ -332,7 +332,7 @@
         html += '<p>Lesningen her: ' + pill('Forekomst: ' + (LESNING[t.binding.lesning] || t.binding.lesning || 'bundet'), 'neutral') +
           pill(STATUS[t.binding.status] || t.binding.status, t.binding.status === 'godkjent' ? 'success' : 'accent', t.binding.oppdagelsesKilde) +
           (t.binding.lesning === 'slutning' ? ' Et menneske må avgjøre hva ordet viser til her.' : '') + '</p>';
-      } else {
+      } else if (!(g && g.referent) && !g) {
         html += '<p>' + pill('Ikke lest for denne forekomsten', 'warning') + '</p>';
       }
     } else {

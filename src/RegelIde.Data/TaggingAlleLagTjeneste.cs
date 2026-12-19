@@ -43,6 +43,17 @@ public static class TaggingRegler
     /// <summary>«retten» i betydningen en rettighet («retten til», «har retten», «sin rett»), ikke domstolen.</summary>
     public const string Rettighet = "rettighet";
 
+    /// <summary>Ordet står i tittelen på en lov («lov om helsetjenesten i kommunene»): henvisningen gjelder loven (juristrunde 1, #572).</summary>
+    public const string Lovtittel = "lovtittel";
+    /// <summary>Et kommuneord i geografisk betydning: fulgt av en rekke navn («kommunene Sveio og Etne»), «deler av kommuner», «i den kommune
+    /// der» (juristrunde 1, #572). Ordet viser til området, ikke til kommunen som aktør.</summary>
+    public const string Omradebetydning = "omradebetydning";
+    /// <summary>Et områdenavn etter «i» og et ord med stor forbokstav: del av et institusjonsnavn («Høgskolen i Finnmark»).</summary>
+    public const string InstitusjonForan = "institusjon_foran";
+
+    private static readonly Regex LovtittelForan = new(@"\blov(?:\s+(?:av\s+)?\d{1,2}\.\s*\p{L}+\s+\d{4}(?:\s+nr\.?\s*\d+)?)?\s+om\s[^.;:§()]*$",
+        RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
     /// <summary>Formene av «rett» som kan være både domstolen og en rettighet.</summary>
     private static readonly HashSet<string> Rettformer = new(StringComparer.OrdinalIgnoreCase) { "retten", "rettens", "retter", "rettene" };
     /// <summary>Ordet etter som gjør «retten» til en rettighet: «retten til», «retten etter», «retten på».</summary>
@@ -116,6 +127,25 @@ public static class TaggingRegler
     /// </summary>
     public static string? Vurder(string lag, string form, string tekst, int start, int slutt)
     {
+        if (lag is TaggLag.Aktor or TaggLag.Generisk or TaggLag.Klasse or TaggLag.Rolle or TaggLag.Omrade
+            && LovtittelForan.IsMatch(tekst[Math.Max(0, start - 160)..start]))
+        {
+            return Lovtittel;
+        }
+        if (lag == TaggLag.Omrade)
+        {
+            // «Høgskolen i Finnmark», «Kriminalasylet i Trondheim»: et ord med stor forbokstav, «i», så området. Først i en setning bare når ordet
+            // er i bestemt form (en institusjon), ikke «Forskrifter i Norge».
+            var fra = Math.Max(0, start - 60);
+            var m = Regex.Match(tekst[fra..start], @"(\p{Lu}\p{Ll}+)\s+i\s+$", RegexOptions.CultureInvariant);
+            if (m.Success)
+            {
+                var ordStart = fra + m.Groups[1].Index;
+                var setningsstart = ForrigeOrd(tekst, ordStart) is not { } f || f.Setningsstart;
+                var bestemt = Regex.IsMatch(m.Groups[1].Value, "(?:en|et|a|ene)$", RegexOptions.CultureInvariant);
+                if (!setningsstart || bestemt) return InstitusjonForan;
+            }
+        }
         if (lag is TaggLag.Generisk or TaggLag.Klasse && Rettformer.Contains(form.Trim()))
         {
             var neste = Regex.Match(tekst[slutt..Math.Min(tekst.Length, slutt + 20)], @"^\s+(\p{L}+)", RegexOptions.CultureInvariant);
@@ -130,6 +160,18 @@ public static class TaggingRegler
                 && !(forrige.Setningsstart && Bestemmerord.Contains(forrige.Ord)))
             {
                 return EgennavnForan;
+            }
+            if (erKommuneord)
+            {
+                var foran = tekst[Math.Max(0, start - 30)..start];
+                var etter = tekst[slutt..Math.Min(tekst.Length, slutt + 40)];
+                if (Regex.IsMatch(etter, @"^s?\s+\p{Lu}\p{Ll}", RegexOptions.CultureInvariant)
+                    || Regex.IsMatch(foran, @"\bdel(?:er)?\s+av\s+(?:\p{L}+\s+)?$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
+                    || (Regex.IsMatch(foran, @"\bi\s+den\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
+                        && Regex.IsMatch(etter, @"^\s+(?:der|hvor|som)\b", RegexOptions.CultureInvariant)))
+                {
+                    return Omradebetydning;
+                }
             }
             if (Regex.IsMatch(tekst[slutt..Math.Min(tekst.Length, slutt + 40)], @"^s?\s+i\s+\p{Lu}", RegexOptions.CultureInvariant))
             {

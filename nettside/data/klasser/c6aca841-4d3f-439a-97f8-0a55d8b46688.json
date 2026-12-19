@@ -1,0 +1,413 @@
+{
+ "id": "c6aca841-4d3f-439a-97f8-0a55d8b46688",
+ "term": "Troms",
+ "kategori": "omrade",
+ "omradetype": "fylke",
+ "omradekode": "55",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Troms og Finnmark",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "bc6cdba6-bcd5-4d79-ba98-7a3657c4de2b",
+    "begrepId": null,
+    "navn": "Troms fylkeskommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-1/ledd-1",
+   "oppdagelsesKilde": "monster:fylkeskommune-navneregel"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "02886613-f57a-4b47-942b-b3ec96b8cd51",
+    "navn": "Helseregion Nord",
+    "kategori": "omrade",
+    "omradetype": "helseregion"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "4e6f7267-6500-4463-9001-000000000463",
+    "navn": "Norge",
+    "kategori": "omrade",
+    "omradetype": "rike",
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§2-1/ledd-1",
+   "oppdagelsesKilde": "monster:norge-fylkene"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ee02fb1c-503d-4599-bd87-e7b3d12db084",
+    "navn": "Kvæfjord",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "f0d5348b-a484-4ab7-96c4-15a5e62c12f7",
+    "navn": "Harstad",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "0f6010b7-3abe-4d2d-ad8a-e43c78cece23",
+    "navn": "Lyngen",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "6b2cde27-cbea-4c56-9be5-1ff8458d30ca",
+    "navn": "Balsfjord",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "e6b19af0-5dab-44b4-b2ed-52c7544030fc",
+    "navn": "Senja",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "14c3cbe2-6ba1-48e1-8bdb-8afc6ad971a4",
+    "navn": "Dyrøy",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "10f3e35b-4fb0-4d7f-904d-0c399c009e2b",
+    "navn": "Karlsøy",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "f636b659-7b1a-4d8d-abcb-8fd099f84217",
+    "navn": "Nordreisa",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "2c4c7fe2-78b5-4633-851f-5f431340e628",
+    "navn": "Ibestad",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "2c693abe-2809-4d09-ad2e-621e6bec92cd",
+    "navn": "Skjervøy",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "83fd4ff3-2832-4850-9abb-21ba60e174ca",
+    "navn": "Storfjord",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "b8616916-2d4a-4c82-b7a9-b46deec3817f",
+    "navn": "Målselv",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "013950f3-db49-42af-a4ac-439fa54ca897",
+    "navn": "Gratangen",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "5ab3fa7b-eceb-4247-a227-317aa9da3d98",
+    "navn": "Kvænangen",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "226300cd-52fd-4084-968d-a190ec75d178",
+    "navn": "Lavangen",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "eb050a40-6054-4b78-873f-24c88b4f9b5b",
+    "navn": "Sørreisa",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c9f3de88-32d1-41c4-91ef-cd2c6946a36a",
+    "navn": "Tromsø",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "dbd3fada-17f6-45a6-9e3c-d78d55df6bc5",
+    "navn": "Bardu",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "0b09560e-dae3-49b6-b39b-480ca2631447",
+    "navn": "Tjeldsund",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "23b16bcb-7dd0-465d-b333-bae6b4ba7ee2",
+    "navn": "Kåfjord",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "730be738-6e4a-4511-a8b9-0e2fbe641990",
+    "navn": "Salangen",
+    "kategori": "omrade",
+    "omradetype": "kommune",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

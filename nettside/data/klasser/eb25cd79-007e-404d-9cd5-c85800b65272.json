@@ -1,0 +1,2893 @@
+{
+ "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+ "term": "kommune",
+ "kategori": "klasse",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": null,
+ "medlemskapsregel": "omraderegister_kommune",
+ "lovreferanseEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§2-1/ledd-1",
+ "kanter": [
+  {
+   "kategori": "I",
+   "typekode": "innehar",
+   "status": "manuelt_foreslatt",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "0ab29a09-7a27-4bf2-a8a5-6d73d6e98a0a",
+    "navn": "lokal barnehagemyndighet",
+    "kategori": "rolle",
+    "omradetype": null,
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": {
+  "regel": "omraderegister_kommune",
+  "hjemmel": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§2-1/ledd-1",
+  "kunnskapsstatus": "avledet",
+  "hull": 0,
+  "medlemmer": [
+   {
+    "id": "54f9391f-f939-4473-8906-0e7d1cc1b9d8",
+    "navn": "Oslo kommune",
+    "omradekode": "0301",
+    "omrade": "Oslo",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ae255020-d3ab-44cd-9240-02535a947ab0",
+    "navn": "Eigersund kommune",
+    "omradekode": "1101",
+    "omrade": "Eigersund",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "794faa3c-01d2-47a8-a49d-a156aa25e5a5",
+    "navn": "Stavanger kommune",
+    "omradekode": "1103",
+    "omrade": "Stavanger",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "71af5f8d-b0a6-4d93-b60e-6eaad757834d",
+    "navn": "Haugesund kommune",
+    "omradekode": "1106",
+    "omrade": "Haugesund",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "092fccb0-6bf8-434e-82d5-4b1aef3b3adc",
+    "navn": "Sandnes kommune",
+    "omradekode": "1108",
+    "omrade": "Sandnes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9bede608-bda8-4f20-bfe5-2219dcd09063",
+    "navn": "Sokndal kommune",
+    "omradekode": "1111",
+    "omrade": "Sokndal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c44b6e32-1d24-44c3-9ba4-152a29c865b3",
+    "navn": "Lund kommune",
+    "omradekode": "1112",
+    "omrade": "Lund",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "26303e6c-c584-4c63-a685-8d3e6da8efb7",
+    "navn": "Bjerkreim kommune",
+    "omradekode": "1114",
+    "omrade": "Bjerkreim",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c8562cba-e03b-4bf7-b74f-a69fb6322930",
+    "navn": "Hå kommune",
+    "omradekode": "1119",
+    "omrade": "Hå",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "82b3c25a-7c6c-43cb-a28d-f180652eaea2",
+    "navn": "Klepp kommune",
+    "omradekode": "1120",
+    "omrade": "Klepp",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "48dbe2fa-60be-4bab-97ea-feb501ce590a",
+    "navn": "Time kommune",
+    "omradekode": "1121",
+    "omrade": "Time",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "05a0be60-b948-46c1-9993-a5bccf105f9d",
+    "navn": "Gjesdal kommune",
+    "omradekode": "1122",
+    "omrade": "Gjesdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7a696542-8d4f-4877-9eb2-ffaa201180e0",
+    "navn": "Sola kommune",
+    "omradekode": "1124",
+    "omrade": "Sola",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "510b8513-8da7-47e6-96ac-50b33c911140",
+    "navn": "Randaberg kommune",
+    "omradekode": "1127",
+    "omrade": "Randaberg",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5de333a0-0af6-4fd6-859f-c7ac73de869c",
+    "navn": "Strand kommune",
+    "omradekode": "1130",
+    "omrade": "Strand",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "cd667f95-c4fa-4c5b-9cdb-8c7a7921f081",
+    "navn": "Hjelmeland kommune",
+    "omradekode": "1133",
+    "omrade": "Hjelmeland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8107a610-2746-4b3b-baae-9382a2740639",
+    "navn": "Suldal kommune",
+    "omradekode": "1134",
+    "omrade": "Suldal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "039fa95f-7f5d-4f39-bda8-729edbf52701",
+    "navn": "Sauda kommune",
+    "omradekode": "1135",
+    "omrade": "Sauda",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7ea8fa3d-9a00-4b6c-a5a2-58a05b2227d8",
+    "navn": "Kvitsøy kommune",
+    "omradekode": "1144",
+    "omrade": "Kvitsøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b75a83f1-cf72-40ce-8321-09769ec0879b",
+    "navn": "Bokn kommune",
+    "omradekode": "1145",
+    "omrade": "Bokn",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "986cea50-c2cf-4f3b-aa13-3517785170ca",
+    "navn": "Tysvær kommune",
+    "omradekode": "1146",
+    "omrade": "Tysvær",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "872c7100-1092-4e27-8636-dce26f0e0e13",
+    "navn": "Karmøy kommune",
+    "omradekode": "1149",
+    "omrade": "Karmøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3b86e583-8082-4276-98cf-759f4ac2a473",
+    "navn": "Utsira kommune",
+    "omradekode": "1151",
+    "omrade": "Utsira",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "86c933c2-27a0-465e-b2ab-b9642c015fbf",
+    "navn": "Vindafjord kommune",
+    "omradekode": "1160",
+    "omrade": "Vindafjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b3c0d044-eb5b-4a6d-a911-79977616d184",
+    "navn": "Kristiansund kommune",
+    "omradekode": "1505",
+    "omrade": "Kristiansund",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "374915de-b8f4-4e49-8787-3aef748e6b39",
+    "navn": "Molde kommune",
+    "omradekode": "1506",
+    "omrade": "Molde",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "08cbbf17-5bea-4f64-9468-eccf8bcebd0b",
+    "navn": "Ålesund kommune",
+    "omradekode": "1508",
+    "omrade": "Ålesund",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "03ef73e7-0804-41cd-868e-f8f60149c3ce",
+    "navn": "Vanylven kommune",
+    "omradekode": "1511",
+    "omrade": "Vanylven",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "eed5540a-c335-40d2-856f-77af8bc2f31c",
+    "navn": "Sande kommune",
+    "omradekode": "1514",
+    "omrade": "Sande",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "839d8102-cfc6-42ed-a4ac-27faecdcbc4f",
+    "navn": "Herøy kommune",
+    "omradekode": "1515",
+    "omrade": "Herøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6e5c8fc9-7cb7-448c-bdee-a7868c48657b",
+    "navn": "Ulstein kommune",
+    "omradekode": "1516",
+    "omrade": "Ulstein",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "516bf0d7-b514-44c6-8c0f-8539d08adf14",
+    "navn": "Hareid kommune",
+    "omradekode": "1517",
+    "omrade": "Hareid",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "e771eb94-88bb-4896-8914-ef29e9e3997c",
+    "navn": "Ørsta kommune",
+    "omradekode": "1520",
+    "omrade": "Ørsta",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "1693946b-779a-40bf-8b1b-fc7a586699ba",
+    "navn": "Stranda kommune",
+    "omradekode": "1525",
+    "omrade": "Stranda",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "39eca395-c975-435e-9ebb-d455822d8f94",
+    "navn": "Sykkylven kommune",
+    "omradekode": "1528",
+    "omrade": "Sykkylven",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7e70f482-99f4-4222-8a5a-5d0f5be40c4f",
+    "navn": "Sula kommune",
+    "omradekode": "1531",
+    "omrade": "Sula",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "83d2437c-a983-49dc-b8bc-96f1fabad8d1",
+    "navn": "Giske kommune",
+    "omradekode": "1532",
+    "omrade": "Giske",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "e6b5a102-0abf-4c7e-a81f-013672ec3c60",
+    "navn": "Vestnes kommune",
+    "omradekode": "1535",
+    "omrade": "Vestnes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "57c5d7c3-7723-4f7a-ada7-37864c75d4ad",
+    "navn": "Rauma kommune",
+    "omradekode": "1539",
+    "omrade": "Rauma",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9945f8ea-5ad9-47ce-8279-904731e64dc0",
+    "navn": "Aukra kommune",
+    "omradekode": "1547",
+    "omrade": "Aukra",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f7176c87-5c21-4b82-9a86-b7bfd83d9f78",
+    "navn": "Averøy kommune",
+    "omradekode": "1554",
+    "omrade": "Averøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "556c5f8b-99a4-4668-91a0-294010622036",
+    "navn": "Gjemnes kommune",
+    "omradekode": "1557",
+    "omrade": "Gjemnes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "11a8a371-4fe8-49a1-ba2a-066a6b03e5a1",
+    "navn": "Tingvoll kommune",
+    "omradekode": "1560",
+    "omrade": "Tingvoll",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "23c1672b-f790-48a4-81e0-eb773035455a",
+    "navn": "Sunndal kommune",
+    "omradekode": "1563",
+    "omrade": "Sunndal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "86f5835d-3125-4481-aa40-c2678d44f2e9",
+    "navn": "Surnadal kommune",
+    "omradekode": "1566",
+    "omrade": "Surnadal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "847c50fc-2e70-4bed-8164-93348628b7dc",
+    "navn": "Smøla kommune",
+    "omradekode": "1573",
+    "omrade": "Smøla",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "43cfc734-6c13-42f7-a704-5a91e254a419",
+    "navn": "Aure kommune",
+    "omradekode": "1576",
+    "omrade": "Aure",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b646dea7-b23d-4f86-800e-6416d4724f9e",
+    "navn": "Volda kommune",
+    "omradekode": "1577",
+    "omrade": "Volda",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "e814edd3-3b64-4ba0-9e98-efe6a7692d64",
+    "navn": "Fjord kommune",
+    "omradekode": "1578",
+    "omrade": "Fjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "57f9e5f6-7507-4780-a96b-d21181e7ac9d",
+    "navn": "Hustadvika kommune",
+    "omradekode": "1579",
+    "omrade": "Hustadvika",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "139b7ff2-f7f5-4d42-a1ef-ff77e62f159d",
+    "navn": "Haram kommune",
+    "omradekode": "1580",
+    "omrade": "Haram",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f5100144-91de-4ede-bfe4-06881a531cfe",
+    "navn": "Bodø kommune",
+    "omradekode": "1804",
+    "omrade": "Bodø",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "324e4699-fdee-415a-a4e3-103c96b12941",
+    "navn": "Narvik kommune",
+    "omradekode": "1806",
+    "omrade": "Narvik",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "50615eee-2fbf-431d-8044-507c7e0b59f2",
+    "navn": "Bindal kommune",
+    "omradekode": "1811",
+    "omrade": "Bindal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f679fda0-80df-4b87-bfcd-b1a6be65c2ea",
+    "navn": "Sømna kommune",
+    "omradekode": "1812",
+    "omrade": "Sømna",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
+    "navn": "Brønnøy kommune",
+    "omradekode": "1813",
+    "omrade": "Brønnøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3c79d8da-388f-4f62-8535-ecc8aa51ab12",
+    "navn": "Vega kommune",
+    "omradekode": "1815",
+    "omrade": "Vega",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c02a7527-287a-4f53-911e-9ab0ba58cbed",
+    "navn": "Vevelstad kommune",
+    "omradekode": "1816",
+    "omrade": "Vevelstad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b32d56eb-d596-4860-b482-5039943915ac",
+    "navn": "Herøy kommune",
+    "omradekode": "1818",
+    "omrade": "Herøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9a1ac25e-b7c5-4459-ae0b-21edfadb45b6",
+    "navn": "Alstahaug kommune",
+    "omradekode": "1820",
+    "omrade": "Alstahaug",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "85347980-53e5-4e32-8fec-a150d40fb2b3",
+    "navn": "Leirfjord kommune",
+    "omradekode": "1822",
+    "omrade": "Leirfjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "46c8904c-68bd-483d-b470-6a2f9c7fcd13",
+    "navn": "Vefsn kommune",
+    "omradekode": "1824",
+    "omrade": "Vefsn",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ede92b09-8f45-42e8-a85b-36c3e8f38143",
+    "navn": "Grane kommune",
+    "omradekode": "1825",
+    "omrade": "Grane",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "31e9c975-b931-4f1a-83ef-7bd6fe1c1392",
+    "navn": "Hattfjelldal kommune",
+    "omradekode": "1826",
+    "omrade": "Hattfjelldal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a5776848-69c4-426c-aa2b-8d4cdd657284",
+    "navn": "Dønna kommune",
+    "omradekode": "1827",
+    "omrade": "Dønna",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5cc03c1f-19fd-450b-b5b6-9b36fbc39df3",
+    "navn": "Nesna kommune",
+    "omradekode": "1828",
+    "omrade": "Nesna",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b8c0a3d5-6186-48f3-97eb-e34247c3b382",
+    "navn": "Hemnes kommune",
+    "omradekode": "1832",
+    "omrade": "Hemnes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "458b79f9-63c4-4831-bbfc-c1a79c6baaef",
+    "navn": "Rana kommune",
+    "omradekode": "1833",
+    "omrade": "Rana",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d96ac5c8-7ab6-4859-b274-efdba58f7eb6",
+    "navn": "Lurøy kommune",
+    "omradekode": "1834",
+    "omrade": "Lurøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3e696dfd-857a-4b79-9adc-f48a205ca594",
+    "navn": "Træna kommune",
+    "omradekode": "1835",
+    "omrade": "Træna",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ca8970b5-d4ee-4d9c-9aaf-fe22589970be",
+    "navn": "Rødøy kommune",
+    "omradekode": "1836",
+    "omrade": "Rødøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "59ec0f68-f8d0-4b6f-bd2d-a72090b11097",
+    "navn": "Meløy kommune",
+    "omradekode": "1837",
+    "omrade": "Meløy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "e4676377-34d7-449a-a3b9-1c3c246f3063",
+    "navn": "Gildeskål kommune",
+    "omradekode": "1838",
+    "omrade": "Gildeskål",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "126e64ec-cefc-42bd-af78-62ca61b3d3b0",
+    "navn": "Beiarn kommune",
+    "omradekode": "1839",
+    "omrade": "Beiarn",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9da2c92e-1de5-4ab5-b064-89c6faf0b8c6",
+    "navn": "Saltdal kommune",
+    "omradekode": "1840",
+    "omrade": "Saltdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "90109ac3-541d-4ed0-a255-4dcb08a4fd0c",
+    "navn": "Fauske kommune",
+    "omradekode": "1841",
+    "omrade": "Fauske",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ea486f6b-4051-48f8-bb82-6477e787e85d",
+    "navn": "Sørfold kommune",
+    "omradekode": "1845",
+    "omrade": "Sørfold",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5ed3ab10-aca7-4316-9b6c-262b5dc10aaa",
+    "navn": "Steigen kommune",
+    "omradekode": "1848",
+    "omrade": "Steigen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "94d1c54b-ca17-4edf-b313-fdb517307419",
+    "navn": "Lødingen kommune",
+    "omradekode": "1851",
+    "omrade": "Lødingen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "48bca175-f051-47f7-baa6-735a357dc2be",
+    "navn": "Evenes kommune",
+    "omradekode": "1853",
+    "omrade": "Evenes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "11ecdfab-7b12-4cfd-9fee-0e89ca15d97b",
+    "navn": "Røst kommune",
+    "omradekode": "1856",
+    "omrade": "Røst",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a3ae6ad6-e96e-42f5-ad5f-c4b29cb6eee3",
+    "navn": "Værøy kommune",
+    "omradekode": "1857",
+    "omrade": "Værøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0b54aa83-34e7-4501-b3f3-448aedf1614c",
+    "navn": "Flakstad kommune",
+    "omradekode": "1859",
+    "omrade": "Flakstad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2aea9304-af8c-4145-9e4f-24bdc42cc35d",
+    "navn": "Vestvågøy kommune",
+    "omradekode": "1860",
+    "omrade": "Vestvågøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "33554e8f-ce77-4f9e-80b0-f0181e5c93de",
+    "navn": "Vågan kommune",
+    "omradekode": "1865",
+    "omrade": "Vågan",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6aafa54b-1231-406d-b705-fb20e7a3aa6d",
+    "navn": "Hadsel kommune",
+    "omradekode": "1866",
+    "omrade": "Hadsel",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0fd54a36-0dd6-41ef-8f24-7118e6d3cfba",
+    "navn": "Bø kommune",
+    "omradekode": "1867",
+    "omrade": "Bø",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "94b36c0b-9e16-4bab-85a6-e2cde99154dc",
+    "navn": "Øksnes kommune",
+    "omradekode": "1868",
+    "omrade": "Øksnes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "cd447568-d5f6-4cd6-8160-15d4d7e96677",
+    "navn": "Sortland kommune",
+    "omradekode": "1870",
+    "omrade": "Sortland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d9d0dbb8-1f0e-4e5c-98ab-49f02432c6bd",
+    "navn": "Andøy kommune",
+    "omradekode": "1871",
+    "omrade": "Andøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "dac03830-b00d-4442-b373-534572e8b993",
+    "navn": "Moskenes kommune",
+    "omradekode": "1874",
+    "omrade": "Moskenes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a1392576-d098-4f9c-9df8-5ca77c0392e9",
+    "navn": "Hamarøy kommune",
+    "omradekode": "1875",
+    "omrade": "Hamarøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f407b50a-ec42-4623-a960-9139e8328a81",
+    "navn": "Halden kommune",
+    "omradekode": "3101",
+    "omrade": "Halden",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a96fcad4-4ab2-4a32-ac44-fde8f4c64564",
+    "navn": "Moss kommune",
+    "omradekode": "3103",
+    "omrade": "Moss",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "4706d2af-2707-41d2-948b-da40e3bcec9c",
+    "navn": "Sarpsborg kommune",
+    "omradekode": "3105",
+    "omrade": "Sarpsborg",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "03b8ecb5-b6ed-420b-85dc-d53f5e71bb8f",
+    "navn": "Fredrikstad kommune",
+    "omradekode": "3107",
+    "omrade": "Fredrikstad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "66ba1990-55c1-460d-9b4a-d2148636286f",
+    "navn": "Hvaler kommune",
+    "omradekode": "3110",
+    "omrade": "Hvaler",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "48d52f83-76e8-4afd-b3f9-53e88d54579c",
+    "navn": "Råde kommune",
+    "omradekode": "3112",
+    "omrade": "Råde",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d2abb3c1-de5b-470a-813b-ce72016f8477",
+    "navn": "Våler kommune",
+    "omradekode": "3114",
+    "omrade": "Våler",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d95ce251-a3ee-42ca-9ddb-9a435d867502",
+    "navn": "Skiptvet kommune",
+    "omradekode": "3116",
+    "omrade": "Skiptvet",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "70a3b10d-2116-4a08-8b76-17a3d1560a25",
+    "navn": "Indre Østfold kommune",
+    "omradekode": "3118",
+    "omrade": "Indre Østfold",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7b3eb3f2-3ee1-438c-81a1-ebbef888a6eb",
+    "navn": "Rakkestad kommune",
+    "omradekode": "3120",
+    "omrade": "Rakkestad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b9053b6a-1a93-4bf1-ad02-1fb077282ec3",
+    "navn": "Marker kommune",
+    "omradekode": "3122",
+    "omrade": "Marker",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6a4722bd-852f-4361-883a-63eecbe46a30",
+    "navn": "Aremark kommune",
+    "omradekode": "3124",
+    "omrade": "Aremark",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d3842783-75c8-4dcd-9a03-77964389f7b6",
+    "navn": "Bærum kommune",
+    "omradekode": "3201",
+    "omrade": "Bærum",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "663d2e64-2ecc-4842-9f19-5ca18dec8b3a",
+    "navn": "Asker kommune",
+    "omradekode": "3203",
+    "omrade": "Asker",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "45f2f4d4-42ac-4d02-83a2-2570af4d1488",
+    "navn": "Lillestrøm kommune",
+    "omradekode": "3205",
+    "omrade": "Lillestrøm",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
+    "navn": "Nordre Follo kommune",
+    "omradekode": "3207",
+    "omrade": "Nordre Follo",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "71b13087-c6c1-445f-b235-05fd1364a438",
+    "navn": "Ullensaker kommune",
+    "omradekode": "3209",
+    "omrade": "Ullensaker",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "42743973-7448-4ea3-8252-14dad3a6d41e",
+    "navn": "Nesodden kommune",
+    "omradekode": "3212",
+    "omrade": "Nesodden",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "edb1c740-b501-46d1-88b5-81dac65c7011",
+    "navn": "Frogn kommune",
+    "omradekode": "3214",
+    "omrade": "Frogn",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8c5bb391-3b21-4a0d-b288-a730be53c355",
+    "navn": "Vestby kommune",
+    "omradekode": "3216",
+    "omrade": "Vestby",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c0de5d67-97c9-4f81-a4f7-951847525e4f",
+    "navn": "Ås kommune",
+    "omradekode": "3218",
+    "omrade": "Ås",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6ea1c73e-d5c6-49b6-b258-17c41ae0d1e5",
+    "navn": "Enebakk kommune",
+    "omradekode": "3220",
+    "omrade": "Enebakk",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "96f2aac7-0744-4ee4-97ad-4c8af7e6ee60",
+    "navn": "Lørenskog kommune",
+    "omradekode": "3222",
+    "omrade": "Lørenskog",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6fe395c9-8494-4e1c-a456-cadd3ddc4447",
+    "navn": "Rælingen kommune",
+    "omradekode": "3224",
+    "omrade": "Rælingen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "91896180-bb5f-41e1-af10-28c3da0b0679",
+    "navn": "Aurskog-Høland kommune",
+    "omradekode": "3226",
+    "omrade": "Aurskog-Høland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "36da04c4-760a-4c42-80a7-229fee0b2f29",
+    "navn": "Nes kommune",
+    "omradekode": "3228",
+    "omrade": "Nes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "501d2c1a-474e-4d32-99ea-f559f971898f",
+    "navn": "Gjerdrum kommune",
+    "omradekode": "3230",
+    "omrade": "Gjerdrum",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2e8182e9-efde-4559-9505-3916f87de8a2",
+    "navn": "Nittedal kommune",
+    "omradekode": "3232",
+    "omrade": "Nittedal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "67331076-1971-4d93-b0dc-c1cdca2bcabb",
+    "navn": "Lunner kommune",
+    "omradekode": "3234",
+    "omrade": "Lunner",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "429aea01-4fa5-42eb-9d5e-bd1aca0c8398",
+    "navn": "Jevnaker kommune",
+    "omradekode": "3236",
+    "omrade": "Jevnaker",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "90a3fb63-7368-4828-8104-accd70b91f6e",
+    "navn": "Nannestad kommune",
+    "omradekode": "3238",
+    "omrade": "Nannestad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "58d024af-64a4-4796-95c3-ec58d23cfcea",
+    "navn": "Eidsvoll kommune",
+    "omradekode": "3240",
+    "omrade": "Eidsvoll",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "827b1a74-7cce-411a-88c3-04eca4a22ef6",
+    "navn": "Hurdal kommune",
+    "omradekode": "3242",
+    "omrade": "Hurdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "698941c8-aca5-4b4f-8d19-c1ffb1d88378",
+    "navn": "Drammen kommune",
+    "omradekode": "3301",
+    "omrade": "Drammen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3e5656d0-afa2-46cd-920c-223ece4c0742",
+    "navn": "Kongsberg kommune",
+    "omradekode": "3303",
+    "omrade": "Kongsberg",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0120120a-b3d5-42b6-860e-7303cffd87ce",
+    "navn": "Ringerike kommune",
+    "omradekode": "3305",
+    "omrade": "Ringerike",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d4fb5293-7ea6-4cc9-a1eb-dd38056af7a9",
+    "navn": "Hole kommune",
+    "omradekode": "3310",
+    "omrade": "Hole",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7292ebef-6770-4932-892f-45909a32ceb6",
+    "navn": "Lier kommune",
+    "omradekode": "3312",
+    "omrade": "Lier",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ee005fb4-0aa0-462c-9758-548bd1bd53c9",
+    "navn": "Øvre Eiker kommune",
+    "omradekode": "3314",
+    "omrade": "Øvre Eiker",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "95fb5eb5-4431-4d45-bf63-10f057ec1cd1",
+    "navn": "Modum kommune",
+    "omradekode": "3316",
+    "omrade": "Modum",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2d10d73d-5f2a-4fc7-b2ac-c1cd97e2c30a",
+    "navn": "Krødsherad kommune",
+    "omradekode": "3318",
+    "omrade": "Krødsherad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "cf13f6f6-5ea1-4256-a7cc-c916d646899e",
+    "navn": "Flå kommune",
+    "omradekode": "3320",
+    "omrade": "Flå",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "66fb6d25-5289-4e8b-8a19-88c661dcd0d3",
+    "navn": "Nesbyen kommune",
+    "omradekode": "3322",
+    "omrade": "Nesbyen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "cc3a661f-0c59-4e67-b112-488edcbf6cf5",
+    "navn": "Gol kommune",
+    "omradekode": "3324",
+    "omrade": "Gol",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "74c680a8-4b33-432e-8dc3-d2a615b18a05",
+    "navn": "Hemsedal kommune",
+    "omradekode": "3326",
+    "omrade": "Hemsedal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8dd4f391-ed12-43a5-a86d-6617c3fe0dca",
+    "navn": "Ål kommune",
+    "omradekode": "3328",
+    "omrade": "Ål",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9669b8cf-4da5-4da5-b658-801e7bd1cffe",
+    "navn": "Hol kommune",
+    "omradekode": "3330",
+    "omrade": "Hol",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5a467d7d-a75b-4e21-94c9-f54d0db29e19",
+    "navn": "Sigdal kommune",
+    "omradekode": "3332",
+    "omrade": "Sigdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6eb76a25-9bf8-4f1c-a5c4-d80fe4631403",
+    "navn": "Flesberg kommune",
+    "omradekode": "3334",
+    "omrade": "Flesberg",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f60f1e53-651d-4c7d-b6d3-da3ccf3abe76",
+    "navn": "Rollag kommune",
+    "omradekode": "3336",
+    "omrade": "Rollag",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "978a44ba-93f6-44d5-95d1-739e24627ec3",
+    "navn": "Nore og Uvdal kommune",
+    "omradekode": "3338",
+    "omrade": "Nore og Uvdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "285e8f97-c297-4748-b618-f9ab2eeeeded",
+    "navn": "Kongsvinger kommune",
+    "omradekode": "3401",
+    "omrade": "Kongsvinger",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3dba74ed-1087-4904-88c8-0bda3a8c9735",
+    "navn": "Hamar kommune",
+    "omradekode": "3403",
+    "omrade": "Hamar",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8e2ea2df-1ce4-44ec-b4b5-9f580b800717",
+    "navn": "Lillehammer kommune",
+    "omradekode": "3405",
+    "omrade": "Lillehammer",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "653b4ebb-f52b-435a-94e8-8d35eb3487f6",
+    "navn": "Gjøvik kommune",
+    "omradekode": "3407",
+    "omrade": "Gjøvik",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f6f05fab-1a54-463e-8df2-4576bb836eef",
+    "navn": "Ringsaker kommune",
+    "omradekode": "3411",
+    "omrade": "Ringsaker",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8616b750-fb06-40f0-a179-767ed86be75d",
+    "navn": "Løten kommune",
+    "omradekode": "3412",
+    "omrade": "Løten",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "4a38268a-9922-4a54-aae1-55f723583ad9",
+    "navn": "Stange kommune",
+    "omradekode": "3413",
+    "omrade": "Stange",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0c2a5fd0-a9e6-491a-8427-8c563e68f6a0",
+    "navn": "Nord-Odal kommune",
+    "omradekode": "3414",
+    "omrade": "Nord-Odal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9277d6a7-b57a-415d-8d57-7c1a3f022cc7",
+    "navn": "Sør-Odal kommune",
+    "omradekode": "3415",
+    "omrade": "Sør-Odal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f1e401b1-30bf-4389-ad58-c93602c6b260",
+    "navn": "Eidskog kommune",
+    "omradekode": "3416",
+    "omrade": "Eidskog",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "03e39ce9-0cc3-4095-a260-79e9898d8f41",
+    "navn": "Grue kommune",
+    "omradekode": "3417",
+    "omrade": "Grue",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a93f3e16-e4cf-4c06-9f10-6c5775c2c986",
+    "navn": "Åsnes kommune",
+    "omradekode": "3418",
+    "omrade": "Åsnes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "1d98796c-cfb2-4a6b-aad5-80dccfdcb52f",
+    "navn": "Våler kommune",
+    "omradekode": "3419",
+    "omrade": "Våler",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "bb7be46c-d616-4362-93b5-cbb38e293a99",
+    "navn": "Elverum kommune",
+    "omradekode": "3420",
+    "omrade": "Elverum",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ea8fadd3-a5bb-41c6-ad1b-c99c599a6e7f",
+    "navn": "Trysil kommune",
+    "omradekode": "3421",
+    "omrade": "Trysil",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "412eacb8-73a6-4cde-965b-c8d038e3ae5e",
+    "navn": "Åmot kommune",
+    "omradekode": "3422",
+    "omrade": "Åmot",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ddaafa3c-32d4-40b2-820f-8d847499acde",
+    "navn": "Stor-Elvdal kommune",
+    "omradekode": "3423",
+    "omrade": "Stor-Elvdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "18b8a573-783b-40cb-a40e-1591afc88e8f",
+    "navn": "Rendalen kommune",
+    "omradekode": "3424",
+    "omrade": "Rendalen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7814507a-029e-491b-81d0-219d14c62eb0",
+    "navn": "Engerdal kommune",
+    "omradekode": "3425",
+    "omrade": "Engerdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d446ca2d-b839-4fa1-a5f6-d64ce6a050ad",
+    "navn": "Tolga kommune",
+    "omradekode": "3426",
+    "omrade": "Tolga",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9765d722-5087-4edf-90b4-a91c6cd0ff55",
+    "navn": "Tynset kommune",
+    "omradekode": "3427",
+    "omrade": "Tynset",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b6968481-44e7-4592-a727-2bae70b1b922",
+    "navn": "Alvdal kommune",
+    "omradekode": "3428",
+    "omrade": "Alvdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "e8fbba8e-50d8-4f3a-b58e-a9d1db0175e6",
+    "navn": "Folldal kommune",
+    "omradekode": "3429",
+    "omrade": "Folldal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c44968c9-c85f-468a-84ea-43b741a1b02d",
+    "navn": "Os kommune",
+    "omradekode": "3430",
+    "omrade": "Os",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "61e78389-0786-4775-be60-c7e9a2ad00ae",
+    "navn": "Dovre kommune",
+    "omradekode": "3431",
+    "omrade": "Dovre",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "fd128461-80ee-4f17-8da9-88622376b7ce",
+    "navn": "Lesja kommune",
+    "omradekode": "3432",
+    "omrade": "Lesja",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6194953b-d6fb-47f2-8eae-9a4967d39f3b",
+    "navn": "Skjåk kommune",
+    "omradekode": "3433",
+    "omrade": "Skjåk",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "03078e6f-4d10-418f-8181-fe989ae0c627",
+    "navn": "Lom kommune",
+    "omradekode": "3434",
+    "omrade": "Lom",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2c939112-2abd-4d61-8f6b-e138786c089a",
+    "navn": "Vågå kommune",
+    "omradekode": "3435",
+    "omrade": "Vågå",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "79703c55-194a-4797-a322-4878fcc81507",
+    "navn": "Nord-Fron kommune",
+    "omradekode": "3436",
+    "omrade": "Nord-Fron",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7dc697e0-8a19-46b2-b8ab-1f57bb6e7671",
+    "navn": "Sel kommune",
+    "omradekode": "3437",
+    "omrade": "Sel",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ed0745aa-b22c-4e99-ab4b-582b94c742eb",
+    "navn": "Sør-Fron kommune",
+    "omradekode": "3438",
+    "omrade": "Sør-Fron",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3012e75b-92fe-47c3-a845-a1457b1fe275",
+    "navn": "Ringebu kommune",
+    "omradekode": "3439",
+    "omrade": "Ringebu",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "1c6df0b1-e581-4e4b-b3b5-273370f88983",
+    "navn": "Øyer kommune",
+    "omradekode": "3440",
+    "omrade": "Øyer",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c2e7663c-5e0c-42e3-a613-8c967633d84b",
+    "navn": "Gausdal kommune",
+    "omradekode": "3441",
+    "omrade": "Gausdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d6f62400-053c-4e87-9efa-bb2f2d39c230",
+    "navn": "Østre Toten kommune",
+    "omradekode": "3442",
+    "omrade": "Østre Toten",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0386c2e7-67fa-49da-8402-22287c530d94",
+    "navn": "Vestre Toten kommune",
+    "omradekode": "3443",
+    "omrade": "Vestre Toten",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "74602632-9834-4801-9a66-09d24acdf3e1",
+    "navn": "Gran kommune",
+    "omradekode": "3446",
+    "omrade": "Gran",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7de7b9d5-6635-49fb-9493-ae5c8cb82ecf",
+    "navn": "Søndre Land kommune",
+    "omradekode": "3447",
+    "omrade": "Søndre Land",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d89e0c8a-2db4-454f-9050-e32f8a2fcbfc",
+    "navn": "Nordre Land kommune",
+    "omradekode": "3448",
+    "omrade": "Nordre Land",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5951c484-7311-4a03-8259-a3ddb3a8c5b4",
+    "navn": "Sør-Aurdal kommune",
+    "omradekode": "3449",
+    "omrade": "Sør-Aurdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "39f67fbd-953f-4014-be52-2d7e19aaa90e",
+    "navn": "Etnedal kommune",
+    "omradekode": "3450",
+    "omrade": "Etnedal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "fda2b8a0-6699-42ec-9ef4-726b9d5aac0d",
+    "navn": "Nord-Aurdal kommune",
+    "omradekode": "3451",
+    "omrade": "Nord-Aurdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "873283e6-eb70-4872-870d-f684f88f5d31",
+    "navn": "Vestre Slidre kommune",
+    "omradekode": "3452",
+    "omrade": "Vestre Slidre",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "eb4d629c-95e5-4b37-bc0d-c60390cbb520",
+    "navn": "Øystre Slidre kommune",
+    "omradekode": "3453",
+    "omrade": "Øystre Slidre",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "551bc370-4801-48cc-98d0-26898f30164f",
+    "navn": "Vang kommune",
+    "omradekode": "3454",
+    "omrade": "Vang",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0301e8ca-67c1-4e4f-b369-a891f8ba851d",
+    "navn": "Horten kommune",
+    "omradekode": "3901",
+    "omrade": "Horten",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "86801761-0dec-4d89-8ae1-af0d87d84aee",
+    "navn": "Holmestrand kommune",
+    "omradekode": "3903",
+    "omrade": "Holmestrand",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a5b4894b-1653-49f5-951f-39fce527a615",
+    "navn": "Tønsberg kommune",
+    "omradekode": "3905",
+    "omrade": "Tønsberg",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7c6b2fc9-a57d-498b-96a6-99c08ac4d462",
+    "navn": "Sandefjord kommune",
+    "omradekode": "3907",
+    "omrade": "Sandefjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9b23719e-d71e-4ba9-95ba-c9bf992061f1",
+    "navn": "Larvik kommune",
+    "omradekode": "3909",
+    "omrade": "Larvik",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "97bfa6bd-74d1-4186-8401-0809905fd804",
+    "navn": "Færder kommune",
+    "omradekode": "3911",
+    "omrade": "Færder",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c6533c5b-1031-477f-a827-24d6e9920571",
+    "navn": "Porsgrunn kommune",
+    "omradekode": "4001",
+    "omrade": "Porsgrunn",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "35f8da51-56b3-4c59-abfc-cda484f3cc93",
+    "navn": "Skien kommune",
+    "omradekode": "4003",
+    "omrade": "Skien",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "1df41101-ef80-479b-924b-a34db2f9f14c",
+    "navn": "Notodden kommune",
+    "omradekode": "4005",
+    "omrade": "Notodden",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "41399f85-12c9-414f-bfe4-f940abe561f7",
+    "navn": "Siljan kommune",
+    "omradekode": "4010",
+    "omrade": "Siljan",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "81ad30b8-6cb7-4f53-a299-e707d2379237",
+    "navn": "Bamble kommune",
+    "omradekode": "4012",
+    "omrade": "Bamble",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "36af2b3e-7ad6-46af-a552-2189f2f84e3d",
+    "navn": "Kragerø kommune",
+    "omradekode": "4014",
+    "omrade": "Kragerø",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f51381b2-3864-4ec8-b9fb-7c47db812566",
+    "navn": "Drangedal kommune",
+    "omradekode": "4016",
+    "omrade": "Drangedal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "81e50b88-94e8-4b13-9839-8644be3f8feb",
+    "navn": "Nome kommune",
+    "omradekode": "4018",
+    "omrade": "Nome",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "320b86f3-0b06-45ef-86eb-24b58d9e6d6d",
+    "navn": "Midt-Telemark kommune",
+    "omradekode": "4020",
+    "omrade": "Midt-Telemark",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "37c1aa39-05fe-4671-895b-edd38b894bc8",
+    "navn": "Seljord kommune",
+    "omradekode": "4022",
+    "omrade": "Seljord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "bb64e6dd-1c0f-4722-9d69-fb2323d48297",
+    "navn": "Hjartdal kommune",
+    "omradekode": "4024",
+    "omrade": "Hjartdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "13cb0aea-21cf-4096-a473-fa6a49c23479",
+    "navn": "Tinn kommune",
+    "omradekode": "4026",
+    "omrade": "Tinn",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "1af9d2fc-ffff-4af9-9c12-7676d7afd14d",
+    "navn": "Kviteseid kommune",
+    "omradekode": "4028",
+    "omrade": "Kviteseid",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "073abb63-46e8-4ff3-8ac4-ca2b99502417",
+    "navn": "Nissedal kommune",
+    "omradekode": "4030",
+    "omrade": "Nissedal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0ab11127-c529-42fc-8fe5-de4d7bd75267",
+    "navn": "Fyresdal kommune",
+    "omradekode": "4032",
+    "omrade": "Fyresdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "515e104f-3cf0-4da8-a8c2-20e40dbcddfb",
+    "navn": "Tokke kommune",
+    "omradekode": "4034",
+    "omrade": "Tokke",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9f9521dc-1ece-45bf-b935-cfd8e743a11c",
+    "navn": "Vinje kommune",
+    "omradekode": "4036",
+    "omrade": "Vinje",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "cdbb9ee9-baf4-4d37-8c06-1b9c6f0152e7",
+    "navn": "Risør kommune",
+    "omradekode": "4201",
+    "omrade": "Risør",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7644b2a4-68ed-4206-b164-bb97763d7c04",
+    "navn": "Grimstad kommune",
+    "omradekode": "4202",
+    "omrade": "Grimstad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b2415407-003a-4d62-b137-d43f9db77f72",
+    "navn": "Arendal kommune",
+    "omradekode": "4203",
+    "omrade": "Arendal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "df34a5b6-f695-4bb9-9c8c-deb3db56e462",
+    "navn": "Kristiansand kommune",
+    "omradekode": "4204",
+    "omrade": "Kristiansand",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "adc1eed4-3d11-4ec7-97c2-b0f79ae5ad43",
+    "navn": "Lindesnes kommune",
+    "omradekode": "4205",
+    "omrade": "Lindesnes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "660f5c68-6e75-48f9-966c-868a62876a9c",
+    "navn": "Farsund kommune",
+    "omradekode": "4206",
+    "omrade": "Farsund",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3c4c3c05-2827-4df1-bff3-5a5d2239131c",
+    "navn": "Flekkefjord kommune",
+    "omradekode": "4207",
+    "omrade": "Flekkefjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "fcb992f8-d12f-4cba-bafb-23fed3b810d3",
+    "navn": "Gjerstad kommune",
+    "omradekode": "4211",
+    "omrade": "Gjerstad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "1d2f375e-10af-4be9-9418-448240967ccf",
+    "navn": "Vegårshei kommune",
+    "omradekode": "4212",
+    "omrade": "Vegårshei",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "fdacb894-b795-459d-ad67-7ce5c9595a8e",
+    "navn": "Tvedestrand kommune",
+    "omradekode": "4213",
+    "omrade": "Tvedestrand",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5ef652d1-6caa-4c85-85ef-a874de740fed",
+    "navn": "Froland kommune",
+    "omradekode": "4214",
+    "omrade": "Froland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "29a0cc1d-00f6-44cb-bf9b-76f1ab973838",
+    "navn": "Lillesand kommune",
+    "omradekode": "4215",
+    "omrade": "Lillesand",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "02300684-06f3-48c4-8aa6-ff5e56d22e38",
+    "navn": "Birkenes kommune",
+    "omradekode": "4216",
+    "omrade": "Birkenes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a2e80891-d03d-483d-86fa-185e6a73b76d",
+    "navn": "Åmli kommune",
+    "omradekode": "4217",
+    "omrade": "Åmli",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "875664aa-424d-47b4-bb8e-75e4d791535e",
+    "navn": "Iveland kommune",
+    "omradekode": "4218",
+    "omrade": "Iveland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ae15554b-dffa-4f94-81a2-df8e82ae68fb",
+    "navn": "Evje og Hornnes kommune",
+    "omradekode": "4219",
+    "omrade": "Evje og Hornnes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "27e62eba-5876-422d-ad37-d469a61ec043",
+    "navn": "Bygland kommune",
+    "omradekode": "4220",
+    "omrade": "Bygland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d57665ae-221c-4d71-beff-47b6516111d8",
+    "navn": "Valle kommune",
+    "omradekode": "4221",
+    "omrade": "Valle",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ba90d80d-ed44-4d53-b912-d28005bcf8d3",
+    "navn": "Bykle kommune",
+    "omradekode": "4222",
+    "omrade": "Bykle",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f285db59-87e6-4934-87ac-71a0fa6e44ee",
+    "navn": "Vennesla kommune",
+    "omradekode": "4223",
+    "omrade": "Vennesla",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "22f446e5-d169-49be-9c4e-cc60f9fa614d",
+    "navn": "Åseral kommune",
+    "omradekode": "4224",
+    "omrade": "Åseral",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "fbb74543-3c17-4492-9483-6bb4acb9f8ed",
+    "navn": "Lyngdal kommune",
+    "omradekode": "4225",
+    "omrade": "Lyngdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "cbc48777-8983-4a51-9b24-b0ce8c9c7f4a",
+    "navn": "Hægebostad kommune",
+    "omradekode": "4226",
+    "omrade": "Hægebostad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a0db846c-96de-45b8-b46e-b711233254ba",
+    "navn": "Kvinesdal kommune",
+    "omradekode": "4227",
+    "omrade": "Kvinesdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6968e697-213f-4deb-a372-accabe70c759",
+    "navn": "Sirdal kommune",
+    "omradekode": "4228",
+    "omrade": "Sirdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "4f3ff493-a498-41d2-9cd5-8c5c1e36bd98",
+    "navn": "Bergen kommune",
+    "omradekode": "4601",
+    "omrade": "Bergen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2b572ac6-ab7a-4299-bac8-741c468f2989",
+    "navn": "Kinn kommune",
+    "omradekode": "4602",
+    "omrade": "Kinn",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "16d80fb5-6e29-4eae-b9b0-db1c072859e2",
+    "navn": "Etne kommune",
+    "omradekode": "4611",
+    "omrade": "Etne",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "91483a54-6047-4236-bd13-85349f8c9533",
+    "navn": "Sveio kommune",
+    "omradekode": "4612",
+    "omrade": "Sveio",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "da513210-10f7-47ca-a821-2b0e29a6db5d",
+    "navn": "Bømlo kommune",
+    "omradekode": "4613",
+    "omrade": "Bømlo",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "75487889-f02a-4bd9-81b3-c8543be4710d",
+    "navn": "Stord kommune",
+    "omradekode": "4614",
+    "omrade": "Stord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c97be90c-020e-4a6c-8e50-29832bb08801",
+    "navn": "Fitjar kommune",
+    "omradekode": "4615",
+    "omrade": "Fitjar",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "37b54c28-af08-4646-92d5-3d52df2b5a9d",
+    "navn": "Tysnes kommune",
+    "omradekode": "4616",
+    "omrade": "Tysnes",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a5e8c95d-04bb-43cc-a00b-90bfc64675f5",
+    "navn": "Kvinnherad kommune",
+    "omradekode": "4617",
+    "omrade": "Kvinnherad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3003f982-5037-4450-9639-afa68e0405cf",
+    "navn": "Ullensvang kommune",
+    "omradekode": "4618",
+    "omrade": "Ullensvang",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6efb8df3-7f76-477e-b90d-6c095a84a600",
+    "navn": "Eidfjord kommune",
+    "omradekode": "4619",
+    "omrade": "Eidfjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b064be3e-f689-4da8-8743-79c48a55777b",
+    "navn": "Ulvik herad",
+    "omradekode": "4620",
+    "omrade": "Ulvik",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "60186467-9154-47ad-ba40-60de08893ffe",
+    "navn": "Voss herad",
+    "omradekode": "4621",
+    "omrade": "Voss",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "e6814514-9193-4c9f-8d37-5e80912952c4",
+    "navn": "Kvam herad",
+    "omradekode": "4622",
+    "omrade": "Kvam",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d1f2297c-6075-4b05-86be-bcbd79f4fdb7",
+    "navn": "Samnanger kommune",
+    "omradekode": "4623",
+    "omrade": "Samnanger",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f4be8a97-b7c1-4e9d-a1d2-f32adda2fc89",
+    "navn": "Bjørnafjorden kommune",
+    "omradekode": "4624",
+    "omrade": "Bjørnafjorden",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "1e09c75a-aadc-44c0-9c4b-a9fd293ccc63",
+    "navn": "Austevoll kommune",
+    "omradekode": "4625",
+    "omrade": "Austevoll",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2e4d334b-a8c2-4ebd-be52-40745da38e98",
+    "navn": "Øygarden kommune",
+    "omradekode": "4626",
+    "omrade": "Øygarden",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5cb1609e-b16f-460e-bec2-d749382141e6",
+    "navn": "Askøy kommune",
+    "omradekode": "4627",
+    "omrade": "Askøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "9301e5e4-40d3-4697-acd3-5a60d050eaec",
+    "navn": "Vaksdal kommune",
+    "omradekode": "4628",
+    "omrade": "Vaksdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "57511f59-c436-4143-b4b4-c2fa31a05238",
+    "navn": "Modalen kommune",
+    "omradekode": "4629",
+    "omrade": "Modalen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "73eb50e1-682c-4c28-bf5a-29a6c3b29283",
+    "navn": "Osterøy kommune",
+    "omradekode": "4630",
+    "omrade": "Osterøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c8656930-eace-48c1-914e-f0a2466d5398",
+    "navn": "Alver kommune",
+    "omradekode": "4631",
+    "omrade": "Alver",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f8b82b30-a3fb-4230-adf7-b722204af44e",
+    "navn": "Austrheim kommune",
+    "omradekode": "4632",
+    "omrade": "Austrheim",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "23aca552-ad2b-4c3d-a978-a1ffc6a3dfe2",
+    "navn": "Fedje kommune",
+    "omradekode": "4633",
+    "omrade": "Fedje",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a9a52470-56e6-4517-81b8-3497588350dc",
+    "navn": "Masfjorden kommune",
+    "omradekode": "4634",
+    "omrade": "Masfjorden",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "30fb38fc-8c03-44a4-89c4-5e220a7e7a2b",
+    "navn": "Gulen kommune",
+    "omradekode": "4635",
+    "omrade": "Gulen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2461b668-0ae6-4a81-9549-3f49bd8b696f",
+    "navn": "Solund kommune",
+    "omradekode": "4636",
+    "omrade": "Solund",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "4bcdea1e-601e-4e1a-93db-78c995cc24f4",
+    "navn": "Hyllestad kommune",
+    "omradekode": "4637",
+    "omrade": "Hyllestad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ce2be096-db43-4999-a888-6bf73ca68e60",
+    "navn": "Høyanger kommune",
+    "omradekode": "4638",
+    "omrade": "Høyanger",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f7cb4350-c7ef-4672-930c-e55a6291861a",
+    "navn": "Vik kommune",
+    "omradekode": "4639",
+    "omrade": "Vik",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "591c0d7c-a8f9-4944-b60c-34271776b961",
+    "navn": "Sogndal kommune",
+    "omradekode": "4640",
+    "omrade": "Sogndal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "1b5392e7-f5aa-4aae-a605-d21953e4a9bf",
+    "navn": "Aurland kommune",
+    "omradekode": "4641",
+    "omrade": "Aurland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "aedfaebb-e29c-427b-864f-d6d3c2b9a5b3",
+    "navn": "Lærdal kommune",
+    "omradekode": "4642",
+    "omrade": "Lærdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "834a13af-30f2-4c99-b431-b55b240b9fa3",
+    "navn": "Årdal kommune",
+    "omradekode": "4643",
+    "omrade": "Årdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b9c4c3bd-79f5-42be-b11b-4211853da116",
+    "navn": "Luster kommune",
+    "omradekode": "4644",
+    "omrade": "Luster",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2c4d510c-6951-4a62-910a-388dc11a2b99",
+    "navn": "Askvoll kommune",
+    "omradekode": "4645",
+    "omrade": "Askvoll",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "23652360-1675-40ea-bfab-e4470a8b7a92",
+    "navn": "Fjaler kommune",
+    "omradekode": "4646",
+    "omrade": "Fjaler",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "86748964-0c9d-4a2a-8fe3-39f13f69441d",
+    "navn": "Sunnfjord kommune",
+    "omradekode": "4647",
+    "omrade": "Sunnfjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8f5b41fc-df0e-4795-ac11-98a8fbb40d09",
+    "navn": "Bremanger kommune",
+    "omradekode": "4648",
+    "omrade": "Bremanger",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0ad7a93f-52b0-48fd-a0db-17d78c2bf58d",
+    "navn": "Stad kommune",
+    "omradekode": "4649",
+    "omrade": "Stad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3db83a5b-b6ab-425b-ae9a-1a57e922e0be",
+    "navn": "Gloppen kommune",
+    "omradekode": "4650",
+    "omrade": "Gloppen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a2e27a56-1062-4051-8cdb-4cdb41b413c9",
+    "navn": "Stryn kommune",
+    "omradekode": "4651",
+    "omrade": "Stryn",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d3414ce7-fd4b-4656-94d1-967faab5f7d0",
+    "navn": "Trondheim kommune",
+    "omradekode": "5001",
+    "omrade": "Trondheim",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "18882503-5eea-4567-b392-459ce10e971b",
+    "navn": "Steinkjer kommune",
+    "omradekode": "5006",
+    "omrade": "Steinkjer",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0727e1d6-e9cc-447a-913b-8e8deaa712af",
+    "navn": "Namsos kommune",
+    "omradekode": "5007",
+    "omrade": "Namsos",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2569d9d2-d203-400e-a0fa-40a1b17b2daf",
+    "navn": "Frøya kommune",
+    "omradekode": "5014",
+    "omrade": "Frøya",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d71160ed-00ee-486a-9812-5a351da2465a",
+    "navn": "Osen kommune",
+    "omradekode": "5020",
+    "omrade": "Osen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ead2fd7c-02a4-4e0b-8048-53f728774c26",
+    "navn": "Oppdal kommune",
+    "omradekode": "5021",
+    "omrade": "Oppdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "73d7d02d-81c7-4f28-a2c0-60c7cf146618",
+    "navn": "Rennebu kommune",
+    "omradekode": "5022",
+    "omrade": "Rennebu",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "cbbc2bc0-346f-451f-acba-334c94e5a08c",
+    "navn": "Røros kommune",
+    "omradekode": "5025",
+    "omrade": "Røros",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "4b457b84-d0e5-48b0-9160-d662a54c4c38",
+    "navn": "Holtålen kommune",
+    "omradekode": "5026",
+    "omrade": "Holtålen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "de2c1a0a-d43d-451a-bcc3-1d5db88322aa",
+    "navn": "Midtre Gauldal kommune",
+    "omradekode": "5027",
+    "omrade": "Midtre Gauldal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5a1c76d1-d288-4d61-bfb2-79106f4de966",
+    "navn": "Melhus kommune",
+    "omradekode": "5028",
+    "omrade": "Melhus",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "07688184-7133-419b-b557-c117c09611cb",
+    "navn": "Skaun kommune",
+    "omradekode": "5029",
+    "omrade": "Skaun",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5abbcf4c-4fd9-4ad4-bc42-882755415f43",
+    "navn": "Malvik kommune",
+    "omradekode": "5031",
+    "omrade": "Malvik",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "aea39f6e-5d99-4206-a3c0-af33aad3351e",
+    "navn": "Selbu kommune",
+    "omradekode": "5032",
+    "omrade": "Selbu",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "677f8d24-4500-4ae9-9ceb-41cb9bceae39",
+    "navn": "Tydal kommune",
+    "omradekode": "5033",
+    "omrade": "Tydal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8fde695e-1509-427d-83ca-89e0a5e309b0",
+    "navn": "Meråker kommune",
+    "omradekode": "5034",
+    "omrade": "Meråker",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5836e35f-d0fd-47ec-9857-e51e124f34a1",
+    "navn": "Stjørdal kommune",
+    "omradekode": "5035",
+    "omrade": "Stjørdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ef0784cb-0f2a-4a61-bc05-d1cd85c8d9fe",
+    "navn": "Frosta kommune",
+    "omradekode": "5036",
+    "omrade": "Frosta",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "470f22d8-21d0-40bc-bafb-da62d2d3c064",
+    "navn": "Levanger kommune",
+    "omradekode": "5037",
+    "omrade": "Levanger",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "146536ca-8bf9-44a5-a61f-cfa5e56ef6e0",
+    "navn": "Verdal kommune",
+    "omradekode": "5038",
+    "omrade": "Verdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "49f2dd96-b403-48e0-9658-8b8650ba0564",
+    "navn": "Snåsa kommune",
+    "omradekode": "5041",
+    "omrade": "Snåsa",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d890a71d-5ac3-4199-a6d6-d2738546a722",
+    "navn": "Lierne kommune",
+    "omradekode": "5042",
+    "omrade": "Lierne",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6344028d-3b2e-4cd3-b6a9-85bf339a3299",
+    "navn": "Røyrvik kommune",
+    "omradekode": "5043",
+    "omrade": "Røyrvik",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "af3b5a8f-92a8-401a-b004-f16b87104fbf",
+    "navn": "Namsskogan kommune",
+    "omradekode": "5044",
+    "omrade": "Namsskogan",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "780470d2-f177-477d-a886-a19b9e536b15",
+    "navn": "Grong kommune",
+    "omradekode": "5045",
+    "omrade": "Grong",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5c4af5f7-f1aa-47fd-808c-a989e2ad7230",
+    "navn": "Høylandet kommune",
+    "omradekode": "5046",
+    "omrade": "Høylandet",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "547ced71-7e2e-48c6-a56c-5ce89ce5d656",
+    "navn": "Overhalla kommune",
+    "omradekode": "5047",
+    "omrade": "Overhalla",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6340a55e-e9a3-4aec-ac7e-fe1d45b532f3",
+    "navn": "Flatanger kommune",
+    "omradekode": "5049",
+    "omrade": "Flatanger",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a6aa9616-7919-4bc4-924a-b3ab1b8665e4",
+    "navn": "Leka kommune",
+    "omradekode": "5052",
+    "omrade": "Leka",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "e06c8ef5-0c1c-4696-9430-7b8691c49a18",
+    "navn": "Inderøy kommune",
+    "omradekode": "5053",
+    "omrade": "Inderøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "acebb587-59a6-4279-ae17-df7625ea7201",
+    "navn": "Indre Fosen kommune",
+    "omradekode": "5054",
+    "omrade": "Indre Fosen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2a8bc080-fe32-4123-a40b-ab9f474bff53",
+    "navn": "Heim kommune",
+    "omradekode": "5055",
+    "omrade": "Heim",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0b4958fe-9fdf-41e6-a269-4f914bf3d73c",
+    "navn": "Hitra kommune",
+    "omradekode": "5056",
+    "omrade": "Hitra",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "2908bc83-ad57-450c-83d0-396ba8a23688",
+    "navn": "Ørland kommune",
+    "omradekode": "5057",
+    "omrade": "Ørland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "28e83aa6-cf01-4e1e-8e7b-8e0e2f39a0de",
+    "navn": "Åfjord kommune",
+    "omradekode": "5058",
+    "omrade": "Åfjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f8fb3e08-0159-4d97-96c8-64f06371bf8e",
+    "navn": "Orkland kommune",
+    "omradekode": "5059",
+    "omrade": "Orkland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "09c7e4db-e416-4100-93e4-904eee77e54e",
+    "navn": "Nærøysund kommune",
+    "omradekode": "5060",
+    "omrade": "Nærøysund",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8b4480a4-5944-438f-bfc2-e7006bb1689d",
+    "navn": "Rindal kommune",
+    "omradekode": "5061",
+    "omrade": "Rindal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "7d437f68-5a17-40b5-b0a6-b2204cb6ba74",
+    "navn": "Tromsø kommune",
+    "omradekode": "5501",
+    "omrade": "Tromsø",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "383a87c7-1500-4a85-bf6f-7a7ab26c977b",
+    "navn": "Harstad kommune",
+    "omradekode": "5503",
+    "omrade": "Harstad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6e8b706a-8d92-4d32-b97f-18154a2d268c",
+    "navn": "Kvæfjord kommune",
+    "omradekode": "5510",
+    "omrade": "Kvæfjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8883e223-ba1b-400f-bf8b-0b37bde7deb7",
+    "navn": "Tjeldsund kommune",
+    "omradekode": "5512",
+    "omrade": "Tjeldsund",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d2f358e0-ed1f-4cbe-a60f-4f4153fb18f1",
+    "navn": "Ibestad kommune",
+    "omradekode": "5514",
+    "omrade": "Ibestad",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "87953752-349f-4fc6-ba28-ad76d47ce617",
+    "navn": "Gratangen kommune",
+    "omradekode": "5516",
+    "omrade": "Gratangen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "08188eaf-273c-4b9b-b726-be921a958270",
+    "navn": "Lavangen kommune",
+    "omradekode": "5518",
+    "omrade": "Lavangen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "957f2764-9e6d-4742-81cd-89e3fc0ad1df",
+    "navn": "Bardu kommune",
+    "omradekode": "5520",
+    "omrade": "Bardu",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "92f32d89-a98b-42d7-ad74-c1b751e221dd",
+    "navn": "Salangen kommune",
+    "omradekode": "5522",
+    "omrade": "Salangen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ff2643a3-e49b-4aeb-9d85-bcce13936cc1",
+    "navn": "Målselv kommune",
+    "omradekode": "5524",
+    "omrade": "Målselv",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "31ae6449-525e-4a0e-a9aa-63abab9a69c3",
+    "navn": "Sørreisa kommune",
+    "omradekode": "5526",
+    "omrade": "Sørreisa",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "e9f2468b-7864-4390-8529-21218e3f9af8",
+    "navn": "Dyrøy kommune",
+    "omradekode": "5528",
+    "omrade": "Dyrøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "463ff9cd-fb4e-40de-9a87-ee2e66840e12",
+    "navn": "Senja kommune",
+    "omradekode": "5530",
+    "omrade": "Senja",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "75636ff4-86bd-453c-8b54-a66c2111fd02",
+    "navn": "Balsfjord kommune",
+    "omradekode": "5532",
+    "omrade": "Balsfjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "84273795-9adc-4350-98b0-9787431329c7",
+    "navn": "Karlsøy kommune",
+    "omradekode": "5534",
+    "omrade": "Karlsøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "c863ec18-50a3-4fb9-b278-a20eed893b92",
+    "navn": "Lyngen kommune",
+    "omradekode": "5536",
+    "omrade": "Lyngen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "a1eda698-8ced-4982-99ca-9e8ac85406cd",
+    "navn": "Storfjord kommune",
+    "omradekode": "5538",
+    "omrade": "Storfjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "0f20d5ca-0b81-434f-b4db-0b627d63a9b2",
+    "navn": "Kåfjord kommune",
+    "omradekode": "5540",
+    "omrade": "Kåfjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ad3a9336-cadf-4538-b949-42815b740b75",
+    "navn": "Skjervøy kommune",
+    "omradekode": "5542",
+    "omrade": "Skjervøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f0805a67-6e30-4a35-bb20-37447c99ac61",
+    "navn": "Nordreisa kommune",
+    "omradekode": "5544",
+    "omrade": "Nordreisa",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "81563ef9-0509-45d2-807e-fab7e7c197fd",
+    "navn": "Kvænangen kommune",
+    "omradekode": "5546",
+    "omrade": "Kvænangen",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "852bb8c5-c699-468f-b7ad-7cbcc4261b8a",
+    "navn": "Alta kommune",
+    "omradekode": "5601",
+    "omrade": "Alta",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6e2cfe39-124e-41c4-9353-588353c4908d",
+    "navn": "Hammerfest kommune",
+    "omradekode": "5603",
+    "omrade": "Hammerfest",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ec6fd8c6-ecca-4994-855a-df64043dba7e",
+    "navn": "Sør-Varanger kommune",
+    "omradekode": "5605",
+    "omrade": "Sør-Varanger",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "20302a8a-facc-44d6-b33d-4ac3c80b5185",
+    "navn": "Vadsø kommune",
+    "omradekode": "5607",
+    "omrade": "Vadsø",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "455d90bf-3b8e-4d75-a735-b6b2768d17fa",
+    "navn": "Karasjok kommune",
+    "omradekode": "5610",
+    "omrade": "Karasjok",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "bfe9e8a7-1145-4c8a-a0a7-e4747e23a5bc",
+    "navn": "Kautokeino kommune",
+    "omradekode": "5612",
+    "omrade": "Kautokeino",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "100c39eb-e3bb-4c19-8418-6e13d74e620b",
+    "navn": "Loppa kommune",
+    "omradekode": "5614",
+    "omrade": "Loppa",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "1bdf1a79-a7fa-4ffe-afea-1b0616837590",
+    "navn": "Hasvik kommune",
+    "omradekode": "5616",
+    "omrade": "Hasvik",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "5f6e7102-1348-40dd-902c-e0222e119e44",
+    "navn": "Måsøy kommune",
+    "omradekode": "5618",
+    "omrade": "Måsøy",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "e7d5a288-e96a-4aab-b4f1-c59fdb578090",
+    "navn": "Nordkapp kommune",
+    "omradekode": "5620",
+    "omrade": "Nordkapp",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "20f81372-7e60-4584-b5d6-134ed9cd40bb",
+    "navn": "Porsanger kommune",
+    "omradekode": "5622",
+    "omrade": "Porsanger",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "36070a66-1281-4b52-9d25-13f01942d36e",
+    "navn": "Lebesby kommune",
+    "omradekode": "5624",
+    "omrade": "Lebesby",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "091ee08e-f5ea-403a-8cf1-3f309c41c30a",
+    "navn": "Gamvik kommune",
+    "omradekode": "5626",
+    "omrade": "Gamvik",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "dc3e1ec7-45f6-4edb-99a5-cc6df1faa66f",
+    "navn": "Tana kommune",
+    "omradekode": "5628",
+    "omrade": "Tana",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "97f96c0a-dc31-4cad-bb50-ba41e9cabbc9",
+    "navn": "Berlevåg kommune",
+    "omradekode": "5630",
+    "omrade": "Berlevåg",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b6d40021-bac4-41ed-b71e-6fee61272b83",
+    "navn": "Båtsfjord kommune",
+    "omradekode": "5632",
+    "omrade": "Båtsfjord",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "d04ea746-42c9-4fc3-b891-eda8907ea112",
+    "navn": "Vardø kommune",
+    "omradekode": "5634",
+    "omrade": "Vardø",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "f4ef9f0d-a0e4-4fb5-9091-71da773de7be",
+    "navn": "Nesseby kommune",
+    "omradekode": "5636",
+    "omrade": "Nesseby",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   }
+  ]
+ },
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

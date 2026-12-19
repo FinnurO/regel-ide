@@ -1,0 +1,62 @@
+{
+ "id": "72836592-25a8-4c0a-817e-9bc9a682c0f5",
+ "term": "Vardø",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": "5634",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "b7e3164b-655a-4cf1-9a09-baded3b570eb",
+    "begrepId": null,
+    "navn": "Sis- ja Nuorta-Finnmárkku diggegoddi/Indre og Østre Finnmark tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-2",
+   "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "d04ea746-42c9-4fc3-b891-eda8907ea112",
+    "begrepId": null,
+    "navn": "Vardø kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "a4f24173-a2cf-440d-bcf5-e2a3c2bde2f2",
+    "navn": "Finnmark",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

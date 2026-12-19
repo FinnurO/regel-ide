@@ -34,6 +34,8 @@ public sealed class TaggOppslagTjeneste(RegelIdeDbContext db, TekstTaggTjeneste 
             .ToDictionaryAsync(b => b.Id, ct);
         var eierIder = liste.Select(t => t.VirksomhetId).Distinct().ToList();
         var navn = await new VirksomhetVisningsnavnTjeneste(db).AlleAsync(ct);
+        // Eiernavnet: visningsnavnet der det finnes, ellers navnet i katalogen.
+        var eiernavn = await db.Virksomheter.AsNoTracking().Where(v => eierIder.Contains(v.Id)).ToDictionaryAsync(v => v.Id, v => v.Navn, ct);
         var ansvarlig = new Dictionary<Guid, TaggAnsvarlig>();
         var ut = new List<TaggOppslag>();
         foreach (var t in liste)
@@ -44,7 +46,7 @@ public sealed class TaggOppslagTjeneste(RegelIdeDbContext db, TekstTaggTjeneste 
             {
                 if (!ansvarlig.TryGetValue(aid, out a)) ansvarlig[aid] = a = await AnsvarligAsync(aid, navn, ct);
             }
-            ut.Add(new TaggOppslag(t.Id, t.Kind, t.Kilde, t.KildeDetalj, t.VirksomhetId, navn.GetValueOrDefault(t.VirksomhetId), t.RefId, b?.Term,
+            ut.Add(new TaggOppslag(t.Id, t.Kind, t.Kilde, t.KildeDetalj, t.VirksomhetId, navn.GetValueOrDefault(t.VirksomhetId) ?? eiernavn.GetValueOrDefault(t.VirksomhetId), t.RefId, b?.Term,
                 b?.Begrepskategori, b?.Navneformgrunn, b?.Godkjenning, b?.VirksomhetReferanseId, a));
         }
         return ut;

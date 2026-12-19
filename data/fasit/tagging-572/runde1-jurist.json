@@ -1,0 +1,789 @@
+{
+ "rader": [
+  {
+   "kort": "aktor-01",
+   "vurdering": "riktig",
+   "begrunnelse": "Kongen gir forskrift om virkeområdet; Kongen i statsråd utøver statsmyndighet."
+  },
+  {
+   "kort": "aktor-02",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-03",
+   "vurdering": "feil",
+   "begrunnelse": "«Norges Bank» står i egennavnet «Norges Banks pensjonskasse», en egen pensjonskasse og ikke sentralbanken. Sperren egennavn_etter fanger ikke genitiv-s."
+  },
+  {
+   "kort": "aktor-04",
+   "vurdering": "riktig",
+   "begrunnelse": "Kongen fastsetter ikrafttredelsen; Kongen i statsråd."
+  },
+  {
+   "kort": "aktor-05",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-06",
+   "vurdering": "riktig",
+   "begrunnelse": "Tidligere departement, omtalt historisk (brev 1977); egen aktør i registeret."
+  },
+  {
+   "kort": "aktor-07",
+   "vurdering": "riktig",
+   "begrunnelse": "Forskriftskompetanse for Kongen i statsråd."
+  },
+  {
+   "kort": "aktor-08",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-09",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-10",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-11",
+   "vurdering": "riktig",
+   "begrunnelse": "«Lånekassen» er den offisielle kortformen for Statens lånekasse for utdanning."
+  },
+  {
+   "kort": "aktor-12",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-13",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-14",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-15",
+   "vurdering": "riktig",
+   "begrunnelse": "Genitiv av Riksrevisjonen; samme aktør."
+  },
+  {
+   "kort": "aktor-16",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-17",
+   "vurdering": "riktig",
+   "begrunnelse": "Genitiv (direktoratets nettsider); samme aktør."
+  },
+  {
+   "kort": "aktor-18",
+   "vurdering": "riktig",
+   "begrunnelse": "Kongen gir overgangsbestemmelser; Kongen i statsråd."
+  },
+  {
+   "kort": "aktor-19",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-20",
+   "vurdering": "riktig",
+   "begrunnelse": "Tidligere navn på Justis- og beredskapsdepartementet; riktig aktør."
+  },
+  {
+   "kort": "aktor-21",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-22",
+   "vurdering": "riktig",
+   "begrunnelse": "Politiet som etat gir løyve etter våpenlova; aktøren POLITIET er riktig nivå for en tagg."
+  },
+  {
+   "kort": "aktor-23",
+   "vurdering": "riktig",
+   "begrunnelse": "Genitiv (direktoratets stasjoner); samme aktør."
+  },
+  {
+   "kort": "aktor-24",
+   "vurdering": "riktig",
+   "begrunnelse": "Egennavnet på aktøren, brukt om aktøren."
+  },
+  {
+   "kort": "aktor-25",
+   "vurdering": "feil",
+   "begrunnelse": "Spennet står i lovtittelen «lov om Statens undersøkelseskommisjon for helse- og omsorgstjenesten § 7». Henvisningen gjelder loven, ikke kommisjonen."
+  },
+  {
+   "kort": "generisk-01",
+   "vurdering": "riktig",
+   "begrunnelse": "Virksomhetens overordnede departement, generisk omtale."
+  },
+  {
+   "kort": "generisk-02",
+   "vurdering": "feil",
+   "begrunnelse": "«i kommunen» betyr kommunen som område og lokalsamfunn (utvikling i kommunen, naturressursene i kommunen), ikke kommunen som aktør."
+  },
+  {
+   "kort": "generisk-03",
+   "vurdering": "riktig",
+   "begrunnelse": "Fylkeskommunen tildeler tilskudd; aktør."
+  },
+  {
+   "kort": "generisk-04",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-05",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-06",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-07",
+   "vurdering": "riktig",
+   "begrunnelse": "«Det departementet som helselovgivningen hører under» er en generisk omtale av et departement."
+  },
+  {
+   "kort": "generisk-08",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-09",
+   "vurdering": "riktig",
+   "begrunnelse": "Fylkeskommunen treffer vedtak; aktør."
+  },
+  {
+   "kort": "generisk-10",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-11",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-12",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-13",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-14",
+   "vurdering": "riktig",
+   "begrunnelse": "Barnehagen som virksomhet må innhente samtykke; aktør."
+  },
+  {
+   "kort": "generisk-15",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-16",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-17",
+   "vurdering": "riktig",
+   "begrunnelse": "Fylkeskommunen som mottaker av tilskudd; aktør."
+  },
+  {
+   "kort": "generisk-18",
+   "vurdering": "riktig",
+   "begrunnelse": "Departementets godkjenning; aktør."
+  },
+  {
+   "kort": "generisk-19",
+   "vurdering": "riktig",
+   "begrunnelse": "Kommunen har en plikt (sørgje for kontaktlærar); aktør."
+  },
+  {
+   "kort": "generisk-20",
+   "vurdering": "riktig",
+   "begrunnelse": "Plikten «skal være en arena» retter seg mot barnehagen som virksomhet, ikke stedet."
+  },
+  {
+   "kort": "generisk-21",
+   "vurdering": "riktig",
+   "begrunnelse": "Departementets samtykke; aktør."
+  },
+  {
+   "kort": "generisk-22",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-23",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-24",
+   "vurdering": "riktig",
+   "begrunnelse": "Generisk omtale av aktøren som handler eller er adressat."
+  },
+  {
+   "kort": "generisk-25",
+   "vurdering": "riktig",
+   "begrunnelse": "Departementet treffer bestemmelse; aktør."
+  },
+  {
+   "kort": "klasse-01",
+   "vurdering": "riktig",
+   "begrunnelse": "«de enkelte kommuner» viser til kommunene som kategori (tilsyn i hver kommune)."
+  },
+  {
+   "kort": "klasse-02",
+   "vurdering": "riktig",
+   "begrunnelse": "Kommuner som kategori (tilskuddsmottakere)."
+  },
+  {
+   "kort": "klasse-03",
+   "vurdering": "feil",
+   "begrunnelse": "Vaksinasjonssonen «dekker ... kommunene Elverum, Våler ...»: geografisk bruk med oppramsede egennavn. Det er områdene, ikke klassen kommune, og navnene bør være områdetagger."
+  },
+  {
+   "kort": "klasse-04",
+   "vurdering": "riktig",
+   "begrunnelse": "Departementene som kategori har ansvar."
+  },
+  {
+   "kort": "klasse-05",
+   "vurdering": "riktig",
+   "begrunnelse": "Kommunene som skattekreditorer; kategori."
+  },
+  {
+   "kort": "klasse-06",
+   "vurdering": "riktig",
+   "begrunnelse": "Fylkeskommunene som kategori har ansvar."
+  },
+  {
+   "kort": "klasse-07",
+   "vurdering": "feil",
+   "begrunnelse": "Tingretten «dekker kommunene Færder, ...»: rettskretsens geografiske utstrekning, ikke klassen."
+  },
+  {
+   "kort": "klasse-08",
+   "vurdering": "riktig",
+   "begrunnelse": "Plikter for «kommunene» (alle) etter forskriften; kategori."
+  },
+  {
+   "kort": "klasse-09",
+   "vurdering": "feil",
+   "begrunnelse": "«gjøremål for kommunene Vefsn, Grane og Hattfjelldal»: distriktets geografiske dekning, ikke klassen."
+  },
+  {
+   "kort": "klasse-10",
+   "vurdering": "riktig",
+   "begrunnelse": "Helseforetak som kategori i en oppramsing."
+  },
+  {
+   "kort": "klasse-11",
+   "vurdering": "riktig",
+   "begrunnelse": "Kommune som kategori (hvem som kan få gjeldsopplysninger)."
+  },
+  {
+   "kort": "klasse-12",
+   "vurdering": "feil",
+   "begrunnelse": "«holdes i den kommune der selskapet har sitt forretningskontor»: stedsangivelse (område), ikke kommunen som virksomhet."
+  },
+  {
+   "kort": "klasse-13",
+   "vurdering": "riktig",
+   "begrunnelse": "Overskriften «Tilskudd til kommuner og fylkeskommuner» viser til kategorien."
+  },
+  {
+   "kort": "klasse-14",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til klassen som kategori."
+  },
+  {
+   "kort": "klasse-15",
+   "vurdering": "riktig",
+   "begrunnelse": "«kommunenes tilskudd»: kommunene som kategori."
+  },
+  {
+   "kort": "klasse-16",
+   "vurdering": "riktig",
+   "begrunnelse": "Fylkeskommuner som kategori (eiere av selskap)."
+  },
+  {
+   "kort": "klasse-17",
+   "vurdering": "riktig",
+   "begrunnelse": "Departementene som kategori."
+  },
+  {
+   "kort": "klasse-18",
+   "vurdering": "feil",
+   "begrunnelse": "Spennet står i lovtittelen «lov ... om helsetjenesten i kommunene». Det er en henvisning til loven, ikke til klassen."
+  },
+  {
+   "kort": "klasse-19",
+   "vurdering": "riktig",
+   "begrunnelse": "«en fylkeskommune»: ethvert medlem av klassen."
+  },
+  {
+   "kort": "klasse-20",
+   "vurdering": "riktig",
+   "begrunnelse": "«andre aktuelle departementer»: noen departementer."
+  },
+  {
+   "kort": "klasse-21",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til klassen som kategori."
+  },
+  {
+   "kort": "klasse-22",
+   "vurdering": "riktig",
+   "begrunnelse": "Regionale helseforetak som kategori."
+  },
+  {
+   "kort": "klasse-23",
+   "vurdering": "riktig",
+   "begrunnelse": "Fylkeskommunene som kategori utøver selvstyre."
+  },
+  {
+   "kort": "klasse-24",
+   "vurdering": "feil",
+   "begrunnelse": "«kommuner eller deler av kommuner inngår» i pærebrannsonen: rent geografisk, jf. «deler av»."
+  },
+  {
+   "kort": "klasse-25",
+   "vurdering": "riktig",
+   "begrunnelse": "Kommune som kategori i en oppramsing av rekvirenter."
+  },
+  {
+   "kort": "rolle-01",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til rollen/vervet."
+  },
+  {
+   "kort": "rolle-02",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til rollen/vervet."
+  },
+  {
+   "kort": "rolle-03",
+   "vurdering": "riktig",
+   "begrunnelse": "Kommunen er lokal barnehagemyndighet: rollen."
+  },
+  {
+   "kort": "rolle-04",
+   "vurdering": "riktig",
+   "begrunnelse": "Kortformen «(forsvarsombudet)» for vervet Stortingets forsvarsombud."
+  },
+  {
+   "kort": "rolle-05",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til rollen/vervet."
+  },
+  {
+   "kort": "rolle-06",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til rollen/vervet."
+  },
+  {
+   "kort": "rolle-07",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til rollen/vervet."
+  },
+  {
+   "kort": "omrade-01",
+   "vurdering": "feil",
+   "begrunnelse": "«som Norge har akseptert»: staten Norge som rettssubjekt (folkerettslig aksept av ESA-tiltak), ikke territoriet."
+  },
+  {
+   "kort": "omrade-02",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-03",
+   "vurdering": "riktig",
+   "begrunnelse": "Moskenes som del av det geografiske Lofoten."
+  },
+  {
+   "kort": "omrade-04",
+   "vurdering": "riktig",
+   "begrunnelse": "«Kongeriket Norge» er riket; samme område."
+  },
+  {
+   "kort": "omrade-05",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-06",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-07",
+   "vurdering": "riktig",
+   "begrunnelse": "Etne som unntak fra medieregionen; område (gjeldende for tidligere Hordaland)."
+  },
+  {
+   "kort": "omrade-08",
+   "vurdering": "riktig",
+   "begrunnelse": "Kommunen som geografisk dekningsområde for namsfogden."
+  },
+  {
+   "kort": "omrade-09",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-10",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-11",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-12",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-13",
+   "vurdering": "usikker",
+   "begrunnelse": "Vedlegget lister datoene for kommunestyrets konstituerende møte, som utløser ikrafttredelsen. Navnet betegner kommunen som organisasjon. En aktørtagg kan være mer presis enn en områdetagg."
+  },
+  {
+   "kort": "omrade-14",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-15",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-16",
+   "vurdering": "usikker",
+   "begrunnelse": "«Norges økonomiske sone» ligger utenfor riket. Genitiven peker på staten som innehaver av sonen, ikke på riket som område."
+  },
+  {
+   "kort": "omrade-17",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-18",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-19",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-20",
+   "vurdering": "riktig",
+   "begrunnelse": "Viser til det geografiske området."
+  },
+  {
+   "kort": "omrade-21",
+   "vurdering": "feil",
+   "begrunnelse": "«Kriminalasylet i Trondheim» er navnet på eiendommen (vedleggstittel), altså del av et lengre egennavn. Det er samme mønster som «Høgskolen i X»."
+  },
+  {
+   "kort": "omrade-22",
+   "vurdering": "usikker",
+   "begrunnelse": "Samme som omrade-13: kommunen som organisasjon (dato for konstituering), ikke området."
+  },
+  {
+   "kort": "omrade-23",
+   "vurdering": "riktig",
+   "begrunnelse": "Kommunen som geografisk dekningsområde."
+  },
+  {
+   "kort": "omrade-24",
+   "vurdering": "feil",
+   "begrunnelse": "«Høgskolen i Finnmark» er et egennavn på en institusjon; uttrykkelig unntatt i kriteriet."
+  },
+  {
+   "kort": "omrade-25",
+   "vurdering": "riktig",
+   "begrunnelse": "Vik i Vestland som del av sone B1; område."
+  },
+  {
+   "kort": "forekomst-definisjon-01",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-02",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-03",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-04",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-05",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-06",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-07",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-08",
+   "vurdering": "riktig",
+   "begrunnelse": "Legaldefinisjon av «krav». Merk: definisjonsteksten er avkuttet ved «særlig», og bokstavpunktene mangler."
+  },
+  {
+   "kort": "forekomst-definisjon-09",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-10",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-11",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-12",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-13",
+   "vurdering": "riktig",
+   "begrunnelse": "Legaldefinisjon. Merk: lagret definisjon er avkuttet ved «og som» og mangler de kumulative vilkårene a–c, så gjengivelsen er rettslig ufullstendig."
+  },
+  {
+   "kort": "forekomst-definisjon-14",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-15",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-16",
+   "vurdering": "riktig",
+   "begrunnelse": "Riktig term og legaldefinisjon. Merk: normaliseringen til små bokstaver («metar») er uheldig for akronymer."
+  },
+  {
+   "kort": "forekomst-definisjon-17",
+   "vurdering": "riktig",
+   "begrunnelse": "Riktig term og definisjon. Merk: «n-arc» bør beholde store bokstaver."
+  },
+  {
+   "kort": "forekomst-definisjon-18",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-19",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-20",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-21",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-22",
+   "vurdering": "riktig",
+   "begrunnelse": "Riktig term og definisjon. Merk: «krim»/«sevastopol» har mistet stor forbokstav i egennavn."
+  },
+  {
+   "kort": "forekomst-definisjon-23",
+   "vurdering": "riktig",
+   "begrunnelse": "«sameiet (eierseksjonssameiet)»: term med parentetisk alternativ; legaldefinisjon."
+  },
+  {
+   "kort": "forekomst-definisjon-24",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-definisjon-25",
+   "vurdering": "riktig",
+   "begrunnelse": "Spennet er den definerte termen, og teksten er en legaldefinisjon i kilden."
+  },
+  {
+   "kort": "forekomst-bruk-01",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-02",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-03",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-04",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-05",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-06",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-07",
+   "vurdering": "usikker",
+   "begrunnelse": "Definisjonen gjelder kontroll med krav i produktkontrolloven, produktforskriften, leketøyforskriften og internkontrollforskriften. «kontroll som er omfattet av andre gebyrordninger» kan gjelde kontroll etter andre regelverk, altså en videre betydning. Må sjekkes."
+  },
+  {
+   "kort": "forekomst-bruk-08",
+   "vurdering": "riktig",
+   "begrunnelse": "«Direktoratet» brukt i den definerte betydningen (Bufdir). Merk: termen er en aktørkortform og burde helst vært en aktørtagg."
+  },
+  {
+   "kort": "forekomst-bruk-09",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-10",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-11",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-12",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-13",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-14",
+   "vurdering": "riktig",
+   "begrunnelse": "Samme begrep. Organet i annen EØS-stat er utpekt etter ADR/RID, som definisjonen viser til."
+  },
+  {
+   "kort": "forekomst-bruk-15",
+   "vurdering": "riktig",
+   "begrunnelse": "«eier» brukt om fysisk person med over 50 prosent; i samsvar med definisjonen."
+  },
+  {
+   "kort": "forekomst-bruk-16",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-17",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-18",
+   "vurdering": "riktig",
+   "begrunnelse": "«Leveringspliktig tilbyder» er en tilbyder av posttjeneste; definert betydning."
+  },
+  {
+   "kort": "forekomst-bruk-19",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-20",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-21",
+   "vurdering": "riktig",
+   "begrunnelse": "Forkortelsen ITU brukt i den definerte betydningen."
+  },
+  {
+   "kort": "forekomst-bruk-22",
+   "vurdering": "riktig",
+   "begrunnelse": "MARPOL brukt i den definerte betydningen (inne i en annen definisjon)."
+  },
+  {
+   "kort": "forekomst-bruk-23",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-24",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  },
+  {
+   "kort": "forekomst-bruk-25",
+   "vurdering": "riktig",
+   "begrunnelse": "Brukt i den definerte betydningen i samme kilde."
+  }
+ ]
+}

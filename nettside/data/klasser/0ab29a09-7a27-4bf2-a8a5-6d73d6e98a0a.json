@@ -1,0 +1,30 @@
+{
+ "id": "0ab29a09-7a27-4bf2-a8a5-6d73d6e98a0a",
+ "term": "lokal barnehagemyndighet",
+ "kategori": "rolle",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": "maskinelt_foreslatt",
+ "medlemskapsregel": null,
+ "lovreferanseEid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-1",
+ "kanter": [
+  {
+   "kategori": "I",
+   "typekode": "innehar",
+   "status": "manuelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "eb25cd79-007e-404d-9cd5-c85800b65272",
+    "navn": "kommune",
+    "kategori": "klasse",
+    "omradetype": null,
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}
