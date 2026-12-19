@@ -53,7 +53,7 @@
   <div class="wrap page-head">
     <span class="eyebrow">Rettskilder · eksempel</span>
     <h1>Lovtekst med tagger: hvem og hva teksten handler om</h1>
-    <p class="lead">En tagg binder et ord i lovteksten til en aktør eller et begrep i DigRett. Når forskriften sier «Karasjok», er det Karasjok kommune. Når den sier «språkutviklingskommuner», er det en klasse med egne medlemmer og plikter. Her er to rettskilder med taggene uthevet. Klikk på et uthevet ord for å se hva det peker på, hvor taggen kommer fra, og hvilke koblinger den bygger på.</p>
+    <p class="lead">En tagg binder et ord i lovteksten til en aktør eller et begrep i DigRett. Når forskriften sier «Karasjok», er det Karasjok kommune. Når den sier «språkutviklingskommuner», er det en klasse med egne medlemmer og plikter. Her er tre rettskilder med taggene uthevet. Klikk på «kommune» for å komme til klassen med alle kommunene, og på et navn for å se hvilken aktør som har ansvaret. Klikk på et uthevet ord for å se hva det peker på, hvor taggen kommer fra, og hvilke koblinger den bygger på.</p>
   </div>
 
   <!-- [Ny, oppdraget 2026-12-18 «eksempel der flere aktører er tagget og med begreper»] Data: nettside/data/rettskilder/tagg-eksempler.json,
@@ -194,7 +194,11 @@
   var S = DigRettSite;
   var KATEGORI = { K: 'Kompetanse', P: 'Plikt', F: 'Oppgave', R: 'Relasjon', M: 'Medlemskap', O: 'Områdesammensetning', A: 'Ansvarsområde',
     G: 'Organtilhørighet', I: 'Rolleinnehav', T: 'Klassenivå' };
-  var LAG = { manuell: 'Manuell', fasit: 'Fasit', monster: 'Mønster', ki: 'KI', annet: 'Annen kilde' };
+  var LAG = { manuell: 'Manuell', fasit: 'Fasit', monster: 'Mønster', ki: 'KI', forekomst: 'Begrepsforekomst', annet: 'Annen kilde' };
+  // [Ny, docs/39 §3] Kilden til selve taggen (tekst_tagger.kilde). null = laget før kilden ble lagret.
+  var TAGGKILDE_FORKLARING = { manuell: 'Tagget av et menneske i appen.', fasit: 'Fra fasiten.', monster: 'Fra taggingen av alle lag: navnet eller ordet står i registeret (docs/39).',
+    ki: 'Fra KI-sveipet.', forekomst: 'Ordet er definert i rettskilden (begrepsforekomst), og bruken i samme kilde er tagget (docs/39).' };
+  function klasseLenke(id) { return '../../klasser/?id=' + encodeURIComponent(id); }
   var LAG_FORKLARING = { manuell: 'Registrert av et menneske i appen.', fasit: 'Fra den KI-annoterte fasiten, faglig vurdert (docs/09 §46).',
     monster: 'En ordlydsregel (mønster) i KI-sveipet.', ki: 'Språkmodellen i KI-sveipet.', annet: '' };
   var STATUS = { godkjent: 'Godkjent', faglig_vurdert: 'Faglig vurdert', maskinelt_foreslatt: 'Maskinelt forslag', manuelt_foreslatt: 'Manuelt forslag' };
@@ -204,7 +208,7 @@
     funksjon: 'funksjonen', kongen_i_statsrad: 'Kongen i statsråd', statsradet: 'organet statsrådet', regjeringens_resolusjon: 'regjeringens resolusjon',
     generisk_konvensjonsstat: 'generisk konvensjonsstat' };
 
-  var data, farge = {}, valgt = null, bareTaggede = {}, GRUPPESIDE = [];
+  var data, farge = {}, valgt = null, bareTaggede = {}, GRUPPESIDE = [], KLASSESIDE = [];
 
   function fmt(n) { return Number(n).toLocaleString('nb-NO'); }
   function pill(t, tone, title) {
@@ -252,6 +256,11 @@
   }
   function kildePiller(t, eks) {
     var k = koblingerFor(t, eks);
+    var taggkilde = t.kilde ? pill('Taggen: ' + (LAG[t.kilde] || t.kilde), 'info', (TAGGKILDE_FORKLARING[t.kilde] || '') + (t.kildeDetalj ? ' (' + t.kildeDetalj + ')' : ''))
+      : pill('Taggen: kilde ikke registrert', 'neutral', 'Taggen ble laget før kilden ble lagret (docs/39 §3).');
+    return taggkilde + kildePillerKobling(t, eks, k);
+  }
+  function kildePillerKobling(t, eks, k) {
     if (!k.length) return pill('Ingen kobling i leddet', 'warning', 'Ingen kobling med hjemmel i dette leddet har denne aktøren eller dette begrepet som avsender eller motpart. Taggen lagrer ikke kilden selv.');
     var lag = {}, st = {};
     k.forEach(function (x) { lag[x.lag] = 1; st[x.status] = 1; });
@@ -263,9 +272,9 @@
     var navn = S.esc(n.navn || '');
     if (n.aktorId && n.aktorside) return '<a href="' + aktorLenke(n.aktorId) + '">' + navn + '</a>';
     if (n.begrepId && n.kategori) {
-      // Gruppesiden har bare de samiske språkklassene og forvaltningsområdet (data/grupper/); lenke bare dit.
-      var gruppe = GRUPPESIDE.indexOf(n.begrepId) !== -1;
-      return (gruppe ? '<a href="../../grupper/">' + navn + '</a>' : navn) + ' <span class="meta" style="display:inline">(' + S.esc(BEGREPSKATEGORI[n.kategori] || n.kategori) + ')</span>';
+      // [ENDRET, docs/39 §6] Klassesiden (klasser/) har en fil for hver klasse, rolle og hvert område som er tagget i eksemplene.
+      var side = KLASSESIDE.indexOf(n.begrepId) !== -1;
+      return (side ? '<a href="' + klasseLenke(n.begrepId) + '">' + navn + '</a>' : navn) + ' <span class="meta" style="display:inline">(' + S.esc(BEGREPSKATEGORI[n.kategori] || n.kategori) + ')</span>';
     }
     return navn;
   }
@@ -287,11 +296,38 @@
         (ref.navneformgrunn ? ' (' + S.esc(NAVNEFORMGRUNN[ref.navneformgrunn] || ref.navneformgrunn) + ')' : '') + '.' +
         (t.aktor.registernavn && t.aktor.registernavn !== t.aktor.navn ? ' Registernavn: ' + S.esc(t.aktor.registernavn) + '.' : '') +
         (t.aktor.orgnr ? ' Org.nr ' + S.esc(t.aktor.orgnr) + '.' : '') + '</p>';
+      var a = t.ansvarlig;
+      if (a && ((a.utgatt || []).length || (a.etterfolgere || []).length || a.etterfolgerUkjent)) {
+        // [Ny, docs/39 §5] Aktøren er utgått: hvem som har ansvaret nå. Deler kjeden seg, vises alle; ingen velges.
+        var vei = (a.utgatt || []).map(function (l) { return S.esc(l.navn); }).join(' → ');
+        if ((a.etterfolgere || []).length > 1) {
+          html += '<p>' + pill('Utgått', 'warning') + ' ' + vei + ' → ' + S.esc(a.navn) + '. Ansvaret er delt mellom ' +
+            a.etterfolgere.map(function (e) { return S.esc(e.navn); }).join(', ') + '. Hvem som har akkurat denne bestemmelsen, avgjøres av ressortvedtaket.</p>';
+        } else if (a.etterfolgerUkjent) {
+          html += '<p>' + pill('Utgått, etterfølger ukjent', 'warning') + ' ' + (vei ? vei + ' → ' : '') + S.esc(a.navn) + ' er nedlagt, og ingen etterfølger tok over hovedansvaret.</p>';
+        } else {
+          html += '<p>' + pill('Utgått', 'warning') + ' ' + vei + '. Ansvaret ligger nå hos <strong>' +
+            (a.aktorside ? '<a href="' + aktorLenke(a.id) + '">' + S.esc(a.navn) + '</a>' : S.esc(a.navn)) + '</strong>.</p>';
+        }
+      }
       if (t.aktor.aktorside) html += '<p><a href="' + aktorLenke(t.aktor.id) + '">Se alle lovkoblingene til ' + S.esc(t.aktor.navn) + ' i aktørlista →</a></p>';
       if (t.aktor.godkjenning && t.aktor.godkjenning !== 'godkjent') html += '<p>' + pill('Aktøren er et ' + (STATUS[t.aktor.godkjenning] || t.aktor.godkjenning).toLowerCase(), 'accent') + '</p>';
     } else if (t.kind === 'virksomhet') {
       html += '<h5>' + S.esc(referentType(t)) + ': «' + S.esc(ref.term) + '»</h5>';
       html += '<p>Et generisk ord viser til forskjellige aktører fra ledd til ledd. Det må leses for hver forekomst.</p>';
+      var g = t.generisk;
+      if (g && g.referent && !t.binding) {
+        // [Ny, docs/39 §5] Samme oppslag som appen: en vurdert binding, ellers standardregelen.
+        var r = g.referent;
+        var lenke = r.type === 'virksomhet' ? (r.aktorside ? '<a href="' + aktorLenke(r.id) + '">' + S.esc(r.navn) + '</a>' : S.esc(r.navn))
+          : (KLASSESIDE.indexOf(r.id) !== -1 ? '<a href="' + klasseLenke(r.id) + '">' + S.esc(r.navn) + '</a>' : S.esc(r.navn));
+        html += '<p>Her betyr det: <strong>' + lenke + '</strong> ' +
+          (g.kilde === 'regel' ? pill('Standardregel: ' + (g.regel || ''), 'neutral', g.forklaring || '') : pill('Binding', 'neutral')) +
+          (g.bindingStatus ? pill(STATUS[g.bindingStatus] || g.bindingStatus, g.bindingStatus === 'godkjent' ? 'success' : 'accent') : '') + '</p>';
+      } else if (g && !t.binding) {
+        html += '<p>' + pill('Binding mangler', 'warning', 'Ingen vurdert binding og ingen standardregel sier hva ordet betyr i dette leddet. Det gjettes ikke.') +
+          ' Ingen vurdert binding eller standardregel sier hva ordet betyr her.</p>';
+      }
       if (t.binding) {
         html += '<p>Lesningen her: ' + pill('Forekomst: ' + (LESNING[t.binding.lesning] || t.binding.lesning || 'bundet'), 'neutral') +
           pill(STATUS[t.binding.status] || t.binding.status, t.binding.status === 'godkjent' ? 'success' : 'accent', t.binding.oppdagelsesKilde) +
@@ -302,7 +338,9 @@
     } else {
       html += '<h5>' + S.esc(referentType(t)) + ': ' + S.esc(ref.term || t.sitat) + '</h5>';
       html += '<p>Ordet «' + S.esc(t.sitat) + '» i ' + S.esc(paragrafTekst(t.eid)) + ' er tagget mot begrepet «' + S.esc(ref.term) + '».</p>';
-      if (ref.gruppeside) html += '<p><a href="../../grupper/">Se gruppen, medlemmene og hjemmelen på gruppesiden →</a></p>';
+      if (ref.klasseside) html += '<p><a href="' + klasseLenke(ref.id) + '">Se ' + S.esc((BEGREPSKATEGORI[ref.kategori] || 'begrepet').toLowerCase()) + 'n «' + S.esc(ref.term) + '» med alle medlemmene →</a></p>';
+      else if (ref.gruppeside) html += '<p><a href="../../grupper/">Se gruppen, medlemmene og hjemmelen på gruppesiden →</a></p>';
+      if (ref.kategori === null && ref.godkjenning === 'maskinelt_foreslatt') html += '<p>' + pill('Begrepet er et maskinelt forslag', 'accent', ref.oppdagelsesKilde || '') + ' fra en begrepsforekomst: ordet er definert i rettskilden.</p>';
     }
     var k = koblingerFor(t, eks);
     html += '<p>' + kildePiller(t, eks) + '</p>';
@@ -392,6 +430,7 @@
     var rader = rekke.map(function (n) {
       var g = grupper[n], t = g.t, navn = S.esc(referentNavn(t));
       if (t.aktor && t.aktor.aktorside) navn = '<a href="' + aktorLenke(t.aktor.id) + '">' + navn + '</a>';
+      else if (t.kind === 'begrep' && t.ref && t.ref.klasseside) navn = '<a href="' + klasseLenke(t.ref.id) + '">' + navn + '</a>';
       else if (t.kind === 'begrep' && t.ref && t.ref.gruppeside) navn = '<a href="../../grupper/">' + navn + '</a>';
       var lag = Object.keys(g.lag).map(function (l) { return pill(LAG[l] || l, 'neutral', LAG_FORKLARING[l]); }).join(' ');
       if (g.uten) lag += ' ' + pill(g.uten === g.tagger.length ? 'Ingen kobling' : g.uten + ' uten kobling', 'warning');
@@ -460,7 +499,11 @@
   S.fetchData('rettskilder/tagg-eksempler.json').then(function (d) {
     data = d;
     (d.taggtyper || []).forEach(function (k) { farge[k.kode] = k.farge; });
-    d.eksempler.forEach(function (e) { e.tagger.forEach(function (t) { if (t.ref && t.ref.gruppeside) GRUPPESIDE.push(t.ref.id); }); });
+    d.eksempler.forEach(function (e) { e.tagger.forEach(function (t) {
+      if (t.ref && t.ref.gruppeside) GRUPPESIDE.push(t.ref.id);
+      if (t.ref && t.ref.klasseside) KLASSESIDE.push(t.ref.id);
+      if (t.generisk && t.generisk.referent && t.generisk.referent.type === 'begrep') KLASSESIDE.push(t.generisk.referent.id);
+    }); });
     Array.prototype.forEach.call(document.querySelectorAll('.purpose-box .tagg-forklaring'), function (el) { el.setAttribute('style', kindStil(el.getAttribute('data-kind'))); });
     document.getElementById('eksportert').innerHTML = 'Eksportert ' + S.esc(new Date(d.generert).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' })) +
       ' fra den delte basen med <code>nettside/tools/eksporter-taggeksempel.py</code> (bare lesing). Lisens: NLOD, som resten av dataene. Lovteksten er fra Lovdata.';
@@ -472,9 +515,10 @@
     document.getElementById('dekning-tekst').innerHTML =
       fmt(dk.taggerAktor) + ' aktørtagger peker på ' + fmt(dk.aktorerTagget) + ' aktører. De står i ' + fmt(dk.rettskilderMedAktor) + ' av ' + fmt(dk.primaereLoverOgForskrifter) +
       ' gjeldende lover og forskrifter (' + Math.round(100 * dk.rettskilderMedAktor / dk.primaereLoverOgForskrifter) + ' %), men bare i ' + fmt(dk.leddMedAktor) + ' av ' + fmt(dk.primaereLedd) +
-      ' ledd og punkter (' + (100 * dk.leddMedAktor / dk.primaereLedd).toLocaleString('nb-NO', { maximumFractionDigits: 1 }) + ' %). De fleste kom fra KI-sveipet 17. desember, som tagger en aktør der en kobling nevner den. ' +
-      fmt(dk.taggerAktorGenerisk) + ' av dem er generiske ord som «kommunen» og «departementet». Begrepstaggene er få: ' + fmt(dk.taggerBegrep) + ' tagger for ' + fmt(dk.begreperTagget) +
-      ' begreper i ' + fmt(dk.rettskilderMedBegrep) + ' rettskilder. Bare ' + fmt(dk.rettskilderMedBegge) + ' rettskilder og ' + fmt(dk.leddMedBegge) + ' ledd har begge deler. Ingen tagger overlapper, og alle sitatene stemmer med teksten (' +
+      ' ledd og punkter (' + (100 * dk.leddMedAktor / dk.primaereLedd).toLocaleString('nb-NO', { maximumFractionDigits: 1 }) + ' %). ' +
+      fmt(dk.taggerAktorGenerisk) + ' av dem er generiske ord som «kommunen» og «departementet». Begrepstaggene (klasser, roller, områder og ordene som er definert i en rettskilde): ' + fmt(dk.taggerBegrep) + ' tagger for ' + fmt(dk.begreperTagget) +
+      ' begreper i ' + fmt(dk.rettskilderMedBegrep) + ' rettskilder. ' + fmt(dk.rettskilderMedBegge) + ' rettskilder og ' + fmt(dk.leddMedBegge) + ' ledd har begge deler.' +
+      (dk.taggerPerKilde ? ' Kilden til taggene: ' + Object.keys(dk.taggerPerKilde).map(function (k) { return (k === 'null' ? 'ikke registrert' : (LAG[k] || k)) + ' ' + fmt(dk.taggerPerKilde[k]); }).join(', ') + '.' : '') + ' Ingen tagger overlapper, og alle sitatene stemmer med teksten (' +
       fmt(dk.taggerOverlapper) + ' og ' + fmt(dk.taggerMedFeilSitat) + ' avvik).';
     document.getElementById('eksempelvalg').innerHTML = d.eksempler.map(function (e) {
       return '<button type="button" class="ds-button" data-size="sm" data-color="accent" data-variant="secondary" aria-pressed="false" data-eksempel="' + S.esc(e.nokkel) + '">' + S.esc(e.kortnavn) + '</button>';
