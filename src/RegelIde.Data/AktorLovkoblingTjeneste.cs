@@ -90,6 +90,12 @@ public sealed record LovkoblingKlassevei(Guid Id, string Term, string? Nodetype,
 
     /// <summary>[Ny, krav 1] Noden har en fil under klasser/ (koblinger, definisjon, omtaler eller aktører med ansvar for området).</summary>
     public bool Fil { get; init; }
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-18/19 (#573)] <see cref="Data.Instansmerke.Kode"/> når kantene aktøren arver fra noden, er
+    /// «arvet fra generisk klasse, instans ikke bestemt» (Høyesterett og lagmannsrettene gjennom klassen «alminnelige domstoler»), ellers null.
+    /// Samme verdi som <see cref="Klassevei.Instansmerke"/>.</summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? Instansmerke { get; init; }
 }
 
 /// <summary>[Ny, krav 2] Én grunn til eierskapet. <see cref="Type"/> er en av <see cref="Eierskapsgrunnlag"/>.</summary>
@@ -384,7 +390,11 @@ public sealed class AktorLovkoblingTjeneste(RegelIdeDbContext db, StrukturkantTj
                     var n = noder[v.NodeId];
                     return new LovkoblingKlassevei(n.Id, n.Navn, n.Nodetype, v.Noder.Select(x => noder[x]).ToList(), v.Premisser,
                         SvakestePremiss.SvarStatus(svakest?.Kunnskapsstatus), v.Premisser.Any(id => premissKanter[id].Status != Strukturkanter.Godkjent),
-                        v.Arver ? perKlasse[v.NodeId].Count : 0) { Arver = v.Arver, Fil = filNoder.Contains(v.NodeId) };
+                        v.Arver ? perKlasse[v.NodeId].Count : 0)
+                    {
+                        Arver = v.Arver, Fil = filNoder.Contains(v.NodeId),
+                        Instansmerke = v.Arver ? v.Instansmerke : null,
+                    };
                 })
                 .OrderBy(k => k.Arver ? 0 : 1).ThenBy(k => k.Vei.Count).ThenBy(k => k.Term, StringComparer.Ordinal).ToList();
             var premisser = klasser.SelectMany(k => k.Premisser).Distinct().Select(Premiss).OrderBy(p => p.Id).ToList();

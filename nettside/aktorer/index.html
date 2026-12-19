@@ -438,7 +438,12 @@
     var liste = ok && kfil ? kfil.koblinger.filter(function (x) { return iSporet(x.merke); }) : [];
     var html = '<div class="klasseblokk"><h3>Via ' + ord + ' «' + S.esc(k.term) + '» <span class="meta">' + fmt(liste.length) + ' av ' + fmt(kfil ? kfil.koblinger.length : 0) + ' koblinger</span></h3>' + hode + def;
     if (!ok) return html + '<p>' + pill('Hull', 'warning') + ' Medlemskapet er bare foreslått, så det som arves, er ikke kvalitetssikret. Se KI-sporet.</p></div>';
-    if (liste.length) return html + tabell(liste, kfil.rettskilder, 'via ' + ord + ' ' + k.term) + '</div>';
+    // [Ny, prosjekteierens avgjørelse 2026-12-18] «retten» → klassen «alminnelige domstoler». Høyesterett og lagmannsrettene arver kantene, men
+    // de gjelder ofte første instans: hver rad merkes.
+    if (liste.length) return html + (k.instansmerke
+      ? '<p>' + pill('Arvet fra generisk klasse, instans ikke bestemt', 'warning', 'Lovteksten sier «retten». Den peker på klassen alminnelige domstoler, og hvilken instans som behandler saken, er ikke bestemt.') + ' Kantene står på klassen «' + S.esc(k.term) + '» og gjelder i praksis ofte første instans (tingretten).</p>' +
+        tabell(liste, kfil.rettskilder, function () { return pill('via ' + ord + ' ' + k.term, 'neutral') + ' ' + pill('instans ikke bestemt', 'warning', 'Arvet fra generisk klasse, instans ikke bestemt.'); })
+      : tabell(liste, kfil.rettskilder, 'via ' + ord + ' ' + k.term)) + '</div>';
     if (kfil && kfil.omtaler && kfil.omtaler.length) {
       return html + '<p>' + pill('Ikke modellert ennå', 'warning', 'Gruppen har ingen kanter. Omtalene er funnet ved søk på ordet, ikke vurdert.') +
         ' Ingen kanter står på ' + ord + ' ennå. Den er nevnt med ordet i ' + fmt(kfil.omtaler.length) + ' bestemmelser (søk på ordet, ikke vurdert):</p>' + omtaleListe(kfil) + '</div>';

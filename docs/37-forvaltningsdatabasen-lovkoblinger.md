@@ -1190,6 +1190,82 @@ funn. Ingenting gjettes.
   fullstendig navnehistorikk (Kommunal- og regionaldepartementet); Stortingets skattevedtak; «retten» per ledd der leddet selv peker ut
   tingretten.
 
+## 15. Aktørlista, fire krav: tilhørighet, eierskap, arv og «departementet» (oppdraget 2026-12-18)
+
+Prosjekteieren var ikke fornøyd med aktørlista i §13.5. Fire krav: (1) kommunene som er nevnt med navn i sameloven og forskriften om
+forvaltningsområdet, skal vises med det de får gjennom gruppene; (2) aktøren skal vise rettskildene den eier; (3) en nedlagt aktørs ansvar skal
+føres til aktøren som har det nå, og det som ikke kan føres videre, skal i funnlista; (4) «departementet» i en rettskilde skal vises hos
+departementet som menes, og «retten»/«tingretten» som en gruppe, som «kommune».
+
+### 15.1 Hvorfor kommunene i sameloven manglet
+
+Kantene fantes. Forskrift 2005-06-17-657 § 1 første ledd har godkjente medlemskap (M) for de 14 kommunene i språkutviklings-,
+språkvitaliserings- og språkstimuleringskommunene, og de tre gruppene er medlem av «forvaltningsområdet for samiske språk». Tre ting skjulte dem:
+- **Siden:** en gruppe uten egne kanter sto bare som en liten meta-linje («Også medlem av …»), ikke som en blokk med vei og rettskilder.
+- **Modellen:** pliktene i sameloven kapittel 3 (§ 3-1 til § 3-15) står på «forvaltningsområdet» og kommunekategoriene i lovteksten, men ingen kant
+  har dem som part. Gruppene har null hjemmelskanter. Aktørlista viser nå hvor gruppen er nevnt med ordet (`Gruppeomtaler`, søk, ikke vurdert),
+  merket «Ikke modellert ennå».
+- **Navnesveipet** (`/api/ki-sporet/kommuner-med-navn`, §13.1) krever egennavnet «X kommune». § 1 første ledd lister bare navnene
+  («Karasjok, Kautokeino, Nesseby og Tana er språkutviklingskommuner»), så sveipet traff ikke. Medlemskap sendes heller ikke til KI-laget.
+  Regelen er ikke endret her (det ville kreve en ny måling); medlemskapene finnes, og aktørlista følger dem.
+
+`GET /api/virksomheter/{id}/omrade-tilhorighet` returnerte tidlig uten klasser når aktøren ikke hadde eget territorium. Derfor ble Troms
+fylkeskommunes medlemskap (§ 1 annet ledd) aldri vist. Nå følges aktørens egne M-kanter alltid. Finnmark, Nordland og Trøndelag fylkeskommune
+er tagget i § 1 annet ledd, men har ikke medlemskapet; det legges inn som manuelle forslag (§15.6).
+
+### 15.2 Tilhørighet
+
+`KompetanseViaKlasseTjeneste.KlasseveierAsync(..., geografi: true)` følger i tillegg til medlemskap (M) og rolleinnehav (I) aktørens
+ansvarsområde (A `har_ansvarsomrade`) og områdesammensetningen oppover (O `bestar_av`, fra delen til helheten). Hvert ledd er et premiss og vises.
+`Klassevei.Arver` skiller noder aktøren arver kantene fra (klasse, rolle, eller gruppe nådd gjennom medlemskap) fra områder den bare hører til
+(kommuneterritoriet, fylket): et område gir ikke kompetanse til aktørene i det. For et område viser lista aktørene med ansvarsområde, sete eller
+sogn der (tingretten, statsforvalteren).
+
+### 15.3 Eierskap
+
+`AktorEierskap` gir rettskildene aktøren eier, med fire grunnlag hver for seg: `lokal` (rettskilden er registrert med aktøren som eier),
+`ansvarlig_departement` og `fastsatt_av` (Lovdatas felt, metadata, ikke hjemmel) og `forvaltning` (F forvaltning med objekt-ELI,
+ressortfordelingen). Navnet kobles som i `VirksomhetOppslagTjeneste`: eksakt navn mot en aktør som lever; for «Fastsatt av» også vurderte
+navneformer. Treffer navnet ingen som lever, men nøyaktig én nedlagt aktør, eier den nedlagte rettskilden, og kjeden i §15.4 fører den videre.
+Flertydige navn kobles ikke (`ukobledeEiere` i registeret). Eierskap vises som egen seksjon og blandes ikke med kompetansekantene.
+
+### 15.4 Arv fra nedlagte aktører
+
+`Etterfolgerkjeder`: en aktør er nedlagt når livsstatus er nedlagt, «erstattet av» er satt eller gyldigheten er ute. Etterfølgerne er R
+`etterfolger`-kantene (fra = den som tar over) og «erstattet av». Forvaltningsdatabasen brukes ikke til å koble (CLAUDE.md §24).
+- Én etterfølger som lever: alt følger (`eneste_etterfolger`). Er etterfølgeren selv nedlagt, følges kjeden videre.
+- Flere etterfølgere: hver kobling og hvert eierskap går til den ene kandidaten som forvalter rettskilden i dag (Lovdatas felt eller F
+  forvaltning, samme verk etter ELI). Ingen eller flere treff: ikke ført videre.
+- Ingen etterfølger, eller en etterfølger som er nedlagt uten videre kobling: ikke ført videre.
+
+Bare kompetanse, plikter og oppgaver (K, P, F) og eierskap arves; relasjonene (etterfølgerkanten selv, «underlagt») gjelder den nedlagte
+identiteten. Det som ikke føres videre, blir ett funn per nedlagt aktør (`POST /api/aktorer/etterfolgerkjeder`, tørrkjøring som standard,
+`skriv=true` lagrer; `uklarhet_hull`/`hull`, `monster:aktorliste-etterfolger`, ekstern nøkkel `aktorliste-etterfolger:<id>`). Funnet har
+kandidatene og etterfølgerkantene som koblinger, og Forvaltningsdatabasens «nedlagt til» som ekstern merknad med Sikts sitering.
+
+### 15.5 «departementet», «retten» og «tingretten»
+
+`BundneKanter` leser bindingene; de lages andre steder. For hver kant med et begrep som part (rollen «departementet») prøves de generiske
+navneformene med samme term eller bestemt form, og `GeneriskNavneformTjeneste.LosOppAsync` for leddet kanten har hjemmel i. Bare svar som peker
+på en aktør (`bundet` eller standardregelen), vises hos aktøren, med pillen «som «departementet»». «Retten» og «tingretten» er klasser (§14).
+Kantene på klassene vises hos hver tingrett, lagmannsrett og Høyesterett på samme måte som for «kommune»; en standardregel som peker på en
+klasse, er arv gjennom klassen og vises der, ikke som bundet kant.
+
+Prosjekteierens avgjørelse: når Høyesterett og lagmannsrettene arver kanter fra klassen «alminnelige domstoler», står merket fra §14
+(`Klassevei.Instansmerke`, `generisk_klasse_instans_ikke_bestemt`) på klasseveien i aktørfila (`klasser[].instansmerke`). Siden viser det som
+«arvet fra generisk klasse, instans ikke bestemt» over blokken og på hver rad.
+
+### 15.6 Skrivekall mot delt base
+
+`nettside/tools/aktorliste-skrivekall.ps1` gjør kallene i rekkefølge; uten `-Skriv` er alt tørt. Etter fletting og omstart av API-et:
+1. Tre M `medlem_av` fra Finnmark, Nordland og Trøndelag fylkeskommune til forvaltningsområdet, hjemmel forskrift 2005-06-17-657 § 1 annet
+   ledd, status `manuelt_foreslatt` (`POST /api/strukturkanter`).
+2. Tre funn (`POST /api/funn`): sameloven § 2-12 femte ledd (Sametinget er klageinstans, men kanten mangler fordi motparten ikke har en node og
+   leddet gir et alternativ), taggeierskapet i forskriften § 1 (elleve tagger eies av Testkommunen, ikke departementet; eieren kan ikke
+   endres i appen) og sameloven § 3-2 første ledd («Kommunene» og «fylkeskommunene» er ikke tagget).
+3. `POST /api/aktorer/etterfolgerkjeder?skriv=true`.
+4. `eksporter-data.ps1 -BareAktorliste`.
+
 ## Vedlegg: prioriteringslista 2026-12-10
 
 Toppen av `GET /api/ki-sporet/prioritering` i kopien `regelide_test` 2026-12-10, 30 av 129 lover, med statsforvalterembetene som én aktør
