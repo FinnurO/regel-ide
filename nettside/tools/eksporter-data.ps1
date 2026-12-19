@@ -214,13 +214,20 @@ function Export-Aktorliste {
         Skriv "klasser/$id.json" "GET /api/aktorer/lovkoblinger (klasser[], denne klassen eller rollen) — eksportert $tid fra $BaseUrl" (Kompakt $k)
         $klasser += [ordered]@{ "id" = $id; "navn" = $node.GetProperty("navn").GetString(); "nodetype" = $node.GetProperty("nodetype").GetString()
             "aktorer" = $k.GetProperty("aktorer").GetInt32(); "koblinger" = $k.GetProperty("koblinger").GetArrayLength() }
+        # [Ny, 2026-12-18 krav 1] Grupper med omtaler i stedet for koblinger, og områdene med aktørene som har ansvar der.
+        $o = [System.Text.Json.JsonElement]::new(); if ($k.TryGetProperty("omtaler", [ref]$o)) { $klasser[-1]["omtaler"] = $o.GetArrayLength() }
     }
     $merk = "Hele aktørlista med lovkoblingene: egne kanter med hjemmel i korpus (aktøren er avsender eller motpart) og kantene aktøren arver " +
         "gjennom en klasse eller rolle («via klassen X», i aktorer/klasser/). Også maskinelle forslag (KI-sporet); merke.regelId viser til regler, " +
-        "med målt presisjon fra data/fasit/presisjon.json. Avviste og ikke lenger gjeldende kanter er ikke med. Forvaltningsdatabasen er aldri hjemmel."
+        "med målt presisjon fra data/fasit/presisjon.json. Avviste og ikke lenger gjeldende kanter er ikke med. Forvaltningsdatabasen er aldri hjemmel. " +
+        "[2026-12-18, docs/37 §14] Hver aktørfil har også tilhørigheten gjennom grupper og områder (klasser[] med arver=false for områder), " +
+        "eierskap (rettskildene aktøren forvalter: lokal, ansvarlig_departement, fastsatt_av, forvaltning), arvet (koblinger fra nedlagte aktører, " +
+        "arvetFra og fordeling), forgjengere og bundne (kanter der «departementet», «tingretten» o.l. er bundet til aktøren, som). kjeder viser " +
+        "etterfølgerkjeden for hver nedlagt aktør; det som ikke kunne følges, er funn (monster:aktorliste-etterfolger)."
     $register = '{"_merk":' + (ConvertTo-Json $merk -Compress) + ',"generert":' + (Kompakt $rot.GetProperty("generert")) +
         ',"antall":' + $rot.GetProperty("register").GetArrayLength() + ',"regler":' + (Kompakt $rot.GetProperty("regler")) +
-        ',"klasser":' + (ConvertTo-Json @($klasser) -Compress -Depth 5) + ',"aktorer":' + (Kompakt $rot.GetProperty("register")) + '}'
+        ',"klasser":' + (ConvertTo-Json @($klasser) -Compress -Depth 5) + ',"kjeder":' + (Kompakt $rot.GetProperty("kjeder")) +
+        ',"ukobledeEiere":' + (Kompakt $rot.GetProperty("ukobledeEiere")) + ',"aktorer":' + (Kompakt $rot.GetProperty("register")) + '}'
     Skriv "register.json" "GET /api/aktorer/lovkoblinger (register, regler og klassene) — eksportert $tid fra $BaseUrl" $register
     $dok.Dispose()
     $storrelse = (Get-ChildItem $mappe -Recurse -File | Measure-Object Length -Sum).Sum

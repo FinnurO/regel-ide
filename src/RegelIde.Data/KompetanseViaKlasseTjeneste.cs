@@ -12,7 +12,13 @@ public sealed record KompetanseViaKlasseTreff(
 
 /// <summary>[Ny, oppdraget 2026-12-17] Veien fra en aktør til én klasse eller rolle: nodene i rekkefølge (den siste er <see cref="NodeId"/>) og
 /// premissene (medlemskap, rolleinnehav eller territoriekanten for et utledet medlemskap).</summary>
-public sealed record Klassevei(Guid NodeId, IReadOnlyList<Guid> Noder, IReadOnlyList<Guid> Premisser);
+public sealed record Klassevei(Guid NodeId, IReadOnlyList<Guid> Noder, IReadOnlyList<Guid> Premisser)
+{
+    /// <summary>[Ny, oppdraget 2026-12-18 «aktørlista, fire krav» krav 1] Aktøren arver kantene på noden: noden er en klasse eller rolle, eller det
+    /// siste leddet i veien er et medlemskap eller rolleinnehav (en gruppe som «forvaltningsområdet for samiske språk»). Et område aktøren når
+    /// bare gjennom ansvarsområde og områdesammensetning (territoriet, fylket, Norge), er tilhørighet: veien vises, men kantene arves ikke.</summary>
+    public bool Arver { get; init; } = true;
+}
 
 /// <summary>[Ny, issue #418] Svaret på «hvilken kompetanse har aktøren via klasser og roller?». <see cref="Premisser"/> er alle kantene svarene
 /// bygger på, én gang hver. <see cref="Hull"/> sier hva som ikke er avgjort (klasser uten registrert eller utledet medlemskap).</summary>
@@ -134,8 +140,11 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
     /// (#384, #442), registrerte M- og I-kanter, og videre klasse i klasse og rolle klassen har. Territoriet er bare et mellomledd og er ikke med.
     /// Premisskanter som ikke er M eller I, legges i <paramref name="kantPerId"/>.
     /// </summary>
+    /// <param name="geografi">[Ny, oppdraget 2026-12-18 krav 1] Følg også aktørens egne ansvarsområder (A har_ansvarsomrade) og videre oppover i
+    /// områdesammensetningen (O bestar_av, fra delen til helheten), og la territoriet stå som node. <paramref name="ao"/> har A- og O-kantene.
+    /// Brukes av aktørlista; «Kompetanse via klasse» bruker det ikke (false).</param>
     private async Task<Dictionary<Guid, (List<Guid> Premisser, List<Guid> Noder)>> VeierAsync(Guid virksomhetId, List<StrukturkantEntitet> mi,
-        Dictionary<Guid, StrukturkantEntitet> kantPerId, CancellationToken ct)
+        Dictionary<Guid, StrukturkantEntitet> kantPerId, CancellationToken ct, bool geografi = false, List<StrukturkantEntitet>? ao = null)
     {
         // Veien til hver klasse/rolle (og til territoriet, som bare er et mellomledd: et område kan være medlem av en klasse, #164).
         var vei = new Dictionary<Guid, (List<Guid> Premisser, List<Guid> Noder)>();
@@ -163,11 +172,21 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
             // [ENDRET, issue #442] Et departement er medlem uten territorium (premisset er R oppretter eller en M-kant).
             if (m.OmradeId is not { } omrade) continue;
             territorier.Add(omrade);
-            Besok(omrade, [m.PremissKantId], []);
+            Besok(omrade, [m.PremissKantId], geografi ? [omrade] : []);
         }
         // (2) Registrerte M- og I-kanter fra aktøren.
         foreach (var k in mi.Where(k => k.FraVirksomhetId == virksomhetId)) Besok(k.TilBegrepId!.Value, [k.Id], [k.TilBegrepId!.Value]);
-        // (3) Videre fra en klasse/et område: klasse i klasse (M) og rolle klassen har (I).
+        // (2b) [Ny, krav 1] Aktørens egne ansvarsområder (territoriet og andre områder aktøren har ansvar for).
+        if (geografi && ao is not null)
+        {
+            foreach (var k in ao.Where(k => k.Kategori == Strukturkanter.Ansvarsomrade && k.FraVirksomhetId == virksomhetId))
+            {
+                if (!kantPerId.ContainsKey(k.Id)) kantPerId[k.Id] = k;
+                Besok(k.TilBegrepId!.Value, [k.Id], [k.TilBegrepId!.Value]);
+            }
+        }
+        // (3) Videre fra en klasse/et område: klasse i klasse (M) og rolle klassen har (I). [Ny, krav 1] Med geografi også fra et område til
+        // området det er en del av (O bestar_av: helheten består av delen).
         var steg = 0;
         while (ko.Count > 0 && steg++ < 10_000)
         {
@@ -177,10 +196,23 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
             {
                 Besok(k.TilBegrepId!.Value, [.. premisser, k.Id], [.. veinoder, k.TilBegrepId!.Value]);
             }
+            if (!geografi || ao is null) continue;
+            foreach (var k in ao.Where(k => k.Kategori == Strukturkanter.Omradesammensetning && k.TilBegrepId == node && k.FraBegrepId is { } f && f != node))
+            {
+                if (!kantPerId.ContainsKey(k.Id)) kantPerId[k.Id] = k;
+                Besok(k.FraBegrepId!.Value, [.. premisser, k.Id], [.. veinoder, k.FraBegrepId!.Value]);
+            }
         }
         foreach (var t in territorier.Where(t => vei.TryGetValue(t, out var x) && x.Noder.Count == 0)) vei.Remove(t);
         return vei;
     }
+
+    /// <summary>[Ny, krav 1] A har_ansvarsomrade fra en aktør til et begrep, og O bestar_av mellom to begreper, som gjelder.</summary>
+    private async Task<List<StrukturkantEntitet>> AoKanterAsync(CancellationToken ct) => await kanttjeneste.FiltrerGjeldendeAsync(await db.Strukturkanter
+        .Where(k => ((k.Kategori == Strukturkanter.Ansvarsomrade && k.Typekode == "har_ansvarsomrade" && k.FraVirksomhetId != null)
+                     || (k.Kategori == Strukturkanter.Omradesammensetning && k.FraBegrepId != null))
+                    && k.TilBegrepId != null)
+        .ToListAsync(ct), ct);
 
     /// <summary>
     /// [Ny, oppdraget 2026-12-17 «komplett aktørliste»] Veiene til klassene og rollene for mange aktører i ett kall (eksporten av aktørlista, docs/37
@@ -188,15 +220,28 @@ public sealed class KompetanseViaKlasseTjeneste(RegelIdeDbContext db, Strukturka
     /// kantene veiene bygger på, én gang hver.
     /// </summary>
     public async Task<(Dictionary<Guid, List<Klassevei>> Veier, Dictionary<Guid, StrukturkantEntitet> Premisser)> KlasseveierAsync(
-        IReadOnlyCollection<Guid> virksomheter, CancellationToken ct = default)
+        IReadOnlyCollection<Guid> virksomheter, CancellationToken ct = default, bool geografi = false)
     {
         var mi = await MiKanterAsync(ct);
         var kantPerId = mi.ToDictionary(k => k.Id);
+        var ao = geografi ? await AoKanterAsync(ct) : null;
         var ut = new Dictionary<Guid, List<Klassevei>>();
+        // [Ny, krav 1] Begrepskategorien avgjør om noden arver når veien ikke ender i M eller I (klassen «kommune» via territoriet).
+        var kategorier = new Dictionary<Guid, string?>();
         foreach (var id in virksomheter)
         {
-            var vei = await VeierAsync(id, mi, kantPerId, ct);
-            ut[id] = vei.Select(x => new Klassevei(x.Key, x.Value.Noder, x.Value.Premisser)).ToList();
+            var vei = await VeierAsync(id, mi, kantPerId, ct, geografi, ao);
+            var nye = vei.Keys.Where(k => !kategorier.ContainsKey(k)).ToList();
+            if (nye.Count > 0)
+            {
+                foreach (var b in await db.Begreper.AsNoTracking().Where(b => nye.Contains(b.Id)).Select(b => new { b.Id, b.Begrepskategori }).ToListAsync(ct))
+                    kategorier[b.Id] = b.Begrepskategori;
+            }
+            ut[id] = vei.Select(x => new Klassevei(x.Key, x.Value.Noder, x.Value.Premisser)
+            {
+                Arver = kategorier.GetValueOrDefault(x.Key) is Nodetyper.Klasse or Nodetyper.Rolle
+                        || (x.Value.Premisser.Count > 0 && kantPerId[x.Value.Premisser[^1]].Kategori is Strukturkanter.Medlemskap or Strukturkanter.Rolleinnehav),
+            }).ToList();
         }
         var brukte = ut.Values.SelectMany(l => l.SelectMany(v => v.Premisser)).ToHashSet();
         return (ut, kantPerId.Where(k => brukte.Contains(k.Key)).ToDictionary(k => k.Key, k => k.Value));
