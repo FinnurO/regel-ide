@@ -85,9 +85,10 @@ public class DomstolerOgDepartementetTests(EmbeddedPostgresFixture fixture)
         var forskrift = await LovAsync(db, "Retten kan kreve at bostyreren stiller sikkerhet.");
         var blandet = await LovAsync(db, "Retten fastsetter sikkerheten.");
         db.RettskildeHjemler.AddRange(
-            new RettskildeHjemmelEntitet { Id = Guid.NewGuid(), RettskildeId = forskrift.Id, HjemmelRettskildeId = konkurs.Id, HjemmelEid = $"{konkurs.Eli}/§1" },
-            new RettskildeHjemmelEntitet { Id = Guid.NewGuid(), RettskildeId = blandet.Id, HjemmelRettskildeId = konkurs.Id, HjemmelEid = $"{konkurs.Eli}/§1" },
-            new RettskildeHjemmelEntitet { Id = Guid.NewGuid(), RettskildeId = blandet.Id, HjemmelRettskildeId = prosess.Id, HjemmelEid = $"{prosess.Eli}/§1" });
+            new RettskildeHjemmelEntitet { Id = Guid.NewGuid(), RettskildeId = forskrift.Id, HjemmelRettskildeId = konkurs.Id, HjemmelEid = $"{konkurs.Eli}/§1/ledd-1" },
+            new RettskildeHjemmelEntitet { Id = Guid.NewGuid(), RettskildeId = blandet.Id, HjemmelRettskildeId = konkurs.Id, HjemmelEid = $"{konkurs.Eli}/§1/ledd-1" },
+            new RettskildeHjemmelEntitet { Id = Guid.NewGuid(), RettskildeId = blandet.Id, HjemmelRettskildeId = prosess.Id, HjemmelEid = $"{prosess.Eli}/§1/ledd-1" });
+        // Hjemmel-eId-ene treffer ekte noder, så hjemmelsvalideringen i andre tester i samme base ikke finner kildefeil her.
         await db.SaveChangesAsync();
         var regler = new GeneriskStandardregelTjeneste(db);
 
