@@ -117,8 +117,12 @@ public sealed class TaggEierskapTjeneste(RegelIdeDbContext db, VirksomhetOppslag
     /// <param name="rettskildeIder">Bare taggene i disse kildene (tester). NULL = alle.</param>
     public async Task<EierskapRapport> RettAsync(bool skriv, string bruker, CancellationToken ct = default, IReadOnlyCollection<Guid>? rettskildeIder = null)
     {
-        var navn = await new VirksomhetVisningsnavnTjeneste(db).AlleAsync(ct);
-        var kilder = await db.Rettskilder.AsNoTracking().Where(r => r.Entitetsstatus == "gjeldende")
+        // Visningsnavnet der det finnes, ellers navnet i katalogen.
+        var visning = await new VirksomhetVisningsnavnTjeneste(db).AlleAsync(ct);
+        var katalognavn = await db.Virksomheter.AsNoTracking().Select(v => new { v.Id, v.Navn }).ToDictionaryAsync(v => v.Id, v => v.Navn, ct);
+        string? Navn(Guid id) => visning.GetValueOrDefault(id) ?? katalognavn.GetValueOrDefault(id);
+        // Alle versjoner: en tagg kan stå i en erstattet versjon, og eieren der er også departementet.
+        var kilder = await db.Rettskilder.AsNoTracking()
             .Select(r => new { r.Id, Tittel = r.Kortnavn ?? r.Tittel, r.AnsvarligDepartement }).ToDictionaryAsync(r => r.Id, ct);
         var tagger = await db.TekstTagger.Where(t => t.Entitetsstatus == "gjeldende" && (rettskildeIder == null || rettskildeIder.Contains(t.RettskildeId)))
             .ToListAsync(ct);
@@ -180,8 +184,8 @@ public sealed class TaggEierskapTjeneste(RegelIdeDbContext db, VirksomhetOppslag
         foreach (var ((kilde, gammel, ny, kind, utfall), antall) in rader)
         {
             ut.Add(new EierskapRad(kilde, kilder.GetValueOrDefault(kilde)?.Tittel ?? kilde.ToString(), gammel,
-                navn.GetValueOrDefault(gammel) ?? gammel.ToString(), ny,
-                ny is { } n ? navn.GetValueOrDefault(n) : null, kind, antall, utfall));
+                Navn(gammel) ?? gammel.ToString(), ny,
+                ny is { } n ? Navn(n) : null, kind, antall, utfall));
         }
         if (skriv) await db.SaveChangesAsync(ct);
         else db.ChangeTracker.Clear();

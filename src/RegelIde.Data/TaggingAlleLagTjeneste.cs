@@ -40,6 +40,20 @@ public static class TaggingRegler
     public const string EgennavnForan = "egennavn_foran";
     public const string EgennavnEtter = "egennavn_etter";
     public const string StedsnavnEtter = "stedsnavn_etter";
+    /// <summary>«retten» i betydningen en rettighet («retten til», «har retten», «sin rett»), ikke domstolen.</summary>
+    public const string Rettighet = "rettighet";
+
+    /// <summary>Formene av «rett» som kan være både domstolen og en rettighet.</summary>
+    private static readonly HashSet<string> Rettformer = new(StringComparer.OrdinalIgnoreCase) { "retten", "rettens", "retter", "rettene" };
+    /// <summary>Ordet etter som gjør «retten» til en rettighet: «retten til», «retten etter», «retten på».</summary>
+    private static readonly string[] RettighetEtter = ["til", "etter", "på", "over", "som"];
+    /// <summary>Ordet foran som gjør «retten» til en rettighet: «har retten», «sin rett», «miste retten».</summary>
+    private static readonly HashSet<string> RettighetForan = new(StringComparer.OrdinalIgnoreCase)
+    {
+        "har", "hadde", "ha", "få", "får", "fikk", "gi", "gir", "gis", "gitt", "miste", "mister", "mistet", "tape", "taper", "tapt", "bruke",
+        "bruker", "utøve", "utøver", "sin", "sine", "sitt", "hans", "hennes", "deres", "dens", "dets", "denne", "slik", "første", "forkjøpsretten",
+        "overdra", "overdras", "overdratt", "frafalle", "beholde", "beholder", "kreve",
+    };
 
     /// <summary>
     /// Bøyningsformene til klassene, i liten bokstav. Bare formene som betyr klassen: ubestemt entall og flertall, og bestemt flertall, på bokmål og
@@ -102,6 +116,12 @@ public static class TaggingRegler
     /// </summary>
     public static string? Vurder(string lag, string form, string tekst, int start, int slutt)
     {
+        if (lag is TaggLag.Generisk or TaggLag.Klasse && Rettformer.Contains(form.Trim()))
+        {
+            var neste = Regex.Match(tekst[slutt..Math.Min(tekst.Length, slutt + 20)], @"^\s+(\p{L}+)", RegexOptions.CultureInvariant);
+            if (neste.Success && RettighetEtter.Contains(neste.Groups[1].Value.ToLowerInvariant())) return Rettighet;
+            if (ForrigeOrd(tekst, start) is { } f && RettighetForan.Contains(f.Ord)) return Rettighet;
+        }
         if (lag is TaggLag.Generisk or TaggLag.Klasse or TaggLag.Rolle)
         {
             var sisteOrd = form.Trim().Split(' ')[^1].ToLowerInvariant();
@@ -152,6 +172,9 @@ public static class TaggingRegler
     }
 
     /// <summary>Normalisert nøkkel for en form (mellomrom slått sammen).</summary>
+    /// <summary>Termen i en begrepsforekomst uten anførselstegn og mellomrom rundt: «planter» blir planter. 520 forekomster har tegnene med.</summary>
+    public static string RensTerm(string? term) => (term ?? "").Trim().Trim('«', '»', '"', '“', '”', '\'').Trim();
+
     public static string Nokkel(string form) => Regex.Replace(form.Trim(), @"\s+", " ");
 }
 
@@ -172,6 +195,9 @@ public sealed record TaggLagTall(int Treff, int Nye, int Fantes, int Kolliderer,
 public sealed record ForekomstTall(int Forekomster, int KnyttetRegister, int KnyttetNodebegrep, int SpennOpptatt, int NyeBegreper,
     int GjenbruktForslag, int Fantes, int Foreldet, int UtenEier);
 
+/// <summary>Antall nye tagger for én referanse i ett lag.</summary>
+public sealed record TaggFormTall(string Referanse, int Antall);
+
 /// <summary>Én tagg i utvalget til presisjonsmålingen: det juristen trenger for å vurdere den.</summary>
 public sealed record TaggUtvalgRad(string Kort, string Lag, string Rettskilde, string? Eli, string Eid, string Sitat, string Kontekst,
     string Referanse, string Referansetype, string? Definisjon, string? Utfall);
@@ -180,6 +206,9 @@ public sealed record TaggingRapport(bool Skrevet, int Kilder, int Noder, int Kil
     IReadOnlyDictionary<string, int> SperretPerGrunn, ForekomstTall Forekomster, int NyeTagger, IReadOnlyList<TaggUtvalgRad> Utvalg,
     IReadOnlyList<string> FlertydigeFormer)
 {
+    /// <summary>De vanligste referansene per lag i de nye taggene (de 40 største), så utrullingen kan sjekkes før den skrives.</summary>
+    public IReadOnlyDictionary<string, IReadOnlyList<TaggFormTall>> ToppReferanser { get; init; } = new Dictionary<string, IReadOnlyList<TaggFormTall>>();
+
     public string Bruk { get; init; } = TaggingAlleLagTjeneste.Bruk;
 }
 
@@ -466,7 +495,7 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
                     utfall = "forslag_finnes";
                     ft = ft with { GjenbruktForslag = ft.GjenbruktForslag + 1 };
                 }
-                else if (faktabegreper.FirstOrDefault(b => string.Equals(b.Term.Trim(), f.Begrep.Trim(), StringComparison.OrdinalIgnoreCase)
+                else if (faktabegreper.FirstOrDefault(b => string.Equals(b.Term.Trim(), TaggingRegler.RensTerm(f.Begrep), StringComparison.OrdinalIgnoreCase)
                              && (b.LovkildeId == kilde.Id || (kilde.Eli != null && b.LovreferanseEid != null
                                  && b.LovreferanseEid.StartsWith(kilde.Eli + "/", StringComparison.Ordinal)))) is { } reg)
                 {
@@ -474,7 +503,7 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
                     utfall = "register";
                     ft = ft with { KnyttetRegister = ft.KnyttetRegister + 1 };
                 }
-                else if (nyePerTerm.TryGetValue(f.Begrep.Trim(), out var ny))
+                else if (nyePerTerm.TryGetValue(TaggingRegler.RensTerm(f.Begrep), out var ny))
                 {
                     begrepId = ny;
                     utfall = "ny_samme_term";
@@ -485,7 +514,7 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
                     {
                         Id = Guid.NewGuid(),
                         VirksomhetId = eier,
-                        Term = f.Begrep.Trim(),
+                        Term = TaggingRegler.RensTerm(f.Begrep),
                         Definisjon = f.Definisjon,
                         LovkildeId = kilde.Id,
                         LovreferanseEid = f.NodeEid,
@@ -514,15 +543,15 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
                 }
                 forekomstKobling[f.Id] = begrepId;
                 res.Add(new(f.StartOffset, f.EndOffset, begrepId, null));
-                var (bt, btype) = refTekst.GetValueOrDefault(begrepId, (f.Begrep, "begrep"));
+                var (bt, btype) = refTekst.GetValueOrDefault(begrepId, (TaggingRegler.RensTerm(f.Begrep), "begrep"));
                 planer.Add(new Plan(TaggLag.ForekomstDefinisjon, kilde.Id, f.NodeEid, f.StartOffset, f.EndOffset, f.BegrepOriginal, "begrep",
                     begrepId, TaggKilder.Forekomst, $"forekomst:{f.Id}", node.Tekst, bt, btype, f.Definisjon, utfall));
                 perLag[TaggLag.ForekomstDefinisjon] += TaggLagTall.Null with { Treff = 1, Nye = 1 };
             }
 
             // Bruken av de definerte ordene i samme rettskilde (lengste term først, så «offentlig organ» går foran «organ»).
-            var definert = forekomster.Where(f => forekomstKobling.ContainsKey(f.Id) && f.Begrep.Trim().Length >= Navneformsok.MinLengde)
-                .GroupBy(f => f.Begrep.Trim(), StringComparer.OrdinalIgnoreCase)
+            var definert = forekomster.Where(f => forekomstKobling.ContainsKey(f.Id) && TaggingRegler.RensTerm(f.Begrep).Length >= Navneformsok.MinLengde)
+                .GroupBy(f => TaggingRegler.RensTerm(f.Begrep), StringComparer.OrdinalIgnoreCase)
                 .Select(g => (Term: g.Key, Forekomst: g.First(), BegrepId: forekomstKobling[g.First().Id]))
                 .OrderByDescending(x => x.Term.Length).ToList();
             foreach (var (term, forekomst, begrepId) in definert)
@@ -569,8 +598,11 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
         }
 
         var utvalg = utvalgPerLag > 0 ? TrekkUtvalg(alleplaner, kilder.ToDictionary(k => k.Id, k => (k.Tittel, k.Eli)), utvalgPerLag, fro) : [];
+        var topp = alleplaner.GroupBy(p => p.Lag).ToDictionary(g => g.Key, g => (IReadOnlyList<TaggFormTall>)g
+            .GroupBy(p => p.Referanse).Select(f => new TaggFormTall(f.Key, f.Count())).OrderByDescending(f => f.Antall).ThenBy(f => f.Referanse, StringComparer.Ordinal)
+            .Take(40).ToList());
         return new TaggingRapport(skriv, kilder.Count, noderTotalt, kilderUtenEier, perLag, sperretPerGrunn, ft, alleplaner.Count, utvalg,
-            flertydige);
+            flertydige) { ToppReferanser = topp };
     }
 
     private async Task SkrivAsync(Guid rettskildeId, Guid eier, List<Plan> planer, List<BegrepEntitet> nyeBegreper,

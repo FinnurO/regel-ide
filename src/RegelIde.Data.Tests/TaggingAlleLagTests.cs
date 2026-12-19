@@ -32,6 +32,11 @@ public class TaggingAlleLagTests
     [InlineData("tilskudd til kommune og fylkeskommune", "kommune", null)]
     [InlineData("Statsforvalteren i Vestland avgjør saken.", "Statsforvalteren", TaggingRegler.StedsnavnEtter)]
     [InlineData("Statsforvalteren avgjør saken.", "Statsforvalteren", null)]
+    [InlineData("Han har retten til å kreve dette.", "retten", TaggingRegler.Rettighet)]
+    [InlineData("Arvingen kan miste retten etter første ledd.", "retten", TaggingRegler.Rettighet)]
+    [InlineData("Fristen for å bruke retten løper fra varselet.", "retten", TaggingRegler.Rettighet)]
+    [InlineData("Saken bringes inn for retten ved stevning.", "retten", null)]
+    [InlineData("Retten kan oppnevne en sakkyndig.", "Retten", null)]
     public void Klasse_og_generisk_form_skiller_egennavn_fra_klassen(string tekst, string form, string? forventet)
     {
         var start = tekst.IndexOf(form, StringComparison.Ordinal);
@@ -66,6 +71,13 @@ public class TaggingAlleLagTests
         Assert.DoesNotContain("kommunen", former); // generisk omtale av én aktør, aktørlaget
         Assert.Equal(["ukjent klasse"], TaggingRegler.KlasseFormer("ukjent klasse").ToArray());
     }
+
+    [Theory]
+    [InlineData("«planter»", "planter")]
+    [InlineData(" «aktive stoffer» ", "aktive stoffer")]
+    [InlineData("forbruker", "forbruker")]
+    public void Termen_i_en_forekomst_renses_for_anforselstegn(string term, string forventet) =>
+        Assert.Equal(forventet, TaggingRegler.RensTerm(term));
 
     [Theory]
     [InlineData("monster:vedtak-treffe", TaggKilder.Monster)]

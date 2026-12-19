@@ -1840,3 +1840,16 @@ egen variant.
 - **Generisk omtale** («regjeringen») viser lesningen per forekomst med samme ord som §57 («Forekomst: slutning, ikke avklart»).
 - **Lange tekster** viser bare ledd med tagger som standard (over 12 ledd), med en avkrysning for hele teksten. Overskriftene over et tagget ledd står.
 - **Kilden til lovteksten** står under teksten: Lovdata, konsolidert dato og NLOD 2.0.
+
+## 65. Kilden til taggen, ansvarlig aktør og klassesiden (oppdraget 2026-12-18 «tagg alt», docs/39)
+
+- **Taggen har nå sin egen kilde** (`tekst_tagger.kilde`): Manuell, Fasit, Mønster, KI eller Begrepsforekomst. Den vises som et merke i taggraden i
+  rettskildevisningen (maskinelle kilder `info`, manuell og fasit `neutral`) og i hover på markeringen («Kilde: Mønster (monster:tagging-klasse)»).
+  Tagger fra før kilden ble lagret, har «Kilde ikke registrert» med stiplet ramme. Kilden gjettes ikke. På nettsiden står kilden til taggen
+  («Taggen: Mønster») foran kilden til koblingen (§64), som er uendret.
+- **Et aktørnavn viser aktøren som har ansvaret nå.** Er aktøren i teksten utgått, peker lenken på etterfølgeren og et `warning`-merke sier
+  «Utgått: X». Deler kjeden seg, står alle etterfølgerne uten lenke; er etterfølgeren ukjent, står det. Ingen etterfølger velges (§61).
+- **En generisk omtale uten binding eller standardregel** står som «binding mangler». Den gjettes ikke.
+- **Klasse-, rolle- og områdetagger** viser kategorien med `BegrepskategoriTag` og lenker til begrepssiden, der medlemmene står (utledet medlemskap
+  for «kommune», ellers M-, I-, O- og A-kantene). På nettsiden lenker de til `klasser/?id=<id>`, en ny side med medlemmene (data:
+  `data/klasser/<id>.json`). Lenken til et medlem går til aktørsiden.
