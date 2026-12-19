@@ -85,7 +85,7 @@ public sealed class OmradeTilhorighetTjeneste(RegelIdeDbContext db, Strukturkant
                     ? "Aktøren har ikke eget territorium i områderegisteret (ingen kommunenummer, og ingen territoriekant). Tilhørighet via territoriet gjelder kommunene; fylkeskommunene har ingen territoriekant ennå."
                     : $"Ingen territoriekant: aktøren har kommunenummer {v.Kommunenummer}, men ingen gjeldende ansvarsområde-kant til kommuneområdet med det nummeret."
                 : $"{territorier.Count} territorier med kommunenummer {v.Kommunenummer} — ikke entydig, ingen valgt.";
-            return new VirksomhetTilhorighet(aktor, null, null, hull, [], [], []);
+            return await MedKlasserAsync(v.Id, aktor, kanter, kantPerId, null, null, null, hull, [], ct);
         }
         var t = territorier[0];
         var territorium = new OmradeVisning(t.Id, t.Term, t.Omradetype, t.Omradekode);
@@ -170,7 +170,6 @@ public sealed class OmradeTilhorighetTjeneste(RegelIdeDbContext db, Strukturkant
             .Select(b => new OmradeVisning(b.Id, b.Term, b.Omradetype, b.Omradekode)).ToDictionaryAsync(o => o.Id, ct);
         var rettssted = Beste(tingrettKanter.SelectMany(a => seter.Where(s => s.FraVirksomhetId == a.FraVirksomhetId)
             .Select(s => Kandidat(Omradenode(seteOmrader[s.TilBegrepId!.Value]), [territoriekant.Id, a.Id, s.Id]))));
-
         TilhorighetSvar Svar(string rubrikk, List<TilhorighetKandidat> k, bool flereErRiktig = false, string? hullVedMangel = null) => new(rubrikk,
             k.Count switch { 0 => "mangler", 1 => "entydig", _ => flereErRiktig ? "flere" : "ikke_entydig" }, k,
             k.Count == 0 ? hullVedMangel ?? "Ingen kant i registeret gir et svar." : null);
@@ -190,22 +189,47 @@ public sealed class OmradeTilhorighetTjeneste(RegelIdeDbContext db, Strukturkant
             new TilhorighetSvar("valgkrets", "mangler", [],
                 "Valgkretsene er ikke registrert i områderegisteret. Ingen valgkrets vises før inndelingen er lastet fra en kilde — den utledes ikke av fylket."),
         };
+        return await MedKlasserAsync(v.Id, aktor, kanter, kantPerId, t.Id, territoriekant.Id, territorium, null, svar, ct);
+    }
 
-        // (3) Klasser. Utledet medlemskap (klassen «kommune», #384) har territoriekanten som premiss. Registrerte M-kanter fra aktøren er
-        // lagrede utsagn med egen status; fra territoriet eller videre fra en klasse er de avledet.
-        var klasser = new List<TilhorighetKandidat>();
-        foreach (var klasseId in (await klassemedlemskap.KlasserMedRegelAsync(ct)).Keys)
+    /// <summary>(3) Klasser og grupper. Utledet medlemskap (klassen «kommune», #384) har territoriekanten som premiss. Registrerte M-kanter fra
+    /// aktøren er lagrede utsagn med egen status; fra territoriet eller videre fra en klasse er de avledet.
+    /// [ENDRET, oppdraget 2026-12-18 krav 1] Også uten territorium: før returnerte tjenesten tidlig uten klasser, så Troms fylkeskommunes
+    /// medlemskap i forvaltningsområdet for samiske språk (forskrift 2005-06-17-657 § 1 annet ledd) ble aldri vist. Nå følges aktørens egne
+    /// M-kanter alltid; territoriet er et ekstra startpunkt når det finnes.</summary>
+    private async Task<VirksomhetTilhorighet> MedKlasserAsync(Guid virksomhetId, KantnodeVisning aktor, List<StrukturkantEntitet> kanter,
+        Dictionary<Guid, StrukturkantEntitet> kantPerId, Guid? territoriumId, Guid? territoriekantId, OmradeVisning? territorium, string? hull,
+        List<TilhorighetSvar> svar, CancellationToken ct)
+    {
+        int Rang(IReadOnlyList<Guid> vei) => vei.Count == 0 ? 0 : vei.Max(id => SvakestePremiss.Rang(kantPerId[id].Kunnskapsstatus));
+        bool Bedre(IReadOnlyList<Guid> ny, IReadOnlyList<Guid>? gammel) => gammel is null
+            || Rang(ny) < Rang(gammel)
+            || (Rang(ny) == Rang(gammel) && ny.Count(id => kantPerId[id].Status != Strukturkanter.Godkjent) < gammel.Count(id => kantPerId[id].Status != Strukturkanter.Godkjent))
+            || (Rang(ny) == Rang(gammel) && ny.Count < gammel.Count);
+        TilhorighetKandidat Kandidat(KantnodeVisning node, IReadOnlyList<Guid> premisser)
         {
-            var m = (await klassemedlemskap.UtledAsync(klasseId, v.Id, ct))?.Medlemmer.FirstOrDefault();
-            if (m is null || !kantPerId.ContainsKey(m.PremissKantId)) continue;
-            var klasse = await db.Begreper.Where(b => b.Id == klasseId).Select(b => new KantnodeVisning("begrep", b.Id, b.Term, b.Begrepskategori)).FirstAsync(ct);
-            klasser.Add(Kandidat(klasse, [m.PremissKantId]));
+            var svakest = SvakestePremiss.Finn(premisser.Select(id => (id, kantPerId[id].Kunnskapsstatus)));
+            return new TilhorighetKandidat(node, true, SvakestePremiss.SvarStatus(svakest?.Kunnskapsstatus), premisser,
+                svakest?.Id, svakest?.Kunnskapsstatus, premisser.Any(id => kantPerId[id].Status != Strukturkanter.Godkjent));
+        }
+
+        var klasser = new List<TilhorighetKandidat>();
+        if (territoriumId is not null)
+        {
+            foreach (var klasseId in (await klassemedlemskap.KlasserMedRegelAsync(ct)).Keys)
+            {
+                var m = (await klassemedlemskap.UtledAsync(klasseId, virksomhetId, ct))?.Medlemmer.FirstOrDefault();
+                if (m is null || !kantPerId.ContainsKey(m.PremissKantId)) continue;
+                var klasse = await db.Begreper.Where(b => b.Id == klasseId).Select(b => new KantnodeVisning("begrep", b.Id, b.Term, b.Begrepskategori)).FirstAsync(ct);
+                klasser.Add(Kandidat(klasse, [m.PremissKantId]));
+            }
         }
         var mKanter = kanter.Where(k => k.Kategori == Strukturkanter.Medlemskap && k.TilBegrepId != null).ToList();
         var mVei = new Dictionary<Guid, List<Guid>>();
-        var mko = new Queue<(Guid? V, Guid? B, List<Guid> Vei)>([(v.Id, null, []), (null, t.Id, [territoriekant.Id])]);
+        var mko = new Queue<(Guid? V, Guid? B, List<Guid> Vei)>([(virksomhetId, null, [])]);
+        if (territoriumId is { } tid && territoriekantId is { } tk) mko.Enqueue((null, tid, [tk]));
         foreach (var k in klasser) mko.Enqueue((null, k.Node.Id, [.. k.Premisser]));
-        steg = 0;
+        var steg = 0;
         while (mko.Count > 0 && steg++ < 10_000)
         {
             var (fv, fb, forrige) = mko.Dequeue();
@@ -222,7 +246,7 @@ public sealed class OmradeTilhorighetTjeneste(RegelIdeDbContext db, Strukturkant
             .ToDictionaryAsync(b => b.Id, b => new KantnodeVisning("begrep", b.Id, b.Term, b.Begrepskategori), ct);
         foreach (var (klasseId, premisser) in mVei)
         {
-            var direkte = premisser.Count == 1 && kantPerId[premisser[0]].FraVirksomhetId == v.Id;
+            var direkte = premisser.Count == 1 && kantPerId[premisser[0]].FraVirksomhetId == virksomhetId;
             klasser.Add(direkte
                 ? new TilhorighetKandidat(klassenoder[klasseId], false, kantPerId[premisser[0]].Kunnskapsstatus, premisser, null, null,
                     kantPerId[premisser[0]].Status != Strukturkanter.Godkjent)
@@ -233,6 +257,6 @@ public sealed class OmradeTilhorighetTjeneste(RegelIdeDbContext db, Strukturkant
 
         var premissIder = svar.SelectMany(s => s.Kandidater).Concat(klasser).SelectMany(k => k.Premisser).Distinct().ToList();
         var visninger = await kanttjeneste.ByggVisningerAsync(premissIder.Select(id => kantPerId[id]).ToList(), perspektiv: null, ct);
-        return new VirksomhetTilhorighet(aktor, territorium, territoriekant.Id, null, svar, klasser, visninger);
+        return new VirksomhetTilhorighet(aktor, territorium, territoriekantId, hull, svar, klasser, visninger);
     }
 }
