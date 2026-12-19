@@ -80,6 +80,22 @@ public class TaggingAlleLagTests
         Assert.Equal(forventet, TaggingRegler.RensTerm(term));
 
     [Theory]
+    [InlineData("Parkering", "parkering", "parkering")]
+    [InlineData("varer med opprinnelse på Krim", "varer med opprinnelse på krim", "varer med opprinnelse på Krim")]
+    [InlineData("METAR (Aviation Routine Weather Report)", "metar (aviation routine weather report)", "METAR (Aviation Routine Weather Report)")]
+    [InlineData("«krav»", "«krav»", "krav")]
+    public void Nytt_begrep_far_originalens_skrivemate(string original, string normalisert, string forventet) =>
+        Assert.Equal(forventet, TaggingRegler.Visningsterm(original, normalisert));
+
+    [Fact]
+    public void Definisjonsspennet_tas_uten_anforselstegn()
+    {
+        const string tekst = "«krav»: ethvert krav";
+        var (s, e) = TaggingRegler.UtenAnforsel(tekst, 0, 6);
+        Assert.Equal("krav", tekst[s..e]);
+    }
+
+    [Theory]
     [InlineData("monster:vedtak-treffe", TaggKilder.Monster)]
     [InlineData("ki:deepseek-ai/DeepSeek-V4-Flash:aktorer-uten-hjemmel", TaggKilder.Ki)]
     [InlineData("fasit:energiloven.json:u12", TaggKilder.Fasit)]

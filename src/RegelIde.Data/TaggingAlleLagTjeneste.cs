@@ -175,6 +175,25 @@ public static class TaggingRegler
     /// <summary>Termen i en begrepsforekomst uten anførselstegn og mellomrom rundt: «planter» blir planter. 520 forekomster har tegnene med.</summary>
     public static string RensTerm(string? term) => (term ?? "").Trim().Trim('«', '»', '"', '“', '”', '\'').Trim();
 
+    private static readonly char[] Anforsel = ['«', '»', '"', '“', '”', '\''];
+
+    /// <summary>Termen slik et nytt begrep får den: originalen uten anførselstegn, med liten forbokstav når første ord bare har stor forbokstav (et
+    /// ord først i en definisjonsliste, «Parkering»). Resten beholdes som skrevet («på Krim», «METAR», «N-ARC»).</summary>
+    public static string Visningsterm(string? original, string? normalisert)
+    {
+        var t = RensTerm(string.IsNullOrWhiteSpace(original) ? normalisert : original);
+        return t.Length >= 2 && char.IsUpper(t[0]) && char.IsLower(t[1]) ? char.ToLowerInvariant(t[0]) + t[1..] : t;
+    }
+
+    /// <summary>Spennet [start, slutt) uten anførselstegn i endene. Et spenn utenfor teksten returneres uendret.</summary>
+    public static (int Start, int Slutt) UtenAnforsel(string tekst, int start, int slutt)
+    {
+        if (start < 0 || slutt > tekst.Length || start >= slutt) return (start, slutt);
+        while (start < slutt && Array.IndexOf(Anforsel, tekst[start]) >= 0) start++;
+        while (slutt > start && Array.IndexOf(Anforsel, tekst[slutt - 1]) >= 0) slutt--;
+        return (start, slutt);
+    }
+
     public static string Nokkel(string form) => Regex.Replace(form.Trim(), @"\s+", " ");
 }
 
@@ -514,7 +533,7 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
                     {
                         Id = Guid.NewGuid(),
                         VirksomhetId = eier,
-                        Term = TaggingRegler.RensTerm(f.Begrep),
+                        Term = TaggingRegler.Visningsterm(f.BegrepOriginal, f.Begrep),
                         Definisjon = f.Definisjon,
                         LovkildeId = kilde.Id,
                         LovreferanseEid = f.NodeEid,
@@ -542,9 +561,11 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
                     ft = ft with { NyeBegreper = ft.NyeBegreper + 1 };
                 }
                 forekomstKobling[f.Id] = begrepId;
+                // Spennet uten anførselstegn rundt: «krav» tagges som krav.
+                var (ds, de) = TaggingRegler.UtenAnforsel(node.Tekst, f.StartOffset, f.EndOffset);
                 res.Add(new(f.StartOffset, f.EndOffset, begrepId, null));
                 var (bt, btype) = refTekst.GetValueOrDefault(begrepId, (TaggingRegler.RensTerm(f.Begrep), "begrep"));
-                planer.Add(new Plan(TaggLag.ForekomstDefinisjon, kilde.Id, f.NodeEid, f.StartOffset, f.EndOffset, f.BegrepOriginal, "begrep",
+                planer.Add(new Plan(TaggLag.ForekomstDefinisjon, kilde.Id, f.NodeEid, ds, de, node.Tekst[ds..de], "begrep",
                     begrepId, TaggKilder.Forekomst, $"forekomst:{f.Id}", node.Tekst, bt, btype, f.Definisjon, utfall));
                 perLag[TaggLag.ForekomstDefinisjon] += TaggLagTall.Null with { Treff = 1, Nye = 1 };
             }
