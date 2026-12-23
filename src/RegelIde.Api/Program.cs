@@ -36,6 +36,9 @@ builder.Services.AddScoped<RettskildeRepository>();
 builder.Services.AddScoped<VeiledningRepository>();
 builder.Services.AddScoped<RettskildeImportTjeneste>();
 builder.Services.AddScoped<TekstTaggTjeneste>();
+builder.Services.AddScoped<TaggingAlleLagTjeneste>();
+builder.Services.AddScoped<TaggOppslagTjeneste>();
+builder.Services.AddScoped<TaggEierskapTjeneste>();
 builder.Services.AddScoped<HandbokForfatterTjeneste>();
 builder.Services.AddScoped<TjenesteregisterTjeneste>();
 builder.Services.AddScoped<BegrepsregisterTjeneste>();
@@ -1574,6 +1577,21 @@ app.MapPost("/api/fasit/strukturmodell/import", async (string[]? fil, bool? torr
         "alle fem), ?torrkjoring=true (skriver ingenting), ?navnekandidater=true (aktører som ikke kan løses opp, legges i navnekandidatkøen). " +
         "Svarer med tall per fil og utfall, årsakene til det som ikke ble lastet, uløste aktører og konfliktene.");
 
+// [Ny, docs/39 §5] Klikket på en tagg: hva den peker på, kilden, eieren og (for et aktørnavn) hvem som har ansvaret nå, med etterfølgeren når
+// aktøren er utgått. Samme tagger som GET /tagger (samme synlighet).
+rettskilder.MapGet("/{id:guid}/tagger/oppslag", async (Guid id, HttpRequest request, RettskildeRepository repo, TaggOppslagTjeneste oppslag,
+        RegelIdeDbContext db, CancellationToken ct) =>
+    {
+        if (await repo.FinnAsync(id) is null) return Results.NotFound(new { feil = $"Ingen rettskilde med id '{id}'." });
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        return Results.Ok(await oppslag.OppslagAsync(id, bruker.VirksomhetId, ct));
+    })
+    .WithOpenApi()
+    .WithName("HentTaggoppslag")
+    .WithSummary("Docs/39 §5 — per tagg: referansen (begrep med kategori, eller navneform og aktør), kilden, eieren, og aktøren som har ansvaret nå " +
+        "(etterfølgeren når aktøren er utgått; alle når kjeden deler seg; «etterfølger ukjent» når ingen tok over).");
+
 // [Ny, issue #378 B6] Taggen bruker bindingen: for hver virksomhet-tagg i rettskilden som peker på en GENERISK navneform, hva den betyr der.
 rettskilder.MapGet("/{id:guid}/generiske-tagger", async (Guid id, GeneriskNavneformTjeneste generiske, CancellationToken ct) =>
         Results.Ok(await generiske.LosOppTaggerAsync(id, ct)))
@@ -1680,7 +1698,8 @@ rettskilder.MapGet("/{id:guid}/tagger", async (Guid id, HttpRequest request, Ret
         return Results.Ok(egneTagger.Select(TekstTaggDto.FraEntitet));
     })
     .WithName("HentTekstTagger")
-    .WithSummary("Lister virksomhetens egne tagger for denne rettskilden (ikke delt på tvers av virksomheter).");
+    .WithSummary("Lister taggene brukeren ser i rettskilden: egne, ansvarlig departements, aktørlaget og alle tagger fra en delt prosess " +
+        "(kilde fasit, mønster, KI eller forekomst; docs/39 §3.3). Manuelle vilkår-, tjeneste- og regeltagger er virksomhetens egne.");
 
 rettskilder.MapPost("/{id:guid}/tagger", async (Guid id, HttpRequest request, OpprettTekstTaggRequest body,
         RettskildeRepository repo, TekstTaggTjeneste taggTjeneste, RegelIdeDbContext db, CancellationToken ct) =>
@@ -1697,7 +1716,7 @@ rettskilder.MapPost("/{id:guid}/tagger", async (Guid id, HttpRequest request, Op
         try
         {
             opprettet = await taggTjeneste.OpprettAsync(id, bruker.VirksomhetId, bruker.Navn, body.NodeEid,
-                body.StartOffset, body.EndOffset, body.QuotePrefix, body.QuoteExact, body.QuoteSuffix, body.Kind, ct);
+                body.StartOffset, body.EndOffset, body.QuotePrefix, body.QuoteExact, body.QuoteSuffix, body.Kind, ct, TaggKilder.Manuell);
         }
         catch (ArgumentException ex)
         {
@@ -5329,6 +5348,33 @@ app.MapPost("/api/aktorer/navneformforslag", async (bool? skriv, HttpRequest req
     .WithSummary("Issue #385 AC1 — for hver aktør uten gjeldende navneform: registernavnet slås opp i lovteksten (hele ord, uten skille på " +
         "store/små bokstaver), og den ene egennavnformen loven bruker foreslås (tekstfunn når den er lik registernavnet, ellers normalisering). " +
         "?skriv=true lagrer forslagene (maskinelt_foreslatt); uten er det en tørrkjøring.");
+
+// [Ny, oppdraget 2026-12-18 «tagg alt», docs/39] Taggingen av alle lag og eierskapsrettingen. Tørrkjøring er standard. Kjøres av hovedøkta etter
+// fletting (kallrekkefølgen står i docs/39 §7).
+app.MapPost("/api/tagging/alle-lag", async (bool? skriv, int? utvalgPerLag, int? fro, HttpRequest request, RegelIdeDbContext db,
+        TaggingAlleLagTjeneste tjeneste, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        return Results.Ok(await tjeneste.KjorAsync(skriv ?? false, bruker.Navn, utvalgPerLag ?? 0, fro ?? 572, ct));
+    })
+    .WithOpenApi()
+    .WithName("TaggAlleLag")
+    .WithSummary("Docs/39 — tagger aktører med egennavn, generiske omtaler, klasser, roller, områder og begrepsforekomstene i gjeldende, primære " +
+        "lover og forskrifter. Mønster mot registeret, ingen KI-kall. Kilde monster eller forekomst; eier er ansvarlig departement. ?skriv=true " +
+        "lagrer; uten regnes bare planen (samme tall). ?utvalgPerLag=N gir et fast utvalg per lag til presisjonsmålingen (?fro=, standard 572).");
+
+app.MapPost("/api/tagging/eierskap", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, TaggEierskapTjeneste tjeneste,
+        CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        return Results.Ok(await tjeneste.RettAsync(skriv ?? false, bruker.Navn, ct));
+    })
+    .WithOpenApi()
+    .WithName("RettTaggeierskap")
+    .WithSummary("Docs/39 §3.2 — nasjonale tagger (aktørlaget, tagger mot navneform, klasse, rolle eller område) flyttes til rettskildens " +
+        "ansvarlige departement. Virksomhetens eget arbeid listes, men endres ikke. ?skriv=true lagrer.");
 
 app.MapPost("/api/aktorer/etterfyll-kilde-og-tagger", async (bool? skriv, HttpRequest request, RegelIdeDbContext db,
         AktoridentitetTjeneste identitet, CancellationToken ct) =>

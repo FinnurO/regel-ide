@@ -1206,6 +1206,51 @@ export interface TekstTaggDto {
   opprettetAv: string;
   /** quoteSelector-relokering ved reimport (2026-07-29) fant ikke et entydig treff — se docs/05-arkitektur-og-nfk.md §3.1. */
   kreverGjennomgang: boolean;
+  /** [Ny, docs/39 §3] Hvor taggen kommer fra. null = laget før kilden ble lagret («ikke registrert»). */
+  kilde?: TaggKilde | null;
+  /** [Ny, docs/39 §3] Oppdagelseskilden eller forekomsten bak kilden (`monster:tagging-klasse`, `forekomst:<id>`). */
+  kildeDetalj?: string | null;
+  /** [Ny, docs/39 §3] Virksomheten som eier taggen (rettskildens ansvarlige departement for nasjonale tagger). */
+  eierId?: string | null;
+}
+
+/** [Ny, docs/39 §3] Kilden til en tagg. */
+export type TaggKilde = 'manuell' | 'fasit' | 'monster' | 'ki' | 'forekomst';
+
+/** [Ny, docs/39 §5] Ett ledd på veien fra en utgått aktør til den som har ansvaret nå. */
+export interface AnsvarligLeddDto {
+  id: string;
+  navn: string;
+  /** `erstattet` (duplikat) | `etterfolger` (R etterfølger). */
+  hvorfor: string;
+}
+
+/** [Ny, docs/39 §5] Aktøren som har ansvaret nå for et aktørnavn i teksten. */
+export interface TaggAnsvarligDto {
+  id: string;
+  navn: string;
+  /** Veien fra aktøren taggen peker på; tom når aktøren selv gjelder. */
+  utgatt: AnsvarligLeddDto[];
+  /** Når kjeden deler seg: alle hovedetterfølgerne. Ingen velges. */
+  etterfolgere: AnsvarligLeddDto[];
+  etterfolgerUkjent: boolean;
+}
+
+/** [Ny, docs/39 §5] GET /api/rettskilder/{id}/tagger/oppslag: hva en tagg peker på, og hvem som har ansvaret. */
+export interface TaggOppslagDto {
+  taggId: string;
+  kind: string;
+  kilde: TaggKilde | null;
+  kildeDetalj: string | null;
+  eierId: string;
+  eier: string | null;
+  refId: string | null;
+  term: string | null;
+  kategori: string | null;
+  navneformgrunn: string | null;
+  godkjenning: string | null;
+  aktorId: string | null;
+  ansvarlig: TaggAnsvarligDto | null;
 }
 
 export interface OpprettTekstTaggRequest {

@@ -18,6 +18,7 @@ import type {
   RettskildeReferanseDto,
   RettskildeSammendrag,
   TekstTaggDto,
+  TaggOppslagDto,
   TjenesteReferanseDto, StrukturkantDto } from '../api/types';
 import { TagTekst, type Registry, type TagKindId, type TextTag } from '../tagging/TagTekst';
 import { RettskildeTre, type RettskildeNode as TreNodeVm } from '../tre/RettskildeTre';
@@ -28,6 +29,8 @@ import { useVirksomheter } from '../virksomhet/useVirksomheter';
 import { FOREKOMSTLESNING_TEKST, ForekomstforslagTagger, GeneriskKildeTagger, forekomstforslagTekst, generiskKildeTekst } from '../kandidater/GeneriskKilde';
 import { utenforAktorkoenTekst } from '../kandidater/aktorkorute';
 import { NavneformgrunnTag } from '../virksomhet/Navneformgrunn';
+import { BegrepskategoriTag } from '../begrep/Nodetype';
+import { TaggKildeTag, ansvarligTekst, taggKildeTekst } from '../tagging/taggKilde';
 import { navneformgrunnEtikett } from '../virksomhet/nedlagtAktor';
 import { finnHovedledd } from '../virksomhet/navneformKjede';
 import { RaaTekstMedLenker } from '../rettskilde/RaaTekstMedLenker';
@@ -530,6 +533,13 @@ export default function RettskildeDetalj() {
     if (!id) return;
     api.hentGeneriskeTagger(id).then((r) => setGeneriskPerTagg(new Map(r.map((o) => [o.taggId, o])))).catch(() => setGeneriskPerTagg(new Map()));
   }, [id, tagger]);
+  // [Ny, docs/39 §5] Per tagg: referansen (også begreper i et annet registers eie, som de maskinelt foreslåtte fra begrepsforekomstene), kilden og
+  // aktøren som har ansvaret nå. Tomt kart = ikke lastet ennå, og kjeden faller da tilbake på det som er lastet over.
+  const [oppslagPerTagg, setOppslagPerTagg] = useState<Map<string, TaggOppslagDto>>(new Map());
+  useEffect(() => {
+    if (!id) return;
+    api.hentTaggoppslag(id).then((r) => setOppslagPerTagg(new Map(r.map((o) => [o.taggId, o])))).catch(() => setOppslagPerTagg(new Map()));
+  }, [id, tagger]);
   useEffect(() => {
     Promise.all([
       api.hentBegreper(), api.hentTjenester(), api.hentVilkarListe(), api.hentRegelnodeListe(),
@@ -582,13 +592,52 @@ export default function RettskildeDetalj() {
     [tjenestePerId],
   );
 
-  function resolveRef(
-    kind: TagKindId,
-    ref: string,
-    taggId?: string,
-  ):
-    | { label: string; href: string | null; mellomledd?: ReactNode; mellomleddTekst?: string; titleTillegg?: string }
-    | undefined {
+  type Kjede = { label: string; href: string | null; mellomledd?: ReactNode; mellomleddTekst?: string; titleTillegg?: string };
+
+  /**
+   * [Ny, docs/39 §3 og §5] Kjeden med kilden til taggen og den ansvarlige aktøren. Kilden står som et merke i taggraden og i hover på markeringen
+   * («Kilde: Mønster»). For et aktørnavn går lenken til aktøren som har ansvaret NÅ: en utgått aktør vises som «utgått: X», og lenken går til
+   * etterfølgeren. Deler kjeden seg, eller er etterfølgeren ukjent, står det, uten lenke (ingen gjetting).
+   */
+  function resolveRef(kind: TagKindId, ref: string, taggId?: string): Kjede | undefined {
+    const o = taggId ? oppslagPerTagg.get(taggId) : undefined;
+    const tagg = taggId ? tagger.find((t) => t.id === taggId) : undefined;
+    let kjede = resolveRefGrunn(kind, ref, taggId);
+    if (!kjede && kind === 'begrep' && o?.term) {
+      // Et begrep som ikke er i brukerens begrepsliste (eid av et departement, maskinelt foreslått fra en begrepsforekomst).
+      kjede = {
+        label: o.term,
+        href: `/begreper/${ref}`,
+        mellomledd: <BegrepskategoriTag kategori={o.kategori} />,
+        mellomleddTekst: o.kategori ?? (o.godkjenning === 'maskinelt_foreslatt' ? 'begrep, maskinelt foreslått' : 'begrep'),
+      };
+    }
+    if (kjede && kind === 'begrep' && o?.kategori && !kjede.mellomledd) {
+      kjede = { ...kjede, mellomledd: <BegrepskategoriTag kategori={o.kategori} />, mellomleddTekst: o.kategori };
+    }
+    const a = o?.ansvarlig;
+    if (kjede && a && (a.utgatt.length > 0 || a.etterfolgere.length > 0 || a.etterfolgerUkjent)) {
+      const tekst = ansvarligTekst(a);
+      kjede = {
+        ...kjede,
+        label: tekst.label,
+        href: tekst.ansvarligId ? `/virksomheter/${tekst.ansvarligId}` : null,
+        mellomledd: <>{kjede.mellomledd} <Tag data-size="sm" data-color="warning" title={tekst.forklaring}>{tekst.merke}</Tag></>,
+        mellomleddTekst: `${kjede.mellomleddTekst ? `${kjede.mellomleddTekst}; ` : ''}${tekst.forklaring}`,
+      };
+    }
+    if (!kjede) return undefined;
+    const kilde = tagg?.kilde ?? o?.kilde ?? null;
+    const kildeDetalj = tagg?.kildeDetalj ?? o?.kildeDetalj ?? null;
+    return {
+      ...kjede,
+      mellomledd: <>{kjede.mellomledd} <TaggKildeTag kilde={kilde} detalj={kildeDetalj} /></>,
+      titleTillegg: [kjede.titleTillegg, `Kilde: ${taggKildeTekst(kilde)}${kildeDetalj ? ` (${kildeDetalj})` : ''}`]
+        .filter(Boolean).join('. '),
+    };
+  }
+
+  function resolveRefGrunn(kind: TagKindId, ref: string, taggId?: string): Kjede | undefined {
     if (kind === 'begrep' && begrepPerId.has(ref)) return { label: begrepPerId.get(ref)!, href: `/begreper/${ref}` };
     if (kind === 'tjeneste' && tjenestePerId.has(ref)) return { label: tjenestePerId.get(ref)!, href: `/tjenester/${ref}` };
     if (kind === 'vilkar' && vilkarPerId.has(ref) && rotnodeId) {
@@ -634,7 +683,8 @@ export default function RettskildeDetalj() {
         }
         if (!o?.referent) {
           return {
-            label: o ? 'generisk omtale, ikke avklart' : 'generisk omtale (laster …)',
+            // [ENDRET, docs/39 §5] «binding mangler»: ingen vurdert binding og ingen standardregel sier hva omtalen betyr her. Ingen gjetning.
+            label: o ? 'binding mangler (generisk omtale, ikke avklart)' : 'generisk omtale (laster …)',
             href: null,
             mellomledd: <><NavneformgrunnTag grunn="generisk" />{o && <> <GeneriskKildeTagger oppslag={o} /></>}</>,
             mellomleddTekst: `${navneform.term} (generisk)`,

@@ -1,0 +1,62 @@
+{
+ "id": "67533389-5d0b-4a53-af25-d2897f933df7",
+ "term": "Meløy",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": "1837",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "59ec0f68-f8d0-4b6f-bd2d-a72090b11097",
+    "begrepId": null,
+    "navn": "Meløy kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "1ae3081f-6d44-4f01-84a6-9c60d9917d68",
+    "begrepId": null,
+    "navn": "Salten og Lofoten tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-5",
+   "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "9d97776f-190e-484f-bfd1-b018dbf64e2c",
+    "navn": "Nordland",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

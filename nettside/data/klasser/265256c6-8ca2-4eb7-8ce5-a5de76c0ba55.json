@@ -1,0 +1,62 @@
+{
+ "id": "265256c6-8ca2-4eb7-8ce5-a5de76c0ba55",
+ "term": "Berlevåg",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": "5630",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "97f96c0a-dc31-4cad-bb50-ba41e9cabbc9",
+    "begrepId": null,
+    "navn": "Berlevåg kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "b7e3164b-655a-4cf1-9a09-baded3b570eb",
+    "begrepId": null,
+    "navn": "Sis- ja Nuorta-Finnmárkku diggegoddi/Indre og Østre Finnmark tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-2",
+   "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "a4f24173-a2cf-440d-bcf5-e2a3c2bde2f2",
+    "navn": "Finnmark",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

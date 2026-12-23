@@ -606,7 +606,7 @@ public sealed class AktoridentitetTjeneste(RegelIdeDbContext db, TekstTaggTjenes
                         tall += new Treffidentitet(KilderSatt: 1);
                     }
                     forsteKildeEid ??= node.Eid;
-                    tall += await TaggSpennAsync(rettskildeId, node.Eid, node.Tekst!, start, slutt, nf.Id, bruker, ct);
+                    tall += await TaggSpennAsync(rettskildeId, node.Eid, node.Tekst!, start, slutt, nf.Id, bruker, ct, oppdagelsesKilde);
                 }
             }
         }
@@ -626,8 +626,9 @@ public sealed class AktoridentitetTjeneste(RegelIdeDbContext db, TekstTaggTjenes
     /// <summary>Tagger nøyaktig spennet [start, slutt) mot navneformen, eller kobler en ubundet tagg på nøyaktig samme sted. Ingen tagg der
     /// en annen koblet tagg overlapper (dobbel markering), og ingen uten et ansvarlig departement som kan eie den.</summary>
     private async Task<Treffidentitet> TaggSpennAsync(
-        Guid rettskildeId, string eid, string tekst, int start, int slutt, Guid navneformId, string bruker, CancellationToken ct) =>
-        (await TaggForekomstAsync(rettskildeId, eid, tekst, start, slutt, navneformId, bruker, ct)).Utfall switch
+        Guid rettskildeId, string eid, string tekst, int start, int slutt, Guid navneformId, string bruker, CancellationToken ct,
+        string? oppdagelseskilde = null) =>
+        (await TaggForekomstAsync(rettskildeId, eid, tekst, start, slutt, navneformId, bruker, ct, oppdagelseskilde)).Utfall switch
         {
             TaggUtfall.Fantes => new(TaggerFantes: 1),
             TaggUtfall.Kolliderer => new(TaggerKolliderer: 1),
@@ -651,8 +652,11 @@ public sealed class AktoridentitetTjeneste(RegelIdeDbContext db, TekstTaggTjenes
     /// den (taggen er alltid en virksomhets arbeidsprodukt, <see cref="TekstTaggEntitet.VirksomhetId"/>). Gir taggens id når den finnes eller
     /// ble opprettet.
     /// </summary>
+    /// <para>[ENDRET, docs/39 §3] <paramref name="oppdagelseskilde"/> blir taggens kilde (<see cref="TaggKilder.FraOppdagelseskilde"/>). Uten den
+    /// står kilden som ikke registrert.</para>
     public async Task<(string Utfall, Guid? TaggId)> TaggForekomstAsync(
-        Guid rettskildeId, string eid, string tekst, int start, int slutt, Guid navneformId, string bruker, CancellationToken ct)
+        Guid rettskildeId, string eid, string tekst, int start, int slutt, Guid navneformId, string bruker, CancellationToken ct,
+        string? oppdagelseskilde = null)
     {
         var iNoden = await db.TekstTagger.Where(t => t.RettskildeId == rettskildeId && t.NodeEid == eid && t.Entitetsstatus == "gjeldende")
             .ToListAsync(ct);
@@ -674,7 +678,7 @@ public sealed class AktoridentitetTjeneste(RegelIdeDbContext db, TekstTaggTjenes
         if (eier is null) return (TaggUtfall.UtenEier, null);
         var tagg = await tekstTagger.OpprettAsync(rettskildeId, eier.Value, bruker, eid, start, slutt,
             tekst[Math.Max(0, start - Kontekstlengde)..start], tekst[start..slutt], tekst[slutt..Math.Min(tekst.Length, slutt + Kontekstlengde)],
-            "virksomhet", ct);
+            "virksomhet", ct, TaggKilder.FraOppdagelseskilde(oppdagelseskilde), oppdagelseskilde);
         if (tagg is null) return (TaggUtfall.UtenEier, null);
         await tekstTagger.KobleTilEntitetAsync(tagg.Id, navneformId, bruker, ct);
         return (TaggUtfall.Opprettet, tagg.Id);

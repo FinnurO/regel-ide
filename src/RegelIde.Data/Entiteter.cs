@@ -875,6 +875,46 @@ public sealed class TekstTaggEntitet
     /// sitatkonteksten er fortsatt inspiserbar, men peker ikke lenger på gjeldende tekst.
     /// </summary>
     public bool KreverGjennomgang { get; set; }
+
+    /// <summary>
+    /// [Ny, oppdraget 2026-12-18 «tagg alt», docs/39 §3] Hvor taggen kommer fra: <see cref="TaggKilder"/> (<c>manuell</c> | <c>fasit</c> |
+    /// <c>monster</c> | <c>ki</c> | <c>forekomst</c>). NULL = laget før kilden ble lagret, og ikke kjent. Ingen etterfylling med gjetting (CLAUDE.md
+    /// §8): en tagg som er laget før migreringen, står som «ikke registrert».
+    /// </summary>
+    public string? Kilde { get; set; }
+
+    /// <summary>[Ny, docs/39 §3] Detaljen bak <see cref="Kilde"/>: oppdagelseskilden (<c>monster:tagging-klasse</c>,
+    /// <c>ki:&lt;modell&gt;:aktorer-uten-hjemmel</c>) eller forekomsten (<c>forekomst:&lt;id&gt;</c>). NULL for manuelle tagger.</summary>
+    public string? KildeDetalj { get; set; }
+}
+
+/// <summary>[Ny, docs/39 §3] Verdiene i <see cref="TekstTaggEntitet.Kilde"/>, og hvordan en oppdagelseskilde på en kant eller navneform
+/// oversettes til en taggkilde.</summary>
+public static class TaggKilder
+{
+    public const string Manuell = "manuell";
+    public const string Fasit = "fasit";
+    public const string Monster = "monster";
+    public const string Ki = "ki";
+    public const string Forekomst = "forekomst";
+
+    public static readonly string[] Alle = [Manuell, Fasit, Monster, Ki, Forekomst];
+
+    /// <summary>Kilder fra en delt prosess. Taggene er nasjonale opplysninger om teksten og vises for alle brukere (docs/39 §3.3).</summary>
+    public static bool ErDelt(string? kilde) => kilde is Fasit or Monster or Ki or Forekomst;
+
+    /// <summary>Oppdagelseskilden (<c>monster:…</c>, <c>ki:…</c>, <c>fasit:…</c>, <c>manuell</c>) som taggkilde. Ukjent prefiks gir NULL, ikke en
+    /// gjetning.</summary>
+    public static string? FraOppdagelseskilde(string? oppdagelseskilde) => oppdagelseskilde switch
+    {
+        null => null,
+        "manuell" => Manuell,
+        _ when oppdagelseskilde.StartsWith("monster:", StringComparison.Ordinal) => Monster,
+        _ when oppdagelseskilde.StartsWith("ki:", StringComparison.Ordinal) => Ki,
+        _ when oppdagelseskilde.StartsWith("fasit:", StringComparison.Ordinal) => Fasit,
+        _ when oppdagelseskilde.StartsWith("forekomst:", StringComparison.Ordinal) => Forekomst,
+        _ => null,
+    };
 }
 
 /// <summary>

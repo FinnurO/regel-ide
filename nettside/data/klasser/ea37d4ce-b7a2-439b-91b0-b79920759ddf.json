@@ -1,0 +1,174 @@
+{
+ "id": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+ "term": "språkvitaliseringskommuner",
+ "kategori": "klasse",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
+ "kanter": [
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "8883e223-ba1b-400f-bf8b-0b37bde7deb7",
+    "begrepId": null,
+    "navn": "Tjeldsund kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "0f20d5ca-0b81-434f-b4db-0b627d63a9b2",
+    "begrepId": null,
+    "navn": "Kåfjord kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "a1392576-d098-4f9c-9df8-5ca77c0392e9",
+    "begrepId": null,
+    "navn": "Hamarøy kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "31e9c975-b931-4f1a-83ef-7bd6fe1c1392",
+    "begrepId": null,
+    "navn": "Hattfjelldal kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "08188eaf-273c-4b9b-b726-be921a958270",
+    "begrepId": null,
+    "navn": "Lavangen kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "20f81372-7e60-4584-b5d6-134ed9cd40bb",
+    "begrepId": null,
+    "navn": "Porsanger kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "cbbc2bc0-346f-451f-acba-334c94e5a08c",
+    "begrepId": null,
+    "navn": "Røros kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "6344028d-3b2e-4cd3-b6a9-85bf339a3299",
+    "begrepId": null,
+    "navn": "Røyrvik kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "49f2dd96-b403-48e0-9658-8b8650ba0564",
+    "begrepId": null,
+    "navn": "Snåsa kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+    "navn": "forvaltningsområdet for samiske språk",
+    "kategori": "omrade",
+    "omradetype": null,
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

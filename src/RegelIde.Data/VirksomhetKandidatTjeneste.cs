@@ -189,7 +189,7 @@ public sealed class VirksomhetKandidatTjeneste(RegelIdeDbContext db, TekstTaggTj
         // om samme organ, i to lag, i samme paragraf. Johann 2026-09-09: «her flyter det litt sammen».
         var tagg = await tekstTaggTjeneste.OpprettAsync(
             kandidat.RettskildeId, eierVirksomhetId, behandletAv, kandidat.NodeEid,
-            kandidat.StartOffset, kandidat.EndOffset, quotePrefix, faktiskUtdrag, quoteSuffix, "virksomhet", ct);
+            kandidat.StartOffset, kandidat.EndOffset, quotePrefix, faktiskUtdrag, quoteSuffix, "virksomhet", ct, TaggKilder.Manuell);
         if (tagg is null)
         {
             throw new ArgumentException(
