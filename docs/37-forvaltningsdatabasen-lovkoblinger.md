@@ -1398,6 +1398,73 @@ Forslag som krever prosjekteierens ja (skriver til delt base):
    `departementet-binding:forskrift/2004/12/10/1607/nor` (`POST /api/funn`, grunn `annet_departement_navngitt`) gjør at de vises med advarsel.
    Fasitkantene u281 og u282 i sameloven har selv feil departement og bør rettes i fasiten.
 3. Eksporter på nytt (punkt 1).
+## 16. Sameloven kapittel 3: pliktene på gruppene (oppdraget 2026-12-23)
+
+§15.1 fant at gruppene i forvaltningsområdet for samiske språk har null hjemmelskanter, fordi pliktene i sameloven kapittel 3 ikke var
+modellert. Prosjekteieren ville at Kautokeino, Karasjok og de andre skal vise pliktene sine. Kantene står nå i en kantfil,
+`data/fasit/strukturmodell/sameloven-kap3/kanter.json` (README-en der har formatet, innholdet og juristrundene).
+
+### 16.1 Modellen
+
+- **Parten er gruppen loven peker på.** Der gruppen ikke fantes som node, er det laget en klasse med definisjonen fra loven (ti i alt): «offentlig
+  organ i forvaltningsområdet for samiske språk» (§ 3-1 nr. 2), «fylkeskommune i forvaltningsområdet for samiske språk», statlige og lokale
+  statlige organer, tannklinikker, domstoler, politi og påtalemyndighet, kriminalomsorgens anstalter, institusjoner og menigheter i
+  kategoriene. Kommunekategoriene og de fire fylkeskommunene er medlemmer av klassen «offentlig organ» (M), så pliktene i § 3-2, § 3-7 og
+  forskrift til samelovens språkregler § 1 når dem gjennom klassen.
+- **Rettigheter for den enkelte** («har rett til svar på samisk») er ført som F hos organet retten retter seg mot, med kunnskapsstatus
+  `fortolkning` og uten modalitet. Plikten står i forskrift til samelovens språkregler § 1 annet ledd og forutsettes i § 3-11. Den private
+  begunstigede hører til regellaget (begrepsmanualen §F).
+- **Forskriften fra 2003 viser til § 3-3 slik den lød da.** Henvisningene er lest etter innholdet de hadde (juristrunde 1, k69 og k77): Sametinget,
+  Samisk høgskole og de statlige samiske skolene har svar muntlig og skriftlig, UiT bare skriftlig.
+- **Forvaltningsansvaret** for kapittel 3: Arbeids- og inkluderingsdepartementet (2006–2009) til 31.12.2009 (delegeringsvedtaket 2009-06-26-869
+  punkt 1), Fornyings-, administrasjons- og kirkedepartementet fra 1.1.2010 (ressortvedtaket 2009-12-18-1582 vedlegg 3). Kjeden videre er ikke
+  modellert.
+
+### 16.2 Import
+
+`POST /api/fasit/kantfil/import?fil=sameloven-kap3` er tørrkjøring; `&skriv=true` skriver (`KantfilImportTjeneste`, src/RegelIde.Data/Kantfil.cs).
+Kantene får status `maskinelt_foreslatt` og oppdagelseskilden `fasit:sameloven-kap3:<id>`, som presisjonsregisteret slår opp på
+(`strukturfasit-sameloven-kap3`). Finnes ikke en node, en hjemmel eller et sitat nøyaktig, skrives ingenting. En kant fra en tidligere kjøring
+skrives ikke på nytt, og en endret rad gir en melding i stedet for en ny kant.
+
+### 16.3 Uklarheter
+
+Ting som ikke er avgjort, og som ikke er modellert eller er modellert med forbehold:
+- **Tilsynet (fasiten u270)** etter forskrift til samelovens språkregler § 1 første ledd peker på dagens Arbeids- og inkluderingsdepartementet.
+  Ordlyden er fra departementet med det navnet 2006–2009, og ansvaret gikk til Fornyings-, administrasjons- og kirkedepartementet i 2010.
+  Forvaltningsdatabasen fører det gamle departementet «nedlagt til» dagens AID, så en etterfølgerkjede derfra gir feil subjekt.
+- **Delegeringsvedtaket 2009-06-26-869 punkt 2 første punktum** viser til Kongens myndighet etter §§ 3-2, 3-3, 3-7, 3-10 og 3-12 i den gamle
+  nummereringen og delegerer den til det nedlagte departementet. Ikke modellert. Annet punktum (§ 3-8 til Kunnskapsdepartementet) er modellert.
+- **Henvisningene i forskriften fra 2003** til § 3-3 første og andre ledd: hvilket ledd i dagens § 3-3 de svarer til, er uavklart.
+- **Reindriftsforvaltningen og Direktoratet for naturforvaltning** (forskriften § 3) er nedlagt (Forvaltningsdatabasen) og ikke aktører.
+- **Den norske kirke** har også en plikt etter kirkeordningen § 42a tredje ledd («Kirkelige organer»), men finnes ikke som aktør. Kantene står
+  på menighetene (sameloven § 3-6).
+- **Rettens leder og kommunestyret** finnes ikke som noder. Kompetansen står på domstolsklassen og kommunekategorien med organet i
+  avgrensningen; kantene bør flyttes når rollene finnes.
+- **§ 3-11 første ledd** («nærmest overordnet») og **annet ledd** (klagerett for organisasjoner) har ingen node.
+- **Helseforetaksloven § 35 tredje ledd** viser til «§ 3-1 bokstav b», som ikke finnes i dagens § 3-1.
+- **Overgangsregler:** korpuset har ingen overgangsregler for kapittel 3 og ingen § 2 i forskriften om forvaltningsområdet.
+- **§ 1-5** (likeverdige språk) har ingen aktør.
+
+Kilde for Forvaltningsdatabasen: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 23. desember 2026, fra
+https://forvaltningsdatabasen.sikt.no/
+
+### 16.4 Måling
+
+Kjørt mot `regelide_test` (kopi av den delte basen 2026-12-23, etter #574), API på 5395, aktørsiden fra en eksport av kopien på 5381.
+- **Import:** tørrkjøring 10 klasser og 99 kanter, ingenting skrevet; skriving 10 og 99 (alle `maskinelt_foreslatt`, med proveniens); andre
+  kjøring 0 nye (10 klasser og 99 kanter finnes).
+- **Kautokeino og Karasjok kommune:** før 214 koblinger via «kommune» og 0 via gruppene, 3 rettskilder. Etter: 14 via
+  språkutviklingskommunene, 7 via «offentlig organ i forvaltningsområdet for samiske språk», 2 via forvaltningsområdet og 216 via «kommune»
+  (k51 og k55); 4 rettskilder. «Ikke modellert ennå» er borte for gruppene; den står bare igjen på rollen «lokal barnehagemyndighet».
+- **Troms fylkeskommune:** før 0 via forvaltningsområdet og 16 via «fylkeskommune». Etter: 4 via «fylkeskommune i forvaltningsområdet», 7 via
+  «offentlig organ», 2 via forvaltningsområdet og 18 via «fylkeskommune».
+- **Saltdal kommune** (språkstimuleringskommune): 4 via kategorien, 7 via «offentlig organ», 2 via forvaltningsområdet.
+- **Grupper med «Ikke modellert ennå» i hele eksporten:** fra 8 til 4. Språkutviklings-, språkvitaliserings- og språkstimuleringskommunene og
+  forvaltningsområdet er ute; Lagmannsrettene, lokal barnehagemyndighet og reguleringsmyndighet (to) står igjen.
+- Merket på kantene er «KI-forslag, 0,61 (0,51–0,70), n=94, målt av KI-jurist 2026-12-23».
+
+Testkopien er slettet.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 
