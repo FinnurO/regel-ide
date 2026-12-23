@@ -1102,9 +1102,10 @@ public sealed class Skjemaforarbeid
         var eierFil = Path.Combine(mappe, "eiere.json");
         if (File.Exists(eierFil) && JsonNode.Parse(File.ReadAllText(eierFil))?["skjema"] is JsonArray sk)
             foreach (var x in sk)
-                if (Guid.TryParse((string?)x?["handling_id"], out var h) && Guid.TryParse((string?)x?["aktor_id"], out var a)
-                    && (string?)x?["koblingsregel"] is { } regel && regel != "ingen")
-                    eier[h] = (a, regel);
+                if (Guid.TryParse((string?)x?["aktor_id"], out var a) && (string?)x?["koblingsregel"] is { } regel && regel != "ingen")
+                    // Registrene kan ha flere handlinger per skjema (handling_ider); kommunene har bare handling_id.
+                    foreach (var hid in ((x?["handling_ider"] as JsonArray)?.Select(n => (string?)n) ?? []).Append((string?)x?["handling_id"]))
+                        if (Guid.TryParse(hid, out var h)) eier[h] = (a, regel);
         var refs = new List<(Guid, string, string?)>();
         var refFil = Path.Combine(mappe, "lovreferanser.json");
         if (File.Exists(refFil))
