@@ -27,10 +27,10 @@
     "@language": "nb",
     "@value": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy."
   },
-  "owl:versionInfo": "1.2.0",
+  "owl:versionInfo": "1.2.1",
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-16"
+    "@value": "2026-12-23"
   },
   "dct:license": {
     "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -860,7 +860,7 @@
         "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
         "skos:prefLabel": {
           "@language": "nb",
-          "@value": "TRYGDERETTEN"
+          "@value": "Trygderetten"
         },
         "dct:spatial": {
           "@id": "http://publications.europa.eu/resource/authority/country/NOR"
