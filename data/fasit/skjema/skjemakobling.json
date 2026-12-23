@@ -1,0 +1,80 @@
+{
+  "versjon": "2026-12-23b",
+  "promptversjon": "skjema-v2",
+  "promptversjon_kontroll": "kontroll-v3",
+  "terskel": {
+    "beskrivelse": "Aktøren er sikker når den er utgiveren og kontrollen mot lovteksten ikke sier at kompetansen ligger hos en annen, og KI-ens konfidens er høy eller middels (eller kontrollen sier ja eller delegert); en annen aktør enn utgiveren krever at den finnes i katalogen, at kontrollen sier ja og at konfidensen er høy. Målt av juristagenten: 0,95 for statsforvalterne og 0,94 for fylkeskommunene. Hjemmelen fra KI er aldri sikker: juristagenten fant bare 0,58 (statsforvalterne) og 0,42 (fylkeskommunene) riktige blant de beste KI-forslagene, også etter kontrollen mot lovteksten. Hjemmelen er sikker bare når den kommer fra regellaget: reglene juristagenten har gitt eller bekreftet (regler-jurist.json), med bestemmelsen funnet i korpuset. Alt annet står som usikkert, med forslaget og grunnen.",
+    "hjemmel_kontroll": [],
+    "hjemmel_konfidens": [
+      "hoy",
+      "middels"
+    ],
+    "hjemmel_kontroll_med_stotte": [],
+    "uten_lovhjemmel_arter": [],
+    "uten_lovhjemmel_konfidens": [
+      "hoy"
+    ],
+    "aktor_utgiver_konfidens": [
+      "hoy",
+      "middels"
+    ],
+    "aktor_annen_konfidens": [
+      "hoy"
+    ]
+  },
+  "kilder": {
+    "statsforvalter_tjeneste": {
+      "navn": "statsforvalteren.no, «Skjema og tjenester»",
+      "utgiver": "statsforvalteren (embetet som publiserer skjemaet, for eksempel Statsforvalteren i Agder)",
+      "utgiverformer": [
+        "statsforvalteren",
+        "statsforvaltaren",
+        "statsforvalter",
+        "fylkesmannen"
+      ],
+      "klasse": "statsforvalter",
+      "kontekst": "Statsforvalteren er statens representant i fylket: klageinstans og tilsynsmyndighet for kommunene, førsteinstans i saker om blant annet separasjon og skilsmisse, fri rettshjelp, vergemål, forurensning, naturforvaltning, landbruk og reindrift. Noen skjema på nettstedet sendes til kommunen eller et direktorat; da er ansvarlig den aktøren."
+    },
+    "fylkeskommune_dialogtjeneste": {
+      "navn": "fylkeskommunenes dialogportaler (kontaktskjema og søknader)",
+      "utgiver": "fylkeskommunen (for eksempel Vestfold fylkeskommune)",
+      "utgiverformer": [
+        "fylkeskommunen",
+        "fylkeskommune",
+        "fylkeskommunane",
+        "fylkestinget",
+        "fylkesrådet"
+      ],
+      "klasse": "fylkeskommune",
+      "kontekst": "Fylkeskommunen har blant annet ansvar for videregående opplæring og fagopplæring (opplæringslova), tannhelsetjenesten, kollektivtransport og skoleskyss, fylkesveier, drosjeløyver, regional planlegging, kulturminnevern, kultur og næringsutvikling, og forvaltningsoppgaver for vilt og høsting av sel. Mange skjema i portalene er interne (bestillinger, IT, HR) eller gjelder tilskudd."
+    }
+  },
+  "aktoralias": [
+    {
+      "former": [
+        "kommunen",
+        "kommune",
+        "kommunene"
+      ],
+      "orgnr": null,
+      "klasse": "kommune"
+    },
+    {
+      "former": [
+        "statsforvalteren",
+        "statsforvaltaren"
+      ],
+      "orgnr": null,
+      "klasse": "statsforvalter"
+    },
+    {
+      "former": [
+        "fylkeskommunen",
+        "fylkeskommune"
+      ],
+      "orgnr": null,
+      "klasse": "fylkeskommune"
+    }
+  ],
+  "regler": []
+}

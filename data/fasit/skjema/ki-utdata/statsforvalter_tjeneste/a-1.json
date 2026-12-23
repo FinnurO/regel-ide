@@ -1,0 +1,118 @@
+{
+  "svar": {
+    "11762d695ab2827d": {
+      "id": "11762d695ab2827d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "33-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for betongproduksjon etter forurensningsforskriften kapittel 33."
+    },
+    "16364081e2a973aa": {
+      "id": "16364081e2a973aa",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "14-12",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Varslingsplikten for akutte utslipp fra avløpsanlegg er regulert i forurensningsforskriften kapittel 14."
+    },
+    "17cff15de08f8ca2": {
+      "id": "17cff15de08f8ca2",
+      "art": "informasjon",
+      "ansvarlig": null,
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Informasjonsside om fysiske tiltak i vassdrag, ikke søknadsskjema."
+    },
+    "18e2470f41bce89a": {
+      "id": "18e2470f41bce89a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet brukes for å vurdere om det kreves særskilt tillatelse etter forurensningsloven § 11, og Statsforvalteren er myndighet."
+    },
+    "1b77535e50bda100": {
+      "id": "1b77535e50bda100",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "27-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om mellomstore forbrenningsanlegg er hjemlet i forurensningsforskriften kapittel 27, jf. § 27-4 første ledd."
+    },
+    "1bba44cb7104959a": {
+      "id": "1bba44cb7104959a",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "13",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om støtte til forebyggende tiltak mot rovviltskader, hjemlet i viltloven § 13."
+    },
+    "1d35c5f287764967": {
+      "id": "1d35c5f287764967",
+      "art": "informasjon",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Dette er en oversiktsside over skjemaer, ikke et skjema i seg selv."
+    },
+    "1dfdb29b0779a58a": {
+      "id": "1dfdb29b0779a58a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vannressursloven",
+          "lovdata_id": "LOV-2000-11-24-82",
+          "paragraf": "11",
+          "ledd": 4
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om fritak fra vegetasjonsbelte, hjemlet i vannressursloven § 11 fjerde ledd."
+    },
+    "1f178ce35afed251": {
+      "id": "1f178ce35afed251",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Tilskudd ved produksjonssvikt er en ordning basert på budsjettvedtak, ikke direkte hjemmel i lov."
+    }
+  }
+}

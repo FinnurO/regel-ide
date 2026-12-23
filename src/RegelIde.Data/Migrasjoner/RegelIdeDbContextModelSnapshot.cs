@@ -3995,6 +3995,162 @@ namespace RegelIde.Data.Migrasjoner
                     b.ToTable("rettskilde_referanser", (string)null);
                 });
 
+            modelBuilder.Entity("RegelIde.Data.SkjemakoblingEntitet", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Art")
+                        .HasColumnType("text")
+                        .HasColumnName("art");
+
+                    b.Property<Guid?>("BegrepId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("begrep_id");
+
+                    b.Property<string>("Eid")
+                        .HasColumnType("text")
+                        .HasColumnName("eid");
+
+                    b.Property<Guid?>("EksternKildeId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("ekstern_kilde_id");
+
+                    b.Property<string>("Entitetsstatus")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text")
+                        .HasDefaultValue("gjeldende")
+                        .HasColumnName("entitetsstatus");
+
+                    b.Property<string>("Godkjenning")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text")
+                        .HasDefaultValue("maskinelt_foreslatt")
+                        .HasColumnName("godkjenning");
+
+                    b.Property<string>("Grunn")
+                        .HasColumnType("text")
+                        .HasColumnName("grunn");
+
+                    b.Property<string>("Grunnlag")
+                        .HasColumnType("text")
+                        .HasColumnName("grunnlag");
+
+                    b.Property<Guid>("HandlingId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("handling_id");
+
+                    b.Property<string>("Kildetype")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("kildetype");
+
+                    b.Property<string>("Konfidens")
+                        .HasColumnType("text")
+                        .HasColumnName("konfidens");
+
+                    b.Property<string>("Lag")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("lag");
+
+                    b.Property<string>("Nokkel")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("nokkel");
+
+                    b.Property<string>("OppdagelsesKilde")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("oppdagelses_kilde");
+
+                    b.Property<string>("OpprettetAv")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("opprettet_av");
+
+                    b.Property<DateTimeOffset>("OpprettetTidspunkt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("opprettet_tidspunkt")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<string>("Proveniens")
+                        .HasColumnType("text")
+                        .HasColumnName("proveniens");
+
+                    b.Property<string>("Regel")
+                        .HasColumnType("text")
+                        .HasColumnName("regel");
+
+                    b.Property<Guid?>("RettskildeId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("rettskilde_id");
+
+                    b.Property<string>("Sikkerhet")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("sikkerhet");
+
+                    b.Property<DateTimeOffset?>("SistEndretTidspunkt")
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("sist_endret_tidspunkt");
+
+                    b.Property<Guid?>("StotteKantId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("stotte_kant_id");
+
+                    b.Property<string>("Utfall")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("utfall");
+
+                    b.Property<Guid?>("VirksomhetId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("virksomhet_id");
+
+                    b.HasKey("Id")
+                        .HasName("skjemakoblinger_pkey");
+
+                    b.HasIndex("BegrepId");
+
+                    b.HasIndex("EksternKildeId")
+                        .HasDatabaseName("ix_skjemakoblinger_ekstern_kilde");
+
+                    b.HasIndex("Kildetype")
+                        .HasDatabaseName("ix_skjemakoblinger_kildetype");
+
+                    b.HasIndex("RettskildeId")
+                        .HasDatabaseName("ix_skjemakoblinger_rettskilde");
+
+                    b.HasIndex("StotteKantId");
+
+                    b.HasIndex("VirksomhetId")
+                        .HasDatabaseName("ix_skjemakoblinger_virksomhet");
+
+                    b.HasIndex("HandlingId", "Lag", "Nokkel")
+                        .IsUnique()
+                        .HasDatabaseName("ux_skjemakoblinger");
+
+                    b.ToTable("skjemakoblinger", null, t =>
+                        {
+                            t.HasCheckConstraint("ck_skjemakoblinger_entitetsstatus", "entitetsstatus IN ('gjeldende', 'foreldet')");
+
+                            t.HasCheckConstraint("ck_skjemakoblinger_godkjenning", "godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist')");
+
+                            t.HasCheckConstraint("ck_skjemakoblinger_lag", "lag IN ('aktor', 'hjemmel')");
+
+                            t.HasCheckConstraint("ck_skjemakoblinger_mal", "(utfall = 'aktor' AND virksomhet_id IS NOT NULL) OR (utfall = 'klasse' AND begrep_id IS NOT NULL) OR (utfall = 'hjemmel' AND rettskilde_id IS NOT NULL AND eid IS NOT NULL) OR utfall = 'uten_lovhjemmel'");
+
+                            t.HasCheckConstraint("ck_skjemakoblinger_sikkerhet", "sikkerhet IN ('sikker', 'usikker')");
+
+                            t.HasCheckConstraint("ck_skjemakoblinger_utfall", "utfall IN ('aktor', 'klasse', 'hjemmel', 'uten_lovhjemmel')");
+                        });
+                });
+
             modelBuilder.Entity("RegelIde.Data.StrukturkantBekreftelseEntitet", b =>
                 {
                     b.Property<Guid>("Id")
@@ -6269,6 +6425,40 @@ namespace RegelIde.Data.Migrasjoner
                         .HasForeignKey("TilRettskildeId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+                });
+
+            modelBuilder.Entity("RegelIde.Data.SkjemakoblingEntitet", b =>
+                {
+                    b.HasOne("RegelIde.Data.BegrepEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("BegrepId")
+                        .OnDelete(DeleteBehavior.Cascade);
+
+                    b.HasOne("RegelIde.Data.EksternKildeEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("EksternKildeId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("RegelIde.Data.HandlingEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("HandlingId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("RegelIde.Data.RettskildeEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("RettskildeId")
+                        .OnDelete(DeleteBehavior.Cascade);
+
+                    b.HasOne("RegelIde.Data.StrukturkantEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("StotteKantId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("RegelIde.Data.Virksomhet", null)
+                        .WithMany()
+                        .HasForeignKey("VirksomhetId")
+                        .OnDelete(DeleteBehavior.Cascade);
                 });
 
             modelBuilder.Entity("RegelIde.Data.StrukturkantBekreftelseEntitet", b =>

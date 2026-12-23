@@ -1,0 +1,237 @@
+{
+  "svar": {
+    "e097ddad23daa2fd": {
+      "id": "e097ddad23daa2fd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 29 første ledd krever tillatelse for avfallsanlegg, og forurensningsmyndigheten (statsforvalteren) gis myndighet etter kapittel 3."
+    },
+    "e0ff6c90c3ddc212": {
+      "id": "e0ff6c90c3ddc212",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir pasienter og brukere rett til å klage til statsforvalteren ved brudd på visse rettigheter, og skjemaet gjelder klage på helsehjelp."
+    },
+    "e15c62be941e98c0": {
+      "id": "e15c62be941e98c0",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§11-1",
+        "§11-2",
+        "§11-3"
+      ],
+      "begrunnelse": "Ingen av de uthevede bestemmelsene hjemler melding om verge for enslige mindreårige, men kapittel 11 om omsorgssentre er relevant."
+    },
+    "e15dff9e5776e183": {
+      "id": "e15dff9e5776e183",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Rapporteringsplikten følger av tillatelser eller forskrifter, ikke av § 52a som kun regulerer gebyrer."
+    },
+    "e17430e62966d489": {
+      "id": "e17430e62966d489",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§48",
+        "§49"
+      ],
+      "begrunnelse": "Skjemaet gjelder årsrapportering for omlastings- og sorteringsanlegg, men ingen av de fremlagte bestemmelsene hjemler direkte slik rapportering; §48 og §49 kan være relevante."
+    },
+    "e1f98831966366fc": {
+      "id": "e1f98831966366fc",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§29 første ledd er hjemmelen for søknad om tillatelse til avfallsanlegg, og forurensningsmyndigheten (her statsforvalteren) behandler søknaden."
+    },
+    "e2970451df7f6afa": {
+      "id": "e2970451df7f6afa",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§29"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om tillatelse til behandling av returasfalt og betong, og § 29 gir hjemmel for krav om tillatelse for anlegg som behandler avfall, noe som er relevant, men selve søknadsgrunnlaget er nærmere regulert i forskrift og § 11."
+    },
+    "e3dfcb5a1e5f3969": {
+      "id": "e3dfcb5a1e5f3969",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene gir grunnlag for rapportering av elvefangst"
+    },
+    "e47798c900747a06": {
+      "id": "e47798c900747a06",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§24/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om askespredning, men utdraget inneholder ikke bestemmelser som direkte hjemler slik søknad; § 24 om klage er beslektet."
+    },
+    "e47bd031cff03c85": {
+      "id": "e47bd031cff03c85",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder søknad om motorferdsel, men § 47 handler om skjøtsel og gir ikke hjemmel for slik søknad; relevant bestemmelse er § 48 om dispensasjon, som ikke er i utdraget."
+    },
+    "e5332b28bbb5c55f": {
+      "id": "e5332b28bbb5c55f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-9"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder barns klagerett, og § 12-9 gir klageadgang til statsforvalteren, som er den foreslåtte ansvarlige."
+    },
+    "e60da4c1d3972d7d": {
+      "id": "e60da4c1d3972d7d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Søknadsskjemaet for mudring, dumping og utfylling har grunnlag i § 11 første ledd, som gir forurensningsmyndigheten, herunder statsforvalteren, kompetanse til å gi tillatelse etter søknad."
+    },
+    "e6199c172ea4be29": {
+      "id": "e6199c172ea4be29",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-2/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Samme rettslige grunnlag som S1 gir arbeidstaker rett til å varsle eksternt til statsforvalteren."
+    },
+    "e673fffc6a3af6fa": {
+      "id": "e673fffc6a3af6fa",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å gi tillatelse, og statsforvalteren utøver denne som delegert myndighet."
+    },
+    "e7320b7c61d974f6": {
+      "id": "e7320b7c61d974f6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13-5a/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsen pålegger barnevernstjenesten og institusjonene å informere statsforvalteren, men skjemaet er for institusjonenes melding, ikke for statsforvalterens egen oppgave."
+    },
+    "e7955d58db0180f5": {
+      "id": "e7955d58db0180f5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-6"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 12-6 gir eleven eller foreldrene rett til å melde saken til statsforvalteren etter behandling hos rektor, som er grunnlaget for skjemaet."
+    },
+    "e8c22a2f9299bc0d": {
+      "id": "e8c22a2f9299bc0d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 11 om særskilt tillatelse til forurensende tiltak er nærliggende, men skjemaet gjelder mottak av jord og steinmasser, som ikke er forurenset, og forurensningsmyndigheten er ikke spesifikt statsforvalteren, men en generell myndighet som kan utøves av statsforvalteren."
+    },
+    "e963bf99c3b6a624": {
+      "id": "e963bf99c3b6a624",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 53 gir hjemmel for rapporteringsplikt, men nærmere regler er gitt i forskrift."
+    },
+    "e9c84d6c4ded832d": {
+      "id": "e9c84d6c4ded832d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 20 gir statsforvalteren hjemmel til å gi tillatelse til spredning av aske, og skjemaet gjelder søknad om slik tillatelse fra pårørende."
+    },
+    "eca90bfeedbb5a1d": {
+      "id": "eca90bfeedbb5a1d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om å bli fast verge eller representant for enslige mindreårige asylsøkere, og § 28 første ledd stiller krav om samtykke og egnethet, noe som ligger til grunn for oppnevningen."
+    },
+    "ed6a1e198d2e4d13": {
+      "id": "ed6a1e198d2e4d13",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Skjemaet gjelder aske­spredning, og §20 om spredning av aske er nærmest, men den er ikke vist i utdraget som foreslått hjemmel; §7 gjelder flytting av gravlagt aske, ikke spredning."
+    },
+    "edc06e024da4249b": {
+      "id": "edc06e024da4249b",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§29"
+      ],
+      "begrunnelse": "Skjemaet gjelder mottak av jord- og steinmasser, som faller inn under krav til anlegg for behandling av avfall etter § 29, men denne er ikke med i utdraget."
+    },
+    "ee754f1fa308336c": {
+      "id": "ee754f1fa308336c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Utdraget inneholder ingen bestemmelse som gir grunnlag for klageordningen for eksamen."
+    },
+    "ee9c0434e0737101": {
+      "id": "ee9c0434e0737101",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§33",
+        "§32"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene gir statsforvalteren hjemmel til å kreve årsrapport om brukt asfalt og betong; de er kun relevante for avfallshåndtering generelt."
+    },
+    "efedfb3ee92b06e3": {
+      "id": "efedfb3ee92b06e3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1",
+        "§22"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om separasjon og skilsmisse, og §20/ledd-1 gir rett til å kreve separasjon, samtidig som §22 er relevant for skilsmisse etter samlivsbrudd, men siden skjemaet dekker begge deler og §27 ikke er angitt, er det mest presist å vise til disse."
+    }
+  }
+}

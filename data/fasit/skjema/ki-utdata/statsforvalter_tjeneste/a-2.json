@@ -1,0 +1,124 @@
+{
+  "svar": {
+    "210223dcae2e30b3": {
+      "id": "210223dcae2e30b3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "27",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet gjelder bruk av returasfalt og betong, som kan kreve tillatelse etter forurensningsloven."
+    },
+    "219cc32ef113e840": {
+      "id": "219cc32ef113e840",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "27-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en meldeplikt etter forurensningsforskriften kapittel 27, behandles av statsforvalteren."
+    },
+    "275dd1c70fad2e69": {
+      "id": "275dd1c70fad2e69",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "29",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Vedlegg til søknad om avfallsanlegg, hjemlet i samme bestemmelse som hovedskjema."
+    },
+    "292e5f032e03a6a2": {
+      "id": "292e5f032e03a6a2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Trøndelag",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "29-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for mekanisk overflatebehandling etter forurensningsforskriften kapittel 29."
+    },
+    "2949287380c61011": {
+      "id": "2949287380c61011",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om slambehandling, nynorsk versjon, samme hjemmel."
+    },
+    "2cb886085faf431c": {
+      "id": "2cb886085faf431c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "52",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsrapport for brukt asfalt og betong, rapporteringsplikt etter forurensningsloven."
+    },
+    "2d828ddf1cfec9dc": {
+      "id": "2d828ddf1cfec9dc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av petroleumslege/dykkerlege har hjemmel i helsepersonelloven."
+    },
+    "2e3a1834a0816e26": {
+      "id": "2e3a1834a0816e26",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "28-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikten for kjemisk og elektrolytisk overflatebehandling er regulert i forurensningsforskriften kapittel 28."
+    }
+  }
+}

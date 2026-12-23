@@ -1,0 +1,170 @@
+{
+  "svar": {
+    "700cdb38cf470a6a": {
+      "id": "700cdb38cf470a6a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir statsforvalteren kompetanse til å gi tillatelse til askespredning, som er grunnlaget for søknadsskjemaet."
+    },
+    "720574b2b9cb6174": {
+      "id": "720574b2b9cb6174",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir regler om anerkjennelse av utenlandske ekteskap, men angir ikke hvem som avgjør saken; statsforvalteren utøver kompetansen gjennom en generell myndighet og delegering."
+    },
+    "72219a55c04417d7": {
+      "id": "72219a55c04417d7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om tillatelse til forurensende tiltak, og § 11 første ledd gir forurensningsmyndigheten kompetanse til å gi slik tillatelse etter søknad, noe statsforvalteren er."
+    },
+    "74055676430bf16a": {
+      "id": "74055676430bf16a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen gjelder disposisjonsadgang, ikke varslingsplikt, og berører ikke direkte innholdet i skjemaet."
+    },
+    "74d7652566dab592": {
+      "id": "74d7652566dab592",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§18 pålegger leder av siidaandel å gi årlig melding om reindrift til statsforvalteren, og skjemaet er nettopp en slik melding."
+    },
+    "752b1dd48ca529a2": {
+      "id": "752b1dd48ca529a2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§9-8"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 9-8 gir statsforvalteren overprøvingsmyndighet, som er grunnlaget for skjemaet om tvang og makt"
+    },
+    "76509e6fdd52bdf2": {
+      "id": "76509e6fdd52bdf2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder rapportering om mudring, dumping og utfylling, men § 11 gir bare hjemmel for tillatelse til forurensende tiltak og sier ikke at Statsforvalteren har rapporteringsansvar."
+    },
+    "782696ed6db8a0a2": {
+      "id": "782696ed6db8a0a2",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder årlig rapportering, men verken §52a eller andre uthevede bestemmelser pålegger rapportering; rapporteringsplikten følger av tillatelsen, ikke av loven."
+    },
+    "79b51da51364a187": {
+      "id": "79b51da51364a187",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§63"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir tilsynsmyndigheten, som statsforvalteren er, hjemmel til å føre tilsyn, men innmelding av behov for tilgang til en portal har ikke direkte hjemmel i denne eller andre bestemmelser i loven."
+    },
+    "7a0d6822643d29b4": {
+      "id": "7a0d6822643d29b4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-6"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 12-6 gir eleven eller foreldrene rett til å melde saken til statsforvalteren etter behandling hos rektor, som er grunnlaget for skjemaet."
+    },
+    "7a595d42002672c9": {
+      "id": "7a595d42002672c9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen pålegger skogeier å sette av midler til skogfond, og skjemaet gjelder krav om utbetaling fra skogfondkonto."
+    },
+    "7b15adff6561975e": {
+      "id": "7b15adff6561975e",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4-4"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 4-4 regulerer vilkårene for tvangsbehandling, men klageadgangen er ikke hjemlet her; den følger av annen lovgivning, og § 4-4 nevner ikke statsforvalteren."
+    },
+    "7bab58970eaf68d4": {
+      "id": "7bab58970eaf68d4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§30"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§30 gir verger krav på godtgjøring og utgiftsdekning, men angir ikke hvem som skal motta søknad; statsforvalteren er en myndighet som kan være ansvarlig etter delegasjon."
+    },
+    "7c03024018e118f5": {
+      "id": "7c03024018e118f5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir vassdragsmyndigheten kompetanse til å frita for kravet om kantvegetasjon, og skjemaet gjelder søknad om dispensasjon for å fjerne kantvegetasjon."
+    },
+    "7c4a489160733ec4": {
+      "id": "7c4a489160733ec4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7/ledd-2"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 7 annet ledd krever tillatelse for flytting av aske, men statsforvalteren er ikke gravplassmyndighet."
+    },
+    "7c5ba758bc324b19": {
+      "id": "7c5ba758bc324b19",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§60/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 60 om underretning er relevant for meldinger, men gir ikke direkte hjemmel for et generelt meldeskjema."
+    },
+    "7d62b178f8f46c82": {
+      "id": "7d62b178f8f46c82",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder anerkjennelse av utenlandsk skilsmisse, og §18a første ledd hjemler anerkjennelse av ekteskap generelt; siden skilsmisse er beslektet med ekteskapets status, og kompetansen er hos en generell myndighet, er dette delvis relevant."
+    },
+    "7e00601e99a39e12": {
+      "id": "7e00601e99a39e12",
+      "hjemmel": "ja",
+      "valgt": [
+        "§30/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 30 gir vergen krav på godtgjøring og utgiftsdekning, og statsforvalteren er ansvarlig for å utbetale dette."
+    }
+  }
+}

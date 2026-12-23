@@ -1,0 +1,286 @@
+{
+  "svar": {
+    "e25b13e2d31f6cba": {
+      "id": "e25b13e2d31f6cba",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "barnevernloven",
+          "lovdata_id": "LOV-2021-06-18-97",
+          "paragraf": "10-1",
+          "ledd": 0
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Institusjonenes meldeplikt til statsforvalteren følger av barnevernloven, men presis paragraf er usikker."
+    },
+    "e4d8701de4fd3b57": {
+      "id": "e4d8701de4fd3b57",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "18 a",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning av utenlandsk skilsmisse; hjemmel i ekteskapsloven § 18 a annet ledd."
+    },
+    "e5b3d90ae4f22d3a": {
+      "id": "e5b3d90ae4f22d3a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "30-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Samme som S1, nynorsk versjon."
+    },
+    "e6e9141d8571572e": {
+      "id": "e6e9141d8571572e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "reindriftsloven",
+          "lovdata_id": "LOV-2007-06-15-40",
+          "paragraf": "31",
+          "ledd": 3
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en melding om overføring av siidaandel, som krever godkjenning fra statsforvalteren etter reindriftsloven."
+    },
+    "e7965d6facbde4ce": {
+      "id": "e7965d6facbde4ce",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "trossamfunnsloven",
+          "lovdata_id": "LOV-2020-06-19-56",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet gjelder søknad om registrering, tilskudd og vigselgodkjenning for tros- og livssynssamfunn, hjemlet i trossamfunnsloven."
+    },
+    "e7ef732974fcd256": {
+      "id": "e7ef732974fcd256",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "20",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om separasjon og skilsmisse behandles av statsforvalteren etter ekteskapsloven § 20."
+    },
+    "e9743dd93e982ead": {
+      "id": "e9743dd93e982ead",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "barnevernsloven",
+          "lovdata_id": "LOV-2021-06-18-97",
+          "paragraf": "9-9",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering på stimuleringsmidler til barnevernsprosjekter er knyttet til tilskuddsforvaltning, og hjemmel kan finnes i barnevernsloven, men paragraf er usikker."
+    },
+    "ea34d188b912e8c7": {
+      "id": "ea34d188b912e8c7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "9",
+          "ledd": null
+        },
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder søknad om mudring, dumping og utfylling i sjø, som krever tillatelse etter forurensningsloven."
+    },
+    "ea7322ba03fdd786": {
+      "id": "ea7322ba03fdd786",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10",
+          "paragraf": "28",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder klager og bekymringsmeldinger, og klageadgangen følger av forvaltningsloven § 28."
+    },
+    "ea7b7141f885fb5e": {
+      "id": "ea7b7141f885fb5e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "29-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om mekanisk overflatebehandling er hjemlet i forurensningsforskriften kapittel 29, jf. § 29-4 første ledd."
+    },
+    "eaea3f1646ee9d6d": {
+      "id": "eaea3f1646ee9d6d",
+      "art": "annet",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-1996-06-07-32",
+          "paragraf": "11",
+          "ledd": 0
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet inngår i forvaltningssamarbeid om elektronisk gravferdsmelding, men nærmere hjemmel er usikker."
+    },
+    "eb98921f407e1603": {
+      "id": "eb98921f407e1603",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "sosialtjenesteloven",
+          "lovdata_id": "LOV-2009-12-18-131",
+          "paragraf": "37",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Kommunal rapportering til statsforvalteren om kvalifiseringsprogram, hjemlet i sosialtjenesteloven."
+    },
+    "ebc7d7c55c39c71c": {
+      "id": "ebc7d7c55c39c71c",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "13",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om erstatning for sau drept av fredet rovvilt, hjemlet i viltloven § 13 og forskrift om erstatning."
+    },
+    "ec069639bfad84d0": {
+      "id": "ec069639bfad84d0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "domstolloven",
+          "lovdata_id": "LOV-1915-08-13-5",
+          "paragraf": "100",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om valg av forliksrådsmedlemmer har hjemmel i domstolloven, men nøyaktig paragraf er usikker."
+    },
+    "ec161628b8b2978b": {
+      "id": "ec161628b8b2978b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "29-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om mekanisk overflatebehandling er hjemlet i forurensningsforskriften kapittel 29, jf. § 29-4 første ledd."
+    },
+    "ec3192a25eb02090": {
+      "id": "ec3192a25eb02090",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "30-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en melding etter forurensningsforskriften kapittel 30, som krever melding til Statsforvalteren."
+    },
+    "ef35ecff9d42c693": {
+      "id": "ef35ecff9d42c693",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": 1
+        },
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "22",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tillatelse til mudring/dumping etter forurensningsloven."
+    },
+    "efd7760fab0cd949": {
+      "id": "efd7760fab0cd949",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "32",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om mottak av jord og steinmasser er en melding etter forurensningsloven, men paragraf er noe usikker."
+    }
+  }
+}

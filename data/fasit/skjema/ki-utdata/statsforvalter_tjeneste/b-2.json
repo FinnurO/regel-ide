@@ -1,0 +1,197 @@
+{
+  "svar": {
+    "20d162465384191f": {
+      "id": "20d162465384191f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§1 første ledd forbyr å sette i verk visse fysiske tiltak i vassdrag uten tillatelse fra statsforvalteren eller fylkeskommunen, og et søknadsskjema er naturlig for å søke slik tillatelse."
+    },
+    "20d463df998158ac": {
+      "id": "20d463df998158ac",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet er en søknad om tillatelse, og § 11 første ledd er hjemmelen, med statsforvalteren som forvaltningsmyndighet."
+    },
+    "20fc30df7f38f584": {
+      "id": "20fc30df7f38f584",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4A-8/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Pasient- og brukerrettighetsloven § 4A-8 andre ledd gir statsforvalteren en plikt til å vurdere behovet for helsehjelp etter tre måneder, noe skjemaet skal brukes til å orientere om."
+    },
+    "2126738cffcc265f": {
+      "id": "2126738cffcc265f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir pasienter rett til å klage til statsforvalteren, som er den foreslåtte ansvarlige."
+    },
+    "21653a3b69c196b9": {
+      "id": "21653a3b69c196b9",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6/ledd-4"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder planting av fremmende treslag, og § 6 fjerde ledd gir kommunen hjemmel til å nekte slik planting, men skjemaet er en søknad, ikke et pålegg."
+    },
+    "22238a4387a7e6d8": {
+      "id": "22238a4387a7e6d8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8 første ledd krever konsesjon fra vassdragsmyndigheten for tiltak, og statsforvalteren er vassdragsmyndighet."
+    },
+    "237ddee40acdce3f": {
+      "id": "237ddee40acdce3f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§48a"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder godkjenning som petroleumslege eller dykkerlege, som er en form for autorisasjon, men § 48a gjelder generell autorisasjon og ikke spesifikt petroleumslege."
+    },
+    "24f06ec5528bd6c2": {
+      "id": "24f06ec5528bd6c2",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder askespredning, men §7 gjelder åpning og flytting av grav, ikke spredning av aske, og ingen annen bestemmelse i utdraget gir hjemmel for dette."
+    },
+    "24f0bf3c0a3cc1a0": {
+      "id": "24f0bf3c0a3cc1a0",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder søknad om askespredning, men gravplassloven § 9 regulerer hvem som sørger for gravferden og inneholder ikke bestemmelser om askespredning, slik at hjemmelen ikke finnes i utdraget."
+    },
+    "25d621f619b3bba5": {
+      "id": "25d621f619b3bba5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget pålegger elveeierlag å rapportere om fangst, og fylkeskommunen er ikke nevnt som mottaker."
+    },
+    "2653a1a75ed4d4ec": {
+      "id": "2653a1a75ed4d4ec",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Forurensningsloven § 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er forurensningsmyndighet gjennom delegasjon."
+    },
+    "27841d9d2c116a00": {
+      "id": "27841d9d2c116a00",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§15-2",
+        "§16-7"
+      ],
+      "begrunnelse": "Skjemaet gjelder rapportering på tilskudd, men utdraget inneholder ingen bestemmelser om stimuleringsmidler eller rapporteringsplikt, kun generelle ansvarsbestemmelser."
+    },
+    "285c64c4f24ea917": {
+      "id": "285c64c4f24ea917",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for årsrapport om kasserte kjøretøy; den foreslåtte § 52 gjelder godkjenning av laboratorier og analysemetoder."
+    },
+    "28a9420bf618d9c5": {
+      "id": "28a9420bf618d9c5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 20 første ledd hjemler søknad om separasjon, og statsforvalteren er rette instans for slike søknader."
+    },
+    "28cac78a0a77daf9": {
+      "id": "28cac78a0a77daf9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Nynorskversjonen av samme søknad har samme hjemmel i § 11 første ledd og samme ansvarlige myndighet."
+    },
+    "29eccffb0be6a4b1": {
+      "id": "29eccffb0be6a4b1",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder rapportering av stimuleringsmidler, men ingen av de oppgitte paragrafene i barnevernsloven gir hjemmel for slike tilskudd eller rapporteringsplikt."
+    },
+    "2ad182844e7a8d39": {
+      "id": "2ad182844e7a8d39",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14/ledd-2",
+        "§15/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder krav om utbetaling fra skogfond, som er hjemlet i § 15, og plikten til innbetaling i § 14."
+    },
+    "2ae08220f4538d97": {
+      "id": "2ae08220f4538d97",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder vurdering av behov for tillatelse etter § 11, og første ledd gir kompetansen til «forurensningsmyndigheten», som omfatter statsforvalteren etter delegasjon."
+    },
+    "2b7a63a443248424": {
+      "id": "2b7a63a443248424",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§25"
+      ],
+      "begrunnelse": "§ 11 omhandler begjæring om gravlegging, men skjemaet gjelder avtale om digital gravferdsmelding, som reguleres av § 25."
+    },
+    "2f099ada27d4b027": {
+      "id": "2f099ada27d4b027",
+      "hjemmel": "ja",
+      "valgt": [
+        "§56"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 56 gir rett til å begjære vergemål og angir at statsforvalteren behandler saken i første instans, noe som er grunnlaget for søknadsskjemaet."
+    },
+    "2f9c9c724688f5d3": {
+      "id": "2f9c9c724688f5d3",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-8"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir statsforvalteren kompetanse til å overprøve vedtak om tvang og makt, men skjemaet gjelder selve tvangsbruken, som ikke har direkte hjemmel i formålsparagrafen eller øvrige bestemmelser."
+    }
+  }
+}

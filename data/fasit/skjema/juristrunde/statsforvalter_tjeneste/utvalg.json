@@ -1,0 +1,1796 @@
+{
+ "kilde": "statsforvalter_tjeneste",
+ "kort": [
+  {
+   "id": "st001",
+   "skjema": "Mudring, dumping og utfylling i sjø",
+   "beskrivelse": "Papirskjema",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/sf-nye-skjema/soknadsskjema-tiltak-i-sjo-statsforvalteren-i-oslo-og-viken-word.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st002",
+   "skjema": "Godtgjøringsskjema for representanter og verger for enslige mindreåringe asylsøkere og flyktninger",
+   "beskrivelse": null,
+   "tema": "Folk og samfunn, Barn og foreldre, Helse, omsorg og sosialtenester",
+   "url": "https://www.statsforvalteren.no/contentassets/41f40e9e73ef4dd3b72a07a332699469/godtgjoringskjema-ema-2017.docx",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vergemål (vergemålsloven)",
+      "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+      "eid": "§30",
+      "etikett": "§ 30",
+      "tekst": "1 Vergen har krav på godtgjøring for arbeidet som verge og har rett til å få dekket nødvendige utgifter i forbindelse med vergeoppdraget. Er vergen forelder til, barn av eller ektefelle eller samboer til personen han eller hun er verge for, kan det bare gis godtgjøring for arbeidet hvis særlige grunner taler for det. Godtgjøring og utgifter etter første og annet punktum dekkes av den som har verge. Har han eller hun en inntekt og formue som er lavere enn de grenser som fastsettes av Kongen i forskrift, skal godtgjøringen og utgiftene likevel dekkes av statsforvalteren.\n2 Kongen kan i forskrift gi nærmere regler om satser for godtgjøring og utgiftsdekning etter første ledd og kan også fastsette hva som skal anses som særlige grunner etter første ledd annet punktum. Kongen kan også gi nærmere regler om at statsforvalteren skal dekke godtgjøring og utgifter i andre tilfeller enn nevnt i første ledd fjerde punktum i tilfeller der det vil virke åpenbart urimelig at personen selv må dekke kostnadene."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st003",
+   "skjema": "Sikkerhetserklæring - Beredskap",
+   "beskrivelse": null,
+   "tema": "Samfunnssikkerhet og beredskap, Annet",
+   "url": "https://skjema.no/SF/beredskap",
+   "utgiver": [
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "STATSFORVALTEREN I NORDLAND",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st004",
+   "skjema": "Søknadsskjema for avfall",
+   "beskrivelse": null,
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/cd8df79cd3ec49f2abbab5ccd85d34cf/soknadsskjema-for-avfallsanlegg.docx",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§29/ledd-1",
+      "etikett": "§ 29 første ledd",
+      "tekst": "Den som driver opplagsplass eller anlegg for behandling av avfall som kan medføre forurensning eller virke skjemmende, må ha tillatelse etter reglene i kap. 3. I tillatelsen kan det settes vilkår blant annet om transport, behandling, gjenvinning og oppbevaring av avfall og tiltak for å motvirke at anlegget virker skjemmende."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st005",
+   "skjema": "Rettshjelpskalkulator",
+   "beskrivelse": "Bruk rettshjelpkalkulatoren til å finne ut om du har rett på fri rettshjelp.",
+   "tema": "Folk og samfunn",
+   "url": "https://www.rettsrad.no/nb/rettshjelpskalkulator/",
+   "utgiver": [
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "STATSFORVALTEREN I AGDER (og 6 andre med samme skjema)",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st006",
+   "skjema": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "beskrivelse": "Barnevernsinstitusjoner kan bruke digitalt skjema for å melde fra til Statsforvalteren om at barn har vært i kontakt med politiet.",
+   "tema": "Barn og foreldre",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 8 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om barnevern (barnevernsloven)",
+      "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+      "eid": "§13-5a/ledd-1",
+      "etikett": "§ 13-5 a første ledd",
+      "tekst": "Barnevernstjenesten i omsorgskommunen skal snarest mulig informere statsforvalteren om dødsfall, livstruende hendelser og seksuelle overgrep som involverer barn som har barnevernstiltak utenfor hjemmet. Informasjonsplikten gjelder også for barnevernsinstitusjoner, omsorgssentrene, senter for foreldre og barn og kommunale botiltak med døgnbemanning når barnet har opphold der. Barne-, ungdoms- og familieetaten plikter å informere statsforvalteren når barnet har opphold i omsorgssenter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st007",
+   "skjema": "Melding til verjemålsavdelinga hos Statsforvaltaren",
+   "beskrivelse": "Bruk skjemaet til å sende inn ei melding til verjemålsavdelinga hjå Statsforvaltaren i tilfelle der det ikkje finst ein annan skjematype som passar betre. Skjemaet krev innlogging med e-ID.",
+   "tema": "Verjemål, Anna",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/melding-til-statsforvalteren-vergemal/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st008",
+   "skjema": "Avfall, årleg rapportering for deponi",
+   "beskrivelse": "For industrideponi og avfallsdeponi som skal levere årleg rapportering til Miljødirektoratet og Statsforvaltaren.",
+   "tema": "Miljø og klima",
+   "url": "https://info.altinn.no/skjemaoversikt/miljodirektoratet/mdir-002-arlig-rapportering-for-deponier/",
+   "utgiver": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "Miljødirektoratet og Statsforvalteren",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§49/ledd-1",
+      "etikett": "§ 49 første ledd",
+      "tekst": "Etter pålegg av forurensningsmyndigheten plikter den som har, gjør eller setter i verk noe som kan forurense eller føre til avfallsproblemer uten hinder av taushetsplikt å gi forurensningsmyndigheten eller andre offentlige organer de opplysninger som er nødvendige for gjennomføring av gjøremål etter loven. Når særlige grunner tilsier det, kan forurensningsmyndigheten kreve at opplysningene gis av enhver som utfører arbeid for den som har opplysningsplikt etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st009",
+   "skjema": "Mudring, dumping og utfylling - søknadsskjema",
+   "beskrivelse": "Skjemaet skal benyttes ved søknad om tillatelse til mudring, dumping og utfylling i sjø og vassdrag.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/a1d92f5f96f849fc8a363d00f2f0661c/soknadsskjema-mdu-sfnordland_v3_4_081024.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I NORDLAND",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st010",
+   "skjema": "Utfylling i sjø",
+   "beskrivelse": "Søknadsskjema for å søke om tillatelse til utfylling over forurensede masser i sjø og vassdrag, etter forurensningsloven § 11 og forurensningsforskriften kap. 22, jf. forurensningsloven § 12.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/4afdc5c52682451ba17a3e39ab65ea4a/soknadsskjema-mudring-dumping-og-utfylling-av-masser-2022.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I TROMS OG FINNMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st011",
+   "skjema": "Forliksråd, dommarforsikring",
+   "beskrivelse": "Medlemmar i forliksrådet skal gje skriftleg forsikring om at dei samvitsfullt oppfyller pliktene sine. Dommarforsikringa blir sendt digitalt til Statsforvaltaren. Skjemaet krev innlogging med e-ID.",
+   "tema": "Folk og samfunn",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/dommerforsikring---forliksradsmedlemmer",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st012",
+   "skjema": "Barn og unges rett til å klage på barnevernet",
+   "beskrivelse": "Barn og ungdom som har kontakt med barnevernet, har rett til å klage. Du kan seie meininga di om det barnevernet gjer, slik at det kan bli betre. Det gjeld uansett om du bur heime, i fosterheim eller på barnevernsinstitusjon.",
+   "tema": "Barn og foreldre",
+   "url": "https://www.statsforvalteren.no/nn/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om barnevern (barnevernsloven)",
+      "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+      "eid": "§12-9",
+      "etikett": "§ 12-9",
+      "tekst": "1 Barnevernstjenestens vedtak kan påklages til statsforvalteren. Det samme gjelder barne-, ungdoms- og familieetatens vedtak om oppfølging etter § 11-3. Også avgjørelse om individuell plan etter § 15-9 kan påklages til statsforvalteren.\n2 Statsforvalteren kan prøve alle sider av vedtaket. Når klager på barnevernstjenestens vedtak behandles, skal statsforvalteren legge vekt på hensynet til det kommunale selvstyret ved prøving av det frie skjønnet. Dersom et vedtak som gir klageren medhold, ikke kan settes i verk straks, kan statsforvalteren bestemme at det skal settes i verk midlertidige tiltak som kan dekke det øyeblikkelige behovet.\n3 Første ledd gjelder ikke saker som kan påklages til barneverns- og helsenemnda etter kapittel 14."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st013",
+   "skjema": "Søknadsskjema for slambehandling (bokmål)",
+   "beskrivelse": null,
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/082f6c83f29c49ceb353c820e05450b8/soknadsskjema-slambehandling---bokmal2.doc",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st014",
+   "skjema": "Forurensning – tips, bekymringsmelding eller klage – bokmål",
+   "beskrivelse": "Skjema for å sende tips, bekymringsmelding eller klage til Statsforvalteren om forurensning. Klager knyttet til en spesifikk virksomhet skal helst sendes direkte til virksomheten.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema_nov2023/2023-skjema---tips-bekymringsmelding-og-klager---bokmal.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§28/ledd-1",
+      "etikett": "§ 28 første ledd",
+      "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st015",
+   "skjema": "Årsrapport til Statsforvaltaren for kasserte køyretøy",
+   "beskrivelse": null,
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/16f561ee650a45b39f08df5c8c869ff4/2025-04-14---arsrapportskjema-kasserte-koyretoy.docx",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st016",
+   "skjema": "Meldeskjema – kap. 33 – betong - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 33: Forureining frå produksjon av fabrikkbetong, betongvarer og betongelement",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-nyn.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st017",
+   "skjema": "Klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (Word-format)",
+   "beskrivelse": "Papirskjema i Word-format",
+   "tema": "Helse, omsorg og sosialtjenester",
+   "url": "https://www.statsforvalteren.no/contentassets/ed00a90fe62241278b45234697096fc5/2024-folgeskriv-klage-helse-og-omsorg-word-format.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§7-2/ledd-1",
+      "etikett": "§ 7-2 første ledd",
+      "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st018",
+   "skjema": "Fullmakt",
+   "beskrivelse": "Dette skjemaet brukes dersom du ønsker å gi en annen person fullmakt til å opptre på dine vegne i en sak hos Statsforvalteren. Du kan også bruke skjemaet dersom du ønsker å trekke tilbake en fullmakt som tidligere er gitt. Privatpersoner som ønsker å gi eller trekke tilbake fullmakt i en sak hos Statsforvalteren, kan bruke dette skjemaet. Skjemaet krever innlogging med e-ID.",
+   "tema": "Annet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 8 andre med samme skjema)",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st019",
+   "skjema": "Vilttiltak",
+   "beskrivelse": "Grunneiere, privatpersoner, kommuner, bedrifter og frivillige organisasjoner kan søke tilskudd til praktiske vilttiltak, bidrag til å løse oppgaver, informasjonstiltak osv. Skjemaet tilhører Miljødirektoratet. Statsforvalteren behandler søknadene som gjelder ikke-jaktbare arter.",
+   "tema": "Miljø og klima",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 8 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st020",
+   "skjema": "Forureining - Søknad om løyve til landbasert industri",
+   "beskrivelse": "Miljødirektoratet har laga ein rettleiar om kva ein søknad om løyve skal innehalde.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/landbasert-industri---soknad-om-loyve-til-landbasert-industri/",
+   "utgiver": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I VESTLAND",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st021",
+   "skjema": "Kantvegetasjon - Søknadsskjema for fjerning av kantvegetasjon",
+   "beskrivelse": "Søknadsskjema for fjerning av kantvegetasjon.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/vatn/kantvegetasjon-langs-vassdrag/",
+   "utgiver": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I VESTLAND",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vassdrag og grunnvann (vannressursloven)",
+      "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+      "eid": "§11/ledd-3",
+      "etikett": "§ 11 tredje ledd",
+      "tekst": "Vassdragsmyndigheten kan i særlige tilfelle frita for kravet i første ledd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st022",
+   "skjema": "Melding, forurensningsforskriften kap. 28 - kjemisk/elektrolytisk overflatebehandling",
+   "beskrivelse": "Forurensning",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-28---kjemiskelektrolytisk-overflatebehandling/",
+   "utgiver": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I INNLANDET",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st023",
+   "skjema": "Klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (pdf-format)",
+   "beskrivelse": "Papirskjema i pdf-format",
+   "tema": "Helse, omsorg og sosialtjenester",
+   "url": "https://www.statsforvalteren.no/contentassets/3760856cecb1439a94aeefe256ea5e9a/2024-folgeskriv-klage-helse-og-omsorg.pdf",
+   "utgiver": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§7-2/ledd-1",
+      "etikett": "§ 7-2 første ledd",
+      "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st024",
+   "skjema": "Fritak fra kravet om opprettholdelse av vegetasjonsbelte langs vassdrag (hugst av kantvegetasjon)",
+   "beskrivelse": "Skjemaet brukes til å søke fritak fra kravet i vannressursloven § 11 om opprettholdelse av et begrenset vegetasjonsbelte langs vassdrag for å hindre avrenning og være levested for dyr og planter.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-agder/dokument-agder/miljo-og-klima/skjemaer/skjemaer-natur/sfag_soknadsskjema---hogst-av-kantsone-vassdrag-ver-0.2.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I AGDER",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vassdrag og grunnvann (vannressursloven)",
+      "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+      "eid": "§11/ledd-3",
+      "etikett": "§ 11 tredje ledd",
+      "tekst": "Vassdragsmyndigheten kan i særlige tilfelle frita for kravet i første ledd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st025",
+   "skjema": "Separasjon og skilsmisse",
+   "beskrivelse": "Søk om separasjon og skilsmisse. Digital søknad henter automatisk inn nødvendige opplysninger, og saksbehandlingstiden blir kortere.",
+   "tema": "Folk og samfunn",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "utgiver": [
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I AGDER (og 6 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+      "eid": "§20/ledd-1",
+      "etikett": "§ 20 første ledd",
+      "tekst": "En ektefelle som ikke finner å kunne fortsette samlivet, kan kreve separasjon."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st026",
+   "skjema": "Meldeskjema - kap. 26 - fiskeforedlingsverksemder - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 26: Forureining frå fiskeforedlingsverksemder",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-26-fiskeforedlingsverksemder-nyn.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st027",
+   "skjema": "Meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
+   "beskrivelse": "Gjelder for virksomhet etter forurensningsforskriftens kapittel 27: Utslipp til luft fra mellomstore forbrenningsanlegg (Word-format).",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-27---mellomstore-forbrenningsanlegg.odt",
+   "utgiver": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st028",
+   "skjema": "Grunntilskudd til autoriserte besøkssentre for natur",
+   "beskrivelse": "Naturmangfold",
+   "tema": "Miljø og klima",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=15&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "utgiver": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "MILJØDIREKTORATET",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st029",
+   "skjema": "Opplæring til barn og unge som søker opphold i Norge",
+   "beskrivelse": null,
+   "tema": "Barnehage og opplæring",
+   "url": "https://www.udir.no/om-udir/tilskudd-og-prosjektmidler/midler-kommuner/opplaring-til-barn-og-unge-som-soker-opphold-i-norge/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st030",
+   "skjema": "Klage på gjennomføring av lokal gitt eksamen",
+   "beskrivelse": "Skjema for skoler/fylkeskommuner som skal sende inn klage på gjennomføringen av muntlig eksamen og eksamen som ikke bare er skriftlig eller muntlig til Statsforvalteren for behandling. Er du elev og vil klage, må du ta kontakt med rektor ved skolen din. Er du privatist og vil klage, må du ta kontakt med privatistkontoret.",
+   "tema": "Barnehage og opplæring",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 8 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§29-1",
+      "etikett": "§ 29-1",
+      "tekst": "1 Departementet er klageinstans for enkeltvedtak etter opplæringslova.\n2 For enkeltvedtak som ikkje gjeld opplæring eller skoleskyss, reisefølge og tilsyn i forbindelse med skyss, gjeld likevel reglane om klageinstans i forvaltningsloven § 28. I den vidaregåande opplæringa gjeld reglane om klageinstans i forvaltningsloven § 28 også for vedtak om inntak av gjesteelevar og vedtak om kva for utdanningsprogram, programområde og skole ein søkjar skal takast inn på.\n3 Departementet gir forskrift om kven som skal vere klageinstans for enkeltvedtak om individuell vurdering.\n4 Departementet kan opprette ei klagenemnd som skal behandle klager på enkeltvedtak om godkjenning av yrkeskvalifikasjonar frå utlandet, og kan gi forskrift om klagenemnda og saksbehandlinga i nemnda."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st031",
+   "skjema": "Deponi snø - søknad",
+   "beskrivelse": "Søknadsskjema for tillatelse etter forurensningsloven til drift av snødeponi",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/6f7ccd04910b445082bbec3192149b86/deponi---sno.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TRØNDELAG",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st032",
+   "skjema": "Utgreiings- og tilretteleggingstiltak",
+   "beskrivelse": null,
+   "tema": "Landbruk og mat",
+   "url": "https://fmsffmedocvwr.fylkesmannen.no/eDocument.Viewer/Fylkesmannen/bruker?retur=/eDocument.Viewer/Fylkesmannen/utrednings_og_tilretteleggingsmidler&shortname=utrednings_og_tilretteleggingsmidler",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st033",
+   "skjema": "Vassmiljø, kalking og anadrome laksefisk",
+   "beskrivelse": "Søk om tilskot til vassmiljøtiltak, kalking og tiltak for å sikre og utvikle bestandar av ville anadrome laksefisk. Kommunar, interkommunale organ, frivillege organisasjonar, forskingsinstitusjonar, vassområdeutval, interkommunale vassprosjekt, verksemder og dei som har fiskerett, kan søkje om tilskot. Lenka fører til Miljødirektoratets søknadssenter. Statsforvaltaren behandlar søknader og betalar ut tilskot.",
+   "tema": "Miljø og klima",
+   "url": "https://soknadssenter.miljodirektoratet.no/VannmiljoSkjema/Startside/Index?id=88",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st034",
+   "skjema": "Sensitive arter - Innmelding av behov",
+   "beskrivelse": "Kommuner og konsulentfirmaer kan søke til Statsforvalteren om tilgang til sensitivartsportal hos Miljødirektoratet for Trøndelag sine kommuner.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/nb/Trondelag/Miljo-og-klima/Naturmangfold/sensitive-arter/",
+   "utgiver": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TRØNDELAG",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st035",
+   "skjema": "Avfall - søknad",
+   "beskrivelse": "Søknadsskjema for tillatelse etter forurensningsloven for virksomheter som håndterer avfall, kasserte kjøretøy og kasserte fritidsbåter.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/3a8c916c366a4bc7a863f9c2ee7a4339/avfall---mottak--mellomlagring-og-behandling-av-avfall---oppdatert-16-01-2024.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TRØNDELAG",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§29/ledd-1",
+      "etikett": "§ 29 første ledd",
+      "tekst": "Den som driver opplagsplass eller anlegg for behandling av avfall som kan medføre forurensning eller virke skjemmende, må ha tillatelse etter reglene i kap. 3. I tillatelsen kan det settes vilkår blant annet om transport, behandling, gjenvinning og oppbevaring av avfall og tiltak for å motvirke at anlegget virker skjemmende."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st036",
+   "skjema": "Kantvegetasjon langs vassdrag",
+   "beskrivelse": "Skjema for søknad om dispensasjon for å fjerne kantvegetasjon langs vassdrag.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/4113fcffd9b64b0788b457bf475e6542/soknadsskjema--kantvegetasjon-langs-vassdrag.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TRØNDELAG",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vassdrag og grunnvann (vannressursloven)",
+      "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+      "eid": "§11/ledd-3",
+      "etikett": "§ 11 tredje ledd",
+      "tekst": "Vassdragsmyndigheten kan i særlige tilfelle frita for kravet i første ledd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st037",
+   "skjema": "Tilskot ved produksjonssvikt",
+   "beskrivelse": "Jordbruksføretak med omfattande svikt i planteproduksjon på grunn av klimatiske forhold kan søkje om tilskot. Før du søkjer må du ha ha meldt frå om svikten til kommunen. Lenka fører til Landbruksdirektoratets søknadsrettleiing. Der finn du både meldeskjema og søknadsskjema.",
+   "tema": "Landbruk og mat",
+   "url": "https://www.landbruksdirektoratet.no/nb/jordbruk/ordninger-for-jordbruk/tilskudd-ved-produksjonssvikt",
+   "utgiver": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st038",
+   "skjema": "Hogst av kantvegetasjon langs vassdrag",
+   "beskrivelse": "Søknadsskjema for fjerning av kantvegetasjon langs vassdrag",
+   "tema": "Miljø og klima, Landbruk og mat",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/miljo-og-klima/vann/kantvegetasjon/",
+   "utgiver": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I INNLANDET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vassdrag og grunnvann (vannressursloven)",
+      "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+      "eid": "§11/ledd-3",
+      "etikett": "§ 11 tredje ledd",
+      "tekst": "Vassdragsmyndigheten kan i særlige tilfelle frita for kravet i første ledd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st039",
+   "skjema": "Arealforvaltning - skjema og veilededere",
+   "beskrivelse": "Sjekklister for regulerings- og bebyggelsesplaner. Veileder og sjekkliste for dispensasjonssøknader (Statsforvalteren i Agder)",
+   "tema": "Plan og bygg",
+   "url": "https://www.statsforvalteren.no/nb/agder/Plan-og-bygg/Arealforvaltning/Skjema-arealforvaltning-/Skjema-arealforvaltning-/",
+   "utgiver": [
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "STATSFORVALTEREN I AGDER",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st040",
+   "skjema": "Søknadsskjema, mudring, dumping og utfylling (nynorsk)",
+   "beskrivelse": null,
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/6b2fa44da97840cea0dd6e3fbf79f99e/soknadsskjema_mudring_dumping_utfylling_nynorsk.docx",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st041",
+   "skjema": "Planting av fremmende treslag",
+   "beskrivelse": null,
+   "tema": "Landbruk og mat",
+   "url": "https://www.statsforvalteren.no/contentassets/ce22e8d969064b57a9b6e7dfb4d28aed/soknadsskjema-utsetting-av-fremmede-treslag-bokmal.pdf",
+   "utgiver": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TRØNDELAG",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om skogbruk (skogbrukslova)",
+      "eli": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
+      "eid": "§6/ledd-4",
+      "etikett": "§ 6 fjerde ledd",
+      "tekst": "Dersom kommunen finn det nødvendig for å hindre store negative effektar på miljøverdiane, under dette ureining av viktige vassførekomstar, kan kommunen nekte skogeigarar å plante i skoglause område, å skifte treslag, å grøfte, gjødsle eller bruke plantevernmiddel. Kommunen kan også setje vilkår i slike høve."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st042",
+   "skjema": "Meldeskjema - kap. 30 - pukkverk - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 30: Forureining frå produksjon av pukk, grus, sand og singel",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-30-pukkverk-nyn.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st043",
+   "skjema": "Fri rettshjelp",
+   "beskrivelse": "Privatpersoner kan søke om fri rettshjelp. Fri rettshjelp er økonomisk støtte til juridisk rådgivning eller støtte til å føre en rettssak. Ordningen gjelder bestemte sakstyper. Rettshjelpsordningen ble lagt om fra 15. oktober 2025. Hvis advokaten din starter arbeidet etter denne datoen, skal du bruke dette skjemaet når du søker om fri rettshjelp.",
+   "tema": "Folk og samfunn",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 8 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om fri rettshjelp [rettshjelploven]",
+      "eli": "https://lovdata.no/eli/lov/1980/06/13/35/nor",
+      "eid": "§13",
+      "etikett": "§ 13",
+      "tekst": "1 Søknad om fritt rettsråd avgjøres av departementet.\n2 Departementet kan i forskrift gi bestemmelser om advokaters adgang til selv å innvilge fritt rettsråd i saker som nevnt i § 11 første og annet ledd.\n3 Departementet kan gi forskrift om behandling av personopplysninger i forbindelse med behandlingen av søknader om fritt rettsråd, herunder at søknader om fritt rettsråd kan avgjøres ved automatisert behandling."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st044",
+   "skjema": "Application for separation and divorce",
+   "beskrivelse": "This English version have guidelines in English",
+   "tema": "Folk og samfunn",
+   "url": "https://signform.no/dss/index.php?view=forms&id=9",
+   "utgiver": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+      "eid": "§20/ledd-1",
+      "etikett": "§ 20 første ledd",
+      "tekst": "En ektefelle som ikke finner å kunne fortsette samlivet, kan kreve separasjon."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st045",
+   "skjema": "Rovvilt, erstatning for sau drepne av freda rovvilt",
+   "beskrivelse": "I tilfelle der gaupe, jerv, bjørn, ulv eller kongeørn er årsak til tap av husdyr eller tamrein, kan dyreeigaren søkje om erstatning.",
+   "tema": "Miljø og klima",
+   "url": "https://soknadssenter.miljodirektoratet.no/ErstatningSauDreptAvFredetRovviltSkjema/Startside/Index?id=1",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st046",
+   "skjema": "Elvefiske",
+   "beskrivelse": "For elveeierlag som skal rapportere om fangst i elv.",
+   "tema": "Miljø og klima",
+   "url": "http://fangstrapp.no/land.aspx",
+   "utgiver": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "fylkeskommune",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om laksefisk og innlandsfisk mv. (lakse- og innlandsfiskloven)",
+      "eli": "https://lovdata.no/eli/lov/1992/05/15/47/nor",
+      "eid": "§44",
+      "etikett": "§ 44",
+      "tekst": "1 Den som i året har fisket anadrome laksefisk skal sende skriftlig oppgave over fangsten til bruk for den offentlige statistikk.\n2 Ved leie av fiskerett, eller kjøp av fiskekort i vassdrag plikter fiskeren å gi oppgave over fangsten til den som eier fiskeretten. Den som eier fiskerett er pliktig til å gi melding innen en nærmere fastsatt frist.\n3 Registrering av redskap etter § 43 skal som hovedregel nektes når fangstoppgave ikke er innsendt. I vassdrag eller deler av vassdrag hvor skriftlig oppgave over fangsten ikke innleveres, skal det som hovedregel unnlates å åpne for fiske etter anadrome laksefisk.\n4 Departementet gir nærmere bestemmelser om oppgaveplikten, frister og hvem oppgavene skal sendes til.\n5 Departementet kan gjøre denne paragraf gjeldende for fiske etter innlandsfisk.\n6 Opplysninger gitt i medhold av denne bestemmelse er underlagt taushetsplikt. Dette gjelder ikke for utveksling av slike opplysninger mellom organer som er en del av den offentlige fiskeforvaltningen, jf. § 6, eller mellom lokale fiskeforvaltningsorganer, jf. § 25, og offentlige fiskeforvaltningsorganer. I vassdrag med fellesforvaltning skal forvaltningens styre ha adgang til all fangstinformasjon, og kunne benytte denne i forvaltningen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st047",
+   "skjema": "Fysiske tiltak i vassdrag - søknad om tillatelse",
+   "beskrivelse": "Skjema for søknad om tillatelse til fysiske tiltak i vassdrag",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-agder/dokument-agder/miljo-og-klima/skjemaer/skjemaer-natur/sfag_soknadsskjema-fysiske-tiltak-i-vassdrag---v.-0.3.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I AGDER",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om fysiske tiltak i vassdrag",
+      "eli": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
+      "eid": "§1",
+      "etikett": "§ 1",
+      "tekst": "1 Uten tillatelse fra statsforvalteren eller fylkeskommunen er det forbudt å sette i verk:\n2 Forbudet etter a og b gjelder uavhengig av hensikten med tiltaket. Forbudet etter a og b gjelder ikke dersom tiltaket krever konsesjon etter vassdragsreguleringsloven eller vannressursloven.\n3 Statsforvalteren har ansvar for tiltak på strekninger som fører anadrome laksefisk eller kreps.\n4 Fylkeskommunen har ansvaret for tiltak i vassdrag eller deler av vassdrag som ikke fører anadrome laksefisk eller kreps. Dersom det på den aktuelle strekningen finnes arter eller bestander av innlandsfisk som fylkeskommunen ikke har forvaltningsansvar for, skal avgjørelser fattes i samråd med statsforvalteren.\n5 Fysiske tiltak etter første ledd som kan medføre spredning av organismer som ikke er av stedegen stamme, krever tillatelse etter forskrift om fremmede organismer. Tillatelse etter forskrift om fremmede organismer kreves likevel ikke hvis tiltaket kun kan medføre spredning av innlandsfisk innen samme kultiveringssone."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st048",
+   "skjema": "Vidareutdanning under skuleutvikling",
+   "beskrivelse": "Barnehage, grunnskule og vidaregåande opplæring",
+   "tema": "Barnehage og opplæring",
+   "url": "http://www.udir.no/kvalitet-og-kompetanse/etter-og-videreutdanning/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st049",
+   "skjema": "Meldeskjema – kap. 33 – betong - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 33: Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-bok.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st050",
+   "skjema": "Forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 29",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-skipsverft-og-andre-anlegg-for-mekanisk-overflatebehandling-av-metallkonstruksjonar/",
+   "utgiver": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I VESTLAND",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st051",
+   "skjema": "Vedtak om helsehjelp som pasienten motset seg",
+   "beskrivelse": "Før det kan gis helsehjelp til pasientar utan samtykkekompetanse som motset seg helsehjelp, må helsepersonellet som er ansvarleg for helsehjelpa gjere vedtak om nødvendig helsehjelp. Dette skjemaet skal brukast av helsepersonell som skal orientere Statsforvaltaren om at slikt vedtak er gjort.",
+   "tema": "Helse, omsorg og sosialtenester",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/vedtak-om-somatisk-helsehjelp---pasient--og-brukerrettighetsloven-kapittel-4a2/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+      "eid": "§4A-5",
+      "etikett": "§ 4",
+      "tekst": "1 Vedtak om helsehjelp etter dette kapitlet treffes av det helsepersonellet som er ansvarlig for helsehjelpen. Vedtak kan bare treffes for inntil ett år av gangen.\n2 Dersom helsehjelpen innebærer et alvorlig inngrep for pasienten, skal det treffes vedtak av helsepersonell som nevnt i første ledd, etter samråd med annet kvalifisert helsepersonell. I vurderingen av hva som er et alvorlig inngrep for pasienten, skal det blant annet tas hensyn til om tiltaket innebærer inngrep i kroppen, bruk av reseptbelagte legemidler og graden av motstand. Dersom pasienten motsetter seg at helsehjelpen blir gjennomført ved innleggelse eller tilbakeholdelse i helseinstitusjon, eller motsetter seg bruk av bevegelseshindrende tiltak, skal det alltid regnes som alvorlig inngrep.\n3 Vedtak om undersøkelse og behandling omfatter den pleie og omsorg som er nødvendig for å gjennomføre undersøkelsen og behandlingen. Dersom hovedformålet med helsehjelpen er pleie og omsorg, skal det treffes eget vedtak om dette.\n4 Der det er mulig, skal det innhentes informasjon fra pasientens nærmeste pårørende om hva pasienten ville ha ønsket, før vedtak etter § 4A-5 første og annet ledd treffes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st052",
+   "skjema": "Application form approval of foreign divorce",
+   "beskrivelse": "Separation and divorce",
+   "tema": "Folk og samfunn",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/folk-og-samfunn/separasjon-og-skilsmisse/sf-application-form-approval-of-foreign-divorce.pdf",
+   "utgiver": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+      "eid": "§18a/ledd-1",
+      "etikett": "§ 18 a første ledd",
+      "tekst": "Et ekteskap som er inngått etter utenlandsk rett, anerkjennes her i riket dersom ekteskapet er gyldig inngått i vigselslandet. En regulert samlivsform etter utenlandsk rett som i hovedsak har samme rettsvirkninger som ekteskap i inngåelseslandet, anerkjennes som et ekteskap her i landet, når begge parter skriftlig har samtykket til dette. Departementet kan ved forskrift gi nærmere regler om i hvilke tilfeller en regulert samlivsform etter utenlandsk rett vurderes å ha samme rettsvirkninger som ekteskap i inngåelseslandet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st053",
+   "skjema": "Vassdrag",
+   "beskrivelse": "Søknad om tillatelse til fysiske tiltak i vassdrag",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/4f5b7eb8960d4948b21f5254f64cb417/soknadsskjema-fysiske-tiltak-i-vassdrag-versjon-20210531.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TRØNDELAG",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vassdrag og grunnvann (vannressursloven)",
+      "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+      "eid": "§8/ledd-1",
+      "etikett": "§ 8 første ledd",
+      "tekst": "Ingen må iverksette vassdragstiltak som kan være til nevneverdig skade eller ulempe for noen allmenne interesser i vassdraget eller sjøen, uten at det skjer i medhold av reglene i § 12 eller § 15, eller med konsesjon fra vassdragsmyndigheten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st054",
+   "skjema": "Separasjon og skilsmisse, kopi av løyve",
+   "beskrivelse": "Bruk skjemaet dersom du ønskjer å få ein kopi av tidlegare gitt separasjon- eller skilsmisseløyve. Skjemaet krev innlogging med e-ID.",
+   "tema": "Folk og samfunn",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/separasjon-og-skilsmisse--kopi-av-bevilling",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+      "eid": "§26/ledd-4",
+      "etikett": "§ 26 fjerde ledd",
+      "tekst": "Ektefellene plikter å møte personlig dersom ikke tvingende grunner er til hinder for det. Når mekling har vært forsøkt, skal det gis en bevitnelse om dette. Departementet fastsetter ved forskrift nærmere regler om unntak fra plikten til å møte til mekling. Departementet fastsetter også regler om vilkårene for at det kan gis bevitnelse om at mekling er forsøkt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st055",
+   "skjema": "Økonomisk status for person med verje",
+   "beskrivelse": "For verjer som skal sende inn økonomisk status for person med verje. (Skjema frå Statens sivilrettsforvaltning)",
+   "tema": "Verjemål",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/okonomisk-status-for-person-med-verge/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vergemål (vergemålsloven)",
+      "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+      "eid": "§53/ledd-1",
+      "etikett": "§ 53 første ledd",
+      "tekst": "Kongen gir i forskrift nærmere regler om vergens og statsforvalterens rapporterings- og regnskapsplikt, herunder revisjon av regnskaper."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st056",
+   "skjema": "Barn og unges rett til å klage på barnevernet",
+   "beskrivelse": "Barn og ungdom som har kontakt med barnevernet, har rett til å klage. Du kan si din mening om det barnevernet gjør, sånn at det kan bli bedre. Det gjelder uansett om du bor hjemme, i fosterhjem eller på barnevernsinstitusjon.",
+   "tema": "Barn og foreldre",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "utgiver": [
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I AGDER (og 6 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om barnevern (barnevernsloven)",
+      "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+      "eid": "§12-9",
+      "etikett": "§ 12-9",
+      "tekst": "1 Barnevernstjenestens vedtak kan påklages til statsforvalteren. Det samme gjelder barne-, ungdoms- og familieetatens vedtak om oppfølging etter § 11-3. Også avgjørelse om individuell plan etter § 15-9 kan påklages til statsforvalteren.\n2 Statsforvalteren kan prøve alle sider av vedtaket. Når klager på barnevernstjenestens vedtak behandles, skal statsforvalteren legge vekt på hensynet til det kommunale selvstyret ved prøving av det frie skjønnet. Dersom et vedtak som gir klageren medhold, ikke kan settes i verk straks, kan statsforvalteren bestemme at det skal settes i verk midlertidige tiltak som kan dekke det øyeblikkelige behovet.\n3 Første ledd gjelder ikke saker som kan påklages til barneverns- og helsenemnda etter kapittel 14."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st057",
+   "skjema": "Klage på forvaltningsvedtak",
+   "beskrivelse": "Melding om rett til å klage på forvaltningsvedtak (forvaltningslovens §27 tredje ledd)",
+   "tema": "Folk og samfunn, Barnehage og opplæring, Barn og foreldre, Helse, omsorg og sosialtenester, Miljø og klima, Landbruk og mat, Kommunal styring, Plan og bygg, Samfunnstryggleik og beredskap",
+   "url": "https://www.regjeringen.no/contentassets/45b55b2c88e94e79b55b1798053f7ad7/0073b_bokmal.pdf",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§32/ledd-1",
+      "etikett": "§ 32 første ledd",
+      "tekst": "Erklæring om klage skal:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "st058",
+   "skjema": "Søknadsskjema for slambehandling (nynorsk)",
+   "beskrivelse": null,
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/c0734df92fbd4ce0be3aea72062f6e1a/soknadsskjema-slambehandling---nynorsk.doc",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st059",
+   "skjema": "MDU - Rapporteringsskjema - SFVT - nynorsk",
+   "beskrivelse": "Rapporteringsskjema – Mudring, dumping og utfylling - nynorsk",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-rapporteringsskjema-mdu-sfvt_nynorsk.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st060",
+   "skjema": "MDU - Rapporteringsskjema - SFVT - bokmål",
+   "beskrivelse": "Rapporteringsskjema – Mudring, dumping og utfylling - bokmål",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-rapporteringsskjema-mdu-sfvt_bokmal.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st061",
+   "skjema": "Mottak og mellomlagring av brukt asfalt og/eller betongrester – bokmål",
+   "beskrivelse": "Skjema for hvilken informasjon Statsforvalteren trenger for å vurdere om mottak og mellomlagring av brukt asfalt og/eller betongrester krever særskilt tillatelse etter § 11 i forurensningsloven.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/mottak_mellomlagring_des2024/2024-informasjonsbehov-mellomlagring-av-betong-og-asfaltmasse-bok.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st062",
+   "skjema": "Forureining – tips, bekymringsmelding eller klage – nynorsk",
+   "beskrivelse": "Skjema for å sende tips, bekymringsmelding eller klage til Statsforvaltaren om forureining. Klager på ei spesifikk verksemd skal helst sendast direkte til verksemda.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema_nov2023/2023-skjema---tips-bekymringsmelding-og-klager---nynorsk.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§28/ledd-1",
+      "etikett": "§ 28 første ledd",
+      "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st063",
+   "skjema": "Tilskot til tiltak for å ta vare på naturen",
+   "beskrivelse": "Her kan du søkje om tilskot til å gjere praktiske tiltak for å vareta trua artar, trua naturtypar, utvalde naturtypar, ville pollinerande insekt og verdifulle kulturlandskapsområde, og til å hindre negativ påverking frå framande artar.",
+   "tema": "Miljø og klima",
+   "url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
+   "utgiver": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "MILJØDIREKTORATET",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st064",
+   "skjema": "Rovvilt, førebyggjande tiltak mot rovviltskadar",
+   "beskrivelse": "Husdyreigarar og tamreineigarar kan søkje om støtte til førebyggande tiltak mot rovviltskadar. Tiltaket må kunne forventast å ha direkte tapsreduserande effekt.",
+   "tema": "Miljø og klima",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=2&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st065",
+   "skjema": "MDU - Informasjon til søker",
+   "beskrivelse": "Informasjon til søker – Mudring, dumping og utfylling",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-informasjon-til-soker-mdu.pdf",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st066",
+   "skjema": "Mobbing eller dårleg skulemiljø - (skjema for born utan eID)",
+   "beskrivelse": "Alle elevar har krav på ein trygg skuledag utan mobbing. Viss du ikkje får hjelp hjå rektor, kan du bruke dette skjemaet til å komme i kontakt med Statsforvaltaren.",
+   "tema": "Barnehage og opplæring",
+   "url": "https://www.statsforvalteren.no/nn/portal/Barnehage-og-opplaring/retten-til-eit-trygt-og-godt-skulemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st067",
+   "skjema": "Standpunktkarakter, oversending av klagar frå skulen",
+   "beskrivelse": "Skjema for skular som skal sende inn standpunktkarakterklagar til Statsforvaltaren for behandling. Dersom du er elev og vil klage på ein standpunktkarakter, må du ta kontakt med rektor ved skulen.",
+   "tema": "Barnehage og opplæring",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-standpunktkarakter/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§29-1/ledd-1",
+      "etikett": "§ 29-1 første ledd",
+      "tekst": "Departementet er klageinstans for enkeltvedtak etter opplæringslova."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st068",
+   "skjema": "Fritak frå teieplikt",
+   "beskrivelse": "Politi eller advokat (prosessfullmektig) kan søkje om fritak frå teieplikt for tilsette i skule, barnehage, barnevern, sosialetaten, offentleg tilsett i helse- og omsorgstenesta og dei som arbeider med oppgåver etter introduksjonslova. Fritaket gjeld når vedkommande skal vitne i ei rettssak eller gje forklaring i politiavhøyr om eit konkret straffbart forhold.",
+   "tema": "Folk og samfunn",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fritak-fra-taushetsplikt",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§13b/ledd-1",
+      "etikett": "§ 13 b første ledd",
+      "tekst": "Taushetsplikt etter § 13 er ikke til hinder for:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "st069",
+   "skjema": "Petroleumslege og dykkerlege",
+   "beskrivelse": "Søk om å bli godkjent som petroleumslege eller dykkerlege. Skjemaet krever innlogging med e-ID.",
+   "tema": "Helse, omsorg og sosialtjenester",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 8 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/64/nor",
+      "eid": "§48a",
+      "etikett": "§ 48 a",
+      "tekst": "1 Rett til autorisasjon etter søknad har den som\n2 Søkeren må i tillegg\n3 Departementet kan i forskrift fastsette krav om praktisk tjeneste og tilleggskrav for autorisasjon for den enkelte helsepersonellgruppe og gjennomføring av slike krav. Departementet kan også bestemme at kravene skal gjelde for dem som allerede har autorisasjon eller offentlig godkjenning når forskriften trer i kraft."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st070",
+   "skjema": "Søknadsskjema utsleppsløyve (nynorsk)",
+   "beskrivelse": null,
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/94d0e6bf77f54c968a2e380dab9fb0f8/soknadsskjema-utsleppsloyve---nynorsk.docx",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st071",
+   "skjema": "Sjekkliste avfallssortering",
+   "beskrivelse": "Sjekkliste for kommunens plikter til utsortering, separat innsamling, forberedelse til ombruk og materialgjenvinning av enkelte avfallstyper",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/sjekkliste-avfallssortering/",
+   "utgiver": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "STATSFORVALTEREN I INNLANDET",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st072",
+   "skjema": "Evaluering av turnustjeneste for kandidat i fysioterapi",
+   "beskrivelse": "Evalueringsskjema til Fylkesmannen for turnusfysioterapeuter etter endt turnustjeneste",
+   "tema": "Helse, omsorg og sosialtjenester",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/helse-omsorg-og-sosialtjenester/leger-i-spesialisering-lis-og-turnustjeneste-for-fysioterapeuter/",
+   "utgiver": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I INNLANDET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/64/nor",
+      "eid": "§48a/ledd-2",
+      "etikett": "§ 48 a andre ledd",
+      "tekst": "Søkeren må i tillegg"
+     }
+    ]
+   }
+  },
+  {
+   "id": "st073",
+   "skjema": "Meldeskjema kap. 26 - fiskeforedling",
+   "beskrivelse": "Forurensinger fra virksomheter som foredler fisk, skjell, bløtdyr og skalldyr og som benytter 50 tonn råstoff pr. år eller mer og har utslipp til sjø.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/ec827ab35e76459f84bf89d0aa8e0fab/meldeskjema-kap.-26---fiskeforedling-2020.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TRØNDELAG",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st074",
+   "skjema": "Snøskuterløyper",
+   "beskrivelse": "Søk om forlenget åpning av snøskuterløyper i Finnmark. Muligheten til å søke dispensasjon fra motorferdselforbudet gjelder perioden 5. mai til 30. juni. Dette skjemaet brukes av virksomheter. For å sende inn dette skjemaet må du ha en av følgende roller i Altinn for din virksomhet: Daglig leder (dagl) eller utfyller/innsender (utinn).",
+   "tema": "Miljø og klima, Motorferdsel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/snoskuterloyper--soknad-om-forlenget-apning",
+   "utgiver": [
+    "STATSFORVALTEREN I TROMS OG FINNMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om motorferdsel i utmark og vassdrag (motorferdselloven)",
+      "eli": "https://lovdata.no/eli/lov/1977/06/10/82/nor",
+      "eid": "§5/ledd-2",
+      "etikett": "§ 5 andre ledd",
+      "tekst": "Utkast til forskrift sendes fylkeskommunen og berørte statlige fagmyndigheter til uttalelse. Dersom noen av disse har hatt innsigelse som kommunen ikke har tatt hensyn til, skal kommunens vedtak sendes statsforvalteren til godkjennelse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st075",
+   "skjema": "Melding, forurensningsforskriften kap. 30 - produksjon av pukk, grus, sand og singel",
+   "beskrivelse": "Forurensning",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-30---produksjon-av-pukk-grus-sand-og-singel/",
+   "utgiver": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I INNLANDET",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st076",
+   "skjema": "Melding frå privatperson til Statsforvaltaren",
+   "beskrivelse": "Skjema for privatpersonar som skal sende meldingar med sensitive opplysningar til Statsforvaltaren. Skjemaet kan også brukast til å ettersende dokument. Skjemaet krev innlogging med e-ID.",
+   "tema": "Anna",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/melding-fra-privatperson-til-statsforvalteren2/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st077",
+   "skjema": "Avtale om tilknyting til Digital Gravferdsmelding",
+   "beskrivelse": "Skjema er for gravferdsbyrå som vil inngå avtale om å knyte seg til Digital gravferdsmelding (DGM). Når eit gravferdsbyrå vil leggje til ei ny eining i DGM, eller endre opplysningar i eksisterande avtale. Statsforvaltaren er regional gravplassmyndigheit, og Statsforvaltaren i Vestfold og Telemark har ei landsdekkjande rolle i saker som gjeld Digital gravferdsmelding.",
+   "tema": "Folk og samfunn",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avtale-om-tilknytning-til-digital-gravferdsmelding/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om gravplasser, kremasjon og gravferd (gravplassloven)",
+      "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Begjæring om gravlegging fremsettes av den som sørger for gravferden."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st078",
+   "skjema": "Skogfondssystemet",
+   "beskrivelse": "Skogeiere kan legge inn krav om utbetaling fra sin skogfondkonto for å dekke investeringer til skogkultivering. Skogfondet er penger som skogeieren plikter å sette av ved salg av tømmer og biobrensel. (Altinn-skjema)",
+   "tema": "Landbruk og mat",
+   "url": "https://www.altinn.no/skjemaoversikt/landbruksdirektoratet/skogfondssystemet/",
+   "utgiver": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om skogbruk (skogbrukslova)",
+      "eli": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
+      "eid": "§14/ledd-2",
+      "etikett": "§ 14 andre ledd",
+      "tekst": "Skogeigaren skal setje av middel til skogfondet ved sal, oreigning eller anna overdraging av hogd eller framdrive virke eller av tre på rot, ved skogeigaren sin bruk av virke for vidare sal eller anna overdraging. Plikta gjeld ikkje skogeigaren sin bruk av virke til eige behov i samband med jord- og skogbruksverksemd på eigedommen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st079",
+   "skjema": "Meldeskjema - kapittel 33 - betongproduksjon",
+   "beskrivelse": "Gjelder for virksomhet etter forurensningsforskriftens kapittel 33: Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer (Word-format).",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-33---betongproduksjon.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st080",
+   "skjema": "Verjeerklæring",
+   "beskrivelse": "Skjema for deg som er verje og som skal stadfeste at du tek på deg verjeoppdraget og at du er innforstått med oppgåver, ansvar og plikter. (Skjema frå Statens sivilrettsforvaltning)",
+   "tema": "Verjemål",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/vergeerklaring/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vergemål (vergemålsloven)",
+      "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+      "eid": "§28/ledd-1",
+      "etikett": "§ 28 første ledd",
+      "tekst": "Den som oppnevnes som verge, må være egnet for vervet og må samtykke i oppnevningen. En person som selv er under vergemål, kan ikke være verge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st081",
+   "skjema": "Meldeskjema - kapittel 26 - fiskeforedlingsbedrifter",
+   "beskrivelse": "Gjelder for virksomheter etter kapittel 26 - Forurensninger fra fiskeforedlingsbedrifter",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/fiskeforedlingsbedrifter/melding-til-statsforvalteren-om-virksomhet-etter-forurensningsforskriften-kapittel-26.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "st082",
+   "skjema": "Fysiske tiltak i vassdrag - Søknadsskjema",
+   "beskrivelse": "Skjemaet har som formål å vise hvilke opplysninger som er nødvendige å oppgi når det søkes etter forskrift om fysiske tiltak i vassdrag.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/vann/dokumenter/2021/soknadsskjema_fys-tilt_v5.pdf",
+   "utgiver": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om fysiske tiltak i vassdrag",
+      "eli": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
+      "eid": "§1",
+      "etikett": "§ 1",
+      "tekst": "1 Uten tillatelse fra statsforvalteren eller fylkeskommunen er det forbudt å sette i verk:\n2 Forbudet etter a og b gjelder uavhengig av hensikten med tiltaket. Forbudet etter a og b gjelder ikke dersom tiltaket krever konsesjon etter vassdragsreguleringsloven eller vannressursloven.\n3 Statsforvalteren har ansvar for tiltak på strekninger som fører anadrome laksefisk eller kreps.\n4 Fylkeskommunen har ansvaret for tiltak i vassdrag eller deler av vassdrag som ikke fører anadrome laksefisk eller kreps. Dersom det på den aktuelle strekningen finnes arter eller bestander av innlandsfisk som fylkeskommunen ikke har forvaltningsansvar for, skal avgjørelser fattes i samråd med statsforvalteren.\n5 Fysiske tiltak etter første ledd som kan medføre spredning av organismer som ikke er av stedegen stamme, krever tillatelse etter forskrift om fremmede organismer. Tillatelse etter forskrift om fremmede organismer kreves likevel ikke hvis tiltaket kun kan medføre spredning av innlandsfisk innen samme kultiveringssone."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st083",
+   "skjema": "Mudring og dumping av masser i sjø",
+   "beskrivelse": "Søknadskjema for å søke om tillatelse til mudring og dumping av mudringsmasser i sjø og vassdrag, etter forurensningsloven § 11 og forurensningsforskriften kap. 22, jf. forurensningsloven § 12.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/contentassets/8a354ee7463b423b8ef18e4d3c5b291f/soknadsskjema-mudring-dumping-og-utfylling-av-masser-2022.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I TROMS OG FINNMARK"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§11/ledd-1",
+      "etikett": "§ 11 første ledd",
+      "tekst": "Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan i særlige tilfeller gi tillatelse uten at det foreligger søknad, og i slik tillatelse gi pålegg som trer i stedet for vilkår etter § 16."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st084",
+   "skjema": "Avløp - årlig rapportering",
+   "beskrivelse": "Årsrapporteringsskjema for avløpssektoren. Årsrapporteringsskjemaet skal legges ved egenkontrollrapporten i Altinn.",
+   "tema": "Miljø og klima",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/miljo-og-klima/forurensning/avlop---nettsidene/arsrapporteringsskjema.docx",
+   "utgiver": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+      "eid": "§49/ledd-1",
+      "etikett": "§ 49 første ledd",
+      "tekst": "Etter pålegg av forurensningsmyndigheten plikter den som har, gjør eller setter i verk noe som kan forurense eller føre til avfallsproblemer uten hinder av taushetsplikt å gi forurensningsmyndigheten eller andre offentlige organer de opplysninger som er nødvendige for gjennomføring av gjøremål etter loven. Når særlige grunner tilsier det, kan forurensningsmyndigheten kreve at opplysningene gis av enhver som utfører arbeid for den som har opplysningsplikt etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st085",
+   "skjema": "Tilskotsordningar på landbruksområdet",
+   "beskrivelse": "For kommunar som skal melde frå om neste års rammebehov for tiltak på landbruksområdet. Tilskotsordninga omfattar nærings- og miljøtiltak i skogbruket (NMSK), spesielle miljøtiltak i jordbruket (SMIL) og tiltak i beiteområde. Statsforvaltaren fastset lokale fristar for innsending av rammebehov.",
+   "tema": "Landbruk og mat",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/tilskuddsmidler-i-landbruket/",
+   "utgiver": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "STATSFORVALTAREN I MØRE OG ROMSDAL (og 1 andre med samme skjema)",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  }
+ ]
+}

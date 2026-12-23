@@ -1,0 +1,217 @@
+{
+  "svar": {
+    "30d2ab95acd9c579": {
+      "id": "30d2ab95acd9c579",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§33",
+        "§32",
+        "§49"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir direkte hjemmel for årsrapport om ordinært avfall."
+    },
+    "31b9adf1a69c8431": {
+      "id": "31b9adf1a69c8431",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder tilgang til sensitivartsportal, men ingen av bestemmelsene gir hjemmel for dette"
+    },
+    "32a18fcd76c467b3": {
+      "id": "32a18fcd76c467b3",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§1/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 1 beskriver formålet med fri rettshjelp, men gir ikke direkte hjemmel for søknadsskjemaet, og myndighet ikke angitt."
+    },
+    "33c7bda83965777b": {
+      "id": "33c7bda83965777b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene gir hjemmel for årsrapport om ordinært avfall, og § 52 gjelder ikke rapportering."
+    },
+    "3470777fb41762fa": {
+      "id": "3470777fb41762fa",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen regulerer anerkjennelse av ekteskap inngått etter utenlandsk rett, som er temaet for skjemaet, men den angir ikke hvem som behandler søknaden."
+    },
+    "34b5dbe7ab192bc5": {
+      "id": "34b5dbe7ab192bc5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er forurensningsmyndighet."
+    },
+    "34ba3544189e1693": {
+      "id": "34ba3544189e1693",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14-19"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§14-19 regulerer garantier, men sier ikke noe om godkjenning fra statsforvalteren eller søknadsprosess."
+    },
+    "35a6d8c2c10fe7d5": {
+      "id": "35a6d8c2c10fe7d5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsene omhandler habilitet, ikke oppnevning av stedfortredere for forliksråd."
+    },
+    "36427e0e68602242": {
+      "id": "36427e0e68602242",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§20"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om askespredning for pårørende, og den aktuelle bestemmelsen er § 20 i gravplassloven, som ikke er med i utdraget."
+    },
+    "3698b9f48bd0fcaa": {
+      "id": "3698b9f48bd0fcaa",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§29-1"
+      ],
+      "begrunnelse": "Foreslått paragraf om punktskrift er ikke grunnlaget; klage på standpunktkarakter må hjemles i klagebestemmelsen, § 29-1."
+    },
+    "386a5f89bf9610a0": {
+      "id": "386a5f89bf9610a0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1",
+        "§12/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og § 12 første ledd fastsetter søknadens innhold, og skjemaet gjelder søknad om slik tillatelse til utfylling i sjø."
+    },
+    "393e3f56eac8e61a": {
+      "id": "393e3f56eac8e61a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder rapportering på stimuleringsmidler til barnevern, men utdraget omhandler fosterhjemsformidling og gir ikke hjemmel for slik rapportering."
+    },
+    "3c561555398952a6": {
+      "id": "3c561555398952a6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsen fastslår at departementet er klageinstans, ikke statsforvalteren, så foreslått aktør er feil."
+    },
+    "3c8e2564a19fdd3e": {
+      "id": "3c8e2564a19fdd3e",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§49"
+      ],
+      "begrunnelse": "Rapporteringen følger av krav i tillatelser, ikke direkte av § 52a; § 49 om opplysningsplikt er nærmere grunnlag, men er ikke i utdraget."
+    },
+    "3c98579d11c5cc27": {
+      "id": "3c98579d11c5cc27",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§48",
+        "§49"
+      ],
+      "begrunnelse": "Årsrapport for ordinært avfall har ikke direkte hjemmel i de viste bestemmelsene; §48 om tilsyn og §49 om opplysningsplikt kan være relevante."
+    },
+    "3d106fa02da76a92": {
+      "id": "3d106fa02da76a92",
+      "hjemmel": "ja",
+      "valgt": [
+        "§55/ledd-1",
+        "§56/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 55 første ledd gir statsforvalteren generell kompetanse til å behandle vergemålssaker, og § 56 første ledd regulerer retten til å begjære vergemål, som skjemaene gjelder."
+    },
+    "3d1ab662ca5f4df2": {
+      "id": "3d1ab662ca5f4df2",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget omhandler klage på standpunktkarakter eller statsforvalterens rolle i klagebehandlingen."
+    },
+    "3d3719f6670b0565": {
+      "id": "3d3719f6670b0565",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§30"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen om godtgjøring for vergeoppdraget er relevant, men gir ikke grunnlaget for at statsforvalteren skal utbetale godtgjøring til representanter og verger for enslige mindreårige asylsøkere, da den ikke spesifiserer utbetaler."
+    },
+    "3d50d8ea7ab2a142": {
+      "id": "3d50d8ea7ab2a142",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§27"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder kopi av tidligere løyve, og § 27 gir statsforvalteren myndighet til å gi separasjon og skilsmisse, men § 27 regulerer ikke direkte utstedelse av kopi."
+    },
+    "3d82f18e968f3b73": {
+      "id": "3d82f18e968f3b73",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse til virksomhet som kan medføre forurensning, og statsforvalteren er forurensningsmyndighet for mudring, dumping og utfylling."
+    },
+    "3e3d938ae3fd2dff": {
+      "id": "3e3d938ae3fd2dff",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§16"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet melder behov for vergemål for mindreårig, hjemlet i §16 som regulerer vergemål for mindreårige, og §16 er i utdraget."
+    },
+    "3f97ac80c87a268c": {
+      "id": "3f97ac80c87a268c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§56"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Samtykke til vergemål er rettslig forankret i § 56, men denne paragrafen er bare nevnt i utdraget, ikke gjengitt i fulltekst."
+    },
+    "3fcad962513f39b6": {
+      "id": "3fcad962513f39b6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1",
+        "§7-2/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-2 gir klageretten til statsforvalteren for vedtak om tjenester, noe som er grunnlaget for skjemaet."
+    }
+  }
+}

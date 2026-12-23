@@ -1,0 +1,192 @@
+{
+  "svar": {
+    "c095e9afcc4d7770": {
+      "id": "c095e9afcc4d7770",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forskrift om fysiske tiltak i vassdrag",
+          "lovdata_id": "FOR-1998-07-15-730",
+          "paragraf": "5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om tillatelse etter forskrift om fysiske tiltak i vassdrag, hjemlet i forskriftens § 5."
+    },
+    "c1b3d54d0a50655d": {
+      "id": "c1b3d54d0a50655d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "7-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Klage på vedtak om helse- og omsorgstjenester behandles av statsforvalteren i henhold til pasient- og brukerrettighetsloven."
+    },
+    "c251658037814490": {
+      "id": "c251658037814490",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "26-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Meldeplikt etter forurensningsforskriften kapittel 26."
+    },
+    "c32dd3f6df26d807": {
+      "id": "c32dd3f6df26d807",
+      "art": "annet",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "33",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Samleside for flere vergemålsskjemaer, hjemlet i vergemålsloven § 33."
+    },
+    "c33310ef9d85c876": {
+      "id": "c33310ef9d85c876",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "24-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Meldeplikt etter forurensningsforskriften kapittel 24."
+    },
+    "c52d28d2cd8f0330": {
+      "id": "c52d28d2cd8f0330",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [
+        {
+          "lov": "vannressursloven",
+          "lovdata_id": "LOV-2000-11-24-82",
+          "paragraf": "40",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av elvefangst, hjemmel i lakse- og innlandsfiskeloven, men her er det rapportering."
+    },
+    "c75960ce129a64b3": {
+      "id": "c75960ce129a64b3",
+      "art": "intern",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Registrering av ekstern mottaker, intern administrasjon."
+    },
+    "c76591888ae41ba6": {
+      "id": "c76591888ae41ba6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "47",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder søknad om fisketillatelse, men hjemmelen kan også være i lakse- og innlandsfiskeloven; viltloven er usikker."
+    },
+    "cc2350d09b02b124": {
+      "id": "cc2350d09b02b124",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Trøndelag",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "30-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for pukkverk etter forurensningsforskriften kapittel 30."
+    },
+    "cc440064b70856ec": {
+      "id": "cc440064b70856ec",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Nordland",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "30-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for pukkverk etter forurensningsforskriften kapittel 30."
+    },
+    "cc88a6dba007dd89": {
+      "id": "cc88a6dba007dd89",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "30-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om virksomhet etter forurensningsforskriften kapittel 30, som krever melding til forurensningsmyndigheten, her Statsforvalteren."
+    },
+    "cd0b4267488d0127": {
+      "id": "cd0b4267488d0127",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "28-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om overflatebehandling etter kapittel 28."
+    },
+    "ce0f0770cdfe6d79": {
+      "id": "ce0f0770cdfe6d79",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-1996-06-07-32",
+          "paragraf": "7",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Forhåndssøknad om askespredning søkes statsforvalteren etter gravplassloven § 7 annet ledd."
+    }
+  }
+}

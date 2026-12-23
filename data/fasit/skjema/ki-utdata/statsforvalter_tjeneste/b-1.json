@@ -1,0 +1,217 @@
+{
+  "svar": {
+    "12230a95dc3c686d": {
+      "id": "12230a95dc3c686d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§33/ledd-3"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Vergemålsloven § 33 tredje ledd gir statsforvalteren kompetanse til å behandle uenighet mellom verge og person under vergemål, og skjemaet brukes i forbindelse med vergeoppdraget."
+    },
+    "126c296e165ea9ee": {
+      "id": "126c296e165ea9ee",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§60"
+      ],
+      "begrunnelse": "Skjemaet gjelder dommerforsikring for forliksrådsmedlemmer, men § 103 om rettsvitner er ikke relevant, og § 60 i oversikten er nærmere grunnlaget."
+    },
+    "12bbeb165ab53fb7": {
+      "id": "12bbeb165ab53fb7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§32/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsen krever at klage fremsettes for det organ som har truffet vedtaket, ikke statsforvalteren."
+    },
+    "12dc7c4b75159571": {
+      "id": "12dc7c4b75159571",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 11 første ledd hjemler søknad om tillatelse til forurensende virksomhet, og forurensningsmyndigheten er en generell betegnelse som omfatter statsforvalteren etter delegering."
+    },
+    "1309aaada6a5696f": {
+      "id": "1309aaada6a5696f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§15/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 15 første ledd gir hjemmel for overføring av lederansvar for siidaandel, men skjemaet gjelder overføring av selve siidaandelen; § 15 er relevant, men ikke det eksakte grunnlaget."
+    },
+    "134b8d9e66fa1935": {
+      "id": "134b8d9e66fa1935",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14-19"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 14-19 gir hjemmel for garantistillelse, og kommunen må søke statsforvalteren om godkjenning ved overskridelse av bestemt grense, noe som plasserer myndigheten hos statsforvalteren."
+    },
+    "1431cd8a714857dd": {
+      "id": "1431cd8a714857dd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 20 gir hjemmel for spredning av aske, og statsforvalteren er ansvarlig myndighet etter denne bestemmelsen."
+    },
+    "14e73566b30f9dab": {
+      "id": "14e73566b30f9dab",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 49 første ledd pålegger opplysningsplikt som grunnlag for rapportering, og forurensningsmyndigheten er en generell betegnelse som omfatter Miljødirektoratet."
+    },
+    "14f9fee45381df3a": {
+      "id": "14f9fee45381df3a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Samme som S1: vedleggsskjemaet gjelder søknad om tillatelse etter §29/ledd-1, og forurensningsmyndigheten er generell myndighet."
+    },
+    "1549bbe27e33f810": {
+      "id": "1549bbe27e33f810",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14/ledd-3"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 14 tredje ledd gir statsforvalteren kompetanse til å frita fra innbetalingsplikt, og skjemaet gjelder utbetaling fra skogfondet, som reguleres av § 15 og § 14; Landbruksdirektoratet er ikke nevnt i loven, men er under departementet som har forskriftshjemmel."
+    },
+    "16e542ca9691c162": {
+      "id": "16e542ca9691c162",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§29 første ledd krever tillatelse for avfallsanlegg, og forurensningsmyndigheten (som statsforvalteren er for denne typen søknader) gir slik tillatelse."
+    },
+    "1851139f9fb6f588": {
+      "id": "1851139f9fb6f588",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Første ledd i § 11 gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er delegert denne myndigheten."
+    },
+    "18b5aee36392d49a": {
+      "id": "18b5aee36392d49a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for rapportering om kasserte kjøretøy."
+    },
+    "18efaed4247a4d24": {
+      "id": "18efaed4247a4d24",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§58",
+        "§53",
+        "§54"
+      ],
+      "begrunnelse": "Ingen av de foreslåtte eller andre paragrafene gir hjemmel for rapportering av elvefangst; § 58 om gebyr og innrapportering, § 53 om tilsyn og § 54 om internkontroll er de mest relevante i oversikten."
+    },
+    "1958f535739a4022": {
+      "id": "1958f535739a4022",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir hjemmel for anerkjennelse av utenlandske ekteskap og trer i kraft uten at statsforvalteren fremstår som uttrykkelig tildelt en rolle, men som utgiver av skjemaet håndterer statsforvalteren anerkjennelsessaker i praksis."
+    },
+    "1968636605803531": {
+      "id": "1968636605803531",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§54/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skjemaet er rapportering om elvefangst, men bestemmelsene gjelder internkontroll og tilsyn, ikke direkte rapportering av fangst, og hjemler ikke Miljødirektoratet."
+    },
+    "1afb98d2a8906729": {
+      "id": "1afb98d2a8906729",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§62",
+        "§63",
+        "§65"
+      ],
+      "begrunnelse": "Skjemaet gjelder tilgang til sensitivartsportal, men ingen av paragrafene gir hjemmel for en slik ordning; § 62 om myndighet, § 63 om tilsyn og § 65 om opplysningsplikt er de mest relevante i oversikten."
+    },
+    "1b4cd2eef92bbe5d": {
+      "id": "1b4cd2eef92bbe5d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Søknad om utslippstillatelse har hjemmel i § 11 første ledd, og forurensningsmyndigheten er riktig mottaker."
+    },
+    "1b6f98afc6706fa6": {
+      "id": "1b6f98afc6706fa6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4/ledd-1",
+        "§7"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Registrering og rapportering skjer etter §§ 4 og 7, men kompetansen er lagt til departementet, ikke statsforvalteren."
+    },
+    "1e5415cbc3280b02": {
+      "id": "1e5415cbc3280b02",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder søknad om askespredning, men lovutdraget omhandler gravferd og kremasjon, og ingen bestemmelse nevner askespredning eller gir statsforvalteren myndighet på dette området."
+    },
+    "1ea6ee8a63474e8d": {
+      "id": "1ea6ee8a63474e8d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Ingen av de foreslåtte bestemmelsene hjemler en erklæring fra vergen om å påta seg oppdraget, og det er ikke angitt hvem som skal motta eller behandle en slik erklæring."
+    },
+    "1efdb2ba7be65206": {
+      "id": "1efdb2ba7be65206",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Paragrafen hjemler søknad om tillatelse, men kompetansen ligger hos forurensningsmyndigheten, ikke statsforvalteren."
+    },
+    "1fa7f8b23528b0ab": {
+      "id": "1fa7f8b23528b0ab",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11/ledd-2"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen gir kommunen kompetanse til å fastsette bredden på vegetasjonsbeltet, ikke statsforvalteren."
+    }
+  }
+}

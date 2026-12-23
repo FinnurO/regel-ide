@@ -1,0 +1,231 @@
+{
+  "svar": {
+    "41363d82410b44e8": {
+      "id": "41363d82410b44e8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om tillatelse til mudring, dumping og utfylling, som er forurensende tiltak som krever tillatelse etter forurensningsloven § 11 første ledd."
+    },
+    "41522db7d862a37f": {
+      "id": "41522db7d862a37f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder barns rett til å klage på barnevernet, men ingen av de oppgitte bestemmelsene i barnevernsloven regulerer klageadgang."
+    },
+    "4152bccf1ffdbf32": {
+      "id": "4152bccf1ffdbf32",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir pasienter rett til å klage til statsforvalteren, som er den foreslåtte ansvarlige."
+    },
+    "4156e892a317d4fe": {
+      "id": "4156e892a317d4fe",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4A-8/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 4A-8 gir statsforvalteren kompetanse til å overprøve vedtak, men skjemaet gjelder helsepersonellets orientering om vedtak etter § 4A-5, som ikke er direkte hjemlet i den foreslåtte bestemmelsen."
+    },
+    "42c3eb5eeaf301b5": {
+      "id": "42c3eb5eeaf301b5",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et samtykke til å få verge, og §20 oppstiller vilkårene for alminnelig vergemål, men samtykket i seg selv er ikke direkte hjemlet."
+    },
+    "431af414edeeb52f": {
+      "id": "431af414edeeb52f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen gir institusjonens omsorgsansvar, men ikke meldeplikten som skjemaet gjelder, og den legger ansvaret på institusjonen, ikke Statsforvalteren."
+    },
+    "432d7c6e625c532b": {
+      "id": "432d7c6e625c532b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§9"
+      ],
+      "begrunnelse": "Skjemaet gjelder rapportering til statsforvalteren, men §37 omhandler samordning av kvalifiseringsstønad, ikke rapporteringsplikt; §9 i oversikten er mer relevant."
+    },
+    "438a0a3904c55a5a": {
+      "id": "438a0a3904c55a5a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§27/ledd-1",
+        "§27/ledd-3"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Skjemaet gjelder søknad om godkjenning av avfall som opphører å være avfall, men § 27 er definisjonsbestemmelse som ikke gir søknadsgrunnlaget; forurensningsmyndigheten kan bestemme opphør ved enkeltvedtak."
+    },
+    "444567cd39c5c19c": {
+      "id": "444567cd39c5c19c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, men hvem som er forurensningsmyndighet fremgår ikke av teksten."
+    },
+    "44d5de4247e0f347": {
+      "id": "44d5de4247e0f347",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§33/ledd-2"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 33 regulerer vergens plikter og nevner statsforvalteren i enkelte sammenhenger, men utgjør ikke et klart grunnlag for de ulike vergemålsskjemaene, og det er uklart hvem som er ansvarlig for dem."
+    },
+    "45ca1c2bd420974e": {
+      "id": "45ca1c2bd420974e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 20 gir rett til å kreve separasjon, og statsforvalteren er kompetent myndighet til å gi separasjon og skilsmisse i henhold til § 29 og § 27."
+    },
+    "4641a774526e7c7d": {
+      "id": "4641a774526e7c7d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 49 første ledd pålegger den som kan forurense å gi opplysninger etter pålegg fra forurensningsmyndigheten, og Miljødirektoratet er en del av denne myndigheten."
+    },
+    "467262dc19d43c63": {
+      "id": "467262dc19d43c63",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§47"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 47 pålegger vergen å gi opplysninger til statsforvalteren, noe som er nærliggende for årlig rapport, men ikke et direkte grunnlag."
+    },
+    "485764dd7db95d4d": {
+      "id": "485764dd7db95d4d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§19/ledd-1"
+      ],
+      "aktor": "delvis",
+      "se": [],
+      "begrunnelse": "§ 19 gir departementet hjemmel til å fastsette forskrifter om tilskot, som er grunnlaget for søknaden, og statsforvalteren er delegert denne myndigheten."
+    },
+    "48f3a1477cfcf7fa": {
+      "id": "48f3a1477cfcf7fa",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Vannressursloven § 8 første ledd krever konsesjon fra vassdragsmyndigheten for vassdragstiltak, og statsforvalteren er vassdragsmyndighet gjennom delegering."
+    },
+    "4992ebd1e7c2b4ab": {
+      "id": "4992ebd1e7c2b4ab",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder oppnevning av stedfortreder for forliksrådet, men ingen av de oppgitte bestemmelsene gir direkte hjemmel for slik oppnevning."
+    },
+    "4aa5041659617bbe": {
+      "id": "4aa5041659617bbe",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse til forurensende tiltak, og statsforvalteren er forurensningsmyndighet etter delegasjon fra Miljødirektoratet."
+    },
+    "4ac10d1955282e0a": {
+      "id": "4ac10d1955282e0a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§60/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 60 gir statsforvalteren underretningsplikt, men skjemaet er en generell meldingskanal uten direkte hjemmel i bestemmelsen."
+    },
+    "4b0c6959641642ef": {
+      "id": "4b0c6959641642ef",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§20 første ledd etablerer retten til å kreve separasjon, og skjemaet gjelder nettopp en slik søknad; statsforvalteren behandler sakene etter §27, så kompetansen er delegert."
+    },
+    "4b425fe8151ea168": {
+      "id": "4b425fe8151ea168",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1",
+        "§28/ledd-3"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "§28 gir klagerett for enkeltvedtak og klageinstans, men skjemaet gjelder også tips og bekymringsmelding som ikke er klager, og klageinstansen kan være et annet organ enn statsforvalteren."
+    },
+    "4c513e57c43d6d63": {
+      "id": "4c513e57c43d6d63",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 5 er kun ikrafttredelsesbestemmelsen, men § 1 og § 2 gir hjemmel for søknad om tillatelse, selv om de ikke er i utdraget."
+    },
+    "4cdba79e4db5a312": {
+      "id": "4cdba79e4db5a312",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§25",
+        "§28",
+        "§29"
+      ],
+      "begrunnelse": "Skjemaet gjelder stadfesting av vergeoppdrag, men den aktuelle bestemmelsen (§33) omhandler høring, ikke selve erklæringen."
+    },
+    "4db6493d0b74dd42": {
+      "id": "4db6493d0b74dd42",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§49"
+      ],
+      "begrunnelse": "Vedlegg til årsrapportering, samme vurdering som S4."
+    },
+    "4f10f290c86f6577": {
+      "id": "4f10f290c86f6577",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§13",
+        "§19",
+        "§49"
+      ],
+      "begrunnelse": "Skjemaet gjelder melding fra fiskeforedlingsbedrifter, men ingen bestemmelse i utdraget gir grunnlag for dette konkrete meldeskjemaet."
+    }
+  }
+}

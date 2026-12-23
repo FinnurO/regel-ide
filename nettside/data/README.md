@@ -90,6 +90,15 @@ hardkodet database-Guid — samme dokument har samme ELI i ALLE miljøer, så li
 oppdateres når scriptet kjøres mot en annen lokal instans. Scriptet slår selv opp gjeldende Guid
 mot den allerede hentede `rettskilder/katalog.json`-listen før det kaller statistikk-endepunktet.
 
+**Skjema, aktør og hjemmel** (`skjema/`, oppdraget 2026-12-23, docs/40) er komplett per kilde: alle høstede skjema i kilden, også de usikre.
+Lisens NLOD 2.0. Eksporteres med `python nettside/tools/eksporter-skjemakobling.py`, som leser rapportene fra
+`POST /api/skjema/aktor-hjemmel` (lagret i `data/fasit/skjema/rapport/`), uklarhetene og presisjonsregisteret, ikke API-et direkte.
+
+| Fil | Kilde | Innhold |
+|---|---|---|
+| `skjema/register.json` | `eksporter-skjemakobling.py` | Kildene med tallene (`koblet`, `aktor` = aktøren sikker og hjemmelen usikker, `usikker` = aktøren usikker), presisjonen per lag fra `data/fasit/presisjon.json` (`skjemakobling-<kilde>-aktor/-hjemmel`), terskelen i klartekst og uklarhetene (`data/fasit/skjema/uklarheter.json`). |
+| `skjema/<kilde>.json` | samme | Ett element per skjema: navn, lenke, tema, art, `status`, aktørene (virksomhets-id, navn, orgnr; id-en lenker til `aktorer/`), hjemlene (full eId, etikett, rettskilde), grunnen til usikkerhet per lag, KI-ens begrunnelse og regelen. Kommunene (kilde 5) skal deles per aktør. |
+
 ## Slik legger du til en ny detaljfil
 
 1. Finn id-en til entiteten du vil legge til (fra den relevante katalogfilen, eller
@@ -128,6 +137,8 @@ enkeltpersoners kontaktinformasjon. Konkret sjekket før eksport:
 - `aktorer/*.json` (2026-12-17) inneholder organisasjonsnavn, orgnr, utsagn, sitat fra lov og forskrift og merket. Hvem som opprettet eller
   godkjente en kant, er ikke med. Kommentarer på kantene kan nevne prosjekteieren med fornavn («Bekreftet som regel av …»); scriptet
   bytter navnet med rollen, og personnavnsperren sletter hele `aktorer/` hvis et navn står igjen.
+- `skjema/*.json` (2026-12-23) inneholder skjemanavn og lenker fra offentlige nettsteder, organisasjonsnavn, orgnr, hjemler og KI-ens
+  begrunnelse. Hvem som kjørte koblingen, er ikke med. Eksportscriptet stopper hvis prosjekteierens navn står i en fil.
 - `rettskilder/<id>.json` (issue #286) inneholder KUN tre heltall (antall virksomheter/begrep/
   tjenester) pluss id/tittel/eli — ingen navn, ingen liste over hvilke konkrete virksomheter/
   tjenester det gjelder.

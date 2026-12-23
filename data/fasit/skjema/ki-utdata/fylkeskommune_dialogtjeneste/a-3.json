@@ -1,0 +1,438 @@
+{
+  "svar": {
+    "30114f8d4afb5d28": {
+      "id": "30114f8d4afb5d28",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "forskrift til opplæringslova",
+          "lovdata_id": "FOR-2006-06-23-724",
+          "paragraf": "3-36",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Bekreftelse på rett til gratis eksamen."
+    },
+    "316cda1a42874340": {
+      "id": "316cda1a42874340",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "5-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Unntak fra fellesfag er enkeltvedtak etter opplæringslova, paragraf usikker."
+    },
+    "31d3d8b1ced44e86": {
+      "id": "31d3d8b1ced44e86",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "kommuneloven",
+          "lovdata_id": "LOV-2018-06-22-83",
+          "paragraf": "12-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet gjelder innsending av spørsmål til fylkestinget, som er et folkevalgt organ; hjemmel kan finnes i kommunelovens regler om folkevalgte organer, men paragraf er usikker."
+    },
+    "31e32de52aebdeab": {
+      "id": "31e32de52aebdeab",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-28",
+          "paragraf": "3-6",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på ikke bestått fag-/svenneprøve eller kompetanseprøve er en klage på vurdering, hjemlet i opplæringslova § 3-6 andre ledd."
+    },
+    "3224ab0f132c703a": {
+      "id": "3224ab0f132c703a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "veglova",
+          "lovdata_id": "LOV-1963-06-21-23",
+          "paragraf": "30",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om reklame langs fylkesveg krever tillatelse etter veglova, behandlet av fylkeskommunen."
+    },
+    "325e25eeb68381e6": {
+      "id": "325e25eeb68381e6",
+      "art": "tilskudd",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering for Masterstipend er rapportering på stipend, men stipendet er ikke hjemlet i lov."
+    },
+    "32dc670f7efdc21e": {
+      "id": "32dc670f7efdc21e",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Samtykkeerklæring uten nærmere kontekst er et generelt internt samtykkeskjema."
+    },
+    "3302f2bf8a21f43a": {
+      "id": "3302f2bf8a21f43a",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Internt IT-onboarding-skjema."
+    },
+    "335c7e91496e275a": {
+      "id": "335c7e91496e275a",
+      "art": "tilskudd",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Tilskudd til frivilligsentraler forvaltes av fylkeskommunen, men hjemmelen er ikke en klar lovbestemmelse, ofte basert på statsbudsjettets tilskuddsordninger."
+    },
+    "338853f744131d84": {
+      "id": "338853f744131d84",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10-00",
+          "paragraf": "18",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Partsinnsyn er hjemlet i forvaltningsloven § 18."
+    },
+    "33e80c318c90977f": {
+      "id": "33e80c318c90977f",
+      "art": "tilskudd",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Tilskudd til kystkultur er basert på budsjettvedtak, ikke lovhjemmel."
+    },
+    "341969d7ccafd3a6": {
+      "id": "341969d7ccafd3a6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "personopplysningsloven",
+          "lovdata_id": "LOV-2018-06-15-38",
+          "paragraf": "18",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Innsynskrav etter GDPR behandles av virksomheten som behandlingsansvarlig."
+    },
+    "3452141b03217eb5": {
+      "id": "3452141b03217eb5",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Samtykkeerklæring i helse kan være knyttet til behandling, men skjemaet er internt og hjemmel usikker."
+    },
+    "352cbf66347435f6": {
+      "id": "352cbf66347435f6",
+      "art": "tilskudd",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Driftsmidler til fagskole er et tilskudd som trolig bygger på budsjettvedtak, ikke lovhjemmel."
+    },
+    "35a6c570c0403635": {
+      "id": "35a6c570c0403635",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utsettelse av privatisteksamen er en søknad om tilrettelegging i vurdering etter opplæringslova."
+    },
+    "369ebb8069706474": {
+      "id": "369ebb8069706474",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Fravik fra opplæringsloven er en myndighetsavgjørelse."
+    },
+    "36f6e7fc2d872c6b": {
+      "id": "36f6e7fc2d872c6b",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tilskudd til trafikksikkerhetstiltak, hjemmel i forskrift om trafikksikkerhetstiltak, men paragraf usikker."
+    },
+    "3734c96b363ffb4a": {
+      "id": "3734c96b363ffb4a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "13-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Avtale om opplæringstilbud for voksne, behandles av fylkeskommunen."
+    },
+    "37beae94bd0674a6": {
+      "id": "37beae94bd0674a6",
+      "art": "informasjon",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "8-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Høring av planprogram er informasjon, hjemlet i plan- og bygningsloven."
+    },
+    "37c127f7ad8b7545": {
+      "id": "37c127f7ad8b7545",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10-00",
+          "paragraf": "18",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Partsinnsyn er hjemlet i forvaltningsloven § 18."
+    },
+    "387b641fb1e01ea9": {
+      "id": "387b641fb1e01ea9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "12-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er et varsel om skolemiljø etter opplæringslova kapittel 12, og fylkeskommunen er ansvarlig for videregående opplæring."
+    },
+    "38aadae90b2ac4df": {
+      "id": "38aadae90b2ac4df",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-9",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om å delta i nettskoleopplæring er en søknad om opplæring i videregående skole."
+    },
+    "390a70977d2e3f26": {
+      "id": "390a70977d2e3f26",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "yrkestransportlova",
+          "lovdata_id": "LOV-2002-06-21-45",
+          "paragraf": "6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Dispensasjon til spesialtransport er en søknad behandlet etter yrkestransportlova."
+    },
+    "39aad7434bda361d": {
+      "id": "39aad7434bda361d",
+      "art": "tilskudd",
+      "ansvarlig": "Vestfold fylkeskommune",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad til regionalt kulturfond er et tilskudd, men hjemmelen er ikke angitt."
+    },
+    "39cb170fd5b70ad7": {
+      "id": "39cb170fd5b70ad7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "skadeserstatningsloven",
+          "lovdata_id": "LOV-1969-06-13-26",
+          "paragraf": "2-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av enkeltpersonforetak gjelder yrkesskadeforsikring for elever i arbeidstrening, og fylkeskommunen er ansvarlig for opplæring."
+    },
+    "3a319a6ea9fc6605": {
+      "id": "3a319a6ea9fc6605",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "kulturminneloven",
+          "lovdata_id": "LOV-1978-06-09-50",
+          "paragraf": "15",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Forslag til fredning er en melding til fylkeskommunen som har vedtakskompetanse etter kulturminneloven."
+    },
+    "3bb32c4abbe80424": {
+      "id": "3bb32c4abbe80424",
+      "art": "tilskudd",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder søknad om veiledningstilskudd for kandidater med særskilte behov, som er et tilskudd uten hjemmel i lov/forskrift."
+    },
+    "3bcdc9d84f4a6f5d": {
+      "id": "3bcdc9d84f4a6f5d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "11",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering om kystsel er en forvaltningsoppgave under fylkeskommunen, sannsynligvis etter viltloven."
+    },
+    "3c095594c304556e": {
+      "id": "3c095594c304556e",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Intensjonsavtale for et rådgivernettverk er en administrativ avtale, internt skjema."
+    },
+    "3c22df32348ac26a": {
+      "id": "3c22df32348ac26a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10",
+          "paragraf": "28",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på vurdering/manglende vurdering er en klage på enkeltvedtak, og forvaltningsloven § 28 gir klagerett."
+    },
+    "3ca15fc81f62babb": {
+      "id": "3ca15fc81f62babb",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Tilskuddsordning, ingen hjemmel i lov eller forskrift."
+    },
+    "3cc142bca6f321aa": {
+      "id": "3cc142bca6f321aa",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-1998-07-17-61",
+          "paragraf": "3-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om mer opplæring er hjemlet i opplæringsloven § 3-1."
+    },
+    "3d29ec1096228c51": {
+      "id": "3d29ec1096228c51",
+      "art": "intern",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet er for bestilling av kurs og systemsak for PPT, internt administrativt."
+    },
+    "3ddce20f226bcbdf": {
+      "id": "3ddce20f226bcbdf",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av kompetansebevis/vitnemål/fag- og svennebrev, som er hjemlet i opplæringslova."
+    },
+    "3fb599fe6783082d": {
+      "id": "3fb599fe6783082d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-28",
+          "paragraf": "5-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Fullføringsplan er et verktøy i oppfølging av elever, hjemlet i opplæringslova, men paragraf usikker."
+    }
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "svar": {
+    "a0c5cf6b333e340d": {
+      "id": "a0c5cf6b333e340d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28-3/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir fylkeskommunen ansvar for opplæring til de som bor i barnevernsinstitusjon, og skjemaet gjelder flytting til/fra slike institusjoner, som faller inn under dette ansvaret."
+    },
+    "a0f0a52fe4fa06ef": {
+      "id": "a0f0a52fe4fa06ef",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-4/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir rett til individuell vurdering og dokumentasjon, og legger ansvaret for dokumentasjon til fylkeskommunen."
+    },
+    "a1cb233864a27091": {
+      "id": "a1cb233864a27091",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder innmelding av enkeltpersonforetak i forbindelse med yrkesskadeforsikring for YFF, mens § 2-1 i skadeserstatningsloven gjelder arbeidsgivers erstatningsansvar, og ingen av bestemmelsene i utdraget angir en plikt til å melde inn et foretak til fylkeskommunen."
+    },
+    "a1d84d7550ab02c1": {
+      "id": "a1d84d7550ab02c1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-6"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder samtykke til individuelt tilrettelagt opplæring, og § 11-6 gir rett til slik opplæring, som fylkeskommunen er ansvarlig for i videregående opplæring."
+    },
+    "a246612e1dd317f7": {
+      "id": "a246612e1dd317f7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2A-2"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§2A-6"
+      ],
+      "begrunnelse": "§ 2A-2 regulerer framgangsmåte ved varsling og legger til rette for interne varslingsrutiner, men selve hjemmelen for skjemaet er § 2A-6 om plikt til å utarbeide rutiner, som står i oversikten."
+    },
+    "a2c2313362004972": {
+      "id": "a2c2313362004972",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§13-4"
+      ],
+      "begrunnelse": "Paragrafen gjelder meldeplikt ved fysiske inngrep og ikke forhåndsgodkjenning av fraværsårsak."
+    },
+    "a2d6194c203aae74": {
+      "id": "a2d6194c203aae74",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-12"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder godkjenning som samarbeidsorgan, hjemlet i § 7-12 uten at det angis hvem som godkjenner, men som fylkeskommunen har kompetanse til som ansvarlig myndighet."
+    },
+    "a3008624b366327c": {
+      "id": "a3008624b366327c",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder valg av fremmedspråk, og § 1-6 gir hjemmel for forskrifter om fag- og timefordeling, men ikke direkte rett til å velge annet språk, så grunnlaget er indirekte."
+    },
+    "a3238070c04f2471": {
+      "id": "a3238070c04f2471",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder samarbeidsavtale som læreplassgarantist, men ingen av de oppgitte bestemmelsene gir hjemmel for dette."
+    },
+    "a324e2f142139228": {
+      "id": "a324e2f142139228",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§23-1"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om fritak i norsk sidemål for privatister, men ingen av bestemmelsene i utdraget gir hjemmel for et slikt fritak."
+    },
+    "a35f113ac0d7c312": {
+      "id": "a35f113ac0d7c312",
+      "hjemmel": "ja",
+      "valgt": [
+        "§33"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§33 forbyr reklameskilt uten løyve, noe som gir grunnlag for søknaden, men bestemmelsen nevner ikke hvem som gir løyvet."
+    },
+    "a363c91818d3df21": {
+      "id": "a363c91818d3df21",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11-7"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11-7 regulerer vedtak om individuelt tilrettelagt opplæring, men skjemaet er en avmelding, og fylkeskommunen er delvis ansvarlig."
+    },
+    "a3f62561e6e38f37": {
+      "id": "a3f62561e6e38f37",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir hjemmel for søknad til kurs/modul ved fagskole; fagskoler er regulert i egen lov."
+    },
+    "a407263a1abd42c1": {
+      "id": "a407263a1abd42c1",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§8-3",
+        "§23-1",
+        "§23-2"
+      ],
+      "begrunnelse": "Ingen av de oppgitte paragrafene regulerer utstedelse av bekreftelse på gjennomført yrkessjåførfagsopplæring; bestemmelser om fag- og svennebrev eller privatister kan være relevante."
+    },
+    "a48b916ca0725f97": {
+      "id": "a48b916ca0725f97",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-4",
+        "§12-5"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder bekymring for skolemiljø, og § 12-4 pålegger ansatte å følge med og gripe inn, mens § 12-5 pålegger meldeplikt ved mistanke om krenkelse, noe som gir grunnlag for skjemaet; fylkeskommunen er ansvarlig for videregående skole."
+    },
+    "a52a562f27ccc1a6": {
+      "id": "a52a562f27ccc1a6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-4/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen pålegger rektor å melde fra til fylkeskommunen i alvorlige tilfeller, noe som gir hjemmel for skjemaet, og plikten er lagt til fylkeskommunen som mottaker."
+    },
+    "a52e7b2e66f3d373": {
+      "id": "a52e7b2e66f3d373",
+      "hjemmel": "ja",
+      "valgt": [
+        "§33"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 33 krever løyve for reklameskilt ved offentlig veg, men kompetansen ligger hos vegstyremakta, ikke fylkeskommunen."
+    },
+    "a53e9c2653d732cb": {
+      "id": "a53e9c2653d732cb",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§23-2",
+        "§23-3",
+        "§29-1"
+      ],
+      "begrunnelse": "Ingen av de foreslåtte bestemmelsene gjelder klage på fag-, svenne- eller kompetanseprøve, men klage på slike prøver er omtalt i oversikten."
+    },
+    "a575c37ac8b82a96": {
+      "id": "a575c37ac8b82a96",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-1/ledd-6"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir rett til inntak på utdanningsprogram, men søknad om restplass er ikke direkte regulert; andre bestemmelser om inntak kan være relevante."
+    },
+    "a698def8ffed9ff8": {
+      "id": "a698def8ffed9ff8",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§12-6"
+      ],
+      "begrunnelse": "Verken § 10-6 eller andre uthevede bestemmelser gir grunnlag for et mobbeombud; relevant bestemmelse kan være § 12-6 om Statsforvalterens håndheving, men ingen paragraf i oversikten ser ut til å hjemle et mobbeombud."
+    },
+    "a6e3191457246de8": {
+      "id": "a6e3191457246de8",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5-1"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om fag ved nettskole, og ingen av de fremlagte bestemmelsene gir direkte hjemmel; aktuell hjemmel kan være § 5-1 om rett til videregående opplæring."
+    },
+    "a6e3b01cb591a238": {
+      "id": "a6e3b01cb591a238",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir rett til videregående opplæring inntil oppnådd kompetanse, og søknad om mer opplæring er knyttet til denne retten; fylkeskommunen er ansvarlig."
+    },
+    "a73a52bc95ced9b3": {
+      "id": "a73a52bc95ced9b3",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§23-1",
+        "§23-3"
+      ],
+      "begrunnelse": "Bestemmelsene om privatister og godkjenning av utenlandsk opplæring er beslektet, men ingen av dem gir direkte grunnlag for søknad om fritak for vurdering/opplæring."
+    },
+    "a761fa8f416f50ed": {
+      "id": "a761fa8f416f50ed",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de angitte bestemmelsene gir hjemmel for et skjema om inn- og utmelding av institusjoner, og opplæringslova § 2-4 regulerer skolestart, ikke institusjonsmeldinger."
+    },
+    "a768713dc471b5af": {
+      "id": "a768713dc471b5af",
+      "hjemmel": "ja",
+      "valgt": [
+        "§9-3/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen pålegger fylkeskommunen plikt til å hjelpe elever med å skaffe bolig, og søknad om elevheimplass er en søknad om slik hjelp."
+    },
+    "a7b8b27c706a48d9": {
+      "id": "a7b8b27c706a48d9",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-3/ledd-1",
+        "§5-3/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsene omhandler planlegging og utbygging av opplæringstilbudet, men gir ikke direkte hjemmel for søknad om mer opplæring etter ikke bestått prøve."
+    },
+    "a91223c83e1c96f4": {
+      "id": "a91223c83e1c96f4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-6/ledd-1"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "Bestemmelsen gir fylkeskommunen en oppfølgingsplikt for elever med fravær, men regulerer ikke mobbeombudets virksomhet."
+    },
+    "a96a833eff908051": {
+      "id": "a96a833eff908051",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§29-1",
+        "§8-3"
+      ],
+      "begrunnelse": "Skjemaet gjelder klage på eksamen, men de foreslåtte og andre paragrafene i utdraget omhandler ikke klage på eksamen; klagehjemmelen finnes trolig i § 29-1 eller § 8-3, som ikke er gjengitt i utdraget."
+    },
+    "a9e127fff51ef2bb": {
+      "id": "a9e127fff51ef2bb",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-12"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§7-5",
+        "§7-6",
+        "§7-7"
+      ],
+      "begrunnelse": "Skjemaet gjelder registrering av medlem i prøvenemnd, men opplæringslova har ingen direkte bestemmelse om slike nemnder; § 4-13 finnes ikke, og de nærmeste bestemmelsene om nemnder og registrering er § 7-12 om samarbeidsorganer og §§ 7-5 til 7-7 om lærebedrifter, som er relevante for fagopplæring."
+    },
+    "aa05a7c1d9b28dcb": {
+      "id": "aa05a7c1d9b28dcb",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§12-7"
+      ],
+      "begrunnelse": "Skjemaet gjelder det fysiske miljøet, og grunnlaget er §12-7, som ikke er i utdraget, og fylkeskommunen er ikke nevnt i de foreslåtte bestemmelsene."
+    },
+    "aa3dd5509dd5e25d": {
+      "id": "aa3dd5509dd5e25d",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "a15",
+        "a16",
+        "a17"
+      ],
+      "begrunnelse": "Skjemaet gjelder innsyn, retting og sletting, og § 17 er et unntak, ikke selve grunnlaget; rettighetene følger av personvernforordningen."
+    },
+    "aa7ec5048ca65121": {
+      "id": "aa7ec5048ca65121",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder forhåndsavtale om læreplass, og §7-2 fastsetter at de som skal ha læretid i bedrift skal skrive kontrakt med lærebedrift, og fylkeskommunen er involvert i formidling og oppfølging av læreplasser."
+    },
+    "ab10b3eb285262fe": {
+      "id": "ab10b3eb285262fe",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§9-4"
+      ],
+      "begrunnelse": "Skjemaet gjelder avbrudd i opplæringen, og §9-4 om oppfølgingstjenesten ser ut til å være grunnlaget, men den er ikke i utdraget, og fylkeskommunen er ikke nevnt i de foreslåtte bestemmelsene."
+    },
+    "ac3cd35c3aa1ad3b": {
+      "id": "ac3cd35c3aa1ad3b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8 Godskriving og fritak er den direkte hjemmelen for søknaden om godskriving eller fritak i emner, og den legger ansvaret for å godskrive beståtte emner til fagskolen."
+    },
+    "ac6a113722581cb4": {
+      "id": "ac6a113722581cb4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5-4"
+      ],
+      "begrunnelse": "Ingen av de angitte bestemmelsene gir hjemmel for påmelding til programfag; §5-4 er mest relevant."
+    },
+    "aca271cd869251a7": {
+      "id": "aca271cd869251a7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§33"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 33 forbyr reklameskilt uten løyve fra vegstyremakta, og søknaden gjelder slik tillatelse, men kompetansen ligger hos vegstyremakta generelt."
+    },
+    "ae020c9549542d14": {
+      "id": "ae020c9549542d14",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder partsinnsyn i saker hos fylkeskommunen, og § 18 pålegger fylkeskommunen som forvaltningsorgan å gi innsyn."
+    },
+    "aee9d80548158dcf": {
+      "id": "aee9d80548158dcf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-9"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 7-9 gir fylkeskommunen ansvar for å følge opp lærebedrifter, noe som gir grunnlag for å motta bekymringsmeldinger om lærlinger og lærebedrifter."
+    },
+    "af281723f7761129": {
+      "id": "af281723f7761129",
+      "hjemmel": "ja",
+      "valgt": [
+        "§25-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen om nasjonal database for vitnemål gir grunnlag for bestilling av vitnemål, og fylkeskommunen er en naturlig utsteder av slik dokumentasjon."
+    },
+    "af8f89f356379b36": {
+      "id": "af8f89f356379b36",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6-5/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et vedlegg til søknad om videregående opplæring for minoritetsspråklige, og § 6-5 første ledd gir rett til særskilt språkopplæring som fylkeskommunen administrerer."
+    },
+    "afd61165bcbc5113": {
+      "id": "afd61165bcbc5113",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§8-3",
+        "§29-1",
+        "§23-1"
+      ],
+      "begrunnelse": "Skjemaet gjelder klage på prøver, men ingen av de viste paragrafene inneholder klageadgang for slike vedtak; relevant hjemmel kan ligge i kapittel 8 eller 29."
+    }
+  }
+}

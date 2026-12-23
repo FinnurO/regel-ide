@@ -1,0 +1,239 @@
+{
+  "svar": {
+    "d07c0ec9c0cbe47d": {
+      "id": "d07c0ec9c0cbe47d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§26"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om å bli fast verge for mindreårige asylsøkere, og § 26 gir hjemmel for å engasjere faste verger, selv om bestemmelsen ikke nevner asylsøkere spesifikt."
+    },
+    "d0e812a22fde9cd8": {
+      "id": "d0e812a22fde9cd8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten adgang til å gi tillatelse etter søknad, noe som er grunnlaget for søknadsskjemaet."
+    },
+    "d1dfbe18646b6931": {
+      "id": "d1dfbe18646b6931",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir rett til autorisasjon etter søknad for helsepersonell, og statsforvalteren er tildelende myndighet for slike godkjenninger."
+    },
+    "d22d71da7b7d2ac1": {
+      "id": "d22d71da7b7d2ac1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder fritak fra kravet om kantvegetasjon, og § 11 tredje ledd gir vassdragsmyndigheten kompetanse til å gi slikt fritak, som statsforvalteren kan ha fått delegert."
+    },
+    "d34a3a993142efc8": {
+      "id": "d34a3a993142efc8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5 annet ledd gir statsforvalteren godkjenningsmyndighet for kommunens forskrifter, men skjemaet gjelder søknad om dispensasjon, ikke forskrift."
+    },
+    "d37034a92915177d": {
+      "id": "d37034a92915177d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§29"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder rapportering om kvalifiseringsprogram, men den foreslåtte bestemmelsen § 37 om samordning av stønad er ikke grunnlaget; § 29 oppretter programmet, og ingen bestemmelse gir rapporteringshjemmel eller legger oppgaven til statsforvalteren (kommunen er ansvarlig)."
+    },
+    "d442bbf13b15e654": {
+      "id": "d442bbf13b15e654",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6/ledd-5"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 6 femte ledd gir departementet hjemmel til å fastsette forskrifter om bruk av utenlandske treslag, men skjemaet gjelder søknad om løyve som etter forskrift forvaltes av statsforvalteren, og bestemmelsen tillegger ikke statsforvalteren kompetansen direkte."
+    },
+    "d50fdde685ed0bad": {
+      "id": "d50fdde685ed0bad",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten adgang til å gi tillatelse etter søknad, noe som er grunnlaget for søknadsskjemaet."
+    },
+    "d5c76acefa09217d": {
+      "id": "d5c76acefa09217d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11/ledd-2"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen gir kommunen kompetanse til å fastsette bredden på vegetasjonsbeltet, ikke statsforvalteren."
+    },
+    "d5d6933ee66993b8": {
+      "id": "d5d6933ee66993b8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir statsforvalteren kompetanse til å gi tillatelse til spredning av aske, som skjemaet gjelder."
+    },
+    "d868dbd03b0c5c80": {
+      "id": "d868dbd03b0c5c80",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder melding om behov for representant/verge for enslige mindreårige flyktninger, men ingen av bestemmelsene i utdraget gir hjemmel for en slik melding."
+    },
+    "d9e9330c8ef4121c": {
+      "id": "d9e9330c8ef4121c",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§20"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om askespredning, og den aktuelle bestemmelsen er § 20 i gravplassloven, som ikke er med i utdraget."
+    },
+    "da368b243ad74ee8": {
+      "id": "da368b243ad74ee8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§47"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Vergemålsloven § 47 pålegger vergen å gi opplysninger til statsforvalteren, men skjemaet dekker flere ulike henvendelser og søknader, så bestemmelsen er bare en delvis hjemmel."
+    },
+    "da4689ea55feba64": {
+      "id": "da4689ea55feba64",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 49 første ledd pålegger opplysningsplikt, og forurensningsmyndigheten, herunder miljødirektoratet, kan kreve rapportering."
+    },
+    "da9fe923e13caa17": {
+      "id": "da9fe923e13caa17",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder avtale om tilknytning til Digital gravferdsmelding, men ingen av de oppgitte bestemmelsene i gravplassloven gir hjemmel for slik avtale."
+    },
+    "dad2b4fe3b2285b5": {
+      "id": "dad2b4fe3b2285b5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder meldeplikt for fiskeforedlingsbedrifter, men ingen av de oppgitte bestemmelsene gir direkte hjemmel for et slikt meldeskjema."
+    },
+    "dada6850078ebf09": {
+      "id": "dada6850078ebf09",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir hjemmel for anerkjennelse av utenlandske ekteskap og trer i kraft uten at statsforvalteren fremstår som uttrykkelig tildelt en rolle, men som utgiver av skjemaet håndterer statsforvalteren anerkjennelsessaker i praksis."
+    },
+    "db893fd5e22c0831": {
+      "id": "db893fd5e22c0831",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, men hvem som er forurensningsmyndighet fremgår ikke av teksten."
+    },
+    "dbf24a31c083e654": {
+      "id": "dbf24a31c083e654",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder klage på standpunktkarakter, men utdraget inneholder kun bestemmelser om språkopplæring, ikke om klageadgang."
+    },
+    "dce493665b432aeb": {
+      "id": "dce493665b432aeb",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§52/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 52 gir forurensningsmyndigheten hjemmel til å fastsette krav om analyser, men årsrapportering for kasserte kjøretøy er ikke direkte hjemlet; opplysningsplikten i § 49 er mer relevant."
+    },
+    "dd6650381ea910dd": {
+      "id": "dd6650381ea910dd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 29 første ledd krever tillatelse for avfallsanlegg, og forurensningsmyndigheten (statsforvalteren) gis myndighet etter kapittel 3."
+    },
+    "ddbaeab648916270": {
+      "id": "ddbaeab648916270",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder askespredning, som faller inn under flytting av aske etter gravlegging, og §7/ledd-2 gir gravplassmyndigheten tillatelse til slik flytting, men ettersom askespredning ikke er direkte regulert, er hjemmelen delvis."
+    },
+    "de4367f4fc745027": {
+      "id": "de4367f4fc745027",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 29 første ledd krever tillatelse for avfallsanlegg, og forurensningsmyndigheten (statsforvalteren) er kompetent etter delegasjon."
+    },
+    "de8b9baa5861d18b": {
+      "id": "de8b9baa5861d18b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§9/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen pålegger statsforvalteren tilsyn med kommunens plikter, og skjemaet rapporterer på områder under dette tilsynet."
+    },
+    "decb0542d168a5fc": {
+      "id": "decb0542d168a5fc",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 49 første ledd gir hjemmel for å pålegge opplysningsplikt, men bestemmelsen legger kompetansen til forurensningsmyndigheten, ikke spesifikt til Statsforvalteren."
+    },
+    "df01eb3697e990c8": {
+      "id": "df01eb3697e990c8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 5 er kun ikrafttredelsesbestemmelsen, men § 1 og § 2 gir hjemmel for søknad om tillatelse, selv om de ikke er i utdraget."
+    }
+  }
+}
