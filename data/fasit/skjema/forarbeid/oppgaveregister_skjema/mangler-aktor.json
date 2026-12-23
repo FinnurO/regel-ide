@@ -1,0 +1,11 @@
+{
+ "kildetype": "oppgaveregister_skjema",
+ "generert": "2026-12-23",
+ "skript": "data/fasit/skjema/forarbeid/lag_forarbeid_registre.py",
+ "beskrivelse": "Eiere som ikke ble koblet til én aktør, med oppslag i Enhetsregisteret og Forvaltningsdatabasen og et maskinelt forslag. Ingenting er opprettet.",
+ "formatversjon": "1",
+ "eksterne_oppslag": true,
+ "eiere": [],
+ "skjema": [],
+ "sammendrag": {"eiere": 0, "skjema": 0, "per_forslag": {}}
+}
