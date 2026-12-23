@@ -1813,8 +1813,17 @@ egen variant.
 - **Gruppert per rettskilde** med Lovdata-lenke på tittelen og på paragrafen (paragraf og ledd i klartekst, som i kjeden). Kolonnene er
   bestemmelse, kategori og type, utsagnet (med «Aktøren har» eller «Overfor aktøren», avgrensning og sitat), motpart og status. En motpart
   teksten ikke angir eller lasteren ikke fant, står som «ikke angitt», ikke tom.
-- **Eksemplene** velges med organisasjonsnummer (Oslo kommune er standard), ikke database-id, så de virker etter en ny eksport fra en annen
-  base.
+- **Eksemplene** velges med organisasjonsnummer (Oslo kommune er standard; Kautokeino kommune og Kommunal- og distriktsdepartementet er med
+  fra 2026-12-18), ikke database-id, så de virker etter en ny eksport fra en annen base.
+- **[ENDRET, oppdraget 2026-12-18, docs/37 §14] Fem deler, i fast rekkefølge:** «Eierskap» (rettskildene aktøren forvalter, med grunnlaget
+  som pille: Lokal rettskilde, Ansvarlig departement, Fastsatt av, Forvaltningsansvar; over 25 rader står resten bak «Vis alle»), «Egne
+  koblinger», «Som generell betegnelse» (pillen «som «departementet»»), «Arvet fra nedlagte aktører» (pillen «arvet fra X (nedlagt dato)» på
+  hver rad), «Tilhørighet» (én blokk per klasse, rolle eller gruppe) og «Områder» (ansvarsområdet og områdene det hører til, med aktørene som
+  har ansvar der). Eierskap blandes aldri med kompetansekantene.
+- **Veien vises ledd for ledd**, med grunnlaget for hvert ledd (Kautokeino kommune → kommune → språkutviklingskommuner → forvaltningsområdet).
+  En gruppe uten kanter vises likevel, med pillen «Ikke modellert ennå» og omtalene i lovteksten (søk på ordet, merket som ikke vurdert), ikke
+  som en meta-linje.
+- **En nedlagt aktør** viser hvor ansvaret har gått og hvor mye som er et funn. Aktørsiden tar både `#<id>` og `?id=<id>`.
 
 ## 64. Lovtekst med tagger på nettsiden (oppdraget 2026-12-18)
 

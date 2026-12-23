@@ -62,7 +62,24 @@ public static class AktorsideEndepunkter
             .WithSummary("Hele aktørlista med alle lovkoblinger (oppdraget 2026-12-17, docs/37 §13): for hver aktør de egne kantene med hjemmel i korpus "
                          + "(aktøren er avsender eller motpart), klassene og rollene aktøren er medlem av eller har (veien, premissene og svaret etter "
                          + "svakeste premiss), og for hver klasse koblingene medlemmene arver («via klassen X»). Avviste, foreldede og ikke lenger gjeldende "
-                         + "kanter er ute. Hvert merke viser til en regel i presisjonsregisteret (regler). Forvaltningsdatabasen er aldri hjemmel.");
+                         + "kanter er ute. Hvert merke viser til en regel i presisjonsregisteret (regler). Forvaltningsdatabasen er aldri hjemmel. "
+                         + "[ENDRET, 2026-12-18, docs/37 §14] Også tilhørighet gjennom ansvarsområde og områder, eierskapet (rettskildene aktøren forvalter), "
+                         + "arven fra nedlagte aktører gjennom etterfølgerkjeden (kjeder) og kanter der en generisk betegnelse er bundet til aktøren.");
+
+        // [Ny, oppdraget 2026-12-18 krav 3] Funn for nedlagte aktører der ansvaret ikke kan følges entydig til en aktør som lever. Tørrkjøring som
+        // standard; skriv=true lagrer (idempotent på ekstern nøkkel). Forvaltningsdatabasen bare som ekstern merknad i funnet.
+        app.MapPost("/api/aktorer/etterfolgerkjeder", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, StrukturkantTjeneste kanttjeneste,
+                ForvaltningsdatabaseKlient fdb, CancellationToken ct) =>
+            {
+                var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+                if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+                return Results.Ok(await new EtterfolgerFunnTjeneste(db, kanttjeneste, fdb).KjorAsync(skriv == true, bruker.Navn, ct));
+            })
+            .WithOpenApi()
+            .WithName("EtterfolgerkjederFunn")
+            .WithSummary("Oppdraget 2026-12-18 krav 3 (docs/37 §14) — ett funn (uklarhet_hull/hull, monster:aktorliste-etterfolger) per nedlagt aktør der "
+                         + "koblinger eller eierskap ikke kan følges entydig til en aktør som lever: ingen etterfølger, flere etterfølgere uten fordeling, "
+                         + "eller en etterfølger som selv er nedlagt uten videre kobling. Tørrkjøring uten skriv=true. Idempotent.");
 
         app.MapPost("/api/virksomheter/{id:guid}/rettskilder/{rettskildeId:guid}/godkjenn-alle", async (Guid id, Guid rettskildeId, HttpRequest request,
                 RegelIdeDbContext db, AktorsideTjeneste tjeneste, CancellationToken ct) =>
@@ -121,8 +138,9 @@ public sealed record AktorRettskilderDto(
 /// <summary>[Ny, oppdraget 2026-12-17] Svaret på GET /api/aktorer/lovkoblinger — se <see cref="AktorLovkoblingTjeneste"/>. Reglene som DTO, med Wilson-grensene
 /// som egne felter (samme form som merkene i kjeden).</summary>
 public sealed record AktorLovkoblingerDto(DateTimeOffset Generert, IReadOnlyList<AktorLovkoblingRad> Register,
-    IReadOnlyDictionary<string, PresisjonRegelDto> Regler, IReadOnlyList<AktorLovkoblingFil> Aktorer, IReadOnlyList<KlasseLovkoblingFil> Klasser)
+    IReadOnlyDictionary<string, PresisjonRegelDto> Regler, IReadOnlyList<AktorLovkoblingFil> Aktorer, IReadOnlyList<KlasseLovkoblingFil> Klasser,
+    IReadOnlyList<AktorKjedeRad> Kjeder, IReadOnlyDictionary<string, int> UkobledeEiere)
 {
     public static AktorLovkoblingerDto Fra(AktorLovkoblinger r) => new(r.Generert, r.Register,
-        r.Regler.ToDictionary(x => x.Key, x => PresisjonRegelDto.Fra(x.Value)), r.Aktorer, r.Klasser);
+        r.Regler.ToDictionary(x => x.Key, x => PresisjonRegelDto.Fra(x.Value)), r.Aktorer, r.Klasser, r.Kjeder, r.UkobledeEiere);
 }
