@@ -5,48 +5,51 @@
   "Promptversjon": "skjema-v2",
   "Skjema": 231,
   "Handlinger": 460,
-  "Koblede": 69,
-  "Usikre": 162,
+  "Koblede": 62,
+  "Usikre": 169,
   "PerArt": {
-    "myndighetsutovelse": 179,
+    "myndighetsutovelse": 178,
     "informasjon": 17,
-    "annet": 3,
+    "annet": 5,
     "tilskudd": 23,
-    "intern": 9
+    "intern": 8
   },
   "AktorPerSikkerhet": {
-    "sikker": 183,
-    "usikker": 48
+    "sikker": 198,
+    "usikker": 33
   },
   "HjemmelPerSikkerhet": {
-    "sikker": 81,
-    "usikker": 150
+    "usikker": 168,
+    "sikker": 63
   },
   "PerGrunn": {
-    "aktør: (sikker)": 183,
-    "hjemmel: (sikker)": 81,
-    "hjemmel: Rettskilden «…» er bare en referanse i korpuset; teksten er ikke importert.": 60,
-    "aktør: Konfidensen er lav.": 20,
-    "hjemmel: Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget.": 18,
-    "hjemmel: Ingen hjemmel oppgitt, og konfidensen er lav.": 18,
-    "hjemmel: Ingen bestemmelse er funnet.": 16,
-    "aktør: Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.": 15,
-    "hjemmel: Kontrollen mot lovteksten fant ingen bestemmelse som passer.": 15,
-    "hjemmel: Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).": 13,
-    "aktør: En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.": 11,
+    "aktør: (sikker)": 198,
+    "hjemmel: (sikker)": 63,
+    "hjemmel: Rettskilden «…» er bare en referanse i korpuset; teksten er ikke importert.": 59,
+    "hjemmel: Konfidensen er hoy.": 19,
+    "hjemmel: Konfidensen er middels.": 17,
+    "hjemmel: Ingen bestemmelse er funnet.": 14,
+    "hjemmel: Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget.": 14,
+    "aktør: Konfidensen er lav.": 14,
+    "hjemmel: Ingen hjemmel oppgitt, og konfidensen er lav.": 14,
+    "hjemmel: Kontrollen mot lovteksten fant ingen bestemmelse som passer.": 12,
+    "aktør: Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.": 10,
+    "hjemmel: Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).": 8,
+    "aktør: En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.": 7,
+    "hjemmel: Ingen hjemmel oppgitt, og konfidensen er hoy.": 4,
     "hjemmel: Fant ikke «…» i korpuset.": 4,
     "aktør: Den ansvarlige, «…», finnes ikke i katalogen.": 2,
-    "hjemmel: Konfidensen er lav.": 2,
-    "hjemmel: Myndighetsutøvelse uten oppgitt hjemmel.": 2,
-    "hjemmel: Ingen hjemmel oppgitt, og konfidensen er middels.": 2
+    "hjemmel: Myndighetsutøvelse uten oppgitt hjemmel.": 1,
+    "hjemmel: Konfidensen er lav.": 1,
+    "hjemmel: Ingen hjemmel oppgitt, og konfidensen er middels.": 1
   },
   "UkjenteAktorer": {
     "Miljødirektoratet og Statsforvalteren": 1,
     "Nibio": 1
   },
   "UkjenteLover": {
-    "forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor) [ikke importert]": 58,
-    "viltloven (https://lovdata.no/eli/lov/1981/05/29/38/nor) [ikke importert]": 6,
+    "forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor) [ikke importert]": 55,
+    "viltloven (https://lovdata.no/eli/lov/1981/05/29/38/nor) [ikke importert]": 5,
     "forskrift om tilskudd til avløsning ved sykdom og fødsel m.m.": 2,
     "skifteloven": 1,
     "forskrift om regionale miljøtilskot i jordbruket": 1
@@ -54,10 +57,10 @@
   "Anslag": {
     "Skjema": 231,
     "UnikeInnhold": 230,
-    "MedRegel": 0,
+    "MedRegel": 63,
     "StegAUtenSvar": 0,
     "StegAKall": 0,
-    "StegBUtenSvar": 4,
+    "StegBUtenSvar": 2,
     "StegBKall": 1,
     "InnTokens": 12536,
     "UtTokens": 447,
@@ -109,8 +112,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -121,7 +124,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "f847a8b63463ae20",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "80656620-bdf5-433b-b6bf-ef818feff869",
@@ -158,8 +161,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -170,7 +173,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "db828171466f592c",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "deb243f9-a0e1-4fb3-a8db-74e04eba035e",
@@ -209,15 +212,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Søknad om separasjon og skilsmisse; statsforvalteren behandler etter ekteskapsloven §§ 20 og 26.",
-      "KontrollBegrunnelse": "§20 første ledd etablerer retten til å kreve separasjon, og skjemaet gjelder nettopp en slik søknad; statsforvalteren behandler sakene etter §27, så kompetansen er delegert.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st044): Statsforvalteren gir separasjons- og skilsmissebevilling (ekteskapsloven § 25 første ledd forutsetter statsforvalterens bevilling). Ekteskapsloven § 20 første ledd gir retten til å kreve separasjon; skjemaet gjelder også skilsmisse (§§ 21–22), men den første hjemmelen er riktig og ikke misvisende.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st044",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st044",
       "Innholdsnokkel": "d826aac666b24077",
       "Koblet": true
     },
@@ -245,28 +248,28 @@
       "AktorGrunn": null,
       "Hjemler": [
         {
-          "RettskildeId": "bc157692-a3b3-4275-87df-ffee375be82b",
-          "Rettskilde": "Lov om ekteskap (ekteskapsloven)",
-          "Kortnavn": "Ekteskapsloven – el",
-          "Eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
-          "Eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§18a/ledd-1",
-          "KortEid": "§18a/ledd-1",
-          "Etikett": "§ 18 a første ledd",
+          "RettskildeId": "3b359516-23b7-48b5-a6b0-e0a7b8af1f2b",
+          "Rettskilde": "Lov om anerkjennelse av utenlandske skilsmisser og separasjoner",
+          "Kortnavn": "Lov om utenlandske skilsmisser",
+          "Eli": "https://lovdata.no/eli/lov/1978/06/02/38/nor",
+          "Eid": "https://lovdata.no/eli/lov/1978/06/02/38/nor/§4/ledd-1",
+          "KortEid": "§4/ledd-1",
+          "Etikett": "§ 4 første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Søknad om godkjenning av utenlandsk skilsmisse; hjemmel i ekteskapsloven § 18 a annet ledd.",
-      "KontrollBegrunnelse": "Skjemaet gjelder anerkjennelse av utenlandsk skilsmisse, og §18a første ledd hjemler anerkjennelse av ekteskap generelt; siden skilsmisse er beslektet med ekteskapets status, og kompetansen er hos en generell myndighet, er dette delvis relevant.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st052): Ekteskapsloven § 18 a gjelder anerkjennelse av utenlandske ekteskap, ikke av utenlandske skilsmisser. Hjemmelen for å godkjenne en utenlandsk skilsmisse står i anerkjennelsesloven 1978 § 4.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st052",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st052",
       "Innholdsnokkel": "e4d8701de4fd3b57",
       "Koblet": true
     },
@@ -296,15 +299,15 @@
       "UtenLovhjemmel": true,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Samleside med sjekklister og veiledere for arealforvaltning, ikke et skjema som krever hjemmel.",
+      "Begrunnelse": "Juristagenten, runde 1 (st039): Sjekklister og veiledere for plansaker og dispensasjonssøknader er ren veiledning og trenger ikke hjemmel.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st039",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st039",
       "Innholdsnokkel": "70de14d1ce5e723f",
       "Koblet": true
     },
@@ -421,15 +424,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Tillatelse etter forurensningsloven § 29 for avfallshåndtering, søkes statsforvalteren.",
-      "KontrollBegrunnelse": "§ 29 første ledd krever tillatelse for avfallsanlegg, og forurensningsmyndigheten (statsforvalteren) er kompetent etter delegasjon.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st035): Anlegg som håndterer avfall, kasserte kjøretøy og fritidsbåter trenger tillatelse etter forurensningsloven § 29 første ledd jf. kap. 3; for kjøretøy gjelder også avfallsforskriften § 4-7.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st035",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st035",
       "Innholdsnokkel": "9372b59b21d383d6",
       "Koblet": true
     },
@@ -468,8 +471,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -480,7 +483,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "37b778212cc19479",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "d10ac1bf-5fce-4d5d-a8d2-07d70c221b29",
@@ -582,8 +585,8 @@
       "AktorGrunn": null,
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Ingen hjemmel oppgitt, og konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": null,
       "KontrollAktor": null,
@@ -594,7 +597,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "f0ac52f6fbf98681",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "cee35ca9-c717-4a09-8a1b-19ed99966931",
@@ -605,35 +608,35 @@
       "Url": "https://info.altinn.no/skjemaoversikt/miljodirektoratet/mdir-002-arlig-rapportering-for-deponier/",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
-      "Lag1Kilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Lag1Kilde": "regel:skjema:jurist-st008",
       "AnsvarligForslag": "Miljødirektoratet og Statsforvalteren",
       "Aktorer": [],
       "AktorSikkerhet": "usikker",
       "AktorGrunn": "Den ansvarlige, «Miljødirektoratet og Statsforvalteren», finnes ikke i katalogen.",
       "Hjemler": [
         {
-          "RettskildeId": "fe7305d9-d020-4a32-a7ed-2bb56549b9a7",
-          "Rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
-          "Kortnavn": "Forurensningsloven – forurl",
-          "Eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
-          "Eid": "https://lovdata.no/eli/lov/1981/03/13/6/nor/§49/ledd-1",
-          "KortEid": "§49/ledd-1",
-          "Etikett": "§ 49 første ledd",
+          "RettskildeId": "bd9ea7e0-1a82-4b09-a829-9ac9fa6406c9",
+          "Rettskilde": "Forskrift om gjenvinning og behandling av avfall (avfallsforskriften)",
+          "Kortnavn": "Avfallsforskriften",
+          "Eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor/§9-13/ledd-1",
+          "KortEid": "§9-13/ledd-1",
+          "Etikett": "§ 9-13 første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "nei",
-      "Begrunnelse": "Årlig rapportering for deponier er en plikt etter forurensningsloven og forurensningsforskriften, men presis hjemmel i forskriften er usikker.",
-      "KontrollBegrunnelse": "§ 49 første ledd pålegger den som kan forurense å gi opplysninger etter pålegg fra forurensningsmyndigheten, men skjemaet retter seg mot Miljødirektoratet og Statsforvalteren, ikke den opplysningspliktige.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st008): Plikten til årlig rapportering fra deponi følger direkte av avfallsforskriften § 9-13 første ledd. Forurensningsloven § 49 krever et pålegg og er bare en beslektet bestemmelse.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st008",
       "UloesteLover": [],
       "UloestAktor": "Miljødirektoratet og Statsforvalteren",
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st008",
       "Innholdsnokkel": "71346f56e02c94ab",
       "Koblet": false
     },
@@ -672,8 +675,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "nei",
@@ -698,7 +701,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "annet",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "Statsforvalteren i Vestfold og Telemark",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -715,34 +718,34 @@
           "HandlingId": "90d6a600-863b-40e5-b68d-461491c13cc1"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [
         {
           "RettskildeId": "9e55feca-5b7b-4c20-bac4-35210d45d295",
           "Rettskilde": "Lov om gravplasser, kremasjon og gravferd (gravplassloven)",
           "Kortnavn": "Gravplassloven",
           "Eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
-          "Eid": "https://lovdata.no/eli/lov/1996/06/07/32/nor/§11/ledd-1",
-          "KortEid": "§11/ledd-1",
-          "Etikett": "§ 11 første ledd",
+          "Eid": "https://lovdata.no/eli/lov/1996/06/07/32/nor/§25/ledd-1",
+          "KortEid": "§25/ledd-1",
+          "Etikett": "§ 25 første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget.",
-      "Konfidens": "lav",
-      "Kontroll": "delvis",
-      "KontrollAktor": "nei",
-      "Begrunnelse": "Skjemaet inngår i forvaltningssamarbeid om elektronisk gravferdsmelding, men nærmere hjemmel er usikker.",
-      "KontrollBegrunnelse": "§ 11 omhandler begjæring om gravlegging, men skjemaet gjelder avtale om digital gravferdsmelding, som reguleres av § 25.",
-      "Regel": null,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st077): Ifølge beskrivelsen har Statsforvalteren i Vestfold og Telemark det landsdekkende ansvaret for avtalene. § 11 første ledd gjelder hvem som begjærer gravlegging, mens grunnlaget for den digitale løsningen står i § 25.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st077",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st077",
       "Innholdsnokkel": "eaea3f1646ee9d6d",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "6b51335e-bfd8-42d0-975f-4fa56345a1b5",
@@ -754,7 +757,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -823,15 +826,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Barns rett til å klage på barnevernet er hjemlet i barnevernloven § 13-1.",
-      "KontrollBegrunnelse": "§ 12-9 gir barn rett til å klage til statsforvalteren over barnevernstjenestens vedtak, og skjemaet gjelder barns klage på barnevernet.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st012): Barnevernsloven § 12-9 gir rett til å klage på vedtak. Skjemaet gjelder også klager på hvordan barnevernet behandler barnet uten at det foreligger vedtak, og slike klager behandles som tilsynssak.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st012",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st012",
       "Innholdsnokkel": "bd59f22b0f76b67e",
       "Koblet": true
     },
@@ -845,7 +848,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -879,15 +882,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Samme klageadgang som S4, nynorsk versjon.",
-      "KontrollBegrunnelse": "§ 12-9 gir barn rett til å klage til statsforvalteren, og skjemaet gjelder barns klage på barnevernet.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st012): Barnevernsloven § 12-9 gir rett til å klage på vedtak. Skjemaet gjelder også klager på hvordan barnevernet behandler barnet uten at det foreligger vedtak, og slike klager behandles som tilsynssak.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st012",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st012",
       "Innholdsnokkel": "713b72cf929b6da3",
       "Koblet": true
     },
@@ -991,7 +994,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -1057,34 +1060,34 @@
           "HandlingId": "61e0f7ee-b67a-41c3-8271-a0da4a55fbe9"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [
         {
           "RettskildeId": "9f4ab024-42b6-4552-98b6-06b4d7a391db",
           "Rettskilde": "Lov om barnevern (barnevernsloven)",
           "Kortnavn": "Barnevernsloven – bvl",
           "Eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
-          "Eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§13-5a/ledd-1",
-          "KortEid": "§13-5a/ledd-1",
-          "Etikett": "§ 13-5 a første ledd",
+          "Eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§17-3/ledd-2",
+          "KortEid": "§17-3/ledd-2",
+          "Etikett": "§ 17-3 andre ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "nei",
-      "Begrunnelse": "Institusjonenes meldeplikt til statsforvalteren følger av barnevernloven, men presis paragraf er usikker.",
-      "KontrollBegrunnelse": "Bestemmelsen pålegger barnevernstjenesten og institusjonene å informere statsforvalteren, men skjemaet er for institusjonenes melding, ikke for statsforvalterens egen oppgave.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st006): Barnevernsloven § 13-5 a første ledd gjelder bare dødsfall, livstruende hendelser og seksuelle overgrep, ikke politikontakt generelt. Orienteringen hører inn under statsforvalterens tilsyn med institusjonene.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st006",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st006",
       "Innholdsnokkel": "e25b13e2d31f6cba",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "4035cbc5-05c7-4efc-b7a4-0fe8f7155ab9",
@@ -1117,8 +1120,8 @@
       "AktorGrunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Ingen hjemmel oppgitt, og konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": null,
       "KontrollAktor": null,
@@ -1166,8 +1169,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -1178,7 +1181,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "fe5c06b61eaf29ab",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "169b6520-81ba-48b6-90ca-505f89459c2a",
@@ -1190,7 +1193,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -1217,15 +1220,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Søknad om tillatelse til snødeponi er hjemlet i forurensningsloven § 11.",
-      "KontrollBegrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å tillate forurensende virksomhet, og statsforvalteren utgjør denne myndigheten for snødeponi.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st031): Et snødeponi kan forurense og trenger tillatelse etter forurensningsloven § 11 første ledd. Statsforvalteren behandler søknaden.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st031",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st031",
       "Innholdsnokkel": "adf1fada34e08652",
       "Koblet": true
     },
@@ -1238,75 +1241,75 @@
       "Url": "http://fangstrapp.no/land.aspx",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
-      "Lag1Kilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
-      "AnsvarligForslag": "Fylkeskommunen",
+      "Lag1Kilde": "kilde:tilbys_av",
+      "AnsvarligForslag": "Statsforvalteren",
       "Aktorer": [
         {
-          "Utfall": "klasse",
-          "Id": "d642df83-e105-4430-a010-4864b42ced1a",
-          "Navn": "fylkeskommune",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+          "Navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+          "Orgnr": "974764067",
           "HandlingId": "d117a004-17a9-4708-adab-904289c4cab0"
         },
         {
-          "Utfall": "klasse",
-          "Id": "d642df83-e105-4430-a010-4864b42ced1a",
-          "Navn": "fylkeskommune",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+          "Navn": "STATSFORVALTAREN I VESTLAND",
+          "Orgnr": "974760665",
           "HandlingId": "a79d6fe8-a647-48d3-b1e6-e66b0dd7c1da"
         },
         {
-          "Utfall": "klasse",
-          "Id": "d642df83-e105-4430-a010-4864b42ced1a",
-          "Navn": "fylkeskommune",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+          "Navn": "STATSFORVALTEREN I AGDER",
+          "Orgnr": "974762994",
           "HandlingId": "48f4dfcb-de1a-4b39-bd6d-274f9207d21a"
         },
         {
-          "Utfall": "klasse",
-          "Id": "d642df83-e105-4430-a010-4864b42ced1a",
-          "Navn": "fylkeskommune",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "4382fac5-8780-4961-8190-c3fe129684d3",
+          "Navn": "STATSFORVALTEREN I INNLANDET",
+          "Orgnr": "974761645",
           "HandlingId": "e262251e-feec-4748-96dc-660fbb8e90d9"
         },
         {
-          "Utfall": "klasse",
-          "Id": "d642df83-e105-4430-a010-4864b42ced1a",
-          "Navn": "fylkeskommune",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+          "Navn": "STATSFORVALTEREN I NORDLAND",
+          "Orgnr": "974764687",
           "HandlingId": "16f77701-5813-4bf8-86d1-8663a96dabd8"
         },
         {
-          "Utfall": "klasse",
-          "Id": "d642df83-e105-4430-a010-4864b42ced1a",
-          "Navn": "fylkeskommune",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+          "Navn": "STATSFORVALTEREN I TROMS OG FINNMARK",
+          "Orgnr": "967311014",
           "HandlingId": "4e7a8048-041b-4d81-8cd5-d96afdde7336"
         },
         {
-          "Utfall": "klasse",
-          "Id": "d642df83-e105-4430-a010-4864b42ced1a",
-          "Navn": "fylkeskommune",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+          "Navn": "STATSFORVALTEREN I TRØNDELAG",
+          "Orgnr": "974764350",
           "HandlingId": "0b38d77d-0f71-4404-aae8-b70a94e51cec"
         },
         {
-          "Utfall": "klasse",
-          "Id": "d642df83-e105-4430-a010-4864b42ced1a",
-          "Navn": "fylkeskommune",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+          "Navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+          "Orgnr": "974762501",
           "HandlingId": "9ac6bead-0036-4281-9898-cc6d1dbd4ebe"
         },
         {
-          "Utfall": "klasse",
-          "Id": "d642df83-e105-4430-a010-4864b42ced1a",
-          "Navn": "fylkeskommune",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+          "Navn": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+          "Orgnr": "974761319",
           "HandlingId": "28a6a99b-a8f4-43aa-bb74-15fb80357d4e"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [
         {
           "RettskildeId": "4ef258f5-4736-4c6f-9b33-0730b2e60e93",
@@ -1320,19 +1323,19 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Konfidensen er lav.",
-      "Konfidens": "lav",
-      "Kontroll": "ja",
-      "KontrollAktor": "nei",
-      "Begrunnelse": "Fangstrapportering for elveeiere er hjemlet i lakse- og innlandsfiskeloven, men presis paragraf er usikker.",
-      "KontrollBegrunnelse": "Paragrafen pålegger den som fisker å sende fangstoppgave, men skjemaet er for elveeierlag, hvilket ikke er en fisker, og fylkeskommunen er ikke mottaker av oppgaven.",
-      "Regel": null,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st046): Lakse- og innlandsfiskloven § 44 pålegger oppgaveplikten for fangst av anadrome laksefisk direkte. Forvaltningen av anadrome laksefisk ligger hos staten (statsforvalteren og Miljødirektoratet). Fylkeskommunen har bare innlandsfisk.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st046",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st046",
       "Innholdsnokkel": "ac6f4fb7410c0d00",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "44c4797a-ec04-4836-b319-17607e4b67fd",
@@ -1369,8 +1372,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -1381,7 +1384,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "307028dd50c35552",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "6518e3e9-515e-4d58-972d-53bc636d6a5f",
@@ -1467,8 +1470,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -1479,7 +1482,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "d86bc0d03e3d7fbe",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "c7f9a912-ab8c-4cf0-8d36-64e48f97271d",
@@ -1563,8 +1566,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -1575,7 +1578,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "bc79159bd1708f42",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "cb324d24-3ffb-4e1e-90a9-f27ded13dd3a",
@@ -1587,7 +1590,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -1606,21 +1609,32 @@
       ],
       "AktorSikkerhet": "sikker",
       "AktorGrunn": null,
-      "Hjemler": [],
+      "Hjemler": [
+        {
+          "RettskildeId": "7ddc517c-4a70-47e1-ae5a-f25dcbc47118",
+          "Rettskilde": "Lov om domstolene (domstolloven)",
+          "Kortnavn": "Domstolloven – dl",
+          "Eli": "https://lovdata.no/eli/lov/1915/08/13/5/nor",
+          "Eid": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§60/ledd-1",
+          "KortEid": "§60/ledd-1",
+          "Etikett": "§ 60 første ledd",
+          "StotteKantId": null
+        }
+      ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer.",
-      "Konfidens": "hoy",
-      "Kontroll": "nei",
-      "KontrollAktor": "nei",
-      "Begrunnelse": "Dommerforsikring for forliksrådsmedlemmer er regulert i domstolloven.",
-      "KontrollBegrunnelse": "Skjemaet gjelder dommerforsikring for forliksrådsmedlemmer, men § 103 om rettsvitner er ikke relevant, og § 60 i oversikten er nærmere grunnlaget.",
-      "Regel": null,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st011): Etter domstolloven § 60 første ledd skal dommere i forliksrådet sende dommerforsikringen til statsforvalteren.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st011",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st011",
       "Innholdsnokkel": "f4296a69d56b9fe5",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "a488c603-1593-4ce9-8a8b-cf5d612115ec",
@@ -1782,7 +1796,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -1809,15 +1823,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Søknad om løyve til landbasert industri etter forurensningsloven.",
-      "KontrollBegrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er en del av forurensningsmyndigheten.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st020): En tillatelse til utslipp fra landbasert industri gis etter forurensningsloven § 11 første ledd, og statsforvalteren er myndighet for de fleste slike virksomheter.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st020",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st020",
       "Innholdsnokkel": "ff303303e4e95a56",
       "Koblet": true
     },
@@ -2136,8 +2150,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -2148,7 +2162,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "9c6d872487ee9a41",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "5df9c3b5-a4ab-43d3-9665-38f6c7ca8164",
@@ -2160,7 +2174,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -2174,28 +2188,28 @@
       "AktorGrunn": null,
       "Hjemler": [
         {
-          "RettskildeId": "62cbf5b8-9c51-482c-b5dc-b40a8869991b",
-          "Rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
-          "Kortnavn": "Forvaltningsloven – fvl",
-          "Eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
-          "Eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-1",
-          "KortEid": "§28/ledd-1",
-          "Etikett": "§ 28 første ledd",
+          "RettskildeId": "fe7305d9-d020-4a32-a7ed-2bb56549b9a7",
+          "Rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+          "Kortnavn": "Forurensningsloven – forurl",
+          "Eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+          "Eid": "https://lovdata.no/eli/lov/1981/03/13/6/nor/§48/ledd-1",
+          "KortEid": "§48/ledd-1",
+          "Etikett": "§ 48 første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "usikker",
-      "Begrunnelse": "Skjemaet gjelder klager og bekymringsmeldinger, og klageadgangen følger av forvaltningsloven § 28.",
-      "KontrollBegrunnelse": "§ 28 første ledd hjemler klage på enkeltvedtak, og statsforvalteren er klageinstans i mange tilfeller, men skjemaet gjelder også tips og bekymringsmelding som ikke er klage.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st062): Forvaltningsloven § 28 gjelder klage på enkeltvedtak. Skjemaet gjelder tips og klager om forurensning fra virksomheter, og dette følges opp gjennom statsforvalterens tilsyn etter forurensningsloven.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st062",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st062",
       "Innholdsnokkel": "ea7322ba03fdd786",
       "Koblet": true
     },
@@ -2335,8 +2349,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -2373,8 +2387,8 @@
       "AktorGrunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Ingen hjemmel oppgitt, og konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": null,
       "KontrollAktor": null,
@@ -2411,8 +2425,8 @@
       "AktorGrunn": null,
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Ingen hjemmel oppgitt, og konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": null,
       "KontrollAktor": null,
@@ -2423,7 +2437,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "1d35c5f287764967",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "7ff83015-c319-4626-a749-fba714a1d892",
@@ -2435,7 +2449,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -2449,28 +2463,28 @@
       "AktorGrunn": null,
       "Hjemler": [
         {
-          "RettskildeId": "62cbf5b8-9c51-482c-b5dc-b40a8869991b",
-          "Rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
-          "Kortnavn": "Forvaltningsloven – fvl",
-          "Eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
-          "Eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-1",
-          "KortEid": "§28/ledd-1",
-          "Etikett": "§ 28 første ledd",
+          "RettskildeId": "fe7305d9-d020-4a32-a7ed-2bb56549b9a7",
+          "Rettskilde": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+          "Kortnavn": "Forurensningsloven – forurl",
+          "Eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+          "Eid": "https://lovdata.no/eli/lov/1981/03/13/6/nor/§48/ledd-1",
+          "KortEid": "§48/ledd-1",
+          "Etikett": "§ 48 første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Skjemaet gjelder klager og bekymringsmeldinger, og klageadgangen følger av forvaltningsloven § 28.",
-      "KontrollBegrunnelse": "Skjemaet gjelder klager på enkeltvedtak, og § 28 første ledd gir rett til å klage til nærmeste overordnede organ, som for mange saker vil være statsforvalteren.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st014): Tips og bekymringsmeldinger om forurensning er ikke klage på enkeltvedtak, så forvaltningsloven § 28 er feil. Henvendelsen hører inn under forurensningsmyndighetens tilsyn.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st014",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st014",
       "Innholdsnokkel": "5242af7935f024f4",
       "Koblet": true
     },
@@ -2547,8 +2561,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -2559,7 +2573,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "d2ffdd33ae167f54",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "672d23ba-0562-4399-a807-bde662151071",
@@ -2571,7 +2585,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -2645,24 +2659,24 @@
           "Rettskilde": "Lov om fri rettshjelp [rettshjelploven]",
           "Kortnavn": "Rettshjelploven – rhjl",
           "Eli": "https://lovdata.no/eli/lov/1980/06/13/35/nor",
-          "Eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§13",
-          "KortEid": "§13",
-          "Etikett": "§ 13",
+          "Eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§13/ledd-1",
+          "KortEid": "§13/ledd-1",
+          "Etikett": "§ 13 første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Søknad om fri rettshjelp, hjemlet i rettshjelpsloven.",
-      "KontrollBegrunnelse": "Skjemaet er for søknad om fri rettshjelp, og § 13 tildeler avgjørelsesmyndigheten til departementet, som kan delegere til statsforvalteren.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st043): Rettshjelploven § 13 første ledd legger avgjørelsen til departementet, og annet og tredje ledd er forskriftshjemler. At statsforvalteren avgjør, følger av rettshjelpsforskriften, og fri sakførsel har eget grunnlag.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st043",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st043",
       "Innholdsnokkel": "fa04e335180bdcdd",
       "Koblet": true
     },
@@ -2716,7 +2730,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -2743,15 +2757,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Søknad om fritak fra vegetasjonsbelte, hjemlet i vannressursloven § 11 fjerde ledd.",
-      "KontrollBegrunnelse": "Skjemaet gjelder fritak fra kravet om kantvegetasjon, og § 11 tredje ledd gir vassdragsmyndigheten kompetanse til å gi slikt fritak, som statsforvalteren kan ha fått delegert.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st024): Søknaden gjelder fritak fra kravet om kantvegetasjon i vannressursloven § 11 første ledd; fritaket gis etter § 11 tredje ledd. Myndigheten er delegert til statsforvalteren (FOR-2025-12-05-2429).",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st024",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st024",
       "Innholdsnokkel": "1dfdb29b0779a58a",
       "Koblet": true
     },
@@ -2765,7 +2779,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -2786,28 +2800,28 @@
       "AktorGrunn": null,
       "Hjemler": [
         {
-          "RettskildeId": "62cbf5b8-9c51-482c-b5dc-b40a8869991b",
-          "Rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
-          "Kortnavn": "Forvaltningsloven – fvl",
-          "Eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
-          "Eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§13b/ledd-1",
-          "KortEid": "§13b/ledd-1",
-          "Etikett": "§ 13 b første ledd",
+          "RettskildeId": "961471a0-2405-47e1-800b-02877ad5be52",
+          "Rettskilde": "Lov om rettergangsmåten i straffesaker (Straffeprosessloven)",
+          "Kortnavn": "Straffeprosessloven – strpl",
+          "Eli": "https://lovdata.no/eli/lov/1981/05/22/25/nor",
+          "Eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§118/ledd-1",
+          "KortEid": "§118/ledd-1",
+          "Etikett": "§ 118 første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "usikker",
-      "Begrunnelse": "Søknad om fritak fra taushetsplikt for å vitne, hjemlet i forvaltningsloven § 13 b femte ledd.",
-      "KontrollBegrunnelse": "Skjemaet gjelder søknad om fritak fra taushetsplikt for å kunne vitne, og § 13b første ledd åpner for å gjøre opplysninger kjent når private eller offentlige interesser tilsier det, men kompetansen er ikke klart plassert hos statsforvalteren.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st068): Forvaltningsloven § 13 b lister opp unntak fra taushetsplikten og gir ingen kompetanse til å frita fra den. Fritak for vitneforklaring for domstolene gis som samtykke etter strpl. § 118 og tvl. § 22-3.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st068",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st068",
       "Innholdsnokkel": "d6594191e8d6d100",
       "Koblet": true
     },
@@ -2819,9 +2833,9 @@
       "Tema": "Annet",
       "Url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
       "Kilde": "statsforvalter_tjeneste",
-      "Art": "intern",
+      "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -2889,19 +2903,30 @@
       ],
       "AktorSikkerhet": "sikker",
       "AktorGrunn": null,
-      "Hjemler": [],
-      "UtenLovhjemmel": true,
+      "Hjemler": [
+        {
+          "RettskildeId": "62cbf5b8-9c51-482c-b5dc-b40a8869991b",
+          "Rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+          "Kortnavn": "Forvaltningsloven – fvl",
+          "Eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+          "Eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§12",
+          "KortEid": "§12",
+          "Etikett": "§ 12",
+          "StotteKantId": null
+        }
+      ],
+      "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Fullmakt er et administrativt skjema for å gi fullmakt i en sak, ikke en selvstendig hjemmel.",
+      "Begrunnelse": "Juristagenten, runde 1 (st018): En fullmakt er utøvelse av partens rett til å la seg representere etter forvaltningsloven § 12, og den er ikke uten hjemmel.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st018",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st018",
       "Innholdsnokkel": "9a2330dda388e4d4",
       "Koblet": true
     },
@@ -2953,7 +2978,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -2980,15 +3005,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Søknad om tillatelse etter forskrift om fysiske tiltak i vassdrag, hjemlet i forskriftens § 5.",
-      "KontrollBegrunnelse": "§1 første ledd forbyr å sette i verk visse fysiske tiltak i vassdrag uten tillatelse fra statsforvalteren eller fylkeskommunen, og et søknadsskjema er naturlig for å søke slik tillatelse.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st082): Søknaden gjelder tillatelse etter forskrift om fysiske tiltak i vassdrag § 1.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st082",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st082",
       "Innholdsnokkel": "01b9ed5c54d784b8",
       "Koblet": true
     },
@@ -3002,7 +3027,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -3029,15 +3054,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Søknad om tillatelse etter forskrift om fysiske tiltak i vassdrag, hjemlet i forskriftens § 5.",
-      "KontrollBegrunnelse": "§1 første ledd forbyr å sette i verk visse fysiske tiltak i vassdrag uten tillatelse fra statsforvalteren eller fylkeskommunen, og et søknadsskjema er naturlig for å søke slik tillatelse.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st047): Forskrift om fysiske tiltak i vassdrag § 1 (FOR-2004-11-15-1468) fastsetter at tiltaket krever tillatelse. Etter tredje ledd har statsforvalteren ansvaret på strekninger med anadrome laksefisk eller kreps.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st047",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st047",
       "Innholdsnokkel": "c095e9afcc4d7770",
       "Koblet": true
     },
@@ -3166,8 +3191,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -3178,7 +3203,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "d8aade8454fe669a",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "0ac42a3b-9895-441f-b663-9252132a873a",
@@ -3190,7 +3215,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -3204,28 +3229,28 @@
       "AktorGrunn": null,
       "Hjemler": [
         {
-          "RettskildeId": "ab7b884e-165d-40b1-95f0-bfc1acaf63f9",
-          "Rettskilde": "Lov om vergemål (vergemålsloven)",
-          "Kortnavn": "Vergemålsloven – vgml",
-          "Eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
-          "Eid": "https://lovdata.no/eli/lov/2010/03/26/9/nor/§30",
-          "KortEid": "§30",
-          "Etikett": "§ 30",
+          "RettskildeId": "75b26be5-4dce-4433-bd22-b58975a94d48",
+          "Rettskilde": "Lov om utlendingers adgang til riket og deres opphold her (utlendingsloven)",
+          "Kortnavn": "Utlendingsloven – utlendl",
+          "Eli": "https://lovdata.no/eli/lov/2008/05/15/35/nor",
+          "Eid": "https://lovdata.no/eli/lov/2008/05/15/35/nor/§98f/ledd-1",
+          "KortEid": "§98f/ledd-1",
+          "Etikett": "§ 98 f første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Lik S1, gjelder godtgjøring for verger/representanter for enslige mindreårige asylsøkere.",
-      "KontrollBegrunnelse": "§30 gir verger krav på godtgjøring og utgiftsdekning, men angir ikke hvem som skal motta søknad; statsforvalteren er en myndighet som kan være ansvarlig etter delegasjon.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st002): Statsforvalteren dekker godtgjøringen. Vergemålsloven § 30 dekker bare verger for enslige mindreårige flyktninger; for representanter for enslige mindreårige asylsøkere er grunnlaget utlendingsloven § 98 f.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st002",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st002",
       "Innholdsnokkel": "7468f4695d92f2db",
       "Koblet": true
     },
@@ -3238,8 +3263,8 @@
       "Url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=15&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "tilskudd",
-      "Lag1Kilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
-      "AnsvarligForslag": "Miljødirektoratet",
+      "Lag1Kilde": "regel:skjema:jurist-st028",
+      "AnsvarligForslag": "MILJØDIREKTORATET",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -3249,23 +3274,34 @@
           "HandlingId": "f95c0b0a-bf56-4be3-8d47-e1d871ecc3ae"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
-      "Hjemler": [],
-      "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).",
-      "Konfidens": "middels",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
+      "Hjemler": [
+        {
+          "RettskildeId": "f6c0284f-4783-4ebc-b444-f219d406d43a",
+          "Rettskilde": "Forskrift om tilskudd til besøkssenter for natur",
+          "Kortnavn": null,
+          "Eli": "https://lovdata.no/eli/forskrift/2023/11/15/1846/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2023/11/15/1846/nor/§3",
+          "KortEid": "§3",
+          "Etikett": "§ 3",
+          "StotteKantId": null
+        }
+      ],
+      "UtenLovhjemmel": false,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Skjemaet er en søknad om grunntilskudd til besøkssentre, som er et tilskudd basert på budsjett, ikke en lovhjemmel.",
+      "Begrunnelse": "Juristagenten, runde 1 (st028): Grunntilskuddet er regulert i en egen forskrift, så det bygger ikke bare på budsjettvedtak. Miljødirektoratet behandler søknadene.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st028",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st028",
       "Innholdsnokkel": "49eb6684b0b94824",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "e7926848-0832-4e04-85ce-9796d1a08b2a",
@@ -3277,7 +3313,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -3304,15 +3340,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Skjemaet er en søknad om tillatelse til å fjerne kantvegetasjon, som krever tillatelse etter vannressursloven.",
-      "KontrollBegrunnelse": "§11 tredje ledd gir vassdragsmyndigheten adgang til å frita for kravet om kantvegetasjon, og statsforvalteren kan være vassdragsmyndighet etter delegering fra Kongen.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st038): Søknaden gjelder fritak fra kravet om kantvegetasjon i vannressursloven § 11 første ledd; fritaket gis etter § 11 tredje ledd. Myndigheten er delegert til statsforvalteren (FOR-2025-12-05-2429).",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st038",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st038",
       "Innholdsnokkel": "f07e1d90259c02c2",
       "Koblet": true
     },
@@ -3326,7 +3362,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -3353,15 +3389,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Samme som for S4.",
-      "KontrollBegrunnelse": "Bestemmelsen gir vassdragsmyndigheten kompetanse til å frita for kravet om kantvegetasjon, og skjemaet gjelder søknad om slik fjerning.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st021): Søknaden gjelder fritak fra kravet om kantvegetasjon i vannressursloven § 11 første ledd; fritaket gis etter § 11 tredje ledd. Myndigheten er delegert til statsforvalteren (FOR-2025-12-05-2429).",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st021",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st021",
       "Innholdsnokkel": "a6339e9fe84a24ec",
       "Koblet": true
     },
@@ -3375,7 +3411,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -3402,15 +3438,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Samme som for S4.",
-      "KontrollBegrunnelse": "Bestemmelsen gir vassdragsmyndigheten kompetanse til å frita for kravet om kantvegetasjon, og skjemaet gjelder søknad om dispensasjon for å fjerne kantvegetasjon.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st036): Søknaden gjelder fritak fra kravet om kantvegetasjon i vannressursloven § 11 første ledd; fritaket gis etter § 11 tredje ledd. Myndigheten er delegert til statsforvalteren (FOR-2025-12-05-2429).",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st036",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st036",
       "Innholdsnokkel": "3056926498ea684b",
       "Koblet": true
     },
@@ -3449,8 +3485,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "nei",
@@ -3498,8 +3534,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "nei",
@@ -3708,8 +3744,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -3720,7 +3756,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "04fc252e3a5d62ac",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "0395227a-2544-43d3-a0fb-a94c4c3572ec",
@@ -3764,8 +3800,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "nei",
@@ -3788,7 +3824,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -3815,15 +3851,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Klage på vedtak om helse- og omsorgstjenester behandles av statsforvalteren i henhold til pasient- og brukerrettighetsloven.",
-      "KontrollBegrunnelse": "§7-2 første ledd gir pasienter og brukere rett til å klage til statsforvalteren, og skjemaet gjelder slike klager.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st017): Følgeskrivet gjelder klage på kommunale vedtak om helse- og omsorgstjenester; pasient- og brukerrettighetsloven § 7-2 første ledd gjør statsforvalteren til klageinstans.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st017",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st017",
       "Innholdsnokkel": "c1b3d54d0a50655d",
       "Koblet": true
     },
@@ -3837,7 +3873,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -3864,15 +3900,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Samme som for S11.",
-      "KontrollBegrunnelse": "§7-2 første ledd gir pasienter og brukere rett til å klage til statsforvalteren, og skjemaet gjelder slike klager.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st023): Følgeskrivet gjelder klage på kommunale vedtak om helse- og omsorgstjenester; pasient- og brukerrettighetsloven § 7-2 første ledd gjør statsforvalteren til klageinstans.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st023",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st023",
       "Innholdsnokkel": "4283370159055a84",
       "Koblet": true
     },
@@ -4140,8 +4176,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -4152,7 +4188,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "eb98921f407e1603",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "84d55448-5ae7-4fce-9487-63faebb86bb6",
@@ -4220,7 +4256,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "informasjon",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren i Vestfold og Telemark",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -4230,23 +4266,23 @@
           "HandlingId": "8d748b47-7d1f-4484-9ef8-f82fef95c26e"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Konfidensen er lav.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Ingen hjemmel oppgitt, og konfidensen er lav.",
-      "Konfidens": "lav",
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Informasjonsdokument til søker, ikke et skjema.",
+      "Begrunnelse": "Juristagenten, runde 1 (st065): Dokumentet er ren søkerinformasjon om mudring, dumping og utfylling og trenger ingen egen hjemmel.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st065",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st065",
       "Innholdsnokkel": "a3f7bd17e953fcc7",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "5a4de5d2-8dd9-4def-a390-f00779ac138c",
@@ -4283,8 +4319,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -4295,7 +4331,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "0d8c84e14581ae85",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "1a42382d-8bee-404f-b132-7a2f3b23cc61",
@@ -4332,8 +4368,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -4344,7 +4380,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "db376fec450651e2",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "f327dcf3-a331-496c-aeb5-9e58370aa2af",
@@ -4381,8 +4417,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -4393,7 +4429,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "df06463cd9056423",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "da12f7e5-3de8-4435-81bf-de0d17009154",
@@ -4430,8 +4466,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -4442,7 +4478,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "0da05d5af7833ac6",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "4b9ee7da-94ad-4279-907e-494cdf0f5065",
@@ -4559,8 +4595,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -4571,7 +4607,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "6e8f947e8e772a11",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "07febc04-11ff-43b0-a1a3-e5246a9491bf",
@@ -4615,8 +4651,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -4627,7 +4663,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "f1a60731c0513f5d",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "7fba5add-b2e1-41fe-84a3-49b2a83241c5",
@@ -6244,7 +6280,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -6265,19 +6301,19 @@
       "AktorGrunn": null,
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Myndighetsutøvelse uten oppgitt hjemmel.",
-      "Konfidens": "middels",
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Generisk meldingsskjema til statsforvalteren, kan brukes til ulike saker, men hjemmel varierer og er ikke spesifisert.",
+      "Begrunnelse": "Juristagenten, runde 1 (st076): Skjemaet er en generell sikker innsendingskanal til statsforvalteren og gjelder ingen bestemt sakstype, så det trenger ingen egen hjemmel.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st076",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st076",
       "Innholdsnokkel": "6be017a48e06055a",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "c74c63e9-40ec-4527-ab47-84b59489323a",
@@ -6390,8 +6426,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -6402,7 +6438,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "51f884aa0be48746",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "578b4f54-8362-425e-9973-62f2deb3e983",
@@ -6414,7 +6450,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -6433,21 +6469,32 @@
       ],
       "AktorSikkerhet": "sikker",
       "AktorGrunn": null,
-      "Hjemler": [],
+      "Hjemler": [
+        {
+          "RettskildeId": "ab7b884e-165d-40b1-95f0-bfc1acaf63f9",
+          "Rettskilde": "Lov om vergemål (vergemålsloven)",
+          "Kortnavn": "Vergemålsloven – vgml",
+          "Eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+          "Eid": "https://lovdata.no/eli/lov/2010/03/26/9/nor/§5",
+          "KortEid": "§5",
+          "Etikett": "§ 5",
+          "StotteKantId": null
+        }
+      ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Ingen bestemmelse er funnet.",
-      "Konfidens": "hoy",
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Melding til vergemålsavdelingen, hjemmel i vergemålsloven om melding om behov for verge.",
+      "Begrunnelse": "Juristagenten, runde 1 (st007): Statsforvalteren er lokal vergemålsmyndighet. Skjemaet er en generell meldingskanal for saker etter vergemålsloven.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st007",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st007",
       "Innholdsnokkel": "90cad17e979efe43",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "d30cc7cd-a8f7-48b6-9dd4-f76871066bce",
@@ -6744,7 +6791,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -6763,21 +6810,32 @@
       ],
       "AktorSikkerhet": "sikker",
       "AktorGrunn": null,
-      "Hjemler": [],
+      "Hjemler": [
+        {
+          "RettskildeId": "0332d4be-0f0f-4a33-b26c-4bef0dcad5e0",
+          "Rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+          "Kortnavn": "Opplæringslova",
+          "Eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+          "Eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§12-6/ledd-1",
+          "KortEid": "§12-6/ledd-1",
+          "Etikett": "§ 12-6 første ledd",
+          "StotteKantId": null
+        }
+      ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Ingen bestemmelse er funnet.",
-      "Konfidens": "hoy",
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Skjemaet er for å melde fra om mobbing eller dårlig skolemiljø, og Statsforvalteren er klageinstans etter opplæringslova.",
+      "Begrunnelse": "Juristagenten, runde 1 (st066): Statsforvalteren håndhever retten til et trygt og godt skolemiljø og treffer enkeltvedtak etter § 12-6. Det er ingen hjemmel foreslått.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st066",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st066",
       "Innholdsnokkel": "0920038dba345798",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "5148c801-096e-4a59-93fc-fd23643d2f69",
@@ -6988,8 +7046,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -7000,7 +7058,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "4fc430794597e827",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "7f41b45a-3f61-4e97-9b80-e38f5bf93cba",
@@ -7012,7 +7070,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -7039,15 +7097,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Skjemaet brukes for å vurdere om det kreves særskilt tillatelse etter forurensningsloven § 11, og Statsforvalteren er myndighet.",
-      "KontrollBegrunnelse": "Skjemaet gjelder vurdering av behov for tillatelse etter § 11, og første ledd gir kompetansen til «forurensningsmyndigheten», som omfatter statsforvalteren etter delegasjon.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st061): Ifølge beskrivelsen skal skjemaet gi statsforvalteren grunnlag for å vurdere om mottak og mellomlagring krever særskilt tillatelse etter forurensningsloven § 11.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st061",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st061",
       "Innholdsnokkel": "18e2470f41bce89a",
       "Koblet": true
     },
@@ -7086,8 +7144,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -7098,7 +7156,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "8bfd9c390c90f64a",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "78a8ae5e-164d-4e9e-ba6f-c56f17d94c65",
@@ -7110,7 +7168,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -7137,17 +7195,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Skjemaet er en søknad om tillatelse etter forurensningsloven og forskrift.",
-      "KontrollBegrunnelse": "Skjemaet er en søknad om tillatelse, og § 11 første ledd er hjemmelen, med statsforvalteren som forvaltningsmyndighet.",
-      "Regel": null,
-      "UloesteLover": [
-        "forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor) [ikke importert]"
-      ],
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st083): Søknaden gjelder tillatelse til mudring og dumping etter forurensningsloven § 11 første ledd, som skjemaet selv viser til.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st083",
+      "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st083",
       "Innholdsnokkel": "d0dcf5d7847513af",
       "Koblet": true
     },
@@ -7161,7 +7217,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -7188,17 +7244,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Søknad om tillatelse til mudring/dumping etter forurensningsloven.",
-      "KontrollBegrunnelse": "Skjemaet er en søknad om tillatelse, og § 11 første ledd er hjemmelen, med statsforvalteren som forvaltningsmyndighet.",
-      "Regel": null,
-      "UloesteLover": [
-        "forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor) [ikke importert]"
-      ],
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st009): Mudring, dumping og utfylling i sjø krever tillatelse fra statsforvalteren etter forurensningsloven § 11 jf. forurensningsforskriften kap. 22 (§ 22-7, myndighet § 22-8). § 11 første ledd er kompetansen til å gi tillatelsen.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st009",
+      "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st009",
       "Innholdsnokkel": "ef35ecff9d42c693",
       "Koblet": true
     },
@@ -7212,7 +7266,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -7239,17 +7293,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Søknad om tillatelse til tiltak i sjø, samme hjemler.",
-      "KontrollBegrunnelse": "Skjemaet gjelder søknad om tillatelse til mudring, dumping og utfylling i sjø, som er forurensende virksomhet, og § 11 første ledd gir forurensningsmyndigheten kompetanse til å gi slik tillatelse.",
-      "Regel": null,
-      "UloesteLover": [
-        "forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor) [ikke importert]"
-      ],
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st001): Mudring, dumping og utfylling i sjø krever tillatelse fra statsforvalteren etter forurensningsloven § 11 jf. forurensningsforskriften kap. 22 (§ 22-7, myndighet § 22-8). § 11 første ledd er kompetansen til å gi tillatelsen.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st001",
+      "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st001",
       "Innholdsnokkel": "544c7254bd518c9a",
       "Koblet": true
     },
@@ -7262,14 +7314,14 @@
       "Url": "https://www.udir.no/om-udir/tilskudd-og-prosjektmidler/midler-kommuner/opplaring-til-barn-og-unge-som-soker-opphold-i-norge/",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "informasjon",
-      "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "utgiver",
+      "Lag1Kilde": "regel:skjema:jurist-st029",
+      "AnsvarligForslag": "Utdanningsdirektoratet",
       "Aktorer": [
         {
           "Utfall": "aktor",
-          "Id": "56af167f-2fa3-4097-9514-e6f885d2518f",
-          "Navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
-          "Orgnr": "974764067",
+          "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
+          "Navn": "UTDANNINGSDIREKTORATET",
+          "Orgnr": "970018131",
           "HandlingId": "ae543461-ea36-4708-8dc1-0f8acde962ad"
         }
       ],
@@ -7277,19 +7329,19 @@
       "AktorGrunn": null,
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Ingen hjemmel oppgitt, og konfidensen er middels.",
-      "Konfidens": "middels",
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Lenke til Udirs side om tilskudd, ikke et skjema eller en søknad.",
+      "Begrunnelse": "Juristagenten, runde 1 (st029): Tilskuddet bygger på budsjettvedtak. Utdanningsdirektoratet behandler søknadene for elever 16–18 år, og for elever 6–15 år utbetaler direktoratet uten søknad. Statsforvalteren forvaltet ordningen tidligere.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st029",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st029",
       "Innholdsnokkel": "9bd1b7e3f013577b",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "e2274732-0064-4311-9073-07809e0ac6d9",
@@ -7451,7 +7503,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -7517,34 +7569,34 @@
           "HandlingId": "4f871760-ab24-4794-ad2f-acfc3cb686b4"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [
         {
-          "RettskildeId": "99414b46-2e92-497f-a055-5cadbbfd1dfd",
-          "Rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
-          "Kortnavn": "Helsepersonelloven – hpl",
-          "Eli": "https://lovdata.no/eli/lov/1999/07/02/64/nor",
-          "Eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a",
-          "KortEid": "§48a",
-          "Etikett": "§ 48 a",
+          "RettskildeId": "92fac005-9b57-41a3-99da-78073003637b",
+          "Rettskilde": "Forskrift om helsekrav for personer i arbeid på innretninger i petroleumsvirksomheten til havs",
+          "Kortnavn": "Forskrift om helsekrav for personer til havs",
+          "Eli": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/§7",
+          "KortEid": "§7",
+          "Etikett": "§ 7",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget.",
-      "Konfidens": "middels",
-      "Kontroll": "delvis",
-      "KontrollAktor": "nei",
-      "Begrunnelse": "Godkjenning av petroleumslege/dykkerlege har hjemmel i helsepersonelloven.",
-      "KontrollBegrunnelse": "Skjemaet gjelder godkjenning som petroleumslege eller dykkerlege, som er en form for autorisasjon, men § 48a gjelder generell autorisasjon og ikke spesifikt petroleumslege.",
-      "Regel": null,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st069): Helsepersonelloven § 48 a gjelder autorisasjon som helsepersonell, ikke godkjenning som petroleumslege eller dykkerlege.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st069",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st069",
       "Innholdsnokkel": "2d828ddf1cfec9dc",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "6d3bf4a3-5c5b-454d-8473-466f0a93cb2c",
@@ -8118,23 +8170,23 @@
           "HandlingId": "8b45abc7-b26d-49bb-9cfb-fbd8eb7431d0"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Konfidensen er lav.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Ingen hjemmel oppgitt, og konfidensen er lav.",
-      "Konfidens": "lav",
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Rettshjelpskalkulatoren er et informasjonsverktøy, ikke et søknadsskjema.",
+      "Begrunnelse": "Juristagenten, runde 1 (st005): Kalkulatoren er ren veiledning om vilkårene for fri rettshjelp og er ikke en søknad, så den trenger ingen hjemmel. Fri rettshjelp behandles av statsforvalteren.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st005",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st005",
       "Innholdsnokkel": "76dc558689d23029",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "5b492856-983b-47af-9b2d-ff987e905c08",
@@ -8163,23 +8215,23 @@
           "HandlingId": "8825afa7-ef0e-4c82-b68b-68bf00a6f0ab"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Konfidensen er lav.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Ingen hjemmel oppgitt, og konfidensen er lav.",
-      "Konfidens": "lav",
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Rettshjelpskalkulatoren er et informasjonsverktøy, ikke et søknadsskjema.",
+      "Begrunnelse": "Juristagenten, runde 1 (st005): Kalkulatoren er ren veiledning om vilkårene for fri rettshjelp og er ikke en søknad, så den trenger ingen hjemmel. Fri rettshjelp behandles av statsforvalteren.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st005",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st005",
       "Innholdsnokkel": "97b6ad6a8cb00ce9",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "6b463834-65a4-4761-b683-60ae0a7b24f3",
@@ -8276,7 +8328,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "tilskudd",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -8295,23 +8347,32 @@
       ],
       "AktorSikkerhet": "sikker",
       "AktorGrunn": null,
-      "Hjemler": [],
+      "Hjemler": [
+        {
+          "RettskildeId": "5a237e5c-4ccf-49ec-9770-f0b1764424ba",
+          "Rettskilde": "Forskrift om erstatning når husdyr blir drept eller skadet av rovvilt",
+          "Kortnavn": "Forskrift om rovvilterstatning for husdyr",
+          "Eli": "https://lovdata.no/eli/forskrift/2014/05/30/677/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2014/05/30/677/nor/§3/ledd-1",
+          "KortEid": "§3/ledd-1",
+          "Etikett": "§ 3 første ledd",
+          "StotteKantId": null
+        }
+      ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Rettskilden «viltloven (https://lovdata.no/eli/lov/1981/05/29/38/nor)» er bare en referanse i korpuset; teksten er ikke importert.",
-      "Konfidens": "middels",
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Søknad om erstatning for sau drept av fredet rovvilt, hjemlet i viltloven § 13 og forskrift om erstatning.",
+      "Begrunnelse": "Juristagenten, runde 1 (st045): Ifølge erstatningsforskriften § 15 andre ledd behandler statsforvalteren søknadene og betaler ut erstatningen. Det er ingen hjemmel foreslått. Ordningen er erstatning, ikke tilskudd.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
-      "UloesteLover": [
-        "viltloven (https://lovdata.no/eli/lov/1981/05/29/38/nor) [ikke importert]"
-      ],
+      "Regel": "jurist-st045",
+      "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st045",
       "Innholdsnokkel": "ebc7d7c55c39c71c",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "7b0ae7ef-1e1c-462f-b564-496c20ab641e",
@@ -8415,9 +8476,9 @@
       "Tema": "Miljø og klima",
       "Url": "https://www.statsforvalteren.no/nb/Trondelag/Miljo-og-klima/Naturmangfold/sensitive-arter/",
       "Kilde": "statsforvalter_tjeneste",
-      "Art": "myndighetsutovelse",
+      "Art": "annet",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -8427,23 +8488,23 @@
           "HandlingId": "47b18945-4940-40b9-8335-83b0b3dc4e37"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Konfidensen er lav.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [],
-      "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer.",
-      "Konfidens": "lav",
-      "Kontroll": "nei",
-      "KontrollAktor": "nei",
-      "Begrunnelse": "Innmelding av behov for tilgang til sensitiv artsdata er en søknad om tilgang, hjemlet i naturmangfoldloven § 66.",
-      "KontrollBegrunnelse": "Skjemaet gjelder tilgang til sensitivartsportal, men ingen av paragrafene gir hjemmel for en slik ordning; § 62 om myndighet, § 63 om tilsyn og § 65 om opplysningsplikt er de mest relevante i oversikten.",
-      "Regel": null,
+      "UtenLovhjemmel": true,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st034): Selve tilgangsordningen trenger ikke lovhjemmel. At sensitive artsdata skjermes, bygger på regler om unntak fra innsyn.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st034",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st034",
       "Innholdsnokkel": "3da97385e19aecde",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "04f4ba81-a711-4e53-9dbe-6fbb8c371531",
@@ -8455,7 +8516,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -8524,15 +8585,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Søknad om separasjon og skilsmisse behandles av statsforvalteren etter ekteskapsloven § 20.",
-      "KontrollBegrunnelse": "§ 20 første ledd gir ektefelle rett til å kreve separasjon, og skjemaet gjelder søknad om separasjon og skilsmisse.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st025): Ekteskapsloven § 20 første ledd gir retten til å kreve separasjon. Statsforvalterens kompetanse følger av § 27 første ledd, og for skilsmisse gjelder §§ 21 og 22.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st025",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st025",
       "Innholdsnokkel": "f47cbaf368eb3095",
       "Koblet": true
     },
@@ -8546,7 +8607,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -8580,15 +8641,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Søknad om separasjon og skilsmisse behandles av statsforvalteren etter ekteskapsloven § 20.",
-      "KontrollBegrunnelse": "§ 20 første ledd hjemler søknad om separasjon, og statsforvalteren er rette instans for slike søknader.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st025): Ekteskapsloven § 20 første ledd gir retten til å kreve separasjon. Statsforvalterens kompetanse følger av § 27 første ledd, og for skilsmisse gjelder §§ 21 og 22.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st025",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st025",
       "Innholdsnokkel": "e7ef732974fcd256",
       "Koblet": true
     },
@@ -8600,9 +8661,9 @@
       "Tema": "Folk og samfunn",
       "Url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/separasjon-og-skilsmisse--kopi-av-bevilling",
       "Kilde": "statsforvalter_tjeneste",
-      "Art": "myndighetsutovelse",
+      "Art": "annet",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -8621,32 +8682,21 @@
       ],
       "AktorSikkerhet": "sikker",
       "AktorGrunn": null,
-      "Hjemler": [
-        {
-          "RettskildeId": "bc157692-a3b3-4275-87df-ffee375be82b",
-          "Rettskilde": "Lov om ekteskap (ekteskapsloven)",
-          "Kortnavn": "Ekteskapsloven – el",
-          "Eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
-          "Eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§26/ledd-4",
-          "KortEid": "§26/ledd-4",
-          "Etikett": "§ 26 fjerde ledd",
-          "StotteKantId": null
-        }
-      ],
-      "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget.",
-      "Konfidens": "hoy",
-      "Kontroll": "delvis",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Kopi av løyve gis av statsforvalteren etter ekteskapsloven § 26 annet ledd.",
-      "KontrollBegrunnelse": "Skjemaet gjelder kopi av løyve, og § 26 omhandler mekling, ikke utstedelse av kopi; § 27 og § 25 er mer relevante for løyve og virkning.",
-      "Regel": null,
+      "Hjemler": [],
+      "UtenLovhjemmel": true,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st054): Ekteskapsloven § 26 fjerde ledd gjelder plikten til å møte til mekling og har ikke noe med utlevering av kopi av bevilling å gjøre. Det er statsforvalteren som har bevillingen i arkivet sitt.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st054",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st054",
       "Innholdsnokkel": "93827998af831955",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "9b7eb0ac-f6fe-44fc-933a-1397a1291af6",
@@ -8903,101 +8953,101 @@
       "Url": "https://www.altinn.no/skjemaoversikt/landbruksdirektoratet/skogfondssystemet/",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
-      "Lag1Kilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
-      "AnsvarligForslag": "Landbruksdirektoratet",
+      "Lag1Kilde": "regel:skjema:jurist-st078",
+      "AnsvarligForslag": "Kommunen",
       "Aktorer": [
         {
-          "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Utfall": "klasse",
+          "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+          "Navn": "kommune",
+          "Orgnr": null,
           "HandlingId": "fcd36340-4669-4d33-8b2b-e16e7eb926f4"
         },
         {
-          "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Utfall": "klasse",
+          "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+          "Navn": "kommune",
+          "Orgnr": null,
           "HandlingId": "fd686d5f-3b30-4ac9-b622-74b8cf1f057e"
         },
         {
-          "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Utfall": "klasse",
+          "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+          "Navn": "kommune",
+          "Orgnr": null,
           "HandlingId": "8dc66b1f-476d-495d-abaa-52e887cfa192"
         },
         {
-          "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Utfall": "klasse",
+          "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+          "Navn": "kommune",
+          "Orgnr": null,
           "HandlingId": "d1bee20a-2836-4253-bdda-ef3cc0a557b7"
         },
         {
-          "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Utfall": "klasse",
+          "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+          "Navn": "kommune",
+          "Orgnr": null,
           "HandlingId": "a78585de-edd6-4970-94af-742c9cea6468"
         },
         {
-          "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Utfall": "klasse",
+          "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+          "Navn": "kommune",
+          "Orgnr": null,
           "HandlingId": "e04ef166-b208-4681-93f1-7aaf06254506"
         },
         {
-          "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Utfall": "klasse",
+          "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+          "Navn": "kommune",
+          "Orgnr": null,
           "HandlingId": "72aaa078-59e6-4b07-8195-e11e26711efb"
         },
         {
-          "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Utfall": "klasse",
+          "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+          "Navn": "kommune",
+          "Orgnr": null,
           "HandlingId": "164839c4-b7ba-4ffe-bb2f-727f512e9c64"
         },
         {
-          "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Utfall": "klasse",
+          "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+          "Navn": "kommune",
+          "Orgnr": null,
           "HandlingId": "cc37d56b-62a6-4015-933c-2a887c187e6e"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [
         {
-          "RettskildeId": "2a3f5baf-8fc0-49c5-91e7-76993d26c257",
-          "Rettskilde": "Lov om skogbruk (skogbrukslova)",
-          "Kortnavn": "Skogbrukslova",
-          "Eli": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
-          "Eid": "https://lovdata.no/eli/lov/2005/05/27/31/nor/§14/ledd-2",
-          "KortEid": "§14/ledd-2",
-          "Etikett": "§ 14 andre ledd",
+          "RettskildeId": "5a246a97-2841-40a4-906a-6943d93f5590",
+          "Rettskilde": "Forskrift om skogfond o.a.",
+          "Kortnavn": "Forskrift om skogfond o.a.",
+          "Eli": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor/§12/ledd-1",
+          "KortEid": "§12/ledd-1",
+          "Etikett": "§ 12 første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Skogfond og utbetaling reguleres av skogbrukslova § 14; skjemaet behandles av Landbruksdirektoratet.",
-      "KontrollBegrunnelse": "Skjemaet gjelder krav om utbetaling fra skogfond, som er hjemlet i § 15, og plikten til innbetaling i § 14.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st078): Skogbrukslova § 14 andre ledd gjelder plikten til å sette av midler, ikke bruken av dem. Utbetalingskrav sendes kommunen etter skogfondsforskriften § 12, og kommunen kontrollerer kravet (§ 17).",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st078",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st078",
       "Innholdsnokkel": "45a9ddca7b20fa4f",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "e9a8de3a-6b75-4339-a857-88442ca4a7b4",
@@ -9050,7 +9100,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -9064,30 +9114,30 @@
       "AktorGrunn": null,
       "Hjemler": [
         {
-          "RettskildeId": "710e55b1-0604-467c-86ee-7943c7bbc88d",
-          "Rettskilde": "Lov om motorferdsel i utmark og vassdrag (motorferdselloven)",
-          "Kortnavn": "Motorferdselloven",
-          "Eli": "https://lovdata.no/eli/lov/1977/06/10/82/nor",
-          "Eid": "https://lovdata.no/eli/lov/1977/06/10/82/nor/§5/ledd-2",
-          "KortEid": "§5/ledd-2",
-          "Etikett": "§ 5 andre ledd",
+          "RettskildeId": "171042ac-c5b6-4415-83fd-68cd950f8f3e",
+          "Rettskilde": "Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag",
+          "Kortnavn": "Forskrift for bruk av motorkjøretøyer i utmark etc.",
+          "Eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/§8/ledd-1",
+          "KortEid": "§8/ledd-1",
+          "Etikett": "§ 8 første ledd",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget.",
-      "Konfidens": "hoy",
-      "Kontroll": "delvis",
-      "KontrollAktor": "delegert",
-      "Begrunnelse": "Dispensasjon fra motorferdselforbudet gis av statsforvalteren etter motorferdselloven § 5.",
-      "KontrollBegrunnelse": "§ 5 annet ledd gir statsforvalteren godkjenningsmyndighet for kommunens forskrifter, men skjemaet gjelder søknad om dispensasjon, ikke forskrift.",
-      "Regel": null,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st074): Motorferdselloven § 5 andre ledd handler om høring og godkjenning av kommunale forskrifter om luftfartøy og motorfartøy, ikke om snøskuterløyper. Forlenget åpning etter 4. mai avgjøres av statsforvalteren etter den nasjonale forskriften § 8.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st074",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st074",
       "Innholdsnokkel": "6ac48d5b35b96e7e",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "07cec01e-729a-46fe-888c-586cc5c3bea7",
@@ -9169,8 +9219,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "nei",
@@ -9339,8 +9389,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -9351,7 +9401,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "947f27b7f25581ba",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "e5f37122-4a80-4d7c-a7a7-6614c7978783",
@@ -9464,8 +9514,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "delegert",
@@ -9476,7 +9526,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "6cb5dd263e6b545d",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "77b59539-bc5d-4eaa-899a-0770da29dd4e",
@@ -9488,7 +9538,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -9515,15 +9565,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Søknad om avfallsanlegg etter forurensningsloven, paragraf 29.",
-      "KontrollBegrunnelse": "§ 29 første ledd krever tillatelse for avfallsanlegg, og forurensningsmyndigheten (statsforvalteren) gis myndighet etter kapittel 3.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st004): Anlegg for behandling av avfall må ha tillatelse etter forurensningsloven § 29 første ledd jf. kap. 3, og statsforvalteren er forurensningsmyndighet for slike anlegg.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st004",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st004",
       "Innholdsnokkel": "b6218deac9eea749",
       "Koblet": true
     },
@@ -9562,8 +9612,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -9574,7 +9624,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "275dd1c70fad2e69",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "fff991c2-c66c-48d6-b1b1-60ed68016a0b",
@@ -9586,7 +9636,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -9613,15 +9663,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Søknad om slambehandling krever tillatelse etter forurensningsloven, paragraf 11.",
-      "KontrollBegrunnelse": "§ 11 første ledd gir forurensningsmyndigheten adgang til å gi tillatelse etter søknad, noe som er grunnlaget for søknadsskjemaet.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st013): Et anlegg for slambehandling er et avfallsanlegg og trenger tillatelse etter forurensningsloven § 11 jf. § 29 første ledd. Statsforvalteren er myndighet.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st013",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st013",
       "Innholdsnokkel": "050bb191a142ab79",
       "Koblet": true
     },
@@ -9635,7 +9685,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -9662,15 +9712,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Søknad om slambehandling, nynorsk versjon, samme hjemmel.",
-      "KontrollBegrunnelse": "§ 11 første ledd gir forurensningsmyndigheten adgang til å gi tillatelse etter søknad, noe som er grunnlaget for søknadsskjemaet.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st058): Tillatelse til et slambehandlingsanlegg gis av statsforvalteren som forurensningsmyndighet etter forurensningsloven § 11 første ledd.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st058",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st058",
       "Innholdsnokkel": "2949287380c61011",
       "Koblet": true
     },
@@ -9684,7 +9734,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -9711,15 +9761,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Søknad om utslippstillatelse på nynorsk, hjemmel i forurensningsloven.",
-      "KontrollBegrunnelse": "§ 11 første ledd gir forurensningsmyndigheten adgang til å gi tillatelse etter søknad, noe som er grunnlaget for søknadsskjemaet.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st070): Søknad om utslippstillatelse til statsforvalteren etter forurensningsloven § 11 første ledd.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st070",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st070",
       "Innholdsnokkel": "a91e4df5aaff2eb4",
       "Koblet": true
     },
@@ -9758,8 +9808,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -9770,7 +9820,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "dc176370e2c16c18",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "a7fbd2ad-125d-4b41-9983-91749e66ad57",
@@ -9807,8 +9857,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -9819,7 +9869,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "ea34d188b912e8c7",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "934db9e8-379f-4335-93ce-47eb39b7955e",
@@ -9831,7 +9881,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -9858,15 +9908,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "middels",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Nynorsk versjon av søknad om mudring, dumping og utfylling, samme hjemler som bokmålsversjonen.",
-      "KontrollBegrunnelse": "Skjemaet gjelder søknad om tillatelse til mudring, dumping og utfylling, som er forurensende tiltak som krever tillatelse etter forurensningsloven § 11 første ledd.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st040): Mudring, dumping og utfylling i sjø krever tillatelse fra statsforvalteren etter forurensningsloven § 11 jf. forurensningsforskriften kap. 22 (§ 22-7, myndighet § 22-8). § 11 første ledd er kompetansen til å gi tillatelsen.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st040",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st040",
       "Innholdsnokkel": "fcb94ad93e363045",
       "Koblet": true
     },
@@ -10044,41 +10094,52 @@
       "Url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "tilskudd",
-      "Lag1Kilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
-      "AnsvarligForslag": "Miljødirektoratet",
+      "Lag1Kilde": "kilde:tilbys_av",
+      "AnsvarligForslag": "Statsforvalteren",
       "Aktorer": [
         {
           "Utfall": "aktor",
-          "Id": "6a51c086-9d8e-42f3-843a-8c1414547a5d",
-          "Navn": "MILJØDIREKTORATET",
-          "Orgnr": "999601391",
+          "Id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+          "Navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+          "Orgnr": "974764067",
           "HandlingId": "73bab3f7-76a3-44d0-a325-9db0e7c39c1a"
         },
         {
           "Utfall": "aktor",
-          "Id": "6a51c086-9d8e-42f3-843a-8c1414547a5d",
-          "Navn": "MILJØDIREKTORATET",
-          "Orgnr": "999601391",
+          "Id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+          "Navn": "STATSFORVALTAREN I VESTLAND",
+          "Orgnr": "974760665",
           "HandlingId": "9e59bf76-5241-42e1-95a8-4f51ba93fd25"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
-      "Hjemler": [],
-      "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).",
-      "Konfidens": "lav",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
+      "Hjemler": [
+        {
+          "RettskildeId": "b11b8ddf-445f-40ab-994c-93e934681d32",
+          "Rettskilde": "Forskrift om tilskudd til tiltak for å ivareta natur",
+          "Kortnavn": null,
+          "Eli": "https://lovdata.no/eli/forskrift/2024/10/04/2408/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2024/10/04/2408/nor/§8",
+          "KortEid": "§8",
+          "Etikett": "§ 8",
+          "StotteKantId": null
+        }
+      ],
+      "UtenLovhjemmel": false,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Søknad om tilskudd til tiltak for å ta vare på naturen, basert på tilskuddsordning, ikke lovhjemlet.",
+      "Begrunnelse": "Juristagenten, runde 1 (st063): Ordningen har en egen tilskuddsforskrift, så forslaget om at den mangler hjemmel, er feil. Forskriften § 8 gir tildelingsmyndigheten til «Miljødirektoratet og statsforvalter», og i praksis behandles de regionale søknadene av statsforvalteren.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st063",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st063",
       "Innholdsnokkel": "d464cf0f261da8d6",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "955a0172-1467-4367-8c65-14dadffed15c",
@@ -10089,41 +10150,52 @@
       "Url": "https://www.landbruksdirektoratet.no/nb/jordbruk/ordninger-for-jordbruk/tilskudd-ved-produksjonssvikt",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "tilskudd",
-      "Lag1Kilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
-      "AnsvarligForslag": "Landbruksdirektoratet",
+      "Lag1Kilde": "kilde:tilbys_av",
+      "AnsvarligForslag": "Statsforvalteren",
       "Aktorer": [
         {
           "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+          "Navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+          "Orgnr": "974764067",
           "HandlingId": "bcf13602-c997-4d2d-84a7-5ed5167b272f"
         },
         {
           "Utfall": "aktor",
-          "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
-          "Navn": "LANDBRUKSDIREKTORATET",
-          "Orgnr": "981544315",
+          "Id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+          "Navn": "STATSFORVALTAREN I VESTLAND",
+          "Orgnr": "974760665",
           "HandlingId": "e2a5c6ae-0607-472c-9b0f-76dda5b708b9"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
-      "Hjemler": [],
-      "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).",
-      "Konfidens": "lav",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
+      "Hjemler": [
+        {
+          "RettskildeId": "ce2b2896-d822-4221-ab73-a5b3870b6ce9",
+          "Rettskilde": "Forskrift om tilskudd ved produksjonssvikt i plante- og honningproduksjon",
+          "Kortnavn": null,
+          "Eli": "https://lovdata.no/eli/forskrift/2012/01/17/56/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2012/01/17/56/nor/§5",
+          "KortEid": "§5",
+          "Etikett": "§ 5",
+          "StotteKantId": null
+        }
+      ],
+      "UtenLovhjemmel": false,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Tilskudd ved produksjonssvikt er en ordning basert på budsjettvedtak, ikke direkte hjemmel i lov.",
+      "Begrunnelse": "Juristagenten, runde 1 (st037): Tilskudd ved produksjonssvikt er regulert i forskrift. Søknaden sendes kommunen, og etter forskriften § 11 første ledd er det statsforvalteren som fatter vedtak.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st037",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st037",
       "Innholdsnokkel": "1f178ce35afed251",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "aca63bd0-66eb-48d7-a294-5c611a9aacf1",
@@ -10152,23 +10224,23 @@
           "HandlingId": "74034c9b-4061-483d-abb5-853d2f1b6dee"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Konfidensen er lav.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [],
       "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Ingen hjemmel oppgitt, og konfidensen er lav.",
-      "Konfidens": "lav",
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Rammebehov for tilskuddsmidler er en intern rapportering fra kommuner til statsforvalteren, ikke et søknadsskjema.",
+      "Begrunnelse": "Juristagenten, runde 1 (st085): Kommunens melding om rammebehov til statsforvalteren er intern budsjettrapportering i forvaltningskjeden og trenger ingen egen hjemmel. Selve tilskuddene til nærings- og miljøtiltak i skogbruket, spesielle miljøtiltak i jordbruket og tiltak i beiteområder har egne forskrifter.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st085",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st085",
       "Innholdsnokkel": "fb7738b0aac3265d",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "f1dcdb3b-0c28-40e7-9804-9528604a3f37",
@@ -10262,8 +10334,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er hoy.",
       "Konfidens": "hoy",
       "Kontroll": "ja",
       "KontrollAktor": "usikker",
@@ -10274,7 +10346,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "e7965d6facbde4ce",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "667686cd-a99a-4d1c-8d8b-9eafa0dbdefd",
@@ -10362,7 +10434,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -10389,15 +10461,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Skjemaet er søknad om tillatelse etter forurensningsloven § 11, jf. forskriften, og behandles av statsforvalteren.",
-      "KontrollBegrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er forurensningsmyndighet.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st010): Mudring, dumping og utfylling i sjø krever tillatelse fra statsforvalteren etter forurensningsloven § 11 jf. forurensningsforskriften kap. 22 (§ 22-7, myndighet § 22-8). § 11 første ledd er kompetansen til å gi tillatelsen.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st010",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st010",
       "Innholdsnokkel": "874a8dff08056ea2",
       "Koblet": true
     },
@@ -10410,34 +10482,45 @@
       "Url": "https://fmsffmedocvwr.fylkesmannen.no/eDocument.Viewer/Fylkesmannen/bruker?retur=/eDocument.Viewer/Fylkesmannen/utrednings_og_tilretteleggingsmidler&shortname=utrednings_og_tilretteleggingsmidler",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "tilskudd",
-      "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "Lag1Kilde": "regel:skjema:jurist-st032",
+      "AnsvarligForslag": "Møre og Romsdal fylkeskommune",
       "Aktorer": [
         {
           "Utfall": "aktor",
-          "Id": "56af167f-2fa3-4097-9514-e6f885d2518f",
-          "Navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
-          "Orgnr": "974764067",
+          "Id": "8d5a8693-fb12-4094-9f93-53ca131b8202",
+          "Navn": "MØRE OG ROMSDAL FYLKESKOMMUNE",
+          "Orgnr": "944183779",
           "HandlingId": "ce0b01c0-c35b-4f63-b9f5-b3ea0d39485a"
         }
       ],
       "AktorSikkerhet": "sikker",
       "AktorGrunn": null,
-      "Hjemler": [],
-      "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).",
-      "Konfidens": "middels",
+      "Hjemler": [
+        {
+          "RettskildeId": "fad800a4-7cf1-459d-8d57-102c72d50886",
+          "Rettskilde": "Forskrift om regionale tilretteleggingsmidler i landbruket",
+          "Kortnavn": "Forskrift om regionale tilretteleggingsmidler i landbruket",
+          "Eli": "https://lovdata.no/eli/forskrift/2019/12/20/2082/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2019/12/20/2082/nor/§5",
+          "KortEid": "§5",
+          "Etikett": "§ 5",
+          "StotteKantId": null
+        }
+      ],
+      "UtenLovhjemmel": false,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Gjelder søknad om tilskudd til utgreiings- og tilretteleggingstiltak, men hjemmel er ikke spesifisert.",
+      "Begrunnelse": "Juristagenten, runde 1 (st032): Regionale utrednings- og tilretteleggingsmidler i landbruket ble overført til fylkeskommunen i 2020. Ordningen er regulert i forskrift, og vedtak fattes av fylkeskommunen.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st032",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st032",
       "Innholdsnokkel": "531771d7029876c8",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "8964f08b-6989-46f8-bd32-62367bca5f3e",
@@ -10449,7 +10532,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -10463,28 +10546,28 @@
       "AktorGrunn": null,
       "Hjemler": [
         {
-          "RettskildeId": "de23e16a-cf5e-4419-9283-9efeae3c9b4e",
-          "Rettskilde": "Lov om vassdrag og grunnvann (vannressursloven)",
-          "Kortnavn": "Vannressursloven – vrl",
-          "Eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
-          "Eid": "https://lovdata.no/eli/lov/2000/11/24/82/nor/§8/ledd-1",
-          "KortEid": "§8/ledd-1",
-          "Etikett": "§ 8 første ledd",
+          "RettskildeId": "4a4f601e-64d1-41e2-bcd3-d76f72b4ce62",
+          "Rettskilde": "Forskrift om fysiske tiltak i vassdrag",
+          "Kortnavn": "Forskrift om fysiske tiltak i vassdrag",
+          "Eli": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor/§1",
+          "KortEid": "§1",
+          "Etikett": "§ 1",
           "StotteKantId": null
         }
       ],
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Skjemaet er søknad om tillatelse til fysiske tiltak i vassdrag etter vannressursloven § 8.",
-      "KontrollBegrunnelse": "§ 8 første ledd krever konsesjon fra vassdragsmyndigheten for tiltak, og statsforvalteren er vassdragsmyndighet.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st053): Vannressursloven § 8 gjelder konsesjon fra vassdragsmyndigheten (NVE), og tiltak som krever slik konsesjon, er nettopp unntatt fra forskriften om fysiske tiltak. Statsforvalterens søknadsskjema bygger på forskriften om fysiske tiltak i vassdrag.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st053",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st053",
       "Innholdsnokkel": "f1069c22b4b3b9be",
       "Koblet": true
     },
@@ -10498,7 +10581,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "tilskudd",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -10515,23 +10598,34 @@
           "HandlingId": "943a630c-1088-4043-8611-176348a4c5dc"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Konfidensen er lav.",
-      "Hjemler": [],
-      "UtenLovhjemmel": true,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).",
-      "Konfidens": "lav",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
+      "Hjemler": [
+        {
+          "RettskildeId": "86fd2358-34f9-4906-88ae-2aab227be985",
+          "Rettskilde": "Forskrift om tilskudd til vannmiljøtiltak, kalking og anadrom laksefisk",
+          "Kortnavn": null,
+          "Eli": "https://lovdata.no/eli/forskrift/2024/10/04/2409/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2024/10/04/2409/nor/§7",
+          "KortEid": "§7",
+          "Etikett": "§ 7",
+          "StotteKantId": null
+        }
+      ],
+      "UtenLovhjemmel": false,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Skjemaet er søknad om tilskudd til vassmiljøtiltak, men hjemmel er ikke spesifisert og kan bygge på budsjettvedtak.",
+      "Begrunnelse": "Juristagenten, runde 1 (st033): Ordningen er regulert i en egen tilskuddsforskrift, så den bygger ikke bare på budsjettvedtak.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st033",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st033",
       "Innholdsnokkel": "f76feb1cbf1b1b55",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "5b253bcb-44df-4bea-a290-9cf99b38e681",
@@ -10543,7 +10637,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -10560,16 +10654,16 @@
           "HandlingId": "96343eae-e4a5-4b11-b63f-9b4f092d3604"
         }
       ],
-      "AktorSikkerhet": "usikker",
-      "AktorGrunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+      "AktorSikkerhet": "sikker",
+      "AktorGrunn": null,
       "Hjemler": [
         {
           "RettskildeId": "2f0d3742-112a-4295-afb1-b4309aef6019",
           "Rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
           "Kortnavn": "Pasient- og brukerrettighetsloven – pbrl",
           "Eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
-          "Eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-5",
-          "KortEid": "§4A-5",
+          "Eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-6/ledd-3",
+          "KortEid": "§4A-6/ledd-3",
           "Etikett": "§ 4",
           "StotteKantId": null
         }
@@ -10577,17 +10671,17 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "nei",
-      "Begrunnelse": "Skjemaet er melding om vedtak om helsehjelp uten samtykke, hjemlet i pasient- og brukerrettighetsloven § 4A-8.",
-      "KontrollBegrunnelse": "Vedtak om helsehjelp treffes av helsepersonell, ikke Statsforvalteren; skjemaet gjelder orientering om slike vedtak, ikke selve vedtaket.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st051): § 4A-5 regulerer hvem som treffer vedtaket (helsepersonellet). Plikten til å sende vedtaket til statsforvalteren, som er det skjemaet gjelder, står i § 4A-6 tredje ledd.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st051",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st051",
       "Innholdsnokkel": "0362987d0821cf95",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "6612d4ce-fd16-42ea-835d-1972aa9eb0fc",
@@ -10634,8 +10728,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -10646,7 +10740,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "c32dd3f6df26d807",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "f6d39267-785a-4394-baef-38c69dfe7014",
@@ -10658,7 +10752,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -10692,15 +10786,15 @@
       "UtenLovhjemmel": false,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
-      "Kontroll": "ja",
-      "KontrollAktor": "ja",
-      "Begrunnelse": "Skjemaet er en erklæring som verge må sende for å påta seg oppdraget, hjemlet i vergemålsloven § 33.",
-      "KontrollBegrunnelse": "Bestemmelsen krever vergens samtykke, og skjemaet innhenter dette samtykket, noe som er en del av vergemålsbehandlingen som statsforvalteren utfører.",
-      "Regel": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st080): Vergeerklæringen er vergens samtykke til oppnevningen, som vergemålsloven § 28 første ledd krever. Det er statsforvalteren som oppnevner vergen (§ 25).",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st080",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st080",
       "Innholdsnokkel": "9344309617489a8a",
       "Koblet": true
     },
@@ -10903,8 +10997,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -10915,7 +11009,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "d4dbdbf45fd541e9",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "15a3824e-b149-45d9-941f-cb640e4cc215",
@@ -11081,8 +11175,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "Konfidensen er middels.",
       "Konfidens": "middels",
       "Kontroll": "ja",
       "KontrollAktor": "ja",
@@ -11093,7 +11187,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
       "Innholdsnokkel": "a559fbcd70828e23",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "42a52b30-ff14-4db6-9ef3-85f1c5c7ce59",
@@ -11160,21 +11254,21 @@
       "Url": "http://www.udir.no/kvalitet-og-kompetanse/etter-og-videreutdanning/",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "informasjon",
-      "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "utgiver",
+      "Lag1Kilde": "regel:skjema:jurist-st048",
+      "AnsvarligForslag": "Utdanningsdirektoratet",
       "Aktorer": [
         {
           "Utfall": "aktor",
-          "Id": "56af167f-2fa3-4097-9514-e6f885d2518f",
-          "Navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
-          "Orgnr": "974764067",
+          "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
+          "Navn": "UTDANNINGSDIREKTORATET",
+          "Orgnr": "970018131",
           "HandlingId": "6a04b147-a54b-42b7-8589-ed9334b25a23"
         },
         {
           "Utfall": "aktor",
-          "Id": "9dbe5174-2cb4-4446-938d-fade987f424d",
-          "Navn": "STATSFORVALTAREN I VESTLAND",
-          "Orgnr": "974760665",
+          "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
+          "Navn": "UTDANNINGSDIREKTORATET",
+          "Orgnr": "970018131",
           "HandlingId": "edb8f962-3f46-4302-9901-ba61f73c8921"
         }
       ],
@@ -11184,15 +11278,15 @@
       "UtenLovhjemmel": true,
       "HjemmelSikkerhet": "sikker",
       "HjemmelGrunn": null,
-      "Konfidens": "hoy",
+      "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Informasjonsside om videreutdanning, ikke et skjema.",
+      "Begrunnelse": "Juristagenten, runde 1 (st048): Oppføringen er en ren informasjonslenke til Udirs side om etter- og videreutdanning og trenger ingen egen hjemmel. Søknadene om videreutdanning behandles av Udir og skoleeier, ikke av statsforvalteren.",
       "KontrollBegrunnelse": null,
-      "Regel": null,
+      "Regel": "jurist-st048",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st048",
       "Innholdsnokkel": "8b3f5217eb31cf21",
       "Koblet": true
     },
@@ -11416,7 +11510,7 @@
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
       "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "Statsforvalteren",
+      "AnsvarligForslag": "utgiver",
       "Aktorer": [
         {
           "Utfall": "aktor",
@@ -11428,21 +11522,32 @@
       ],
       "AktorSikkerhet": "sikker",
       "AktorGrunn": null,
-      "Hjemler": [],
+      "Hjemler": [
+        {
+          "RettskildeId": "bd9ea7e0-1a82-4b09-a829-9ac9fa6406c9",
+          "Rettskilde": "Forskrift om gjenvinning og behandling av avfall (avfallsforskriften)",
+          "Kortnavn": "Avfallsforskriften",
+          "Eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor/§4-7",
+          "KortEid": "§4-7",
+          "Etikett": "§ 4-7",
+          "StotteKantId": null
+        }
+      ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer.",
-      "Konfidens": "middels",
-      "Kontroll": "nei",
-      "KontrollAktor": "usikker",
-      "Begrunnelse": "Årsrapport for kasserte kjøretøy, rapporteringsplikt etter forurensningsloven.",
-      "KontrollBegrunnelse": "Skjemaet gjelder årsrapport for kasserte kjøretøy, og ingen av de fremlagte bestemmelsene gir direkte hjemmel for slik rapportering; §49 om opplysningsplikt kan være relevant.",
-      "Regel": null,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Juristagenten, runde 1 (st015): Behandlingsanlegg for kasserte kjøretøy må ha tillatelse fra statsforvalteren etter avfallsforskriften § 4-7. Årsrapporteringen følger av vilkår i tillatelsen.",
+      "KontrollBegrunnelse": null,
+      "Regel": "jurist-st015",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:jurist-st015",
       "Innholdsnokkel": "336c84381f17f57f",
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "36ed9934-c6bf-438f-8eba-2bb7bdecf9bc",

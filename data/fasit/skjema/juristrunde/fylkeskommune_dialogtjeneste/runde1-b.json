@@ -1,0 +1,386 @@
+{
+  "kilde": "fylkeskommune_dialogtjeneste",
+  "del": "b",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "fy044",
+      "aktor": "feil",
+      "hjemmel": "feil",
+      "riktig_aktor": "Fagskolen i Agder (styret, jf. fagskoleloven § 9 første ledd), eid av Agder fylkeskommune",
+      "riktig_hjemmel": "Fagskoleloven (LOV-2018-06-08-28) § 16 første og fjerde ledd, jf. forskrift for Fagskolen i Agder (FOR-2024-04-30-783)",
+      "grunnlag": "Søknad til kurs/modul ved fagskolen er opptak til høyere yrkesfaglig utdanning etter fagskoleloven, ikke videregående opplæring for voksne uten rett etter opplæringslova § 18-5. Opptak avgjøres av fagskolen etter fagskoleloven § 16 og skolens egen forskrift.",
+      "uklarhet": "Fylkeskommunale fagskoler er ikke egne rettssubjekter, men fagskoleloven § 9 legger avgjørelsesmyndigheten til fagskolens styre; det er et modellvalg om fagskolen skal være egen aktør eller inngå i fylkeskommunen."
+    },
+    {
+      "id": "fy045",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Registrering av praktiske opplysninger om lærerstudenter i praksis er intern administrasjon som ikke krever hjemmel i lov eller forskrift. Vestfold fylkeskommune mottar opplysningene.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy046",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Et høringsinnspill om tilbudsstrukturen krever ingen egen hjemmel; selve beslutningen om tilbudsstrukturen er fylkeskommunens etter opplæringslova § 5-3. Merk at art «intern» er misvisende: skjemaet retter seg mot eksterne høringsinstanser.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy047",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringslova § 11-7 tredje ledd (samtykke før sakkunnig vurdering og vedtak), jf. § 11-6 og § 24-5 første ledd (eleven samtykker selv fra 15 år)",
+      "grunnlag": "§ 11-6 gir retten til individuelt tilrettelagd opplæring, men samtykkekravet som skjemaet gjelder, står i § 11-7 tredje ledd. Fylkeskommunen er riktig organ.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy048",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Ingen lov- eller forskriftshjemmel nødvendig; administrativ registrering av kontaktpersoner i skoleadministrativt system (behandlingsgrunnlag etter personvernforordningen art. 6, ikke myndighetsutøvelse)",
+      "grunnlag": "Registrering av pårørende i Visma InSchool er en administrativ registrering, ikke et enkeltvedtak, så art «myndighetsutovelse» er feil. Nordland fylkeskommune er skoleeier og mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy049",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Nominasjon til en fylkeskommunal pris har ikke grunnlag i lov eller forskrift og trenger det heller ikke. Trøndelag fylkeskommune deler ut prisen.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy050",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Et kontaktskjema om billetter og app er ren henvendelse/informasjon uten krav om hjemmel. Kollektivtrafikken i Telemark forvaltes av fylkeskommunen (Farte er en del av fylkeskommunen).",
+      "uklarhet": null
+    },
+    {
+      "id": "fy051",
+      "aktor": "feil",
+      "hjemmel": "feil",
+      "riktig_aktor": "Fagskolen Vestfold og Telemark (styret, jf. fagskoleloven § 15)",
+      "riktig_hjemmel": "Fagskoleloven (LOV-2018-06-08-28) § 15 femte ledd (rett til egnet individuell tilrettelegging), jf. forskrift om høyere yrkesfaglig utdanning ved Fagskolen Vestfold og Telemark (FOR-2025-06-26-1539)",
+      "grunnlag": "§ 16 b gjelder forskrift om nasjonal samordning av opptak og har ingenting med tilrettelegging å gjøre. Retten til individuell tilrettelegging står i fagskoleloven § 15 femte ledd, og ansvaret ligger hos fagskolens styre.",
+      "uklarhet": "Fylkeskommunale fagskoler er ikke egne rettssubjekter, men fagskoleloven § 9 legger avgjørelsesmyndigheten til fagskolens styre; det er et modellvalg om fagskolen skal være egen aktør eller inngå i fylkeskommunen. Fagskolen Vestfold og Telemark har dessuten etter fylkesdelingen uklart eierforhold mellom to fylkeskommuner."
+    },
+    {
+      "id": "fy052",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Oppmelding av praksiskandidat og godkjenning av praksis følger direkte av opplæringslova § 23-2 første ledd, og fylkeskommunen avgjør om praksisen kan godkjennes.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy053",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Referat fra medarbeidersamtale er intern personalforvaltning uten krav om lov- eller forskriftshjemmel.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy054",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Ingen særskilt hjemmel nødvendig (innspill til vegeier); fylkeskommunens rolle som vegstyremakt for fylkesveg følger av veglova (LOV-1963-06-21-23) § 9 andre ledd",
+      "grunnlag": "Innmelding av behov for leskur og busslomme er et innspill, ikke en søknad om vedtak, så art «myndighetsutovelse» er feil. Nordland fylkeskommune er vegeier for fylkesveg og ansvarlig for kollektivtransport.",
+      "uklarhet": "Ligger behovet langs riksveg eller kommunal veg, er Statens vegvesen eller kommunen vegeier, så aktøren avhenger av vegklassen."
+    },
+    {
+      "id": "fy055",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringslova §§ 11-5 og 11-6 og opplæringsforskrifta (FOR-2024-06-03-900) § 4-22 (fortrinnsrett til særskilt tilrettelagd skole) og § 4-20",
+      "grunnlag": "§ 11-5 dekker bare fysisk tilrettelegging og tekniske hjelpemidler. En melding om behov for tilrettelegging før skoleåret gjelder også individuelt tilrettelagd opplæring og fortrinnsrett eller individuell behandling ved inntak.",
+      "uklarhet": "Skjemaet samler flere sakstyper (hjelpemidler, individuelt tilrettelagd opplæring, inntak med fortrinnsrett), og ingen enkelt bestemmelse dekker alle."
+    },
+    {
+      "id": "fy056",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Yrkessjåførforskriften (FOR-2008-04-16-362) § 23 fjerde ledd (fylkeskommunen melder til Statens vegvesens register at lærlingen har gjennomført opplæringen)",
+      "grunnlag": "Bekreftelsen gjør at fylkeskommunen kan oppfylle sin plikt etter yrkessjåførforskriften § 23 fjerde ledd før yrkessjåføreksamen. Innlandet fylkeskommune er riktig mottaker.",
+      "uklarhet": "Kompetansebeviset utstedes av Statens vegvesen, så skjemaet er et ledd i en sak der to aktører har hver sin rolle."
+    },
+    {
+      "id": "fy057",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift om fysiske tiltak i vassdrag (FOR-2004-11-15-1468) § 1 første og fjerde ledd, jf. lakse- og innlandsfiskloven (LOV-1992-05-15-47) § 7 andre ledd",
+      "grunnlag": "Tillatelse til fysiske tiltak i vassdrag gis etter forskrift om fysiske tiltak i vassdrag § 1, med hjemmel i lakse- og innlandsfiskloven § 7. Fylkeskommunen har ansvaret for vassdrag som ikke fører anadrom laksefisk eller kreps.",
+      "uklarhet": "Ansvaret er delt: etter § 1 tredje ledd er statsforvalteren myndighet på anadrome strekninger og strekninger med kreps, så skjemaet treffer bare fylkeskommunens del."
+    },
+    {
+      "id": "fy058",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Et testskjema uten reelt innhold trenger ingen hjemmel.",
+      "uklarhet": "Testskjemaet bør trolig tas ut av datagrunnlaget fordi det ikke er en reell tjeneste."
+    },
+    {
+      "id": "fy059",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringsforskrifta (FOR-2024-06-03-900) § 14-2 første og andre ledd (rett til mer opplæring for voksne), jf. opplæringslova § 18-3",
+      "grunnlag": "§ 18-3 første ledd gir den generelle retten til videregående opplæring for voksne, men retten til mer opplæring etter ikke bestått fag eller prøve står i opplæringsforskrifta § 14-2. Karriere Innlandet er en del av Innlandet fylkeskommune.",
+      "uklarhet": "Det er uklart om skjemaet også brukes av ungdom med rett etter kap. 5 (opplæringsforskrifta § 5-2)."
+    },
+    {
+      "id": "fy060",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forvaltningsloven (LOV-1967-02-10) § 28 andre ledd (klage over fylkeskommunale enkeltvedtak går til fylkestinget eller en klagenemnd det oppnevner)",
+      "grunnlag": "TT-vedtak treffes av fylkeskommunen, og klagen behandles av en fylkeskommunal klagenemnd etter fvl. § 28 andre ledd, ikke av et overordnet organ etter første ledd. Første ledd er altså feil ledd.",
+      "uklarhet": "TT-ordningen er ikke lovfestet, og det er omstridt om tildeling av TT-kort er et enkeltvedtak med klagerett etter forvaltningsloven eller bare en ordning med klagerett fastsatt i fylkeskommunens egne retningslinjer."
+    },
+    {
+      "id": "fy061",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Vegtrafikkloven (LOV-1965-06-18-4) § 5 andre og fjerde ledd, jf. skiltforskriften (FOR-2005-10-07-1219) § 28 (vedtaksmyndighet), § 13 (serviceskilt) og §§ 39–40 (egenandel)",
+      "grunnlag": "Oppsetting av serviceskilt og virksomhetsskilt krever skiltvedtak fra vegmyndigheten etter vegtrafikkloven § 5 og skiltforskriften. Fylkeskommunen er skiltmyndighet for fylkesveg.",
+      "uklarhet": "Langs riksveg er det Statens vegvesen og langs kommunal veg kommunen som treffer skiltvedtaket. Teksten til skiltforskriften § 28 i korpuset er dessuten ufullstendig."
+    },
+    {
+      "id": "fy062",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Bestilling av adgangskort er intern administrasjon uten krav om hjemmel.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy063",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Bestilling av visittkort er intern administrasjon uten krav om hjemmel.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy064",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringsforskrifta (FOR-2024-06-03-900) § 9-62 første og tredje ledd (rett til særskild tilrettelegging av fag- og sveineprøva; søknad til fylkeskommunen)",
+      "grunnlag": "§ 23-2 gjelder hvem som kan gå opp som praksiskandidat, ikke tilrettelegging av prøven. Retten til tilrettelegging og søknaden til fylkeskommunen står i opplæringsforskrifta § 9-62.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy065",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Offentleglova (LOV-2006-05-19-16) § 3 første ledd (alle kan kreve innsyn), jf. §§ 28–29 om innsynskrav og behandling",
+      "grunnlag": "§ 28 første ledd regulerer bare formen på innsynskravet. Selve retten til innsyn står i § 3. Partsinnsyn etter forvaltningsloven § 18 kan også være aktuelt.",
+      "uklarhet": "Skjemaet kan brukes både til allmennhetens innsyn etter offentleglova og til partsinnsyn etter forvaltningsloven § 18."
+    },
+    {
+      "id": "fy066",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringsforskrifta (FOR-2024-06-03-900) § 4-20 (individuell behandling ved inntak til vg1) og § 4-26 (vg2 og vg3), jf. opplæringslova § 5-1 sjuende ledd",
+      "grunnlag": "«Individuell behandling» er en inntakskategori etter opplæringsforskrifta §§ 4-20 og 4-26. Vestfold fylkeskommune er inntaksmyndighet.",
+      "uklarhet": "Kortet mangler beskrivelse, så tolkningen bygger bare på tittelen."
+    },
+    {
+      "id": "fy067",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringslova § 5-5 første ledd for bytte av utdanningsprogram/programområde (omval), jf. opplæringsforskrifta (FOR-2024-06-03-900) § 4-2 første ledd; bytte av fag, gruppe eller klasse har ingen særskilt hjemmel",
+      "grunnlag": "Omvalsretten i § 5-5 dekker bare bytte av utdanningsprogram eller programområde, ikke bytte av fag, gruppe eller klasse i løpet av skoleåret, som er skolens interne organisering.",
+      "uklarhet": "Skjemaet samler flere sakstyper med ulik rettslig karakter (omval etter loven og intern organisering uten hjemmel)."
+    },
+    {
+      "id": "fy068",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringsforskrifta (FOR-2024-06-03-900) § 5-2 tredje ledd (rett til mer opplæring etter ikke bestått fag- eller sveineprøve eller nødvendig eksamen), jf. § 14-2 andre ledd for voksne",
+      "grunnlag": "§ 5-3 gjelder fylkeskommunens planlegging av tilbudet og praksisbrev, ikke rett til mer opplæring. Skjemaets sak er regulert nesten ordrett i opplæringsforskrifta § 5-2 tredje ledd.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy069",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Rapportering på et fylkeskommunalt kulturarvtilskudd bygger på budsjettvedtak og tilskuddsregler, ikke på lov eller forskrift. Finnmark fylkeskommune forvalter ordningen.",
+      "uklarhet": "Hvis ordningen helt eller delvis forvalter statlige midler (Riksantikvaren), kan staten stille rapporteringskrav i tilskuddsbrev, men heller ikke det er lov eller forskrift."
+    },
+    {
+      "id": "fy070",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Prosjektstøtte til kystkultur og uthavner er en budsjettbasert tilskuddsordning, og rapporteringen følger av tilskuddsvilkårene.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy071",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Arbeidsmiljøloven (LOV-2005-06-17-62) § 2 A-1 første ledd (rett til å varsle), jf. § 2 A-6 (plikt til rutiner for intern varsling) og § 2 A-3 første ledd (plikt til å undersøke)",
+      "grunnlag": "Varslingskanalen er lovpålagt: arbeidsgiver skal ha rutiner for intern varsling etter aml. § 2 A-6, og arbeidstakeren har rett til å varsle etter § 2 A-1. Skjemaet har derfor hjemmel selv om det er internt.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy072",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringsforskrifta (FOR-2024-06-03-900) § 4-20 første ledd bokstav c (individuell behandling av søkere uten sammenlignbart karaktergrunnlag), jf. opplæringslova § 5-1 første og sjuende ledd; ev. § 6-6 (innføringsopplæring)",
+      "grunnlag": "Skjemaet gjelder søkere til videregående opplæring, altså inntak. § 6-5 om særskild språkopplæring gjelder elever etter inntak og er bare beslektet.",
+      "uklarhet": "Uten beskrivelse er det uklart om skjemaet også brukes til å kartlegge behov for særskild språkopplæring (§ 6-5) eller innføringsopplæring (§ 6-6)."
+    },
+    {
+      "id": "fy073",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringslova § 28-9 første ledd (fylkeskommunen skal ha tilbud om gratis karriererettleiing)",
+      "grunnlag": "Timebestilling hos Karriere Troms gir tilgang til den lovpålagte karriereveiledningen etter opplæringslova § 28-9. Skjemaet er ikke internt og har et lovgrunnlag.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy074",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Veglova § 32 første ledd krever særskilt løyve fra vegstyremakta for ledninger over, under eller langs offentlig veg, og fylkeskommunen er vegstyremakt for fylkesveg (§ 9 andre ledd).",
+      "uklarhet": "For riksveg er Statens vegvesen vegstyremakt, så skjemaet gjelder bare fylkesvegene."
+    },
+    {
+      "id": "fy075",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringsforskrifta (FOR-2024-06-03-900) § 6-18 første ledd (godkjenning av samarbeidsorgan), jf. opplæringslova § 7-12",
+      "grunnlag": "§ 7-5 gjelder godkjenning av lærebedrifter. Godkjenning av samarbeidsorgan (opplæringskontor) er regulert i opplæringsforskrifta § 6-18 med hjemmel i opplæringslova § 7-12. Fylkeskommunen godkjenner.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy076",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringsforskrifta (FOR-2024-06-03-900) § 9-54 fjerde og sjuende ledd (fylkeskommunen utferdar fag- og sveinebrev og ny dokumentasjon ved tap), jf. § 9-51 tredje ledd og opplæringslova § 5-4 andre ledd",
+      "grunnlag": "§ 25-2 gjelder den nasjonale vitnemålsdatabasen, ikke fylkeskommunens utstedelse av ny dokumentasjon. Bestilling av fagbrev eller kompetansebevis på nytt følger av opplæringsforskrifta § 9-54.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy077",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringslova § 11-7 tredje ledd (samtykke til individuelt tilrettelagd opplæring), jf. § 11-6 og § 24-5 første ledd",
+      "grunnlag": "Et mindre omfattende opplæringsløp (planlagt grunnkompetanse) i skole forutsetter normalt et vedtak om individuelt tilrettelagd opplæring, og det krever samtykke etter § 11-7 tredje ledd. Innlandet fylkeskommune treffer vedtaket.",
+      "uklarhet": "Gjelder skjemaet overgang til lærekandidat med opplæringskontrakt, er grunnlaget heller opplæringslova § 7-1 fjerde ledd jf. § 7-2."
+    },
+    {
+      "id": "fy078",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forvaltningsloven (LOV-1967-02-10) § 13 a første ledd nr. 1 (samtykke opphever taushetsplikten), jf. personvernforordningen art. 6 nr. 1 bokstav a",
+      "grunnlag": "Elever over 18 år er myndige, så foresatte har ikke innsyn uten samtykke. Samtykket opphever taushetsplikten etter fvl. § 13 a nr. 1, og skjemaet har dermed et rettslig grunnlag.",
+      "uklarhet": "Det er et modellspørsmål om samtykkeskjemaer skal kobles til bestemmelsen som gir samtykket rettsvirkning, eller merkes som uten hjemmel."
+    },
+    {
+      "id": "fy079",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Nominasjon til prisen Årets lærebedrift har ikke grunnlag i lov eller forskrift og trenger det ikke.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy080",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Åndsverkloven (LOV-2018-06-15-40) § 104 første ledd (offentlig visning av fotografi av person krever samtykke), jf. personvernforordningen art. 6 nr. 1 bokstav a og art. 7",
+      "grunnlag": "Skjemaet innhenter samtykket som åndsverkloven § 104 og personvernregelverket krever før bilder av elever brukes. Det er ikke rent internt.",
+      "uklarhet": "Samme modellspørsmål som for andre samtykkeskjemaer. Aldersgrensen på 15 år følger av veiledning, ikke av lov."
+    },
+    {
+      "id": "fy081",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringsforskrifta (FOR-2024-06-03-900) § 9-59 første og tredje ledd (fylkeskommunen oppnevner prøvenemnder etter forslag fra partene i arbeidslivet)",
+      "grunnlag": "Registrering av prøvenemndsmedlemmer er en del av fylkeskommunens lovpålagte oppnevning av prøvenemnder etter opplæringsforskrifta § 9-59.",
+      "uklarhet": "Er skjemaet bare for å oppdatere kontaktopplysninger for medlemmer som alt er oppnevnt, ligger det nærmere intern administrasjon."
+    },
+    {
+      "id": "fy082",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Bestilling av annonse er intern administrasjon uten krav om hjemmel.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy083",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Registrering av brukere i biblioteksystemet er administrativ og krever ikke egen hjemmel. Retten til skolebibliotek følger av opplæringslova § 15-5 første ledd, men registreringen er ikke en sak etter den.",
+      "uklarhet": null
+    },
+    {
+      "id": "fy084",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Ekstratilskudd for lærlinger og lærekandidater med kort botid er en budsjettbasert tilleggsordning utover det lovpålagte lærebedriftstilskuddet. Innlandet fylkeskommune forvalter den.",
+      "uklarhet": "Opplæringslova § 7-8 regulerer lærebedriftstilskudd generelt; om ekstratilskuddet skal kobles dit eller regnes som budsjettbasert, er et avgrensningsspørsmål."
+    },
+    {
+      "id": "fy085",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Fagskoleloven (LOV-2018-06-08-28) § 16 første og fjerde ledd, jf. forskrift om høyere yrkesfaglig utdanning ved Nordland fagskole (FOR-2025-12-16-3020)",
+      "grunnlag": "Lokalt opptak til fagskoleutdanning avgjøres av fagskolen etter fagskoleloven § 16 og skolens egen opptaksforskrift. Fagskolen er riktig aktør.",
+      "uklarhet": "Ansvarlig er oppgitt bare som «fagskolen» og utgiver mangler, så aktøren må bindes til Nordland fagskole (eid av Nordland fylkeskommune). Fylkeskommunale fagskoler er ikke egne rettssubjekter, men fagskoleloven § 9 legger avgjørelsesmyndigheten til fagskolens styre; det er et modellvalg om fagskolen skal være egen aktør eller inngå i fylkeskommunen."
+    }
+  ]
+}

@@ -154,9 +154,20 @@ public sealed record SkjemakoblingKonfig(
     [property: JsonPropertyName("aktoralias")] IReadOnlyList<SkjemaAktoralias> Aktoralias,
     [property: JsonPropertyName("regler")] IReadOnlyList<SkjemaRegel> Regler)
 {
-    public static SkjemakoblingKonfig Les(string sti) =>
-        JsonSerializer.Deserialize<SkjemakoblingKonfig>(File.ReadAllText(sti)) ?? throw new InvalidOperationException($"{sti} er tom.");
+    /// <summary>Leser konfigurasjonen, og reglene fra juristrunden (regler-jurist.json i samme mappe) når fila finnes. Reglene i
+    /// konfigurasjonen går foran, så en håndskrevet regel kan overstyre en fra juristrunden.</summary>
+    public static SkjemakoblingKonfig Les(string sti)
+    {
+        var k = JsonSerializer.Deserialize<SkjemakoblingKonfig>(File.ReadAllText(sti)) ?? throw new InvalidOperationException($"{sti} er tom.");
+        var jurist = Path.Combine(Path.GetDirectoryName(Path.GetFullPath(sti))!, "regler-jurist.json");
+        if (!File.Exists(jurist)) return k;
+        var ekstra = JsonSerializer.Deserialize<SkjemaRegelfil>(File.ReadAllText(jurist))?.Regler ?? [];
+        return k with { Regler = [.. k.Regler, .. ekstra] };
+    }
 }
+
+/// <summary>regler-jurist.json: reglene som data/fasit/skjema/juristrunde/lag_regler.py lager av juristens vurderinger.</summary>
+public sealed record SkjemaRegelfil([property: JsonPropertyName("regler")] IReadOnlyList<SkjemaRegel> Regler);
 
 /// <summary>Terskelen for «sikker» (docs/40 §5). Satt slik at målt presisjon for det som publiseres er minst 0,9 med nedre Wilson-grense
 /// minst 0,8; tallene står i presisjonsregisteret.</summary>

@@ -13,7 +13,7 @@ using RegelIde.Data;
 namespace RegelIde.Data.Migrasjoner
 {
     [DbContext(typeof(RegelIdeDbContext))]
-    [Migration("20261223135809_Skjemakoblinger")]
+    [Migration("20261223180500_Skjemakoblinger")]
     partial class Skjemakoblinger
     {
         /// <inheritdoc />
@@ -4569,6 +4569,14 @@ namespace RegelIde.Data.Migrasjoner
                         .HasDefaultValue("gjeldende")
                         .HasColumnName("entitetsstatus");
 
+                    b.Property<string>("Kilde")
+                        .HasColumnType("text")
+                        .HasColumnName("kilde");
+
+                    b.Property<string>("KildeDetalj")
+                        .HasColumnType("text")
+                        .HasColumnName("kilde_detalj");
+
                     b.Property<string>("Kind")
                         .IsRequired()
                         .HasColumnType("text")
@@ -4635,6 +4643,9 @@ namespace RegelIde.Data.Migrasjoner
                     b.HasKey("Id")
                         .HasName("tekst_tagger_pkey");
 
+                    b.HasIndex("Kilde")
+                        .HasDatabaseName("ix_tekst_tagger_kilde");
+
                     b.HasIndex("VirksomhetId")
                         .HasDatabaseName("ix_tekst_tagger_virksomhet");
 
@@ -4645,7 +4656,10 @@ namespace RegelIde.Data.Migrasjoner
                         .IsUnique()
                         .HasDatabaseName("tekst_tagger_unik_tagg");
 
-                    b.ToTable("tekst_tagger", (string)null);
+                    b.ToTable("tekst_tagger", null, t =>
+                        {
+                            t.HasCheckConstraint("ck_tekst_tagger_kilde", "kilde IS NULL OR kilde IN ('manuell', 'fasit', 'monster', 'ki', 'forekomst')");
+                        });
                 });
 
             modelBuilder.Entity("RegelIde.Data.TjenesteEntitet", b =>

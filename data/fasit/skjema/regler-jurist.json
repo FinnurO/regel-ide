@@ -1,0 +1,2209 @@
+{
+ "beskrivelse": "Regler fra juristrunden (juristrunde/lag_regler.py). Leses sammen med reglene i skjemakobling.json.",
+ "regler": [
+  {
+   "id": "jurist-fy001",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Registrering\\ av\\ medlemmer\\ i\\ prøvenemnder$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§9-59"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy001): Fylkeskommunen oppnemner og administrerer prøvenemndene. Registreringa av medlemmer er ledd i ei lovpålagd oppnemning etter opplæringsforskrifta § 9-59, så skjemaet er ikkje utan hjemmel."
+  },
+  {
+   "id": "jurist-fy002",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Landbruksløftet\\ i\\ Finnmark$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy002): Landbruksløftet er ei regional tilskotsordning som Finnmark fylkeskommune har vedteke sjølv. Ho kviler på budsjettvedtak og retningsliner, ikkje på lov."
+  },
+  {
+   "id": "jurist-fy003",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^SMI\\ Agder\\ samtykke\\ til\\ innhenting\\ av\\ informasjon$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy003): SMI-skolen er ein fylkeskommunal skole i Agder, og fylkeskommunen er behandlingsansvarleg. Skjemaet hentar inn samtykke til å innhente informasjon og gjeld ikkje eit vedtak, så art «myndighetsutovelse» er tvilsam."
+  },
+  {
+   "id": "jurist-fy004",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Elevkontrakt\\ Bardufoss\\ vgs$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy004): Ein elevkontrakt ved ein fylkeskommunal skole er ei pedagogisk avtale mellom skolen og eleven og treng ikkje hjemmel i lov. Bardufoss vgs er ein del av Troms fylkeskommune."
+  },
+  {
+   "id": "jurist-fy005",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Forslag\\ på\\ prøvenemdsmedlem\\ 2025\\-2026$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§9-59/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy005): Forslag på medlemmer til prøvenemnder er nettopp den innhentinga forskrifta § 9-59 tredje ledd pålegg fylkeskommunen. Skjemaet er derfor heimla og ikkje internt."
+  },
+  {
+   "id": "jurist-fy006",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Ønske\\ om\\ digitalt\\ skjema$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy006): Ei intern bestilling av eit digitalt skjema i fylkeskommunen treng ikkje lovhjemmel."
+  },
+  {
+   "id": "jurist-fy007",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Kontakt\\ mobbeombudet\\ i\\ Finnmark$",
+   "utelat": null,
+   "art": "informasjon",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy007): Mobbeombodet er ikkje lovfesta. Ordninga er finansiert over statsbudsjettet og lagd til fylkeskommunen, og kontaktskjemaet er reint informativt."
+  },
+  {
+   "id": "jurist-fy009",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Timebestilling\\ Karrieresenteret\\ Finnmark$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§28-9/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy009): Karrieresenteret oppfyller den lovpålagde plikta fylkeskommunen har til å tilby karriererettleiing. Timebestilling til innbyggjarar er derfor verken internt eller utan hjemmel."
+  },
+  {
+   "id": "jurist-fy010",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Tilskudd\\ \\-\\ forebyggende\\ trafikksikkerhetstiltak$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy010): Tilskotet er ei budsjettbasert ordning. Vegtrafikkloven § 40 a gir fylkeskommunen ansvar for å tilrå og samordne trafikktryggingstiltak, men gir ikkje ei tilskotsordning."
+  },
+  {
+   "id": "jurist-fy011",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Samtykke\\ til\\ særskilt\\ språkopplæring$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "§6-5"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy011): Saka gjeld særskild språkopplæring i vidaregåande opplæring. Opplæringslova § 6-5 gir retten og grunnlaget for vedtaket."
+  },
+  {
+   "id": "jurist-fy012",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Egenerklæring\\ til\\ søknad\\ om\\ TT\\-kort$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy012): Østfold fylkeskommune forvaltar TT-ordninga og behandlar søknaden som egenerklæringa høyrer til."
+  },
+  {
+   "id": "jurist-fy014",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Innmeldingsskjema\\ for\\ pasienter\\ med\\ rettigheter\\ i\\ den\\ offentlige\\ tannhelsetjenesten$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1983/06/03/54/nor",
+     "eid": "§2-1/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy014): Tannhelsetjenesteloven § 2-1 første ledd gir dei prioriterte gruppene i § 1-3 rett til nødvendig tannhelsehjelp. Innmeldinga gjeld nettopp desse pasientane."
+  },
+  {
+   "id": "jurist-fy015",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Melding\\ om\\ elev\\ som\\ avbryter\\ skolegang$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "§9-4/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy015): Melding om elevar som avbryt, gir oppfølgingstenesta etter § 9-4 første ledd grunnlag for å følgje dei opp. Plikta til fortløpande oversikt står i opplæringsforskrifta (FOR-2024-06-03-900) § 8-3 første ledd bokstav a."
+  },
+  {
+   "id": "jurist-fy016",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Fagskolen\\ \\-\\ Industrifagskolen\\ søknadskjema\\ \\(Ekomtekniker\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Fagskolen Vestfold og Telemark",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2018/06/08/28/nor",
+     "eid": "https://lovdata.no/eli/lov/2018/06/08/28/nor/§16"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy016): Fagskoleloven § 3 første ledd gir berre fylkeskommunen eit sørgje-for-ansvar for tilbodet og er ikkje grunnlag for opptak. Opptaket gjer fagskolen sjølv etter § 16 og si eiga opptaksforskrift."
+  },
+  {
+   "id": "jurist-fy017",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Sluttmelding\\ for\\ student\\ på\\ Fagskolen\\ i\\ Agder$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "Fagskolen i Agder",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy017): Ei sluttmelding frå studenten er ei frivillig melding og ikkje grunnlag for vedtak. Fagskolen i Agder er rett mottakar, men art «intern» er feil fordi skjemaet kjem frå studentar."
+  },
+  {
+   "id": "jurist-fy018",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Rapport\\ \\-\\ Den\\ kulturelle\\ spaserstokken$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy018): Rapporten gjeld bruk av tilskot frå Den kulturelle spaserstokken. Ordninga er budsjettbasert og ikkje lovfesta."
+  },
+  {
+   "id": "jurist-fy019",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Samtykke\\ til\\ fotografering\\ og\\ filming\\ eksterne$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy019): Samtykke til foto og film byggjer på personvernforordninga art. 6 nr. 1 bokstav a og treng ikkje hjemmel i norsk lov eller forskrift."
+  },
+  {
+   "id": "jurist-fy020",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^VIGO\\ Bedrift\\ \\-\\ Årlig\\ rapportering$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§6-16/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy020): § 7-9 gir den generelle plikta fylkeskommunen har til å rettleie og kontrollere lærebedriftene. Det direkte grunnlaget for den årlege rapporteringa er rapporteringsplikta i opplæringsforskrifta § 6-16."
+  },
+  {
+   "id": "jurist-fy021",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Stipend\\ for\\ husflid\\ og\\ håndverk$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy021): Stipendet er ei fylkeskommunal ordning som byggjer på budsjettvedtak, og har ingen hjemmel i lov."
+  },
+  {
+   "id": "jurist-fy022",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Elevavtale\\ \\-\\ leieavtale$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§5-8/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy022): Ei leigeavtale med elevar om utstyr må halde seg innanfor gratisprinsippet i § 5-8, så avtala er ikkje heilt utan lovgrunnlag og heller ikkje intern."
+  },
+  {
+   "id": "jurist-fy023",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Bestillingsskjema\\ til\\ reise\\ for\\ prøvenemnder$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy023): Bestilling av reiser for medlemmer av prøvenemnder er intern logistikk og treng ikkje eigen hjemmel."
+  },
+  {
+   "id": "jurist-fy024",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ fritak\\ fra\\ eksamen\\ i\\ kroppsøving$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§5-10/ledd-2"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy024): Føresegna regulerer akkurat denne søknaden, og fylkeskommunen er vedtaksorgan."
+  },
+  {
+   "id": "jurist-fy025",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ på\\ skoleplass\\ Tana\\ videregående\\ skole$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§5-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy025): § 5-1 sjette ledd gir retten til eitt av tre utdanningsprogram, men grunnlaget for søknaden og inntaksvedtaket er inntaksreglane i forskrifta kapittel 4. Tana vgs er ein fylkeskommunal skole."
+  },
+  {
+   "id": "jurist-fy026",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Tannhelse\\ \\-\\ ansvarsbekreftelse\\ \\-\\ Sikret\\ sone\\ og\\ klinisk\\ fotografering$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy026): Skjemaet er ei intern erklæring frå tilsette i tannhelsetenesta og ikkje myndigheitsutøving overfor borgarar."
+  },
+  {
+   "id": "jurist-fy027",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ fritak\\ fra\\ faget\\ yrkesfaglig\\ fordypning\\ \\(YFF\\)\\ på\\ bakgrunn\\ av\\ relevant\\ praksis$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§5-4/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy027): Fritak eller godkjenning i yrkesfagleg fordjuping på grunn av praksis høyrer heime i reglane om godkjenning og godskriving. Fylkeskommunen er vedtaksorgan."
+  },
+  {
+   "id": "jurist-fy028",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Fagskolen\\ \\-\\ EX\\ \\-\\ Risiko\\ i\\ elektriske\\ anlegg$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Fagskolen Vestfold og Telemark",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2018/06/08/28/nor",
+     "eid": "https://lovdata.no/eli/lov/2018/06/08/28/nor/§16"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy028): Skjemaet er ein søknad eller ei påmelding til eit fagskolekurs og ikkje internt. Opptaket blir behandla av fagskolen etter opptaksforskrifta."
+  },
+  {
+   "id": "jurist-fy029",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Innmelding\\ av\\ avvik\\ fra\\ operatører\\ \\-\\ demo:\\ flere\\ holdeplasser$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy029): Yrkestransportlova § 32 første ledd gjeld opplysningsplikt overfor departementet og er ikkje grunnlag for at operatørar melder avvik på haldeplassar til fylkeskommunen."
+  },
+  {
+   "id": "jurist-fy030",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søk\\ om\\ internatrom\\ \\-\\ Storsteigen\\ vgs$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "§9-3/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy030): Opplæringslova § 9-3 første ledd pålegg fylkeskommunen å hjelpe elevar som ikkje kan nytte dagleg skyss, med å skaffe bustad. Internattilbodet ved Storsteigen vgs er ei oppfylling av dette."
+  },
+  {
+   "id": "jurist-fy031",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Helseerklæring\\ BUPA$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2009/02/13/205/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2009/02/13/205/nor/§3-1/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy031): Ei helseerklæring før opplæring i barne- og ungdomsarbeidarfaget heng saman med plikta til tuberkulosekontroll for dei som skal arbeide med eller ha praksis i barneomsorg. Skjemaet er verken internt eller heilt utan hjemmel."
+  },
+  {
+   "id": "jurist-fy032",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Test\\ \\-\\ Søknad\\ om\\ kryssing,\\ framføring\\ og\\ graving\\ i\\ eller\\ langs\\ fylkesveg$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§32/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy032): Kryssing og framføring av leidningar er regulert i § 32. § 57 andre ledd dekkjer berre grave- og inngrepsdelen av søknaden."
+  },
+  {
+   "id": "jurist-fy033",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Henvendelse\\ til\\ mobbeombud$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy033): Opplæringslova § 12-6 første ledd gjeld melding av skolemiljøsaker til statsforvaltaren og er ikkje grunnlag for førespurnader til mobbeombodet."
+  },
+  {
+   "id": "jurist-fy034",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ tillatelse\\ til\\ oppsetting\\ av\\ reklame$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+     "eid": "§33"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy034): Veglova § 33 krev løyve til reklame ved offentleg veg. Etter femte ledd gjer fylkeskommunen avgjerda for fylkesveg."
+  },
+  {
+   "id": "jurist-fy035",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Samtykke\\ for\\ lærlinger\\ og\\ lærekandidater$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+     "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§13a"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy035): Etter ordlyden er skjemaet eit samtykke frå lærlingen eller lærekandidaten, på same måte som dei andre samtykkeskjemaa til Agder. § 7-2 andre ledd gjeld godkjenning og endring av opplæringskontrakten."
+  },
+  {
+   "id": "jurist-fy036",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Privatister\\ \\-\\ bestilling\\ av\\ fagdokumentasjon$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§5-4/ledd-2"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy036): § 23-1 definerer berre kven som er privatist, og § 25-2 gjeld den nasjonale vitnemålsdatabasen. Retten til dokumentasjon og ansvaret for å utferde henne følgjer av § 5-4 andre ledd og forskrifta § 9-54."
+  },
+  {
+   "id": "jurist-fy037",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ godkjenning\\ av\\ utvekslingsår$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§5-11/ledd-2"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy037): Føresegna regulerer akkurat søknaden om godkjenning av utvekslingsår, og fylkeskommunen er vedtaksorgan."
+  },
+  {
+   "id": "jurist-fy038",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Henvisning\\ til\\ pedagogisk\\ psykologisk\\ tjeneste\\ \\(PPT\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "§11-13"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy038): Opplæringslova § 11-13 pålegg fylkeskommunen å ha ei PP-teneste som skal utarbeide sakkunnige vurderingar, jf. tredje ledd. Ei tilvising til PPT for vidaregåande går til den fylkeskommunale tenesta."
+  },
+  {
+   "id": "jurist-fy039",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ TT\\-kort$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy039): Søknaden blir behandla innanfor den fylkeskommunale TT-ordninga."
+  },
+  {
+   "id": "jurist-fy040",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ godkjenning\\ av\\ tidligere\\ bestått\\ videregående\\ opplæring\\ i\\ Norge\\ eller\\ i\\ utlandet$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§5-11"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy040): Føresegna regulerer akkurat denne søknaden, og fylkeskommunen er vedtaksorgan."
+  },
+  {
+   "id": "jurist-fy041",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Avtale\\ om\\ videreutdanning$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy041): Ei avtale om vidareutdanning mellom fylkeskommunen og ein tilsett er ei arbeidsgivaravtale og treng ikkje lovhjemmel."
+  },
+  {
+   "id": "jurist-fy042",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Nettundervisning\\ ved\\ Trysil\\ videregående\\ skole$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§14-4/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy042): Grunnlaget for å gi opplæring som fjernundervisning er vilkåra i første ledd. Andre ledd gjeld berre kvar eleven er, og femte ledd gjeld dokumentasjonsplikta."
+  },
+  {
+   "id": "jurist-fy043",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Teknisk\\ plangodkjenning$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§57/ledd-2"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy043): Teknisk plangodkjenning er godkjenninga vegeigaren gir av tekniske planar for tiltak på eller ved fylkesveg, mot vegnormalane. § 32 gjeld berre leidningar og dekkjer ikkje vegtekniske planar generelt."
+  },
+  {
+   "id": "jurist-fy044",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ til\\ kurs/modul\\ \\-\\ Fagskolen\\ i\\ Agder$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Fagskolen i Agder",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2018/06/08/28/nor",
+     "eid": "https://lovdata.no/eli/lov/2018/06/08/28/nor/§16"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy044): Søknad til kurs/modul ved fagskolen er opptak til høyere yrkesfaglig utdanning etter fagskoleloven, ikke videregående opplæring for voksne uten rett etter opplæringslova § 18-5. Opptak avgjøres av fagskolen etter fagskoleloven § 16 og skolens egen forskrift."
+  },
+  {
+   "id": "jurist-fy045",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Registrering\\ av\\ informasjon\\ fra\\ lærerstudenter$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy045): Registrering av praktiske opplysninger om lærerstudenter i praksis er intern administrasjon som ikke krever hjemmel i lov eller forskrift. Vestfold fylkeskommune mottar opplysningene."
+  },
+  {
+   "id": "jurist-fy046",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Høring:\\ 4\\-årig\\ tilbudsstruktur\\ for\\ videregående\\ opplæring\\ i\\ Agder$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy046): Et høringsinnspill om tilbudsstrukturen krever ingen egen hjemmel; selve beslutningen om tilbudsstrukturen er fylkeskommunens etter opplæringslova § 5-3. Merk at art «intern» er misvisende: skjemaet retter seg mot eksterne høringsinstanser."
+  },
+  {
+   "id": "jurist-fy047",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Samtykke\\ til\\ individuelt\\ tilrettelagt\\ opplæring$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§11-7/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy047): § 11-6 gir retten til individuelt tilrettelagd opplæring, men samtykkekravet som skjemaet gjelder, står i § 11-7 tredje ledd. Fylkeskommunen er riktig organ."
+  },
+  {
+   "id": "jurist-fy048",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Registrering\\ av\\ pårørende\\ i\\ Visma\\ InSchool$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy048): Registrering av pårørende i Visma InSchool er en administrativ registrering, ikke et enkeltvedtak, så art «myndighetsutovelse» er feil. Nordland fylkeskommune er skoleeier og mottaker."
+  },
+  {
+   "id": "jurist-fy049",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Årets\\ lærebedrift\\ i\\ Trøndelag$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy049): Nominasjon til en fylkeskommunal pris har ikke grunnlag i lov eller forskrift og trenger det heller ikke. Trøndelag fylkeskommune deler ut prisen."
+  },
+  {
+   "id": "jurist-fy050",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Kontaktskjema\\ Kollektiv\\ \\-\\ Billetter\\ og\\ app$",
+   "utelat": null,
+   "art": "informasjon",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy050): Et kontaktskjema om billetter og app er ren henvendelse/informasjon uten krav om hjemmel. Kollektivtrafikken i Telemark forvaltes av fylkeskommunen (Farte er en del av fylkeskommunen)."
+  },
+  {
+   "id": "jurist-fy051",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Fagskolen\\ \\-\\ Søknad\\ om\\ tilrettelegging$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Fagskolen Vestfold og Telemark",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2018/06/08/28/nor",
+     "eid": "https://lovdata.no/eli/lov/2018/06/08/28/nor/§15/ledd-5"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy051): § 16 b gjelder forskrift om nasjonal samordning av opptak og har ingenting med tilrettelegging å gjøre. Retten til individuell tilrettelegging står i fagskoleloven § 15 femte ledd, og ansvaret ligger hos fagskolens styre."
+  },
+  {
+   "id": "jurist-fy052",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Oppmelding\\ til\\ fagprøve\\ \\-\\ Praksiskandidat$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "§23-2"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy052): Oppmelding av praksiskandidat og godkjenning av praksis følger direkte av opplæringslova § 23-2 første ledd, og fylkeskommunen avgjør om praksisen kan godkjennes."
+  },
+  {
+   "id": "jurist-fy053",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Medarbeidersamtale\\ \\-\\ referat$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy053): Referat fra medarbeidersamtale er intern personalforvaltning uten krav om lov- eller forskriftshjemmel."
+  },
+  {
+   "id": "jurist-fy054",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Innmelding\\ av\\ behov\\ for\\ leskur\\ og\\ busslomme$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy054): Innmelding av behov for leskur og busslomme er et innspill, ikke en søknad om vedtak, så art «myndighetsutovelse» er feil. Nordland fylkeskommune er vegeier for fylkesveg og ansvarlig for kollektivtransport."
+  },
+  {
+   "id": "jurist-fy055",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Melding\\ om\\ behov\\ for\\ tilrettelegging\\ i\\ vgo\\ 2026/2027$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§11-5"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy055): § 11-5 dekker bare fysisk tilrettelegging og tekniske hjelpemidler. En melding om behov for tilrettelegging før skoleåret gjelder også individuelt tilrettelagd opplæring og fortrinnsrett eller individuell behandling ved inntak."
+  },
+  {
+   "id": "jurist-fy056",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Bekreftelse\\ på\\ gjennomført\\ opplæring\\ i\\ Yrkessjåførfaget$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2008/04/16/362/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2008/04/16/362/nor/§23/ledd-4"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy056): Bekreftelsen gjør at fylkeskommunen kan oppfylle sin plikt etter yrkessjåførforskriften § 23 fjerde ledd før yrkessjåføreksamen. Innlandet fylkeskommune er riktig mottaker."
+  },
+  {
+   "id": "jurist-fy057",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ løyve\\ til\\ fysiske\\ tiltak\\ i\\ vassdrag$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor/§1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy057): Tillatelse til fysiske tiltak i vassdrag gis etter forskrift om fysiske tiltak i vassdrag § 1, med hjemmel i lakse- og innlandsfiskloven § 7. Fylkeskommunen har ansvaret for vassdrag som ikke fører anadrom laksefisk eller kreps."
+  },
+  {
+   "id": "jurist-fy058",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Test\\ \\-\\ Tilmeldingsskjema$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy058): Et testskjema uten reelt innhold trenger ingen hjemmel."
+  },
+  {
+   "id": "jurist-fy059",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ mer\\ opplæring\\ \\-\\ Karriere\\ Innlandet$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§14-2"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy059): § 18-3 første ledd gir den generelle retten til videregående opplæring for voksne, men retten til mer opplæring etter ikke bestått fag eller prøve står i opplæringsforskrifta § 14-2. Karriere Innlandet er en del av Innlandet fylkeskommune."
+  },
+  {
+   "id": "jurist-fy060",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Klage\\ på\\ vedtak\\ for\\ TT\\-kort$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+     "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-2"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy060): TT-vedtak treffes av fylkeskommunen, og klagen behandles av en fylkeskommunal klagenemnd etter fvl. § 28 andre ledd, ikke av et overordnet organ etter første ledd. Første ledd er altså feil ledd."
+  },
+  {
+   "id": "jurist-fy061",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ serviceskilt\\ og\\ skilt\\ til\\ verksemder$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1965/06/18/4/nor",
+     "eid": "https://lovdata.no/eli/lov/1965/06/18/4/nor/§5"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy061): Oppsetting av serviceskilt og virksomhetsskilt krever skiltvedtak fra vegmyndigheten etter vegtrafikkloven § 5 og skiltforskriften. Fylkeskommunen er skiltmyndighet for fylkesveg."
+  },
+  {
+   "id": "jurist-fy062",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Bestilling\\ av\\ adgangskort$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy062): Bestilling av adgangskort er intern administrasjon uten krav om hjemmel."
+  },
+  {
+   "id": "jurist-fy063",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Bestilling\\ visittkort$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy063): Bestilling av visittkort er intern administrasjon uten krav om hjemmel."
+  },
+  {
+   "id": "jurist-fy064",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ særskilt\\ tilrettelegging\\ av\\ fagprøve\\ /\\ svenneprøve$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§9-62"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy064): § 23-2 gjelder hvem som kan gå opp som praksiskandidat, ikke tilrettelegging av prøven. Retten til tilrettelegging og søknaden til fylkeskommunen står i opplæringsforskrifta § 9-62."
+  },
+  {
+   "id": "jurist-fy065",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Krav\\ om\\ innsyn$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2006/05/19/16/nor",
+     "eid": "https://lovdata.no/eli/lov/2006/05/19/16/nor/§3/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy065): § 28 første ledd regulerer bare formen på innsynskravet. Selve retten til innsyn står i § 3. Partsinnsyn etter forvaltningsloven § 18 kan også være aktuelt."
+  },
+  {
+   "id": "jurist-fy066",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Individuell\\ behandling\\ \\(PDF\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§4-20"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy066): «Individuell behandling» er en inntakskategori etter opplæringsforskrifta §§ 4-20 og 4-26. Vestfold fylkeskommune er inntaksmyndighet."
+  },
+  {
+   "id": "jurist-fy067",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ bytte\\ av\\ fag,\\ gruppe,\\ klasse,\\ programområde\\ eller\\ utdanningsprogram$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§5-5/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy067): Omvalsretten i § 5-5 dekker bare bytte av utdanningsprogram eller programområde, ikke bytte av fag, gruppe eller klasse i løpet av skoleåret, som er skolens interne organisering."
+  },
+  {
+   "id": "jurist-fy068",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ mer\\ opplæring\\ etter\\ ikke\\ bestått\\ fag\\-/\\ svenneprøve\\ eller\\ nødvendig\\ vg3\\-eksamen$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§5-2/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy068): § 5-3 gjelder fylkeskommunens planlegging av tilbudet og praksisbrev, ikke rett til mer opplæring. Skjemaets sak er regulert nesten ordrett i opplæringsforskrifta § 5-2 tredje ledd."
+  },
+  {
+   "id": "jurist-fy069",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Rapportering\\ på\\ tilskudd\\ til\\ tiltak\\ for\\ kulturarven\\ i\\ Finnmark$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy069): Rapportering på et fylkeskommunalt kulturarvtilskudd bygger på budsjettvedtak og tilskuddsregler, ikke på lov eller forskrift. Finnmark fylkeskommune forvalter ordningen."
+  },
+  {
+   "id": "jurist-fy070",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Rapporteringsskjema\\ for\\ mottakere\\ av\\ prosjektstøtteordning\\ for\\ kystkultur\\ og\\ uthavner$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy070): Prosjektstøtte til kystkultur og uthavner er en budsjettbasert tilskuddsordning, og rapporteringen følger av tilskuddsvilkårene."
+  },
+  {
+   "id": "jurist-fy072",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Minoritetsspråklig\\ som\\ søker\\ videregående\\ opplæring$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§4-20/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy072): Skjemaet gjelder søkere til videregående opplæring, altså inntak. § 6-5 om særskild språkopplæring gjelder elever etter inntak og er bare beslektet."
+  },
+  {
+   "id": "jurist-fy073",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Timebestilling\\ Karriere\\ Troms$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§28-9/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy073): Timebestilling hos Karriere Troms gir tilgang til den lovpålagte karriereveiledningen etter opplæringslova § 28-9. Skjemaet er ikke internt og har et lovgrunnlag."
+  },
+  {
+   "id": "jurist-fy074",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Arbeid\\ med\\ ledningsanlegg\\ over,\\ under\\ eller\\ langs\\ offentlig\\ veg\\ \\-\\ søknad\\ om\\ tillatelse$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+     "eid": "§32/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy074): Veglova § 32 første ledd krever særskilt løyve fra vegstyremakta for ledninger over, under eller langs offentlig veg, og fylkeskommunen er vegstyremakt for fylkesveg (§ 9 andre ledd)."
+  },
+  {
+   "id": "jurist-fy075",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ godkjenning\\ som\\ samarbeidsorgan\\ for\\ lærebedrifter\\ \\(opplæringskontor\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§6-18/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy075): § 7-5 gjelder godkjenning av lærebedrifter. Godkjenning av samarbeidsorgan (opplæringskontor) er regulert i opplæringsforskrifta § 6-18 med hjemmel i opplæringslova § 7-12. Fylkeskommunen godkjenner."
+  },
+  {
+   "id": "jurist-fy076",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Bestilling\\ av\\ dokumentasjon\\ \\-\\ fagopplæring$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§9-54"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy076): § 25-2 gjelder den nasjonale vitnemålsdatabasen, ikke fylkeskommunens utstedelse av ny dokumentasjon. Bestilling av fagbrev eller kompetansebevis på nytt følger av opplæringsforskrifta § 9-54."
+  },
+  {
+   "id": "jurist-fy077",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Samtykke\\ \\-\\ endring\\ til\\ et\\ mindre\\ fullstendig\\ opplæringsløp$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§11-7/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy077): Et mindre omfattende opplæringsløp (planlagt grunnkompetanse) i skole forutsetter normalt et vedtak om individuelt tilrettelagd opplæring, og det krever samtykke etter § 11-7 tredje ledd. Innlandet fylkeskommune treffer vedtaket."
+  },
+  {
+   "id": "jurist-fy078",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Samtykke\\ til\\ innsyn\\ for\\ foresatte\\ i\\ elevens\\ skoleforhold\\ \\(over\\ 18\\ år\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+     "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§13a/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy078): Elever over 18 år er myndige, så foresatte har ikke innsyn uten samtykke. Samtykket opphever taushetsplikten etter fvl. § 13 a nr. 1, og skjemaet har dermed et rettslig grunnlag."
+  },
+  {
+   "id": "jurist-fy079",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Årets\\ lærebedrift$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy079): Nominasjon til prisen Årets lærebedrift har ikke grunnlag i lov eller forskrift og trenger det ikke."
+  },
+  {
+   "id": "jurist-fy080",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Samtykkeerklæring\\ til\\ bruk\\ av\\ bilder\\ og\\ video\\ av\\ elever\\ i\\ skolesammenheng\\ –\\ for\\ elever\\ over\\ 15\\ år$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2018/06/15/40/nor",
+     "eid": "https://lovdata.no/eli/lov/2018/06/15/40/nor/§104/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy080): Skjemaet innhenter samtykket som åndsverkloven § 104 og personvernregelverket krever før bilder av elever brukes. Det er ikke rent internt."
+  },
+  {
+   "id": "jurist-fy081",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Registrering\\ av\\ prøvenemndsmedlemmer$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§9-59"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy081): Registrering av prøvenemndsmedlemmer er en del av fylkeskommunens lovpålagte oppnevning av prøvenemnder etter opplæringsforskrifta § 9-59."
+  },
+  {
+   "id": "jurist-fy082",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Bestilling\\ av\\ annonse$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy082): Bestilling av annonse er intern administrasjon uten krav om hjemmel."
+  },
+  {
+   "id": "jurist-fy083",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Registrering\\ av\\ brukere\\ i\\ biblioteksystemet$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy083): Registrering av brukere i biblioteksystemet er administrativ og krever ikke egen hjemmel. Retten til skolebibliotek følger av opplæringslova § 15-5 første ledd, men registreringen er ikke en sak etter den."
+  },
+  {
+   "id": "jurist-fy084",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ om\\ ekstratilskudd\\ for\\ lærlinger\\ og\\ lærekandidater\\ med\\ kort\\ botid$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (fy084): Ekstratilskudd for lærlinger og lærekandidater med kort botid er en budsjettbasert tilleggsordning utover det lovpålagte lærebedriftstilskuddet. Innlandet fylkeskommune forvalter den."
+  },
+  {
+   "id": "jurist-fy085",
+   "kilder": [
+    "fylkeskommune_dialogtjeneste"
+   ],
+   "navn": "^Søknad\\ lokalt\\ opptak\\ fagskolen\\ i\\ Nordland\\ \\-\\ Bærekraftige\\ campingplasser\\ \\-\\ utvikling\\ og\\ drift$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "fagskolen",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2018/06/08/28/nor",
+     "eid": "https://lovdata.no/eli/lov/2018/06/08/28/nor/§16"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (fy085): Lokalt opptak til fagskoleutdanning avgjøres av fagskolen etter fagskoleloven § 16 og skolens egen opptaksforskrift. Fagskolen er riktig aktør."
+  },
+  {
+   "id": "jurist-st001",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Mudring,\\ dumping\\ og\\ utfylling\\ i\\ sjø$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st001): Mudring, dumping og utfylling i sjø krever tillatelse fra statsforvalteren etter forurensningsloven § 11 jf. forurensningsforskriften kap. 22 (§ 22-7, myndighet § 22-8). § 11 første ledd er kompetansen til å gi tillatelsen."
+  },
+  {
+   "id": "jurist-st002",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Godtgjøringsskjema\\ for\\ representanter\\ og\\ verger\\ for\\ enslige\\ mindreåringe\\ asylsøkere\\ og\\ flyktninger$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2008/05/15/35/nor",
+     "eid": "https://lovdata.no/eli/lov/2008/05/15/35/nor/§98f/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st002): Statsforvalteren dekker godtgjøringen. Vergemålsloven § 30 dekker bare verger for enslige mindreårige flyktninger; for representanter for enslige mindreårige asylsøkere er grunnlaget utlendingsloven § 98 f."
+  },
+  {
+   "id": "jurist-st004",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Søknadsskjema\\ for\\ avfall$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§29/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st004): Anlegg for behandling av avfall må ha tillatelse etter forurensningsloven § 29 første ledd jf. kap. 3, og statsforvalteren er forurensningsmyndighet for slike anlegg."
+  },
+  {
+   "id": "jurist-st005",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Rettshjelpskalkulator$",
+   "utelat": null,
+   "art": "informasjon",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (st005): Kalkulatoren er ren veiledning om vilkårene for fri rettshjelp og er ikke en søknad, så den trenger ingen hjemmel. Fri rettshjelp behandles av statsforvalteren."
+  },
+  {
+   "id": "jurist-st006",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Barnevern,\\ informere\\ om\\ at\\ barn\\ i\\ institusjon\\ har\\ hatt\\ kontakt\\ med\\ politiet$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+     "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§17-3/ledd-2"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st006): Barnevernsloven § 13-5 a første ledd gjelder bare dødsfall, livstruende hendelser og seksuelle overgrep, ikke politikontakt generelt. Orienteringen hører inn under statsforvalterens tilsyn med institusjonene."
+  },
+  {
+   "id": "jurist-st007",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Melding\\ til\\ verjemålsavdelinga\\ hos\\ Statsforvaltaren$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+     "eid": "https://lovdata.no/eli/lov/2010/03/26/9/nor/§5"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st007): Statsforvalteren er lokal vergemålsmyndighet. Skjemaet er en generell meldingskanal for saker etter vergemålsloven."
+  },
+  {
+   "id": "jurist-st008",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Avfall,\\ årleg\\ rapportering\\ for\\ deponi$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Miljødirektoratet og Statsforvalteren",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor/§9-13/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st008): Plikten til årlig rapportering fra deponi følger direkte av avfallsforskriften § 9-13 første ledd. Forurensningsloven § 49 krever et pålegg og er bare en beslektet bestemmelse."
+  },
+  {
+   "id": "jurist-st009",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Mudring,\\ dumping\\ og\\ utfylling\\ \\-\\ søknadsskjema$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st009): Mudring, dumping og utfylling i sjø krever tillatelse fra statsforvalteren etter forurensningsloven § 11 jf. forurensningsforskriften kap. 22 (§ 22-7, myndighet § 22-8). § 11 første ledd er kompetansen til å gi tillatelsen."
+  },
+  {
+   "id": "jurist-st010",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Utfylling\\ i\\ sjø$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st010): Mudring, dumping og utfylling i sjø krever tillatelse fra statsforvalteren etter forurensningsloven § 11 jf. forurensningsforskriften kap. 22 (§ 22-7, myndighet § 22-8). § 11 første ledd er kompetansen til å gi tillatelsen."
+  },
+  {
+   "id": "jurist-st011",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Forliksråd,\\ dommarforsikring$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1915/08/13/5/nor",
+     "eid": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§60/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st011): Etter domstolloven § 60 første ledd skal dommere i forliksrådet sende dommerforsikringen til statsforvalteren."
+  },
+  {
+   "id": "jurist-st012",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Barn\\ og\\ unges\\ rett\\ til\\ å\\ klage\\ på\\ barnevernet$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+     "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st012): Barnevernsloven § 12-9 gir rett til å klage på vedtak. Skjemaet gjelder også klager på hvordan barnevernet behandler barnet uten at det foreligger vedtak, og slike klager behandles som tilsynssak."
+  },
+  {
+   "id": "jurist-st013",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Søknadsskjema\\ for\\ slambehandling\\ \\(bokmål\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st013): Et anlegg for slambehandling er et avfallsanlegg og trenger tillatelse etter forurensningsloven § 11 jf. § 29 første ledd. Statsforvalteren er myndighet."
+  },
+  {
+   "id": "jurist-st014",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Forurensning\\ –\\ tips,\\ bekymringsmelding\\ eller\\ klage\\ –\\ bokmål$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "https://lovdata.no/eli/lov/1981/03/13/6/nor/§48/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st014): Tips og bekymringsmeldinger om forurensning er ikke klage på enkeltvedtak, så forvaltningsloven § 28 er feil. Henvendelsen hører inn under forurensningsmyndighetens tilsyn."
+  },
+  {
+   "id": "jurist-st015",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Årsrapport\\ til\\ Statsforvaltaren\\ for\\ kasserte\\ køyretøy$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor/§4-7"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st015): Behandlingsanlegg for kasserte kjøretøy må ha tillatelse fra statsforvalteren etter avfallsforskriften § 4-7. Årsrapporteringen følger av vilkår i tillatelsen."
+  },
+  {
+   "id": "jurist-st017",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Klagesaker\\ etter\\ lov\\ om\\ pasient\\-\\ og\\ brukerrettigheter\\ etter\\ vedtak\\ om\\ tjenester\\ etter\\ helse\\-\\ og\\ omsorgstjenesteloven\\ \\(Word\\-format\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§7-2/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st017): Følgeskrivet gjelder klage på kommunale vedtak om helse- og omsorgstjenester; pasient- og brukerrettighetsloven § 7-2 første ledd gjør statsforvalteren til klageinstans."
+  },
+  {
+   "id": "jurist-st018",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Fullmakt$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+     "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§12"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st018): En fullmakt er utøvelse av partens rett til å la seg representere etter forvaltningsloven § 12, og den er ikke uten hjemmel."
+  },
+  {
+   "id": "jurist-st020",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Forureining\\ \\-\\ Søknad\\ om\\ løyve\\ til\\ landbasert\\ industri$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st020): En tillatelse til utslipp fra landbasert industri gis etter forurensningsloven § 11 første ledd, og statsforvalteren er myndighet for de fleste slike virksomheter."
+  },
+  {
+   "id": "jurist-st021",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Kantvegetasjon\\ \\-\\ Søknadsskjema\\ for\\ fjerning\\ av\\ kantvegetasjon$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+     "eid": "§11/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st021): Søknaden gjelder fritak fra kravet om kantvegetasjon i vannressursloven § 11 første ledd; fritaket gis etter § 11 tredje ledd. Myndigheten er delegert til statsforvalteren (FOR-2025-12-05-2429)."
+  },
+  {
+   "id": "jurist-st023",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Klagesaker\\ etter\\ lov\\ om\\ pasient\\-\\ og\\ brukerrettigheter\\ etter\\ vedtak\\ om\\ tjenester\\ etter\\ helse\\-\\ og\\ omsorgstjenesteloven\\ \\(pdf\\-format\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "§7-2/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st023): Følgeskrivet gjelder klage på kommunale vedtak om helse- og omsorgstjenester; pasient- og brukerrettighetsloven § 7-2 første ledd gjør statsforvalteren til klageinstans."
+  },
+  {
+   "id": "jurist-st024",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Fritak\\ fra\\ kravet\\ om\\ opprettholdelse\\ av\\ vegetasjonsbelte\\ langs\\ vassdrag\\ \\(hugst\\ av\\ kantvegetasjon\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+     "eid": "§11/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st024): Søknaden gjelder fritak fra kravet om kantvegetasjon i vannressursloven § 11 første ledd; fritaket gis etter § 11 tredje ledd. Myndigheten er delegert til statsforvalteren (FOR-2025-12-05-2429)."
+  },
+  {
+   "id": "jurist-st025",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Separasjon\\ og\\ skilsmisse$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "eid": "§20/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st025): Ekteskapsloven § 20 første ledd gir retten til å kreve separasjon. Statsforvalterens kompetanse følger av § 27 første ledd, og for skilsmisse gjelder §§ 21 og 22."
+  },
+  {
+   "id": "jurist-st028",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Grunntilskudd\\ til\\ autoriserte\\ besøkssentre\\ for\\ natur$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "MILJØDIREKTORATET",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2023/11/15/1846/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2023/11/15/1846/nor/§3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st028): Grunntilskuddet er regulert i en egen forskrift, så det bygger ikke bare på budsjettvedtak. Miljødirektoratet behandler søknadene."
+  },
+  {
+   "id": "jurist-st029",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Opplæring\\ til\\ barn\\ og\\ unge\\ som\\ søker\\ opphold\\ i\\ Norge$",
+   "utelat": null,
+   "art": "informasjon",
+   "ansvarlig": "Utdanningsdirektoratet",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (st029): Tilskuddet bygger på budsjettvedtak. Utdanningsdirektoratet behandler søknadene for elever 16–18 år, og for elever 6–15 år utbetaler direktoratet uten søknad. Statsforvalteren forvaltet ordningen tidligere."
+  },
+  {
+   "id": "jurist-st031",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Deponi\\ snø\\ \\-\\ søknad$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st031): Et snødeponi kan forurense og trenger tillatelse etter forurensningsloven § 11 første ledd. Statsforvalteren behandler søknaden."
+  },
+  {
+   "id": "jurist-st032",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Utgreiings\\-\\ og\\ tilretteleggingstiltak$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "Møre og Romsdal fylkeskommune",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2019/12/20/2082/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2019/12/20/2082/nor/§5"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st032): Regionale utrednings- og tilretteleggingsmidler i landbruket ble overført til fylkeskommunen i 2020. Ordningen er regulert i forskrift, og vedtak fattes av fylkeskommunen."
+  },
+  {
+   "id": "jurist-st033",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Vassmiljø,\\ kalking\\ og\\ anadrome\\ laksefisk$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/10/04/2409/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/10/04/2409/nor/§7"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st033): Ordningen er regulert i en egen tilskuddsforskrift, så den bygger ikke bare på budsjettvedtak."
+  },
+  {
+   "id": "jurist-st034",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Sensitive\\ arter\\ \\-\\ Innmelding\\ av\\ behov$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (st034): Selve tilgangsordningen trenger ikke lovhjemmel. At sensitive artsdata skjermes, bygger på regler om unntak fra innsyn."
+  },
+  {
+   "id": "jurist-st035",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Avfall\\ \\-\\ søknad$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§29/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st035): Anlegg som håndterer avfall, kasserte kjøretøy og fritidsbåter trenger tillatelse etter forurensningsloven § 29 første ledd jf. kap. 3; for kjøretøy gjelder også avfallsforskriften § 4-7."
+  },
+  {
+   "id": "jurist-st036",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Kantvegetasjon\\ langs\\ vassdrag$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+     "eid": "§11/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st036): Søknaden gjelder fritak fra kravet om kantvegetasjon i vannressursloven § 11 første ledd; fritaket gis etter § 11 tredje ledd. Myndigheten er delegert til statsforvalteren (FOR-2025-12-05-2429)."
+  },
+  {
+   "id": "jurist-st037",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Tilskot\\ ved\\ produksjonssvikt$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "Statsforvalteren",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2012/01/17/56/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2012/01/17/56/nor/§5"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st037): Tilskudd ved produksjonssvikt er regulert i forskrift. Søknaden sendes kommunen, og etter forskriften § 11 første ledd er det statsforvalteren som fatter vedtak."
+  },
+  {
+   "id": "jurist-st038",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Hogst\\ av\\ kantvegetasjon\\ langs\\ vassdrag$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+     "eid": "§11/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st038): Søknaden gjelder fritak fra kravet om kantvegetasjon i vannressursloven § 11 første ledd; fritaket gis etter § 11 tredje ledd. Myndigheten er delegert til statsforvalteren (FOR-2025-12-05-2429)."
+  },
+  {
+   "id": "jurist-st039",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Arealforvaltning\\ \\-\\ skjema\\ og\\ veilededere$",
+   "utelat": null,
+   "art": "informasjon",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (st039): Sjekklister og veiledere for plansaker og dispensasjonssøknader er ren veiledning og trenger ikke hjemmel."
+  },
+  {
+   "id": "jurist-st040",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Søknadsskjema,\\ mudring,\\ dumping\\ og\\ utfylling\\ \\(nynorsk\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st040): Mudring, dumping og utfylling i sjø krever tillatelse fra statsforvalteren etter forurensningsloven § 11 jf. forurensningsforskriften kap. 22 (§ 22-7, myndighet § 22-8). § 11 første ledd er kompetansen til å gi tillatelsen."
+  },
+  {
+   "id": "jurist-st043",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Fri\\ rettshjelp$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1980/06/13/35/nor",
+     "eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§13/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st043): Rettshjelploven § 13 første ledd legger avgjørelsen til departementet, og annet og tredje ledd er forskriftshjemler. At statsforvalteren avgjør, følger av rettshjelpsforskriften, og fri sakførsel har eget grunnlag."
+  },
+  {
+   "id": "jurist-st044",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Application\\ for\\ separation\\ and\\ divorce$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "eid": "§20/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st044): Statsforvalteren gir separasjons- og skilsmissebevilling (ekteskapsloven § 25 første ledd forutsetter statsforvalterens bevilling). Ekteskapsloven § 20 første ledd gir retten til å kreve separasjon; skjemaet gjelder også skilsmisse (§§ 21–22), men den første hjemmelen er riktig og ikke misvisende."
+  },
+  {
+   "id": "jurist-st045",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Rovvilt,\\ erstatning\\ for\\ sau\\ drepne\\ av\\ freda\\ rovvilt$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2014/05/30/677/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2014/05/30/677/nor/§3/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st045): Ifølge erstatningsforskriften § 15 andre ledd behandler statsforvalteren søknadene og betaler ut erstatningen. Det er ingen hjemmel foreslått. Ordningen er erstatning, ikke tilskudd."
+  },
+  {
+   "id": "jurist-st046",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Elvefiske$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Statsforvalteren",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1992/05/15/47/nor",
+     "eid": "§44"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st046): Lakse- og innlandsfiskloven § 44 pålegger oppgaveplikten for fangst av anadrome laksefisk direkte. Forvaltningen av anadrome laksefisk ligger hos staten (statsforvalteren og Miljødirektoratet). Fylkeskommunen har bare innlandsfisk."
+  },
+  {
+   "id": "jurist-st047",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Fysiske\\ tiltak\\ i\\ vassdrag\\ \\-\\ søknad\\ om\\ tillatelse$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
+     "eid": "§1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st047): Forskrift om fysiske tiltak i vassdrag § 1 (FOR-2004-11-15-1468) fastsetter at tiltaket krever tillatelse. Etter tredje ledd har statsforvalteren ansvaret på strekninger med anadrome laksefisk eller kreps."
+  },
+  {
+   "id": "jurist-st048",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Vidareutdanning\\ under\\ skuleutvikling$",
+   "utelat": null,
+   "art": "informasjon",
+   "ansvarlig": "Utdanningsdirektoratet",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (st048): Oppføringen er en ren informasjonslenke til Udirs side om etter- og videreutdanning og trenger ingen egen hjemmel. Søknadene om videreutdanning behandles av Udir og skoleeier, ikke av statsforvalteren."
+  },
+  {
+   "id": "jurist-st051",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Vedtak\\ om\\ helsehjelp\\ som\\ pasienten\\ motset\\ seg$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-6/ledd-3"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st051): § 4A-5 regulerer hvem som treffer vedtaket (helsepersonellet). Plikten til å sende vedtaket til statsforvalteren, som er det skjemaet gjelder, står i § 4A-6 tredje ledd."
+  },
+  {
+   "id": "jurist-st052",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Application\\ form\\ approval\\ of\\ foreign\\ divorce$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1978/06/02/38/nor",
+     "eid": "https://lovdata.no/eli/lov/1978/06/02/38/nor/§4/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st052): Ekteskapsloven § 18 a gjelder anerkjennelse av utenlandske ekteskap, ikke av utenlandske skilsmisser. Hjemmelen for å godkjenne en utenlandsk skilsmisse står i anerkjennelsesloven 1978 § 4."
+  },
+  {
+   "id": "jurist-st053",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Vassdrag$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor/§1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st053): Vannressursloven § 8 gjelder konsesjon fra vassdragsmyndigheten (NVE), og tiltak som krever slik konsesjon, er nettopp unntatt fra forskriften om fysiske tiltak. Statsforvalterens søknadsskjema bygger på forskriften om fysiske tiltak i vassdrag."
+  },
+  {
+   "id": "jurist-st054",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Separasjon\\ og\\ skilsmisse,\\ kopi\\ av\\ løyve$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (st054): Ekteskapsloven § 26 fjerde ledd gjelder plikten til å møte til mekling og har ikke noe med utlevering av kopi av bevilling å gjøre. Det er statsforvalteren som har bevillingen i arkivet sitt."
+  },
+  {
+   "id": "jurist-st058",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Søknadsskjema\\ for\\ slambehandling\\ \\(nynorsk\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st058): Tillatelse til et slambehandlingsanlegg gis av statsforvalteren som forurensningsmyndighet etter forurensningsloven § 11 første ledd."
+  },
+  {
+   "id": "jurist-st061",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Mottak\\ og\\ mellomlagring\\ av\\ brukt\\ asfalt\\ og/eller\\ betongrester\\ –\\ bokmål$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st061): Ifølge beskrivelsen skal skjemaet gi statsforvalteren grunnlag for å vurdere om mottak og mellomlagring krever særskilt tillatelse etter forurensningsloven § 11."
+  },
+  {
+   "id": "jurist-st062",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Forureining\\ –\\ tips,\\ bekymringsmelding\\ eller\\ klage\\ –\\ nynorsk$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "https://lovdata.no/eli/lov/1981/03/13/6/nor/§48/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st062): Forvaltningsloven § 28 gjelder klage på enkeltvedtak. Skjemaet gjelder tips og klager om forurensning fra virksomheter, og dette følges opp gjennom statsforvalterens tilsyn etter forurensningsloven."
+  },
+  {
+   "id": "jurist-st063",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Tilskot\\ til\\ tiltak\\ for\\ å\\ ta\\ vare\\ på\\ naturen$",
+   "utelat": null,
+   "art": "tilskudd",
+   "ansvarlig": "Statsforvalteren",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/10/04/2408/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2024/10/04/2408/nor/§8"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st063): Ordningen har en egen tilskuddsforskrift, så forslaget om at den mangler hjemmel, er feil. Forskriften § 8 gir tildelingsmyndigheten til «Miljødirektoratet og statsforvalter», og i praksis behandles de regionale søknadene av statsforvalteren."
+  },
+  {
+   "id": "jurist-st065",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^MDU\\ \\-\\ Informasjon\\ til\\ søker$",
+   "utelat": null,
+   "art": "informasjon",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (st065): Dokumentet er ren søkerinformasjon om mudring, dumping og utfylling og trenger ingen egen hjemmel."
+  },
+  {
+   "id": "jurist-st066",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Mobbing\\ eller\\ dårleg\\ skulemiljø\\ \\-\\ \\(skjema\\ for\\ born\\ utan\\ eID\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§12-6/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st066): Statsforvalteren håndhever retten til et trygt og godt skolemiljø og treffer enkeltvedtak etter § 12-6. Det er ingen hjemmel foreslått."
+  },
+  {
+   "id": "jurist-st068",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Fritak\\ frå\\ teieplikt$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/05/22/25/nor",
+     "eid": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§118/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st068): Forvaltningsloven § 13 b lister opp unntak fra taushetsplikten og gir ingen kompetanse til å frita fra den. Fritak for vitneforklaring for domstolene gis som samtykke etter strpl. § 118 og tvl. § 22-3."
+  },
+  {
+   "id": "jurist-st069",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Petroleumslege\\ og\\ dykkerlege$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/§7"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st069): Helsepersonelloven § 48 a gjelder autorisasjon som helsepersonell, ikke godkjenning som petroleumslege eller dykkerlege."
+  },
+  {
+   "id": "jurist-st070",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Søknadsskjema\\ utsleppsløyve\\ \\(nynorsk\\)$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st070): Søknad om utslippstillatelse til statsforvalteren etter forurensningsloven § 11 første ledd."
+  },
+  {
+   "id": "jurist-st074",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Snøskuterløyper$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor",
+     "eid": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/§8/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st074): Motorferdselloven § 5 andre ledd handler om høring og godkjenning av kommunale forskrifter om luftfartøy og motorfartøy, ikke om snøskuterløyper. Forlenget åpning etter 4. mai avgjøres av statsforvalteren etter den nasjonale forskriften § 8."
+  },
+  {
+   "id": "jurist-st076",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Melding\\ frå\\ privatperson\\ til\\ Statsforvaltaren$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (st076): Skjemaet er en generell sikker innsendingskanal til statsforvalteren og gjelder ingen bestemt sakstype, så det trenger ingen egen hjemmel."
+  },
+  {
+   "id": "jurist-st077",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Avtale\\ om\\ tilknyting\\ til\\ Digital\\ Gravferdsmelding$",
+   "utelat": null,
+   "art": "annet",
+   "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+     "eid": "https://lovdata.no/eli/lov/1996/06/07/32/nor/§25/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st077): Ifølge beskrivelsen har Statsforvalteren i Vestfold og Telemark det landsdekkende ansvaret for avtalene. § 11 første ledd gjelder hvem som begjærer gravlegging, mens grunnlaget for den digitale løsningen står i § 25."
+  },
+  {
+   "id": "jurist-st078",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Skogfondssystemet$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Kommunen",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor/§12/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st078): Skogbrukslova § 14 andre ledd gjelder plikten til å sette av midler, ikke bruken av dem. Utbetalingskrav sendes kommunen etter skogfondsforskriften § 12, og kommunen kontrollerer kravet (§ 17)."
+  },
+  {
+   "id": "jurist-st080",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Verjeerklæring$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+     "eid": "§28/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st080): Vergeerklæringen er vergens samtykke til oppnevningen, som vergemålsloven § 28 første ledd krever. Det er statsforvalteren som oppnevner vergen (§ 25)."
+  },
+  {
+   "id": "jurist-st082",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Fysiske\\ tiltak\\ i\\ vassdrag\\ \\-\\ Søknadsskjema$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
+     "eid": "§1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st082): Søknaden gjelder tillatelse etter forskrift om fysiske tiltak i vassdrag § 1."
+  },
+  {
+   "id": "jurist-st083",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Mudring\\ og\\ dumping\\ av\\ masser\\ i\\ sjø$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "eid": "§11/ledd-1"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st083): Søknaden gjelder tillatelse til mudring og dumping etter forurensningsloven § 11 første ledd, som skjemaet selv viser til."
+  },
+  {
+   "id": "jurist-st085",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Tilskotsordningar\\ på\\ landbruksområdet$",
+   "utelat": null,
+   "art": "intern",
+   "ansvarlig": "utgiver",
+   "hjemler": [],
+   "begrunnelse": "Juristagenten, runde 1 (st085): Kommunens melding om rammebehov til statsforvalteren er intern budsjettrapportering i forvaltningskjeden og trenger ingen egen hjemmel. Selve tilskuddene til nærings- og miljøtiltak i skogbruket, spesielle miljøtiltak i jordbruket og tiltak i beiteområder har egne forskrifter."
+  }
+ ]
+}

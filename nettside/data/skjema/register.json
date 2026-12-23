@@ -1,0 +1,201 @@
+{
+ "_kilde": "nettside/tools/eksporter-skjemakobling.py fra data/fasit/skjema/ (rapportene, uklarhetene) og data/fasit/presisjon.json",
+ "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
+ "eksportert": "2026-12-23",
+ "terskel": "Sikker (publiseres): aktøren er utgiveren og kontrollen mot lovteksten sier ja, eller det ikke var noen kontroll og konfidensen er høy; en annen aktør krever løst oppslag, kontroll ja og høy konfidens. Hjemmelen er sikker når kontrollen sier ja og konfidensen er høy eller middels, eller når kontrollen sier ja eller delvis og en kompetansekant for aktøren eller klassen har samme paragraf. Uten lovhjemmel er sikker bare for interne skjema og informasjonssider med høy konfidens. Alt annet er usikkert. Regellaget er sikkert når hjemmelen finnes i korpuset. Målt presisjon: data/fasit/presisjon.json (skjemakobling-*).",
+ "kilder": [
+  {
+   "kilde": "statsforvalter_tjeneste",
+   "navn": "Statsforvalteren: «Skjema og tjenester»",
+   "fil": "skjema/statsforvalter_tjeneste.json",
+   "skjema": 231,
+   "koblet": 69,
+   "usikker": 162,
+   "aktor_sikker": 183,
+   "hjemmel_sikker": 81,
+   "presisjon": {
+    "aktor": null,
+    "hjemmel": null
+   }
+  },
+  {
+   "kilde": "fylkeskommune_dialogtjeneste",
+   "navn": "Fylkeskommunenes dialogportaler",
+   "fil": "skjema/fylkeskommune_dialogtjeneste.json",
+   "skjema": 655,
+   "koblet": 200,
+   "usikker": 455,
+   "aktor_sikker": 502,
+   "hjemmel_sikker": 218,
+   "presisjon": {
+    "aktor": null,
+    "hjemmel": null
+   }
+  }
+ ],
+ "uklarheter": [
+  {
+   "id": "u01-fylkesmennene",
+   "type": "oppdraget",
+   "tittel": "«Fylkesmennene» er lest som fylkeskommunene",
+   "beskrivelse": "Oppdraget nevner statsforvalterne, så fylkesmennene. Fylkesmannen skiftet navn til statsforvalteren i 2021, og det finnes ingen egen kilde med fylkesmannsskjema. Vi har derfor lest «fylkesmennene» som fylkeskommunene, kilden fylkeskommune_dialogtjeneste.",
+   "eksempler": [
+    "Kilde 2 er fylkeskommunenes dialogportaler (655 skjema fra 11 fylkeskommuner)."
+   ],
+   "argumenter": [
+    {
+     "side": "for",
+     "tekst": "Rekkefølgen i oppdraget nevner fem ulike kilder, og fylkeskommunene er den eneste høstede kilden som ellers ikke er nevnt. Statsforvalterens skjema er allerede kilde 1."
+    },
+    {
+     "side": "mot",
+     "tekst": "Etter ordlyden er fylkesmannen det gamle navnet på statsforvalteren. Da ville kilde 2 vært de eldre fylkesmannsskjemaene, som ligger i kilde 1."
+    }
+   ],
+   "avgjort": "Lest som fylkeskommunene. Skjema som fortsatt bruker navnet «fylkesmannen», behandles som statsforvalterens (utgiverformene i data/fasit/skjema/skjemakobling.json)."
+  },
+  {
+   "id": "u02-referanser-uten-tekst",
+   "type": "data",
+   "tittel": "Sentrale forskrifter og lover finnes bare som referanse i korpuset",
+   "beskrivelse": "Forurensningsforskriften (FOR-2004-06-01-931) og viltloven (LOV-1981-05-29-38) står i korpuset bare som referanser, uten tekst. Skjema med hjemmel der kan ikke kontrolleres mot lovteksten og står som usikre. I hele korpuset er 2 908 forskrifter bare referanser, mot 5 903 importerte.",
+   "eksempler": [
+    "Statsforvalteren: 58 skjema med forslag i forurensningsforskriften, for eksempel «Forureining - meldeskjema for asfaltverk» og «Avløp - årlig rapportering».",
+    "Statsforvalteren: 6 og fylkeskommunene: 12 skjema med forslag i viltloven, for eksempel «Felt sel» og «Jakt på kystsel i Nordland – Send inn søknad»."
+   ],
+   "argumenter": [
+    {
+     "side": "for import",
+     "tekst": "Forskriftene er grunnlaget for de fleste meldings- og rapporteringsskjemaene hos statsforvalteren. Uten teksten kan verken maskinen eller juristen kontrollere paragrafen."
+    },
+    {
+     "side": "mot",
+     "tekst": "Importen er en egen sak med egen kontroll. Skjemakoblingen skal ikke laste nye rettskilder."
+    }
+   ],
+   "avgjort": "Står som usikre med grunnen «bare en referanse i korpuset». Foreslås importert i en egen sak; kjøres koblingen på nytt etterpå, blir de kontrollert uten nye KI-kall i steg A."
+  },
+  {
+   "id": "u03-tilskudd-uten-lov",
+   "type": "modell",
+   "tittel": "Tilskudd uten hjemmel i lov eller forskrift",
+   "beskrivelse": "Mange tilskuddsordninger bygger bare på budsjettvedtak (Stortingets eller fylkestingets), tildelingsbrev eller retningslinjer som ikke er forskrifter. Modellen har ingen rettskildetype for slike grunnlag, så forslaget er «uten lovhjemmel», og det står som usikkert.",
+   "eksempler": [
+    "Statsforvalteren: 13 skjema, for eksempel «Barnevern - stimuleringsmidlar til gjennomføring av utviklingsprosjekt - søknad».",
+    "Fylkeskommunene: 118 skjema, for eksempel «Frivillighetsstipend» og «Kulturnæringsfondet Finnmark»."
+   ],
+   "argumenter": [
+    {
+     "side": "for egen type",
+     "tekst": "Budsjettvedtak og regelverk for tilskudd er det faktiske grunnlaget og bør kunne refereres, slik at tjenesten har sporbar hjemmel."
+    },
+    {
+     "side": "mot",
+     "tekst": "Et budsjettvedtak er ikke hjemmel i lov eller forskrift. Å blande dem inn svekker begrepet hjemmel i resten av modellen."
+    }
+   ],
+   "avgjort": "Ikke avgjort. Står som usikre med grunnen «Tilskudd uten hjemmel i lov eller forskrift»."
+  },
+  {
+   "id": "u04-annen-ansvarlig",
+   "type": "modell",
+   "tittel": "Skjema på én aktørs nettsted som behandles av en annen",
+   "beskrivelse": "Noen skjema på statsforvalterens og fylkeskommunenes nettsted sendes til, eller behandles av, en annen aktør: Miljødirektoratet, Landbruksdirektoratet, kommunen, et kollektivselskap eller en fagskole. Modellen kobler skjemaet til den ansvarlige, ikke til utgiveren. Det er ikke modellert at utgiveren formidler skjemaet.",
+   "eksempler": [
+    "«Forureining, årleg rapportering for industri» (Miljødirektoratet)",
+    "«Tilskot til avløysing ved sjukdom og fødsel m.m.» (kommunen behandler, Landbruksdirektoratet forvalter)",
+    "«Skjema for refusjon» (Brakar)",
+    "«Sluttmelding for student på Fagskolen i Agder»"
+   ],
+   "argumenter": [
+    {
+     "side": "for egen rolle",
+     "tekst": "Innbyggeren finner skjemaet hos utgiveren. En rolle som «formidler» ville vise det uten å gjøre utgiveren ansvarlig."
+    },
+    {
+     "side": "mot",
+     "tekst": "Skjemakoblingen skal svare på hvem som har ansvaret. Formidlingen er en egenskap ved nettstedet, ikke ved tjenesten."
+    }
+   ],
+   "avgjort": "Den ansvarlige foreslås når KI og kontrollen peker på en annen. Når den ansvarlige ikke finnes i katalogen (Brakar, fagskolene, Nibio), står skjemaet som usikkert. Aktører opprettes ikke i denne saken."
+  },
+  {
+   "id": "u05-delegert-myndighet",
+   "type": "lov",
+   "tittel": "Kompetansen ligger hos «forurensningsmyndigheten», «departementet» eller «Kongen»",
+   "beskrivelse": "Mange bestemmelser legger kompetansen til en generell myndighet, og statsforvalteren har den etter delegering eller forskrift. Kontrollen svarer da «delegert». Aktøren regnes som riktig, men hjemmelen peker på kompetansebestemmelsen, ikke på delegeringsvedtaket.",
+   "eksempler": [
+    "Forurensningsloven § 11 (forurensningsmyndigheten)",
+    "Vannressursloven § 11 (vassdragsmyndigheten)",
+    "Ekteskapsloven § 18 a (anerkjennelse av ekteskap)"
+   ],
+   "argumenter": [
+    {
+     "side": "for",
+     "tekst": "Kompetansebestemmelsen er det materielle grunnlaget for skjemaet. Delegeringen sier hvem som utøver den."
+    },
+    {
+     "side": "mot",
+     "tekst": "Uten delegeringsvedtaket i korpuset er det ikke sporbart at nettopp statsforvalteren har kompetansen. Hjemmelskjeden er ufullstendig."
+    }
+   ],
+   "avgjort": "«Delegert» godtas for utgiveren. Delegeringsvedtakene er ikke koblet; det er en egen sak (bindingen av «departementet» og myndighetsbetegnelsene, docs/37 §15)."
+  },
+  {
+   "id": "u06-interne-skjema",
+   "type": "modell",
+   "tittel": "Interne skjema i fylkeskommunenes portaler",
+   "beskrivelse": "151 av 655 skjema i fylkeskommunenes portaler er interne: bestillinger, utlån av utstyr, avtaler med ansatte. De er ikke tjenester til innbyggere. Forslaget er «uten lovhjemmel», og med høy konfidens er det sikkert.",
+   "eksempler": [
+    "«Avtale om tjenestetelefon»",
+    "«Avtale om utlån av undervisningsmateriell Tromsdalen»",
+    "«Avtale om videreutdanning»"
+   ],
+   "argumenter": [
+    {
+     "side": "behold",
+     "tekst": "De er høstet og hører til aktøren. Å merke dem som interne gjør at de kan filtreres bort."
+    },
+    {
+     "side": "fjern",
+     "tekst": "De er ikke offentlige tjenester og hører ikke hjemme i tjenestekatalogen."
+    }
+   ],
+   "avgjort": "Beholdt og merket med art «intern». Filteret på nettsiden kan skjule dem."
+  },
+  {
+   "id": "u07-tynne-klassekanter",
+   "type": "data",
+   "tittel": "Få kompetansekanter for klassene statsforvalter og fylkeskommune",
+   "beskrivelse": "Klassen «statsforvalter» har 65 kompetansekanter som avsender, og «fylkeskommune» 6. Støtte fra en kompetansekant, som skulle bekrefte hjemmelen, finnes derfor sjelden. Terskelen bygger mest på kontrollen mot lovteksten.",
+   "eksempler": [
+    "Fylkeskommunenes skjema om skoleskyss, tannhelse og løyver har ingen kant for klassen."
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Når strukturmodellen dekker opplæringslova, tannhelsetjenesteloven og yrkestransportloven for fylkeskommunen, kan flere skjema bli sikre uten ny KI."
+    }
+   ],
+   "avgjort": "Ikke en hindring nå. Kjøringen gjentas når kantene finnes."
+  },
+  {
+   "id": "u08-gamle-paragrafnummer",
+   "type": "data",
+   "tittel": "KI foreslår paragrafer fra den gamle opplæringslova",
+   "beskrivelse": "Opplæringslova fra 2023 har ny nummerering, og KI foreslår ofte paragrafnumrene fra loven fra 1998. Kontrollen mot lovteksten avviser dem, og den andre kontrollrunden leter i overskriftene, men mange skjema om videregående opplæring står likevel som usikre.",
+   "eksempler": [
+    "«Klage på fag-, svenne- eller kompetanseprøve»",
+    "«Søknad om å slutte i fag»",
+    "«Melding om oppstart etter avbrudd i læretiden»"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "En regel for de vanligste skjematypene i opplæringen (regellaget i skjemakobling.json) ville gi riktig paragraf uten KI. Den bør prøves av juristen før den tas i bruk."
+    }
+   ],
+   "avgjort": "Står som usikre. Regler for opplæringsskjemaene er foreslått som neste steg."
+  }
+ ]
+}

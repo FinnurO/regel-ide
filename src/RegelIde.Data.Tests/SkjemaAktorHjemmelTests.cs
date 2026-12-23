@@ -82,7 +82,10 @@ public class SkjemaAktorHjemmelTests
         Assert.Equal("referanse", rad.Importrolle);
     }
 
-    private static readonly SkjemaTerskel Terskel = SkjemakoblingKonfig.Les(FinnKonfig()).Terskel;
+    // Terskelen i testene er satt her, uavhengig av den målte terskelen i skjemakobling.json (der hjemmelen fra KI aldri er sikker), så
+    // testene prøver logikken i Klassifiser og ikke dagens innstilling.
+    private static readonly SkjemaTerskel Terskel = new("test", ["ja"], ["hoy", "middels"], ["ja", "delvis"], ["intern", "informasjon"], ["hoy"],
+        ["hoy", "middels"], ["hoy"]);
 
     private static string FinnKonfig()
     {
@@ -164,6 +167,22 @@ public class SkjemaAktorHjemmelTests
         var a = Skjemakoblinger.Innholdsnokkel("v1", "Søknad", "b", "t");
         Assert.Equal(a, Skjemakoblinger.Innholdsnokkel("v1", "Søknad", "b", "t"));
         Assert.NotEqual(a, Skjemakoblinger.Innholdsnokkel("v2", "Søknad", "b", "t"));
+    }
+
+    [Fact]
+    public void Den_maalte_terskelen_gjor_aldri_hjemmelen_fra_KI_sikker()
+    {
+        var t = SkjemakoblingKonfig.Les(FinnKonfig()).Terskel;
+        Assert.Equal("usikker", SkjemaAktorHjemmelTjeneste.Klassifiser(t, Signal(stotte: true)).Hjemmel);
+        Assert.Equal("sikker", SkjemaAktorHjemmelTjeneste.Klassifiser(t, Signal(konfidens: "middels", kontrollAktor: "usikker")).Aktor);
+    }
+
+    [Fact]
+    public void Reglene_fra_juristrunden_leses_med_konfigurasjonen()
+    {
+        var k = SkjemakoblingKonfig.Les(FinnKonfig());
+        Assert.Contains(k.Regler, r => r.Id.StartsWith("jurist-", StringComparison.Ordinal));
+        Assert.All(k.Regler, r => Assert.NotEmpty(r.Kilder));
     }
 
     [Fact]

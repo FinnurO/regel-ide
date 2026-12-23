@@ -1,0 +1,386 @@
+{
+  "kilde": "statsforvalter_tjeneste",
+  "del": "b",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "st044",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Statsforvalteren gir separasjons- og skilsmissebevilling (ekteskapsloven § 25 første ledd forutsetter statsforvalterens bevilling). Ekteskapsloven § 20 første ledd gir retten til å kreve separasjon; skjemaet gjelder også skilsmisse (§§ 21–22), men den første hjemmelen er riktig og ikke misvisende.",
+      "uklarhet": "Skjemaet gjelder både separasjon og skilsmisse, og bare § 20 er foreslått. Det er ikke avklart om ett embete behandler slike saker for flere fylker."
+    },
+    {
+      "id": "st045",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift 30. mai 2014 nr. 677 om erstatning når husdyr blir drept eller skadet av rovvilt § 3 første ledd (krav på erstatning) og § 15 andre ledd (statsforvalteren behandler søknadene), jf. naturmangfoldloven § 19 første ledd (LOV-2009-06-19-100).",
+      "grunnlag": "Ifølge erstatningsforskriften § 15 andre ledd behandler statsforvalteren søknadene og betaler ut erstatningen. Det er ingen hjemmel foreslått. Ordningen er erstatning, ikke tilskudd.",
+      "uklarhet": null
+    },
+    {
+      "id": "st046",
+      "aktor": "feil",
+      "hjemmel": "riktig",
+      "riktig_aktor": "Statsforvalteren (fangstoppgaver for anadrome laksefisk; statistikken føres for Miljødirektoratet/SSB)",
+      "riktig_hjemmel": null,
+      "grunnlag": "Lakse- og innlandsfiskloven § 44 pålegger oppgaveplikten for fangst av anadrome laksefisk direkte. Forvaltningen av anadrome laksefisk ligger hos staten (statsforvalteren og Miljødirektoratet). Fylkeskommunen har bare innlandsfisk.",
+      "uklarhet": "Skjemaet har ingen utgiver, og det går ikke fram av korpuset hvem som er mottaker (statsforvalteren, Miljødirektoratet eller SSB via fangstrapp.no). Den utfyllende forskriften 25. februar 2003 nr. 256 er bare delvis lastet i korpuset."
+    },
+    {
+      "id": "st047",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om fysiske tiltak i vassdrag § 1 (FOR-2004-11-15-1468) fastsetter at tiltaket krever tillatelse. Etter tredje ledd har statsforvalteren ansvaret på strekninger med anadrome laksefisk eller kreps.",
+      "uklarhet": "Ansvaret er delt: på strekninger uten anadrome laksefisk eller kreps er det fylkeskommunen som behandler søknaden (§ 1 fjerde ledd), så hvem som er ansvarlig, avhenger av strekningen."
+    },
+    {
+      "id": "st048",
+      "aktor": "feil",
+      "hjemmel": "riktig",
+      "riktig_aktor": "Utdanningsdirektoratet (forvalter videreutdanningsordningen; skoleeier prioriterer søknadene)",
+      "riktig_hjemmel": null,
+      "grunnlag": "Oppføringen er en ren informasjonslenke til Udirs side om etter- og videreutdanning og trenger ingen egen hjemmel. Søknadene om videreutdanning behandles av Udir og skoleeier, ikke av statsforvalteren.",
+      "uklarhet": null
+    },
+    {
+      "id": "st049",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsforskriften § 33-16 (meldeplikt) (FOR-2004-06-01-931), jf. forurensningsloven § 9.",
+      "grunnlag": "Statsforvalteren er forurensningsmyndighet for betongvirksomhet etter kapittel 33, og meldingen går dit. Det er ingen hjemmel foreslått.",
+      "uklarhet": "Forurensningsforskriften har ingen noder i korpuset; paragrafnummeret er hentet fra innholdsfortegnelsen på Lovdata."
+    },
+    {
+      "id": "st050",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsforskriften § 29-11 (meldeplikt) (FOR-2004-06-01-931).",
+      "grunnlag": "Melding om virksomhet etter kapittel 29 (mekanisk overflatebehandling og skipsverft) sendes statsforvalteren. Det er ingen hjemmel foreslått.",
+      "uklarhet": "Paragrafnummeret er hentet fra innholdsfortegnelsen på Lovdata, siden forskriften mangler i korpuset."
+    },
+    {
+      "id": "st051",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Pasient- og brukerrettighetsloven § 4A-6 tredje ledd andre punktum (kopi av vedtak skal sendes statsforvalteren), jf. § 4A-8 (statsforvalterens overprøving) (LOV-1999-07-02-63).",
+      "grunnlag": "§ 4A-5 regulerer hvem som treffer vedtaket (helsepersonellet). Plikten til å sende vedtaket til statsforvalteren, som er det skjemaet gjelder, står i § 4A-6 tredje ledd.",
+      "uklarhet": null
+    },
+    {
+      "id": "st052",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Lov 2. juni 1978 nr. 38 om anerkjennelse av utenlandske skilsmisser og separasjoner § 4 første ledd (statsforvalteren avgjør), jf. § 1.",
+      "grunnlag": "Ekteskapsloven § 18 a gjelder anerkjennelse av utenlandske ekteskap, ikke av utenlandske skilsmisser. Hjemmelen for å godkjenne en utenlandsk skilsmisse står i anerkjennelsesloven 1978 § 4.",
+      "uklarhet": null
+    },
+    {
+      "id": "st053",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift 15. november 2004 nr. 1468 om fysiske tiltak i vassdrag § 1 (særlig tredje ledd), jf. lakse- og innlandsfiskloven § 7.",
+      "grunnlag": "Vannressursloven § 8 gjelder konsesjon fra vassdragsmyndigheten (NVE), og tiltak som krever slik konsesjon, er nettopp unntatt fra forskriften om fysiske tiltak. Statsforvalterens søknadsskjema bygger på forskriften om fysiske tiltak i vassdrag.",
+      "uklarhet": "Ansvaret er delt mellom statsforvalteren (strekninger med anadrome laksefisk eller kreps) og fylkeskommunen (andre strekninger)."
+    },
+    {
+      "id": "st054",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Ingen særskilt hjemmel nødvendig; eventuelt forvaltningsloven § 18 første ledd (partsinnsyn) for utlevering av kopi av egen bevilling.",
+      "grunnlag": "Ekteskapsloven § 26 fjerde ledd gjelder plikten til å møte til mekling og har ikke noe med utlevering av kopi av bevilling å gjøre. Det er statsforvalteren som har bevillingen i arkivet sitt.",
+      "uklarhet": null
+    },
+    {
+      "id": "st055",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Vergemålsforskriften (FOR-2013-02-15-201), bestemmelsene om vergens rapporterings- og regnskapsplikt (jf. § 20), gitt med hjemmel i vergemålsloven § 53 første ledd.",
+      "grunnlag": "Vergemålsloven § 53 første ledd er en forskriftshjemmel. Selve plikten til å rapportere den økonomiske statusen til statsforvalteren følger av vergemålsforskriften. Statsforvalteren er lokal vergemålsmyndighet og mottar rapporten, selv om skjemaet eies av Statens sivilrettsforvaltning.",
+      "uklarhet": "Jeg har ikke funnet i korpuset hvilken paragraf i forskriften som krever en oversikt over den økonomiske statusen når vergemålet starter."
+    },
+    {
+      "id": "st056",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Barnevernsloven § 12-9 første ledd for klage på vedtak; § 10-16 andre og tredje ledd for klager og henvendelser fra barn i institusjon; § 17-3 første ledd (statsforvalterens tilsyn) for andre bekymringer (LOV-2021-06-18-97).",
+      "grunnlag": "§ 12-9 dekker bare klager på enkeltvedtak. Barnas barnevernsklage gjelder alt barnevernet gjør, enten barnet bor hjemme, i fosterhjem eller i institusjon, og blir i stor grad behandlet som en tilsynssak.",
+      "uklarhet": "Skjemaet dekker flere ulike rettslige spor (vedtaksklage, klage over rettighetsbrudd i institusjon og tilsynshenvendelse)."
+    },
+    {
+      "id": "st057",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "riktig_aktor": "Det forvaltningsorganet som traff vedtaket (underinstansen); statsforvalteren bare når den selv er vedtaksorgan eller klageinstans",
+      "riktig_hjemmel": "Forvaltningsloven § 27 tredje ledd (plikten til å underrette om klageadgang) og § 28 første ledd (klageretten) (LOV-1967-02-10).",
+      "grunnlag": "Skjemaet er det generelle departementsskjemaet «Melding om rett til å klage». § 32 første ledd gjelder hva klagen skal inneholde, mens klageretten står i § 28. Klagen settes fram for vedtaksorganet, jf. § 32 første ledd bokstav a.",
+      "uklarhet": "Skjemaet er generelt og brukes av mange organer, så det finnes ingen fast ansvarlig aktør."
+    },
+    {
+      "id": "st058",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Tillatelse til et slambehandlingsanlegg gis av statsforvalteren som forurensningsmyndighet etter forurensningsloven § 11 første ledd.",
+      "uklarhet": null
+    },
+    {
+      "id": "st059",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsforskriften § 22-9 (rapportering) (FOR-2004-06-01-931), eventuelt vilkår i tillatelsen etter forurensningsloven § 16.",
+      "grunnlag": "Rapporteringsskjemaet brukes etter at mudring, dumping eller utfylling er gjennomført. Rapporteringsplikten følger av forurensningsforskriften § 22-9 og vilkårene i tillatelsen, ikke av tillatelseshjemmelen i § 11.",
+      "uklarhet": null
+    },
+    {
+      "id": "st060",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsforskriften § 22-9 (rapportering) (FOR-2004-06-01-931), eventuelt vilkår i tillatelsen etter forurensningsloven § 16.",
+      "grunnlag": "Dette er bokmålsversjonen av samme rapporteringsskjema. Rapporteringsplikten følger av forskriften § 22-9 og tillatelsens vilkår, ikke av § 11.",
+      "uklarhet": null
+    },
+    {
+      "id": "st061",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Ifølge beskrivelsen skal skjemaet gi statsforvalteren grunnlag for å vurdere om mottak og mellomlagring krever særskilt tillatelse etter forurensningsloven § 11.",
+      "uklarhet": null
+    },
+    {
+      "id": "st062",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsloven § 48 første ledd (forurensningsmyndighetens tilsyn), jf. § 7 og § 51 (LOV-1981-03-13-6). Tips og bekymringsmeldinger trenger ellers ingen egen hjemmel.",
+      "grunnlag": "Forvaltningsloven § 28 gjelder klage på enkeltvedtak. Skjemaet gjelder tips og klager om forurensning fra virksomheter, og dette følges opp gjennom statsforvalterens tilsyn etter forurensningsloven.",
+      "uklarhet": "Statsforvalteren er bare myndighet for en del virksomheter; mye lokal forurensning hører under kommunen."
+    },
+    {
+      "id": "st063",
+      "aktor": "feil",
+      "hjemmel": "feil",
+      "riktig_aktor": "Statsforvalteren (hovedregel for regionale tiltak); Miljødirektoratet for enkelte søknader",
+      "riktig_hjemmel": "Forskrift 4. oktober 2024 nr. 2408 om tilskudd til tiltak for å ivareta natur § 8 (tildeling), jf. § 1 og § 5.",
+      "grunnlag": "Ordningen har en egen tilskuddsforskrift, så forslaget om at den mangler hjemmel, er feil. Forskriften § 8 gir tildelingsmyndigheten til «Miljødirektoratet og statsforvalter», og i praksis behandles de regionale søknadene av statsforvalteren.",
+      "uklarhet": "Forskriften fordeler ikke uttrykkelig søknadene mellom Miljødirektoratet og statsforvalteren."
+    },
+    {
+      "id": "st064",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift 12. desember 2024 nr. 3074 om tilskudd til forebyggende tiltak mot rovviltskader og konfliktdempende tiltak (FKT-forskriften) § 10 andre ledd og § 13 første ledd.",
+      "grunnlag": "Søknader om forebyggende tiltak etter §§ 5–7 behandles av statsforvalteren i søkerens bostedsfylke. Det er ingen hjemmel foreslått.",
+      "uklarhet": "Søknader av nasjonal karakter (§§ 8–9) behandles av Miljødirektoratet, og statsforvalteren skal følge rovviltnemndas føringer."
+    },
+    {
+      "id": "st065",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Dokumentet er ren søkerinformasjon om mudring, dumping og utfylling og trenger ingen egen hjemmel.",
+      "uklarhet": null
+    },
+    {
+      "id": "st066",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Opplæringslova § 12-6 første ledd (LOV-2023-06-09-30): eleven eller foreldrene kan melde saken til statsforvalteren.",
+      "grunnlag": "Statsforvalteren håndhever retten til et trygt og godt skolemiljø og treffer enkeltvedtak etter § 12-6. Det er ingen hjemmel foreslått.",
+      "uklarhet": null
+    },
+    {
+      "id": "st067",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift til opplæringslova (FOR-2024-06-03-900) § 10-4 første ledd (statsforvalteren er klageinstans for standpunktkarakterer).",
+      "grunnlag": "Opplæringslova § 29-1 første ledd gjør bare departementet til generell klageinstans. Klagen på standpunktkarakter og statsforvalterens rolle følger av forskriften § 10-4.",
+      "uklarhet": null
+    },
+    {
+      "id": "st068",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Straffeprosessloven § 118 første ledd og tvisteloven § 22-3 første ledd (samtykke til forklaring uten hinder av taushetsplikt), med departementets myndighet delegert til statsforvalteren for de aktuelle sektorene.",
+      "grunnlag": "Forvaltningsloven § 13 b lister opp unntak fra taushetsplikten og gir ingen kompetanse til å frita fra den. Fritak for vitneforklaring for domstolene gis som samtykke etter strpl. § 118 og tvl. § 22-3.",
+      "uklarhet": "Delegeringene til statsforvalteren er gitt sektorvis, og det er ikke sikkert at alle ligger i korpuset. Fritak for politiavhør følger av særlovene og ikke av strpl. § 118."
+    },
+    {
+      "id": "st069",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift 20. desember 2010 nr. 1780 om helsekrav for personer i arbeid på innretninger i petroleumsvirksomheten til havs § 7 første og andre ledd (godkjenning som petroleumslege eller dykkerlege gis av Helsedirektoratet eller den det bemyndiger).",
+      "grunnlag": "Helsepersonelloven § 48 a gjelder autorisasjon som helsepersonell, ikke godkjenning som petroleumslege eller dykkerlege.",
+      "uklarhet": "Godkjenningen er delegert fra Helsedirektoratet. Det er uklart om ett bestemt embete behandler alle søknadene nasjonalt, selv om ni embeter publiserer skjemaet."
+    },
+    {
+      "id": "st070",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknad om utslippstillatelse til statsforvalteren etter forurensningsloven § 11 første ledd.",
+      "uklarhet": null
+    },
+    {
+      "id": "st071",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Avfallsforskriften kapittel 10a (FOR-2004-06-01-930) om kommunens plikter til utsortering og separat innsamling, jf. forurensningsloven § 48 (tilsyn).",
+      "grunnlag": "Sjekklisten gjelder kommunens lovpålagte plikter og ligger blant statsforvalterens forurensningsskjemaer. Den ser derfor ut til å være et tilsynsverktøy, ikke ren informasjon.",
+      "uklarhet": "Nettsiden finnes ikke lenger (404), så det er uavklart om sjekklisten skal sendes inn ved tilsyn eller bare er veiledning."
+    },
+    {
+      "id": "st072",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift 9. september 2009 nr. 1175 om praktisk tjeneste (turnustjeneste) for å få autorisasjon som fysioterapeut (jf. § 13 andre ledd om evaluering), gitt med hjemmel i helsepersonelloven § 48 a.",
+      "grunnlag": "Helsepersonelloven § 48 a andre ledd stiller krav om praktisk tjeneste for autorisasjon, men evalueringsskjemaet er et kvalitets- og oppfølgingsverktøy innenfor turnusforskriften.",
+      "uklarhet": "Evalueringen til statsforvalteren har trolig ingen uttrykkelig hjemmel og ligner mer på intern kvalitetsoppfølging. Skjemaet omtaler fortsatt «Fylkesmannen»."
+    },
+    {
+      "id": "st073",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsforskriften § 26-8 (meldeplikt) (FOR-2004-06-01-931).",
+      "grunnlag": "Melding om fiskeforedlingsvirksomhet etter kapittel 26 sendes statsforvalteren. Det er ingen hjemmel foreslått.",
+      "uklarhet": null
+    },
+    {
+      "id": "st074",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift 15. mai 1988 nr. 356 for bruk av motorkjøretøyer i utmark og på islagte vassdrag § 8 første ledd (statsforvalteren kan bestemme et annet tidsrom enn 5. mai–30. juni i Finnmark og Nord-Troms), jf. motorferdselloven 1977 § 4a.",
+      "grunnlag": "Motorferdselloven § 5 andre ledd handler om høring og godkjenning av kommunale forskrifter om luftfartøy og motorfartøy, ikke om snøskuterløyper. Forlenget åpning etter 4. mai avgjøres av statsforvalteren etter den nasjonale forskriften § 8.",
+      "uklarhet": "Korpuset har også en ny motorferdsellov (LOV-2026-06-19-53). Etter § 27 tredje ledd i den loven er det kommunen som kan gi forskrift om utvidet sesong, så aktøren endrer seg når den nye loven trer i kraft."
+    },
+    {
+      "id": "st075",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsforskriften § 30-11 (meldeplikt) (FOR-2004-06-01-931).",
+      "grunnlag": "Melding om produksjon av pukk, grus, sand og singel sendes statsforvalteren. Det er ingen hjemmel foreslått.",
+      "uklarhet": null
+    },
+    {
+      "id": "st076",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en generell sikker innsendingskanal til statsforvalteren og gjelder ingen bestemt sakstype, så det trenger ingen egen hjemmel.",
+      "uklarhet": null
+    },
+    {
+      "id": "st077",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "riktig_aktor": "Statsforvalteren i Vestfold og Telemark (landsdekkende rolle for Digital gravferdsmelding)",
+      "riktig_hjemmel": "Gravplassloven § 25 første ledd (statsforvalteren kan legge til rette for digitale løsninger for de etterlattes oppgaver) (LOV-1996-06-07-32).",
+      "grunnlag": "Ifølge beskrivelsen har Statsforvalteren i Vestfold og Telemark det landsdekkende ansvaret for avtalene. § 11 første ledd gjelder hvem som begjærer gravlegging, mens grunnlaget for den digitale løsningen står i § 25.",
+      "uklarhet": "Selve tilknytningsavtalen er privatrettslig og trenger kanskje ingen hjemmel."
+    },
+    {
+      "id": "st078",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "riktig_aktor": "Kommunen (godkjenner krav om utbetaling fra skogfondet; Landbruksdirektoratet står for utbetalingen og systemet)",
+      "riktig_hjemmel": "Forskrift 3. juli 2006 nr. 881 om skogfond o.a. § 12 første ledd (krav om utbetaling sendes kommunen) og § 11, jf. skogbrukslova § 14 femte ledd.",
+      "grunnlag": "Skogbrukslova § 14 andre ledd gjelder plikten til å sette av midler, ikke bruken av dem. Utbetalingskrav sendes kommunen etter skogfondsforskriften § 12, og kommunen kontrollerer kravet (§ 17).",
+      "uklarhet": "Rollene er delt: kommunen godkjenner kravet, mens Landbruksdirektoratet eier systemet og betaler ut."
+    },
+    {
+      "id": "st079",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsforskriften § 33-16 (meldeplikt) (FOR-2004-06-01-931).",
+      "grunnlag": "Melding om betongproduksjon etter kapittel 33 sendes statsforvalteren. Det er ingen hjemmel foreslått.",
+      "uklarhet": null
+    },
+    {
+      "id": "st080",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Vergeerklæringen er vergens samtykke til oppnevningen, som vergemålsloven § 28 første ledd krever. Det er statsforvalteren som oppnevner vergen (§ 25).",
+      "uklarhet": null
+    },
+    {
+      "id": "st081",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsforskriften § 26-8 (meldeplikt) (FOR-2004-06-01-931).",
+      "grunnlag": "Melding om fiskeforedlingsbedrift etter kapittel 26 sendes statsforvalteren. Det er ingen hjemmel foreslått.",
+      "uklarhet": null
+    },
+    {
+      "id": "st082",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder tillatelse etter forskrift om fysiske tiltak i vassdrag § 1.",
+      "uklarhet": "Ansvaret er delt: fylkeskommunen behandler tiltak på strekninger uten anadrome laksefisk eller kreps."
+    },
+    {
+      "id": "st083",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder tillatelse til mudring og dumping etter forurensningsloven § 11 første ledd, som skjemaet selv viser til.",
+      "uklarhet": "Det reviderte kapittel 22 i forurensningsforskriften (§ 22-7) regulerer nå selve tillatelsen nærmere."
+    },
+    {
+      "id": "st084",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forurensningsforskriften § 14-15 (rapportering) og § 11-5 (FOR-2004-06-01-931), eventuelt vilkår i utslippstillatelsen etter forurensningsloven § 16.",
+      "grunnlag": "Forurensningsloven § 49 gir opplysningsplikt etter pålegg i det enkelte tilfellet. Den årlige rapporteringen fra avløpssektoren følger av forurensningsforskriftens rapporteringsbestemmelser og vilkårene i tillatelsene.",
+      "uklarhet": "Hvilken rapporteringsbestemmelse som gjelder, avhenger av om anlegget hører under kapittel 13 eller 14 eller har en egen tillatelse."
+    },
+    {
+      "id": "st085",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Kommunens melding om rammebehov til statsforvalteren er intern budsjettrapportering i forvaltningskjeden og trenger ingen egen hjemmel. Selve tilskuddene til nærings- og miljøtiltak i skogbruket, spesielle miljøtiltak i jordbruket og tiltak i beiteområder har egne forskrifter.",
+      "uklarhet": null
+    }
+  ]
+}
