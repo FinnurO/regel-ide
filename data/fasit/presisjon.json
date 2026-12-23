@@ -2361,6 +2361,33 @@
       "merknad": "Ikke målt: fasiten er målestokken de andre målingene regnes mot, ikke målt selv. Den er KI-annotert og «ikke menneskelig verifisert» (data/fasit/strukturmodell/README.md); deler er rettet etter juristrunder og Johanns fasitkontroll (#309, #312, #356, #368). Prefikset «fasit:» er samlepost; tjenestefasiten og den kommunale fasiten har egne poster med lengre prefiks."
     },
     {
+      "id": "strukturfasit-sameloven-kap3",
+      "navn": "Kantfila for sameloven kap. 3: plikter, oppgaver og kompetanse for forvaltningsområdet for samiske språk, kommunekategoriene og de offentlige organene (data/fasit/strukturmodell/sameloven-kap3)",
+      "art": "fasit",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "fasit:sameloven-kap3:"
+        }
+      ],
+      "maling": {
+        "riktige": 57,
+        "n": 94,
+        "presisjon": 0.606,
+        "wilson95": [
+          0.51,
+          0.7
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/strukturmodell/sameloven-kap3/juristrunde/runde1/utfordringer.json",
+        "utvalg": "Alle 96 kort i forslaget før rettingene, uten modellererens begrunnelser; 2 kontroller (k44, k45) utenfor nevneren. Holder = riktig, innvending (1 høy, 13 middels, 23 lav) = feil.",
+        "sak": "sameloven kap. 3 (PR-en som la til fila)",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "To runder med juristagenten (en KI), ikke en menneskelig jurist. Alle innvendinger er rettet etter runde 1 eller besvart; i runde 2 godtok juristen de 7 omstridte svarene (5 godtar, 2 presiserer, 0 fastholder) og kontrollerte rettingene uten nye feil. Den rettede fila er ikke målt på nytt. Kantene skrives som maskinelt_foreslatt."
+    },
+    {
       "id": "tagging-alle-lag-aktor",
       "navn": "Tagging av alle lag: Aktørnavn (egennavn, kortform, tidligere navn) (#572)",
       "art": "monster",

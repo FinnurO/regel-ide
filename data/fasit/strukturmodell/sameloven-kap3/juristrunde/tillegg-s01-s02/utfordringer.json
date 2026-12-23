@@ -1,0 +1,58 @@
+[
+  {
+    "id": "s01",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Endepunktet (Kommunal- og distriktsdepartementet i dag) er riktig, men begrunnelsen holder ikke. Den bygger på at Kommunal- og regionaldepartementet og Kommunal- og distriktsdepartementet er samme enhet. Det stemmer organisatorisk, men myndigheten har ikke ligget der hele tiden. En delegering til et departement følger saksområdet når ansvaret flyttes ved kongelig resolusjon [slutning]. Korpuset viser to ledd i kjeden. FOR-2009-12-18-1582 vedlegg 3 punkt 10 gir Fornyings-, administrasjons- og kirkedepartementet ansvaret for hele sameloven fra 1.1.2010. FOR-2021-02-19-489 flytter forvaltningsansvaret for § 2-11 fra distrikts- og digitaliseringsministeren til kommunal- og moderniseringsministeren. Identitetsargumentet ville altså gitt departementet myndigheten også 2006–2013, da den lå hos AID og FAD. At KMD/KDD er samme enhet som KRD, er et sammentreff i kjeden. Det er ikke grunnen til at kanten står der. Overføringene i 2006, 2014 og 2022 er ikke kontrollert i korpuset. Fasitkanten u279 (Kongen → Kommunal- og regionaldepartementet, a16) er riktig for 2004 og bør ikke avvises.",
+    "retting": {
+      "avgrensning": "Kongens myndighet etter sameloven § 2-11, innen rammene i foredraget; vedtaket navngir Kommunal- og regionaldepartementet; myndigheten har fulgt forvaltningsansvaret for § 2-11: Arbeids- og inkluderingsdepartementet 2006–2009, Fornyings-, administrasjons- og kirkedepartementet 2010–2013 (FOR-2009-12-18-1582 vedlegg 3 punkt 10), Kommunal- og moderniseringsdepartementet 2014–2021 (FOR-2021-02-19-489 flyttet § 2-11 mellom statsrådene i departementet) og Kommunal- og distriktsdepartementet fra 2022"
+    },
+    "kilder": [
+      {
+        "ref": "FOR-2004-12-10-1607 første ledd (https://lovdata.no/eli/forskrift/2004/12/10/1607/nor/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "FOR-2009-12-18-1582 punkt 6 og vedlegg 3 punkt 10",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "FOR-2021-02-19-489 (https://lovdata.no/eli/forskrift/2021/02/19/489/nor/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "ressortoverføringene 2006 (KRD til AID), 2014 (FAD til KMD) og 2022 (KMD til KDD)",
+        "funksjon": "ikke_funnet"
+      }
+    ]
+  },
+  {
+    "id": "s02",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Typen (K normgivning, forskrift), innehaveren og avgrensningen er riktige. Det samme gjelder ikke_regulert. To presiseringer. (1) Tredje ledd er foredraget («Departementet foreslår …»), ikke vedtaket. Kompetansen får rettsvirkning fordi vedtaket i første ledd delegerer «innen de rammer som fremgår av foredraget». Hjemmelen kan stå på ledd-3 fordi det er der kompetansen er formulert, men avgrensningen bør vise koblingen. (2) Samme kjede som s01: kanten står på KDD fordi ansvaret for § 2-11 har ført myndigheten dit, ikke fordi KRD og KDD er samme enhet. Om fasiten: u281 bør avvises, men av en annen grunn enn modellereren gir. Fasitens a17 («departementet») har referent Kommunal- og regionaldepartementet, ikke Arbeids- og inkluderingsdepartementet. u281 skal ut fordi andre ledd gjengir forarbeidene («bør kunne»), ikke fordi innehaveren er feil. Samme grunn gjelder u280 (Kongen, «bør avgjøres»), som også bør avvises. ikke_modellert-linjen for ledd-2 bør nevne u280. u282 bør ikke avvises: innehaveren i fasitfila er riktig for 2004. Viser basen AID for u282, ligger feilen i bindingen av «departementet» til Lovdatas felt «ansvarlig departement», ikke i fasitkanten [slutning; bindingen er ikke kontrollert]. u283 (Kongen beholder andre endringer) dekkes av avgrensningen i s02 og kan stå.",
+    "retting": {
+      "avgrensning": "andre endringer fastsettes fortsatt av Kongen; rammene står i foredraget, som vedtaket i første ledd viser til; vedtaket navngir Kommunal- og regionaldepartementet; myndigheten har fulgt forvaltningsansvaret for § 2-11: Arbeids- og inkluderingsdepartementet 2006–2009, Fornyings-, administrasjons- og kirkedepartementet 2010–2013 (FOR-2009-12-18-1582 vedlegg 3 punkt 10), Kommunal- og moderniseringsdepartementet 2014–2021 (FOR-2021-02-19-489 flyttet § 2-11 mellom statsrådene i departementet) og Kommunal- og distriktsdepartementet fra 2022"
+    },
+    "kilder": [
+      {
+        "ref": "FOR-2004-12-10-1607 tredje ledd (https://lovdata.no/eli/forskrift/2004/12/10/1607/nor/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "FOR-2004-12-10-1607 første ledd (https://lovdata.no/eli/forskrift/2004/12/10/1607/nor/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "FOR-2004-12-10-1607 annet ledd (https://lovdata.no/eli/forskrift/2004/12/10/1607/nor/ledd-2), gjengivelse av Ot.prp. nr. 33 (1986–1987)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "fasiten sameloven.json a17 (referent Kommunal- og regionaldepartementet), u280–u283",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  }
+]
