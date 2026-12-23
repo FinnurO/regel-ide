@@ -1,8 +1,8 @@
 {
- "_kilde": "SELECT mot den delte basen (tekst_tagger, rettskilde_noder, strukturkanter, begreper, virksomheter, navneform_bindinger, taggkind_konfigurasjon) med nettside/tools/eksporter-taggeksempel.py — eksportert 2026-12-23T13:45:24Z",
+ "_kilde": "SELECT mot den delte basen (tekst_tagger, rettskilde_noder, strukturkanter, begreper, virksomheter, navneform_bindinger, taggkind_konfigurasjon) med nettside/tools/eksporter-taggeksempel.py — eksportert 2026-12-23T18:04:38Z",
  "_merk": "Lovteksten med taggene for aktører og begreper i to utvalgte rettskilder, koblingene med hjemmel i dem, og tallene for hvor godt taggingen dekker korpuset. Også maskinelle forslag. Hvem som opprettet en tagg, er ikke med (personvern).",
  "lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0). Lovteksten er fra Lovdata (lovdata.no), som gjør lover og sentrale forskrifter fritt tilgjengelig under NLOD.",
- "generert": "2026-12-23T13:45:24+00:00",
+ "generert": "2026-12-23T18:04:38+00:00",
  "taggtyper": [
   {
    "kode": "begrep",
@@ -33,23 +33,23 @@
  "dekning": {
   "primaereLoverOgForskrifter": 6682,
   "primaereLedd": 409384,
-  "taggerAktor": 73121,
-  "taggerAktorGenerisk": 27594,
+  "taggerAktor": 73123,
+  "taggerAktorGenerisk": 27596,
   "aktorerTagget": 648,
-  "taggerBegrep": 57723,
+  "taggerBegrep": 57285,
   "begreperTagget": 4835,
   "taggerAndre": 12,
   "taggerPerKilde": {
    "null": 13716,
-   "monster": 81123,
+   "monster": 80687,
    "forekomst": 36017
   },
   "rettskilderMedAktor": 4993,
-  "leddMedAktor": 53402,
-  "rettskilderMedBegrep": 2670,
-  "leddMedBegrep": 34855,
-  "rettskilderMedBegge": 2378,
-  "leddMedBegge": 6226,
+  "leddMedAktor": 53403,
+  "rettskilderMedBegrep": 2656,
+  "leddMedBegrep": 34718,
+  "rettskilderMedBegge": 2373,
+  "leddMedBegge": 6200,
   "taggerOverlapper": 0,
   "taggerMedFeilSitat": 0
  },
@@ -3375,7 +3375,7 @@
    ],
    "tagger": [
     {
-     "id": "fe8e7f0b-0e3c-4575-94d0-9bee0b987f00",
+     "id": "b2d29e54-f68c-4ed3-8d15-a0c2b4532899",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-1/ledd-1",
      "start": 79,
      "slutt": 84,
@@ -3403,7 +3403,7 @@
      "koblinger": []
     },
     {
-     "id": "adfd7255-5fe4-44b8-8dc5-62af8937b9c8",
+     "id": "b5dd4a49-70b5-417d-8d67-a202ee9c37f8",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-3/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -3445,7 +3445,7 @@
      }
     },
     {
-     "id": "a6d3c6d3-6d3e-4cb2-9587-055b6070a9ee",
+     "id": "903893fa-4695-4b45-a25c-76b071280ff0",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-3/ledd-1",
      "start": 34,
      "slutt": 40,
@@ -3487,7 +3487,7 @@
      }
     },
     {
-     "id": "3ad4e856-38bf-422a-978f-64fc7042e891",
+     "id": "52736fab-8684-49c5-a965-ba5ef61a9e0c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-4/ledd-1",
      "start": 32,
      "slutt": 46,
@@ -3515,7 +3515,7 @@
      "koblinger": []
     },
     {
-     "id": "4ec48892-0b5d-4132-b240-e6190c0a74d3",
+     "id": "5ffd2a7f-720c-4cda-9986-b6a4477d57fd",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-4/ledd-1",
      "start": 50,
      "slutt": 58,
@@ -3543,7 +3543,7 @@
      "koblinger": []
     },
     {
-     "id": "fc1f3191-6b5a-4923-af99-0c91150f8340",
+     "id": "3217d0aa-8e9e-477c-bb9b-95fcbfd9022a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§1-4/ledd-1",
      "start": 72,
      "slutt": 82,
@@ -3673,7 +3673,7 @@
      }
     },
     {
-     "id": "acdb72a6-4a61-46ee-ac10-d698b5498db7",
+     "id": "59f9325b-cfaa-4ef3-a5f8-7558347caece",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-10/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -3715,7 +3715,7 @@
      }
     },
     {
-     "id": "0db68233-152a-41ac-8943-8f0c3a16fd54",
+     "id": "b14bba72-dc98-4b5d-81e5-41c521d5e9c6",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-10/ledd-1",
      "start": 49,
      "slutt": 59,
@@ -3801,7 +3801,7 @@
      }
     },
     {
-     "id": "31c2870e-c027-44f2-940d-691fb3078176",
+     "id": "1b28af6b-fe71-4618-8a86-4d542628d887",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-11/ledd-1",
      "start": 47,
      "slutt": 57,
@@ -3843,7 +3843,7 @@
      }
     },
     {
-     "id": "8fc6f954-cc71-4b91-bf56-81c9472e78ee",
+     "id": "4557bf17-f1cc-47b9-b32a-978f943ebdfc",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -3885,7 +3885,7 @@
      }
     },
     {
-     "id": "1e1cc641-433c-4732-83f5-55325b1b98d7",
+     "id": "26f018a2-91d9-4467-86f5-67e0508bdc5d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-1",
      "start": 87,
      "slutt": 97,
@@ -3927,7 +3927,7 @@
      }
     },
     {
-     "id": "1fe32532-7494-484a-bbd4-50b7af899181",
+     "id": "70e84c07-664b-4ef5-a814-50a774c2e5ec",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -3969,7 +3969,7 @@
      }
     },
     {
-     "id": "33cdaa56-f87e-45a7-ad28-0b0f10dd82d4",
+     "id": "63be0ea7-52a9-406f-9e19-e4442780311d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-3",
      "start": 0,
      "slutt": 10,
@@ -4011,7 +4011,7 @@
      }
     },
     {
-     "id": "1cd5ac1a-5741-4be0-ab26-cab79d3e9570",
+     "id": "79aacd05-691e-4d36-a4d5-103e7a7c5432",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-12/ledd-3",
      "start": 56,
      "slutt": 66,
@@ -4179,7 +4179,7 @@
      }
     },
     {
-     "id": "fb3b1b23-9757-40e2-a024-074efd33a725",
+     "id": "f8bfd809-9f92-474d-920e-8a2e12c6df68",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-13/ledd-1",
      "start": 14,
      "slutt": 24,
@@ -4309,7 +4309,7 @@
      }
     },
     {
-     "id": "3aa710a1-3d87-4400-958a-d6c26b3f1bdb",
+     "id": "37585e0a-d9e4-4c1a-a440-6055e013cc8e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-15/ledd-1",
      "start": 13,
      "slutt": 23,
@@ -4395,7 +4395,7 @@
      }
     },
     {
-     "id": "85a971e7-0c16-4e1e-8ea8-412507555965",
+     "id": "862dc073-3565-401b-9ef8-d4dc37021667",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-15/ledd-1",
      "start": 168,
      "slutt": 178,
@@ -4481,7 +4481,7 @@
      }
     },
     {
-     "id": "5ab25f5c-98d1-4a6c-a80a-2d205587e459",
+     "id": "224607f0-e550-4b27-988c-ddb446ea8028",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -4523,7 +4523,7 @@
      }
     },
     {
-     "id": "1c0971fe-4cb8-43ae-acba-ae03a8c52ac6",
+     "id": "f1faec39-6842-43ec-a72f-4420b8d4bd79",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -4649,7 +4649,7 @@
      }
     },
     {
-     "id": "cfc0513a-c34c-4149-a4ab-fbd5b419b1f9",
+     "id": "e37d7b49-d35a-4f85-83ab-01a18afbeee7",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-1/ledd-3",
      "start": 168,
      "slutt": 178,
@@ -4781,7 +4781,7 @@
      }
     },
     {
-     "id": "090e7ed9-89a7-4c4d-9ef0-17793723462d",
+     "id": "dafc420a-cd51-4b52-a050-6541a2dd190e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-2/ledd-1",
      "start": 32,
      "slutt": 42,
@@ -4823,7 +4823,7 @@
      }
     },
     {
-     "id": "ba972ca2-68f0-41ef-aaaf-60eb4a23e9bf",
+     "id": "ac8b38aa-e811-43a9-959c-8b1609e4420a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-2/ledd-1",
      "start": 107,
      "slutt": 117,
@@ -4865,7 +4865,7 @@
      }
     },
     {
-     "id": "362118f7-b572-4051-a600-6e085a17e103",
+     "id": "5912d7e6-5a84-46dd-9846-22a36ba19a82",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-3/ledd-1",
      "start": 9,
      "slutt": 19,
@@ -4907,7 +4907,7 @@
      }
     },
     {
-     "id": "da743d1f-7047-4fd1-b3b8-e859f16cea73",
+     "id": "6b9e07e3-74d4-452e-a599-841169050c30",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-3/ledd-3",
      "start": 48,
      "slutt": 56,
@@ -4935,7 +4935,7 @@
      "koblinger": []
     },
     {
-     "id": "9fca2214-073d-4b6d-9070-ad94905d717d",
+     "id": "9ccd24f3-0dba-4e85-b454-182081e59d2b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-3/ledd-4",
      "start": 0,
      "slutt": 10,
@@ -4977,7 +4977,7 @@
      }
     },
     {
-     "id": "736676f3-f702-450d-8a17-2b4c30c5f39d",
+     "id": "09426e52-a27e-4af8-9f19-97a78824650d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1",
      "start": 13,
      "slutt": 23,
@@ -5019,7 +5019,7 @@
      }
     },
     {
-     "id": "64863e35-df82-4113-89f2-b11deb847d38",
+     "id": "c552f66c-c9d1-4833-9dc2-3ca3cb8ac78c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 42,
      "slutt": 51,
@@ -5030,7 +5030,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -5047,7 +5047,7 @@
      "koblinger": []
     },
     {
-     "id": "c1853158-0a23-49bc-8da3-961ac25ad3e5",
+     "id": "4d406922-6e21-4a57-bb16-765afe67c37b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 52,
      "slutt": 64,
@@ -5075,7 +5075,7 @@
      "koblinger": []
     },
     {
-     "id": "42599b33-b873-4ef2-9166-b0c764d3cb49",
+     "id": "cd8b0c99-a842-435c-99c5-ea9443b4212a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 66,
      "slutt": 73,
@@ -5103,7 +5103,7 @@
      "koblinger": []
     },
     {
-     "id": "d08d17b7-eeda-4e85-aa11-5da8d37e824a",
+     "id": "cc874261-a8b5-4470-941d-e7465b8db684",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 75,
      "slutt": 80,
@@ -5131,7 +5131,7 @@
      "koblinger": []
     },
     {
-     "id": "a7603b3c-35a2-42db-8042-f3223c7e7cbc",
+     "id": "2ef34fea-c689-4f4f-a047-a463e5bde8eb",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 82,
      "slutt": 87,
@@ -5159,7 +5159,7 @@
      "koblinger": []
     },
     {
-     "id": "0fd71449-7162-47d8-bf58-2ed058d9925c",
+     "id": "aa57b4dc-8639-42e9-bd73-782ee559c50d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 89,
      "slutt": 98,
@@ -5187,7 +5187,7 @@
      "koblinger": []
     },
     {
-     "id": "dbc4afd6-134f-47dc-8383-18017081eeab",
+     "id": "6f2a1532-4ce8-41c3-ba7b-d26633439093",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 100,
      "slutt": 104,
@@ -5215,7 +5215,7 @@
      "koblinger": []
     },
     {
-     "id": "d022ddf1-97e6-465e-956f-90fb03e8f0ed",
+     "id": "c85672a9-1da6-4be6-b8b0-ddbf89d95fbe",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 106,
      "slutt": 114,
@@ -5243,7 +5243,7 @@
      "koblinger": []
     },
     {
-     "id": "0b1a972b-36d1-4beb-a7f2-5d4b0e2b1a4e",
+     "id": "0b83a892-3ba9-4b6a-8565-1dbdb3e073ba",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 116,
      "slutt": 123,
@@ -5271,7 +5271,7 @@
      "koblinger": []
     },
     {
-     "id": "185f9c62-f7d4-4592-ae78-b09b7a6f15f8",
+     "id": "f79d1fba-e908-4450-9c97-d62aad57293a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-1",
      "start": 127,
      "slutt": 133,
@@ -5299,7 +5299,7 @@
      "koblinger": []
     },
     {
-     "id": "586515a5-23f7-4ebe-92fa-a18da26822bf",
+     "id": "61402011-3305-4e4e-a0fb-897951c6361a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-2",
      "start": 40,
      "slutt": 49,
@@ -5310,7 +5310,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -5327,7 +5327,7 @@
      "koblinger": []
     },
     {
-     "id": "c7eae80e-f07f-48ad-87a2-5181d41fbb6f",
+     "id": "fd4e1f38-d9bd-4c24-9ef3-81e6e033db5a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-2",
      "start": 50,
      "slutt": 58,
@@ -5355,7 +5355,7 @@
      "koblinger": []
     },
     {
-     "id": "322adc32-77af-437c-b4e4-97f3879702f6",
+     "id": "1f8b4203-c746-4035-9799-f8ff4e96ad0c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-2",
      "start": 60,
      "slutt": 70,
@@ -5383,7 +5383,7 @@
      "koblinger": []
     },
     {
-     "id": "19b7d222-e5a8-4e0e-8d07-36107d8cb6c1",
+     "id": "7bdc1904-2fe5-4fea-8ce2-b12caadc4875",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-2",
      "start": 74,
      "slutt": 83,
@@ -5411,7 +5411,7 @@
      "koblinger": []
     },
     {
-     "id": "ca49bd6e-0a41-4474-9ad5-1bbc190f2f29",
+     "id": "d02f9a8f-59eb-413a-acba-b09930ebcc0b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 42,
      "slutt": 51,
@@ -5422,7 +5422,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -5439,7 +5439,7 @@
      "koblinger": []
     },
     {
-     "id": "10d33725-d214-40fe-9d68-b6be44b1f532",
+     "id": "3915aa09-387f-44e0-9a2d-64063dff058a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 52,
      "slutt": 60,
@@ -5467,7 +5467,7 @@
      "koblinger": []
     },
     {
-     "id": "816a4fc3-a959-48e9-8145-5926a9d7cbc4",
+     "id": "ce7ac32d-6f6d-4660-abf2-eae29508ba92",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 62,
      "slutt": 67,
@@ -5495,7 +5495,7 @@
      "koblinger": []
     },
     {
-     "id": "c9a678f5-45fc-4d95-bb06-1669ea743610",
+     "id": "cb2047cf-8d0b-4a6a-889d-00040769919f",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 69,
      "slutt": 79,
@@ -5523,7 +5523,7 @@
      "koblinger": []
     },
     {
-     "id": "e37aef95-de0a-4ef2-8c80-dd8623eb2793",
+     "id": "bd1d1194-c442-4904-b6fe-62f8acc57298",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 81,
      "slutt": 85,
@@ -5551,7 +5551,7 @@
      "koblinger": []
     },
     {
-     "id": "1a678f95-afb2-41a5-9faf-28f33a25e9e0",
+     "id": "6d127a07-8492-48f2-a6cf-28871242d13f",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 87,
      "slutt": 93,
@@ -5579,7 +5579,7 @@
      "koblinger": []
     },
     {
-     "id": "67a88b7c-85a9-43b7-a3e7-8f374ed6097d",
+     "id": "1dc3519e-b295-4655-9dea-a4c714a614f6",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 97,
      "slutt": 102,
@@ -5607,7 +5607,7 @@
      "koblinger": []
     },
     {
-     "id": "af69cf22-b740-43ff-b35a-bd5c24f86b9a",
+     "id": "84cfb783-e7a2-4d28-991e-793d5ca956d0",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 123,
      "slutt": 132,
@@ -5618,7 +5618,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -5635,7 +5635,7 @@
      "koblinger": []
     },
     {
-     "id": "34ce85d0-52da-441b-9fb8-57c8a7ff5227",
+     "id": "31583aa6-e7d9-4220-9ee3-29a7b0b5847e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 133,
      "slutt": 141,
@@ -5663,7 +5663,7 @@
      "koblinger": []
     },
     {
-     "id": "6e2de969-c42f-425d-9dc7-d76ec6597dc1",
+     "id": "0cfbe720-2fb3-4b5b-8693-c0e538e84c7c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 143,
      "slutt": 152,
@@ -5691,7 +5691,7 @@
      "koblinger": []
     },
     {
-     "id": "569d584e-094b-4530-b799-7272cfeb77b6",
+     "id": "f83c1c93-1b0a-4881-bba4-be5335d951d2",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-3",
      "start": 156,
      "slutt": 165,
@@ -5719,7 +5719,7 @@
      "koblinger": []
     },
     {
-     "id": "be1ddd59-c776-42e9-b169-1c1631ed06e9",
+     "id": "13b7c830-83d7-4ee6-97ae-2329bd03023c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 41,
      "slutt": 50,
@@ -5730,7 +5730,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -5747,7 +5747,7 @@
      "koblinger": []
     },
     {
-     "id": "1ba1086b-f84b-48ae-af02-344b4c272caf",
+     "id": "eebe0491-5535-4291-8d58-fe66ec978c68",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 51,
      "slutt": 58,
@@ -5775,7 +5775,7 @@
      "koblinger": []
     },
     {
-     "id": "262a0977-f4df-498b-8240-21c026216041",
+     "id": "7ae10a5a-3d45-413c-9f5b-c521c43007da",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 60,
      "slutt": 69,
@@ -5803,7 +5803,7 @@
      "koblinger": []
     },
     {
-     "id": "ccc816c0-cc67-4b50-aa6f-e1868e3cb717",
+     "id": "eae852c3-2585-4b6e-b2d0-1861f7e4463a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 71,
      "slutt": 77,
@@ -5831,7 +5831,7 @@
      "koblinger": []
     },
     {
-     "id": "7c4fdc6d-2282-45f2-8655-085d1d9f0740",
+     "id": "58690351-75cc-44da-a9b9-da39b4501229",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 79,
      "slutt": 86,
@@ -5859,7 +5859,7 @@
      "koblinger": []
     },
     {
-     "id": "65574ad1-70a4-4bba-9e52-54f035ee8560",
+     "id": "3dd1a21b-2985-4ed6-811f-5d9d7e2cbefd",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 88,
      "slutt": 94,
@@ -5887,7 +5887,7 @@
      "koblinger": []
     },
     {
-     "id": "cf8beeb1-e946-4d8e-9e49-e82ceb356135",
+     "id": "90ee8287-7083-458b-8976-587d2b49f5a2",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 96,
      "slutt": 105,
@@ -5915,7 +5915,7 @@
      "koblinger": []
     },
     {
-     "id": "0d6ac9e6-ece5-4599-8e15-7626ada3a35a",
+     "id": "b6fac745-cccf-4399-b555-d40c8f135dd6",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 107,
      "slutt": 114,
@@ -5943,7 +5943,7 @@
      "koblinger": []
     },
     {
-     "id": "fc70a42a-377f-43a4-9779-36e91b50f3a1",
+     "id": "bb5bad90-7e7b-429a-97df-b432e5ce545d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 116,
      "slutt": 121,
@@ -5971,7 +5971,7 @@
      "koblinger": []
     },
     {
-     "id": "d02dfb39-8efe-4d6e-b4eb-35dc6c835da8",
+     "id": "782c740b-177f-4b56-b50d-f7505706990a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 123,
      "slutt": 128,
@@ -5999,7 +5999,7 @@
      "koblinger": []
     },
     {
-     "id": "6f907376-6ba6-4dd5-9e53-14710681950c",
+     "id": "edb49c6c-def4-413e-ac5b-d08496ce04ce",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-4",
      "start": 132,
      "slutt": 140,
@@ -6027,7 +6027,7 @@
      "koblinger": []
     },
     {
-     "id": "1e9ab488-46b3-4fd4-9e30-4edd9fd8368a",
+     "id": "94631035-ebe0-4f66-b8fd-95a02db363e9",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 71,
      "slutt": 80,
@@ -6038,7 +6038,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -6055,7 +6055,7 @@
      "koblinger": []
     },
     {
-     "id": "6de6da06-c3a2-4304-9aae-97b5cbfc1511",
+     "id": "0bdcb03f-5a5d-4926-a856-e07bd6cc93ef",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 81,
      "slutt": 86,
@@ -6083,7 +6083,7 @@
      "koblinger": []
     },
     {
-     "id": "03ca8224-c77a-4f9f-8eed-99881fb84524",
+     "id": "ffc66cf2-4930-4c33-b71b-2df075794d4d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 88,
      "slutt": 96,
@@ -6111,7 +6111,7 @@
      "koblinger": []
     },
     {
-     "id": "8d98c569-14bb-4f26-8e82-35fa63cdb463",
+     "id": "98a6905e-ce65-4fcc-8dce-557f3ab6174e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 98,
      "slutt": 106,
@@ -6139,7 +6139,7 @@
      "koblinger": []
     },
     {
-     "id": "9dc10638-7dc1-4efc-8884-2ef37df23e0f",
+     "id": "59f5486b-3516-4141-ab20-cb154c000023",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 108,
      "slutt": 117,
@@ -6167,7 +6167,7 @@
      "koblinger": []
     },
     {
-     "id": "372c5c54-a2e0-44e2-b8ed-3d277b9d296e",
+     "id": "bf2f6a82-41ad-4c0d-82ca-21a24a567fae",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 119,
      "slutt": 128,
@@ -6195,7 +6195,7 @@
      "koblinger": []
     },
     {
-     "id": "b8f69273-df07-4b0e-a1e0-b40f9ff03014",
+     "id": "2859ed23-7617-4bf0-80f4-79544f680a62",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 130,
      "slutt": 137,
@@ -6223,7 +6223,7 @@
      "koblinger": []
     },
     {
-     "id": "10d64d69-ea9b-4cf1-84ea-8264f06aa8f7",
+     "id": "55b329a1-74c8-4c4b-a86b-a3c955e0718a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 139,
      "slutt": 146,
@@ -6251,7 +6251,7 @@
      "koblinger": []
     },
     {
-     "id": "f2a995f5-181d-4ddd-b58b-140170daa346",
+     "id": "45cfc1bc-8236-445d-952c-fe835d54eb31",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 150,
      "slutt": 158,
@@ -6279,7 +6279,7 @@
      "koblinger": []
     },
     {
-     "id": "607524bc-bb0d-44cc-8ef4-000f6b9d788d",
+     "id": "71ec9956-54f9-4c2d-8b5d-af924d6e236a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 176,
      "slutt": 185,
@@ -6307,7 +6307,7 @@
      "koblinger": []
     },
     {
-     "id": "b98819b0-e460-47b1-b5e6-082f7e98e966",
+     "id": "f6d92dee-f3e4-4e6b-be0b-8ab92d98b88d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 197,
      "slutt": 204,
@@ -6335,7 +6335,7 @@
      "koblinger": []
     },
     {
-     "id": "b8fcf08e-c7a6-4430-8391-5e336fa8a1c2",
+     "id": "9563f326-5c92-4618-beb2-97868a7a221a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 206,
      "slutt": 212,
@@ -6363,7 +6363,7 @@
      "koblinger": []
     },
     {
-     "id": "1e8c833a-b454-4038-8a18-dd530d2dd563",
+     "id": "1073b1ea-3f49-4819-adbd-43fae3f6fb09",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 216,
      "slutt": 221,
@@ -6391,7 +6391,7 @@
      "koblinger": []
     },
     {
-     "id": "0e809627-38b5-41bc-8ce2-6eaab909ed07",
+     "id": "f55f600a-55f3-4479-9a3a-1867e2641a1f",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-5",
      "start": 236,
      "slutt": 244,
@@ -6419,7 +6419,7 @@
      "koblinger": []
     },
     {
-     "id": "9e9832f8-854d-4512-849f-b826b6d789a7",
+     "id": "9463a374-7ae7-4113-b644-64d0da9ea5ff",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 52,
      "slutt": 61,
@@ -6447,7 +6447,7 @@
      "koblinger": []
     },
     {
-     "id": "00740c3f-ef49-42fe-91cd-51730f77dfa7",
+     "id": "b1a07ac2-dec0-4c9e-97b5-73d1fe55cec3",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 73,
      "slutt": 77,
@@ -6475,7 +6475,7 @@
      "koblinger": []
     },
     {
-     "id": "587422c8-11d5-405d-a639-060b73e679ac",
+     "id": "46eb7cb0-5aa3-433b-96bb-b82a0f37c54d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 81,
      "slutt": 86,
@@ -6503,7 +6503,7 @@
      "koblinger": []
     },
     {
-     "id": "8bf52645-86c5-42a4-8a91-5d22f6a442a6",
+     "id": "e7b87b4b-c209-4c68-9c15-a022afd24b6c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 100,
      "slutt": 108,
@@ -6531,7 +6531,7 @@
      "koblinger": []
     },
     {
-     "id": "f07a717b-a7d8-4f0f-978c-13256d5ad317",
+     "id": "03bb507f-6156-45db-9cb0-daf69fbe64d9",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 116,
      "slutt": 125,
@@ -6559,7 +6559,7 @@
      "koblinger": []
     },
     {
-     "id": "defee97d-4f3d-4647-9bb5-e8f16fb46fb7",
+     "id": "c42ee0af-6478-4a03-a6d4-3ccff6cf6ff3",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 133,
      "slutt": 142,
@@ -6570,7 +6570,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -6587,7 +6587,7 @@
      "koblinger": []
     },
     {
-     "id": "d23c9c93-220b-4e2e-8d5f-f90703210b99",
+     "id": "8791f874-fe7b-49f0-8eb8-39c55058fb5b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 143,
      "slutt": 151,
@@ -6617,7 +6617,7 @@
      ]
     },
     {
-     "id": "f8039da8-b08e-464c-95e9-9f2ed4905c06",
+     "id": "40b6ad3c-20d6-4c40-96bd-2aecf1a1b513",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 155,
      "slutt": 162,
@@ -6647,7 +6647,7 @@
      ]
     },
     {
-     "id": "7905cc11-1e0e-474a-9911-9e825afbe20e",
+     "id": "14d389f7-915a-4ac4-ac18-21021882d5c1",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 190,
      "slutt": 199,
@@ -6658,7 +6658,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -6675,7 +6675,7 @@
      "koblinger": []
     },
     {
-     "id": "3b6c7fad-749e-4234-9fab-18d95decfeac",
+     "id": "3c44bd8b-3385-441e-a320-25abd5df4b69",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 200,
      "slutt": 208,
@@ -6705,7 +6705,7 @@
      ]
     },
     {
-     "id": "a2d2f3d4-eba5-4e04-8977-eb72a1f8fcf9",
+     "id": "2c5a9366-5f83-44c2-ab8e-574ec96cea21",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 210,
      "slutt": 218,
@@ -6735,7 +6735,7 @@
      ]
     },
     {
-     "id": "1c380986-506d-4bd8-afee-9b71fd441d3b",
+     "id": "f1f9b37c-d1e4-464f-89c1-bf7a8221a85e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 224,
      "slutt": 229,
@@ -6765,7 +6765,7 @@
      ]
     },
     {
-     "id": "94613fdd-c41e-48dc-9305-5522c8501e7f",
+     "id": "f059dd2c-cc07-4294-92e1-71d118a76b6d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 231,
      "slutt": 237,
@@ -6795,7 +6795,7 @@
      ]
     },
     {
-     "id": "ab829190-c015-4c00-a254-e93db001ef89",
+     "id": "5bc92e3c-9a49-40e5-9c3a-72b464859208",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
      "start": 241,
      "slutt": 248,
@@ -6825,7 +6825,7 @@
      ]
     },
     {
-     "id": "f806086c-3e45-4d2f-8b83-ba20fd494fd5",
+     "id": "ac9d5d21-5fa9-48d9-8add-c4754fc8769f",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 60,
      "slutt": 75,
@@ -6853,7 +6853,7 @@
      "koblinger": []
     },
     {
-     "id": "bd211cc1-ead3-4f4f-9459-f31641ae48ee",
+     "id": "33c3b9b1-e6ce-41bf-8674-c68d3c610dc8",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 79,
      "slutt": 88,
@@ -6881,7 +6881,7 @@
      "koblinger": []
     },
     {
-     "id": "5683b1ff-2c3c-4ec4-bad9-15f150b9e5cb",
+     "id": "fab47599-4357-43fd-abcc-f76a6ff56a9c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 140,
      "slutt": 148,
@@ -6909,7 +6909,7 @@
      "koblinger": []
     },
     {
-     "id": "fc512896-be67-42c5-90e9-0ed6f9ae838f",
+     "id": "2385275f-0eef-4235-8fe4-0019027c0c05",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 150,
      "slutt": 158,
@@ -6937,7 +6937,7 @@
      "koblinger": []
     },
     {
-     "id": "5640bc26-d193-43ef-8d07-abe55a8d34df",
+     "id": "06305dc1-da37-41c1-a230-64640eacf1d1",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 160,
      "slutt": 165,
@@ -6965,7 +6965,7 @@
      "koblinger": []
     },
     {
-     "id": "63e700b2-db7f-4405-bc4d-4e4cc25f067c",
+     "id": "239bacd4-5125-4223-8d72-6744284a9278",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 167,
      "slutt": 175,
@@ -6993,7 +6993,7 @@
      "koblinger": []
     },
     {
-     "id": "e92970f6-c911-4e33-8ab2-d47fed2d8002",
+     "id": "149539da-2c2a-473f-ac19-6390435808a9",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 177,
      "slutt": 185,
@@ -7021,7 +7021,7 @@
      "koblinger": []
     },
     {
-     "id": "c4a2d244-1cce-461a-8fea-41ccb919d043",
+     "id": "942f93d2-e00e-4b13-bae9-586bcfb28cfc",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 187,
      "slutt": 195,
@@ -7049,7 +7049,7 @@
      "koblinger": []
     },
     {
-     "id": "0b31684b-b0e0-49f7-a9d3-9b5d8459d7fe",
+     "id": "233946ea-b877-4109-8501-5b113139bc09",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 197,
      "slutt": 205,
@@ -7077,7 +7077,7 @@
      "koblinger": []
     },
     {
-     "id": "4db6bdfb-7de8-4cfa-8c00-f8b274bd39f5",
+     "id": "692363bf-f0b5-4f96-9af0-8330cf4c5cfd",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-7",
      "start": 207,
      "slutt": 214,
@@ -7105,7 +7105,7 @@
      "koblinger": []
     },
     {
-     "id": "228b57de-bd05-48b0-91a9-0614b531424f",
+     "id": "af43f162-93bc-4413-a134-e5aaa17ba17a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-2",
      "start": 38,
      "slutt": 48,
@@ -7191,7 +7191,7 @@
      }
     },
     {
-     "id": "c688fe33-c280-4c94-8e83-c579d0225357",
+     "id": "ead74430-1ad4-47bb-8442-59ee69d37c4e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-5/ledd-1",
      "start": 24,
      "slutt": 34,
@@ -7233,7 +7233,7 @@
      }
     },
     {
-     "id": "1cb6e363-44e7-44f8-95b1-0e019b61fcfb",
+     "id": "48fbc1fb-3cb1-4858-9b3c-6e6340e78bcc",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-5/ledd-1",
      "start": 130,
      "slutt": 140,
@@ -7275,7 +7275,7 @@
      }
     },
     {
-     "id": "3d46bbd0-a06b-4df2-bab3-ad1da500076c",
+     "id": "f9ea1a97-8632-4536-a10f-4c9b47838b93",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-1/punkt-3",
      "start": 45,
      "slutt": 55,
@@ -7317,7 +7317,7 @@
      }
     },
     {
-     "id": "4235d94b-8232-4828-958c-7b9751eab758",
+     "id": "dd88fd19-c109-4dac-aad2-25554750912b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-1/punkt-3",
      "start": 95,
      "slutt": 105,
@@ -7359,7 +7359,7 @@
      }
     },
     {
-     "id": "2692f1d0-7c91-426d-bcf6-e9cebd331f75",
+     "id": "65300f86-531b-4e8f-abd5-5306d857a6e4",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-2",
      "start": 25,
      "slutt": 35,
@@ -7401,7 +7401,7 @@
      }
     },
     {
-     "id": "77d4ea64-a674-4a34-ac02-55f548cadb57",
+     "id": "76778746-e555-46f9-be55-b495ede4f93a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-2",
      "start": 61,
      "slutt": 71,
@@ -7443,7 +7443,7 @@
      }
     },
     {
-     "id": "df25b147-9b5d-48b7-9b2c-8831bbd46b1e",
+     "id": "3750083c-9278-4a5d-8105-3dfd3325a7f8",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-3",
      "start": 0,
      "slutt": 10,
@@ -7485,7 +7485,7 @@
      }
     },
     {
-     "id": "d4e93c30-f122-4a1e-9188-b1be9af9c470",
+     "id": "d32609bd-4b9c-446a-bbdc-9b7421356b36",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-3",
      "start": 39,
      "slutt": 49,
@@ -7527,7 +7527,7 @@
      }
     },
     {
-     "id": "70e10c30-c4e4-4d11-9347-4c109f328db7",
+     "id": "8506c3d1-b83b-42c5-935e-f7bb77bf22b0",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-3",
      "start": 200,
      "slutt": 210,
@@ -7569,7 +7569,7 @@
      }
     },
     {
-     "id": "7fc0268c-1a48-4ed5-96f5-d55f595dc7fc",
+     "id": "70eb3240-6728-44e2-98b8-95adfa246832",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-4",
      "start": 27,
      "slutt": 37,
@@ -7611,7 +7611,7 @@
      }
     },
     {
-     "id": "bda8036b-1c91-426b-8cdd-77db70e6536e",
+     "id": "35857352-c209-4c46-8848-40cfffb7a18f",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-4",
      "start": 240,
      "slutt": 250,
@@ -7653,7 +7653,7 @@
      }
     },
     {
-     "id": "8db31bdf-ba8e-467f-9696-7dc3de4e10e0",
+     "id": "620d4565-99a4-4ad6-bbe6-566dd8a42052",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-6/ledd-5",
      "start": 0,
      "slutt": 10,
@@ -7695,7 +7695,7 @@
      }
     },
     {
-     "id": "a7fe48d1-52ce-4ba7-82b6-2bf35b772d55",
+     "id": "b04c9399-e0e4-4459-94dc-12fefbeaadc0",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-1",
      "start": 12,
      "slutt": 22,
@@ -7737,7 +7737,7 @@
      }
     },
     {
-     "id": "22830130-9f6a-48c5-8ef1-90f4af69858c",
+     "id": "5f1c404e-4dd9-4c88-b1dc-401d0f48db5f",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-1",
      "start": 48,
      "slutt": 58,
@@ -7779,7 +7779,7 @@
      }
     },
     {
-     "id": "8dcbf1e8-81c6-46d6-b6e0-1724a4b7695b",
+     "id": "f6e6454a-1f58-4ea2-9d98-788c37a48ee0",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-1",
      "start": 196,
      "slutt": 206,
@@ -7821,7 +7821,7 @@
      }
     },
     {
-     "id": "0ce718ac-b310-4604-8365-e1a21795f83b",
+     "id": "4f933796-2eb5-4541-98bf-2defbaedb00b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-2",
      "start": 54,
      "slutt": 64,
@@ -7863,7 +7863,7 @@
      }
     },
     {
-     "id": "35af8d07-cb70-40e8-ae18-0b0bf0dc59c2",
+     "id": "0614fa4f-744d-470c-a911-45e5b7cdb9ff",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-3",
      "start": 56,
      "slutt": 66,
@@ -7905,7 +7905,7 @@
      }
     },
     {
-     "id": "e35abd9f-ffdf-4e9b-a46d-8762d4694b11",
+     "id": "e84e02df-2a42-4e3c-a4da-c9af73f0f22d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-7/ledd-3",
      "start": 243,
      "slutt": 253,
@@ -7991,7 +7991,7 @@
      }
     },
     {
-     "id": "f87f2073-1f56-4c0d-8117-69c8d3956d7c",
+     "id": "5b6811b7-b0a1-4d6e-bd3f-46aca40ac0ab",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-1",
      "start": 44,
      "slutt": 54,
@@ -8033,7 +8033,7 @@
      }
     },
     {
-     "id": "3d6812cb-bd3d-4de3-87d9-f1f0c94eaae7",
+     "id": "d8711acc-a85a-4df3-a2af-d8c1fa8ad604",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-2/punkt-2",
      "start": 33,
      "slutt": 43,
@@ -8075,7 +8075,7 @@
      }
     },
     {
-     "id": "b8458844-55ea-41ed-8a0f-e65bbe6cf52b",
+     "id": "16acdc22-1837-4215-a014-1228103f9533",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-2/punkt-3",
      "start": 8,
      "slutt": 18,
@@ -8117,7 +8117,7 @@
      }
     },
     {
-     "id": "a9ac58be-0c76-4c60-9b94-a135f0626ca4",
+     "id": "23899c39-4a36-4f26-9573-9d5696d2c548",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-2/punkt-3",
      "start": 95,
      "slutt": 105,
@@ -8159,7 +8159,7 @@
      }
     },
     {
-     "id": "7ec6315e-b212-499c-aa19-69ee7cf147ee",
+     "id": "d70579d6-ff03-4d9c-a536-77ee16b8261b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-3",
      "start": 34,
      "slutt": 44,
@@ -8201,7 +8201,7 @@
      }
     },
     {
-     "id": "3c828998-845f-4204-98c6-99452b2ef3de",
+     "id": "f7f877c1-4a4f-4559-a492-66f6e8a7132a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-3",
      "start": 68,
      "slutt": 78,
@@ -8243,7 +8243,7 @@
      }
     },
     {
-     "id": "d8f4a436-1087-44e1-a6d1-b08a2fbc7699",
+     "id": "02b43c4d-6e57-4e9b-9bdd-46f1103d1713",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-3",
      "start": 98,
      "slutt": 108,
@@ -8285,7 +8285,7 @@
      }
     },
     {
-     "id": "017235f5-3815-4908-ab25-d89add9aebdc",
+     "id": "48c1cd3e-41ec-45e0-8d14-a466f7dfa7da",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-8/ledd-4",
      "start": 93,
      "slutt": 103,
@@ -8327,7 +8327,7 @@
      }
     },
     {
-     "id": "0a7aded5-89fc-48db-a7aa-18fa886e9ced",
+     "id": "da9105fb-50b9-4035-aefd-ff348bbb5bf7",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-9/ledd-1",
      "start": 13,
      "slutt": 23,
@@ -8369,7 +8369,7 @@
      }
     },
     {
-     "id": "768850d7-33ea-4f26-8e54-85fb0771f010",
+     "id": "749fe583-3393-4ba7-a0d0-0c480a640c60",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-9/ledd-1",
      "start": 109,
      "slutt": 119,
@@ -8411,7 +8411,7 @@
      }
     },
     {
-     "id": "7a4fc248-3bf1-48bd-9ecf-343da863b594",
+     "id": "dfbd4d57-8a33-4963-a693-e02fd97659fb",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-9/ledd-2",
      "start": 28,
      "slutt": 38,
@@ -8453,7 +8453,7 @@
      }
     },
     {
-     "id": "f50faadb-134a-4a6a-922d-165c15a35dce",
+     "id": "f96a76a9-c2c1-44c1-a0f2-85bc70bbd884",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-9/ledd-2",
      "start": 67,
      "slutt": 77,
@@ -8495,7 +8495,7 @@
      }
     },
     {
-     "id": "510e70a6-220b-4c32-b21d-8f348e083048",
+     "id": "12afbb57-6585-44b9-800a-45ea021e7a7f",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-10/ledd-1",
      "start": 0,
      "slutt": 25,
@@ -8523,7 +8523,7 @@
      "koblinger": []
     },
     {
-     "id": "05543721-3fde-4a72-b5b1-7d20c00c7491",
+     "id": "03e841aa-d1bc-44da-82e9-7c8d5c6c6f92",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-11/ledd-1",
      "start": 10,
      "slutt": 25,
@@ -8534,7 +8534,7 @@
      "kilde": "forekomst",
      "kildeDetalj": "forekomst:ce8ffa54-567a-4b69-b9aa-df40dcf5d8b5",
      "ref": {
-      "id": "a380fa4d-db28-4d27-9bd8-2866720237af",
+      "id": "fff59ea8-a107-4919-b596-ec14d4d14acf",
       "term": "offentlig organ",
       "kategori": null,
       "navneformgrunn": null,
@@ -8550,7 +8550,7 @@
      "koblinger": []
     },
     {
-     "id": "8ef0584a-4aee-4eaf-a0f0-b4bad40bd53e",
+     "id": "f92b88c7-43d1-4448-a07b-4dd5709e416e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-11/ledd-1",
      "start": 179,
      "slutt": 195,
@@ -8589,7 +8589,7 @@
      }
     },
     {
-     "id": "e5285c49-a445-4ad0-bcec-1e04ae9b28ac",
+     "id": "5e7d6390-5f76-4f03-a401-9830e399be9a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -8631,7 +8631,7 @@
      }
     },
     {
-     "id": "3759a152-fc8d-4ac0-b218-84b124a873cf",
+     "id": "c58b5ea9-693a-4492-94ce-c6134c441a33",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-1",
      "start": 72,
      "slutt": 77,
@@ -8659,7 +8659,7 @@
      "koblinger": []
     },
     {
-     "id": "d37ea2ae-7ec3-40ba-8f9b-8d7e1815f468",
+     "id": "73b54428-8167-4af3-9135-3ad959776bd7",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -8701,7 +8701,7 @@
      }
     },
     {
-     "id": "0acdf4d3-fdf4-4da7-8393-ff1a10430ffc",
+     "id": "47774bc4-f494-4ad5-a830-f1f2169cca81",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-2",
      "start": 31,
      "slutt": 39,
@@ -8729,7 +8729,7 @@
      "koblinger": []
     },
     {
-     "id": "5650f4c3-db31-412c-bbbe-c8bf1d5b5b64",
+     "id": "c03d94f2-dd56-4a64-97f4-03e138a508a2",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-2",
      "start": 43,
      "slutt": 57,
@@ -8757,7 +8757,7 @@
      "koblinger": []
     },
     {
-     "id": "7886598d-d8fd-43c8-877a-3dda7c614c78",
+     "id": "4dc07990-aadd-45fc-beeb-9a2ae8958001",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1",
      "start": 0,
      "slutt": 14,
@@ -8785,7 +8785,7 @@
      "koblinger": []
     },
     {
-     "id": "73fcef75-adf7-4b42-99fc-ece1195498ec",
+     "id": "a3846fcc-5e34-4652-9b1c-2b3da028328c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1",
      "start": 18,
      "slutt": 26,
@@ -8813,7 +8813,7 @@
      "koblinger": []
     },
     {
-     "id": "5dd32692-eec1-4c4d-b535-5cd1238fbd83",
+     "id": "6ac51eec-90ad-4eb9-9315-169821ecd8b1",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1",
      "start": 29,
      "slutt": 66,
@@ -8841,7 +8841,7 @@
      "koblinger": []
     },
     {
-     "id": "57daad98-e1de-4865-9d5d-b205c50c11b6",
+     "id": "f6f03a44-64ea-4ca1-9b2d-9f0afd20b715",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1",
      "start": 136,
      "slutt": 144,
@@ -8880,7 +8880,7 @@
      }
     },
     {
-     "id": "52974297-8e3f-41ac-ad6c-fbe80e1c61b9",
+     "id": "de138b41-51f6-42ba-ade7-ee0bf52c658d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1",
      "start": 313,
      "slutt": 321,
@@ -8919,7 +8919,7 @@
      }
     },
     {
-     "id": "ff167b89-1385-4b65-91fa-af6f49736d2f",
+     "id": "30c08934-75bc-4fed-bb23-6bc456f9e002",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-14/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -8947,7 +8947,7 @@
      "koblinger": []
     },
     {
-     "id": "b5b3f1e8-53b1-4e6c-87fd-384ad5b52805",
+     "id": "8ca2848a-0c8e-40c6-913a-2983a5eec7b2",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-14/ledd-1",
      "start": 10,
      "slutt": 24,
@@ -8975,7 +8975,7 @@
      "koblinger": []
     },
     {
-     "id": "f07875cc-805e-4db0-899a-9e8df5bcdaa1",
+     "id": "e221baac-849f-4bac-a1db-555b2453d891",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1",
      "start": 0,
      "slutt": 6,
@@ -9017,7 +9017,7 @@
      }
     },
     {
-     "id": "d06fd2ab-5c7e-4aed-8679-5bbd1beaeff8",
+     "id": "a0f5b17f-8ff4-4680-b0b0-d4114e09826b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1",
      "start": 31,
      "slutt": 39,
@@ -9045,7 +9045,7 @@
      "koblinger": []
     },
     {
-     "id": "0186f498-58b5-479c-ae98-0d6026bbaff7",
+     "id": "6bf39464-0da7-4a9f-b989-7b4ddd6e0662",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1",
      "start": 43,
      "slutt": 57,
@@ -9073,7 +9073,7 @@
      "koblinger": []
     },
     {
-     "id": "e6eec5d6-8653-4f1e-9ec0-b4632b38b61f",
+     "id": "d947983b-5268-44eb-82a8-3b64b21cc5da",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1",
      "start": 75,
      "slutt": 112,
@@ -9101,7 +9101,7 @@
      "koblinger": []
     },
     {
-     "id": "cec88056-1139-4019-9b5c-8c32da203207",
+     "id": "0c87be1e-cf73-4b55-8c6f-58262bc5134c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1",
      "start": 124,
      "slutt": 132,
@@ -9129,7 +9129,7 @@
      "koblinger": []
     },
     {
-     "id": "0303034c-b53c-4a7b-884e-1cc352fc197d",
+     "id": "c4c94b59-b079-4d81-9ff5-92a9578a61ba",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1",
      "start": 153,
      "slutt": 176,
@@ -9157,7 +9157,7 @@
      "koblinger": []
     },
     {
-     "id": "bf788057-249d-49e8-b7b1-da8de61d179b",
+     "id": "9d54fdd1-f9f7-460c-963e-511e1c3f537d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1",
      "start": 178,
      "slutt": 204,
@@ -9185,7 +9185,7 @@
      "koblinger": []
     },
     {
-     "id": "e13467ae-366d-4962-a17e-4c2e8925a709",
+     "id": "2ca3ac2c-d24c-4118-b252-86b819527d4f",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1",
      "start": 208,
      "slutt": 233,
@@ -9213,7 +9213,7 @@
      "koblinger": []
     },
     {
-     "id": "cd7bfc80-d549-40f8-9335-ce3ce93edade",
+     "id": "652efcbc-730f-47c6-80ce-19c2f890d651",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-2",
      "start": 0,
      "slutt": 6,
@@ -9255,7 +9255,7 @@
      }
     },
     {
-     "id": "272398fb-59a1-426b-8a2a-6993154aaa4c",
+     "id": "b00ec291-3407-4ebe-9de5-820ff56cc38c",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-2",
      "start": 265,
      "slutt": 278,
@@ -9283,7 +9283,7 @@
      "koblinger": []
     },
     {
-     "id": "e0b9b3e9-ef15-4fc7-b2d7-bd1a36590bfd",
+     "id": "5376d336-0430-4791-b7a4-e0ba9d128cb8",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-2",
      "start": 285,
      "slutt": 292,
@@ -9339,7 +9339,7 @@
      "koblinger": []
     },
     {
-     "id": "bedb9c72-d0fc-412e-861c-23c45e0422a2",
+     "id": "89ded179-72aa-4f22-9811-6d0921304969",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
      "start": 39,
      "slutt": 47,
@@ -9451,7 +9451,7 @@
      "koblinger": []
     },
     {
-     "id": "969c49e7-e9b1-4fe0-bef9-52de93e701a4",
+     "id": "e520a012-84f0-4158-a3df-73547350fa9d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
      "start": 155,
      "slutt": 169,
@@ -9479,7 +9479,7 @@
      "koblinger": []
     },
     {
-     "id": "24b1b808-7a05-4de5-965f-162cfe95f9f7",
+     "id": "c5028fb0-3588-44ad-9146-7be84d85b395",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
      "start": 175,
      "slutt": 181,
@@ -9521,7 +9521,7 @@
      }
     },
     {
-     "id": "c0859242-8c78-4e00-a8b1-a8d11594292c",
+     "id": "d3d34959-57b1-40e0-9de9-4926064809c9",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
      "start": 223,
      "slutt": 260,
@@ -9549,7 +9549,7 @@
      "koblinger": []
     },
     {
-     "id": "666b7942-db4b-4e62-83e2-d2b86fd9d4f1",
+     "id": "4d717f98-68ff-4ae8-9910-99051ceffacb",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2",
      "start": 0,
      "slutt": 15,
@@ -9560,7 +9560,7 @@
      "kilde": "forekomst",
      "kildeDetalj": "forekomst:ce8ffa54-567a-4b69-b9aa-df40dcf5d8b5",
      "ref": {
-      "id": "a380fa4d-db28-4d27-9bd8-2866720237af",
+      "id": "fff59ea8-a107-4919-b596-ec14d4d14acf",
       "term": "offentlig organ",
       "kategori": null,
       "navneformgrunn": null,
@@ -9576,7 +9576,7 @@
      "koblinger": []
     },
     {
-     "id": "8b19c5b0-3788-491b-863e-561893a97bb8",
+     "id": "e8fc6240-0f33-49ee-9d60-c3b82e12e81b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2",
      "start": 43,
      "slutt": 50,
@@ -9604,7 +9604,7 @@
      "koblinger": []
     },
     {
-     "id": "c7457f1a-da66-47ff-a262-f2c1672f7a2f",
+     "id": "bef84e0f-9bb0-49af-a353-ccb2cf924ac6",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2",
      "start": 113,
      "slutt": 122,
@@ -9632,7 +9632,7 @@
      "koblinger": []
     },
     {
-     "id": "95ad0af8-23a6-4d71-b558-4ea1b46dabe3",
+     "id": "0cae4d58-13d8-40e3-9edd-01381095f83d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2",
      "start": 125,
      "slutt": 162,
@@ -9660,7 +9660,7 @@
      "koblinger": []
     },
     {
-     "id": "1d3f9372-87c3-4424-bf39-b0fab37bcc6b",
+     "id": "75a9c2fd-4e53-4b70-8138-f945264c7b03",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2",
      "start": 167,
      "slutt": 181,
@@ -9688,7 +9688,7 @@
      "koblinger": []
     },
     {
-     "id": "648b9965-1ce0-4715-9f3b-d75932bc9884",
+     "id": "e4a82698-05dd-4fcb-ba2c-136d62cd0934",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2",
      "start": 186,
      "slutt": 192,
@@ -9730,7 +9730,7 @@
      }
     },
     {
-     "id": "ffdf405a-9339-4d74-9d43-2c265c929bff",
+     "id": "005957ea-d963-4f8c-a129-d130db0c6098",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2",
      "start": 234,
      "slutt": 271,
@@ -9758,7 +9758,7 @@
      "koblinger": []
     },
     {
-     "id": "1d715fb8-2f1d-4924-bdaa-c9897da46436",
+     "id": "db2558c8-5859-4b9a-8caa-9658909fef8d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-1",
      "start": 130,
      "slutt": 143,
@@ -9798,7 +9798,7 @@
      }
     },
     {
-     "id": "ef33675f-dbe3-4f51-a1d6-c3c9492082ac",
+     "id": "b63c26cd-f233-45d8-8da4-d37c71ccd21d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-1",
      "start": 190,
      "slutt": 199,
@@ -9828,7 +9828,7 @@
      ]
     },
     {
-     "id": "600dd52d-cd42-4233-a268-7594e12fbb0f",
+     "id": "01fb7158-f368-4867-97f1-ae44912fdaaa",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-1",
      "start": 203,
      "slutt": 218,
@@ -9856,7 +9856,7 @@
      "koblinger": []
     },
     {
-     "id": "e27e4a86-72fa-4938-8393-79cfd2322192",
+     "id": "72f9e31a-0f81-44f9-9a3e-7430d46f2001",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-2",
      "start": 98,
      "slutt": 135,
@@ -9884,7 +9884,7 @@
      "koblinger": []
     },
     {
-     "id": "cec7e531-3eed-4aa2-b742-9b2ffdbd61b3",
+     "id": "20c81be8-f032-43f4-9c19-3a8f3a579de5",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-3",
      "start": 52,
      "slutt": 67,
@@ -9895,7 +9895,7 @@
      "kilde": "forekomst",
      "kildeDetalj": "forekomst:ce8ffa54-567a-4b69-b9aa-df40dcf5d8b5",
      "ref": {
-      "id": "a380fa4d-db28-4d27-9bd8-2866720237af",
+      "id": "fff59ea8-a107-4919-b596-ec14d4d14acf",
       "term": "offentlig organ",
       "kategori": null,
       "navneformgrunn": null,
@@ -9911,7 +9911,7 @@
      "koblinger": []
     },
     {
-     "id": "5b6f57f2-3049-4711-8d0d-ecb8f40d4e97",
+     "id": "68ea56a8-bac3-4d6c-8c41-d33d3910e878",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-3",
      "start": 70,
      "slutt": 107,
@@ -9939,7 +9939,7 @@
      "koblinger": []
     },
     {
-     "id": "067d3301-dff0-4088-9d74-cf673dbedac7",
+     "id": "785276b6-f701-4a15-a63c-6a33df54bc3a",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1",
      "start": 105,
      "slutt": 118,
@@ -9967,7 +9967,7 @@
      "koblinger": []
     },
     {
-     "id": "7ce46587-4198-4cbd-a663-3980291f1308",
+     "id": "8709a157-ab23-4959-8c5b-67d85cdd8410",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1",
      "start": 121,
      "slutt": 158,
@@ -9995,7 +9995,7 @@
      "koblinger": []
     },
     {
-     "id": "38dd129b-73aa-4c44-9b0d-a523961e4fd5",
+     "id": "c8a352b9-07d0-4ee6-8e1e-2272e975447e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-2",
      "start": 291,
      "slutt": 297,
@@ -10034,7 +10034,7 @@
      }
     },
     {
-     "id": "43078b9f-1bea-431b-bdbe-dd33742d4ea6",
+     "id": "dc17a91c-df1f-4e9f-a21d-5e0b6384ac44",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-3",
      "start": 288,
      "slutt": 294,
@@ -10243,7 +10243,7 @@
      }
     },
     {
-     "id": "fe1a03d9-5cef-437c-b74d-627adc42b76b",
+     "id": "7611c166-dd3d-4d90-89f0-0b101c79c891",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4b/ledd-1",
      "start": 79,
      "slutt": 116,
@@ -10271,7 +10271,7 @@
      "koblinger": []
     },
     {
-     "id": "66b0293c-ef2c-4492-8224-735dd46a1403",
+     "id": "0cdce8e3-0eb2-4d44-ad54-53ce5401ce43",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c/ledd-1",
      "start": 34,
      "slutt": 39,
@@ -10299,7 +10299,7 @@
      "koblinger": []
     },
     {
-     "id": "af5a4a82-d1d5-45a1-ab23-83341fc572a0",
+     "id": "e0699b4a-0964-4d08-b491-0cc99e5dbef2",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c/ledd-1",
      "start": 43,
      "slutt": 51,
@@ -10327,7 +10327,7 @@
      "koblinger": []
     },
     {
-     "id": "d6c7240f-0738-4c3a-a7fd-49ce4199d3b6",
+     "id": "89bf1345-d0c0-497a-a4bb-365bc8abd6a2",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1",
      "start": 61,
      "slutt": 98,
@@ -10355,7 +10355,7 @@
      "koblinger": []
     },
     {
-     "id": "fbfa7f62-aff5-40c8-97bd-7cdaed70984f",
+     "id": "d2fa04be-dfa6-443c-89f4-943ad2e66280",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-3",
      "start": 121,
      "slutt": 127,
@@ -10394,7 +10394,7 @@
      }
     },
     {
-     "id": "11d70333-6441-4381-9463-43f5022020a4",
+     "id": "14d564ae-7778-40a4-a2d5-51d7276387d4",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-4",
      "start": 30,
      "slutt": 37,
@@ -10433,7 +10433,7 @@
      }
     },
     {
-     "id": "5f68dd34-935f-465f-a1d0-e984d30015ca",
+     "id": "53eb9815-2ae3-464a-a033-b618e0424661",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-5",
      "start": 35,
      "slutt": 42,
@@ -10472,7 +10472,7 @@
      }
     },
     {
-     "id": "bfc474b9-0601-49d8-a604-cdf5b1e8c471",
+     "id": "57d12ea2-7367-4605-8278-28e2a8477aa1",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-1",
      "start": 139,
      "slutt": 162,
@@ -10500,7 +10500,7 @@
      "koblinger": []
     },
     {
-     "id": "a26bacea-f668-4f7e-a3f0-3765ad8bfab9",
+     "id": "a683ce46-96bb-4f1c-a6c3-8ddfb5d41b85",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-1",
      "start": 168,
      "slutt": 194,
@@ -10528,7 +10528,7 @@
      "koblinger": []
     },
     {
-     "id": "e1b4043b-1ac2-47b0-94c5-f77c2ada6865",
+     "id": "5cbaf1eb-e8ed-4988-b9f1-2f79edc72c4e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-2",
      "start": 0,
      "slutt": 6,
@@ -10611,7 +10611,7 @@
      }
     },
     {
-     "id": "c56527e2-e1b4-48a2-bc0d-d7e2582f6a01",
+     "id": "69f8a5b8-78fa-485c-8bd5-2cfe892d2a40",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-6/ledd-1",
      "start": 96,
      "slutt": 119,
@@ -10639,7 +10639,7 @@
      "koblinger": []
     },
     {
-     "id": "afe830a2-b569-4245-861e-596df09c2753",
+     "id": "619ebffc-c7d7-4378-8c25-ed656db1b157",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-6/ledd-1",
      "start": 123,
      "slutt": 149,
@@ -10667,7 +10667,7 @@
      "koblinger": []
     },
     {
-     "id": "c62d4ec3-8d2a-49cf-8911-f9c69406f581",
+     "id": "614ff3f2-9d8a-428c-98ee-75475400f589",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-7/ledd-1",
      "start": 142,
      "slutt": 148,
@@ -10750,7 +10750,7 @@
      }
     },
     {
-     "id": "656a3312-f6b9-411e-b620-57b20e6c6bcb",
+     "id": "400f8d5c-2746-478d-a731-04b2d187b89d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-9/ledd-1",
      "start": 2,
      "slutt": 25,
@@ -10778,7 +10778,7 @@
      "koblinger": []
     },
     {
-     "id": "c62306b5-619b-4e5e-89fe-0ffd9ec98840",
+     "id": "11cd066b-9635-4d14-8e7e-ad5623fb8a3e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-9/ledd-2",
      "start": 9,
      "slutt": 17,
@@ -10806,7 +10806,7 @@
      "koblinger": []
     },
     {
-     "id": "e8a18a90-04a5-4bad-be4f-c95c9a16a7ed",
+     "id": "5e7219b8-f3be-4aa9-9183-308ab24e601b",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-1/ledd-4",
      "start": 46,
      "slutt": 56,
@@ -10848,7 +10848,7 @@
      }
     },
     {
-     "id": "48c55025-bd57-4eb7-9ffc-c6ab9d7fde81",
+     "id": "ad59e483-28b3-41dc-98a8-1a73943581fa",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-1/ledd-4",
      "start": 70,
      "slutt": 80,
@@ -10890,7 +10890,7 @@
      }
     },
     {
-     "id": "1b0ee124-7fe0-4678-b056-97c836f7bcd7",
+     "id": "5c793179-51f0-4711-bf63-5aa62211cf36",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-2/ledd-1",
      "start": 27,
      "slutt": 37,
@@ -10973,7 +10973,7 @@
      }
     },
     {
-     "id": "4c8c79dd-65b1-48d7-875e-4d1521717582",
+     "id": "c59be1b2-6827-4574-9b84-27529d43d743",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-3/ledd-1/punkt-1",
      "start": 13,
      "slutt": 26,
@@ -11001,7 +11001,7 @@
      "koblinger": []
     },
     {
-     "id": "a55d23c4-780c-4a82-a580-ff9b031c78c0",
+     "id": "0b1062b6-8b48-46c6-af8d-dfc97dca3624",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-4/ledd-1",
      "start": 0,
      "slutt": 14,
@@ -11029,7 +11029,7 @@
      "koblinger": []
     },
     {
-     "id": "541c2651-c72a-401f-b1a9-a4b26c959155",
+     "id": "a7b92a50-9439-47a7-9a57-970fc1e839ac",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-4/ledd-1",
      "start": 18,
      "slutt": 26,
@@ -11057,7 +11057,7 @@
      "koblinger": []
     },
     {
-     "id": "b770360a-2865-4862-8ed7-461c1ab49eb6",
+     "id": "6ccc7fea-da7c-4e25-a9f3-745adc885b89",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-5/ledd-1",
      "start": 44,
      "slutt": 54,
@@ -11099,7 +11099,7 @@
      }
     },
     {
-     "id": "6262b751-a25e-4b3f-b364-23f0a91d2e8a",
+     "id": "89055b22-d562-414f-9913-aeb48d88e269",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-5/ledd-1",
      "start": 175,
      "slutt": 185,
@@ -11141,7 +11141,7 @@
      }
     },
     {
-     "id": "55636110-d772-4d5e-bb3b-1a9d688bea55",
+     "id": "1cf10337-1f44-4ab4-ac2c-9b7f59005670",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-5/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -11183,7 +11183,7 @@
      }
     },
     {
-     "id": "698e2931-a664-4860-826c-45198dc12946",
+     "id": "21ef814b-e5de-496c-9af2-6825e80e55e4",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-5/ledd-2",
      "start": 124,
      "slutt": 134,
@@ -11225,7 +11225,7 @@
      }
     },
     {
-     "id": "ba5a2247-b347-4e68-b97a-235d2c32df86",
+     "id": "912135ea-d8a9-46da-ae5e-a067ac1ca88d",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§4-5/ledd-2",
      "start": 177,
      "slutt": 187,
@@ -11311,7 +11311,7 @@
      }
     },
     {
-     "id": "4439085a-1a10-4ef4-8653-e865262c58b9",
+     "id": "aef0e91c-1cdf-4335-8ce5-e65ccfa59fd9",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-1/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -11353,7 +11353,7 @@
      }
     },
     {
-     "id": "35c24a5c-2f8f-49cc-8e12-6716c7728b96",
+     "id": "aff477c8-27e9-4cc6-9bda-58fb9087833f",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-1/ledd-1",
      "start": 48,
      "slutt": 58,
@@ -11439,7 +11439,7 @@
      }
     },
     {
-     "id": "05e8cf1c-33d9-419f-8b17-8944e893e9f3",
+     "id": "2785bf8e-9c8a-450b-812c-268fddc3f004",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-1/ledd-2",
      "start": 60,
      "slutt": 70,
@@ -11481,7 +11481,7 @@
      }
     },
     {
-     "id": "927685ca-739b-4fe6-8a38-92b281d64f11",
+     "id": "56c19453-7eea-42e8-b5be-c7b4bfc2162e",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-1/ledd-2",
      "start": 100,
      "slutt": 110,
@@ -11523,7 +11523,7 @@
      }
     },
     {
-     "id": "1acb0105-c0d6-489b-a032-852e2284ea42",
+     "id": "7e8f08e0-080f-43c2-b202-f3c8f6ac46f2",
      "eid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§5-2/ledd-1",
      "start": 37,
      "slutt": 43,
@@ -15308,7 +15308,7 @@
    ],
    "tagger": [
     {
-     "id": "abdad5df-703f-495b-af77-8f3bd93ec91e",
+     "id": "ef8715aa-4426-4305-b325-eacb0f916ced",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -15347,7 +15347,7 @@
      }
     },
     {
-     "id": "600ce214-6182-4e51-8123-fb86fa0d2b8b",
+     "id": "182d4dab-a034-4335-ad13-c992ea365df3",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-1",
      "start": 12,
      "slutt": 36,
@@ -15377,7 +15377,7 @@
      ]
     },
     {
-     "id": "cdf97a7b-4125-4010-aa9a-0c381679d436",
+     "id": "0c499a16-81dd-4ea3-9215-0e663cb56bdf",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-1",
      "start": 38,
      "slutt": 46,
@@ -15416,7 +15416,7 @@
      }
     },
     {
-     "id": "9bdcd6bd-ebda-4c7f-91c6-065450d6945f",
+     "id": "2fe1f570-ab89-46fd-890a-7cf1a6787ccc",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-2",
      "start": 0,
      "slutt": 8,
@@ -15455,7 +15455,7 @@
      }
     },
     {
-     "id": "4977d92f-80f9-4aad-baaa-43d262e52d9b",
+     "id": "bdb36c46-c454-4f2b-88f7-7ddcf666ede6",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-2",
      "start": 104,
      "slutt": 112,
@@ -15466,7 +15466,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -15483,7 +15483,7 @@
      "koblinger": []
     },
     {
-     "id": "cbde1ad6-9c16-403d-a05d-7cba5105fb63",
+     "id": "d47014d3-ca49-4719-9eb2-d9344a016c2e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-3",
      "start": 0,
      "slutt": 8,
@@ -15522,7 +15522,7 @@
      }
     },
     {
-     "id": "a211b808-65fa-4aef-974f-bcdc12f64329",
+     "id": "16d34bfa-2217-48dc-96c1-3525068a765c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-3",
      "start": 126,
      "slutt": 134,
@@ -15553,7 +15553,7 @@
      ]
     },
     {
-     "id": "25493749-f0e3-4244-83f9-218d0c4ffb4a",
+     "id": "9aa83336-4e89-4409-a616-c98b5753ec63",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-4",
      "start": 5,
      "slutt": 12,
@@ -15627,7 +15627,7 @@
      }
     },
     {
-     "id": "aa47390d-1487-4738-9867-5768f56a3421",
+     "id": "d09d690d-efea-4c68-bf24-3a3a8ca385b1",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-4",
      "start": 210,
      "slutt": 236,
@@ -15711,7 +15711,7 @@
      }
     },
     {
-     "id": "5bc77d34-b3b0-46f1-98c4-7caf84e60aa8",
+     "id": "116fe37f-8b90-4726-88ee-c686c9c7ae06",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-5",
      "start": 0,
      "slutt": 8,
@@ -15750,7 +15750,7 @@
      }
     },
     {
-     "id": "5fc397cf-1476-438c-a032-8fc0303dac24",
+     "id": "a570e555-4de6-4846-a011-f49f51c2dd81",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-5",
      "start": 127,
      "slutt": 135,
@@ -15789,7 +15789,7 @@
      }
     },
     {
-     "id": "9547aa77-4dae-44a5-8f95-4c591294c4ac",
+     "id": "8befdbf1-a801-4880-a9dd-8df63d911604",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§11/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -15828,7 +15828,7 @@
      }
     },
     {
-     "id": "e9e5ac82-0b7c-4238-b8b2-ba891d9b4360",
+     "id": "c559c5d2-6956-4537-b877-4b84862ae8a3",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§11/ledd-1",
      "start": 108,
      "slutt": 116,
@@ -15867,7 +15867,7 @@
      }
     },
     {
-     "id": "07a3a76a-460f-4d44-985d-7fa7b147da54",
+     "id": "5bccec85-1cf5-45c8-86e0-b0eedbe09724",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§11/ledd-1",
      "start": 268,
      "slutt": 276,
@@ -15906,7 +15906,7 @@
      }
     },
     {
-     "id": "f11df5ab-ca43-4fde-9bdd-67ffee31a442",
+     "id": "3d788fa3-9950-4410-89c6-67a3f7fd5814",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
      "start": 0,
      "slutt": 16,
@@ -15945,7 +15945,7 @@
      }
     },
     {
-     "id": "c7ea36d2-70dd-4c5a-a7a3-c48017b340ed",
+     "id": "980dbe35-40ac-426c-bfd7-218365b44b45",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
      "start": 54,
      "slutt": 62,
@@ -16023,7 +16023,7 @@
      }
     },
     {
-     "id": "2107e7c8-8412-4b16-b8ca-a0eacebdeaea",
+     "id": "6f13101d-9f98-48ef-bdce-f14955532a9c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§13/ledd-1",
      "start": 0,
      "slutt": 16,
@@ -16062,7 +16062,7 @@
      }
     },
     {
-     "id": "4096bbbe-310e-4a35-a93a-de27c1c67869",
+     "id": "12966f1e-9be2-4b16-8858-454223ecc936",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§13/ledd-1",
      "start": 30,
      "slutt": 38,
@@ -16092,7 +16092,7 @@
      ]
     },
     {
-     "id": "e7def9e8-fefd-4ba7-ac60-e7e814786dce",
+     "id": "1565ff78-ab85-4265-92c3-7391f5d69582",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§13/ledd-1",
      "start": 40,
      "slutt": 54,
@@ -16162,7 +16162,7 @@
      }
     },
     {
-     "id": "b7ccf73f-4fb3-4647-8ca0-f736b1da94f5",
+     "id": "bf8f08d4-60b3-4c64-bb87-6777d8e791c2",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§13/ledd-2",
      "start": 36,
      "slutt": 44,
@@ -16190,7 +16190,7 @@
      "koblinger": []
     },
     {
-     "id": "056d2b15-953a-464d-af02-a355467a7461",
+     "id": "03a6f844-1f68-43ce-ac29-b93e9fa423c6",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14a/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -16229,7 +16229,7 @@
      }
     },
     {
-     "id": "fe3ee036-e600-4085-95f1-75e69e0f96bd",
+     "id": "9747b442-0dda-42cf-8194-10d494003d25",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14a/ledd-1",
      "start": 131,
      "slutt": 141,
@@ -16262,7 +16262,7 @@
      }
     },
     {
-     "id": "fccf476b-41a4-45fc-8709-1428bb1b0e25",
+     "id": "cc905b58-d866-4609-99be-84e0af89e3c0",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14a/ledd-2",
      "start": 0,
      "slutt": 8,
@@ -16301,7 +16301,7 @@
      }
     },
     {
-     "id": "be38cb14-0268-4096-b3c7-a482a57afde9",
+     "id": "1e294b29-bb85-495b-8293-2a174b8422ac",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14a/ledd-2",
      "start": 118,
      "slutt": 128,
@@ -16414,7 +16414,7 @@
      }
     },
     {
-     "id": "cc9a7d6a-228d-4f4b-8f99-4f1ce654f50d",
+     "id": "7bc85a23-b0a5-4122-86b5-09a2499f9e48",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14c/ledd-1",
      "start": 0,
      "slutt": 18,
@@ -16447,7 +16447,7 @@
      }
     },
     {
-     "id": "fd276b5d-9e2d-4bf7-b7a5-dd2916ec6997",
+     "id": "4f792a2a-5da7-4ede-9db6-53206edbbf64",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -16486,7 +16486,7 @@
      }
     },
     {
-     "id": "ac8ea786-9593-438d-a7db-802534828b2e",
+     "id": "42e6ef17-b86a-46c9-982b-5bdec393921b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1",
      "start": 49,
      "slutt": 67,
@@ -16519,7 +16519,7 @@
      }
     },
     {
-     "id": "e66f0f6c-fed9-4903-918b-16edc455fdca",
+     "id": "fab2bac0-a25a-4df3-87f8-a27e5c77b6ee",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1",
      "start": 121,
      "slutt": 129,
@@ -16558,7 +16558,7 @@
      }
     },
     {
-     "id": "f518e898-967a-4e13-9d61-f1cad58256c1",
+     "id": "dccdb280-4605-4d41-867c-206e2402f48e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1",
      "start": 207,
      "slutt": 215,
@@ -16597,7 +16597,7 @@
      }
     },
     {
-     "id": "461098b7-49d3-4e5d-884e-f7c1bd00647c",
+     "id": "7b8566e4-503e-4f95-81ec-1cbf9e53232e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1",
      "start": 231,
      "slutt": 239,
@@ -16636,7 +16636,7 @@
      }
     },
     {
-     "id": "42b4a068-cd4c-48de-8e1c-e2e5169b7c42",
+     "id": "f8036941-37a7-49d7-a3b2-5f06b7fa21de",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1",
      "start": 257,
      "slutt": 267,
@@ -16669,7 +16669,7 @@
      }
     },
     {
-     "id": "04992fa4-f980-4f42-b636-115fcb36b280",
+     "id": "679fcae5-f23c-43f9-a255-4bdedf6913a6",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1",
      "start": 322,
      "slutt": 332,
@@ -16702,7 +16702,7 @@
      }
     },
     {
-     "id": "30ad3801-9e7e-4200-adde-024d299cfdf4",
+     "id": "698798a0-1153-4601-97f1-047f2516ee96",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1",
      "start": 371,
      "slutt": 381,
@@ -16735,7 +16735,7 @@
      }
     },
     {
-     "id": "56f929f5-b2a5-4030-a881-6575c962ec59",
+     "id": "b4a4505a-2810-4d92-9cb1-db5fb8385ae2",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-2",
      "start": 0,
      "slutt": 8,
@@ -16774,7 +16774,7 @@
      }
     },
     {
-     "id": "9d280f8e-3a7c-41eb-a3b8-15c070200ee2",
+     "id": "7929d15f-a875-4316-9676-c13e068d5880",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-2",
      "start": 145,
      "slutt": 155,
@@ -16847,7 +16847,7 @@
      }
     },
     {
-     "id": "c5e2749f-6ecf-4205-884a-47344b70802b",
+     "id": "b3d9b864-39a2-475e-b6f7-e5dbeb9aa738",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§15/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -16926,7 +16926,7 @@
      }
     },
     {
-     "id": "68d49f10-cf3e-4c31-992b-497f86cedd1c",
+     "id": "5e75acee-74fe-428c-86e6-4b4cdf1249db",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-3",
      "start": 44,
      "slutt": 52,
@@ -16937,7 +16937,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -16954,7 +16954,7 @@
      "koblinger": []
     },
     {
-     "id": "159de918-9011-4289-8dca-cde234c5b4fd",
+     "id": "00fad954-992c-430d-a8ae-52f3f0d223c0",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-4",
      "start": 40,
      "slutt": 48,
@@ -16993,7 +16993,7 @@
      }
     },
     {
-     "id": "1fa3ad40-76f7-4e0c-835d-891c27bd76b0",
+     "id": "6ac0a1d6-d832-48b4-8f9f-676a88152904",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
      "start": 28,
      "slutt": 36,
@@ -17032,7 +17032,7 @@
      }
     },
     {
-     "id": "137c298a-12e4-4ddc-809f-8d4dbd0f16ad",
+     "id": "031eb80a-e541-43ee-aad1-b4687416d369",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
      "start": 72,
      "slutt": 90,
@@ -17065,7 +17065,7 @@
      }
     },
     {
-     "id": "2cdfca31-88c3-4d01-9e9d-bf5cec7c1df8",
+     "id": "396cf636-be91-4f6e-9c01-88323d12e18e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
      "start": 125,
      "slutt": 133,
@@ -17093,7 +17093,7 @@
      "koblinger": []
     },
     {
-     "id": "213646e1-6571-48d2-8d74-49522f392ee1",
+     "id": "d3b29c28-7005-4d73-b380-90a2d72d0805",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
      "start": 148,
      "slutt": 156,
@@ -17132,7 +17132,7 @@
      }
     },
     {
-     "id": "5aa11e11-2d67-428c-9d22-a1a8db9a7c77",
+     "id": "7628a044-7b97-416c-a67b-b0af8031062d",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
      "start": 157,
      "slutt": 167,
@@ -17165,7 +17165,7 @@
      }
     },
     {
-     "id": "bd2505c6-66ea-415a-a7a6-b9c01ac6ae89",
+     "id": "be6c02f6-180a-4f9a-bb7a-c0d7e3a00747",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
      "start": 190,
      "slutt": 198,
@@ -17204,7 +17204,7 @@
      }
     },
     {
-     "id": "3411b4c1-2c4b-4bea-9514-fdfd42d54332",
+     "id": "42158f8c-3497-4fbb-9410-5d5363a11999",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
      "start": 221,
      "slutt": 229,
@@ -17243,7 +17243,7 @@
      }
     },
     {
-     "id": "3c6d244f-976c-4585-b481-9ba944464556",
+     "id": "8c239db9-43b3-4ba2-a5a7-20358dd7d65f",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
      "start": 506,
      "slutt": 524,
@@ -17316,7 +17316,7 @@
      }
     },
     {
-     "id": "4c67c4c7-2b84-4306-bc76-525bcc89450d",
+     "id": "d210ec46-8e44-4ca0-8a4f-b84d9229ddd5",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§18/ledd-3",
      "start": 0,
      "slutt": 8,
@@ -17355,7 +17355,7 @@
      }
     },
     {
-     "id": "3aadb6a0-5828-4123-94c4-86eee9277770",
+     "id": "2252e95a-036c-43e9-9f8b-4ce7c70f63b6",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -17427,7 +17427,7 @@
      }
     },
     {
-     "id": "0a28dcfe-473d-4c1d-b574-5d2c03811655",
+     "id": "9f3d5753-e160-43b6-8ce6-23b7e512b8fa",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-1",
      "start": 359,
      "slutt": 367,
@@ -17466,7 +17466,7 @@
      }
     },
     {
-     "id": "f67b4330-531c-4ea1-9f95-fb6c79c9248d",
+     "id": "4a69bf10-230c-4440-8d7d-56472674168c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-2",
      "start": 0,
      "slutt": 8,
@@ -17505,7 +17505,7 @@
      }
     },
     {
-     "id": "2525d7c0-8af5-4783-a313-e9e29cdc0c97",
+     "id": "28143e16-2f42-48e4-b079-d245d73c0c35",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-2",
      "start": 209,
      "slutt": 217,
@@ -17544,7 +17544,7 @@
      }
     },
     {
-     "id": "ff7688ba-d882-4a99-a4c1-76667c115089",
+     "id": "76c7420f-816f-4f97-bb2f-d0c9d925db7c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-2",
      "start": 290,
      "slutt": 298,
@@ -17583,7 +17583,7 @@
      }
     },
     {
-     "id": "bcdc698c-dd8f-4371-8acc-d7d4b0bdeeb7",
+     "id": "f90dbad5-fb31-4bef-be03-599f70fac88f",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-2",
      "start": 327,
      "slutt": 345,
@@ -17616,7 +17616,7 @@
      }
     },
     {
-     "id": "e124ef17-0382-4f71-b6ea-442a7f8b1307",
+     "id": "58b4c1ba-42e8-4d7e-9576-2dc7862d2647",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-2",
      "start": 411,
      "slutt": 419,
@@ -17655,7 +17655,7 @@
      }
     },
     {
-     "id": "efe0b2c4-a386-4263-ae33-651024a569db",
+     "id": "4517b841-2eb3-48f6-8f75-693835fe63e9",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-3",
      "start": 130,
      "slutt": 138,
@@ -17694,7 +17694,7 @@
      }
     },
     {
-     "id": "588c6035-767b-4c0c-bf08-ef413dc5b044",
+     "id": "558dbd53-39bc-4414-bed8-f07940854b4b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-3",
      "start": 208,
      "slutt": 226,
@@ -17727,7 +17727,7 @@
      }
     },
     {
-     "id": "5b3577d5-fcdb-482c-9be9-290e03f13486",
+     "id": "31a7ef81-2788-4b08-b442-d8c14ffcf331",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-4",
      "start": 0,
      "slutt": 8,
@@ -17766,7 +17766,7 @@
      }
     },
     {
-     "id": "57971af3-44ac-46d6-8cbb-f4c8001facc3",
+     "id": "0e42be0d-ba43-46fa-bc74-1b60cec4d059",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-5",
      "start": 165,
      "slutt": 175,
@@ -17799,7 +17799,7 @@
      }
     },
     {
-     "id": "a5b54de1-13dd-4252-ba21-07bbebee5331",
+     "id": "7003c076-2cd4-4a61-94c0-a40e2f4f7bec",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-6",
      "start": 0,
      "slutt": 8,
@@ -17838,7 +17838,7 @@
      }
     },
     {
-     "id": "af93b094-e9cd-4e32-bd62-42477421c4bf",
+     "id": "6d5993fe-d6ba-4266-9221-ce8bde33c147",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-7",
      "start": 0,
      "slutt": 8,
@@ -17877,7 +17877,7 @@
      }
     },
     {
-     "id": "7208b3fd-5be6-4e79-97bd-4e8569622c3b",
+     "id": "4824d465-2304-4133-b4bb-369c4ce77fab",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-7",
      "start": 40,
      "slutt": 58,
@@ -17950,7 +17950,7 @@
      }
     },
     {
-     "id": "ae7731ea-de79-4207-bacd-d65301719964",
+     "id": "1a79a4ba-c72a-450a-8ceb-08de1504fcd9",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -17989,7 +17989,7 @@
      }
     },
     {
-     "id": "f5f6a89a-776b-4f5c-bf2d-26dbdd8a7ee4",
+     "id": "3b48ffd6-e174-4ad3-a229-8d3d8c958234",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b/ledd-1",
      "start": 38,
      "slutt": 56,
@@ -18022,7 +18022,7 @@
      }
     },
     {
-     "id": "eac93bdd-fe52-4864-86fd-4a2d020f8399",
+     "id": "372bf57c-0a4c-4659-a3d0-df197bc423b1",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b/ledd-1",
      "start": 181,
      "slutt": 191,
@@ -18055,7 +18055,7 @@
      }
     },
     {
-     "id": "7b1da001-9085-4ade-9fb4-8afce501258f",
+     "id": "c339c75e-d042-4bbc-a60d-b9981e7c31ca",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b/ledd-1",
      "start": 222,
      "slutt": 232,
@@ -18088,7 +18088,7 @@
      }
     },
     {
-     "id": "376e8838-a1b2-40a2-a6db-61283c574ec6",
+     "id": "f3b0df34-a528-4ef6-94b1-3e2d683b6b30",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b/ledd-2",
      "start": 142,
      "slutt": 160,
@@ -18121,7 +18121,7 @@
      }
     },
     {
-     "id": "95de8a12-7baf-4db3-ad7e-9ae82e524fc9",
+     "id": "c515fccc-cab1-4010-b83e-adfb59799ad5",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b/ledd-3",
      "start": 0,
      "slutt": 18,
@@ -18194,7 +18194,7 @@
      }
     },
     {
-     "id": "a2cd721e-9631-43d1-8a6e-02dc559b51ae",
+     "id": "472c4109-3c95-459a-81ce-eb5076b7e318",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b/ledd-4",
      "start": 0,
      "slutt": 18,
@@ -18227,7 +18227,7 @@
      }
     },
     {
-     "id": "34c9f15f-1f07-4189-b6d5-c0a07c817ff7",
+     "id": "ddfff388-22aa-4da9-ac43-a8fa9d5af286",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b/ledd-4",
      "start": 38,
      "slutt": 46,
@@ -18306,7 +18306,7 @@
      }
     },
     {
-     "id": "74bc897b-b066-4268-bcf1-422ad3d31032",
+     "id": "ac1f859c-c346-41c5-9c03-cc8f4c079031",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19c/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -18345,7 +18345,7 @@
      }
     },
     {
-     "id": "ee2b4d96-09da-4090-813f-a73fc540cf28",
+     "id": "c1244ce1-e15f-4a39-b45c-4799e16fb3f3",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19c/ledd-1",
      "start": 38,
      "slutt": 56,
@@ -18451,7 +18451,7 @@
      }
     },
     {
-     "id": "cbeeead1-702b-4e55-a784-78a17d8935ad",
+     "id": "6a4ac68f-bef1-4a41-bf41-3cbb34a31efa",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-1",
      "start": 80,
      "slutt": 88,
@@ -18490,7 +18490,7 @@
      }
     },
     {
-     "id": "d9e489d3-b88e-4f71-8292-bbbe5f04083c",
+     "id": "fb340ff5-26d9-4b33-8fc5-1008121130d5",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-1",
      "start": 110,
      "slutt": 128,
@@ -18523,7 +18523,7 @@
      }
     },
     {
-     "id": "a835fe8c-e666-4df5-a98d-5a83b9b388ff",
+     "id": "ec485fcb-d3d4-4af0-9fd1-261bb86e7807",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-2",
      "start": 0,
      "slutt": 8,
@@ -18562,7 +18562,7 @@
      }
     },
     {
-     "id": "d8d6f416-ee26-4f6e-a0fa-266bdadb8df8",
+     "id": "93980fb7-9a6e-4624-ac16-bc4fdbb19590",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-2",
      "start": 30,
      "slutt": 48,
@@ -18595,7 +18595,7 @@
      }
     },
     {
-     "id": "a8733089-7f84-44ed-8817-8192a68277f1",
+     "id": "ab9c43fd-2081-485f-afa3-3dcf4cb605e0",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-3",
      "start": 23,
      "slutt": 41,
@@ -18628,7 +18628,7 @@
      }
     },
     {
-     "id": "90440531-3298-4733-be02-5631d709dd1e",
+     "id": "b3471eae-1888-4e88-af35-cee830821422",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-3",
      "start": 149,
      "slutt": 167,
@@ -18701,7 +18701,7 @@
      }
     },
     {
-     "id": "da2473a6-204c-4d8c-9d3f-b4e2799e4798",
+     "id": "2ffb467b-847b-4bd1-9a74-8a5956233ec9",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§1a/ledd-1",
      "start": 0,
      "slutt": 18,
@@ -18734,7 +18734,7 @@
      }
     },
     {
-     "id": "e5615af5-5442-4910-8770-dd51bcd15a73",
+     "id": "3447b34d-1963-4f76-8a41-f7bcb811eb3b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§1a/ledd-2",
      "start": 0,
      "slutt": 18,
@@ -18767,7 +18767,7 @@
      }
     },
     {
-     "id": "2e994e1a-0065-4853-a8c4-57553090631d",
+     "id": "ca067cbb-95a8-4985-8fac-eb9c158d024b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§1/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -18800,7 +18800,7 @@
      }
     },
     {
-     "id": "7af679d5-4f94-4d93-8b25-a463ba25a7ba",
+     "id": "1c59d43b-f08b-43cd-92ea-9f5e60beb748",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§1/ledd-1",
      "start": 159,
      "slutt": 169,
@@ -18833,7 +18833,7 @@
      }
     },
     {
-     "id": "0bafa885-1077-4e01-bd5c-a1c915561bbe",
+     "id": "5835aa81-f0b1-47cb-a9e6-d6cd218957da",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§1/ledd-3",
      "start": 0,
      "slutt": 10,
@@ -18866,7 +18866,7 @@
      }
     },
     {
-     "id": "d474a360-3506-4e0a-8b77-1911d0361033",
+     "id": "1411489e-75d0-4b15-bb40-b3508caa7d7e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§1/ledd-3",
      "start": 205,
      "slutt": 215,
@@ -18899,7 +18899,7 @@
      }
     },
     {
-     "id": "861680bb-277a-43ed-bff6-798fd65cf690",
+     "id": "4f878a9b-fe72-4c43-9fbc-7aff20c7fda4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20a/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -18938,7 +18938,7 @@
      }
     },
     {
-     "id": "05dd3b4b-fc42-4946-8cb5-0650fa56b21a",
+     "id": "49b01dc6-b6b9-41c0-bf68-e5a62a6e3f2f",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20a/ledd-1",
      "start": 69,
      "slutt": 77,
@@ -19017,7 +19017,7 @@
      }
     },
     {
-     "id": "559eec90-e837-4700-9f9b-6b61c292ee05",
+     "id": "80212477-a075-4778-9086-6a3d312a3f01",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20/ledd-1",
      "start": 53,
      "slutt": 63,
@@ -19050,7 +19050,7 @@
      }
     },
     {
-     "id": "f518ad8a-0220-4bca-8ee6-5b15c8bc83b9",
+     "id": "29134f8e-0ae9-440b-b7dd-9d4fba18872b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20/ledd-1",
      "start": 135,
      "slutt": 143,
@@ -19089,7 +19089,7 @@
      }
     },
     {
-     "id": "e3ad2a67-a8d9-46fe-80ce-e7f84b52c775",
+     "id": "44c81794-8657-4a1e-9528-4f9632c07264",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -19122,7 +19122,7 @@
      }
     },
     {
-     "id": "06751cad-e161-48e4-949e-06a79970af53",
+     "id": "e3997857-5eb2-4baf-941e-f6bd53bf8829",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20/ledd-2",
      "start": 127,
      "slutt": 137,
@@ -19155,7 +19155,7 @@
      }
     },
     {
-     "id": "343216aa-0b43-4265-bdf4-3717cd2f0eda",
+     "id": "6a78c55e-6c37-4f14-bb38-60faa96e1e05",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§21/ledd-1",
      "start": 21,
      "slutt": 39,
@@ -19188,7 +19188,7 @@
      }
     },
     {
-     "id": "4dc19258-acd0-43ca-985e-43c157ee6a08",
+     "id": "78558dbb-366d-472e-a268-5c02a261b2f8",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§21/ledd-2",
      "start": 95,
      "slutt": 105,
@@ -19221,7 +19221,7 @@
      }
     },
     {
-     "id": "a7ad893c-3d5f-4134-8453-d0e7322f0c98",
+     "id": "76b7dfab-f076-41c4-be5b-76d718641949",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§21/ledd-3",
      "start": 7,
      "slutt": 17,
@@ -19254,7 +19254,7 @@
      }
     },
     {
-     "id": "59dd84fb-ee5b-4352-84aa-415375f5304f",
+     "id": "2c8ad634-a676-499a-b24b-67d9df753179",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§21/ledd-3",
      "start": 48,
      "slutt": 58,
@@ -19287,7 +19287,7 @@
      }
     },
     {
-     "id": "4dcfac75-099b-4262-8124-3bc3a6cc45f3",
+     "id": "0775ad73-bfaa-4f45-922c-934aebe58444",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§22/ledd-1",
      "start": 4,
      "slutt": 14,
@@ -19320,7 +19320,7 @@
      }
     },
     {
-     "id": "af9d97d4-4405-4e72-b5bf-5fea1313cb35",
+     "id": "9a6f973a-1ae8-4f3a-81e0-0a29d248c88f",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§22/ledd-1/punkt-1",
      "start": 87,
      "slutt": 97,
@@ -19353,7 +19353,7 @@
      }
     },
     {
-     "id": "27036155-c91e-482a-bc28-086a3b2f29f1",
+     "id": "601e8585-a381-4fb3-9989-d7550159bd52",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§22/ledd-1/punkt-2",
      "start": 79,
      "slutt": 89,
@@ -19386,7 +19386,7 @@
      }
     },
     {
-     "id": "dc27d514-967c-4b1f-8333-c86c53918a7f",
+     "id": "8d9b16e9-5c5c-4d25-b837-ffcde6f3dc61",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23a/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -19419,7 +19419,7 @@
      }
     },
     {
-     "id": "6b474e0b-8b24-489a-9fe2-2bf903ae00dd",
+     "id": "611ebcc8-1a08-46c1-9676-45463e8d9530",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23a/ledd-1",
      "start": 79,
      "slutt": 89,
@@ -19452,7 +19452,7 @@
      }
     },
     {
-     "id": "c9b0e270-4131-4281-ae87-4d85cc74030d",
+     "id": "7840e352-b6f7-4336-852e-0c92bdf8b369",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23a/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -19525,7 +19525,7 @@
      }
     },
     {
-     "id": "1287293d-58d8-4efe-b031-dfffefcad12b",
+     "id": "f9904d51-87bb-4af2-92d9-5583ef46051f",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23b/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -19558,7 +19558,7 @@
      }
     },
     {
-     "id": "025cd706-3a40-488a-8862-fca444f6a887",
+     "id": "66621192-130d-419f-aa22-130267892d1c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23c/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -19591,7 +19591,7 @@
      }
     },
     {
-     "id": "3862046b-c5ee-401c-8793-6c5f39735caf",
+     "id": "8cc938dd-7066-43ee-a7d6-65c6bc59f7fd",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23c/ledd-1",
      "start": 30,
      "slutt": 38,
@@ -19712,7 +19712,7 @@
      }
     },
     {
-     "id": "61424800-38fb-4282-afb6-90a6dcc064f8",
+     "id": "e9b399ff-8e58-4c0b-92b1-41fdf6c3ae3f",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23/ledd-1",
      "start": 143,
      "slutt": 153,
@@ -19745,7 +19745,7 @@
      }
     },
     {
-     "id": "157b6e4e-70c2-4db9-b33f-d9a7e0b9e96b",
+     "id": "b04366c7-7e92-4d65-bdb8-9c849830b8a1",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -19778,7 +19778,7 @@
      }
     },
     {
-     "id": "296011b6-940f-49e2-8834-f54b708bdedf",
+     "id": "d6dae695-3c95-49d4-9882-eca9731843b9",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23/ledd-2",
      "start": 278,
      "slutt": 288,
@@ -19811,7 +19811,7 @@
      }
     },
     {
-     "id": "d904cfb5-87e4-4f5d-bd03-bdac8e189e83",
+     "id": "4947db2d-d75b-4046-b0fe-6b92312078d6",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23/ledd-3",
      "start": 0,
      "slutt": 10,
@@ -19844,7 +19844,7 @@
      }
     },
     {
-     "id": "df637d82-dc91-4baa-ba10-4f26bda96080",
+     "id": "f756cc35-e84f-4168-ac29-035441133b98",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23/ledd-4",
      "start": 0,
      "slutt": 10,
@@ -19877,7 +19877,7 @@
      }
     },
     {
-     "id": "f9f1e022-29e7-4c1f-8cb4-77790f6be228",
+     "id": "4becbcd2-5172-4a4e-9aea-1dbbe6c068df",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§23/ledd-5",
      "start": 0,
      "slutt": 10,
@@ -19950,7 +19950,7 @@
      }
     },
     {
-     "id": "d2dac198-0106-41c0-b5a1-4fc3d9e9aa09",
+     "id": "afe0e55e-be87-43cd-b4fc-26f8075b036c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§24/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -19983,7 +19983,7 @@
      }
     },
     {
-     "id": "cb2024fa-a969-4706-880f-bb10ec648e5f",
+     "id": "9f1dc779-0693-480f-a35d-8360fcdcd365",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§24/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -20136,7 +20136,7 @@
      }
     },
     {
-     "id": "7a53f323-5d39-41cc-b849-8c8883242dd5",
+     "id": "abb19e3a-9d42-426c-872e-002be85bc244",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§25/ledd-2",
      "start": 207,
      "slutt": 217,
@@ -20169,7 +20169,7 @@
      }
     },
     {
-     "id": "f4ad6aa1-d377-4358-a3c3-cee70b280718",
+     "id": "a2b8fc83-7029-4638-91c2-f57a0770fd6d",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -20202,7 +20202,7 @@
      }
     },
     {
-     "id": "6c98a3a9-f894-4d40-8b96-58d24e7f52e2",
+     "id": "f0ed0e02-c065-4664-ba8e-0f6d5b534549",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-2",
      "start": 212,
      "slutt": 220,
@@ -20241,7 +20241,7 @@
      }
     },
     {
-     "id": "6e6a8a91-3fea-4a63-8053-4341a235eec2",
+     "id": "0479f40a-3373-4d07-aa4c-349fdd84ab93",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-3",
      "start": 0,
      "slutt": 8,
@@ -20280,7 +20280,7 @@
      }
     },
     {
-     "id": "21ddccf6-14e1-4907-b90c-971c1347cc82",
+     "id": "2b234550-5e2a-4ff6-bb1d-c7c72cca0ac3",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-3",
      "start": 147,
      "slutt": 157,
@@ -20313,7 +20313,7 @@
      }
     },
     {
-     "id": "07612bfd-f5bf-4b31-9f46-fdfec28f632b",
+     "id": "48549742-41be-4307-affc-7614fc36f55d",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-3",
      "start": 183,
      "slutt": 193,
@@ -20346,7 +20346,7 @@
      }
     },
     {
-     "id": "8aa61065-25af-4a3c-9738-197aa63db576",
+     "id": "da286b8f-c547-4c1d-82db-7c6f16ec9c1d",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
      "start": 0,
      "slutt": 8,
@@ -20385,7 +20385,7 @@
      }
     },
     {
-     "id": "f2af1f3f-a8fa-4c91-b8e0-700646a8d941",
+     "id": "1675a99a-f506-40bf-8c28-1a5c276fd050",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
      "start": 52,
      "slutt": 68,
@@ -20424,7 +20424,7 @@
      }
     },
     {
-     "id": "ba3b6219-1c3b-4ec6-b70b-9001f036463a",
+     "id": "84509aad-f7a2-4443-9378-92c6342ed41f",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§27/ledd-3",
      "start": 41,
      "slutt": 51,
@@ -20457,7 +20457,7 @@
      }
     },
     {
-     "id": "b5d0e864-279a-4e16-812b-aa91edec09e0",
+     "id": "3dffe9ae-1906-447d-b82c-520592527c68",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§28/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -20530,7 +20530,7 @@
      }
     },
     {
-     "id": "2acf3bc3-8261-4c8c-9c3e-73ed19e30fb4",
+     "id": "fc01f4f0-e4ae-4de8-8baf-937f0ac3e1f4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§29/ledd-1",
      "start": 48,
      "slutt": 58,
@@ -20563,7 +20563,7 @@
      }
     },
     {
-     "id": "1a0e28e9-dd3a-45b3-8cd6-b5c3ec17f867",
+     "id": "f89b5d06-0cbf-453c-b880-5e53eef061c5",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§29/ledd-1",
      "start": 233,
      "slutt": 243,
@@ -20596,7 +20596,7 @@
      }
     },
     {
-     "id": "9bd4d0c4-20d9-448e-8107-0cef9a371896",
+     "id": "3180c05b-d231-4486-8a7e-6e9fa308f9a6",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§29/ledd-1",
      "start": 290,
      "slutt": 300,
@@ -20629,7 +20629,7 @@
      }
     },
     {
-     "id": "dcc08c64-660b-4108-a20f-2cc8fb3055b5",
+     "id": "70748efd-d44d-477e-9484-ab8764b114c6",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§29/ledd-3",
      "start": 56,
      "slutt": 66,
@@ -20662,7 +20662,7 @@
      }
     },
     {
-     "id": "cbbf5b35-a5a7-4406-a21e-1db0b6b145dd",
+     "id": "09b49bb0-62d8-4219-8968-6655f967b432",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§29/ledd-3",
      "start": 73,
      "slutt": 81,
@@ -20734,7 +20734,7 @@
      }
     },
     {
-     "id": "e1a074ea-b06c-44d2-9aae-ecaa1fb9f14f",
+     "id": "bb53a174-d21c-477f-a707-94c54a0a3e63",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2a/ledd-1",
      "start": 222,
      "slutt": 232,
@@ -20767,7 +20767,7 @@
      }
     },
     {
-     "id": "49ddc861-8ede-4744-9670-0ad22cb279f5",
+     "id": "810230d3-3e39-4513-beb4-f39203d7a046",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2b/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -20800,7 +20800,7 @@
      }
     },
     {
-     "id": "390e30ff-3c7a-48a0-a21a-44f587c6eec5",
+     "id": "942524ee-4854-4858-910a-2f41230ae3df",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2b/ledd-1",
      "start": 244,
      "slutt": 254,
@@ -20833,7 +20833,7 @@
      }
     },
     {
-     "id": "e0148243-e825-4533-b509-c1f5268b98ea",
+     "id": "1810b278-3a03-4712-9f97-695b10785984",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2b/ledd-2",
      "start": 0,
      "slutt": 8,
@@ -20872,7 +20872,7 @@
      }
     },
     {
-     "id": "523bb765-7af4-42c5-9a47-bd0ba3f1f30b",
+     "id": "3e18719d-79c3-4b25-a0b4-305b1ba73381",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2b/ledd-2",
      "start": 74,
      "slutt": 82,
@@ -20911,7 +20911,7 @@
      }
     },
     {
-     "id": "04a59b0a-4328-47b9-b068-60902f92eef4",
+     "id": "76af7308-effc-4e5c-92e3-e35e0a14d103",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2b/ledd-3",
      "start": 0,
      "slutt": 10,
@@ -20944,7 +20944,7 @@
      }
     },
     {
-     "id": "aed480f8-32c2-4568-b354-4a70db58d5e8",
+     "id": "55f74d98-30e7-4886-b056-dbeafc1967a5",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2b/ledd-3",
      "start": 135,
      "slutt": 145,
@@ -20977,7 +20977,7 @@
      }
     },
     {
-     "id": "8c27e775-31a4-46c5-b77d-1eeb3b99c251",
+     "id": "7c682e03-762b-415d-9af9-7fc13dae10c5",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -21010,7 +21010,7 @@
      }
     },
     {
-     "id": "d852909b-6ec0-4239-920c-c3fb4a36be29",
+     "id": "bd420c2c-c96e-427c-ac67-80738b2f11bf",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -21043,7 +21043,7 @@
      }
     },
     {
-     "id": "017fdada-734a-4d5e-bac0-31195b4ed14a",
+     "id": "7ccc2799-98f8-415c-ab13-6e3c9aba0f60",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2/ledd-3",
      "start": 0,
      "slutt": 10,
@@ -21076,7 +21076,7 @@
      }
     },
     {
-     "id": "80f6b519-b46b-468e-ba8b-d493d473798e",
+     "id": "ccdc1fc7-f021-4b82-bf8e-27491c8e72d6",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2/ledd-4",
      "start": 0,
      "slutt": 10,
@@ -21109,7 +21109,7 @@
      }
     },
     {
-     "id": "45592740-9c85-457d-b256-5df1c6506eb8",
+     "id": "83bcd018-a2df-4798-9e8e-6adeb63b383e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2/ledd-5",
      "start": 0,
      "slutt": 10,
@@ -21142,7 +21142,7 @@
      }
     },
     {
-     "id": "b154b4f4-9c54-4526-8ee5-1923b502bd0a",
+     "id": "497466e1-6cce-4d94-9015-8538374ff7e7",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2/ledd-6",
      "start": 0,
      "slutt": 10,
@@ -21215,7 +21215,7 @@
      }
     },
     {
-     "id": "448d9e30-7912-4d69-967c-683e3daca5a4",
+     "id": "eb72b515-f070-4fe7-8696-cf31cc821f9e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2/ledd-7",
      "start": 43,
      "slutt": 53,
@@ -21281,7 +21281,7 @@
      }
     },
     {
-     "id": "58ddce59-c892-46cc-8a53-4eee2e2bbf78",
+     "id": "d0055a3e-701e-46b1-8a12-e8e00197501c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§2/ledd-9",
      "start": 33,
      "slutt": 43,
@@ -21314,7 +21314,7 @@
      }
     },
     {
-     "id": "af40240e-e091-4bc2-8748-e405c637ab37",
+     "id": "9f55517b-f9f7-406b-9e27-b9d022127591",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§30/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -21347,7 +21347,7 @@
      }
     },
     {
-     "id": "eb56e503-3a7c-4a9e-af2b-41285df08376",
+     "id": "15a9d424-14cf-48c0-8132-f939179ec081",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§30/ledd-2",
      "start": 14,
      "slutt": 22,
@@ -21386,7 +21386,7 @@
      }
     },
     {
-     "id": "4917bab5-e95b-4fdb-9fe0-1578184e8bc7",
+     "id": "174d5b9a-7476-48e7-92ad-dfea09baf711",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§30/ledd-2",
      "start": 144,
      "slutt": 154,
@@ -21419,7 +21419,7 @@
      }
     },
     {
-     "id": "38e88499-b4ab-47a8-9a11-b3e2ade22223",
+     "id": "5645244b-1224-4e4e-a133-8cd9e3c5f3af",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§30/ledd-2",
      "start": 190,
      "slutt": 200,
@@ -21492,7 +21492,7 @@
      }
     },
     {
-     "id": "3b74392e-4f04-4a26-81c2-247f6bd9fc0f",
+     "id": "f43da12b-26bf-4211-9a9f-be461810689e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-4",
      "start": 0,
      "slutt": 8,
@@ -21531,7 +21531,7 @@
      }
     },
     {
-     "id": "32ca89ce-7f7a-49bc-9812-a758c679f6c6",
+     "id": "9a5b1a2c-05cf-4c41-9c0d-d79c8ce6034a",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-4",
      "start": 76,
      "slutt": 84,
@@ -21542,7 +21542,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -21559,7 +21559,7 @@
      "koblinger": []
     },
     {
-     "id": "5db656f0-045f-4f5e-966e-f66dbed0fc97",
+     "id": "4972007c-72a0-4dce-8a7e-4b8ab34d0953",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-5",
      "start": 0,
      "slutt": 14,
@@ -21598,7 +21598,7 @@
      }
     },
     {
-     "id": "945c24c4-fd76-4383-b3a7-7bea7ded9be6",
+     "id": "ba554c3f-7948-40c5-bf16-322e184aa20d",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-5",
      "start": 164,
      "slutt": 186,
@@ -21626,7 +21626,7 @@
      "koblinger": []
     },
     {
-     "id": "55a8203e-6dbc-4c0d-9222-cbd2e06298d8",
+     "id": "7147170d-71af-42f1-93da-30a5a70268fa",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-5",
      "start": 235,
      "slutt": 257,
@@ -21694,7 +21694,7 @@
      }
     },
     {
-     "id": "80eafb63-30f9-4ca1-bcdf-8bba7a3a1c6f",
+     "id": "861e9469-bc2e-4a7e-b563-1d6b2782042a",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-6",
      "start": 117,
      "slutt": 125,
@@ -21705,7 +21705,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -21722,7 +21722,7 @@
      "koblinger": []
     },
     {
-     "id": "87ffdf50-3238-4d26-a938-41fa858a303a",
+     "id": "126ee3cd-6278-4f99-86a3-2009333c74c1",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-6",
      "start": 145,
      "slutt": 153,
@@ -21750,7 +21750,7 @@
      "koblinger": []
     },
     {
-     "id": "1b1b00c3-f5ea-4831-85a3-4c8412091edf",
+     "id": "b5385661-1e4f-4e32-ab11-04fb9ac5e648",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-6",
      "start": 161,
      "slutt": 175,
@@ -21778,7 +21778,7 @@
      "koblinger": []
     },
     {
-     "id": "0fbb01be-d79b-4cbd-abd9-d33aa0c5d9d1",
+     "id": "de9a7eb4-a393-436e-a3b3-dbe89ec37c82",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-6",
      "start": 215,
      "slutt": 229,
@@ -21817,7 +21817,7 @@
      }
     },
     {
-     "id": "2c8220da-7542-416a-b14b-626c1783a08b",
+     "id": "efaa5563-0b46-4c6c-8f83-62600786d827",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-6",
      "start": 311,
      "slutt": 325,
@@ -21856,7 +21856,7 @@
      }
     },
     {
-     "id": "969d5f36-0cc5-4320-bb7b-02a4f2fc858d",
+     "id": "fb415511-1dd0-46c9-b3de-2766bbf02863",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-6",
      "start": 423,
      "slutt": 445,
@@ -21884,7 +21884,7 @@
      "koblinger": []
     },
     {
-     "id": "ec19146b-8342-4347-9c66-a0e5d3fc4164",
+     "id": "b73b6c71-c332-431d-bf49-386b0d15a292",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-6",
      "start": 494,
      "slutt": 516,
@@ -21912,7 +21912,7 @@
      "koblinger": []
     },
     {
-     "id": "e65d2edb-c95b-4269-a16a-81fae13f81aa",
+     "id": "afd6d497-09ac-411f-9e0c-22b1e5af94f4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§32/ledd-3",
      "start": 164,
      "slutt": 172,
@@ -21951,7 +21951,7 @@
      }
     },
     {
-     "id": "655f0455-8fa2-4cf9-99d3-f218230eb9f7",
+     "id": "bcece6ea-ed2d-47cc-84bb-b13d7cf6a85b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§33/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -21990,7 +21990,7 @@
      }
     },
     {
-     "id": "2bc64435-939d-43a6-87c7-583dbb31f3b2",
+     "id": "ca533e4e-6ab3-4e81-9c9d-aaa141a24f64",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§33/ledd-2",
      "start": 49,
      "slutt": 59,
@@ -22142,7 +22142,7 @@
      }
     },
     {
-     "id": "b5c3a4e6-a368-4e5b-9bbd-9fe1c735003a",
+     "id": "9fa38a77-3fe4-4099-8690-74b05d612de5",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§35/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -22220,7 +22220,7 @@
      }
     },
     {
-     "id": "55200877-f996-4003-9e7b-30cef4f287cd",
+     "id": "9baa23ab-6f41-4209-98a9-21410f7687c3",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§35/ledd-3",
      "start": 35,
      "slutt": 42,
@@ -22248,7 +22248,7 @@
      "koblinger": []
     },
     {
-     "id": "036feda2-3db4-46ad-9539-174bd2d0f867",
+     "id": "0520165f-e3c2-4a30-9d71-2194c14f42de",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§36/ledd-2",
      "start": 52,
      "slutt": 60,
@@ -22287,7 +22287,7 @@
      }
     },
     {
-     "id": "5c3809fd-b01b-4a26-b13c-977b2ac7dc1b",
+     "id": "1616b522-de83-4626-aa2b-996a12e12d74",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§36/ledd-3",
      "start": 0,
      "slutt": 8,
@@ -22326,7 +22326,7 @@
      }
     },
     {
-     "id": "88277b4c-247c-4ba2-96dc-e9976250bb25",
+     "id": "1f19495e-cbbc-476c-97fd-e19465e5f14d",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -22365,7 +22365,7 @@
      }
     },
     {
-     "id": "a37666ac-bccf-4da4-9155-16cbf541f23e",
+     "id": "abf7955e-bd7b-4f3f-9e9d-959d0bb31ce3",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-1",
      "start": 201,
      "slutt": 209,
@@ -22404,7 +22404,7 @@
      }
     },
     {
-     "id": "40ee7037-4bc3-4245-8486-550e503d037a",
+     "id": "a4d978fc-b266-4795-a243-b6b7f01f0e81",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-2",
      "start": 0,
      "slutt": 8,
@@ -22443,7 +22443,7 @@
      }
     },
     {
-     "id": "a08a710f-77be-4f37-99dd-b153963c7b12",
+     "id": "a7e17b92-a2c3-4f88-aaa9-16b4b5288d59",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§38/ledd-1",
      "start": 172,
      "slutt": 178,
@@ -22482,7 +22482,7 @@
      }
     },
     {
-     "id": "684367b9-50ad-49f2-98aa-a01b110528e1",
+     "id": "976f24e3-5684-43ad-8927-1aa0666cf162",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§38/ledd-2",
      "start": 0,
      "slutt": 8,
@@ -22521,7 +22521,7 @@
      }
     },
     {
-     "id": "43a755ef-9636-4aff-9ed9-8d5433ea4f08",
+     "id": "e032158e-8bf2-43cd-aa1d-4e2387000501",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§38/ledd-2",
      "start": 71,
      "slutt": 79,
@@ -22532,7 +22532,7 @@
      "kilde": "monster",
      "kildeDetalj": "monster:tagging-omrade-kommune",
      "ref": {
-      "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+      "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
       "term": "kommunens område",
       "kategori": "omrade",
       "navneformgrunn": null,
@@ -22549,7 +22549,7 @@
      "koblinger": []
     },
     {
-     "id": "885911af-3c6f-4231-b6e9-6b3ba687a60d",
+     "id": "c346aa3e-783d-4dfb-891b-c4c3fbf308bb",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§38/ledd-5",
      "start": 35,
      "slutt": 42,
@@ -22617,7 +22617,7 @@
      }
     },
     {
-     "id": "b1cc4053-9607-4250-a6c4-31e66e0f1248",
+     "id": "ac35bf44-f846-4bec-a80c-2e4d9131dcf8",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§39/ledd-1",
      "start": 189,
      "slutt": 199,
@@ -22650,7 +22650,7 @@
      }
     },
     {
-     "id": "55e56e58-6dd5-4216-9950-33b5711813d4",
+     "id": "7ce402b9-b482-4f34-b626-3a752a8b9d28",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§3/ledd-1",
      "start": 7,
      "slutt": 17,
@@ -22683,7 +22683,7 @@
      }
     },
     {
-     "id": "76a2e6e7-a927-4025-9d5c-3bf94ad5e448",
+     "id": "699e9599-26a8-461c-aa5b-51124ed94a07",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§3/ledd-1",
      "start": 60,
      "slutt": 70,
@@ -22716,7 +22716,7 @@
      }
     },
     {
-     "id": "19a08d24-6b77-4587-ae54-8ebe765b0c41",
+     "id": "a5608ce2-ddc9-43d9-b889-70e06d9b7a97",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§3/ledd-2",
      "start": 81,
      "slutt": 91,
@@ -22749,7 +22749,7 @@
      }
     },
     {
-     "id": "42c8cfa5-4611-4921-a76d-370fcf9c34df",
+     "id": "87a6ea6c-acc8-4316-8868-ae4105966516",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§3/ledd-4",
      "start": 52,
      "slutt": 62,
@@ -22782,7 +22782,7 @@
      }
     },
     {
-     "id": "225d4310-155d-4a9d-bdbe-cfd4fb23d567",
+     "id": "3620832f-9826-4b83-b8fc-8e177e65e464",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§40/ledd-1",
      "start": 3,
      "slutt": 10,
@@ -22810,7 +22810,7 @@
      "koblinger": []
     },
     {
-     "id": "da2c6f8c-40ac-4368-aba2-012bfd7164e3",
+     "id": "6e709301-3f29-4c8c-bc6b-30ddc06d5bf9",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§40/ledd-1",
      "start": 17,
      "slutt": 30,
@@ -22838,7 +22838,7 @@
      "koblinger": []
     },
     {
-     "id": "a4edc6f7-4d34-42f6-9653-86e1582f404e",
+     "id": "7232b89c-a9ff-4d4e-bb8d-785387bc5fe8",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§40/ledd-1",
      "start": 156,
      "slutt": 164,
@@ -22877,7 +22877,7 @@
      }
     },
     {
-     "id": "7db6343a-bd31-448a-a62a-d96c6f8c0238",
+     "id": "5b8951af-adbc-40a0-9dba-8434ca6944ef",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§40/ledd-1",
      "start": 171,
      "slutt": 185,
@@ -22916,7 +22916,7 @@
      }
     },
     {
-     "id": "b48e62ff-3e06-4d47-9085-1e6651172d46",
+     "id": "c4ad25f0-a80d-4711-ba8f-88360ede2c30",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§41/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -22949,7 +22949,7 @@
      }
     },
     {
-     "id": "42b37d56-6140-4784-8aa4-25c016ee3290",
+     "id": "99099ebd-a304-495a-8029-0bef8b615841",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§41/ledd-1",
      "start": 135,
      "slutt": 145,
@@ -22982,7 +22982,7 @@
      }
     },
     {
-     "id": "a99fe3df-6335-4a05-a7ee-9b479f379eef",
+     "id": "99f2f47c-8b6d-4e03-a48c-de9632a9af1e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§41/ledd-1",
      "start": 176,
      "slutt": 186,
@@ -23015,7 +23015,7 @@
      }
     },
     {
-     "id": "7fe62a37-7868-46bf-8b5e-bc3cececa011",
+     "id": "239ee4bf-4c81-401a-b9c3-1059fd93c6a4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§41/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -23048,7 +23048,7 @@
      }
     },
     {
-     "id": "eec9931b-164a-4496-9045-afccf94c92b6",
+     "id": "7acae055-9a7d-466b-927b-6f3799ca37d8",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-1",
      "start": 20,
      "slutt": 30,
@@ -23081,7 +23081,7 @@
      }
     },
     {
-     "id": "5a472a1c-3afe-4fe9-8932-9db711318cf9",
+     "id": "80e276d9-ec98-405e-ab8a-ded95d508ac6",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-1",
      "start": 66,
      "slutt": 76,
@@ -23114,7 +23114,7 @@
      }
     },
     {
-     "id": "3a5f442e-3fc5-464c-934c-cc249dfb2968",
+     "id": "131f4970-dadf-4002-8d60-8e795209b6d4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-2",
      "start": 20,
      "slutt": 30,
@@ -23147,7 +23147,7 @@
      }
     },
     {
-     "id": "73e9bd4f-f693-4e83-b467-b15ced38a8df",
+     "id": "91a7c729-9915-4ba9-99cc-0a957e9115fa",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-2",
      "start": 51,
      "slutt": 61,
@@ -23180,7 +23180,7 @@
      }
     },
     {
-     "id": "df732edd-e647-40d7-9071-938968c05603",
+     "id": "b3305c83-7f60-46b6-bc81-4b929969279e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-2",
      "start": 244,
      "slutt": 254,
@@ -23213,7 +23213,7 @@
      }
     },
     {
-     "id": "b34de4c7-af19-452d-9b34-2387d157d65a",
+     "id": "1d543ace-34a7-4194-b234-6ec9782ca7cd",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-3",
      "start": 94,
      "slutt": 104,
@@ -23246,7 +23246,7 @@
      }
     },
     {
-     "id": "873431b9-deb5-4dfa-892d-078f0e4b78c0",
+     "id": "c434a5f8-013e-4f7c-b800-8ce795652265",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-4",
      "start": 91,
      "slutt": 101,
@@ -23279,7 +23279,7 @@
      }
     },
     {
-     "id": "598cc0be-fa40-498c-baab-bff0873b451a",
+     "id": "f10baf4d-1eb0-4768-a953-91db1c86ac29",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-4",
      "start": 255,
      "slutt": 265,
@@ -23312,7 +23312,7 @@
      }
     },
     {
-     "id": "db0bea79-428f-4d7a-b81d-ca94ba9624d8",
+     "id": "4b406387-a7cc-4014-93c2-1f05b9c25dd9",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-5",
      "start": 0,
      "slutt": 10,
@@ -23345,7 +23345,7 @@
      }
     },
     {
-     "id": "28b88a24-26b9-4e7b-9e97-7a402d9c2579",
+     "id": "e00d2441-c4d9-4cb4-9259-9f0bfad36989",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-5/punkt-2",
      "start": 14,
      "slutt": 24,
@@ -23378,7 +23378,7 @@
      }
     },
     {
-     "id": "1f6160bb-262b-434b-a1af-d83d65106160",
+     "id": "4489e298-0f8d-4042-b448-31ec8bfc28d9",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§43/ledd-1",
      "start": 25,
      "slutt": 35,
@@ -23411,7 +23411,7 @@
      }
     },
     {
-     "id": "5826e8e9-9bed-46a7-b015-6a78088edff0",
+     "id": "317b086f-8909-4503-a7f8-f72bc177a64c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§43/ledd-1",
      "start": 100,
      "slutt": 110,
@@ -23444,7 +23444,7 @@
      }
     },
     {
-     "id": "11a5506d-cc26-43c1-81a5-ee054c3dc51f",
+     "id": "ffcbaf15-f348-456e-bc0c-0eb6a0a79d42",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§43/ledd-1",
      "start": 246,
      "slutt": 256,
@@ -23477,7 +23477,7 @@
      }
     },
     {
-     "id": "28c46217-5586-4878-b477-7087133541a8",
+     "id": "0cd4a206-22cd-4525-9a61-242b1f3c7681",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§43/ledd-1",
      "start": 319,
      "slutt": 329,
@@ -23510,7 +23510,7 @@
      }
     },
     {
-     "id": "6427fc91-1ef6-4707-902d-adc569e8505a",
+     "id": "a489e0f1-ce15-4c30-9005-9c60b7308d98",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§43/ledd-2",
      "start": 25,
      "slutt": 35,
@@ -23543,7 +23543,7 @@
      }
     },
     {
-     "id": "2f0be1f1-5c6b-4bf1-af33-ef333d36834d",
+     "id": "55f49042-f68c-4f2c-bd80-8cd70a87b924",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§43/ledd-2",
      "start": 87,
      "slutt": 97,
@@ -23576,7 +23576,7 @@
      }
     },
     {
-     "id": "0fc3202c-d262-4d65-b221-709608b51f4e",
+     "id": "ff245b3c-17e9-466c-891b-478bb24f6b58",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§43/ledd-2",
      "start": 258,
      "slutt": 268,
@@ -23609,7 +23609,7 @@
      }
     },
     {
-     "id": "ab8f641d-2928-4a8c-8667-fb3c30686630",
+     "id": "4107a681-5393-4bb8-b14a-5c65aa2d94be",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§45/ledd-1",
      "start": 144,
      "slutt": 154,
@@ -23642,7 +23642,7 @@
      }
     },
     {
-     "id": "b074ed0a-5e27-4efe-9686-16f5d905670f",
+     "id": "2f2b3f3c-1345-44ad-98fd-0935a8120086",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§47a/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -23670,7 +23670,7 @@
      "koblinger": []
     },
     {
-     "id": "de78ef01-8743-4105-b012-6cec9e4837e1",
+     "id": "39588692-ec9c-44d0-b05f-b39d83f545aa",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§47a/ledd-1",
      "start": 10,
      "slutt": 24,
@@ -23698,7 +23698,7 @@
      "koblinger": []
     },
     {
-     "id": "c5f04d77-04b5-452d-9bf1-0bde7bd9db58",
+     "id": "08287816-b9cd-4985-87b8-164fa8c08147",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§47a/ledd-1",
      "start": 28,
      "slutt": 46,
@@ -23731,7 +23731,7 @@
      }
     },
     {
-     "id": "37f7e029-20bc-4856-a23f-0de88b01a061",
+     "id": "bb2beceb-c690-4fe2-8f28-629ec4d96d3e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§47a/ledd-2",
      "start": 27,
      "slutt": 37,
@@ -23764,7 +23764,7 @@
      }
     },
     {
-     "id": "5174a661-9e8c-43cd-8b16-5ee59755ac59",
+     "id": "e53ba0c6-54e5-4c44-a4fa-b1beaab9985f",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§47a/ledd-2",
      "start": 183,
      "slutt": 193,
@@ -24002,7 +24002,7 @@
      }
     },
     {
-     "id": "f1b0185f-668d-4e9f-84ec-8a16a1fc5483",
+     "id": "79b2374f-454b-466e-9f52-d795099f7471",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§48a/ledd-5",
      "start": 61,
      "slutt": 69,
@@ -24070,7 +24070,7 @@
      }
     },
     {
-     "id": "296c7730-c4fa-4d54-b238-4c420f9a5178",
+     "id": "fa92ca10-f2da-443d-82bd-88ad501839d4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§48/ledd-1",
      "start": 44,
      "slutt": 66,
@@ -24112,7 +24112,7 @@
      }
     },
     {
-     "id": "1e158369-a6c0-4417-8aa2-d4ab5a2814ad",
+     "id": "1302b139-e2ba-4c72-ac83-9f17f815b3ea",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§48/ledd-1",
      "start": 140,
      "slutt": 158,
@@ -24145,7 +24145,7 @@
      }
     },
     {
-     "id": "67023608-8a5e-4750-a225-9e7ea9134eb6",
+     "id": "35154671-1ba6-4091-b80b-47711183bd42",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§48/ledd-1",
      "start": 208,
      "slutt": 216,
@@ -24224,7 +24224,7 @@
      }
     },
     {
-     "id": "7a515093-c539-4b51-bfc4-4e249f0541b8",
+     "id": "13ef4786-9a0d-441a-8f8c-035968814a46",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§48/ledd-1",
      "start": 367,
      "slutt": 389,
@@ -24266,7 +24266,7 @@
      }
     },
     {
-     "id": "7cf154b8-40f0-4335-93fb-1a678e83dc40",
+     "id": "26b58d3b-dfe2-4bfe-ba10-d824cf28df28",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§49/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -24299,7 +24299,7 @@
      }
     },
     {
-     "id": "4f7c3dfb-eb81-40cf-b9e6-e13ee9287e7b",
+     "id": "29b8ee79-3a2c-4a48-9a68-0b0d8548b873",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§4/ledd-2",
      "start": 141,
      "slutt": 151,
@@ -24332,7 +24332,7 @@
      }
     },
     {
-     "id": "f68f0b73-7cad-41c6-b67f-c72e23d4c131",
+     "id": "e05cfb75-b2b5-4349-8f9b-a6867716b4bb",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§4/ledd-3",
      "start": 133,
      "slutt": 143,
@@ -24365,7 +24365,7 @@
      }
     },
     {
-     "id": "2842c74e-54b3-4b56-9740-1445019fc3ad",
+     "id": "42c6b221-cf8b-480f-9305-b912fe081089",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§4/ledd-3",
      "start": 187,
      "slutt": 197,
@@ -24398,7 +24398,7 @@
      }
     },
     {
-     "id": "8ecba3a0-47fe-4c7d-8f41-464b0db513ec",
+     "id": "35bc62c6-3b19-4e42-b28c-d7c1ea05641a",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§4/ledd-4",
      "start": 0,
      "slutt": 10,
@@ -24431,7 +24431,7 @@
      }
     },
     {
-     "id": "0c992f0f-a7d4-426a-ac62-f521e9b4b8cf",
+     "id": "cdb56dbd-7130-4d19-bc0f-0bb0c82d2dab",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§50/ledd-1",
      "start": 89,
      "slutt": 99,
@@ -24464,7 +24464,7 @@
      }
     },
     {
-     "id": "df145c96-042a-4f6f-a6fb-6bbeb7366a2d",
+     "id": "e95ddd12-0016-4074-b3cd-4b291c749c7a",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§50/ledd-1",
      "start": 108,
      "slutt": 118,
@@ -24497,7 +24497,7 @@
      }
     },
     {
-     "id": "b6e8b4bc-a250-4b0e-8265-937841eabee6",
+     "id": "3559621a-4798-48de-ab9d-39da486f1b9e",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§50/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -24530,7 +24530,7 @@
      }
     },
     {
-     "id": "00c3efa2-7a75-4445-a6fe-8bd8890e69bd",
+     "id": "42725c02-1ede-46ed-93de-4a8fa2a44d85",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§51/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -24563,7 +24563,7 @@
      }
     },
     {
-     "id": "a0004e17-d0b8-4865-887f-901a9f830a22",
+     "id": "d2b8bc1c-1906-48e2-86e4-e503c56e9f9a",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§51/ledd-1",
      "start": 28,
      "slutt": 38,
@@ -24596,7 +24596,7 @@
      }
     },
     {
-     "id": "6dec04df-abd0-448e-923a-95a7c11f62a3",
+     "id": "2b2d8546-462e-4152-aa91-b9dc440c7ea1",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§51/ledd-2",
      "start": 0,
      "slutt": 10,
@@ -24673,7 +24673,7 @@
      }
     },
     {
-     "id": "620a6430-c9f3-45c1-a8f9-dababa7ab483",
+     "id": "d3797d87-017d-4beb-968f-b0f5c9793229",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§52/ledd-1",
      "start": 48,
      "slutt": 56,
@@ -24701,7 +24701,7 @@
      "koblinger": []
     },
     {
-     "id": "94dddcc4-7334-4c36-be79-c7456ef391a1",
+     "id": "b17bdaf2-7e2f-4e7b-84fc-27011a801809",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -24740,7 +24740,7 @@
      }
     },
     {
-     "id": "dc8cb36e-b144-47be-b7f5-26fb5d323e84",
+     "id": "119c7f0d-6b61-476a-822e-2658a3958f7d",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-2",
      "start": 0,
      "slutt": 8,
@@ -24779,7 +24779,7 @@
      }
     },
     {
-     "id": "43421689-bfb7-4bd0-a380-38390f249dfc",
+     "id": "3d7c6eb0-ddc8-4fa2-8713-e792b856a326",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-2",
      "start": 27,
      "slutt": 37,
@@ -24812,7 +24812,7 @@
      }
     },
     {
-     "id": "95af4b26-59f2-4e99-8fdf-58ea631290ff",
+     "id": "5196a964-ba99-43ad-9d4e-d0b5d92538c9",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-2",
      "start": 236,
      "slutt": 244,
@@ -24851,7 +24851,7 @@
      }
     },
     {
-     "id": "9e2596c8-5221-4036-b8ea-f94555f820ef",
+     "id": "a18cde68-89af-4042-8393-89c79e13131c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-3",
      "start": 0,
      "slutt": 8,
@@ -24890,7 +24890,7 @@
      }
     },
     {
-     "id": "5ee5b7d1-bb5a-4762-8771-dd4d90224191",
+     "id": "085c7a46-cad5-4f2a-82f0-0ef645826e35",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-3",
      "start": 45,
      "slutt": 55,
@@ -24923,7 +24923,7 @@
      }
     },
     {
-     "id": "baeff004-9bf9-40c2-8dfa-e0cbe7b42df8",
+     "id": "310db067-afa8-4cfe-bfe1-babdd500e2ed",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-3",
      "start": 113,
      "slutt": 121,
@@ -24962,7 +24962,7 @@
      }
     },
     {
-     "id": "e3abec90-f6eb-4340-891a-badb0e5fb4db",
+     "id": "b17dea0b-cd2c-4b08-b6b2-3b1adf317caf",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-3",
      "start": 129,
      "slutt": 139,
@@ -24995,7 +24995,7 @@
      }
     },
     {
-     "id": "ede98a46-8c5a-449a-b54c-4908d00ee0bb",
+     "id": "ad1cbd40-e3d3-4b76-96a1-c05119d65d53",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-4",
      "start": 52,
      "slutt": 60,
@@ -25034,7 +25034,7 @@
      }
     },
     {
-     "id": "3c13713d-e7e8-405a-8725-f95d25c38aac",
+     "id": "0f673938-66e7-42af-92ea-be03482254cb",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-5",
      "start": 0,
      "slutt": 10,
@@ -25067,7 +25067,7 @@
      }
     },
     {
-     "id": "a50bdc7a-efaa-4ca6-86fb-d2f6f815f24a",
+     "id": "87a5ff03-0ace-4d10-ad3b-8ebafd27a810",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-5",
      "start": 78,
      "slutt": 86,
@@ -25106,7 +25106,7 @@
      }
     },
     {
-     "id": "36cb5494-624b-4d0c-9e67-ec23e99272c2",
+     "id": "66846c19-4a08-4613-93a8-3286d6179e87",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-5",
      "start": 114,
      "slutt": 124,
@@ -25139,7 +25139,7 @@
      }
     },
     {
-     "id": "7003707a-f551-45f5-ac71-b1cdbb6f8b45",
+     "id": "7bf6d917-b623-4271-bc62-c449d209e33d",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-5",
      "start": 133,
      "slutt": 141,
@@ -25178,7 +25178,7 @@
      }
     },
     {
-     "id": "7db468bb-cad2-498a-923f-9797c102d47b",
+     "id": "51cdbff0-a3e7-4126-b154-b843b0ea0d4a",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-5",
      "start": 153,
      "slutt": 163,
@@ -25211,7 +25211,7 @@
      }
     },
     {
-     "id": "d0fb1550-f598-4e7d-9266-0cf6ace3fe0b",
+     "id": "c34fb703-d350-4968-811b-fd390359fd71",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§54/ledd-1",
      "start": 0,
      "slutt": 16,
@@ -25250,7 +25250,7 @@
      }
     },
     {
-     "id": "eb7ed975-b177-4be3-aaff-09df855b8252",
+     "id": "365165ed-ccf1-41d0-a563-8b44e446803b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§54/ledd-1",
      "start": 49,
      "slutt": 57,
@@ -25289,7 +25289,7 @@
      }
     },
     {
-     "id": "4c358b03-db38-41db-8a6e-32be8ee37464",
+     "id": "3d979fb5-442e-43e0-b119-9182225e7bb3",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§54/ledd-1",
      "start": 62,
      "slutt": 76,
@@ -25328,7 +25328,7 @@
      }
     },
     {
-     "id": "bed2650b-ce35-446f-b165-677b34931f23",
+     "id": "2346b400-03ac-459a-a8e3-6b9eb1bb2150",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-1",
      "start": 0,
      "slutt": 16,
@@ -25367,7 +25367,7 @@
      }
     },
     {
-     "id": "e15ba288-ce61-4ca7-a3f9-d0fdb086a744",
+     "id": "0af713bc-22b1-4f41-a465-028676451e20",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-2",
      "start": 0,
      "slutt": 16,
@@ -25406,7 +25406,7 @@
      }
     },
     {
-     "id": "8859e658-fa75-4e38-b724-a41cb5a3f0a4",
+     "id": "de089a21-f705-467c-af7a-9904f619881a",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-2",
      "start": 35,
      "slutt": 45,
@@ -25439,7 +25439,7 @@
      }
     },
     {
-     "id": "5a7978ce-508a-4be2-9bd1-89dccf636931",
+     "id": "8702ee44-35dc-4cf5-a765-fb1e8c371343",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-2",
      "start": 171,
      "slutt": 187,
@@ -25478,7 +25478,7 @@
      }
     },
     {
-     "id": "823b5290-033a-4aef-b3a6-71b29aa2e7dd",
+     "id": "75148af8-fec4-4c54-9471-8ea5a17100cc",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-2",
      "start": 242,
      "slutt": 252,
@@ -25511,7 +25511,7 @@
      }
     },
     {
-     "id": "833c2f08-7f19-4d18-affa-4263f854fc50",
+     "id": "23289bdf-1097-4680-a4c8-cb4574c6cb81",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-2",
      "start": 254,
      "slutt": 262,
@@ -25550,7 +25550,7 @@
      }
     },
     {
-     "id": "21dd7c0e-7cfb-442d-b1c7-823b2402ec23",
+     "id": "1cb70d2f-656e-4d01-93cd-ebed1bfaf598",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-2",
      "start": 318,
      "slutt": 334,
@@ -25589,7 +25589,7 @@
      }
     },
     {
-     "id": "d59346e9-7a54-4863-b6ed-ddebc272e89d",
+     "id": "556672c4-9c3d-4096-99b7-f20572dc6dd8",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-2",
      "start": 362,
      "slutt": 379,
@@ -25628,7 +25628,7 @@
      }
     },
     {
-     "id": "0a8bc23e-9f54-468e-8b57-f012348d6e20",
+     "id": "48cbd43e-d592-46a6-8ba9-83c41aa77fbf",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-2",
      "start": 408,
      "slutt": 416,
@@ -25667,7 +25667,7 @@
      }
     },
     {
-     "id": "ab93faa3-f2f5-4507-8128-84e6c3248f63",
+     "id": "98d1a76d-487a-4b30-b70d-17cea4d21c10",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-3",
      "start": 0,
      "slutt": 10,
@@ -25700,7 +25700,7 @@
      }
     },
     {
-     "id": "c606c705-3d66-477f-8ac7-116bc4519063",
+     "id": "d50a23aa-1f12-4330-9d82-29ca9bdb3f6b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-3",
      "start": 78,
      "slutt": 94,
@@ -25739,7 +25739,7 @@
      }
     },
     {
-     "id": "13b914ca-df03-473f-a0ff-689813553ded",
+     "id": "b243e4c4-ca9b-4737-9a61-10d395fa8dac",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-3",
      "start": 122,
      "slutt": 132,
@@ -25772,7 +25772,7 @@
      }
     },
     {
-     "id": "f8a6092b-b690-4c53-af4d-b37def6cfdf1",
+     "id": "596cca10-aa33-4ea1-b14a-4b05b3623c05",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-3",
      "start": 141,
      "slutt": 157,
@@ -25811,7 +25811,7 @@
      }
     },
     {
-     "id": "1b076aa0-9323-49c4-9e19-0c4b0994607f",
+     "id": "aebbf88c-fd36-4392-85c0-7e8d1e5e1f36",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§55/ledd-3",
      "start": 169,
      "slutt": 179,
@@ -25888,7 +25888,7 @@
      }
     },
     {
-     "id": "70b2b52b-dd9a-47d2-bc5c-f54cafb95b55",
+     "id": "550d55fc-4827-4887-be94-7143cb4043d1",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-2",
      "start": 0,
      "slutt": 22,
@@ -25930,7 +25930,7 @@
      }
     },
     {
-     "id": "8bb2a35a-dd4c-40d5-b980-abd039cb2b30",
+     "id": "1e71e812-bc9f-40ab-bf06-2e997505e4d8",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-2",
      "start": 41,
      "slutt": 51,
@@ -25963,7 +25963,7 @@
      }
     },
     {
-     "id": "0ab91c0e-e70e-4093-b689-5307267dbf03",
+     "id": "e55333fa-28d0-471d-8018-fe3998bfbce4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-2",
      "start": 176,
      "slutt": 198,
@@ -26005,7 +26005,7 @@
      }
     },
     {
-     "id": "4ea77378-931a-4fb7-8e96-1c303619f9fe",
+     "id": "0a245c05-3718-436f-9f47-9025979d0507",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-2",
      "start": 253,
      "slutt": 263,
@@ -26038,7 +26038,7 @@
      }
     },
     {
-     "id": "125a23d3-ac78-46e4-9324-de657a7c018b",
+     "id": "354fc6ad-f00c-481d-b946-afe2cbfa9cd4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-3",
      "start": 0,
      "slutt": 22,
@@ -26080,7 +26080,7 @@
      }
     },
     {
-     "id": "95eeb976-468c-4bae-a18d-a9f3cc324fbb",
+     "id": "c114ccee-ce51-4dbe-b93c-e6c095f05e7d",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-3",
      "start": 59,
      "slutt": 69,
@@ -26113,7 +26113,7 @@
      }
     },
     {
-     "id": "9693ea32-4643-4382-a73a-66fa1d5e647c",
+     "id": "54f55995-bded-4772-b762-cd10903873fa",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-3",
      "start": 113,
      "slutt": 123,
@@ -26146,7 +26146,7 @@
      }
     },
     {
-     "id": "4ee1b9da-f7a3-40b3-abf4-5f7e9b4e9fb9",
+     "id": "0e192a73-8766-4fb4-9cdd-317fbab50e66",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-4",
      "start": 0,
      "slutt": 22,
@@ -26188,7 +26188,7 @@
      }
     },
     {
-     "id": "f695b67f-262e-43e7-bf07-ea1e54665c4d",
+     "id": "1fe03786-c8fa-479a-82cf-32ccffe719ba",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-4",
      "start": 46,
      "slutt": 56,
@@ -26221,7 +26221,7 @@
      }
     },
     {
-     "id": "18a6ef9c-77c4-403b-aa54-ee46f00875f9",
+     "id": "22c21ef8-1399-4cca-b3a0-2cefd885f39b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-4",
      "start": 90,
      "slutt": 98,
@@ -26260,7 +26260,7 @@
      }
     },
     {
-     "id": "0f0a5c3a-bc80-4a2b-851d-b4dfcf555a46",
+     "id": "e6d98f08-5cb1-4f29-946a-867e22e0569b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-4",
      "start": 106,
      "slutt": 116,
@@ -26293,7 +26293,7 @@
      }
     },
     {
-     "id": "44ba118c-65a0-4357-9fce-2928453b21d1",
+     "id": "f0ac66e8-a015-4e61-b90a-0bba3bf8ef86",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-5",
      "start": 0,
      "slutt": 8,
@@ -26332,7 +26332,7 @@
      }
     },
     {
-     "id": "9c8ab297-afaa-46d0-972c-bbadcaa077c1",
+     "id": "eff92799-8a88-45e2-901c-36fb3dbba927",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-5",
      "start": 47,
      "slutt": 69,
@@ -26374,7 +26374,7 @@
      }
     },
     {
-     "id": "d5f584d5-64a1-42b5-8051-5dbff19ff3a0",
+     "id": "9d4f3a70-5988-4b82-b685-f86e364eb1ae",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-5",
      "start": 123,
      "slutt": 145,
@@ -26416,7 +26416,7 @@
      }
     },
     {
-     "id": "148e7fb5-73a8-46b5-9343-538aad5b0b81",
+     "id": "cd5b955f-f156-4933-8a63-19cb6736f48c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-5",
      "start": 166,
      "slutt": 174,
@@ -26455,7 +26455,7 @@
      }
     },
     {
-     "id": "9d4814b5-6949-4d92-a7f6-5ae0c85f12ce",
+     "id": "d8f014b3-0808-43e0-9b20-6fd0d9c505d5",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-6",
      "start": 52,
      "slutt": 74,
@@ -26497,7 +26497,7 @@
      }
     },
     {
-     "id": "45991251-b91d-4c53-b868-c02517fe1961",
+     "id": "20f9e067-1408-48d6-91e6-5d9cc8170881",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-7",
      "start": 0,
      "slutt": 10,
@@ -26530,7 +26530,7 @@
      }
     },
     {
-     "id": "28257df6-106e-4f5c-bc51-2723bc9fde56",
+     "id": "0140daeb-fffe-4fa7-90be-3e289731acb3",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-7",
      "start": 78,
      "slutt": 100,
@@ -26572,7 +26572,7 @@
      }
     },
     {
-     "id": "bc8f143a-b46f-4bb7-bec7-99889e1cb2ad",
+     "id": "0552b8ab-d909-4694-b66e-b35dc97ae8e4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-7",
      "start": 135,
      "slutt": 157,
@@ -26614,7 +26614,7 @@
      }
     },
     {
-     "id": "283b5e84-0158-4639-a8c2-bb11fade163a",
+     "id": "0a8b8cfb-9913-4193-b611-924b53061d46",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-7",
      "start": 269,
      "slutt": 291,
@@ -26656,7 +26656,7 @@
      }
     },
     {
-     "id": "3dbd9b2c-42bd-432e-a143-c245431b3206",
+     "id": "a1d07274-9c41-460a-bcad-505eb1dabe6c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-7",
      "start": 327,
      "slutt": 337,
@@ -26689,7 +26689,7 @@
      }
     },
     {
-     "id": "bd9d2720-5648-4cd0-9ba5-5ed24d831b4a",
+     "id": "f421c7b8-c480-4ea2-80fe-cd08fa66c511",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-7",
      "start": 346,
      "slutt": 368,
@@ -26731,7 +26731,7 @@
      }
     },
     {
-     "id": "00aa41d7-ce12-4bda-ad2f-69be49c4bedd",
+     "id": "e7bd7aff-5e09-4965-ad71-b4d77bd47af7",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-7",
      "start": 380,
      "slutt": 390,
@@ -26764,7 +26764,7 @@
      }
     },
     {
-     "id": "5736dc1e-940f-40dd-b276-0333cbfd4378",
+     "id": "fa2c2387-4066-4d92-8172-e54b3c680819",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-8",
      "start": 7,
      "slutt": 29,
@@ -26806,7 +26806,7 @@
      }
     },
     {
-     "id": "fd93fc3d-4fb7-4e16-b7a4-8a6c825c6900",
+     "id": "6c525e8e-9754-4272-bf53-1bb80a0f0a51",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-8",
      "start": 103,
      "slutt": 113,
@@ -26839,7 +26839,7 @@
      }
     },
     {
-     "id": "b434df6b-2f72-45cc-b3bc-2393f84a520b",
+     "id": "e27c13e4-8e3d-434e-bcc3-b0feffc0c374",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§56/ledd-8",
      "start": 156,
      "slutt": 178,
@@ -26965,7 +26965,7 @@
      }
     },
     {
-     "id": "1a58d113-ff0c-4b31-8f15-141b729a7b79",
+     "id": "00e61fd8-587b-474f-8cf1-997afbd7ff10",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§57/ledd-4",
      "start": 148,
      "slutt": 166,
@@ -26998,7 +26998,7 @@
      }
     },
     {
-     "id": "f01396a6-2959-4c9a-bb3b-b39d84ffcf75",
+     "id": "1dccc8c9-8c19-43f2-b9aa-d2e82403361b",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§57/ledd-4",
      "start": 171,
      "slutt": 179,
@@ -27037,7 +27037,7 @@
      }
     },
     {
-     "id": "f3f7b7b4-345f-41df-b9ee-23d9c9fb20e4",
+     "id": "b0686dcd-5ead-4535-87ea-cd87c842052a",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§57/ledd-4",
      "start": 184,
      "slutt": 206,
@@ -27079,7 +27079,7 @@
      }
     },
     {
-     "id": "fa6dead5-25a2-45a6-9d91-682bd43ca038",
+     "id": "f4a71d72-a545-4c6d-9647-12c48f0c5fbd",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§5/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -27118,7 +27118,7 @@
      }
     },
     {
-     "id": "f27777bb-e202-4d7f-9a7a-b3c134c85687",
+     "id": "d73cf0e3-be06-4a12-9ae4-d2010fc00ed4",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§5/ledd-1",
      "start": 346,
      "slutt": 356,
@@ -27151,7 +27151,7 @@
      }
     },
     {
-     "id": "d239056a-454a-4e4b-8765-fcdd7708edf5",
+     "id": "8e7949c8-1d03-46db-ad45-c62d4108aeac",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§6/ledd-3",
      "start": 0,
      "slutt": 10,
@@ -27184,7 +27184,7 @@
      }
     },
     {
-     "id": "b0960032-3da8-48d7-af4d-684ba6dfaa82",
+     "id": "7d42789a-039a-4253-8cad-b16e37f925cd",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§6/ledd-3",
      "start": 88,
      "slutt": 98,
@@ -27217,7 +27217,7 @@
      }
     },
     {
-     "id": "ddc9bb74-3006-477c-bf53-e86facddb64f",
+     "id": "a0855a5b-58c4-40fe-93b4-bc7c7a0d5f72",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§7a/ledd-2",
      "start": 13,
      "slutt": 31,
@@ -27290,7 +27290,7 @@
      }
     },
     {
-     "id": "6087d8fe-06b1-43bd-902d-df2856629f17",
+     "id": "358c294c-1e3d-426e-95f3-6758bb7103b9",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§7b/ledd-1",
      "start": 13,
      "slutt": 31,
@@ -27323,7 +27323,7 @@
      }
     },
     {
-     "id": "a84f0b9b-5add-41e1-973f-de0dbfa10e04",
+     "id": "c3a6d5d4-9297-44d6-8a93-3c5675922342",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§7/ledd-1",
      "start": 0,
      "slutt": 8,
@@ -27362,7 +27362,7 @@
      }
     },
     {
-     "id": "54e48ade-216c-4e07-b36f-642ed1a741da",
+     "id": "d59b0511-8f28-4d14-8f98-df737a337597",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§7/ledd-2",
      "start": 79,
      "slutt": 89,
@@ -27395,7 +27395,7 @@
      }
     },
     {
-     "id": "de9fcc15-ca18-4605-861d-1260270db52f",
+     "id": "4e76b6be-9645-4414-b00a-e823e40a684c",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§7/ledd-2",
      "start": 125,
      "slutt": 135,
@@ -27428,7 +27428,7 @@
      }
     },
     {
-     "id": "c19163ec-6cda-42e4-87b1-8c75966c5461",
+     "id": "09d596e3-1667-49fd-8c87-ba65feaaad89",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§7/ledd-2",
      "start": 260,
      "slutt": 270,
@@ -27461,7 +27461,7 @@
      }
     },
     {
-     "id": "50578ef7-8d54-47f6-b96b-2a8311ee9712",
+     "id": "52dd063c-5353-4d8a-9b4f-0ac8fe504026",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§8/ledd-1",
      "start": 13,
      "slutt": 31,
@@ -27494,7 +27494,7 @@
      }
     },
     {
-     "id": "410037eb-a49c-4ef4-b344-534f9a1d8b5b",
+     "id": "2da598dd-3a16-40ab-b928-9b5dc0faa34a",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§8/ledd-1",
      "start": 131,
      "slutt": 141,
@@ -27527,7 +27527,7 @@
      }
     },
     {
-     "id": "4ef17ed6-4d7f-442a-8ca5-dd88e5bec040",
+     "id": "c6ec36ba-738d-46bf-8456-70cabdd4b5e7",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§8/ledd-1/punkt-5",
      "start": 0,
      "slutt": 10,
@@ -27560,7 +27560,7 @@
      }
     },
     {
-     "id": "ab18d6df-33b0-4d9b-8b6a-4edefbe5550f",
+     "id": "3acc5fd7-ac6b-4b63-b03c-1a683e6909d7",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§9/ledd-1",
      "start": 0,
      "slutt": 10,
@@ -27593,7 +27593,7 @@
      }
     },
     {
-     "id": "0a67e2e8-3ecd-4778-bbf3-606886b8f912",
+     "id": "58536c5e-78d3-4b8e-bfad-bdec14d67e59",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§9/ledd-2",
      "start": 52,
      "slutt": 62,
@@ -27626,7 +27626,7 @@
      }
     },
     {
-     "id": "f129f280-23fc-419e-becb-4a972a8e5267",
+     "id": "de353dd7-26ef-42e5-b7bc-4c4f208f06d8",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§9/ledd-3",
      "start": 47,
      "slutt": 57,
@@ -27659,7 +27659,7 @@
      }
     },
     {
-     "id": "a2efb666-0040-4cb9-b060-baea7bfad4c9",
+     "id": "276d53a8-9083-4703-9b07-6f0e399123b1",
      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§9/ledd-3/punkt-1",
      "start": 28,
      "slutt": 38,
