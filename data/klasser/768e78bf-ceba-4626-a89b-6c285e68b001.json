@@ -1,0 +1,13 @@
+{
+ "id": "768e78bf-ceba-4626-a89b-6c285e68b001",
+ "term": "kommunens område",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": null,
+ "godkjenning": "maskinelt_foreslatt",
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}
