@@ -1,0 +1,1766 @@
+{
+  "id": "sameloven-kap3",
+  "tittel": "Sameloven kapittel 3 (samisk språk): plikter, oppgaver og kompetanse for forvaltningsområdet, kommunekategoriene og de offentlige organene",
+  "annotert_av": "KI-agent (Claude), 2026-12-23. Angrepet av juristagenten etter CLAUDE.md §23 (juristrunde/runde1, svar i juristrunde/svar.json). Ikke menneskelig verifisert.",
+  "status": "maskinelt_foreslatt",
+  "beslutninger": [
+    "Oppdraget 2026-12-23: kommunene i forvaltningsområdet skal vise pliktene sine gjennom gruppene (docs/37 §15.1, «Ikke modellert ennå»).",
+    "Parten er gruppen loven peker på (forvaltningsområdet, kommunekategorien, fylkeskommunene i forvaltningsområdet, det offentlige organet). Der loven peker på en gruppe som ikke finnes som node, lages en klasse med definisjonen fra loven (noder med ny_klasse).",
+    "En rett for den enkelte («har rett til svar på samisk») føres som en F-kant hos organet retten retter seg mot, med til = null eller gruppen oppgaven gjelder, og kunnskapsstatus fortolkning. Den private begunstigede hører til regellaget (begrepsmanualen §F, FORMAT.md «Ikke annoter»). Plikten står i forskrift til samelovens språkregler § 1 annet ledd og forutsettes i sameloven § 3-11.",
+    "Til = område eller klasse betyr gruppen oppgaven gjelder (begrepsmanualen §F «Felt»), ikke motpart. En institusjon «i språkutviklingskommuner» får derfor til = språkutviklingskommuner.",
+    "Modalitet bare der teksten har modalverb eller normativ presens. En rett gir ingen modalitet (null), «har ansvaret for» heller ikke (begrepsmanualen §F)."
+  ],
+  "rettskilder": {
+    "sl": "https://lovdata.no/eli/lov/1987/06/12/56/nor",
+    "fo": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor",
+    "spr": "https://lovdata.no/eli/forskrift/2003/01/07/13/nor",
+    "opl92": "https://lovdata.no/eli/forskrift/1992/03/31/204/nor",
+    "del09": "https://lovdata.no/eli/forskrift/2009/06/26/869/nor",
+    "hotl": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+    "hfl": "https://lovdata.no/eli/lov/2001/06/15/93/nor",
+    "fil": "https://lovdata.no/eli/lov/2005/06/17/85/nor",
+    "oppl": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+    "dep10": "https://lovdata.no/eli/forskrift/2009/12/18/1582/nor"
+  },
+  "noder": {
+    "suk": {
+      "begrep": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+      "term": "språkutviklingskommuner"
+    },
+    "svk": {
+      "begrep": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+      "term": "språkvitaliseringskommuner"
+    },
+    "ssk": {
+      "begrep": "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8",
+      "term": "språkstimuleringskommuner"
+    },
+    "fo": {
+      "begrep": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+      "term": "forvaltningsområdet for samiske språk"
+    },
+    "kommune": {
+      "begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "term": "kommune"
+    },
+    "fylkeskommune": {
+      "begrep": "d642df83-e105-4430-a010-4864b42ced1a",
+      "term": "fylkeskommune"
+    },
+    "departement": {
+      "begrep": "0a7f5c7c-5f8f-40fa-acdf-c4f3496f0125",
+      "term": "departement"
+    },
+    "statsforvalter": {
+      "begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "term": "statsforvalter"
+    },
+    "rhf": {
+      "begrep": "5b50f04c-d3a5-474d-ac7b-4749ad663fcc",
+      "term": "regionalt helseforetak"
+    },
+    "troms_fk": {
+      "orgnr": "930068128",
+      "navn": "TROMS FYLKESKOMMUNE"
+    },
+    "finnmark_fk": {
+      "orgnr": "830090282",
+      "navn": "FINNMARK FYLKESKOMMUNE"
+    },
+    "nordland_fk": {
+      "orgnr": "964982953",
+      "navn": "NORDLAND FYLKESKOMMUNE"
+    },
+    "trondelag_fk": {
+      "orgnr": "817920632",
+      "navn": "TRØNDELAG FYLKESKOMMUNE"
+    },
+    "sametinget": {
+      "orgnr": "974760347",
+      "navn": "SAMEDIGGI / SAMETINGET"
+    },
+    "samisk_hogskole": {
+      "orgnr": "971519363",
+      "navn": "SÁMI ALLASKUVLA SAMISK HØGSKOLE"
+    },
+    "uit": {
+      "orgnr": "970422528",
+      "navn": "UNIVERSITETET I TROMSØ - NORGES ARKTISKE UNIVERSITET"
+    },
+    "finnmarkskommisjonen": {
+      "orgnr": "926721836",
+      "navn": "FINNMARKSKOMMISJONEN"
+    },
+    "kd": {
+      "orgnr": "872417842",
+      "navn": "Kunnskapsdepartementet"
+    },
+    "svgs_karasjok": {
+      "virksomhet": "7b6f9610-4826-4425-849c-2da2b9a891dc",
+      "navn": "Samisk videregående skole, Karasjok"
+    },
+    "svgs_kautokeino": {
+      "virksomhet": "e0642275-27a1-4a86-a590-d8d2956d8e4c",
+      "navn": "Samisk videregående skole og reindriftsskole, Kautokeino"
+    },
+    "husleietvistutvalget": {
+      "virksomhet": "76721793-b6d3-4acd-b32d-b3f4f18f23e3",
+      "navn": "Husleietvistutvalget"
+    },
+    "kongen": {
+      "virksomhet": "89ad2c6a-3633-47a9-8b7f-4ec9f7ece0ed",
+      "navn": "Kongen i statsråd"
+    },
+    "staten": {
+      "virksomhet": "53746174-656e-4463-9001-000000000463",
+      "navn": "staten"
+    },
+    "aid_2006": {
+      "virksomhet": "08465e64-e7ec-4768-9066-fb5fa9f434d1",
+      "navn": "Arbeids- og inkluderingsdepartementet"
+    },
+    "oo": {
+      "ny_klasse": {
+        "term": "offentlig organ i forvaltningsområdet for samiske språk",
+        "hjemmel": "sl:§3-1/ledd-1/punkt-2",
+        "definisjon": "Offentlig organ etter sameloven § 3-1 nr. 2: ethvert organ for stat og kommune som har en tjenestekrets som helt eller delvis omfatter en av kommunene i forvaltningsområdet for samiske språk, og fylkeskommuner som Kongen i forskrift har fastsatt at skal inngå i forvaltningsområdet. Ordet «offentlig organ» i kapittel 3 betyr dette. Medlemmer registrert her: kommunekategoriene og fylkeskommunene i forvaltningsområdet. Statlige organer med tjenestekrets i området er medlemmer etter definisjonen, men er ikke registrert (intensjonal klasse)."
+      }
+    },
+    "fkfo": {
+      "ny_klasse": {
+        "term": "fylkeskommune i forvaltningsområdet for samiske språk",
+        "hjemmel": "sl:§3-1/ledd-1/punkt-1",
+        "definisjon": "Fylkeskommunene Kongen i forskrift har fastsatt at skal inngå i forvaltningsområdet for samiske språk (sameloven § 3-1 nr. 1 og § 3-15 første ledd). Forskrift om forvaltningsområdet for samiske språk § 1 annet ledd nevner Troms, Finnmark, Nordland og Trøndelag fylkeskommune. Sameloven § 3-3 første ledd og § 3-13 bruker ordene «fylkeskommune i forvaltningsområdet for samiske språk» og «Fylkeskommuner ... i forvaltningsområdet»."
+      }
+    },
+    "statorg": {
+      "ny_klasse": {
+        "term": "statlig organ med språkutviklingskommune eller språkvitaliseringskommune i tjenestekretsen",
+        "hjemmel": "sl:§3-3/ledd-1",
+        "definisjon": "Et statlig organ som har en språkutviklingskommune eller en språkvitaliseringskommune i sin tjenestekrets (sameloven § 3-3 første ledd annet punktum). Landsomfattende organer er unntatt (§ 3-3 femte ledd). Intensjonal klasse: medlemmene er ikke registrert."
+      }
+    },
+    "lokstat": {
+      "ny_klasse": {
+        "term": "lokalt statlig organ med tjenestekrets i en språkutviklingskommune eller språkvitaliseringskommune",
+        "hjemmel": "sl:§3-3/ledd-2",
+        "definisjon": "Et lokalt statlig organ som har tjenestekrets i en språkutviklingskommune (sameloven § 3-3 annet ledd) eller en språkvitaliseringskommune (tredje ledd). Kategorien kommunen hører til, avgjør hvilket svar den som henvender seg muntlig har rett til; derfor står kommunekategorien som til på kantene. Intensjonal klasse: medlemmene er ikke registrert."
+      }
+    },
+    "tann": {
+      "ny_klasse": {
+        "term": "fylkeskommunal tannklinikk med tjenestekrets i en språkutviklingskommune eller språkvitaliseringskommune",
+        "hjemmel": "sl:§3-3/ledd-2",
+        "definisjon": "En fylkeskommunal tannklinikk som har tjenestekrets i en språkutviklingskommune (sameloven § 3-3 annet ledd) eller en språkvitaliseringskommune (tredje ledd). Kommunekategorien står som til på kantene. Intensjonal klasse: medlemmene er ikke registrert. Tannklinikken er en del av fylkeskommunen; tekstens subjekt er beholdt (begrepsmanualen §F, åpent spørsmål 2)."
+      }
+    },
+    "dom": {
+      "ny_klasse": {
+        "term": "domstol med embetskrets i forvaltningsområdet for samiske språk",
+        "hjemmel": "sl:§3-4/ledd-1",
+        "definisjon": "Domstoler med embetskrets som helt eller delvis omfatter forvaltningsområdet for samiske språk (sameloven § 3-4 første ledd). Intensjonal klasse: hvilke tingretter, lagmannsretter og andre domstoler som er medlemmer, regnes ikke ut her."
+      }
+    },
+    "pol": {
+      "ny_klasse": {
+        "term": "politi og påtalemyndighet med tjenestekrets i forvaltningsområdet for samiske språk",
+        "hjemmel": "sl:§3-4b/ledd-1",
+        "definisjon": "Politi og påtalemyndighet med tjenestekrets som helt eller delvis omfatter forvaltningsområdet for samiske språk (sameloven § 3-4 b). Intensjonal klasse: medlemmene er ikke registrert."
+      }
+    },
+    "krim": {
+      "ny_klasse": {
+        "term": "kriminalomsorgens anstalter i Troms og Finnmark",
+        "hjemmel": "sl:§3-4c/ledd-1",
+        "definisjon": "Kriminalomsorgens anstalter i Troms og Finnmark (sameloven § 3-4 c). Intensjonal klasse: medlemmene er ikke registrert."
+      }
+    },
+    "inst": {
+      "ny_klasse": {
+        "term": "offentlig helse- og omsorgsinstitusjon eller barnevernsinstitusjon i språkutviklings- eller språkvitaliseringskommune",
+        "hjemmel": "sl:§3-5/ledd-1",
+        "definisjon": "Offentlige helse- og omsorgsinstitusjoner og barnevernsinstitusjoner i språkutviklingskommuner og språkvitaliseringskommuner (sameloven § 3-5 første ledd), kommunale og statlige. Landsomfattende institusjoner er unntatt (annet ledd). Kommunekategorien står som til på kantene. Intensjonal klasse: medlemmene er ikke registrert."
+      }
+    },
+    "men": {
+      "ny_klasse": {
+        "term": "Den norske kirkes menigheter i språkutviklings- og språkvitaliseringskommuner",
+        "hjemmel": "sl:§3-6/ledd-1",
+        "definisjon": "Den norske kirkes menigheter i språkutviklingskommuner og språkvitaliseringskommuner (sameloven § 3-6). Kommunekategorien står som til på kantene. Intensjonal klasse: medlemmene er ikke registrert."
+      }
+    },
+    "fad": {
+      "virksomhet": "c758b499-22da-4bc4-aaa1-6811f4dae9f8",
+      "navn": "Fornyings-, administrasjons- og kirkedepartementet"
+    },
+    "norge": {
+      "begrep": "4e6f7267-6500-4463-9001-000000000463",
+      "term": "Norge"
+    }
+  },
+  "kanter": [
+    {
+      "id": "m01",
+      "kategori": "M",
+      "type": "medlem_av",
+      "fra": "suk",
+      "til": "oo",
+      "hjemmel": "sl:§3-1/ledd-1/punkt-2",
+      "sitat": "ethvert organ for stat og kommune som har en tjenestekrets som helt eller delvis omfatter en av kommunene i forvaltningsområdet for samiske språk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Kommunens organer har kommunen som tjenestekrets, og kommunen er i forvaltningsområdet (forskrift 2005-06-17-657 § 1 første ledd). Kommunen står som ansvarsbærer for organene sine, slik kapittel 3 også gjør («språkutviklingskommune» i § 3-3)."
+    },
+    {
+      "id": "m02",
+      "kategori": "M",
+      "type": "medlem_av",
+      "fra": "svk",
+      "til": "oo",
+      "hjemmel": "sl:§3-1/ledd-1/punkt-2",
+      "sitat": "ethvert organ for stat og kommune som har en tjenestekrets som helt eller delvis omfatter en av kommunene i forvaltningsområdet for samiske språk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som m01, for språkvitaliseringskommunene."
+    },
+    {
+      "id": "m03",
+      "kategori": "M",
+      "type": "medlem_av",
+      "fra": "ssk",
+      "til": "oo",
+      "hjemmel": "sl:§3-1/ledd-1/punkt-2",
+      "sitat": "ethvert organ for stat og kommune som har en tjenestekrets som helt eller delvis omfatter en av kommunene i forvaltningsområdet for samiske språk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som m01, for språkstimuleringskommunen. Saltdal får dermed pliktene som gjelder alle offentlige organer (§ 3-2, § 3-7), men ikke svarretten i § 3-3, som bare nevner språkutviklings- og språkvitaliseringskommunene."
+    },
+    {
+      "id": "m04",
+      "kategori": "M",
+      "type": "medlem_av",
+      "fra": "fkfo",
+      "til": "oo",
+      "hjemmel": "sl:§3-1/ledd-1/punkt-2",
+      "sitat": "og fylkeskommuner som Kongen i forskrift har fastsatt at skal inngå i forvaltningsområdet for samiske språk",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "Definisjonen nevner fylkeskommunene i forvaltningsområdet uttrykkelig."
+    },
+    {
+      "id": "m05",
+      "kategori": "M",
+      "type": "medlem_av",
+      "fra": "troms_fk",
+      "til": "fkfo",
+      "hjemmel": "fo:§1/ledd-2",
+      "sitat": "Troms fylkeskommune",
+      "kunnskapsstatus": "tekstfunn",
+      "begrunnelse": "Navnet står i forskriften."
+    },
+    {
+      "id": "m06",
+      "kategori": "M",
+      "type": "medlem_av",
+      "fra": "finnmark_fk",
+      "til": "fkfo",
+      "hjemmel": "fo:§1/ledd-2",
+      "sitat": "Finnmark fylkeskommune",
+      "kunnskapsstatus": "tekstfunn",
+      "begrunnelse": "Navnet står i forskriften."
+    },
+    {
+      "id": "m07",
+      "kategori": "M",
+      "type": "medlem_av",
+      "fra": "nordland_fk",
+      "til": "fkfo",
+      "hjemmel": "fo:§1/ledd-2",
+      "sitat": "Nordland fylkeskommune",
+      "kunnskapsstatus": "tekstfunn",
+      "begrunnelse": "Navnet står i forskriften."
+    },
+    {
+      "id": "m08",
+      "kategori": "M",
+      "type": "medlem_av",
+      "fra": "trondelag_fk",
+      "til": "fkfo",
+      "hjemmel": "fo:§1/ledd-2",
+      "sitat": "Trøndelag fylkeskommune",
+      "kunnskapsstatus": "tekstfunn",
+      "begrunnelse": "Navnet står i forskriften."
+    },
+    {
+      "id": "k01",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "departement",
+      "hjemmel": "sl:§3-2/ledd-1",
+      "objekt": "oversettelse til samiske språk av lover og forskrifter av særlig interesse for hele eller deler av den samiske befolkning",
+      "avgrensning": "lovene og forskriftene departementet har ansvaret for",
+      "modalitet": "skal",
+      "sitat": "skal oversettes til samiske språk av det departementet som har ansvaret for loven eller forskriften",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "«det departementet som har ansvaret for loven» er ikke ett bestemt departement, men hvert departement for sine lover. Klassen «departement» leses distributivt, med ansvaret for loven som avgrensning. Rollen «departementet» brukes ikke, fordi en binding til sameloven sitt departement ville vært feil her."
+    },
+    {
+      "id": "k02",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "fylkeskommune",
+      "hjemmel": "sl:§3-2/ledd-1",
+      "objekt": "oversettelse til samiske språk av lokale forskrifter av særlig interesse for hele eller deler av den samiske befolkning",
+      "sitat": "Kommunene og fylkeskommunene har ansvaret for å oversette lokale forskrifter av særlig interesse for hele eller deler av den samiske befolkning til samiske språk",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«har ansvaret for å» gir F sørge for uten modalitet. Kommunene har samme kant fra fasiten (sameloven u287); fylkeskommunenes kant (u288) ble avvist fordi den var koblet til Agder fylkeskommune."
+    },
+    {
+      "id": "k03",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "oo",
+      "til": "fo",
+      "hjemmel": "sl:§3-2/ledd-2",
+      "objekt": "kunngjøringer på både samisk og norsk når de særlig retter seg mot hele eller deler av befolkningen i forvaltningsområdet",
+      "avgrensning": "ansvaret ligger hos organet som offentliggjør kunngjøringen; organet vurderer hvilket eller hvilke samiske språk (fjerde ledd)",
+      "modalitet": "skal",
+      "sitat": "Kunngjøringer fra offentlige organer som særlig retter seg mot hele eller deler av befolkningen i forvaltningsområdet for samiske språk, skal skje både på samisk og norsk",
+      "kunnskapsstatus": "fortolkning",
+      "begrunnelse": "«skal skje» er passiv; typen og pliktsubjektet kommer fra annet punktum («Ansvaret ligger hos det organet som offentliggjør kunngjøringen»). «offentlige organer» er definert i § 3-1 nr. 2. Forvaltningsområdet er området kunngjøringen retter seg mot (juristrunde 1, k03).",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ]
+    },
+    {
+      "id": "k04",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "oo",
+      "hjemmel": "sl:§3-2/ledd-3",
+      "objekt": "papirbaserte og digitale skjema organet utarbeider til bruk overfor et offentlig organ i forvaltningsområdet, på både samisk og norsk",
+      "avgrensning": "gjelder ikke skjema til bruk overfor landsomfattende organer; ansvaret ligger hos organet som utarbeider skjemaet, også når skjemaet skal brukes overfor et annet organ; organet vurderer hvilket eller hvilke samiske språk (fjerde ledd)",
+      "modalitet": "skal",
+      "sitat": "Papirbaserte og digitale skjema til bruk overfor et offentlig organ i forvaltningsområdet for samiske språk skal foreligge både på samisk og norsk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Ansvaret ligger hos organet som utarbeider skjemaet, som kan være et annet organ enn det skjemaet brukes overfor (for eksempel et direktorat som lager skjema kommunen bruker). Objektet og avgrensningen sier det (juristrunde 1, k04). «offentlig organ» er definert i § 3-1 nr. 2."
+    },
+    {
+      "id": "k05",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "suk",
+      "hjemmel": "sl:§3-3/ledd-1",
+      "objekt": "skriftlig svar på samisk til den som henvender seg skriftlig på samisk",
+      "avgrensning": "på det eller de samiske språkene som er i bruk og har tradisjonell geografisk tilknytning til tjenestekretsen (fjerde ledd)",
+      "sitat": "Den som henvender seg skriftlig på samisk til en språkutviklingskommune, språkvitaliseringskommune eller fylkeskommune i forvaltningsområdet for samiske språk, har rett til skriftlig svar på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Retten retter seg mot kommunen. At organet plikter å oppfylle den, står i forskrift til samelovens språkregler § 1 annet ledd og forutsettes i sameloven § 3-11 («ikke følger bestemmelsene»). Den private begunstigede hører til regellaget; F-raden er projeksjonen hos organet (begrepsmanualen §F). Ingen modalitet: teksten har ingen modalverb for organet."
+    },
+    {
+      "id": "k06",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "svk",
+      "hjemmel": "sl:§3-3/ledd-1",
+      "objekt": "skriftlig svar på samisk til den som henvender seg skriftlig på samisk",
+      "avgrensning": "på det eller de samiske språkene som er i bruk og har tradisjonell geografisk tilknytning til tjenestekretsen (fjerde ledd)",
+      "sitat": "Den som henvender seg skriftlig på samisk til en språkutviklingskommune, språkvitaliseringskommune eller fylkeskommune i forvaltningsområdet for samiske språk, har rett til skriftlig svar på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k07",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "fkfo",
+      "hjemmel": "sl:§3-3/ledd-1",
+      "objekt": "skriftlig svar på samisk til den som henvender seg skriftlig på samisk",
+      "avgrensning": "på det eller de samiske språkene som er i bruk og har tradisjonell geografisk tilknytning til tjenestekretsen (fjerde ledd)",
+      "sitat": "Den som henvender seg skriftlig på samisk til en språkutviklingskommune, språkvitaliseringskommune eller fylkeskommune i forvaltningsområdet for samiske språk, har rett til skriftlig svar på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k08",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "statorg",
+      "hjemmel": "sl:§3-3/ledd-1",
+      "objekt": "skriftlig svar på samisk til den som henvender seg skriftlig på samisk",
+      "avgrensning": "gjelder ikke landsomfattende organer med mindre forskrift fastsatt av Kongen sier noe annet (femte ledd); språket etter fjerde ledd",
+      "sitat": "Det samme gjelder ved skriftlige henvendelser til et statlig organ som har en språkutviklingskommune eller en språkvitaliseringskommune i sin tjenestekrets",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k09",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "suk",
+      "hjemmel": "sl:§3-3/ledd-2",
+      "objekt": "samtidig muntlig svar på samisk til den som henvender seg muntlig på samisk",
+      "avgrensning": "gjelder ikke muntlige henvendelser til ansatte som utfører oppdrag utenfor organets kontor; språket etter fjerde ledd",
+      "sitat": "Den som henvender seg muntlig på samisk til en språkutviklingskommune, har rett til samtidig muntlig svar på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k10",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "tann",
+      "til": "suk",
+      "hjemmel": "sl:§3-3/ledd-2",
+      "objekt": "samtidig muntlig svar på samisk til den som henvender seg muntlig på samisk",
+      "avgrensning": "tannklinikker med tjenestekrets i en språkutviklingskommune; gjelder ikke oppdrag utenfor kontoret; språket etter fjerde ledd",
+      "sitat": "Det samme gjelder ved muntlige henvendelser på samisk til en fylkeskommunal tannklinikk eller til et lokalt statlig organ, som har tjenestekrets i en språkutviklingskommune",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05. Til = kommunekategorien tjenestekretsen ligger i."
+    },
+    {
+      "id": "k11",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "lokstat",
+      "til": "suk",
+      "hjemmel": "sl:§3-3/ledd-2",
+      "objekt": "samtidig muntlig svar på samisk til den som henvender seg muntlig på samisk",
+      "avgrensning": "lokale statlige organer med tjenestekrets i en språkutviklingskommune; gjelder ikke oppdrag utenfor kontoret; språket etter fjerde ledd",
+      "sitat": "Det samme gjelder ved muntlige henvendelser på samisk til en fylkeskommunal tannklinikk eller til et lokalt statlig organ, som har tjenestekrets i en språkutviklingskommune",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k10."
+    },
+    {
+      "id": "k12",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "svk",
+      "hjemmel": "sl:§3-3/ledd-3",
+      "objekt": "muntlig svar på samisk til den som henvender seg muntlig på samisk",
+      "avgrensning": "uten krav om samtidig svar; gjelder ikke oppdrag utenfor organets kontor; språket etter fjerde ledd",
+      "sitat": "Den som henvender seg muntlig på samisk til en språkvitaliseringskommune, har rett til muntlig svar på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k13",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "tann",
+      "til": "svk",
+      "hjemmel": "sl:§3-3/ledd-3",
+      "objekt": "muntlig svar på samisk til den som henvender seg muntlig på samisk",
+      "avgrensning": "tannklinikker med tjenestekrets i en språkvitaliseringskommune; gjelder ikke oppdrag utenfor kontoret; språket etter fjerde ledd",
+      "sitat": "Det samme gjelder ved muntlige henvendelser på samisk til en fylkeskommunal tannklinikk eller til et lokalt statlig organ, som har tjenestekrets i en språkvitaliseringskommune",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k10."
+    },
+    {
+      "id": "k14",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "lokstat",
+      "til": "svk",
+      "hjemmel": "sl:§3-3/ledd-3",
+      "objekt": "muntlig svar på samisk til den som henvender seg muntlig på samisk",
+      "avgrensning": "lokale statlige organer med tjenestekrets i en språkvitaliseringskommune; gjelder ikke oppdrag utenfor kontoret; språket etter fjerde ledd",
+      "sitat": "Det samme gjelder ved muntlige henvendelser på samisk til en fylkeskommunal tannklinikk eller til et lokalt statlig organ, som har tjenestekrets i en språkvitaliseringskommune",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k10."
+    },
+    {
+      "id": "k15",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "suk",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Plikten gjelder organene som er omfattet av §§ 3-3 til 3-5; hver av dem får sin egen kant (k15–k24). Typen er veiledning: informasjon til dem som skal bruke rettighetene, uten en bestemt motpart."
+    },
+    {
+      "id": "k16",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "svk",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k15 (omfattet av § 3-3)."
+    },
+    {
+      "id": "k17",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "fkfo",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k15 (omfattet av § 3-3 første ledd)."
+    },
+    {
+      "id": "k18",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "statorg",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k15 (omfattet av § 3-3 første ledd)."
+    },
+    {
+      "id": "k19",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "lokstat",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k15 (omfattet av § 3-3 annet og tredje ledd)."
+    },
+    {
+      "id": "k20",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "tann",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k15 (omfattet av § 3-3 annet og tredje ledd)."
+    },
+    {
+      "id": "k21",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "dom",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k15 (omfattet av § 3-4)."
+    },
+    {
+      "id": "k22",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "husleietvistutvalget",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k15 (omfattet av § 3-4 a)."
+    },
+    {
+      "id": "k23",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "pol",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k15 (omfattet av § 3-4 b)."
+    },
+    {
+      "id": "k24",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "inst",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k15 (omfattet av § 3-5)."
+    },
+    {
+      "id": "k25",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-1",
+      "objekt": "mottak av prosesskriv med bilag, skriftlige bevis og andre skriftlige henvendelser på samisk",
+      "sitat": "Enhver har rett til å inngi prosesskriv med bilag, skriftlige bevis eller andre skriftlige henvendelser på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05: retten retter seg mot domstolen, som må ta imot henvendelsen."
+    },
+    {
+      "id": "k26",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-1",
+      "modalitet": "skal",
+      "objekt": "oversettelse til norsk av en samisk henvendelse som formidles til en motpart",
+      "avgrensning": "oversettelse kan unnlates dersom motparten samtykker",
+      "sitat": "Skal domstolen formidle henvendelsen til en motpart, sørger den for oversettelse til norsk",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«sørger den for» er normativ presens (skal)."
+    },
+    {
+      "id": "k27",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-2",
+      "objekt": "muntlige henvendelser på samisk der rettergangslovgivningen tillater muntlig henvendelse, og nedtegnelse på samisk når den som fremmer henvendelsen krever det",
+      "avgrensning": "et slikt krav bryter ingen frist; oversettelse til norsk som i nr. 1",
+      "sitat": "Enhver har rett til å henvende seg muntlig til domstolen på samisk dersom rettergangslovgivningen gir adgang til muntlig istedenfor skriftlig henvendelse",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k28",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-3",
+      "objekt": "at enhver kan tale samisk i rettsmøter, med tolk når noen som ikke kan samisk deltar i forhandlingene",
+      "sitat": "Enhver har rett til å tale samisk i rettsmøter",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k29",
+      "kategori": "K",
+      "type": "oppnevning",
+      "undertype": "oppnevning",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-3",
+      "objekt": "tolk i rettsmøter der det tales samisk og noen som ikke kan samisk deltar",
+      "avgrensning": "retten oppnevner eller godkjenner tolken",
+      "sitat": "brukes en tolk som retten har oppnevnt eller godkjent",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«som retten har oppnevnt» viser retten som oppnevningsmyndighet (FORMAT.md oppnevning)."
+    },
+    {
+      "id": "k29b",
+      "kategori": "K",
+      "type": "godkjenning",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-3",
+      "objekt": "tolk i rettsmøter der det tales samisk og noen som ikke kan samisk deltar, når tolken ikke er oppnevnt av retten",
+      "sitat": "brukes en tolk som retten har oppnevnt eller godkjent",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«oppnevnt eller godkjent» er to disposisjoner; én rad per utsagn (L13, juristrunde 1, k29)."
+    },
+    {
+      "id": "k30",
+      "kategori": "K",
+      "type": "beslutning",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-4",
+      "objekt": "at forhandlingsspråket skal være samisk",
+      "avgrensning": "avgjøres av rettens leder når en part begjærer det",
+      "sitat": "Når en part begjærer det, kan rettens leder bestemme at forhandlingsspråket skal være samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "«kan ... bestemme» er kompetanse. Domstolens avgjørelse er ikke enkeltvedtak, derfor beslutning. Rettens leder finnes ikke som node; domstolen er innehaveren og rettens leder står i avgrensningen."
+    },
+    {
+      "id": "k31",
+      "kategori": "K",
+      "type": "beslutning",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-5",
+      "objekt": "at rettsboken skal føres på samisk",
+      "avgrensning": "avgjøres av rettens leder når forhandlingsspråket er samisk",
+      "sitat": "Er forhandlingsspråket samisk, kan rettens leder bestemme at også rettsboken skal føres på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k30."
+    },
+    {
+      "id": "k32",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-5",
+      "modalitet": "skal",
+      "objekt": "oversettelse til norsk av rettsbok ført på samisk",
+      "sitat": "Domstolen sørger for oversettelse til norsk",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«sørger for» er normativ presens (skal)."
+    },
+    {
+      "id": "k33",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "dom",
+      "hjemmel": "sl:§3-4/ledd-1/punkt-6",
+      "modalitet": "skal",
+      "objekt": "oversettelse til samisk av rettsbøker skrevet på norsk når en part krever det",
+      "avgrensning": "et slikt krav bryter ingen frist",
+      "sitat": "Domstolen sørger for at rettsbøker som er skrevet på norsk, oversettes til samisk når en part krever det",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«sørger for» er normativ presens (skal)."
+    },
+    {
+      "id": "k34",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "husleietvistutvalget",
+      "hjemmel": "sl:§3-4a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "oversettelse til samisk av vedtak eller forlik skrevet på norsk når en part krever det",
+      "avgrensning": "for kostnadene gjelder rettsgebyrloven § 2 andre ledd tredje punktum",
+      "sitat": "Husleietvistutvalget skal sørge for at vedtak eller forlik skrevet på norsk, oversettes til samisk når en part krever det",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«skal sørge for» gir F sørge for med modalitet skal."
+    },
+    {
+      "id": "k35",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "husleietvistutvalget",
+      "hjemmel": "sl:§3-4a/ledd-1",
+      "objekt": "mottak av skriftlige og muntlige henvendelser på samisk etter § 3-4 første ledd nr. 1 og 2, med oversettelse til norsk når henvendelsen formidles til en motpart",
+      "sitat": "Reglene i § 3-4 første ledd nr. 1 og nr. 2 gjelder også i Husleietvistutvalget",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Henvisningen gjør nr. 1 og 2 gjeldende for utvalget; som k25–k27."
+    },
+    {
+      "id": "k36",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "husleietvistutvalget",
+      "hjemmel": "sl:§3-4a/ledd-1",
+      "objekt": "bruk av samisk i muntlig behandling og mekling etter § 3-4 første ledd nr. 3 og 4",
+      "avgrensning": "så langt reglene passer, for saker som er gjenstand for muntlig behandling eller mekling",
+      "sitat": "Reglene i § 3-4 første ledd nr. 3 og nr. 4 gjelder så langt de passer for saker som er gjenstand for muntlig behandling eller mekling i Husleietvistutvalget",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k35."
+    },
+    {
+      "id": "k37",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "pol",
+      "hjemmel": "sl:§3-4b/ledd-1/punkt-1",
+      "objekt": "at enhver kan tale samisk i avhør på organets kontor",
+      "sitat": "Enhver har rett til å tale samisk i avhør på organets kontor",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k38",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "pol",
+      "hjemmel": "sl:§3-4b/ledd-1/punkt-2",
+      "objekt": "bruk av samisk ved muntlig anmeldelse og rettsmiddelerklæring",
+      "sitat": "Enhver har rett til å bruke samisk ved muntlig anmeldelse og rettsmiddelerklæring",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k39",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "krim",
+      "hjemmel": "sl:§3-4c/ledd-1/punkt-1",
+      "objekt": "innsattes bruk av samisk ved muntlig rettsmiddelerklæring til fengselsmyndigheten",
+      "sitat": "Innsatte har rett til å bruke samisk ved muntlig rettsmiddelerklæring til fengselsmyndigheten",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05."
+    },
+    {
+      "id": "k41",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "krim",
+      "hjemmel": "sl:§3-4c/ledd-1/punkt-3",
+      "objekt": "betjening på samisk for innsatte som ønsker å bruke samisk for å ivareta egne interesser",
+      "sitat": "§ 3-5 gjelder tilsvarende for innsatte",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Henvisningen til § 3-5; som k42."
+    },
+    {
+      "id": "k42",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "inst",
+      "til": "suk",
+      "hjemmel": "sl:§3-5/ledd-1",
+      "objekt": "betjening på samisk for den som ønsker å bruke samisk for å ivareta egne interesser",
+      "avgrensning": "gjelder ikke landsomfattende institusjoner, med mindre forskrift fastsatt av Kongen sier noe annet (annet ledd)",
+      "sitat": "Den som ønsker å bruke samisk for å ivareta egne interesser overfor offentlige helse- og omsorgsinstitusjoner og barnevernsinstitusjoner i språkutviklingskommuner og i språkvitaliseringskommuner, har rett til å bli betjent på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05. Til = kommunekategorien institusjonen ligger i."
+    },
+    {
+      "id": "k43",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "inst",
+      "til": "svk",
+      "hjemmel": "sl:§3-5/ledd-1",
+      "objekt": "betjening på samisk for den som ønsker å bruke samisk for å ivareta egne interesser",
+      "avgrensning": "gjelder ikke landsomfattende institusjoner, med mindre forskrift fastsatt av Kongen sier noe annet (annet ledd)",
+      "sitat": "Den som ønsker å bruke samisk for å ivareta egne interesser overfor offentlige helse- og omsorgsinstitusjoner og barnevernsinstitusjoner i språkutviklingskommuner og i språkvitaliseringskommuner, har rett til å bli betjent på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k42."
+    },
+    {
+      "id": "k44",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "men",
+      "til": "suk",
+      "hjemmel": "sl:§3-6/ledd-1",
+      "objekt": "individuelle kirkelige tjenester på samisk",
+      "sitat": "Enhver har rett til individuelle kirkelige tjenester på samisk i Den norske kirkes menigheter i språkutviklingskommuner og språkvitaliseringskommuner",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05. Til = kommunekategorien menigheten ligger i.",
+      "kommentar": "Kirkeordning for Den norske kirke § 42a tredje ledd legger også en plikt på «Kirkelige organer», og Den norske kirke er eget rettssubjekt (trossamfunnsloven § 11). Den norske kirke finnes ikke som aktør i basen, så den kanten er ikke skrevet (juristrunde 2)."
+    },
+    {
+      "id": "k45",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "men",
+      "til": "svk",
+      "hjemmel": "sl:§3-6/ledd-1",
+      "objekt": "individuelle kirkelige tjenester på samisk",
+      "sitat": "Enhver har rett til individuelle kirkelige tjenester på samisk i Den norske kirkes menigheter i språkutviklingskommuner og språkvitaliseringskommuner",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k44.",
+      "kommentar": "Kirkeordning for Den norske kirke § 42a tredje ledd legger også en plikt på «Kirkelige organer», og Den norske kirke er eget rettssubjekt (trossamfunnsloven § 11). Den norske kirke finnes ikke som aktør i basen, så den kanten er ikke skrevet (juristrunde 2)."
+    },
+    {
+      "id": "k46",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "oo",
+      "hjemmel": "sl:§3-7/ledd-1",
+      "objekt": "permisjon med lønn for ansatte som skal skaffe seg kunnskap i samisk, når organet har behov for slik kompetanse",
+      "avgrensning": "retten kan gjøres betinget av at den ansatte forplikter seg til å arbeide for organet en viss tid etter utdanningen",
+      "sitat": "Ansatte i offentlige organer har rett til permisjon med lønn for å skaffe seg kunnskap i samisk dersom organet har behov for slik kompetanse",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05: retten retter seg mot arbeidsgiveren, organet. «offentlige organer» er definert i § 3-1 nr. 2."
+    },
+    {
+      "id": "k47b",
+      "kategori": "R",
+      "type": "har_delegert_til",
+      "fra": "kongen",
+      "til": "kd",
+      "hjemmel": "del09:punkt-2",
+      "avgrensning": "Kongens myndighet etter sameloven § 3-8",
+      "sitat": "Kongens myndighet etter sameloven § 3-8 delegeres til Kunnskapsdepartementet",
+      "kunnskapsstatus": "tekstfunn",
+      "begrunnelse": "Annet punktum er fortsatt gjeldende: § 3-8 første ledd gir fremdeles Kongen forskriftskompetanse (fasiten u214). Juristrunde 1, k47."
+    },
+    {
+      "id": "k48",
+      "kategori": "P",
+      "type": "betaling",
+      "fra": "staten",
+      "hjemmel": "opl92:§2/ledd-2",
+      "modalitet": "skal",
+      "objekt": "100 prosent tilskudd til fullført kurs i samisk på grunnskolens område",
+      "sitat": "Til fullført kurs på grunnskolens område yter staten 100 prosent tilskudd",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "Normativ presens «yter staten» (skal, docs/33 §4.5). Mottakeren (studieforbund eller nettskole) har ingen node; til = null."
+    },
+    {
+      "id": "k49",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "suk",
+      "hjemmel": "sl:§3-9/ledd-1",
+      "modalitet": "skal",
+      "objekt": "at samisk er likestilt med norsk internt i den kommunale administrasjonen og i kommunestyret",
+      "sitat": "I språkutviklingskommuner skal samisk være likestilt med norsk internt i den kommunale administrasjonen og i kommunestyret",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Setningens subjekt er språket, ikke kommunen; kommunen er den som må sørge for likestillingen i egen administrasjon og eget kommunestyre."
+    },
+    {
+      "id": "k50",
+      "kategori": "K",
+      "type": "beslutning",
+      "fra": "suk",
+      "hjemmel": "sl:§3-9/ledd-1",
+      "delegeringsadgang": "uttrykkelig_forbudt",
+      "objekt": "at samisk skal være likestilt med norsk i andre folkevalgte organer",
+      "avgrensning": "kommunestyret selv; ikke direkte valgte kommunedelsutvalg og interkommunale folkevalgte organer",
+      "sitat": "Kommunestyret kan selv bestemme at samisk skal være likestilt med norsk i andre folkevalgte organer",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«kan selv bestemme» er kompetanse som ikke kan delegeres (docs/33 §4.3, «kommunestyret selv»). Kommunestyret er kommunens organ og står i avgrensningen."
+    },
+    {
+      "id": "k51",
+      "kategori": "K",
+      "type": "beslutning",
+      "fra": "kommune",
+      "hjemmel": "sl:§3-9/ledd-2",
+      "delegeringsadgang": "uttrykkelig_forbudt",
+      "objekt": "at samisk skal være likestilt med norsk i hele eller deler av den interne kommunale administrasjonen og i folkevalgte organer",
+      "avgrensning": "gjelder kommuner som ikke er språkutviklingskommuner («øvrige kommuner»); kommunestyret selv; ikke direkte valgte kommunedelsutvalg og interkommunale folkevalgte organer",
+      "sitat": "I øvrige kommuner kan kommunestyret selv bestemme at samisk skal være likestilt med norsk i hele eller deler av den interne kommunale administrasjonen",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "«øvrige kommuner» er alle kommuner som ikke er språkutviklingskommuner, også utenfor forvaltningsområdet. Det finnes ingen node for komplementet; klassen «kommune» med avgrensning brukes."
+    },
+    {
+      "id": "k52",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "ssk",
+      "hjemmel": "sl:§3-10/ledd-1",
+      "modalitet": "skal",
+      "objekt": "samisk språk- og kulturtilbud til barn, unge og eldre",
+      "sitat": "Språkstimuleringskommuner skal sørge for et samisk språk- og kulturtilbud til barn, unge og eldre",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«skal sørge for» gir F sørge for med modalitet skal."
+    },
+    {
+      "id": "k53",
+      "kategori": "K",
+      "type": "klage",
+      "fra": "statsforvalter",
+      "til": "suk",
+      "hjemmel": "sl:§3-11/ledd-1",
+      "avgrensning": "klage over at organet ikke følger bestemmelsene i sameloven kapittel 3",
+      "sitat": "Statsforvalteren er klageinstans når klagen angår kommunale eller fylkeskommunale organ",
+      "kunnskapsstatus": "fortolkning",
+      "begrunnelse": "«er klageinstans» er K klage (docs/33 §4.3). Statsforvalteren leses distributivt. «kommunale eller fylkeskommunale organ» som omfattes av kapittel 3 er kommunene og fylkeskommunene i forvaltningsområdet; én kant per gruppe (L13, juristrunde 1, k53).",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ]
+    },
+    {
+      "id": "k53b",
+      "kategori": "K",
+      "type": "klage",
+      "fra": "statsforvalter",
+      "til": "svk",
+      "hjemmel": "sl:§3-11/ledd-1",
+      "avgrensning": "klage over at organet ikke følger bestemmelsene i sameloven kapittel 3",
+      "sitat": "Statsforvalteren er klageinstans når klagen angår kommunale eller fylkeskommunale organ",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k53."
+    },
+    {
+      "id": "k53c",
+      "kategori": "K",
+      "type": "klage",
+      "fra": "statsforvalter",
+      "til": "ssk",
+      "hjemmel": "sl:§3-11/ledd-1",
+      "avgrensning": "klage over at organet ikke følger bestemmelsene i sameloven kapittel 3",
+      "sitat": "Statsforvalteren er klageinstans når klagen angår kommunale eller fylkeskommunale organ",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k53."
+    },
+    {
+      "id": "k53d",
+      "kategori": "K",
+      "type": "klage",
+      "fra": "statsforvalter",
+      "til": "fkfo",
+      "hjemmel": "sl:§3-11/ledd-1",
+      "avgrensning": "fylkeskommunale organer, også tannklinikkene; klage over at organet ikke følger bestemmelsene i sameloven kapittel 3",
+      "sitat": "Statsforvalteren er klageinstans når klagen angår kommunale eller fylkeskommunale organ",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k53."
+    },
+    {
+      "id": "k54",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "sametinget",
+      "hjemmel": "sl:§3-12/ledd-1",
+      "modalitet": "skal",
+      "objekt": "vern og videre utvikling av samiske språk i Norge",
+      "sitat": "Sametinget skal arbeide for vern og videre utvikling av samiske språk i Norge",
+      "kunnskapsstatus": "fortolkning",
+      "begrunnelse": "«skal arbeide for» føres som sørge for inntil typen for innsats er avgjort (begrepsmanualen §F, åpent spørsmål 1; fasiten u224). «i Norge» gir til = Norge.",
+      "til": "norge",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ]
+    },
+    {
+      "id": "k55",
+      "kategori": "K",
+      "type": "beslutning",
+      "fra": "sametinget",
+      "til": "kommune",
+      "hjemmel": "sl:§3-12/ledd-2",
+      "objekt": "tildeling av midler for gjennomføringen av reglene i sameloven kapittel 3",
+      "sitat": "Sametinget tildeler midler til kommuner og fylkeskommuner for gjennomføringen av reglene i kapittelet her",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Kommunene og fylkeskommunene får midlene som offentlig myndighet, ikke «i samme egenskap som en privat person» (fvl. § 2 første ledd bokstav e). Tildelingen er derfor beslutning, ikke enkeltvedtak (juristrunde 1, k55). Én kant per motpart (L13)."
+    },
+    {
+      "id": "k56",
+      "kategori": "K",
+      "type": "beslutning",
+      "fra": "sametinget",
+      "til": "fylkeskommune",
+      "hjemmel": "sl:§3-12/ledd-2",
+      "objekt": "tildeling av midler for gjennomføringen av reglene i sameloven kapittel 3",
+      "sitat": "Sametinget tildeler midler til kommuner og fylkeskommuner for gjennomføringen av reglene i kapittelet her",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Kommunene og fylkeskommunene får midlene som offentlig myndighet, ikke «i samme egenskap som en privat person» (fvl. § 2 første ledd bokstav e). Tildelingen er derfor beslutning, ikke enkeltvedtak (juristrunde 1, k55). Én kant per motpart (L13)."
+    },
+    {
+      "id": "k57",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "fkfo",
+      "hjemmel": "sl:§3-13/ledd-1",
+      "modalitet": "skal",
+      "objekt": "drøfting av utfordringer for samisk språk i regional planstrategi, og overordnede mål for å styrke samisk språk i regional plan",
+      "sitat": "Fylkeskommuner og kommuner i forvaltningsområdet for samiske språk skal drøfte utfordringer for samisk språk i regional planstrategi og kommunens planstrategi",
+      "kunnskapsstatus": "fortolkning",
+      "begrunnelse": "«skal drøfte» og «skal fastsettes» er en planleggingsplikt uten motpart. Typen sorge_for er en vurdering, ikke en ordform i typetabellen (juristrunde 1, k57). Raden dekker begge punktumene.",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ]
+    },
+    {
+      "id": "k58",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "suk",
+      "hjemmel": "sl:§3-13/ledd-1",
+      "modalitet": "skal",
+      "objekt": "drøfting av utfordringer for samisk språk i kommunens planstrategi, og kommunens mål for å styrke samisk språk i en tematisk kommunedelplan eller i kommuneplanens samfunnsdel",
+      "sitat": "Fylkeskommuner og kommuner i forvaltningsområdet for samiske språk skal drøfte utfordringer for samisk språk i regional planstrategi og kommunens planstrategi",
+      "kunnskapsstatus": "fortolkning",
+      "begrunnelse": "«skal drøfte» og «skal fastsettes» er en planleggingsplikt uten motpart. Typen sorge_for er en vurdering, ikke en ordform i typetabellen (juristrunde 1, k57). Raden dekker begge punktumene.",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ]
+    },
+    {
+      "id": "k59",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "svk",
+      "hjemmel": "sl:§3-13/ledd-1",
+      "modalitet": "skal",
+      "objekt": "drøfting av utfordringer for samisk språk i kommunens planstrategi, og kommunens mål for å styrke samisk språk i en tematisk kommunedelplan eller i kommuneplanens samfunnsdel",
+      "sitat": "Fylkeskommuner og kommuner i forvaltningsområdet for samiske språk skal drøfte utfordringer for samisk språk i regional planstrategi og kommunens planstrategi",
+      "kunnskapsstatus": "fortolkning",
+      "begrunnelse": "«skal drøfte» og «skal fastsettes» er en planleggingsplikt uten motpart. Typen sorge_for er en vurdering, ikke en ordform i typetabellen (juristrunde 1, k57). Raden dekker begge punktumene.",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ]
+    },
+    {
+      "id": "k60",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "ssk",
+      "hjemmel": "sl:§3-13/ledd-1",
+      "modalitet": "skal",
+      "objekt": "drøfting av utfordringer for samisk språk i kommunens planstrategi, og kommunens mål for å styrke samisk språk i en tematisk kommunedelplan eller i kommuneplanens samfunnsdel",
+      "sitat": "Fylkeskommuner og kommuner i forvaltningsområdet for samiske språk skal drøfte utfordringer for samisk språk i regional planstrategi og kommunens planstrategi",
+      "kunnskapsstatus": "fortolkning",
+      "begrunnelse": "«skal drøfte» og «skal fastsettes» er en planleggingsplikt uten motpart. Typen sorge_for er en vurdering, ikke en ordform i typetabellen (juristrunde 1, k57). Raden dekker begge punktumene.",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ]
+    },
+    {
+      "id": "k63",
+      "kategori": "K",
+      "type": "normgivning",
+      "normform": "forskrift",
+      "fra": "kongen",
+      "til": "fo",
+      "hjemmel": "sl:§3-15/ledd-1",
+      "objekt": "hvilke kommuner og fylkeskommuner som inngår i forvaltningsområdet for samiske språk, og hvilke kommuner som er språkutviklings-, språkvitaliserings- og språkstimuleringskommuner",
+      "sitat": "Kongen gir forskrift om hvilke kommuner og fylkeskommuner som skal inngå i forvaltningsområdet for samiske språk",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«gir forskrift om» er normgivning. Forvaltningsområdet er det forskriften fastsetter (motpart/område).",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "k64",
+      "kategori": "K",
+      "type": "normgivning",
+      "normform": "forskrift",
+      "fra": "kongen",
+      "hjemmel": "sl:§3-15/ledd-2",
+      "objekt": "at bestemmelsene i sameloven kapittel 3 helt eller delvis skal gjelde for andre statlige offentlige organer, fylkeskommunale enheter eller private rettssubjekter som treffer enkeltvedtak eller utferdiger forskrift på vegne av stat, fylkeskommune eller kommune",
+      "sitat": "Kongen kan gi forskrift om at bestemmelsene i dette kapittelet også skal gjelde helt eller delvis for andre statlige offentlige organer",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«kan gi forskrift om» er normgivning.",
+      "delegeringsadgang": "ikke_regulert",
+      "delegering_slutning": "trolig_delegerbar"
+    },
+    {
+      "id": "k65",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "oo",
+      "hjemmel": "spr:§1/ledd-2",
+      "modalitet": "skal",
+      "objekt": "at reglene i sameloven kapittel 3 og forskrift til samelovens språkregler blir fulgt",
+      "sitat": "Alle offentlige organ som omfattes av samelovens kapittel 3 og denne forskriften, plikter å sørge for at reglene blir fulgt",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«plikter å sørge for» gir F sørge for med modalitet skal."
+    },
+    {
+      "id": "k66",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "oo",
+      "hjemmel": "spr:§1/ledd-3",
+      "objekt": "kompetent samiskspråklig personell",
+      "sitat": "Hvert organ har ansvaret for at det har kompetent samiskspråklig personell",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«har ansvaret for» gir F sørge for uten modalitet."
+    },
+    {
+      "id": "k67",
+      "kategori": "P",
+      "type": "samarbeid",
+      "fra": "oo",
+      "til": "oo",
+      "hjemmel": "spr:§2/ledd-1",
+      "modalitet": "bor",
+      "objekt": "samiskopplæring for tilsatte",
+      "avgrensning": "der det praktisk og økonomisk er fordelaktig",
+      "sitat": "Der det praktisk og økonomisk er fordelaktig, bør samiskopplæringen skje i samarbeid mellom flere organ som omfattes av samelovens kapittel 3 og denne forskriften",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "Samarbeid mellom medlemmer av samme klasse: fra = til = klassen (FORMAT.md, L13). «bør» gir modalitet bor."
+    },
+    {
+      "id": "k68",
+      "kategori": "K",
+      "type": "beslutning",
+      "fra": "oo",
+      "hjemmel": "spr:§2/ledd-3",
+      "objekt": "frafall av refusjonskrav når den tilsatte ikke oppfyller vilkårene om plikttjeneste eller dokumentasjon av deltakelse i opplæring",
+      "avgrensning": "når sterke velferds- eller tjenestemessige grunner foreligger",
+      "sitat": "Når sterke velferds- eller tjenestemessige grunner foreligger, kan etaten frafalle refusjonskravet",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "«kan etaten frafalle» er kompetanse hos arbeidsgiveren. Ikke enkeltvedtak etter fvl. § 2 (arbeidsgivers krav mot egen ansatt), derfor beslutning. «etaten» er organet som ga permisjonen."
+    },
+    {
+      "id": "k69",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "sametinget",
+      "hjemmel": "spr:§3/ledd-1",
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og svar på samisk, muntlig og skriftlig, slik § 3-3 første ledd ga lokale offentlige organer da forskriften ble gitt",
+      "sitat": "Reglene i sameloven § 3-2, § 3-3 første ledd, § 3-7 og § 3-11 gjelder også for Sametinget",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Forskriften er fra 2003 og viser til § 3-3 slik den lød da: første ledd ga lokale offentlige organer plikt til svar på samisk, muntlig og skriftlig. Kapittel 3 ble skrevet om fra 1.1.2024 uten at forskriften ble endret. Henvisningen leses etter innholdet den hadde (juristrunde 1, k69). Uklarhet: hvilket ledd i dagens § 3-3 den svarer til.",
+      "avgrensning": "forskriften viser til § 3-3 første ledd i ordlyden før 1.1.2024; hvilket ledd i dagens § 3-3 dette svarer til, er uavklart"
+    },
+    {
+      "id": "k70",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "sametinget",
+      "hjemmel": "spr:§3/ledd-1",
+      "objekt": "permisjon med lønn for ansatte som skal skaffe seg kunnskap i samisk, når organet har behov for slik kompetanse (sameloven § 3-7)",
+      "sitat": "Reglene i sameloven § 3-2, § 3-3 første ledd, § 3-7 og § 3-11 gjelder også for Sametinget",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k69."
+    },
+    {
+      "id": "k71",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "samisk_hogskole",
+      "hjemmel": "spr:§3/ledd-1",
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og svar på samisk, muntlig og skriftlig, slik § 3-3 første ledd ga lokale offentlige organer da forskriften ble gitt",
+      "sitat": "Samisk høgskole",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Forskriften er fra 2003 og viser til § 3-3 slik den lød da: første ledd ga lokale offentlige organer plikt til svar på samisk, muntlig og skriftlig. Kapittel 3 ble skrevet om fra 1.1.2024 uten at forskriften ble endret. Henvisningen leses etter innholdet den hadde (juristrunde 1, k69). Uklarhet: hvilket ledd i dagens § 3-3 den svarer til.",
+      "avgrensning": "forskriften viser til § 3-3 første ledd i ordlyden før 1.1.2024; hvilket ledd i dagens § 3-3 dette svarer til, er uavklart"
+    },
+    {
+      "id": "k72",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "samisk_hogskole",
+      "hjemmel": "spr:§3/ledd-1",
+      "objekt": "permisjon med lønn for ansatte som skal skaffe seg kunnskap i samisk, når organet har behov for slik kompetanse (sameloven § 3-7)",
+      "sitat": "Samisk høgskole",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k69."
+    },
+    {
+      "id": "k73",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "svgs_karasjok",
+      "hjemmel": "spr:§3/ledd-1",
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og svar på samisk, muntlig og skriftlig, slik § 3-3 første ledd ga lokale offentlige organer da forskriften ble gitt",
+      "sitat": "statlige samiske skoler",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Forskriften er fra 2003 og viser til § 3-3 slik den lød da: første ledd ga lokale offentlige organer plikt til svar på samisk, muntlig og skriftlig. Kapittel 3 ble skrevet om fra 1.1.2024 uten at forskriften ble endret. Henvisningen leses etter innholdet den hadde (juristrunde 1, k69). Uklarhet: hvilket ledd i dagens § 3-3 den svarer til.",
+      "avgrensning": "forskriften viser til § 3-3 første ledd i ordlyden før 1.1.2024; hvilket ledd i dagens § 3-3 dette svarer til, er uavklart"
+    },
+    {
+      "id": "k74",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "svgs_karasjok",
+      "hjemmel": "spr:§3/ledd-1",
+      "objekt": "permisjon med lønn for ansatte som skal skaffe seg kunnskap i samisk, når organet har behov for slik kompetanse (sameloven § 3-7)",
+      "sitat": "statlige samiske skoler",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k73."
+    },
+    {
+      "id": "k75",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "svgs_kautokeino",
+      "hjemmel": "spr:§3/ledd-1",
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og svar på samisk, muntlig og skriftlig, slik § 3-3 første ledd ga lokale offentlige organer da forskriften ble gitt",
+      "sitat": "statlige samiske skoler",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Forskriften er fra 2003 og viser til § 3-3 slik den lød da: første ledd ga lokale offentlige organer plikt til svar på samisk, muntlig og skriftlig. Kapittel 3 ble skrevet om fra 1.1.2024 uten at forskriften ble endret. Henvisningen leses etter innholdet den hadde (juristrunde 1, k69). Uklarhet: hvilket ledd i dagens § 3-3 den svarer til.",
+      "avgrensning": "forskriften viser til § 3-3 første ledd i ordlyden før 1.1.2024; hvilket ledd i dagens § 3-3 dette svarer til, er uavklart"
+    },
+    {
+      "id": "k76",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "svgs_kautokeino",
+      "hjemmel": "spr:§3/ledd-1",
+      "objekt": "permisjon med lønn for ansatte som skal skaffe seg kunnskap i samisk, når organet har behov for slik kompetanse (sameloven § 3-7)",
+      "sitat": "statlige samiske skoler",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k73."
+    },
+    {
+      "id": "k77",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "uit",
+      "hjemmel": "spr:§3/ledd-2",
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og skriftlig svar på samisk på skriftlige henvendelser (§ 3-3 andre ledd i ordlyden før 1.1.2024, regionale organer)",
+      "sitat": "Reglene i sameloven § 3-2, § 3-3 andre ledd, § 3-7 og § 3-11 gjelder også for Direktoratet for naturforvaltning og for Universitetet i Tromsø",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Forskriften viser til § 3-3 andre ledd slik den lød i 2003: skriftlig svar fra regionale offentlige organer. Dagens annet ledd (samtidig muntlig svar) gjelder bare språkutviklingskommunene; den mekaniske lesningen ville gitt UiT en plikt forskriften ikke ga (juristrunde 1, k77). «Universitetet i Tromsø» er i dag UiT Norges arktiske universitet, samme organisasjonsnummer (Forvaltningsdatabasen 21744; ikke hjemmel, CLAUDE.md §24).",
+      "avgrensning": "forskriften viser til § 3-3 andre ledd i ordlyden før 1.1.2024 (skriftlig svar fra regionale organer), ikke dagens annet ledd om samtidig muntlig svar"
+    },
+    {
+      "id": "k78",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "uit",
+      "hjemmel": "spr:§3/ledd-2",
+      "objekt": "permisjon med lønn for ansatte som skal skaffe seg kunnskap i samisk, når organet har behov for slik kompetanse (sameloven § 3-7)",
+      "sitat": "Reglene i sameloven § 3-2, § 3-3 andre ledd, § 3-7 og § 3-11 gjelder også for Direktoratet for naturforvaltning og for Universitetet i Tromsø",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k77."
+    },
+    {
+      "id": "k79",
+      "kategori": "F",
+      "type": "forvaltning",
+      "fra": "aid_2006",
+      "hjemmel": "del09:punkt-1",
+      "objekt": "sameloven kapittel 3",
+      "objekt_eli": "https://lovdata.no/eli/lov/1987/06/12/56/nor",
+      "sitat": "Arbeids- og inkluderingsdepartementet får forvaltningsansvaret for lov 12. juni 1987 nr. 56 om Sametinget og andre samiske rettsforhold (sameloven) kapittel 3",
+      "kunnskapsstatus": "tekstfunn",
+      "begrunnelse": "«får forvaltningsansvaret» er ressortfordeling (begrepsmanualen §F). Vedtaket er fra 2009-06-26, så det er departementet med det navnet 2006–2009, ikke dagens Arbeids- og inkluderingsdepartementet (CLAUDE.md §24, identiteten avgjøres av vedtaket). Etterfølgerkjeden fører ansvaret videre.",
+      "avgrensning": "til og med 31.12.2009; fra 1.1.2010 Fornyings-, administrasjons- og kirkedepartementet (forskrift 2009-12-18-1582 vedlegg 3 punkt 10)",
+      "gyldig_til": "2009-12-31"
+    },
+    {
+      "id": "k79b",
+      "kategori": "F",
+      "type": "forvaltning",
+      "fra": "fad",
+      "hjemmel": "dep10:kap-vedlegg3/punkt-10",
+      "objekt": "sameloven",
+      "objekt_eli": "https://lovdata.no/eli/lov/1987/06/12/56/nor",
+      "gyldig_fra": "2010-01-01",
+      "avgrensning": "fra 1.1.2010; ansvaret for hele loven",
+      "sitat": "Lov 12. juni 1987 nr. 56 om Sametinget og andre samiske rettsforhold",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "Punkt 6 overfører ansvaret for lover etter vedleggene, og overskriften på vedlegg 3 er «Oversikt over lover Fornyings-, administrasjons- og kirkedepartementet skal ha ansvaret for» (feltet overskrift på noden kap-vedlegg3; ressortregelen fra #395). Juristrunde 1, k79, og runde 2. Videre kjede (KMD 2014, KDD 2022) er ikke modellert her."
+    },
+    {
+      "id": "k80",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "suk",
+      "hjemmel": "hotl:§3-10/ledd-4",
+      "modalitet": "skal",
+      "objekt": "at samiske pasienters eller brukeres behov for tilrettelagte tjenester blir vektlagt ved utforming av helse- og omsorgstjenesten, også den utvidede retten til bruk av samisk etter sameloven § 3-5",
+      "sitat": "Kommuner innenfor forvaltningsområdet for samisk språk, jf. sameloven § 3-1 nr. 1, skal i tillegg til det som fremgår av første og andre ledd, sørge for at samiske pasienters eller brukeres behov for tilrettelagte tjenester blir vektlagt ved utforming av tjenesten",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«skal ... sørge for» gir F sørge for. Kommunene i forvaltningsområdet er de tre kategoriene; én kant per kategori."
+    },
+    {
+      "id": "k81",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "svk",
+      "hjemmel": "hotl:§3-10/ledd-4",
+      "modalitet": "skal",
+      "objekt": "at samiske pasienters eller brukeres behov for tilrettelagte tjenester blir vektlagt ved utforming av helse- og omsorgstjenesten, også den utvidede retten til bruk av samisk etter sameloven § 3-5",
+      "sitat": "Kommuner innenfor forvaltningsområdet for samisk språk, jf. sameloven § 3-1 nr. 1, skal i tillegg til det som fremgår av første og andre ledd, sørge for at samiske pasienters eller brukeres behov for tilrettelagte tjenester blir vektlagt ved utforming av tjenesten",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "Som k80."
+    },
+    {
+      "id": "k82",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "ssk",
+      "hjemmel": "hotl:§3-10/ledd-4",
+      "modalitet": "skal",
+      "objekt": "at samiske pasienters eller brukeres behov for tilrettelagte tjenester blir vektlagt ved utforming av helse- og omsorgstjenesten",
+      "avgrensning": "den utvidede retten etter sameloven § 3-5 gjelder bare institusjoner i språkutviklings- og språkvitaliseringskommuner",
+      "sitat": "Kommuner innenfor forvaltningsområdet for samisk språk, jf. sameloven § 3-1 nr. 1, skal i tillegg til det som fremgår av første og andre ledd, sørge for at samiske pasienters eller brukeres behov for tilrettelagte tjenester blir vektlagt ved utforming av tjenesten",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "Som k80."
+    },
+    {
+      "id": "k83",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "rhf",
+      "hjemmel": "hfl:§35/ledd-3",
+      "modalitet": "skal",
+      "objekt": "at den enkelte pasients utvidede rett til bruk av samisk språk i spesialisthelsetjenesten blir ivaretatt (sameloven § 3-5)",
+      "sitat": "Regionalt helseforetak skal sørge for at den enkelte pasients utvidede rett til bruk av samisk språk i spesialisthelsetjenesten blir ivaretatt",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«skal sørge for» gir F sørge for. Henvisningen «§ 3-1 bokstav b» i loven svarer ikke til dagens § 3-1 (nr. 1 og 2); den er ikke brukt."
+    },
+    {
+      "id": "k84",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "finnmarkskommisjonen",
+      "hjemmel": "fil:§44/ledd-1",
+      "objekt": "bruk av samisk etter sameloven § 3-4 første ledd: skriftlige og muntlige henvendelser, tale i møter, forhandlingsspråk og oversettelse",
+      "sitat": "Sameloven § 3-4 første ledd gjelder også for Finnmarkskommisjonen",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Henvisningen gjør § 3-4 første ledd gjeldende for kommisjonen; som k25–k33."
+    },
+    {
+      "id": "k84b",
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "finnmarkskommisjonen",
+      "hjemmel": "sl:§3-3a/ledd-1",
+      "modalitet": "skal",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "sitat": "Offentlige organer som er omfattet av bestemmelsene i §§ 3-3, 3-4, 3-4 a, 3-4 b og 3-5, skal aktivt informere om retten til å bruke samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Finnmarksloven § 44 første ledd gjør § 3-4 første ledd gjeldende for kommisjonen, så den er omfattet av § 3-4 (juristrunde 1, k84)."
+    },
+    {
+      "id": "k85",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "suk",
+      "hjemmel": "oppl:§3-2/ledd-2",
+      "objekt": "opplæring i og på samisk for alle elever som bor i kommunen",
+      "sitat": "Alle elevar som bur i språkutviklingskommunar eller språkvitaliseringskommunar etter sameloven § 3-1, har rett til opplæring i og på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k05: retten retter seg mot kommunen som skoleeier (opplæringslova). Sameloven § 3-8 annet ledd viser til opplæringslova."
+    },
+    {
+      "id": "k86",
+      "kategori": "F",
+      "type": "sorge_for",
+      "fra": "svk",
+      "hjemmel": "oppl:§3-2/ledd-2",
+      "objekt": "opplæring i og på samisk for alle elever som bor i kommunen",
+      "sitat": "Alle elevar som bur i språkutviklingskommunar eller språkvitaliseringskommunar etter sameloven § 3-1, har rett til opplæring i og på samisk",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Som k85."
+    },
+    {
+      "id": "k87",
+      "kategori": "K",
+      "type": "normgivning",
+      "normform": "forskrift",
+      "fra": "suk",
+      "hjemmel": "oppl:§3-2/ledd-2",
+      "objekt": "at elevene skal ha grunnleggende opplæring i samisk språk og samisk kultur",
+      "sitat": "Språkutviklingskommunar og språkvitaliseringskommunar kan gi forskrift om at elevane skal ha grunnleggjande opplæring i samisk språk og samisk kultur",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "«kan gi forskrift om» er normgivning."
+    },
+    {
+      "id": "k88",
+      "kategori": "K",
+      "type": "normgivning",
+      "normform": "forskrift",
+      "fra": "svk",
+      "hjemmel": "oppl:§3-2/ledd-2",
+      "objekt": "at elevene skal ha grunnleggende opplæring i samisk språk og samisk kultur",
+      "sitat": "Språkutviklingskommunar og språkvitaliseringskommunar kan gi forskrift om at elevane skal ha grunnleggjande opplæring i samisk språk og samisk kultur",
+      "kunnskapsstatus": "normalisering",
+      "begrunnelse": "Som k87."
+    }
+  ],
+  "ikke_modellert": [
+    {
+      "hjemmel": "sl:§1-5/ledd-1",
+      "grunn": "Likeverdsprinsippet har ingen aktør. Det sier at kapittel 3 gjelder sørsamisk, lulesamisk og nordsamisk; det står i definisjonene av klassene, ikke som kant."
+    },
+    {
+      "hjemmel": "sl:§3-1/ledd-1/punkt-1",
+      "grunn": "Medlemskapene i forvaltningsområdet finnes alt (M fra kategoriene og fylkeskommunene, hjemmel forskrift 2005-06-17-657 § 1). Ingen nye kanter."
+    },
+    {
+      "hjemmel": "sl:§3-2/ledd-4",
+      "grunn": "Vurderingen av hvilket samisk språk er en saksbehandlingsregel (regellaget). Står i avgrensningen på k03 og k04."
+    },
+    {
+      "hjemmel": "sl:§3-3/ledd-4",
+      "grunn": "Hvilket samisk språk svaret skal være på, er regellaget. Står i avgrensningen på k05–k14."
+    },
+    {
+      "hjemmel": "sl:§3-3/ledd-5",
+      "grunn": "Unntaket for landsomfattende organer står i avgrensningen. Kongens forskriftskompetanse finnes alt (fasiten u199)."
+    },
+    {
+      "hjemmel": "sl:§3-5/ledd-2",
+      "grunn": "Unntaket står i avgrensningen på k42–k43. Kongens forskriftskompetanse finnes alt (fasiten u210)."
+    },
+    {
+      "hjemmel": "sl:§3-8/ledd-1",
+      "grunn": "Retten til opplæring i samisk har ingen bestemt pliktbærer i sameloven. Kongens forskriftskompetanse finnes alt (fasiten u214). Forskrift 1992-03-31-204 er modellert (k47, k48)."
+    },
+    {
+      "hjemmel": "sl:§3-8/ledd-2",
+      "grunn": "Henvisning til opplæringslova. Opplæringslova § 3-2 annet ledd er modellert for kategoriene (k85–k88); resten av opplæringslova er ikke gått gjennom her."
+    },
+    {
+      "hjemmel": "sl:§3-11/ledd-1",
+      "grunn": "Første punktum («klage til det organet som er nærmest overordnet») har ingen node: hvem som er nærmest overordnet, avhenger av organet. Annet punktum er k53."
+    },
+    {
+      "hjemmel": "sl:§3-11/ledd-2",
+      "grunn": "Klageretten for organisasjoner og organer er en partsposisjon (regellaget, FORMAT.md)."
+    },
+    {
+      "hjemmel": "spr:§1/ledd-1",
+      "grunn": "Tilsynet finnes alt (fasiten u270). Det peker på dagens Arbeids- og inkluderingsdepartementet; ordlyden er fra 2006–2009, så identiteten bør vurderes (uklarhetslisten)."
+    },
+    {
+      "hjemmel": "spr:§2/ledd-2",
+      "grunn": "Vilkårene for permisjon med lønn (plikttjeneste, dokumentasjon) er regellaget."
+    },
+    {
+      "hjemmel": "spr:§2/ledd-4",
+      "grunn": "«bør» for organer som ikke omfattes av § 3-7 har ingen node (alle andre offentlige organer)."
+    },
+    {
+      "hjemmel": "spr:§3/ledd-1",
+      "grunn": "Reindriftsforvaltningen er nedlagt (Forvaltningsdatabasen 19685, 2014) og er ikke aktør. Ingen kant (uklarhetslisten)."
+    },
+    {
+      "hjemmel": "spr:§3/ledd-2",
+      "grunn": "Direktoratet for naturforvaltning er nedlagt (Forvaltningsdatabasen 19804, 2013) og er ikke aktør. Ingen kant (uklarhetslisten). § 3-11 gjelder også, men har ingen node for nærmest overordnet."
+    },
+    {
+      "hjemmel": "del09:punkt-2",
+      "grunn": "Første punktum delegerer Kongens myndighet etter §§ 3-2, 3-3, 3-7, 3-10 og 3-12 i den gamle nummereringen til AID. I dag har bare § 3-3 femte ledd Kongens myndighet av disse, og AID (2006–2009) er nedlagt; ikke modellert (uklarhetslisten). Annet punktum (§ 3-8 til Kunnskapsdepartementet) er k47b."
+    },
+    {
+      "hjemmel": "fo:§1/ledd-1",
+      "grunn": "Medlemskapene finnes alt (14 kommuner og 3 kategorier)."
+    },
+    {
+      "hjemmel": "sl:§3-4c/ledd-1/punkt-2",
+      "grunn": "Juristrunde 1 (k40, godtatt): en frihet for de innsatte, ikke en ytelse fra anstalten. Hører til regellaget som en grense for anstaltens kontroll. (tidligere k40)"
+    },
+    {
+      "hjemmel": "opl92:§2/ledd-1",
+      "grunn": "Juristrunde 1 (k47, godtatt): «nettskole godkjent av departementet» er et vilkår som viser til voksenopplæringsloven (regellaget), ikke en kompetanse i forskriften. (tidligere k47)"
+    },
+    {
+      "hjemmel": "sl:§3-14/ledd-1",
+      "grunn": "Juristrunde 1 (k61, godtatt): «kan etterspørre samisk språkkunnskap» sier at kvalifikasjonskravet er lovlig. Det er et materielt vilkår for ansettelseskompetansen (regellaget), ikke K. (tidligere k61)"
+    },
+    {
+      "hjemmel": "sl:§3-14/ledd-1",
+      "grunn": "Juristrunde 1 (k61, godtatt): «kan etterspørre samisk språkkunnskap» sier at kvalifikasjonskravet er lovlig. Det er et materielt vilkår for ansettelseskompetansen (regellaget), ikke K. (tidligere k62)"
+    },
+    {
+      "hjemmel": "kirkeordningen §42a/ledd-3",
+      "grunn": "«Kirkelige organer skal legge til rette for» individuelle kirkelige tjenester på samisk i menighetene i språkutviklings- og språkvitaliseringskommunene (forskrift 2019-03-30-2307). Juristen foreslo F sorge_for fra Den norske kirke til hver kategori (runde 2, k44). Den norske kirke finnes ikke som aktør i basen; ikke modellert (uklarhetslisten)."
+    }
+  ]
+}

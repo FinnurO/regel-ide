@@ -1,0 +1,197 @@
+[
+ {
+  "id": "k03",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k04",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k12",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k25",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k26",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k27",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k28",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k29",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått. Ny rad lagt til."
+ },
+ {
+  "id": "k30",
+  "svar": "avvis",
+  "tekst": "Rollen «rettens leder» finnes ikke som node i basen (fasitens a31 er ikke importert). Domstolen er innehaveren og rettens leder står i avgrensningen, slik k30 har. Riktig modell når rollen finnes, men ikke nå."
+ },
+ {
+  "id": "k31",
+  "svar": "avvis",
+  "tekst": "Som k30."
+ },
+ {
+  "id": "k32",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k33",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k37",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k38",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k40",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k44",
+  "svar": "avvis",
+  "tekst": "Kontrollen er ikke gjort i korpuset. Teksten knytter retten til tjenester «i Den norske kirkes menigheter», og sokn er eget rettssubjekt etter trossamfunnsloven/kirkeordningen. Klassen beholdes; spørsmålet om ansvaret ligger hos Den norske kirke som arbeidsgiver for prestene, står på uklarhetslisten."
+ },
+ {
+  "id": "k45",
+  "svar": "avvis",
+  "tekst": "Som k44."
+ },
+ {
+  "id": "k47",
+  "svar": "aksepter",
+  "tekst": "Raden utgår. Ny R har_delegert_til Kongen i statsråd → Kunnskapsdepartementet med hjemmel delegeringsvedtaket punkt 2 annet punktum (k47b)."
+ },
+ {
+  "id": "k50",
+  "svar": "avvis",
+  "tekst": "Det finnes ingen node for organet i basen (søk på term 2026-12-23 ga null treff). Konvensjonen i docs/33 §4.3 og #418 er at kompetansen står på kommunen/klassen med organet i avgrensningen, og at «X selv» gir delegeringsadgang uttrykkelig_forbudt. Å opprette en rolle bare for disse radene ville også løsrive kantene fra kommunekategoriene, som er formålet med saken."
+ },
+ {
+  "id": "k51",
+  "svar": "avvis",
+  "tekst": "Det finnes ingen node for organet i basen (søk på term 2026-12-23 ga null treff). Konvensjonen i docs/33 §4.3 og #418 er at kompetansen står på kommunen/klassen med organet i avgrensningen, og at «X selv» gir delegeringsadgang uttrykkelig_forbudt. Å opprette en rolle bare for disse radene ville også løsrive kantene fra kommunekategoriene, som er formålet med saken."
+ },
+ {
+  "id": "k53",
+  "svar": "delvis",
+  "tekst": "Innvendingen godtas. I stedet for til = klassen kommune (som også gir kommuner utenfor forvaltningsområdet) blir det fire kanter: til språkutviklings-, språkvitaliserings- og språkstimuleringskommunene og fylkeskommunene i forvaltningsområdet. Det er de kommunale og fylkeskommunale organene kapittel 3 gjelder."
+ },
+ {
+  "id": "k54",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k55",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k56",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k57",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k58",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k59",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k60",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k61",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k62",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k63",
+  "svar": "aksepter",
+  "tekst": "delegeringsadgang ikke_regulert, delegering_slutning trolig_delegerbar."
+ },
+ {
+  "id": "k64",
+  "svar": "aksepter",
+  "tekst": "Som k63."
+ },
+ {
+  "id": "k69",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k71",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k73",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k75",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k77",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått."
+ },
+ {
+  "id": "k79",
+  "svar": "aksepter",
+  "tekst": "Avgrensning og gyldig til 31.12.2009. Ny F forvaltning for FAD fra 1.1.2010 (k79b); vedleggsoverskriften er kontrollert på Lovdata, den mangler i korpuset, derfor fortolkning."
+ },
+ {
+  "id": "k84",
+  "svar": "aksepter",
+  "tekst": "Rettingen er gjort som foreslått. Ny rad lagt til."
+ }
+]

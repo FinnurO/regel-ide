@@ -1,0 +1,1967 @@
+[
+  {
+    "id": "m01",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Kommunens organer har kommunen som tjenestekrets, og språkutviklingskommunene er i forvaltningsområdet. At kommunen står som medlem for organene sine, er samme typeglidning som fasiten u185 gjør for fylkeskommunene, og klasse i klasse er lov i M. Merknad om klassen (ikke raden): etter § 3-1 nr. 2 omfatter «offentlig organ» også landsomfattende organer, fordi tjenestekretsen deres omfatter kommunene i området. Unntakene i § 3-2 tredje ledd, § 3-3 femte ledd og § 3-5 annet ledd forutsetter det. Navnet «… i forvaltningsområdet» og definisjonen i nye_klasser bør si det uttrykkelig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-1 nr. 2 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift om forvaltningsområdet for samiske språk § 1 første ledd (https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "m02",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Som m01: kommunens organer har kommunen som tjenestekrets, og språkvitaliseringskommunene er i forvaltningsområdet. Klasse i klasse er lov i M.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-1 nr. 2 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift om forvaltningsområdet for samiske språk § 1 første ledd (https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "m03",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Som m01: kommunens organer har kommunen som tjenestekrets, og språkstimuleringskommunene er i forvaltningsområdet. Klasse i klasse er lov i M.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-1 nr. 2 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift om forvaltningsområdet for samiske språk § 1 første ledd (https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "m04",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Ordlyden i § 3-1 nr. 2 sier dette direkte; normalisering er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-1 nr. 2 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-1 nr. 1 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "m05",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Troms fylkeskommune er nevnt med navn; tekstfunn. Fasiten u266–u269 har det samme som O bestar_av; M til klassen er den formen modellen kan bruke.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift om forvaltningsområdet for samiske språk § 1 annet ledd (https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "m06",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Finnmark fylkeskommune er nevnt med navn; tekstfunn. Fasiten u266–u269 har det samme som O bestar_av; M til klassen er den formen modellen kan bruke.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift om forvaltningsområdet for samiske språk § 1 annet ledd (https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "m07",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Nordland fylkeskommune er nevnt med navn; tekstfunn. Fasiten u266–u269 har det samme som O bestar_av; M til klassen er den formen modellen kan bruke.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift om forvaltningsområdet for samiske språk § 1 annet ledd (https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "m08",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Trøndelag fylkeskommune er nevnt med navn; tekstfunn. Fasiten u266–u269 har det samme som O bestar_av; M til klassen er den formen modellen kan bruke.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift om forvaltningsområdet for samiske språk § 1 annet ledd (https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k01",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«det departementet som har ansvaret for loven eller forskriften» er en identifiserende beskrivelse. Klassen departement, lest distributivt og avgrenset til eget regelverk, er riktig projeksjon (som fasiten u186 etter juristrunden i #368). Modalitet skal: modalverb.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-2 første ledd første punktum (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k02",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«har ansvaret for» er attributiv form, så modalitet null er riktig. Normalisering er forsvarlig, for «ansvaret for» står i typetabellen. Fasiten u288 har fortolkning; forskjellen påvirker ikke innholdet. Kommunenes rad finnes alt (u287).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-2 første ledd annet punktum (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k03",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Kunnskapsstatus bør være fortolkning, ikke normalisering. Setningen er passiv («skal skje»), og både typen og fra-noden kommer fra annet punktum («Ansvaret ligger hos det organet som offentliggjør kunngjøringen»), ikke fra en ordform i typetabellen. Tredje ledd har samme bygning og er ført som fortolkning (k04). Fra-klassen er ellers riktig: annet ledd har ikke unntak for landsomfattende organer, og de er offentlige organer etter § 3-1 nr. 2. Til = forvaltningsområdet holder, for teksten sier at kunngjøringen retter seg mot befolkningen der.",
+    "retting": {
+      "kunnskapsstatus": "fortolkning"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-2 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 2 og «Felt»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k04",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Objektet «skjema til bruk overfor organet» binder ansvaret til organet skjemaet skal brukes overfor. Loven sier at ansvaret ligger hos «det organet som utarbeider skjemaet». Det kan være et annet organ, for eksempel et direktorat som lager et skjema kommunene i området bruker. Med objektet slik det står, vises ikke ansvaret hos det organet som lager skjemaet. Unntaket «Dette gjelder likevel ikke landsomfattende organer» knytter seg etter ordlyden til organet skjemaet skal brukes overfor [slutning]. Det bør kontrolleres i forarbeidene til lovendringen som trådte i kraft 1.1.2024 (ikke kontrollert). Til kan ikke være klassen, fordi til ikke kan være samme node som fra; null er riktig.",
+    "retting": {
+      "objekt": "papirbaserte og digitale skjema organet utarbeider til bruk overfor et offentlig organ i forvaltningsområdet, på både samisk og norsk",
+      "avgrensning": "gjelder ikke skjema til bruk overfor landsomfattende organer; ansvaret ligger hos organet som utarbeider skjemaet, også når skjemaet skal brukes overfor et annet organ; organet vurderer hvilket eller hvilke samiske språk (fjerde ledd)"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-2 tredje ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-2 fjerde ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-2/ledd-4)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k05",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Retten for den enkelte er ført som F-projeksjon hos organet retten retter seg mot. Det er i tråd med begrepsmanualen §F test 2 (privat begunstiget hører til regellaget, F-raden er projeksjonen). Den korrelative plikten er ikke en slutning om gjensidighet: den er forutsatt i § 3-11 («Dersom et offentlig organ ikke følger bestemmelsene») og uttrykt i forskrift til samelovens språkregler § 1 annet ledd. Modalitet null er riktig, for teksten har ikke modalverb. Begrunnelsen bør ha tolkningsargumentene ordlyd og kontekst_system.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "sameloven § 3-11 første ledd første punktum (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-11/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 2 og «Felt»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k06",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Retten for den enkelte er ført som F-projeksjon hos organet retten retter seg mot. Det er i tråd med begrepsmanualen §F test 2 (privat begunstiget hører til regellaget, F-raden er projeksjonen). Den korrelative plikten er ikke en slutning om gjensidighet: den er forutsatt i § 3-11 («Dersom et offentlig organ ikke følger bestemmelsene») og uttrykt i forskrift til samelovens språkregler § 1 annet ledd. Modalitet null er riktig, for teksten har ikke modalverb. Begrunnelsen bør ha tolkningsargumentene ordlyd og kontekst_system.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "sameloven § 3-11 første ledd første punktum (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-11/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 2 og «Felt»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k07",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Retten for den enkelte er ført som F-projeksjon hos organet retten retter seg mot. Det er i tråd med begrepsmanualen §F test 2 (privat begunstiget hører til regellaget, F-raden er projeksjonen). Den korrelative plikten er ikke en slutning om gjensidighet: den er forutsatt i § 3-11 («Dersom et offentlig organ ikke følger bestemmelsene») og uttrykt i forskrift til samelovens språkregler § 1 annet ledd. Modalitet null er riktig, for teksten har ikke modalverb. Begrunnelsen bør ha tolkningsargumentene ordlyd og kontekst_system.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "sameloven § 3-11 første ledd første punktum (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-11/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 2 og «Felt»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k08",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Retten for den enkelte er ført som F-projeksjon hos organet retten retter seg mot. Det er i tråd med begrepsmanualen §F test 2 (privat begunstiget hører til regellaget, F-raden er projeksjonen). Den korrelative plikten er ikke en slutning om gjensidighet: den er forutsatt i § 3-11 («Dersom et offentlig organ ikke følger bestemmelsene») og uttrykt i forskrift til samelovens språkregler § 1 annet ledd. Modalitet null er riktig, for teksten har ikke modalverb. Begrunnelsen bør ha tolkningsargumentene ordlyd og kontekst_system. Avgrensningen med femte ledd er riktig. Til kunne vært kategoriene, som i k10 og k11, men til er valgfri.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-3 femte ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-5)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k09",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Retten for den enkelte er ført som F-projeksjon hos organet retten retter seg mot. Det er i tråd med begrepsmanualen §F test 2 (privat begunstiget hører til regellaget, F-raden er projeksjonen). Den korrelative plikten er ikke en slutning om gjensidighet: den er forutsatt i § 3-11 («Dersom et offentlig organ ikke følger bestemmelsene») og uttrykt i forskrift til samelovens språkregler § 1 annet ledd. Modalitet null er riktig, for teksten har ikke modalverb. Begrunnelsen bør ha tolkningsargumentene ordlyd og kontekst_system.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 2 og «Felt»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k10",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Kategorien i til skiller samtidig svar (språkutviklingskommune) fra muntlig svar (språkvitaliseringskommune), og det er gruppen oppgaven gjelder. Kommaet før «som har tjenestekrets» tilsier at relativsetningen avgrenser både tannklinikken og det lokale statlige organet (fasiten u193 merker tvetydigheten). Fortolkning er riktig. Modalitet null er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k11",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Kategorien i til skiller samtidig svar (språkutviklingskommune) fra muntlig svar (språkvitaliseringskommune), og det er gruppen oppgaven gjelder. Kommaet før «som har tjenestekrets» tilsier at relativsetningen avgrenser både tannklinikken og det lokale statlige organet (fasiten u193 merker tvetydigheten). Fortolkning er riktig. Modalitet null er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k12",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Avgrensningen «ikke samtidig» kan leses som et forbud. Loven sier bare «muntlig svar»: det er ikke krav om samtidig svar, men samtidig svar er ikke utelukket.",
+    "retting": {
+      "avgrensning": "uten krav om samtidig svar; gjelder ikke oppdrag utenfor organets kontor; språket etter fjerde ledd"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 tredje ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k13",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Som k10 og k11: kategorien i til bærer forskjellen mellom samtidig og ikke samtidig svar. Fortolkning og modalitet null er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 tredje ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k14",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Som k10 og k11: kategorien i til bærer forskjellen mellom samtidig og ikke samtidig svar. Fortolkning og modalitet null er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 tredje ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k15",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, språkutviklingskommunene (§ 3-3), er omfattet av en av paragrafene § 3-3 a viser til. Språkstimuleringskommunene er riktig utelatt: de er ikke omfattet av §§ 3-3–3-5. Kriminalomsorgens anstalter er heller ikke med; § 3-4 c står ikke i § 3-3 a, og at § 3-5 «gjelder tilsvarende for innsatte», gjør dem neppe omfattet av § 3-5 i denne forstand.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k16",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, språkvitaliseringskommunene (§ 3-3), er omfattet av en av paragrafene § 3-3 a viser til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k17",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, fylkeskommunene i forvaltningsområdet (§ 3-3 første ledd), er omfattet av en av paragrafene § 3-3 a viser til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k18",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, statlige organer med språkutviklings- eller språkvitaliseringskommune i tjenestekretsen (§ 3-3 første ledd), er omfattet av en av paragrafene § 3-3 a viser til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k19",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, lokale statlige organer (§ 3-3 annet og tredje ledd), er omfattet av en av paragrafene § 3-3 a viser til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k20",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, fylkeskommunale tannklinikker (§ 3-3 annet og tredje ledd), er omfattet av en av paragrafene § 3-3 a viser til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k21",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, domstolene (§ 3-4), er omfattet av en av paragrafene § 3-3 a viser til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k22",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, Husleietvistutvalget (§ 3-4 a), er omfattet av en av paragrafene § 3-3 a viser til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k23",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, politi og påtalemyndighet (§ 3-4 b), er omfattet av en av paragrafene § 3-3 a viser til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k24",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Veiledning passer: aktiv informasjon til dem som skal bruke rettighetene, uten en bestemt motpart som kan kreve ytelsen (derfor ikke P informasjon). «skal» gir modalitet skal. Fra-klassen, helse- og omsorgsinstitusjonene og barnevernsinstitusjonene (§ 3-5), er omfattet av en av paragrafene § 3-3 a viser til.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k25",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Til = forvaltningsområdet sier at oppgaven gjelder området. § 3-4 gjelder alle saker for en domstol der embetskretsen helt eller delvis omfatter området, også saker og parter utenfor området (for eksempel Hålogaland lagmannsrett; etter ordlyden også domstoler med hele landet som embetskrets [slutning]). Forvaltningsområdet er kriteriet for klassen, ikke det oppgaven gjelder. Til bør være null. Typen og fortolkningen holder for øvrig (rett for den enkelte, F-projeksjon).",
+    "retting": {
+      "til": null
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 1 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd, innledningen (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k26",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Til = forvaltningsområdet sier at oppgaven gjelder området. § 3-4 gjelder alle saker for en domstol der embetskretsen helt eller delvis omfatter området, også saker og parter utenfor området (for eksempel Hålogaland lagmannsrett; etter ordlyden også domstoler med hele landet som embetskrets [slutning]). Forvaltningsområdet er kriteriet for klassen, ikke det oppgaven gjelder. Til bør være null. Normativ presens «sørger den for» gir skal; normalisering holder.",
+    "retting": {
+      "til": null
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 1 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd, innledningen (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k27",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Til = forvaltningsområdet sier at oppgaven gjelder området. § 3-4 gjelder alle saker for en domstol der embetskretsen helt eller delvis omfatter området, også saker og parter utenfor området (for eksempel Hålogaland lagmannsrett; etter ordlyden også domstoler med hele landet som embetskrets [slutning]). Forvaltningsområdet er kriteriet for klassen, ikke det oppgaven gjelder. Til bør være null.",
+    "retting": {
+      "til": null
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 2 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd, innledningen (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k28",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Til = forvaltningsområdet sier at oppgaven gjelder området. § 3-4 gjelder alle saker for en domstol der embetskretsen helt eller delvis omfatter området, også saker og parter utenfor området (for eksempel Hålogaland lagmannsrett; etter ordlyden også domstoler med hele landet som embetskrets [slutning]). Forvaltningsområdet er kriteriet for klassen, ikke det oppgaven gjelder. Til bør være null.",
+    "retting": {
+      "til": null
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 3 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-3)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd, innledningen (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k29",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "«en tolk som retten har oppnevnt eller godkjent» er to disposisjoner: å oppnevne en tolk og å godkjenne en tolk som andre har skaffet. Én rad per utsagn (L13) gir en egen rad for godkjenning. Oppnevningsraden holder (fasiten u201 har den samme, med merknad om grensen mot saksbehandling).",
+    "retting": null,
+    "ny_rad": {
+      "kategori": "K",
+      "type": "godkjenning",
+      "fra": "NY KLASSE: domstol med embetskrets i forvaltningsområdet for samiske språk",
+      "objekt": "tolk i rettsmøter der det tales samisk og noen som ikke kan samisk deltar, når tolken ikke er oppnevnt av retten",
+      "polaritet": "positiv",
+      "kunnskapsstatus": "normalisering"
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 3 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-3)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "data/fasit/strukturmodell/sameloven.json u201",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k30",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Teksten legger kompetansen til «rettens leder», ikke til domstolen. Rollen finnes i fasiten (a31) og bør være fra, med domstolsklassen i avgrensningen. Typen beslutning er riktig: domstolers avgjørelser er ikke enkeltvedtak etter fvl. § 2. Fasiten u202 og u203 har vedtakskompetanse og bør rettes til beslutning (utenfor kortet).",
+    "retting": {
+      "fra": "rolle: rettens leder",
+      "avgrensning": "i domstoler med embetskrets som helt eller delvis omfatter forvaltningsområdet for samiske språk; når en part begjærer det"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 4 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-4)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "data/fasit/strukturmodell/sameloven.json u202, u203 og aktør a31",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k31",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Teksten legger kompetansen til «rettens leder», ikke til domstolen. Rollen finnes i fasiten (a31) og bør være fra, med domstolsklassen i avgrensningen. Typen beslutning er riktig: domstolers avgjørelser er ikke enkeltvedtak etter fvl. § 2. Fasiten u202 og u203 har vedtakskompetanse og bør rettes til beslutning (utenfor kortet).",
+    "retting": {
+      "fra": "rolle: rettens leder",
+      "avgrensning": "i domstoler med embetskrets som helt eller delvis omfatter forvaltningsområdet for samiske språk; når forhandlingsspråket er samisk"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 5 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-5)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "data/fasit/strukturmodell/sameloven.json u202, u203 og aktør a31",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k32",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Til = forvaltningsområdet sier at oppgaven gjelder området. § 3-4 gjelder alle saker for en domstol der embetskretsen helt eller delvis omfatter området, også saker og parter utenfor området (for eksempel Hålogaland lagmannsrett; etter ordlyden også domstoler med hele landet som embetskrets [slutning]). Forvaltningsområdet er kriteriet for klassen, ikke det oppgaven gjelder. Til bør være null. Normativ presens gir skal; normalisering holder.",
+    "retting": {
+      "til": null
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 5 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-5)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd, innledningen (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k33",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Til = forvaltningsområdet sier at oppgaven gjelder området. § 3-4 gjelder alle saker for en domstol der embetskretsen helt eller delvis omfatter området, også saker og parter utenfor området (for eksempel Hålogaland lagmannsrett; etter ordlyden også domstoler med hele landet som embetskrets [slutning]). Forvaltningsområdet er kriteriet for klassen, ikke det oppgaven gjelder. Til bør være null. Normativ presens gir skal; normalisering holder.",
+    "retting": {
+      "til": null
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 6 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-6)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd, innledningen (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k34",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«skal sørge for at» gir sorge_for med modalitet skal; normalisering er riktig. Kostnadsregelen er regellaget, men skader ikke i avgrensningen.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k35",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Henvisningen gir Husleietvistutvalget de samme oppgavene som domstolene etter nr. 1 og 2. Teksten har ingen geografisk avgrensning, og raden har heller ingen.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 1 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 2 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k36",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Som k35, med «så langt de passer» i avgrensningen.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 3 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-3)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 4 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4/ledd-1/punkt-4)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k37",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Til = forvaltningsområdet sier at oppgaven gjelder området. § 3-4 b gjelder politi og påtalemyndighet med tjenestekrets som helt eller delvis omfatter området, og retten gjelder «på organets kontor», også kontorer utenfor området. Forvaltningsområdet er kriteriet for klassen, ikke det oppgaven gjelder. Til bør være null.",
+    "retting": {
+      "til": null
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 b nr. 1 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4b/ledd-1/punkt-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 b innledningen (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4b/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k38",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Til = forvaltningsområdet sier at oppgaven gjelder området. § 3-4 b gjelder politi og påtalemyndighet med tjenestekrets som helt eller delvis omfatter området, og retten gjelder «på organets kontor», også kontorer utenfor området. Forvaltningsområdet er kriteriet for klassen, ikke det oppgaven gjelder. Til bør være null.",
+    "retting": {
+      "til": null
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 b nr. 2 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4b/ledd-1/punkt-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-4 b innledningen (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4b/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k39",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Anstalten er fengselsmyndigheten som tar imot erklæringen. F-projeksjon av en rett for den enkelte, til = null; holder.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 c nr. 1 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c/ledd-1/punkt-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k40",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Retten til å bruke samisk «overfor hverandre og overfor sine pårørende» er en frihet for de innsatte, ikke en ytelse fra anstalten. Det korrelative er at anstalten ikke kan forby eller begrense språkbruken, ikke at den skal sørge for et resultat [slutning]. En sorge_for-rad sier noe teksten ikke sier. Raden bør utgå og stå i regellaget som en grense for anstaltens kontroll med samtaler og brev etter straffegjennomføringsloven (ikke kontrollert i korpus). Skal den stå, er det ikke F, men en avgrensning på anstaltens kontrollkompetanse, som ikke er hjemlet her.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 c nr. 2 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c/ledd-1/punkt-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "FORMAT.md «Ikke annoter: plikter/rettigheter for private»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k41",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«§ 3-5 gjelder tilsvarende for innsatte» gir anstalten den samme betjeningsoppgaven som institusjonene i § 3-5. Fortolkning er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 c nr. 3 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-4c/ledd-1/punkt-3)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-5 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k42",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Retten for den enkelte er ført som F-projeksjon hos organet retten retter seg mot. Det er i tråd med begrepsmanualen §F test 2 (privat begunstiget hører til regellaget, F-raden er projeksjonen). Den korrelative plikten er ikke en slutning om gjensidighet: den er forutsatt i § 3-11 («Dersom et offentlig organ ikke følger bestemmelsene») og uttrykt i forskrift til samelovens språkregler § 1 annet ledd. Modalitet null er riktig, for teksten har ikke modalverb. Begrunnelsen bør ha tolkningsargumentene ordlyd og kontekst_system. Unntaket i annet ledd står riktig i avgrensningen. To rader, én per kategori, er i tråd med L13.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-5 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-5 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k43",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Retten for den enkelte er ført som F-projeksjon hos organet retten retter seg mot. Det er i tråd med begrepsmanualen §F test 2 (privat begunstiget hører til regellaget, F-raden er projeksjonen). Den korrelative plikten er ikke en slutning om gjensidighet: den er forutsatt i § 3-11 («Dersom et offentlig organ ikke følger bestemmelsene») og uttrykt i forskrift til samelovens språkregler § 1 annet ledd. Modalitet null er riktig, for teksten har ikke modalverb. Begrunnelsen bør ha tolkningsargumentene ordlyd og kontekst_system. Unntaket i annet ledd står riktig i avgrensningen. To rader, én per kategori, er i tråd med L13.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-5 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-5 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k44",
+    "dom": "kontroller",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«i Den norske kirkes menigheter» er et stedsledd, ikke tekstens subjekt (subjektet er «Enhver»). Individuelle kirkelige tjenester (dåp, vigsel, gravferd, sjelesorg) utføres i hovedsak av prester. De er ansatt i Den norske kirke som rettssubjekt, ikke i soknet [slutning]. Ansvarsbæreren kan derfor være Den norske kirke (fasiten a38), med menighetene og kategoriene som avgrensning og til, og ikke klassen av menigheter. Kontroller i kirkeordningen for Den norske kirke og trossamfunnsloven hvem som har arbeidsgiveransvaret for prestene og ansvaret for kirkelige handlinger (ikke kontrollert i korpus). Begrepsmanualens åpne spørsmål 2 (tekstens subjekt beholdes) gjelder ikke direkte, for menighetene er ikke tekstens subjekt.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-6 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-6/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "data/fasit/strukturmodell/sameloven.json u213 (menigheter del_av Den norske kirke)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "kirkeordning for Den norske kirke",
+        "funksjon": "ikke_funnet"
+      }
+    ]
+  },
+  {
+    "id": "k45",
+    "dom": "kontroller",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«i Den norske kirkes menigheter» er et stedsledd, ikke tekstens subjekt (subjektet er «Enhver»). Individuelle kirkelige tjenester (dåp, vigsel, gravferd, sjelesorg) utføres i hovedsak av prester. De er ansatt i Den norske kirke som rettssubjekt, ikke i soknet [slutning]. Ansvarsbæreren kan derfor være Den norske kirke (fasiten a38), med menighetene og kategoriene som avgrensning og til, og ikke klassen av menigheter. Kontroller i kirkeordningen for Den norske kirke og trossamfunnsloven hvem som har arbeidsgiveransvaret for prestene og ansvaret for kirkelige handlinger (ikke kontrollert i korpus). Begrepsmanualens åpne spørsmål 2 (tekstens subjekt beholdes) gjelder ikke direkte, for menighetene er ikke tekstens subjekt.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-6 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-6/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "data/fasit/strukturmodell/sameloven.json u213 (menigheter del_av Den norske kirke)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "kirkeordning for Den norske kirke",
+        "funksjon": "ikke_funnet"
+      }
+    ]
+  },
+  {
+    "id": "k46",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Arbeidsgiverens plikt overfor egne ansatte er en grenseform: de ansatte er private parter i et arbeidsforhold, og projeksjonen er tynn. Raden er likevel i tråd med §F test 2, og § 3-7 retter seg mot alle offentlige organer etter § 3-1 nr. 2, også landsomfattende. Fortolkning og modalitet null er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-7 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-7/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k47",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Forskriften gir ingen godkjenningskompetanse. «nettskole godkjent av departementet» viser til en godkjenning etter voksenopplæringsloven, og er et vilkår for hvem som kan arrangere opplæringen (regellaget). Kompetansen finnes heller ikke lenger: voksenopplæringsloven har siden 1.1.2021 bare godkjenning av studieforbund (§ 5), og § 13 sier at nettskoler som er godkjent før 2021, beholder godkjenningen ut 2026. Raden bør utgå. Ny rad (utenfor kortet, men i samme sak): delegeringsvedtaket 2009-06-26-869 punkt 2 annet punktum delegerer Kongens myndighet etter sameloven § 3-8 til Kunnskapsdepartementet. § 3-8 har fortsatt Kongens forskriftskompetanse (fasiten u214), så delegeringen er gjeldende. ikke_modellert sier at «ingen av disse paragrafene» har Kongens myndighet i dag, men det gjelder bare første punktum (og § 3-3 femte ledd har Kongens myndighet i dag, se sammendraget).",
+    "retting": null,
+    "ny_rad": {
+      "kategori": "R",
+      "type": "har_delegert_til",
+      "fra": "aktør: Kongen i statsråd",
+      "til": "aktør: Kunnskapsdepartementet",
+      "objekt": null,
+      "polaritet": "positiv",
+      "avgrensning": "sameloven § 3-8 (FOR-2009-06-26-869 punkt 2 annet punktum)",
+      "kunnskapsstatus": "tekstfunn"
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift om rett til opplæring i samisk § 2 første ledd (https://lovdata.no/eli/forskrift/1992/03/31/204/nor/§2/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "voksenopplæringsloven § 5 og § 13 (https://lovdata.no/eli/lov/2009/06/19/95/nor/§13/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "delegeringsvedtak 2009-06-26-869 punkt 2 (https://lovdata.no/eli/forskrift/2009/06/26/869/nor/punkt-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k48",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«yter staten» er normativ presens, som gir skal (FORMAT.md, betalingsmottakeren). «Til fullført kurs» sier formålet, ikke hvem som får pengene, så til = null er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift om rett til opplæring i samisk § 2 annet ledd (https://lovdata.no/eli/forskrift/1992/03/31/204/nor/§2/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k49",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Normativ regel om språkstatus internt i kommunen; F sorge_for med skal er en forsvarlig projeksjon, og fortolkning er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-9 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-9/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k50",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Teksten legger kompetansen til kommunestyret, og «selv» gjelder kommunestyret. Fra bør være kommunestyret (organet i språkutviklingskommunene, fasiten a9), med kategorien i avgrensningen. Klasse som fra (#418) er riktig når teksten sier «kommunen», men her navngir teksten organet. Typen beslutning holder: vedtaket gjelder intern organisering og ikke rettigheter eller plikter for bestemte personer (fvl. § 2). Fasiten u217 har vedtakskompetanse og bør rettes (utenfor kortet). Delegerbar «uttrykkelig_forbudt» er riktig (tekstfunn: «selv»).",
+    "retting": {
+      "fra": "organ: kommunestyret (i språkutviklingskommunene)",
+      "avgrensning": "i språkutviklingskommuner; ikke direkte valgte kommunedelsutvalg og interkommunale folkevalgte organer"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-9 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-9/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "data/fasit/strukturmodell/sameloven.json u217 og aktør a9",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k51",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Som k50: teksten legger kompetansen til kommunestyret («kan kommunestyret selv»). Fra bør være kommunestyret, med «øvrige kommuner» i avgrensningen. Avgrensningen tar riktig med at språkutviklingskommunene er unntatt. Fasiten u220 har vedtakskompetanse og bør rettes til beslutning (utenfor kortet).",
+    "retting": {
+      "fra": "organ: kommunestyret (i kommuner som ikke er språkutviklingskommuner)"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-9 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-9/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "data/fasit/strukturmodell/sameloven.json u219, u220",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k52",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«skal sørge for» er ordform i typetabellen, så normalisering er riktig. Barn, unge og eldre er private begunstigede; til = null er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-10 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-10/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k53",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Motparten er for vid. Statsforvalteren er klageinstans bare «når klagen angår kommunale eller fylkeskommunale organ», mens klassen offentlig organ også omfatter alle statlige organer, også landsomfattende. Med til = klassen svarer modellen at Statsforvalteren er klageinstans overfor for eksempel et statlig organ, og avgrensningsteksten retter ikke det i oppslag på motpart. Fasiten u222 har motparten «kommunale eller fylkeskommunale organ». To rader (L13): kommunene og fylkeskommunene.",
+    "retting": {
+      "til": "klasse/område: kommune",
+      "avgrensning": "kommunale organer som er offentlige organer etter § 3-1 nr. 2 (i praksis kommunene i forvaltningsområdet); klage over at organet ikke følger sameloven kapittel 3"
+    },
+    "ny_rad": {
+      "kategori": "K",
+      "type": "klage",
+      "fra": "klasse/område: statsforvalter",
+      "til": "NY KLASSE: fylkeskommune i forvaltningsområdet for samiske språk",
+      "polaritet": "positiv",
+      "avgrensning": "fylkeskommunale organer (også tannklinikkene); klage over at organet ikke følger sameloven kapittel 3",
+      "kunnskapsstatus": "normalisering"
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-11 første ledd annet punktum (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-11/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "data/fasit/strukturmodell/sameloven.json u222",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k54",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Raden er fasiten u224. Der er kunnskapsstatus fortolkning og til = Norge. «arbeide for» står ikke i typetabellen for sorge_for: det er begrepsmanualens åpne spørsmål 1 (innsats, ikke resultatansvar), og u224 er eksemplet der. Normalisering er derfor feil. «i Norge» står i teksten og gir til = Norge.",
+    "retting": {
+      "til": "område: Norge",
+      "kunnskapsstatus": "fortolkning"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-12 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F åpent spørsmål 1; fasiten u224",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k55",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Vedtak forutsetter enkeltvedtak etter fvl. § 2. En kommune eller fylkeskommune er «person» etter § 2 første ledd bokstav e bare «når den opptrer i samme egenskap som en privat person». Midlene gis til kommuner for at de skal gjennomføre lovpålagte språkplikter, altså i egenskap av offentlig myndighet [slutning]. Tildelingen er derfor ikke et enkeltvedtak, og typen bør være beslutning. Fasiten u225 har vedtakskompetanse og bør rettes på samme måte (utenfor kortet). Motparten er ellers riktig, og fortolkning er riktig.",
+    "retting": {
+      "type": "beslutning"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": "bygget",
+    "kilder": [
+      {
+        "ref": "sameloven § 3-12 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forvaltningsloven § 2 første ledd bokstav b og e",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k56",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Vedtak forutsetter enkeltvedtak etter fvl. § 2. En kommune eller fylkeskommune er «person» etter § 2 første ledd bokstav e bare «når den opptrer i samme egenskap som en privat person». Midlene gis til fylkeskommuner for at de skal gjennomføre lovpålagte språkplikter, altså i egenskap av offentlig myndighet [slutning]. Tildelingen er derfor ikke et enkeltvedtak, og typen bør være beslutning. Fasiten u225 har vedtakskompetanse og bør rettes på samme måte (utenfor kortet). Motparten er ellers riktig, og fortolkning er riktig.",
+    "retting": {
+      "type": "beslutning"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": "bygget",
+    "kilder": [
+      {
+        "ref": "sameloven § 3-12 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-12/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "forvaltningsloven § 2 første ledd bokstav b og e",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k57",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Kunnskapsstatus bør være fortolkning. «skal drøfte» og «skal fastsette … mål» står ikke i typetabellen for sorge_for, og valget av type (en planleggingsplikt uten motpart) er en vurdering, ikke en ordformregel. Raden slår sammen to setninger (drøfte i planstrategien, fastsette mål i planen). Det er greit som projeksjon, men hjemmelen bør nevne begge punktumene. Fra-klassen og modalitet skal holder.",
+    "retting": {
+      "kunnskapsstatus": "fortolkning"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-13 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 2 og «Felt»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k58",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Kunnskapsstatus bør være fortolkning. «skal drøfte» og «skal fastsette … mål» står ikke i typetabellen for sorge_for, og valget av type (en planleggingsplikt uten motpart) er en vurdering, ikke en ordformregel. Raden slår sammen to setninger (drøfte i planstrategien, fastsette mål i planen). Det er greit som projeksjon, men hjemmelen bør nevne begge punktumene. Fra-klassen og modalitet skal holder. «Kommunen» i tredje punktum er kommunene i forvaltningsområdet (sammenhengen), ikke alle kommuner; raden tar det riktig.",
+    "retting": {
+      "kunnskapsstatus": "fortolkning"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-13 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 2 og «Felt»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k59",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Kunnskapsstatus bør være fortolkning. «skal drøfte» og «skal fastsette … mål» står ikke i typetabellen for sorge_for, og valget av type (en planleggingsplikt uten motpart) er en vurdering, ikke en ordformregel. Raden slår sammen to setninger (drøfte i planstrategien, fastsette mål i planen). Det er greit som projeksjon, men hjemmelen bør nevne begge punktumene. Fra-klassen og modalitet skal holder.",
+    "retting": {
+      "kunnskapsstatus": "fortolkning"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-13 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 2 og «Felt»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k60",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Kunnskapsstatus bør være fortolkning. «skal drøfte» og «skal fastsette … mål» står ikke i typetabellen for sorge_for, og valget av type (en planleggingsplikt uten motpart) er en vurdering, ikke en ordformregel. Raden slår sammen to setninger (drøfte i planstrategien, fastsette mål i planen). Det er greit som projeksjon, men hjemmelen bør nevne begge punktumene. Fra-klassen og modalitet skal holder.",
+    "retting": {
+      "kunnskapsstatus": "fortolkning"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-13 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-13/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 2 og «Felt»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k61",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "«kan etterspørre samisk språkkunnskap som en ønsket eller nødvendig kvalifikasjon» binder ingen. Bestemmelsen sier at samisk språkkunnskap er et lovlig kvalifikasjonskrav. Det er et materielt vilkår for utøvelsen av ansettelseskompetansen, og den er hjemlet andre steder. Etter §F test 1 og FORMAT.md («materielle vilkår») hører dette til regellaget, ikke K. Raden bør utgå. Holdes den, mangler den tredje gruppen i setningen, «statlige offentlige organer» (L13).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-14 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-14/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 1; FORMAT.md «Ikke annoter»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k62",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "«kan etterspørre samisk språkkunnskap som en ønsket eller nødvendig kvalifikasjon» binder ingen. Bestemmelsen sier at samisk språkkunnskap er et lovlig kvalifikasjonskrav. Det er et materielt vilkår for utøvelsen av ansettelseskompetansen, og den er hjemlet andre steder. Etter §F test 1 og FORMAT.md («materielle vilkår») hører dette til regellaget, ikke K. Raden bør utgå. Holdes den, mangler den tredje gruppen i setningen, «statlige offentlige organer» (L13).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-14 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-14/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/profil/02-begrepsmanual.md §F test 1; FORMAT.md «Ikke annoter»",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k63",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Typen normgivning med normform forskrift er riktig. Delegeringsadgangen er ikke vurdert (null). Teksten sier ingenting om delegering, så verdien er ikke_regulert, og fordi teksten sier «Kongen» (ikke «Kongen i statsråd»), gir D5 slutningen trolig_delegerbar, slik fasiten u199, u210, u226 og u228 har. Formatet i kortet har ikke feltet delegering_slutning; det bør settes ved lagring. Fasiten har to rader for første ledd (u226 forvaltningsområdet, u227 kategoriene). Én rad med begge i objektet er forsvarlig.",
+    "retting": {
+      "delegerbar": "ikke_regulert"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-15 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k64",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "lav",
+    "innvending": "Typen normgivning med normform forskrift er riktig. Delegeringsadgangen er ikke vurdert (null). Teksten sier ingenting om delegering, så verdien er ikke_regulert, og fordi teksten sier «Kongen» (ikke «Kongen i statsråd»), gir D5 slutningen trolig_delegerbar, slik fasiten u199, u210, u226 og u228 har. Formatet i kortet har ikke feltet delegering_slutning; det bør settes ved lagring.",
+    "retting": {
+      "delegerbar": "ikke_regulert"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "sameloven § 3-15 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-15/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k65",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«plikter å sørge for at» er ordform i typetabellen; normalisering og skal er riktig. Organene som «omfattes av samelovens kapittel 3 og denne forskriften», er litt videre enn klassen (Sametinget og UiT etter § 3, Den norske kirke etter § 3-6). Fra-klassen dekker kjernen; de andre har egne rader.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 1 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k66",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«har ansvaret for» er attributiv form, så modalitet null er riktig. «Hvert organ» er organet som omfattes, altså klassen.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 1 tredje ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§1/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k67",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Samarbeid mellom medlemmer av samme klasse gir fra = til = klassen (FORMAT.md, #353). «bør» gir bor. Samme som fasiten u271.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 2 første ledd første punktum (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§2/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k68",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Frafall av et refusjonskrav er en bindende disposisjon. Det er en arbeidsgiverbeslutning, ikke et klart enkeltvedtak, så beslutning er bedre enn fasitens vedtakskompetanse (u272).",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 2 tredje ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§2/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k69",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Henvisningen «§ 3-3 første ledd» er fra 2003. Da gjaldt første ledd lokale offentlige organer i forvaltningsområdet og ga rett til svar på samisk, muntlig og skriftlig. Annet ledd gjaldt regionale organer og ga rett til skriftlig svar. Kapittel 3 ble skrevet om med virkning fra 1.1.2024, men forskriften ble ikke endret. Raden leser henvisningen mekanisk som dagens første ledd (bare skriftlig svar). Da får organet en snevrere plikt enn forskriften ga: Sametinget, Samisk høgskole og de statlige samiske skolene ble likestilt med lokale organer. En henvisning til en bestemmelse som senere er skrevet om, må leses etter innholdet den hadde da forskriften ble gitt, så langt det gir mening [slutning]. Hvilket ledd i dagens § 3-3 det svarer til, er uavklart. Objektet og avgrensningen bør si det, og saken bør stå på uklarhetslisten.",
+    "retting": {
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og svar på samisk, muntlig og skriftlig, slik § 3-3 første ledd ga lokale offentlige organer da forskriften ble gitt",
+      "avgrensning": "forskriften viser til § 3-3 første ledd i ordlyden før 1.1.2024; hvilket ledd i dagens § 3-3 dette svarer til, er uavklart"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 første ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "Gjennomgang av samelovens språkregler (KMD, rapport om eldre § 3-3: første ledd = lokale organer, muntlig og skriftlig svar; annet ledd = regionale organer, skriftlig svar), https://www.regjeringen.no/globalassets/upload/kmd/sami/same/gjennomgang_av_samelovens_sprakregler.pdf",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "sameloven § 3-3 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k70",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "§ 3-7 (permisjon) har samme nummer og innhold som da forskriften ble gitt. Henvisningen kan leses direkte. Fortolkning er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 første ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-7 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-7/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k71",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Henvisningen «§ 3-3 første ledd» er fra 2003. Da gjaldt første ledd lokale offentlige organer i forvaltningsområdet og ga rett til svar på samisk, muntlig og skriftlig. Annet ledd gjaldt regionale organer og ga rett til skriftlig svar. Kapittel 3 ble skrevet om med virkning fra 1.1.2024, men forskriften ble ikke endret. Raden leser henvisningen mekanisk som dagens første ledd (bare skriftlig svar). Da får organet en snevrere plikt enn forskriften ga: Sametinget, Samisk høgskole og de statlige samiske skolene ble likestilt med lokale organer. En henvisning til en bestemmelse som senere er skrevet om, må leses etter innholdet den hadde da forskriften ble gitt, så langt det gir mening [slutning]. Hvilket ledd i dagens § 3-3 det svarer til, er uavklart. Objektet og avgrensningen bør si det, og saken bør stå på uklarhetslisten.",
+    "retting": {
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og svar på samisk, muntlig og skriftlig, slik § 3-3 første ledd ga lokale offentlige organer da forskriften ble gitt",
+      "avgrensning": "forskriften viser til § 3-3 første ledd i ordlyden før 1.1.2024; hvilket ledd i dagens § 3-3 dette svarer til, er uavklart"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 første ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "Gjennomgang av samelovens språkregler (KMD, rapport om eldre § 3-3: første ledd = lokale organer, muntlig og skriftlig svar; annet ledd = regionale organer, skriftlig svar), https://www.regjeringen.no/globalassets/upload/kmd/sami/same/gjennomgang_av_samelovens_sprakregler.pdf",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "sameloven § 3-3 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k72",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "§ 3-7 (permisjon) har samme nummer og innhold som da forskriften ble gitt. Henvisningen kan leses direkte. Fortolkning er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 første ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-7 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-7/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k73",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Henvisningen «§ 3-3 første ledd» er fra 2003. Da gjaldt første ledd lokale offentlige organer i forvaltningsområdet og ga rett til svar på samisk, muntlig og skriftlig. Annet ledd gjaldt regionale organer og ga rett til skriftlig svar. Kapittel 3 ble skrevet om med virkning fra 1.1.2024, men forskriften ble ikke endret. Raden leser henvisningen mekanisk som dagens første ledd (bare skriftlig svar). Da får organet en snevrere plikt enn forskriften ga: Sametinget, Samisk høgskole og de statlige samiske skolene ble likestilt med lokale organer. En henvisning til en bestemmelse som senere er skrevet om, må leses etter innholdet den hadde da forskriften ble gitt, så langt det gir mening [slutning]. Hvilket ledd i dagens § 3-3 det svarer til, er uavklart. Objektet og avgrensningen bør si det, og saken bør stå på uklarhetslisten.",
+    "retting": {
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og svar på samisk, muntlig og skriftlig, slik § 3-3 første ledd ga lokale offentlige organer da forskriften ble gitt",
+      "avgrensning": "forskriften viser til § 3-3 første ledd i ordlyden før 1.1.2024; hvilket ledd i dagens § 3-3 dette svarer til, er uavklart"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 første ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "Gjennomgang av samelovens språkregler (KMD, rapport om eldre § 3-3: første ledd = lokale organer, muntlig og skriftlig svar; annet ledd = regionale organer, skriftlig svar), https://www.regjeringen.no/globalassets/upload/kmd/sami/same/gjennomgang_av_samelovens_sprakregler.pdf",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "sameloven § 3-3 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k74",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "§ 3-7 (permisjon) har samme nummer og innhold som da forskriften ble gitt. Henvisningen kan leses direkte. Fortolkning er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 første ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-7 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-7/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k75",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Henvisningen «§ 3-3 første ledd» er fra 2003. Da gjaldt første ledd lokale offentlige organer i forvaltningsområdet og ga rett til svar på samisk, muntlig og skriftlig. Annet ledd gjaldt regionale organer og ga rett til skriftlig svar. Kapittel 3 ble skrevet om med virkning fra 1.1.2024, men forskriften ble ikke endret. Raden leser henvisningen mekanisk som dagens første ledd (bare skriftlig svar). Da får organet en snevrere plikt enn forskriften ga: Sametinget, Samisk høgskole og de statlige samiske skolene ble likestilt med lokale organer. En henvisning til en bestemmelse som senere er skrevet om, må leses etter innholdet den hadde da forskriften ble gitt, så langt det gir mening [slutning]. Hvilket ledd i dagens § 3-3 det svarer til, er uavklart. Objektet og avgrensningen bør si det, og saken bør stå på uklarhetslisten.",
+    "retting": {
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og svar på samisk, muntlig og skriftlig, slik § 3-3 første ledd ga lokale offentlige organer da forskriften ble gitt",
+      "avgrensning": "forskriften viser til § 3-3 første ledd i ordlyden før 1.1.2024; hvilket ledd i dagens § 3-3 dette svarer til, er uavklart"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 første ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "Gjennomgang av samelovens språkregler (KMD, rapport om eldre § 3-3: første ledd = lokale organer, muntlig og skriftlig svar; annet ledd = regionale organer, skriftlig svar), https://www.regjeringen.no/globalassets/upload/kmd/sami/same/gjennomgang_av_samelovens_sprakregler.pdf",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "sameloven § 3-3 første ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k76",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "§ 3-7 (permisjon) har samme nummer og innhold som da forskriften ble gitt. Henvisningen kan leses direkte. Fortolkning er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 første ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-7 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-7/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k77",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "hoy",
+    "innvending": "Raden gir UiT plikt til samtidig muntlig svar på samisk, den sterkeste retten i kapitlet, som i dag bare gjelder språkutviklingskommunene. Forskriften ga ikke UiT den plikten. I 2003 var § 3-3 annet ledd regelen for regionale offentlige organer: «Den som henvender seg skriftlig på samisk til et regionalt offentlig organ … har rett til skriftlig svar på samisk.» Forskriften la Direktoratet for naturforvaltning og UiT, som ligger utenfor området, under regelen om skriftlig svar. Den mekaniske lesningen av dagens annet ledd gir derfor et annet rettslig resultat enn forskriften. Riktig innhold er skriftlig svar, som i dag tilsvarer § 3-3 første ledd annet punktum (statlig organ) [slutning].",
+    "retting": {
+      "objekt": "oversettelse, kunngjøringer og skjema på samisk og norsk etter sameloven § 3-2, og skriftlig svar på samisk på skriftlige henvendelser (§ 3-3 annet ledd i ordlyden før 1.1.2024, regionale organer)",
+      "avgrensning": "forskriften viser til § 3-3 andre ledd i ordlyden før 1.1.2024 (skriftlig svar fra regionale organer), ikke dagens annet ledd om samtidig muntlig svar"
+    },
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "Gjennomgang av samelovens språkregler (KMD, rapport om eldre § 3-3: første ledd = lokale organer, muntlig og skriftlig svar; annet ledd = regionale organer, skriftlig svar), https://www.regjeringen.no/globalassets/upload/kmd/sami/same/gjennomgang_av_samelovens_sprakregler.pdf",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "sameloven § 3-3 annet ledd (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k78",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "§ 3-7 (permisjon) har samme nummer og innhold som da forskriften ble gitt. Henvisningen kan leses direkte. Fortolkning er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "forskrift til samelovens språkregler § 3 annet ledd (https://lovdata.no/eli/forskrift/2003/01/07/13/nor/§3/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-7 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-7/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k79",
+    "dom": "innvending",
+    "gjelder": "raden",
+    "alvor": "middels",
+    "innvending": "Raden er riktig for 2009, og noden er riktig: departementet med det navnet 2006–2009 (Forvaltningsdatabasen enhet 38000, nedlagt 31.12.2009). Men forvaltningsansvaret ble flyttet: FOR-2009-12-18-1582 (i korpus) vedlegg 3 punkt 10 sier at Fornyings-, administrasjons- og kirkedepartementet «skal ha ansvaret for» sameloven fra 1.1.2010. Raden må derfor ha sluttdatoen i avgrensningen, og det trengs en ny F forvaltning-rad for FAD. Forvaltningsdatabasen fører enhet 38000 «nedlagt til» JD, BFD og enhet 41000 (dagens Arbeids- og inkluderingsdepartementet), ikke til FAD. Same- og minoritetsavdelingen gikk likevel til FAD, ifølge dokumentasjonen på samme enhet. En etterfølgerkjede bygget fra «nedlagt til» fører derfor ansvaret for kapittel 3 til dagens AID, og det er feil subjekt. Kjeden videre (FAD → KMD 2014 → KDD) bør slås opp i de senere ressortvedtakene (FOR-2013-12-13-1455 m.fl., ikke kontrollert). Det samme gjelder tilsynet etter forskrift til samelovens språkregler § 1 første ledd (u270).",
+    "retting": {
+      "avgrensning": "til og med 31.12.2009; fra 1.1.2010 Fornyings-, administrasjons- og kirkedepartementet (FOR-2009-12-18-1582 vedlegg 3 punkt 10)"
+    },
+    "ny_rad": {
+      "kategori": "F",
+      "type": "forvaltning",
+      "fra": "aktør: Fornyings-, administrasjons- og kirkedepartementet (2010–2013)",
+      "objekt": "sameloven",
+      "polaritet": "positiv",
+      "avgrensning": "fra 1.1.2010; ansvaret for hele loven",
+      "kunnskapsstatus": "normalisering"
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "delegeringsvedtak 2009-06-26-869 punkt 1 (https://lovdata.no/eli/forskrift/2009/06/26/869/nor/punkt-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "FOR-2009-12-18-1582 vedlegg 3 punkt 10 (https://lovdata.no/eli/forskrift/2009/12/18/1582/nor kap-vedlegg3/punkt-10)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen, enhet 38000. Hentet 23. desember 2026, fra https://forvaltningsdatabasen.sikt.no/",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k80",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«skal … sørge for at» gir sorge_for og skal; normalisering er riktig. Pasientene er private begunstigede, så til = null.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "helse- og omsorgstjenesteloven § 3-10 fjerde ledd (https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-10/ledd-4)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k81",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Som k80.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "helse- og omsorgstjenesteloven § 3-10 fjerde ledd (https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-10/ledd-4)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k82",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "Som k80. Avgrensningen tar riktig med at § 3-5 bare gjelder institusjoner i språkutviklings- og språkvitaliseringskommunene.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "helse- og omsorgstjenesteloven § 3-10 fjerde ledd (https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-10/ledd-4)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-5 (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-5/ledd-1)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k83",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«Regionalt helseforetak skal sørge for at» gir klassen RHF, lest distributivt. Utdatert henvisning («§ 3-1 bokstav b») påvirker ikke raden.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "helseforetaksloven § 35 tredje ledd (https://lovdata.no/eli/lov/2001/06/15/93/nor/§35/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k84",
+    "dom": "innvending",
+    "gjelder": "utenfor_raden",
+    "alvor": "lav",
+    "innvending": "Raden holder. Gjelder utenfor raden: når § 3-4 første ledd gjelder for Finnmarkskommisjonen, er kommisjonen «omfattet av» § 3-4. Da gjelder også § 3-3 a (aktiv informasjon). Det samme gjelder Husleietvistutvalget, som har raden (k22). En tilsvarende veiledningsrad mangler for Finnmarkskommisjonen. Etter samme resonnement er Sametinget, Samisk høgskole, de statlige samiske skolene og UiT omfattet av § 3-3 gjennom forskrift til samelovens språkregler § 3. Men forskriften viser til den gamle § 3-3, se k69 og k77, så de bør avgjøres der.",
+    "retting": null,
+    "ny_rad": {
+      "kategori": "F",
+      "type": "veiledning",
+      "fra": "aktør: FINNMARKSKOMMISJONEN",
+      "objekt": "aktiv informasjon om retten til å bruke samisk",
+      "polaritet": "positiv",
+      "modalitet": "skal",
+      "kunnskapsstatus": "fortolkning"
+    },
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "finnmarksloven § 44 (https://lovdata.no/eli/lov/2005/06/17/85/nor/§44/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-3 a (https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-3a/ledd-1)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k85",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "§ 3-2 gjelder grunnskolen (overskriften), så kommunen er riktig ansvarsbærer, og elevene er private begunstigede (til = null). Fortolkning og modalitet null er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "opplæringslova § 3-2 annet ledd (https://lovdata.no/eli/lov/2023/06/09/30/nor/§3-2/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k86",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "§ 3-2 gjelder grunnskolen (overskriften), så kommunen er riktig ansvarsbærer, og elevene er private begunstigede (til = null). Fortolkning og modalitet null er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "opplæringslova § 3-2 annet ledd (https://lovdata.no/eli/lov/2023/06/09/30/nor/§3-2/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k87",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«kan gi forskrift» gir normgivning med normform forskrift; klasse som fra er riktig (#418). Normalisering er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "opplæringslova § 3-2 annet ledd (https://lovdata.no/eli/lov/2023/06/09/30/nor/§3-2/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k88",
+    "dom": "holder",
+    "gjelder": "raden",
+    "alvor": null,
+    "innvending": "«kan gi forskrift» gir normgivning med normform forskrift; klasse som fra er riktig (#418). Normalisering er riktig.",
+    "retting": null,
+    "ny_rad": null,
+    "implementeringsstatus": null,
+    "kilder": [
+      {
+        "ref": "opplæringslova § 3-2 annet ledd (https://lovdata.no/eli/lov/2023/06/09/30/nor/§3-2/ledd-2)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  }
+]

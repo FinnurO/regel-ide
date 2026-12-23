@@ -30,6 +30,7 @@ viser hvilken regel oppslaget gir.
 | skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
 | skjemakobling-sykt-barn | 1,00 (0,90–1,00) | 33/33 | 2026-12-11 | tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json (3 usikre utenfor nevneren) |
 | tjenestefasit-sykt-barn | 0,93 (0,86–0,96) | 103/111 | 2026-12-11 | tjenester/juristrunde/sykt-barn/runde2-utfordringer.json (før: 0,70, 69/98, runde 1) |
+| strukturfasit-sameloven-kap3 | 0,61 (0,51–0,70) | 57/94 | 2026-12-23 | strukturmodell/sameloven-kap3/juristrunde/runde1/utfordringer.json (før rettingene; 2 kontroller utenfor nevneren) |
 | tjenestefasit, kommunal-fasit, strukturfasit | ikke målt | | | gjennomgang i juristrunde, ikke måling |
 | hjemmel-opphevet | 0,75 (0,53–0,89) | 15/20 | 2026-11-24 | juristrunde-472/maling-2 (før: 0,58, 11/19) |
 | hjemmel-opphevet-uavklart | 0,69 (0,44–0,86) | 11/16 | 2026-11-25 | juristrunde-472/maling-3/b |
