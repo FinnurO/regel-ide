@@ -1,0 +1,549 @@
+{
+  "kilde": "kommune_tjeneste",
+  "runde": 2,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "k:folkevalgte-opplysninger",
+      "svar": "godtar",
+      "begrunnelse": "Klyngen blander; over to tredjedeler av variantene er registrering av verv, kontaktopplysninger, teieplikt og utstyr uten lovgrunnlag, bare et mindretall er krav etter koml. §§ 8-3 og 8-4. Det modellereren selv forutsetter for blandede klynger: intern, uten lovhjemmel, usikker.",
+      "endelig": {
+        "art": "intern",
+        "ansvarlig": "kommunen",
+        "hjemler": [],
+        "uten_lovhjemmel": true,
+        "utenfor_korpus": null,
+        "sikkerhet": "usikker",
+        "grunnlag": "Registrering av folkevalgte, kontaktopplysninger, teieplikterklæringer og utstyr er kommunens interne administrasjon av sine organer.",
+        "uklarhet": "Kravene om tapt arbeidsfortjeneste, reiseutgifter og møtegodtgjøring i klyngen har hjemmel i koml. § 8-3 og § 8-4 første ledd og bør skilles ut som egen delklynge."
+      }
+    },
+    {
+      "id": "t:forfall-moter-politiske",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar intern med lovgrunnlag i stedet for uten lovhjemmel, men § 7-10 første ledd tas med som andre bestemmelse: det er den som gir meldingen virkning (innkalling av vara), mens § 8-1 bare gir møteplikten.",
+      "endelig": {
+        "art": "intern",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§8-1/ledd-1",
+            "lov": "kommuneloven",
+            "etikett": "koml. § 8-1 første ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§7-10/ledd-1",
+            "lov": "kommuneloven",
+            "etikett": "koml. § 7-10 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Folkevalgte plikter å møte med mindre de har gyldig forfall (koml. § 8-1 første ledd), og meldingen om forfall utløser innkalling av varamedlem (§ 7-10 første ledd). Skjemaet er en intern melding i kommunens organer med lovgrunnlag.",
+        "uklarhet": null
+      }
+    },
+    {
+      "id": "t:forfall-mote-politisk",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar intern med lovgrunnlag i stedet for uten lovhjemmel, men § 7-10 første ledd tas med som andre bestemmelse: det er den som gir meldingen virkning (innkalling av vara), mens § 8-1 bare gir møteplikten.",
+      "endelig": {
+        "art": "intern",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§8-1/ledd-1",
+            "lov": "kommuneloven",
+            "etikett": "koml. § 8-1 første ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§7-10/ledd-1",
+            "lov": "kommuneloven",
+            "etikett": "koml. § 7-10 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Folkevalgte plikter å møte med mindre de har gyldig forfall (koml. § 8-1 første ledd), og meldingen om forfall utløser innkalling av varamedlem (§ 7-10 første ledd). Skjemaet er en intern melding i kommunens organer med lovgrunnlag.",
+        "uklarhet": null
+      }
+    },
+    {
+      "id": "t:arbeidsfortjeneste-tapt",
+      "svar": "godtar",
+      "begrunnelse": "Samsvarer med runde 1. Presist ledd er § 8-3 tredje ledd; § 8-4 gjelder godtgjøring for arbeidet og hører ikke til denne klyngen.",
+      "endelig": {
+        "art": "intern",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§8-3/ledd-3",
+            "lov": "kommuneloven",
+            "etikett": "koml. § 8-3 tredje ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Folkevalgte har krav på erstatning for tapt inntekt etter koml. § 8-3 tredje ledd, med satser i kommunens egen forskrift. Forholdet til egne folkevalgte er internt, men kravet har lovgrunnlag.",
+        "uklarhet": null
+      }
+    },
+    {
+      "id": "t:motegodtgjering-politisk",
+      "svar": "godtar",
+      "begrunnelse": "Godtar art intern: utbetaling til egne folkevalgte etter kommunens godtgjøringsforskrift er ikke en tjeneste til innbyggerne, og navnet er entydig nok til sikker. Hjemlene fra runde 1 står (§ 8-4 først, § 8-3 tredje ledd for skjema som også dekker tapt inntekt).",
+      "endelig": {
+        "art": "intern",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§8-4/ledd-1",
+            "lov": "kommuneloven",
+            "etikett": "koml. § 8-4 første ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§8-3/ledd-3",
+            "lov": "kommuneloven",
+            "etikett": "koml. § 8-3 tredje ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Folkevalgte har krav på godtgjøring for arbeidet (koml. § 8-4 første ledd) og erstatning for tapt inntekt (§ 8-3 tredje ledd) etter kommunens egen forskrift; skjemaet er kravet etter disse bestemmelsene.",
+        "uklarhet": null
+      }
+    },
+    {
+      "id": "t:valg-verneombud",
+      "svar": "godtar",
+      "begrunnelse": "Begge variantene er melding om valg av verneombud; plikten i aml. § 6-1 første ledd dekker hele klyngen, så usikker fra runde 1 faller bort med modellvalget om intern med lovgrunnlag.",
+      "endelig": {
+        "art": "intern",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2005/06/17/62/nor/§6-1/ledd-1",
+            "lov": "arbeidsmiljøloven",
+            "etikett": "aml. § 6-1 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Plikten til å velge verneombud står i aml. § 6-1 første ledd; skjemaet melder valget til kommunen som arbeidsgiver. Det er internt, men har lovgrunnlag.",
+        "uklarhet": null
+      }
+    },
+    {
+      "id": "t:opplysninge-overforing-samtykke",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet og fvl. § 13 a første ledd nr. 1 som første hjemmel: fvl. §§ 13–13 e gjelder for all kommunal tjenesteyting, også i helse- og omsorgstjenesten (hol. § 12-1 første ledd). Presiserer med hpl. § 22 første ledd som andre hjemmel, fordi helsepersonells egen taushetsplikt bare oppheves av samtykke etter den bestemmelsen.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§13a/ledd-1/punkt-1",
+            "lov": "forvaltningsloven",
+            "etikett": "fvl. § 13 a første ledd nr. 1"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§22/ledd-1",
+            "lov": "helsepersonelloven",
+            "etikett": "hpl. § 22 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Samtykket gir overføringen av taushetsbelagte opplysninger rettsvirkning (u13): fvl. § 13 a første ledd nr. 1 for kommunens tjenester, hpl. § 22 første ledd for helsepersonell.",
+        "uklarhet": "Skjemaet dekker to taushetspliktregimer: forvaltningens (fvl.) og helsepersonells (hpl.); begge er tatt med."
+      }
+    },
+    {
+      "id": "t:samarbeid-samtykke-tverrfaglig",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet og fvl. § 13 a første ledd nr. 1 som første hjemmel: fvl. §§ 13–13 e gjelder for all kommunal tjenesteyting, også i helse- og omsorgstjenesten (hol. § 12-1 første ledd). Presiserer med hpl. § 22 første ledd som andre hjemmel, fordi helsepersonells egen taushetsplikt bare oppheves av samtykke etter den bestemmelsen.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§13a/ledd-1/punkt-1",
+            "lov": "forvaltningsloven",
+            "etikett": "fvl. § 13 a første ledd nr. 1"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§22/ledd-1",
+            "lov": "helsepersonelloven",
+            "etikett": "hpl. § 22 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Samtykket opphever taushetsplikten slik at tjenestene kan samarbeide om barnet eller familien (u13): fvl. § 13 a første ledd nr. 1, og hpl. § 22 første ledd for helsestasjon og annet helsepersonell.",
+        "uklarhet": "Skjemaet dekker to taushetspliktregimer: forvaltningens (fvl.) og helsepersonells (hpl.); begge er tatt med."
+      }
+    },
+    {
+      "id": "t:samtykkeskjema",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet og fvl. § 13 a første ledd nr. 1 som første hjemmel: fvl. §§ 13–13 e gjelder for all kommunal tjenesteyting, også i helse- og omsorgstjenesten (hol. § 12-1 første ledd). Presiserer med hpl. § 22 første ledd som andre hjemmel, fordi helsepersonells egen taushetsplikt bare oppheves av samtykke etter den bestemmelsen.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§13a/ledd-1/punkt-1",
+            "lov": "forvaltningsloven",
+            "etikett": "fvl. § 13 a første ledd nr. 1"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§22/ledd-1",
+            "lov": "helsepersonelloven",
+            "etikett": "hpl. § 22 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Begge skjemaene (Stad, helse og omsorg, og Aurskog-Høland, samarbeid på tvers) gjelder samtykke til å oppheve taushetsplikt (u13): fvl. § 13 a første ledd nr. 1, og hpl. § 22 første ledd der helsepersonell deler.",
+        "uklarhet": "Skjemaet dekker to taushetspliktregimer: forvaltningens (fvl.) og helsepersonells (hpl.); begge er tatt med."
+      }
+    },
+    {
+      "id": "t:samtykkeerklaering",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet (et samtykke er ikke myndighetsutøvelse) og at klyngen forblir usikker. Presiserer med hpl. § 22 første ledd som andre hjemmel, siden ett av tre skjema er fra helse og omsorg.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§13a/ledd-1/punkt-1",
+            "lov": "forvaltningsloven",
+            "etikett": "fvl. § 13 a første ledd nr. 1"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§22/ledd-1",
+            "lov": "helsepersonelloven",
+            "etikett": "hpl. § 22 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "usikker",
+        "grunnlag": "Samtykkeerklæringene er samtykke til at kommunen kan dele eller innhente opplysninger; etter u13 kobles de til bestemmelsen som gir samtykket rettsvirkning.",
+        "uklarhet": "Navnet sier ikke hva samtykket gjelder; andre samtykker kan gjelde bilder (åndsverkloven § 104) eller tjenester med annen hjemmel."
+      }
+    },
+    {
+      "id": "t:tilgjengelegheitserklaering",
+      "svar": "godtar",
+      "begrunnelse": "Godtar: § 4e første ledd pålegger offentlige virksomheter å avgi erklæringen i Digdirs sentrale løsning, og erklæringen skal ha en tilbakemeldingsfunksjon (§ 4e tredje ledd nr. 2). Pliktig informasjon med klart forskriftsgrunnlag bør ha hjemmelen selv om arten er informasjon.",
+      "endelig": {
+        "art": "informasjon",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/forskrift/2013/06/21/732/nor/§4e/ledd-1",
+            "lov": "forskrift om universell utforming av IKT-løsninger",
+            "etikett": "uu-forskriften § 4e første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Tilgjengelighetserklæringen er en side kommunen er pålagt å publisere etter uu-forskriften § 4e første ledd, i Digdirs løsning (uustatus.no), med tilbakemeldingsfunksjon. Det er informasjon, ikke en søknad, og ansvaret er kommunens som virksomhet.",
+        "uklarhet": "Modellen skiller ikke mellom informasjon uten grunnlag og pliktig informasjon med grunnlag i forskrift; her er grunnlaget oppgitt selv om arten er informasjon."
+      }
+    },
+    {
+      "id": "t:tilgjengelighetserklaering",
+      "svar": "godtar",
+      "begrunnelse": "Godtar: § 4e første ledd pålegger offentlige virksomheter å avgi erklæringen i Digdirs sentrale løsning, og erklæringen skal ha en tilbakemeldingsfunksjon (§ 4e tredje ledd nr. 2). Pliktig informasjon med klart forskriftsgrunnlag bør ha hjemmelen selv om arten er informasjon.",
+      "endelig": {
+        "art": "informasjon",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/forskrift/2013/06/21/732/nor/§4e/ledd-1",
+            "lov": "forskrift om universell utforming av IKT-løsninger",
+            "etikett": "uu-forskriften § 4e første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Tilgjengelighetserklæringen er en side kommunen er pålagt å publisere etter uu-forskriften § 4e første ledd, i Digdirs løsning (uustatus.no), med tilbakemeldingsfunksjon. Det er informasjon, ikke en søknad, og ansvaret er kommunens som virksomhet.",
+        "uklarhet": "Modellen skiller ikke mellom informasjon uten grunnlag og pliktig informasjon med grunnlag i forskrift; her er grunnlaget oppgitt selv om arten er informasjon."
+      }
+    },
+    {
+      "id": "t:nynorsk-tilgjengelegheitserklaering",
+      "svar": "godtar",
+      "begrunnelse": "Godtar: § 4e første ledd pålegger offentlige virksomheter å avgi erklæringen i Digdirs sentrale løsning, og erklæringen skal ha en tilbakemeldingsfunksjon (§ 4e tredje ledd nr. 2). Pliktig informasjon med klart forskriftsgrunnlag bør ha hjemmelen selv om arten er informasjon.",
+      "endelig": {
+        "art": "informasjon",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/forskrift/2013/06/21/732/nor/§4e/ledd-1",
+            "lov": "forskrift om universell utforming av IKT-løsninger",
+            "etikett": "uu-forskriften § 4e første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Tilgjengelighetserklæringen er en side kommunen er pålagt å publisere etter uu-forskriften § 4e første ledd, i Digdirs løsning (uustatus.no), med tilbakemeldingsfunksjon. Det er informasjon, ikke en søknad, og ansvaret er kommunens som virksomhet.",
+        "uklarhet": "Modellen skiller ikke mellom informasjon uten grunnlag og pliktig informasjon med grunnlag i forskrift; her er grunnlaget oppgitt selv om arten er informasjon."
+      }
+    },
+    {
+      "id": "t:ansatte-bilder-bruk-film-samtykke",
+      "svar": "godtar",
+      "begrunnelse": "Godtar samme hjemmel og sikkerhet for ansatte og innbyggere. Samtykkeskjemaene gjelder bruk på nett og i profilering, som er offentlig gjengivelse etter § 104; ren intranettbruk er unntaket og gir ikke grunn til usikker for klyngen.",
+      "endelig": {
+        "art": "intern",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/15/40/nor/§104/ledd-1",
+            "lov": "åndsverkloven",
+            "etikett": "åndsverkloven § 104 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Samtykket fra ansatte er vilkåret for å gjengi bilder og film av dem offentlig (åndsverkloven § 104 første ledd); etter u13 brukes denne bestemmelsen som hjemmel.",
+        "uklarhet": "Ved bare intern bruk er grunnlaget personvernforordningen art. 6, og i arbeidsforhold er samtykke et svakt behandlingsgrunnlag."
+      }
+    },
+    {
+      "id": "t:ansatte-bilder-bruk-samtykke-video",
+      "svar": "godtar",
+      "begrunnelse": "Godtar samme hjemmel og sikkerhet for ansatte og innbyggere. Samtykkeskjemaene gjelder bruk på nett og i profilering, som er offentlig gjengivelse etter § 104; ren intranettbruk er unntaket og gir ikke grunn til usikker for klyngen.",
+      "endelig": {
+        "art": "intern",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/15/40/nor/§104/ledd-1",
+            "lov": "åndsverkloven",
+            "etikett": "åndsverkloven § 104 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Samme skjematype som samtykke til bilder og film av ansatte: samtykket etter åndsverkloven § 104 første ledd er grunnlaget for offentlig gjengivelse (u13).",
+        "uklarhet": "Ved bare intern bruk er grunnlaget personvernforordningen art. 6, ikke § 104."
+      }
+    },
+    {
+      "id": "t:bilder-bruk-bruker-innbygge-samtykke-video",
+      "svar": "godtar",
+      "begrunnelse": "Uendret fra runde 1; samsvarer med modellererens forslag.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/15/40/nor/§104/ledd-1",
+            "lov": "åndsverkloven",
+            "etikett": "åndsverkloven § 104 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Samtykket fra brukere og innbyggere er vilkåret for å gjengi bilder og video av dem offentlig (åndsverkloven § 104 første ledd); etter u13 brukes denne bestemmelsen som hjemmel.",
+        "uklarhet": null
+      }
+    },
+    {
+      "id": "t:bruk-publikumsbilete-samtykke",
+      "svar": "godtar",
+      "begrunnelse": "Uendret fra runde 1; samsvarer med modellererens forslag.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "kommunen",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/2018/06/15/40/nor/§104/ledd-1",
+            "lov": "åndsverkloven",
+            "etikett": "åndsverkloven § 104 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Samtykke til bruk av publikumsbilder er samtykket som åndsverkloven § 104 første ledd krever for offentlig gjengivelse (u13).",
+        "uklarhet": null
+      }
+    },
+    {
+      "id": "t:skjote",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet (dokumentet er en privatrettslig disposisjon), Statens kartverk som ansvarlig og sikker. Presiserer med to hjemler: § 12 første ledd sier hvilke dokumenter som kan tinglyses (modellererens valg), mens § 6 første ledd er selve begjæringen, at den som vil ha noe tinglyst sender dokumentet til tinglysingsmyndigheten. Skjemaet er begge deler.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "Statens kartverk (971040238)",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 12 første ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 6 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Skjøtet er partenes dokument om overdragelse av fast eiendom, også der kommunen selv selger (KF-315 er en standardblankett). Skjemaet er blanketten som sendes Kartverket for tinglysing (tingl. § 6 første ledd), og den kan tinglyses fordi den gjelder en rett i fast eiendom (§ 12 første ledd). Kommunen behandler ikke skjemaet.",
+        "uklarhet": "Selve avtalen eller erklæringen er privatrettslig; bare tinglysingen er Kartverkets myndighet (tingl. § 1 første ledd)."
+      }
+    },
+    {
+      "id": "t:eiendom-skjote",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet (dokumentet er en privatrettslig disposisjon), Statens kartverk som ansvarlig og sikker. Presiserer med to hjemler: § 12 første ledd sier hvilke dokumenter som kan tinglyses (modellererens valg), mens § 6 første ledd er selve begjæringen, at den som vil ha noe tinglyst sender dokumentet til tinglysingsmyndigheten. Skjemaet er begge deler.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "Statens kartverk (971040238)",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 12 første ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 6 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Skjøtet er partenes dokument om overdragelse av fast eiendom. Skjemaet er blanketten som sendes Kartverket for tinglysing (tingl. § 6 første ledd), og den kan tinglyses fordi den gjelder en rett i fast eiendom (§ 12 første ledd). Kommunen behandler ikke skjemaet.",
+        "uklarhet": "Selve avtalen eller erklæringen er privatrettslig; bare tinglysingen er Kartverkets myndighet (tingl. § 1 første ledd)."
+      }
+    },
+    {
+      "id": "e:2de334b2-b290-4181-b5a5-6b7ce37e84fa",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet (dokumentet er en privatrettslig disposisjon), Statens kartverk som ansvarlig og sikker. Presiserer med to hjemler: § 12 første ledd sier hvilke dokumenter som kan tinglyses (modellererens valg), mens § 6 første ledd er selve begjæringen, at den som vil ha noe tinglyst sender dokumentet til tinglysingsmyndigheten. Skjemaet er begge deler.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "Statens kartverk (971040238)",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 12 første ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 6 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Festekontrakten er en privatrettslig avtale etter tomtefesteloven. Skjemaet er blanketten som sendes Kartverket for tinglysing (tingl. § 6 første ledd), og den kan tinglyses fordi den gjelder en rett i fast eiendom (§ 12 første ledd). Kommunen behandler ikke skjemaet.",
+        "uklarhet": "Selve avtalen eller erklæringen er privatrettslig; bare tinglysingen er Kartverkets myndighet (tingl. § 1 første ledd)."
+      }
+    },
+    {
+      "id": "e:a40df298-7069-464d-a44a-d56bf1afa0d5",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet (dokumentet er en privatrettslig disposisjon), Statens kartverk som ansvarlig og sikker. Presiserer med to hjemler: § 12 første ledd sier hvilke dokumenter som kan tinglyses (modellererens valg), mens § 6 første ledd er selve begjæringen, at den som vil ha noe tinglyst sender dokumentet til tinglysingsmyndigheten. Skjemaet er begge deler.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "Statens kartverk (971040238)",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 12 første ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 6 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Skjøtet er partenes dokument om overdragelse av fast eiendom. Skjemaet er blanketten som sendes Kartverket for tinglysing (tingl. § 6 første ledd), og den kan tinglyses fordi den gjelder en rett i fast eiendom (§ 12 første ledd). Kommunen behandler ikke skjemaet.",
+        "uklarhet": "Selve avtalen eller erklæringen er privatrettslig; bare tinglysingen er Kartverkets myndighet (tingl. § 1 første ledd)."
+      }
+    },
+    {
+      "id": "e:4a46b2f7-2450-4430-84f0-3ad31f83808b",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet (dokumentet er en privatrettslig disposisjon), Statens kartverk som ansvarlig og sikker. Presiserer med to hjemler: § 12 første ledd sier hvilke dokumenter som kan tinglyses (modellererens valg), mens § 6 første ledd er selve begjæringen, at den som vil ha noe tinglyst sender dokumentet til tinglysingsmyndigheten. Skjemaet er begge deler.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "Statens kartverk (971040238)",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 12 første ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 6 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Erklæringen stifter en privat rett (servitutt) i fast eiendom. Skjemaet er blanketten som sendes Kartverket for tinglysing (tingl. § 6 første ledd), og den kan tinglyses fordi den gjelder en rett i fast eiendom (§ 12 første ledd). Kommunen behandler ikke skjemaet.",
+        "uklarhet": "Selve avtalen eller erklæringen er privatrettslig; bare tinglysingen er Kartverkets myndighet (tingl. § 1 første ledd)."
+      }
+    },
+    {
+      "id": "e:792813ef-abf7-4ef3-a4d1-5af3356195c2",
+      "svar": "presiserer",
+      "begrunnelse": "Godtar art annet (dokumentet er en privatrettslig disposisjon), Statens kartverk som ansvarlig og sikker. Presiserer med to hjemler: § 12 første ledd sier hvilke dokumenter som kan tinglyses (modellererens valg), mens § 6 første ledd er selve begjæringen, at den som vil ha noe tinglyst sender dokumentet til tinglysingsmyndigheten. Skjemaet er begge deler.",
+      "endelig": {
+        "art": "annet",
+        "ansvarlig": "Statens kartverk (971040238)",
+        "hjemler": [
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 12 første ledd"
+          },
+          {
+            "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+            "lov": "tinglysingsloven",
+            "etikett": "tingl. § 6 første ledd"
+          }
+        ],
+        "uten_lovhjemmel": false,
+        "utenfor_korpus": null,
+        "sikkerhet": "sikker",
+        "grunnlag": "Erklæringen stifter en privat rett i fast eiendom. Skjemaet er blanketten som sendes Kartverket for tinglysing (tingl. § 6 første ledd), og den kan tinglyses fordi den gjelder en rett i fast eiendom (§ 12 første ledd). Kommunen behandler ikke skjemaet.",
+        "uklarhet": "Selve avtalen eller erklæringen er privatrettslig; bare tinglysingen er Kartverkets myndighet (tingl. § 1 første ledd)."
+      }
+    }
+  ]
+}

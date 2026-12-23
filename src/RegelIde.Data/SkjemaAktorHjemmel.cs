@@ -155,19 +155,34 @@ public sealed record SkjemakoblingKonfig(
     [property: JsonPropertyName("regler")] IReadOnlyList<SkjemaRegel> Regler)
 {
     /// <summary>Leser konfigurasjonen, og reglene fra juristrunden (regler-jurist.json i samme mappe) når fila finnes. Reglene i
-    /// konfigurasjonen går foran, så en håndskrevet regel kan overstyre en fra juristrunden.</summary>
+    /// konfigurasjonen går foran, så en håndskrevet regel kan overstyre en fra juristrunden.
+    /// [Ny, kilde 5] Deretter regelfilene per kilde (<c>&lt;mappe&gt;/&lt;kilde&gt;/regler.json</c>, for eksempel kommune_tjeneste/), som også kan
+    /// ha kildens konfigurasjon og egne aktøralias. Kildespesifikke regler ligger dermed i egne filer og ikke i skjemakobling.json.</summary>
     public static SkjemakoblingKonfig Les(string sti)
     {
         var k = JsonSerializer.Deserialize<SkjemakoblingKonfig>(File.ReadAllText(sti)) ?? throw new InvalidOperationException($"{sti} er tom.");
-        var jurist = Path.Combine(Path.GetDirectoryName(Path.GetFullPath(sti))!, "regler-jurist.json");
-        if (!File.Exists(jurist)) return k;
-        var ekstra = JsonSerializer.Deserialize<SkjemaRegelfil>(File.ReadAllText(jurist))?.Regler ?? [];
-        return k with { Regler = [.. k.Regler, .. ekstra] };
+        var mappe = Path.GetDirectoryName(Path.GetFullPath(sti))!;
+        var jurist = Path.Combine(mappe, "regler-jurist.json");
+        if (File.Exists(jurist))
+            k = k with { Regler = [.. k.Regler, .. JsonSerializer.Deserialize<SkjemaRegelfil>(File.ReadAllText(jurist))?.Regler ?? []] };
+        foreach (var fil in Directory.GetDirectories(mappe).Order(StringComparer.Ordinal).Select(d => Path.Combine(d, "regler.json")).Where(File.Exists))
+        {
+            var f = JsonSerializer.Deserialize<SkjemaRegelfil>(File.ReadAllText(fil));
+            if (f is null) continue;
+            var kilder = new Dictionary<string, SkjemaKildeKonfig>(k.Kilder);
+            foreach (var (navn, kk) in f.Kilder ?? new Dictionary<string, SkjemaKildeKonfig>()) kilder.TryAdd(navn, kk);
+            k = k with { Kilder = kilder, Aktoralias = [.. k.Aktoralias, .. f.Aktoralias ?? []], Regler = [.. k.Regler, .. f.Regler] };
+        }
+        return k;
     }
 }
 
-/// <summary>regler-jurist.json: reglene som data/fasit/skjema/juristrunde/lag_regler.py lager av juristens vurderinger.</summary>
-public sealed record SkjemaRegelfil([property: JsonPropertyName("regler")] IReadOnlyList<SkjemaRegel> Regler);
+/// <summary>regler-jurist.json: reglene som data/fasit/skjema/juristrunde/lag_regler.py lager av juristens vurderinger. Regelfilene per kilde
+/// (<c>&lt;kilde&gt;/regler.json</c>) har samme form, og kan i tillegg ha kildens konfigurasjon og aktøralias.</summary>
+public sealed record SkjemaRegelfil(
+    [property: JsonPropertyName("regler")] IReadOnlyList<SkjemaRegel> Regler,
+    [property: JsonPropertyName("kilder")] IReadOnlyDictionary<string, SkjemaKildeKonfig>? Kilder = null,
+    [property: JsonPropertyName("aktoralias")] IReadOnlyList<SkjemaAktoralias>? Aktoralias = null);
 
 /// <summary>Terskelen for «sikker» (docs/40 §5). Satt slik at målt presisjon for det som publiseres er minst 0,9 med nedre Wilson-grense
 /// minst 0,8; tallene står i presisjonsregisteret.</summary>
@@ -197,16 +212,39 @@ public sealed record SkjemaAktoralias(
     [property: JsonPropertyName("klasse")] string? Klasse);
 
 /// <summary>En regel i mønsterlaget: et regulært uttrykk på navnet (og eventuelt beskrivelsen) gir art, ansvarlig og hjemmel. Regelen er en
-/// faglig vurdering skrevet av modellereren og målt av juristen som resten.</summary>
+/// faglig vurdering skrevet av modellereren og målt av juristen som resten.
+/// <para>[Ny, kilde 5, docs/40 §8] En regel kan i stedet treffe på klyngen fra forarbeidet (<see cref="Klynger"/>, <c>klynge_id</c> i
+/// eiere.json) eller på bestemte handlinger (<see cref="Handlinger"/>); alle kriteriene som er satt, må treffe, og en regel uten noen av dem
+/// treffer ingenting. <see cref="AktorSikkerhet"/> og <see cref="HjemmelSikkerhet"/> med grunn lar regelen si «usikker» (en klynge som blander
+/// skjematyper, en restklynge som ikke er vurdert). <see cref="UtenLovhjemmel"/> skiller «uten hjemmel i lov» fra «ikke avgjort» når
+/// <see cref="Hjemler"/> er tom; uten feltet betyr tom liste «uten lovhjemmel», som før.</para></summary>
 public sealed record SkjemaRegel(
     [property: JsonPropertyName("id")] string Id,
     [property: JsonPropertyName("kilder")] IReadOnlyList<string> Kilder,
-    [property: JsonPropertyName("navn")] string Navn,
+    [property: JsonPropertyName("navn")] string? Navn,
     [property: JsonPropertyName("utelat")] string? Utelat,
     [property: JsonPropertyName("art")] string Art,
     [property: JsonPropertyName("ansvarlig")] string Ansvarlig,
     [property: JsonPropertyName("hjemler")] IReadOnlyList<SkjemaRegelHjemmel> Hjemler,
-    [property: JsonPropertyName("begrunnelse")] string Begrunnelse);
+    [property: JsonPropertyName("begrunnelse")] string Begrunnelse,
+    [property: JsonPropertyName("klynger")] IReadOnlyList<string>? Klynger = null,
+    [property: JsonPropertyName("handlinger")] IReadOnlyList<Guid>? Handlinger = null,
+    [property: JsonPropertyName("uten_lovhjemmel")] bool? UtenLovhjemmel = null,
+    [property: JsonPropertyName("aktor_sikkerhet")] string? AktorSikkerhet = null,
+    [property: JsonPropertyName("aktor_grunn")] string? AktorGrunn = null,
+    [property: JsonPropertyName("hjemmel_sikkerhet")] string? HjemmelSikkerhet = null,
+    [property: JsonPropertyName("hjemmel_grunn")] string? HjemmelGrunn = null)
+{
+    /// <summary>Om regelen treffer skjemaet: kilden, og alle kriteriene som er satt (navn og utelat, klyngen, handlingene). Ren funksjon.</summary>
+    public bool Treffer(string kilde, SkjemaInn s, string? klynge)
+    {
+        if (!Kilder.Contains(kilde) || (Navn is null && Klynger is null && Handlinger is null)) return false;
+        if (Handlinger is not null && !s.Utgivere.Any(u => Handlinger.Contains(u.HandlingId))) return false;
+        if (Klynger is not null && (klynge is null || !Klynger.Contains(klynge))) return false;
+        if (Navn is not null && !Regex.IsMatch(s.Navn, Navn, RegexOptions.IgnoreCase)) return false;
+        return Utelat is null || !Regex.IsMatch(s.Navn, Utelat, RegexOptions.IgnoreCase);
+    }
+}
 
 public sealed record SkjemaRegelHjemmel(
     [property: JsonPropertyName("eli")] string Eli,

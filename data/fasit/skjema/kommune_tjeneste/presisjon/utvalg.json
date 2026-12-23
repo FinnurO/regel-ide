@@ -1,0 +1,2404 @@
+{
+ "kilde": "kommune_tjeneste",
+ "kort": [
+  {
+   "id": "kt001",
+   "skjema": "Miljødirektoratets skjemaer (flere skjema hos Miljødirektoratet)",
+   "url": "https://soknadssenter.miljodirektoratet.no/",
+   "utgiver": "HOLTÅLEN KOMMUNE",
+   "lenker_til": "Miljødirektoratet",
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "MILJØDIREKTORATET",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt002",
+   "skjema": "Skjenkeløyve - einskildhøve/ambulerande eller for ein periode",
+   "url": "https://dialog.bygland.kommune.no/dialogue/BYK-24",
+   "utgiver": "BYGLAND KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "BYGLAND KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-6/ledd-2",
+      "tekst": "Kommunal bevilling til salg av annen alkoholholdig drikk enn nevnt i første ledd og til skjenking av alkoholholdig drikk kan gis for perioder inntil 4 år, og med opphør senest 30. september året etter at nytt kommunestyre tiltrer. Slike bevillinger kan dessuten gis for en bestemt del av året, og for en enkelt bestemt anledning."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§4-5/ledd-1",
+      "tekst": "Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested, og kan tillate at en eller flere av disse bevillinger blir utøvd på et sted eller steder som godkjennes for en enkelt anledning og for skjenking til deltakere i sluttet selskap. En ambulerende bevilling kan ikke utvides til å omfatte tilvirkning eller innførsel av alkoholholdig drikk for skjenking i egen virksomhet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt003",
+   "skjema": "Søknad om helse- og omsorgstjenester",
+   "url": "https://dialog.steinkjer.kommune.no/dialogue/STK-30",
+   "utgiver": "STEINKJER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STEINKJER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-1/ledd-2",
+      "tekst": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+     },
+     {
+      "rettskilde": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+      "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1",
+      "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt004",
+   "skjema": "Rapportering på IMDI tilskot 2025",
+   "url": "https://dialog.oygarden.kommune.no/dialogue/OKO-93",
+   "utgiver": "ØYGARDEN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "ØYGARDEN KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt005",
+   "skjema": "Parkeringstillatelse for forflytningshemmede - søknad",
+   "url": "https://skjema.no/rennebu/700391",
+   "utgiver": "RENNEBU KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "RENNEBU KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om parkeringstillatelse for forflytningshemmede",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3/ledd-1",
+      "tekst": "Bostedskommunen gir etter søknad parkeringstillatelse for forflytningshemmede til:"
+     },
+     {
+      "rettskilde": "Forskrift om parkeringstillatelse for forflytningshemmede",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§5/ledd-1",
+      "tekst": "Det kan utstedes parkeringstillatelse til spesialinnredet motorvogn for transport av forflytningshemmede og som disponeres av institusjon. Tillatelse gir i forbindelse med transport av institusjonens forflytningshemmede brukere adgang til å parkere på reservert plass for forflytningshemmede angitt ved offentlige trafikkskilt. Tillatelsen gjelder bare i Norge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt006",
+   "skjema": "Søknad om serveringsbevilling",
+   "url": "https://dialog.faerder.kommune.no/dialogue/FKO-20",
+   "utgiver": "FÆRDER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FÆRDER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§3/ledd-1",
+      "tekst": "Den som vil gjøre seg næring av å drive serveringssted må ha serveringsbevilling gitt av kommunen."
+     },
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§8/ledd-1",
+      "tekst": "Den som vil etablere et serveringssted skal sende skriftlig søknad til kommunen. Søknaden skal inneholde følgende opplysninger:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt007",
+   "skjema": "Kommunal vigsel - registrering",
+   "url": "https://skjema.no/sarpsborg/701310",
+   "utgiver": "SARPSBORG KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SARPSBORG KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12a/ledd-1",
+      "tekst": "Kommunen skal ha et tilbud om vigsel for kommunens innbyggere og personer som ikke er bosatt i Norge, men som fyller vilkårene for å inngå ekteskap i Norge etter kapittel 1."
+     },
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12/ledd-1/punkt-2",
+      "tekst": "ordførere, varaordførere og kommunalt ansatte eller folkevalgte som kommunestyret selv gir slik myndighet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt008",
+   "skjema": "Skjenkebevilling - søknad om bevilling for lukket selskap (ambulerende)",
+   "url": "https://skjema.no/frogn/702436",
+   "utgiver": "FROGN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FROGN KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§4-5/ledd-1",
+      "tekst": "Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested, og kan tillate at en eller flere av disse bevillinger blir utøvd på et sted eller steder som godkjennes for en enkelt anledning og for skjenking til deltakere i sluttet selskap. En ambulerende bevilling kan ikke utvides til å omfatte tilvirkning eller innførsel av alkoholholdig drikk for skjenking i egen virksomhet."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§4-2/ledd-2",
+      "tekst": "Bevillingen kan være alminnelig eller bare gjelde skjenking til deltakere i sluttet selskap."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt009",
+   "skjema": "Serveringsbevilling - søknad",
+   "url": "https://skjema.no/lier/702429",
+   "utgiver": "LIER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LIER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§3/ledd-1",
+      "tekst": "Den som vil gjøre seg næring av å drive serveringssted må ha serveringsbevilling gitt av kommunen."
+     },
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§8/ledd-1",
+      "tekst": "Den som vil etablere et serveringssted skal sende skriftlig søknad til kommunen. Søknaden skal inneholde følgende opplysninger:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt010",
+   "skjema": "Tilskudd til frivillige kulturorganisasjoner - Jubileumsgave",
+   "url": "https://skjema.no/nordrefollo/NFK116",
+   "utgiver": "NORDRE FOLLO KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "NORDRE FOLLO KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt011",
+   "skjema": "Lån fra Husbanken",
+   "url": "https://husbanken.no/person/lan-fra-husbanken/",
+   "utgiver": "VESTBY KOMMUNE",
+   "lenker_til": "Husbanken",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HUSBANKEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om lån fra Husbanken",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/18/1546/nor/§5-4/ledd-1",
+      "tekst": "Startlån skal tildeles etter en behovsprøving. I vurderingen skal kommunen legge vekt på om søkeren"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt012",
+   "skjema": "Vigsel - bestilling av vigsel",
+   "url": "https://skjema.kf.no/FormsEngine/Home/FrontPage?wizardid=4828&resultsetindex=1&externalid=4617&languagecode=nn",
+   "utgiver": "KVINNHERAD KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "KVINNHERAD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12a/ledd-1",
+      "tekst": "Kommunen skal ha et tilbud om vigsel for kommunens innbyggere og personer som ikke er bosatt i Norge, men som fyller vilkårene for å inngå ekteskap i Norge etter kapittel 1."
+     },
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12/ledd-1/punkt-2",
+      "tekst": "ordførere, varaordførere og kommunalt ansatte eller folkevalgte som kommunestyret selv gir slik myndighet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt013",
+   "skjema": "Nasjonal tilskuddsordning for å inkludere barn og unge",
+   "url": "https://bufdir.no/Tilskudd/Soke_om_tilskudd/Barn_og_ungdom/lavinntekt/",
+   "utgiver": "AURSKOG-HØLAND KOMMUNE",
+   "lenker_til": "Bufdir",
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "BARNE-, UNGDOMS- OG FAMILIEDIREKTORATET",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt014",
+   "skjema": "Erstatning for sau drept av fredet rovvilt Lenke til et annet nettsted.",
+   "url": "https://soknadssenter.miljodirektoratet.no/Default.aspx",
+   "utgiver": "SØRREISA KOMMUNE",
+   "lenker_til": "Miljødirektoratet",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "statsforvalteren",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om skadefelling, dødt vilt og bruk av vilt i oppdrett, forskning og dyrepark (viltforskriften)",
+      "eid": "https://lovdata.no/eli/forskrift/2020/04/01/565/nor/§3-5/ledd-1",
+      "tekst": "Dersom vilkårene i § 3-3 er oppfylt, og det er nødvendig for å stanse eller avverge skade på avling, husdyr, tamrein, skog, fisk, vann eller annen eiendom, kan kommunen etter søknad gi tillatelse til uttak av bestemte individ av følgende arter:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt015",
+   "skjema": "Serveringsløyve for sal av mat og drikke",
+   "url": "https://dialog.gloppen.kommune.no/dialogue/GKO-5",
+   "utgiver": "GLOPPEN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "GLOPPEN KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§3/ledd-1",
+      "tekst": "Den som vil gjøre seg næring av å drive serveringssted må ha serveringsbevilling gitt av kommunen."
+     },
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§8/ledd-1",
+      "tekst": "Den som vil etablere et serveringssted skal sende skriftlig søknad til kommunen. Søknaden skal inneholde følgende opplysninger:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt016",
+   "skjema": "Omsorgsstønad og kartlegginsskjema",
+   "url": "https://dialog.sokndal.kommune.no/dialogue/SOK-43",
+   "utgiver": "SOKNDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SOKNDAL KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+      "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6/ledd-1/punkt-3",
+      "tekst": "omsorgsstønad"
+     },
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8/ledd-1",
+      "tekst": "De som har særlig tyngende omsorgsarbeid, kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden og hva tiltakene i tilfelle skal bestå i."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt017",
+   "skjema": "Melding om behov for individuell tilrettelegging i barnehage",
+   "url": "https://dialog.vestnes.kommune.no/dialogue/VKO-31",
+   "utgiver": "VESTNES KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VESTNES KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om barnehager (barnehageloven)",
+      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§35/ledd-1",
+      "tekst": "Kommunen eller fylkeskommunen fatter vedtak om spesialpedagogisk hjelp. Dersom vedtaket avviker fra den sakkyndige vurderingen, skal dette begrunnes i vedtaket."
+     },
+     {
+      "rettskilde": "Lov om barnehager (barnehageloven)",
+      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-2",
+      "tekst": "Kommunen fatter vedtak om tilrettelegging av barnehagetilbudet til barn med nedsatt funksjonsevne."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt018",
+   "skjema": "Søknad om forberedende/individuelt tilrettelagt opplæring for voksne",
+   "url": "https://dialog.molde.kommune.no/dialogue/MKO-81",
+   "utgiver": "MOLDE KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MOLDE KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§18-2/ledd-1",
+      "tekst": "Dei som treng førebuande opplæring i fag eller i grunnleggjande ferdigheiter, men ikkje lenger har rett til grunnskoleopplæring etter § 2-1, har rett til førebuande opplæring for vaksne."
+     },
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§19-5/ledd-2",
+      "tekst": "Deltakarar i den førebuande opplæringa har rett til individuell tilrettelegging etter §§ 11-4 til 11-6. For denne tilrettelegginga gjeld §§ 11-7 til 11-11 og § 11-13."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt019",
+   "skjema": "Trinn 1 - Søknad om planuttalelse fra Miljørettet helsevern etter Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger",
+   "url": "https://skjema.no/nordrefollo/NFK115",
+   "utgiver": "NORDRE FOLLO KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDRE FOLLO KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger",
+      "eid": "https://lovdata.no/eli/forskrift/2023/03/28/449/nor/§15/ledd-1",
+      "tekst": "Før oppstart av driften skal virksomheten være godkjent av kommunen. Søknad skal fremlegges for kommunen når det foreligger plan for etablering, utvidelse eller endring av virksomheten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt020",
+   "skjema": "Lokaler til frisør, hudpleie, tatovering, hulltaking - melding/søknad om godkjenning",
+   "url": "https://skjema.no/ovre-eiker/701197",
+   "utgiver": "ØVRE EIKER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ØVRE EIKER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v.",
+      "eid": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor/§5/ledd-3",
+      "tekst": "Lokaler som skal benyttes til frisør- og hudpleievirksomhet skal tilfredsstille kravene i første og annet ledd og meldes til kommunen før de tas i bruk."
+     },
+     {
+      "rettskilde": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v.",
+      "eid": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor/§5/ledd-4",
+      "tekst": "Lokaler som skal benyttes til tatoverings- og hulltakingsvirksomhet, skal tilfredsstille kravene i første og annet ledd og være godkjent av kommunen før de tas i bruk. Tatoverings- og hulltakingsvirksomhet kan bare utøves i godkjent lokale."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt021",
+   "skjema": "Omsetningsoppgåve for alkoholhaldig drikk",
+   "url": "https://dialog.valle.kommune.no/dialogue/VALLE-6",
+   "utgiver": "VALLE KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VALLE KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om omsetning av alkoholholdig drikk mv. (alkoholforskriften)",
+      "eid": "https://lovdata.no/eli/forskrift/2005/06/08/538/nor/§6-3",
+      "tekst": "1 Bevillingsmyndigheten fastsetter frister for bevillingshavers innsendelse av oppgave over forventet omsatt mengde alkoholholdig drikk og innbetaling av gebyr.\n2 Ved årets utløp skal bevillingshaver sende inn oppgave over faktisk omsatt mengde alkohol. Dersom det foreligger et avvik mellom tidligere oppgitt forventet omsetning og faktisk omsetning, kan bevillingsmyndigheten foreta en etterberegning og et etteroppgjør."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§7-1/ledd-1",
+      "tekst": "For bevilling til salg av alkoholholdig drikk utenom Vinmonopolet og til skjenking av alkoholholdig drikk skal det betales et årlig bevillingsgebyr som beregnes i forhold til forventet omsatt mengde alkoholholdig drikk."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt022",
+   "skjema": "Avkjørsel fra offentlig vei (Statens vegvesen)",
+   "url": "https://www.vegvesen.no/trafikkinformasjon/langs-veien/soknad-om-avkjorsel",
+   "utgiver": "GILDESKÅL KOMMUNE",
+   "lenker_til": "Statens vegvesen",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATENS VEGVESEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vegar (veglova)",
+      "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§40/ledd-2",
+      "tekst": "Ligg det ikkje føre nokon reguleringsplan som nemnd, eller planen ikkje omfattar avkjørsle, må avkjørsle frå offentleg veg ikkje byggast eller nyttast utan løyve frå vegstyremakta."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt023",
+   "skjema": "Kulturprisen - nominasjon",
+   "url": "https://dialog.steinkjer.kommune.no/dialogue/STK-5",
+   "utgiver": "STEINKJER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "STEINKJER KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt024",
+   "skjema": "Parkeringstillatelse for forflytningshemmede - søknad",
+   "url": "https://skjema.no/notodden/700391",
+   "utgiver": "NOTODDEN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NOTODDEN KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om parkeringstillatelse for forflytningshemmede",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3/ledd-1",
+      "tekst": "Bostedskommunen gir etter søknad parkeringstillatelse for forflytningshemmede til:"
+     },
+     {
+      "rettskilde": "Forskrift om parkeringstillatelse for forflytningshemmede",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§5/ledd-1",
+      "tekst": "Det kan utstedes parkeringstillatelse til spesialinnredet motorvogn for transport av forflytningshemmede og som disponeres av institusjon. Tillatelse gir i forbindelse med transport av institusjonens forflytningshemmede brukere adgang til å parkere på reservert plass for forflytningshemmede angitt ved offentlige trafikkskilt. Tillatelsen gjelder bare i Norge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt025",
+   "skjema": "Kandidat til kommunens kulturpris - forslag",
+   "url": "https://skjema.no/lom/701786",
+   "utgiver": "LOM KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "LOM KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt026",
+   "skjema": "Søknad om gebyrfritak ved fjerning av ildsted - Aukra, Molde, Gjemnes, Rauma, Sunndal og Tingvoll",
+   "url": "https://dialog.molde.kommune.no/dialogue/MKO-66",
+   "utgiver": "MOLDE KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MOLDE KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om brannforebygging",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§17/ledd-1",
+      "tekst": "Kommunen skal sørge for at røykkanaler i fyringsanlegg som brukes til oppvarming av byggverk, blir feiet ved behov. Feiingen skal utføres på en faglig tilfredsstillende måte som medfører minst mulig ulempe for eiere og brukere. Etter feiingen skal feieren sørge for at all sot blir fjernet og brakt til egnet sted."
+     },
+     {
+      "rettskilde": "Forskrift om brannforebygging",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§6/ledd-1",
+      "tekst": "Eieren av et byggverk skal melde fra til kommunen når det er installert nytt ildsted eller gjort andre vesentlige endringer av fyringsanlegget."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt027",
+   "skjema": "Serverings- og/eller skjenkebevilling",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=808&externalId=1828",
+   "utgiver": "NESNA KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NESNA KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§3/ledd-1",
+      "tekst": "Den som vil gjøre seg næring av å drive serveringssted må ha serveringsbevilling gitt av kommunen."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7/ledd-1",
+      "tekst": "Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt028",
+   "skjema": "Skjenkebevilling - søknad om bevilling for lukket selskap (ambulerende)",
+   "url": "https://skjema.no/skiptvet/702436",
+   "utgiver": "SKIPTVET KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKIPTVET KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§4-5/ledd-1",
+      "tekst": "Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested, og kan tillate at en eller flere av disse bevillinger blir utøvd på et sted eller steder som godkjennes for en enkelt anledning og for skjenking til deltakere i sluttet selskap. En ambulerende bevilling kan ikke utvides til å omfatte tilvirkning eller innførsel av alkoholholdig drikk for skjenking i egen virksomhet."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§4-2/ledd-2",
+      "tekst": "Bevillingen kan være alminnelig eller bare gjelde skjenking til deltakere i sluttet selskap."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt029",
+   "skjema": "Skjema",
+   "url": "https://www.nord-aurdal.kommune.no/ofte-brukt-lenker/skjema/",
+   "utgiver": "NORD-AURDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "NORD-AURDAL KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt030",
+   "skjema": "Kommunal vigsel - ettersending av prøvingsattest",
+   "url": "https://skjema.no/sigdal/701309",
+   "utgiver": "SIGDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SIGDAL KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§14/ledd-1",
+      "tekst": "Før vigsel finner sted, skal vigsleren motta en attest fra folkeregistermyndigheten eller norsk utenrikstjenesteansatt på at ekteskapsvilkårene er prøvet og at reglene i §§ 6 til 10 er fulgt."
+     },
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12a/ledd-1",
+      "tekst": "Kommunen skal ha et tilbud om vigsel for kommunens innbyggere og personer som ikke er bosatt i Norge, men som fyller vilkårene for å inngå ekteskap i Norge etter kapittel 1."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt031",
+   "skjema": "Vannmåler - Registrering (KF-463)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=4176&externalId=5622&languageCode=nb",
+   "utgiver": "PORSANGER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "PORSANGER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)",
+      "eid": "https://lovdata.no/eli/lov/2025/06/06/26/nor/§4/ledd-2",
+      "tekst": "Når ein fast eigedom har tilknyting til ein kommunal vass- eller avløpsleidning, anten direkte eller gjennom ein privat samleidning, skal eigaren betale vass- og avløpsgebyr til kommunen i samsvar med forskrift gitt i medhald av første ledd. Det same gjeld når kommunen med heimel i plan- og bygningslova §§ 27-1 eller 27-2 har kravd at eigedomen skal ha slik tilknyting."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt032",
+   "skjema": "Gatedalen miljøanlegg - bestilling av kundekort for næring",
+   "url": "https://skjema.no/sarpsborg/3003_27",
+   "utgiver": "SARPSBORG KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "SARPSBORG KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt033",
+   "skjema": "Søknad om individuell plan (KF-665-FK)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5890&externalId=4640&languageCode=nn&auth=KFPORTEN",
+   "utgiver": "SOGNDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SOGNDAL KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5/ledd-1",
+      "tekst": "Pasient og bruker som har behov for langvarige og koordinerte helse- og omsorgstjenester, har rett til å få utarbeidet individuell plan i samsvar med bestemmelsene i helse- og omsorgstjenesteloven, spesialisthelsetjenesteloven og lov om etablering og gjennomføring av psykisk helsevern."
+     },
+     {
+      "rettskilde": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+      "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1/ledd-1",
+      "tekst": "Kommunen skal utarbeide en individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her. Kommunen skal samarbeide med andre tjenesteytere om planen for å bidra til et helhetlig tilbud for den enkelte."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt034",
+   "skjema": "Søknad om utvidelse av skjenkebevillingen for en enkelt anledning",
+   "url": "https://dialog.midt-telemark.kommune.no/dialogue/MTK-31",
+   "utgiver": "MIDT-TELEMARK KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MIDT-TELEMARK KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-6/ledd-2",
+      "tekst": "Kommunal bevilling til salg av annen alkoholholdig drikk enn nevnt i første ledd og til skjenking av alkoholholdig drikk kan gis for perioder inntil 4 år, og med opphør senest 30. september året etter at nytt kommunestyre tiltrer. Slike bevillinger kan dessuten gis for en bestemt del av året, og for en enkelt bestemt anledning."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7/ledd-1",
+      "tekst": "Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt035",
+   "skjema": "Landbruksfondet i Sør-Fron - søknad om tilskudd til mindre landbrukstiltak ved generasjonsskifte",
+   "url": "https://dialog.sor-fron.kommune.no/dialogue/SFK-40",
+   "utgiver": "SØR-FRON KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "SØR-FRON KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om tilskudd til spesielle miljøtiltak i jordbruket",
+      "eid": "https://lovdata.no/eli/forskrift/2004/02/04/448/nor/§8/ledd-1",
+      "tekst": "Vedtak om tildeling av tilskudd etter denne forskriften fattes av kommunen."
+     },
+     {
+      "rettskilde": "Forskrift om tilskudd til drenering av jordbruksjord",
+      "eid": "https://lovdata.no/eli/forskrift/2013/06/25/769/nor/§12/ledd-1",
+      "tekst": "Vedtak om tilskudd fattes av kommunen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt036",
+   "skjema": "Bevilling - omsetningsoppgave for alkoholholdig drikk",
+   "url": "https://dialog.gjerstad.kommune.no/dialogue/GJE-5",
+   "utgiver": "GJERSTAD KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "GJERSTAD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om omsetning av alkoholholdig drikk mv. (alkoholforskriften)",
+      "eid": "https://lovdata.no/eli/forskrift/2005/06/08/538/nor/§6-3",
+      "tekst": "1 Bevillingsmyndigheten fastsetter frister for bevillingshavers innsendelse av oppgave over forventet omsatt mengde alkoholholdig drikk og innbetaling av gebyr.\n2 Ved årets utløp skal bevillingshaver sende inn oppgave over faktisk omsatt mengde alkohol. Dersom det foreligger et avvik mellom tidligere oppgitt forventet omsetning og faktisk omsetning, kan bevillingsmyndigheten foreta en etterberegning og et etteroppgjør."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§7-1/ledd-1",
+      "tekst": "For bevilling til salg av alkoholholdig drikk utenom Vinmonopolet og til skjenking av alkoholholdig drikk skal det betales et årlig bevillingsgebyr som beregnes i forhold til forventet omsatt mengde alkoholholdig drikk."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt037",
+   "skjema": "Serverings- og/eller skjenkebevilling - søknad",
+   "url": "https://skjema.no/nittedal/702428",
+   "utgiver": "NITTEDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NITTEDAL KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§3/ledd-1",
+      "tekst": "Den som vil gjøre seg næring av å drive serveringssted må ha serveringsbevilling gitt av kommunen."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7/ledd-1",
+      "tekst": "Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt038",
+   "skjema": "Søknad om koordinator/individuell plan",
+   "url": "https://skjema.birkenes.kommune.no/skjema/BIR0103/Sknad_om_koordinatorindividuell_plan",
+   "utgiver": "BIRKENES KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "BIRKENES KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-5/ledd-1",
+      "tekst": "Pasient og bruker som har behov for langvarige og koordinerte helse- og omsorgstjenester, har rett til å få utarbeidet individuell plan i samsvar med bestemmelsene i helse- og omsorgstjenesteloven, spesialisthelsetjenesteloven og lov om etablering og gjennomføring av psykisk helsevern."
+     },
+     {
+      "rettskilde": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+      "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1/ledd-1",
+      "tekst": "Kommunen skal utarbeide en individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her. Kommunen skal samarbeide med andre tjenesteytere om planen for å bidra til et helhetlig tilbud for den enkelte."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt039",
+   "skjema": "Skolebytte",
+   "url": "https://dialog.lunner.kommune.no/dialogue/LKO-17",
+   "utgiver": "LUNNER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LUNNER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§2-6/ledd-2",
+      "tekst": "Etter søknad kan eleven takast inn på ein annan skole enn den eleven har rett til å gå på."
+     },
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§2-6/ledd-1",
+      "tekst": "Elevane har rett til å gå på ein skole i nærmiljøet. Kommunen kan gi forskrift om skolekrinsar. Ved tildeling av skoleplass og fastsetjing av forskrift om skolekrinsar skal kommunen leggje særleg vekt på kva skole som ligg nærast heimen. Kommunen kan også ta omsyn til topografi, trafikktilhøve og kapasiteten på skolane, og at barn i same nabolag skal få gå på same skole."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt040",
+   "skjema": "Henvendelse til kommunen",
+   "url": "https://dialog.sor-varanger.kommune.no/dialogue/SKO-7",
+   "utgiver": "SØR-VARANGER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "SØR-VARANGER KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt041",
+   "skjema": "Søknad om barnehageplass",
+   "url": "https://foresatt.visma.no/sorfold",
+   "utgiver": "SØRFOLD KOMMUNE",
+   "lenker_til": "Visma",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SØRFOLD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om barnehager (barnehageloven)",
+      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-1",
+      "tekst": "Barn som fyller ett år senest innen utgangen av august det året det søkes om barnehageplass, har etter søknad rett til å få plass i barnehage fra august i samsvar med denne loven med forskrifter."
+     },
+     {
+      "rettskilde": "Lov om barnehager (barnehageloven)",
+      "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
+      "tekst": "Alle godkjente barnehager i kommunen skal samarbeide om opptak av barn. Private barnehager skal ved opptak av barn fra andre kommuner melde fra til kommunen barnehagen er etablert i, og til kommunen der barnet er bosatt. Kommunen skal legge til rette for en samordnet opptaksprosess, der det tas hensyn til barnehagenes mangfold og egenart. Brukernes ønsker og behov skal tillegges stor vekt ved selve opptaket. Ved en samordnet opptaksprosess skal likebehandling av barn og likebehandling av kommunale og private barnehager sikres."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt042",
+   "skjema": "Bolig til flyktninger",
+   "url": "https://dialog.amot.kommune.no/dialogue/AMK-36",
+   "utgiver": "ÅMOT KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "ÅMOT KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt043",
+   "skjema": "Oppfølging av ungdom - henvendelsesskjema",
+   "url": "https://www.ringsaker.kommune.no/download/18.1766676319ed429517b16c34/1785748748616/Henvendelssesskjema%20UK.pdf",
+   "utgiver": "RINGSAKER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "RINGSAKER KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt044",
+   "skjema": "Tinglysing av eigedom - skjemaportal",
+   "url": "https://www.kartverket.no/eiendom/fyll-ut-skjema/",
+   "utgiver": "SELJORD KOMMUNE",
+   "lenker_til": "Kartverket",
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "STATENS KARTVERK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om tinglysing [tinglysingsloven]",
+      "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§1/ledd-1",
+      "tekst": "Tinglysing av dokumenter som gjelder fast eiendom, hører under en eller flere registerførere under Statens kartverk. Registrering av dokumenter som gjelder andeler i borettslag etter burettslagslova kapittel 6, hører under en eller flere registerførere under Statens kartverk. En registerfører som nevnt i første og annet punktum, må ha juridisk embetseksamen eller tilsvarende."
+     },
+     {
+      "rettskilde": "Lov om tinglysing [tinglysingsloven]",
+      "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+      "tekst": "Den som forlanger noe tinglyst, skal sende dokumentet til tinglysingsmyndigheten. Dokumentet kan sendes elektronisk i den form og med den fremgangsmåte som er bestemt av departementet. Skriftlighetskrav i lov eller avtale er ikke til hinder for slik elektronisk innsending. Ved elektronisk innsending av et dokument skal det benyttes en betryggende metode som autentiserer innsenderen og sikrer meldingens integritet. Departementet fastsetter ved forskrift hvilke krav som gjelder for elektronisk kommunikasjon ved tinglysing, herunder regler om signering, vitnepåtegning, autentisering, integritet, bruk av elektronisk sertifikat og konfidensialitet og regler som stiller krav til produkter, tjenester og standarder som er nødvendige for slik kommunikasjon, og regler om erstatningsansvar for sertifikatutsteder."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt045",
+   "skjema": "Endring av styrer, stedfortreder eller daglig leder",
+   "url": "https://dialog.moss.kommune.no/dialogue/MKO-18",
+   "utgiver": "MOSS KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MOSS KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7c/ledd-2",
+      "tekst": "Styrer og stedfortreder må være ansatt på salgs- eller skjenkestedet eller arbeide i virksomheten i kraft av eierstilling. Som styrer kan bare utpekes den som har styringsrett over salg eller skjenking, herunder ansvar for å føre tilsyn med utøvelsen av bevillingen. I styrers fravær påhviler styrers plikter stedfortreder. Bevillingshaver må straks søke om godkjenning av ny styrer dersom styrer slutter."
+     },
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§14/ledd-1",
+      "tekst": "Bevillingshaveren plikter uten ugrunnet opphold å sende melding til kommunen ved:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt046",
+   "skjema": "Landbruk - Produksjonstilskot",
+   "url": "https://www.altinn.no/skjemaoversikt/landbruksdirektoratet/produksjonstilskudd-og-avlosertilskudd-i-jordbruket/",
+   "utgiver": "KVINNHERAD KOMMUNE",
+   "lenker_til": "Altinn",
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "KVINNHERAD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om produksjonstilskudd og avløsertilskudd i jordbruket",
+      "eid": "https://lovdata.no/eli/forskrift/2014/12/19/1817/nor/§9/ledd-1",
+      "tekst": "Landbruksdirektoratet administrerer tilskuddene etter denne forskriften. Vedtak om tilskudd fattes av kommunen."
+     },
+     {
+      "rettskilde": "Forskrift om produksjonstilskudd og avløsertilskudd i jordbruket",
+      "eid": "https://lovdata.no/eli/forskrift/2014/12/19/1817/nor/§8/ledd-1",
+      "tekst": "Foretak som søker tilskudd skal benytte søknadsskjema fastsatt av Landbruksdirektoratet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt047",
+   "skjema": "Miljødirektoratet-diverse skjema",
+   "url": "https://www.miljodirektoratet.no/verktoy/",
+   "utgiver": "SELJORD KOMMUNE",
+   "lenker_til": "Miljødirektoratet",
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "MILJØDIREKTORATET",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt048",
+   "skjema": "Avstandserklæring",
+   "url": "https://www.hadsel.kommune.no/wp-content/uploads/2021/07/Avstandserklaering.pdf",
+   "utgiver": "HADSEL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HADSEL KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+      "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§29-4/ledd-3/punkt-1",
+      "tekst": "når eier (fester) av naboeiendommen har gitt skriftlig samtykke eller"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt049",
+   "skjema": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+   "url": "https://skjema.no/rakkestad/701664",
+   "utgiver": "RAKKESTAD KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "RAKKESTAD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om foreldrebetaling i barnehager",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3d/ledd-1",
+      "tekst": "En husholdning kan søke om reduksjon i foreldrebetalingen og gratis kjernetid til kommunen. For søknader før 1. august, gjelder kommunens vedtak fra 1. august og ut barnehageåret. Søkes det etter 1. august gjelder vedtaket fra første hele måned etter søknadstidspunktet og ut barnehageåret."
+     },
+     {
+      "rettskilde": "Forskrift om foreldrebetaling i barnehager",
+      "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3b/ledd-1",
+      "tekst": "Kommunen skal gi reduksjon i foreldrebetalingen slik at den per barn utgjør maksimalt seks prosent av husholdningens samlede inntekter, dersom:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt050",
+   "skjema": "Kultur - tilskudd til nyanskaffelser og vedlikehold av utstyr for kulturfeltet",
+   "url": "https://dialog.nannestad.kommune.no/dialogue/NKO-52",
+   "utgiver": "NANNESTAD KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "NANNESTAD KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt051",
+   "skjema": "Erklæring om rettar i fast eigedom",
+   "url": "https://www.kartverket.no/eiendom/alle-skjemaer-eiendom/Erkaering-om-rettighet/Erkaring-om-rett-i-fast-eigedom---nynorsk/",
+   "utgiver": "KVINNHERAD KOMMUNE",
+   "lenker_til": "Kartverket",
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "STATENS KARTVERK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om tinglysing [tinglysingsloven]",
+      "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+      "tekst": "Såfremt ikke annet er bestemt ved lov, kan et dokument bare registreres i grunnboken når det går ut på å stifte, forandre, overdra, behefte, anerkjenne eller oppheve en rett som har til gjenstand en fast eiendom."
+     },
+     {
+      "rettskilde": "Lov om tinglysing [tinglysingsloven]",
+      "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+      "tekst": "Den som forlanger noe tinglyst, skal sende dokumentet til tinglysingsmyndigheten. Dokumentet kan sendes elektronisk i den form og med den fremgangsmåte som er bestemt av departementet. Skriftlighetskrav i lov eller avtale er ikke til hinder for slik elektronisk innsending. Ved elektronisk innsending av et dokument skal det benyttes en betryggende metode som autentiserer innsenderen og sikrer meldingens integritet. Departementet fastsetter ved forskrift hvilke krav som gjelder for elektronisk kommunikasjon ved tinglysing, herunder regler om signering, vitnepåtegning, autentisering, integritet, bruk av elektronisk sertifikat og konfidensialitet og regler som stiller krav til produkter, tjenester og standarder som er nødvendige for slik kommunikasjon, og regler om erstatningsansvar for sertifikatutsteder."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt052",
+   "skjema": "Kulturmidler (KF-109-1875)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5770&externalId=1875&languageCode=nb",
+   "utgiver": "HAMARØY KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "HAMARØY KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt053",
+   "skjema": "Julegaver 2025 - søknad om bidrag",
+   "url": "https://skjema.haegebostad.kommune.no/skjema/HKO061/Julegaver_2025__sknad_om_bidrag",
+   "utgiver": "HÆGEBOSTAD KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "uavklart",
+    "ansvarlig": "HÆGEBOSTAD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt054",
+   "skjema": "Eiendom: skjøte",
+   "url": "https://www.kartverket.no/eiendom/skjema/skjote",
+   "utgiver": "SMØLA KOMMUNE",
+   "lenker_til": "Kartverket",
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "STATENS KARTVERK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om tinglysing [tinglysingsloven]",
+      "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+      "tekst": "Såfremt ikke annet er bestemt ved lov, kan et dokument bare registreres i grunnboken når det går ut på å stifte, forandre, overdra, behefte, anerkjenne eller oppheve en rett som har til gjenstand en fast eiendom."
+     },
+     {
+      "rettskilde": "Lov om tinglysing [tinglysingsloven]",
+      "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+      "tekst": "Den som forlanger noe tinglyst, skal sende dokumentet til tinglysingsmyndigheten. Dokumentet kan sendes elektronisk i den form og med den fremgangsmåte som er bestemt av departementet. Skriftlighetskrav i lov eller avtale er ikke til hinder for slik elektronisk innsending. Ved elektronisk innsending av et dokument skal det benyttes en betryggende metode som autentiserer innsenderen og sikrer meldingens integritet. Departementet fastsetter ved forskrift hvilke krav som gjelder for elektronisk kommunikasjon ved tinglysing, herunder regler om signering, vitnepåtegning, autentisering, integritet, bruk av elektronisk sertifikat og konfidensialitet og regler som stiller krav til produkter, tjenester og standarder som er nødvendige for slik kommunikasjon, og regler om erstatningsansvar for sertifikatutsteder."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt055",
+   "skjema": "Hvordan klage på helse- og omsorgstjenester (Statsforvaltaren)",
+   "url": "https://www.statsforvalteren.no/nb/portal/Nyheter/2016/11/Hvordan-klage-pa-helse--og-omsorgstjenester/",
+   "utgiver": "GJEMNES KOMMUNE",
+   "lenker_til": "Statsforvalteren",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "statsforvalteren",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+      "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt056",
+   "skjema": "Se skjema på Nordmøre Brann og Redning sine nettsider",
+   "url": "http://www.norbr.no/",
+   "utgiver": "SUNNDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "SUNNDAL KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt057",
+   "skjema": "Omsetningsoppgåve - skjenking av alkohol",
+   "url": "https://dialog.bremanger.kommune.no/dialogue/BKO-36",
+   "utgiver": "BREMANGER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "BREMANGER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om omsetning av alkoholholdig drikk mv. (alkoholforskriften)",
+      "eid": "https://lovdata.no/eli/forskrift/2005/06/08/538/nor/§6-3",
+      "tekst": "1 Bevillingsmyndigheten fastsetter frister for bevillingshavers innsendelse av oppgave over forventet omsatt mengde alkoholholdig drikk og innbetaling av gebyr.\n2 Ved årets utløp skal bevillingshaver sende inn oppgave over faktisk omsatt mengde alkohol. Dersom det foreligger et avvik mellom tidligere oppgitt forventet omsetning og faktisk omsetning, kan bevillingsmyndigheten foreta en etterberegning og et etteroppgjør."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§7-1/ledd-1",
+      "tekst": "For bevilling til salg av alkoholholdig drikk utenom Vinmonopolet og til skjenking av alkoholholdig drikk skal det betales et årlig bevillingsgebyr som beregnes i forhold til forventet omsatt mengde alkoholholdig drikk."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt058",
+   "skjema": "Fyrverkeri - søknad om tillatelse til handel",
+   "url": "https://skjema.no/rollag/702125",
+   "utgiver": "ROLLAG KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ROLLAG KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om håndtering av eksplosjonsfarlig stoff",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/26/922/nor/§9-2/ledd-2",
+      "tekst": "Tillatelse til handel med pyroteknisk vare gis av kommunen hvor virksomheten drives. Kommunestyret selv kan fastsette lokal forskrift om gebyr for dekning av faktiske utgifter forbundet med behandling av søknader om tillatelse til handel med fyrverkeri klasse II, III og IV og gjennomføring av tilsyn."
+     },
+     {
+      "rettskilde": "Forskrift om håndtering av eksplosjonsfarlig stoff",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/26/922/nor/§9-2/ledd-3",
+      "tekst": "Søknad om tillatelse til handel med fyrverkeri klasse II og III må være kommunen i hende innen 1. mai."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt059",
+   "skjema": "Si din mening - navnesaker på høring",
+   "url": "https://dialog.lindesnes.kommune.no/dialogue/LIK-69",
+   "utgiver": "LINDESNES KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "LINDESNES KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt060",
+   "skjema": "Vatn og avlaup - tilkobling til kommunalt anlegg",
+   "url": "https://skjema.luster.kommune.no/skjema/LK071/Vatn_og_avlaup__tilkobling_til_kommunalt_anlegg",
+   "utgiver": "LUSTER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LUSTER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)",
+      "eid": "https://lovdata.no/eli/lov/2025/06/06/26/nor/§8/ledd-1",
+      "tekst": "Kommunen har plikt til å ta imot sanitært avløpsvatn frå eigedomar som har tilknyting til eit kommunalt avløpsanlegg."
+     },
+     {
+      "rettskilde": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)",
+      "eid": "https://lovdata.no/eli/lov/2025/06/06/26/nor/§7/ledd-1",
+      "tekst": "Kommunen har plikt til å levere drikkevatn til eigedomar som har tilknyting til eit kommunalt vassanlegg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt061",
+   "skjema": "Avlastning - Evalueringsskjema til deg som mottar privat avlastning",
+   "url": "https://dialog.oppdal.kommune.no/dialogue/OPK-71",
+   "utgiver": "OPPDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "OPPDAL KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt062",
+   "skjema": "Evaluering av tildelt tilretteleggingsressurs",
+   "url": "https://dialog.levanger.kommune.no/dialogue/LEK-108",
+   "utgiver": "LEVANGER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "uavklart",
+    "ansvarlig": "LEVANGER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt063",
+   "skjema": "Skole - Leksehjelp - påmelding/endring/avmelding",
+   "url": "https://skjema.no/stord/701526",
+   "utgiver": "STORD KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "STORD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§4-4/ledd-1",
+      "tekst": "Kommunen skal ha tilbod om gratis leksehjelp til elevar i grunnskolen. Departementet kan gi forskrift om leksehjelptilbodet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt064",
+   "skjema": "Kulturformål - søknad om tilskudd",
+   "url": "https://skjema.no/flesberg/701770",
+   "utgiver": "FLESBERG KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "FLESBERG KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt065",
+   "skjema": "Skjenkebevilling - enkeltanledning/ambulerende",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=208&externalId=1573",
+   "utgiver": "SMØLA KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SMØLA KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-6/ledd-2",
+      "tekst": "Kommunal bevilling til salg av annen alkoholholdig drikk enn nevnt i første ledd og til skjenking av alkoholholdig drikk kan gis for perioder inntil 4 år, og med opphør senest 30. september året etter at nytt kommunestyre tiltrer. Slike bevillinger kan dessuten gis for en bestemt del av året, og for en enkelt bestemt anledning."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§4-5/ledd-1",
+      "tekst": "Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested, og kan tillate at en eller flere av disse bevillinger blir utøvd på et sted eller steder som godkjennes for en enkelt anledning og for skjenking til deltakere i sluttet selskap. En ambulerende bevilling kan ikke utvides til å omfatte tilvirkning eller innførsel av alkoholholdig drikk for skjenking i egen virksomhet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt066",
+   "skjema": "Musikk-/kulturskole - Opptak, fornyelse og utmelding (KF-259)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=700&externalId=5516&languageCode=nb",
+   "utgiver": "GRATANGEN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "GRATANGEN KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§26-1/ledd-1",
+      "tekst": "Kommunen skal ha eit tilbod om kulturskole til barn og unge, organisert i tilknyting til skolen og kulturlivet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt067",
+   "skjema": "Melde- og søknadsskjema for frisør-, hudpleie-, tatoverings- og holtakingsverksemder",
+   "url": "https://skjema.haram.kommune.no/skjema/HAR0231/Melde_og_sknadsskjema_for_frisr_hudpleie_tatoverings_og_holtakingsverksemder",
+   "utgiver": "HARAM KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HARAM KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v.",
+      "eid": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor/§5/ledd-3",
+      "tekst": "Lokaler som skal benyttes til frisør- og hudpleievirksomhet skal tilfredsstille kravene i første og annet ledd og meldes til kommunen før de tas i bruk."
+     },
+     {
+      "rettskilde": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v.",
+      "eid": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor/§5/ledd-4",
+      "tekst": "Lokaler som skal benyttes til tatoverings- og hulltakingsvirksomhet, skal tilfredsstille kravene i første og annet ledd og være godkjent av kommunen før de tas i bruk. Tatoverings- og hulltakingsvirksomhet kan bare utøves i godkjent lokale."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt068",
+   "skjema": "Statens vegvesen - Søknad om avkjørsel",
+   "url": "https://www.vegvesen.no/trafikkinformasjon/langs-veien/soknad-om-avkjorsel",
+   "utgiver": "NESNA KOMMUNE",
+   "lenker_til": "Statens vegvesen",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATENS VEGVESEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vegar (veglova)",
+      "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§40/ledd-2",
+      "tekst": "Ligg det ikkje føre nokon reguleringsplan som nemnd, eller planen ikkje omfattar avkjørsle, må avkjørsle frå offentleg veg ikkje byggast eller nyttast utan løyve frå vegstyremakta."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt069",
+   "skjema": "Matrikkel - krav om retting",
+   "url": "https://skjema.no/malvik/705882",
+   "utgiver": "MALVIK KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MALVIK KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om eigedomsregistrering (matrikkellova)",
+      "eid": "https://lovdata.no/eli/lov/2005/06/17/101/nor/§26/ledd-4",
+      "tekst": "Andre opplysningar kan rettast av organet som fører opplysningane, dersom dei er feil, ufullstendige, grunnlaget for registreringa har falle bort, eller det ikkje er høve til å behandle dei i matrikkelen. Organet skal rette opplysningane når ein part set fram krav om det og kan dokumentere at det er grunnlag for å rette opplysningane. Kommunen eller sentral matrikkelstyresmakt kan av eige tiltak rette opplysningane når dette har noko vesentleg å seie for matrikkelen som eit einsarta og påliteleg register."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt070",
+   "skjema": "Nedsettelse/ettergivelse/utsettelse av skatt",
+   "url": "https://skjema.kf.no/more/wizard/wizard.jsp?wizardid=549&ouref=5440",
+   "utgiver": "BERLEVÅG KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+      "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§9-9/ledd-1",
+      "tekst": "(1) Skattemyndighetene kan sette ned eller ettergi fastsatt skatt dersom det av særlige grunner knyttet til fastsettingen virker særlig urimelig å fastholde hele kravet."
+     },
+     {
+      "rettskilde": "Lov om innkreving av statlige krav mv. (innkrevingsloven)",
+      "eid": "https://lovdata.no/eli/lov/2025/04/25/12/nor/§19/ledd-1",
+      "tekst": "(1) Innkrevingsmyndigheten kan helt eller delvis ettergi et krav når skyldneren er varig ute av stand til å betale kravet. Det er et vilkår at den svekkede betalingsevnen skyldes særlig alvorlig sykdom eller lignende årsaker, og at det er uforholdsmessig tyngende å fortsette innkrevingen. Avgjørelsen må ikke virke støtende eller være egnet til å svekke den alminnelige betalingsmoral."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt071",
+   "skjema": "Søknad om serveringsløyve",
+   "url": "https://skjema.kvam.kommune.no/skjema/KKO024/Sknad_om_serveringslyve",
+   "utgiver": "KVAM HERAD",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "KVAM HERAD",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§3/ledd-1",
+      "tekst": "Den som vil gjøre seg næring av å drive serveringssted må ha serveringsbevilling gitt av kommunen."
+     },
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§8/ledd-1",
+      "tekst": "Den som vil etablere et serveringssted skal sende skriftlig søknad til kommunen. Søknaden skal inneholde følgende opplysninger:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt072",
+   "skjema": "Søknad om pleie og omsorgstenester",
+   "url": "https://dialog.valle.kommune.no/dialogue/VALLE-14",
+   "utgiver": "VALLE KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VALLE KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-1/ledd-2",
+      "tekst": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+     },
+     {
+      "rettskilde": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+      "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1",
+      "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt073",
+   "skjema": "Erklæring om rett i fast eigedom",
+   "url": "https://kartverket.no/eiendom/skjema/erklaring-om-rettighet-i-fast-eiendom",
+   "utgiver": "MASFJORDEN KOMMUNE",
+   "lenker_til": "Kartverket",
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "STATENS KARTVERK",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om tinglysing [tinglysingsloven]",
+      "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+      "tekst": "Såfremt ikke annet er bestemt ved lov, kan et dokument bare registreres i grunnboken når det går ut på å stifte, forandre, overdra, behefte, anerkjenne eller oppheve en rett som har til gjenstand en fast eiendom."
+     },
+     {
+      "rettskilde": "Lov om tinglysing [tinglysingsloven]",
+      "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+      "tekst": "Den som forlanger noe tinglyst, skal sende dokumentet til tinglysingsmyndigheten. Dokumentet kan sendes elektronisk i den form og med den fremgangsmåte som er bestemt av departementet. Skriftlighetskrav i lov eller avtale er ikke til hinder for slik elektronisk innsending. Ved elektronisk innsending av et dokument skal det benyttes en betryggende metode som autentiserer innsenderen og sikrer meldingens integritet. Departementet fastsetter ved forskrift hvilke krav som gjelder for elektronisk kommunikasjon ved tinglysing, herunder regler om signering, vitnepåtegning, autentisering, integritet, bruk av elektronisk sertifikat og konfidensialitet og regler som stiller krav til produkter, tjenester og standarder som er nødvendige for slik kommunikasjon, og regler om erstatningsansvar for sertifikatutsteder."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt074",
+   "skjema": "Natur og friluft",
+   "url": "https://www.asker.kommune.no/soknadsskjemaer/skjemaer-natur-og-friluft/",
+   "utgiver": "ASKER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "uavklart",
+    "ansvarlig": "ASKER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt075",
+   "skjema": "Ferdigattest - Søknad om ferdigattest",
+   "url": "https://skjema.no/flesberg/705167",
+   "utgiver": "FLESBERG KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FLESBERG KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+      "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-10/ledd-1",
+      "tekst": "Søknadspliktige tiltak skal avsluttes med ferdigattest, som utstedes av kommunen når det foreligger nødvendig sluttdokumentasjon og erklæring om ferdigstillelse fra tiltakshaver eller ansvarlig søker. For tiltak som krever uavhengig kontroll skal det foreligge dokumentasjon for utført sluttkontroll, jf. § 24-2. Sluttdokumentasjonen skal vise at tiltaket er utført i samsvar med tillatelsen og bestemmelser i eller i medhold av denne lov. Kommunen kan utstede ferdigattest også der det foreligger bagatellmessige overtredelser av krav i eller i medhold av denne lov."
+     },
+     {
+      "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+      "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-10/ledd-3",
+      "tekst": "Når det gjenstår mindre vesentlig arbeid og kommunen finner det ubetenkelig, kan det utstedes midlertidig brukstillatelse for hele eller deler av tiltaket. I midlertidig brukstillatelse skal det framgå hvilke arbeider som gjenstår og en frist for ferdigstillelse. Kommunen kan kreve at det stilles sikkerhet for at gjenstående arbeider blir rettet. Dersom gjenstående arbeider ikke blir utført innen fristen, skal kommunen gi pålegg om ferdigstillelse, som kan gjennomføres ved sanksjoner etter kapittel 32."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt076",
+   "skjema": "Sommerlyst i Andøy",
+   "url": "https://dialog.andoy.kommune.no/dialogue/ANK-32",
+   "utgiver": "ANDØY KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "uavklart",
+    "ansvarlig": "ANDØY KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt077",
+   "skjema": "Kulturmidlar, søknad om",
+   "url": "https://dialog.gloppen.kommune.no/dialogue/GKO-9",
+   "utgiver": "GLOPPEN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "GLOPPEN KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt078",
+   "skjema": "Aktivitetsuker på Limagarden",
+   "url": "https://dialog.gjesdal.kommune.no/dialogue/GJK-107",
+   "utgiver": "GJESDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "GJESDAL KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt079",
+   "skjema": "Barnehageplass - klage ved avslag",
+   "url": "https://www.ringsaker.kommune.no/download/18.6ca3585b19980e967c03507e/1758798055434/Klage%20ved%20avslag%20p%C3%A5%20barnehageplass.pdf",
+   "utgiver": "RINGSAKER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "RINGSAKER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-1",
+      "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+     },
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§32/ledd-1",
+      "tekst": "Erklæring om klage skal:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt080",
+   "skjema": "Fyringsanlegg - egenerklæring for fritidsbolig",
+   "url": "https://skjema.no/hjartdal/702236",
+   "utgiver": "HJARTDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HJARTDAL KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om brannforebygging",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§17/ledd-1",
+      "tekst": "Kommunen skal sørge for at røykkanaler i fyringsanlegg som brukes til oppvarming av byggverk, blir feiet ved behov. Feiingen skal utføres på en faglig tilfredsstillende måte som medfører minst mulig ulempe for eiere og brukere. Etter feiingen skal feieren sørge for at all sot blir fjernet og brakt til egnet sted."
+     },
+     {
+      "rettskilde": "Forskrift om brannforebygging",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§6/ledd-1",
+      "tekst": "Eieren av et byggverk skal melde fra til kommunen når det er installert nytt ildsted eller gjort andre vesentlige endringer av fyringsanlegget."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt081",
+   "skjema": "lukket selskap pdf, 67 kB, åpnes i nytt vindu.",
+   "url": "https://www.sorreisa.kommune.no/download/18.6ca3585b19980e967c03ccab/1759129741993/S%C3%B8knad%20slutta%20lag%20skjenkebevilling.pdf",
+   "utgiver": "SØRREISA KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SØRREISA KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§4-5/ledd-1",
+      "tekst": "Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested, og kan tillate at en eller flere av disse bevillinger blir utøvd på et sted eller steder som godkjennes for en enkelt anledning og for skjenking til deltakere i sluttet selskap. En ambulerende bevilling kan ikke utvides til å omfatte tilvirkning eller innførsel av alkoholholdig drikk for skjenking i egen virksomhet."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§4-2/ledd-2",
+      "tekst": "Bevillingen kan være alminnelig eller bare gjelde skjenking til deltakere i sluttet selskap."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt082",
+   "skjema": "Bevilling - melding om endringer",
+   "url": "https://skjema.porsgrunn.kommune.no/skjema/POR0136/Bevilling__melding_om_endringer",
+   "utgiver": "PORSGRUNN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "PORSGRUNN KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7c/ledd-2",
+      "tekst": "Styrer og stedfortreder må være ansatt på salgs- eller skjenkestedet eller arbeide i virksomheten i kraft av eierstilling. Som styrer kan bare utpekes den som har styringsrett over salg eller skjenking, herunder ansvar for å føre tilsyn med utøvelsen av bevillingen. I styrers fravær påhviler styrers plikter stedfortreder. Bevillingshaver må straks søke om godkjenning av ny styrer dersom styrer slutter."
+     },
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§14/ledd-1",
+      "tekst": "Bevillingshaveren plikter uten ugrunnet opphold å sende melding til kommunen ved:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt083",
+   "skjema": "Reisestipend for studenter (1827)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6347&externalId=1827&languageCode=nb",
+   "utgiver": "DØNNA KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "DØNNA KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt084",
+   "skjema": "Forhåndskonferanse - bestilling",
+   "url": "https://skjema.no/stavanger/705173",
+   "utgiver": "STAVANGER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STAVANGER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+      "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-1/ledd-1",
+      "tekst": "For nærmere avklaring av rammer og innhold i tiltaket kan det holdes forhåndskonferanse mellom tiltakshaver, kommunen og andre berørte fagmyndigheter. Andre berørte kan også innkalles. Forhåndskonferanse kan kreves av tiltakshaver eller plan- og bygningsmyndighetene."
+     },
+     {
+      "rettskilde": "Forskrift om byggesak (byggesaksforskriften)",
+      "eid": "https://lovdata.no/eli/forskrift/2010/03/26/488/nor/§6-1/ledd-3",
+      "tekst": "Forhåndskonferanse avholdes før innsending av søknad. Kommunen kan innkalle berørte fagmyndigheter og andre berørte til konferansen, eventuelt etter ønske fra tiltakshaver. Kommunen og tiltakshaver eller ansvarlig søker skal på forhånd være gjensidig orientert om hvem som skal delta."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt085",
+   "skjema": "Ansiennitet - innlevering av vitnemål og attester",
+   "url": "https://dialog.nordre-land.kommune.no/dialogue/NLK-36",
+   "utgiver": "NORDRE LAND KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "NORDRE LAND KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt086",
+   "skjema": "Opplæring i norsk og samfunnskunnskap for voksne innvandrere - påmelding",
+   "url": "https://skjema.no/lyngdal/701646",
+   "utgiver": "LYNGDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LYNGDAL KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om integrering gjennom opplæring, utdanning og arbeid (integreringsloven)",
+      "eid": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§30/ledd-1",
+      "tekst": "Kommunen skal treffe vedtak om og sørge for opplæring i norsk og samfunnskunnskap til personer som omfattes av § 26 første og tredje ledd, og som er folkeregistrert i kommunen. Dette gjelder også for personer i målgruppen som bor midlertidig på asylmottak i kommunen."
+     },
+     {
+      "rettskilde": "Lov om integrering gjennom opplæring, utdanning og arbeid (integreringsloven)",
+      "eid": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§26/ledd-1",
+      "tekst": "Innvandrere mellom 18 og 67 år som har fått innvilget en oppholdstillatelse som nevnt i § 27 har rett og plikt til å delta i opplæring i norsk og samfunnskunnskap."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt087",
+   "skjema": "Søknad om uttak av grus og massar i vassdrag",
+   "url": "https://www.statsforvalteren.no/more-og-romsdal/miljo-og-klima/vatn/forskrift-om-fysiske-tiltak-i-vassdrag/",
+   "utgiver": "SURNADAL KOMMUNE",
+   "lenker_til": "Statsforvalteren",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "statsforvalteren",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+      "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-1/ledd-2",
+      "tekst": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+     },
+     {
+      "rettskilde": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+      "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1",
+      "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt088",
+   "skjema": "Test exelavlevering - ID porten",
+   "url": "https://dialog.jevnaker.kommune.no/dialogue/JKO-67",
+   "utgiver": "JEVNAKER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "JEVNAKER KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt089",
+   "skjema": "Melding til brannvesenet om arrangement",
+   "url": "https://dialog.fjord.kommune.no/dialogue/FKO-42",
+   "utgiver": "FJORD KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FJORD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven)",
+      "eid": "https://lovdata.no/eli/lov/2002/06/14/20/nor/§7/ledd-1",
+      "tekst": "Den ansvarlige for store arrangementer, utstillinger, forestillinger, møter og andre tilstelninger skal i god tid før arrangementet sende melding til lokal tilsynsmyndighet, dersom arrangementet skal avholdes i et byggverk eller på et område som normalt ikke benyttes til denne type arrangementer."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt090",
+   "skjema": "Melding om endring på fyringsanlegg",
+   "url": "https://dialog.haram.kommune.no/dialogue/HKO-4",
+   "utgiver": "HARAM KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HARAM KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om brannforebygging",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§17/ledd-1",
+      "tekst": "Kommunen skal sørge for at røykkanaler i fyringsanlegg som brukes til oppvarming av byggverk, blir feiet ved behov. Feiingen skal utføres på en faglig tilfredsstillende måte som medfører minst mulig ulempe for eiere og brukere. Etter feiingen skal feieren sørge for at all sot blir fjernet og brakt til egnet sted."
+     },
+     {
+      "rettskilde": "Forskrift om brannforebygging",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§6/ledd-1",
+      "tekst": "Eieren av et byggverk skal melde fra til kommunen når det er installert nytt ildsted eller gjort andre vesentlige endringer av fyringsanlegget."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt091",
+   "skjema": "Skole - Utsatt eller tidlig skolestart",
+   "url": "https://skjema.no/hasvik/701466",
+   "utgiver": "HASVIK KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HASVIK KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§2-4/ledd-1",
+      "tekst": "Kommunen skal la eit barn byrje på skolen det året barnet fyller sju år, dersom foreldra søkjer om det eller samtykkjer og det etter ei sakkunnig vurdering er tvil om at barnet er komme langt nok i utviklinga si til at det bør byrje på skolen det året barnet fyller seks år."
+     },
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§2-4/ledd-2",
+      "tekst": "Kommunen kan la eit barn byrje på skolen det året barnet fyller fem år, dersom foreldra søkjer om det eller samtykkjer og ei sakkunnig vurdering viser at det er forsvarleg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt092",
+   "skjema": "Eiendomsskatt - søke om nedsettelse, utsettelse eller ettergivelse av eiendomsskatt av rimelighetshensyn etter Eiendomsskatteloven § 28",
+   "url": "https://skjema.grimstad.kommune.no/skjema/GKO020/Eiendomsskatt__nedsettelse_utsettelse_eller_ettergivelse_av_eiendomsskatt_av_rimelighetshensyn",
+   "utgiver": "GRIMSTAD KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "GRIMSTAD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om eigedomsskatt til kommunane (eigedomsskattelova)",
+      "eid": "https://lovdata.no/eli/lov/1975/06/06/29/nor/§28/ledd-1",
+      "tekst": "Gjer særlege grunnar at det kom til å verta særs urimeleg om heile eigedomsskatten vart innkravd, kan skatten setjast ned eller ettergjevast av formannskapet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt093",
+   "skjema": "Registrere  deg som støttekontakt",
+   "url": "https://skjema.orsta.kommune.no/skjema/ORS005/Registrere__deg_som_stttekontakt",
+   "utgiver": "ØRSTA KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "ØRSTA KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt094",
+   "skjema": "Høyringssvar",
+   "url": "https://dialog.vanylven.kommune.no/dialogue/VKO-53",
+   "utgiver": "VANYLVEN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "VANYLVEN KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt095",
+   "skjema": "Søknad om startlån/tilskudd til kjøp av bolig",
+   "url": "https://husbanken.no/startlaan/soke-startlaan-og-tilskudd/",
+   "utgiver": "SKJERVØY KOMMUNE",
+   "lenker_til": "Husbanken",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKJERVØY KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om lån fra Husbanken",
+      "eid": "https://lovdata.no/eli/forskrift/2019/11/18/1546/nor/§5-2/ledd-2",
+      "tekst": "Kommunen kan gi startlån til personer som ikke får lån eller tilstrekkelig lånebeløp i ordinære kredittinstitusjoner. Bestemmelsene i kapittel 7 og 8 gjelder tilsvarende for kommunen med mindre annet er fastsatt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt096",
+   "skjema": "Registrering som frivillig",
+   "url": "https://dialog.engerdal.kommune.no/dialogue/ENK-20",
+   "utgiver": "ENGERDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "ENGERDAL KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt097",
+   "skjema": "Motorferdsel i utmark - melding",
+   "url": "https://skjema.no/tromso/702112",
+   "utgiver": "TROMSØ KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "TROMSØ KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag",
+      "eid": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/§6/ledd-1",
+      "tekst": "I unntakstilfelle kan kommunen etter skriftlig søknad gi tillatelse til kjøring utover § 2–§ 5, dersom søkeren påviser et særlig behov som ikke knytter seg til turkjøring, og som ikke kan dekkes på annen måte. Før eventuell tillatelse gis, skal transportbehovet vurderes mot mulige skader og ulemper i forhold til et mål om å redusere motorferdselen til et minimum."
+     },
+     {
+      "rettskilde": "Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag",
+      "eid": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/§5/ledd-1",
+      "tekst": "Etter skriftlig søknad kan kommunen gi tillatelse til bruk av snøscooter for: Kommunen skal i tillatelser etter bokstav c kartfeste eller på annen entydig måte angi hvilken trasé som skal benyttes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt098",
+   "skjema": "Adopsjon: Skjema og rettleiing",
+   "url": "https://www.bufdir.no/Adopsjon",
+   "utgiver": "MASFJORDEN KOMMUNE",
+   "lenker_til": "Bufdir",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "BARNE-, UNGDOMS- OG FAMILIEDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om adopsjon (adopsjonsloven)",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/48/nor/§12/ledd-1",
+      "tekst": "Adopsjonsmyndigheten avgjør adopsjonssøknader."
+     },
+     {
+      "rettskilde": "Lov om adopsjon (adopsjonsloven)",
+      "eid": "https://lovdata.no/eli/lov/2017/06/16/48/nor/§3/ledd-1",
+      "tekst": "Departementet er adopsjonsmyndighet etter loven her. Departementet kan delegere sin myndighet. Myndigheten kan delegeres til ulike organer."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt099",
+   "skjema": "Søknad om TT-kort",
+   "url": "https://skjema.bodo.kommune.no/skjema/BKO302/Sknad_om_TTkort",
+   "utgiver": "BODØ KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "fylkeskommunen",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt100",
+   "skjema": "Fyrverkeri - søknad om tillatelse til handel",
+   "url": "https://skjema.no/vaga/702125",
+   "utgiver": "VÅGÅ KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VÅGÅ KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om håndtering av eksplosjonsfarlig stoff",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/26/922/nor/§9-2/ledd-2",
+      "tekst": "Tillatelse til handel med pyroteknisk vare gis av kommunen hvor virksomheten drives. Kommunestyret selv kan fastsette lokal forskrift om gebyr for dekning av faktiske utgifter forbundet med behandling av søknader om tillatelse til handel med fyrverkeri klasse II, III og IV og gjennomføring av tilsyn."
+     },
+     {
+      "rettskilde": "Forskrift om håndtering av eksplosjonsfarlig stoff",
+      "eid": "https://lovdata.no/eli/forskrift/2002/06/26/922/nor/§9-2/ledd-3",
+      "tekst": "Søknad om tillatelse til handel med fyrverkeri klasse II og III må være kommunen i hende innen 1. mai."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt101",
+   "skjema": "Salsløyve for alkohol",
+   "url": "https://skjema.orsta.kommune.no/skjema/ORS012/Salslyve_for_alkohol",
+   "utgiver": "ØRSTA KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ØRSTA KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7/ledd-1",
+      "tekst": "Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§3-1/ledd-2",
+      "tekst": "Salg av alkoholholdig drikk gruppe 1 kan bare foretas på grunnlag av kommunal bevilling, tillatelse som nevnt i § 3-1a eller bevilling etter § 3-1b eller § 3-1c. Det gjelder også der salget skal drives av et selskap som helt eller delvis eies av kommunen. Bevillingen gjelder for et bestemt lokale og en bestemt type virksomhet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt102",
+   "skjema": "Søknad om tilskot frå Fritidsfondet",
+   "url": "https://dialog.voss.kommune.no/dialogue/VKO-24",
+   "utgiver": "VOSS HERAD",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "VOSS HERAD",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt103",
+   "skjema": "Oljetank – melding om sanering av nedgravd tank",
+   "url": "https://dialog.holmestrand.kommune.no/dialogue/HKO-55",
+   "utgiver": "HOLMESTRAND KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HOLMESTRAND KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt104",
+   "skjema": "Innsyn i dokument og saker",
+   "url": "https://skjema.kvam.kommune.no/skjema/KKO054/Innsyn_i_sak_og_arkiv_sknad",
+   "utgiver": "KVAM HERAD",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "KVAM HERAD",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om rett til innsyn i dokument i offentleg verksemd (offentleglova)",
+      "eid": "https://lovdata.no/eli/lov/2006/05/19/16/nor/§3/ledd-1",
+      "tekst": "Saksdokument, journalar og liknande register for organet er opne for innsyn dersom ikkje anna følgjer av lov eller forskrift med heimel i lov. Alle kan krevje innsyn i saksdokument, journalar og liknande register til organet hos vedkommande organ."
+     },
+     {
+      "rettskilde": "Lov om rett til innsyn i dokument i offentleg verksemd (offentleglova)",
+      "eid": "https://lovdata.no/eli/lov/2006/05/19/16/nor/§29/ledd-1",
+      "tekst": "Eit organ som mottek eit innsynskrav, skal vurdere kravet konkret og sjølvstendig. Kravet skal avgjerast utan ugrunna opphald."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt105",
+   "skjema": "Kommunalt tilskudd til frivillig arbeid (PDF) (DOC, 78 kB)",
+   "url": "https://www.gjemnes.kommune.no/_f/p1/i5533107e-35a8-45e4-b88f-81017ddd5d00/soknadsskjema-2019.doc",
+   "utgiver": "GJEMNES KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "GJEMNES KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt106",
+   "skjema": "Meldeskjema for badstue - Miljørettet helsevern",
+   "url": "https://skjema.no/nordrefollo/NFK140",
+   "utgiver": "NORDRE FOLLO KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDRE FOLLO KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift for badeanlegg, bassengbad og badstu m.v.",
+      "eid": "https://lovdata.no/eli/forskrift/1996/06/13/592/nor/§6/ledd-1",
+      "tekst": "Før badeanlegg tas i bruk og ved endringer i driften skal eieren av anlegget legge frem for kommunen melding med vurdering av alle forhold som kan ha innvirkning på helse, hygiene eller sikkerhet for brukerne ved driften av badeanlegget."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt107",
+   "skjema": "Retningslinjer minnegaver",
+   "url": "https://www.heim.kommune.no/download/18.2f0d98ca1961de7c2d018e96/1745317151512/Retningslinjer%20for%20minnegaver%20oppdatert.pdf",
+   "utgiver": "HEIM KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "uavklart",
+    "ansvarlig": "HEIM KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt108",
+   "skjema": "Skole - Leksehjelp",
+   "url": "https://skjema.porsgrunn.kommune.no/skjema/POR0017/Skole__Leksehjelp",
+   "utgiver": "PORSGRUNN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "PORSGRUNN KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§4-4/ledd-1",
+      "tekst": "Kommunen skal ha tilbod om gratis leksehjelp til elevar i grunnskolen. Departementet kan gi forskrift om leksehjelptilbodet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt109",
+   "skjema": "Midlertidig brukstillatelse - søknad",
+   "url": "https://skjema.no/lesja/705169",
+   "utgiver": "LESJA KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LESJA KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+      "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-10/ledd-1",
+      "tekst": "Søknadspliktige tiltak skal avsluttes med ferdigattest, som utstedes av kommunen når det foreligger nødvendig sluttdokumentasjon og erklæring om ferdigstillelse fra tiltakshaver eller ansvarlig søker. For tiltak som krever uavhengig kontroll skal det foreligge dokumentasjon for utført sluttkontroll, jf. § 24-2. Sluttdokumentasjonen skal vise at tiltaket er utført i samsvar med tillatelsen og bestemmelser i eller i medhold av denne lov. Kommunen kan utstede ferdigattest også der det foreligger bagatellmessige overtredelser av krav i eller i medhold av denne lov."
+     },
+     {
+      "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+      "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-10/ledd-3",
+      "tekst": "Når det gjenstår mindre vesentlig arbeid og kommunen finner det ubetenkelig, kan det utstedes midlertidig brukstillatelse for hele eller deler av tiltaket. I midlertidig brukstillatelse skal det framgå hvilke arbeider som gjenstår og en frist for ferdigstillelse. Kommunen kan kreve at det stilles sikkerhet for at gjenstående arbeider blir rettet. Dersom gjenstående arbeider ikke blir utført innen fristen, skal kommunen gi pålegg om ferdigstillelse, som kan gjennomføres ved sanksjoner etter kapittel 32."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt110",
+   "skjema": "Frisør/hudpleie/solarium o.l - melding",
+   "url": "https://dialog.lindesnes.kommune.no/dialogue/LIK-29",
+   "utgiver": "LINDESNES KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LINDESNES KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v.",
+      "eid": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor/§5/ledd-3",
+      "tekst": "Lokaler som skal benyttes til frisør- og hudpleievirksomhet skal tilfredsstille kravene i første og annet ledd og meldes til kommunen før de tas i bruk."
+     },
+     {
+      "rettskilde": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v.",
+      "eid": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor/§5/ledd-4",
+      "tekst": "Lokaler som skal benyttes til tatoverings- og hulltakingsvirksomhet, skal tilfredsstille kravene i første og annet ledd og være godkjent av kommunen før de tas i bruk. Tatoverings- og hulltakingsvirksomhet kan bare utøves i godkjent lokale."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt111",
+   "skjema": "Flyttemelding til folkeregisteret (Skatteetaten)",
+   "url": "https://www.skatteetaten.no/Person/Folkeregister/Flytte/",
+   "utgiver": "FLATANGER KOMMUNE",
+   "lenker_til": "Skatteetaten",
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om folkeregistrering (folkeregisterloven)",
+      "eid": "https://lovdata.no/eli/lov/2016/12/09/88/nor/§6-1/ledd-1",
+      "tekst": "Den som endrer bosted innen en norsk kommune eller mellom norske kommuner, skal innen åtte dager etter flyttingen melde dette til skattekontoret."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt112",
+   "skjema": "Gravemelding, sanitærmelding og varslingsplan (KF-196)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=499&externalId=5622&languageCode=nb",
+   "utgiver": "PORSANGER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "PORSANGER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vegar (veglova)",
+      "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§32/ledd-1",
+      "tekst": "Elektrisk eller annen kraftleidning, leidning for elektronisk kommunikasjon, vass-, kloakk- eller annen leidning eller renne av alle slag, løypestreng, taubane eller privat skinnegang eller feste for leidning m.m. som nemnt, må ikkje utan særskilt løyve frå vegstyremakta leggast over, under, langs eller nærare offentlig veg enn 3 meter frå vegkant, målt vassrett. Dersom omsynet til trygg ferdsel, vegvedlikehaldet eller moglig seinare utbetring av vegen tilseier det, kan vegstyremakta for særskilt fastsatte strekningar sette ein større avstand, men ikkje større enn til byggegrensa for vedkomande veg. Desse reglane gjeld også dersom det i anna lov er gitt høve til å føre leidning eller renne over, under eller langs eigedomsområdet for offentlig veg."
+     },
+     {
+      "rettskilde": "Lov om vegar (veglova)",
+      "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§57/ledd-2",
+      "tekst": "På eigedomsområdet til offentlig veg er det forbode utan løyve frå vegstyremakta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt113",
+   "skjema": "Avvikling av arrangement - søknad",
+   "url": "https://www.skaun.kommune.no/download/18.638b2cc2196f633e47f83f8/1747902101103/S%C3%B8knad%20om%20avvikling%20av%20arrangement%20-%20sendes%20til%20Orkdal%20og%20Agdenes%20lensmannskontor.pdf",
+   "utgiver": "SKAUN KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "SKAUN KOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "kt114",
+   "skjema": "Fast salsløyve",
+   "url": "https://dialog.askvoll.kommune.no/dialogue/AKO-9",
+   "utgiver": "ASKVOLL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ASKVOLL KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7/ledd-1",
+      "tekst": "Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§3-1/ledd-2",
+      "tekst": "Salg av alkoholholdig drikk gruppe 1 kan bare foretas på grunnlag av kommunal bevilling, tillatelse som nevnt i § 3-1a eller bevilling etter § 3-1b eller § 3-1c. Det gjelder også der salget skal drives av et selskap som helt eller delvis eies av kommunen. Bevillingen gjelder for et bestemt lokale og en bestemt type virksomhet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt115",
+   "skjema": "Skjenke- og serveringsbevilling",
+   "url": "https://dialog.tynset.kommune.no/dialogue/TKO-7",
+   "utgiver": "TYNSET KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "TYNSET KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om serveringsvirksomhet (serveringsloven)",
+      "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§3/ledd-1",
+      "tekst": "Den som vil gjøre seg næring av å drive serveringssted må ha serveringsbevilling gitt av kommunen."
+     },
+     {
+      "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+      "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7/ledd-1",
+      "tekst": "Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt116",
+   "skjema": "Tidlig/utsatt skolestart - Søknad",
+   "url": "https://dialog.ullensaker.kommune.no/dialogue/UKO-45",
+   "utgiver": "ULLENSAKER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ULLENSAKER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§2-4/ledd-1",
+      "tekst": "Kommunen skal la eit barn byrje på skolen det året barnet fyller sju år, dersom foreldra søkjer om det eller samtykkjer og det etter ei sakkunnig vurdering er tvil om at barnet er komme langt nok i utviklinga si til at det bør byrje på skolen det året barnet fyller seks år."
+     },
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§2-4/ledd-2",
+      "tekst": "Kommunen kan la eit barn byrje på skolen det året barnet fyller fem år, dersom foreldra søkjer om det eller samtykkjer og ei sakkunnig vurdering viser at det er forsvarleg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt117",
+   "skjema": "Bestilling av borgarleg vigsel",
+   "url": "https://dialog.sunnfjord.kommune.no/dialogue/SKO-13",
+   "utgiver": "SUNNFJORD KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SUNNFJORD KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12a/ledd-1",
+      "tekst": "Kommunen skal ha et tilbud om vigsel for kommunens innbyggere og personer som ikke er bosatt i Norge, men som fyller vilkårene for å inngå ekteskap i Norge etter kapittel 1."
+     },
+     {
+      "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+      "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12/ledd-1/punkt-2",
+      "tekst": "ordførere, varaordførere og kommunalt ansatte eller folkevalgte som kommunestyret selv gir slik myndighet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt118",
+   "skjema": "Jordloven - omdisponering etter §8 pdf, 372 kB.",
+   "url": "https://www.sorreisa.kommune.no/download/18.6ca3585b19980e967c03d491/1759129914564/S%C3%B8knad%20om%20omdisponering%20av%20jordbruksareal%20etetr%20Jordlovens%20%C2%A79%20(pdf).pdf",
+   "utgiver": "SØRREISA KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SØRREISA KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om jord (jordlova)",
+      "eid": "https://lovdata.no/eli/lov/1995/05/12/23/nor/§9/ledd-2",
+      "tekst": "Departementet kan i særlege høve gi dispensasjon dersom det etter ei samla vurdering av tilhøva finn at jordbruksinteressene bør vika. Ved avgjerd skal det mellom anna takast omsyn til godkjende planar etter plan- og bygningslova, drifts- eller miljømessige ulemper for landbruket i området, kulturlandskapet og det samfunnsgagnet ei omdisponering vil gi. Det skal òg takast omsyn til om arealet kan førast attende til jordbruksproduksjon. Det kan krevjast lagt fram alternative løysingar."
+     },
+     {
+      "rettskilde": "Lov om jord (jordlova)",
+      "eid": "https://lovdata.no/eli/lov/1995/05/12/23/nor/§12/ledd-1",
+      "tekst": "Deling av eigedom som er nytta eller kan nyttast til jordbruk eller skogbruk må godkjennast av departementet. Det same gjeld forpakting, tomtefeste og liknande leige eller bruksrett til del av eigedom når retten er stifta for lengre tid enn 10 år eller ikkje kan seiast opp av eigaren (utleigaren). Med eigedom meiner ein òg rettar som ligg til eigedomen og partar i sameige."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt119",
+   "skjema": "Parkeringstillatelse for forflytningshemmede - elektronisk skjema",
+   "url": "https://www5.ringsaker.kommune.no/skjema/skjema/RKO015/",
+   "utgiver": "RINGSAKER KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "RINGSAKER KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om parkeringstillatelse for forflytningshemmede",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3/ledd-1",
+      "tekst": "Bostedskommunen gir etter søknad parkeringstillatelse for forflytningshemmede til:"
+     },
+     {
+      "rettskilde": "Forskrift om parkeringstillatelse for forflytningshemmede",
+      "eid": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§5/ledd-1",
+      "tekst": "Det kan utstedes parkeringstillatelse til spesialinnredet motorvogn for transport av forflytningshemmede og som disponeres av institusjon. Tillatelse gir i forbindelse med transport av institusjonens forflytningshemmede brukere adgang til å parkere på reservert plass for forflytningshemmede angitt ved offentlige trafikkskilt. Tillatelsen gjelder bare i Norge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kt120",
+   "skjema": "Melding om kontrollplan - eldstad",
+   "url": "https://skjema.ardal.kommune.no/skjema/AK069/Melding_om_kontrollplan__eldstad",
+   "utgiver": "ÅRDAL KOMMUNE",
+   "lenker_til": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ÅRDAL KOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om brannforebygging",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§17/ledd-1",
+      "tekst": "Kommunen skal sørge for at røykkanaler i fyringsanlegg som brukes til oppvarming av byggverk, blir feiet ved behov. Feiingen skal utføres på en faglig tilfredsstillende måte som medfører minst mulig ulempe for eiere og brukere. Etter feiingen skal feieren sørge for at all sot blir fjernet og brakt til egnet sted."
+     },
+     {
+      "rettskilde": "Forskrift om brannforebygging",
+      "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§6/ledd-1",
+      "tekst": "Eieren av et byggverk skal melde fra til kommunen når det er installert nytt ildsted eller gjort andre vesentlige endringer av fyringsanlegget."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "beskrivelse": "Klynger der presisjonsmålingen (runde1-*.json i denne mappa) fant at regelens hjemmel ikke holder for flere skjema i klyngen. Hjemmelen settes til usikker med grunnen under (lag_regler.py). Målingen før innsnevringen står i maling.json.",
+ "klynger": {
+  "k:feiing-fyringsanlegg": "Presisjonsmålingen: klyngen blander feiing og tilsyn (forskrift om brannforebygging § 17) med melding om nytt ildsted (§ 6) og gebyrfritak (brann- og eksplosjonsvernloven § 28); tre av fem skjema i utvalget hadde en annen første hjemmel.",
+  "k:horingssvar": "Presisjonsmålingen: høringer er ofte lovbestemt (pbl. § 5-2, fvl. § 37, stadnamnlova § 8), så «uten lovhjemmel» holder ikke for klyngen; to skjema i utvalget hadde hjemmel."
+ }
+}

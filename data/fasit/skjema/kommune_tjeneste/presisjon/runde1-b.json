@@ -1,0 +1,368 @@
+{
+ "kilde": "kommune_tjeneste",
+ "del": "b",
+ "runde": 1,
+ "vurdert_av": "ki-jurist",
+ "vurderinger": [
+  {
+   "id": "kt041",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Barnehageloven § 16 første ledd gir retten til plass etter søknad, og § 17 første ledd pålegger kommunen å legge til rette for samordnet opptak. Søknaden via Visma går til kommunens samordnede opptak.",
+   "uklarhet": "Private barnehager tar opptak til egne plasser innenfor samordnet opptak; kommunen er bare vedtaksorgan for kommunale barnehager og klagebehandler for alle (forskrift om saksbehandlingsregler ved opptak i barnehage §§ 7–8)."
+  },
+  {
+   "id": "kt042",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skjemaet gjelder etter alt å dømme tilbud om (utleie av) bolig til kommunen for bosetting av flyktninger. Det er et privatrettslig leieforhold på kommunens initiativ, og bosettingen bygger på avtale med IMDi, ikke på et vedtak etter lov.",
+   "uklarhet": "Skjemasiden (Acos) kunne ikke leses, så innholdet er utledet av tittelen. Gjelder skjemaet i stedet søknad om bolig fra flyktningen selv, er grunnlaget lov om kommunenes ansvar på det boligsosiale feltet og integreringsloven."
+  },
+  {
+   "id": "kt043",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skjemaet er en henvendelse til Ringsakers Ungdomskontakten om individuell oppfølging eller fritidsgrupper. Det er et frivillig lavterskeltilbud uten søknadsrett eller enkeltvedtak, og skjemaet nevner ingen hjemmel.",
+   "uklarhet": "Er Ungdomskontakten organisert som del av barnevernets eller helsetjenestens forebyggende arbeid, kan den ha hjemmel i barnevernsloven kap. 15 eller helse- og omsorgstjenesteloven § 3-3. Behandlingen av opplysninger om mindreårige krever uansett et rettslig grunnlag."
+  },
+  {
+   "id": "kt044",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Tinglysingsloven § 1 første ledd legger tinglysing av dokumenter om fast eiendom til registerførere under Statens kartverk, og § 6 første ledd gir regelen for innsending. Lenken går til Kartverkets skjemaportal.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt045",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Alkoholloven § 1-7c andre ledd siste punktum pålegger bevillingshaver straks å søke om godkjenning av ny styrer, jf. kravet om godkjenning i første ledd. Serveringsloven § 14 første ledd bokstav a gir meldeplikten ved skifte av daglig leder.",
+   "uklarhet": "Første ledd («må godkjennes av bevillingsmyndigheten») er minst like presist som kompetansegrunnlag for stedfortreder. Skjemaet dekker to saker etter to lover."
+  },
+  {
+   "id": "kt046",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om produksjonstilskudd § 9 første ledd sier at vedtak om tilskudd fattes av kommunen, og § 8 krever søknad på Landbruksdirektoratets skjema i Altinn. Kommunen er altså riktig vedtaksorgan, selv om skjemaet eies av direktoratet.",
+   "uklarhet": "Statsforvalteren er klageinstans og Landbruksdirektoratet forvalter ordningen, så tre statlige og kommunale aktører er involvert."
+  },
+  {
+   "id": "kt047",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skjemaet er en lenke til Miljødirektoratets verktøy- og skjemaside, som eies av direktoratet. Som rent informativ samleside trenger lenken ingen egen hjemmel.",
+   "uklarhet": "Samlesiden dekker mange skjema med ulike hjemler og ulike behandlere (direktoratet, statsforvalteren, kommunen). En kobling per underskjema ville vært mer presis."
+  },
+  {
+   "id": "kt048",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Plan- og bygningsloven § 29-4 tredje ledd bokstav a lar kommunen godkjenne plassering nærmere nabogrense enn 4 meter når naboen har gitt skriftlig samtykke. Avstandserklæringen er nettopp dette samtykket.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt049",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om foreldrebetaling i barnehager § 3d første ledd gir husholdningen rett til å søke kommunen om redusert foreldrebetaling og gratis kjernetid. § 3b er den materielle regelen om reduksjon.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt050",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kommunale tilskudd til utstyr for kulturfeltet bygger på budsjettvedtak og kommunale retningslinjer, ikke på lov eller forskrift.",
+   "uklarhet": "Kulturlova § 4 gir en generell plikt til å fremme kulturliv, men ingen tilskuddsordning. Det gir ikke grunnlag for hjemmel."
+  },
+  {
+   "id": "kt051",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Erklæringen er et dokument som stifter en rett i fast eiendom, og det skal tinglyses av Kartverket. Tinglysingsloven § 12 første ledd sier hvilke dokumenter som kan registreres i grunnboken, og § 6 første ledd gir regelen for innsending.",
+   "uklarhet": "Selve rettsstiftelsen er privatrettslig. Det offentligrettslige skjemaet er tinglysingen, med rettsvern etter § 20."
+  },
+  {
+   "id": "kt052",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kulturmidler fra kommunen er et budsjettbasert tilskudd uten hjemmel i lov eller forskrift.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt053",
+   "aktor": "riktig",
+   "hjemmel": "ingen_forslag",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skjemaeier er Hægebostad kommune. Ingen hjemmel er foreslått, og en frivillig julegaveinnsamling eller -utdeling trenger trolig heller ingen. Skjemaet var utilgjengelig, så innholdet kunne ikke kontrolleres.",
+   "uklarhet": "Gjelder det økonomisk stønad til jul til vanskeligstilte, hører saken under NAV-kontoret (sosialtjenesteloven § 18), ikke under kommunens øvrige forvaltning."
+  },
+  {
+   "id": "kt054",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skjøtet tinglyses av Statens kartverk. Tinglysingsloven § 12 første ledd (overdragelse av rett i fast eiendom kan registreres) og § 6 første ledd (innsending) er grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt055",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Lenken går til Statsforvalterens informasjon om klage, og pasient- og brukerrettighetsloven § 7-2 første ledd gir retten til å klage til statsforvalteren.",
+   "uklarhet": "Klagen sendes først til kommunen som traff vedtaket eller ytte tjenesten (underinstans), og statsforvalteren behandler den først når kommunen opprettholder vedtaket. Ansvaret er altså delt i to trinn."
+  },
+  {
+   "id": "kt056",
+   "aktor": "feil",
+   "hjemmel": "riktig",
+   "riktig_aktor": "Nordmøre og Romsdal brann og redning IKS (NORBR)",
+   "riktig_hjemmel": null,
+   "grunnlag": "Lenken går til Nordmøre og Romsdal brann og redning IKS (NORBR), som eier tjenestene og skjemaene (fyrverkeri, feiing, bål). Etter regelen for lenke- og samleskjema er IKS-et den ansvarlige. Den rene lenken trenger ingen hjemmel.",
+   "uklarhet": "Brann- og eksplosjonsvernloven § 9 legger ansvaret for brannvesenet til kommunen, og IKS-et utfører det for eierkommunene, deriblant Sunndal. Datamodellen må avgjøre om et IKS skal regnes som egen aktør. IKS-et er ikke kontrollert i Forvaltningsdatabasen."
+  },
+  {
+   "id": "kt057",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Alkoholforskriften § 6-3 nr. 2 pålegger bevillingshaver å sende inn oppgave over faktisk omsatt mengde. Alkoholloven § 7-1 er grunnlaget for gebyret oppgaven beregner.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt058",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om håndtering av eksplosjonsfarlig stoff § 9-2 andre ledd sier at tillatelse til handel med pyroteknisk vare gis av kommunen der virksomheten drives. Tredje ledd setter søknadsfristen til 1. mai. Forskriften er bare opphevet for eksplosiver og gjelder fortsatt for pyrotekniske varer (korpuset bekrefter det).",
+   "uklarhet": null
+  },
+  {
+   "id": "kt059",
+   "aktor": "riktig",
+   "hjemmel": "feil",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Lov om stadnamn (stadnamnlova) § 8 første ledd (kunngjering og høyring), jf. § 7 første ledd; LOV-1990-05-18-11",
+   "grunnlag": "En navnesak på høring har hjemmel. Stadnamnlova § 8 første ledd pålegger kommunen å kunngjøre en reist navnesak og gjøre den kjent for dem som har rett til å uttale seg, og § 7 første ledd gjør kommunen til vedtaksorgan for adressenavn, gater, tettsteder og lignende.",
+   "uklarhet": "For gards-, bruks- og naturnavn er Kartverket vedtaksorgan (§ 7 tredje ledd), og da har kommunen bare uttalerett og kunngjøringsplikt."
+  },
+  {
+   "id": "kt060",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Vass- og avløpsanleggslova § 4 første og andre ledd (tilknytingsgebyr), jf. plan- og bygningsloven §§ 27-1 og 27-2; den lokale gebyrforskriften og abonnementsvilkårene",
+   "grunnlag": "Vass- og avløpsanleggslova (2025) er riktig lov, men §§ 7 og 8 gjelder kommunens leveringsplikt etter at eiendommen er tilknyttet, ikke selve søknaden om tilknytning. Søknaden bygger på kommunens abonnementsvilkår, med engangsgebyret for tilknytning i § 4 første ledd, og på plan- og bygningsloven §§ 27-1 og 27-2 for krav og tillatelse til tilknytning.",
+   "uklarhet": "Den nye loven har ingen uttrykkelig regel om rett til eller søknad om tilknytning. Grunnlaget ligger derfor delvis i lokale abonnementsvilkår som ikke er i korpuset."
+  },
+  {
+   "id": "kt061",
+   "aktor": "riktig",
+   "hjemmel": "feil",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Helse- og omsorgstjenesteloven § 3-10 andre ledd (systemer for innhenting av brukererfaringer), jf. § 3-6 første ledd nr. 2 og § 4-2 første ledd; LOV-2011-06-24-30",
+   "grunnlag": "Evalueringen gjelder et lovbestemt avlastningstiltak etter helse- og omsorgstjenesteloven § 3-6 første ledd nr. 2. Å innhente brukernes erfaringer er en lovbestemt plikt etter § 3-10 andre ledd, så skjemaet er ikke uten hjemmel selv om det er internt.",
+   "uklarhet": "Skjemasiden (Acos) kunne ikke leses. Er «privat avlastning» en ordning utenfor kommunens vedtak, faller hjemmelsgrunnlaget bort."
+  },
+  {
+   "id": "kt062",
+   "aktor": "riktig",
+   "hjemmel": "ingen_forslag",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Tildelt tilretteleggingsressurs er en kommunal ressurs (i barnehage eller skole), og evalueringen gjelder kommunens egen oppfølging. Ingen hjemmel er foreslått.",
+   "uklarhet": "Skjemasiden kunne ikke leses. I barnehage er grunnlaget trolig barnehageloven § 37 (barn med nedsatt funksjonsevne) eller § 31 jf. § 35 (spesialpedagogisk hjelp). I skole er det opplæringslova kap. 11."
+  },
+  {
+   "id": "kt063",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Opplæringslova (2023) § 4-4 første ledd pålegger kommunen å ha et gratis leksehjelptilbud, og påmelding til tilbudet hviler på denne plikten.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt064",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kommunale tilskudd til kulturformål bygger på budsjettvedtak og retningslinjer, ikke på lov eller forskrift.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt065",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Alkoholloven § 1-6 andre ledd hjemler bevilling for en enkelt bestemt anledning, og § 4-5 første ledd hjemler ambulerende bevilling. Begge treffes av kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt066",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Opplæringslova § 26-1 første ledd pålegger kommunen å ha et kulturskoletilbud, og opptak, fornyelse og utmelding gjelder dette tilbudet.",
+   "uklarhet": "Loven regulerer ikke opptak og har ingen søknadsrett. Opptaket styres av kommunale vedtekter, og art «myndighetsutovelse» er derfor tvilsom."
+  },
+  {
+   "id": "kt067",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet § 5 tredje ledd gir meldeplikt til kommunen for frisør- og hudpleielokaler, og fjerde ledd krever kommunens godkjenning av tatoverings- og hulltakingslokaler. Det dekker både melding og søknad.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt068",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Lenken går til Statens vegvesens søknad om avkjørsel, og veglova § 40 krever løyve fra vegstyremakta. For riksveg er vegstyremakta Statens vegvesen.",
+   "uklarhet": "I Nesna er de fleste vegene fylkesveger (vegstyremakt Nordland fylkeskommune) eller kommunale veger (kommunen), og da er Statens vegvesen feil behandler. Lenken passer bare for riksveg."
+  },
+  {
+   "id": "kt069",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Matrikkellova § 26 fjerde ledd pålegger organet som fører opplysningene å rette dem når en part krever det og dokumenterer grunnlaget. Kommunen er lokal matrikkelstyresmakt.",
+   "uklarhet": "Retting av grenser og geografiske opplysninger hører under tredje ledd og krever som regel oppmålingsforretning, så skjemaet kan dekke to ulike grunnlag."
+  },
+  {
+   "id": "kt070",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skatteforvaltningsloven § 9-9 første ledd gir skattemyndighetene (Skatteetaten) adgang til å sette ned eller ettergi fastsatt skatt, og andre ledd gir utsettelse. Innkrevingsloven § 19 (i kraft 1.1.2026) dekker ettergivelse ved varig betalingsudyktighet. Kommunen har ikke hatt skatteoppkreverfunksjonen siden 2020.",
+   "uklarhet": "KF-skjemaet er trolig et levn fra den kommunale skatteoppkreveren. Gjelder det kommunal eiendomsskatt, er kommunen ansvarlig etter eigedomsskattelova § 28. Om Innkrevingsmyndigheten er en del av Skatteetaten, er ikke kontrollert i Forvaltningsdatabasen (ingen treff)."
+  },
+  {
+   "id": "kt071",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Serveringsloven § 3 første ledd krever serveringsbevilling gitt av kommunen, og § 8 første ledd krever skriftlig søknad til kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt072",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Pasient- og brukerrettighetsloven § 2-1 andre ledd (tidligere § 2-1 a) gir rett til nødvendige helse- og omsorgstjenester fra kommunen, og helse- og omsorgstjenesteloven § 3-2 første ledd angir hvilke tjenester kommunen skal tilby.",
+   "uklarhet": "Selve søknads- og vedtaksplikten står i pasient- og brukerrettighetsloven § 2-7, som kunne vært tatt med."
+  },
+  {
+   "id": "kt073",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Erklæringen om rett i fast eiendom tinglyses av Statens kartverk etter tinglysingsloven § 12 første ledd, med innsending etter § 6 første ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt074",
+   "aktor": "riktig",
+   "hjemmel": "ingen_forslag",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Samlesiden har to kommunale skjema: motorferdsel i utmark og felling av trær på kommunal grunn. Begge behandles av Asker kommune. Ingen hjemmel er foreslått.",
+   "uklarhet": "Samleskjemaet gjelder to saker med ulik karakter: motorferdselloven § 6 jf. nasjonal forskrift § 6 (myndighetsutøvelse), og grunneierens samtykke på kommunal grunn (privatrettslig, uten hjemmel)."
+  },
+  {
+   "id": "kt075",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Plan- og bygningsloven § 21-10 første ledd sier at søknadspliktige tiltak avsluttes med ferdigattest som utstedes av kommunen. Tredje ledd om midlertidig brukstillatelse er nært beslektet og ikke misvisende.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt076",
+   "aktor": "riktig",
+   "hjemmel": "ingen_forslag",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "«Sommerlyst i Andøy» er etter alt å dømme et kommunalt sommeraktivitetstilbud med påmelding, i kommunens regi. Ingen hjemmel er foreslått, og et slikt tilbud trenger heller ingen.",
+   "uklarhet": "Skjemaet kunne ikke leses. Tilbudet kan være finansiert gjennom statlig tilskudd (for eksempel Bufdirs ferie- og fritidsmidler), men påmeldingen er likevel kommunens."
+  },
+  {
+   "id": "kt077",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kulturmidler fra kommunen er et budsjettbasert tilskudd uten hjemmel i lov eller forskrift.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt078",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Påmelding til aktivitetsuker er et frivillig fritidstilbud uten vedtak eller søknadsrett og trenger ingen hjemmel i lov eller forskrift.",
+   "uklarhet": "Skjemaet kunne ikke leses. Er aktivitetsukene et avlastnings- eller tilrettelagt tilbud for barn med vedtak, har de hjemmel i helse- og omsorgstjenesteloven § 3-6."
+  },
+  {
+   "id": "kt079",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Forskrift om saksbehandlingsregler ved opptak i barnehage § 6 første ledd, jf. §§ 7 og 8 (FOR-2005-12-16-1477)",
+   "grunnlag": "Klage over avslag på barnehageplass reguleres særskilt av forskrift om saksbehandlingsregler ved opptak i barnehage: § 6 (klagerett), § 7 (klagen fremsettes skriftlig for kommunen) og § 8 (kommunens klageorgan er klageinstans). Forvaltningsloven § 28 første ledd peker på «nærmest overordnet» organ, som ikke passer, og § 32 fortrenges av forskriften § 7. Forvaltningsloven er altså bare beslektet.",
+   "uklarhet": "Forskriften gjelder også opptak i private barnehager, der forvaltningsloven ikke gjelder direkte. Kommunen er mottaker i alle tilfeller."
+  },
+  {
+   "id": "kt080",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Egenerklæringen for fyringsanlegg i fritidsboliger brukes til å vurdere behovet for feiing og tilsyn. Kommunens plikt til feiing ved behov står i forskrift om brannforebygging § 17 første ledd og til tilsyn i andre ledd. § 6 første ledd om eiers meldeplikt for nytt ildsted er beslektet.",
+   "uklarhet": "Skjemaet kunne ikke leses. Brukes egenerklæringen først og fremst til risikobasert tilsyn, er § 17 andre ledd mer presist enn første ledd."
+  }
+ ]
+}

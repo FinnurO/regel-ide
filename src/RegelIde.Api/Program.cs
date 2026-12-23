@@ -98,6 +98,7 @@ builder.Services.AddScoped<HelseforetakKlasserTjeneste>(); // [Ny, pilot sykt ba
 builder.Services.AddScoped<KantfilImportTjeneste>(); // [Ny, sameloven kap. 3, 2026-12-23]
 builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b]
 builder.Services.AddScoped<SkjemaAktorHjemmelTjeneste>(); // [Ny, oppdraget 2026-12-23, docs/40]
+builder.Services.AddScoped<KommuneskjemaDomeneretting>(); // [Ny, kilde 5, docs/40 §8: Herøy-skjemaene]
 builder.Services.AddScoped<KommunaltReglementImport>(); // [Ny, barnehagedemoen PR 6]
 builder.Services.AddScoped<KommunaltOrganImport>(); // [Ny, barnehagedemoen PR 6] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
 builder.Services.AddScoped<OmradeTilhorighetTjeneste>(); // [Ny, issue #390] «Område og tilhørighet» sett fra aktøren
@@ -4640,6 +4641,23 @@ app.MapPost("/api/skjema/aktor-hjemmel", async (string kilde, bool? skriv, bool?
     .WithSummary("Skjemakoblingen (docs/40): ansvarlig aktør og hjemmel for hvert høstet skjema i én kilde (?kilde=statsforvalter_tjeneste osv.). Kilden, " +
         "regellaget, KI steg A og KI steg B (kontroll mot lovteksten), terskelen for sikker og usikker, og anslaget for KI. Bare maskinelle forslag. " +
         "Tørrkjøring er standard, ?skriv=true skriver; idempotent. ?kiKall=true kaller KI for skjema uten lagret svar.");
+
+// [Ny, kilde 5 i skjemakoblingen, docs/40 §8] Flytter kommuneskjema som ligger under feil kommune (de 76 fra skjema.heroy.kommune.no, u18), etter
+// forarbeidet (mangler-aktor.json). Kjøres før skjemakoblingen for kommune_tjeneste. Tørrkjøring er standard; ?skriv=true skriver. Idempotent.
+app.MapPost("/api/skjema/kommune-tjeneste/domeneretting", async (bool? skriv, HttpRequest request, RegelIdeDbContext db,
+        KommuneskjemaDomeneretting tjeneste, IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var mappe = konfig["RegelIde:Skjemakobling:Mappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "skjema"));
+        var fil = Path.Combine(mappe, "forarbeid", KommuneTjenesteHenter.Kildetype, "mangler-aktor.json");
+        if (!File.Exists(fil)) return Results.BadRequest(new { feil = $"Fant ikke forarbeidet ({fil})." });
+        return Results.Ok(await tjeneste.KjorAsync(KommuneskjemaDomeneretting.LesFasit(fil), skriv == true, ct));
+    })
+    .WithName("KommuneskjemaDomeneretting")
+    .WithSummary("Flytter kommuneskjema som ligger under feil kommune (domenet tilhører en annen kommune, forarbeidet for kommune_tjeneste) til riktig " +
+        "kommunes plassholdertjeneste, og til kildeposten med riktig organisasjonsnummer. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
 // [Ny, prosjekteierens avgjørelse 2026-12-08] Komplett aktørbilde for aktive statlige virksomheter fra Forvaltningsdatabasen (Sikt): utvalget fra
 // uttaket bak «Lag tabell» (åpent), avstemming mot katalogen (a finnes, b mangler, c tvetydig), nye aktører og koblinger som maskinelle forslag i

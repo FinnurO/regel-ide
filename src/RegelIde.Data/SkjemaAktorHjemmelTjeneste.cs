@@ -104,8 +104,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         var regelTreff = new Dictionary<Guid, SkjemaRegel>();
         foreach (var s in skjema)
         {
-            var r = konfig.Regler.FirstOrDefault(r => r.Kilder.Contains(kilde) && Regex.IsMatch(s.Navn, r.Navn, RegexOptions.IgnoreCase)
-                                                       && (r.Utelat is null || !Regex.IsMatch(s.Navn, r.Utelat, RegexOptions.IgnoreCase)));
+            var klynge = forarbeid?.Klynge(s.Utgivere.Select(u => u.HandlingId));
+            var r = konfig.Regler.FirstOrDefault(r => r.Treffer(kilde, s, klynge));
             if (r is not null) regelTreff[s.EksternKildeId] = r;
         }
 
@@ -688,13 +688,18 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             hjemler.Add(new SkjemaHjemmelUt(rk.Id, rk.Tittel, rk.Kortnavn, rk.Eli, eid, kort, Skjemakoblinger.Etikett(kort),
                 stotte.Finn(aktorer.Select(a => a.Id).Append(klasseId ?? Guid.Empty).ToList(), rk.Id, eid)));
         }
-        var utenLov = regel.Hjemler.Count == 0;
-        var aktorSikker = aktorer.Count > 0 ? Skjemakoblinger.Sikker : Skjemakoblinger.Usikker;
-        var hjemmelSikker = utenLov || hjemler.Count == regel.Hjemler.Count ? Skjemakoblinger.Sikker : Skjemakoblinger.Usikker;
+        // [Kilde 5] Regelen kan selv si «usikker» med grunn, og skille «uten lovhjemmel» fra «ikke avgjort» (SkjemaRegel).
+        var utenLov = regel.UtenLovhjemmel ?? regel.Hjemler.Count == 0;
+        var aktorSikker = aktorer.Count == 0 ? Skjemakoblinger.Usikker : regel.AktorSikkerhet ?? Skjemakoblinger.Sikker;
+        var aktorGrunn = aktorer.Count == 0 ? $"Den ansvarlige, «{uloestAktor}», finnes ikke i katalogen."
+            : aktorSikker == Skjemakoblinger.Sikker ? null : regel.AktorGrunn;
+        var funnet = utenLov || (regel.Hjemler.Count > 0 && hjemler.Count == regel.Hjemler.Count);
+        var hjemmelSikker = funnet ? regel.HjemmelSikkerhet ?? Skjemakoblinger.Sikker : Skjemakoblinger.Usikker;
+        var hjemmelGrunn = hjemmelSikker == Skjemakoblinger.Sikker ? null
+            : regel.HjemmelGrunn ?? (regel.Hjemler.Count == 0 ? "Ingen hjemmel er avgjort." : "Regelens hjemmel finnes ikke i korpuset.");
         return new SkjemaResultat(s.EksternKildeId, s.EksternId, s.Navn, s.Beskrivelse, s.Tema, s.Url, s.Kildetype, regel.Art,
             erUtgiver ? Skjemakoblinger.KildeTilbysAv : Skjemakoblinger.RegelPrefiks + regel.Id, regel.Ansvarlig, aktorer, aktorSikker,
-            aktorer.Count > 0 ? null : $"Den ansvarlige, «{uloestAktor}», finnes ikke i katalogen.", hjemler, utenLov, hjemmelSikker,
-            hjemmelSikker == Skjemakoblinger.Sikker ? null : "Regelens hjemmel finnes ikke i korpuset.", null, null, null, regel.Begrunnelse, null,
+            aktorGrunn, hjemler, utenLov, hjemmelSikker, hjemmelGrunn, null, null, null, regel.Begrunnelse, null,
             regel.Id, [], uloestAktor, Skjemakoblinger.RegelPrefiks + regel.Id, nokkel);
     }
 
@@ -1090,22 +1095,33 @@ public sealed class Skjemaforarbeid
 {
     private readonly Dictionary<Guid, (Guid AktorId, string Regel)> _eier = [];
     private readonly ILookup<Guid, (string NodeEid, string? Tekst)> _refs;
+    private readonly Dictionary<Guid, string> _klynge = [];
 
     public HashSet<Guid> AktorIder => _eier.Values.Select(v => v.AktorId).ToHashSet();
 
-    private Skjemaforarbeid(Dictionary<Guid, (Guid, string)> eier, ILookup<Guid, (string, string?)> refs) { _eier = eier; _refs = refs; }
+    private Skjemaforarbeid(Dictionary<Guid, (Guid, string)> eier, ILookup<Guid, (string, string?)> refs, Dictionary<Guid, string> klynge)
+    { _eier = eier; _refs = refs; _klynge = klynge; }
+
+    /// <summary>[Kilde 5] Klyngen (<c>klynge_id</c> i eiere.json) for den første av handlingene som har en, ellers null. Regler kan treffe på den
+    /// (<see cref="SkjemaRegel.Klynger"/>).</summary>
+    public string? Klynge(IEnumerable<Guid> handlinger) =>
+        handlinger.Select(h => _klynge.GetValueOrDefault(h)).FirstOrDefault(k => k is not null);
 
     public static Skjemaforarbeid? Les(string mappe)
     {
         if (!Directory.Exists(mappe)) return null;
         var eier = new Dictionary<Guid, (Guid, string)>();
+        var klynge = new Dictionary<Guid, string>();
         var eierFil = Path.Combine(mappe, "eiere.json");
         if (File.Exists(eierFil) && JsonNode.Parse(File.ReadAllText(eierFil))?["skjema"] is JsonArray sk)
             foreach (var x in sk)
+            {
+                if ((string?)x?["klynge_id"] is { } kl && Guid.TryParse((string?)x?["handling_id"], out var kh)) klynge[kh] = kl;
                 if (Guid.TryParse((string?)x?["aktor_id"], out var a) && (string?)x?["koblingsregel"] is { } regel && regel != "ingen")
                     // Registrene kan ha flere handlinger per skjema (handling_ider); kommunene har bare handling_id.
                     foreach (var hid in ((x?["handling_ider"] as JsonArray)?.Select(n => (string?)n) ?? []).Append((string?)x?["handling_id"]))
                         if (Guid.TryParse(hid, out var h)) eier[h] = (a, regel);
+            }
         var refs = new List<(Guid, string, string?)>();
         var refFil = Path.Combine(mappe, "lovreferanser.json");
         if (File.Exists(refFil))
@@ -1116,7 +1132,7 @@ public sealed class Skjemaforarbeid
                 if (Guid.TryParse((string?)x?["ekstern_kilde_id"], out var e) && (string?)x?["node_eid"] is { } n && (bool?)x?["i_korpus"] == true)
                     refs.Add((e, n, (string?)x?["tekst"]));
         }
-        return new Skjemaforarbeid(eier, refs.ToLookup(r => r.Item1, r => (r.Item2, r.Item3)));
+        return new Skjemaforarbeid(eier, refs.ToLookup(r => r.Item1, r => (r.Item2, r.Item3)), klynge);
     }
 
     public (List<SkjemaInn> Skjema, int Byttet, int MedRefs) Bruk(List<SkjemaInn> skjema, IReadOnlyDictionary<Guid, (string Navn, string? Orgnr)> aktorer)

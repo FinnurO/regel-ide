@@ -1,0 +1,708 @@
+{
+ "kilde": "kommune_tjeneste",
+ "del": "g",
+ "runde": 1,
+ "vurdert_av": "ki-jurist",
+ "vurderinger": [
+  {
+   "id": "e:903332df-cd0f-4fa8-ac07-6ef98127710f",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "Mattilsynet (985399077)",
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Lenken går til Mattilsynets samleside for skjema. Meldinger og søknader etter matloven, dyrevelferdsloven og tilhørende forskrifter sendes Mattilsynet, som er tilsyns- og vedtaksmyndighet (matloven § 23 første ledd). Samlesiden har ikke én hjemmel, så hjemler er tom.",
+   "uklarhet": null
+  },
+  {
+   "id": "e:08928e34-9e07-47c1-977e-44145a02a0a8",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "Landbruksdirektoratet (981544315)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/23/1502/nor/§9/ledd-1",
+     "lov": "forskrift om kvoteordningen for melk",
+     "etikett": "melkekvoteforskriften § 9 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Kvoteordningen for melk forvaltes av Landbruksdirektoratet (§ 9 første ledd), og søknader om kjøp og avhending av kvote leveres i direktoratets system (§ 6a, § 9a). Kommunen har ingen rolle.",
+   "uklarhet": null
+  },
+  {
+   "id": "e:246d5a05-aec6-47fb-bac6-f72cc105f290",
+   "type": "ekstern_lenke",
+   "art": "tilskudd",
+   "ansvarlig": "statsforvalteren (her Statsforvalteren i Troms og Finnmark, 967311014)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§5/ledd-1",
+     "lov": "forskrift om tilskot til landbruksvikarordninga",
+     "etikett": "landbruksvikarforskrifta § 5 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2007/10/22/1167/nor/§3/ledd-2",
+     "lov": "forskrift om tilskot til landbruksvikarordninga",
+     "etikett": "landbruksvikarforskrifta § 3 andre ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Søknad om tilskot til landbruksvikarverksemd sendes statsforvaltaren (§ 3 andre ledd), som gjer vedtaket; Landbruksdirektoratet fastset skjemaet og administrerer ordninga (§ 3 første ledd, § 5 første ledd).",
+   "uklarhet": "Kortets «til» er Landbruksdirektoratet, men direktoratet er klageinstans, ikke vedtaksorgan. Søkeren er et landbruksvikarlag, ikke den enkelte bonden, så skjemaet er neppe en tjeneste til innbyggere i Sørreisa."
+  },
+  {
+   "id": "e:ba556559-88eb-4e0c-8466-5b14bd9d2aca",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor/§12/ledd-1",
+     "lov": "forskrift om skogfond o.a.",
+     "etikett": "skogfondsforskrifta § 12 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Krav om utbetaling fra skogfond sendes kommunen, som kontrollerer og godkjenner (skogfondsforskrifta § 12 første ledd, § 17). Landbruksdirektoratet lager bare skjemaet; myndigheten ligger hos kommunen.",
+   "uklarhet": "Kortets «til» Landbruksdirektoratet gir feil ansvarlig om 405-regelen («statlig etat ansvarlig») brukes ukritisk."
+  },
+  {
+   "id": "e:b8b734ea-0adb-4a23-a5c0-00d72907626f",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "Miljødirektoratet (999601391)",
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Lenken går til Miljødirektoratets oversikt over verktøy og skjema, ikke til ett skjema. Hjemmel kan ikke settes for en samleside.",
+   "uklarhet": "Mange søknader i Miljødirektoratets løsninger behandles av statsforvalteren eller kommunen (forurensning, motorferdsel, vilt), så ansvarlig varierer med skjemaet."
+  },
+  {
+   "id": "e:1ab56153-b096-4dae-88f2-fadeb7a7d0fd",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "Statens kartverk (971040238)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§1/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 1 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Tinglysing av dokumenter om fast eiendom hører under registerførere i Statens kartverk (tinglysingsloven § 1 første ledd), og den som vil ha noe tinglyst, sender dokumentet dit (§ 6 første ledd). Kommunen har ingen rolle.",
+   "uklarhet": null
+  },
+  {
+   "id": "e:2de334b2-b290-4181-b5a5-6b7ce37e84fa",
+   "type": "ekstern_lenke",
+   "art": "annet",
+   "ansvarlig": "Statens kartverk (971040238)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Festekontrakten er en privatrettslig avtale etter tomtefesteloven; skjemaet er Kartverkets blankett for at kontrakten skal kunne tinglyses, og tinglysingen er Kartverkets (tinglysingsloven § 6 første ledd).",
+   "uklarhet": "Selve avtalen er ikke myndighetsutøvelse; bare tinglysingen er det. Det er uklart om koblingen skal peke på tinglysingen eller merkes som privatrettslig uten lovhjemmel."
+  },
+  {
+   "id": "e:90607614-7b5d-41f7-b4df-bc978cb824d9",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2003/12/08/1434/nor/§4/ledd-1",
+     "lov": "forskrift om konsesjonsfrihet for visse erverv av fast eiendom mv.",
+     "etikett": "forskrift om konsesjonsfrihet § 4 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2003/12/08/1434/nor/§2/ledd-1",
+     "lov": "forskrift om konsesjonsfrihet for visse erverv av fast eiendom mv.",
+     "etikett": "forskrift om konsesjonsfrihet § 2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Konsesjonsfrihet godtgjøres ved egenerklæring (§ 2 første ledd), og egenerklæringen sendes kommunen, som registrerer den i matrikkelen (§ 4 første ledd). Landbruksdirektoratet fastsetter bare skjemaet (§ 2 andre ledd).",
+   "uklarhet": "Kortets «til» Landbruksdirektoratet er misvisende; 405-regelen ville gitt feil ansvarlig."
+  },
+  {
+   "id": "e:939784da-fd3c-40ac-94f7-5915c851325a",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "Statens kartverk (971040238)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§1/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 1 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Samleside for Kartverkets eiendomsskjema; tinglysingen hører under Kartverket (tinglysingsloven § 1 første ledd, § 6 første ledd).",
+   "uklarhet": null
+  },
+  {
+   "id": "e:38c9fbaa-754e-4f85-acf6-5e8ee9ab96c1",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "Miljødirektoratet (999601391)",
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Lenken går til Miljødirektoratets søknadssenter, som er en felles innsendingsløsning med mange skjema. Hjemmel kan ikke settes for samlesiden.",
+   "uklarhet": "Søknadssenteret brukes også for søknader som behandles av statsforvalteren (for eksempel forurensning); Miljødirektoratet drifter løsningen, men er ikke alltid myndigheten."
+  },
+  {
+   "id": "e:a40df298-7069-464d-a44a-d56bf1afa0d5",
+   "type": "ekstern_lenke",
+   "art": "annet",
+   "ansvarlig": "Statens kartverk (971040238)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Skjøtet er partenes dokument om overdragelse av fast eiendom; skjemaet er Kartverkets blankett for tinglysing, og tinglysingsmyndigheten er Kartverket (tinglysingsloven § 1 første ledd, § 6 første ledd).",
+   "uklarhet": null
+  },
+  {
+   "id": "e:4384e45f-4883-484a-a89b-d7796469a67e",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-2/ledd-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 20-2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "DiBK lager byggesaksblankettene, men søknaden sendes kommunen, som er bygningsmyndighet og gir tillatelsen (pbl. § 20-2 første ledd).",
+   "uklarhet": null
+  },
+  {
+   "id": "e:fd814e22-7ce7-4272-b866-5145312431e5",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-2/ledd-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 20-2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Lenken går til forsiden av dibk.no (veiledning og blanketter). Byggesøknadene som veiledningen gjelder, sendes kommunen (pbl. § 20-2 første ledd); DiBK er ikke vedtaksmyndighet.",
+   "uklarhet": "Lenken er til en hel nettside, ikke et skjema; koblingen til § 20-2 gjelder bare byggesøknadene."
+  },
+  {
+   "id": "e:1228b09b-9711-4b7a-9f47-093f49d6796c",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-2/ledd-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 20-2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Fellestjenester bygg er DiBKs innsendingsløsning; byggesøknadene sendes kommunen, som behandler dem (pbl. § 20-2 første ledd).",
+   "uklarhet": null
+  },
+  {
+   "id": "e:7fb565eb-1cd9-4d73-b72c-adbdc053ebea",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-5/ledd-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 20-5 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Veiviseren forklarer hvilke tiltak som er unntatt søknadsplikt etter pbl. § 20-5 første ledd. Det er ingen søknad, men kommunen er bygningsmyndighet og fører tilsyn med tiltakene.",
+   "uklarhet": null
+  },
+  {
+   "id": "e:853333ea-6466-4d2c-8455-bb3d2cdcd921",
+   "type": "ekstern_lenke",
+   "art": "tilskudd",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2004/02/04/447/nor/§3/ledd-1",
+     "lov": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket",
+     "etikett": "NMSK-forskriften § 3 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2004/02/04/447/nor/§6/ledd-1",
+     "lov": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket",
+     "etikett": "NMSK-forskriften § 6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Vedtak om tilskudd til miljøtiltak i skog fattes av kommunen (§ 3 første ledd), og ordningen står i § 6. Landbruksdirektoratet fastsetter bare søknadsskjemaet (§ 9 andre ledd).",
+   "uklarhet": null
+  },
+  {
+   "id": "e:a5fb00db-5624-4cc4-a62f-c752df566b05",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-2/ledd-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 20-2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Lenken går til DiBKs oversikt over søknadsløsninger (fellestjenester bygg); byggesøknaden sendes kommunen (pbl. § 20-2 første ledd).",
+   "uklarhet": null
+  },
+  {
+   "id": "e:6303ce13-cc11-48ee-8ea0-acfd2145134e",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/§3/ledd-2",
+     "lov": "forskrift om egenandel for kommunale helse- og omsorgstjenester",
+     "etikett": "egenandelsforskriften § 3 andre ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/§2/ledd-1",
+     "lov": "forskrift om egenandel for kommunale helse- og omsorgstjenester",
+     "etikett": "egenandelsforskriften § 2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Lenken er til egenandelsforskriften på Lovdata og svarer på hva en langtidsplass koster. Egenandelen beregnes etter § 3 andre ledd, og kommunen treffer vedtaket (§ 2 første ledd).",
+   "uklarhet": "Lovdata er ikke en aktør; lenken er informasjon, ikke et skjema, og bør ikke gi «Lovdata» som ansvarlig."
+  },
+  {
+   "id": "e:f8d06c3b-6120-4dbc-a591-e6167986edd5",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "Miljødirektoratet (999601391)",
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Lenken går til Miljødirektoratets søknadssenter, en felles innsendingsløsning med mange skjema. Hjemmel kan ikke settes for samlesiden.",
+   "uklarhet": "Søknadssenteret brukes også for saker som statsforvalteren behandler; Miljødirektoratet drifter løsningen, men er ikke alltid myndigheten."
+  },
+  {
+   "id": "e:794be144-33e1-42e3-8a96-19800656e8ec",
+   "type": "ekstern_lenke",
+   "art": "annet",
+   "ansvarlig": "Brønnøysundregistrene (Foretaksregisteret, 974760673)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2025/06/20/106/nor/§5-4/ledd-4",
+     "lov": "foretaksregisterloven",
+     "etikett": "foretaksregisterloven § 5-4 fjerde ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Firmaattest utstedes av Foretaksregisteret (foretaksregisterloven § 5-4 fjerde ledd). Altinn er bare kanalen; tjenesten eies av Brønnøysundregistrene.",
+   "uklarhet": "Plattformregelen («kommunen når lenken går til Altinn») passer bare for kommunens egne skjema på plattformen; her er Altinn-tjenesten statlig, og kortets «til» Altinn bør ikke gi kommunen som ansvarlig."
+  },
+  {
+   "id": "e:b8a3577f-d5db-4449-9bf3-01b4abb8e04b",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2019/11/18/1546/nor/§5-2/ledd-2",
+     "lov": "forskrift om lån fra Husbanken",
+     "etikett": "forskrift om lån fra Husbanken § 5-2 andre ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Lenken gjelder startlån. Husbanken låner ut til kommunen, og kommunen tildeler startlånet til den enkelte etter behovsprøving (§ 5-2 første og andre ledd, § 5-4). Søknaden leveres i Husbankens løsning, men behandles av kommunen.",
+   "uklarhet": "Kortets «til» Husbanken er misvisende; 405-regelen («statlig etat ansvarlig») gir feil ansvarlig for startlån."
+  },
+  {
+   "id": "e:e16f30ff-7e3e-4e55-9aab-818326ec2dad",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Husbanken (942114184)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2012/08/24/64/nor/§3/ledd-1",
+     "lov": "bustøttelova",
+     "etikett": "bustøttelova § 3 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2012/08/24/64/nor/§7/ledd-2",
+     "lov": "bustøttelova",
+     "etikett": "bustøttelova § 7 andre ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Lenken gjelder bostøtte. Retten til bostøtte følger av bustøttelova § 3 første ledd; Husbanken og kommunane administrerer ordninga (§ 7 andre ledd), og vedtaket gjøres av Husbanken, mens kommunen veileder og bistår.",
+   "uklarhet": "Korpuset sier ikke uttrykkelig hvem som treffer vedtaket (§ 7 andre ledd nevner både Husbanken og kommunane); Husbanken som vedtaksorgan bygger på praksis [slutning]."
+  },
+  {
+   "id": "e:d7b92f13-bb18-405b-99b3-3736212f45ba",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
+     "lov": "barnehageloven",
+     "etikett": "barnehageloven § 17 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Visma-portalen er kommunens plattform for barnehagesøknader og foreldrekommunikasjon. Kommunen samordner opptaket (barnehageloven § 17 første ledd), så ansvarlig er kommunen.",
+   "uklarhet": "Foreldreportalen dekker mer enn opptak (endring, oppsigelse, meldinger), og private barnehager tar selv opptaksvedtak for sine plasser."
+  },
+  {
+   "id": "e:48eb065c-6fd1-414f-ad49-c6b0e85f82b7",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Lenken er Landbruksdirektoratets oversikt over ordninger for jordbruk. For de fleste søknadene der (produksjonstilskudd, tilskudd til avløsning ved sykdom og fødsel, regionalt miljøtilskudd) er kommunen vedtaksorgan, mens Landbruksdirektoratet lager skjemaene.",
+   "uklarhet": "Samlesiden blander ordninger med ulike vedtaksorgan (kommunen, statsforvalteren, Landbruksdirektoratet), så verken ansvarlig eller hjemmel kan settes sikkert for lenken som helhet."
+  },
+  {
+   "id": "e:363f0940-731d-40b3-8ebd-e916a873f0fb",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§18/ledd-1",
+     "lov": "sosialtjenesteloven",
+     "etikett": "sosialtjenesteloven § 18 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Økonomisk stønad er en kommunal tjeneste i NAV-kontoret (sosialtjenesteloven § 18 første ledd); den digitale søknaden på nav.no sendes NAV-kontoret, og kommunen treffer vedtaket.",
+   "uklarhet": "Kortets «til» Nav er misvisende: domenet er statlig, men tjenesten og vedtaket er kommunale."
+  },
+  {
+   "id": "e:4a46b2f7-2450-4430-84f0-3ad31f83808b",
+   "type": "ekstern_lenke",
+   "art": "annet",
+   "ansvarlig": "Statens kartverk (971040238)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Erklæringen stifter en privat rett (servitutt) i fast eiendom; skjemaet er Kartverkets blankett for tinglysing, og tinglysingsmyndigheten er Kartverket (tinglysingsloven § 1 første ledd, § 6 første ledd).",
+   "uklarhet": null
+  },
+  {
+   "id": "e:5185ba7e-f7e7-4211-8b5c-fe4f13b0078b",
+   "type": "ekstern_lenke",
+   "art": "tilskudd",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2014/12/19/1817/nor/§9/ledd-1",
+     "lov": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket",
+     "etikett": "produksjonstilskuddsforskriften § 9 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2014/12/19/1817/nor/§8/ledd-1",
+     "lov": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket",
+     "etikett": "produksjonstilskuddsforskriften § 8 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Søknaden leveres i Altinn på skjema fastsatt av Landbruksdirektoratet (§ 8 første ledd), men vedtaket fattes av kommunen (§ 9 første ledd). Altinn er bare kanalen.",
+   "uklarhet": null
+  },
+  {
+   "id": "e:ce92c7dd-b715-4802-b571-5c2f6ae1741c",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "adopsjonsmyndigheten: Barne-, ungdoms- og familiedirektoratet / Bufetat (986128433)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2017/06/16/48/nor/§12/ledd-1",
+     "lov": "adopsjonsloven",
+     "etikett": "adopsjonsloven § 12 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2017/06/16/48/nor/§3/ledd-1",
+     "lov": "adopsjonsloven",
+     "etikett": "adopsjonsloven § 3 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Adopsjonssøknader avgjøres av adopsjonsmyndigheten (adopsjonsloven § 12 første ledd), som er departementet med delegeringsadgang (§ 3 første ledd); myndigheten er delegert til Bufdir/Bufetat. Kommunen bistår bare med å opplyse saken (§ 9 fjerde ledd).",
+   "uklarhet": "Delegeringsvedtaket (FOR-2018-06-22-960) har ingen tekst i korpuset, så fordelingen mellom Bufdir og Bufetat-regionene (nasjonal adopsjon, forhåndssamtykke til utenlandsadopsjon) er ikke kontrollert."
+  },
+  {
+   "id": "e:792813ef-abf7-4ef3-a4d1-5af3356195c2",
+   "type": "ekstern_lenke",
+   "art": "annet",
+   "ansvarlig": "Statens kartverk (971040238)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§6/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Erklæringen stifter en privat rett i fast eiendom; skjemaet er Kartverkets blankett for tinglysing, og tinglysingsmyndigheten er Kartverket (tinglysingsloven § 1 første ledd, § 6 første ledd).",
+   "uklarhet": null
+  },
+  {
+   "id": "e:4eee421e-fd56-4726-a212-07ffe160c6a3",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap (974760983)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2009/06/08/602/nor/§12/ledd-1",
+     "lov": "forskrift om håndtering av farlig stoff",
+     "etikett": "forskrift om håndtering av farlig stoff § 12 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor/§21/ledd-1",
+     "lov": "eksplosivforskriften",
+     "etikett": "eksplosivforskriften § 21 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Melding om oppbevaring av farlig stoff over mengdegrensene sendes DSB (forskrift om håndtering av farlig stoff § 12 første ledd), og tillatelse til håndtering av eksplosiver gis av DSB (eksplosivforskriften § 21 første ledd).",
+   "uklarhet": "Kommunen behandler søknader om oppbevaring av inntil 50 kilo røyksvakt krutt (eksplosivforskriften § 21 andre ledd), så ikke alle søknadene på siden går til DSB."
+  },
+  {
+   "id": "e:bea31af9-e84d-4038-a4d5-3dd045f6cfdd",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
+     "lov": "barnehageloven",
+     "etikett": "barnehageloven § 17 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Visma er kommunens plattform; søknad om ny plass behandles av kommunen. Gjelder lenken barnehage, er grunnlaget den samordnede opptaksprosessen i barnehageloven § 17 første ledd.",
+   "uklarhet": "Visma foresatt brukes også for SFO, der grunnlaget er opplæringslova og ikke barnehageloven; navnet sier ikke hvilken tjeneste det gjelder."
+  },
+  {
+   "id": "e:56824fa8-fd2d-4a36-92c3-d243a22d3360",
+   "type": "ekstern_lenke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor/§12/ledd-1",
+     "lov": "forskrift om skogfond o.a.",
+     "etikett": "skogfondsforskrifta § 12 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Krav om utbetaling fra skogfond leveres i skogfondssystemet i Altinn, men sendes kommunen, som kontrollerer og godkjenner (skogfondsforskrifta § 12 første ledd, § 17). Altinn og Landbruksdirektoratet er bare kanal og systemeier.",
+   "uklarhet": null
+  },
+  {
+   "id": "e:e1f45605-4b68-4401-b295-da2b2bcb88b1",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "Brønnøysundregistrene (974760673)",
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "grunnlag": "Lenken går til Brønnøysundregistrenes blankettoversikt (Enhetsregisteret, Foretaksregisteret, Løsøreregisteret mfl.). Alle registrene føres av Brønnøysundregistrene, men samlesiden har ikke én hjemmel.",
+   "uklarhet": null
+  },
+  {
+   "id": "e:9c2f6621-8ced-45f8-8a1c-4ee71e9f3fc7",
+   "type": "ekstern_lenke",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "grunnlag": "Lenken er Landbruksdirektoratets oversikt over alle ordninger. For de fleste søknadene fra den enkelte bonde er kommunen vedtaksorgan, mens Landbruksdirektoratet lager skjemaene og forvalter ordningene.",
+   "uklarhet": "Samlesiden blander ordninger med ulike vedtaksorgan (kommunen, statsforvalteren, Landbruksdirektoratet), så verken ansvarlig eller hjemmel kan settes sikkert for lenken som helhet."
+  },
+  {
+   "id": "n:78226d24-28e2-4ce2-b7b1-3a486970297a",
+   "type": "nabodomene",
+   "ansvarlig": "Sørreisa kommune (940755603), men ingen myndighet: avtalen er privatrettslig",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1995/05/12/23/nor/§8/ledd-2",
+     "lov": "jordlova",
+     "etikett": "jordlova § 8 andre ledd"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "grunnlag": "Dokumentet er en standard jordleieavtale fra Vennesla kommune. Leieavtalen er privatrettslig mellom eier og leier; kommunens rolle er å følge opp driveplikten, og jordlova § 8 andre ledd stiller krav om skriftlig avtale på minst ti år. Sørreisa har lagt malen på sin skjemaside.",
+   "uklarhet": "Vennesla (Agder) er ikke nabokommune til Sørreisa (Troms), så dette er gjenbruk av en mal og ikke en felles tjeneste; feltet domenet_til sier Sørreisa, men domenet er Venneslas. Navnet «forslag 2» tyder på et utkast."
+  },
+  {
+   "id": "n:1d89d2ff-0e1a-4ef1-8f52-88c74b641c12",
+   "type": "nabodomene",
+   "ansvarlig": "Skjervøy kommune (941812716)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§17/ledd-1",
+     "lov": "forskrift om brannforebygging",
+     "etikett": "forskrift om brannforebygging § 17 første ledd"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "grunnlag": "Kommunen skal sørge for feiing av røykkanaler (forskrift om brannforebygging § 17 første ledd), og plikten ligger hos Skjervøy for byggverk i Skjervøy, selv om feiingen utføres av eller sammen med Nordreisa. Skjemaet er et varsel fra feieren, ikke en søknad.",
+   "uklarhet": "Det er ikke kontrollert om Skjervøy og Nordreisa har et vertskommunesamarbeid eller en felles brann- og feiertjeneste; feltet domenet_til sier Skjervøy, men domenet er Nordreisas."
+  },
+  {
+   "id": "n:02cd06f2-9a6f-47bc-95ae-1fd381432506",
+   "type": "nabodomene",
+   "ansvarlig": "Skjervøy kommune (941812716)",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§6/ledd-1",
+     "lov": "forskrift om brannforebygging",
+     "etikett": "forskrift om brannforebygging § 6 første ledd"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "grunnlag": "Eieren skal melde fra til kommunen når nytt ildsted er installert (forskrift om brannforebygging § 6 første ledd); for byggverk i Skjervøy er mottakeren Skjervøy kommune, selv om skjemaet ligger hos Nordreisa. Installasjonen er unntatt søknadsplikt etter byggesaksforskriften § 4-1 første ledd bokstav e nr. 5.",
+   "uklarhet": "Samarbeidsformen mellom Skjervøy og Nordreisa om brannforebygging er ikke kontrollert; feltet domenet_til sier Skjervøy, men domenet er Nordreisas."
+  },
+  {
+   "id": "n:784f83fd-36e8-4e82-a785-7cdac8e16c22",
+   "type": "nabodomene",
+   "ansvarlig": "Smøla kommune (945012986); Aure kommune (988913898) utfører oppgavene som vertskommune",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§15-2/ledd-1",
+     "lov": "barnevernsloven",
+     "etikett": "barnevernsloven § 15-2 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§20-2/ledd-1",
+     "lov": "kommuneloven",
+     "etikett": "kommuneloven § 20-2 første ledd"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "grunnlag": "Barneverntjenesten for Aure og Smøla er et interkommunalt samarbeid med Aure som vertskommune. Etter barnevernsloven § 15-2 første ledd har hver kommune ansvaret for oppgavene etter loven, og ved vertskommunesamarbeid (kommuneloven § 20-2 første ledd) utøver Aure delegert myndighet på Smølas vegne.",
+   "uklarhet": "Datamodellen må velge om koblingen skal peke på kommunen med ansvaret etter loven (Smøla) eller på vertskommunen som utøver myndigheten (Aure); feltet domenet_til sier Smøla, men domenet er Aures."
+  },
+  {
+   "id": "n:0dbd1d6a-b7d9-45f2-b5ff-bcc3cd05303d",
+   "type": "nabodomene",
+   "ansvarlig": "Tysnes kommune (959412340); Bjørnafjorden kommune (844458312) driver landbrukskontoret som vertskommune",
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§20-2/ledd-1",
+     "lov": "kommuneloven",
+     "etikett": "kommuneloven § 20-2 første ledd"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "grunnlag": "Landbruksmyndigheten etter jordlova, konsesjonsloven, skogbrukslova og tilskuddsforskriftene er lagt til kommunen, så for eiendommer i Tysnes er Tysnes ansvarlig. Bjørnafjorden landbrukskontor utfører oppgavene og treffer vedtak etter delegering i et vertskommunesamarbeid (kommuneloven § 20-2 første ledd).",
+   "uklarhet": "Siden samler mange skjema med ulike særlovshjemler, så bare vertskommuneregelen kan settes som felles hjemmel. Feltet domenet_til sier Tysnes, men domenet er Bjørnafjordens."
+  }
+ ]
+}

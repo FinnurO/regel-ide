@@ -87,7 +87,7 @@ public class SkjemaAktorHjemmelTests
     private static readonly SkjemaTerskel Terskel = new("test", ["ja"], ["hoy", "middels"], ["ja", "delvis"], ["intern", "informasjon"], ["hoy"],
         ["hoy", "middels"], ["hoy"]);
 
-    private static string FinnKonfig()
+    internal static string FinnKonfig()
     {
         var d = new DirectoryInfo(AppContext.BaseDirectory);
         while (d is not null)
