@@ -1,4 +1,4 @@
-using System.Text.RegularExpressions;
+﻿using System.Text.RegularExpressions;
 using Microsoft.EntityFrameworkCore;
 
 namespace RegelIde.Data;
@@ -16,12 +16,15 @@ public static class TaggLag
     public const string Klasse = "klasse";
     public const string Rolle = "rolle";
     public const string Omrade = "omrade";
+    /// <summary>[Ny, Johanns avgjørelse 2026-12-23] Et kommuneord i geografisk betydning («bosatt i kommunen», «kommunene Sveio og Etne»): kind
+    /// <c>begrep</c> mot området <see cref="TaggingAlleLagTjeneste.KommuneomradeTerm"/>, ikke klassen «kommune» eller den generiske omtalen.</summary>
+    public const string OmradeKommune = "omrade-kommune";
     /// <summary>Definisjonen i en begrepsforekomst («I loven her menes med …»).</summary>
     public const string ForekomstDefinisjon = "forekomst-definisjon";
     /// <summary>Bruken av det definerte ordet i samme rettskilde.</summary>
     public const string ForekomstBruk = "forekomst-bruk";
 
-    public static readonly string[] Alle = [Aktor, Generisk, Klasse, Rolle, Omrade, ForekomstDefinisjon, ForekomstBruk];
+    public static readonly string[] Alle = [Aktor, Generisk, Klasse, Rolle, Omrade, OmradeKommune, ForekomstDefinisjon, ForekomstBruk];
 
     /// <summary>Oppdagelseskilden for mønsterlagene, lagret i <see cref="TekstTaggEntitet.KildeDetalj"/> og brukt som nøkkel i presisjonsregisteret.</summary>
     public static string Kildedetalj(string lag) => "monster:tagging-" + lag;
@@ -48,6 +51,18 @@ public static class TaggingRegler
     /// <summary>Et kommuneord i geografisk betydning: fulgt av en rekke navn («kommunene Sveio og Etne»), «deler av kommuner», «i den kommune
     /// der» (juristrunde 1, #572). Ordet viser til området, ikke til kommunen som aktør.</summary>
     public const string Omradebetydning = "omradebetydning";
+    /// <summary>[Ny, Johanns avgjørelse 2026-12-23] Ordene foran et kommuneord som gjør det geografisk: å bo, oppholde seg, ha eiendom eller ligge
+    /// i kommunen, og «innenfor/utenfor (hele) kommunen».</summary>
+    private static readonly Regex GeografiskForan = new(
+        @"(?:\b(?:bosatt|busett|busette|bor|bur|bodde|budde|oppholder\s+seg|opphalder\s+seg|oppholdt\s+seg|opphald|opphold|hjemmehørende|"
+        + @"heimehøyrande|innbyggere|innbyggerne|innbyggjarar|innbyggjarane|eiendom|eiendommer|eiendommen|eigedom|eigedomar|arealer|arealene|areala|"
+        + @"ligger|ligg|beliggende|utvikling)\s+(?:i|innen|innenfor|innanfor)\s+(?:(?:hele|heile|den|denne)\s+)?"
+        + @"|\b(?:innenfor|innanfor|utenfor|utanfor)\s+(?:(?:hele|heile|den|denne)\s+)?|\bi\s+(?:hele|heile)\s+)$",
+        RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+    /// <summary>Om en klasse- eller generisk form er et ord for kommunen (ikke fylkeskommunen): da blir den geografiske bruken en områdetagg.</summary>
+    public static bool ErKommuneform(string form) => form.Trim().ToLowerInvariant() is var f && (f.StartsWith("kommun", StringComparison.Ordinal));
+
     /// <summary>Et områdenavn etter «i» og et ord med stor forbokstav: del av et institusjonsnavn («Høgskolen i Finnmark»).</summary>
     public const string InstitusjonForan = "institusjon_foran";
 
@@ -163,9 +178,13 @@ public static class TaggingRegler
             }
             if (erKommuneord)
             {
-                var foran = tekst[Math.Max(0, start - 30)..start];
+                var foran = tekst[Math.Max(0, start - 60)..start];
                 var etter = tekst[slutt..Math.Min(tekst.Length, slutt + 40)];
                 if (Regex.IsMatch(etter, @"^s?\s+\p{Lu}\p{Ll}", RegexOptions.CultureInvariant)
+                    || GeografiskForan.IsMatch(foran) || Regex.IsMatch(etter, @"^s\s+(?:område|grense|grenser|territorium|areal|areala|arealer)\b",
+                        RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
+                    || (Regex.IsMatch(foran, @"\bi\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
+                        && Regex.IsMatch(etter, @"^\s+(?:der|hvor|kor)\b", RegexOptions.CultureInvariant))
                     || Regex.IsMatch(foran, @"\bdel(?:er)?\s+av\s+(?:\p{L}+\s+)?$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
                     || (Regex.IsMatch(foran, @"\bi\s+den\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
                         && Regex.IsMatch(etter, @"^\s+(?:der|hvor|som)\b", RegexOptions.CultureInvariant)))
@@ -302,6 +321,40 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
 
     /// <summary>Prefikset på oppdagelseskilden til begrepene taggingen foreslår.</summary>
     public const string ForekomstKildePrefiks = "forekomst:";
+
+    /// <summary>[Ny, Johanns avgjørelse 2026-12-23] Området en geografisk «kommunen» peker på: kommunens område, uten å si hvilken kommune. Hvilken
+    /// kommune det er, avgjøres av sammenhengen, som for den generiske omtalen «kommunen». Begrepet lages av taggingen og kjennes igjen på
+    /// oppdagelseskilden.</summary>
+    public const string KommuneomradeTerm = "kommunens område";
+    public const string KommuneomradeKilde = "monster:tagging-omrade-kommune";
+
+    private async Task<Guid> OpprettKommuneomradeAsync(string bruker, CancellationToken ct)
+    {
+        var b = new BegrepEntitet
+        {
+            Id = Guid.NewGuid(),
+            VirksomhetId = null,
+            Term = KommuneomradeTerm,
+            Definisjon = "Området til kommunen leddet handler om (geografisk bruk av «kommunen», for eksempel «bosatt i kommunen»). Hvilken kommune, "
+                         + "avgjøres av sammenhengen. Medlemmene er områdene med områdetype kommune i områderegisteret.",
+            GjelderFor = [],
+            Begrepstype = "faktabegrep",
+            Begrepskategori = "omrade",
+            Omradetype = "kommune",
+            Status = "utkast",
+            Begrunnelse = "Johanns avgjørelse 2026-12-23: geografisk bruk av «kommunen» tagges som område, ikke som klassen «kommune». Laget av "
+                          + "taggingen av alle lag (docs/39).",
+            Godkjenning = Strukturkanter.MaskineltForeslatt,
+            OppdagelsesKilde = KommuneomradeKilde,
+            OpprettetAv = bruker,
+            OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        };
+        db.Begreper.Add(b);
+        db.Proveniens.Add(ProveniensHjelper.NyRad("begrep", b.Id, null, "foreslatt", bruker));
+        await db.SaveChangesAsync(ct);
+        db.ChangeTracker.Clear();
+        return b.Id;
+    }
     private const int Kontekstlengde = 30;
 
     private sealed record Plan(string Lag, Guid RettskildeId, string Eid, int Start, int Slutt, string Sitat, string Kind, Guid RefId, string Kilde,
@@ -317,7 +370,7 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
         var begreper = await db.Begreper.AsNoTracking()
             .Where(b => b.Entitetsstatus == "gjeldende" && (b.Godkjenning == null || b.Godkjenning != Strukturkanter.Avvist))
             .Select(b => new { b.Id, b.Term, b.Begrepskategori, b.Navneformgrunn, b.VirksomhetReferanseId, b.LovkildeId, b.LovreferanseEid,
-                b.Omradetype })
+                b.Omradetype, b.OppdagelsesKilde })
             .ToListAsync(ct);
         var virksomheter = await db.Virksomheter.AsNoTracking()
             .Select(v => new { v.Id, v.Navn, v.Forvaltningsniva, v.Godkjenning }).ToDictionaryAsync(v => v.Id, ct);
@@ -359,6 +412,9 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
                     foreach (var vf in TaggingRegler.Varianter(b.Term.Trim(), TaggLag.Rolle)) former.Add(new(vf, TaggLag.Rolle, b.Id, b.LovkildeId));
                     refTekst[b.Id] = (b.Term, "rolle");
                     break;
+                case "omrade" when b.OppdagelsesKilde == KommuneomradeKilde:
+                    refTekst[b.Id] = (b.Term, "område (kommune, geografisk)");
+                    break;
                 case "omrade":
                     // Et område søkes som skrevet. Små bokstaver først («lagsogn Agder», «forvaltningsområdet for samiske språk») er greit; et ord på
                     // to bokstaver er for kort (Navneformsok.MinLengde).
@@ -391,6 +447,11 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
             .ToListAsync(ct);
 
         var perLag = TaggLag.Alle.ToDictionary(l => l, _ => TaggLagTall.Null);
+        // [Ny, Johanns avgjørelse 2026-12-23] Området en geografisk «kommunen» peker på. Lages første gang det skrives; i en tørrkjøring står en
+        // midlertidig id.
+        var kommuneomradeId = begreper.FirstOrDefault(b => b.OppdagelsesKilde == KommuneomradeKilde)?.Id
+                              ?? (skriv ? await OpprettKommuneomradeAsync(bruker, ct) : Guid.NewGuid());
+        refTekst[kommuneomradeId] = (KommuneomradeTerm, "område (kommune, geografisk)");
         var sperretPerGrunn = new Dictionary<string, int>(StringComparer.Ordinal);
         var ft = new ForekomstTall(0, 0, 0, 0, 0, 0, 0, 0, 0);
         var alleplaner = new List<Plan>();
@@ -461,8 +522,13 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
                     var res = Res(node.Eid);
                     if (res.FirstOrDefault(r => start < r.Slutt && r.Start < slutt) is { } over)
                     {
-                        tall = over.Start == start && over.Slutt == slutt && kandidater.Any(k => k.RefId == over.RefId)
-                            ? tall with { Fantes = 1 } : tall with { Kolliderer = 1 };
+                        var sammeSpenn = over.Start == start && over.Slutt == slutt;
+                        if (sammeSpenn && over.RefId == kommuneomradeId)
+                        {
+                            perLag[TaggLag.OmradeKommune] += tall with { Fantes = 1 };
+                            continue;
+                        }
+                        tall = sammeSpenn && kandidater.Any(k => k.RefId == over.RefId) ? tall with { Fantes = 1 } : tall with { Kolliderer = 1 };
                         perLag[lag] += tall;
                         continue;
                     }
@@ -477,6 +543,22 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
                     if (grunn is null && Ordsperrer.HarSperre(grp.Value))
                     {
                         grunn = Ordsperrer.Vurder(grp.Value, node.Tekst, start, slutt, await IKonvensjon(node.Id));
+                    }
+                    if (grunn == TaggingRegler.Omradebetydning && lag is TaggLag.Generisk or TaggLag.Klasse && TaggingRegler.ErKommuneform(grp.Value))
+                    {
+                        // Geografisk bruk av «kommunen»: tagges som området, ikke som klassen eller aktøren.
+                        res.Add(new(start, slutt, kommuneomradeId, "omrade"));
+                        var ok = TaggLagTall.Null with { Treff = 1 };
+                        if (eier is null)
+                        {
+                            kildeUtenEier = true;
+                            perLag[TaggLag.OmradeKommune] += ok with { UtenEier = 1 };
+                            continue;
+                        }
+                        planer.Add(new Plan(TaggLag.OmradeKommune, kilde.Id, node.Eid, start, slutt, grp.Value, "begrep", kommuneomradeId,
+                            TaggKilder.Monster, TaggLag.Kildedetalj(TaggLag.OmradeKommune), node.Tekst, KommuneomradeTerm, "område (kommune, geografisk)"));
+                        perLag[TaggLag.OmradeKommune] += ok with { Nye = 1 };
+                        continue;
                     }
                     if (grunn is not null)
                     {

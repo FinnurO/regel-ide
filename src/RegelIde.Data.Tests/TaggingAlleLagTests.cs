@@ -1,4 +1,4 @@
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
 
 namespace RegelIde.Data.Tests;
 
@@ -37,6 +37,12 @@ public class TaggingAlleLagTests
     [InlineData("Generalforsamlingen skal holdes i den kommune der selskapet har sitt forretningskontor.", "kommune", TaggingRegler.Omradebetydning)]
     [InlineData("jf. lov 19. november 1982 nr. 66 om helsetjenesten i kommunene § 1-3", "kommunene", TaggingRegler.Lovtittel)]
     [InlineData("Kommunene skal rapportere til departementet.", "Kommunene", null)]
+    [InlineData("Den som er bosatt i kommunen, kan søke.", "kommunen", TaggingRegler.Omradebetydning)]
+    [InlineData("Tiltaket gjelder eiendommer i hele kommunen.", "kommunen", TaggingRegler.Omradebetydning)]
+    [InlineData("Ferdsel utenfor kommunens grenser.", "kommunen", TaggingRegler.Omradebetydning)]
+    [InlineData("Saken avgjøres i kommunen der eiendommen ligger.", "kommunen", TaggingRegler.Omradebetydning)]
+    [InlineData("Den som er ansatt i kommunen, har taushetsplikt.", "kommunen", null)]
+    [InlineData("Søknaden sendes til kommunen.", "kommunen", null)]
     [InlineData("Han har retten til å kreve dette.", "retten", TaggingRegler.Rettighet)]
     [InlineData("Arvingen kan miste retten etter første ledd.", "retten", TaggingRegler.Rettighet)]
     [InlineData("Fristen for å bruke retten løper fra varselet.", "retten", TaggingRegler.Rettighet)]
@@ -184,6 +190,40 @@ public class TaggingAlleLagTests
         // Synlig for en annen virksomhet: kilden er en delt prosess.
         var sett = await new TekstTaggTjeneste(db, new VirksomhetOppslagTjeneste(db)).ListerForAsync(kildeId, annen.Id);
         Assert.Equal(tagger.Count, sett.Count);
+    }
+
+    [Fact]
+    public async Task Geografisk_kommune_tagges_som_omrade_og_ikke_som_klassen()
+    {
+        await using var db = _fixture.NyDbContext();
+        var u = Unik();
+        var departement = new Virksomhet { Id = Guid.NewGuid(), Navn = $"Testdepartementet{u}" };
+        db.Virksomheter.Add(departement);
+        await db.SaveChangesAsync();
+        var tekster = new[] { "Kommunene skal rapportere til departementet.", "Den som er bosatt i kommunene Testby og Testvik, kan søke." };
+        var (kildeId, _) = await NyRettskildeAsync(db, departement.Navn, tekster);
+        // Klassen gjelder bare i testloven, så den ikke kolliderer med en klasse «kommune» fra andre tester.
+        var klasse = Nodebegrep("kommune", "klasse");
+        klasse.LovkildeId = kildeId;
+        db.Begreper.Add(klasse);
+        await db.SaveChangesAsync();
+
+        var tjeneste = new TaggingAlleLagTjeneste(db, new VirksomhetOppslagTjeneste(db));
+        var rapport = await tjeneste.KjorAsync(true, "test", rettskildeIder: [kildeId]);
+        var tagger = await db.TekstTagger.AsNoTracking().Where(t => t.RettskildeId == kildeId).ToListAsync();
+        var omrade = await db.Begreper.AsNoTracking().FirstAsync(b => b.OppdagelsesKilde == TaggingAlleLagTjeneste.KommuneomradeKilde);
+        Assert.Equal("omrade", omrade.Begrepskategori);
+        Assert.Equal("kommune", omrade.Omradetype);
+        Assert.Single(tagger, t => t.RefId == klasse.Id && t.QuoteExact == "Kommunene");
+        var geo = Assert.Single(tagger, t => t.RefId == omrade.Id);
+        Assert.Equal("kommunene", geo.QuoteExact);
+        Assert.Equal(TaggLag.Kildedetalj(TaggLag.OmradeKommune), geo.KildeDetalj);
+        Assert.Equal(1, rapport.PerLag[TaggLag.OmradeKommune].Nye);
+
+        var igjen = await tjeneste.KjorAsync(true, "test", rettskildeIder: [kildeId]);
+        Assert.Equal(0, igjen.NyeTagger);
+        Assert.True(igjen.PerLag[TaggLag.OmradeKommune].Fantes >= 1);
+        Assert.Equal(0, igjen.PerLag[TaggLag.OmradeKommune].Nye);
     }
 
     [Fact]

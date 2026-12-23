@@ -1,4 +1,4 @@
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
 
 namespace RegelIde.Data;
 
@@ -19,9 +19,8 @@ public sealed record TaggOppslag(Guid TaggId, string Kind, string? Kilde, string
 
 /// <summary>
 /// [Ny, oppdraget 2026-12-18 «tagg alt», docs/39 §5] Oppslaget bak et klikk på en tagg: begrepet (klasse, rolle, område, faktabegrep) eller aktøren,
-/// og for en aktør hvem som har ansvaret nå. En utgått aktør følges til etterfølgeren: først <see cref="Virksomhet.ErstattetAvId"/> (duplikat), så
-/// R etterfølger-kantene som tar over hovedansvaret (samme utvalg som <see cref="EtterfolgerHull"/>). Deler kjeden seg, vises alle etterfølgerne; finnes
-/// ingen, står «etterfølger ukjent». Generiske omtaler slås opp av <see cref="GeneriskNavneformTjeneste"/> (bindingen), ikke her.
+/// og for en aktør hvem som har ansvaret nå, etter <see cref="Etterfolgerkjeder"/>. Deler kjeden seg, vises alle etterfølgerne; finnes ingen, står
+/// «etterfølger ukjent». Generiske omtaler slås opp av <see cref="GeneriskNavneformTjeneste"/> (bindingen), ikke her.
 /// </summary>
 public sealed class TaggOppslagTjeneste(RegelIdeDbContext db, TekstTaggTjeneste tagger)
 {
@@ -52,48 +51,37 @@ public sealed class TaggOppslagTjeneste(RegelIdeDbContext db, TekstTaggTjeneste 
         return ut;
     }
 
-    /// <summary>Følger aktøren til den som har ansvaret nå. Stopper ved en syklus (det som er nådd, står) og etter 20 ledd.</summary>
+    /// <summary>
+    /// [ENDRET, oppdraget 2026-12-23] Aktøren som har ansvaret nå, etter etterfølgerkjeden i <see cref="Etterfolgerkjeder"/> (samme kjede som
+    /// aktørlista, så den bare finnes ett sted). Entydig kjede: den som lever i enden, med veien som «utgått». Kjeden deler seg: alle aktørene som
+    /// lever i enden av grenene, og ingen velges. Ingen kjede: «etterfølger ukjent».
+    /// </summary>
     public async Task<TaggAnsvarlig> AnsvarligAsync(Guid aktorId, IReadOnlyDictionary<Guid, string> navn, CancellationToken ct = default)
     {
-        var sett = new HashSet<Guid>();
-        var vei = new List<AnsvarligLedd>();
-        var naa = aktorId;
-        var idag = DateOnly.FromDateTime(DateTime.UtcNow);
-        string Navn(Guid id, string? reserve) => navn.GetValueOrDefault(id) ?? reserve ?? id.ToString();
-        for (var i = 0; i < 20 && sett.Add(naa); i++)
+        _aktorer ??= await db.Virksomheter.AsNoTracking().ToListAsync(ct);
+        _kjeder ??= await Etterfolgerkjeder.ByggAsync(db, _aktorer, ct);
+        var perId = _perId ??= _aktorer.ToDictionary(v => v.Id);
+        string Navn(Guid id) => navn.GetValueOrDefault(id) ?? perId.GetValueOrDefault(id)?.Navn ?? id.ToString();
+        AnsvarligLedd Ledd(Guid id) => new(id, Navn(id), perId.GetValueOrDefault(id)?.ErstattetAvId is not null ? "erstattet" : "etterfolger");
+        if (!_kjeder.TryGetValue(aktorId, out var k)) return new TaggAnsvarlig(aktorId, Navn(aktorId), [], [], false);
+        switch (k.Status)
         {
-            var v = await db.Virksomheter.AsNoTracking().Where(x => x.Id == naa)
-                .Select(x => new { x.Id, x.Navn, x.ErstattetAvId, x.Livsstatus, x.GyldigTil }).FirstOrDefaultAsync(ct);
-            if (v is null) break;
-            if (v.ErstattetAvId is { } erstattet)
+            case Kjedestatus.Entydig when k.Til is { } til:
+                return new TaggAnsvarlig(til, Navn(til), k.Kjede.Where(id => id != til).Select(Ledd).ToList(), [], false);
+            case Kjedestatus.Fordeling:
             {
-                vei.Add(new AnsvarligLedd(v.Id, Navn(v.Id, v.Navn), "erstattet"));
-                naa = erstattet;
-                continue;
+                var siste = k.Kjede.Count > 0 ? k.Kjede[^1] : aktorId;
+                var delt = k.Kandidater.Select(id => new AnsvarligLedd(id, Navn(id), "etterfolger")).OrderBy(e => e.Navn, StringComparer.Ordinal).ToList();
+                return new TaggAnsvarlig(siste, Navn(siste), k.Kjede.Where(id => id != siste).Select(Ledd).ToList(), delt, false);
             }
-            var utgatt = v.Livsstatus == "nedlagt" || (v.GyldigTil is { } til && til < idag);
-            if (!utgatt) return new TaggAnsvarlig(v.Id, Navn(v.Id, v.Navn), vei, [], false);
-
-            var etterfolgere = await db.Strukturkanter.AsNoTracking()
-                .Where(k => k.Kategori == Strukturkanter.Relasjon && k.Typekode == "etterfolger" && k.TilVirksomhetId == v.Id
-                            && k.FraVirksomhetId != null && k.Entitetsstatus == Strukturkanter.Gjeldende && k.Status != Strukturkanter.Avvist
-                            && (k.OppdagelsesKilde == "monster:livslop-etterfolger"
-                                || (k.OppdagelsesKilde == "monster:livslop-etterfolger-tekst" && k.Begrunnelse != null
-                                    && k.Begrunnelse.Contains("monster:livslop-overtar-alle-oppgavene-til"))
-                                || k.Status == Strukturkanter.FagligVurdert || k.Status == Strukturkanter.Godkjent))
-                .Select(k => k.FraVirksomhetId!.Value).Distinct().ToListAsync(ct);
-            if (etterfolgere.Count == 1)
-            {
-                vei.Add(new AnsvarligLedd(v.Id, Navn(v.Id, v.Navn), "etterfolger"));
-                naa = etterfolgere[0];
-                continue;
-            }
-            var delt = etterfolgere.Select(e => new AnsvarligLedd(e, Navn(e, null), "etterfolger")).OrderBy(e => e.Navn, StringComparer.Ordinal).ToList();
-            return new TaggAnsvarlig(v.Id, Navn(v.Id, v.Navn), vei, delt, etterfolgere.Count == 0);
+            default:
+                return new TaggAnsvarlig(aktorId, Navn(aktorId), [], [], true);
         }
-        var sist = await db.Virksomheter.AsNoTracking().Where(x => x.Id == naa).Select(x => x.Navn).FirstOrDefaultAsync(ct);
-        return new TaggAnsvarlig(naa, Navn(naa, sist), vei, [], false);
     }
+
+    private List<Virksomhet>? _aktorer;
+    private Dictionary<Guid, Virksomhet>? _perId;
+    private Dictionary<Guid, Etterfolgerkjede>? _kjeder;
 }
 
 /// <summary>Én gruppe tagger i eierskapsrettingen.</summary>
