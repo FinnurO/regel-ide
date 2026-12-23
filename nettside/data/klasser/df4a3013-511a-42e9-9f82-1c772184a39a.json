@@ -1,0 +1,62 @@
+{
+ "id": "df4a3013-511a-42e9-9f82-1c772184a39a",
+ "term": "Sør-Varanger",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": "5605",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "b7e3164b-655a-4cf1-9a09-baded3b570eb",
+    "begrepId": null,
+    "navn": "Sis- ja Nuorta-Finnmárkku diggegoddi/Indre og Østre Finnmark tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-2",
+   "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "ec6fd8c6-ecca-4994-855a-df64043dba7e",
+    "begrepId": null,
+    "navn": "Sør-Varanger kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "a4f24173-a2cf-440d-bcf5-e2a3c2bde2f2",
+    "navn": "Finnmark",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

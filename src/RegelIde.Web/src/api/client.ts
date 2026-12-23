@@ -185,7 +185,7 @@ import type {
   NavnekandidatGruppeBatchRequest,
   SlettNavnekandidaterResultatDto,
   VisningsinnstillingInput,
-  AktorsveipRapport, GeneriskNavneformOversikt, GeneriskTaggOppslag, GeneriskKandidatkontekst, NavneformBindingRequest, UtledetMedlemskapDto, KlassegrunnlagDto,
+  AktorsveipRapport, GeneriskNavneformOversikt, GeneriskTaggOppslag, TaggOppslagDto, GeneriskKandidatkontekst, NavneformBindingRequest, UtledetMedlemskapDto, KlassegrunnlagDto,
   FunnDto,
   FunnTilgangDto,
   FunnVurderingspunktInn,
@@ -1278,6 +1278,8 @@ export const api = {
 
   /** [Ny, issue #378 B6] Hva taggene mot generiske navneformer betyr i rettskilden. */
   hentGeneriskeTagger: (rettskildeId: string) => kall<GeneriskTaggOppslag[]>(`/api/rettskilder/${rettskildeId}/generiske-tagger`),
+  /** [Ny, docs/39 §5] Referansen, kilden og den ansvarlige aktøren per tagg (etterfølgeren når aktøren er utgått). */
+  hentTaggoppslag: (rettskildeId: string) => kall<TaggOppslagDto[]>(`/api/rettskilder/${rettskildeId}/tagger/oppslag`),
 
   /** [Ny, issue #313 AC4] Slik kanten blir seende ut på aktørsidene og rettskildesiden. */
   forhandsvisStrukturkant: (id: string) =>

@@ -1,0 +1,78 @@
+{
+ "id": "5b50f04c-d3a5-474d-ac7b-4749ad663fcc",
+ "term": "regionalt helseforetak",
+ "kategori": "klasse",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": "maskinelt_foreslatt",
+ "medlemskapsregel": null,
+ "lovreferanseEid": "https://lovdata.no/eli/lov/2001/06/15/93/nor/§2/ledd-2",
+ "kanter": [
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "11fe43ce-15f2-405b-b0c3-8aad13cd36b0",
+    "begrepId": null,
+    "navn": "HELSE MIDT-NORGE RHF",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "monster:helseforetak-klasser"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "f72fa629-822a-49e6-a7c4-22c4f8137f03",
+    "begrepId": null,
+    "navn": "HELSE NORD RHF",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "monster:helseforetak-klasser"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "44ce9fbc-755e-4a97-b2ef-a44b31898a41",
+    "begrepId": null,
+    "navn": "HELSE SØR-ØST RHF",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "monster:helseforetak-klasser"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "448071cb-7b62-4823-bc20-efc3eaa8b676",
+    "begrepId": null,
+    "navn": "HELSE VEST RHF",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "monster:helseforetak-klasser"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

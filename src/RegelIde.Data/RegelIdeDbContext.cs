@@ -1091,7 +1091,12 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
 
         b.Entity<TekstTaggEntitet>(e =>
         {
-            e.ToTable("tekst_tagger");
+            // [Ny, docs/39 §3] Kilden til taggen. NULL = laget før kilden ble lagret.
+            e.ToTable("tekst_tagger", t => t.HasCheckConstraint("ck_tekst_tagger_kilde",
+                "kilde IS NULL OR kilde IN ('manuell', 'fasit', 'monster', 'ki', 'forekomst')"));
+            e.Property(x => x.Kilde).HasColumnName("kilde");
+            e.Property(x => x.KildeDetalj).HasColumnName("kilde_detalj");
+            e.HasIndex(x => x.Kilde).HasDatabaseName("ix_tekst_tagger_kilde");
             e.HasKey(x => x.Id).HasName("tekst_tagger_pkey");
             e.Property(x => x.VirksomhetId).HasColumnName("virksomhet_id");
             e.Property(x => x.RettskildeId).HasColumnName("rettskilde_id");

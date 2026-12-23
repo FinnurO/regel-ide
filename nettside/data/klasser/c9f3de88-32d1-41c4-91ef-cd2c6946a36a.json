@@ -1,0 +1,78 @@
+{
+ "id": "c9f3de88-32d1-41c4-91ef-cd2c6946a36a",
+ "term": "Tromsø",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": "5501",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_sete_i",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "70745d9b-eab4-4dbe-9275-9db1495474ba",
+    "begrepId": null,
+    "navn": "Nord-Troms og Senja tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-3",
+   "oppdagelsesKilde": "monster:inndeling-rettssted"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "70745d9b-eab4-4dbe-9275-9db1495474ba",
+    "begrepId": null,
+    "navn": "Nord-Troms og Senja tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-3",
+   "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "7d437f68-5a17-40b5-b0a6-b2204cb6ba74",
+    "begrepId": null,
+    "navn": "Tromsø kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c6aca841-4d3f-439a-97f8-0a55d8b46688",
+    "navn": "Troms",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

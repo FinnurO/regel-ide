@@ -1,0 +1,92 @@
+{
+ "id": "be4e03d9-07c3-40ef-9665-38b618ca6dd4",
+ "term": "Rana",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": "1833",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "ec2f6a58-d736-437e-a35a-7c96bffc9264",
+    "begrepId": null,
+    "navn": "Helgeland tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-6",
+   "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "458b79f9-63c4-4831-bbfc-c1a79c6baaef",
+    "begrepId": null,
+    "navn": "Rana kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "9d97776f-190e-484f-bfd1-b018dbf64e2c",
+    "navn": "Nordland",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "faglig_vurdert",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c30df011-856d-4b27-82c9-bf254b676910",
+    "navn": "Mo i Rana",
+    "kategori": "omrade",
+    "omradetype": "tettsted"
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-6",
+   "oppdagelsesKilde": "fasit:domstolloven:u836"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c30df011-856d-4b27-82c9-bf254b676910",
+    "navn": "Mo i Rana",
+    "kategori": "omrade",
+    "omradetype": "tettsted"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

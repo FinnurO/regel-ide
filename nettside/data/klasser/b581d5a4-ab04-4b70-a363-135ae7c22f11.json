@@ -1,0 +1,78 @@
+{
+ "id": "b581d5a4-ab04-4b70-a363-135ae7c22f11",
+ "term": "Tana",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": "5628",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "dc3e1ec7-45f6-4edb-99a5-cc6df1faa66f",
+    "begrepId": null,
+    "navn": "Tana kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "b7e3164b-655a-4cf1-9a09-baded3b570eb",
+    "begrepId": null,
+    "navn": "Sis- ja Nuorta-Finnmárkku diggegoddi/Indre og Østre Finnmark tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-2",
+   "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_sete_i",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "b7e3164b-655a-4cf1-9a09-baded3b570eb",
+    "begrepId": null,
+    "navn": "Sis- ja Nuorta-Finnmárkku diggegoddi/Indre og Østre Finnmark tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-2",
+   "oppdagelsesKilde": "monster:inndeling-rettssted"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "a4f24173-a2cf-440d-bcf5-e2a3c2bde2f2",
+    "navn": "Finnmark",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

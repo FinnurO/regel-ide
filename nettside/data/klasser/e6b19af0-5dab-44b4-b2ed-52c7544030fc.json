@@ -1,0 +1,92 @@
+{
+ "id": "e6b19af0-5dab-44b4-b2ed-52c7544030fc",
+ "term": "Senja",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": "5530",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "70745d9b-eab4-4dbe-9275-9db1495474ba",
+    "begrepId": null,
+    "navn": "Nord-Troms og Senja tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-3",
+   "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "463ff9cd-fb4e-40de-9a87-ee2e66840e12",
+    "begrepId": null,
+    "navn": "Senja kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "33818ae1-0d33-4122-9c3c-82da665f2af3",
+    "navn": "Finnsnes",
+    "kategori": "omrade",
+    "omradetype": "tettsted"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "faglig_vurdert",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "33818ae1-0d33-4122-9c3c-82da665f2af3",
+    "navn": "Finnsnes",
+    "kategori": "omrade",
+    "omradetype": "tettsted"
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§2/ledd-1/punkt-3",
+   "oppdagelsesKilde": "fasit:domstolloven:u833"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c6aca841-4d3f-439a-97f8-0a55d8b46688",
+    "navn": "Troms",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

@@ -1,0 +1,132 @@
+{
+ "id": "d642df83-e105-4430-a010-4864b42ced1a",
+ "term": "fylkeskommune",
+ "kategori": "klasse",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": "manuelt_foreslatt",
+ "medlemskapsregel": "omraderegister_fylkeskommune",
+ "lovreferanseEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§2-1/ledd-1",
+ "kanter": [],
+ "utledet": {
+  "regel": "omraderegister_fylkeskommune",
+  "hjemmel": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§2-1/ledd-1",
+  "kunnskapsstatus": "avledet",
+  "hull": 0,
+  "medlemmer": [
+   {
+    "id": "fd98a594-185a-45ad-bc31-1048183e1c76",
+    "navn": "Rogaland fylkeskommune",
+    "omradekode": "11",
+    "omrade": "Rogaland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "8d5a8693-fb12-4094-9f93-53ca131b8202",
+    "navn": "Møre og Romsdal fylkeskommune",
+    "omradekode": "15",
+    "omrade": "Møre og Romsdal",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "774a0183-b131-4741-b088-2768e7cf0c27",
+    "navn": "Nordland fylkeskommune",
+    "omradekode": "18",
+    "omrade": "Nordland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "bb031cf7-d20f-42bf-bed2-16268af4df74",
+    "navn": "Østfold fylkeskommune",
+    "omradekode": "31",
+    "omrade": "Østfold",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "15b0b538-c85a-4dce-89ae-8ca242ca4297",
+    "navn": "Akershus fylkeskommune",
+    "omradekode": "32",
+    "omrade": "Akershus",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "4df00dba-8582-403a-9c43-4ed679f4c642",
+    "navn": "Buskerud fylkeskommune",
+    "omradekode": "33",
+    "omrade": "Buskerud",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "217f0a50-1d3c-4bbe-b515-00df55b84c97",
+    "navn": "Innlandet fylkeskommune",
+    "omradekode": "34",
+    "omrade": "Innlandet",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "6b88a687-7b4b-4d55-a0ff-02b86d87f197",
+    "navn": "Vestfold fylkeskommune",
+    "omradekode": "39",
+    "omrade": "Vestfold",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "67fb0f84-7391-450c-b3b5-90624329a90e",
+    "navn": "Telemark fylkeskommune",
+    "omradekode": "40",
+    "omrade": "Telemark",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "aa9265b3-2815-478d-a939-3300f2cf4877",
+    "navn": "Agder fylkeskommune",
+    "omradekode": "42",
+    "omrade": "Agder",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "863c9adb-6b7a-4401-ba19-d8e4026b5637",
+    "navn": "Vestland fylkeskommune",
+    "omradekode": "46",
+    "omrade": "Vestland",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "3437ef53-87ce-40c6-beb7-9d19994ef616",
+    "navn": "Trøndelag fylkeskommune",
+    "omradekode": "50",
+    "omrade": "Trøndelag",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "bc6cdba6-bcd5-4d79-ba98-7a3657c4de2b",
+    "navn": "Troms fylkeskommune",
+    "omradekode": "55",
+    "omrade": "Troms",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "86132c42-63a4-432c-a93e-2592412a1ae2",
+    "navn": "Finnmark fylkeskommune",
+    "omradekode": "56",
+    "omrade": "Finnmark",
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   }
+  ]
+ },
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}
