@@ -2,20 +2,39 @@
  "_kilde": "nettside/tools/eksporter-skjemakobling.py fra data/fasit/skjema/ (rapportene, uklarhetene) og data/fasit/presisjon.json",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
  "eksportert": "2026-12-23",
- "terskel": "Sikker (publiseres): aktøren er utgiveren og kontrollen mot lovteksten sier ja, eller det ikke var noen kontroll og konfidensen er høy; en annen aktør krever løst oppslag, kontroll ja og høy konfidens. Hjemmelen er sikker når kontrollen sier ja og konfidensen er høy eller middels, eller når kontrollen sier ja eller delvis og en kompetansekant for aktøren eller klassen har samme paragraf. Uten lovhjemmel er sikker bare for interne skjema og informasjonssider med høy konfidens. Alt annet er usikkert. Regellaget er sikkert når hjemmelen finnes i korpuset. Målt presisjon: data/fasit/presisjon.json (skjemakobling-*).",
+ "terskel": "Aktøren er sikker når den er utgiveren og kontrollen mot lovteksten ikke sier at kompetansen ligger hos en annen, og KI-ens konfidens er høy eller middels (eller kontrollen sier ja eller delegert); en annen aktør enn utgiveren krever at den finnes i katalogen, at kontrollen sier ja og at konfidensen er høy. Målt av juristagenten: 0,95 for statsforvalterne og 0,94 for fylkeskommunene. Hjemmelen fra KI er aldri sikker: juristagenten fant bare 0,58 (statsforvalterne) og 0,42 (fylkeskommunene) riktige blant de beste KI-forslagene, også etter kontrollen mot lovteksten. Hjemmelen er sikker bare når den kommer fra regellaget: reglene juristagenten har gitt eller bekreftet (regler-jurist.json), med bestemmelsen funnet i korpuset. Alt annet står som usikkert, med forslaget og grunnen.",
  "kilder": [
   {
    "kilde": "statsforvalter_tjeneste",
    "navn": "Statsforvalteren: «Skjema og tjenester»",
    "fil": "skjema/statsforvalter_tjeneste.json",
    "skjema": 231,
-   "koblet": 69,
-   "usikker": 162,
-   "aktor_sikker": 183,
-   "hjemmel_sikker": 81,
+   "koblet": 62,
+   "aktor": 136,
+   "usikker": 33,
+   "aktor_sikker": 198,
+   "hjemmel_sikker": 63,
    "presisjon": {
-    "aktor": null,
-    "hjemmel": null
+    "aktor": {
+     "riktige": 60,
+     "n": 63,
+     "presisjon": 0.952,
+     "wilson95": [
+      0.87,
+      0.98
+     ],
+     "dato": "2026-12-23"
+    },
+    "hjemmel": {
+     "riktige": 26,
+     "n": 45,
+     "presisjon": 0.578,
+     "wilson95": [
+      0.43,
+      0.71
+     ],
+     "dato": "2026-12-23"
+    }
    }
   },
   {
@@ -23,13 +42,32 @@
    "navn": "Fylkeskommunenes dialogportaler",
    "fil": "skjema/fylkeskommune_dialogtjeneste.json",
    "skjema": 655,
-   "koblet": 200,
-   "usikker": 455,
-   "aktor_sikker": 502,
-   "hjemmel_sikker": 218,
+   "koblet": 78,
+   "aktor": 434,
+   "usikker": 143,
+   "aktor_sikker": 512,
+   "hjemmel_sikker": 84,
    "presisjon": {
-    "aktor": null,
-    "hjemmel": null
+    "aktor": {
+     "riktige": 64,
+     "n": 68,
+     "presisjon": 0.941,
+     "wilson95": [
+      0.86,
+      0.98
+     ],
+     "dato": "2026-12-23"
+    },
+    "hjemmel": {
+     "riktige": 19,
+     "n": 45,
+     "presisjon": 0.422,
+     "wilson95": [
+      0.29,
+      0.57
+     ],
+     "dato": "2026-12-23"
+    }
    }
   }
  ],
@@ -61,7 +99,8 @@
    "beskrivelse": "Forurensningsforskriften (FOR-2004-06-01-931) og viltloven (LOV-1981-05-29-38) står i korpuset bare som referanser, uten tekst. Skjema med hjemmel der kan ikke kontrolleres mot lovteksten og står som usikre. I hele korpuset er 2 908 forskrifter bare referanser, mot 5 903 importerte.",
    "eksempler": [
     "Statsforvalteren: 58 skjema med forslag i forurensningsforskriften, for eksempel «Forureining - meldeskjema for asfaltverk» og «Avløp - årlig rapportering».",
-    "Statsforvalteren: 6 og fylkeskommunene: 12 skjema med forslag i viltloven, for eksempel «Felt sel» og «Jakt på kystsel i Nordland – Send inn søknad»."
+    "Statsforvalteren: 6 og fylkeskommunene: 12 skjema med forslag i viltloven, for eksempel «Felt sel» og «Jakt på kystsel i Nordland – Send inn søknad».",
+    "Juristagenten fant at forurensningsforskriften er grunnlaget for meldeskjemaene for asfaltverk, betongproduksjon, fiskeforedling og overflatebehandling (kapittel 26–33), og for rapporteringen etter mudring og dumping (§ 22-9). Ingen av dem kan bli sikre før forskriften er importert."
    ],
    "argumenter": [
     {
@@ -159,9 +198,13 @@
     {
      "side": "fjern",
      "tekst": "De er ikke offentlige tjenester og hører ikke hjemme i tjenestekatalogen."
+    },
+    {
+     "side": "juristagenten",
+     "tekst": "Merket «intern» er ofte satt på skjema som har et rettslig grunnlag eller er tjenester til innbyggerne: varsling (arbeidsmiljøloven § 2 A-1), timebestilling hos karrieresenteret (opplæringslova § 28-9), prøvenemnder (opplæringsforskrifta § 9-59), samtykkeskjema (forvaltningsloven § 13 a). Uten lovhjemmel er derfor ikke sikkert for interne skjema."
     }
    ],
-   "avgjort": "Beholdt og merket med art «intern». Filteret på nettsiden kan skjule dem."
+   "avgjort": "Beholdt og merket med art «intern». Etter juristrunden er «uten lovhjemmel» aldri sikkert fra KI; filteret på nettsiden kan skjule de interne."
   },
   {
    "id": "u07-tynne-klassekanter",
@@ -196,6 +239,222 @@
     }
    ],
    "avgjort": "Står som usikre. Regler for opplæringsskjemaene er foreslått som neste steg."
+  },
+  {
+   "id": "u09-hjemmel-fra-ki",
+   "type": "metode",
+   "tittel": "Hjemmelen fra KI holder ikke målet om presisjon",
+   "beskrivelse": "Juristagenten fant 26 av 45 (0,58) riktige blant de beste hjemmelforslagene for statsforvalterne og 19 av 45 (0,42) for fylkeskommunene, også etter at en ny KI-runde hadde kontrollert forslaget mot lovteksten i korpuset. KI treffer ofte riktig lov, men velger en beslektet paragraf, en forskriftshjemmel i loven der forskriften er grunnlaget, eller forvaltningsloven som reservehjemmel.",
+   "eksempler": [
+    "«Application form approval of foreign divorce»: ekteskapsloven § 18 a (anerkjennelse av ekteskap) i stedet for lov om anerkjennelse av utenlandske skilsmisser § 4",
+    "«Mudring, dumping og utfylling – rapportering»: forurensningsloven § 11 (tillatelse) i stedet for forurensningsforskriften § 22-9",
+    "«Klage på fag-, svenne- eller kompetanseprøve»: opplæringslova i stedet for opplæringsforskrifta"
+   ],
+   "argumenter": [
+    {
+     "side": "for regler",
+     "tekst": "Skjemaene gjentar seg (samme nasjonale skjema hos flere embeter, samme skjematype i mange fylker og kommuner). En regel per skjematype, gitt eller bekreftet av juristen, gir riktig hjemmel uten KI."
+    },
+    {
+     "side": "for ny KI-runde",
+     "tekst": "En kontroll som får hele forskriften i korpuset (ikke bare loven KI foreslo) kan finne riktig bestemmelse oftere. Det må måles på nytt før noe publiseres."
+    }
+   ],
+   "avgjort": "Hjemmelen fra KI er aldri sikker. 142 regler fra juristrunden gir sikker hjemmel for de skjemaene de dekker; resten står som «hjemmel usikker» med forslaget."
+  },
+  {
+   "id": "u10-fagskoler",
+   "type": "modell",
+   "tittel": "Fagskolene som egne aktører",
+   "beskrivelse": "Offentlige fagskoler er ikke egne rettssubjekter, men fagskoleloven § 9 gir styret avgjørelsesmyndighet, og skolene har egne forskrifter om opptak og eksamen. Juristagenten mener ansvarlig for opptak og tilrettelegging er fagskolen, ikke fylkeskommunen. Fagskolene finnes ikke i katalogen.",
+   "eksempler": [
+    "«Søknad lokalt opptak fagskolen i Nordland – Industrifagskolen»",
+    "«Sluttmelding for student på Fagskolen i Agder»",
+    "«Fagskolen – Søknad om fritak/godskriving»"
+   ],
+   "argumenter": [
+    {
+     "side": "egen aktør",
+     "tekst": "Loven legger vedtakene til fagskolens styre, og forskriftene er fastsatt av styret."
+    },
+    {
+     "side": "fylkeskommunen",
+     "tekst": "Fagskolen er en del av fylkeskommunen som rettssubjekt, og fylkeskommunen eier den."
+    }
+   ],
+   "avgjort": "Aktøren står som usikker (ikke i katalogen). Aktører opprettes ikke i denne saken."
+  },
+  {
+   "id": "u11-delt-ansvar",
+   "type": "lov",
+   "tittel": "Ansvar som deles etter strekning, vegklasse eller ordning",
+   "beskrivelse": "For noen skjema avhenger den ansvarlige av forhold skjemaet ikke sier noe om: fysiske tiltak i vassdrag (statsforvalteren på strekninger med anadrom laksefisk eller kreps, ellers fylkeskommunen), vegsaker (bare fylkesveg er fylkeskommunens), serviceskilt (Statens vegvesen fatter vedtaket, fylkeskommunen tar imot søknaden som vegeier), og tilskudd der Miljødirektoratet, statsforvalteren og fylkeskommunen deler ordningen.",
+   "eksempler": [
+    "«Fysiske tiltak i vassdrag – søknad om tillatelse»",
+    "«Søknad om serviceskilt»",
+    "«Tilskudd til vilttiltak»"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Modellen kobler ett skjema til én ansvarlig. Delt ansvar kan vises som flere koblinger med et vilkår, men vilkåret (strekning, vegklasse) finnes ikke i dataene."
+    }
+   ],
+   "avgjort": "Utgiveren står som ansvarlig når juristagenten godtar den. Vilkåret er ikke modellert."
+  },
+  {
+   "id": "u12-ulovfestede-ordninger",
+   "type": "lov",
+   "tittel": "Ordninger uten lovhjemmel: TT-ordningen og mobbeombudet",
+   "beskrivelse": "TT-ordningen (transporttjeneste for funksjonshemmede) er ikke lovfestet, og det er omstridt om tildeling av TT-kort er et enkeltvedtak med klagerett. Mobbeombudet er ikke lovfestet; det skal være uavhengig, men ligger administrativt i fylkeskommunen.",
+   "eksempler": [
+    "«Søknad om TT-kort»",
+    "«Klage på vedtak om TT-kort»",
+    "«Kontakt mobbeombudet»"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Klagen på TT-vedtak har juristagenten koblet til forvaltningsloven § 28 andre ledd (fylkeskommunal klagenemnd), fordi fylkeskommunen behandler den som et enkeltvedtak."
+    }
+   ],
+   "avgjort": "Søknaden står uten sikker hjemmel; klagen følger regelen fra juristrunden."
+  },
+  {
+   "id": "u13-samtykke",
+   "type": "modell",
+   "tittel": "Samtykkeskjema: hjemmel eller ikke?",
+   "beskrivelse": "Skjema som innhenter samtykke (til bilder av elever, til innsyn for foresatte til myndige elever, til sakkyndig vurdering) har ikke en kompetansehjemmel, men bestemmelsen som gir samtykket rettsvirkning: forvaltningsloven § 13 a nr. 1, åndsverkloven § 104, opplæringslova § 11-7 tredje ledd.",
+   "eksempler": [
+    "«Samtykke til bruk av bilder»",
+    "«Samtykke til at foresatte får informasjon»"
+   ],
+   "argumenter": [
+    {
+     "side": "koble",
+     "tekst": "Bestemmelsen er grunnlaget for at skjemaet trengs, og gjør tjenesten sporbar."
+    },
+    {
+     "side": "ikke koble",
+     "tekst": "Et samtykke er ikke myndighetsutøvelse, og «hjemmel» betyr ellers kompetansen til et vedtak."
+    }
+   ],
+   "avgjort": "Juristagentens bestemmelse er brukt som hjemmel (regler-jurist.json)."
+  },
+  {
+   "id": "u14-flere-saker",
+   "type": "modell",
+   "tittel": "Skjema som gjelder flere saker",
+   "beskrivelse": "Noen skjema dekker flere ordninger med hver sin hjemmel: barnas barnevernsklage (klage på vedtak, klage fra barn i institusjon og tilsyn), godtgjøring til representanter og verger for enslige mindreårige (utlendingsloven § 98 f og vergemålsloven § 30), tilrettelegging i videregående opplæring.",
+   "eksempler": [
+    "«Barn og unges rett til å klage på barnevernet»",
+    "«Godtgjøringsskjema for representanter og verger for enslige mindreårige asylsøkere og flyktninger»"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Regelen har plass til flere hjemler, men juristrunden ga én (den første). Flere hjemler per skjema krever en ny runde."
+    }
+   ],
+   "avgjort": "Den første hjemmelen juristagenten nevner, er brukt."
+  },
+  {
+   "id": "u15-utdaterte-og-testskjema",
+   "type": "data",
+   "tittel": "Utdaterte skjema, testskjema og ordninger med ny forvalter",
+   "beskrivelse": "Noen høstede skjema er gamle eller ikke ekte: ordninger som har fått ny forvalter (tilskudd til opplæring for barn som søker opphold er flyttet til Utdanningsdirektoratet; regionale tilretteleggingsmidler i landbruket ligger hos fylkeskommunen siden 2020), skjema på den gamle fylkesmannsløsningen, og test- eller demoskjema i fylkeskommunenes portaler.",
+   "eksempler": [
+    "Statsforvalteren: utrednings- og tilretteleggingsmidler i landbruket",
+    "Fylkeskommunene: et testskjema og et demoskjema for avviksmeldinger fra bussoperatører"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Høstingen skiller ikke på om skjemaet er i bruk. Det bør vurderes ved neste høsting."
+    }
+   ],
+   "avgjort": "Står med aktøren juristagenten oppga. Test- og demoskjema er ikke fjernet."
+  },
+  {
+   "id": "u16-landsdekkende-roller",
+   "type": "modell",
+   "tittel": "Nasjonale oppgaver hos ett embete og Statsforvaltarens fellestenester",
+   "beskrivelse": "Noen oppgaver er lagt til ett embete for hele landet (Digital gravferdsmelding hos Statsforvalteren i Vestfold og Telemark, godkjenning av petroleumsleger), og noen løsninger driftes av Statsforvaltarens fellestenester, som eier 53 ressurser i Altinn. Skjemaet publiseres likevel av mange embeter.",
+   "eksempler": [
+    "«Avtale om tilknyting til Digital Gravferdsmelding»",
+    "Rettshjelpskalkulatoren"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Myndigheten skal komme fra loven og delegeringen, ikke fra hvem som eier eller drifter skjemaet."
+    }
+   ],
+   "avgjort": "Utgiveren står når juristagenten godtar den, ellers embetet juristagenten oppga."
+  },
+  {
+   "id": "u17-utkast-uten-paragrafer",
+   "type": "data",
+   "tittel": "Lovreferanser til rettskilder som bare er en katalogoppføring",
+   "beskrivelse": "I forarbeidet for Oppgaveregisteret, ressursregisteret og skjemaoversikten i Altinn peker 143 lovreferanser på rettskilder som bare har en katalogoppføring (Utkast) uten paragrafer. De kan ikke kontrolleres mot lovteksten.",
+   "eksempler": [
+    "Se data/fasit/skjema/forarbeid/<kildetype>/lovreferanser.json, feltet i_korpus."
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Samme løsning som for referansene uten tekst: rettskildene må importeres i en egen sak."
+    }
+   ],
+   "avgjort": "Gjelder kildene 3–5, som ikke er kjørt ennå. Skjemaene blir stående med hjemmelen usikker til teksten er importert."
+  },
+  {
+   "id": "u18-heroy",
+   "type": "data",
+   "tittel": "Datafeil: skjema fra Herøy i Møre og Romsdal ligger under Herøy i Nordland",
+   "beskrivelse": "76 skjema fra skjema.heroy.kommune.no ligger under Herøy kommune i Nordland i basen, men tilhører Herøy kommune i Møre og Romsdal (organisasjonsnummer 964978840). Forarbeidet for kommunene har den riktige koblingen.",
+   "eksempler": [
+    "Skjema med adresse under skjema.heroy.kommune.no"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Skjemakoblingen bruker eieren fra forarbeidet (eiere.json), ikke den gamle tilknytningen i handlingene. Flyttingen av handlingene står i kallrekkefølgen for kommunekjøringen."
+    }
+   ],
+   "avgjort": "Rettes når kommunene (kilde 5) kjøres."
+  },
+  {
+   "id": "u19-samme-skjema-flere-kilder",
+   "type": "data",
+   "tittel": "Samme skjema i flere kilder, og eieren er ikke alltid myndigheten",
+   "beskrivelse": "683 skjema finnes i flere av kildene Oppgaveregisteret, ressursregisteret og skjemaoversikten i Altinn. Eieren av ressursen er ikke alltid myndigheten: Digitale Helgeland bruker organisasjonsnummeret til Brønnøy kommune, og to aktører heter Tolletaten (etaten og direktoratet, etter avgjørelsen om å dele Tolletaten slik Skatteetaten er delt). 405 kommunale skjema lenker til statlige tjenester, der den statlige etaten er ansvarlig.",
+   "eksempler": [
+    "Tolletaten: organisasjonsnummer 974761343 og 880455702"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Myndigheten skal velges ut fra loven, ikke ut fra kilden. Duplikatene skal fjernes før publisering."
+    }
+   ],
+   "avgjort": "Gjelder kildene 3–5. Pipelinen leser eieren fra forarbeidet og lar KI og kontrollen foreslå en annen ansvarlig; duplikatene fjernes i eksporten før de publiseres."
+  },
+  {
+   "id": "u20-motorferdsel",
+   "type": "lov",
+   "tittel": "Ny motorferdsellov flytter myndighet til kommunen",
+   "beskrivelse": "Juristagenten peker på at den nye motorferdselloven fra 2026 (§ 27) flytter myndigheten for snøskuterløyper til kommunen når den trer i kraft. Hjemmelen og aktøren for skjemaet om snøskuterløyper hos statsforvalteren må da endres.",
+   "eksempler": [
+    "Statsforvalterens skjema om snøskuterløyper"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Koblingen følger gjeldende rett i dag (forskrift for bruk av motorkjøretøyer i utmark § 8)."
+    }
+   ],
+   "avgjort": "Ikke endret. Må vurderes når loven trer i kraft."
   }
  ]
 }

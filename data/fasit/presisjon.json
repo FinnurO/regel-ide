@@ -2263,6 +2263,94 @@
       "merknad": "Bare presisjon, ikke gjenfinning: av 25 ukoblede skjema burde 4 vært koblet (16 %, 4 tvilsomme). Målt på reglene FØR rettingene: regelfila ble rettet etter juristens fire regelforslag (t10 høring, t01 ny plass, SFO, t11–t13 som tillatt gruppe), og den rettede versjonen er ikke målt. Utvalget er stratifisert, så tallet er ikke vektet for alle 393 forslag. Per tjeneste (riktig/feil): t01 6/0, t02 1/0, t03 8/1 (+1 tvilsom), t04 6/0, t05 3/0, t06 6/0, t08 1/1, t09 1/0, t10 0/2, t11 5/0, t12 2/0, t13 1/0, t14 2/0. Vurdert av juristagenten (KI), ikke av et menneske."
     },
     {
+      "id": "skjemakobling-fylkeskommune-dialogtjeneste-aktor",
+      "navn": "Skjemakoblingen, fylkeskommunene: ansvarlig aktør (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 64,
+        "n": 68,
+        "presisjon": 0.941,
+        "wilson95": [
+          0.86,
+          0.98
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/fylkeskommune_dialogtjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): aktøren publiseres som sikker etter terskelen i data/fasit/skjema/skjemakobling.json. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
+    },
+    {
+      "id": "skjemakobling-fylkeskommune-dialogtjeneste-hjemmel",
+      "navn": "Skjemakoblingen, fylkeskommunene: hjemmel fra KI (steg A og kontrollen mot lovteksten) (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 19,
+        "n": 45,
+        "presisjon": 0.422,
+        "wilson95": [
+          0.29,
+          0.57
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/fylkeskommune_dialogtjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Under målet: hjemmelen fra KI publiseres aldri som sikker. «delvis» (riktig lov, feil paragraf eller ledd) teller som ikke riktig. De sikre hjemlene kommer fra reglene i data/fasit/skjema/regler-jurist.json, som er juristagentens egne svar og derfor ikke målt som presisjon. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
+    },
+    {
+      "id": "skjemakobling-statsforvalter-tjeneste-aktor",
+      "navn": "Skjemakoblingen, statsforvalterne: ansvarlig aktør (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 60,
+        "n": 63,
+        "presisjon": 0.952,
+        "wilson95": [
+          0.87,
+          0.98
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/statsforvalter_tjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): aktøren publiseres som sikker etter terskelen i data/fasit/skjema/skjemakobling.json. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
+    },
+    {
+      "id": "skjemakobling-statsforvalter-tjeneste-hjemmel",
+      "navn": "Skjemakoblingen, statsforvalterne: hjemmel fra KI (steg A og kontrollen mot lovteksten) (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 26,
+        "n": 45,
+        "presisjon": 0.578,
+        "wilson95": [
+          0.43,
+          0.71
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/statsforvalter_tjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Under målet: hjemmelen fra KI publiseres aldri som sikker. «delvis» (riktig lov, feil paragraf eller ledd) teller som ikke riktig. De sikre hjemlene kommer fra reglene i data/fasit/skjema/regler-jurist.json, som er juristagentens egne svar og derfor ikke målt som presisjon. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
+    },
+    {
       "id": "skjemakobling-sykt-barn",
       "navn": "Skjemakoblingen for de kommunale masterne i sykt-barn.json (avlastning, omsorgsstønad, BPA, barnekoordinator, individuell plan; docs/38 §4)",
       "art": "monster",

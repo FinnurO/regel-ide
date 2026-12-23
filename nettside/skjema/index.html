@@ -86,11 +86,11 @@
       <div class="section-head">
         <span class="kicker">Kildene</span>
         <h2>Hvor mange skjema er koblet?</h2>
-        <p>«Koblet» betyr at både aktøren og hjemmelen er over terskelen for sikker. Presisjonen er andelen riktige i juristagentens utvalg blant de sikre forslagene, med usikkerheten (Wilson, 95 %) i parentes.</p>
+        <p>«Koblet» betyr at både aktøren og hjemmelen er over terskelen for sikker. Presisjonen for aktøren er andelen riktige i juristagentens utvalg blant de sikre forslagene fra KI, med usikkerheten (Wilson, 95 %) i parentes. Hjemmelen fra KI holdt ikke målet om 0,9 og er aldri sikker; de sikre hjemlene kommer fra reglene juristagenten har gitt eller bekreftet, så de er ikke målt som presisjon.</p>
       </div>
       <div class="table-scroll">
         <table class="ds-table data-table" id="kilde-tabell">
-          <thead><tr><th scope="col">Kilde</th><th scope="col">Skjema</th><th scope="col">Koblet</th><th scope="col">Usikre</th><th scope="col">Presisjon, aktør</th><th scope="col">Presisjon, hjemmel</th></tr></thead>
+          <thead><tr><th scope="col">Kilde</th><th scope="col">Skjema</th><th scope="col">Koblet</th><th scope="col">Aktør funnet, hjemmel usikker</th><th scope="col">Aktør usikker</th><th scope="col">Presisjon, aktør</th><th scope="col">Presisjon, hjemmel fra KI</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
@@ -106,7 +106,8 @@
       </div>
       <div class="faner" role="group" aria-label="Velg liste">
         <button type="button" class="ds-button" data-size="sm" data-variant="primary" data-liste="koblet" aria-pressed="true">Koblede</button>
-        <button type="button" class="ds-button" data-size="sm" data-variant="secondary" data-liste="usikker" aria-pressed="false">Usikre</button>
+        <button type="button" class="ds-button" data-size="sm" data-variant="secondary" data-liste="aktor" aria-pressed="false">Hjemmel usikker</button>
+        <button type="button" class="ds-button" data-size="sm" data-variant="secondary" data-liste="usikker" aria-pressed="false">Aktør usikker</button>
         <button type="button" class="ds-button" data-size="sm" data-variant="secondary" data-liste="uklarheter" aria-pressed="false">Uklarheter</button>
       </div>
       <div id="liste-omrade">
@@ -236,8 +237,8 @@
     return h + (e.hjemmel_grunn ? '<span class="grunn">' + S.esc(e.hjemmel_grunn) + '</span>' : '');
   }
   function statusHtml(e) {
-    var koblet = e.status === 'koblet';
-    return '<span class="pill" data-tone="' + (koblet ? 'success' : 'warning') + '">' + (koblet ? 'Koblet' : 'Usikker') + '</span>' +
+    var st = { koblet: ['success', 'Koblet'], aktor: ['warning', 'Hjemmel usikker'], usikker: ['danger', 'Aktør usikker'] }[e.status];
+    return '<span class="pill" data-tone="' + st[0] + '">' + st[1] + '</span>' +
       '<span class="meta">' + S.esc(ART[e.art] || e.art) + '</span>';
   }
   function filtrert() {
@@ -258,7 +259,7 @@
     document.querySelector('#skjema-tabell tbody').innerHTML = rader.slice(0, vist).map(function (e) {
       return '<tr><td>' + (e.url ? '<a href="' + S.esc(e.url) + '" target="_blank" rel="noopener">' + S.esc(e.navn) + '</a>' : S.esc(e.navn)) +
         '<span class="meta">' + S.esc(kildenavn[e._kilde]) + (e.tema ? ' · ' + S.esc(e.tema) : '') + '</span>' +
-        (liste === 'usikker' && e.begrunnelse ? '<span class="grunn">Forslaget: ' + S.esc(e.begrunnelse) + '</span>' : '') + '</td>' +
+        (liste !== 'koblet' && e.begrunnelse ? '<span class="grunn">Forslaget: ' + S.esc(e.begrunnelse) + '</span>' : '') + '</td>' +
         '<td>' + aktorHtml(e) + '</td><td>' + hjemmelHtml(e) + '</td><td>' + statusHtml(e) + '</td></tr>';
     }).join('') || '<tr><td colspan="4">Ingen skjema passer filteret.</td></tr>';
     document.getElementById('vis-flere').hidden = rader.length <= vist;
@@ -275,7 +276,8 @@
   }
   var TEKST = {
     koblet: ['Koblede skjema', 'Både aktøren og hjemmelen er over terskelen for sikker. Klikk på aktøren for å se lovkoblingene, og på hjemmelen for å lese den på Lovdata.'],
-    usikker: ['Usikre skjema', 'Minst ett av lagene er under terskelen. Forslaget står likevel, med grunnen til at det er usikkert og KI-ens begrunnelse.'],
+    aktor: ['Aktøren er funnet, hjemmelen er usikker', 'Aktøren er over terskelen for sikker. Hjemmelen er KI-ens forslag etter kontrollen mot lovteksten, eller ingen; den er ikke sikker. Grunnen og KI-ens begrunnelse står under forslaget.'],
+    usikker: ['Aktøren er usikker', 'Aktøren er under terskelen. Forslaget står likevel, med grunnen til at det er usikkert og KI-ens begrunnelse.'],
     uklarheter: ['Uklarheter', 'Spørsmål om modellen, dataene eller loven som er avgjort foreløpig, eller ikke kan avgjøres maskinelt, med eksempler og argumentene for og mot.']
   };
   function velg(l) {
@@ -298,7 +300,7 @@
     document.getElementById('eksportert').textContent = 'Eksportert ' + r.eksportert + '. Lisens: ' + r._lisens + '.';
     document.getElementById('terskel').textContent = r.terskel;
     document.querySelector('#kilde-tabell tbody').innerHTML = r.kilder.map(function (k) {
-      return '<tr><td>' + S.esc(k.navn) + '</td><td>' + k.skjema + '</td><td>' + k.koblet + '</td><td>' + k.usikker + '</td><td>' +
+      return '<tr><td>' + S.esc(k.navn) + '</td><td>' + k.skjema + '</td><td>' + k.koblet + '</td><td>' + k.aktor + '</td><td>' + k.usikker + '</td><td>' +
         presisjon(k.presisjon.aktor) + '</td><td>' + presisjon(k.presisjon.hjemmel) + '</td></tr>';
     }).join('');
     var fk = document.getElementById('f-kilde');
@@ -320,7 +322,7 @@
     if (p.get('aktor')) fa.value = p.get('aktor');
     if (p.get('kilde')) document.getElementById('f-kilde').value = p.get('kilde');
     var l = p.get('liste');
-    velg(['koblet', 'usikker', 'uklarheter'].indexOf(l) >= 0 ? l : (location.hash.indexOf('#u') === 0 ? 'uklarheter' : 'koblet'));
+    velg(['koblet', 'aktor', 'usikker', 'uklarheter'].indexOf(l) >= 0 ? l : (location.hash.indexOf('#u') === 0 ? 'uklarheter' : 'koblet'));
     if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
   }).catch(function (err) { S.renderError(document.getElementById('liste-omrade'), err); });
 

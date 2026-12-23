@@ -3,7 +3,7 @@
   python nettside/tools/eksporter-skjemakobling.py
 
 Leser rapportene fra POST /api/skjema/aktor-hjemmel (data/fasit/skjema/rapport/<kilde>.json, med resultatene), uklarhetene
-(data/fasit/skjema/uklarheter.json) og målingene (data/fasit/presisjon.json, id skjemakobling-<kilde>-aktor/-hjemmel). Skriver
+(data/fasit/skjema/uklarheter.json) og målingene (data/fasit/presisjon.json, id skjemakobling-<kilde med bindestrek>-aktor/-hjemmel). Skriver
 nettside/data/skjema/register.json (kildene, tallene, presisjonen og uklarhetene) og nettside/data/skjema/<kilde>.json (ett element per
 skjema: de koblede og de usikre). Kildene med mange skjema (kommune_tjeneste) skal deles per aktør når de kommer; formatet er det samme.
 Ingen personnavn: skriptet stopper hvis eksporten inneholder navnene på listen i nettside/tools/eksporter-data.ps1. Bare standardbiblioteket.
@@ -47,7 +47,7 @@ def element(r):
         "url": r["Url"],
         "tema": r["Tema"],
         "art": r["Art"],
-        "status": "koblet" if r["Koblet"] else "usikker",
+        "status": "koblet" if r["Koblet"] else "aktor" if r["AktorSikkerhet"] == "sikker" else "usikker",
         "aktorer": unike,
         "aktor_sikker": r["AktorSikkerhet"] == "sikker",
         "aktor_grunn": r["AktorGrunn"],
@@ -78,8 +78,9 @@ def main():
         fil = {
             "_kilde": f"POST /api/skjema/aktor-hjemmel?kilde={kilde} (data/fasit/skjema/rapport/{kilde}.json)",
             "_lisens": LISENS,
-            "_merk": "Maskinelle forslag (KI-sporet): ansvarlig aktør og hjemmel for hvert høstet skjema. «koblet» = begge lag over terskelen "
-                     "for sikker (docs/40 §5), «usikker» = minst ett lag under, med grunnen. Ingenting er godkjent av et menneske.",
+            "_merk": "Maskinelle forslag (KI-sporet): ansvarlig aktør og hjemmel for hvert høstet skjema. status «koblet» = begge lag over "
+                     "terskelen for sikker (docs/40 §5); «aktor» = aktøren er sikker, hjemmelen er et usikkert forslag; «usikker» = aktøren er "
+                     "usikker. Grunnen står per lag. Ingenting er godkjent av et menneske.",
             "kilde": kilde,
             "skjema": elementer,
         }
@@ -93,11 +94,12 @@ def main():
             "fil": f"skjema/{kilde}.json",
             "skjema": len(elementer),
             "koblet": sum(1 for e in elementer if e["status"] == "koblet"),
+            "aktor": sum(1 for e in elementer if e["status"] == "aktor"),
             "usikker": sum(1 for e in elementer if e["status"] == "usikker"),
             "aktor_sikker": sum(1 for e in elementer if e["aktor_sikker"]),
             "hjemmel_sikker": sum(1 for e in elementer if e["hjemmel_sikker"]),
-            "presisjon": {"aktor": maling(presisjon, f"skjemakobling-{kilde}-aktor"),
-                          "hjemmel": maling(presisjon, f"skjemakobling-{kilde}-hjemmel")},
+            "presisjon": {"aktor": maling(presisjon, f"skjemakobling-{kilde.replace('_', '-')}-aktor"),
+                          "hjemmel": maling(presisjon, f"skjemakobling-{kilde.replace('_', '-')}-hjemmel")},
         })
     register = {
         "_kilde": "nettside/tools/eksporter-skjemakobling.py fra data/fasit/skjema/ (rapportene, uklarhetene) og data/fasit/presisjon.json",
@@ -112,7 +114,7 @@ def main():
         raise SystemExit("Personnavn i registeret; stopper.")
     (UT / "register.json").write_text(tekst, encoding="utf-8")
     for k in kilder:
-        print(k["kilde"], k["skjema"], "koblet", k["koblet"], "usikker", k["usikker"])
+        print(k["kilde"], k["skjema"], "koblet", k["koblet"], "aktør sikker, hjemmel usikker", k["aktor"], "usikker", k["usikker"])
 
 
 if __name__ == "__main__":
