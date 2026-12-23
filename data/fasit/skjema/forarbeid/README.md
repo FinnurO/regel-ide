@@ -20,7 +20,7 @@ har et hode med `kildetype`, `generert` (dato), `skript` (stien til skriptet som
 **`eiere.json`** — hvilken aktør som eier hvert skjema.
 - `aktorer`: oppslag `virksomhet_id → {navn, organisasjonsnummer, kommunenummer, forvaltningsniva}` for aktørene som brukes.
 - `skjema`: én post per handling (skjema): `handling_id`, `ekstern_kilde_id`, `navn`, `url`, `plattform`, `aktor_id` (virksomhet_id eller
-  `null`), `koblingsregel` og eventuelt `klynge_id` og `merknad`.
+  `null`), `koblingsregel` og eventuelt `klynge_id`, `leverandor`, `ekstern_lenke_til` og `merknad`.
 - `koblingsregel` er én av: `orgnr` (organisasjonsnummeret i kilden er aktørens), `kommunenummer`, `navn`, `domene` (vertsnavnet i
   URL-en, når orgnr peker feil), `etterfolger` (kilden peker på en nedlagt aktør, og etterfølgerkjeden er fulgt), `ingen`.
 - `sammendrag`: antall skjema, antall koblet per `koblingsregel`, antall aktører med og uten skjema.
@@ -45,8 +45,11 @@ avgjøres én gang per klynge. Hver klynge har:
   `kontekst` (relevant, men ikke grunnlaget for vedtaket);
 - `hjemmel_kilde`: `monster` (ordliste/mønster skrevet for hånd), `ki`, `monster+ki` (begge linsene er enige) eller `ingen`;
 - `grunnlag`: hvorfor forslaget er gitt, med begge linsene når de er uenige;
-- `tillit`: `hoy` (begge linsene peker på samme paragraf, og noden finnes i korpuset), `middels` (én linse, eller samme lov men ulik
-  paragraf), `lav` (uenige, eller noden mangler i korpuset).
+- `tillit`: `hoy` (begge linsene peker på samme paragraf, og noden finnes i korpuset), `middels` (bare mønsteret, eller samme lov men
+  ulik paragraf), `lav` (bare KI-linsen, linsene er uenige om loven, eller noden mangler i korpuset), `null` (ingen hjemmel foreslått);
+- `ki`: KI-linsens eget svar (myndighetsutøvelse, myndighet, lover, hjemler), også når det ikke er brukt i `hjemmel`.
+
+`klynger.json` har også `uklart`: klyngene blant de største som juristen bør se på, med `hvorfor`.
 
 KI-svarene lagres i `ki-svar.json` i samme mappe, med modell, instruks, tokens og kostnad, slik at skriptet kan kjøres på nytt uten nye kall.
 
