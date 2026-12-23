@@ -1,0 +1,216 @@
+{
+  "svar": {
+    "01b9ed5c54d784b8": {
+      "id": "01b9ed5c54d784b8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forskrift om fysiske tiltak i vassdrag",
+          "lovdata_id": "FOR-1998-07-15-730",
+          "paragraf": "5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om tillatelse etter forskrift om fysiske tiltak i vassdrag, hjemlet i forskriftens § 5."
+    },
+    "02792c8bf50d4449": {
+      "id": "02792c8bf50d4449",
+      "art": "intern",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Maler for kommunenes søknader og vedtak er interne arbeidsdokumenter, ikke et skjema rettet mot publikum."
+    },
+    "0362987d0821cf95": {
+      "id": "0362987d0821cf95",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "4A-8",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er melding om vedtak om helsehjelp uten samtykke, hjemlet i pasient- og brukerrettighetsloven § 4A-8."
+    },
+    "0476f868d13bcf4d": {
+      "id": "0476f868d13bcf4d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-1996-06-07-32",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om spredning av aske, hjemmel i gravplassloven."
+    },
+    "049680eab7bab63a": {
+      "id": "049680eab7bab63a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "26-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om virksomhet etter kapittel 26 om fiskeforedlingsbedrifter."
+    },
+    "04fc252e3a5d62ac": {
+      "id": "04fc252e3a5d62ac",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "7-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Klage på helsehjelp behandles av statsforvalteren i henhold til pasient- og brukerrettighetsloven."
+    },
+    "050bb191a142ab79": {
+      "id": "050bb191a142ab79",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om slambehandling krever tillatelse etter forurensningsloven, paragraf 11."
+    },
+    "0629d4a73d907dae": {
+      "id": "0629d4a73d907dae",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Tilskudd til politiske partier, hjemmel i partiloven, men skjemaet er ikke nødvendigvis hjemlet i lov."
+    },
+    "08662ef4d8a32d71": {
+      "id": "08662ef4d8a32d71",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "pasientreiseforskriften",
+          "lovdata_id": "FOR-2015-12-11-1482",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Gjelder klage på vedtak etter pasientreiseforskriften, klageinstans er statsforvalteren."
+    },
+    "0920038dba345798": {
+      "id": "0920038dba345798",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-28",
+          "paragraf": "12-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er for å melde fra om mobbing eller dårlig skolemiljø, og Statsforvalteren er klageinstans etter opplæringslova."
+    },
+    "0a3c06acb6d385df": {
+      "id": "0a3c06acb6d385df",
+      "art": "informasjon",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Fullmaktsmal er veiledning, ikke et skjema med hjemmel."
+    },
+    "0b88ebf857c9c54c": {
+      "id": "0b88ebf857c9c54c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "34",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning for vergens disposisjoner, hjemlet i vergemålsloven."
+    },
+    "0d8c84e14581ae85": {
+      "id": "0d8c84e14581ae85",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering på mudring, dumping og utfylling, hjemlet i forurensningsloven og forurensningsforskriften."
+    },
+    "0da05d5af7833ac6": {
+      "id": "0da05d5af7833ac6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Samme som S10, nynorsk versjon."
+    },
+    "0e6e2eb959296357": {
+      "id": "0e6e2eb959296357",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om stimuleringsmidler er en tilskuddsordning forankret i budsjett, ikke i lov."
+    },
+    "0e7f93c95bf27c39": {
+      "id": "0e7f93c95bf27c39",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "13",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om støtte til konfliktdempende tiltak, hjemlet i viltloven § 13."
+    }
+  }
+}

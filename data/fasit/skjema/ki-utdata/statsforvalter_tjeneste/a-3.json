@@ -1,0 +1,216 @@
+{
+  "svar": {
+    "3056926498ea684b": {
+      "id": "3056926498ea684b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vannressursloven",
+          "lovdata_id": "LOV-2000-11-24-82",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Samme som for S4."
+    },
+    "307028dd50c35552": {
+      "id": "307028dd50c35552",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "23",
+          "ledd": 4
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet dokumenterer varsling i forbindelse med søknad om stadfesting av fremtidsfullmakt etter vergemålsloven."
+    },
+    "31a4c0802d24b90a": {
+      "id": "31a4c0802d24b90a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Klage på standpunktkarakter behandles av statsforvalteren etter opplæringslova § 3-5."
+    },
+    "336c84381f17f57f": {
+      "id": "336c84381f17f57f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "52",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsrapport for kasserte kjøretøy, rapporteringsplikt etter forurensningsloven."
+    },
+    "36cc613c3ae60283": {
+      "id": "36cc613c3ae60283",
+      "art": "informasjon",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Sjekkliste er veiledning til kommunen, ikke et skjema som behandles."
+    },
+    "36e00ae15f3f79b7": {
+      "id": "36e00ae15f3f79b7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "30-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en meldeplikt etter forurensningsforskriften kapittel 30, behandles av statsforvalteren."
+    },
+    "36f5435f99a0a740": {
+      "id": "36f5435f99a0a740",
+      "art": "informasjon",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Sjekkliste for ROS er veiledningsmateriell, ikke et søknadsskjema."
+    },
+    "37b778212cc19479": {
+      "id": "37b778212cc19479",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "29",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om løyve for avfallsanlegg etter forureiningslova, behandles av statsforvalteren."
+    },
+    "3861fb7630ee1215": {
+      "id": "3861fb7630ee1215",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "13",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om støtte til akutte forebyggende tiltak mot rovviltskader, hjemlet i viltloven § 13 og tilhørende forskrift."
+    },
+    "39eca19b328d5e72": {
+      "id": "39eca19b328d5e72",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "52 a",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Del 2 av årsrapporteringen, samme hjemmel som S10."
+    },
+    "3a4115a4f37092ed": {
+      "id": "3a4115a4f37092ed",
+      "art": "intern",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Skjema for reiseregning/honorar til eksterne, intern administrasjon."
+    },
+    "3c05223bf9bf6b14": {
+      "id": "3c05223bf9bf6b14",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "28-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en meldeplikt etter forurensningsforskriften kapittel 28, behandles av statsforvalteren."
+    },
+    "3c7a5f15918cf462": {
+      "id": "3c7a5f15918cf462",
+      "art": "informasjon",
+      "ansvarlig": null,
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet er en informasjonsside om søknader, ikke et skjema."
+    },
+    "3da97385e19aecde": {
+      "id": "3da97385e19aecde",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "naturmangfoldloven",
+          "lovdata_id": "LOV-2009-06-19-100",
+          "paragraf": "66",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Innmelding av behov for tilgang til sensitiv artsdata er en søknad om tilgang, hjemlet i naturmangfoldloven § 66."
+    },
+    "3e320b59c47d796a": {
+      "id": "3e320b59c47d796a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-1996-06-07-32",
+          "paragraf": "9",
+          "ledd": 4
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om askespredning etter gravplassloven, paragraf 9 fjerde ledd."
+    },
+    "3e5ae65d7b0c38da": {
+      "id": "3e5ae65d7b0c38da",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "24-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om asfaltverk etter kapittel 24."
+    }
+  }
+}

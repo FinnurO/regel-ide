@@ -1,0 +1,134 @@
+{
+  "svar": {
+    "b064ddcef404e098": {
+      "id": "b064ddcef404e098",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11-6"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11-6 gir rett til individuelt tilrettelagt opplæring og danner grunnlag for tilsvarende tilrettelegging ved prøver, men selve prøvegjennomføringen reguleres nærmere i forskrift."
+    },
+    "b169ba2a301c3279": {
+      "id": "b169ba2a301c3279",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-5"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder meldeplikt for ansatte ved mistanke om krenkelse, og § 12-5 pålegger den ansatte å melde fra, noe som gir grunnlag for skjemaet; fylkeskommunen er ansvarlig for videregående skole."
+    },
+    "b234f73633bac29f": {
+      "id": "b234f73633bac29f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet om påmelding til programfag ved Nettskolen i Nordland har ingen direkte hjemmel i de angitte bestemmelsene, som omhandler skyss og andre forhold."
+    },
+    "b2df23507961be1d": {
+      "id": "b2df23507961be1d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-12"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder godkjenning som samarbeidsorgan, hjemlet i § 7-12 uten at det angis hvem som godkjenner, men som fylkeskommunen har kompetanse til som ansvarlig myndighet."
+    },
+    "b4ddb012e72d9c8b": {
+      "id": "b4ddb012e72d9c8b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de angitte bestemmelsene gir grunnlag for melding om fortrinnsrett til et særlig utdanningsprogram."
+    },
+    "b70e6a67adb358ad": {
+      "id": "b70e6a67adb358ad",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir grunnlag for søknad om fravik."
+    },
+    "b7f42fc0ed590721": {
+      "id": "b7f42fc0ed590721",
+      "hjemmel": "ja",
+      "valgt": [
+        "§57/ledd-2"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§57 andre ledd forbyr inngrep på vegens eiendom uten løyve fra vegstyremakta, og vegstyremakta er en generell myndighet som fylkeskommunen utøver som lokal vegstyremakt."
+    },
+    "b81c38435e41b6e5": {
+      "id": "b81c38435e41b6e5",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-4"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§5-4 omhandler innhold, vurdering og dokumentasjon i videregående opplæring, som er relevant for fagdokumentasjon, men gir ikke direkte hjemmel for bestilling av slik dokumentasjon."
+    },
+    "bc442b1a44358700": {
+      "id": "bc442b1a44358700",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder avbrudd, endring eller forlenging av læretiden, men § 13-5 gjelder meldeplikt for fysiske inngrep, og ingen andre paragrafer i utdraget gir hjemmel for slike vedtak."
+    },
+    "bd6086f89d69c54d": {
+      "id": "bd6086f89d69c54d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§24-5"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen om selvråderett er relevant for samtykke, men gir ikke direkte hjemmel for endring av opplæringsløp."
+    },
+    "bd9500b4ea7db967": {
+      "id": "bd9500b4ea7db967",
+      "hjemmel": "nel",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for søknad om særskilt tilrettelegging av fagprøve, og fylkeskommunen er ikke utpekt som ansvarlig for slik tilrettelegging i de gjengitte bestemmelsene."
+    },
+    "bdeae978e715d45e": {
+      "id": "bdeae978e715d45e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for søknad om fortrinn eller individuell behandling i inntak til videregående opplæring; § 3-1 og de andre paragrafene er ikke relevante for dette."
+    },
+    "be022f55f4619f6a": {
+      "id": "be022f55f4619f6a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for klage på standpunktkarakter."
+    },
+    "be2eb2ab611d63a7": {
+      "id": "be2eb2ab611d63a7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-6"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder minoritetsspråklige søkere, og § 3-6 om særskilt språkopplæring er relevant, men fylkeskommunen er ikke nevnt som ansvarlig for søknadsprosessen."
+    },
+    "be4cc0bd1482e39b": {
+      "id": "be4cc0bd1482e39b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§33"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§33 forbyr reklameskilt uten løyve fra vegstyremakta, men gir ikke selv grunnlaget for søknadsprosedyren; det er nærmere regulert i forskrift."
+    },
+    "bed34b6a1f5a1994": {
+      "id": "bed34b6a1f5a1994",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23-3"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder søknad om tilgang for utenlandsk vitnemål, og § 23-3 og § 23-4 om godkjenning av utenlandsk utdanning er nærmest, men paragrafene gjelder godkjenning av fag-/yrkesopplæring og klagebehandling, ikke generell tilgang til Vigo, og de legger ikke kompetansen til fylkeskommunen."
+    }
+  }
+}

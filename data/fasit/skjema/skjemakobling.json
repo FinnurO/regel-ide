@@ -1,0 +1,37 @@
+{
+  "versjon": "2026-12-23",
+  "promptversjon": "skjema-v2",
+  "promptversjon_kontroll": "kontroll-v2",
+  "terskel": {
+    "beskrivelse": "Sikker (publiseres): aktøren er utgiveren og kontrollen mot lovteksten sier ja, eller det ikke var noen kontroll og konfidensen er høy; en annen aktør krever løst oppslag, kontroll ja og høy konfidens. Hjemmelen er sikker når kontrollen sier ja og konfidensen er høy eller middels, eller når kontrollen sier ja eller delvis og en kompetansekant for aktøren eller klassen har samme paragraf. Uten lovhjemmel er sikker bare for interne skjema og informasjonssider med høy konfidens. Alt annet er usikkert. Regellaget er sikkert når hjemmelen finnes i korpuset. Målt presisjon: data/fasit/presisjon.json (skjemakobling-*).",
+    "hjemmel_kontroll": ["ja"],
+    "hjemmel_konfidens": ["hoy", "middels"],
+    "hjemmel_kontroll_med_stotte": ["ja", "delvis"],
+    "uten_lovhjemmel_arter": ["intern", "informasjon"],
+    "uten_lovhjemmel_konfidens": ["hoy"],
+    "aktor_utgiver_konfidens": ["hoy"],
+    "aktor_annen_konfidens": ["hoy"]
+  },
+  "kilder": {
+    "statsforvalter_tjeneste": {
+      "navn": "statsforvalteren.no, «Skjema og tjenester»",
+      "utgiver": "statsforvalteren (embetet som publiserer skjemaet, for eksempel Statsforvalteren i Agder)",
+      "utgiverformer": ["statsforvalteren", "statsforvaltaren", "statsforvalter", "fylkesmannen"],
+      "klasse": "statsforvalter",
+      "kontekst": "Statsforvalteren er statens representant i fylket: klageinstans og tilsynsmyndighet for kommunene, førsteinstans i saker om blant annet separasjon og skilsmisse, fri rettshjelp, vergemål, forurensning, naturforvaltning, landbruk og reindrift. Noen skjema på nettstedet sendes til kommunen eller et direktorat; da er ansvarlig den aktøren."
+    },
+    "fylkeskommune_dialogtjeneste": {
+      "navn": "fylkeskommunenes dialogportaler (kontaktskjema og søknader)",
+      "utgiver": "fylkeskommunen (for eksempel Vestfold fylkeskommune)",
+      "utgiverformer": ["fylkeskommunen", "fylkeskommune", "fylkeskommunane", "fylkestinget", "fylkesrådet"],
+      "klasse": "fylkeskommune",
+      "kontekst": "Fylkeskommunen har blant annet ansvar for videregående opplæring og fagopplæring (opplæringslova), tannhelsetjenesten, kollektivtransport og skoleskyss, fylkesveier, drosjeløyver, regional planlegging, kulturminnevern, kultur og næringsutvikling, og forvaltningsoppgaver for vilt og høsting av sel. Mange skjema i portalene er interne (bestillinger, IT, HR) eller gjelder tilskudd."
+    }
+  },
+  "aktoralias": [
+    { "former": ["kommunen", "kommune", "kommunene"], "orgnr": null, "klasse": "kommune" },
+    { "former": ["statsforvalteren", "statsforvaltaren"], "orgnr": null, "klasse": "statsforvalter" },
+    { "former": ["fylkeskommunen", "fylkeskommune"], "orgnr": null, "klasse": "fylkeskommune" }
+  ],
+  "regler": []
+}

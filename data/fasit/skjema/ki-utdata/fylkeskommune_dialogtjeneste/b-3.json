@@ -1,0 +1,122 @@
+{
+  "svar": {
+    "3012609101a0d6a2": {
+      "id": "3012609101a0d6a2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-12"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om godkjenning som samarbeidsorgan for lærebedrifter, noe som hjemles i § 7-12 uten at det angis hvem som godkjenner, men som fylkeskommunen har kompetanse til som ansvarlig myndighet."
+    },
+    "304eb4080b83bceb": {
+      "id": "304eb4080b83bceb",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder innmelding av elev til opplæring ved SMI-skolen, mens § 2-1 om rett til grunnskoleopplæring er relevant for retten til opplæring, men ikke selve grunnlaget for innmeldingen, og den angir ikke fylkeskommunen som ansvarlig."
+    },
+    "3202c98671177f96": {
+      "id": "3202c98671177f96",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de oppgitte paragrafene gir hjemmel for reservert skoleplass for utvekslingselever."
+    },
+    "33787f7454f238ce": {
+      "id": "33787f7454f238ce",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Skjemaet gjelder egenerklæring om driftsvilkår for drosjeløyve, og §9 første ledd krever løyve, men driftsvilkårene er nærmere regulert i forskrift med hjemmel i andre ledd, og løyvestyresmakta er delegert til fylkeskommunen."
+    },
+    "34198ad5fb1deb83": {
+      "id": "34198ad5fb1deb83",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir grunnlag for bestilling av vitnemål eller kompetansebevis; §25-2 om nasjonal database er beslektet men ikke hjemmel for utstedelse."
+    },
+    "3423d2f157893f9b": {
+      "id": "3423d2f157893f9b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Forvaltningsloven gir ikke hjemmel for et overgangsskjema, og fylkeskommunen er ikke angitt som mottaker av slik melding."
+    },
+    "34e92932cfa1257d": {
+      "id": "34e92932cfa1257d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12-2/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder forhåndsgodkjenning av fraværsårsak, men §12-2 om retten til trygt og godt skolemiljø er ikke hjemmel for fraværsgodkjenning, og fylkeskommunen er ikke tildelt denne oppgaven i den nevnte bestemmelsen."
+    },
+    "35a754de80dea564": {
+      "id": "35a754de80dea564",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de oppgitte paragrafene gir hjemmel for å bekrefte gjennomført opplæring i yrkessjåførfaget, da de omhandler generelle rettigheter og plikter i opplæringen."
+    },
+    "3968451647910bd3": {
+      "id": "3968451647910bd3",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om videregående opplæring, og § 5-1 gir rett til videregående opplæring, men bestemmelsen spesifiserer ikke at fylkeskommunen skal innhente tilleggsopplysninger ved søknad om spesielle utdanningsprogram."
+    },
+    "3c617e38ef066ea2": {
+      "id": "3c617e38ef066ea2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir krav om ruteløyve for persontransport med fartøy i rute, og fylkeskommunen er løyvestyresmakt."
+    },
+    "3c95d91a1f595734": {
+      "id": "3c95d91a1f595734",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de angitte bestemmelsene omhandler fortrinnsrett til skole eller særskilt tilrettelegging for avgangselever."
+    },
+    "3d11bef84f929e07": {
+      "id": "3d11bef84f929e07",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-5"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-5 gir fylkeskommunen kompetanse til å godkjenne lærebedrifter, og bestemmelsen er dermed hjemmel for søknaden og legger ansvaret til fylkeskommunen."
+    },
+    "3d33964c27d7c2be": {
+      "id": "3d33964c27d7c2be",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-5",
+        "§7-6"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Fylkeskommunen skal godkjenne lærebedrifter som oppfyller krava i § 7-6, slik at skjemaet for godkjenning har hjemmel i § 7-5."
+    },
+    "3eeb515d1ece0ee7": {
+      "id": "3eeb515d1ece0ee7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-7/ledd-1",
+        "§10-7/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir fylkeskommunen hjemmel til å gi forskrift om skolereglar, som kan omfatte internatordning, men er ikke direkte hjemmel for søknad om internatrom."
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "svar": {
+    "9077db067e443068": {
+      "id": "9077db067e443068",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "skogbrukslova",
+          "lovdata_id": "LOV-2005-05-27-31",
+          "paragraf": "17",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknaden gjelder tilskudd fra skogfondets rentemidler, hjemlet i skogbruksloven § 17, men forskrift kan gi nærmere regler."
+    },
+    "90cad17e979efe43": {
+      "id": "90cad17e979efe43",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "60",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding til vergemålsavdelingen, hjemmel i vergemålsloven om melding om behov for verge."
+    },
+    "91f653c0ac786885": {
+      "id": "91f653c0ac786885",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "naturmangfoldloven",
+          "lovdata_id": "LOV-2009-06-19-100",
+          "paragraf": "47",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er søknad om motorferdsel i verneområde, hvor Statsforvalteren er myndighet etter naturmangfoldloven."
+    },
+    "922ac9190a132561": {
+      "id": "922ac9190a132561",
+      "art": "intern",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [],
+      "konfidens": "høy",
+      "begrunnelse": "Intern administrasjon av brukertilganger, ikke et forvaltningsvedtak."
+    },
+    "9344309617489a8a": {
+      "id": "9344309617489a8a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "33",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en erklæring som verge må sende for å påta seg oppdraget, hjemlet i vergemålsloven § 33."
+    },
+    "9372b59b21d383d6": {
+      "id": "9372b59b21d383d6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "29",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tillatelse etter forurensningsloven § 29 for avfallshåndtering, søkes statsforvalteren."
+    },
+    "93827998af831955": {
+      "id": "93827998af831955",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "26",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Kopi av løyve gis av statsforvalteren etter ekteskapsloven § 26 annet ledd."
+    },
+    "93fbdfb14df130ad": {
+      "id": "93fbdfb14df130ad",
+      "art": "intern",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet er for reiseregning og utgiftsrefusjon, som er en intern administrativ oppgave, selv om det gjelder verge."
+    },
+    "9468d0888263ee70": {
+      "id": "9468d0888263ee70",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "28-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en melding etter forurensningsforskriften kapittel 28, som krever melding til Statsforvalteren."
+    },
+    "947f27b7f25581ba": {
+      "id": "947f27b7f25581ba",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-1996-06-07-32",
+          "paragraf": "9",
+          "ledd": 4
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjema for pårørende som søker om askespredning, hjemlet i gravplassloven."
+    },
+    "978f2b9021851558": {
+      "id": "978f2b9021851558",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "28-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om overflatebehandling er hjemlet i forurensningsforskriften kapittel 28, jf. § 28-4 første ledd."
+    },
+    "97b6ad6a8cb00ce9": {
+      "id": "97b6ad6a8cb00ce9",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Rettshjelpskalkulatoren er et informasjonsverktøy, ikke et søknadsskjema."
+    },
+    "9a2330dda388e4d4": {
+      "id": "9a2330dda388e4d4",
+      "art": "intern",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "høy",
+      "begrunnelse": "Fullmakt er et administrativt skjema for å gi fullmakt i en sak, ikke en selvstendig hjemmel."
+    },
+    "9bb465ef422bde69": {
+      "id": "9bb465ef422bde69",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "domstolloven",
+          "lovdata_id": "LOV-1915-08-13-5",
+          "paragraf": "107",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om midlertidig stedfortreder i forliksråd er trolig basert på domstolloven, men paragrafen er usikker."
+    },
+    "9bd1b7e3f013577b": {
+      "id": "9bd1b7e3f013577b",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Lenke til Udirs side om tilskudd, ikke et skjema eller en søknad."
+    },
+    "9c6d872487ee9a41": {
+      "id": "9c6d872487ee9a41",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om mudring, dumping og utfylling krever tillatelse etter forurensningsloven § 11."
+    },
+    "9e0abba66ac257b1": {
+      "id": "9e0abba66ac257b1",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "37",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tilskudd til vilttiltak, hjemlet i viltloven."
+    },
+    "9f4db4a39ccbcea8": {
+      "id": "9f4db4a39ccbcea8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Nordland",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "27-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for forbrenning av rene brensler etter forurensningsforskriften kapittel 27."
+    },
+    "9f9d058287348636": {
+      "id": "9f9d058287348636",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "27-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikten for mellomstore forbrenningsanlegg er regulert i forurensningsforskriften kapittel 27."
+    }
+  }
+}

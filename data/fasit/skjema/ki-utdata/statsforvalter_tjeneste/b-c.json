@@ -1,0 +1,144 @@
+{
+  "svar": {
+    "c008cd55792ae99f": {
+      "id": "c008cd55792ae99f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd hjemler søknad om tillatelse til virksomhet som kan medføre forurensning, og forurensningsmyndigheten er kompetent."
+    },
+    "c01cad10b8bbeb29": {
+      "id": "c01cad10b8bbeb29",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for å melde fra til Statsforvalteren om at barn i institusjon har hatt kontakt med politiet."
+    },
+    "c0506abc34732fbc": {
+      "id": "c0506abc34732fbc",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsene gjelder meddommere i rettssaker, ikke forliksrådsmedlemmer, og ingen hjemmel for statsforvalteren."
+    },
+    "c1b3f8638c549d09": {
+      "id": "c1b3f8638c549d09",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse til forurensende tiltak, og statsforvalteren er forurensningsmyndighet etter delegasjon fra Miljødirektoratet."
+    },
+    "c28f0ec708fd5e70": {
+      "id": "c28f0ec708fd5e70",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er del av forurensningsmyndigheten."
+    },
+    "c2c945e8423afdc3": {
+      "id": "c2c945e8423afdc3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§25"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder avtale om tilknytning til Digital gravferdsmelding, og § 25 gir Statsforvalteren kompetanse til å legge til rette for digital løsning, slik at avtaleinngåelsen er hjemlet der."
+    },
+    "c451e9728e326370": {
+      "id": "c451e9728e326370",
+      "hjemmel": "ja",
+      "valgt": [
+        "§16"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet melder behov for vergemål for mindreårige, og § 16 regulerer hvem som er verge og når det kan være aktuelt, med statsforvalteren som ansvarlig myndighet."
+    },
+    "c480b00487660c99": {
+      "id": "c480b00487660c99",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§16/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder melding, men §16 omhandler vilkår i tillatelser, ikke direkte meldeplikt."
+    },
+    "c4aa76fa303f0df8": {
+      "id": "c4aa76fa303f0df8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 11 gir forurensningsmyndigheten hjemmel til å gi tillatelse etter søknad, og forurensningsmyndigheten er en generell myndighet som kan utøves av statsforvalteren."
+    },
+    "c5101f162162a05c": {
+      "id": "c5101f162162a05c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetansen til å gi tillatelse etter søknad, som er grunnlaget for søknadsskjemaet."
+    },
+    "c9d8c5a379cee049": {
+      "id": "c9d8c5a379cee049",
+      "hjemmel": "ja",
+      "valgt": [
+        "§19"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen hjemler tilskudd, og statsforvalteren er skogbruksstyresmakt, men tildelingen kan være delegert fra departementet."
+    },
+    "ca70fb0c0e4b784b": {
+      "id": "ca70fb0c0e4b784b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 13 legger avgjørelsen av søknad om fritt rettsråd til departementet, som er samme myndighet som statsforvalteren utøver på vegne av."
+    },
+    "cb65ef5c43b6b70c": {
+      "id": "cb65ef5c43b6b70c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-6"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 12-6 hjemler adgangen til å melde saker om skolemiljø til statsforvalteren."
+    },
+    "cb6c1da000da4eec": {
+      "id": "cb6c1da000da4eec",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, men hvem som er forurensningsmyndighet fremgår ikke av teksten."
+    },
+    "cb77e7b95699186d": {
+      "id": "cb77e7b95699186d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen hjemler søknad om fritak fra kravet om kantvegetasjon, og statsforvalteren utøver denne myndigheten som vassdragsmyndighet etter delegering."
+    },
+    "cf03a8fffb051727": {
+      "id": "cf03a8fffb051727",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-6"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 12-6 hjemler adgangen til å melde saker om skolemiljø til statsforvalteren."
+    }
+  }
+}

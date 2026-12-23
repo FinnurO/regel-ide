@@ -1,0 +1,105 @@
+{
+  "svar": {
+    "a0c5cf6b333e340d": {
+      "id": "a0c5cf6b333e340d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28-3/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir fylkeskommunen ansvar for opplæring til de som bor i barnevernsinstitusjon, og skjemaet gjelder flytting til/fra slike institusjoner, som faller inn under dette ansvaret."
+    },
+    "a1cb233864a27091": {
+      "id": "a1cb233864a27091",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder innmelding av enkeltpersonforetak i forbindelse med yrkesskadeforsikring for YFF, mens § 2-1 i skadeserstatningsloven gjelder arbeidsgivers erstatningsansvar, og ingen av bestemmelsene i utdraget angir en plikt til å melde inn et foretak til fylkeskommunen."
+    },
+    "a2d6194c203aae74": {
+      "id": "a2d6194c203aae74",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-12"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder godkjenning som samarbeidsorgan, hjemlet i § 7-12 uten at det angis hvem som godkjenner, men som fylkeskommunen har kompetanse til som ansvarlig myndighet."
+    },
+    "a3238070c04f2471": {
+      "id": "a3238070c04f2471",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder samarbeidsavtale som læreplassgarantist, men ingen av de oppgitte bestemmelsene gir hjemmel for dette."
+    },
+    "a363c91818d3df21": {
+      "id": "a363c91818d3df21",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11-7"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11-7 regulerer vedtak om individuelt tilrettelagt opplæring, men skjemaet er en avmelding, og fylkeskommunen er delvis ansvarlig."
+    },
+    "a3f62561e6e38f37": {
+      "id": "a3f62561e6e38f37",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir hjemmel for søknad til kurs/modul ved fagskole; fagskoler er regulert i egen lov."
+    },
+    "a48b916ca0725f97": {
+      "id": "a48b916ca0725f97",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-4",
+        "§12-5"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder bekymring for skolemiljø, og § 12-4 pålegger ansatte å følge med og gripe inn, mens § 12-5 pålegger meldeplikt ved mistanke om krenkelse, noe som gir grunnlag for skjemaet; fylkeskommunen er ansvarlig for videregående skole."
+    },
+    "a52a562f27ccc1a6": {
+      "id": "a52a562f27ccc1a6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-4/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen pålegger rektor å melde fra til fylkeskommunen i alvorlige tilfeller, noe som gir hjemmel for skjemaet, og plikten er lagt til fylkeskommunen som mottaker."
+    },
+    "a761fa8f416f50ed": {
+      "id": "a761fa8f416f50ed",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de angitte bestemmelsene gir hjemmel for et skjema om inn- og utmelding av institusjoner, og opplæringslova § 2-4 regulerer skolestart, ikke institusjonsmeldinger."
+    },
+    "a91223c83e1c96f4": {
+      "id": "a91223c83e1c96f4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-6/ledd-1"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "Bestemmelsen gir fylkeskommunen en oppfølgingsplikt for elever med fravær, men regulerer ikke mobbeombudets virksomhet."
+    },
+    "aa7ec5048ca65121": {
+      "id": "aa7ec5048ca65121",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder forhåndsavtale om læreplass, og §7-2 fastsetter at de som skal ha læretid i bedrift skal skrive kontrakt med lærebedrift, og fylkeskommunen er involvert i formidling og oppfølging av læreplasser."
+    },
+    "af281723f7761129": {
+      "id": "af281723f7761129",
+      "hjemmel": "ja",
+      "valgt": [
+        "§25-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen om nasjonal database for vitnemål gir grunnlag for bestilling av vitnemål, og fylkeskommunen er en naturlig utsteder av slik dokumentasjon."
+    }
+  }
+}

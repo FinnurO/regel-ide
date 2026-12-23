@@ -1,0 +1,103 @@
+{
+  "svar": {
+    "61df04c187b50003": {
+      "id": "61df04c187b50003",
+      "art": "informasjon",
+      "ansvarlig": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Dette er et informasjonsskriv om klagesaker, ikke et søknadsskjema."
+    },
+    "69862094100c74dd": {
+      "id": "69862094100c74dd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "27-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om forbrenningsanlegg etter kapittel 27."
+    },
+    "6ac48d5b35b96e7e": {
+      "id": "6ac48d5b35b96e7e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "motorferdselloven",
+          "lovdata_id": "LOV-1977-06-10-82",
+          "paragraf": "5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Dispensasjon fra motorferdselforbudet gis av statsforvalteren etter motorferdselloven § 5."
+    },
+    "6b48d1f7159f3313": {
+      "id": "6b48d1f7159f3313",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "kommuneloven",
+          "lovdata_id": "LOV-2018-06-22-83",
+          "paragraf": "14-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning av kommunal garanti etter kommuneloven, behandles av statsforvalteren som godkjenningsmyndighet."
+    },
+    "6ba15da9c40f48b2": {
+      "id": "6ba15da9c40f48b2",
+      "art": "informasjon",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Dette er en samleside med informasjon og veiledning om årlig rapportering, ikke et skjema."
+    },
+    "6be017a48e06055a": {
+      "id": "6be017a48e06055a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Generisk meldingsskjema til statsforvalteren, kan brukes til ulike saker, men hjemmel varierer og er ikke spesifisert."
+    },
+    "6cb5dd263e6b545d": {
+      "id": "6cb5dd263e6b545d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utslippstillatelse etter forurensningsloven, paragraf 11."
+    },
+    "6e8f947e8e772a11": {
+      "id": "6e8f947e8e772a11",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "2 A-2",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Ekstern varsling til offentlige myndigheter er hjemlet i arbeidsmiljøloven § 2 A-2 første ledd."
+    }
+  }
+}

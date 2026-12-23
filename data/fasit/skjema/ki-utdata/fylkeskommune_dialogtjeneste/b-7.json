@@ -1,0 +1,136 @@
+{
+  "svar": {
+    "703e95ab5d315002": {
+      "id": "703e95ab5d315002",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder søknad om godkjenning som lærebedrift, men den foreslåtte paragrafen omhandler skyss og losji, og ingen av de andre bestemmelsene er grunnlaget for søknaden."
+    },
+    "72829a5a170847f9": {
+      "id": "72829a5a170847f9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder bestilling av lære- eller opplæringskontrakt, men ingen av de oppgitte bestemmelsene omhandler verken læretid eller kontraktsinngåelse, kun skyss og andre grunnskoleforhold."
+    },
+    "72885eaa126227e3": {
+      "id": "72885eaa126227e3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder søknad om mer opplæring, men § 5-4 omhandler innhold og vurdering, ikke søknad om mer opplæring, og ingen av de andre paragrafene gir hjemmel for slik søknad."
+    },
+    "730f9b6fa872674d": {
+      "id": "730f9b6fa872674d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget hjemler en generell tillatelse til deling av informasjon mellom skoler ved skolebytte."
+    },
+    "7349d5fbecde4bd3": {
+      "id": "7349d5fbecde4bd3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 8 hjemler godskriving og fritak, men bestemmelsen er rettet mot fagskoler, ikke fylkeskommunen, og foreslått paragraf § 6 om beskyttelse av betegnelser er ikke relevant."
+    },
+    "73839e60d81f8ce6": {
+      "id": "73839e60d81f8ce6",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder samtykke for lærlinger og lærekandidater, men de foreslåtte bestemmelsene omhandler skyss og losji, ikke opplæring i bedrift, og ingen bestemmelse gir hjemmel for et slikt samtykke."
+    },
+    "744310fea30591ce": {
+      "id": "744310fea30591ce",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "begrunnelse": "Ingen av bestemmelsene gir hjemmel for søknad om internatrom; de aktuelle paragrafene regulerer skoleregler og elevdemokrati, ikke internatordning."
+    },
+    "76ebef771cf84a6f": {
+      "id": "76ebef771cf84a6f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-1/ledd-1",
+        "§2A-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Arbeidsmiljøloven kapittel 2 A gir arbeidstakere rett til å varsle om kritikkverdige forhold og fastsetter at den enkelte virksomheten skal ha rutiner for intern varsling, hvilket utgjør grunnlaget for skjemaet."
+    },
+    "7897da1897f875ca": {
+      "id": "7897da1897f875ca",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet om redegjørelse for klage på vurdering har ingen hjemmel i de angitte bestemmelsene, som omhandler planlegging og rettigheter, men ikke klage på vurdering."
+    },
+    "799deeaa8cffa215": {
+      "id": "799deeaa8cffa215",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-7"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder det fysiske miljøet, og § 12-7 regulerer retten til et fysisk miljø og skolens plikt, noe som gir grunnlag for skjemaet; fylkeskommunen er ansvarlig for videregående skole."
+    },
+    "79a139ff264721e0": {
+      "id": "79a139ff264721e0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-3"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-3 gir hjemmel for heving av lærekontrakt og legger kompetansen til fylkeskommunen."
+    },
+    "7a698321256577cb": {
+      "id": "7a698321256577cb",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsene i utdraget omhandler rett til grunnskoleopplæring og videregående opplæring, men ingen gir hjemmel for søknad om idrettskvote til spesifikke utdanningsprogram."
+    },
+    "7a6b7d466ec5bcec": {
+      "id": "7a6b7d466ec5bcec",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "De oppgitte bestemmelsene gir ikke hjemmel for klage på ikke bestått fag-/svenneprøve eller kompetanseprøve, da de omhandler språkopplæring og andre forhold i opplæringsloven."
+    },
+    "7c7c59530997c725": {
+      "id": "7c7c59530997c725",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget omhandler forhåndsgodkjenning av utvekslingsår."
+    },
+    "7cbd6fea6aadee09": {
+      "id": "7cbd6fea6aadee09",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 23-1 definerer privatister, men tilrettelegging av eksamen reguleres nærmere i forskrift, slik at bestemmelsen bare er et relevant grunnlag."
+    },
+    "7fd8984ab0b2200a": {
+      "id": "7fd8984ab0b2200a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§33/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 33 første ledd gir departementet hjemmel til å fastsette regler om tilleggsavgift ved manglende gyldig billett, som er delegert til fylkeskommunen i forskrift."
+    },
+    "7ff906e4a45028be": {
+      "id": "7ff906e4a45028be",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de foreslåtte bestemmelsene gir hjemmel for melding om ny faglig leder i lærebedrift."
+    }
+  }
+}

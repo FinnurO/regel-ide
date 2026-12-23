@@ -1,0 +1,127 @@
+{
+  "svar": {
+    "00665017dad9a909": {
+      "id": "00665017dad9a909",
+      "hjemmel": "ja",
+      "valgt": [
+        "§53"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "§ 53 gir Kongen hjemmel for å fastsette nærmere regler om vergens rapporterings- og regnskapsplikt, som er grunnlaget for årlig verjerapport, men angir ikke statsforvalteren som mottaker."
+    },
+    "015814540337ed13": {
+      "id": "015814540337ed13",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen omhandler statsforvalterens godkjennelse av kommunale vedtak, men skjemaet gjelder søknad om forlenget åpning av snøskuterløyper, ikke godkjennelse."
+    },
+    "0177a1d4ca828a51": {
+      "id": "0177a1d4ca828a51",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4-4a"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§4-4a gir hjemmel for vedtak om behandling uten samtykke, men klageprosedyren er ikke regulert i denne paragrafen, og bestemmelsen nevner ikke statsforvalteren som klageinstans."
+    },
+    "019217375fa32c12": {
+      "id": "019217375fa32c12",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "begrunnelse": "Melding om behov for vergemål for mindreårig er hjemlet i § 57, som ikke er inkludert i utdraget."
+    },
+    "0198826b27880de1": {
+      "id": "0198826b27880de1",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder godkjenning av utenlandsk skilsmisse, men §18a gjelder anerkjennelse av ekteskap, ikke skilsmisse, og det er derfor ikke direkte grunnlag."
+    },
+    "03806c38089d304c": {
+      "id": "03806c38089d304c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§56"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet er en samtykkeerklæring for å få verge, og § 56 gir personen selv rett til å begjære vergemål, som behandles av statsforvalteren."
+    },
+    "052ffe24c69f7bbd": {
+      "id": "052ffe24c69f7bbd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er generell myndighet som utøver denne."
+    },
+    "0718108474f6854d": {
+      "id": "0718108474f6854d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6/ledd-5"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 6 femte ledd gir departementet hjemmel til å forskrive om bruk av utanlandske treslag, men paragrafen legger ikke kompetansen direkte til Statsforvalteren."
+    },
+    "085b161f22b3ab8b": {
+      "id": "085b161f22b3ab8b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen gir vassdragsmyndigheten adgang til å frita for kravet, men statsforvalteren er ikke vassdragsmyndighet."
+    },
+    "08fd479b0bd4fb5f": {
+      "id": "08fd479b0bd4fb5f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§1/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 1 angir formålet med fri rettshjelp, men selve hjemmelen for å søke er i §§ 11 og 12, og søknaden avgjøres etter § 13 av departementet, ikke statsforvalteren."
+    },
+    "0a0d8057ca638f8c": {
+      "id": "0a0d8057ca638f8c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder barns rett til å klage på barnevernet, men ingen av de oppgitte bestemmelsene i barnevernsloven regulerer klageadgang."
+    },
+    "0ab021fdad40a821": {
+      "id": "0ab021fdad40a821",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 11 første ledd hjemler søknad om tillatelse til forurensende tiltak, og forurensningsmyndigheten er en generell betegnelse som omfatter statsforvalteren etter delegering."
+    },
+    "0c4673e9ad7f6529": {
+      "id": "0c4673e9ad7f6529",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Samme som S3: nynorskversjonen gjelder søknad om tillatelse etter §11/ledd-1, og forurensningsmyndigheten er generell myndighet."
+    },
+    "0eb7714d3bf34a19": {
+      "id": "0eb7714d3bf34a19",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1",
+        "§7-2/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-2 gir pasienter og brukere rett til å klage til statsforvalteren, og angir dermed hjemmelen og klageinstansen."
+    }
+  }
+}

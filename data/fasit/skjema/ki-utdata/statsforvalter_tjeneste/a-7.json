@@ -1,0 +1,171 @@
+{
+  "svar": {
+    "70de14d1ce5e723f": {
+      "id": "70de14d1ce5e723f",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Samleside med sjekklister og veiledere for arealforvaltning, ikke et skjema som krever hjemmel."
+    },
+    "71346f56e02c94ab": {
+      "id": "71346f56e02c94ab",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Miljødirektoratet og Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "49",
+          "ledd": 0
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig rapportering for deponier er en plikt etter forurensningsloven og forurensningsforskriften, men presis hjemmel i forskriften er usikker."
+    },
+    "713b72cf929b6da3": {
+      "id": "713b72cf929b6da3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "barnevernloven",
+          "lovdata_id": "LOV-2021-06-18-97",
+          "paragraf": "13-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Samme klageadgang som S4, nynorsk versjon."
+    },
+    "714639a78aac5a10": {
+      "id": "714639a78aac5a10",
+      "art": "annet",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Sikkerhetserklæring for beredskap er et internt eller administrativt skjema uten klar hjemmel."
+    },
+    "71ffce81a8280ea7": {
+      "id": "71ffce81a8280ea7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvaltaren i Møre og Romsdal",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "24-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for asfaltverk etter forurensningsforskriften kapittel 24."
+    },
+    "7468f4695d92f2db": {
+      "id": "7468f4695d92f2db",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "70",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Lik S1, gjelder godtgjøring for verger/representanter for enslige mindreårige asylsøkere."
+    },
+    "7474b1cc6483e7e2": {
+      "id": "7474b1cc6483e7e2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10-00",
+          "paragraf": "32",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en melding om klage på et forvaltningsvedtak, som behandles av statsforvalteren som klageinstans."
+    },
+    "7546ac93d6ec4874": {
+      "id": "7546ac93d6ec4874",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "62",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Samtykke til opprettelse av vergemål, hjemlet i vergemålsloven."
+    },
+    "76dc558689d23029": {
+      "id": "76dc558689d23029",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Rettshjelpskalkulatoren er et informasjonsverktøy, ikke et søknadsskjema."
+    },
+    "7932a0ff4a17be8c": {
+      "id": "7932a0ff4a17be8c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "skogbrukslova",
+          "lovdata_id": "LOV-2005-05-27-31",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Utsetting av utenlandske treslag krever tillatelse etter skogbrukslova, men paragraf er usikker."
+    },
+    "79a565a970046f2a": {
+      "id": "79a565a970046f2a",
+      "art": "tilskudd",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Tilskudd til naturforvaltningstiltak basert på budsjettvedtak, ikke lovhjemlet."
+    },
+    "7ce6d4d5d12a66d5": {
+      "id": "7ce6d4d5d12a66d5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "skogbruksloven",
+          "lovdata_id": "LOV-2005-05-27-31",
+          "paragraf": "6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Utsetting av fremmede treslag krever tillatelse etter skogbruksloven."
+    },
+    "7f7d56fa7e903842": {
+      "id": "7f7d56fa7e903842",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "30-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikten for produksjon av pukk, grus, sand og singel er regulert i forurensningsforskriften kapittel 30."
+    }
+  }
+}

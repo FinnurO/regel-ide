@@ -1,0 +1,204 @@
+{
+  "svar": {
+    "0029ca843e747e64": {
+      "id": "0029ca843e747e64",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene gir hjemmel for søknad om utsettelse av privatisteksamen; de foreslåtte og øvrige paragrafene omhandler ikke privatisteksamen eller utsettelse."
+    },
+    "00ad4618d951a07b": {
+      "id": "00ad4618d951a07b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder søknad om opptak til fagskole, og ingen av de oppgitte bestemmelsene gir grunnlag for søknad eller kompetanse om fagskole."
+    },
+    "00af707233764c38": {
+      "id": "00af707233764c38",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder etablereropplæring for innvandrere; § 4 gir fylkeskommunen ansvar for regionalt integreringsarbeid, men gir ikke direkte hjemmel for søknad om etablereropplæring."
+    },
+    "00e201e4b9acb26d": {
+      "id": "00e201e4b9acb26d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder avklaringsskjema for bedrift, men § 13-5 gjelder meldeplikt om fysiske inngrep, og ingen andre paragrafer i utdraget gir hjemmel for et slikt skjema."
+    },
+    "01ab5a3df15a231b": {
+      "id": "01ab5a3df15a231b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-2",
+        "§7-3"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "Bestemmelsene regulerer lærekontrakter og endringer, men ikke eksplisitt søknad om mer opplæring i bedrift; ansvaret ligger hos fylkeskommunen, men skjemaet gjelder en søknadsprosess."
+    },
+    "01e5bdb55e5d4303": {
+      "id": "01e5bdb55e5d4303",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§32/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 32 første ledd pålegger operatører å gi opplysninger til departementet, men skjemaet gjelder avviksinnmelding til fylkeskommunen, som ikke er nevnt i bestemmelsen."
+    },
+    "0344eb22ba188e86": {
+      "id": "0344eb22ba188e86",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder søknad om mer opplæring etter ikke bestått prøve, men § 4-3 omhandler skyss og losji, og ingen av de andre paragrafene gir hjemmel for slik søknad."
+    },
+    "03a7c27675c1b2cf": {
+      "id": "03a7c27675c1b2cf",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-7/ledd-1",
+        "§10-7/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir fylkeskommunen hjemmel til å gi forskrift om skolereglar, som kan omfatte internatordning, men er ikke direkte hjemmel for søknad om internatrom."
+    },
+    "03ab238440e27635": {
+      "id": "03ab238440e27635",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 28 første ledd gir klageadgang på enkeltvedtak og klageinstansen er nærmest overordnet organ, og for fylkeskommunale vedtak er klageinstansen fylkesutvalget eller særskilt klagenemnd, noe fylkeskommunen kan håndtere."
+    },
+    "053eca99e3551f64": {
+      "id": "053eca99e3551f64",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-12"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder godkjenning som samarbeidsorgan, hjemlet i § 7-12 uten at det angis hvem som godkjenner, men som fylkeskommunen har kompetanse til som ansvarlig myndighet."
+    },
+    "05c9e66c6da1ece0": {
+      "id": "05c9e66c6da1ece0",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-5"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 9-5 omhandler fylkeskommunens ansvar for overgangen til videregående opplæring, men gir ikke direkte hjemmel for skoleplass."
+    },
+    "067542d0c670f32d": {
+      "id": "067542d0c670f32d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder søknad om opptak til fagskole, og ingen av de oppgitte bestemmelsene gir grunnlag for søknad eller kompetanse om fagskole."
+    },
+    "080ced76f483b559": {
+      "id": "080ced76f483b559",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-3",
+        "§28-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 5-3 og § 28-2 omhandler fylkeskommunens planlegging og ansvar for videregående opplæring, men gir ikke direkte hjemmel for et skjema om moduler i eldrehelse."
+    },
+    "0990a50733d6dc44": {
+      "id": "0990a50733d6dc44",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1/ledd-1"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "Retten til videregående opplæring følger av § 5-1, og fylkeskommunen er ansvarlig for opplæringstilbudet."
+    },
+    "0a3350cb173ba416": {
+      "id": "0a3350cb173ba416",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 8 gir vassdragsmyndigheten myndighet til å gi konsesjon for vassdragstiltak, og fylkeskommunen kan ha fått denne myndigheten delegert."
+    },
+    "0a5709f133730c89": {
+      "id": "0a5709f133730c89",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen bestemmelser i utdraget omhandler privatisters søknad om godkjenning av yrkesfaglig fordypning."
+    },
+    "0b994d0399258c3a": {
+      "id": "0b994d0399258c3a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Formålsparagrafen gir ikke hjemmel for påmelding til nettundervisning, og ingen annen bestemmelse i utdraget regulerer dette."
+    },
+    "0d383456159a9647": {
+      "id": "0d383456159a9647",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir hjemmel for et skjema om innsyn, retting og sletting; rettighetene følger av personvernforordningen, ikke av den foreslåtte § 17 som kun er et unntak."
+    },
+    "0ddbcdfd6535c06f": {
+      "id": "0ddbcdfd6535c06f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget omhandler fisketillatelse for innlandsfisk i Troms; §18 gjelder barns fiske, og øvrige bestemmelser gir ikke hjemmel for søknad om fisketillatelse."
+    },
+    "0e191dc847aafca8": {
+      "id": "0e191dc847aafca8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§25-2"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 25-2 om den nasjonale databasen for vitnemål og dokumentasjon gir hjemmel for å bestille nytt vitnemål eller kompetansebevis, men databasen forvaltes av en annen aktør enn fylkeskommunen."
+    },
+    "0e98bd24f1d465f6": {
+      "id": "0e98bd24f1d465f6",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de oppgitte paragrafene gir hjemmel for å søke om reservert skoleplass når opplæring må avbrytes."
+    },
+    "0eca4864fbead2b1": {
+      "id": "0eca4864fbead2b1",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget hjemler søknad om læretid i Europa, som trolig er et tilskudds- eller utvekslingsprogram uten direkte lovhjemmel i opplæringslova."
+    },
+    "0ed08ef241d60779": {
+      "id": "0ed08ef241d60779",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i vegtrafikkloven gir hjemmel for tilskudd til videreutdanning eller valgfag trafikk."
+    },
+    "0ed3bf01eaa9525f": {
+      "id": "0ed3bf01eaa9525f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder veiledning i bedrift for faglig leder/veileder, og ingen av bestemmelsene i utdraget gir hjemmel for dette."
+    },
+    "0fd9de2844ccdf4e": {
+      "id": "0fd9de2844ccdf4e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir grunnlag for melding om behov for mer opplæring."
+    }
+  }
+}

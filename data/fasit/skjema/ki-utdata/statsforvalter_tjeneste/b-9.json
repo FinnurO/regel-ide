@@ -1,0 +1,145 @@
+{
+  "svar": {
+    "9111a32e8a9b1445": {
+      "id": "9111a32e8a9b1445",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-2/ledd-2"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen gir arbeidstaker rett til å varsle eksternt til en offentlig myndighet, men angir ikke hvem som mottar varselet."
+    },
+    "9117b48c24e4932f": {
+      "id": "9117b48c24e4932f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet er et vedlegg til årsrapportering, men ingen av de uthevede bestemmelsene gir hjemmel for rapporteringen, som følger av tillatelsen."
+    },
+    "94db9ff2d2fd155e": {
+      "id": "94db9ff2d2fd155e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene i barnevernsloven gir hjemmel for melding om behov for representant eller verge for enslige mindreårige flyktninger."
+    },
+    "94f1bc6ad601eb2a": {
+      "id": "94f1bc6ad601eb2a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-3a/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen pålegger virksomheter å oversende rapport om alvorlige hendelser til statsforvalteren, og skjemaet er for innsending av denne rapporten."
+    },
+    "958735cb0b241a37": {
+      "id": "958735cb0b241a37",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§52a/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder årsrapportering for omlastings- og sorteringsanlegg, og § 52a gir ikke hjemmel for slik rapportering."
+    },
+    "96ba9c5706c327a3": {
+      "id": "96ba9c5706c327a3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen gir hjemmel for dispensasjon fra kravet om kantvegetasjon, og statsforvalteren er vassdragsmyndighet etter delegering fra Kongen."
+    },
+    "98477940982e02c4": {
+      "id": "98477940982e02c4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-3a/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen pålegger virksomheten å sende rapport til statsforvalteren, som er mottaker av skjemaet."
+    },
+    "987f2f78001c3447": {
+      "id": "987f2f78001c3447",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§39",
+        "§40"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Godkjenning av disposisjoner krever samtykke etter §§ 39 og 40, men de er kun oppført som overskrifter i utdraget."
+    },
+    "993c35d5dffe4a34": {
+      "id": "993c35d5dffe4a34",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 8 første ledd krever konsesjon for vassdragstiltak som kan skade allmenne interesser, og skjemaet er en søknad om slik tillatelse, som forvaltes av vassdragsmyndigheten (her statsforvalteren)."
+    },
+    "9977e355a72bbc4b": {
+      "id": "9977e355a72bbc4b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Paragrafen krever tillatelse for avfallsanlegg, men legger ikke kompetansen til statsforvalteren; forurensningsmyndigheten er angitt som ansvarlig."
+    },
+    "9aec67ceb215d0b9": {
+      "id": "9aec67ceb215d0b9",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10/ledd-1",
+        "§11"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder melding av skogskader, og § 11 gir kommunen eller annen skogbruksstyresmakt hjemmel til å pålegge meldeplikt, men den foreslåtte aktøren Nibio er ikke nevnt i bestemmelsene."
+    },
+    "9b7bfcc95d81314a": {
+      "id": "9b7bfcc95d81314a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "Skjemaet er en årlig rapportering som faller inn under opplysningsplikten i § 49, men Statsforvalteren er bare en del av forurensningsmyndigheten og trenger pålegg."
+    },
+    "9d4765ce412ecd98": {
+      "id": "9d4765ce412ecd98",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§32/ledd-1",
+        "§32/ledd-2"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Forurensningsloven § 32 regulerer håndtering av næringsavfall, men gir ikke direkte hjemmel for søknad om mottak av ikke-forurenset jord og steinmasser; kompetansen er lagt til forurensningsmyndigheten, ikke spesifikt til statsforvalteren."
+    },
+    "9dc8b105e1c74cd0": {
+      "id": "9dc8b105e1c74cd0",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene i opplæringslova gir grunnlag for klage på gjennomføring av eksamen."
+    },
+    "9e7a53a68cfcab1d": {
+      "id": "9e7a53a68cfcab1d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§56"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 56 gir rett til å begjære vergemål, som er grunnlaget for skjemaet, og statsforvalteren er angitt som den som treffer vedtak."
+    },
+    "9fdbb844c656610e": {
+      "id": "9fdbb844c656610e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 18 gir leder av siidaandel plikt til å gi årlig melding om reindrift til statsforvalteren, som er den foreslåtte ansvarlige."
+    }
+  }
+}

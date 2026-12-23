@@ -1,0 +1,113 @@
+{
+  "svar": {
+    "31b9adf1a69c8431": {
+      "id": "31b9adf1a69c8431",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder tilgang til sensitivartsportal, men ingen av bestemmelsene gir hjemmel for dette"
+    },
+    "32a18fcd76c467b3": {
+      "id": "32a18fcd76c467b3",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§1/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 1 beskriver formålet med fri rettshjelp, men gir ikke direkte hjemmel for søknadsskjemaet, og myndighet ikke angitt."
+    },
+    "33c7bda83965777b": {
+      "id": "33c7bda83965777b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene gir hjemmel for årsrapport om ordinært avfall, og § 52 gjelder ikke rapportering."
+    },
+    "3470777fb41762fa": {
+      "id": "3470777fb41762fa",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen regulerer anerkjennelse av ekteskap inngått etter utenlandsk rett, som er temaet for skjemaet, men den angir ikke hvem som behandler søknaden."
+    },
+    "34ba3544189e1693": {
+      "id": "34ba3544189e1693",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14-19"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§14-19 regulerer garantier, men sier ikke noe om godkjenning fra statsforvalteren eller søknadsprosess."
+    },
+    "35a6d8c2c10fe7d5": {
+      "id": "35a6d8c2c10fe7d5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsene omhandler habilitet, ikke oppnevning av stedfortredere for forliksråd."
+    },
+    "386a5f89bf9610a0": {
+      "id": "386a5f89bf9610a0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1",
+        "§12/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og § 12 første ledd fastsetter søknadens innhold, og skjemaet gjelder søknad om slik tillatelse til utfylling i sjø."
+    },
+    "393e3f56eac8e61a": {
+      "id": "393e3f56eac8e61a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder rapportering på stimuleringsmidler til barnevern, men utdraget omhandler fosterhjemsformidling og gir ikke hjemmel for slik rapportering."
+    },
+    "3d1ab662ca5f4df2": {
+      "id": "3d1ab662ca5f4df2",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget omhandler klage på standpunktkarakter eller statsforvalterens rolle i klagebehandlingen."
+    },
+    "3d3719f6670b0565": {
+      "id": "3d3719f6670b0565",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§30"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen om godtgjøring for vergeoppdraget er relevant, men gir ikke grunnlaget for at statsforvalteren skal utbetale godtgjøring til representanter og verger for enslige mindreårige asylsøkere, da den ikke spesifiserer utbetaler."
+    },
+    "3d50d8ea7ab2a142": {
+      "id": "3d50d8ea7ab2a142",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§27"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder kopi av tidligere løyve, og § 27 gir statsforvalteren myndighet til å gi separasjon og skilsmisse, men § 27 regulerer ikke direkte utstedelse av kopi."
+    },
+    "3f97ac80c87a268c": {
+      "id": "3f97ac80c87a268c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§56"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Samtykke til vergemål er rettslig forankret i § 56, men denne paragrafen er bare nevnt i utdraget, ikke gjengitt i fulltekst."
+    },
+    "3fcad962513f39b6": {
+      "id": "3fcad962513f39b6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1",
+        "§7-2/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-2 gir klageretten til statsforvalteren for vedtak om tjenester, noe som er grunnlaget for skjemaet."
+    }
+  }
+}

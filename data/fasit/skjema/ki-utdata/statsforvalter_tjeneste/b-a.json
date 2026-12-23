@@ -1,0 +1,80 @@
+{
+  "svar": {
+    "a0ac223fb1d09c5c": {
+      "id": "a0ac223fb1d09c5c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 20 gir rett til å kreve separasjon, og statsforvalteren er kompetent myndighet til å gi separasjon og skilsmisse i henhold til § 29 og § 27."
+    },
+    "a1f055ce885a08e2": {
+      "id": "a1f055ce885a08e2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om utslippstillatelse, og § 11 første ledd gir forurensningsmyndigheten kompetanse til å gi slik tillatelse etter søknad, en rolle som er tillagt statsforvalteren."
+    },
+    "a247aeffcbd53f2b": {
+      "id": "a247aeffcbd53f2b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-2/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder ekstern varsling til offentlig myndighet, og § 2A-2 andre ledd gir arbeidstaker rett til å varsle eksternt til en offentlig myndighet, noe statsforvalteren er."
+    },
+    "a31df522f84208e7": {
+      "id": "a31df522f84208e7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Forurensningsloven § 11 første ledd gir forurensningsmyndigheten, som omfatter statsforvalteren, hjemmel til å gi tillatelse til virksomhet som kan medføre forurensning etter søknad."
+    },
+    "a4feff021d733b4b": {
+      "id": "a4feff021d733b4b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Den eneste bestemmelsen i utdraget er en ikrafttredelsesbestemmelse uten hjemmel for skjemaets søknadsplikt."
+    },
+    "a5846824800c4fbb": {
+      "id": "a5846824800c4fbb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1",
+        "§49/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 49 gir forurensningsmyndigheten hjemmel til å pålegge opplysningsplikt, og forurensningsmyndigheten omfatter Miljødirektoratet og Statsforvalteren."
+    },
+    "a7d0ffd85170ea93": {
+      "id": "a7d0ffd85170ea93",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å gi tillatelse, og statsforvalteren er en del av denne myndigheten etter delegering."
+    },
+    "a910398a6205a50f": {
+      "id": "a910398a6205a50f",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsene i utdraget gir ikke direkte hjemmel for å utstede kopi av tidligere gitt løyve; skjemaet gjelder en praktisk tjeneste som faller inn under statsforvalterens myndighet etter § 27, men uten at det finnes en egen bestemmelse om kopiering."
+    },
+    "aaf550e544a4bf61": {
+      "id": "aaf550e544a4bf61",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder søknad om askespredning, men gravplassloven § 9 regulerer hvem som sørger for gravferden og inneholder ikke bestemmelser om askespredning, slik at hjemmelen ikke finnes i utdraget."
+    }
+  }
+}

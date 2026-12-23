@@ -1,0 +1,139 @@
+{
+  "svar": {
+    "d009cdee926cf126": {
+      "id": "d009cdee926cf126",
+      "hjemmel": "ja",
+      "valgt": [
+        "§57/ledd-2"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Skjemaet gjelder søknad om kryssing, framføring og graving i eller langs fylkesveg, som krever løyve fra vegstyremakta etter § 57 andre ledd, og fylkeskommunen er vegstyremakt for fylkesveg."
+    },
+    "d070ef644fe30e79": {
+      "id": "d070ef644fe30e79",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-1/ledd-1",
+        "§2A-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Arbeidsmiljøloven kapittel 2 A gir arbeidstakere rett til å varsle om kritikkverdige forhold og fastsetter at den enkelte virksomheten skal ha rutiner for intern varsling, hvilket utgjør grunnlaget for skjemaet."
+    },
+    "d0d85233ca318a94": {
+      "id": "d0d85233ca318a94",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene gir hjemmel for søknad om unntak fra krav om bestått i fellesfag; de nevnte paragrafene omhandler ikke slikt unntak."
+    },
+    "d1eadc06ee56d805": {
+      "id": "d1eadc06ee56d805",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 29-1 utpeker departementet som klageinstans for enkeltvedtak, men ved delegert myndighet er fylkeskommunen rette klageinstans for formelle feil ved privatistvurderinger."
+    },
+    "d3320ca24827e814": {
+      "id": "d3320ca24827e814",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder tilpasset studieløp, men § 6 om beskyttelse av betegnelser og de øvrige anførte paragrafene gir ikke grunnlag for slike søknader."
+    },
+    "d399d43e48b30d04": {
+      "id": "d399d43e48b30d04",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder søknad om mer opplæring for voksne, men § 4-3 omhandler skyss og losji, og ingen av de andre paragrafene gir hjemmel for slik søknad."
+    },
+    "d3aaaf639e6d8f33": {
+      "id": "d3aaaf639e6d8f33",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-5/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder valg av fremmedspråk, men § 3-5 gir kun rett til punktskrift for blinde, noe som er et helt annet tema, og bestemmelsen er derfor bare indirekte relevant."
+    },
+    "d49e9fd3f60fd186": {
+      "id": "d49e9fd3f60fd186",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-2/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen om elevens medvirkning er relevant for samtykke, men gir ikke direkte hjemmel for registrering av foresattinformasjon."
+    },
+    "d5cc3b3142b436da": {
+      "id": "d5cc3b3142b436da",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-4/ledd-2"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 12-4 andre ledd pålegger alle som arbeider på skolen å melde fra til rektor, ikke til fylkeskommunen, og skjemaet er derfor ikke hjemlet hos fylkeskommunen som mottaker."
+    },
+    "d69ba832c22ae3de": {
+      "id": "d69ba832c22ae3de",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet om påmelding til mer opplæring har ingen relevant hjemmel i de angitte bestemmelsene, som omhandler språk, skyss og andre forhold."
+    },
+    "d6f254f7eb47164f": {
+      "id": "d6f254f7eb47164f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for søknad om toppidrett ved en videregående skole; verken § 3-1 eller de øvrige paragrafene er relevante for dette spesifikke søknadsvedlegget."
+    },
+    "d955265a801ff392": {
+      "id": "d955265a801ff392",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1",
+        "§18"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsene gir vassdragsmyndigheten kompetanse til å fastsette at det ikke trengs konsesjon for tiltak som må ha tillatelse etter andre lover, og til å avgjøre konsesjonsplikt, og fylkeskommunen kan ha fått delegert denne myndigheten."
+    },
+    "db0b6cf8f6195370": {
+      "id": "db0b6cf8f6195370",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§16"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder innsynsrettigheter generelt, men §16 er kun unntaksbestemmelsen, mens selve retten til innsyn følger av personvernforordningen artikkel 15 som ikke er foreslått."
+    },
+    "db5e78d5a57a6e24": {
+      "id": "db5e78d5a57a6e24",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder erklæring for lærebedrifter, men de foreslåtte bestemmelsene om tvangsmulkt og skolemiljø er ikke grunnlaget for slik erklæring."
+    },
+    "dd9aca7b67b6124f": {
+      "id": "dd9aca7b67b6124f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4-1",
+        "§8-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder høring av planprogram, og § 4-1 første ledd gir hjemmel for planprogram for regionale planer, mens § 8-1 gir fylkeskommunen ansvar for å utarbeide regionale planer."
+    },
+    "dfd30d155b7637a3": {
+      "id": "dfd30d155b7637a3",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-60"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 10-60 regulerer utbetaling av tilgodebeløp, men sier ikke hvem som har ansvaret for å utarbeide eller behandle et refusjonsskjema, og bestemmelsen gjelder skatt og avgift, ikke nødvendigvis Brakars område."
+    }
+  }
+}

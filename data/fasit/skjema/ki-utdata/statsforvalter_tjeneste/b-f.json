@@ -1,0 +1,169 @@
+{
+  "svar": {
+    "f0b138ac2680eb9c": {
+      "id": "f0b138ac2680eb9c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1",
+        "§7-2/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-2 gir klageretten til statsforvalteren for vedtak om tjenester, noe som er grunnlaget for skjemaet."
+    },
+    "f16a21b7ec3db198": {
+      "id": "f16a21b7ec3db198",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen stiller krav om tillatelse for avfallsanlegg, og forurensningsmyndigheten (som statsforvalteren utøver) er generell myndighet til å gi slik tillatelse."
+    },
+    "f2025efaa1b23e9f": {
+      "id": "f2025efaa1b23e9f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4/ledd-6"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet omfatter flere typer henvendelser, og § 4 sjette ledd gir hjemmel for forskrift om søknad om registrering, men det er ikke klart om statsforvalteren er rette instans for alle skjemaets funksjoner, da tilsynsmyndighet i utgangspunktet er departementet."
+    },
+    "f2630e7497eb4987": {
+      "id": "f2630e7497eb4987",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om tillatelse til mudring, dumping og utfylling, og § 11 første ledd gir hjemmel for slik tillatelse til forurensningsmyndigheten."
+    },
+    "f2d19c3d654a244e": {
+      "id": "f2d19c3d654a244e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, men hvem som er forurensningsmyndighet fremgår ikke av teksten."
+    },
+    "f30a5ae1749ac499": {
+      "id": "f30a5ae1749ac499",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§39"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder samtykke til disposisjoner som krever statsforvalterens godkjenning, men § 34 om habilitet er ikke grunnlaget, mens § 39 er et eksempel på slike disposisjoner."
+    },
+    "f31aecf2c8a02895": {
+      "id": "f31aecf2c8a02895",
+      "hjemmel": "ja",
+      "valgt": [
+        "§53/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 53 første ledd gir hjemmel for rapporterings- og regnskapsplikt for verger og statsforvalteren."
+    },
+    "f4e61e966d2abf59": {
+      "id": "f4e61e966d2abf59",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "Skjemaet gjelder årlig rapportering som er en opplysningsplikt etter § 49, men forurensningsmyndigheten (Miljødirektoratet/Statsforvalteren) må ha pålagt rapportering, og myndigheten er delegert til den foreslåtte."
+    },
+    "f57ea017cbe85df1": {
+      "id": "f57ea017cbe85df1",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9/ledd-5"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen omhandler kommunens ansvar for gravferd, men skjemaet gjelder søknad om askespredning, som ikke er regulert i utdraget."
+    },
+    "f5ed71f59602b4e1": {
+      "id": "f5ed71f59602b4e1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir hjemmel til å søke tillatelse til forurensende tiltak som mudring og dumping, og statsforvalteren er forurensningsmyndighet."
+    },
+    "f63148e6fb95875a": {
+      "id": "f63148e6fb95875a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Den eneste bestemmelsen i utdraget er en ikrafttredelsesbestemmelse uten hjemmel for skjemaets søknadsplikt."
+    },
+    "f6bce3f5b0902618": {
+      "id": "f6bce3f5b0902618",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder overføring av siidaandel, men ingen av de oppgitte paragrafene hjemler dette"
+    },
+    "f8ba7af37298094b": {
+      "id": "f8ba7af37298094b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Utdraget fra vergemålsloven gjelder tingrettens behandling av vergemålssaker, ikke godtgjøring for representanter og verger, og gir ikke grunnlag for skjemaet."
+    },
+    "fa5519e7d1465982": {
+      "id": "fa5519e7d1465982",
+      "hjemmel": "ja",
+      "valgt": [
+        "§32/ledd-1"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "§32 regulerer klagens form og innhold, men skjemaet er en melding om klagerett, ikke selve klagen, og klageinstansen kan være et annet organ enn statsforvalteren."
+    },
+    "fb857049f5128077": {
+      "id": "fb857049f5128077",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen gir kommunen kompetanse til å pålegge tiltak etter skade på skog, ikke Nibio, og skjemaet gjelder innmelding av skogskader."
+    },
+    "fc56de5ae678e43f": {
+      "id": "fc56de5ae678e43f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-2/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder ekstern varsling til offentlig myndighet, og § 2A-2 andre ledd gir arbeidstaker rett til å varsle eksternt til en offentlig myndighet, noe statsforvalteren er."
+    },
+    "fe64b586028c2eef": {
+      "id": "fe64b586028c2eef",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1",
+        "§49/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 49 gir forurensningsmyndigheten hjemmel til å pålegge opplysningsplikt, og forurensningsmyndigheten omfatter Statsforvalteren."
+    },
+    "ff8a531f22dd7697": {
+      "id": "ff8a531f22dd7697",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 20 gir statsforvalteren hjemmel til å gi tillatelse til spredning av aske, og skjemaet gjelder søknad om slik tillatelse."
+    },
+    "fff62fc3296459e5": {
+      "id": "fff62fc3296459e5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "begrunnelse": "Søknad om å bli verje hjemles i § 56, som ikke er i utdraget."
+    }
+  }
+}

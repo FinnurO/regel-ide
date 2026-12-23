@@ -1,0 +1,188 @@
+{
+  "svar": {
+    "e01000aab4b45789": {
+      "id": "e01000aab4b45789",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir hjemmel for et skjema om henvisning til PP-tjenesten; skjemaet gjelder en prosedyre som ikke er regulert i utdraget."
+    },
+    "e121b9509a7b417f": {
+      "id": "e121b9509a7b417f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-3/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir fylkeskommunen ansvar for å vurdere forsvarlig skyss, noe som er grunnlaget for svar på tilbud om videregående opplæring."
+    },
+    "e1b8510b36cfe414": {
+      "id": "e1b8510b36cfe414",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget hjemler en gravemelding; de aktuelle bestemmelsene gjelder avfallshåndtering og forurensning."
+    },
+    "e2e9bb838c5762af": {
+      "id": "e2e9bb838c5762af",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23-3"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 23-3 gjelder godkjenning av utenlandsk fag- og yrkesopplæring, men er ikke relevant for godkjenning av tidligere bestått videregående opplæring generelt, og kompetansen ligger til departementet, ikke fylkeskommunen."
+    },
+    "e3cf908970288102": {
+      "id": "e3cf908970288102",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-3/ledd-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen gir elevene rett til opplæring i kvensk eller finsk, men angir ikke fylkeskommunen som ansvarlig for å motta melding."
+    },
+    "e41b3b1aeca1ba45": {
+      "id": "e41b3b1aeca1ba45",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18-3"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 18-3 gir rett til videregående opplæring for voksne og fylkeskommunen skal sørge for tilbud, men skjemaet gjelder modulstrukturert læreplan, som ikke er direkte hjemlet i bestemmelsen."
+    },
+    "e56b4353c22947ae": {
+      "id": "e56b4353c22947ae",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder innsynskrav, og retten til innsyn følger av personvernforordningen artikkel 15, ikke av den foreslåtte unntaksbestemmelsen § 17."
+    },
+    "e6b78da2711eaf59": {
+      "id": "e6b78da2711eaf59",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-8"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen om informasjon til elevane og foreldra er relevant, men gir ikke direkte hjemmel for registrering av kontaktinformasjon."
+    },
+    "e76cb87fa0b1e1bb": {
+      "id": "e76cb87fa0b1e1bb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-9"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Fylkeskommunen har etter opplæringsloven § 7-9 plikt til å kontrollere at lærebedriftene oppfyller kravene, noe som gir grunnlag for årlig rapportering."
+    },
+    "e7ed1e2d3544d965": {
+      "id": "e7ed1e2d3544d965",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene hjemler unntak fra bestått i fellesfag; dette følger av forskrift om eksamen."
+    },
+    "e80e008e1d543938": {
+      "id": "e80e008e1d543938",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder restplass i videregående opplæring, men ingen av de oppgitte paragrafene omhandler dette."
+    },
+    "e87c867574c84585": {
+      "id": "e87c867574c84585",
+      "hjemmel": "ja",
+      "valgt": [
+        "§33"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 33 gir direkte hjemmel for søknad om løyve til å plassere reklameskilt ved offentlig veg, og kompetansen ligger til vegstyremakta, som fylkeskommunen er."
+    },
+    "e92d68e76c6832de": {
+      "id": "e92d68e76c6832de",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av opplæringslovens bestemmelser gir uttrykkelig hjemmel for at elever kan søke om å gå på en annen skole enn nærskolen; § 2-6 regulerer kun retten til skoleplass i nærmiljøet og kommunens adgang til å fastsette skolekretser, ikke fylkeskommunens behandling av søknader om skolebytte."
+    },
+    "ea17dce61c7d8022": {
+      "id": "ea17dce61c7d8022",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Utdraget inneholder ikke bestemmelser om klage på formelle feil under eleveksamen, og § 3-6 er kun om særskilt språkopplæring i grunnskolen."
+    },
+    "eaa3f39b0bdefe3e": {
+      "id": "eaa3f39b0bdefe3e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 28 første ledd gir rett til å klage på enkeltvedtak, og fylkeskommunen er klageinstans for TT-kort-vedtak etter §28 andre ledd."
+    },
+    "eb3b3195e405e2eb": {
+      "id": "eb3b3195e405e2eb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 3 gir hjemmel for at privatister må søke om oppmelding til eksamen, og fylkeskommunen er ikke nevnt da forskriften gjelder Universitetet i Stavanger, så aktør er usikker."
+    },
+    "ec7e44a2d7d0c0c9": {
+      "id": "ec7e44a2d7d0c0c9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-6",
+        "§11-7"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder samtykke til individuelt tilrettelagt opplæring, og §11-6 gir retten til slik opplæring og §11-7 regulerer vedtaket og sakkyndig vurdering, hvor fylkeskommunen er ansvarlig."
+    },
+    "ecbabc966aef64dc": {
+      "id": "ecbabc966aef64dc",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de foreslåtte eller øvrige bestemmelsene gir hjemmel for godkjenning av utvekslingsår i videregående opplæring."
+    },
+    "ed1a69d03b685f51": {
+      "id": "ed1a69d03b685f51",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder endring av søknad om godkjenning, men § 2-1 legger godkjenningsmyndigheten til departementet, ikke fylkeskommunen."
+    },
+    "eec741b6cf8cdc95": {
+      "id": "eec741b6cf8cdc95",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11-13"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11-13 pålegger kommunen og fylkeskommunen å ha en pedagogisk-psykologisk tjeneste, men gir ikke direkte hjemmel for henvisning for private; § 22-2 er relevant for private skoler."
+    },
+    "ef32eb4b0aa82d7a": {
+      "id": "ef32eb4b0aa82d7a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-1",
+        "§6-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsene gir departementet hjemmel til å fastsette forskrift om fritak fra opplæring i ett av skriftspråkene, og fylkeskommunen er ansvarlig for å behandle søknader om fritak for privatister."
+    },
+    "efa74c8734719876": {
+      "id": "efa74c8734719876",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-5"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-5 gir fylkeskommunen kompetanse til å godkjenne lærebedrifter, og bestemmelsen er dermed hjemmel for søknaden og legger ansvaret til fylkeskommunen."
+    }
+  }
+}

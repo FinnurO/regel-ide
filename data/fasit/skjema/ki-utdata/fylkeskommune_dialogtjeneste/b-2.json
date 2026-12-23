@@ -1,0 +1,165 @@
+{
+  "svar": {
+    "20177d33e1f61fbf": {
+      "id": "20177d33e1f61fbf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-3"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 2-3 gir klageadgang for den som ikke får den hjelp som er bestemt i loven, og fylkeskommunen bestemmer klageorganet."
+    },
+    "215fe703701c1ae9": {
+      "id": "215fe703701c1ae9",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-6"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 5-6 gir rett til læreplass, men skjemaet gjelder søknad, og bestemmelsen fastsetter ikke at fylkeskommunen er mottaker eller behandler av en manuell søknad."
+    },
+    "21b6107e016ff5b3": {
+      "id": "21b6107e016ff5b3",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Retten til videregående opplæring følger av § 5-1, men skjemaet gjelder utvekslingselev og bestemmelsen sier ikke hvem som avgjør søknaden."
+    },
+    "21fbcc11e95f2f9e": {
+      "id": "21fbcc11e95f2f9e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§33"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Skjemaet gjelder løyve til å plassere reklameskilt ved offentlig veg, og § 33 krever løyve fra 'vegstyremakta' som etter delegasjon kan være fylkeskommunen."
+    },
+    "227c66be6816ffdc": {
+      "id": "227c66be6816ffdc",
+      "hjemmel": "ja",
+      "valgt": [
+        "§32/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om tillatelse til å legge ledningsanlegg over, under eller langs offentlig veg, og § 32 første ledd krever særskilt løyve fra vegstyremakta, som for fylkesveg er fylkeskommunen."
+    },
+    "23c3906031d9aac9": {
+      "id": "23c3906031d9aac9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-8"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-8 gir fylkeskommunen plikt til å gi tilskudd til godkjente lærebedrifter, som er grunnlaget for søknaden."
+    },
+    "23d2b0c66fe57492": {
+      "id": "23d2b0c66fe57492",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§18 første ledd gir parten rett til innsyn, og fylkeskommunen er forvaltningsorganet som må håndtere dette."
+    },
+    "25eceadb1830ebf7": {
+      "id": "25eceadb1830ebf7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 28 første ledd gir klagerett på enkeltvedtak, og fylkeskommunen er angitt i andre ledd som klageinstans for vedtak truffet av kommunale eller fylkeskommunale organer."
+    },
+    "270494269a7f0087": {
+      "id": "270494269a7f0087",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-1 definerer kandidat for fagbrev på jobb og angir virkeområdet for læretid i bedrift, og fylkeskommunen har ansvar for opplæringen etter kapittel 7."
+    },
+    "281f77769c68cd63": {
+      "id": "281f77769c68cd63",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget regulerer melding om elev som avbryter opplæringen, og den foreslåtte § 3-7 gjelder innføringsopplæring for nyankomne, ikke avbrudd."
+    },
+    "288497e9b926d1c8": {
+      "id": "288497e9b926d1c8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§29-1"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§29-1 sier at departementet er klageinstans for enkeltvedtak, men ikke fylkeskommunen."
+    },
+    "28aa2465761b5aca": {
+      "id": "28aa2465761b5aca",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§25-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§25-2 regulerer nasjonal database for vitnemål og dokumentasjon av kompetanse, noe som er relevant for bestilling av kompetansebevis, men gir ikke direkte hjemmel for selve bestillingen."
+    },
+    "293534842a457534": {
+      "id": "293534842a457534",
+      "hjemmel": "nelig",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder samtykke til tilrettelegging og opplæring, men de foreslåtte bestemmelsene er generelle om tilpasset opplæring og sakkyndig vurdering, og ingen gir direkte hjemmel for et slikt samtykke."
+    },
+    "295a455c3c8d5146": {
+      "id": "295a455c3c8d5146",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av de anførte bestemmelsene gir hjemmel for permisjonssøknad; opplæringslova har ikke bestemmelser om permisjon fra videregående opplæring."
+    },
+    "2ab795ac37e229d4": {
+      "id": "2ab795ac37e229d4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 7-2 gir grunnlag for endring av kontrakt om opplæring, som dekker melding om endring i læreforholdet, og fylkeskommunen er ansvarlig for oppfølgingen."
+    },
+    "2d1f87edfe919e88": {
+      "id": "2d1f87edfe919e88",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget hjemler fritak fra faget yrkesfaglig fordypning."
+    },
+    "2d54d66a34f7c861": {
+      "id": "2d54d66a34f7c861",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder modulstrukturert videregående opplæring, men de aktuelle bestemmelsene omhandler skyss, skolefritidsordning og overgang fra barnehage, uten grunnlag for slik melding."
+    },
+    "2e738f6b3fd815d1": {
+      "id": "2e738f6b3fd815d1",
+      "hjemmel": "delvis",
+      "valgt": [
+        "a15"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Retten til innsyn er fastsatt i personvernforordningen artikkel 15, som er relevant for skjemaet, men den foreslåtte paragrafen om taushetsplikt gir ikke grunnlag for innsynskrav."
+    },
+    "2e77ee6a410b0822": {
+      "id": "2e77ee6a410b0822",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-3"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§8-3 gir departementet myndighet til å oppnevne klagenemnder for klager over ikke bestått fag- eller sveineprøve, men ikke fylkeskommunen."
+    }
+  }
+}
