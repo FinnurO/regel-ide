@@ -9,13 +9,14 @@ som `maskinelt_foreslatt`.
 
 ## Innhold
 
-99 kanter: 71 F, 17 K, 8 M, 2 P, 1 R. Kildene:
+101 kanter: 71 F, 18 K, 8 M, 2 P, 2 R. Kildene:
 
 - sameloven kapittel 3 (§§ 3-1 til 3-15)
 - forskrift om forvaltningsområdet for samiske språk (2005-06-17-657) § 1
 - forskrift til samelovens språkregler (2003-01-07-13) §§ 1–3
 - forskrift om opplæring i samisk for voksne (1992-03-31-204) § 2
 - delegeringsvedtaket 2009-06-26-869 og ressortvedtaket 2009-12-18-1582 vedlegg 3
+- delegeringsvedtaket 2004-12-10-1607 etter § 2-11 (s01, s02; utenfor kapittel 3, rettet fordi fasitkantene u281 og u282 har feil departement)
 - bestemmelsene i andre lover som peker på gruppene: helse- og omsorgstjenesteloven § 3-10 fjerde ledd, helseforetaksloven § 35 tredje
   ledd, finnmarksloven § 44 og opplæringslova § 3-2 annet ledd
 
@@ -48,6 +49,7 @@ foreslås ikke på nytt. Finnes ikke en node, en hjemmel eller et sitat nøyakti
 - `juristrunde/runde1/`: 57 holder, 37 innvendinger (1 høy, 13 middels, 23 lave), 2 kontroller.
 - `juristrunde/svar.json`: modellererens svar (32 aksepter, 1 delvis, 6 avvis).
 - `juristrunde/runde2/`: 5 godtar, 2 presiserer, 0 fastholder. Ingen uenighet står igjen.
+- `juristrunde/tillegg-s01-s02/`: tilleggskontrollen av s01 og s02 (to lave innvendinger, rettet). Ikke med i presisjonsmålingen.
 
 Presisjonen i runde 1 er 0,61 (Wilson 95 %: 0,51–0,70), 57/94, med de to kontrollene utenfor nevneren (data/fasit/presisjon.json,
 `strukturfasit-sameloven-kap3`). Den rettede fila er ikke målt på nytt.

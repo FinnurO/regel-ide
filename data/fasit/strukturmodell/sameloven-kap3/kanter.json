@@ -20,7 +20,9 @@
     "hfl": "https://lovdata.no/eli/lov/2001/06/15/93/nor",
     "fil": "https://lovdata.no/eli/lov/2005/06/17/85/nor",
     "oppl": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
-    "dep10": "https://lovdata.no/eli/forskrift/2009/12/18/1582/nor"
+    "dep10": "https://lovdata.no/eli/forskrift/2009/12/18/1582/nor",
+    "del04": "https://lovdata.no/eli/forskrift/2004/12/10/1607/nor",
+    "ko": "https://lovdata.no/eli/forskrift/2019/03/30/2307/nor"
   },
   "noder": {
     "suk": {
@@ -196,6 +198,10 @@
     "norge": {
       "begrep": "4e6f7267-6500-4463-9001-000000000463",
       "term": "Norge"
+    },
+    "kdd": {
+      "orgnr": "972417858",
+      "navn": "Kommunal- og distriktsdepartementet"
     }
   },
   "kanter": [
@@ -1671,6 +1677,42 @@
       "sitat": "Språkutviklingskommunar og språkvitaliseringskommunar kan gi forskrift om at elevane skal ha grunnleggjande opplæring i samisk språk og samisk kultur",
       "kunnskapsstatus": "normalisering",
       "begrunnelse": "Som k87."
+    },
+    {
+      "id": "s01",
+      "kategori": "R",
+      "type": "har_delegert_til",
+      "fra": "kongen",
+      "til": "kdd",
+      "hjemmel": "del04:ledd-1",
+      "avgrensning": "Kongens myndighet etter sameloven § 2-11, innen rammene i foredraget; myndigheten har fulgt ansvaret for § 2-11: Kommunal- og regionaldepartementet (vedtaket, 2004), Arbeids- og inkluderingsdepartementet 2006–2009, Fornyings-, administrasjons- og kirkedepartementet fra 2010 (forskrift 2009-12-18-1582 vedlegg 3), Kommunal- og moderniseringsdepartementet 2014–2021 (forskrift 2021-02-19-489) og Kommunal- og distriktsdepartementet fra 2022; overføringene i 2006, 2014 og 2022 er ikke kontrollert i korpuset",
+      "sitat": "Kongens myndighet etter lov 12. juni 1987 nr. 56 om Sametinget og andre samiske rettsforhold (sameloven) § 2-11 delegeres til Kommunal- og regionaldepartementet",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Kommunal- og distriktsdepartementet har myndigheten i dag fordi den har fulgt ansvaret for § 2-11, ikke bare fordi enheten er den samme som Kommunal- og regionaldepartementet (Forvaltningsdatabasen 9000; aldri hjemmel, CLAUDE.md §24). Kjeden er en slutning (juristens tilleggskontroll, s01). I fasitfila (sameloven.json) har «departementet» (a17) riktig referent, Kommunal- og regionaldepartementet, og u279 har Kongen → Kommunal- og regionaldepartementet. I den delte basen står u281 og u282 med Arbeids- og inkluderingsdepartementet som innehaver, og u279 finnes ikke (ingen aktør for det gamle navnet). s01 og s02 er de riktige kantene i dag.",
+      "kommentar": "Utenfor kapittel 3 (§ 2-11, valg til Sametinget). Tatt med etter funnet fra arbeidet med «departementet»-kantene (#580)."
+    },
+    {
+      "id": "s02",
+      "kategori": "K",
+      "type": "normgivning",
+      "normform": "forskrift",
+      "fra": "kdd",
+      "hjemmel": "del04:ledd-3",
+      "objekt": "mindre viktige endringer i forskrift om valg til Sametinget, også tilpasning til valgloven og oppfølging av endringer i sameloven",
+      "avgrensning": "mindre viktige endringer; andre endringer fastsettes fortsatt av Kongen; kompetansen gjelder fordi første ledd delegerer «innen de rammer som fremgår av foredraget»; myndigheten har fulgt ansvaret for § 2-11: Kommunal- og regionaldepartementet (vedtaket, 2004), Arbeids- og inkluderingsdepartementet 2006–2009, Fornyings-, administrasjons- og kirkedepartementet fra 2010 (forskrift 2009-12-18-1582 vedlegg 3), Kommunal- og moderniseringsdepartementet 2014–2021 (forskrift 2021-02-19-489) og Kommunal- og distriktsdepartementet fra 2022; overføringene i 2006, 2014 og 2022 er ikke kontrollert i korpuset",
+      "delegeringsadgang": "ikke_regulert",
+      "sitat": "Departementet kan foreta mindre viktige endringer i forskrift om valg til Sametinget",
+      "kunnskapsstatus": "fortolkning",
+      "tolkningsargumenter": [
+        "ordlyd",
+        "kontekst_system"
+      ],
+      "begrunnelse": "Tredje ledd er foredraget. Det får virkning gjennom første ledd, som delegerer innen rammene i foredraget. «Departementet» er departementet myndigheten delegeres til (juristens tilleggskontroll, s02). I fasitfila (sameloven.json) har «departementet» (a17) riktig referent, Kommunal- og regionaldepartementet, og u279 har Kongen → Kommunal- og regionaldepartementet. I den delte basen står u281 og u282 med Arbeids- og inkluderingsdepartementet som innehaver, og u279 finnes ikke (ingen aktør for det gamle navnet). s01 og s02 er de riktige kantene i dag.",
+      "kommentar": "Utenfor kapittel 3. Når s02 er skrevet, bør u282 i basen revideres eller avvises (feil innehaver i basen; fasitfila er riktig). u281 og u280 bør avvises fordi annet ledd bare gjengir forarbeidene («bør»)."
     }
   ],
   "ikke_modellert": [
@@ -1759,8 +1801,12 @@
       "grunn": "Juristrunde 1 (k61, godtatt): «kan etterspørre samisk språkkunnskap» sier at kvalifikasjonskravet er lovlig. Det er et materielt vilkår for ansettelseskompetansen (regellaget), ikke K. (tidligere k62)"
     },
     {
-      "hjemmel": "kirkeordningen §42a/ledd-3",
+      "hjemmel": "ko:§42a/ledd-3",
       "grunn": "«Kirkelige organer skal legge til rette for» individuelle kirkelige tjenester på samisk i menighetene i språkutviklings- og språkvitaliseringskommunene (forskrift 2019-03-30-2307). Juristen foreslo F sorge_for fra Den norske kirke til hver kategori (runde 2, k44). Den norske kirke finnes ikke som aktør i basen; ikke modellert (uklarhetslisten)."
+    },
+    {
+      "hjemmel": "del04:ledd-2",
+      "grunn": "Gjengir Ot.prp. nr. 33 (1986–1987): endring av valgreglene «bør avgjøres ved kongelig resolusjon», og mindre viktige endringer «bør kunne fastsettes av departementet». Ikke hjemmel for kompetanse; fasitkantene u280 og u281 bør avvises."
     }
   ]
 }

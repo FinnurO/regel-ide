@@ -1417,6 +1417,12 @@ modellert. Prosjekteieren ville at Kautokeino, Karasjok og de andre skal vise pl
   begunstigede hører til regellaget (begrepsmanualen §F).
 - **Forskriften fra 2003 viser til § 3-3 slik den lød da.** Henvisningene er lest etter innholdet de hadde (juristrunde 1, k69 og k77): Sametinget,
   Samisk høgskole og de statlige samiske skolene har svar muntlig og skriftlig, UiT bare skriftlig.
+- **Sameloven § 2-11 (utenfor kapittel 3):** i den delte basen står fasitkantene u281 og u282 med Arbeids- og inkluderingsdepartementet som
+  innehaver. Fasitfila er riktig («departementet» er Kommunal- og regionaldepartementet etter delegeringsvedtaket 2004-12-10-1607), men u279
+  (Kongen → det departementet) finnes ikke i basen. Kantfila har kantene slik de gjelder i dag: s01 (R har_delegert_til fra Kongen) og s02 (K
+  normgivning), begge hos Kommunal- og distriktsdepartementet, med kjeden departementene imellom i avgrensningen. u282 bør revideres eller
+  avvises når s02 er skrevet; u280 og u281 bør avvises fordi annet ledd bare gjengir forarbeidene. Funnet kom fra arbeidet med
+  «departementet»-kantene (#580); juristen kontrollerte s01 og s02 (`juristrunde/tillegg-s01-s02/`, to lave innvendinger, rettet).
 - **Forvaltningsansvaret** for kapittel 3: Arbeids- og inkluderingsdepartementet (2006–2009) til 31.12.2009 (delegeringsvedtaket 2009-06-26-869
   punkt 1), Fornyings-, administrasjons- og kirkedepartementet fra 1.1.2010 (ressortvedtaket 2009-12-18-1582 vedlegg 3). Kjeden videre er ikke
   modellert.
@@ -1453,8 +1459,9 @@ https://forvaltningsdatabasen.sikt.no/
 ### 17.4 Måling
 
 Kjørt mot `regelide_test` (kopi av den delte basen 2026-12-23, etter #574), API på 5395, aktørsiden fra en eksport av kopien på 5381.
-- **Import:** tørrkjøring 10 klasser og 99 kanter, ingenting skrevet; skriving 10 og 99 (alle `maskinelt_foreslatt`, med proveniens); andre
-  kjøring 0 nye (10 klasser og 99 kanter finnes).
+- **Import:** tørrkjøring 10 klasser og 101 kanter, ingenting skrevet; skriving 10 og 101 (alle `maskinelt_foreslatt`, med proveniens); andre
+  kjøring 0 nye (10 klasser og 101 kanter finnes). Kjørt på nytt i en ny kopi etter at s01 og s02 kom til; tallene for aktørene under er fra første
+  kopi (s01 og s02 gjelder departementet, ikke gruppene).
 - **Kautokeino og Karasjok kommune:** før 214 koblinger via «kommune» og 0 via gruppene, 3 rettskilder. Etter: 14 via
   språkutviklingskommunene, 7 via «offentlig organ i forvaltningsområdet for samiske språk», 2 via forvaltningsområdet og 216 via «kommune»
   (k51 og k55); 4 rettskilder. «Ikke modellert ennå» er borte for gruppene; den står bare igjen på rollen «lokal barnehagemyndighet».
