@@ -1,7 +1,7 @@
 # Kantfil: sameloven kapittel 3 (samisk språk)
 
 `kanter.json` modellerer pliktene, oppgavene og kompetansen i sameloven kapittel 3 og forskriftene etter kapitlet, slik at kommunene og
-fylkeskommunene i forvaltningsområdet for samiske språk viser dem på aktørsiden gjennom gruppene sine (docs/37 §16). Før fila hadde gruppene
+fylkeskommunene i forvaltningsområdet for samiske språk viser dem på aktørsiden gjennom gruppene sine (docs/37 §17). Før fila hadde gruppene
 ingen hjemmelskanter, og aktørsiden viste «Ikke modellert ennå» (docs/37 §15.1).
 
 Fila er laget av en KI-agent og angrepet av juristagenten i to runder (CLAUDE.md §23). Den er ikke menneskelig verifisert. Kantene skrives

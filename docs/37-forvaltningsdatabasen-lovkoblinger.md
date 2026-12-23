@@ -1398,13 +1398,14 @@ Forslag som krever prosjekteierens ja (skriver til delt base):
    `departementet-binding:forskrift/2004/12/10/1607/nor` (`POST /api/funn`, grunn `annet_departement_navngitt`) gjør at de vises med advarsel.
    Fasitkantene u281 og u282 i sameloven har selv feil departement og bør rettes i fasiten.
 3. Eksporter på nytt (punkt 1).
-## 16. Sameloven kapittel 3: pliktene på gruppene (oppdraget 2026-12-23)
+
+## 17. Sameloven kapittel 3: pliktene på gruppene (oppdraget 2026-12-23)
 
 §15.1 fant at gruppene i forvaltningsområdet for samiske språk har null hjemmelskanter, fordi pliktene i sameloven kapittel 3 ikke var
 modellert. Prosjekteieren ville at Kautokeino, Karasjok og de andre skal vise pliktene sine. Kantene står nå i en kantfil,
 `data/fasit/strukturmodell/sameloven-kap3/kanter.json` (README-en der har formatet, innholdet og juristrundene).
 
-### 16.1 Modellen
+### 17.1 Modellen
 
 - **Parten er gruppen loven peker på.** Der gruppen ikke fantes som node, er det laget en klasse med definisjonen fra loven (ti i alt): «offentlig
   organ i forvaltningsområdet for samiske språk» (§ 3-1 nr. 2), «fylkeskommune i forvaltningsområdet for samiske språk», statlige og lokale
@@ -1420,14 +1421,14 @@ modellert. Prosjekteieren ville at Kautokeino, Karasjok og de andre skal vise pl
   punkt 1), Fornyings-, administrasjons- og kirkedepartementet fra 1.1.2010 (ressortvedtaket 2009-12-18-1582 vedlegg 3). Kjeden videre er ikke
   modellert.
 
-### 16.2 Import
+### 17.2 Import
 
 `POST /api/fasit/kantfil/import?fil=sameloven-kap3` er tørrkjøring; `&skriv=true` skriver (`KantfilImportTjeneste`, src/RegelIde.Data/Kantfil.cs).
 Kantene får status `maskinelt_foreslatt` og oppdagelseskilden `fasit:sameloven-kap3:<id>`, som presisjonsregisteret slår opp på
 (`strukturfasit-sameloven-kap3`). Finnes ikke en node, en hjemmel eller et sitat nøyaktig, skrives ingenting. En kant fra en tidligere kjøring
 skrives ikke på nytt, og en endret rad gir en melding i stedet for en ny kant.
 
-### 16.3 Uklarheter
+### 17.3 Uklarheter
 
 Ting som ikke er avgjort, og som ikke er modellert eller er modellert med forbehold:
 - **Tilsynet (fasiten u270)** etter forskrift til samelovens språkregler § 1 første ledd peker på dagens Arbeids- og inkluderingsdepartementet.
@@ -1449,7 +1450,7 @@ Ting som ikke er avgjort, og som ikke er modellert eller er modellert med forbeh
 Kilde for Forvaltningsdatabasen: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 23. desember 2026, fra
 https://forvaltningsdatabasen.sikt.no/
 
-### 16.4 Måling
+### 17.4 Måling
 
 Kjørt mot `regelide_test` (kopi av den delte basen 2026-12-23, etter #574), API på 5395, aktørsiden fra en eksport av kopien på 5381.
 - **Import:** tørrkjøring 10 klasser og 99 kanter, ingenting skrevet; skriving 10 og 99 (alle `maskinelt_foreslatt`, med proveniens); andre
