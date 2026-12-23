@@ -202,4 +202,69 @@ public class AktorlisteFireKravTests(EmbeddedPostgresFixture fixture)
         Assert.Equal(1, svar.Register.Single(r => r.Id == dep.Id).Bundne);
         await tx.RollbackAsync();
     }
+
+    /// <summary>[Ny, byggesaken 2026-12-23 «departementet» på kantene, docs/37 §16] Lasteren har gjort «departementet» om til departementet, så
+    /// departementet er selv part. Kanten står blant de bundne (bindingen for rettskilden) og ikke blant de egne, så lenge leddet ikke nevner
+    /// departementet med navn. Er «departementet» et funn i rettskilden, merkes kanten med funnet. Peker bindingen på et annet departement, står
+    /// kanten blant de egne.</summary>
+    [Fact]
+    public async Task Departementet_som_lasteren_har_lost_opp_vises_gjennom_bindingen_per_hjemmel()
+    {
+        var (db, _, _) = await OppsettAsync();
+        await using var _db = db;
+        await using var tx = await db.Database.BeginTransactionAsync();
+        var tjeneste = new StrukturkantTjeneste(db);
+        var k = Kode();
+        var dep = await AktorAsync(db, $"Test{k}departementet");
+        var annet = await AktorAsync(db, $"Annet{k}departementet");
+        var (lov, eider) = await LovAsync(db, [dep.Navn], "Departementet kan gi forskrift.", $"Test{k}departementets vedtak kan påklages til departementet.");
+        var (funnlov, funneider) = await LovAsync(db, [dep.Navn], "Departementet kan gi forskrift om gebyr.");
+        var (annenlov, annenEider) = await LovAsync(db, [annet.Navn], "Departementet kan gi forskrift om ordningen.");
+        var generiske = new GeneriskNavneformTjeneste(db);
+        var nf = (await generiske.OpprettEllerFinnAsync("departementet", "test")).Navneform;
+        foreach (var (rid, d) in new[] { (lov, dep.Id), (annenlov, annet.Id) })
+        {
+            await generiske.OpprettBindingAsync(new NyNavneformBinding(nf.Id, rid, Kantnode.Virksomhet(d), KildeUtenforKorpusTekst: "Lovdata, feltet «Ansvarlig departement».",
+                KildeUtenforKorpusType: Strukturkanter.Register, KildeUtenforKorpusDokumentasjon: Strukturkanter.Sekundaer,
+                Kunnskapsstatus: Strukturkanter.EksterntDokumentert, Status: Strukturkanter.MaskineltForeslatt, OppdagelsesKilde: DepartementetBindingTjeneste.OppdagelsesKilde), "test");
+        }
+        await new FunnTjeneste(db).OpprettAsync(new NyttFunn(Funn.UklarhetHull, "hull", "«departementet» kan ikke bindes: funnloven", "Test.",
+            DepartementetBindingTjeneste.OppdagelsesKilde, EksternNokkel: DepartementetBindingTjeneste.FunnNokkelPrefiks + funnlov), "test");
+        async Task<Guid> Kant(Guid rid, string eid, Guid fra) => (await tjeneste.OpprettAsync(new NyStrukturkant(Strukturkanter.Kompetanse, Strukturkanter.Normgivning,
+            Kantnode.Virksomhet(fra), null, HjemmelRettskildeId: rid, HjemmelEid: eid, Normform: "forskrift", Objekt: "forskrift",
+            Status: Strukturkanter.MaskineltForeslatt, OppdagelsesKilde: "monster:test-departementet"), "test")).Kant.Id;
+        var bundet = await Kant(lov, eider[0], dep.Id);
+        var navngitt = await Kant(lov, eider[1], dep.Id);
+        var iFunn = await Kant(funnlov, funneider[0], dep.Id);
+        var feilDept = await Kant(annenlov, annenEider[0], dep.Id);
+
+        var svar = await new AktorLovkoblingTjeneste(db, tjeneste).AlleAsync();
+        var fil = svar.Aktorer.Single(x => x.Aktor.Id == dep.Id);
+        var b = Assert.Single(fil.Bundne, x => x.Id == bundet);
+        Assert.Equal(("departementet", "binding", Strukturkanter.MaskineltForeslatt, true), (b.Som!.Term, b.Som.Kilde, b.Som.BindingStatus, b.Som.Direkte));
+        var f = Assert.Single(fil.Bundne, x => x.Id == iFunn);
+        Assert.Equal(("funn", "«departementet» kan ikke bindes: funnloven"), (f.Som!.Kilde, f.Som.Funn));
+        Assert.DoesNotContain(fil.Egne, x => x.Id == bundet || x.Id == iFunn);
+        Assert.Contains(fil.Egne, x => x.Id == navngitt);
+        Assert.Contains(fil.Egne, x => x.Id == feilDept);
+        Assert.DoesNotContain(fil.Bundne, x => x.Id == navngitt || x.Id == feilDept);
+        var rad = svar.Register.Single(r => r.Id == dep.Id);
+        Assert.Equal((2, 2), (rad.Egne, rad.Bundne));
+        await tx.RollbackAsync();
+    }
+
+    [Theory]
+    [InlineData("Departementet kan gi forskrift.", true)]
+    [InlineData("etter samtykke fra departementets leder", true)]
+    [InlineData("Finansdepartementet kan gi forskrift.", false)]
+    [InlineData("Departementenes sikkerhets- og serviceorganisasjon", false)]
+    public void SierDepartementet_tar_ordet_og_genitiv_men_ikke_sammensetninger(string tekst, bool forventet) =>
+        Assert.Equal(forventet, BundneKanter.SierDepartementet(tekst));
+
+    [Theory]
+    [InlineData("Finansdepartementets vedtak kan påklages til departementet.", true)]
+    [InlineData("FINANSDEPARTEMENTET kan gi forskrift.", true)]
+    [InlineData("Departementet kan gi forskrift.", false)]
+    public void NevnerNavnet_tar_genitiv_og_store_bokstaver(string tekst, bool forventet) =>
+        Assert.Equal(forventet, BundneKanter.NevnerNavnet(tekst, ["Finansdepartementet", "departementet"]));
 }
