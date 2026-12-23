@@ -1,0 +1,261 @@
+{
+ "id": "0a7f5c7c-5f8f-40fa-acdf-c4f3496f0125",
+ "term": "departement",
+ "kategori": "klasse",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": "manuelt_foreslatt",
+ "medlemskapsregel": "organiseringsvedtak_departement",
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "93e29745-547b-4640-bef9-f9cab7319de1",
+    "begrepId": null,
+    "navn": "Finansdepartementet",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/1999/12/03/1203/nor/ledd-1",
+   "oppdagelsesKilde": "monster:klasse-departement-navnevedtak"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "manuelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "319b8f24-caee-4918-97e5-7fb121583495",
+    "begrepId": null,
+    "navn": "Forsvarsdepartementet",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "ad63b134-d309-4f5c-b653-c7d942b63347",
+    "begrepId": null,
+    "navn": "Justis- og beredskapsdepartementet",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2011/11/11/1090/nor/ledd-1",
+   "oppdagelsesKilde": "monster:klasse-departement-navnevedtak"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "28b7a7a4-b1e7-4a9f-a106-ad2acbad19be",
+    "begrepId": null,
+    "navn": "Kommunal- og distriktsdepartementet",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/12/22/3828/nor/punkt-3",
+   "oppdagelsesKilde": "monster:klasse-departement-navnevedtak"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "074b27a7-e7b2-45c8-8145-66991cfbd18d",
+    "begrepId": null,
+    "navn": "Landbruks- og matdepartementet",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2004/10/01/1304/nor/punkt-6",
+   "oppdagelsesKilde": "monster:klasse-departement-navnevedtak"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "manuelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "813eaef0-c782-44d4-a7ae-1d69f32eb95c",
+    "begrepId": null,
+    "navn": "Samferdselsdepartementet",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "manuelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "d64477b1-8483-4e72-bbe7-5d919361312e",
+    "begrepId": null,
+    "navn": "Utenriksdepartementet",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": {
+  "regel": "organiseringsvedtak_departement",
+  "hjemmel": null,
+  "kunnskapsstatus": "fortolkning",
+  "hull": 0,
+  "medlemmer": [
+   {
+    "id": "715b9543-1376-4e71-98d2-66defc1d5fad",
+    "navn": "Arbeids- og inkluderingsdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "79581a05-0924-4f42-95fd-e1cb45acf1e2",
+    "navn": "Barne- og familiedepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "b8a42232-4a24-40b2-81e6-e26ec6902a15",
+    "navn": "Digitaliserings- og forvaltningsdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "45dc03d2-42ba-4c98-9bbf-b1404b1813bf",
+    "navn": "Energidepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "93e29745-547b-4640-bef9-f9cab7319de1",
+    "navn": "Finansdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "fortolkning",
+    "aktorside": true
+   },
+   {
+    "id": "319b8f24-caee-4918-97e5-7fb121583495",
+    "navn": "Forsvarsdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "fortolkning",
+    "aktorside": true
+   },
+   {
+    "id": "a1369346-ba25-4d6a-8159-13f41aedadb0",
+    "navn": "Helse- og omsorgsdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "ad63b134-d309-4f5c-b653-c7d942b63347",
+    "navn": "Justis- og beredskapsdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "fortolkning",
+    "aktorside": true
+   },
+   {
+    "id": "bae9d760-9e80-4d6e-8192-b1a28de683c4",
+    "navn": "Klima- og miljødepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "28b7a7a4-b1e7-4a9f-a106-ad2acbad19be",
+    "navn": "Kommunal- og distriktsdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "fortolkning",
+    "aktorside": true
+   },
+   {
+    "id": "6cfad288-46c0-4bea-81b8-75d5259c03df",
+    "navn": "Kultur- og likestillingsdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "61b9a4f8-b938-4a97-903e-b993b0134fc8",
+    "navn": "Kunnskapsdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "074b27a7-e7b2-45c8-8145-66991cfbd18d",
+    "navn": "Landbruks- og matdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "fortolkning",
+    "aktorside": true
+   },
+   {
+    "id": "5b22447c-308b-4a63-be44-0c9b46e214ce",
+    "navn": "Nærings- og fiskeridepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "avledet",
+    "aktorside": true
+   },
+   {
+    "id": "813eaef0-c782-44d4-a7ae-1d69f32eb95c",
+    "navn": "Samferdselsdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "fortolkning",
+    "aktorside": true
+   },
+   {
+    "id": "d64477b1-8483-4e72-bbe7-5d919361312e",
+    "navn": "Utenriksdepartementet",
+    "omradekode": null,
+    "omrade": null,
+    "kunnskapsstatus": "fortolkning",
+    "aktorside": true
+   }
+  ]
+ },
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

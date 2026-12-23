@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klasse eller område med medlemmene — DigRett showcase</title>
+<meta name="description" content="En klasse, rolle eller et område fra lovteksten med alle medlemmene: for eksempel klassen «kommune» med alle kommunene.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/klasser/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../">Forside</a>
+      <a href="../rettskilder/">Rettskilder</a>
+      <a href="../virksomheter/">Virksomheter</a>
+      <a href="../aktorer/">Aktører</a>
+      <a href="../grupper/">Grupper</a>
+      <a href="../koblinger/">Koblinger</a>
+      <a href="../kjeden/">Kjeden</a>
+      <a href="../strukturmodell/">Strukturmodellen</a>
+      <a href="../funn/">Funn til vurdering</a>
+      <a href="../profil/">Profilforslag</a>
+      <a href="../pilot-barnehageloven/">Pilot</a>
+      <a href="../begreper/">Begreper</a>
+      <a href="../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap page-head">
+    <span class="eyebrow">Rettskilder · klasse eller område</span>
+    <h1 id="tittel">Klasse eller område</h1>
+    <p class="lead" id="ingress">Når loven sier «kommunen» eller «kommunene», gjelder det hver kommune. Her er klassen, rollen eller området som en tagg i lovteksten peker på, med alle medlemmene og hvorfor de er med. Klikk på et medlem for å se lovkoblingene i aktørlista.</p>
+  </div>
+
+  <!-- [Ny, oppdraget 2026-12-18 «tagg alt», docs/39 §6 og docs/09 §65] Data: nettside/data/klasser/<id>.json og register.json, eksportert med
+       nettside/tools/eksporter-taggeksempel.py. Medlemmene av en klasse med utledet medlemskap (klassen «kommune») er regnet ut av
+       områderegisteret (GET /api/gruppebegrep/{id}/utledet-medlemskap); de andre er M- og I-kantene, og for et område delene (O) og aktørene med
+       ansvarsområde eller sete der (A). Lenken til et medlem går til aktørsiden (aktorer/?id=<id>#<id>). -->
+  <div class="wrap" id="innhold"><p class="fine">Laster …</p></div>
+
+  <style>
+    .medlemmer td, .medlemmer th{ font-size: var(--ds-body-sm-font-size); }
+    .klasseliste{ columns: 2; }
+  </style>
+</main>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../">Forside</a></li>
+        <li><a href="../rettskilder/">Rettskilder</a></li>
+        <li><a href="../virksomheter/">Virksomheter</a></li>
+        <li><a href="../aktorer/">Aktører</a></li>
+        <li><a href="../grupper/">Grupper</a></li>
+        <li><a href="../koblinger/">Koblinger</a></li>
+        <li><a href="../kjeden/">Kjeden</a></li>
+        <li><a href="../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../funn/">Funn til vurdering</a></li>
+        <li><a href="../profil/">Profilforslag</a></li>
+        <li><a href="../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../begreper/">Begreper</a></li>
+        <li><a href="../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/nettside/data/README.md" target="_blank" rel="noopener">Datakontrakt</a></li>
+      </ul>
+    </div>
+    <p class="fine">Data eksportert fra den delte basen på et gitt tidspunkt — ikke sanntid. Lovteksten er fra Lovdata, under NLOD 2.0.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/feedback.js"></script>
+<script>
+(function () {
+  var S = DigRettSite;
+  var KATEGORI = { klasse: 'Klasse', rolle: 'Rolle', omrade: 'Område', gruppe: 'Gruppe' };
+  var KANT = { M: 'Medlem', I: 'Innehar rollen', O: 'Del av området', A: 'Ansvarsområde eller sete' };
+  var STATUS = { godkjent: 'Godkjent', faglig_vurdert: 'Faglig vurdert', maskinelt_foreslatt: 'Maskinelt forslag', manuelt_foreslatt: 'Manuelt forslag' };
+  function fmt(n) { return Number(n).toLocaleString('nb-NO'); }
+  function pill(t, tone, title) { return '<span class="pill" data-tone="' + (tone || 'neutral') + '"' + (title ? ' title="' + S.esc(title) + '"' : '') + '>' + S.esc(t) + '</span>'; }
+  function aktorLenke(id) { return '../aktorer/?id=' + encodeURIComponent(id) + '#' + encodeURIComponent(id); }
+  function navnHtml(a) {
+    if (!a) return 'ikke angitt';
+    if (a.aktorId) return a.aktorside ? '<a href="' + aktorLenke(a.aktorId) + '">' + S.esc(a.navn) + '</a>' : S.esc(a.navn);
+    var etikett = a.kategori ? ' <span class="meta" style="display:inline">(' + S.esc(KATEGORI[a.kategori] || a.kategori) + (a.omradetype ? ', ' + S.esc(a.omradetype) : '') + ')</span>' : '';
+    return (a.klasseside ? '<a href="?id=' + encodeURIComponent(a.begrepId) + '">' + S.esc(a.navn) + '</a>' : S.esc(a.navn)) + etikett;
+  }
+  function tabell(overskrift, forklaring, rader, kolonner) {
+    if (!rader.length) return '';
+    return '<h2>' + S.esc(overskrift) + ' (' + fmt(rader.length) + ')</h2><p>' + forklaring + '</p><div class="table-wrap"><table class="medlemmer"><thead><tr>' +
+      kolonner.map(function (k) { return '<th scope="col">' + S.esc(k) + '</th>'; }).join('') + '</tr></thead><tbody>' + rader.join('') + '</tbody></table></div>';
+  }
+  function kantRad(k) {
+    return '<tr><td>' + navnHtml(k.annen) + '</td><td>' + S.esc(KANT[k.kategori] || k.kategori) + ' (' + S.esc(k.typekode) + ')</td><td>' +
+      pill(STATUS[k.status] || k.status, (k.status === 'godkjent' || k.status === 'faglig_vurdert') ? 'success' : 'accent', k.oppdagelsesKilde) + '</td><td>' +
+      (k.hjemmelEid ? S.esc(k.hjemmelEid.replace(/^https:\/\/lovdata\.no\/eli\//, '').replace('/nor/', ' ')) : '<span class="meta">kilde utenfor korpus</span>') + '</td></tr>';
+  }
+  function vis(b) {
+    document.title = b.term + ' — ' + (KATEGORI[b.kategori] || 'Begrep') + ' — DigRett showcase';
+    document.getElementById('tittel').textContent = (KATEGORI[b.kategori] || 'Begrep') + ' «' + b.term + '»';
+    var html = '<p>' + pill(KATEGORI[b.kategori] || b.kategori, 'accent') + (b.omradetype ? pill(b.omradetype, 'neutral') : '') + (b.omradekode ? pill('kode ' + b.omradekode, 'neutral') : '') +
+      (b.godkjenning && b.godkjenning !== 'godkjent' ? pill(STATUS[b.godkjenning] || b.godkjenning, 'accent') : '') + '</p>';
+    if (b.utledet) {
+      var u = b.utledet;
+      html += '<h2>Medlemmer (' + fmt(u.medlemmer.length) + ')</h2><p>Medlemskapet er utledet: ' + S.esc(u.regel || '') + '. Hvert medlem har territoriekanten som premiss (kunnskapsstatus ' + S.esc(u.kunnskapsstatus || 'avledet') + ').' +
+        (u.hull ? ' ' + fmt(u.hull) + ' kunne ikke gjøres til medlem (hull).' : ' Ingen hull.') + '</p>' +
+        '<div class="table-wrap"><table class="medlemmer"><thead><tr><th scope="col">Medlem</th><th scope="col">Område</th><th scope="col">Kode</th></tr></thead><tbody>' +
+        u.medlemmer.slice().sort(function (a, c) { return a.navn.localeCompare(c.navn, 'nb'); }).map(function (m) {
+          return '<tr><td>' + navnHtml({ aktorId: m.id, navn: m.navn, aktorside: m.aktorside }) + '</td><td>' + S.esc(m.omrade || '') + '</td><td>' + S.esc(m.omradekode || '') + '</td></tr>';
+        }).join('') + '</tbody></table></div>';
+    }
+    var inn = b.kanter.filter(function (k) { return k.retning === 'inn'; });
+    var ut = b.kanter.filter(function (k) { return k.retning === 'ut'; });
+    var kol = ['Hvem', 'Hvordan', 'Status', 'Hjemmel'];
+    html += tabell('Medlemmer og innehavere', 'Aktørene og klassene som er registrert som medlem (M) eller innehaver (I).', inn.filter(function (k) { return k.kategori === 'M' || k.kategori === 'I'; }).map(kantRad), kol);
+    html += tabell('Aktører med ansvarsområde eller sete her', 'Aktørene som har området som ansvarsområde, sete eller rettskrets (A).', inn.filter(function (k) { return k.kategori === 'A'; }).map(kantRad), kol);
+    html += tabell('Deler av området', 'Områdene dette området består av (O).', ut.filter(function (k) { return k.kategori === 'O'; }).map(kantRad), kol);
+    html += tabell('Del av', 'Områdene og klassene dette er en del av eller medlem av.', ut.filter(function (k) { return k.kategori !== 'O'; }).concat(inn.filter(function (k) { return k.kategori === 'O'; })).map(kantRad), kol);
+    if (!b.utledet && !b.kanter.length) html += '<p>' + pill('Ingen medlemmer registrert', 'warning') + ' Klassen har verken en medlemsregel eller registrerte medlemmer ennå.</p>';
+    html += '<p class="fine">Kilde: ' + S.esc(b._kilde) + '.</p>';
+    document.getElementById('innhold').innerHTML = html;
+  }
+  function visListe(reg) {
+    document.getElementById('innhold').innerHTML = '<h2>Klasser, roller og områder i eksemplene</h2><ul class="klasseliste">' +
+      reg.klasser.map(function (k) { return '<li><a href="?id=' + encodeURIComponent(k.id) + '">' + S.esc(k.term) + '</a> <span class="meta" style="display:inline">(' + S.esc(KATEGORI[k.kategori] || k.kategori) + ', ' + fmt(k.medlemmer) + ')</span></li>'; }).join('') + '</ul>';
+  }
+  var id = new URLSearchParams(location.search).get('id');
+  if (id && /^[0-9a-f-]{36}$/.test(id)) {
+    S.fetchData('klasser/' + id + '.json').then(vis).catch(function (err) { S.renderError(document.getElementById('innhold'), err); });
+  } else {
+    S.fetchData('klasser/register.json').then(visListe).catch(function (err) { S.renderError(document.getElementById('innhold'), err); });
+  }
+})();
+</script>
+</body>
+</html>

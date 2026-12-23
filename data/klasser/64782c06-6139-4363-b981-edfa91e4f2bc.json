@@ -1,0 +1,347 @@
+{
+ "id": "64782c06-6139-4363-b981-edfa91e4f2bc",
+ "term": "Telemark",
+ "kategori": "omrade",
+ "omradetype": "fylke",
+ "omradekode": "40",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "d00656bb-26a6-4c0d-a583-d19701450b20",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Vestfold og Telemark",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "67fb0f84-7391-450c-b3b5-90624329a90e",
+    "begrepId": null,
+    "navn": "Telemark fylkeskommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-1/ledd-1",
+   "oppdagelsesKilde": "monster:fylkeskommune-navneregel"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "faglig_vurdert",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "d1a0125a-13d0-48f4-80de-c85cbd17a498",
+    "navn": "Agder lagdømme",
+    "kategori": "omrade",
+    "omradetype": "lagdomme"
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§14/ledd-1",
+   "oppdagelsesKilde": "fasit:domstolloven:u800"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "395c45ef-277b-4791-aa5c-62de314a8894",
+    "navn": "Helseregion Sør-Øst",
+    "kategori": "omrade",
+    "omradetype": "helseregion"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "4e6f7267-6500-4463-9001-000000000463",
+    "navn": "Norge",
+    "kategori": "omrade",
+    "omradetype": "rike",
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§2-1/ledd-1",
+   "oppdagelsesKilde": "monster:norge-fylkene"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "71885a8b-bca8-4c9f-87d8-a91fc460bf23",
+    "navn": "Porsgrunn",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "378fb48f-5750-4294-ae05-9ef05ea1c8c1",
+    "navn": "Siljan",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "5f1fbeed-d61d-409e-bde0-9a0cceb9cc65",
+    "navn": "Fyresdal",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "e63f29ba-9f07-4458-9ba8-fe71f8adf496",
+    "navn": "Kragerø",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "c9e8a49c-1571-487d-bbbf-efd4eec08164",
+    "navn": "Skien",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "9dda9131-c284-4f41-8b05-2b64920869ce",
+    "navn": "Notodden",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "309cce85-857d-41e7-a135-9f9da76146f8",
+    "navn": "Bamble",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "3d890074-18fc-4879-b4f9-44942db9fb27",
+    "navn": "Midt-Telemark",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ebc52905-f51a-4885-88e0-a2c41c585c59",
+    "navn": "Kviteseid",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "91f5019b-aa4b-44fa-bf91-21bc7c1cfa43",
+    "navn": "Hjartdal",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "fba464c9-7428-4764-806f-ed6201aa0caf",
+    "navn": "Drangedal",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "a36b87c3-6a2b-4101-b4e1-8b1b1abb0a28",
+    "navn": "Tokke",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "9508e5d7-af4d-488e-9ddb-a4ffc7bd335a",
+    "navn": "Nome",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "5044a2c8-5e73-46da-a120-0c8e1dee39bf",
+    "navn": "Vinje",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "97c4cb23-04f1-4ac7-b246-7f5e9ca6127a",
+    "navn": "Nissedal",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "d26d4500-3751-4f46-a31c-8cfe52242ab2",
+    "navn": "Tinn",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "cc0bdefc-5473-438e-a5bc-e84e75f23d89",
+    "navn": "Seljord",
+    "kategori": "omrade",
+    "omradetype": "kommune"
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

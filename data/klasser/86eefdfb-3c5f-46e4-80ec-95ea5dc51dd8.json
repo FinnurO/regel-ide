@@ -1,0 +1,46 @@
+{
+ "id": "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8",
+ "term": "språkstimuleringskommuner",
+ "kategori": "klasse",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
+ "kanter": [
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "9da2c92e-1de5-4ab5-b064-89c6faf0b8c6",
+    "begrepId": null,
+    "navn": "Saltdal kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "ut",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+    "navn": "forvaltningsområdet for samiske språk",
+    "kategori": "omrade",
+    "omradetype": null,
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

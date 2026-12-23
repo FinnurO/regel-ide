@@ -1,0 +1,78 @@
+{
+ "id": "b4a28f47-71c6-44f1-a4b8-0585ebc75d21",
+ "term": "Folldal",
+ "kategori": "omrade",
+ "omradetype": "kommune",
+ "omradekode": "3429",
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": null,
+ "kanter": [
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "e8fbba8e-50d8-4f3a-b58e-a9d1db0175e6",
+    "begrepId": null,
+    "navn": "Folldal kommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_ansvarsomrade",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "e6d719b3-3bc9-4d87-a35f-356228338abf",
+    "begrepId": null,
+    "navn": "Hedmarken og Østerdal tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§8/ledd-1/punkt-5",
+   "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "faglig_vurdert",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "6ab58594-9255-4e6f-b8d0-9b91057e119c",
+    "navn": "Innlandet",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§2-4/ledd-1/punkt-6",
+   "oppdagelsesKilde": "fasit:sameloven:u130"
+  },
+  {
+   "kategori": "O",
+   "typekode": "bestar_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "6ab58594-9255-4e6f-b8d0-9b91057e119c",
+    "navn": "Innlandet",
+    "kategori": "omrade",
+    "omradetype": "fylke",
+    "klasseside": true
+   },
+   "hjemmelEid": null,
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

@@ -1,0 +1,558 @@
+{
+ "_kilde": "nettside/tools/eksporter-taggeksempel.py",
+ "klasser": [
+  {
+   "id": "013950f3-db49-42af-a4ac-439fa54ca897",
+   "term": "Gratangen",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "0a7f5c7c-5f8f-40fa-acdf-c4f3496f0125",
+   "term": "departement",
+   "kategori": "klasse",
+   "omradetype": null,
+   "medlemmer": 16
+  },
+  {
+   "id": "0ab29a09-7a27-4bf2-a8a5-6d73d6e98a0a",
+   "term": "lokal barnehagemyndighet",
+   "kategori": "rolle",
+   "omradetype": null,
+   "medlemmer": 1
+  },
+  {
+   "id": "0b09560e-dae3-49b6-b39b-480ca2631447",
+   "term": "Tjeldsund",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "0f6010b7-3abe-4d2d-ad8a-e43c78cece23",
+   "term": "Lyngen",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "10f3e35b-4fb0-4d7f-904d-0c399c009e2b",
+   "term": "Karlsøy",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "14c3cbe2-6ba1-48e1-8bdb-8afc6ad971a4",
+   "term": "Dyrøy",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "15adc8ac-829b-4887-9654-6be454367339",
+   "term": "Alta",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 3
+  },
+  {
+   "id": "15d54b12-6a7e-45ab-9b19-5b7cadcfcd9d",
+   "term": "Akershus",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "17ba257a-98ed-46cf-a89e-24525c181f92",
+   "term": "Båtsfjord",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "1c2dc2ba-1238-4b30-856b-4a60cbeaa08c",
+   "term": "Lebesby",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "21254234-b65f-4733-8a5c-cfb9d96ceeaf",
+   "term": "Møre og Romsdal",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "226300cd-52fd-4084-968d-a190ec75d178",
+   "term": "Lavangen",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "23b16bcb-7dd0-465d-b333-bae6b4ba7ee2",
+   "term": "Kåfjord",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "265256c6-8ca2-4eb7-8ce5-a5de76c0ba55",
+   "term": "Berlevåg",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "2c4c7fe2-78b5-4633-851f-5f431340e628",
+   "term": "Ibestad",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "2c693abe-2809-4d09-ad2e-621e6bec92cd",
+   "term": "Skjervøy",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "3c1da8b6-ac6e-4ae1-bc58-c6b9ab1227df",
+   "term": "Svalbard",
+   "kategori": "omrade",
+   "omradetype": "annet",
+   "medlemmer": 0
+  },
+  {
+   "id": "497b307d-14ba-4e5d-9420-a836ad0adcff",
+   "term": "Nordkapp",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "4ae2939e-9299-4768-8191-716ee9c1df06",
+   "term": "Vestfold",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "4c8ef742-ca7a-475b-81fe-0fb80d9c2ae2",
+   "term": "Saltdal",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "4e6f7267-6500-4463-9001-000000000463",
+   "term": "Norge",
+   "kategori": "omrade",
+   "omradetype": "rike",
+   "medlemmer": 0
+  },
+  {
+   "id": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+   "term": "språkutviklingskommuner",
+   "kategori": "klasse",
+   "omradetype": null,
+   "medlemmer": 4
+  },
+  {
+   "id": "5570fcc4-6b11-4a18-93bc-826d0a92904c",
+   "term": "Vadsø",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 3
+  },
+  {
+   "id": "5ab3fa7b-eceb-4247-a227-317aa9da3d98",
+   "term": "Kvænangen",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "5b50f04c-d3a5-474d-ac7b-4749ad663fcc",
+   "term": "regionalt helseforetak",
+   "kategori": "klasse",
+   "omradetype": null,
+   "medlemmer": 4
+  },
+  {
+   "id": "62c8b70c-5535-4a8d-b2b5-85217cf3f4ad",
+   "term": "Måsøy",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "64782c06-6139-4363-b981-edfa91e4f2bc",
+   "term": "Telemark",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "657b22f6-394e-4409-ba1e-8e08a09c7d78",
+   "term": "Kautokeino",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "6749d094-0a0b-40c4-8801-fd8add446ef1",
+   "term": "alminnelige domstoler",
+   "kategori": "klasse",
+   "omradetype": null,
+   "medlemmer": 3
+  },
+  {
+   "id": "67533389-5d0b-4a53-af25-d2897f933df7",
+   "term": "Meløy",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "6ab58594-9255-4e6f-b8d0-9b91057e119c",
+   "term": "Innlandet",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "6b2cde27-cbea-4c56-9be5-1ff8458d30ca",
+   "term": "Balsfjord",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "6bb06897-0e3c-4a42-bf74-fd2b61e6aab6",
+   "term": "Rødøy",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "6d6d3c58-e7bf-48ba-a030-1b52570361fb",
+   "term": "Rendalen",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+   "term": "forvaltningsområdet for samiske språk",
+   "kategori": "omrade",
+   "omradetype": null,
+   "medlemmer": 7
+  },
+  {
+   "id": "72836592-25a8-4c0a-817e-9bc9a682c0f5",
+   "term": "Vardø",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "730be738-6e4a-4511-a8b9-0e2fbe641990",
+   "term": "Salangen",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "77c85339-9009-4e5a-a3b9-02027b688cae",
+   "term": "Trøndelag",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "7cdcd1ea-0e35-4c85-b6ae-3cef048d67bd",
+   "term": "Sunndal",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "83fd4ff3-2832-4850-9abb-21ba60e174ca",
+   "term": "Storfjord",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "86361223-eb36-47ed-819e-2e40a15d00ff",
+   "term": "Loppa",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8",
+   "term": "språkstimuleringskommuner",
+   "kategori": "klasse",
+   "omradetype": null,
+   "medlemmer": 1
+  },
+  {
+   "id": "940bc782-a402-4074-8ef4-9e46edb915af",
+   "term": "Buskerud",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+   "term": "statsforvalter",
+   "kategori": "klasse",
+   "omradetype": null,
+   "medlemmer": 10
+  },
+  {
+   "id": "9d1a2f72-7741-4460-8362-2d2e87ede10f",
+   "term": "kommunens område",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 0
+  },
+  {
+   "id": "9d97776f-190e-484f-bfd1-b018dbf64e2c",
+   "term": "Nordland",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "9e945573-b83c-4042-9b33-1ab850a61c87",
+   "term": "Østfold",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "a4a07a50-8d46-49c7-9153-40ae4d40f28f",
+   "term": "Rogaland",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "a4f24173-a2cf-440d-bcf5-e2a3c2bde2f2",
+   "term": "Finnmark",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "a967477f-c0bd-4154-afca-d718a536d7ac",
+   "term": "Engerdal",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "ab78cd43-1ecf-4d4b-9790-ab63549378f1",
+   "term": "Hammerfest",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 3
+  },
+  {
+   "id": "b4a28f47-71c6-44f1-a4b8-0585ebc75d21",
+   "term": "Folldal",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "b581d5a4-ab04-4b70-a363-135ae7c22f11",
+   "term": "Tana",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 3
+  },
+  {
+   "id": "b71c3ec8-94fa-4d9c-b98f-3e846a78911b",
+   "term": "Tolga",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "b8616916-2d4a-4c82-b7a9-b46deec3817f",
+   "term": "Målselv",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "be4e03d9-07c3-40ef-9665-38b618ca6dd4",
+   "term": "Rana",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "c28cdfb4-5e62-47a2-960a-f28ad4320ab6",
+   "term": "Karasjok",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "c6aca841-4d3f-439a-97f8-0a55d8b46688",
+   "term": "Troms",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "c8d6a1cc-fcde-4bf6-8e1d-015d3aa83f7b",
+   "term": "Tynset",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 3
+  },
+  {
+   "id": "c9f3de88-32d1-41c4-91ef-cd2c6946a36a",
+   "term": "Tromsø",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 3
+  },
+  {
+   "id": "ca05d7f6-218e-4051-8037-6f045681d9b4",
+   "term": "Porsanger",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "d642df83-e105-4430-a010-4864b42ced1a",
+   "term": "fylkeskommune",
+   "kategori": "klasse",
+   "omradetype": null,
+   "medlemmer": 14
+  },
+  {
+   "id": "d66f2bc3-ec7f-4074-97c2-000562957ec9",
+   "term": "Vestland",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "dbd3fada-17f6-45a6-9e3c-d78d55df6bc5",
+   "term": "Bardu",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "def08dbe-add1-4888-a02c-abf1dcd3d83e",
+   "term": "Beiarn",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "df4a3013-511a-42e9-9f82-1c772184a39a",
+   "term": "Sør-Varanger",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "e38e17fc-2ee9-4e11-9567-837d75c3f433",
+   "term": "Nesseby",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "e6b19af0-5dab-44b4-b2ed-52c7544030fc",
+   "term": "Senja",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "e7d7cdc4-5913-45b3-91f6-378549d94f13",
+   "term": "Agder",
+   "kategori": "omrade",
+   "omradetype": "fylke",
+   "medlemmer": 2
+  },
+  {
+   "id": "e98985a5-81a5-44d4-8486-a1d9a71ef030",
+   "term": "Gamvik",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+   "term": "språkvitaliseringskommuner",
+   "kategori": "klasse",
+   "omradetype": null,
+   "medlemmer": 9
+  },
+  {
+   "id": "eb050a40-6054-4b78-873f-24c88b4f9b5b",
+   "term": "Sørreisa",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "eb25cd79-007e-404d-9cd5-c85800b65272",
+   "term": "kommune",
+   "kategori": "klasse",
+   "omradetype": null,
+   "medlemmer": 357
+  },
+  {
+   "id": "ee02fb1c-503d-4599-bd87-e7b3d12db084",
+   "term": "Kvæfjord",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "f0d5348b-a484-4ab7-96c4-15a5e62c12f7",
+   "term": "Harstad",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 3
+  },
+  {
+   "id": "f636b659-7b1a-4d8d-abcb-8fd099f84217",
+   "term": "Nordreisa",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "fad66ec3-30a1-49b4-83e1-077005a8077f",
+   "term": "Hasvik",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  },
+  {
+   "id": "ff49832c-e201-45da-a606-0d18eeca63ad",
+   "term": "Surnadal",
+   "kategori": "omrade",
+   "omradetype": "kommune",
+   "medlemmer": 2
+  }
+ ]
+}

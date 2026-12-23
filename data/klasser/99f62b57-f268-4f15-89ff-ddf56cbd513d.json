@@ -1,0 +1,174 @@
+{
+ "id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+ "term": "statsforvalter",
+ "kategori": "klasse",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+ "kanter": [
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "56af167f-2fa3-4097-9514-e6f885d2518f",
+    "begrepId": null,
+    "navn": "Statsforvaltaren i Møre og Romsdal",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+    "begrepId": null,
+    "navn": "Statsforvaltaren i Rogaland",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "9dbe5174-2cb4-4446-938d-fade987f424d",
+    "begrepId": null,
+    "navn": "Statsforvaltaren i Vestland",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Agder",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "4382fac5-8780-4961-8190-c3fe129684d3",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Innlandet",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Nordland",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Troms og Finnmark",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Trøndelag",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "d00656bb-26a6-4c0d-a583-d19701450b20",
+    "begrepId": null,
+    "navn": "Statsforvalteren i Vestfold og Telemark",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2020/12/18/2867/nor/punkt-1",
+   "oppdagelsesKilde": "monster:forvaltningsniva-klasse"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

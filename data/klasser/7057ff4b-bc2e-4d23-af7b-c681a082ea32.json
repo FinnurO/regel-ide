@@ -1,0 +1,126 @@
+{
+ "id": "7057ff4b-bc2e-4d23-af7b-c681a082ea32",
+ "term": "forvaltningsområdet for samiske språk",
+ "kategori": "omrade",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": null,
+ "medlemskapsregel": null,
+ "lovreferanseEid": "https://lovdata.no/eli/lov/1987/06/12/56/nor/§3-1/ledd-1/punkt-1",
+ "kanter": [
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "manuelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "86132c42-63a4-432c-a93e-2592412a1ae2",
+    "begrepId": null,
+    "navn": "Finnmark fylkeskommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "manuelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "774a0183-b131-4741-b088-2768e7cf0c27",
+    "begrepId": null,
+    "navn": "Nordland fylkeskommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8",
+    "navn": "språkstimuleringskommuner",
+    "kategori": "klasse",
+    "omradetype": null,
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "52dcc48d-d228-42d6-8bb1-d9397e29b734",
+    "navn": "språkutviklingskommuner",
+    "kategori": "klasse",
+    "omradetype": null,
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "ea37d4ce-b7a2-439b-91b0-b79920759ddf",
+    "navn": "språkvitaliseringskommuner",
+    "kategori": "klasse",
+    "omradetype": null,
+    "klasseside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "bc6cdba6-bcd5-4d79-ba98-7a3657c4de2b",
+    "begrepId": null,
+    "navn": "Troms fylkeskommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+   "oppdagelsesKilde": "manuell"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "manuelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "3437ef53-87ce-40c6-beb7-9d19994ef616",
+    "begrepId": null,
+    "navn": "Trøndelag fylkeskommune",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2",
+   "oppdagelsesKilde": "manuell"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}

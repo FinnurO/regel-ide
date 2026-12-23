@@ -1,0 +1,60 @@
+{
+ "id": "6749d094-0a0b-40c4-8801-fd8add446ef1",
+ "term": "alminnelige domstoler",
+ "kategori": "klasse",
+ "omradetype": null,
+ "omradekode": null,
+ "godkjenning": "maskinelt_foreslatt",
+ "medlemskapsregel": null,
+ "lovreferanseEid": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§1/ledd-1",
+ "kanter": [
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "11069d2c-6191-4fd7-a88c-8064b3173444",
+    "navn": "Lagmannsrettene",
+    "kategori": "klasse",
+    "omradetype": null
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§1/ledd-1/punkt-2",
+   "oppdagelsesKilde": "monster:domstolklasser"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "da59aa06-9f66-4b6e-a4cc-a9c0ca066929",
+    "begrepId": null,
+    "navn": "Norges Høyesterett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§1/ledd-1/punkt-1",
+   "oppdagelsesKilde": "monster:domstolklasser"
+  },
+  {
+   "kategori": "M",
+   "typekode": "medlem_av",
+   "status": "maskinelt_foreslatt",
+   "retning": "inn",
+   "annen": {
+    "aktorId": null,
+    "begrepId": "8fd4642e-b1bd-4f67-877f-92a037477b80",
+    "navn": "Tingretter",
+    "kategori": "klasse",
+    "omradetype": null
+   },
+   "hjemmelEid": "https://lovdata.no/eli/lov/1915/08/13/5/nor/§1/ledd-1/punkt-3",
+   "oppdagelsesKilde": "monster:domstolklasser"
+  }
+ ],
+ "utledet": null,
+ "_kilde": "SELECT mot basen (begreper, strukturkanter) og GET /api/gruppebegrep/{id}/utledet-medlemskap med nettside/tools/eksporter-taggeksempel.py"
+}
