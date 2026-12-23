@@ -1,5 +1,25 @@
 {
   "svar": {
+    "f00249866ebbc588": {
+      "id": "f00249866ebbc588",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om tillatelse til mudring, dumping og utfylling i sjø, som er forurensende virksomhet, og § 11 første ledd gir forurensningsmyndigheten kompetanse til å gi slik tillatelse."
+    },
+    "f0332223e7f92c46": {
+      "id": "f0332223e7f92c46",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om tillatelse til mudring, dumping og utfylling, som er forurensende tiltak som krever tillatelse etter forurensningsloven § 11 første ledd."
+    },
     "f0b138ac2680eb9c": {
       "id": "f0b138ac2680eb9c",
       "hjemmel": "ja",
@@ -105,12 +125,42 @@
       "aktor": "nei",
       "begrunnelse": "Skjemaet gjelder overføring av siidaandel, men ingen av de oppgitte paragrafene hjemler dette"
     },
+    "f75d8e569f4340b5": {
+      "id": "f75d8e569f4340b5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-4/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsen hjemler klage til kontrollkommisjonen, ikke til statsforvalteren, og skjemaet er for institusjonens innsending av klagen."
+    },
+    "f8263f50c57f0a2c": {
+      "id": "f8263f50c57f0a2c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§14-19"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om godkjenning av kommunal garanti, men §14-3 omhandler økonomiplan, ikke garantier; §14-19 i oversikten er nærmere emnet."
+    },
     "f8ba7af37298094b": {
       "id": "f8ba7af37298094b",
       "hjemmel": "nei",
       "valgt": [],
       "aktor": "nei",
       "begrunnelse": "Utdraget fra vergemålsloven gjelder tingrettens behandling av vergemålssaker, ikke godtgjøring for representanter og verger, og gir ikke grunnlag for skjemaet."
+    },
+    "f981fe98d128b285": {
+      "id": "f981fe98d128b285",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad for forurensende tiltak, og statsforvalteren inngår i denne myndigheten."
     },
     "fa5519e7d1465982": {
       "id": "fa5519e7d1465982",

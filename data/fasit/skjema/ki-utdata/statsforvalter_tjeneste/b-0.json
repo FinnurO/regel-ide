@@ -9,6 +9,16 @@
       "aktor": "delvis",
       "begrunnelse": "§ 53 gir Kongen hjemmel for å fastsette nærmere regler om vergens rapporterings- og regnskapsplikt, som er grunnlaget for årlig verjerapport, men angir ikke statsforvalteren som mottaker."
     },
+    "0073b94a9225076a": {
+      "id": "0073b94a9225076a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 11 om meldeplikt er relevant for skjemaet, men bestemmelsen gir kommunen eller annen skogbruksstyresmakt hjemmel til å pålegge meldeplikt, ikke Nibio."
+    },
     "015814540337ed13": {
       "id": "015814540337ed13",
       "hjemmel": "delvis",
@@ -70,6 +80,26 @@
       "aktor": "usikker",
       "begrunnelse": "§ 6 femte ledd gir departementet hjemmel til å forskrive om bruk av utanlandske treslag, men paragrafen legger ikke kompetansen direkte til Statsforvalteren."
     },
+    "071b66f9bcdd47dd": {
+      "id": "071b66f9bcdd47dd",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§30"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet søker om godtgjøring og utgiftsdekning, hjemlet i §30 som gir vergen krav på dette, og §30 er i utdraget."
+    },
+    "07a3f54e27ee1896": {
+      "id": "07a3f54e27ee1896",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 49 første ledd pålegger den som kan forurense å gi opplysninger etter pålegg fra forurensningsmyndigheten, men skjemaet retter seg mot Miljødirektoratet og Statsforvalteren, ikke den opplysningspliktige."
+    },
     "085b161f22b3ab8b": {
       "id": "085b161f22b3ab8b",
       "hjemmel": "delvis",
@@ -104,6 +134,16 @@
       "aktor": "delegert",
       "begrunnelse": "§ 11 første ledd hjemler søknad om tillatelse til forurensende tiltak, og forurensningsmyndigheten er en generell betegnelse som omfatter statsforvalteren etter delegering."
     },
+    "0b4943109f5ddb55": {
+      "id": "0b4943109f5ddb55",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-8/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder bruk av tvang og makt etter kapittel 9, og § 9-8 om statsforvalterens overprøving er den nærmeste hjemmelen, men selve skjemaet er knyttet til vedtak etter § 9-5."
+    },
     "0c4673e9ad7f6529": {
       "id": "0c4673e9ad7f6529",
       "hjemmel": "ja",
@@ -112,6 +152,16 @@
       ],
       "aktor": "delegert",
       "begrunnelse": "Samme som S3: nynorskversjonen gjelder søknad om tillatelse etter §11/ledd-1, og forurensningsmyndigheten er generell myndighet."
+    },
+    "0eb1966b6c6bc55c": {
+      "id": "0eb1966b6c6bc55c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er en del av forurensningsmyndigheten."
     },
     "0eb7714d3bf34a19": {
       "id": "0eb7714d3bf34a19",
@@ -122,6 +172,17 @@
       ],
       "aktor": "ja",
       "begrunnelse": "§ 7-2 gir pasienter og brukere rett til å klage til statsforvalteren, og angir dermed hjemmelen og klageinstansen."
+    },
+    "0f0539bf058f38da": {
+      "id": "0f0539bf058f38da",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4/ledd-6",
+        "§8"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om registrering av tros- og livssynssamfunn, og § 4 sjette ledd gir hjemmel for forskrift om søknad, mens § 8 angir at departementet fatter vedtak i slike saker."
     }
   }
 }

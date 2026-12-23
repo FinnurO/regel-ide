@@ -9,6 +9,16 @@
       "aktor": "ja",
       "begrunnelse": "§ 20 gir rett til å kreve separasjon, og statsforvalteren er kompetent myndighet til å gi separasjon og skilsmisse i henhold til § 29 og § 27."
     },
+    "a1895923b22e21bd": {
+      "id": "a1895923b22e21bd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Samme som S1: §18a første ledd er grunnlaget for skjemaet, og kompetansen er delegert til statsforvalteren."
+    },
     "a1f055ce885a08e2": {
       "id": "a1f055ce885a08e2",
       "hjemmel": "ja",
@@ -36,12 +46,45 @@
       "aktor": "ja",
       "begrunnelse": "Forurensningsloven § 11 første ledd gir forurensningsmyndigheten, som omfatter statsforvalteren, hjemmel til å gi tillatelse til virksomhet som kan medføre forurensning etter søknad."
     },
+    "a451be0cad39e782": {
+      "id": "a451be0cad39e782",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§26/ledd-4"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§27",
+        "§25"
+      ],
+      "begrunnelse": "Skjemaet gjelder kopi av løyve, og § 26 omhandler mekling, ikke utstedelse av kopi; § 27 og § 25 er mer relevante for løyve og virkning."
+    },
     "a4feff021d733b4b": {
       "id": "a4feff021d733b4b",
       "hjemmel": "nei",
       "valgt": [],
       "aktor": "nei",
       "begrunnelse": "Den eneste bestemmelsen i utdraget er en ikrafttredelsesbestemmelse uten hjemmel for skjemaets søknadsplikt."
+    },
+    "a524f103c1f53b79": {
+      "id": "a524f103c1f53b79",
+      "hjemmel": "ja",
+      "valgt": [
+        "§56"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 56 gir rett til å begjære vergemål, og statsforvalteren har kompetanse til å behandle søknaden."
+    },
+    "a5825166a49c4394": {
+      "id": "a5825166a49c4394",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§49"
+      ],
+      "begrunnelse": "Skjemaet gjelder årsrapport for kasserte kjøretøy, og ingen av de fremlagte bestemmelsene gir direkte hjemmel for slik rapportering; §49 om opplysningsplikt kan være relevant."
     },
     "a5846824800c4fbb": {
       "id": "a5846824800c4fbb",
@@ -52,6 +95,56 @@
       ],
       "aktor": "ja",
       "begrunnelse": "§ 49 gir forurensningsmyndigheten hjemmel til å pålegge opplysningsplikt, og forurensningsmyndigheten omfatter Miljødirektoratet og Statsforvalteren."
+    },
+    "a58689e9c3997d6c": {
+      "id": "a58689e9c3997d6c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§44"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Paragrafen pålegger den som fisker å sende fangstoppgave, men skjemaet er for elveeierlag, hvilket ikke er en fisker, og fylkeskommunen er ikke mottaker av oppgaven."
+    },
+    "a682355c3cd47b84": {
+      "id": "a682355c3cd47b84",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten adgang til å gi tillatelse etter søknad, noe som er grunnlaget for søknadsskjemaet."
+    },
+    "a6de896353fad5df": {
+      "id": "a6de896353fad5df",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§53/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§53 gir hjemmel til å gi forskrift om rapporterings- og regnskapsplikt, men selve plikten for vergen til å sende inn økonomisk status følger av forskrift, ikke direkte av loven."
+    },
+    "a70f9b0b2654406b": {
+      "id": "a70f9b0b2654406b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er tillagt denne myndigheten gjennom delegasjon."
+    },
+    "a7bb99612cf28c9e": {
+      "id": "a7bb99612cf28c9e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4A-5"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Vedtak om helsehjelp treffes av helsepersonell, ikke Statsforvalteren; skjemaet gjelder orientering om slike vedtak, ikke selve vedtaket."
     },
     "a7d0ffd85170ea93": {
       "id": "a7d0ffd85170ea93",
@@ -75,6 +168,16 @@
       "valgt": [],
       "aktor": "usikker",
       "begrunnelse": "Skjemaet gjelder søknad om askespredning, men gravplassloven § 9 regulerer hvem som sørger for gravferden og inneholder ikke bestemmelser om askespredning, slik at hjemmelen ikke finnes i utdraget."
+    },
+    "acc31e5edf473ccf": {
+      "id": "acc31e5edf473ccf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir forvaltningsmyndigheten kompetanse til å gjøre unntak fra vernevedtak, noe som er grunnlaget for søknaden om motorferdsel, og statsforvalteren er forvaltningsmyndighet, slik at den foreslåtte aktøren stemmer."
     }
   }
 }

@@ -1,5 +1,25 @@
 {
   "svar": {
+    "60370cc280ce89c9": {
+      "id": "60370cc280ce89c9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§25-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 25-2 gir grunnlag for dokumentasjon av kompetanse, og selv om den ikke navngir fylkeskommunen, er det naturlig at utgiveren av dokumentasjonen er ansvarlig."
+    },
+    "61196bf5a944502d": {
+      "id": "61196bf5a944502d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§23-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsen regulerer privatistforhold, men fylkeskommunen er ikke nevnt som ansvarlig for godkjenning."
+    },
     "615b495f48ee7b7a": {
       "id": "615b495f48ee7b7a",
       "hjemmel": "ja",
@@ -27,6 +47,17 @@
       "aktor": "ja",
       "begrunnelse": "§ 7-8 pålegger fylkeskommunen å gi godkjente lærebedrifter tilskudd, som søknaden om stimuleringsmidler gjelder."
     },
+    "62033665af4fbaad": {
+      "id": "62033665af4fbaad",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5-1",
+        "§5-2"
+      ],
+      "begrunnelse": "Bestemmelsen om fag- og timefordeling og tilbudsstruktur gir ikke hjemmel for søknad om idrettskvote; relevante bestemmelser om videregående opplæring finnes trolig i kapittel 5, men er ikke tatt med i utdraget."
+    },
     "6275b3c546ef2596": {
       "id": "6275b3c546ef2596",
       "hjemmel": "ja",
@@ -44,6 +75,16 @@
       ],
       "aktor": "ja",
       "begrunnelse": "§ 11-5 gir elever rett til fysisk tilrettelegging og tekniske hjelpemidler, og fylkeskommunen er ansvarlig for videregående opplæring, noe som hjemler fylkeskommunens mottak av melding om tilretteleggingsbehov."
+    },
+    "634dbe315b22b06f": {
+      "id": "634dbe315b22b06f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er en søknad om opptak til fagskoleutdanning, og § 3 første ledd gir fylkeskommunen ansvar for å sørge for tilbud av akkreditert fagskoleutdanning."
     },
     "635a743294fb4aaf": {
       "id": "635a743294fb4aaf",
@@ -79,6 +120,16 @@
       "aktor": "ja",
       "begrunnelse": "Ingen av bestemmelsene i utdraget hjemler søknad om internatplass, som trolig gjelder skoleinternat og ikke er regulert i de angitte paragrafene."
     },
+    "64b1f84a2444103c": {
+      "id": "64b1f84a2444103c",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§9-5"
+      ],
+      "begrunnelse": "§ 11-1 er relevant for tilrettelegging, men skjemaet om behov i overgangen har nærmere hjemmel i § 9-5 om overgangen."
+    },
     "6588367e93a39e0a": {
       "id": "6588367e93a39e0a",
       "hjemmel": "ja",
@@ -87,6 +138,25 @@
       ],
       "aktor": "ja",
       "begrunnelse": "§18 første ledd gir parten rett til innsyn, og fylkeskommunen som forvaltningsorgan er ansvarlig for å etterkomme dette."
+    },
+    "65c836b5e5378f18": {
+      "id": "65c836b5e5378f18",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14-4/ledd-2",
+        "§14-4/ledd-5"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder nettundervisning ved en videregående skole, og § 14-4 regulerer fjernundervisning med fylkeskommunen som ansvarlig."
+    },
+    "65c958dab15307d3": {
+      "id": "65c958dab15307d3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder registrering av pårørende for elever over 18 år, men ingen av bestemmelsene i utdraget gir hjemmel for en slik ordning, og § 10-2 om elevens medvirkning er kun et generelt prinsipp."
     },
     "65d15e1f918f24ba": {
       "id": "65d15e1f918f24ba",
@@ -104,6 +174,14 @@
       "aktor": "ja",
       "begrunnelse": "§ 18-11 omhandler plikter for voksne deltakere, men gir ikke hjemmel for søknad om permisjon."
     },
+    "6607cc8a6dcb8aa8": {
+      "id": "6607cc8a6dcb8aa8",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Forvaltningsloven gir ingen hjemmel for selve skjemaet og angir ikke hvem som er ansvarlig."
+    },
     "66456cc01eb0c008": {
       "id": "66456cc01eb0c008",
       "hjemmel": "delvis",
@@ -113,6 +191,38 @@
       "aktor": "ja",
       "begrunnelse": "§ 9-7 gir kommunen og fylkeskommunen adgang til å tilby meir grunnskoleopplæring, men skjemaet gjelder søknad om slik opplæring, og bestemmelsen fastsetter ikke søknadsprosedyren."
     },
+    "66c8b65d41756a80": {
+      "id": "66c8b65d41756a80",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5-6",
+        "§7-7",
+        "§18-6"
+      ],
+      "begrunnelse": "Skjemaet gjelder manuell søknad om læreplass, men verken §11-2 eller andre paragrafer i utdraget gir hjemmel for en slik søknadsordning, og ingen bestemmelse nevner søknad om læreplass."
+    },
+    "66f0f0595e51b202": {
+      "id": "66f0f0595e51b202",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§8-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§8-3 omhandler klagenemnd for fag- og sveineprøver, men gir ikke direkte hjemmel for søknad om særskilt tilrettelagt prøve, som trolig følger av forskrift."
+    },
+    "672a32990139358f": {
+      "id": "672a32990139358f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14-6"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§14-6 gir rett til fritak fra aktiviteter på grunn av livssyn, men skjemaet gjelder fritak i kroppsøving generelt, og paragrafen angir ikke fylkeskommunen som ansvarlig."
+    },
     "68222262219bf70a": {
       "id": "68222262219bf70a",
       "hjemmel": "delvis",
@@ -121,6 +231,18 @@
       ],
       "aktor": "nei",
       "begrunnelse": "§ 12-6 er grunnlaget for klage på skolemiljø, men skjemaet er en melding om utrygt skolemiljø, som ikke direkte er hjemlet i den."
+    },
+    "6893f41b8aac7aff": {
+      "id": "6893f41b8aac7aff",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§22-4",
+        "§23-1",
+        "§23-2"
+      ],
+      "begrunnelse": "Skjemaet gjelder bestilling av fagdokumentasjon for privatister og elever, men ingen av de medfølgende bestemmelsene gir hjemmel; §§ 22-4, 23-1 og 23-2 om godkjenning og privatister/praksiskandidater er de mest relevante."
     },
     "68f68315348adc8a": {
       "id": "68f68315348adc8a",
@@ -139,6 +261,16 @@
       ],
       "aktor": "fallback",
       "begrunnelse": "Skjemaet gjelder forslag til fredning av kulturminne, og §15 første ledd gir departementet kompetanse til å frede byggverk og anlegg, men fylkeskommunen er ikke nevnt som ansvarlig aktør i denne bestemmelsen, så aktørstatusen er usikker."
+    },
+    "6950e633c717e1d1": {
+      "id": "6950e633c717e1d1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-6/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir rett til å melde saken til statsforvalteren, ikke til fylkeskommunen."
     },
     "69737bb62b7cf9ca": {
       "id": "69737bb62b7cf9ca",
@@ -167,6 +299,60 @@
       "aktor": "nei",
       "begrunnelse": "Skjemaet gjelder samtykke til at foresatte kan klage på vegne av elev, og §28 første ledd gir parts- eller rettslig klageinteresse, men klageadgangen gjelder ikke spesifikt fylkeskommunen som ansvarlig for samtykket."
     },
+    "6abfece4fc1b33a0": {
+      "id": "6abfece4fc1b33a0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-6/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder oppfølgingsavtale for elever med fravær, og § 10-6 pålegger fylkeskommunen å følge opp slike elever."
+    },
+    "6b5c11e481b2dd55": {
+      "id": "6b5c11e481b2dd55",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-5"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir fylkeskommunen kompetanse til å godkjenne lærebedrifter, som er grunnlaget for søknadsskjemaet."
+    },
+    "6b7a2040e1e36a50": {
+      "id": "6b7a2040e1e36a50",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§3-3",
+        "§3-1",
+        "§3-2"
+      ],
+      "begrunnelse": "Skjemaet gjelder vurdering av udokumentert fravær, noe som ikke er hjemlet i de foreslåtte eller andre paragrafer i utdraget."
+    },
+    "6c2a9749d5ea8621": {
+      "id": "6c2a9749d5ea8621",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§25-2",
+        "§5-4",
+        "§28-2"
+      ],
+      "begrunnelse": "Skjemaet gjelder bestilling av fagdokumentasjon, men den foreslåtte paragrafen om reisefølge er ikke relevant; §25-2 om nasjonal database for vitnemål og dokumentasjon kan være hjemmelen, men er ikke gitt i utdraget."
+    },
+    "6c4ae75faae5ab3b": {
+      "id": "6c4ae75faae5ab3b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12-4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Schjemaet gjelder ansattes bekymringsmelding etter aktivitetsplikten, men §12-4 er ikke direkte en meldehjemmel; plikten til å melde fra er i §12-5, som ikke er i utdraget."
+    },
     "6cd222d0a0743232": {
       "id": "6cd222d0a0743232",
       "hjemmel": "nei",
@@ -189,6 +375,17 @@
       ],
       "aktor": "delegert",
       "begrunnelse": "§32 første ledd krever særskilt løyve fra vegstyremakta for graving langs veg, og fylkeskommunen som vegstyremakt etter delegasjon er foreslått ansvarlig."
+    },
+    "6dfa8d8df918e526": {
+      "id": "6dfa8d8df918e526",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§16b",
+        "§16a"
+      ],
+      "begrunnelse": "Ingen av de foreslåtte eller andre bestemmelsene i utdraget gir hjemmel for søknad om tilrettelegging i fagskolen; dette er sannsynligvis regulert i forskrift om opptak."
     },
     "6f042abcc5f86c03": {
       "id": "6f042abcc5f86c03",

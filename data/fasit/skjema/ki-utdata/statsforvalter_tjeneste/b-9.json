@@ -1,5 +1,35 @@
 {
   "svar": {
+    "90049c3d24a0a2bb": {
+      "id": "90049c3d24a0a2bb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om fri rettshjelp, og § 13 bestemmer at søknad om fritt rettsråd avgjøres av departementet, som kan delegere til statsforvalteren."
+    },
+    "90699d0f5fac53c2": {
+      "id": "90699d0f5fac53c2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§84"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Paragrafen gir fullmektigen rett til å søke statsforvalteren om stadfesting, og skjemaet dokumenterer at varslingskravet er oppfylt."
+    },
+    "90b58896302c5583": {
+      "id": "90b58896302c5583",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å tillate forurensende virksomhet, og statsforvalteren utgjør denne myndigheten for snødeponi."
+    },
     "9111a32e8a9b1445": {
       "id": "9111a32e8a9b1445",
       "hjemmel": "ja",
@@ -15,6 +45,16 @@
       "valgt": [],
       "aktor": "nei",
       "begrunnelse": "Skjemaet er et vedlegg til årsrapportering, men ingen av de uthevede bestemmelsene gir hjemmel for rapporteringen, som følger av tillatelsen."
+    },
+    "91d1e9b8586d91eb": {
+      "id": "91d1e9b8586d91eb",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§29-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Klage på eksamen følger opplæringslova § 29-1, men den foreslåtte paragrafen finnes ikke og § 29-1 er kun i oversikten."
     },
     "94db9ff2d2fd155e": {
       "id": "94db9ff2d2fd155e",
@@ -41,6 +81,36 @@
       "aktor": "usikker",
       "begrunnelse": "Skjemaet gjelder årsrapportering for omlastings- og sorteringsanlegg, og § 52a gir ikke hjemmel for slik rapportering."
     },
+    "95fb1533fcc59afa": {
+      "id": "95fb1533fcc59afa",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er en del av forurensningsmyndigheten."
+    },
+    "9601b6abc1131c11": {
+      "id": "9601b6abc1131c11",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet er en søknad om tillatelse, og § 11 første ledd er hjemmelen, med statsforvalteren som forvaltningsmyndighet."
+    },
+    "966b99299c7ddc6b": {
+      "id": "966b99299c7ddc6b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet er for søknad om fri rettshjelp, og § 13 tildeler avgjørelsesmyndigheten til departementet, som kan delegere til statsforvalteren."
+    },
     "96ba9c5706c327a3": {
       "id": "96ba9c5706c327a3",
       "hjemmel": "ja",
@@ -49,6 +119,18 @@
       ],
       "aktor": "delegert",
       "begrunnelse": "Bestemmelsen gir hjemmel for dispensasjon fra kravet om kantvegetasjon, og statsforvalteren er vassdragsmyndighet etter delegering fra Kongen."
+    },
+    "97754c52084d4238": {
+      "id": "97754c52084d4238",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§25",
+        "§27",
+        "§28"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om å bli fast verge eller representant, hjemlet i §25 eller §27 og §28, som ikke er i utdraget."
     },
     "98477940982e02c4": {
       "id": "98477940982e02c4",
@@ -69,6 +151,19 @@
       "aktor": "ja",
       "begrunnelse": "Godkjenning av disposisjoner krever samtykke etter §§ 39 og 40, men de er kun oppført som overskrifter i utdraget."
     },
+    "98ea7c9f42d1415a": {
+      "id": "98ea7c9f42d1415a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§43/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§22",
+        "§43"
+      ],
+      "begrunnelse": "Registrering av faststående redskap er hjemlet i § 43, men § 22 omhandler fiske på statsgrunn og er ikke direkte hjemmel for registreringen."
+    },
     "993c35d5dffe4a34": {
       "id": "993c35d5dffe4a34",
       "hjemmel": "ja",
@@ -77,6 +172,16 @@
       ],
       "aktor": "ja",
       "begrunnelse": "§ 8 første ledd krever konsesjon for vassdragstiltak som kan skade allmenne interesser, og skjemaet er en søknad om slik tillatelse, som forvaltes av vassdragsmyndigheten (her statsforvalteren)."
+    },
+    "994374573941738f": {
+      "id": "994374573941738f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen krever vergens samtykke, og skjemaet innhenter dette samtykket, noe som er en del av vergemålsbehandlingen som statsforvalteren utfører."
     },
     "9977e355a72bbc4b": {
       "id": "9977e355a72bbc4b",
@@ -97,6 +202,16 @@
       "aktor": "nei",
       "begrunnelse": "Skjemaet gjelder melding av skogskader, og § 11 gir kommunen eller annen skogbruksstyresmakt hjemmel til å pålegge meldeplikt, men den foreslåtte aktøren Nibio er ikke nevnt i bestemmelsene."
     },
+    "9b07da62ab039a15": {
+      "id": "9b07da62ab039a15",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder klager på enkeltvedtak, og § 28 første ledd gir rett til å klage til nærmeste overordnede organ, som for mange saker vil være statsforvalteren."
+    },
     "9b7bfcc95d81314a": {
       "id": "9b7bfcc95d81314a",
       "hjemmel": "ja",
@@ -105,6 +220,16 @@
       ],
       "aktor": "delvis",
       "begrunnelse": "Skjemaet er en årlig rapportering som faller inn under opplysningsplikten i § 49, men Statsforvalteren er bare en del av forurensningsmyndigheten og trenger pålegg."
+    },
+    "9c3800552ada5f27": {
+      "id": "9c3800552ada5f27",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-3a/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 3-3a andre ledd pålegger virksomheten å sende rapport til statsforvalteren, som er skjemaets formål."
     },
     "9d4765ce412ecd98": {
       "id": "9d4765ce412ecd98",
@@ -122,6 +247,16 @@
       "valgt": [],
       "aktor": "usikker",
       "begrunnelse": "Ingen av de oppgitte bestemmelsene i opplæringslova gir grunnlag for klage på gjennomføring av eksamen."
+    },
+    "9e15c7c99cccb11f": {
+      "id": "9e15c7c99cccb11f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-9"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 12-9 gir barn rett til å klage til statsforvalteren, og skjemaet gjelder barns klage på barnevernet."
     },
     "9e7a53a68cfcab1d": {
       "id": "9e7a53a68cfcab1d",

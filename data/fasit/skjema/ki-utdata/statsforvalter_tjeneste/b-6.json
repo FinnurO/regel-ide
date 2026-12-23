@@ -7,6 +7,39 @@
       "aktor": "nei",
       "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for oversendelse av klage til statsforvalteren; de omhandler reisestønad, ikke klagebehandling."
     },
+    "61a01d38ebea1ff8": {
+      "id": "61a01d38ebea1ff8",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§13-5a",
+        "§17-3"
+      ],
+      "begrunnelse": "Ingen av de fremlagte bestemmelsene gir institusjonen en plikt til å melde fra til statsforvalteren om kontakt med politiet."
+    },
+    "61cfa058ecc8a16f": {
+      "id": "61cfa058ecc8a16f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§12-1",
+        "§12-2",
+        "§12-3"
+      ],
+      "begrunnelse": "Skjemaet gjelder melding om eigengodkjent arealplan, men §12-2 omhandler områderegulering og gir ikke hjemmel for slik melding."
+    },
+    "62be9b4f9edf0904": {
+      "id": "62be9b4f9edf0904",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Samme hjemmel som S2, søknad om nytt eller endret løyve for avfallsanlegg."
+    },
     "63bae4f61ab0a2e6": {
       "id": "63bae4f61ab0a2e6",
       "hjemmel": "nei",
@@ -31,6 +64,16 @@
       ],
       "aktor": "ja",
       "begrunnelse": "Vedlegget gjelder samme tillatelsesordning etter § 29 første ledd, med samme kompetente myndighet."
+    },
+    "663128bb96e80270": {
+      "id": "663128bb96e80270",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "delvis",
+      "se": [],
+      "begrunnelse": "§ 28 første ledd hjemler klage på enkeltvedtak, og statsforvalteren er klageinstans i mange tilfeller, men skjemaet gjelder også tips og bekymringsmelding som ikke er klage."
     },
     "667d9319d84e2ebd": {
       "id": "667d9319d84e2ebd",
@@ -87,6 +130,26 @@
       "aktor": "nei",
       "begrunnelse": "§13b omhandler unntak fra taushetsplikt, men gir ikke hjemmel for å søke om fritak fra taushetsplikt, og statsforvalteren er ikke nevnt som myndighet."
     },
+    "690a797f8a6ad105": {
+      "id": "690a797f8a6ad105",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§25"
+      ],
+      "begrunnelse": "Skjemaet gjelder oversendelse av klagesaker, men ingen av de uthevede paragrafene gir hjemmel for klagebehandling; § 25 om krav om reisestønad kan være relevant, men er ikke grunnlaget."
+    },
+    "6a2a3833eb2ed93f": {
+      "id": "6a2a3833eb2ed93f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse til virksomhet som kan medføre forurensning, og statsforvalteren er forurensningsmyndighet for mudring, dumping og utfylling."
+    },
     "6bf151cf4ffb5c60": {
       "id": "6bf151cf4ffb5c60",
       "hjemmel": "ja",
@@ -95,6 +158,17 @@
       ],
       "aktor": "usikker",
       "begrunnelse": "§ 22 krever utvisning for fiske med faststående redskap på statsgrunn, men bestemmelsen sier ikke eksplisitt hvem som utsteder utvisningen, selv om § 6 oppgir statsforvalteren som en del av fiskeforvaltningen."
+    },
+    "6c610b66782009c2": {
+      "id": "6c610b66782009c2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§38",
+        "§40"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder samtykke til disposisjoner, og §38 og §40 krever statsforvalterens samtykke for slike disposisjoner, men skjemaet er et samleskjema for flere paragrafer."
     },
     "6d02cda4c805b919": {
       "id": "6d02cda4c805b919",
@@ -105,6 +179,48 @@
       ],
       "aktor": "nei",
       "begrunnelse": "Formåls- og virkeområdebestemmelsene beskriver ordningen, men selve kompetansen til å innvilge fri rettshjelp fremgår ikke av utdraget."
+    },
+    "6e05c0ffaf009477": {
+      "id": "6e05c0ffaf009477",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§33",
+        "§32",
+        "§49"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir direkte hjemmel for årsrapport om brukt asfalt og betong."
+    },
+    "6ea644c3f5b69734": {
+      "id": "6ea644c3f5b69734",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-9"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 12-9 gir barn rett til å klage til statsforvalteren over barnevernstjenestens vedtak, og skjemaet gjelder barns klage på barnevernet."
+    },
+    "6f169d5ec6798829": {
+      "id": "6f169d5ec6798829",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§53/ledd-1"
+      ],
+      "begrunnelse": "Skjemaet gjelder evaluering av turnustjeneste, men den viste paragrafen omhandler autorisasjon og lisens, ikke turnusevaluering."
+    },
+    "6fd2e3c96fb32cd7": {
+      "id": "6fd2e3c96fb32cd7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder vurdering av behov for tillatelse etter § 11, og første ledd gir kompetansen til «forurensningsmyndigheten», som omfatter statsforvalteren etter delegasjon."
     }
   }
 }

@@ -9,6 +9,16 @@
       "aktor": "ja",
       "begrunnelse": "Skjemaet gjelder søknad om å bli fast verge for mindreårige asylsøkere, og § 26 gir hjemmel for å engasjere faste verger, selv om bestemmelsen ikke nevner asylsøkere spesifikt."
     },
+    "d0e812a22fde9cd8": {
+      "id": "d0e812a22fde9cd8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten adgang til å gi tillatelse etter søknad, noe som er grunnlaget for søknadsskjemaet."
+    },
     "d1dfbe18646b6931": {
       "id": "d1dfbe18646b6931",
       "hjemmel": "ja",
@@ -17,6 +27,26 @@
       ],
       "aktor": "ja",
       "begrunnelse": "Bestemmelsen gir rett til autorisasjon etter søknad for helsepersonell, og statsforvalteren er tildelende myndighet for slike godkjenninger."
+    },
+    "d22d71da7b7d2ac1": {
+      "id": "d22d71da7b7d2ac1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder fritak fra kravet om kantvegetasjon, og § 11 tredje ledd gir vassdragsmyndigheten kompetanse til å gi slikt fritak, som statsforvalteren kan ha fått delegert."
+    },
+    "d34a3a993142efc8": {
+      "id": "d34a3a993142efc8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5 annet ledd gir statsforvalteren godkjenningsmyndighet for kommunens forskrifter, men skjemaet gjelder søknad om dispensasjon, ikke forskrift."
     },
     "d37034a92915177d": {
       "id": "d37034a92915177d",
@@ -35,6 +65,16 @@
       ],
       "aktor": "nei",
       "begrunnelse": "§ 6 femte ledd gir departementet hjemmel til å fastsette forskrifter om bruk av utenlandske treslag, men skjemaet gjelder søknad om løyve som etter forskrift forvaltes av statsforvalteren, og bestemmelsen tillegger ikke statsforvalteren kompetansen direkte."
+    },
+    "d50fdde685ed0bad": {
+      "id": "d50fdde685ed0bad",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten adgang til å gi tillatelse etter søknad, noe som er grunnlaget for søknadsskjemaet."
     },
     "d5c76acefa09217d": {
       "id": "d5c76acefa09217d",
@@ -60,6 +100,16 @@
       "valgt": [],
       "aktor": "nei",
       "begrunnelse": "Skjemaet gjelder melding om behov for representant/verge for enslige mindreårige flyktninger, men ingen av bestemmelsene i utdraget gir hjemmel for en slik melding."
+    },
+    "d9e9330c8ef4121c": {
+      "id": "d9e9330c8ef4121c",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§20"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om askespredning, og den aktuelle bestemmelsen er § 20 i gravplassloven, som ikke er med i utdraget."
     },
     "da368b243ad74ee8": {
       "id": "da368b243ad74ee8",
@@ -127,6 +177,16 @@
       "aktor": "ja",
       "begrunnelse": "§ 52 gir forurensningsmyndigheten hjemmel til å fastsette krav om analyser, men årsrapportering for kasserte kjøretøy er ikke direkte hjemlet; opplysningsplikten i § 49 er mer relevant."
     },
+    "dd6650381ea910dd": {
+      "id": "dd6650381ea910dd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 29 første ledd krever tillatelse for avfallsanlegg, og forurensningsmyndigheten (statsforvalteren) gis myndighet etter kapittel 3."
+    },
     "ddbaeab648916270": {
       "id": "ddbaeab648916270",
       "hjemmel": "delvis",
@@ -135,6 +195,36 @@
       ],
       "aktor": "ja",
       "begrunnelse": "Skjemaet gjelder askespredning, som faller inn under flytting av aske etter gravlegging, og §7/ledd-2 gir gravplassmyndigheten tillatelse til slik flytting, men ettersom askespredning ikke er direkte regulert, er hjemmelen delvis."
+    },
+    "de4367f4fc745027": {
+      "id": "de4367f4fc745027",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 29 første ledd krever tillatelse for avfallsanlegg, og forurensningsmyndigheten (statsforvalteren) er kompetent etter delegasjon."
+    },
+    "de8b9baa5861d18b": {
+      "id": "de8b9baa5861d18b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§9/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen pålegger statsforvalteren tilsyn med kommunens plikter, og skjemaet rapporterer på områder under dette tilsynet."
+    },
+    "decb0542d168a5fc": {
+      "id": "decb0542d168a5fc",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 49 første ledd gir hjemmel for å pålegge opplysningsplikt, men bestemmelsen legger kompetansen til forurensningsmyndigheten, ikke spesifikt til Statsforvalteren."
     },
     "df01eb3697e990c8": {
       "id": "df01eb3697e990c8",

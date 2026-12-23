@@ -1,5 +1,25 @@
 {
   "svar": {
+    "700cdb38cf470a6a": {
+      "id": "700cdb38cf470a6a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir statsforvalteren kompetanse til å gi tillatelse til askespredning, som er grunnlaget for søknadsskjemaet."
+    },
+    "720574b2b9cb6174": {
+      "id": "720574b2b9cb6174",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir regler om anerkjennelse av utenlandske ekteskap, men angir ikke hvem som avgjør saken; statsforvalteren utøver kompetansen gjennom en generell myndighet og delegering."
+    },
     "72219a55c04417d7": {
       "id": "72219a55c04417d7",
       "hjemmel": "ja",
@@ -17,6 +37,16 @@
       ],
       "aktor": "usikker",
       "begrunnelse": "Bestemmelsen gjelder disposisjonsadgang, ikke varslingsplikt, og berører ikke direkte innholdet i skjemaet."
+    },
+    "74d7652566dab592": {
+      "id": "74d7652566dab592",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§18 pålegger leder av siidaandel å gi årlig melding om reindrift til statsforvalteren, og skjemaet er nettopp en slik melding."
     },
     "752b1dd48ca529a2": {
       "id": "752b1dd48ca529a2",
@@ -79,6 +109,26 @@
       "aktor": "nei",
       "begrunnelse": "§ 4-4 regulerer vilkårene for tvangsbehandling, men klageadgangen er ikke hjemlet her; den følger av annen lovgivning, og § 4-4 nevner ikke statsforvalteren."
     },
+    "7bab58970eaf68d4": {
+      "id": "7bab58970eaf68d4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§30"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§30 gir verger krav på godtgjøring og utgiftsdekning, men angir ikke hvem som skal motta søknad; statsforvalteren er en myndighet som kan være ansvarlig etter delegasjon."
+    },
+    "7c03024018e118f5": {
+      "id": "7c03024018e118f5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir vassdragsmyndigheten kompetanse til å frita for kravet om kantvegetasjon, og skjemaet gjelder søknad om dispensasjon for å fjerne kantvegetasjon."
+    },
     "7c4a489160733ec4": {
       "id": "7c4a489160733ec4",
       "hjemmel": "delvis",
@@ -96,6 +146,16 @@
       ],
       "aktor": "ja",
       "begrunnelse": "§ 60 om underretning er relevant for meldinger, men gir ikke direkte hjemmel for et generelt meldeskjema."
+    },
+    "7d62b178f8f46c82": {
+      "id": "7d62b178f8f46c82",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder anerkjennelse av utenlandsk skilsmisse, og §18a første ledd hjemler anerkjennelse av ekteskap generelt; siden skilsmisse er beslektet med ekteskapets status, og kompetansen er hos en generell myndighet, er dette delvis relevant."
     },
     "7e00601e99a39e12": {
       "id": "7e00601e99a39e12",

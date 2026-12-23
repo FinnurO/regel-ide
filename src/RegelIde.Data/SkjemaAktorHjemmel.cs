@@ -233,7 +233,8 @@ public sealed record KiSkjemakontroll(
     [property: JsonPropertyName("hjemmel")] string? Hjemmel,
     [property: JsonPropertyName("valgt")] IReadOnlyList<string>? Valgt,
     [property: JsonPropertyName("aktor")] string? Aktor,
-    [property: JsonPropertyName("begrunnelse")] string? Begrunnelse);
+    [property: JsonPropertyName("begrunnelse")] string? Begrunnelse,
+    [property: JsonPropertyName("se")] IReadOnlyList<string>? Se = null);
 
 /// <summary>Aktøren i resultatet: en virksomhet (id, navn, orgnr) eller en klasse (id, term).</summary>
 public sealed record SkjemaAktorUt(string Utfall, Guid Id, string Navn, string? Orgnr, Guid HandlingId);

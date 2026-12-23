@@ -1,0 +1,770 @@
+{
+ "kilde": "statsforvalter_tjeneste",
+ "nokkel": [
+  {
+   "id": "st001",
+   "ekstern_kilde_id": "86109afe-256f-4e0b-a2c1-88d2acb83897",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st002",
+   "ekstern_kilde_id": "0ac42a3b-9895-441f-b663-9252132a873a",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st003",
+   "ekstern_kilde_id": "9b7eb0ac-f6fe-44fc-933a-1397a1291af6",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  },
+  {
+   "id": "st004",
+   "ekstern_kilde_id": "77b59539-bc5d-4eaa-899a-0770da29dd4e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st005",
+   "ekstern_kilde_id": "ac421a04-7c1b-433a-a26c-b46f884ee047",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  },
+  {
+   "id": "st006",
+   "ekstern_kilde_id": "49f53c0a-711f-460a-8439-f0d9570518ba",
+   "stratum": "hjemmel_sikker",
+   "aktor": "usikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st007",
+   "ekstern_kilde_id": "578b4f54-8362-425e-9973-62f2deb3e983",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Ingen bestemmelse er funnet."
+  },
+  {
+   "id": "st008",
+   "ekstern_kilde_id": "cee35ca9-c717-4a09-8a1b-19ed99966931",
+   "stratum": "hjemmel_sikker",
+   "aktor": "usikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": "Den ansvarlige, «Miljødirektoratet og Statsforvalteren», finnes ikke i katalogen.",
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st009",
+   "ekstern_kilde_id": "8b454ea6-f15e-40da-82d7-4a4d61931018",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st010",
+   "ekstern_kilde_id": "2f897031-2a78-4bf0-9a25-ebf23c2ca9a8",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st011",
+   "ekstern_kilde_id": "cb324d24-3ffb-4e1e-90a9-f27ded13dd3a",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  },
+  {
+   "id": "st012",
+   "ekstern_kilde_id": "cdd935aa-3ef3-4be6-abd0-43c7f5fa6b83",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st013",
+   "ekstern_kilde_id": "fff991c2-c66c-48d6-b1b1-60ed68016a0b",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st014",
+   "ekstern_kilde_id": "7ff83015-c319-4626-a749-fba714a1d892",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st015",
+   "ekstern_kilde_id": "d07c9c48-38d8-4d8e-9cbe-2bff3c4b7ca8",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  },
+  {
+   "id": "st016",
+   "ekstern_kilde_id": "ede132f3-ea20-4c4d-be0a-c28ed7ecf602",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st017",
+   "ekstern_kilde_id": "8c5000c3-824a-4029-9d6b-56c8de02e666",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st018",
+   "ekstern_kilde_id": "acde64c3-cf0e-44b6-b702-f9aa9bd37f68",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st019",
+   "ekstern_kilde_id": "4053be52-3ff8-43f2-abb9-95fee883c08f",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «viltloven (https://lovdata.no/eli/lov/1981/05/29/38/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st020",
+   "ekstern_kilde_id": "cf2407d6-9c43-4853-8776-8921ba899bf5",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st021",
+   "ekstern_kilde_id": "da7da629-53ec-492c-82e4-4287bd6e38fe",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st022",
+   "ekstern_kilde_id": "4093c60c-287d-4361-9df2-dba04683a98a",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st023",
+   "ekstern_kilde_id": "df5f17b4-5cbb-46c3-a829-a1e7c98df63e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st024",
+   "ekstern_kilde_id": "6aae581c-87d2-4586-99af-0636047e9842",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st025",
+   "ekstern_kilde_id": "04f4ba81-a711-4e53-9dbe-6fbb8c371531",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st026",
+   "ekstern_kilde_id": "e3adbb08-bffc-40ee-8bf3-1b21fef44e02",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st027",
+   "ekstern_kilde_id": "2de1b468-7373-4b32-9446-eabf8e0fa200",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st028",
+   "ekstern_kilde_id": "13a44eaa-7dbd-4953-859b-b74548d0052e",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "st029",
+   "ekstern_kilde_id": "a611ab6b-5c26-4374-9c5a-0ae6a686b5b3",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er middels."
+  },
+  {
+   "id": "st030",
+   "ekstern_kilde_id": "1e9a10a0-2435-4b84-8fd3-b1fb22360666",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "st031",
+   "ekstern_kilde_id": "169b6520-81ba-48b6-90ca-505f89459c2a",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st032",
+   "ekstern_kilde_id": "4acf8f4b-44f1-4a45-bd99-1125878300f1",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "st033",
+   "ekstern_kilde_id": "ddb08f15-4013-4154-8b02-1e0554e57575",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "st034",
+   "ekstern_kilde_id": "acb669c0-7854-4875-908f-182959fc6f81",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  },
+  {
+   "id": "st035",
+   "ekstern_kilde_id": "dadd5483-bafc-4aef-b79f-71d5f98c6140",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st036",
+   "ekstern_kilde_id": "65b21146-558c-4f86-ae92-78787d94a8db",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st037",
+   "ekstern_kilde_id": "955a0172-1467-4367-8c65-14dadffed15c",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "st038",
+   "ekstern_kilde_id": "e7926848-0832-4e04-85ce-9796d1a08b2a",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st039",
+   "ekstern_kilde_id": "0f816057-f802-4eea-964b-64389d497304",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st040",
+   "ekstern_kilde_id": "934db9e8-379f-4335-93ce-47eb39b7955e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st041",
+   "ekstern_kilde_id": "6d3bf4a3-5c5b-454d-8473-466f0a93cb2c",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "st042",
+   "ekstern_kilde_id": "9d4e45b5-b357-45aa-9864-4530e5a241e7",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st043",
+   "ekstern_kilde_id": "672d23ba-0562-4399-a807-bde662151071",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st044",
+   "ekstern_kilde_id": "deb243f9-a0e1-4fb3-a8db-74e04eba035e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st045",
+   "ekstern_kilde_id": "1415e9f4-b5e4-4700-91d2-6fd76bce9c6c",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «viltloven (https://lovdata.no/eli/lov/1981/05/29/38/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st046",
+   "ekstern_kilde_id": "c9a05f06-f5fc-4b94-89ac-5b176f0f0c40",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": "Konfidensen er lav."
+  },
+  {
+   "id": "st047",
+   "ekstern_kilde_id": "1c698074-28c3-472c-8468-fb75f46431ec",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st048",
+   "ekstern_kilde_id": "f96bd7c3-2320-412c-8d5e-46aba2b96f9c",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st049",
+   "ekstern_kilde_id": "d1f037a8-0225-46eb-9ac1-c9071b3ccc8a",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st050",
+   "ekstern_kilde_id": "d2160ed4-d806-425c-8879-10a2022d0df5",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st051",
+   "ekstern_kilde_id": "5b253bcb-44df-4bea-a290-9cf99b38e681",
+   "stratum": "hjemmel_sikker",
+   "aktor": "usikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st052",
+   "ekstern_kilde_id": "c20f6be4-d921-462e-baab-43570f272d9e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st053",
+   "ekstern_kilde_id": "8964f08b-6989-46f8-bd32-62367bca5f3e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st054",
+   "ekstern_kilde_id": "31fc7ee2-a0f5-4862-ae34-f1225809ebfd",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "st055",
+   "ekstern_kilde_id": "0bf520ed-0238-4e0e-ba63-113a77823045",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "st056",
+   "ekstern_kilde_id": "6b51335e-bfd8-42d0-975f-4fa56345a1b5",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st057",
+   "ekstern_kilde_id": "c2800dff-a715-410d-bbbd-01738372569e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "usikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st058",
+   "ekstern_kilde_id": "50c8aec5-f1d4-4a8f-93bb-c782bc4cbed9",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st059",
+   "ekstern_kilde_id": "1a42382d-8bee-404f-b132-7a2f3b23cc61",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st060",
+   "ekstern_kilde_id": "5a4de5d2-8dd9-4def-a390-f00779ac138c",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st061",
+   "ekstern_kilde_id": "7f41b45a-3f61-4e97-9b80-e38f5bf93cba",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st062",
+   "ekstern_kilde_id": "5df9c3b5-a4ab-43d3-9665-38f6c7ca8164",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st063",
+   "ekstern_kilde_id": "01f671d2-416d-47be-b199-e164557900e4",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "st064",
+   "ekstern_kilde_id": "7b0ae7ef-1e1c-462f-b564-496c20ab641e",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «viltloven (https://lovdata.no/eli/lov/1981/05/29/38/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st065",
+   "ekstern_kilde_id": "cc8375a7-632f-4a0e-b51f-8358dec5ab77",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  },
+  {
+   "id": "st066",
+   "ekstern_kilde_id": "64ce8c4d-16e6-4d53-b5c6-967538d03376",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Ingen bestemmelse er funnet."
+  },
+  {
+   "id": "st067",
+   "ekstern_kilde_id": "ee272995-7f10-4b13-938d-97f2f12c273d",
+   "stratum": "hjemmel_sikker",
+   "aktor": "usikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st068",
+   "ekstern_kilde_id": "f59a6595-b61e-4181-a58f-40cd9fb729ce",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st069",
+   "ekstern_kilde_id": "a4a4dd43-c6ba-4abe-8ff4-15672b5a4bf4",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "st070",
+   "ekstern_kilde_id": "a1dfd427-150d-4d0b-aaa3-a5127ed022ad",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st071",
+   "ekstern_kilde_id": "2cd4a4a1-f0fe-41ce-b93f-15f73b31f882",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  },
+  {
+   "id": "st072",
+   "ekstern_kilde_id": "6518e3e9-515e-4d58-972d-53bc636d6a5f",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "st073",
+   "ekstern_kilde_id": "c0f62589-e1cb-484c-9610-1a4112782f6c",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st074",
+   "ekstern_kilde_id": "4429ad21-7d14-4d82-b02b-146f9e40c03e",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "st075",
+   "ekstern_kilde_id": "79dd8b52-9839-4305-a792-6b54a5085ba2",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st076",
+   "ekstern_kilde_id": "ae2e8809-0761-4c3a-b2cc-4f1de67ac049",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Myndighetsutøvelse uten oppgitt hjemmel."
+  },
+  {
+   "id": "st077",
+   "ekstern_kilde_id": "351882be-fd3a-4c19-871d-6e4f77cc7c06",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "st078",
+   "ekstern_kilde_id": "00af4828-9d7c-47fb-a1e4-229f2277a5d6",
+   "stratum": "hjemmel_sikker",
+   "aktor": "usikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": "En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.",
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st079",
+   "ekstern_kilde_id": "2aeaaa12-abfd-418f-9397-4183cbce15dd",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st080",
+   "ekstern_kilde_id": "f6d39267-785a-4394-baef-38c69dfe7014",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st081",
+   "ekstern_kilde_id": "aa576d71-0db7-4124-9e06-0ebf38552b69",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Rettskilden «forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor)» er bare en referanse i korpuset; teksten er ikke importert."
+  },
+  {
+   "id": "st082",
+   "ekstern_kilde_id": "c22b1cf8-90ad-4384-9741-9fbe8da660cc",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st083",
+   "ekstern_kilde_id": "78a8ae5e-164d-4e9e-ba6f-c56f17d94c65",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st084",
+   "ekstern_kilde_id": "36b5f598-5a51-4157-848e-6be81a3df894",
+   "stratum": "hjemmel_sikker",
+   "aktor": "usikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "st085",
+   "ekstern_kilde_id": "aca63bd0-66eb-48d7-a294-5c611a9aacf1",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  }
+ ]
+}

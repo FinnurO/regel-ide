@@ -32,6 +32,16 @@
       "aktor": "ja",
       "begrunnelse": "Godtgjøring og utgiftsdekning for verje er regulert i vergemålsloven § 34, men denne paragrafen står ikke i utdraget."
     },
+    "b284f00b1c2f7896": {
+      "id": "b284f00b1c2f7896",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse til virksomhet som kan medføre forurensning, og statsforvalteren er forurensningsmyndighet for mudring, dumping og utfylling."
+    },
     "b2cd6fbe84b102a1": {
       "id": "b2cd6fbe84b102a1",
       "hjemmel": "ja",
@@ -40,6 +50,16 @@
       ],
       "aktor": "ja",
       "begrunnelse": "§ 11 første ledd gir hjemmel til å søke tillatelse til forurensende virksomhet, og forurensningsmyndigheten, herunder statsforvalteren, er kompetent myndighet."
+    },
+    "b340043a61d6fe3e": {
+      "id": "b340043a61d6fe3e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-2/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir arbeidstaker rett til å varsle eksternt til en offentlig myndighet, og statsforvalteren er en slik myndighet, noe som dekker skjemaets formål."
     },
     "b3a37f4469f14825": {
       "id": "b3a37f4469f14825",
@@ -57,12 +77,55 @@
       "aktor": "delegert",
       "begrunnelse": "Bestemmelsen gir vassdragsmyndigheten kompetanse til å frita for kravet om kantvegetasjon, og statsforvalteren kan være vassdragsmyndighet etter delegering fra Kongen."
     },
+    "b477ba775c3df27e": {
+      "id": "b477ba775c3df27e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 20 første ledd gir ektefelle rett til å kreve separasjon, og skjemaet gjelder søknad om separasjon og skilsmisse."
+    },
+    "b6fe03723122b377": {
+      "id": "b6fe03723122b377",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§20"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad fra pårørende om askespredning; § 7 gjelder flytting av begravet, mens § 20 i oversikten trolig hjemler askespredning, men aktør er ikke angitt i utdraget."
+    },
     "b77d0dcecd26cbf0": {
       "id": "b77d0dcecd26cbf0",
       "hjemmel": "nei",
       "valgt": [],
       "aktor": "nei",
       "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for årsrapport om ordinært avfall; den foreslåtte § 52 gjelder godkjenning av laboratorier og analysemetoder."
+    },
+    "b82a13fcacd1b46d": {
+      "id": "b82a13fcacd1b46d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet er en søknad om tillatelse til mudring, og § 11 første ledd gir forurensningsmyndigheten kompetanse til å gi slik tillatelse, som omfatter statsforvalteren etter delegasjon."
+    },
+    "b903b751fd16ddd6": {
+      "id": "b903b751fd16ddd6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§48a/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§48",
+        "§53"
+      ],
+      "begrunnelse": "§ 48a krever praktisk tjeneste for fysioterapeuter, og skjemaet er en evaluering av turnustjenesten, men selve plikten til å sende evaluering fremgår ikke av utdraget."
     },
     "ba12cd245ce333ba": {
       "id": "ba12cd245ce333ba",
@@ -133,6 +196,18 @@
       "aktor": "delegert",
       "begrunnelse": "Første ledd i § 11 gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er delegert denne myndigheten."
     },
+    "be800a889f69560b": {
+      "id": "be800a889f69560b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§33",
+        "§32",
+        "§31"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir direkte hjemmel for årsrapport om kasserte kjøretøy."
+    },
     "bf8d389bb400abdd": {
       "id": "bf8d389bb400abdd",
       "hjemmel": "ja",
@@ -141,6 +216,14 @@
       ],
       "aktor": "ja",
       "begrunnelse": "§ 29 første ledd krever tillatelse for anlegg som kan medføre forurensning, og forurensningsmyndigheten (Statsforvalteren) er kompetent til å gi denne."
+    },
+    "bfd933412f877e70": {
+      "id": "bfd933412f877e70",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder oversendelse av klage, men utdraget inneholder kun bestemmelser om krav om reisestønad, ikke om klagebehandling eller statsforvalterens rolle."
     }
   }
 }

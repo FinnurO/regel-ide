@@ -35,7 +35,7 @@ public sealed class SkjemaAktorHjemmelTjeneste(RegelIdeDbContext db)
         "uten lagret svar, ellers leses bare filene.";
 
     private const int BatchA = 12, BatchB = 5;
-    private const int MaksSoskenparagrafer = 30, MaksRangerte = 12, MaksLovparagrafer = 120, MaksLeddTegn = 900, MaksSoskenTegn = 160;
+    private const int MaksOversikt = 400, MaksSoskenparagrafer = 30, MaksRangerte = 12, MaksLovparagrafer = 120, MaksLeddTegn = 900, MaksSoskenTegn = 160;
 
     // ----------------------------------------------------------------------------------------------------------------------------------
     // Promptene. Endres de, skal promptversjon i skjemakobling.json økes, så de lagrede svarene ikke brukes om igjen.
@@ -62,15 +62,16 @@ Paragraf skrives uten §-tegn ("20", "18 a", "29-3"). ledd er et tall eller null
 """;
 
     public const string InstruksB = """
-Du er en norsk forvaltningsjurist og kontrollerer forslag om hjemmel for offentlige skjema mot lovteksten. For hvert skjema får du skjemaet, aktøren som er foreslått som ansvarlig, og utdrag fra Lovdata: den foreslåtte paragrafen med leddene og overskriftene til paragrafene rundt. Hver bestemmelse har eId-en i hakeparentes, for eksempel [§20/ledd-1].
+Du er en norsk forvaltningsjurist og kontrollerer forslag om hjemmel for offentlige skjema mot lovteksten. For hvert skjema får du skjemaet, aktøren som er foreslått som ansvarlig, og utdrag fra Lovdata: den foreslåtte paragrafen med leddene, paragrafene rundt med første ledd, og en oversikt med bare overskriftene til resten av rettskilden. Hver bestemmelse har eId-en i hakeparentes, for eksempel [§20/ledd-1].
 
 Avgjør for hvert skjema:
 - hjemmel: "ja" når en av bestemmelsene i utdraget gir grunnlaget for det skjemaet gjelder (kompetansen til vedtaket, plikten til å melde eller rapportere, retten til å søke eller klage, tilskuddsordningen). "delvis" når bestemmelsene er relevante, men ikke selve grunnlaget (for eksempel en formålsparagraf, en forskriftshjemmel eller en bestemmelse om noe beslektet). "nei" når ingen passer.
 - valgt: eId-ene (høyst to) til bestemmelsene som gir grunnlaget, så presist som teksten tillater (ledd framfor paragraf når ett ledd er grunnlaget). Bruk bare eId-er som står i utdraget, skrevet nøyaktig som der. Tom liste ved "nei".
 - aktor: "ja" når teksten legger kompetansen eller plikten skjemaet gjelder til den foreslåtte ansvarlige. "delegert" når teksten legger den til en generell myndighet (for eksempel "departementet", "Kongen", "forurensningsmyndigheten", "vassdragsmyndigheten", "vergemålsmyndigheten") som etter delegering eller forskrift utøves av den foreslåtte. "nei" når teksten legger den til en bestemt annen aktør (for eksempel kommunen eller et direktorat) og ikke til den foreslåtte. "usikker" når teksten ikke sier hvem.
+- se: når hjemmel ikke er "ja", men en paragraf i oversikten (bare overskrift) ser ut til å være grunnlaget, eId-ene til høyst tre slike paragrafer, skrevet nøyaktig som i oversikten. Du får da teksten deres i en ny runde. Ellers tom liste.
 - begrunnelse: én setning.
 
-Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","valgt":["§20/ledd-1"],"aktor":"ja","begrunnelse":"..."}]}
+Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","valgt":["§20/ledd-1"],"aktor":"ja","se":[],"begrunnelse":"..."}]}
 """;
 
     // ----------------------------------------------------------------------------------------------------------------------------------
@@ -84,6 +85,16 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             throw new ArgumentException($"Kilden «{kilde}» står ikke i konfigurasjonen. Kjente: {string.Join(", ", konfig.Kilder.Keys)}.");
         var hull = new List<string>();
         var skjema = await LesSkjemaAsync(kilde, ct);
+        // Forarbeidet for kilden (data/fasit/skjema/forarbeid/<kilde>/, README der), når det finnes: eieren per handling og kildens egne
+        // lovreferanser. Kildene 1–2 har ikke noe forarbeid; kildene 3–5 har.
+        var forarbeid = Skjemaforarbeid.Les(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(utdatamappe))!, "forarbeid", kilde));
+        if (forarbeid is not null)
+        {
+            var aktorer = await db.Virksomheter.AsNoTracking().Where(v => forarbeid.AktorIder.Contains(v.Id))
+                .ToDictionaryAsync(v => v.Id, v => (v.Navn, v.Organisasjonsnummer), ct);
+            (skjema, var byttet, var refs) = forarbeid.Bruk(skjema, aktorer);
+            hull.Add($"Forarbeidet er lest: {byttet} handlinger fikk eieren fra eiere.json, {refs} skjema fikk lovreferanser fra kilden.");
+        }
         var lovreg = await Lovregister.LesAsync(db, ct);
         var noder = new Nodelager(db);
         var lager = new SkjemaKiLager(Path.Combine(utdatamappe, kilde));
@@ -99,8 +110,10 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         }
 
         // 2. Steg A for det unike innholdet uten regel.
+        // Kildens lovreferanser står i prompten, og er derfor med i nøkkelen når de finnes (uten dem er nøkkelen den samme som før).
         var nokkel = skjema.ToDictionary(s => s.EksternKildeId,
-            s => Skjemakoblinger.Innholdsnokkel(konfig.Promptversjon, s.Navn, s.Beskrivelse, s.Tema));
+            s => Skjemakoblinger.Innholdsnokkel(konfig.Promptversjon, s.Navn, s.Beskrivelse,
+                s.Kildereferanser.Count == 0 ? s.Tema : s.Tema + "\u001f" + string.Join("|", s.Kildereferanser.Select(r => r.Eid).Order(StringComparer.Ordinal))));
         var unikeA = skjema.Where(s => !regelTreff.ContainsKey(s.EksternKildeId)).GroupBy(s => nokkel[s.EksternKildeId])
             .Select(g => g.First()).ToList();
         var manglerA = unikeA.Where(s => !lager.A.ContainsKey(nokkel[s.EksternKildeId])).ToList();
@@ -169,6 +182,40 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             }
             lager.Lagre();
         }
+        // 4b. Andre kontrollrunde: der steg B ikke fant grunnlaget i teksten, men ba om å se paragrafer fra oversikten.
+        var pakker2 = new Dictionary<string, Kandidatpakke>();
+        foreach (var (k, bn) in bNokkel)
+        {
+            if (!lager.B.TryGetValue(bn, out var bel)) continue;
+            var kb = bel.Deserialize<KiSkjemakontroll>()!;
+            if (kb.Hjemmel == "ja" || kb.Se is not { Count: > 0 }) continue;
+            if (await ByggPakke2Async(pakker[k], kb.Se, noder, ct) is { } p2) pakker2[k] = p2;
+        }
+        var b2Nokkel = pakker2.ToDictionary(p => p.Key, p => Hash(konfig.PromptversjonKontroll + "\u001fB2\u001f" + p.Key + "\u001f" + p.Value.Tekst));
+        var manglerB2 = unikeA.Where(s => b2Nokkel.ContainsKey(nokkel[s.EksternKildeId]) && !lager.B.ContainsKey(b2Nokkel[nokkel[s.EksternKildeId]]))
+            .ToList();
+        if (ki is not null && manglerB2.Count > 0)
+        {
+            var batcher = manglerB2.Chunk(BatchB).ToList();
+            if (kiMaks is { } m) batcher = batcher.Take(Math.Max(0, m)).ToList();
+            var resB2 = await KjorBatcherAsync(batcher, b => ByggB(kk, b, s => forslag[nokkel[s.EksternKildeId]], s => pakker2[nokkel[s.EksternKildeId]]),
+                InstruksB, "kontroll", ki, parallelle, ct);
+            foreach (var (b, svar, usage, feil) in resB2)
+            {
+                kallGjort++; inn += usage.Inn; ut += usage.Ut;
+                if (feil is not null) { hull.Add($"KI steg B2 feilet for {b.Length} skjema ({feil})."); continue; }
+                for (var i = 0; i < b.Length; i++)
+                {
+                    var el = svar!.FirstOrDefault(x => (string?)x?["id"] == $"S{i + 1}");
+                    if (el is null) { hull.Add($"KI steg B2 svarte ikke for «{b[i].Navn}»."); continue; }
+                    var bn = b2Nokkel[nokkel[b[i].EksternKildeId]];
+                    el["id"] = bn;
+                    lager.B[bn] = el.DeepClone();
+                }
+                lager.LoggKall("B2", b.Length, usage);
+            }
+            lager.Lagre();
+        }
         kostnad = inn * SkjemaKiLager.EurPerMillionInn / 1_000_000m + ut * SkjemaKiLager.EurPerMillionUt / 1_000_000m;
 
         // 5. Aktørene og støtten.
@@ -195,6 +242,13 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                 pakker.TryGetValue(k, out var pakke);
                 KiSkjemakontroll? kontroll = null;
                 if (bNokkel.TryGetValue(k, out var bn) && lager.B.TryGetValue(bn, out var bel)) kontroll = bel.Deserialize<KiSkjemakontroll>();
+                // Den andre runden brukes når den kom lenger enn den første (ja foran delvis foran nei); aktørsvaret følger runden som brukes.
+                if (kontroll is not null && b2Nokkel.TryGetValue(k, out var bn2) && lager.B.TryGetValue(bn2, out var bel2)
+                    && bel2.Deserialize<KiSkjemakontroll>() is { } k2 && Rang(k2.Hjemmel) > Rang(kontroll.Hjemmel))
+                {
+                    kontroll = k2;
+                    pakke = pakker2[k];
+                }
                 r = ResultatFraKi(s, f, pakke, kontroll, kk, konfig.Terskel, aktoroppslag, stotte, klasseId, k, oppdagelseKi);
             }
             resultater.Add(r);
@@ -223,6 +277,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             anslag, kallGjort, inn, ut, Math.Round(kostnad, 4), nye, oppdatert, uendret, foreldet, hull, resultater);
     }
 
+    private static int Rang(string? hjemmel) => hjemmel switch { "ja" => 2, "delvis" => 1, _ => 0 };
+
     // ----------------------------------------------------------------------------------------------------------------------------------
     // Terskelen (ren funksjon, testet i SkjemaAktorHjemmelTests)
     // ----------------------------------------------------------------------------------------------------------------------------------
@@ -244,7 +300,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         string aktor; string? ag = null;
         if (!x.KiSvar) { aktor = Skjemakoblinger.Usikker; ag = "KI svarte ikke for skjemaet."; }
         else if (!x.AktorLost) { aktor = Skjemakoblinger.Usikker; ag = $"Den ansvarlige, «{x.UloestAktor}», finnes ikke i katalogen."; }
-        else if (x.KontrollAktor == "nei") { aktor = Skjemakoblinger.Usikker; ag = "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen."; }
+        else if (x.KontrollAktor == "nei" && x.HarHjemmel) { aktor = Skjemakoblinger.Usikker; ag = "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen."; }
         else if (x.AktorErUtgiver)
         {
             var ok = x.KontrollAktor is "ja" or "delegert" || t.AktorUtgiverKonfidens.Contains(x.Konfidens ?? "");
@@ -458,7 +514,11 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
 
     /// <summary>En lov fra forslaget, funnet i korpuset: rettskilden, og eId-ene som står i utdraget (og dermed kan velges i steg B).</summary>
     public sealed record PakkeLov(string Navn, Guid RettskildeId, string Tittel, string? Kortnavn, string Eli, Dictionary<string, string> Gyldige,
-        string? ForeslattParagrafEid);
+        string? ForeslattParagrafEid)
+    {
+        /// <summary>Paragrafene som bare står med overskrift i oversikten (kort eId → paragrafens id); kan ikke velges, bare bes om («se»).</summary>
+        public Dictionary<string, Guid> Oversikt { get; } = new(StringComparer.Ordinal);
+    }
 
     public sealed record Kandidatpakke(List<PakkeLov> Lover, List<string> Uloeste, List<string> IkkeImportert, bool LovUtenParagraf, string Tekst);
 
@@ -524,10 +584,50 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     sb.AppendLine($"  [{tre.Kort(x.Eid)}] {x.Nummer}{(x.Overskrift is null ? "" : " " + x.Overskrift)}: {Kort(tre.ForsteTekst(x.Id), MaksSoskenTegn)}");
                 }
             }
+            var pl = eksisterende ?? new PakkeLov(h.Lov!, rk.Id, rk.Tittel, rk.Kortnavn, rk.Eli, gyldige, p?.Eid);
             if (eksisterende is not null) foreach (var (g, e) in gyldige) eksisterende.Gyldige[g] = e;
-            else lover.Add(new PakkeLov(h.Lov!, rk.Id, rk.Tittel, rk.Kortnavn, rk.Eli, gyldige, p?.Eid));
+            else lover.Add(pl);
+            var resten = tre.Paragrafer.Where(x => !pl.Gyldige.ContainsKey(tre.Kort(x.Eid)) && !pl.Oversikt.ContainsKey(tre.Kort(x.Eid)) && x.Overskrift is not null)
+                .Take(MaksOversikt).ToList();
+            if (resten.Count > 0)
+            {
+                sb.AppendLine("Oversikt over resten av rettskilden (bare overskrifter; kan ikke velges, men kan føres opp i «se»):");
+                foreach (var x in resten)
+                {
+                    pl.Oversikt[tre.Kort(x.Eid)] = x.Id;
+                    sb.AppendLine($"  [{tre.Kort(x.Eid)}] {x.Overskrift}");
+                }
+            }
         }
         return new Kandidatpakke(lover, uloeste, ikkeImportert, utenParagraf, sb.ToString());
+    }
+
+    /// <summary>Pakken til den andre kontrollrunden: paragrafene steg B ba om («se»), med alle leddene. Bare paragrafer fra oversikten.</summary>
+    private async Task<Kandidatpakke?> ByggPakke2Async(Kandidatpakke forrige, IReadOnlyList<string> se, Nodelager noder, CancellationToken ct)
+    {
+        var lover = new List<PakkeLov>();
+        var sb = new StringBuilder();
+        foreach (var l in forrige.Lover)
+        {
+            var valgte = se.Select(x => x.Trim().Trim('[', ']')).Where(l.Oversikt.ContainsKey).Distinct().Take(3).ToList();
+            if (valgte.Count == 0) continue;
+            var tre = await noder.HentAsync(l.RettskildeId, ct);
+            var gyldige = new Dictionary<string, string>(StringComparer.Ordinal);
+            sb.AppendLine($"-- {l.Tittel}{(l.Kortnavn is null ? "" : $" ({Skjemakoblinger.NormaliserLovnavn(l.Kortnavn)})")}");
+            foreach (var v in valgte)
+            {
+                var p = tre.Paragrafer.First(x => x.Id == l.Oversikt[v]);
+                gyldige[tre.Kort(p.Eid)] = p.Eid;
+                sb.AppendLine($"[{tre.Kort(p.Eid)}] {p.Nummer}{(p.Overskrift is null ? "" : " " + p.Overskrift)}");
+                foreach (var ledd in tre.Ledd(p.Id))
+                {
+                    gyldige[tre.Kort(ledd.Eid)] = ledd.Eid;
+                    sb.AppendLine($"  [{tre.Kort(ledd.Eid)}] {Kort(ledd.Tekst, MaksLeddTegn)}");
+                }
+            }
+            lover.Add(new PakkeLov(l.Navn, l.RettskildeId, l.Tittel, l.Kortnavn, l.Eli, gyldige, null));
+        }
+        return lover.Count == 0 ? null : new Kandidatpakke(lover, forrige.Uloeste, forrige.IkkeImportert, false, sb.ToString());
     }
 
     // ----------------------------------------------------------------------------------------------------------------------------------
@@ -978,5 +1078,62 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             lock (_kall) foreach (var x in _kall) arr.Add(x.DeepClone());
             File.WriteAllText(Path.Combine(_mappe, "kall.json"), arr.ToJsonString(new JsonSerializerOptions(JsonOpt) { WriteIndented = true }) + "\n");
         }
+    }
+}
+
+/// <summary>
+/// Forarbeidet for én kilde (data/fasit/skjema/forarbeid/&lt;kilde&gt;/, formatet i README.md der): eieren per handling (eiere.json) og
+/// lovreferansene som står i selve kilden (lovreferanser.json). Lest bare når mappa finnes. Eieren erstatter utgiveren fra importen når
+/// koblingsregelen er en annen enn «ingen» og aktøren finnes i katalogen; lovreferansene som finnes i korpuset blir kildens lovhenvisninger.
+/// </summary>
+public sealed class Skjemaforarbeid
+{
+    private readonly Dictionary<Guid, (Guid AktorId, string Regel)> _eier = [];
+    private readonly ILookup<Guid, (string NodeEid, string? Tekst)> _refs;
+
+    public HashSet<Guid> AktorIder => _eier.Values.Select(v => v.AktorId).ToHashSet();
+
+    private Skjemaforarbeid(Dictionary<Guid, (Guid, string)> eier, ILookup<Guid, (string, string?)> refs) { _eier = eier; _refs = refs; }
+
+    public static Skjemaforarbeid? Les(string mappe)
+    {
+        if (!Directory.Exists(mappe)) return null;
+        var eier = new Dictionary<Guid, (Guid, string)>();
+        var eierFil = Path.Combine(mappe, "eiere.json");
+        if (File.Exists(eierFil) && JsonNode.Parse(File.ReadAllText(eierFil))?["skjema"] is JsonArray sk)
+            foreach (var x in sk)
+                if (Guid.TryParse((string?)x?["handling_id"], out var h) && Guid.TryParse((string?)x?["aktor_id"], out var a)
+                    && (string?)x?["koblingsregel"] is { } regel && regel != "ingen")
+                    eier[h] = (a, regel);
+        var refs = new List<(Guid, string, string?)>();
+        var refFil = Path.Combine(mappe, "lovreferanser.json");
+        if (File.Exists(refFil))
+        {
+            var rot = JsonNode.Parse(File.ReadAllText(refFil));
+            var liste = rot as JsonArray ?? rot?["referanser"] as JsonArray ?? rot?["lovreferanser"] as JsonArray;
+            foreach (var x in liste ?? [])
+                if (Guid.TryParse((string?)x?["ekstern_kilde_id"], out var e) && (string?)x?["node_eid"] is { } n && (bool?)x?["i_korpus"] == true)
+                    refs.Add((e, n, (string?)x?["tekst"]));
+        }
+        return new Skjemaforarbeid(eier, refs.ToLookup(r => r.Item1, r => (r.Item2, r.Item3)));
+    }
+
+    public (List<SkjemaInn> Skjema, int Byttet, int MedRefs) Bruk(List<SkjemaInn> skjema, IReadOnlyDictionary<Guid, (string Navn, string? Orgnr)> aktorer)
+    {
+        int byttet = 0, medRefs = 0;
+        var ut = skjema.Select(s =>
+        {
+            var utgivere = s.Utgivere.Select(u =>
+            {
+                if (!_eier.TryGetValue(u.HandlingId, out var e) || e.AktorId == u.VirksomhetId || !aktorer.TryGetValue(e.AktorId, out var a)) return u;
+                byttet++;
+                return new SkjemaUtgiver(u.HandlingId, e.AktorId, a.Navn, a.Orgnr);
+            }).ToList();
+            var nye = _refs[s.EksternKildeId].Where(r => !s.Kildereferanser.Any(k => k.Eid == r.NodeEid))
+                .Select(r => new SkjemaKildereferanse(Guid.Empty, r.NodeEid, r.Tekst)).ToList();
+            if (nye.Count > 0) medRefs++;
+            return s with { Utgivere = utgivere, Kildereferanser = [.. s.Kildereferanser, .. nye] };
+        }).ToList();
+        return (ut, byttet, medRefs);
     }
 }

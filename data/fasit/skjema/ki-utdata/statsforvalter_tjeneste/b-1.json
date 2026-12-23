@@ -9,6 +9,26 @@
       "aktor": "ja",
       "begrunnelse": "Vergemålsloven § 33 tredje ledd gir statsforvalteren kompetanse til å behandle uenighet mellom verge og person under vergemål, og skjemaet brukes i forbindelse med vergeoppdraget."
     },
+    "126c296e165ea9ee": {
+      "id": "126c296e165ea9ee",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§60"
+      ],
+      "begrunnelse": "Skjemaet gjelder dommerforsikring for forliksrådsmedlemmer, men § 103 om rettsvitner er ikke relevant, og § 60 i oversikten er nærmere grunnlaget."
+    },
+    "12bbeb165ab53fb7": {
+      "id": "12bbeb165ab53fb7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§32/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsen krever at klage fremsettes for det organ som har truffet vedtaket, ikke statsforvalteren."
+    },
     "12dc7c4b75159571": {
       "id": "12dc7c4b75159571",
       "hjemmel": "ja",
@@ -18,6 +38,16 @@
       "aktor": "delegert",
       "begrunnelse": "§ 11 første ledd hjemler søknad om tillatelse til forurensende virksomhet, og forurensningsmyndigheten er en generell betegnelse som omfatter statsforvalteren etter delegering."
     },
+    "1309aaada6a5696f": {
+      "id": "1309aaada6a5696f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§15/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 15 første ledd gir hjemmel for overføring av lederansvar for siidaandel, men skjemaet gjelder overføring av selve siidaandelen; § 15 er relevant, men ikke det eksakte grunnlaget."
+    },
     "134b8d9e66fa1935": {
       "id": "134b8d9e66fa1935",
       "hjemmel": "ja",
@@ -26,6 +56,16 @@
       ],
       "aktor": "ja",
       "begrunnelse": "§ 14-19 gir hjemmel for garantistillelse, og kommunen må søke statsforvalteren om godkjenning ved overskridelse av bestemt grense, noe som plasserer myndigheten hos statsforvalteren."
+    },
+    "1431cd8a714857dd": {
+      "id": "1431cd8a714857dd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 20 gir hjemmel for spredning av aske, og statsforvalteren er ansvarlig myndighet etter denne bestemmelsen."
     },
     "14e73566b30f9dab": {
       "id": "14e73566b30f9dab",
@@ -79,6 +119,18 @@
       "aktor": "usikker",
       "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for rapportering om kasserte kjøretøy."
     },
+    "18efaed4247a4d24": {
+      "id": "18efaed4247a4d24",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§58",
+        "§53",
+        "§54"
+      ],
+      "begrunnelse": "Ingen av de foreslåtte eller andre paragrafene gir hjemmel for rapportering av elvefangst; § 58 om gebyr og innrapportering, § 53 om tilsyn og § 54 om internkontroll er de mest relevante i oversikten."
+    },
     "1958f535739a4022": {
       "id": "1958f535739a4022",
       "hjemmel": "ja",
@@ -87,6 +139,28 @@
       ],
       "aktor": "ja",
       "begrunnelse": "Bestemmelsen gir hjemmel for anerkjennelse av utenlandske ekteskap og trer i kraft uten at statsforvalteren fremstår som uttrykkelig tildelt en rolle, men som utgiver av skjemaet håndterer statsforvalteren anerkjennelsessaker i praksis."
+    },
+    "1968636605803531": {
+      "id": "1968636605803531",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§54/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skjemaet er rapportering om elvefangst, men bestemmelsene gjelder internkontroll og tilsyn, ikke direkte rapportering av fangst, og hjemler ikke Miljødirektoratet."
+    },
+    "1afb98d2a8906729": {
+      "id": "1afb98d2a8906729",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§62",
+        "§63",
+        "§65"
+      ],
+      "begrunnelse": "Skjemaet gjelder tilgang til sensitivartsportal, men ingen av paragrafene gir hjemmel for en slik ordning; § 62 om myndighet, § 63 om tilsyn og § 65 om opplysningsplikt er de mest relevante i oversikten."
     },
     "1b4cd2eef92bbe5d": {
       "id": "1b4cd2eef92bbe5d",

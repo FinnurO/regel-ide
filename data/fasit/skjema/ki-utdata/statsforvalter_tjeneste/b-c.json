@@ -16,6 +16,16 @@
       "aktor": "nei",
       "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for å melde fra til Statsforvalteren om at barn i institusjon har hatt kontakt med politiet."
     },
+    "c040590fa884b1be": {
+      "id": "c040590fa884b1be",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§13"
+      ],
+      "begrunnelse": "Skjemaet gjelder utsetting av utenlandske treslag, som ikke er direkte regulert i skogbrukslova § 7, men § 13 om skogområde av særleg miljøverdi kan være aktuell."
+    },
     "c0506abc34732fbc": {
       "id": "c0506abc34732fbc",
       "hjemmel": "nei",
@@ -86,6 +96,36 @@
       "aktor": "usikker",
       "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetansen til å gi tillatelse etter søknad, som er grunnlaget for søknadsskjemaet."
     },
+    "c5c1a462ac068e04": {
+      "id": "c5c1a462ac068e04",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13b/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om fritak fra taushetsplikt for å kunne vitne, og § 13b første ledd åpner for å gjøre opplysninger kjent når private eller offentlige interesser tilsier det, men kompetansen er ikke klart plassert hos statsforvalteren."
+    },
+    "c6b9aa83d8a2a1c3": {
+      "id": "c6b9aa83d8a2a1c3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§27/ledd-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om tillatelse for returasfalt og/eller betong, og § 27 tredje ledd gir hjemmel for forurensningsmyndigheten til å bestemme ved enkeltvedtak om avfall har opphørt å være avfall."
+    },
+    "c93f23d68cd34356": {
+      "id": "c93f23d68cd34356",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder spredning av aske, som er regulert i §20 i oversikten, og denne bestemmelsen gir hjemmel for søknaden, med statsforvalter som ansvarlig."
+    },
     "c9d8c5a379cee049": {
       "id": "c9d8c5a379cee049",
       "hjemmel": "ja",
@@ -130,6 +170,26 @@
       ],
       "aktor": "delegert",
       "begrunnelse": "Bestemmelsen hjemler søknad om fritak fra kravet om kantvegetasjon, og statsforvalteren utøver denne myndigheten som vassdragsmyndighet etter delegering."
+    },
+    "cc16ad17c6e2a093": {
+      "id": "cc16ad17c6e2a093",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6/ledd-5"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Forslaget gjelder løyve til utsetting av utanlandske treslag, men § 6 femte ledd gir bare departementet hjemmel til forskrift om bruk av utanlandske treslag, ikke løyve etter søknad til den enkelte."
+    },
+    "cc8273cd3424b616": {
+      "id": "cc8273cd3424b616",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse til virksomhet som kan medføre forurensning, og statsforvalteren er forurensningsmyndighet for mudring, dumping og utfylling."
     },
     "cf03a8fffb051727": {
       "id": "cf03a8fffb051727",

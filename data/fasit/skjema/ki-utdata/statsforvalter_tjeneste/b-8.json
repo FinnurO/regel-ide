@@ -1,5 +1,19 @@
 {
   "svar": {
+    "812a41eec8387be5": {
+      "id": "812a41eec8387be5",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§55",
+        "§53",
+        "§56"
+      ],
+      "begrunnelse": "§ 4 definerer Statsforvalteren som vergemålsmyndighet, men selve grunnlaget for skjemaet (søknader om vergemål) ligger i andre bestemmelser."
+    },
     "8310a4ee717e55c8": {
       "id": "8310a4ee717e55c8",
       "hjemmel": "delvis",
@@ -8,6 +22,16 @@
       ],
       "aktor": "usikker",
       "begrunnelse": "§ 17 gir departementet hjemmel for avgift, men skjemaet gjelder tilskudd fra rentemidler, som ikke er direkte hjemlet"
+    },
+    "833b17dd9fa125c6": {
+      "id": "833b17dd9fa125c6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir vassdragsmyndigheten kompetanse til å frita for kravet om kantvegetasjon, og skjemaet gjelder søknad om slik fjerning."
     },
     "83fe417ba8d7246f": {
       "id": "83fe417ba8d7246f",
@@ -43,6 +67,16 @@
       "aktor": "delegert",
       "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er en del av forurensningsmyndigheten etter § 81."
     },
+    "8701063968abf958": {
+      "id": "8701063968abf958",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§7-2 første ledd gir pasienter og brukere rett til å klage til statsforvalteren, og skjemaet gjelder slike klager."
+    },
     "871a7d40b681d28c": {
       "id": "871a7d40b681d28c",
       "hjemmel": "delvis",
@@ -51,6 +85,26 @@
       ],
       "aktor": "nei",
       "begrunnelse": "§ 57 om valg av forliksrådsmedlemmer er relevant, men ikke hjemmelen for å melde fra om medlemmer."
+    },
+    "88aea9289d8e429e": {
+      "id": "88aea9289d8e429e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§7-2 første ledd gir pasienter og brukere rett til å klage til statsforvalteren, og skjemaet gjelder slike klager."
+    },
+    "89c6f1041b8d6466": {
+      "id": "89c6f1041b8d6466",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten hjemmel til å pålegge opplysningsplikt, og statsforvalteren er forurensningsmyndighet for slike bedrifter."
     },
     "89c7cdaa5cc5a363": {
       "id": "89c7cdaa5cc5a363",

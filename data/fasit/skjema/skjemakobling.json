@@ -1,7 +1,7 @@
 {
   "versjon": "2026-12-23",
   "promptversjon": "skjema-v2",
-  "promptversjon_kontroll": "kontroll-v2",
+  "promptversjon_kontroll": "kontroll-v3",
   "terskel": {
     "beskrivelse": "Sikker (publiseres): aktøren er utgiveren og kontrollen mot lovteksten sier ja, eller det ikke var noen kontroll og konfidensen er høy; en annen aktør krever løst oppslag, kontroll ja og høy konfidens. Hjemmelen er sikker når kontrollen sier ja og konfidensen er høy eller middels, eller når kontrollen sier ja eller delvis og en kompetansekant for aktøren eller klassen har samme paragraf. Uten lovhjemmel er sikker bare for interne skjema og informasjonssider med høy konfidens. Alt annet er usikkert. Regellaget er sikkert når hjemmelen finnes i korpuset. Målt presisjon: data/fasit/presisjon.json (skjemakobling-*).",
     "hjemmel_kontroll": ["ja"],
@@ -9,7 +9,7 @@
     "hjemmel_kontroll_med_stotte": ["ja", "delvis"],
     "uten_lovhjemmel_arter": ["intern", "informasjon"],
     "uten_lovhjemmel_konfidens": ["hoy"],
-    "aktor_utgiver_konfidens": ["hoy"],
+    "aktor_utgiver_konfidens": ["hoy", "middels"],
     "aktor_annen_konfidens": ["hoy"]
   },
   "kilder": {
