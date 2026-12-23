@@ -193,6 +193,28 @@
       "merknad": "Fire av fem feil gjaldt «det departementet saken hører under»; vernet departementet_saken_horer_under kom etter målingen og tar ut én feil og tre riktige av utvalget (42/46 = 91,3 %, bare veiledende)."
     },
     {
+      "id": "generisk-departementet-kanter",
+      "navn": "Kanter der et departement er part fordi «departementet» i leddet er løst til det, vist gjennom bindingen per hjemmel (docs/37 §16)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 47,
+        "n": 50,
+        "presisjon": 0.94,
+        "wilson95": [
+          0.84,
+          0.98
+        ],
+        "dato": "2026-12-23",
+        "kilde": "docs/37-forvaltningsdatabasen-lovkoblinger.md §16.4",
+        "utvalg": "50 av 311 kanter med kilde «binding» (random.seed(20261223)), data/fasit/strukturmodell/departementet-kanter/runde1/",
+        "sak": "byggesaken 2026-12-23",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Måler aktørkoblingen: om «departementet» i leddet er løst til riktig departement, ikke rollen kanten gir departementet (den er målt per lag i §12.4). Feil: d30 og d45 (forskrift 2004-12-10-1607, Lovdatas felt viser til det gamle Arbeids- og inkluderingsdepartementet; leddet navngir Kommunal- og regionaldepartementet). Usikker: d28 (konkursloven § 144 fjerde ledd, to fullmakter). Alle 30 kortene der bindingen bygger på et ressortvedtak, er riktige. Kantene har ingen egen oppdagelseskilde, så regelen har ingen nøkkel."
+    },
+    {
       "id": "generisk-domstolsregel",
       "navn": "«retten» og «tingretten» som klassene Tingretter og alminnelige domstoler (docs/37 §14, #573)",
       "art": "maskinregel",

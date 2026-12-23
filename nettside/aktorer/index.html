@@ -495,7 +495,9 @@
         if ((fil.bundne || []).length) {
           html += '<div class="seksjon"><h3>Som generell betegnelse <span class="meta">«departementet», «tingretten» o.l. bundet til aktøren i rettskilden</span></h3>' +
             (bundne.length ? tabell(bundne, fil.rettskilder, function (k) {
-              return pill('som «' + k.som.term + '»', 'accent', k.som.kilde === 'binding' ? 'Navneformen er bundet til aktøren i denne rettskilden (' + (k.som.bindingStatus || '') + ').' : 'Standardregelen for termen' + (k.som.rute ? ' (' + k.som.rute + ')' : '') + ' peker på aktøren.');
+              // [ENDRET, byggesaken 2026-12-23] kilde «funn»: aktøren er part i kanten, men «departementet» kan ikke bindes entydig i rettskilden.
+              if (k.som.kilde === 'funn') return pill('som «' + k.som.term + '», ikke bundet', 'warning', 'Ordet kan ikke bindes entydig i denne rettskilden, og står i funnlista: ' + (k.som.funn || '') + '. Kanten har aktøren som part fra før; det gjettes ikke.');
+              return pill('som «' + k.som.term + '»', 'accent', k.som.kilde === 'binding' ? 'Navneformen er bundet til aktøren i denne rettskilden (' + (k.som.bindingStatus || '') + ')' + (k.som.direkte ? '; leddet nevner ikke aktøren med navn' : '') + '.' : 'Standardregelen for termen' + (k.som.rute ? ' (' + k.som.rute + ')' : '') + ' peker på aktøren.');
             }) : '<p class="empty-state">Ingen kvalitetssikrede. Se KI-sporet.</p>') + '</div>';
         }
         if ((fil.forgjengere || []).length) {

@@ -1285,11 +1285,119 @@ Kjørt mot `regelide_test`, tatt fra den delte basen etter at domstolsklassene o
 - **Nedlagte:** 31 nedlagte aktører, 20 med ansvar. 9 er ført helt videre, 6 delvis, og 11 har noe som ikke kan føres videre (11 funn).
   230 eierskapsrader er arvet, fordelt på 10 aktører som lever. Ingen nedlagt aktør har K- eller P-kanter, så ingen koblinger er arvet ennå.
 - **Bundne kanter:** 33 (29 hos Helse- og omsorgsdepartementet). Bindingene i §14 er navneformbindinger; bare kanter med rollen «departementet»
-  som part vises som bundet.
+  som part vises som bundet. [ENDRET 2026-12-23] Nå 472: også kantene der lasteren alt har gjort ordet om til departementet (§16).
 - **Instansmerket:** 7 aktører (Høyesterett og seks lagmannsretter) har «arvet fra generisk klasse, instans ikke bestemt»; Høyesterett arver 14
   kanter fra «alminnelige domstoler».
 - **Filstørrelse:** 17,8 MB i alt (før: 11,8 MB). `register.json` er 565 kB (før: 437 kB); største aktørfil 644 kB. Siden henter aktørfila først
   når aktøren åpnes.
+
+## 16. «departementet» på kantene (byggesaken 2026-12-23)
+
+**Oppdraget.** #573 bandt «departementet» i 1 317 rettskilder til departementet som menes (`navneform_bindinger`), men aktørlista viste bare 33
+kanter som «som «departementet»», 29 av dem hos Helse- og omsorgsdepartementet (§15.7). Prosjekteieren har bestemt at «departementet» alltid skal
+bindes til departementet som menes, og at aktørsiden skal vise det.
+
+### 16.1 Hvordan kantene lagrer «departementet» (delt base 2026-12-23, bare SELECT)
+
+| Variant | Kanter | Hva aktørlista viste før |
+|---|---:|---|
+| Departementet selv som part: lasteren (`Aktorklassifiserer.ForekomstAsync`) løste ordet med standardregelen da kanten ble laget, og leddet sier «departementet» uten å nevne departementet med navn | 474 (ikke avviste) | blant de egne koblingene, «aktøren er nevnt med navn» |
+| – der bindingen for rettskilden peker på samme departement | 311 | |
+| – der «departementet» er et funn i rettskilden | 132 (103 fra fasit, mest energiloven) | |
+| – rettskilden har verken binding eller funn | 31 | |
+| Rollen «departementet» i helse- og omsorgstjenesteloven (fasit) | 30 (+2 avviste) | som bundet hos Helse- og omsorgsdepartementet (29 med hjemmel som gjelder) |
+| Klassen «departement» (M `medlem_av`) | 7 | 4 av dem feilaktig hos Statsministerens kontor (standardregelen i en kilde der ordet er et funn) |
+| Den generiske navneformen som part | 0 | (kan ikke være part; navneformen er ikke en node) |
+
+**Ikke lastet**, talt i de lagrede KI-svarene og fasitene (utsagn med «departementet» som fra eller til; lastet = det finnes en kant med
+departementet eller rollen på samme ledd):
+
+| Kilde | Utsagn | Lastet | Ikke lastet, binding i rettskilden | Ikke lastet, funn | Ikke lastet, verken eller |
+|---|---:|---:|---:|---:|---:|
+| Sveipet for aktører uten hjemmel (§12) | 504 | 197 | 213 | 84 | 10 |
+| Sveipet for prioriterte lover | 76 | 63 | 5 | 8 | 0 |
+| Sveipet for kommuner med navn (§13) | 7 | 1 | 6 | 0 | 0 |
+| Fasitene (fem lover) | 226 | 172 | 28 | 24 | 0 |
+
+Av de 213 i sveipet for aktører uten hjemmel er 162 «departementet» med kompetanse uten motpart. De ble ikke lastet fordi sveipet bare laster
+utsagn der en aktør i målgruppen er part (§12.2), ikke fordi bindingen manglet: standardregelen gir allerede samme departement som bindingen.
+Hvorfor fasitradene ikke er lastet, er ikke kontrollert her. Å laste de 252 i rettskilder med binding er et nytt sveip med «departementet» som
+målgruppe og må måles for seg; det er ikke gjort her. Utsagnene i rettskilder der ordet er et funn, blir stående som funn.
+
+### 16.2 Løsningen: oppløst ved lesing, ingenting skrives
+
+`BundneKanter.DirekteAsync` finner kantene der et departement er part, leddet sier «departementet» (også genitiv), og leddet ikke nevner
+departementet med navn (registernavnet eller en navneform som ikke er generisk; «Finansdepartements» teller). Svaret per kant:
+- bindingen for hele rettskilden (verket etter ELI, ikke avvist) peker på samme departement: kilde `binding` med bindingens status;
+- «departementet» er et funn i rettskilden (#573, `departementet-binding:<ELI>`): kilde `funn` med funnets tittel. Kanten er ikke bundet, og det
+  gjettes ikke (punkt 3 i oppdraget); den vises med en advarsel;
+- bindingen peker på et annet departement, eller det finnes verken binding eller funn: kanten står blant de egne som før.
+
+`AktorLovkoblingTjeneste` viser disse kantene blant de bundne («som «departementet»» med rettskilden) og ikke lenger blant de egne, så «egne
+koblinger» betyr det overskriften sier: aktøren er nevnt med navn. `Lovkobling.Som` har feltene `direkte` og `funn`.
+
+To rettinger i `BundneKanter.ByggAsync` (kanter med et begrep som part): medlemskap og rolleinnehav tas ikke med (de er veien til klassen), og
+standardregelens svar for «departementet» brukes ikke i en rettskilde der ordet er et funn. Det fjerner de fire medlemskapene i klassen
+«departement» som sto hos Statsministerens kontor.
+
+### 16.3 Antall per departement (delt base 2026-12-23, lest med skrivebeskyttet tilkobling)
+
+| Departement | Egne før | Bundne før | Egne etter | Bundne etter (binding/funn/regel) |
+|---|---:|---:|---:|---|
+| Arbeids- og inkluderingsdepartementet | 181 | 0 | 160 | 21 (18/3/0) |
+| Barne- og familiedepartementet | 105 | 0 | 75 | 30 (30/0/0) |
+| Digitaliserings- og forvaltningsdepartementet | 14 | 0 | 13 | 1 (1/0/0) |
+| Energidepartementet | 142 | 0 | 37 | 105 (6/99/0) |
+| Finansdepartementet | 222 | 0 | 138 | 84 (72/12/0) |
+| Helse- og omsorgsdepartementet | 150 | 29 | 62 | 117 (86/2/29) |
+| Justis- og beredskapsdepartementet | 91 | 0 | 65 | 26 (15/11/0) |
+| Klima- og miljødepartementet | 107 | 0 | 99 | 8 (7/1/0) |
+| Kommunal- og distriktsdepartementet | 77 | 0 | 64 | 13 (13/0/0) |
+| Kultur- og likestillingsdepartementet | 83 | 0 | 77 | 6 (5/1/0) |
+| Kunnskapsdepartementet | 66 | 0 | 30 | 36 (36/0/0) |
+| Landbruks- og matdepartementet | 40 | 0 | 38 | 2 (0/2/0) |
+| Nærings- og fiskeridepartementet | 188 | 0 | 176 | 12 (12/0/0) |
+| Samferdselsdepartementet | 107 | 0 | 97 | 10 (9/1/0) |
+| Utenriksdepartementet | 16 | 0 | 15 | 1 (1/0/0) |
+| Statsministerens kontor | 6 | 4 | 6 | 0 |
+| **Sum** | | **33** | | **472 (311/132/29)** |
+
+Forsvarsdepartementet har ingen kanter fra «departementet». Egne koblinger i hele lista: 10 434 før, 9 991 etter (443 flyttet til de bundne).
+
+### 16.4 Måling (juristrunde 1 og 2, 2026-12-23)
+
+50 av de 311 kantene med kilde `binding`, tilfeldig trukket (`random.seed(20261223)`), i `data/fasit/strukturmodell/departementet-kanter/runde1/`.
+Spørsmålet er aktørkoblingen: om «departementet» i leddet er løst til riktig departement. Rollen kanten gir departementet, er målt per lag før
+(§12.4).
+
+| Riktig | Feil | Usikker | Presisjon (Wilson 95 %) |
+|---:|---:|---:|---|
+| 47 | 2 | 1 | **0,94** (0,84–0,98) |
+
+- **Feil:** d30 og d45, forskrift 2004-12-10-1607 om delegering etter sameloven § 2-11. Lovdatas felt viser til det gamle Arbeids- og
+  inkluderingsdepartementet (2006–2009), og leddet navngir Kommunal- og regionaldepartementet (nå Kommunal- og distriktsdepartementet). Vernet
+  «annet departement navngitt» slo ikke til fordi navnet ikke finnes i katalogen (kjent mangel, §14.3). Begge kantene er fra fasiten for sameloven.
+- **Usikker:** d28, konkursloven § 144 fjerde ledd. Leddet gir to fullmakter, og gebyrforskriften for Brønnøysundregistrene er fastsatt av
+  Nærings- og fiskeridepartementet med hjemmel i § 144.
+- Alle de 30 kortene der bindingen bygger på et ressortvedtak, er riktige; avvikene bygger på Lovdatas felt.
+- **Rollefeil** (ikke en del av presisjonen): d23, d37 og d43 gir departementet en rolle teksten ikke gir det (KI-laget).
+- **Uenighet:** ingen. Juristen godtok etter replikken at d37 telles som riktig aktørkobling (rollefeilen står som merknad), for samme
+  måte å telle på som d23 og d43.
+
+Registeret: `generisk-departementet-kanter` i `data/fasit/presisjon.json`.
+
+### 16.5 Kallrekkefølge mot delt base
+
+Endringen er bare lesing, så ingen skrivekall trengs for at aktørsiden skal vise kantene. Etter fletting og omstart av API-et på master:
+1. `pwsh nettside/tools/eksporter-data.ps1 -BaseUrl http://localhost:5187 -BrukerId <id> -BareAktorliste`, og sjekk inn `nettside/data/aktorer/`.
+
+Forslag som krever prosjekteierens ja (skriver til delt base):
+2. Avvis bindingen for forskrift 2004-12-10-1607 (d30, d45): `POST /api/navneform-bindinger/635ddc18-a915-4ca6-94c7-f12142cc8463/avvis` med
+   `{ "begrunnelse": "Leddet navngir Kommunal- og regionaldepartementet; Lovdatas felt viser til det gamle Arbeids- og inkluderingsdepartementet (docs/37 §16.4)." }`.
+   Uten et funn står de fire kantene i forskriften da blant de egne hos Arbeids- og inkluderingsdepartementet; et funn med nøkkelen
+   `departementet-binding:forskrift/2004/12/10/1607/nor` (`POST /api/funn`, grunn `annet_departement_navngitt`) gjør at de vises med advarsel.
+   Fasitkantene u281 og u282 i sameloven har selv feil departement og bør rettes i fasiten.
+3. Eksporter på nytt (punkt 1).
 
 ## Vedlegg: prioriteringslista 2026-12-10
 
