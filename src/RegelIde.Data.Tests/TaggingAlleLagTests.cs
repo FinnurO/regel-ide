@@ -443,4 +443,103 @@ public class TaggingAlleLagTests
         Assert.False(string.IsNullOrEmpty(kort));
         Assert.Null(TaggingRegler.Vurder(lag, tekst[start..slutt], tekst, start, slutt));
     }
+
+    /// <summary>Feilene i juristrunde 2 (#574) som de nye reglene skal fange, med teksten fra utvalget.</summary>
+    [Theory]
+    [InlineData("klasse-02", "klasse", "Oslo politidistrikt med geografisk ansvarsområde for følgende kommuner:", 62, 70)]
+    [InlineData("klasse-06", "klasse", "grågås unntatt i de kommuner som frem til 1. januar 2020 tilhørte Finnmark fylke", 20, 28)]
+    [InlineData("klasse-08", "klasse", "Når det gjelder de franske oversjøiske departementene Guadeloupe, Fransk Guyana, Martinique og Mayotte, skal vedkommende myndighet gjennomføre regelmessige inspeksjoner av husdyrlokalene for dyr som skal bringes i…", 39, 53)]
+    [InlineData("klasse-18", "klasse", "… det aktuelle grunnlagsår, datert og signert av lederen for lokallaget, eller av to av styrets medlemmer. Rapporten skal inneholde opplysninger om lagets navn, kommune- og fylkestilhørighet, dato for valg av styre, styrets funksjonsperiode, navn på styrets medlemmer pr. 31. desember i grunnlagsåret og en bekreftelse på at det…", 161, 168)]
+    [InlineData("klasse-20", "klasse", "Store slakterianlegg, tilskuddssats per kommune per dyr\nFylke/kommune | GRIS | SMÅFE | STORFE\nOSLO\n0301 | Oslo | 0,00 | 0,00 | 0,00\nROGALAND\n1101 | Eigersund | 33,78 | 41,93 | 0,00\n1103 | Stavanger | 0,00 | …", 40, 47)]
+    [InlineData("klasse-23", "klasse", "Kysten i Oslo, Viken, Vestfold og Telemark er sentrale områder med særlig stort press på arealene. Dette gjelder følgende kommuner:", 122, 130)]
+    [InlineData("omrade-02", "omrade", "dette landet har en avtale med Norge om automatisk utveksling av land-for-land-rapporter for skatteformål, med virkning ved utløpet av rapporteringsåret etter skatteforvaltningsloven § 8-12 første…", 31, 36)]
+    [InlineData("omrade-04", "omrade", "…i Russland før 31. januar 2023, og som eies av eller, alene eller i fellesskap, kontrolleres av en juridiske person som er etablert eller stiftet i henhold til Norges eller en EU-medlemsstats lovgivning.", 161, 166)]
+    [InlineData("omrade-12", "omrade", "Voss politistasjonsdistrikt med tjenestestedene Voss politistasjon og Osterøy politistasjon. Politistasjonsdistriktet ivaretar politimessige gjøremål for kommunene …", 0, 4)]
+    [InlineData("omrade-20", "omrade", "Nord-Troms politistasjonsdistrikt med tjenestestedene Nordreisa og Kvænangen politistasjon (Storslett), Skjervøy politistasjon og Lyngen politistasjon. Lensmannsdistriktet ivaretar politimessige gjøremål for kommunene Nordreisa, Kvænangen, Skjervøy, Storfjord, Lyngen og Kåfjord", 130, 136)]
+    [InlineData("omrade-23", "omrade", "Høgskolen i Oslo og Akershus, Arbeidsforskningsinstituttet AS og Norsk institutt for forskning om oppvekst, velferd og aldring organiseres fra 1. januar 2014 som én institusjon under navne…", 20, 28)]
+    [InlineData("omrade-25", "omrade", "…oven (jfr § 1-5 i loven) i lengre tid enn han eller hun har vært omfattet av trygdelovgivninga i noe annet EØS-land. Dersom trygdeperiodene er like lange, skal Norge yte barnetillegget dersom vedkommende sist var medlem av folketrygden.", 161, 166)]
+    public void Feilene_fra_juristrunde_2_fanges(string kort, string lag, string tekst, int start, int slutt)
+    {
+        Assert.False(string.IsNullOrEmpty(kort));
+        Assert.NotNull(TaggingRegler.Vurder(lag, tekst[start..slutt], tekst, start, slutt));
+    }
+
+    /// <summary>De riktige klasse- og områdetaggene i juristrunde 2 (#574): ingen regel skal stoppe dem.</summary>
+    [Theory]
+    [InlineData("klasse-01", "klasse", "Fylkestinget skal ha minst 19 medlemmer i fylkeskommuner som ikke har over 150 000 innbyggere.", 42, 56)]
+    [InlineData("klasse-03", "klasse", "Det kan gis tilskudd til tiltak som bidrar til å oppfylle formålet med tilskuddsordningen. Fylkeskommuner, kommuner, museer, organisasjoner, bedrifter og privatpersoner kan søke tilskudd etter ordningen.", 107, 115)]
+    [InlineData("klasse-04", "klasse", "…ng av akvakulturtillatelse, herunder krav til søknad og kriterier for innvilgelse av søknad og gi nærmere bestemmelser om hvilke søknader som skal behandles av fylkeskommunene.", 161, 176)]
+    [InlineData("klasse-05", "klasse", "…ltatoppnåelse. Tilskuddsmottaker skal redegjøre for og begrunne endringer, og eventuelt legge frem oppdatert prosjektbeskrivelse og budsjett. Miljødirektoratet/statsforvalter avgjør om endringene kan godkjennes.", 161, 175)]
+    [InlineData("klasse-09", "klasse", "(1) Bestemmelsene i denne forskrift § 2-5 gjelder for kommuner og fylkeskommuner som både omsetter kraft ervervet i henhold til vilkår for konsesjon (konsesjonskraft), jf. vannfallrettighetsloven § 19 og vassdragsreguleringsloven § 22, og d…", 66, 80)]
+    [InlineData("klasse-10", "klasse", "Fylkeskommuner, kommuner, Longyearbyen lokalstyre, museer, organisasjoner, bedrifter og privatpersoner kan søke tilskudd etter ordningen.", 0, 14)]
+    [InlineData("klasse-11", "klasse", "I forklaringene til statsregnskapet må departementene vise til hjemmelsgrunnlaget og påvise at de foretatte disposisjonene ligger innenfor fullmaktene. Forklaringene til statsregnskapet sendes Riksrevisjonen med k…", 39, 53)]
+    [InlineData("klasse-12", "klasse", "En kommune har namsmyndighet etter bestemmelsene i avsnittet her for krav den har på", 3, 10)]
+    [InlineData("klasse-13", "klasse", "(5) Fritatt for skatt til kommune og fylkeskommune er eierinntekt til personlig skattyter. Som eierinntekt anses utbytte og annen inntekt som skal oppreguleres etter § 5-22 annet ledd tredje pu…", 26, 33)]
+    [InlineData("klasse-14", "klasse", "kommunens administrasjonssjef (medlemmene av kommunerådet i kommuner med et parlamentarisk styringssystem) og andre kommunale tjenestemenn som tar direkte del i forberedelsen eller gjennomføringen av valget.", 60, 68)]
+    [InlineData("klasse-15", "klasse", "(2) Statens vegvesen, fylkeskommunene, kommunene og statlig utbyggingsselskap for veg skal stille krav til sikkerhet og beskyttelse, inkludert tilgangsstyring, i henhold til sikkerhetsstandarder og…", 22, 37)]
+    [InlineData("klasse-16", "klasse", "…fremt ansvaret ikke skyldes forhold på foretakets side. Regressen er begrenset til det vedkommende har mottatt. Krav etter dette leddet gjøres gjeldende for de alminnelige domstoler.", 161, 182)]
+    [InlineData("klasse-17", "klasse", "Miljødirektoratet eller statsforvalter kan", 24, 38)]
+    [InlineData("klasse-19", "klasse", "Miljødirektoratet eller statsforvalter kan kontrollere at tilskuddsmottaker oppfyller kravene i forskriften og tilskuddsvedtaket, at opplysningene i søknaden er riktige og at organisasjonen drives i…", 24, 38)]
+    [InlineData("klasse-21", "klasse", "…ninger og redusert transportbehov. Planleggingen skal legge til rette for tilstrekkelig boligbygging og næringsutvikling, med vekt på gode regionale løsninger. Kommunene skal ha handlingsrom til å kunne bestemme hvor nye boliger skal bygges ut fra lokale forutsetninger. Områdene og handlingsrommet er beskrevet i kapittel 5.", 161, 170)]
+    [InlineData("klasse-22", "klasse", "Pengekrav mot en kommune, fylkeskommune, et interkommunalt selskap, regionalt helseforetak eller helseforetak kan ikke tvangsfullbyrdes etter kapittel 7, jf. kommuneloven § 29-1, lov om interkommunal…", 26, 39)]
+    [InlineData("klasse-24", "klasse", "Fylkeskommunene kan finansiere tiltak og programmer i egen regi, utarbeide egne tilskuddsordninger og medfinansiere nasjonale eller regionale prosjekter og programmer. Fylkesk…", 0, 15)]
+    [InlineData("omrade-01", "omrade", "…og Kviteseid | 3\nTinn, Hjartdal, Seljord, Nissedal, Fyresdal, Tokke og Vinje | 2\nAgder\nRisør, Grimstad, Arendal, Tvedestrand, Lillesand, Kristiansand, Farsund, Flekkefjord, Lindesnes og Lyngdal | 4\nGjerstad, Vegårdshei, Froland, Birkenes, Åmli, Iveland, Evje og Hornnes, Bygland Vennesla, Åseral, Hægebostad, Kvinesdal og Sirdal | …", 161, 172)]
+    [InlineData("omrade-03", "omrade", "… | Alpeasal; Mougeot's Whotebeam\nViolaceae | Fiolfamilien; Violet family\nViola odorata L. | Marsfiol; Sweet Violet | Krav om tillatelse gjelder kun i Akershus, Buskerud, Hedmark, Hordaland, Nord-Trøndelag, Oppland, Oslo, Sogn og Fjordane, Sør-Trøndelag, Telemark, Vestfold og Østfold fylker.", 161, 169)]
+    [InlineData("omrade-06", "omrade", "personer som er frivillige medlemmer av norsk folketrygd og som arbeider i internasjonale organisasjoner, uavhengig av om de er skattepliktig som bosatt i Norge.", 155, 160)]
+    [InlineData("omrade-07", "omrade", "Fenalår fra Norge skal være produsert, bearbeidet og foredlet i Norge.", 64, 69)]
+    [InlineData("omrade-08", "omrade", "Med riket menes i forskotteringsloven og i forskriften her Norge, unntatt Svalbard, Jan Mayen og norske biland.", 59, 64)]
+    [InlineData("omrade-09", "omrade", "…4 | Aremark | 91,73 | 74,03 | 679,63\nAKERSHUS\n3201 | Bærum | 0,00 | 0,00 | 0,00\n3203 | Asker | 0,00 | 0,00 | 0,00\n3205 | Lillestrøm | 0,00 | 0,00 | 0,00\n3207 | Nordre Follo | 0,00 | 0,00 | 0,00\n3209 | Ullensaker | 0,00 | 0,00 | 0,00\n3212 | Nesodden | 0,00 | 60,53 | 322,95\n3214 | Frogn | 0,00 | 0,00 | 0,00\n3216 | Vestby | 0,00 | 0,…", 161, 173)]
+    [InlineData("omrade-10", "omrade", "…ndlingen deltar ikke det siste styremedlemmet valgt av fylkestinget dersom saken gjelder endret bruk av utmark i Karasjok, Kautokeino, Nesseby, Porsanger eller Tana kommuner. Gjelder saken endret bruk av utmark i resten av Finnmark, deltar ikke det siste styremedlemmet valgt av Sametinget som ikke representerer reindriften…", 161, 165)]
+    [InlineData("omrade-11", "omrade", "…ordre Land, Gjøvik, Lillehammer, Gausdal, Øyer, Ringebu, Sør-Fron, Etnedal, Sør-Aurdal, Nord-Aurdal, Vestre Slidre, Øystre Slidre, Vang, Nord-Fron, Sel, Dovre, Lesja, Vågå, Lom og Skjåk.", 161, 166)]
+    [InlineData("omrade-13", "omrade", "…ed tjenestested Etne og Vindafjord politistasjon (Ølen). Politistasjonsdistriktet ivaretar politimessige og sivilrettslige gjøremål for kommunene Vindafjord og Etne.", 161, 165)]
+    [InlineData("omrade-14", "omrade", "Lov 27. juni 2003 nr. 64 om alternativ behandling av sykdom mv. gjelder for Svalbard.", 76, 84)]
+    [InlineData("omrade-15", "omrade", "…and | 322,87 | 46,25 | 245,14\n3449 | Sør-Aurdal | 0,00 | 45,35 | 330,16\n3450 | Etnedal | 0,00 | 44,16 | 314,29\n3451 | Nord-Aurdal | 232,55 | 0,00 | 0,00\n3452 | Vestre Slidre | 0,00 | 50,39 | 415,38\n3453 | Øystre Slidre | 225,03 | 45,85 | 374,41\n3454 | Vang | 211,42 | 61,35 | 558,81\nVESTFOLD\n3901 | Horten | 0,00 | 73,93 | 568,32\n390…", 161, 174)]
+    [InlineData("omrade-16", "omrade", "er født i Norge eller", 10, 15)]
+    [InlineData("omrade-17", "omrade", "…en nærmere angitt straff, i samsvar med denne loven og vedkommende norske straffebud (som rammer forholdet eller ville ha rammet det om det hadde funnet sted i Norge).", 161, 166)]
+    [InlineData("omrade-18", "omrade", "Ved flyging til Svalbard skal første landing skje på Svalbard lufthavn, Longyear. Ved flyging fra Svalbard skal siste avgang skje fra samme lufthavn. Luftfartsverket kan i særlige tilfelle gjøre unntak fra denne bestemmelse.", 98, 106)]
+    [InlineData("omrade-19", "omrade", "En utenlandsk statsborger som har beskyttelse i Norge og som ikke mottar introduksjonsstønad etter integreringsloven, har rett til lån og stipend som flyktningstipend.", 48, 53)]
+    [InlineData("omrade-21", "omrade", "…omfattes av skatteloven § 7-3) skal det ikke foretas noen generell økning av formuesverdiene for inntektsåret 2025. Dette gjelder også for fritidseiendommer på Svalbard og i utlandet.", 161, 169)]
+    [InlineData("omrade-22", "omrade", "(1) Personlig skattyter som etter § 3-1 er skattemessig bosatt i en kommune i Finnmark fylke eller kommunene Karlsøy, Kvænangen, Kåfjord, Lyngen, Nordreisa, Skjervøy og Storfjord i Troms fylke, og som får fastsatt personfradrag etter § 15-4, skal…", 78, 86)]
+    [InlineData("omrade-24", "omrade", "Alle bulkskip, uansett flagg, som anløper en terminal i Norge for lasting eller lossing av faste bulklaster,", 56, 61)]
+    public void De_riktige_fra_juristrunde_2_beholdes(string kort, string lag, string tekst, int start, int slutt)
+    {
+        Assert.False(string.IsNullOrEmpty(kort));
+        Assert.Null(TaggingRegler.Vurder(lag, tekst[start..slutt], tekst, start, slutt));
+    }
+
+    /// <summary>De riktige geografiske kommunetaggene i juristrunde 2 (#574) er fortsatt geografiske.</summary>
+    [Theory]
+    [InlineData("omrade-kommune-01", "klasse", "Vest-Lofoten politistasjonsdistrikt med tjenestested Vest-Lofoten politistasjon. Politistasjonsdistriktet ivaretar politimessige gjøremål for kommunene Vestvågøy, Flakstad og Moskenes.", 142, 151)]
+    [InlineData("omrade-kommune-02", "klasse", "…istasjon, Båtsfjord politistasjon, Vadsø politistasjon, Vardø politistasjon og Tana politistasjon. Politistasjonsdistriktet ivaretar politimessige gjøremål for kommunene Berlevåg, Båtsfjord, Nesseby, Sør-Varanger, Tana, Vadsø og Vardø.", 161, 170)]
+    [InlineData("omrade-kommune-03", "klasse", "Nord-Østerdal politistasjonsdistrikt med tjenestested Tynset politistasjon. Politistasjonsdistriktet ivaretar politimessige gjøremål for kommunene Tynset, Os, Tolga, Alvdal, Folldal og Rendalen.", 137, 146)]
+    [InlineData("omrade-kommune-04", "klasse", "Tromsø politistasjonsdistrikt med tjenestested Tromsø politistasjon. Politistasjonsdistriktet ivaretar politimessige gjøremål for kommunene Tromsø og Karlsøy.", 130, 139)]
+    [InlineData("omrade-kommune-06", "klasse", "Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester.", 56, 64)]
+    [InlineData("omrade-kommune-08", "klasse", "kommunene Vanylven, Surnadal og Aure i Møre og Romsdal fylke,", 0, 9)]
+    [InlineData("omrade-kommune-09", "klasse", "…kriften, kan geitemelkkvote, eller produksjon på slik kvote, ikke flyttes til kommuner uten geitemelkkvote fra før. Geitemelkkvoter kan heller ikke flyttes til kommunene Indre Fosen, Namsskogan, Røyrvik og Ås.", 161, 170)]
+    [InlineData("omrade-kommune-11", "klasse", "området som består av Rogaland og kommunene Sveio og Etne i Hordaland.", 34, 43)]
+    [InlineData("omrade-kommune-12", "klasse", "Innenfor rammene av § 10 er jakt på og fangst av bever tillatt dersom kommunen har gitt forskrift som åpner for slik jakt og fangst i hele eller deler av kommunen. Kommunen kan fastsette kvoter for uttaket.", 154, 162)]
+    [InlineData("omrade-kommune-13", "klasse", "…ööndelagen fylhke/Trøndelag fylke har rettskretsen Trøndelag tingrett, med rettssteder i Brekstad, Nåavmesjenjaelmie/Namsos, Steinkjer og Trondheim, som dekker kommunene Flatanger, Frosta, Frøya, Grong, Heim, Hitra, Holtålen, Høylandet, Inderøy, Indre Fosen, Leka, Levanger, Lierne, Malvik, Melhus, Meråker, Midtre Gauldal, Nåavm…", 161, 170)]
+    [InlineData("omrade-kommune-14", "klasse", "Kommunestyret kan bestemme at forskriften, eller enkelte bestemmelser i forskriften, ikke skal gjelde deler av kommunens sjøområde og havner innenfor samme område. Slik begrensning må godkjennes av Kystverkets hovedkontor.", 111, 119)]
+    [InlineData("omrade-kommune-15", "klasse", "Kommunen skal oppfylle retten til spesialpedagogisk hjelp for barn bosatt i kommunen.", 76, 84)]
+    [InlineData("omrade-kommune-16", "klasse", "…ne Aure politistasjon og Smøla politistasjon. Politistasjonsdistriktet ivaretar politimessige gjøremål for kommunene Aure og Smøla. Sivilrettslige gjøremål for kommunene Aure og Smøla ivaretas av Kristiansund politistasjonsdistrikt.", 161, 170)]
+    [InlineData("omrade-kommune-17", "klasse", "…er kommunene Alvdal, Engerdal, Folldal, Os, Rendalen, Tolga og Tynset og området Atndalen i Hedmark fylke, og kommunene Holtålen, Røros, Tydal, og de tidligere kommunene Singsås og Budal i nåværende Midtre Gauldal kommune og deler av gamle Kvikne kommune i nåværende Rennebu kommune i Sør-Trøndelag fylke.", 161, 170)]
+    [InlineData("omrade-kommune-20", "klasse", "Ullensaker politistasjonsdistrikt med tjenestested Ullensaker politistasjon (Jessheim). Politistasjonsdistriktet ivaretar politimessige gjøremål for kommunene Ullensaker, Nannestad, og Gjerdrum, med unntak av politimessige gjøremål på Gardermoen lufthavn som ivaretas av Gardermoen politistasjonsdistrikt.", 149, 158)]
+    [InlineData("omrade-kommune-21", "klasse", "Namsfogden i Oslo, Asker og Bærum ivaretar sivilrettslige gjøremål for kommunene Oslo, Asker og Bærum.", 71, 80)]
+    [InlineData("omrade-kommune-22", "klasse", "Røros-traktene omfatter kommunene Alvdal, Engerdal, Folldal, Os, Rendalen, Tolga og Tynset og området Atndalen i Hedmark fylke, og kommunene Holtålen, Røros, Tydal, og de tidligere kommunene Si…", 24, 33)]
+    [InlineData("omrade-kommune-23", "klasse", "Helgeland tingrett, med rettssteder i Brønnøysund, Mo i Rana og Sandnessjøen, som dekker kommunene Alstahaug, Aarborte/Hattfjelldal, Bindal, Brønnøy, Dønna, Grane, Hemnes, Herøy, Leirfjord, Lurøy, Nesna, Rana, Sømna, Træna, Vefsn, Vega og Vevelstad.", 89, 98)]
+    [InlineData("omrade-kommune-24", "klasse", "Sogn og Fjordane valgdistrikt, som består av kommunene Askvoll, Aurland, Bremanger, Fjaler, Gloppen, Gulen, Hyllestad, Høyanger, Kinn, Luster, Lærdal, Sogndal, Solund, Stad, Stryn, Sunnfjord, Vik og Årdal", 45, 54)]
+    [InlineData("omrade-kommune-25", "klasse", "…kt med tjenestestedene Kongsvinger politistasjon, Flisa politistasjon og Magnormoen politistasjon. Politistasjonsdistriktet ivaretar politimessige gjøremål for kommunene Kongsvinger, Åsnes, Eidskog, Nord-Odal, Sør-Odal, Våler og Grue.", 161, 170)]
+    public void De_riktige_geografiske_fra_juristrunde_2_beholdes(string kort, string lag, string tekst, int start, int slutt)
+    {
+        Assert.False(string.IsNullOrEmpty(kort));
+        Assert.Equal(TaggingRegler.Omradebetydning, TaggingRegler.Vurder(lag, tekst[start..slutt], tekst, start, slutt));
+    }
+
+    [Fact]
+    public void Kommunens_hand_er_ikke_geografisk()
+    {
+        const string tekst = "vilkår som det ikke ligger i kommunens hånd å kunne oppfylle";
+        var start = tekst.IndexOf("kommunen", StringComparison.Ordinal);
+        Assert.Null(TaggingRegler.Vurder(TaggLag.Generisk, "kommunen", tekst, start, start + "kommunen".Length));
+    }
 }

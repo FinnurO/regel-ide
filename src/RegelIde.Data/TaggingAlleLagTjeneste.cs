@@ -63,8 +63,21 @@ public static class TaggingRegler
     /// <summary>Om en klasse- eller generisk form er et ord for kommunen (ikke fylkeskommunen): da blir den geografiske bruken en områdetagg.</summary>
     public static bool ErKommuneform(string form) => form.Trim().ToLowerInvariant() is var f && (f.StartsWith("kommun", StringComparison.Ordinal));
 
+    /// <summary>[Ny, juristrunde 2] Første del av et sammensatt ord med bindestrek («kommune- og fylkestilhørighet»).</summary>
+    public const string SammensattOrd = "sammensatt_ord";
+    /// <summary>[Ny, juristrunde 2] En klasse i en fremmed stat («de franske oversjøiske departementene»).</summary>
+    public const string FremmedStat = "fremmed_stat";
+    /// <summary>[Ny, juristrunde 2] «Norge» som staten, en avtalepart eller et rettssubjekt, ikke riket som område («avtale med Norge», «skal Norge
+    /// yte», «Norges eller en EU-medlemsstats lovgivning»).</summary>
+    public const string Statsbetydning = "statsbetydning";
+
     /// <summary>Et områdenavn etter «i» og et ord med stor forbokstav: del av et institusjonsnavn («Høgskolen i Finnmark»).</summary>
     public const string InstitusjonForan = "institusjon_foran";
+
+    /// <summary>[Ny, juristrunde 2] Et områdenavn fulgt av en institusjon med liten forbokstav («Voss politistasjonsdistrikt», «Lyngen
+    /// politistasjon»): del av et lengre navn.</summary>
+    private const string InstitusjonEtter = @"^s?\s+(?:politi\p{L}*|tingrett\p{L}*|lagmannsrett\p{L}*|sjukehus\p{L}*|sykehus\p{L}*|lufthavn\p{L}*|"
+        + @"fengsel\p{L}*|bispedømme\p{L}*|prosti\p{L}*|lensmann\p{L}*|namsfogd\p{L}*|havn\b|hamn\b|stasjon\p{L}*)";
 
     private static readonly Regex LovtittelForan = new(@"\blov(?:\s+(?:av\s+)?\d{1,2}\.\s*\p{L}+\s+\d{4}(?:\s+nr\.?\s*\d+)?)?\s+om\s[^.;:§()]*$",
         RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
@@ -147,12 +160,32 @@ public static class TaggingRegler
         {
             return Lovtittel;
         }
+        if (Regex.IsMatch(tekst[slutt..Math.Min(tekst.Length, slutt + 3)], @"^-\s", RegexOptions.CultureInvariant))
+        {
+            return SammensattOrd;
+        }
+        if (lag == TaggLag.Omrade && form.Trim() == "Norge")
+        {
+            var foranN = tekst[Math.Max(0, start - 60)..start];
+            var etterN = tekst[slutt..Math.Min(tekst.Length, slutt + 30)];
+            if (Regex.IsMatch(foranN, @"\bavtal\p{L}*\s+(?:\p{L}+\s+){0,3}med\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
+                || Regex.IsMatch(foranN, @"\b(?:skal|kan|må|har|vil)\s+$", RegexOptions.CultureInvariant)
+                || Regex.IsMatch(etterN, @"^s\s+(?:eller|og)\s+(?:en\s+|et\s+)?(?:annen\s+|annet\s+)?(?:EU|EØS|stat|land)", RegexOptions.CultureInvariant))
+            {
+                return Statsbetydning;
+            }
+        }
+        if (lag == TaggLag.Omrade
+            && Regex.IsMatch(tekst[slutt..Math.Min(tekst.Length, slutt + 40)], InstitusjonEtter, RegexOptions.CultureInvariant))
+        {
+            return EgennavnEtter;
+        }
         if (lag == TaggLag.Omrade)
         {
             // «Høgskolen i Finnmark», «Kriminalasylet i Trondheim»: et ord med stor forbokstav, «i», så området. Først i en setning bare når ordet
             // er i bestemt form (en institusjon), ikke «Forskrifter i Norge».
             var fra = Math.Max(0, start - 60);
-            var m = Regex.Match(tekst[fra..start], @"(\p{Lu}\p{Ll}+)\s+i\s+$", RegexOptions.CultureInvariant);
+            var m = Regex.Match(tekst[fra..start], @"(\p{Lu}\p{Ll}+)\s+i\s+(?:\p{Lu}\p{Ll}+\s+og\s+)?$", RegexOptions.CultureInvariant);
             if (m.Success)
             {
                 var ordStart = fra + m.Groups[1].Index;
@@ -167,6 +200,11 @@ public static class TaggingRegler
             if (neste.Success && RettighetEtter.Contains(neste.Groups[1].Value.ToLowerInvariant())) return Rettighet;
             if (ForrigeOrd(tekst, start) is { } f && RettighetForan.Contains(f.Ord)) return Rettighet;
         }
+        if (lag is TaggLag.Generisk or TaggLag.Klasse
+            && Regex.IsMatch(tekst[Math.Max(0, start - 40)..start], @"\b(?!norske\b)\p{Ll}+ske\s+$", RegexOptions.CultureInvariant))
+        {
+            return FremmedStat;
+        }
         if (lag is TaggLag.Generisk or TaggLag.Klasse or TaggLag.Rolle)
         {
             var sisteOrd = form.Trim().Split(' ')[^1].ToLowerInvariant();
@@ -180,14 +218,20 @@ public static class TaggingRegler
             {
                 var foran = tekst[Math.Max(0, start - 60)..start];
                 var etter = tekst[slutt..Math.Min(tekst.Length, slutt + 40)];
-                if (Regex.IsMatch(etter, @"^s?\s+\p{Lu}\p{Ll}", RegexOptions.CultureInvariant)
+                // «saker som reises av kommunene Asker, …»: kommunene handler. Ikke «består av kommunene …».
+                var avAktor = Regex.IsMatch(foran, @"\bav\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
+                    && !Regex.IsMatch(foran, @"\b(?:består|bestående|beståande|sammensatt|utgjort)\s+av\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+                var uttrykk = Regex.IsMatch(etter, @"^s?\s+hånd\b", RegexOptions.CultureInvariant);
+                if (!uttrykk && (!avAktor && Regex.IsMatch(etter, @"^s?\s+\p{Lu}\p{Ll}", RegexOptions.CultureInvariant)
+                    || (Regex.IsMatch(foran, @"\bfølgende\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant) && Regex.IsMatch(etter, @"^\s*:"))
+                    || Regex.IsMatch(foran, @"\bper\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
                     || GeografiskForan.IsMatch(foran) || Regex.IsMatch(etter, @"^s\s+(?:område|grense|grenser|territorium|areal|areala|arealer)\b",
                         RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
                     || (Regex.IsMatch(foran, @"\bi\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
                         && Regex.IsMatch(etter, @"^\s+(?:der|hvor|kor)\b", RegexOptions.CultureInvariant))
                     || Regex.IsMatch(foran, @"\bdel(?:er)?\s+av\s+(?:\p{L}+\s+)?$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
-                    || (Regex.IsMatch(foran, @"\bi\s+den\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
-                        && Regex.IsMatch(etter, @"^\s+(?:der|hvor|som)\b", RegexOptions.CultureInvariant)))
+                    || (Regex.IsMatch(foran, @"\bi\s+de[n]?\s+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)
+                        && Regex.IsMatch(etter, @"^\s+(?:der|hvor|som)\b", RegexOptions.CultureInvariant))))
                 {
                     return Omradebetydning;
                 }

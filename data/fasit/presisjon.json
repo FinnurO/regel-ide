@@ -2434,21 +2434,36 @@
         }
       ],
       "maling": {
-        "riktige": 19,
+        "riktige": 17,
         "n": 25,
-        "presisjon": 0.76,
+        "presisjon": 0.68,
         "wilson95": [
-          0.57,
-          0.89
+          0.48,
+          0.83
         ],
-        "dato": "2026-12-19",
-        "kilde": "data/fasit/tagging-572/runde1-jurist.md",
-        "utvalg": "25 tilfeldige nye tagger i laget klasse fra kjøringen i testkopien 2026-12-19 (frø 572)",
-        "sak": "#572",
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/tagging-572/runde2-jurist.md",
+        "utvalg": "25 tilfeldige nye tagger i laget klasse fra kjøringen i testkopien 2026-12-23 (frø 1223), etter Johanns avgjørelse om geografisk «kommunen»",
+        "sak": "#574",
         "malt_av": "ki-jurist"
       },
-      "tidligere": [],
-      "merknad": "5 av 6 feil er kommuneord i geografisk betydning («dekker kommunene X, Y», «deler av kommuner»). Sperren omradebetydning er lagt til etter målingen; målt før den. Bestemmer modellen at klassen også dekker territoriet, blir presisjonen 24/25."
+      "tidligere": [
+        {
+          "riktige": 19,
+          "n": 25,
+          "presisjon": 0.76,
+          "wilson95": [
+            0.57,
+            0.89
+          ],
+          "dato": "2026-12-19",
+          "kilde": "data/fasit/tagging-572/runde1-jurist.md",
+          "utvalg": "25 tilfeldige nye tagger i laget klasse fra kjøringen i testkopien 2026-12-19 (frø 572)",
+          "sak": "#572",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Runde 2: 6 feil (5 geografiske kommuneord som sperren ikke fanget: «følgende kommuner:», «i de kommuner som», «per kommune», «kommune- og», og de franske departementene) og 2 usikre telt som feil. Regler for alle seks er lagt til etter målingen (testet med teksten fra utvalget), ikke målt på nytt."
     },
     {
       "id": "tagging-alle-lag-omrade",
@@ -2461,21 +2476,63 @@
         }
       ],
       "maling": {
-        "riktige": 19,
+        "riktige": 18,
         "n": 25,
-        "presisjon": 0.76,
+        "presisjon": 0.72,
         "wilson95": [
-          0.57,
-          0.89
+          0.52,
+          0.86
         ],
-        "dato": "2026-12-19",
-        "kilde": "data/fasit/tagging-572/runde1-jurist.md",
-        "utvalg": "25 tilfeldige nye tagger i laget omrade fra kjøringen i testkopien 2026-12-19 (frø 572)",
-        "sak": "#572",
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/tagging-572/runde2-jurist.md",
+        "utvalg": "25 tilfeldige nye tagger i laget omrade fra kjøringen i testkopien 2026-12-23 (frø 1223), etter Johanns avgjørelse om geografisk «kommunen»",
+        "sak": "#574",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 19,
+          "n": 25,
+          "presisjon": 0.76,
+          "wilson95": [
+            0.57,
+            0.89
+          ],
+          "dato": "2026-12-19",
+          "kilde": "data/fasit/tagging-572/runde1-jurist.md",
+          "utvalg": "25 tilfeldige nye tagger i laget omrade fra kjøringen i testkopien 2026-12-19 (frø 572)",
+          "sak": "#572",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Runde 2: 7 feil (Norge som stat 3, stedsnavn i et lengre navn 3, Flesberg som aktør 1). Regler for de seks første er lagt til etter målingen (testet med teksten fra utvalget), ikke målt på nytt."
+    },
+    {
+      "id": "tagging-alle-lag-omrade-kommune",
+      "navn": "Tagging av alle lag: geografisk «kommunen» som området «kommunens område» (#574)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "tekst_tagger.kilde_detalj",
+          "prefiks": "monster:tagging-omrade-kommune"
+        }
+      ],
+      "maling": {
+        "riktige": 20,
+        "n": 25,
+        "presisjon": 0.8,
+        "wilson95": [
+          0.61,
+          0.91
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/tagging-572/runde2-jurist.md",
+        "utvalg": "25 tilfeldige nye tagger i laget omrade-kommune fra kjøringen i testkopien 2026-12-23 (frø 1223), etter Johanns avgjørelse om geografisk «kommunen»",
+        "sak": "#574",
         "malt_av": "ki-jurist"
       },
       "tidligere": [],
-      "merknad": "Feil: del av institusjonsnavn (Høgskolen i Finnmark, Kriminalasylet i Trondheim) og staten som rettssubjekt («som Norge har akseptert»); 3 usikre telt som feil. Sperren institusjon_foran er lagt til etter målingen."
+      "merknad": "1 feil («i kommunens hånd», sperret etter målingen) og 4 usikre telt som feil: 3 kommunale organer «i den kommunen der X bor» (et spørsmål til prosjekteieren) og en spansk kommune."
     },
     {
       "id": "tagging-alle-lag-rolle",

@@ -20,6 +20,13 @@ Korpuset er de gjeldende, primære lovene og forskriftene, uten rene endringsved
 4. **Rolle** (`rolle`) og 5. **Område** (`omrade`): termen som skrevet. Klasser og roller med en `LovkildeId` tagges bare i den kilden.
 6. **Begrepsforekomst, definisjon** (`forekomst-definisjon`) og 7. **bruk** (`forekomst-bruk`): se §4.
 
+**Geografisk «kommunen»** (`omrade-kommune`, Johanns avgjørelse 2026-12-23): når et kommuneord i lag 2 eller 3 brukes om området
+(sperren `omradebetydning` slår til), tagges det som området «kommunens område», ikke som klassen «kommune» eller den generiske omtalen. Eksempler:
+«bosatt i kommunen», «eiendommer i hele kommunen», «utenfor kommunens grenser», «i kommunen der eiendommen ligger», «kommunene Sveio og Etne» og
+«deler av kommuner». Begrepet har kategori `omrade`, områdetype `kommune` og ingen kode, og det sier ikke hvilken kommune. Det lages av taggingen
+første gang (`maskinelt_foreslatt`, oppdagelseskilde `monster:tagging-omrade-kommune`), og ingen form søkes etter termen. Fylkeskommunen i
+geografisk betydning tagges fortsatt ikke.
+
 Tagger som alt finnes (alle eiere, alle kilder), holder av sine spenn. En form som peker på flere aktører eller områder (`flertydig`), tagges ikke.
 
 ### Sperrer
@@ -35,6 +42,11 @@ Tagger som alt finnes (alle eiere, alle kilder), holder av sine spenn. En form s
 - `institusjon_foran`: et områdenavn i et institusjonsnavn («Høgskolen i Finnmark»). Først i en setning gjelder sperren bare når ordet foran «i»
   er i bestemt form, så «Forskrifter i Norge» tagges.
 - `lovtittel`: ordet står i tittelen på en lov («lov … om helsetjenesten i kommunene»). Henvisningen gjelder loven.
+- Juristrunde 2 (2026-12-23): `omradebetydning` dekker også «følgende kommuner:», «i de kommuner som», «per kommune», «i kommunen der» og
+  geografiske verb og preposisjoner foran («bosatt i», «utenfor», «i hele»), men ikke «reises av kommunene Asker, …» (kommunene handler) eller «i
+  kommunens hånd». `sammensatt_ord` («kommune- og fylkestilhørighet»), `fremmed_stat` («de franske oversjøiske departementene»), `statsbetydning`
+  («avtale med Norge», «skal Norge yte», «Norges eller en EU-medlemsstats lovgivning») og `egennavn_etter` for et stedsnavn foran en institusjon med
+  liten forbokstav («Voss politistasjonsdistrikt»). `institusjon_foran` ser forbi «og» («Høgskolen i Oslo og Akershus»).
 - Sperrene i `Ordsperrer` (fra #568) gjelder også.
 
 ## 2. Eier og synlighet
@@ -72,9 +84,8 @@ taggene arkiveres. Når den godkjennes, brukes det samme begrepet.
 `GET /api/rettskilder/{id}/tagger/oppslag` gir per tagg referansen (term, kategori, godkjenning), kilden og den ansvarlige aktøren:
 
 - **Klasse, rolle, område**: lenken går til begrepssiden, som viser medlemmene (utledet medlemskap for «kommune», ellers medlemskantene).
-- **Aktørnavn**: følger `erstattet_av_id` (duplikat) og deretter én hovedetterfølger gjennom R-kantene `etterfolger`. Deler kjeden seg, vises alle
-  etterfølgerne, og ingen velges. Uten etterfølger står «etterfølger ukjent». Aktørlista (#571) har sin egen kjede (`Etterfolgerkjeder`). De to bør
-  slås sammen senere.
+- **Aktørnavn**: følger etterfølgerkjeden i `Etterfolgerkjeder` (#572), den samme som aktørlista. Entydig kjede gir aktøren som lever i enden. Deler
+  kjeden seg, vises alle aktørene i enden av grenene, og ingen velges. Uten kjede står «etterfølger ukjent».
 - **Generisk omtale**: bindingen eller standardregelen. Uten dem står «binding mangler».
 
 ## 6. Nettsiden
@@ -92,9 +103,28 @@ har noe å peke på:
 3. `POST /api/tagging/alle-lag?utvalgPerLag=0` (tørrkjøring). Sammenlign tallene per lag med PR-en.
 4. `POST /api/tagging/alle-lag?skriv=true`.
 5. `POST /api/tagging/alle-lag` igjen. Forventet: 0 nye tagger og 0 nye begreper.
+Forventede tall fra testkopien 2026-12-23 (kopi av den delte basen etter skrivekallene for #572), før reglene fra juristrunde 2:
+eierskap 603 vurdert, 587 flyttet, 15 ikke nasjonale, 1 uten departement. Taggingen ga 117 140 nye tagger og 4 423 nye begreper: aktør 33 204,
+generisk 26 261, klasse 4 865, rolle 7, område 16 299, geografisk kommune 487, definisjon 4 445 og bruk 31 572. 172 kilder er uten eier. Andre
+kjøring ga 0 nye. Reglene fra runde 2 tar bort noen hundre klasse- og områdetagger (anslag), så tallene i tørrkjøringen blir noe lavere.
+
 6. Eksporter nettsiden på nytt: `python -I nettside/tools/eksporter-taggeksempel.py --database regelide --api http://localhost:5187 --bruker-id <id>`.
 
 ## 8. Presisjon
+
+**Runde 2** (2026-12-23, etter avgjørelsen om geografisk «kommunen», frø 1223, `runde2-jurist.md`):
+
+| Lag | Riktige | Presisjon | Wilson 95 % |
+|---|---|---|---|
+| klasse | 17/25 | 0,68 | 0,48–0,83 |
+| område | 18/25 | 0,72 | 0,52–0,86 |
+| geografisk kommune (`omrade-kommune`) | 20/25 | 0,80 | 0,61–0,91 |
+
+Reglene fra runde 2 (se §1) ble lagt til etter målingen og fanger 13 av de 14 feilene i utvalget (ikke Flesberg som aktør i en navneliste) (testet med teksten fra utvalget), men er ikke målt
+på nytt. To spørsmål til prosjekteieren står åpne: skal «barnevernstjenesten i den kommunen der X bor» tagges som område (3 usikre), og gjelder
+«kommunens område» også kommuner i utlandet (1 usikker)?
+
+**Runde 1**:
 
 Målt av juristagenten på 157 tilfeldige nye tagger fra kjøringen i testkopien 2026-12-19 (frø 572, `data/fasit/tagging-572/`). Usikre er telt
 som feil. Wilson 95 % står i `data/fasit/presisjon.json` (`tagging-alle-lag-*`).
