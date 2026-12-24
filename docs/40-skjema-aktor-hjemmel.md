@@ -89,6 +89,7 @@ der juristagenten og modellen var uenige om hjemmelen, er juristens svar brukt s
 |---|---|---|---|---|
 | statsforvalter_tjeneste | 231 | 62 | 136 | 33 |
 | fylkeskommune_dialogtjeneste | 655 | 78 | 434 | 143 |
+| kommune_tjeneste (§9) | 15 256 | 6 875 | 8 361 | 20 |
 
 Et skjema er her en unik ekstern kilde; samme skjema publisert av alle embetene er ett skjema med flere utgivere. KI-forbruket var
 4,2 millioner tokens inn og 0,2 millioner ut, cirka 1,3 euro.
@@ -112,3 +113,54 @@ Samme kall med `kiKall=true`. Anslaget er 0,3–1 euro per 1000 skjema med begge
 - **kommune_tjeneste** (15 256 skjema, 10 072 unike navn): klyngene i forarbeidet gjør at de 300 største dekker 90 prosent. Før kjøringen
   flyttes de 76 handlingene fra skjema.heroy.kommune.no til Herøy kommune i Møre og Romsdal (u18). De 405 skjemaene som lenker til en
   statlig tjeneste, har den statlige etaten som ansvarlig. Eksporten deles per aktør.
+
+## 9. Kommunene (kilde 5)
+
+[Ny, kilde 5, 2026-12-24] Kommunenes 15 256 skjema i 326 kommuner er koblet med regler, ikke med KI. Aktøren og klyngen kommer fra
+forarbeidet (`data/fasit/skjema/forarbeid/kommune_tjeneste/`, #576), og hjemmelen er avgjort per klynge av juristagenten.
+
+**Regelfil per kilde.** `SkjemakoblingKonfig.Les` leser også `data/fasit/skjema/<kilde>/regler.json`, med kildens konfigurasjon, aliasene
+og reglene. En regel kan treffe på navn (som før), på klynge (`klynger`, fra `klynge_id` i forarbeidet) eller på handling (`handlinger`).
+Den kan selv si at aktøren eller hjemmelen er usikker, med grunn (`aktor_sikkerhet`, `aktor_grunn`, `hjemmel_sikkerhet`, `hjemmel_grunn`),
+og skille «uten lovhjemmel» fra «ikke avgjort» (`uten_lovhjemmel`). Kildespesifikk logikk ligger i egne filer; felles kode er bare utvidet.
+
+**Regellaget** (`data/fasit/skjema/kommune_tjeneste/regler.json`, laget av `lag_regler.py`), i denne rekkefølgen:
+
+1. Regler per handling: 34 eksterne lenker utenfor de 300 største klyngene, 5 skjema på en nabokommunes domene, og lenkene i de store
+   klyngene der juristagenten har en annen ansvarlig enn kommunen (Husbanken for bostøtte, Kartverket for tinglysing, Skatteetaten,
+   Mattilsynet, Miljødirektoratet, Bufdir, statsforvalteren). Hjemmelen for disse er usikker når den er klyngens.
+2. Én regel per klynge blant de 300 største (90 prosent av skjemaene): juristagentens art, ansvarlig og hjemmel. 157 av 300 har sikker
+   aktør og sikker hjemmel, 61 av dem uten lovhjemmel.
+3. En restregel for de 1 448 klyngene hos én kommune: aktøren er kommunen, art «uavklart», hjemmelen ikke vurdert (k5-07).
+
+**Lenker til statlige tjenester** (404 skjema): juristagenten fant at loven ofte legger saken til kommunen selv om skjemaet ligger hos
+etaten (startlån, sosialhjelp, byggesak, landbruk). Da er kommunen ansvarlig; ellers etaten (k5-01).
+
+**Juristrunden** (`juristrunde/`): runde 1 i sju deler (339 kort: 300 klynger, 34 eksterne lenker, 5 nabodomener), modellererens svar
+(`svar.json`: aksepter, unntatt 23 kort der delene hadde svart ulikt), og runde 2 (`runde2.json`: 11 godtar, 12 presiserer, ingen
+fastholder). Pbrl. § 2-1 a er omnummerert til § 2-1 fra 1. juni 2024, så sak #562 er ikke en kildefeil (k5-03).
+
+**Presisjonen** (`presisjon/`, tre uavhengige juristagenter, 120 skjema, fast frø): aktøren 117/120 = 0,975 [0,93–0,99], hjemmelen
+75/83 = 0,904 [0,82–0,95]. Begge er over målet. Feilene i hjemmelen samlet seg i to klynger (feiing og fyringsanlegg; høringssvar), som er
+gjort usikre etterpå (`presisjon/innsnevring.json`).
+
+**Resultatet** (kjørt mot testkopien 2026-12-24): 6 875 av 15 256 skjema er koblet (aktør og hjemmel sikre), 8 361 har sikker aktør
+og usikker hjemmel, 20 har usikker aktør (gravplass, byggegrense mot riks- eller fylkesveg, vertskommuner). Art: 9 339
+myndighetsutøvelse, 2 108 annet, 1 428 uavklart, 1 301 tilskudd, 1 005 intern, 75 informasjon. Ingen KI-kall (kostnad 0 euro; juristarbeidet
+er gjort av agenter, og KI-linsen fra forarbeidet kostet 0,22 euro). Andre kjøring: 36 362 uendrede rader, null nye og null oppdaterte.
+Utfallet per skjema i presisjonsutvalget, regnet ut fra regellaget, er det samme som i kjøringen, bortsett fra de seks kortene i de to
+innsnevrede klyngene.
+
+**Herøy** (u18): `POST /api/skjema/kommune-tjeneste/domeneretting` flytter de 76 handlingene fra skjema.heroy.kommune.no og
+plassholdertjenesten «Kommunale skjema — HERØY KOMMUNE» fra Herøy i Nordland til Herøy i Møre og Romsdal, og bytter til kildepostene med
+riktig organisasjonsnummer. Kallet er idempotent, har tørrkjøring og skriver proveniens. En ny import gjenskaper feilen (k5-08).
+
+**Nettsiden**: `nettside/tools/eksporter-skjemakobling-kommune.py` kondenserer rapporten til `kommune_tjeneste/resultat.json` og skriver
+`nettside/data/skjema/kommune_tjeneste/` (indeks og én fil per kommune). Siden har valg av kommune og klynge, og viser «Denne skjematypen hos
+N kommuner, med hjemmel X».
+
+**Kallrekkefølge mot den delte basen** (etter §7):
+
+1. `POST /api/skjema/kommune-tjeneste/domeneretting` (tørrkjøring), så `?skriv=true`.
+2. `POST /api/skjema/aktor-hjemmel?kilde=kommune_tjeneste&skriv=true` (uten `kiKall`).
+3. Begge kallene en gang til skal gi null endringer.

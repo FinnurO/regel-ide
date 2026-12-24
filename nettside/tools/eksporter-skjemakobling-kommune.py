@@ -3,8 +3,8 @@
   python nettside/tools/eksporter-skjemakobling-kommune.py [--rapport <sti til rapporten fra POST /api/skjema/aktor-hjemmel>]
 
 Med --rapport kondenseres den fulle rapporten (15 000 resultater med begrunnelser, for stor for repoet) til
-data/fasit/skjema/kommune_tjeneste/resultat.json: én rad per skjema med kommunen, klyngen, regelen, statusen og aktøren der den ikke er
-kommunen. Tallene fra rapporten legges i samme fil. Uten --rapport brukes resultat.json som det er.
+data/fasit/skjema/kommune_tjeneste/resultat.json: én rad per skjema med handlingen, regelen, statusen og aktøren der den ikke er kommunen
+(navnet, adressen, kommunen og klyngen står i forarbeidet, eiere.json). Tallene fra rapporten legges i samme fil. Uten --rapport brukes resultat.json som det er.
 
 Skriver så nettside/data/skjema/kommune_tjeneste/:
 - indeks.json: kommunene (orgnr, navn, antall per status, fil), klyngene (navn, antall kommuner og skjema, art, hjemmel, sikkerhet, grunn,
@@ -31,6 +31,15 @@ LISENS = "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)"
 SPERRET = re.compile(r"johann|olafsson|finnur", re.IGNORECASE)
 
 
+def pascal(x):
+    """API-et svarer med camelCase; de lagrede rapportene har PascalCase. Begge godtas."""
+    if isinstance(x, dict):
+        return {(k[:1].upper() + k[1:]): (v if k[:1].islower() and k in ("perArt", "perGrunn", "aktorPerSikkerhet", "hjemmelPerSikkerhet", "ukjenteAktorer", "ukjenteLover") else pascal(v)) for k, v in x.items()}
+    if isinstance(x, list):
+        return [pascal(v) for v in x]
+    return x
+
+
 def status(r):
     if r["AktorSikkerhet"] != "sikker":
         return "usikker"
@@ -38,7 +47,7 @@ def status(r):
 
 
 def kondenser(rapport_sti):
-    d = json.loads(Path(rapport_sti).read_text(encoding="utf-8"))
+    d = pascal(json.loads(Path(rapport_sti).read_text(encoding="utf-8")))
     eiere = json.loads((FORARBEID / "eiere.json").read_text(encoding="utf-8"))
     per_handling = {s["handling_id"]: s for s in eiere["skjema"]}
     per_url = {}
@@ -53,8 +62,7 @@ def kondenser(rapport_sti):
             continue
         for h in r["Hjemler"]:
             hjemler[h["Eid"]] = {"etikett": h["Etikett"], "rettskilde": h["Rettskilde"], "kortnavn": (h.get("Kortnavn") or "").split(" – ")[0] or None}
-        rad = {"id": r["EksternKildeId"], "handling": s["handling_id"], "kommune": s["aktor_id"], "navn": r["Navn"], "url": r["Url"],
-               "klynge": s["klynge_id"], "regel": r["Regel"], "status": status(r)}
+        rad = {"id": r["EksternKildeId"], "handling": s["handling_id"], "regel": (r["Regel"] or "").removeprefix("regel:"), "status": status(r)}
         andre = [{"id": a["Id"], "navn": a["Navn"], "orgnr": a.get("Orgnr"), "klasse": a["Utfall"] == "klasse"}
                  for a in r["Aktorer"] if a["Id"] != s["aktor_id"]]
         if andre:
@@ -68,7 +76,7 @@ def kondenser(rapport_sti):
                                       "KiKallGjort", "KiKostnadEur", "Nye", "Oppdatert", "Uendret", "Foreldet", "Hull")},
         "uten_kommune": mangler,
         "hjemler": hjemler,
-        "skjema": sorted(rader, key=lambda x: (x["kommune"], x["klynge"], x["navn"])),
+        "skjema": sorted(rader, key=lambda x: x["handling"]),
     }
     (MAPPE / "resultat.json").write_text(json.dumps(ut, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"resultat.json: {len(rader)} skjema ({mangler} uten kommune)")
@@ -90,7 +98,7 @@ def main():
     eiere = json.loads((FORARBEID / "eiere.json").read_text(encoding="utf-8"))
     klyngenavn = {k["klynge_id"]: k for k in json.loads((FORARBEID / "klynger.json").read_text(encoding="utf-8"))["klynger"]}
     aktorer = eiere["aktorer"]
-    pref = "regel:"
+    per_handling = {s["handling_id"]: s for s in eiere["skjema"]}
 
     regler = {}
     for r in regelfil["regler"]:
@@ -105,8 +113,9 @@ def main():
     per_kommune = collections.defaultdict(list)
     per_klynge = collections.defaultdict(lambda: collections.Counter())
     for s in res["skjema"]:
-        rid = (s["regel"] or "").removeprefix(pref)
-        rad = {"id": s["id"], "navn": s["navn"], "url": s["url"], "klynge": s["klynge"], "regel": rid, "status": s["status"]}
+        e = per_handling[s["handling"]]
+        s = {**s, "kommune": e["aktor_id"], "klynge": e["klynge_id"]}
+        rad = {"id": s["id"], "navn": e["navn"], "url": e["url"], "klynge": e["klynge_id"], "regel": s["regel"], "status": s["status"]}
         if s.get("aktor"):
             rad["aktor"] = s["aktor"]
         per_kommune[s["kommune"]].append(rad)

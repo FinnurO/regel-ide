@@ -15,6 +15,15 @@ from pathlib import Path
 MAPPE = Path(__file__).resolve().parent
 
 
+def pascal(x):
+    """API-et svarer med camelCase; de lagrede rapportene har PascalCase. Begge godtas."""
+    if isinstance(x, dict):
+        return {(k[:1].upper() + k[1:]): (v if k[:1].islower() and k in ("perArt", "perGrunn", "aktorPerSikkerhet", "hjemmelPerSikkerhet", "ukjenteAktorer", "ukjenteLover") else pascal(v)) for k, v in x.items()}
+    if isinstance(x, list):
+        return [pascal(v) for v in x]
+    return x
+
+
 def wilson(k, n, z=1.96):
     if n == 0:
         return [0.0, 0.0]
@@ -36,7 +45,7 @@ def main():
             vurd[v["id"]] = v
     if a.rapport:
         res = {}
-        for r in json.loads(Path(a.rapport).read_text(encoding="utf-8"))["Resultater"]:
+        for r in pascal(json.loads(Path(a.rapport).read_text(encoding="utf-8")))["Resultater"]:
             for x in r["Aktorer"]:
                 res[x["HandlingId"]] = r
         avvik = [i for i, n in nokkel.items() if n["handling_id"] in res and (
