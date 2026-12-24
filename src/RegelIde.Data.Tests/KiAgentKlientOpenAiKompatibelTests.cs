@@ -44,9 +44,11 @@ public class KiAgentKlientOpenAiKompatibelTests
     private const string TestBaseUrl = "https://api.eksempel-leverandor.test/v1/chat/completions";
     private const string TestModell = "et-modellnavn";
 
-    private static IConfiguration LagConfig(string? baseUrl = TestBaseUrl, string? modell = TestModell, string? apiKey = "test-nøkkel")
+    private static IConfiguration LagConfig(string? baseUrl = TestBaseUrl, string? modell = TestModell, string? apiKey = "test-nøkkel",
+        string? resonneringsInnsats = null)
     {
         var verdier = new Dictionary<string, string?>();
+        if (resonneringsInnsats is not null) verdier["RegelIde:KiAgent:ResonneringsInnsats"] = resonneringsInnsats;
         if (baseUrl is not null) verdier["RegelIde:KiAgent:BaseUrl"] = baseUrl;
         if (modell is not null) verdier["RegelIde:KiAgent:Modell"] = modell;
         if (apiKey is not null) verdier["RegelIde:KiAgent:ApiKey"] = apiKey;
@@ -77,6 +79,23 @@ public class KiAgentKlientOpenAiKompatibelTests
         Assert.Equal("Identifiser begrep", meldinger[0].GetProperty("content").GetString());
         Assert.Equal("user", meldinger[1].GetProperty("role").GetString());
         Assert.Equal("kontekst-tekst", meldinger[1].GetProperty("content").GetString());
+        Assert.False(body.RootElement.TryGetProperty("reasoning_effort", out _));
+    }
+
+    [Fact]
+    public async Task Sender_reasoning_effort_nar_resonneringsinnsats_er_konfigurert()
+    {
+        const string svarJson = """{"choices": [{"message": {"content": "ok"}}]}""";
+        string? fangetBody = null;
+        var handler = new StubHandler(HttpStatusCode.OK, svarJson, (_, body) => fangetBody = body);
+        using var http = new HttpClient(handler);
+        var klient = new KiAgentKlientOpenAiKompatibel(http, LagConfig(resonneringsInnsats: "none"));
+
+        await klient.GenererAsync("instruks", "kontekst");
+
+        using var body = JsonDocument.Parse(fangetBody!);
+        Assert.Equal("none", body.RootElement.GetProperty("reasoning_effort").GetString());
+        Assert.Equal(TestModell, body.RootElement.GetProperty("model").GetString());
     }
 
     [Fact]
