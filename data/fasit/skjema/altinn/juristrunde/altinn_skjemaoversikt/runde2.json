@@ -1,0 +1,26 @@
+{
+  "kilde": "altinn_skjemaoversikt",
+  "del": "replikk",
+  "runde": 2,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "al008",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Våpenlova (LOV-2018-04-20-7) § 5 første ledd, jf. våpenforskrifta (FOR-2021-05-07-1452) § 5-3 første ledd (løyve til næringsdrivende for felling av skadedyr); vandelskrav i våpenlova §§ 16 og 17",
+      "grunnlag": "Politidistriktet behandler søknader om våpenløyve, og klassen «Politi- og lensmannsdistrikter» har de tolv gjeldende politidistriktene som medlemmer; bare navnet er Forvaltningsdatabasens gamle gruppenavn. Våpenlova § 8 gjelder forbudte våpen som ikke er skytevåpen, og § 10 særskilt løyve for forbudte gjenstander, så ingen av dem gir grunnlaget.",
+      "uklarhet": null
+    },
+    {
+      "id": "al023",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Våpenlova (LOV-2018-04-20-7) § 5 første ledd, jf. våpenforskrifta (FOR-2021-05-07-1452) § 5-3 første ledd (løyve til næringsdrivende for avliving av tamdyr)",
+      "grunnlag": "Politidistriktet behandler søknaden, og klassen har de tolv gjeldende politidistriktene som medlemmer; bare navnet er det gamle gruppenavnet. Våpenlova §§ 8 og 10 gjelder forbudte våpen og gjenstander og gir ikke grunnlaget for løyve til skytevåpen til slakting.",
+      "uklarhet": null
+    }
+  ]
+}

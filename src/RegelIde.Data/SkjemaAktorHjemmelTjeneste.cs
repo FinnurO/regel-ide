@@ -95,6 +95,15 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             (skjema, var byttet, var refs) = forarbeid.Bruk(skjema, aktorer);
             hull.Add($"Forarbeidet er lest: {byttet} handlinger fikk eieren fra eiere.json, {refs} skjema fikk lovreferanser fra kilden.");
         }
+        // [Ny, kilde 4] Kildespesifikke tilpasninger (SkjemaKildetilpasning.cs). En handling under en mastertjeneste har ingen virksomhet; står
+        // utgiveren fortsatt tom etterpå, er skjemaet uten eier og tas ut.
+        skjema = await SkjemaKildetilpasning.TilpassAsync(db, kilde, skjema, Path.GetDirectoryName(Path.GetFullPath(utdatamappe))!, hull, ct);
+        var utenEier = skjema.Count(s => s.Utgivere.Any(u => u.VirksomhetId == Guid.Empty));
+        if (utenEier > 0)
+        {
+            skjema = skjema.Select(s => s with { Utgivere = s.Utgivere.Where(u => u.VirksomhetId != Guid.Empty).ToList() }).Where(s => s.Utgivere.Count > 0).ToList();
+            hull.Add($"{utenEier} skjema har handlinger uten virksomhet og uten eier fra kilden; de er tatt ut.");
+        }
         var lovreg = await Lovregister.LesAsync(db, ct);
         var noder = new Nodelager(db);
         var lager = new SkjemaKiLager(Path.Combine(utdatamappe, kilde));
@@ -249,7 +258,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     kontroll = k2;
                     pakke = pakker2[k];
                 }
-                r = ResultatFraKi(s, f, pakke, kontroll, kk, konfig.Terskel, aktoroppslag, stotte, klasseId, k, oppdagelseKi);
+                r = ResultatFraKi(s, f, pakke, kontroll, kk, konfig.Terskel, aktoroppslag, stotte, klasseId, k, oppdagelseKi, lovreg);
             }
             resultater.Add(r);
             if (r.UloestAktor is { } ua) ukjenteAktorer[ua] = ukjenteAktorer.GetValueOrDefault(ua) + 1;
@@ -286,7 +295,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
     /// <summary>Inndata til terskelen for ett skjema.</summary>
     public sealed record Signal(string Art, string? Konfidens, bool AktorLost, bool AktorErUtgiver, string? KontrollAktor, bool HarHjemmel,
         bool UtenLovhjemmel, string? KontrollHjemmel, bool Stotte, bool KiSvar, IReadOnlyList<string> UloesteLover, string? UloestAktor,
-        bool LovUtenParagraf, IReadOnlyList<string>? IkkeImportert = null);
+        bool LovUtenParagraf, IReadOnlyList<string>? IkkeImportert = null, bool KildeSamsvar = false, bool AktorFraKilden = false,
+        bool HjemmelFraKilden = false);
 
     /// <summary>
     /// Terskelen for «sikker» (docs/40 §5). Aktørlaget: utgiveren er sikker når kontrollen sier ja, eller når kontrollen ikke sier nei og
@@ -298,7 +308,9 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
     public static (string Aktor, string? AktorGrunn, string Hjemmel, string? HjemmelGrunn) Klassifiser(SkjemaTerskel t, Signal x)
     {
         string aktor; string? ag = null;
-        if (!x.KiSvar) { aktor = Skjemakoblinger.Usikker; ag = "KI svarte ikke for skjemaet."; }
+        // [kilde 4] Kildelaget: eieren i kilden, med mindre kontrollen mot lovteksten legger kompetansen til en annen.
+        if (x.AktorFraKilden && x.AktorLost && x.AktorErUtgiver && !(x.KontrollAktor == "nei" && x.HarHjemmel)) aktor = Skjemakoblinger.Sikker;
+        else if (!x.KiSvar) { aktor = Skjemakoblinger.Usikker; ag = "KI svarte ikke for skjemaet."; }
         else if (!x.AktorLost) { aktor = Skjemakoblinger.Usikker; ag = $"Den ansvarlige, «{x.UloestAktor}», finnes ikke i katalogen."; }
         else if (x.KontrollAktor == "nei" && x.HarHjemmel) { aktor = Skjemakoblinger.Usikker; ag = "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen."; }
         else if (x.AktorErUtgiver)
@@ -315,7 +327,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         }
 
         string hjemmel; string? hg = null;
-        if (!x.KiSvar) { hjemmel = Skjemakoblinger.Usikker; hg = "KI svarte ikke for skjemaet."; }
+        if (x.HjemmelFraKilden && x.HarHjemmel) hjemmel = Skjemakoblinger.Sikker; // [kilde 4] bestemmelsene kilden selv viser til
+        else if (!x.KiSvar) { hjemmel = Skjemakoblinger.Usikker; hg = "KI svarte ikke for skjemaet."; }
         else if (x.UtenLovhjemmel)
         {
             var ok = t.UtenLovhjemmelArter.Contains(x.Art) && t.UtenLovhjemmelKonfidens.Contains(x.Konfidens ?? "");
@@ -336,7 +349,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         else
         {
             var ok = (t.HjemmelKontroll.Contains(x.KontrollHjemmel ?? "") && t.HjemmelKonfidens.Contains(x.Konfidens ?? ""))
-                     || (x.Stotte && t.HjemmelKontrollMedStotte.Contains(x.KontrollHjemmel ?? ""));
+                     || (x.Stotte && t.HjemmelKontrollMedStotte.Contains(x.KontrollHjemmel ?? ""))
+                     || x.KildeSamsvar; // [kilde 4] bare satt når kilden har hjemmel_ved_kildesamsvar og kontrollen sier ja
             hjemmel = ok ? Skjemakoblinger.Sikker : Skjemakoblinger.Usikker;
             if (!ok) hg = x.KontrollHjemmel == "delvis" ? "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
                 : $"Konfidensen er {x.Konfidens ?? "ukjent"}.";
@@ -353,9 +367,11 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         var rader = await (from h in db.Handlinger.AsNoTracking()
                            join e in db.EksterneKilder.AsNoTracking() on h.EksternKildeId equals e.Id
                            join t in db.Tjenester.AsNoTracking() on h.TjenesteId equals t.Id
-                           join v in db.Virksomheter.AsNoTracking() on t.VirksomhetId equals v.Id
+                           // Venstre-join: en handling under en mastertjeneste har ingen virksomhet (kilde 4, SkjemaKildetilpasning).
+                           from v in db.Virksomheter.AsNoTracking().Where(v => v.Id == t.VirksomhetId).DefaultIfEmpty()
                            where e.Kildetype == kilde && h.Entitetsstatus == "gjeldende"
-                           select new { HandlingId = h.Id, HNavn = h.Navn, EId = e.Id, e.EksternId, e.RaaJson, VId = v.Id, VNavn = v.Navn, v.Organisasjonsnummer })
+                           select new { HandlingId = h.Id, HNavn = h.Navn, EId = e.Id, e.EksternId, e.RaaJson, VId = (Guid?)v.Id, VNavn = (string?)v.Navn,
+                               Organisasjonsnummer = (string?)v.Organisasjonsnummer })
             .ToListAsync(ct);
         var hIder = rader.Select(r => r.HandlingId).ToList();
         var refs = (await db.HandlingRegelverksreferanser.AsNoTracking().Where(r => hIder.Contains(r.HandlingId))
@@ -366,7 +382,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             var f = g.First();
             var (navn, besk, tema, url) = LesRaa(f.RaaJson, f.HNavn);
             return new SkjemaInn(g.Key, f.EksternId, kilde, navn, besk, tema, url,
-                g.OrderBy(x => x.VNavn).Select(x => new SkjemaUtgiver(x.HandlingId, x.VId, x.VNavn, x.Organisasjonsnummer)).ToList(),
+                g.OrderBy(x => x.VNavn).Select(x => new SkjemaUtgiver(x.HandlingId, x.VId ?? Guid.Empty, x.VNavn ?? "", x.Organisasjonsnummer)).ToList(),
                 g.SelectMany(x => refs[x.HandlingId]).Select(x => new SkjemaKildereferanse(x.TilRettskildeId, x.TilEid, x.KildeHenvisningFritekst))
                     .DistinctBy(x => (x.RettskildeId, x.Eid)).ToList());
         }).OrderBy(s => s.Navn, StringComparer.Ordinal).ThenBy(s => s.EksternId, StringComparer.Ordinal).ToList();
@@ -635,7 +651,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
     // ----------------------------------------------------------------------------------------------------------------------------------
 
     private SkjemaResultat ResultatFraKi(SkjemaInn s, KiSkjemaforslag? f, Kandidatpakke? pakke, KiSkjemakontroll? kontroll, SkjemaKildeKonfig kk,
-        SkjemaTerskel t, Aktoroppslag ao, Stottelager stotte, Guid? klasseId, string nokkel, string oppdagelse)
+        SkjemaTerskel t, Aktoroppslag ao, Stottelager stotte, Guid? klasseId, string nokkel, string oppdagelse, Lovregister? lovreg = null)
     {
         var art = Normaliser(f?.Art, [Skjemakoblinger.Myndighetsutovelse, Skjemakoblinger.Tilskudd, Skjemakoblinger.Intern, Skjemakoblinger.Informasjon],
             Skjemakoblinger.Annet);
@@ -657,16 +673,43 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     stotte.Finn(aktorIder, lov.RettskildeId, eid)));
             }
         }
+        // [Ny, kilde 4] Kildelaget for hjemmelen: bestemmelsene (paragraf eller ledd) kilden selv viser til, høyst to, i kildens rekkefølge.
+        // De erstatter KI-forslaget når kilden har slike; kapitler og lover uten paragraf teller ikke.
+        var fraKilden = false;
+        if (kk.HjemmelFraKilden && lovreg is not null)
+        {
+            var kildehjemler = new List<SkjemaHjemmelUt>();
+            foreach (var r in s.Kildereferanser)
+            {
+                var i = r.Eid.IndexOf("/nor/", StringComparison.Ordinal);
+                if (i < 0 || !r.Eid.Contains('§') || lovreg.FinnEli(r.Eid[..(i + 4)]) is not { } rk) continue;
+                var kort = Skjemakoblinger.KortEid(r.Eid, rk.Eli);
+                if (kildehjemler.Any(h => h.Eid == r.Eid) || kildehjemler.Count == 2) continue;
+                kildehjemler.Add(new SkjemaHjemmelUt(rk.Id, rk.Tittel, rk.Kortnavn, rk.Eli, r.Eid, kort, Skjemakoblinger.Etikett(kort),
+                    stotte.Finn(aktorer.Select(a => a.Id).Append(klasseId ?? Guid.Empty).ToList(), rk.Id, r.Eid)));
+            }
+            if (kildehjemler.Count > 0) { hjemler = kildehjemler; fraKilden = true; }
+        }
         var kiSvar = f is not null;
-        var utenLov = kiSvar && f!.Hjemler is not { Count: > 0 };
+        var utenLov = !fraKilden && kiSvar && f!.Hjemler is not { Count: > 0 };
         var signal = new Signal(art, konfidens, aktorer.Count > 0, erUtgiver, kontroll is null ? null : Normaliser(kontroll.Aktor, ["ja", "delegert", "nei", "usikker"], "usikker"),
             hjemler.Count > 0, utenLov, kontroll is null ? null : Normaliser(kontroll.Hjemmel, ["ja", "delvis", "nei"], "nei"), hjemler.Any(h => h.StotteKantId is not null),
             kiSvar, pakke?.Uloeste ?? [], uloestAktor, pakke?.LovUtenParagraf ?? false, pakke?.IkkeImportert);
+        // [Ny, kilde 4] Kildesamsvar: kontrollen sier ja, og en valgt bestemmelse er i samme paragraf som en lovreferanse i kilden selv.
+        var samsvar = signal.KontrollHjemmel == "ja" && hjemler.Any(h => s.Kildereferanser.Any(k => Paragrafdel(k.Eid) == Paragrafdel(h.Eid)));
+        signal = signal with { KildeSamsvar = samsvar && kk.HjemmelVedKildesamsvar, AktorFraKilden = kk.AktorFraKilden, HjemmelFraKilden = fraKilden };
         var (ak, ag, hs, hg) = Klassifiser(t, signal);
         return new SkjemaResultat(s.EksternKildeId, s.EksternId, s.Navn, s.Beskrivelse, s.Tema, s.Url, s.Kildetype, art,
             erUtgiver ? Skjemakoblinger.KildeTilbysAv : oppdagelse, f?.Ansvarlig, aktorer, ak, ag, hjemler, utenLov, hs, hg, konfidens,
             signal.KontrollHjemmel, signal.KontrollAktor, f?.Begrunnelse, kontroll?.Begrunnelse, null,
-            [.. pakke?.Uloeste ?? [], .. (pakke?.IkkeImportert ?? []).Select(x => x + " [ikke importert]")], uloestAktor, oppdagelse, nokkel);
+            [.. pakke?.Uloeste ?? [], .. (pakke?.IkkeImportert ?? []).Select(x => x + " [ikke importert]")], uloestAktor, oppdagelse, nokkel, samsvar, fraKilden);
+    }
+
+    /// <summary>Paragrafen en eId hører til (leddet og punktet strøket).</summary>
+    private static string Paragrafdel(string eid)
+    {
+        var i = eid.IndexOf("/ledd-", StringComparison.Ordinal);
+        return i < 0 ? eid : eid[..i];
     }
 
     private async Task<SkjemaResultat> ResultatFraRegelAsync(SkjemaInn s, SkjemaRegel regel, SkjemaKildeKonfig kk, Lovregister lovreg, Nodelager noder,
@@ -708,12 +751,14 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
     private static (List<SkjemaAktorUt> Aktorer, bool ErUtgiver, string? Uloest) LosAktor(SkjemaInn s, string? ansvarlig, SkjemaKildeKonfig kk, Aktoroppslag ao)
     {
         var a = (ansvarlig ?? "").Trim();
+        var treff = a.Length == 0 ? null : ao.Finn(a);
+        // Er utgiveren en klasse (kilde 4: eieren i Altinn er «Kommunene» eller Statsforvalterens fellestjenester), er klassen selv utgiveren.
         var erUtgiver = a.Length == 0 || a.Equals("utgiver", StringComparison.OrdinalIgnoreCase)
                         || kk.Utgiverformer.Any(f => a.StartsWith(f, StringComparison.OrdinalIgnoreCase))
-                        || s.Utgivere.Any(u => u.Navn.Equals(a, StringComparison.OrdinalIgnoreCase));
+                        || s.Utgivere.Any(u => u.Navn.Equals(a, StringComparison.OrdinalIgnoreCase))
+                        || (treff is { } tk && s.Utgivere.Any(u => u.Utfall == Skjemakoblinger.UtfallKlasse && u.VirksomhetId == tk.Id));
         if (erUtgiver)
-            return (s.Utgivere.Select(u => new SkjemaAktorUt(Skjemakoblinger.UtfallAktor, u.VirksomhetId, u.Navn, u.Orgnr, u.HandlingId)).ToList(), true, null);
-        var treff = ao.Finn(a);
+            return (s.Utgivere.Select(u => new SkjemaAktorUt(u.Utfall, u.VirksomhetId, u.Navn, u.Orgnr, u.HandlingId)).ToList(), true, null);
         if (treff is null) return ([], false, a);
         return (s.Utgivere.Select(u => new SkjemaAktorUt(treff.Value.Utfall, treff.Value.Id, treff.Value.Navn, treff.Value.Orgnr, u.HandlingId)).ToList(), false, null);
     }
@@ -799,9 +844,12 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         static string Proveniens(SkjemaResultat r, SkjemaAktorUt? a)
         {
             var deler = new List<string>();
-            if (a is not null && r.Lag1Kilde == Skjemakoblinger.KildeTilbysAv) deler.Add($"utgiveren i kilden (tilbys_av, orgnr {a.Orgnr ?? "ukjent"})");
+            if (a is not null && r.Lag1Kilde == Skjemakoblinger.KildeTilbysAv)
+                deler.Add(a.Utfall == Skjemakoblinger.UtfallKlasse ? $"eieren i kilden er klassen «{a.Navn}» (importplanen)"
+                    : $"utgiveren i kilden (tilbys_av, orgnr {a.Orgnr ?? "ukjent"})");
             if (r.Regel is not null) deler.Add($"regelen {r.Regel} i data/fasit/skjema/skjemakobling.json");
-            else deler.Add($"KI steg A (konfidens {r.Konfidens ?? "ukjent"}, svar {r.Innholdsnokkel})" + (r.Kontroll is null ? "" : $", kontroll mot lovteksten: hjemmel {r.Kontroll}, aktør {r.KontrollAktor}"));
+            else if (r.Konfidens is not null || r.Kontroll is not null) deler.Add($"KI steg A (konfidens {r.Konfidens ?? "ukjent"}, svar {r.Innholdsnokkel})" + (r.Kontroll is null ? "" : $", kontroll mot lovteksten: hjemmel {r.Kontroll}, aktør {r.KontrollAktor}"));
+            if (r.HjemmelFraKilden) deler.Add("hjemmelen er bestemmelsene kilden selv viser til (lovreferansene i kilden, docs/40 §10)");
             return string.Join("; ", deler);
         }
     }

@@ -4689,6 +4689,25 @@ app.MapPost("/api/skjema/kommune-tjeneste/domeneretting", async (bool? skriv, Ht
     .WithSummary("Flytter kommuneskjema som ligger under feil kommune (domenet tilhører en annen kommune, forarbeidet for kommune_tjeneste) til riktig " +
         "kommunes plassholdertjeneste, og til kildeposten med riktig organisasjonsnummer. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
+// [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §10] Ressursregisteret og skjemaoversikten i Altinn til handlinger, etter importplanen
+// (data/fasit/skjema/import/altinn/importplan.json). Kjøres før skjemakoblingen for altinn_ressurs og altinn_skjemaoversikt.
+app.MapPost("/api/eksterne-kilder/altinn/koble-til-handlinger", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, IConfiguration konfig,
+        IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var mappe = konfig["RegelIde:Skjemakobling:Mappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "skjema"));
+        var planSti = Path.Combine(mappe, "import", "altinn", "importplan.json");
+        if (!File.Exists(planSti)) return Results.BadRequest(new { feil = $"Fant ikke importplanen {planSti}." });
+        var rapport = await new AltinnHandlingImport(db).KjorAsync(AltinnImportplan.Les(planSti),
+            AltinnLovreferanser.Les(Path.Combine(mappe, "forarbeid")), skriv == true, ct);
+        return Results.Ok(rapport);
+    })
+    .WithName("AltinnKobleTilHandlinger")
+    .WithSummary("Kilde 4 (docs/40 §10): ressursregisteret og skjemaoversikten i Altinn til handlinger etter importplanen. Én handling per reelt " +
+        "skjema; poster som finnes i en tidligere kilde, blir referanser på den handlingen. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
+
 // [Ny, prosjekteierens avgjørelse 2026-12-08] Komplett aktørbilde for aktive statlige virksomheter fra Forvaltningsdatabasen (Sikt): utvalget fra
 // uttaket bak «Lag tabell» (åpent), avstemming mot katalogen (a finnes, b mangler, c tvetydig), nye aktører og koblinger som maskinelle forslag i
 // KI-sporet. Databasen er aldri hjemmel (CLAUDE.md §24). Tørrkjøring er standard; ?skriv=true skriver. Idempotent. Svarer Sikt ikke: 502.

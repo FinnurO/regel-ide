@@ -1,0 +1,233 @@
+{
+  "kilde": "altinn_ressurs",
+  "del": "a",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "al001",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Pengespillforskriften § 42 første ledd (forskrift 17. november 2022 nr. 1978), jf. § 88 første ledd",
+      "grunnlag": "Lotteritilsynet mottar regnskapsopplysningene. Plikten til å sende regnskap innen 1. juni følger av § 42 første ledd; §§ 38 og 39 gjelder bare godkjenningen som avgjør hvem plikten gjelder, og § 39 (kringkastere) passer ikke for organisasjonsskjemaet.",
+      "uklarhet": null
+    },
+    {
+      "id": "al002",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Rapporten er en særskilt rapport som Finanstilsynet krever inn etter den alminnelige opplysningsplikten i finanstilsynsloven § 3-1 første ledd. Selve kravet om minste risikovekt står i CRR/CRD-forskriften § 4.",
+      "uklarhet": null
+    },
+    {
+      "id": "al003",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Brønnøysundregistrene eier veilederen. Den er rent informativ og trenger ikke hjemmel i lov eller forskrift.",
+      "uklarhet": null
+    },
+    {
+      "id": "al004",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Statistikkloven § 10 første og andre ledd (lov 21. juni 2019 nr. 32)",
+      "grunnlag": "SSB mottar oppgaven. Opplysningsplikten til offisiell statistikk følger av pålegg fra SSB etter statistikkloven § 10.",
+      "uklarhet": null
+    },
+    {
+      "id": "al005",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Statistikkloven § 10 første og andre ledd (lov 21. juni 2019 nr. 32)",
+      "grunnlag": "Samme undersøkelse som RA-0831, i en annen variant. SSB er mottaker, og opplysningsplikten følger av statistikkloven § 10.",
+      "uklarhet": null
+    },
+    {
+      "id": "al006",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Arbeidsmiljøloven § 5-2 første ledd pålegger arbeidsgiveren å varsle Arbeidstilsynet og å bekrefte varselet skriftlig, og det er dette skjemaet. Arbeidstilsynet er mottaker; politiet varsles bare per telefon.",
+      "uklarhet": null
+    },
+    {
+      "id": "al007",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Sivilbeskyttelsesloven § 7 tredje ledd (lov 25. juni 2010 nr. 45), jf. § 9a",
+      "grunnlag": "Sivilforsvaret er en del av DSB, og DSB innkaller til tjeneste og øvelser. § 7 tredje ledd gir Sivilforsvaret rett til å kreve skriftlig bekreftelse på at innkallingen er mottatt.",
+      "uklarhet": null
+    },
+    {
+      "id": "al008",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": "Kommunen som planmyndighet (pbl. § 3-3); varselet sendes fra forslagsstilleren til de berørte offentlige organene (statsforvalteren, fylkeskommunen, statlige fagetater)",
+      "riktig_hjemmel": "Plan- og bygningsloven § 12-8 første ledd (lov 27. juni 2008 nr. 71)",
+      "grunnlag": "DiBK eier bare fellestjenesten i Altinn og behandler ikke reguleringsplaner. Det er plikten etter § 12-8 første ledd til å varsle berørte offentlige organer ved oppstart som utløser skjemaet.",
+      "uklarhet": "Skjemaet går fra forslagsstilleren til flere høringsmyndigheter, mens kommunen er planmyndighet. Datamodellen har bare én «ansvarlig», så det er uklart om den bør være planmyndigheten eller mottakerne."
+    },
+    {
+      "id": "al009",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Produktkontrolloven § 8 første ledd (lov 11. juni 1976 nr. 79), jf. delegeringsvedtak 1. september 2003 nr. 1161",
+      "grunnlag": "DSB er tilsynsmyndighet for sikkerheten ved forbrukertjenester etter delegering. Bekymringsmeldingen er et tips inn i tilsynet; selve tipset trenger ikke hjemmel, men tilsynskompetansen er § 8.",
+      "uklarhet": null
+    },
+    {
+      "id": "al010",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Nummerforskriften § 22a tredje ledd (forskrift 16. februar 2004 nr. 426), jf. ekomloven § 12-2 andre ledd (lov 13. desember 2024 nr. 76)",
+      "grunnlag": "Nkom tildeler og forvalter 5-sifrede nummer. Markedsføringsloven § 11 forbyr dyre telefonnummer i forbrukerforhold og har ingenting med tildeling eller oppsigelse å gjøre; oppsigelse av 5-sifret nummer er regulert i nummerforskriften § 22a tredje ledd.",
+      "uklarhet": null
+    },
+    {
+      "id": "al011",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Vareførselsloven § 4-6 (lov 11. mars 2022 nr. 9), jf. vareførselsforskriften § 4-6-2 (ATA-carnet)",
+      "grunnlag": "Tolletaten forvalter prosedyren midlertidig innførsel. Skjemaet er en henvendelse og ikke en deklarasjon, men saken gjelder ordningen i vareførselsloven § 4-6.",
+      "uklarhet": "Skjemaet er en generell henvendelse (veiledning) og ikke et vedtaksgrunnlag. Det er uklart om det bør knyttes til en hjemmel i det hele tatt."
+    },
+    {
+      "id": "al012",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Tuberkuloseforskriften § 3-1 første ledd bokstav b, jf. § 3-2 tredje ledd (forskrift 13. februar 2009 nr. 205)",
+      "grunnlag": "En egenerklæring om tuberkulose brukes for å avklare plikten til tuberkuloseundersøkelse før tiltredelse i helse-, lærer- og barneomsorgsstillinger. Kommunen er ansvarlig, enten som arbeidsgiver eller gjennom kommunehelsetjenesten.",
+      "uklarhet": "Det går ikke fram om kommunen bruker skjemaet som arbeidsgiver (§ 3-2 tredje ledd) eller som ansvarlig for tuberkulosekontrollprogrammet (§§ 3-1 og 4-1)."
+    },
+    {
+      "id": "al013",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Inkassoloven 1988 § 5 andre ledd, jf. første ledd bokstav a og § 30 andre ledd (lov 13. mai 1988 nr. 26)",
+      "grunnlag": "Finanstilsynet tildeler inkassobevillinger. Forvaltningsloven §§ 18 b og 19 gjelder partsinnsyn og gir ikke grunnlag for søknad om bevilling; den personlige bevillingen følger av inkassoloven § 5 andre ledd.",
+      "uklarhet": "Den nye inkassoloven (lov 22. mai 2026 nr. 19) er i korpuset og bygger på godkjenning av fagansvarlige i stedet for personlig bevilling (§ 13). Jeg fant ikke ikrafttredelsen i korpuset, så det er uklart hvilken lov som gjelder nå."
+    },
+    {
+      "id": "al014",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Finansforetaksloven § 13-6 første til tredje ledd er plikten til egen vurdering av risiko og kapitalbehov (ICAAP), og finanstilsynsloven § 3-1 gir Finanstilsynet rett til å kreve den inn. Finanstilsynet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "al015",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Mineralloven § 4-3 andre ledd, jf. § 4-5 (lov 20. juni 2025 nr. 107)",
+      "grunnlag": "DMF gir undersøkelsestillatelse etter § 4-3, og § 4-5 regulerer søknaden. Det foreslåtte § 1-1 er lovens formålsparagraf.",
+      "uklarhet": "Mineralloven 2025 trer i kraft når Kongen bestemmer (§ 12-1), og jeg fant ikke ikrafttredelsen i korpuset. Skjemaet bruker den nye lovens begrep «undersøkelsestillatelse»; etter 2009-loven var dette undersøkelsesrett (§ 13)."
+    },
+    {
+      "id": "al016",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Fagskoletilsynsforskriften § 5-1 første ledd bokstav a pålegger fagskolen å melde nye utdanninger innenfor et akkreditert fagområde til NOKUT. Det er nettopp dette skjemaet gjelder.",
+      "uklarhet": null
+    },
+    {
+      "id": "al017",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Statistikkloven § 10 første og andre ledd (lov 21. juni 2019 nr. 32)",
+      "grunnlag": "Variant av samme SSB-undersøkelse. Opplysningsplikten følger av statistikkloven § 10.",
+      "uklarhet": null
+    },
+    {
+      "id": "al018",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Politiet rapporterer brannårsak til DSB som sentral tilsynsmyndighet. Brann- og eksplosjonsvernloven § 33 tredje ledd gir DSB rett til å kreve opplysninger om branner fra politiet til nasjonal statistikk.",
+      "uklarhet": null
+    },
+    {
+      "id": "al019",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Samme vurdering som KRT-1093: rapporten kreves inn etter finanstilsynsloven § 3-1 første ledd, og det materielle kravet står i CRR/CRD-forskriften § 4.",
+      "uklarhet": null
+    },
+    {
+      "id": "al020",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": "Den stedlig kompetente tingretten (for tvangsbegjæringer tingretten som namsmyndighet, tvangsfullbyrdelsesloven § 2-1)",
+      "riktig_hjemmel": "Tvisteloven § 9-2 første ledd (lov 17. juni 2005 nr. 90); konkursloven § 60 første ledd (lov 8. juni 1984 nr. 58); tvangsfullbyrdelsesloven § 2-1 (lov 26. juni 1992 nr. 86)",
+      "grunnlag": "«Domstolene i Norge» er fellesportalen (Domstoladministrasjonen). Stevninger, konkursbegjæringer og tvangsbegjæringer behandles av den enkelte tingretten.",
+      "uklarhet": "Skjemaet dekker tre ulike sakstyper med ulike hjemler. Er «Domstolene i Norge» ment som en klasse som løses ut til hver tingrett, blir aktøren i praksis riktig."
+    },
+    {
+      "id": "al021",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forsikringsvirksomhetsloven § 3-7 første ledd (lov 10. juni 2005 nr. 44); forskrift om livsforsikring mv. § 2-9 første ledd (forskrift 30. juni 2006 nr. 869); forskrift om innskuddspensjonsordninger § 6 første ledd (forskrift 30. juni 2006 nr. 870)",
+      "grunnlag": "Plikten til å melde pristariffer til Finanstilsynet er særskilt regulert i forsikringsvirksomhetsloven § 3-7 og forskriftene. Den alminnelige opplysningsplikten etter pålegg i finanstilsynsloven § 3-1 er ikke grunnlaget for denne meldeplikten.",
+      "uklarhet": "Skjemaet dekker både forsikringsforetak, pensjonskasser og tilbydere av innskuddspensjon, og de har hver sin meldepliktbestemmelse."
+    },
+    {
+      "id": "al022",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Yrkeskvalifikasjonsloven § 8 (lov 16. juni 2017 nr. 69), jf. brann- og redningsvesenforskriften § 36 andre ledd (forskrift 15. september 2021 nr. 2755)",
+      "grunnlag": "DSB er ansvarlig myndighet for godkjenningen. Den første foreslåtte bestemmelsen, brann- og eksplosjonsvernloven § 18, gjelder politiattest ved ansettelse og er misvisende; § 36 andre ledd er bare beslektet.",
+      "uklarhet": "Godkjenning av utdanning fra EØS hører under yrkeskvalifikasjonsloven, mens utdanning fra tredjeland trolig må godkjennes etter § 36 andre ledd. Ingen forskrift i korpuset peker uttrykkelig ut DSB som ansvarlig myndighet."
+    },
+    {
+      "id": "al023",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Ekteskapsloven § 12a første ledd, jf. § 12 første ledd bokstav b (lov 4. juli 1991 nr. 47)",
+      "grunnlag": "Kommunen skal ha et vigselstilbud (§ 12a), og ordførere og kommunale vigslere har vigselsrett (§ 12). Nordre Follo kommune behandler søknaden.",
+      "uklarhet": null
+    },
+    {
+      "id": "al024",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "AIF-loven § 1-4 andre ledd pålegger registrering i Finanstilsynets register, og fjerde ledd gjelder endringer, også opphør av fond. Finanstilsynet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "al025",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Låneformidlingsforskriften § 2-2 første og andre ledd (forskrift 28. juni 2023 nr. 1154)",
+      "grunnlag": "Finansforetaket skal bekrefte avtale med aksessoriske låneformidlere og finansagentforetak i melding til Finanstilsynet, og melde opphør. Det er nettopp dette skjemaet gjelder.",
+      "uklarhet": null
+    }
+  ]
+}

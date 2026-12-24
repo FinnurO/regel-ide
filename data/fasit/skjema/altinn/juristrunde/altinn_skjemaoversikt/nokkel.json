@@ -1,0 +1,455 @@
+{
+ "kilde": "altinn_skjemaoversikt",
+ "nokkel": [
+  {
+   "id": "al001",
+   "ekstern_kilde_id": "e6ed5b78-8c60-4906-b7e0-26405f8d1e6b",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al002",
+   "ekstern_kilde_id": "2723e8d7-9b75-4e48-9fc5-9c6e476edaa6",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al003",
+   "ekstern_kilde_id": "308c0112-348d-4de3-aa7f-10c1db4326b5",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al004",
+   "ekstern_kilde_id": "59c9c6a2-005d-4a15-9e09-d8cd63433ed5",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al005",
+   "ekstern_kilde_id": "98476837-d791-4510-90ac-dc8572c0dcc6",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al006",
+   "ekstern_kilde_id": "02bfaabb-48c1-4e71-8709-f578cdf98f3a",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al007",
+   "ekstern_kilde_id": "78b8b4d1-90b9-4e74-92ea-f02e4a394dec",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al008",
+   "ekstern_kilde_id": "cc51e5bc-6299-44e7-9a7f-043c05fd2c2c",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al009",
+   "ekstern_kilde_id": "9cee3d86-9e8a-4706-ba33-e165c7182de2",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al010",
+   "ekstern_kilde_id": "ca8c14b2-63e1-4014-948c-8dc01b2dfb04",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al011",
+   "ekstern_kilde_id": "6dd578d7-5ab3-4fb1-b109-3d939c84d3a0",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al012",
+   "ekstern_kilde_id": "1f64aec5-f4fd-4d22-81f0-fec858bcb547",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al013",
+   "ekstern_kilde_id": "e7c15e25-2e84-40b3-b0c9-f37c1ffb8b35",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al014",
+   "ekstern_kilde_id": "abc890d8-6916-4dca-abc4-fa4c0d4c8429",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al015",
+   "ekstern_kilde_id": "27905a46-b5a5-4f05-8b1a-4b1223662e2c",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al016",
+   "ekstern_kilde_id": "751f1bcc-e76d-4a1e-8c63-fd7f60dd7606",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al017",
+   "ekstern_kilde_id": "d50a3ed9-577e-44a8-b0c8-64a9bdc77afd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al018",
+   "ekstern_kilde_id": "7bad2fa3-8fc1-4649-a517-05115ad90d66",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al019",
+   "ekstern_kilde_id": "da357767-dc60-4a2f-a3d7-ce32e651b7e9",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al020",
+   "ekstern_kilde_id": "f19de066-6de7-49bd-bb68-a342a2e7f296",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al021",
+   "ekstern_kilde_id": "91e6733f-26ec-406e-9902-86b5d0c59bd7",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al022",
+   "ekstern_kilde_id": "027e4b62-df53-49f5-9063-075c0a8981a7",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al023",
+   "ekstern_kilde_id": "24c6d200-5f00-4d7d-a35f-7a64a5627f9f",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al024",
+   "ekstern_kilde_id": "096aeb4a-01a8-4d67-9d5c-da9d73b5bbe0",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al025",
+   "ekstern_kilde_id": "a8ae029a-8ac5-44df-9a53-7ce321e534d2",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al026",
+   "ekstern_kilde_id": "af99f151-30f4-4d2d-b663-93bcb0dcf916",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al027",
+   "ekstern_kilde_id": "283badec-d8ff-4391-9223-9ddfc4fa33e5",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al028",
+   "ekstern_kilde_id": "7798d24c-8d7b-4930-b12e-c18e05e6b332",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al029",
+   "ekstern_kilde_id": "8b8c4f48-2895-46ec-aaef-89a09d0f6e2c",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al030",
+   "ekstern_kilde_id": "cdb93813-7255-42f1-bde0-3375042f9a5c",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al031",
+   "ekstern_kilde_id": "4d317487-e6e4-49b8-8bf9-fff4a9c37a6d",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al032",
+   "ekstern_kilde_id": "609e1f59-0ad7-4929-9439-bca106c00369",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al033",
+   "ekstern_kilde_id": "c3b1de8d-d2bc-470b-b41f-1c35dd35a316",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al034",
+   "ekstern_kilde_id": "f992eefc-7378-4dc5-b45e-7be279b90264",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al035",
+   "ekstern_kilde_id": "1141eed0-0712-4406-819c-5854c3b3c25e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al036",
+   "ekstern_kilde_id": "7049b1c4-67ac-4c69-b84c-f9906bf90c89",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al037",
+   "ekstern_kilde_id": "64893093-ae71-495f-ad4e-36950bcba37c",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al038",
+   "ekstern_kilde_id": "43845259-ed21-43ac-8ec6-02bc90c74007",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al039",
+   "ekstern_kilde_id": "cc2dd39c-5e96-458f-9594-a9391814e5fc",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al040",
+   "ekstern_kilde_id": "05db74a8-9fe5-4f04-adf8-c84503ba1a06",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al041",
+   "ekstern_kilde_id": "d239b5b1-6c42-4380-826e-b2230e31a86c",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al042",
+   "ekstern_kilde_id": "f1d21c3d-b28a-457a-b1e4-29463a6e8e4a",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al043",
+   "ekstern_kilde_id": "8d1c7c46-4a7a-40d2-bfdd-169eb770c398",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al044",
+   "ekstern_kilde_id": "cd37f1eb-1a50-41a7-b3cc-9aa51d08e692",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al045",
+   "ekstern_kilde_id": "29fccf1b-9581-4afc-a30b-6a248c1af558",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al046",
+   "ekstern_kilde_id": "f3d41dbe-45a8-4262-b040-ea7ceb6f841f",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al047",
+   "ekstern_kilde_id": "267b007f-30b6-457b-b9e4-f5c4a955abbc",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al048",
+   "ekstern_kilde_id": "ba7e9bae-56b8-44c3-9052-c9cffe03b3ba",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "KI svarte ikke for skjemaet."
+  },
+  {
+   "id": "al049",
+   "ekstern_kilde_id": "1befb18f-f9d6-4852-b42d-2f0f9b294572",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "al050",
+   "ekstern_kilde_id": "07b29202-290e-475d-89ac-d6fa4fb2a5e6",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  }
+ ]
+}

@@ -1579,6 +1579,85 @@ namespace RegelIde.Data.Migrasjoner
                     b.ToTable("handlinger", (string)null);
                 });
 
+            modelBuilder.Entity("RegelIde.Data.HandlingKildereferanseEntitet", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("EksternId")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("ekstern_id");
+
+                    b.Property<Guid>("EksternKildeId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("ekstern_kilde_id");
+
+                    b.Property<bool>("Flertydig")
+                        .HasColumnType("boolean")
+                        .HasColumnName("flertydig");
+
+                    b.Property<string>("Grunnlag")
+                        .HasColumnType("text")
+                        .HasColumnName("grunnlag");
+
+                    b.Property<Guid>("HandlingId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("handling_id");
+
+                    b.Property<string>("Kildetype")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("kildetype");
+
+                    b.Property<string>("Metoder")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("metoder");
+
+                    b.Property<string>("OppdagelsesKilde")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("oppdagelses_kilde");
+
+                    b.Property<string>("OpprettetAv")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("opprettet_av");
+
+                    b.Property<DateTimeOffset>("OpprettetTidspunkt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("opprettet_tidspunkt")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<string>("Rolle")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("rolle");
+
+                    b.Property<string>("Sikkerhet")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("sikkerhet");
+
+                    b.HasKey("Id")
+                        .HasName("handling_kildereferanser_pkey");
+
+                    b.HasIndex("EksternKildeId")
+                        .HasDatabaseName("ix_handling_kildereferanser_ekstern_kilde");
+
+                    b.HasIndex("HandlingId", "EksternKildeId")
+                        .IsUnique()
+                        .HasDatabaseName("ux_handling_kildereferanser");
+
+                    b.ToTable("handling_kildereferanser", null, t =>
+                        {
+                            t.HasCheckConstraint("ck_handling_kildereferanser_sikkerhet", "sikkerhet IN ('hoy', 'middels')");
+                        });
+                });
+
             modelBuilder.Entity("RegelIde.Data.HandlingMasterforslagEntitet", b =>
                 {
                     b.Property<Guid>("Id")
@@ -6032,6 +6111,21 @@ namespace RegelIde.Data.Migrasjoner
                     b.HasOne("RegelIde.Data.TjenesteEntitet", null)
                         .WithMany()
                         .HasForeignKey("TjenesteId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("RegelIde.Data.HandlingKildereferanseEntitet", b =>
+                {
+                    b.HasOne("RegelIde.Data.EksternKildeEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("EksternKildeId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("RegelIde.Data.HandlingEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("HandlingId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
                 });

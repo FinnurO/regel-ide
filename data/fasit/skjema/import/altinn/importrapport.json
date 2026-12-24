@@ -1,0 +1,27 @@
+{
+  "skrevet": true,
+  "planNye": 1212,
+  "nyeHandlinger": 1212,
+  "oppdaterteHandlinger": 0,
+  "uendredeHandlinger": 0,
+  "handlingerPerEierkilde": {
+    "altinn_ressurs": 563,
+    "altinn_skjemaoversikt": 649
+  },
+  "nyePlassholdere": 119,
+  "medKlasseSomEier": 83,
+  "slattSammenMedTidligere": 630,
+  "slattSammenFlertydig": 25,
+  "nyeReferanser": 1112,
+  "oppdaterteReferanser": 0,
+  "slettedeReferanser": 0,
+  "nyeRegelverksreferanser": 522,
+  "utelattTest": 53,
+  "utelattManglerEier": 5,
+  "manglerKildepostIBasen": 0,
+  "manglerAktorIBasen": 0,
+  "manglerTidligereHandling": 0,
+  "handlingerSomNaaErSlattSammen": [],
+  "hull": [],
+  "kjort": "2026-12-24 mot testkopien regelide_test (ny kopi av regelide samme dag), skriv=true; en ny kjøring med samme plan ga 0 nye og 0 endrede (1212 uendrede)."
+}

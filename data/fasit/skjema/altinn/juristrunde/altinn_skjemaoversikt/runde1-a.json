@@ -1,0 +1,233 @@
+{
+  "kilde": "altinn_skjemaoversikt",
+  "del": "a",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "al001",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "DSB er ansvarlig myndighet for sertifikat og godkjenning av yrkeskvalifikasjoner for profesjonelle pyroteknikere. Kilden viser ikke til regelverk.",
+      "uklarhet": null
+    },
+    {
+      "id": "al002",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Godkjenning av slakterier (forordning (EF) nr. 853/2004 art. 4, gjennomført via matloven og næringsmiddelhygieneforskriften) behandles av Mattilsynet. Ingen hjemmel foreslått.",
+      "uklarhet": null
+    },
+    {
+      "id": "al003",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Plan- og bygningsloven (LOV-2008-06-27-71) § 22-1 første og andre ledd, jf. byggesaksforskriften kap. 13",
+      "grunnlag": "Direktoratet for byggkvalitet er godkjenningsorgan for sentral godkjenning for ansvarsrett. Ingen hjemmel foreslått; grunnlaget er pbl. § 22-1.",
+      "uklarhet": null
+    },
+    {
+      "id": "al004",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Advokatloven (LOV-2022-05-12-28) § 4 første ledd (advokatbevilling) og § 8 første ledd (registrering av advokat med bevilling fra EØS-stat eller Sveits); for autorisasjon via prinsipal § 11 første ledd",
+      "grunnlag": "Advokattilsynet utsteder advokatbevilling og registrerer EØS-advokater. § 13 gjelder bortfall av autorisasjon som advokatfullmektig og § 42 andre ledd regnskapsplikt; ingen av dem gir grunnlaget for søknaden.",
+      "uklarhet": "Beskrivelsen dekker både EØS-advokater og autorisasjon sendt av prinsipal, altså flere saker under samme skjema."
+    },
+    {
+      "id": "al005",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteetaten fastsetter skatten. Skatteforvaltningsforskriften § 8-2-4 andre ledd pålegger skattemelding i skattleggingsperioden før oppløsning av bo, som er det skjemaet gjelder, og kilden viser selv til bestemmelsen.",
+      "uklarhet": "Etiketten «§ 8-2» stemmer ikke med eid § 8-2-4 i dataene. Skjemaet gjelder også personer som ikke har fått forhåndsutfylt skattemelding, og det dekkes ikke av § 8-2-4."
+    },
+    {
+      "id": "al006",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Mattilsynet er tilsynsmyndighet og mottaker av varsler. Matloven § 6 andre ledd gir varslingsplikten for smittsom dyresykdom og planteskadegjørere; første ledd gjelder næringsmidler, så andre ledd er den presise forankringen.",
+      "uklarhet": null
+    },
+    {
+      "id": "al007",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Utskrift av egen skattemelding og eget skatteoppgjør leveres av Skatteetaten. Ingen hjemmel foreslått; det er en innsyns- og servicetjeneste.",
+      "uklarhet": null
+    },
+    {
+      "id": "al008",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Våpenlova (LOV-2018-04-20-7) § 5 første ledd, jf. våpenforskrifta (FOR-2021-05-07-1452) § 5-3 første ledd (løyve til næringsdrivende for felling av skadedyr); vandelskrav i våpenlova §§ 16 og 17",
+      "grunnlag": "Politidistriktet behandler søknader om våpenløyve. Våpenlova § 8 gjelder forbudte våpen som ikke er skytevåpen, og § 10 særskilt løyve for forbudte gjenstander; ingen av dem gir grunnlaget for løyve til skytevåpen til felling av skadedyr.",
+      "uklarhet": "Klassen «Politi- og lensmannsdistrikter» er utdatert; ansvaret ligger hos politidistriktene."
+    },
+    {
+      "id": "al009",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Elektroforetaksforskriften (FOR-2013-06-19-739) § 11 (EØS, jf. yrkeskvalifikasjonsloven LOV-2017-06-16-69 § 8 og § 6) og § 12 (tredjeland)",
+      "grunnlag": "DSB behandler godkjenning av yrkeskvalifikasjoner for elektroyrker. Forskriften er riktig, men § 14 a gjelder bare gebyret for saken, ikke retten til godkjenning.",
+      "uklarhet": null
+    },
+    {
+      "id": "al010",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Verdipapirhandelloven (LOV-2007-06-29-75) § 9-1 første og andre ledd",
+      "grunnlag": "Finanstilsynet gir tillatelse til å yte investeringstjenester. Forvaltningsloven § 28 gjelder klage på enkeltvedtak og er ikke grunnlaget for etableringssøknaden.",
+      "uklarhet": null
+    },
+    {
+      "id": "al011",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Generelt kontaktskjema til Skatteetaten. Ingen hjemmel foreslått, og skjemaet trenger trolig ingen ut over den alminnelige veiledningsplikten (forvaltningsloven § 11).",
+      "uklarhet": null
+    },
+    {
+      "id": "al012",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Miljødirektoratet forvalter det norske kvoteregisteret og behandler anmodninger om overføring av kvoter. Ingen hjemmel foreslått; grunnlaget ligger i klimakvoteloven med forskrift og EUs registerforordning.",
+      "uklarhet": null
+    },
+    {
+      "id": "al013",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Arbeidstilsynet gir samtykke. Arbeidsmiljøloven § 18-9 første ledd gir plikten til å innhente forhåndssamtykke, og forskrift om administrative ordninger § 12-1 fastsetter skjemaet.",
+      "uklarhet": null
+    },
+    {
+      "id": "al014",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Elektroforetaksforskriften (FOR-2013-06-19-739) § 11 (EØS, jf. yrkeskvalifikasjonsloven LOV-2017-06-16-69 § 8 og § 6) og § 12 (tredjeland)",
+      "grunnlag": "DSB behandler godkjenning av yrkeskvalifikasjoner for togelektrikere. Forskriften er riktig, men § 14 a gjelder bare gebyret, ikke retten til godkjenning.",
+      "uklarhet": null
+    },
+    {
+      "id": "al015",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Mattilsynet godkjenner inseminører (jf. forskrift om sædoverføring hos husdyr, med matloven som hjemmel). Ingen hjemmel foreslått.",
+      "uklarhet": null
+    },
+    {
+      "id": "al016",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "riktig_aktor": "Kommunen (der eiendommen ligger)",
+      "riktig_hjemmel": "Konsesjonsloven (LOV-2003-11-28-98) § 7 tredje ledd, jf. forskrift om konsesjonsfrihet mv. (FOR-2003-12-08-1434) § 2 første ledd og § 4 første ledd, og den kommunale forskriften om nedsatt konsesjonsgrense",
+      "grunnlag": "Egenerklæringen sendes kommunen, som registrerer den i matrikkelen (forskrift om konsesjonsfrihet mv. § 4 første ledd). Landbruksdirektoratet fastsetter bare skjemaet. Konsesjonsloven er riktig lov, men § 7 første ledd er forskriftshjemmelen for nedsatt konsesjonsgrense; boligerklæringen følger av tredje ledd.",
+      "uklarhet": null
+    },
+    {
+      "id": "al017",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Økologiforskriften (FOR-2022-06-11-1171) § 5 første ledd, jf. forordning (EU) 2018/848 art. 34 nr. 1",
+      "grunnlag": "Mattilsynet godkjenner virksomheter i den økologiske kontrollordningen. Økologiforskriften §§ 22 og 24 er opphevet og kan ikke være grunnlaget.",
+      "uklarhet": null
+    },
+    {
+      "id": "al018",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Jernbaneloven (LOV-1993-06-11-100) § 5 første ledd, jf. forskrift om sikkerhet og tekniske forhold ved jernbanen (FOR-2021-09-03-2675) § 3 tredje ledd (nasjonalt nett), kravforskriften (FOR-2014-12-10-1572) § 12-8 (T-bane, sporvei mv.) og museumsbaneforskriften (FOR-2014-12-10-1574) § 34",
+      "grunnlag": "Statens jernbanetilsyn gir tillatelse til å ta i bruk kjøretøy. Museumsbaneforskriften §§ 37 og 38 gjelder helseundersøkelse av personell og har ingenting med kjøretøytillatelse å gjøre.",
+      "uklarhet": "Skjemaet dekker flere regelsett (nasjonalt nett, T-bane/sporvei, museumsbane). For kjøretøy med bruksområde utover Norge er Byrået (ERA) myndighet."
+    },
+    {
+      "id": "al019",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Utrykningsforskriften (FOR-2009-06-12-637) § 9 andre og tredje ledd",
+      "grunnlag": "Statens vegvesen godkjenner kursarrangører. Forskriften er riktig, men § 9 a gjelder bare gebyret; godkjenningen og innholdskravene til søknaden står i § 9.",
+      "uklarhet": null
+    },
+    {
+      "id": "al020",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Helsepersonelloven (LOV-1999-07-02-64) § 48 a første ledd bokstav b, jf. forskrift om helsepersonell fra EØS-land og Sveits (FOR-2008-10-08-1130)",
+      "grunnlag": "Helsedirektoratet gir autorisasjon til helsepersonell. Hpl. § 48 bestemmer bare at ortoptister er omfattet av ordningen; retten til autorisasjon etter søknad står i § 48 a. Gebyrforskriften § 2 er bare beslektet.",
+      "uklarhet": null
+    },
+    {
+      "id": "al021",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Jernbaneloven (LOV-1993-06-11-100) § 6 første ledd, jf. sikkerhetsforskriften for jernbane (FOR-2021-09-08-2740) § 5-1 første ledd og § 5-4 første ledd, og forskrift om sikkerhet og tekniske forhold ved jernbanen § 3 åttende ledd",
+      "grunnlag": "Statens jernbanetilsyn kan utstede felles sikkerhetssertifikat når driften er begrenset til Norge. Jernbaneforskriften § 6-2 gjelder infrastrukturavgifter og gir ikke grunnlaget.",
+      "uklarhet": "Hvem som er ansvarlig avhenger av søkerens valg: Byrået (ERA) er myndighet med mindre driften er begrenset til Norge og søkeren ber Statens jernbanetilsyn om å utstede sertifikatet."
+    },
+    {
+      "id": "al022",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Medietilsynet forvalter tilskuddsordningen for lokalkringkasting. Ingen hjemmel foreslått; grunnlaget er budsjettvedtak og tilskuddsforskriften for ordningen, som ikke er funnet i korpuset.",
+      "uklarhet": null
+    },
+    {
+      "id": "al023",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Våpenlova (LOV-2018-04-20-7) § 5 første ledd, jf. våpenforskrifta (FOR-2021-05-07-1452) § 5-3 første ledd (løyve til næringsdrivende for avliving av tamdyr)",
+      "grunnlag": "Politidistriktet behandler søknader om våpenløyve. Våpenlova § 8 gjelder forbudte våpen som ikke er skytevåpen, og § 10 særskilt løyve for forbudte gjenstander; ingen av dem gir grunnlaget for løyve til skytevåpen til slakting.",
+      "uklarhet": "Klassen «Politi- og lensmannsdistrikter» er utdatert; ansvaret ligger hos politidistriktene."
+    },
+    {
+      "id": "al024",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": "Statsforvalteren (embetet i fylket der besetningen ligger)",
+      "riktig_hjemmel": "Forskrift om kompensasjon for produksjonstap pga. MRSA (FOR-2015-06-26-795) § 3 første ledd, § 5 første ledd og § 6",
+      "grunnlag": "Søknaden sendes statsforvalteren, som fatter vedtak; Landbruksdirektoratet fastsetter skjemaet og er klageinstans (MRSA-forskriften §§ 5 og 6).",
+      "uklarhet": null
+    },
+    {
+      "id": "al025",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Skatteforvaltningsloven (LOV-2016-05-27-14) § 13-1",
+      "grunnlag": "Klagen settes fram for Skatteetaten, som har truffet vedtaket og forbereder klagesaken. Ingen hjemmel foreslått; grunnlaget er skatteforvaltningsloven kap. 13.",
+      "uklarhet": "Klageinstansen er Skatteklagenemnda eller Skattedirektoratet, avhengig av sakstype; Skatteetaten er førsteinstans og mottaker."
+    }
+  ]
+}

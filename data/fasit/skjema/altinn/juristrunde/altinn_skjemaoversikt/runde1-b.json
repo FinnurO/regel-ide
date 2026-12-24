@@ -1,0 +1,233 @@
+{
+  "kilde": "altinn_skjemaoversikt",
+  "del": "b",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "al026",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift om engangsavgift på motorvogner (FOR-2001-03-19-268) § 7-5 første ledd, jf. § 7-6 første ledd",
+      "grunnlag": "Søknad om forholdsmessig engangsavgift ved tidsbegrenset leie eller leasing avgjøres av skattekontoret etter engangsavgiftsforskriften § 7-5 første ledd. Skatteetaten er dermed rett aktør.",
+      "uklarhet": "Engangsavgiftsforskriften § 1-5 og delegeringsvedtaket FOR-2026-01-14-33 legger skattekontorets myndighet til Innkrevingsmyndigheten. Det er uavklart om den skal modelleres som egen aktør eller som en del av Skatteetaten."
+    },
+    {
+      "id": "al027",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Vaktvirksomhetsloven (LOV-2001-01-05-1) § 3 første ledd, jf. § 4 første ledd; vaktvirksomhetsforskriften (FOR-2011-03-28-337) § 3 første ledd",
+      "grunnlag": "Tillatelse til vaktvirksomhet og egenvakthold kreves etter vaktvirksomhetsloven § 3, og etter § 4 er politiet tillatelsesmyndighet. Etter forskriften § 3 sendes søknaden til politidistriktet der virksomheten skal drives, så klassen «politidistrikt» er riktig.",
+      "uklarhet": null
+    },
+    {
+      "id": "al028",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift om periodisk kontroll av kjøretøy (FOR-2009-05-13-591) § 12 første ledd, jf. § 12b; ved kvalifikasjoner fra utlandet også yrkeskvalifikasjonsloven (LOV-2017-06-16-69) § 8",
+      "grunnlag": "Kontrollører for periodisk kjøretøykontroll skal godkjennes av Statens vegvesen etter PKK-forskriften § 12 første ledd.",
+      "uklarhet": "Beskrivelsen gjelder erfaring etter direktiv 2014/45/EU. Skjemaet kan derfor være en sak om godkjenning av utenlandske yrkeskvalifikasjoner, og da er yrkeskvalifikasjonsloven det egentlige grunnlaget."
+    },
+    {
+      "id": "al029",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "riktig_aktor": "Patentstyret",
+      "riktig_hjemmel": "Åndsverkloven (LOV-2018-06-15-40) § 63 tredje ledd (godkjenning) og fjerde ledd (Medieklagenemnda er klageinstans)",
+      "grunnlag": "Etter § 63 tredje ledd er det Patentstyret som godkjenner organisasjonene, og beskrivelsen sier det samme. Departementet er bare utgiver. Første hjemmel er riktig, men forvaltningsloven § 28 villeder: den peker på nærmeste overordnede organ, mens § 63 fjerde ledd gjør Medieklagenemnda til klageinstans.",
+      "uklarhet": null
+    },
+    {
+      "id": "al030",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Jernbaneloven (LOV-1993-06-11-100) § 6 første ledd, jf. jernbaneforskriften (FOR-2021-06-30-2315) § 1-4 første ledd og kapittel 12 (lisens), og sikkerhetsforskriften (FOR-2021-09-08-2740) § 5-1 (felles sikkerhetssertifikat)",
+      "grunnlag": "Statens jernbanetilsyn utsteder lisens etter jernbaneforskriften § 1-4. Etter sikkerhetsforskriften § 5-1 må jernbaneforetak dessuten ha felles sikkerhetssertifikat.",
+      "uklarhet": "Felles sikkerhetssertifikat kan også utstedes av Den europeiske unions jernbanebyrå (ERA) gjennom «one-stop shop». Ansvaret for sertifikatdelen kan derfor være delt mellom Jernbanetilsynet og ERA."
+    },
+    {
+      "id": "al031",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Forskrift om kvoteordningen for melk (FOR-2011-12-23-1502) § 9a annet ledd (salg) og § 9c første ledd (flytting), jf. § 9 første ledd",
+      "grunnlag": "Etter forskriften § 9a og § 9c må panthaverne samtykke når grunnkvote selges eller flyttes, og samtykket legges ved søknaden til Landbruksdirektoratet. Direktoratet forvalter ordningen etter § 9.",
+      "uklarhet": null
+    },
+    {
+      "id": "al032",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Nummerforskriften (FOR-2004-02-16-426) § 39",
+      "grunnlag": "Etter nummerforskriften § 39 kan Nkom gi tillatelse til bruk av objektidentifikatorer.",
+      "uklarhet": "Nummerforskriften er gitt med hjemmel i ekomloven fra 2003. Jeg har ikke kontrollert om den er videreført under ekomloven 2024 (LOV-2024-12-13-76)."
+    },
+    {
+      "id": "al033",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Ingen særskilt hjemmel nødvendig; rent informativ månedsoversikt fra Tolletatens deklarasjonssystem",
+      "grunnlag": "Deklarasjonsoversikten er en månedlig oversikt Tolletaten sender til virksomheter med import eller eksport. Den er ikke en søknad, melding eller et vedtak og trenger neppe egen hjemmel.",
+      "uklarhet": "I datamodellen burde dette trolig vært markert uten_lovhjemmel = true (informasjon) i stedet for tom hjemmelliste."
+    },
+    {
+      "id": "al034",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Skatteforvaltningsloven (LOV-2016-05-27-14) § 8-9 fjerde ledd, med forskrift gitt i medhold av den",
+      "grunnlag": "Skatteloven §§ 10-62 og 10-65 er materielle regler om når et selskap er norsk-kontrollert og hvordan inntekten fastsettes. De gir ikke plikten til å levere selskapsmelding. Den følger av skatteforvaltningsloven § 8-9 fjerde ledd, som gjelder deltakere i selskaper etter skatteloven §§ 10-60 til 10-68.",
+      "uklarhet": null
+    },
+    {
+      "id": "al035",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Helsepersonelloven (LOV-1999-07-02-64) § 48 a første ledd bokstav b/c, jf. § 53 første ledd; for EØS-kvalifikasjoner forskrift FOR-2008-10-08-1130",
+      "grunnlag": "Den første hjemmelen er gebyrforskriften § 2, som bare fastsetter gebyret. Helsepersonelloven § 48 nevner tannhelsesekretær, men er bare listen over grupper med autorisasjon. Retten til autorisasjon følger av § 48 a, og etter § 53 er det Helsedirektoratet som gir den.",
+      "uklarhet": "Aktørnavnet «Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)» er en tjenesteetikett fra Altinn og bør knyttes til Helsedirektoratet, ikke opprettes som egen aktør."
+    },
+    {
+      "id": "al036",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Utrykningsforskriften (FOR-2009-06-12-637) § 14 første ledd; ved EØS-kvalifikasjoner § 39",
+      "grunnlag": "Etter utrykningsforskriften § 14 første ledd godkjenner Statens vegvesen utrykningsinstruktører.",
+      "uklarhet": null
+    },
+    {
+      "id": "al037",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Finansforetaksloven (LOV-2015-04-10-17) § 2-10 første ledd, jf. § 2-3 første ledd, § 3-1 første ledd og § 3-2 første ledd; delegert til Finanstilsynet ved FOR-2015-12-21-1803",
+      "grunnlag": "Loven er riktig, men § 3-1 tredje ledd regulerer bare hva søknaden skal inneholde (punkt 10 nevner betalingsforetak). Selve tillatelsesordningen følger av § 2-10 og § 2-3, og kompetansen til å gi tillatelse av § 3-2.",
+      "uklarhet": null
+    },
+    {
+      "id": "al038",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Våpenlova (LOV-2018-04-20-7) § 23 første ledd, jf. våpenforskrifta (FOR-2021-05-07-1452) § 44",
+      "grunnlag": "Etter våpenlova § 23 må den som driver næringsvirksomhet med tilvirkning, reparasjon eller ombygging av skytevåpen, ha løyve fra politiet. Søknaden går til stedlig politidistrikt.",
+      "uklarhet": "Etter våpenforskrifta § 44 annet ledd skal enkelte søknader videresendes til annen kompetent myndighet. I de sakene er ansvaret delt mellom politidistriktet og den myndigheten."
+    },
+    {
+      "id": "al039",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Ekteskapsloven (LOV-1991-07-04-47) § 12 a første ledd, jf. § 12 første ledd bokstav b",
+      "grunnlag": "Etter ekteskapsloven § 12 a skal kommunen ha et tilbud om vigsel. Vigsler er ordfører eller den kommunestyret gir slik myndighet.",
+      "uklarhet": null
+    },
+    {
+      "id": "al040",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Yrkeskvalifikasjonsloven (LOV-2017-06-16-69) § 8 (etablering) og § 5 (forhåndsmelding), jf. brann- og redningsvesenforskriften (FOR-2021-09-15-2755) § 41 (kvalifikasjonskrav for utrykningsleder)",
+      "grunnlag": "Brann- og eksplosjonsvernloven § 41 bestemmer bare hvem som er klageinstans. Skjemaet gjelder godkjenning av kvalifikasjoner som utrykningsleder, og der er DSB sentral tilsynsmyndighet.",
+      "uklarhet": "Jeg fant ingen bestemmelse i korpuset som uttrykkelig gjør DSB til ansvarlig myndighet etter yrkeskvalifikasjonsloven for brannyrkene."
+    },
+    {
+      "id": "al041",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Statistikkloven (LOV-2019-06-21-32) § 10 første og annet ledd",
+      "grunnlag": "Opplysningsplikten til SSB følger av statistikkloven § 10, som også gir SSB adgang til å pålegge den.",
+      "uklarhet": null
+    },
+    {
+      "id": "al042",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "riktig_aktor": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "AIF-forvaltere er foretak under tilsyn. Etter finanstilsynsloven § 3-1 første ledd må de gi de opplysningene Finanstilsynet krever, på den måten tilsynet fastsetter. Det dekker en dokumentbasert tilsynsrapport om hvitvasking.",
+      "uklarhet": null
+    },
+    {
+      "id": "al043",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": "Politidirektoratet",
+      "riktig_hjemmel": "Vaktvirksomhetsforskriften (FOR-2011-03-28-337) § 21 første og annet ledd, jf. § 25",
+      "grunnlag": "Beskrivelsen sier at søknaden sendes Politidirektoratet. Etter vaktvirksomhetsforskriften § 21 annet ledd er det Politidirektoratet, ikke politidistriktene, som godkjenner yrkeskvalifikasjoner fra annen stat.",
+      "uklarhet": "Hvis skjemaet også brukes til ordinær godkjenning av ordensvakter med norsk opplæring, kan politidistriktet være ansvarlig for den delen."
+    },
+    {
+      "id": "al044",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Dekningsloven (LOV-1984-06-08-59) § 2-7 annet ledd bokstav e (utleggstrekk i trygdeytelser)",
+      "grunnlag": "Rapporten viser trekk Nav har gjort i sine utbetalinger til fordel for kreditorer og namsmann. Grunnlaget for trekkene er reglene om utleggstrekk.",
+      "uklarhet": "Rapporten er en informasjonstjeneste. Jeg fant ingen bestemmelse som pålegger Nav å rapportere i denne formen, så den kan like gjerne regnes som uten særskilt hjemmel."
+    },
+    {
+      "id": "al045",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Skattebetalingsforskriften (FOR-2007-12-21-1766) § 14-20-1 flg. (tollkreditt)",
+      "grunnlag": "Etter skattebetalingsforskriften kapittel 14-20 innvilges og forvaltes tollkreditten av skattekontoret, så Skatteetaten er rett aktør. Kontoutskriften er informasjon knyttet til kreditten.",
+      "uklarhet": "Beskrivelsen viser fortsatt til tollregion og toll.no, altså Tolletaten, og ser utdatert ut. Fritak fra den elektroniske ordningen kan ha egen hjemmel jeg ikke har funnet."
+    },
+    {
+      "id": "al046",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Mineralloven (LOV-2025-06-20-107) § 5-2 første ledd",
+      "grunnlag": "Mineralloven § 1-5 sier bare at loven skal anvendes i samsvar med folkeretten om urfolk. Retten til å søke direktoratet om utvinningsrett følger av § 5-2 første ledd (loven trådte i kraft 1. juli 2026).",
+      "uklarhet": null
+    },
+    {
+      "id": "al047",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Helsepersonelloven (LOV-1999-07-02-64) § 48 a første ledd bokstav b/c, jf. § 53 første ledd; for EØS-kvalifikasjoner forskrift FOR-2008-10-08-1130",
+      "grunnlag": "Som for tannhelsesekretær: gebyrforskriften § 2 gjelder bare gebyret, og § 48 er bare listen over grupper med autorisasjon (fysioterapeut står der). Retten til autorisasjon følger av § 48 a, og etter § 53 er det Helsedirektoratet som gir den.",
+      "uklarhet": null
+    },
+    {
+      "id": "al048",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Merverdiavgiftsloven (LOV-2009-06-19-58) § 14-4 første ledd, jf. § 14-5",
+      "grunnlag": "Etter merverdiavgiftsloven § 14-4 kan tilbydere uten forretningssted i Norge velge forenklet registrering. Etter § 14-5 tildeler skattekontoret identifikasjonsnummer.",
+      "uklarhet": null
+    },
+    {
+      "id": "al049",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Finansforetaksloven (LOV-2015-04-10-17) § 2-1 første ledd, jf. § 3-1 første og tredje ledd og § 3-2 første ledd; delegert til Finanstilsynet ved FOR-2015-12-21-1803",
+      "grunnlag": "Forvaltningsloven § 28 er den alminnelige klageregelen og gir ikke grunnlag for å søke tillatelse. Konsesjonsplikten følger av finansforetaksloven § 2-1, og søknaden sendes Finanstilsynet etter § 3-1.",
+      "uklarhet": null
+    },
+    {
+      "id": "al050",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Yrkeskvalifikasjonsloven (LOV-2017-06-16-69) § 8 (etablering) og § 5 (forhåndsmelding), jf. forskrift om elektroforetak og kvalifikasjonskrav (FOR-2013-06-19-739) §§ 11–12",
+      "grunnlag": "Forskriften er den riktige, og Altinn-siden viser selv til den. Men § 14 a gjelder bare gebyret. Grunnlaget for godkjenning av utenlandske yrkeskvalifikasjoner følger av yrkeskvalifikasjonsloven, jf. forskriften §§ 11–12.",
+      "uklarhet": "Energioperatør er ikke nevnt blant yrkene i forskriften §§ 6–10. Det er derfor uklart hvilken bestemmelse som gjør yrket lovregulert."
+    }
+  ]
+}

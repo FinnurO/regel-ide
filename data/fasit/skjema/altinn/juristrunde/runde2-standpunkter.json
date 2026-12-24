@@ -1,0 +1,46 @@
+{
+  "runde": 2,
+  "vurdert_av": "ki-jurist",
+  "standpunkter": [
+    {
+      "punkt": "2",
+      "enig": true,
+      "argument": "Det er forsvarlig og ikke pynt, så lenge regelen gjelder hele populasjonen og målingen oppgis som 45/48 med de to testappene nevnt. Regelen ble likevel laget etter at utvalget var sett, og den fanger ikke alt: «Anonym (Dev)» (app_udir_pbu-dev-anonym, søsterappen til al028) og «Demoundersøkelsen» (sammensatt ord) slipper gjennom, og «Testtjeneste Chrome» (Digdir) i skjemaoversikten blir ikke filtrert fordi regelen bare gjelder altinn_ressurs. I tillegg står Testdepartementet som toppnivå-grunn i utelatt-lista også for de 11 nye."
+    },
+    {
+      "punkt": "3",
+      "enig": true,
+      "argument": "12/25 og 4/25 rettferdiggjør ikke «sikker». Mine runde 1-hjemler bør bare bli sikre regler der kortet ikke har en uklarhet som gjelder selve hjemmelen; der jeg bygde på navn eller antakelse (ressurs al031, al036, al045 og al022; skjemaoversikt al028, al040 og al050), bør regelen være usikker. Inkassoloven 2026 er ikke i kraft og mineralloven 2025 gjelder fra 1. juli 2026, så al013 og al015 er strammet inn i runde 2."
+    },
+    {
+      "punkt": "4a",
+      "enig": true,
+      "argument": "Medlemmene i klassen er de tolv gjeldende politidistriktene; det var bare navnet (Forvaltningsdatabasens gruppenavn) jeg kalte utdatert, og jeg har fjernet den uklarheten i al008 og al023. Men «Politiet» brukes også for skjema som Politidirektoratet behandler: «Vekter» har nøyaktig samme beskrivelse som al043 («sendes til Politidirektoratet»), så rettelsen må være en regel på beskrivelsen, ikke bare på al043."
+    },
+    {
+      "punkt": "4b",
+      "enig": true,
+      "argument": "Fellestjenesten drifter løsningen, og myndigheten ligger hos embetene, så klassen er riktig som hovedregel. Unntaket er oppgaver lagt til ett embete med landsdekkende ansvar: «Petroleumslege/dykkerlege – søknad om godkjenning» (app_staf_petroleum-dykker-lege-godkjenn) behandles av Statsforvalteren i Rogaland, ikke av statsforvalteren i hvert fylke. Slike apper må bindes til det embetet."
+    },
+    {
+      "punkt": "4c",
+      "enig": false,
+      "argument": "Utelatelsen slår sammen tre ulike tilfeller. IKT Agder (serverings-, salgs- og skjenkebevilling, som er kommunens, jf. alkoholloven § 1-7 og serveringsloven § 3), KS Digitale fellestjenester (ledsagerbevis, kommunen) og Novari/Vigo (drosjesentral, fylkeskommunen) er IT-leverandører som STAF i 4b og bør gi klassen kommune eller fylkeskommune. REK (helseforskningsloven §§ 25 og 29) og Norges sjømatråd (fiskeeksportloven § 3, med forvaltningsloven for enkeltvedtak etter § 2 fjerde ledd) er derimot reelle myndigheter som mangler i katalogen; de må stå som katalog-hull på uklarhetslista og ikke forsvinne. Bare NHN-appene (mottak-adapter, svarskjema, pvo-skjema) kan utelates."
+    },
+    {
+      "punkt": "4d",
+      "enig": false,
+      "argument": "Gjeldende kjernejournalforskrift § 2 (endret ved forskrift 2. februar 2024 nr. 164, i kraft 1. juni 2024) sier: «Helsedirektoratet er dataansvarlig for den nasjonale kjernejournalen.» Norsk helsenett drifter løsningen, men det rettslige ansvaret ligger hos Helsedirektoratet, som også er etterfølgeren etter Forvaltningsdatabasen (innlemmingen 2023-12-31). Skjemaet bør derfor bindes til Helsedirektoratet, eventuelt som usikker aktør, og ikke utelates."
+    },
+    {
+      "punkt": "4e",
+      "enig": true,
+      "argument": "En ren navneendring av samme enhet (samme orgnr: Sysselmesteren 971456523, Maritim pensjonskasse 940415683) er samme rettssubjekt, så skjemaet hører til den. Regelen må likevel bare brukes der Forvaltningsdatabasen registrerer navneendring; ved fusjon, fisjon eller nedleggelse må etterfølgeren velges etter oppgaven, slik 4d viser."
+    },
+    {
+      "punkt": "4f",
+      "enig": true,
+      "argument": "I alle de seks tilfellene er ressurseieren IT-foretaket Hemit HF og eieren i skjemaoversikten helseforetaket, så valget er riktig der. Som generell regel holder det ikke: runde 1 viser at skjemaoversikten tar feil når utgiveren er direktoratet som fastsetter skjemaet (al016, al024, al029). Fortrinnet bør derfor begrenses til ressurseiere som er drifts- eller IT-leverandører, mens andre konflikter gir usikker aktør."
+    }
+  ]
+}

@@ -1,0 +1,1096 @@
+{
+ "kilde": "altinn_skjemaoversikt",
+ "kort": [
+  {
+   "id": "al001",
+   "skjema": "Profesjonell pyrotekniker",
+   "beskrivelse": "Søknaden sendes inn av yrkesutøver til Direktoratet for samfunnssikkerhet og beredskap(DSB).",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/direktoratet-for-samfunnssikkerhet-og-beredskap/profesjonell-pyrotekniker/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap (DSB)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al002",
+   "skjema": "Godkjenning av slakteri",
+   "beskrivelse": "Foretak som driver slakting, produksjon og bearbeiding av kjøtt",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/godkjenning-av-slakteri/",
+   "utgiver": [
+    "Mattilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Mattilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al003",
+   "skjema": "Sentral godkjenning for ansvarsrett",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/direktoratet-for-byggkvalitet/sentral-godkjenning-for-ansvarsrett/",
+   "utgiver": [
+    "Direktoratet for byggkvalitet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for byggkvalitet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al004",
+   "skjema": "Advokat",
+   "beskrivelse": "Søknaden kan sendes inn av yrkesutøver og arbeidsgiver til Advokattilsynet. Om søker ikke har oppnådd advokattittel i et annet EØS-land eller Sveits må søknad om autorisasjon sendes av en prinsipal/arbeidsgiver i Norge. Søknad kan sendes pr. post eller e-post til post@tilsynet.no",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/advokattilsynet/advokat/",
+   "utgiver": [
+    "Advokattilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Advokattilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om advokater og andre som yter rettslig bistand (advokatloven)",
+      "eli": "https://lovdata.no/eli/lov/2022/05/12/28/nor",
+      "eid": "§13",
+      "etikett": "§ 13",
+      "tekst": "1 (1) En autorisasjon som advokatfullmektig bortfaller dersom det inntrer forhold som nevnt i § 14 bokstav a til d.\n2 (2) Advokattilsynet kan tilbakekalle autorisasjonen dersom vilkårene i § 15 første ledd eller andre ledd bokstav a, d eller e er oppfylt.\n3 (3) Advokattilsynet kan suspendere autorisasjonen etter § 16 første ledd første punktum."
+     },
+     {
+      "rettskilde": "Lov om advokater og andre som yter rettslig bistand (advokatloven)",
+      "eli": "https://lovdata.no/eli/lov/2022/05/12/28/nor",
+      "eid": "§42/ledd-2",
+      "etikett": "§ 42 andre ledd",
+      "tekst": "(2) Enhver advokat har ansvaret for gjennomføringen av regnskaps- og revisjonsplikten. Dette gjelder ikke internadvokater."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al005",
+   "skjema": "Skattemelding for forhåndsfastsetting av skatt på formue og inntekt (RF-1040)",
+   "beskrivelse": "Krav om forhåndsfastsetting jf.skatteforvaltningsforskriften § 8-2-4 av personlig skattepliktiges bo (forskuddspliktige skattepliktige) Personlig skattepliktige som skulle mottatt forhåndsutfylt skattemelding for formues- og inntektsskatt, men som ved en feil ikke har mottatt slik skattemelding Den som krever forhåndsfastsetting av boet: Skifteforvalter ved offentlig skifte Selvskiftende arvinger eller testamentsfullbyrder ved privat skifte Skifteforvalter ved konkursbo",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/skattemelding-for-forhandsfastsetting-av-skatt-pa-formue-og-inntekt/",
+   "utgiver": [
+    "Skatteetaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Skatteetaten",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§8-2-4",
+      "etikett": "§ 8-2",
+      "tekst": "1 (1) Før et midlertidig opphold i landet opphører for skattepliktige etter skatteloven § 2-3 første ledd bokstav d og annet ledd, kan det leveres skattemelding med opplysninger om inntekt for inneværende skattleggingsperiode.\n2 (2) Før oppløsning av bo, selskap eller annen skattepliktig innretning, skal det leveres skattemelding med opplysninger om inntekt for inneværende skattleggingsperiode. Skattemeldingen skal omfatte opplysninger om inntekt frem til slutningsdagen eller oppløsningsdagen.\n3 (3) Når skattemelding leveres i skattleggingsperioden etter første eller annet ledd, skal det også leveres skattemelding for formue og inntekt for foregående skattleggingsperiode dersom denne ennå ikke er levert."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al006",
+   "skjema": "Melding om mistenkt sykdomstilfelle/skadegjører",
+   "beskrivelse": "De som har rapporteringsplikt etter regelverk om bekjempelse av sykdommer hos akvatiske dyr, landdyr og skadegjørere på planter. Kan være dyrehelsepersonell, dyreeiere, ansvarlige for akvakulturanlegg eller laboratorier. I mange tilfeller krever funn av eller mistanke om sykdommer telefonisk varsling til Mattilsynet – varslingsplikten er oppfylt ved telefonisk varsling. For å ha tilgang til tjenesten må du ha rollen Primærnæring og næringsmidler, eller tilgang via lokal rolle eller enkeltrettighet. Tjenesten krever innlogging med ID-porten (sikkerhetsnivå 3 eller høyere).",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/melding-om-mistenkt-sykdomstilfelleskadegjorer/",
+   "utgiver": [
+    "Mattilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Mattilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om matproduksjon og mattrygghet mv. (matloven)",
+      "eli": "https://lovdata.no/eli/lov/2003/12/19/124/nor",
+      "eid": "§6",
+      "etikett": "§ 6",
+      "tekst": "1 Foreligger det grunn til mistanke om fare for helseskadelige næringsmidler eller helse- eller miljøskadelige innsatsvarer, skal virksomheten umiddelbart varsle tilsynsmyndigheten.\n2 Virksomheten og enhver annen har tilsvarende varslingsplikt ved grunn til mistanke om smittsom dyresykdom som kan gi vesentlige samfunnsmessige konsekvenser. Ved grunn til mistanke om planteskadegjørere som kan gi vesentlige samfunnsmessige konsekvenser, har virksomheten og eier eller bruker av fast eiendom varslingsplikt.\n3 Virksomheten skal umiddelbart iverksette nødvendige tiltak for å forebygge, redusere eller eliminere eventuelle skadevirkninger, herunder stanse omsetning og iverksette tilbaketrekking fra markedet.\n4 Kongen kan gi nærmere forskrifter om forebygging av fare, varsling, iverksetting av tiltak, herunder informasjon til allmennheten, og om varslingsplikt for andre dyresykdommer enn de som kan gi vesentlige samfunnsmessige konsekvenser etter annet ledd.\n5 Kongen kan tilsvarende gi forskrifter om forebygging av uredelighet, varsling og iverksetting av tiltak, herunder informasjon til allmennheten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al007",
+   "skjema": "Utskrift av skattemelding og skatteoppgjør (RF-1306)",
+   "beskrivelse": "Elektroniske bruker kan selv skrive ut sin skattemelding og sitt skatteoppgjør på Min skatt Begravelsesbyråer og advokater anbefaler vi at bruker en annen utgave av skjemaet: Næringsdrivende, utskrift av skattemelding og skatteoppgjør",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/utskrift-av-skattemelding-og-skatteoppgjor/",
+   "utgiver": [
+    "Skatteetaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Skatteetaten",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al008",
+   "skjema": "Tillatelse til erverv og innehavelse av skytevåpen til utryddelse av skadedyr",
+   "beskrivelse": "Søker må dokumentere behov for tillatelsen.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/politiet/tillatelse-til-erverv-og-innehavelse-av-skytevapen-til-utryddelse-av-skadedyr/",
+   "utgiver": [
+    "Politi- og lensmannsdistrikter"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Politi- og lensmannsdistrikter",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om våpen, skytevåpen, våpendelar og ammunisjon (våpenlova)",
+      "eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor",
+      "eid": "§8",
+      "etikett": "§ 8",
+      "tekst": "1 Utanom dei tilfella som er nemnde i § 10, er det ikkje tillate å erverve, ha, importere, tilverke eller omsette nærare bestemte våpen som ikkje vert rekna for skytevåpen, som har eit stort skadepotensial eller som saknar ein lovleg bruk."
+     },
+     {
+      "rettskilde": "Lov om våpen, skytevåpen, våpendelar og ammunisjon (våpenlova)",
+      "eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor",
+      "eid": "§10",
+      "etikett": "§ 10",
+      "tekst": "1 Politiet kan gje løyve til å erverve, ha, importere, tilverke eller omsette gjenstandar som er nemnde i eller i medhald av § 5 andre og tredje ledd, § 6 andre og tredje ledd, § 7 tredje ledd eller § 8 når det ligg føre eit særskilt behov, og når omsynet til samfunnstryggleiken ikkje talar imot det."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al009",
+   "skjema": "Energimontør",
+   "beskrivelse": "Søknaden kan sendes inn av yrkesutøver selv eller arbeidsgiver og skal sendes til Direktoratet for samfunnssikkerhet og beredskap.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/direktoratet-for-samfunnssikkerhet-og-beredskap/energimontor/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap (DSB)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om elektroforetak og kvalifikasjonskrav for arbeid knyttet til elektriske anlegg og elektrisk utstyr",
+      "eli": "https://lovdata.no/eli/forskrift/2013/06/19/739/nor",
+      "eid": "§14a",
+      "etikett": "§ 14 a",
+      "tekst": "1 For behandling av saker om godkjenning og forhåndskontroll av yrkeskvalifikasjoner for yrker på elektroområdet, skal det betales et gebyr på 3200 kroner.\n2 Gebyret etter første ledd gjelder for behandling av søknader om godkjenning av yrkeskvalifikasjoner i forbindelse med etablering i Norge og ved forhåndskontroll av yrkeskvalifikasjonene ved midlertidig tjenesteytelse etter lov 16. juni 2017 nr. 69 om godkjenning av yrkeskvalifikasjoner kapittel 2 og 3.\n3 Dersom en sak omfatter flere yrkeskategorier, skal det betales fullt gebyr for behandlingen av den første yrkeskategorien som saken omfatter. For behandlingen av hver enkelt av de øvrige yrkeskategoriene skal det betales 75 prosent av fullt gebyr.\n4 Ved fornyelse av en skriftlig forhåndsmelding etter lov 16. juni 2017 nr. 69 om godkjenning av yrkeskvalifikasjoner § 5, skal det ikke betales nytt gebyr.\n5 Sak om godkjenning eller forhåndskontroll av yrkeskvalifikasjoner vil ikke bli behandlet før gebyret er betalt til Direktoratet for samfunnssikkerhet og beredskap. Ved sak som gjelder etablering skal betalingen skje samtidig med at søknaden om godkjenning av yrkeskvalifikasjoner sendes Direktoratet for samfunnssikkerhet og beredskap. Ved midlertidig tjenesteytelse skal betalingen skje før forhåndskontrollen av yrkeskvalifikasjonene starter.\n6 Dersom en sak blir trukket før Direktoratet for samfunnssikkerhet og beredskap har startet behandlingen av saken, vil gebyret bli tilbakebetalt.\n7 Gebyrets størrelse reguleres i de årlige statsbudsjettene, i takt med lønns- og prisveksten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al010",
+   "skjema": "Etablering av verdipapirforetak",
+   "beskrivelse": "Alle aksjeselskap og allmennaksjeselskap som skal drive investeringstjenestevirksomhet i Norge.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/finanstilsynet/etablering-av-verdipapirforetak/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§28",
+      "etikett": "§ 28",
+      "tekst": "1 Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen).\n2 For enkeltvedtak som er truffet av forvaltningsorgan opprettet i medhold av lov om kommuner og fylkeskommuner, er klageinstansen kommunestyret eller fylkestinget, eller etter disses bestemmelse, formannskapet eller fylkesutvalget eller en eller flere særskilte klagenemnder oppnevnt av kommunestyret eller fylkestinget. For enkeltvedtak som er truffet av egne rettssubjekter som har fått overført myndighet fra kommunen eller fylkeskommunen, er klageinstansen én eller flere særskilte klagenemnder som er oppnevnt av det øverste organet i rettssubjektet. Departementet er likevel klageinstans når vedtak er truffet av kommunestyret eller fylkestinget eller av det øverste organet i et eget rettssubjekt som har fått overført myndighet fra kommunen eller fylkeskommunen. Vedkommende statlige organ er klageinstans når vedtak er truffet i henhold til myndighet delegert fra et statlig forvaltningsorgan.\n3 Med mindre Kongen bestemmer annerledes, kan klageinstansens vedtak i klagesak ikke påklages. Klageinstansens vedtak om å avvise klagen kan likevel påklages, unntatt:\n4 For særskilte saksområder kan Kongen fastsette klageregler som utfyller eller avviker fra reglene i dette kapittel. Forskrift som begrenser klageretten eller som ellers vesentlig endrer reglene til skade for partsinteresser, kan bare gis når tungtveiende grunner taler for det."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al011",
+   "skjema": "Kontaktskjema - Skatteetaten (privatperson) (RF-1306)",
+   "beskrivelse": "Innsending som privatperson: Ingen begrensninger. Merk at dersom henvendelsen gjelder forhold knyttet til næringsvirksomhet (bedrift/organisasjon) så bør en annen utgave av skjemaet benyttes: Kontaktskjema - Skatteetaten (næringsdrivende) Dette vil sikre at henvendelsen og påfølgende mottakskvittering også blir synlig for Altinn-brukere med delegerte rettigheter for den bedrift/organisasjon som ved innsending står som avgiver av skjemaet.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/kontaktskjema-skatteetaten-privatperson/",
+   "utgiver": [
+    "Skatteetaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Skatteetaten",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al012",
+   "skjema": "Anmodning om overføring av kvoter",
+   "beskrivelse": "Industrivirksomhet med kvotepliktige CO2-utslipp",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/miljodirektoratet/anmodning-om-overforing-av-kvoter/",
+   "utgiver": [
+    "Miljødirektoratet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Miljødirektoratet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al013",
+   "skjema": "Søknad om Arbeidstilsynets samtykke (byggemelding) (NBR 5177)",
+   "beskrivelse": "Tiltakshaver som vil oppføre bygning eller utføre bygningsmessig arbeid som er søknadspliktig etter plan- og bygningsloven, og hvor bygget skal brukes, eller sannsynligvis vil bli brukt, av virksomhet som omfattes under arbeidsmiljøloven.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/arbeidstilsynet/soknad-om-arbeidstilsynets-samtykke-byggemelding/",
+   "utgiver": [
+    "Arbeidstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Arbeidstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven)",
+      "eli": "https://lovdata.no/eli/lov/2005/06/17/62/nor",
+      "eid": "§18-9",
+      "etikett": "§ 18-9",
+      "tekst": "1 (1) Den som vil oppføre en bygning eller utføre bygningsmessig arbeid som er søknadspliktig etter plan- og bygningsloven, og som skal brukes eller ventelig vil bli brukt av virksomhet som går inn under denne lov, har plikt til å innhente Arbeidstilsynets samtykke på forhånd.\n2 (2) Departementet kan i forskrift gi nærmere bestemmelser om plikten til å innhente Arbeidstilsynets forhåndssamtykke etter denne paragraf, hvilke opplysninger som kan kreves og de vilkår som kan stilles for å gi slikt samtykke.\n3 (3) Departementet kan i forskrift bestemme at forhåndssamtykke ikke er nødvendig for spesielle arbeidsplasser eller bygninger når dette er ubetenkelig ut fra hensynet til arbeidsmiljøet."
+     },
+     {
+      "rettskilde": "Forskrift om administrative ordninger på arbeidsmiljølovens område (forskrift om administrative ordninger)",
+      "eli": "https://lovdata.no/eli/forskrift/2011/12/06/1360/nor",
+      "eid": "§12-1",
+      "etikett": "§ 12-1",
+      "tekst": "1 Arbeidstilsynet fastsetter skjema for søknad om samtykke etter arbeidsmiljøloven § 18-9. Skjema for søknad om samtykke skal som hovedregel leveres elektronisk i digitalt i system som Arbeidstilsynet fastsetter.\n2 I tillegg til de opplysninger som kreves i søknadsskjemaet, kan Arbeidstilsynet i det enkelte tilfellet kreve alle opplysninger som anses nødvendige for å vurdere om lovens krav er oppfylt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al014",
+   "skjema": "Togelektriker",
+   "beskrivelse": "Søknaden kan sendes inn av yrkesutøver selv eller arbeidsgiver og skal sendes til Direktoratet for samfunnssikkerhet og beredskap.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/direktoratet-for-samfunnssikkerhet-og-beredskap/togelektriker/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap (DSB)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om elektroforetak og kvalifikasjonskrav for arbeid knyttet til elektriske anlegg og elektrisk utstyr",
+      "eli": "https://lovdata.no/eli/forskrift/2013/06/19/739/nor",
+      "eid": "§14a",
+      "etikett": "§ 14 a",
+      "tekst": "1 For behandling av saker om godkjenning og forhåndskontroll av yrkeskvalifikasjoner for yrker på elektroområdet, skal det betales et gebyr på 3200 kroner.\n2 Gebyret etter første ledd gjelder for behandling av søknader om godkjenning av yrkeskvalifikasjoner i forbindelse med etablering i Norge og ved forhåndskontroll av yrkeskvalifikasjonene ved midlertidig tjenesteytelse etter lov 16. juni 2017 nr. 69 om godkjenning av yrkeskvalifikasjoner kapittel 2 og 3.\n3 Dersom en sak omfatter flere yrkeskategorier, skal det betales fullt gebyr for behandlingen av den første yrkeskategorien som saken omfatter. For behandlingen av hver enkelt av de øvrige yrkeskategoriene skal det betales 75 prosent av fullt gebyr.\n4 Ved fornyelse av en skriftlig forhåndsmelding etter lov 16. juni 2017 nr. 69 om godkjenning av yrkeskvalifikasjoner § 5, skal det ikke betales nytt gebyr.\n5 Sak om godkjenning eller forhåndskontroll av yrkeskvalifikasjoner vil ikke bli behandlet før gebyret er betalt til Direktoratet for samfunnssikkerhet og beredskap. Ved sak som gjelder etablering skal betalingen skje samtidig med at søknaden om godkjenning av yrkeskvalifikasjoner sendes Direktoratet for samfunnssikkerhet og beredskap. Ved midlertidig tjenesteytelse skal betalingen skje før forhåndskontrollen av yrkeskvalifikasjonene starter.\n6 Dersom en sak blir trukket før Direktoratet for samfunnssikkerhet og beredskap har startet behandlingen av saken, vil gebyret bli tilbakebetalt.\n7 Gebyrets størrelse reguleres i de årlige statsbudsjettene, i takt med lønns- og prisveksten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al015",
+   "skjema": "Seminpersonell/Inseminør",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltpersoner til Mattilsynet.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/seminpersonellinseminator/",
+   "utgiver": [
+    "Mattilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Mattilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al016",
+   "skjema": "Egenerklæring om konsesjonsfrihet for bebygd eiendom med nedsatt konsesjonsgrense (LDIR-356)",
+   "beskrivelse": "Egenerklæring som benyttes av alle ved kjøp av bebygd eiendom i områder der det er innført forskrift om konsesjonsplikt i henhold til konsesjonsloven § 7 første ledd nr. 1 og/eller nr. 2.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/landbruksdirektoratet/egenerklaring-om-konsesjonsfrihet-for-bebygd-eiendom-med-nedsatt-konsesjonsgrense/",
+   "utgiver": [
+    "Landbruksdirektoratet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Landbruksdirektoratet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)",
+      "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+      "eid": "§7/ledd-1",
+      "etikett": "§ 7 første ledd",
+      "tekst": "For eiendom som omfattes av unntaket i § 4 første ledd nr. 2 eller 4, kan Kongen ved forskrift sette konsesjonsfriheten etter § 4 første ledd nr. 2 eller 4 og § 5 første ledd nr. 1 ut av kraft for:"
+     },
+     {
+      "rettskilde": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)",
+      "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+      "eid": "§7",
+      "etikett": "§ 7",
+      "tekst": "1 For eiendom som omfattes av unntaket i § 4 første ledd nr. 2 eller 4, kan Kongen ved forskrift sette konsesjonsfriheten etter § 4 første ledd nr. 2 eller 4 og § 5 første ledd nr. 1 ut av kraft for:\n2 Er det ikke fastsatt i forskrift etter første ledd at konsesjonsfriheten etter § 5 første ledd nr. 1 er satt ut av kraft, gjelder konsesjonsfriheten for nærstående etter § 5 første ledd nr. 1 bare dersom eieren har hatt tinglyst hjemmel til eiendommen de siste 5 årene forut for overdragelsen. Til denne eiertiden regnes også den tid andre som faller inn under § 5 første ledd nr. 1 i forhold til erververen har eid eiendommen. Dør eieren før 5-årsfristen er ute, gjelder konsesjonsfriheten etter § 5 første ledd nr. 1 fullt ut.\n3 Konsesjonsplikt etter forskrift gitt i medhold av første ledd, gjelder ikke når erververen forplikter seg til at eiendommen skal brukes til helårsbolig i den tiden han eier eiendommen, enten av ham selv eller andre.\n4 En eiendom er i bruk som helårsbolig etter tredje ledd når erververen eller andre har tatt eiendommen i bruk som sin reelle bolig, jf. § 6.\n5 Fristen for bosetting etter tredje ledd er ett år regnet fra ervervet.\n6 Forskrifter etter første ledd kan bare fastsettes etter anmodning fra kommunen, og så langt det anses nødvendig for å hindre at eiendommer som bør brukes til helårsbolig blir brukt til fritidsformål."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al017",
+   "skjema": "Godkjenning av virksomheter som vil markedsføre økologiske produkter",
+   "beskrivelse": "Ved ønske om produksjon eller omsetning av økologisk mat og/eller fôr.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/godkjenning-av-virksomheter-som-vil-markedsfore-okologiske-produkter/",
+   "utgiver": [
+    "Mattilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Mattilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om økologisk produksjon og merking av økologiske landbruksprodukter, akvakulturprodukter, næringsmidler og fôr m.m. (økologiforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2022/06/11/1171/nor",
+      "eid": "§22",
+      "etikett": "§ 22",
+      "tekst": null
+     },
+     {
+      "rettskilde": "Forskrift om økologisk produksjon og merking av økologiske landbruksprodukter, akvakulturprodukter, næringsmidler og fôr m.m. (økologiforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2022/06/11/1171/nor",
+      "eid": "§24",
+      "etikett": "§ 24",
+      "tekst": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "al018",
+   "skjema": "Tillatelse til å ta i bruk kjøretøy",
+   "beskrivelse": "Alle som ønsker å ta i bruk kjøretøy på det nasjonale jernbanenettet, T-bane, forstadsbane, sporvei, museumsbane og sidespor.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/statens-jernbanetilsyn/tillatelse-til-a-ta-i-bruk-kjoretoy/",
+   "utgiver": [
+    "Statens jernbanetilsyn"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statens jernbanetilsyn",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om krav til museumsbane (museumsbaneforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2014/12/10/1574/nor",
+      "eid": "§37",
+      "etikett": "§ 37",
+      "tekst": "1 Den som skal utføre eller opplæres til å utføre arbeidsoppgaver som nevnt i § 36 skal gjennomgå en helseundersøkelse. Helseundersøkelsen skal utføres av en lege."
+     },
+     {
+      "rettskilde": "Forskrift om krav til museumsbane (museumsbaneforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2014/12/10/1574/nor",
+      "eid": "§38",
+      "etikett": "§ 38",
+      "tekst": "1 Den som skal utføre eller opplæres til å utføre arbeidsoppgaver som nevnt i § 36 skal gjennomgå en helseundersøkelse som minst skal omfatte:\n2 Det skal også gjennomføres en psykologisk undersøkelse som skal omfatte:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "al019",
+   "skjema": "Godkjenning av kursarrangør for opplæring av førere av utrykningskjøretøy",
+   "beskrivelse": "Følgende dokumentasjon skal være vedlagt søknaden: Søknaden skal inneholde undervisningsplan, dokumentasjon på godkjent undervisningspersonell (undervisningsansvarlig og instruktører), informasjon om organisasjonsnummer, kontoradresse, postadresse, telefonnummer og e-postadresse, samt opplysninger om hvor undervisningen skal foregå og hvilke kjøretøy som skal benyttes i opplæringen.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/statens-vegvesen/godkjenning-av-kursarrangor-for-utrykningsforere/",
+   "utgiver": [
+    "Statens vegvesen"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statens vegvesen",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om krav til opplæring, prøve og kompetanse for utrykningskjøring (utrykningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2009/06/12/637/nor",
+      "eid": "§9a",
+      "etikett": "§ 9 a",
+      "tekst": "1 For førstegangsbehandling av søknad om godkjenning som kursarrangør, skal det betales et gebyr.\n2 For fornyelse av godkjenningen, skal det betales et gebyr.\n3 Gebyrsatsene fremgår av forskrift om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet kapittel 11."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al020",
+   "skjema": "Ortoptist",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltpersoner. Søknaden skal leveres elektronisk via tjenesten Søknad om autorisasjon og lisens som helsepersonell.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/ortoptist/",
+   "utgiver": [
+    "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/64/nor",
+      "eid": "§48",
+      "etikett": "§ 48",
+      "tekst": "1 Autorisasjonsordningen etter denne lov omfatter følgende grupper helsepersonell:\n2 Departementet kan i forskrift bestemme at helsepersonellgrupper som ikke omfattes av første ledd, kan gis autorisasjon etter søknad. Ved avgjørelsen skal det legges vekt på hensynet til pasientsikkerhet, innhold og formålet med utdanningen, i hvilken utstrekning yrket utøves selvstendig og hensynet til harmonisering med andre land."
+     },
+     {
+      "rettskilde": "Forskrift om gebyr ved behandling av søknad om autorisasjon, lisens, spesialistgodkjenning og godkjenning av etterutdanning for spesialister",
+      "eli": "https://lovdata.no/eli/forskrift/2023/02/09/190/nor",
+      "eid": "§2",
+      "etikett": "§ 2",
+      "tekst": "1 For behandling av søknad om autorisasjon og lisens betales følgende gebyr: Søknad om autorisasjon fra norskutdannede – automatisk saksbehandling | Kr 750\nSøknad om autorisasjon fra norskutdannede – manuelle saker | Kr 2 000\nSøknad om autorisasjon fra utdannede innenfor EU/EØS | Kr 1 665\nSøknad om autorisasjon fra utdannede utenfor EU/EØS | Kr 1 665\nSøknad om autorisasjon fra utdannede i Storbritannia og Nord-Irland | Kr 1 665\nSøknad om lisens fra helsepersonell over 80 år | Kr 2 000\nSøknad om fagområdelisens fra leger utdannet utenfor EU/EØS | Kr 3 500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "al021",
+   "skjema": "Sikkerhetssertifikat for jernbaneforetak med lisens fra annen EØS-stat eller Sveits som skal trafikkere det nasjonale jernbanenettet",
+   "beskrivelse": "Jernbaneforetak med lisens fra annen EØS-stat eller Sveits som skal trafikkere det nasjonale jernbanenettet.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/statens-jernbanetilsyn/sikkerhetssertifikat-for-jernbaneforetak-med-lisens-fra-annen-eos-stat-eller-sveits-som-skal-trafikkere-det-nasjonale-jernbanenettet/",
+   "utgiver": [
+    "Statens jernbanetilsyn"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statens jernbanetilsyn",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om jernbanevirksomhet, serviceanlegg, avgifter og fordeling av infrastrukturkapasitet mv. (jernbaneforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2021/06/30/2315/nor",
+      "eid": "§6-2/ledd-2",
+      "etikett": "§ 6-2 andre ledd",
+      "tekst": "(2) Infrastrukturavgiftene kan omfatte en avgift som gjenspeiler kapasitetsmangelen i en identifiserbar del av jernbanenettet i perioder med overbelastning."
+     },
+     {
+      "rettskilde": "Forskrift om jernbanevirksomhet, serviceanlegg, avgifter og fordeling av infrastrukturkapasitet mv. (jernbaneforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2021/06/30/2315/nor",
+      "eid": "§6-2/ledd-3",
+      "etikett": "§ 6-2 tredje ledd",
+      "tekst": "(3) Infrastrukturavgiftene kan ta hensyn til miljøkostnadene som følger av å kjøre toget, og fremme ettermontering av bremseteknologi med lavere støynivå på jernbanevogner. Dersom slike avgiftsendringer fører til en økning i infrastrukturforvalterens samlede inntekter, kan de bare ilegges hvis tilsvarende avgifter samtidig ilegges godstransport på vei."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al022",
+   "skjema": "Søknad om tilskudd til lokalkringkastingsformål, drifts- og investeringsstøtte (ME-4015)",
+   "beskrivelse": "Foretak innenfor radio og fjernsyn",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/medietilsynet/soknad-om-tilskudd-til-lokalkringkastingsformal-drifts-og-investeringsstotte/",
+   "utgiver": [
+    "Medietilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Medietilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al023",
+   "skjema": "Tillatelse til erverv av skytevåpen til slakting",
+   "beskrivelse": "Søker må dokumentere behov for tillatelsen.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/politiet/tillatelse-til-erverv-av-skytevapen-til-slakting/",
+   "utgiver": [
+    "Politi- og lensmannsdistrikter"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Politi- og lensmannsdistrikter",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om våpen, skytevåpen, våpendelar og ammunisjon (våpenlova)",
+      "eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor",
+      "eid": "§8",
+      "etikett": "§ 8",
+      "tekst": "1 Utanom dei tilfella som er nemnde i § 10, er det ikkje tillate å erverve, ha, importere, tilverke eller omsette nærare bestemte våpen som ikkje vert rekna for skytevåpen, som har eit stort skadepotensial eller som saknar ein lovleg bruk."
+     },
+     {
+      "rettskilde": "Lov om våpen, skytevåpen, våpendelar og ammunisjon (våpenlova)",
+      "eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor",
+      "eid": "§10",
+      "etikett": "§ 10",
+      "tekst": "1 Politiet kan gje løyve til å erverve, ha, importere, tilverke eller omsette gjenstandar som er nemnde i eller i medhald av § 5 andre og tredje ledd, § 6 andre og tredje ledd, § 7 tredje ledd eller § 8 når det ligg føre eit særskilt behov, og når omsynet til samfunnstryggleiken ikkje talar imot det."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al024",
+   "skjema": "Kompensasjon for produksjonstap ved MRSA",
+   "beskrivelse": "For å ha tilgang til tjenesten må du ha tilgangspakken «Jordbruk» eller enkeltrettighet til tjenesten «Kompensasjon for produksjonstap ved MRSA». For å sjekke om du har tilgang, velger du hvem du vil representere i øvre høyre hjørne og deretter «Tilgangsstyring» i menyen. Se om du har de rette fullmaktene under \"Dine fullmakter\", enten som en tilgangspakke eller som en enkeltrettighet.Hvis du ikke har fullmakten som trengs, må du få noen som har delegeringsrettighet til å delegere fullmakt til deg.Mer informasjon om tilgangsstyring finner du her: https://info.altinn.no/hjelp/ny-tilgangsstyring …",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/landbruksdirektoratet/kompensasjon-for-produksjonstap-ved-mrsa/",
+   "utgiver": [
+    "Landbruksdirektoratet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Landbruksdirektoratet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al025",
+   "skjema": "Klage på vedtak (fysiske personer) (RF-1364)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/klage-pa-vedtak-rapporter-med-fodselsnummer/",
+   "utgiver": [
+    "Skatteetaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Skatteetaten",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al026",
+   "skjema": "Søknad om forholdsmessig engangsavgift  (RF-1351)",
+   "beskrivelse": "Du finner mer informasjon på Skatteetaten sin skjemaside.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/soknad-om-forholdsmessig-engangsavgift/",
+   "utgiver": [
+    "Skatteetaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Skatteetaten",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al027",
+   "skjema": "Tillatelse til vaktvirksomhet",
+   "beskrivelse": "Alle som skal etablere selskap som skal drive ervervsmessig vaktvirksomhet og egenvakthold.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/politiet/tillatelse-til-vaktvirksomhet/",
+   "utgiver": [
+    "Politi- og lensmannsdistrikter"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Politi- og lensmannsdistrikter",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al028",
+   "skjema": "Kontrollør ved godkjent kontrollorgan for periodisk kjøretøykontroll",
+   "beskrivelse": "Søknad skal sendes inn av enkeltperson som har arbeidet som kontrollør og gjennomført periodiske kontroller av kjøretøy tilsvarende kontroll i henhold til direktiv 2014/45(EU). Har du norsk personnummer eller D-nummer kan du benytte den digitale søknadsløsningen. Har du ikke norsk personnummer eller D-nummer må du sende den nødvendige dokumentasjonen per post til Statens vegvesen Postboks 1010 Nordre Ål 2605 Lillehammer",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/statens-vegvesen/kontrollor-ved-godkjent-kontrollorgan-for-periodisk-kjoretoykontroll/",
+   "utgiver": [
+    "Statens vegvesen"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statens vegvesen",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al029",
+   "skjema": "Godkjenning av organisasjoner som kan inngå avtaler med utvidet virkning i henhold til bestemmelser om avtalelisens",
+   "beskrivelse": "Følgende dokumentasjon skal være vedlagt søknaden: Søker må legge frem relevant dokumentasjon som viser at kravet til representasjon er oppfylt, for eksempel fullmakter fra rettighetshavere. Også dokumentasjon som viser at organisasjonen er egnet til å forvalte rettigheter på området, for eksempel informasjon om systemer for rettighetsforvaltning, vil være relevant for søknaden. Krav til ytterligere dokumentasjon vil fremgå under behandlingen av søknaden. Kravene til dokumentasjon kan variere, og Patentstyret vil i hver enkelt sak opplyse om hvilken dokumentasjon som kreves.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/kultur-og-likestillingsdepartementet/godkjenning-av-organisasjoner-som-kan-innga-avtaler-med-utvidet-virkning-i-henhold-til-bestemmelser-om-avtalelisens/",
+   "utgiver": [
+    "Kultur- og likestillingsdepartementet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Kultur- og likestillingsdepartementet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om opphavsrett til åndsverk mv. (åndsverkloven)",
+      "eli": "https://lovdata.no/eli/lov/2018/06/15/40/nor",
+      "eid": "§63/ledd-3",
+      "etikett": "§ 63 tredje ledd",
+      "tekst": "For avtalelisens etter første og andre ledd må avtalen inngås av en organisasjon som er godkjent av Patentstyret på grunnlag av at den på området representerer et betydelig antall opphavere til verk som brukes i Norge, og er egnet til å forvalte rettighetene på området. For bruk på nærmere angitte områder kan departementet i forskrift bestemme at den organisasjonen som godkjennes, må være en felles organisasjon for de berørte rettighetshavere. Godkjenning kan trekkes tilbake dersom organisasjonen ikke lenger oppfyller kravene i dette ledd eller andre særlige grunner tilsier det. Organisasjoner som er godkjent, plikter å melde fra til Patentstyret om forhold som kan ha betydning for godkjenningen, slik som endringer med hensyn til organisasjonens representativitet."
+     },
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§28",
+      "etikett": "§ 28",
+      "tekst": "1 Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen).\n2 For enkeltvedtak som er truffet av forvaltningsorgan opprettet i medhold av lov om kommuner og fylkeskommuner, er klageinstansen kommunestyret eller fylkestinget, eller etter disses bestemmelse, formannskapet eller fylkesutvalget eller en eller flere særskilte klagenemnder oppnevnt av kommunestyret eller fylkestinget. For enkeltvedtak som er truffet av egne rettssubjekter som har fått overført myndighet fra kommunen eller fylkeskommunen, er klageinstansen én eller flere særskilte klagenemnder som er oppnevnt av det øverste organet i rettssubjektet. Departementet er likevel klageinstans når vedtak er truffet av kommunestyret eller fylkestinget eller av det øverste organet i et eget rettssubjekt som har fått overført myndighet fra kommunen eller fylkeskommunen. Vedkommende statlige organ er klageinstans når vedtak er truffet i henhold til myndighet delegert fra et statlig forvaltningsorgan.\n3 Med mindre Kongen bestemmer annerledes, kan klageinstansens vedtak i klagesak ikke påklages. Klageinstansens vedtak om å avvise klagen kan likevel påklages, unntatt:\n4 For særskilte saksområder kan Kongen fastsette klageregler som utfyller eller avviker fra reglene i dette kapittel. Forskrift som begrenser klageretten eller som ellers vesentlig endrer reglene til skade for partsinteresser, kan bare gis når tungtveiende grunner taler for det."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al030",
+   "skjema": "Lisens og sikkerhetssertifikat for jernbaneforetak som skal trafikkere det nasjonale jernbanenettet",
+   "beskrivelse": "Jernbaneforetak som skal trafikkere det nasjonale jernbanenettet",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/statens-jernbanetilsyn/lisens-og-sikkerhetssertifikat-for-jernbaneforetak-som-skal-trafikkere-det-nasjonale-jernbanenettet/",
+   "utgiver": [
+    "Statens jernbanetilsyn"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statens jernbanetilsyn",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al031",
+   "skjema": "Samtykke til salg og flytting av grunnkvote",
+   "beskrivelse": "Medeiere og panthavere med pengeheftelser på landbrukseiendommen kvoten flyttes elles selges fra skal bruke dette skjemaet.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/landbruksdirektoratet/samtykke-til-salg-og-flytting-av-grunnkvote/",
+   "utgiver": [
+    "Landbruksdirektoratet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Landbruksdirektoratet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al032",
+   "skjema": "Tildeling av objektidentifikator",
+   "beskrivelse": "Organisasjoner som ønsker å få tildelt en objektidentifikator.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/nasjonal-kommunikasjonsmyndighet-nkom/tildeling-av-objektidentifikator/",
+   "utgiver": [
+    "Nasjonal kommunikasjonsmyndighet (Nkom)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Nasjonal kommunikasjonsmyndighet (Nkom)",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al033",
+   "skjema": "Deklarasjonsoversikten",
+   "beskrivelse": "Det opprettes èn deklarasjonsoversikt pr kundenummer og denne publiseres den 1. i hver måned for foregående måned. Det er Tolletatens deklarasjonssystem som er kilden til opplysningene i oversikten. Deklarasjonsoversikten sendes til virksomheten som har hatt import eller eksport i en måned, uavhengig om virksomheten er hovedenhet eller underenhet. Når ny oversikt er gjort tilgjengelig i Altinn, får virksomheten et varsel pr epost fra Altinn. Dette varselet kommer ikke fra Tolletaten. Varselet blir sendt til eposten adressen som virksomheten selv har oppført på sin egen Altinn-profil. Mer infor …",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/tolletaten/deklarasjonsoversikten/",
+   "utgiver": [
+    "Tolletaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Tolletaten",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al034",
+   "skjema": "Selskapsmelding for NOKUS (RF-1245)",
+   "beskrivelse": "Norske deltakere i utenlandske selskaper som omfattes av skatteloven §§ 10-60 til 10-68 plikter å levere RF-1245 ”Selskapsmelding for NOKUS” som skal omfatte hele selskapets virksomhet for det aktuelle inntektsåret. Oppgavene skal fylles ut i den valuta som selskapets regnskap er ført i. Som vedlegg til selskapsmeldingen pliktes også levert RF-1234 ”Selskapets melding over deltaker i NOKUS” og RF-1246 ”Deltakerens melding over formue og inntekt i NOKUS”. Postene i de to deltakermeldingene er identiske. RF-1234 vedlegges selskapets oppgaver, mens RF-1246 vedlegges deltakerens oppgaver. Det foru …",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/selskapsmelding-for-nokus/",
+   "utgiver": [
+    "Skatteetaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Skatteetaten",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om skatt av formue og inntekt (skatteloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/03/26/14/nor",
+      "eid": "§10-65",
+      "etikett": "§ 10-65",
+      "tekst": "1 (1) Eiers inntekt settes til vedkommendes andel av selskapets eller innretningens overskudd eller underskudd fastsatt etter reglene i norsk skattelovgivning som om selskapet eller innretningen var skattyter.\n2 (2) Inntekter og tap som nevnt i § 2-38 annet ledd, inngår ikke i inntekten som fastsettes etter denne paragraf. Bestemmelsene i § 2-38 tredje, fjerde og syvende ledd gjelder tilsvarende. For deltaker som omfattes av § 10-67 annet ledd, skal likevel 22 prosent inntektsføres. Det skal også inntektsføres 3 prosent av utbytte som nevnt i § 2-38 annet ledd a. Bestemmelsen i § 2-38 sjette ledd c gjelder tilsvarende. Videre skal det også inntektsføres 3 prosent av utdeling fra selskap som nevnt i § 10-40 første ledd.\n3 (3) Skattyter som indirekte eier eller kontrollerer andel i selskap eller innretning som nevnt i § 10-60, skal skattlegges direkte for vedkommendes andel av selskapets eller innretningens overskudd eller underskudd. Skattlegging etter forrige punktum skal bare skje når indirekte eie eller kontroll av andel skjer gjennom norsk-kontrollert utenlandsk selskap eller innretning hvor overskuddet ikke skattlegges løpende i Norge."
+     },
+     {
+      "rettskilde": "Lov om skatt av formue og inntekt (skatteloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/03/26/14/nor",
+      "eid": "§10-62",
+      "etikett": "§ 10-62",
+      "tekst": "1 (1) Norsk kontroll av utenlandsk selskap eller innretning anses å foreligge hvor minst halvparten av selskapets eller innretningens andeler eller kapital direkte eller indirekte eies eller kontrolleres av norske skattytere både ved inntektsårets begynnelse og utgang.\n2 (2) Norsk kontroll foreligger også dersom selskapet eller innretningen ble ansett som norsk-kontrollert i året før inntektsåret, unntatt dersom mindre enn halvparten av andelene eller kapitalen direkte eller indirekte kontrolleres av norske skattytere både ved inntektsårets begynnelse og utgang.\n3 (3) Dersom norske skattytere eier eller kontrollerer mer enn 60 prosent av andelene eller kapitalen ved inntektsårets utgang, foreligger norsk kontroll uavhengig av bestemmelsene i første og annet ledd. Tilsvarende foreligger ikke norsk kontroll dersom norske skattytere eier eller kontrollerer mindre enn 40 prosent av andelene eller kapitalen ved inntektsårets utgang."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al035",
+   "skjema": "Tannhelsesekretær",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltpersoner. Søknaden skal leveres elektronisk via tjenesten Søknad om autorisasjon og lisens som helsepersonell.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/tannhelsesekretar/",
+   "utgiver": [
+    "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om gebyr ved behandling av søknad om autorisasjon, lisens, spesialistgodkjenning og godkjenning av etterutdanning for spesialister",
+      "eli": "https://lovdata.no/eli/forskrift/2023/02/09/190/nor",
+      "eid": "§2",
+      "etikett": "§ 2",
+      "tekst": "1 For behandling av søknad om autorisasjon og lisens betales følgende gebyr: Søknad om autorisasjon fra norskutdannede – automatisk saksbehandling | Kr 750\nSøknad om autorisasjon fra norskutdannede – manuelle saker | Kr 2 000\nSøknad om autorisasjon fra utdannede innenfor EU/EØS | Kr 1 665\nSøknad om autorisasjon fra utdannede utenfor EU/EØS | Kr 1 665\nSøknad om autorisasjon fra utdannede i Storbritannia og Nord-Irland | Kr 1 665\nSøknad om lisens fra helsepersonell over 80 år | Kr 2 000\nSøknad om fagområdelisens fra leger utdannet utenfor EU/EØS | Kr 3 500"
+     },
+     {
+      "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/64/nor",
+      "eid": "§48",
+      "etikett": "§ 48",
+      "tekst": "1 Autorisasjonsordningen etter denne lov omfatter følgende grupper helsepersonell:\n2 Departementet kan i forskrift bestemme at helsepersonellgrupper som ikke omfattes av første ledd, kan gis autorisasjon etter søknad. Ved avgjørelsen skal det legges vekt på hensynet til pasientsikkerhet, innhold og formålet med utdanningen, i hvilken utstrekning yrket utøves selvstendig og hensynet til harmonisering med andre land."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al036",
+   "skjema": "Utrykningsinstruktør",
+   "beskrivelse": "Søknaden kan leveres ved en trafikkstasjon eller sendes per post til Statens vegvesen.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/statens-vegvesen/utrykningsinstruktor/",
+   "utgiver": [
+    "Statens vegvesen"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statens vegvesen",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al037",
+   "skjema": "Tillatelse til å drive betalingsforetak",
+   "beskrivelse": "Foretak som ønsker å utføre betalingstjenester.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/finanstilsynet/tillatelse-til-a-drive-betalingsforetak/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om finansforetak og finanskonsern (finansforetaksloven)",
+      "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+      "eid": "§3-1/ledd-3",
+      "etikett": "§ 3-1 tredje ledd",
+      "tekst": "(3) Søknad om tillatelse til å etablere og drive virksomhet som finansforetak skal inneholde foretakets vedtekter og en organisasjons- og driftsplan for de tre første driftsårene. Planen skal redegjøre for organiseringen av de sentrale deler av konsesjonspliktig virksomhet, og skal som hovedregel også redegjøre for: Forsikringsforetak skal i tillegg gi opplysninger om hvilke forsikringer foretaket vil tilby, og redegjøre for prinsippene for premieberegning og gjenforsikring. Skal foretaket dekke risiko innen forsikringsklassen ansvar for landkjøretøy, som ikke bare omfatter fraktføreransvar, skal det gis opplysninger om navn og adresse på de skadebehandlingsrepresentanter som skal være utpekt i hvert av de øvrige EØS-landene."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al038",
+   "skjema": "Bevilling til å tilvirke, utføre reparasjon, deaktivering av skytevåpen/våpendeler og tilvirkning av ammunisjon(børsemakerbevilling)",
+   "beskrivelse": "Søknad med vedlegg skal sendes til stedlig politidistrikt. I tilfeller som nevnt i våpenforskriften § 44 annet ledd, skal politiet videresende søknaden til kompetent myndighet.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/politiet/bevilling-til-a-tilvirke-utfore-reparasjon-deaktivering-av-skytevapenvapendeler-og-tilvirkning-av-ammunisjonborsemakerbevilling/",
+   "utgiver": [
+    "Politi- og lensmannsdistrikter"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Politi- og lensmannsdistrikter",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al039",
+   "skjema": "Borgerlig vielse (LK3030M)",
+   "beskrivelse": "For å fylle ut dette skjemaet trenger du Altinn-rollen Privatperson begrensede rettigheter. Du kan se hvilke roller du har for en aktør på siden Profil. Om du ikke har denne rollen, må du få noen som har rollen til å delegere den til deg.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/lillestrom-kommune/borgerlig-vielse/",
+   "utgiver": [
+    "Lillestrøm kommune"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Lillestrøm kommune",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al040",
+   "skjema": "Utrykningsleder",
+   "beskrivelse": "Søknaden kan sendes inn av yrkesutøver og arbeidsgiver til Direktoratet for samfunnssikkerhet og beredskap.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/direktoratet-for-samfunnssikkerhet-og-beredskap/utrykningsleder/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap (DSB)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven)",
+      "eli": "https://lovdata.no/eli/lov/2002/06/14/20/nor",
+      "eid": "§41",
+      "etikett": "§ 41",
+      "tekst": "1 Departementet er klageinstans for vedtak truffet av eller på vegne av sentral tilsynsmyndighet eller av andre offentlige organer i medhold av § 31.\n2 Sentral tilsynsmyndighet er klageinstans for vedtak truffet av kommunestyret eller statsforvalteren. For andre vedtak truffet av kommunen gjelder forvaltningsloven § 28 annet ledd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al041",
+   "skjema": "Kollektivtransport - turbilkjøring år (RA-0770 )",
+   "beskrivelse": "Årlig Svarfrist er oppgitt til høyre for skjematittelen i innboksen.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/statistisk-sentralbyra/kollektivtransport-turbilkjoring-ar/",
+   "utgiver": [
+    "Statistisk sentralbyrå"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statistisk sentralbyrå",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al042",
+   "skjema": "Hvitvask (KRT-1189)",
+   "beskrivelse": "AIF-forvaltere, forvaltningsselskap, og filialer av disse.For å bruke tjenesten må du ha fullmakt til enten enkelttjenesten eller tilgangspakken Dokumentbasert Tilsyn. Les mer på hjelpesidene.Du kan se hvilke fullmakter du har på siden for tilgangsstyring. Hvis du ikke har nødvendig fullmakt, må du få den delegert av en person som har rettighet til å delegere fullmakter.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/finanstilsynet/hvitvask/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om Finanstilsynet (finanstilsynsloven)",
+      "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+      "eid": "§3-1",
+      "etikett": "§ 3-1",
+      "tekst": "1 (1) Foretak under tilsyn plikter å gi alle opplysninger som Finanstilsynet krever, og skal utlevere dokumentasjon og opplysninger på den måten Finanstilsynet fastsetter.\n2 (2) Hvis opplysningsplikten etter første ledd ikke oppfylles, kan Finanstilsynet pålegge de enkelte tillitsvalgte og ansatte i foretaket å gi opplysningene. Foretaket skal i slike tilfeller som hovedregel varsles.\n3 (3) Foretak under tilsyn skal så raskt som mulig gi Finanstilsynet opplysninger om forhold som kan være avgjørende for om virksomheten kan fortsette sin drift.\n4 (4) Denne lovens bestemmelser om opplysningsplikt og rapporteringsplikt gjelder uten hinder av taushetsplikt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al043",
+   "skjema": "Ordensvakt i egenvakthold",
+   "beskrivelse": "Søknaden kan sendes av yrkesutøver til Politidirektoratet. Det ligger mer informasjon om dette på www.politiet.no.Søknad sendes til Politidirektoratet på e-post: politidirektoratet@politiet.no eller pr. post: Postboks 2090 Vika, 0125 Oslo.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/politiet/ordensvakt-i-egenvakthold/",
+   "utgiver": [
+    "Politi- og lensmannsdistrikter"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Politi- og lensmannsdistrikter",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al044",
+   "skjema": "T12 - Trekkhendelser til kreditor og namsmann",
+   "beskrivelse": "Kreditorer/namsmann som har trekk i NAVsine utbetalinger. For å lese rapporten trenger du en av disse Altinn-rollene: Ansvarlig revisor Lønn og personalmedarbeider Regnskapsfører lønn Regnskapsfører med signeringsrettighet Regnskapsfører uten signeringsrettighet Revisormedarbeider Eller enhetsregisterrollen \"KEMN Kontaktperson i Adm. enhet - offentlig sektor\" Du kan se hvilke roller du har på siden Profil, roller og rettigheter. Om du ikke har denne rollen, må du få noen som har rollen til å delegere den til deg. Tjenesten inneholder noe sensitiv informasjon og krever derfor minimum innlogging …",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/arbeids-og-velferdsetaten-nav/t12-trekkhendelser-til-kreditor-og-namsmann/",
+   "utgiver": [
+    "Arbeids- og velferdsetaten (Nav)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Arbeids- og velferdsetaten (Nav)",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al045",
+   "skjema": "Elektronisk kontoutskrift tollkreditt",
+   "beskrivelse": "Tollvesenets tollkredittkunder benytter tjenesten. Tjenesten er obligatorisk, men det kan søkes om fritak. Dette gjøres til hjemmehørende tollregion. Se www.toll.no for mer informasjon. For å få tilgang til utskriften trenger du Altinn-rollen Regnskapsmedarbeider. Du kan se hvilke roller du har for en aktør på siden Profil. Om du ikke har denne rollen, må du få noen som har rollen til å delegere den til deg.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/elektronisk-kontoutskrift-tollkreditt/",
+   "utgiver": [
+    "Skatteetaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Skatteetaten",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al046",
+   "skjema": "Utvinningsrett",
+   "beskrivelse": "Personer/foretak som søker utvinningsrett for mineraler. For å benytte denne tjenesten kreves rollen Utfyller/innsender",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/direktoratet-for-mineralforvaltning-med-bergmesteren-for-svalbard/utvinningsrett/",
+   "utgiver": [
+    "Direktoratet for mineralforvaltning med Bergmesteren for Svalbard"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for mineralforvaltning med Bergmesteren for Svalbard",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om mineralvirksomhet og forvaltning av mineralressurser (mineralloven)",
+      "eli": "https://lovdata.no/eli/lov/2025/06/20/107/nor",
+      "eid": "§1-5",
+      "etikett": "§ 1-5",
+      "tekst": "1 Loven skal anvendes i samsvar med folkerettens regler om urfolk og minoriteter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al047",
+   "skjema": "Fysioterapeut",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltpersoner. Søknaden skal leveres elektronisk via tjenesten Søknad om autorisasjon og lisens som helsepersonell.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/fysioterapeut/",
+   "utgiver": [
+    "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om gebyr ved behandling av søknad om autorisasjon, lisens, spesialistgodkjenning og godkjenning av etterutdanning for spesialister",
+      "eli": "https://lovdata.no/eli/forskrift/2023/02/09/190/nor",
+      "eid": "§2",
+      "etikett": "§ 2",
+      "tekst": "1 For behandling av søknad om autorisasjon og lisens betales følgende gebyr: Søknad om autorisasjon fra norskutdannede – automatisk saksbehandling | Kr 750\nSøknad om autorisasjon fra norskutdannede – manuelle saker | Kr 2 000\nSøknad om autorisasjon fra utdannede innenfor EU/EØS | Kr 1 665\nSøknad om autorisasjon fra utdannede utenfor EU/EØS | Kr 1 665\nSøknad om autorisasjon fra utdannede i Storbritannia og Nord-Irland | Kr 1 665\nSøknad om lisens fra helsepersonell over 80 år | Kr 2 000\nSøknad om fagområdelisens fra leger utdannet utenfor EU/EØS | Kr 3 500"
+     },
+     {
+      "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/64/nor",
+      "eid": "§48",
+      "etikett": "§ 48",
+      "tekst": "1 Autorisasjonsordningen etter denne lov omfatter følgende grupper helsepersonell:\n2 Departementet kan i forskrift bestemme at helsepersonellgrupper som ikke omfattes av første ledd, kan gis autorisasjon etter søknad. Ved avgjørelsen skal det legges vekt på hensynet til pasientsikkerhet, innhold og formålet med utdanningen, i hvilken utstrekning yrket utøves selvstendig og hensynet til harmonisering med andre land."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al048",
+   "skjema": "E-handel, forenklet registrering for utenlandske tilbydere (Tidligere RF-1291)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/e-handel-registreringsordning-for-utenlandske-tilbydere-av-elektroniske-tjenester-uten-fast-forretningsadresse-i-norge/",
+   "utgiver": [
+    "Skatteetaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Skatteetaten",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al049",
+   "skjema": "Etablering av finansieringsforetak",
+   "beskrivelse": "Alle som ønsker å etablere finansieringsforetak.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/finanstilsynet/etablering-av-finansieringsforetak/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§28",
+      "etikett": "§ 28",
+      "tekst": "1 Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen).\n2 For enkeltvedtak som er truffet av forvaltningsorgan opprettet i medhold av lov om kommuner og fylkeskommuner, er klageinstansen kommunestyret eller fylkestinget, eller etter disses bestemmelse, formannskapet eller fylkesutvalget eller en eller flere særskilte klagenemnder oppnevnt av kommunestyret eller fylkestinget. For enkeltvedtak som er truffet av egne rettssubjekter som har fått overført myndighet fra kommunen eller fylkeskommunen, er klageinstansen én eller flere særskilte klagenemnder som er oppnevnt av det øverste organet i rettssubjektet. Departementet er likevel klageinstans når vedtak er truffet av kommunestyret eller fylkestinget eller av det øverste organet i et eget rettssubjekt som har fått overført myndighet fra kommunen eller fylkeskommunen. Vedkommende statlige organ er klageinstans når vedtak er truffet i henhold til myndighet delegert fra et statlig forvaltningsorgan.\n3 Med mindre Kongen bestemmer annerledes, kan klageinstansens vedtak i klagesak ikke påklages. Klageinstansens vedtak om å avvise klagen kan likevel påklages, unntatt:\n4 For særskilte saksområder kan Kongen fastsette klageregler som utfyller eller avviker fra reglene i dette kapittel. Forskrift som begrenser klageretten eller som ellers vesentlig endrer reglene til skade for partsinteresser, kan bare gis når tungtveiende grunner taler for det."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al050",
+   "skjema": "Energioperatør",
+   "beskrivelse": "Søknaden kan sendes inn av yrkesutøver selv eller arbeidsgiver og skal sendes til Direktoratet for samfunnssikkerhet og beredskap.",
+   "tema": null,
+   "url": "https://info.altinn.no/skjemaoversikt/direktoratet-for-samfunnssikkerhet-og-beredskap/energioperator2/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap (DSB)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om elektroforetak og kvalifikasjonskrav for arbeid knyttet til elektriske anlegg og elektrisk utstyr",
+      "eli": "https://lovdata.no/eli/forskrift/2013/06/19/739/nor",
+      "eid": "§14a",
+      "etikett": "§ 14 a",
+      "tekst": "1 For behandling av saker om godkjenning og forhåndskontroll av yrkeskvalifikasjoner for yrker på elektroområdet, skal det betales et gebyr på 3200 kroner.\n2 Gebyret etter første ledd gjelder for behandling av søknader om godkjenning av yrkeskvalifikasjoner i forbindelse med etablering i Norge og ved forhåndskontroll av yrkeskvalifikasjonene ved midlertidig tjenesteytelse etter lov 16. juni 2017 nr. 69 om godkjenning av yrkeskvalifikasjoner kapittel 2 og 3.\n3 Dersom en sak omfatter flere yrkeskategorier, skal det betales fullt gebyr for behandlingen av den første yrkeskategorien som saken omfatter. For behandlingen av hver enkelt av de øvrige yrkeskategoriene skal det betales 75 prosent av fullt gebyr.\n4 Ved fornyelse av en skriftlig forhåndsmelding etter lov 16. juni 2017 nr. 69 om godkjenning av yrkeskvalifikasjoner § 5, skal det ikke betales nytt gebyr.\n5 Sak om godkjenning eller forhåndskontroll av yrkeskvalifikasjoner vil ikke bli behandlet før gebyret er betalt til Direktoratet for samfunnssikkerhet og beredskap. Ved sak som gjelder etablering skal betalingen skje samtidig med at søknaden om godkjenning av yrkeskvalifikasjoner sendes Direktoratet for samfunnssikkerhet og beredskap. Ved midlertidig tjenesteytelse skal betalingen skje før forhåndskontrollen av yrkeskvalifikasjonene starter.\n6 Dersom en sak blir trukket før Direktoratet for samfunnssikkerhet og beredskap har startet behandlingen av saken, vil gebyret bli tilbakebetalt.\n7 Gebyrets størrelse reguleres i de årlige statsbudsjettene, i takt med lønns- og prisveksten."
+     }
+    ]
+   }
+  }
+ ]
+}

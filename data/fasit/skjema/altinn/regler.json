@@ -1,0 +1,1363 @@
+{
+  "beskrivelse": "Kilde 4, ressursregisteret (docs/40 §10): konfigurasjonen for altinn_ressurs og altinn_skjemaoversikt. Regelfilen for kilde 4, leses sammen med skjemakobling.json (SkjemakoblingKonfig.Les leser <mappe>/regler.json). Eieren per skjema står i importplanen (data/fasit/skjema/import/altinn/importplan.json). Kildelaget (aktor_fra_kilden) er målt i juristrunden 2026-12-24: aktøren 45/48 og 46/50. Hjemmelen fra kilden ble målt til 12/25 og 4/25 og er ikke slått på; hjemmel_ved_kildesamsvar krever KI og er ikke målt.",
+  "kilder": {
+    "altinn_ressurs": {
+      "navn": "Altinns ressursregister (Altinn 3-apper)",
+      "utgiver": "eieren av appen i Altinn (står per skjema, for eksempel Statistisk sentralbyrå eller Finanstilsynet; for noen skjema en klasse, for eksempel statsforvalter)",
+      "utgiverformer": [],
+      "klasse": null,
+      "kontekst": "Skjemaene er apper i Altinn, eid av en statlig etat, et helseforetak eller en kommune. Eieren er den som har ansvaret for skjemaet i Altinn (hasCompetentAuthority), og er som regel organet som tar imot og behandler det: oppgaveplikt til statistikk (SSB), rapportering og konsesjoner (Finanstilsynet, NVE), registrering (Brønnøysundregistrene), søknader om tillatelser og godkjenninger. Er eieren en klasse (statsforvalter), behandler embetene skjemaet. Noen apper eies av en IT-leverandør eller et interkommunalt samarbeid på vegne av andre; da er ansvarlig organet som behandler saken.",
+      "hjemmel_ved_kildesamsvar": false,
+      "aktor_fra_kilden": true,
+      "hjemmel_fra_kilden": false
+    },
+    "altinn_skjemaoversikt": {
+      "navn": "Skjemaoversikten i Altinn (info.altinn.no/skjemaoversikt)",
+      "utgiver": "etaten skjemaet står under i skjemaoversikten (står per skjema, for eksempel Skatteetaten eller Mattilsynet; for noen skjema en klasse, for eksempel kommune eller statsforvalter)",
+      "utgiverformer": [],
+      "klasse": null,
+      "kontekst": "Skjemaoversikten i Altinn lister skjema per etat, med en side som sier hvem som skal bruke skjemaet og lenker til regelverket. Etaten er som regel organet som tar imot og behandler skjemaet. Står skjemaet under en klasse (kommunene, fylkeskommunene, statsforvalteren, politiet), sendes det til den kommunen, fylkeskommunen, det embetet eller det politidistriktet saken hører til.",
+      "hjemmel_ved_kildesamsvar": false,
+      "aktor_fra_kilden": true,
+      "hjemmel_fra_kilden": false
+    }
+  },
+  "regler": [
+    {
+      "id": "jurist-altinn_ressurs-al001",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Pliktig\\ regnskapsskjema\\ for\\ forhåndsgodkjente\\ organisasjoner\\ \\(LT\\-R\\-001\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2022/11/17/1978/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2022/11/17/1978/nor/§42/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al001): Lotteritilsynet mottar regnskapsopplysningene. Plikten til å sende regnskap innen 1. juni følger av § 42 første ledd; §§ 38 og 39 gjelder bare godkjenningen som avgjør hvem plikten gjelder, og § 39 (kringkastere) passer ikke for organisasjonsskjemaet."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al002",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-1093\\ Minstekrav\\ til\\ risikovekt\\ for\\ utlån\\ med\\ pant\\ i\\ eiendom\\ \\-\\ konsolidert$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+          "eid": "§3-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al002): Rapporten er en særskilt rapport som Finanstilsynet krever inn etter den alminnelige opplysningsplikten i finanstilsynsloven § 3-1 første ledd. Selve kravet om minste risikovekt står i CRR/CRD-forskriften § 4."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al004",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Omsetning,\\ kostnader\\ og\\ investeringer\\ i\\ næringslivet\\ \\(RA\\-0831\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+          "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al004): SSB mottar oppgaven. Opplysningsplikten til offisiell statistikk følger av pålegg fra SSB etter statistikkloven § 10."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al005",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Omsetning,\\ kostnader\\ og\\ investeringer\\ i\\ næringslivet\\ \\(RA\\-0806\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+          "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al005): Samme undersøkelse som RA-0831, i en annen variant. SSB er mottaker, og opplysningsplikten følger av statistikkloven § 10."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al006",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Varsel\\ om\\ arbeidsulykke\\ med\\ alvorlig\\ personskade\\ eller\\ dødsfall$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2005/06/17/62/nor",
+          "eid": "§5-2"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al006): Arbeidsmiljøloven § 5-2 første ledd pålegger arbeidsgiveren å varsle Arbeidstilsynet og å bekrefte varselet skriftlig, og det er dette skjemaet. Arbeidstilsynet er mottaker; politiet varsles bare per telefon."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al007",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^SIV\\-1016\\ Svar\\ på\\ innkalling\\ til\\ øvelse\\ i\\ Sivilforsvaret$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2010/06/25/45/nor",
+          "eid": "https://lovdata.no/eli/lov/2010/06/25/45/nor/§7/ledd-3"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al007): Sivilforsvaret er en del av DSB, og DSB innkaller til tjeneste og øvelser. § 7 tredje ledd gir Sivilforsvaret rett til å kreve skriftlig bekreftelse på at innkallingen er mottatt."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al008",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Varsel\\ om\\ oppstart\\ av\\ reguleringsplanarbeid\\ til\\ høringsmyndigheter$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+          "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§12-8/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al008): DiBK eier bare fellestjenesten i Altinn og behandler ikke reguleringsplaner. Det er plikten etter § 12-8 første ledd til å varsle berørte offentlige organer ved oppstart som utløser skjemaet."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al009",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Bekymringsmelding\\ for\\ forbrukertjenester$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1976/06/11/79/nor",
+          "eid": "https://lovdata.no/eli/lov/1976/06/11/79/nor/§8/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al009): DSB er tilsynsmyndighet for sikkerheten ved forbrukertjenester etter delegering. Bekymringsmeldingen er et tips inn i tilsynet; selve tipset trenger ikke hjemmel, men tilsynskompetansen er § 8."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al010",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Oppsigelse\\ av\\ 5\\-sifret\\ nummer$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor/§22a/ledd-3"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al010): Nkom tildeler og forvalter 5-sifrede nummer. Markedsføringsloven § 11 forbyr dyre telefonnummer i forbrukerforhold og har ingenting med tildeling eller oppsigelse å gjøre; oppsigelse av 5-sifret nummer er regulert i nummerforskriften § 22a tredje ledd."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al011",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Henvendelser\\ om\\ midlertidig\\ innførsel\\ og\\ ATA\\ carnet$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2022/03/11/9/nor",
+          "eid": "https://lovdata.no/eli/lov/2022/03/11/9/nor/§4-6"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al011): Tolletaten forvalter prosedyren midlertidig innførsel. Skjemaet er en henvendelse og ikke en deklarasjon, men saken gjelder ordningen i vareførselsloven § 4-6."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al012",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Egenerklæring\\ om\\ tuberkulose$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2009/02/13/205/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2009/02/13/205/nor/§3-1/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al012): En egenerklæring om tuberkulose brukes for å avklare plikten til tuberkuloseundersøkelse før tiltredelse i helse-, lærer- og barneomsorgsstillinger. Kommunen er ansvarlig, enten som arbeidsgiver eller gjennom kommunehelsetjenesten."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al014",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-1172\\ Rapportering\\ av\\ ICAAP\\ for\\ finansforetak$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+          "eid": "§13-6"
+        },
+        {
+          "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+          "eid": "§3-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al014): Finansforetaksloven § 13-6 første til tredje ledd er plikten til egen vurdering av risiko og kapitalbehov (ICAAP), og finanstilsynsloven § 3-1 gir Finanstilsynet rett til å kreve den inn. Finanstilsynet er mottaker."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al015",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Søknad\\ om\\ undersøkelsestillatelse$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2025/06/20/107/nor",
+          "eid": "https://lovdata.no/eli/lov/2025/06/20/107/nor/§4-3"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 2 (al015): Undersøkelser krever tillatelse fra DMF etter § 4-3 første ledd, direktoratet gir den etter andre ledd, og søknadens innhold står i § 4-5 første ledd. Det foreslåtte § 1-1 er formålsparagrafen. Loven gjelder fra 1. juli 2026 (res. 20. juni 2025 nr. 1108), så skjemaets begrep «undersøkelsestillatelse» stemmer med gjeldende lov."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al016",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Ny\\ fagskoleutdanning\\ på\\ fullmakt$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2020/04/23/853/nor",
+          "eid": "§5-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al016): Fagskoletilsynsforskriften § 5-1 første ledd bokstav a pålegger fagskolen å melde nye utdanninger innenfor et akkreditert fagområde til NOKUT. Det er nettopp dette skjemaet gjelder."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al017",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Omsetning,\\ kostnader\\ og\\ investeringer\\ i\\ næringslivet\\ \\(RA\\-0829\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+          "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al017): Variant av samme SSB-undersøkelse. Opplysningsplikten følger av statistikkloven § 10."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al018",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Rapport\\ om\\ brannårsak$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2002/06/14/20/nor",
+          "eid": "§33/ledd-3"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al018): Politiet rapporterer brannårsak til DSB som sentral tilsynsmyndighet. Brann- og eksplosjonsvernloven § 33 tredje ledd gir DSB rett til å kreve opplysninger om branner fra politiet til nasjonal statistikk."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al019",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-1092\\ Minstekrav\\ til\\ risikovekt\\ for\\ utlån\\ med\\ pant\\ i\\ eiendom\\ \\-\\ ikke\\ konsolidert$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+          "eid": "§3-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al019): Samme vurdering som KRT-1093: rapporten kreves inn etter finanstilsynsloven § 3-1 første ledd, og det materielle kravet står i CRR/CRD-forskriften § 4."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al020",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Digital\\ innsending\\ til\\ domstolene$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2005/06/17/90/nor",
+          "eid": "https://lovdata.no/eli/lov/2005/06/17/90/nor/§9-2/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al020): «Domstolene i Norge» er fellesportalen (Domstoladministrasjonen). Stevninger, konkursbegjæringer og tvangsbegjæringer behandles av den enkelte tingretten."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al021",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-1227\\ Melding\\ om\\ livsforsikrings\\-\\ eller\\ pensjonsprodukt\\ og\\ pristariff$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2005/06/10/44/nor",
+          "eid": "https://lovdata.no/eli/lov/2005/06/10/44/nor/§3-7/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al021): Plikten til å melde pristariffer til Finanstilsynet er særskilt regulert i forsikringsvirksomhetsloven § 3-7 og forskriftene. Den alminnelige opplysningsplikten etter pålegg i finanstilsynsloven § 3-1 er ikke grunnlaget for denne meldeplikten."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al023",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Søknad\\ om\\ kommunal\\ vielse$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+          "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12a/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al023): Kommunen skal ha et vigselstilbud (§ 12a), og ordførere og kommunale vigslere har vigselsrett (§ 12). Nordre Follo kommune behandler søknaden."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al024",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-1162\\ Registrering\\ av\\ AIF\\-forvalter\\ og\\ registrering/opphør\\ av\\ AIF\\-fond$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2014/06/20/28/nor",
+          "eid": "§1-4"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al024): AIF-loven § 1-4 andre ledd pålegger registrering i Finanstilsynets register, og fjerde ledd gjelder endringer, også opphør av fond. Finanstilsynet er mottaker."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al025",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-3010\\ Finansforetakets\\ meldeplikt\\ ved\\ inngåelse\\ og\\ opphør\\ av\\ avtale\\ om\\ låneformidling$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2023/06/28/1154/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2023/06/28/1154/nor/§2-2"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al025): Finansforetaket skal bekrefte avtale med aksessoriske låneformidlere og finansagentforetak i melding til Finanstilsynet, og melde opphør. Det er nettopp dette skjemaet gjelder."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al026",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Omsetning,\\ kostnader\\ og\\ investeringer\\ i\\ næringslivet\\ \\(RA\\-0824\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+          "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al026): RA-0824 er en statistikkundersøkelse som SSB selv mottar og behandler. Opplysningsplikten følger av statistikkloven § 10, der SSB kan pålegge opplysningsplikt i forskrift eller enkeltvedtak."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al029",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-1226\\ Gjenopprettingsplaner$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+          "eid": "https://lovdata.no/eli/lov/2015/04/10/17/nor/§20-5"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al029): Gjenopprettingsplaner sendes Finanstilsynet, som vurderer dem etter finansforetaksloven § 20-5 annet ledd. Foreslått § 13-6 gjelder risikostyring og kapitalbehov (ICAAP) og er bare beslektet; riktig lov, feil paragraf."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al032",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-1132\\ Svindelrapportering$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2019/02/15/152/nor",
+          "eid": "§2"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al032): Forskrift om systemer for betalingstjenester § 2 fjerde ledd pålegger betalingstjenestetilbydere å rapportere statistikk om svindel minst årlig til Finanstilsynet, på den måten Finanstilsynet angir. Det presise leddet er fjerde ledd."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al033",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Jegerprøveinstruktør\\ \\-\\ autorisasjon$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2002/03/22/313/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2002/03/22/313/nor/§12a/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al033): Det er Landbruksdirektoratet som autoriserer jegerprøveinstruktører etter § 12a, mens Brønnøysundregistrene bare drifter appen og Jegerregisteret. Forvaltningsloven § 28 om klage gir ikke grunnlaget for innmelding av utdanning med sikte på autorisasjon."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al034",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Årsregnskap\\ for\\ ideelle\\ organisasjoner\\ med\\ aktivitetsregnskap\\ RR\\-0010$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1998/07/17/56/nor",
+          "eid": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-2/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al034): Regnskapsregisteret i Brønnøysundregistrene mottar årsregnskapet. Plikten til å sende inn står i § 8-2 første ledd, mens § 1-2 bare avgrenser hvem som er regnskapspliktige. § 3-7 fjerde ledd om unntak fra konsernregnskapsplikt er misvisende for dette skjemaet."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al035",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^RF\\-1560\\ Søknad\\ for\\ person\\ med\\ skriftlig\\ fullmakt\\ til\\ å\\ representere\\ part\\ i\\ skatteforhold$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor",
+          "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§5-3"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al035): Skatteetaten mottar og registrerer fullmakter i skattesaker. Retten til å være representert av fullmektig følger av skatteforvaltningsloven § 5-3. Forvaltningsloven § 12 gjelder ikke, jf. sktfvl. § 1-3."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al037",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Varsel\\ om\\ tilbakekalling\\ av\\ godkjenning\\ som\\ bemanningsforetak$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2008/06/04/541/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2008/06/04/541/nor/§13"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al037): Arbeidstilsynet godkjenner bemanningsforetak og kan tilbakekalle godkjenningen etter forskriften § 13 og § 6 tredje ledd. Der kreves det varsel med frist før tilbakekall."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al038",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-1133\\ Rapporteringsskjema\\ for\\ forbrukslån$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+          "eid": "§3-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al038): Finanstilsynsloven § 3-1 første ledd pålegger foretak under tilsyn å gi de opplysningene Finanstilsynet krever, på den måten Finanstilsynet fastsetter. Det dekker en utvalgsundersøkelse om forbrukslån blant banker og finansieringsforetak. Loven har vært i kraft siden 1. april 2025."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al039",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Kompetanse\\-\\ og\\ tenesteutviklingstilskudd\\ \\-\\ Søknad$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "begrunnelse": "Juristagenten, runde 1 (al039): Ifølge beskrivelsen forvaltes tilskuddet av statsforvalteren. Det enkelte embetet behandler søknader fra kommuner og fylkeskommuner i sitt fylke, så klassen «statsforvalter» er riktig."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al040",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Søknad\\ om\\ autorisasjon\\ som\\ fiskehelsebiolog$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2001/06/15/75/nor",
+          "eid": "https://lovdata.no/eli/lov/2001/06/15/75/nor/§4"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al040): Mattilsynet gir autorisasjon som fiskehelsebiolog. Den første foreslåtte bestemmelsen, forskriften § 4-1, gjelder retten til å arbeide midlertidig uten norsk autorisasjon, altså det motsatte av en søknad om autorisasjon. Dyrehelsepersonelloven § 25 om ansvarsforsikring er misvisende."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al041",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Endringsmelding\\ for\\ fagskoleutdanning$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2020/04/23/853/nor",
+          "eid": "§5-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al041): Fagskoletilsynsforskriften § 5-1 første ledd pålegger fagskolen å melde fra til NOKUT om endring av navn, samlet læringsutbytte, utdanningsform og studiested, og det er nettopp hva skjemaet gjelder."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al042",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Fullmakt\\ til\\ søknad\\ om\\ rettferdsvederlag$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "begrunnelse": "Juristagenten, runde 1 (al042): Statens sivilrettsforvaltning tar imot og behandler søknader om rettferdsvederlag og dermed også fullmakter knyttet til dem."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al043",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Månedlig\\ rapportering\\ for\\ bruk\\ av\\ rensefisk$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2008/06/17/822/nor",
+          "eid": "§44"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al043): Akvakulturdriftsforskriften § 44 krever månedlig rapportering av utsett, beholdning, tap og liknende for fisk i sjøanlegg, og rensefisk omfattes, jf. § 70 sjette ledd. Rapporteringen skal skje «på den måten tilsynsmyndighetene bestemmer», og Mattilsynet er en av tilsynsmyndighetene."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al046",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-1120\\ Søknad\\ om\\ konsesjon\\ som\\ betalingsforetak\\ med\\ begrenset\\ tillatelse\\ til\\ å\\ yte\\ betalingstjenesten\\ pengeoverføringer\\ i\\ Norge$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+          "eid": "https://lovdata.no/eli/lov/2015/04/10/17/nor/§2-10/ledd-4"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al046): Finanstilsynet gir tillatelse som betalingsforetak. Paragrafen er riktig, men det foreslåtte tredje leddet gjelder tillatelse til også å drive som finansieringsforetak; begrenset tillatelse til pengeoverføring står i fjerde ledd."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al047",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Application\\ for\\ Low\\-flying\\ permit\\ \\-\\ HR\\ SPO$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2016/12/14/1578/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2016/12/14/1578/nor/§2"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al047): Tillatelse til VFR-flyging under minstehøyden gis av kompetent myndighet etter SERA.5005(f), og Luftfartstilsynet er utpekt som slik myndighet i forskriften § 3."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al048",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^KRT\\-3001\\ Søknad\\ om\\ godkjenning\\ som\\ statsautorisert\\ revisor\\ og\\ eventuelt/eller\\ tilleggsgodkjenning\\ som\\ bærekraftsrevisor$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2020/11/20/128/nor",
+          "eid": "https://lovdata.no/eli/lov/2020/11/20/128/nor/§3-1/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al048): Finanstilsynet gir godkjenning som statsautorisert revisor og tilleggsgodkjenning som bærekraftsrevisor etter revisorloven § 3-1. Forvaltningsloven § 33 om saksforberedelse i klagesaker gir ikke grunnlaget for en førstegangssøknad."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al049",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Ny\\ publisering\\ av\\ EP\\-søknad\\ og\\ validering\\ av\\ EP\\-patent\\ \\(PS\\-104\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1967/12/15/9/nor",
+          "eid": "https://lovdata.no/eli/lov/1967/12/15/9/nor/§66c/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al049): Patentstyret mottar oversettelser for validering og publisering. Patentforskriften § 59 regulerer bare hvilke opplysninger innsendingen skal ha, mens retten til validering og publisering står i patentloven § 66c og § 66g."
+    },
+    {
+      "id": "jurist-altinn_ressurs-al050",
+      "kilder": [
+        "altinn_ressurs"
+      ],
+      "navn": "^Søknad\\ om\\ midlertidig\\ tillatelse\\ for\\ reparasjon\\ og\\ vedlikehold\\ rundt\\ kraftverk$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+          "eid": "§8"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al050): NVE er vassdragsmyndighet ved delegering og kan gi tillatelse (konsesjon) til vassdragstiltak etter vannressursloven § 8, som kilden selv viser til. Skjemaet gjelder søknad om en slik midlertidig tillatelse."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al003",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Sentral\\ godkjenning\\ for\\ ansvarsrett$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+          "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§22-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al003): Direktoratet for byggkvalitet er godkjenningsorgan for sentral godkjenning for ansvarsrett. Ingen hjemmel foreslått; grunnlaget er pbl. § 22-1."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al004",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Advokat$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2022/05/12/28/nor",
+          "eid": "https://lovdata.no/eli/lov/2022/05/12/28/nor/§4/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al004): Advokattilsynet utsteder advokatbevilling og registrerer EØS-advokater. § 13 gjelder bortfall av autorisasjon som advokatfullmektig og § 42 andre ledd regnskapsplikt; ingen av dem gir grunnlaget for søknaden."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al005",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Skattemelding\\ for\\ forhåndsfastsetting\\ av\\ skatt\\ på\\ formue\\ og\\ inntekt\\ \\(RF\\-1040\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+          "eid": "§8-2-4"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al005): Skatteetaten fastsetter skatten. Skatteforvaltningsforskriften § 8-2-4 andre ledd pålegger skattemelding i skattleggingsperioden før oppløsning av bo, som er det skjemaet gjelder, og kilden viser selv til bestemmelsen."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al006",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Melding\\ om\\ mistenkt\\ sykdomstilfelle/skadegjører$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2003/12/19/124/nor",
+          "eid": "§6"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al006): Mattilsynet er tilsynsmyndighet og mottaker av varsler. Matloven § 6 andre ledd gir varslingsplikten for smittsom dyresykdom og planteskadegjørere; første ledd gjelder næringsmidler, så andre ledd er den presise forankringen."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al008",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Tillatelse\\ til\\ erverv\\ og\\ innehavelse\\ av\\ skytevåpen\\ til\\ utryddelse\\ av\\ skadedyr$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor",
+          "eid": "https://lovdata.no/eli/lov/2018/04/20/7/nor/§5/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 2 (al008): Politidistriktet behandler søknader om våpenløyve, og klassen «Politi- og lensmannsdistrikter» har de tolv gjeldende politidistriktene som medlemmer; bare navnet er Forvaltningsdatabasens gamle gruppenavn. Våpenlova § 8 gjelder forbudte våpen som ikke er skytevåpen, og § 10 særskilt løyve for forbudte gjenstander, så ingen av dem gir grunnlaget."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al009",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Energimontør$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2013/06/19/739/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2013/06/19/739/nor/§11"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al009): DSB behandler godkjenning av yrkeskvalifikasjoner for elektroyrker. Forskriften er riktig, men § 14 a gjelder bare gebyret for saken, ikke retten til godkjenning."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al010",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Etablering\\ av\\ verdipapirforetak$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2007/06/29/75/nor",
+          "eid": "https://lovdata.no/eli/lov/2007/06/29/75/nor/§9-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al010): Finanstilsynet gir tillatelse til å yte investeringstjenester. Forvaltningsloven § 28 gjelder klage på enkeltvedtak og er ikke grunnlaget for etableringssøknaden."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al013",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Søknad\\ om\\ Arbeidstilsynets\\ samtykke\\ \\(byggemelding\\)\\ \\(NBR\\ 5177\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2005/06/17/62/nor",
+          "eid": "§18-9"
+        },
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2011/12/06/1360/nor",
+          "eid": "§12-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al013): Arbeidstilsynet gir samtykke. Arbeidsmiljøloven § 18-9 første ledd gir plikten til å innhente forhåndssamtykke, og forskrift om administrative ordninger § 12-1 fastsetter skjemaet."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al014",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Togelektriker$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2013/06/19/739/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2013/06/19/739/nor/§11"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al014): DSB behandler godkjenning av yrkeskvalifikasjoner for togelektrikere. Forskriften er riktig, men § 14 a gjelder bare gebyret, ikke retten til godkjenning."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al016",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Egenerklæring\\ om\\ konsesjonsfrihet\\ for\\ bebygd\\ eiendom\\ med\\ nedsatt\\ konsesjonsgrense\\ \\(LDIR\\-356\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+          "eid": "https://lovdata.no/eli/lov/2003/11/28/98/nor/§7/ledd-3"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al016): Egenerklæringen sendes kommunen, som registrerer den i matrikkelen (forskrift om konsesjonsfrihet mv. § 4 første ledd). Landbruksdirektoratet fastsetter bare skjemaet. Konsesjonsloven er riktig lov, men § 7 første ledd er forskriftshjemmelen for nedsatt konsesjonsgrense; boligerklæringen følger av tredje ledd."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al017",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Godkjenning\\ av\\ virksomheter\\ som\\ vil\\ markedsføre\\ økologiske\\ produkter$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2022/06/11/1171/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2022/06/11/1171/nor/§5/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al017): Mattilsynet godkjenner virksomheter i den økologiske kontrollordningen. Økologiforskriften §§ 22 og 24 er opphevet og kan ikke være grunnlaget."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al018",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Tillatelse\\ til\\ å\\ ta\\ i\\ bruk\\ kjøretøy$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1993/06/11/100/nor",
+          "eid": "https://lovdata.no/eli/lov/1993/06/11/100/nor/§5/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al018): Statens jernbanetilsyn gir tillatelse til å ta i bruk kjøretøy. Museumsbaneforskriften §§ 37 og 38 gjelder helseundersøkelse av personell og har ingenting med kjøretøytillatelse å gjøre."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al019",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Godkjenning\\ av\\ kursarrangør\\ for\\ opplæring\\ av\\ førere\\ av\\ utrykningskjøretøy$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2009/06/12/637/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2009/06/12/637/nor/§9"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al019): Statens vegvesen godkjenner kursarrangører. Forskriften er riktig, men § 9 a gjelder bare gebyret; godkjenningen og innholdskravene til søknaden står i § 9."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al020",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Ortoptist$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1999/07/02/64/nor",
+          "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al020): Helsedirektoratet gir autorisasjon til helsepersonell. Hpl. § 48 bestemmer bare at ortoptister er omfattet av ordningen; retten til autorisasjon etter søknad står i § 48 a. Gebyrforskriften § 2 er bare beslektet."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al021",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Sikkerhetssertifikat\\ for\\ jernbaneforetak\\ med\\ lisens\\ fra\\ annen\\ EØS\\-stat\\ eller\\ Sveits\\ som\\ skal\\ trafikkere\\ det\\ nasjonale\\ jernbanenettet$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1993/06/11/100/nor",
+          "eid": "https://lovdata.no/eli/lov/1993/06/11/100/nor/§6/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al021): Statens jernbanetilsyn kan utstede felles sikkerhetssertifikat når driften er begrenset til Norge. Jernbaneforskriften § 6-2 gjelder infrastrukturavgifter og gir ikke grunnlaget."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al023",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Tillatelse\\ til\\ erverv\\ av\\ skytevåpen\\ til\\ slakting$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor",
+          "eid": "https://lovdata.no/eli/lov/2018/04/20/7/nor/§5/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 2 (al023): Politidistriktet behandler søknaden, og klassen har de tolv gjeldende politidistriktene som medlemmer; bare navnet er det gamle gruppenavnet. Våpenlova §§ 8 og 10 gjelder forbudte våpen og gjenstander og gir ikke grunnlaget for løyve til skytevåpen til slakting."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al024",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Kompensasjon\\ for\\ produksjonstap\\ ved\\ MRSA$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2015/06/26/795/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2015/06/26/795/nor/§3/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al024): Søknaden sendes statsforvalteren, som fatter vedtak; Landbruksdirektoratet fastsetter skjemaet og er klageinstans (MRSA-forskriften §§ 5 og 6)."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al025",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Klage\\ på\\ vedtak\\ \\(fysiske\\ personer\\)\\ \\(RF\\-1364\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor",
+          "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§13-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al025): Klagen settes fram for Skatteetaten, som har truffet vedtaket og forbereder klagesaken. Ingen hjemmel foreslått; grunnlaget er skatteforvaltningsloven kap. 13."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al026",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Søknad\\ om\\ forholdsmessig\\ engangsavgift\\ \\ \\(RF\\-1351\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2001/03/19/268/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2001/03/19/268/nor/§7-5/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al026): Søknad om forholdsmessig engangsavgift ved tidsbegrenset leie eller leasing avgjøres av skattekontoret etter engangsavgiftsforskriften § 7-5 første ledd. Skatteetaten er dermed rett aktør."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al027",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Tillatelse\\ til\\ vaktvirksomhet$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2001/01/05/1/nor",
+          "eid": "https://lovdata.no/eli/lov/2001/01/05/1/nor/§3/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al027): Tillatelse til vaktvirksomhet og egenvakthold kreves etter vaktvirksomhetsloven § 3, og etter § 4 er politiet tillatelsesmyndighet. Etter forskriften § 3 sendes søknaden til politidistriktet der virksomheten skal drives, så klassen «politidistrikt» er riktig."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al029",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Godkjenning\\ av\\ organisasjoner\\ som\\ kan\\ inngå\\ avtaler\\ med\\ utvidet\\ virkning\\ i\\ henhold\\ til\\ bestemmelser\\ om\\ avtalelisens$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2018/06/15/40/nor",
+          "eid": "https://lovdata.no/eli/lov/2018/06/15/40/nor/§63/ledd-3"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al029): Etter § 63 tredje ledd er det Patentstyret som godkjenner organisasjonene, og beskrivelsen sier det samme. Departementet er bare utgiver. Første hjemmel er riktig, men forvaltningsloven § 28 villeder: den peker på nærmeste overordnede organ, mens § 63 fjerde ledd gjør Medieklagenemnda til klageinstans."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al030",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Lisens\\ og\\ sikkerhetssertifikat\\ for\\ jernbaneforetak\\ som\\ skal\\ trafikkere\\ det\\ nasjonale\\ jernbanenettet$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1993/06/11/100/nor",
+          "eid": "https://lovdata.no/eli/lov/1993/06/11/100/nor/§6/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al030): Statens jernbanetilsyn utsteder lisens etter jernbaneforskriften § 1-4. Etter sikkerhetsforskriften § 5-1 må jernbaneforetak dessuten ha felles sikkerhetssertifikat."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al031",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Samtykke\\ til\\ salg\\ og\\ flytting\\ av\\ grunnkvote$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2011/12/23/1502/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2011/12/23/1502/nor/§9a/ledd-2"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al031): Etter forskriften § 9a og § 9c må panthaverne samtykke når grunnkvote selges eller flyttes, og samtykket legges ved søknaden til Landbruksdirektoratet. Direktoratet forvalter ordningen etter § 9."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al032",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Tildeling\\ av\\ objektidentifikator$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor/§39"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al032): Etter nummerforskriften § 39 kan Nkom gi tillatelse til bruk av objektidentifikatorer."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al033",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Deklarasjonsoversikten$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "begrunnelse": "Juristagenten, runde 1 (al033): Deklarasjonsoversikten er en månedlig oversikt Tolletaten sender til virksomheter med import eller eksport. Den er ikke en søknad, melding eller et vedtak og trenger neppe egen hjemmel."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al034",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Selskapsmelding\\ for\\ NOKUS\\ \\(RF\\-1245\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor",
+          "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-9/ledd-4"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al034): Skatteloven §§ 10-62 og 10-65 er materielle regler om når et selskap er norsk-kontrollert og hvordan inntekten fastsettes. De gir ikke plikten til å levere selskapsmelding. Den følger av skatteforvaltningsloven § 8-9 fjerde ledd, som gjelder deltakere i selskaper etter skatteloven §§ 10-60 til 10-68."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al035",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Tannhelsesekretær$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1999/07/02/64/nor",
+          "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al035): Den første hjemmelen er gebyrforskriften § 2, som bare fastsetter gebyret. Helsepersonelloven § 48 nevner tannhelsesekretær, men er bare listen over grupper med autorisasjon. Retten til autorisasjon følger av § 48 a, og etter § 53 er det Helsedirektoratet som gir den."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al036",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Utrykningsinstruktør$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2009/06/12/637/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2009/06/12/637/nor/§14/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al036): Etter utrykningsforskriften § 14 første ledd godkjenner Statens vegvesen utrykningsinstruktører."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al037",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Tillatelse\\ til\\ å\\ drive\\ betalingsforetak$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+          "eid": "https://lovdata.no/eli/lov/2015/04/10/17/nor/§2-10/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al037): Loven er riktig, men § 3-1 tredje ledd regulerer bare hva søknaden skal inneholde (punkt 10 nevner betalingsforetak). Selve tillatelsesordningen følger av § 2-10 og § 2-3, og kompetansen til å gi tillatelse av § 3-2."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al038",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Bevilling\\ til\\ å\\ tilvirke,\\ utføre\\ reparasjon,\\ deaktivering\\ av\\ skytevåpen/våpendeler\\ og\\ tilvirkning\\ av\\ ammunisjon\\(børsemakerbevilling\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor",
+          "eid": "https://lovdata.no/eli/lov/2018/04/20/7/nor/§23/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al038): Etter våpenlova § 23 må den som driver næringsvirksomhet med tilvirkning, reparasjon eller ombygging av skytevåpen, ha løyve fra politiet. Søknaden går til stedlig politidistrikt."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al039",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Borgerlig\\ vielse\\ \\(LK3030M\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+          "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12a/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al039): Etter ekteskapsloven § 12 a skal kommunen ha et tilbud om vigsel. Vigsler er ordfører eller den kommunestyret gir slik myndighet."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al041",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Kollektivtransport\\ \\-\\ turbilkjøring\\ år\\ \\(RA\\-0770\\ \\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+          "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al041): Opplysningsplikten til SSB følger av statistikkloven § 10, som også gir SSB adgang til å pålegge den."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al042",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Hvitvask\\ \\(KRT\\-1189\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+          "eid": "§3-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al042): AIF-forvaltere er foretak under tilsyn. Etter finanstilsynsloven § 3-1 første ledd må de gi de opplysningene Finanstilsynet krever, på den måten tilsynet fastsetter. Det dekker en dokumentbasert tilsynsrapport om hvitvasking."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al043",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Ordensvakt\\ i\\ egenvakthold$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2011/03/28/337/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2011/03/28/337/nor/§21"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al043): Beskrivelsen sier at søknaden sendes Politidirektoratet. Etter vaktvirksomhetsforskriften § 21 annet ledd er det Politidirektoratet, ikke politidistriktene, som godkjenner yrkeskvalifikasjoner fra annen stat."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al044",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^T12\\ \\-\\ Trekkhendelser\\ til\\ kreditor\\ og\\ namsmann$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1984/06/08/59/nor",
+          "eid": "https://lovdata.no/eli/lov/1984/06/08/59/nor/§2-7/ledd-2"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al044): Rapporten viser trekk Nav har gjort i sine utbetalinger til fordel for kreditorer og namsmann. Grunnlaget for trekkene er reglene om utleggstrekk."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al046",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Utvinningsrett$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2025/06/20/107/nor",
+          "eid": "https://lovdata.no/eli/lov/2025/06/20/107/nor/§5-2/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al046): Mineralloven § 1-5 sier bare at loven skal anvendes i samsvar med folkeretten om urfolk. Retten til å søke direktoratet om utvinningsrett følger av § 5-2 første ledd (loven trådte i kraft 1. juli 2026)."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al047",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Fysioterapeut$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/1999/07/02/64/nor",
+          "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al047): Som for tannhelsesekretær: gebyrforskriften § 2 gjelder bare gebyret, og § 48 er bare listen over grupper med autorisasjon (fysioterapeut står der). Retten til autorisasjon følger av § 48 a, og etter § 53 er det Helsedirektoratet som gir den."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al048",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^E\\-handel,\\ forenklet\\ registrering\\ for\\ utenlandske\\ tilbydere\\ \\(Tidligere\\ RF\\-1291\\)$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2009/06/19/58/nor",
+          "eid": "https://lovdata.no/eli/lov/2009/06/19/58/nor/§14-4/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al048): Etter merverdiavgiftsloven § 14-4 kan tilbydere uten forretningssted i Norge velge forenklet registrering. Etter § 14-5 tildeler skattekontoret identifikasjonsnummer."
+    },
+    {
+      "id": "jurist-altinn_skjemaoversikt-al049",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Etablering\\ av\\ finansieringsforetak$",
+      "utelat": null,
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+          "eid": "https://lovdata.no/eli/lov/2015/04/10/17/nor/§2-1/ledd-1"
+        }
+      ],
+      "begrunnelse": "Juristagenten, runde 1 (al049): Forvaltningsloven § 28 er den alminnelige klageregelen og gir ikke grunnlag for å søke tillatelse. Konsesjonsplikten følger av finansforetaksloven § 2-1, og søknaden sendes Finanstilsynet etter § 3-1."
+    }
+  ]
+}

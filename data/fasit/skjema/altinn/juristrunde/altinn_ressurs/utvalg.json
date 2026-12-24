@@ -1,0 +1,1054 @@
+{
+ "kilde": "altinn_ressurs",
+ "kort": [
+  {
+   "id": "al001",
+   "skjema": "Pliktig regnskapsskjema for forhåndsgodkjente organisasjoner (LT-R-001)",
+   "beskrivelse": "Organisasjonens samlede inntekter utgifter og overskudd fra eventuelle lotteri/bingo skal rapporteres. Plikten til å rapportere gjelder selv om foreningen ikke hadde lotteri eller bingo i rapporteringsåret.",
+   "tema": null,
+   "url": "https://lts.apps.altinn.no/lts/ps-regnskapsskjema/",
+   "utgiver": [
+    "Lotteri- og stiftelsestilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Lotteri- og stiftelsestilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om pengespill (pengespillforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2022/11/17/1978/nor",
+      "eid": "§38",
+      "etikett": "§ 38",
+      "tekst": "1 En ikke-fortjenestebasert organisasjon kan etter søknad godkjennes for å kunne søke om å tilby pengespill etter kapittel 8 til 11 og kapittel 14 og å motta overskudd fra pengespill om bord på skip etter § 81, dersom\n2 I vurderingen av om frivillig innsats er en viktig del av organisasjonens virksomhet, skal det legges vekt på antall medlemmer, antall gaver eller givere per år, forholdet mellom lønnet og ulønnet innsats og om organisasjonen har regelmessig aktivitet hvor frivillig innsats er en sentral del av virksomheten.\n3 Organisasjoner som har virksomhet som utgjør hobby- eller fritidsaktiviteter for voksne, kan ikke godkjennes. Organisasjoner som også har en vesentlig del av virksomhet rettet mot barn og unge under 18 år, kan likevel godkjennes for den delen av virksomheten.\n4 Organisasjoner som bare er tilgjengelige for en lukket krets, kan ikke godkjennes. Med organisasjoner som bare er tilgjengelig for en lukket krets, menes organisasjoner som ikke er åpne for allmennheten hvor dette ellers hadde vært naturlig sett i lys av virksomhetens formål og aktiviteter, organisasjoner hvor nye medlemmer må anbefales eller inviteres av eksisterende medlemmer og organisasjoner med lignende begrensinger i adgangen til medlemskap.\n5 Organisasjoner som driver virksomhet som gir privatøkonomiske fordeler for medlemmene, kan ikke godkjennes. Det gjelder også dersom organisasjonens virksomhet i hovedsak ivaretar privatøkonomiske interesser eller dersom overskudd i organisasjonen dekker utgifter som ellers er av privat karakter. Fagforeninger og yrkes-, nærings- og arbeidslivsorganisasjoner anses å drive virksomhet som gir privatøkonomiske fordeler.\n6 Organisasjoner som utfører virksomhet som er organisert av eller er på vegne av det offentlige ved at stat, fylkeskommune eller kommune gjennom å oppnevne styremedlemmer eller på annen måte kan påvirke eller legge føringer for virksomheten, kan ikke bli forhåndsgodkjent.\n7 Organisasjoner som viderefordeler midler til formål som ikke samsvarer med organisasjonens virksomhet, kan ikke godkjennes."
+     },
+     {
+      "rettskilde": "Forskrift om pengespill (pengespillforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2022/11/17/1978/nor",
+      "eid": "§39",
+      "etikett": "§ 39",
+      "tekst": "1 Kringkastere kan etter søknad godkjennes for å kunne søke om å tilby pengespill etter kapittel 12 dersom\n2 Gjelder konsesjonen et riksdekkende nett, kan kringkasteren godkjennes for de radio- eller fjernsynsstasjonene som hovedsakelig tilbyr innhold rettet mot et lokalt publikum eller kringkaster innenfor et geografisk avgrenset område."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al002",
+   "skjema": "KRT-1093 Minstekrav til risikovekt for utlån med pant i eiendom - konsolidert",
+   "beskrivelse": "Se Finanstilsynets siderFor å fylle ut og sende inn dette skjemaet trenger du tilgangspakken Regnskap og økonomirapportering.Du kan se hvilke tilganger du har på siden for tilgangsstyring. Om du ikke har tilgang, må du få noen med rettigheter til å delegere det til deg.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1093a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om Finanstilsynet (finanstilsynsloven)",
+      "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+      "eid": "§3-1",
+      "etikett": "§ 3-1",
+      "tekst": "1 (1) Foretak under tilsyn plikter å gi alle opplysninger som Finanstilsynet krever, og skal utlevere dokumentasjon og opplysninger på den måten Finanstilsynet fastsetter.\n2 (2) Hvis opplysningsplikten etter første ledd ikke oppfylles, kan Finanstilsynet pålegge de enkelte tillitsvalgte og ansatte i foretaket å gi opplysningene. Foretaket skal i slike tilfeller som hovedregel varsles.\n3 (3) Foretak under tilsyn skal så raskt som mulig gi Finanstilsynet opplysninger om forhold som kan være avgjørende for om virksomheten kan fortsette sin drift.\n4 (4) Denne lovens bestemmelser om opplysningsplikt og rapporteringsplikt gjelder uten hinder av taushetsplikt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al003",
+   "skjema": "Oppstartsveileder enkeltpersonforetak",
+   "beskrivelse": "Veileder for de som vurderer å starte enkeltpersonforetak.",
+   "tema": null,
+   "url": "https://brg.apps.altinn.no/brg/anonym-oppstartsveilederen/",
+   "utgiver": [
+    "Brønnøysundregistrene"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Brønnøysundregistrene",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al004",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-0831)",
+   "beskrivelse": "SSB trenger opplysninger for å lage statistikk som beskriver økonomisk aktivitet i ulike næringer. Dere skal gi opplysninger samlet for hele foretaket (den juridiske enheten). For foretak som har to eller flere virksomheter, skal dere fordele opplysningene på de enkelte virksomhetene (underenhetene). Da får vi en oversikt over det norske næringslivet både på geografisk nivå og etter næring. Viktige brukere av statistikken er planleggere, aktører i næringslivet og interesseorganisasjoner. Også i den politiske debatten og i den økonomiske politikken er den av stor betydning. Ikke minst er statis …",
+   "tema": null,
+   "url": "https://ssb.apps.altinn.no/ssb/ra0831-02/",
+   "utgiver": [
+    "Statistisk sentralbyrå"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statistisk sentralbyrå",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al005",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-0806)",
+   "beskrivelse": "SSB trenger opplysninger for å lage statistikk som beskriver økonomisk aktivitet i ulike næringer. Dere skal gi opplysninger samlet for hele foretaket (den juridiske enheten). For foretak som har to eller flere virksomheter, skal dere fordele opplysningene på de enkelte virksomhetene (underenhetene). Da får vi en oversikt over det norske næringslivet både på geografisk nivå og etter næring. Viktige brukere av statistikken er planleggere, aktører i næringslivet og interesseorganisasjoner. Også i den politiske debatten og i den økonomiske politikken er den av stor betydning. Ikke minst er statis …",
+   "tema": null,
+   "url": "https://ssb.apps.altinn.no/ssb/ra0806-02/",
+   "utgiver": [
+    "Statistisk sentralbyrå"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statistisk sentralbyrå",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al006",
+   "skjema": "Varsel om arbeidsulykke med alvorlig personskade eller dødsfall",
+   "beskrivelse": "Etter at du har varslet politiet og Arbeidstilsynet per telefon, må du bekrefte varselet til Arbeidstilsynet med dette skjemaet.",
+   "tema": null,
+   "url": "https://dat.apps.altinn.no/dat/ulykkesvarsel/",
+   "utgiver": [
+    "Arbeidstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Arbeidstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven)",
+      "eli": "https://lovdata.no/eli/lov/2005/06/17/62/nor",
+      "eid": "§5-2",
+      "etikett": "§ 5-2",
+      "tekst": "1 (1) Dersom arbeidstaker omkommer eller blir alvorlig skadet ved en arbeidsulykke, skal arbeidsgiver straks og på hurtigste måte varsle Arbeidstilsynet og nærmeste politimyndighet. Arbeidsgiver skal bekrefte varselet skriftlig. Verneombudet skal ha kopi av bekreftelsen.\n2 (2) Departementet kan gi forskrift om at slikt varsel skal gis også i andre tilfeller.\n3 (3) Departementet kan gi forskrift om at arbeidsgiver skal gi melding til Arbeidstilsynet om:\n4 (4) Departementet kan i forskrift gi nærmere bestemmelser om omfanget og gjennomføringen av varslings- og meldeplikten etter denne paragraf."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al007",
+   "skjema": "SIV-1016 Svar på innkalling til øvelse i Sivilforsvaret",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dsb.apps.altinn.no/dsb/siv-1016-svar-oevelse/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al008",
+   "skjema": "Varsel om oppstart av reguleringsplanarbeid til høringsmyndigheter",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dibk.apps.altinn.no/dibk/varselplanoppstart/",
+   "utgiver": [
+    "Direktoratet for byggkvalitet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for byggkvalitet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al009",
+   "skjema": "Bekymringsmelding for forbrukertjenester",
+   "beskrivelse": "Brukes av alle som har opplevd uønskede, evt. farlige hendelser knyttet til sikkerheten ved forbrukertjenester",
+   "tema": null,
+   "url": "https://dsb.apps.altinn.no/dsb/bekymring-forbrukertjenester/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al010",
+   "skjema": "Oppsigelse av 5-sifret nummer",
+   "beskrivelse": "Søknaden skal leveres av virksomheter som ønsker eller allerede har bruksrett til et 5-sifret nummer.For å fylle ut dette skjemaet trenger du Altinn-rollen Utfyller/Innsender.Du kan se hvilke roller du har for en aktør på siden Profil.Om du ikke har disse rollene, må du få noen som har rollene til å delegere dem til deg.",
+   "tema": null,
+   "url": "https://nkom.apps.altinn.no/nkom/femsiffer-oppsigelse/",
+   "utgiver": [
+    "Nasjonal kommunikasjonsmyndighet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Nasjonal kommunikasjonsmyndighet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om kontroll med markedsføring og avtalevilkår mv. (markedsføringsloven)",
+      "eli": "https://lovdata.no/eli/lov/2009/01/09/2/nor",
+      "eid": "§11",
+      "etikett": "§ 11",
+      "tekst": "1 I næringsvirksomhet er det forbudt\n2 Ved leveranse i strid med første ledd bokstav b er mottakeren ikke forpliktet til å betale, så framt ikke noe annet er bestemt ved lov.\n3 I næringsvirksomhet er det forbudt å henvise forbrukere som skal ta kontakt med den næringsdrivende i forbindelse med en inngått avtale, til et telefonnummer som belaster forbrukeren med en høyere kostnad enn grunntakst.\n4 Før en avtale blir inngått, skal den næringsdrivende innhente forbrukerens uttrykkelige samtykke til enhver betaling utover vederlaget for hovedytelsen. Dersom slikt samtykke ikke er innhentet, men er lagt til grunn ved bruk av standardløsninger som forbrukeren må velge bort for å unngå tilleggsbetaling, har forbrukeren rett til å få tilbakeført tilleggsbetalingen.\n5 Departementet kan ved forskrift gi nærmere bestemmelser om krav til dokumentasjon og oppbevaring av dokumentasjon for inngåtte avtaler."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al011",
+   "skjema": "Henvendelser om midlertidig innførsel og ATA carnet",
+   "beskrivelse": "Skjemaet brukes i forbindelse med henvendelser om prosedyren midlertidig innførsel, inkludert ATA-carnet.",
+   "tema": null,
+   "url": "https://tad.apps.altinn.no/tad/midlertidig-innforsel/",
+   "utgiver": [
+    "Tolletaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Tolletaten",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al012",
+   "skjema": "Egenerklæring om tuberkulose",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://nfk.apps.altinn.no/nfk/egenerklaering-om-tuberkulose/",
+   "utgiver": [
+    "Nordre Follo kommune"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Nordre Follo kommune",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al013",
+   "skjema": "KRT-3002 Søknadsskjema (personlig konsesjon) inkassobevilling",
+   "beskrivelse": "For å fylle ut og sende inn dette skjemaet trenger du tilgangspakken Privatperson (alle har har dette)Du kan se hvilke tilganger du har på siden for tilgangsstyring.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-3002a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§18b",
+      "etikett": "§ 18 b",
+      "tekst": "1 Når det er nødvendig for å sikre forsvarlige interne avgjørelsesprosesser, kan organet gjøre unntak fra innsyn for dokument som organet har innhentet fra et underordnet organ til bruk for sin interne saksforberedelse. Det samme gjelder dokument som et departement har innhentet fra et annet departement til bruk for sin interne saksforberedelse.\n2 Det kan gjøres unntak for deler av dokument som inneholder råd om og vurderinger av hvordan et organ bør opptre i en sak, og som organet har innhentet til bruk for sin interne saksforberedelse, når det er påkrevd av hensyn til en forsvarlig ivaretakelse av det offentliges interesser i saken.\n3 Unntakene i paragrafen her gjelder tilsvarende for dokument om innhenting av dokument som nevnt i første og andre ledd, og innkallinger til og referater fra møter mellom overordnede og underordnede organer, mellom departementer og mellom et organ og noen som gir råd eller vurderinger som nevnt i andre ledd."
+     },
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§19",
+      "etikett": "§ 19",
+      "tekst": "1 En part har ikke krav på å få gjøre seg kjent med de opplysninger i et dokument\n2 Med mindre det er av vesentlig betydning for en part, har han heller ikke krav på å få gjøre seg kjent med de opplysninger i et dokument som gjelder\n3 Kongen kan gi forskrifter som for særskilte saksområder utfyller eller nærmere fastlegger hvordan §§ 18 til 19 skal anvendes. Når tungtveiende grunner taler for det, kan forskriftene også gjøre unntak fra disse paragrafer."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al014",
+   "skjema": "KRT-1172 Rapportering av ICAAP for finansforetak",
+   "beskrivelse": "Forretningsbanker, sparebanker, holdingselskap i finanskonsern, finansieringsforetak.For å bruke tjenesten må du ha fullmakt til enten enkelttjenesten eller tilgangspakken Dokumentbasert Tilsyn. Les mer på hjelpesidene.Du kan se hvilke fullmakter du har på siden for tilgangsstyring. Hvis du ikke har nødvendig fullmakt, må du få den delegert av en person som har rettighet til å delegere fullmakter.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1172a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om finansforetak og finanskonsern (finansforetaksloven)",
+      "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+      "eid": "§13-6",
+      "etikett": "§ 13-6",
+      "tekst": "1 (1) Et finansforetak skal til enhver tid ha oversikt over, og med jevne mellomrom vurdere, hvilke enkelte risikoer og samlet risiko som er knyttet til virksomheten. Et finansforetak skal til enhver tid ha ansvarlig kapital som er forsvarlig ut fra risikoen ved og omfanget av den virksomhet institusjonen driver.\n2 (2) Ved vurderingen av risiko knyttet til virksomheten og samlet risikoeksponering skal det tas hensyn til kredittrisiko, likviditetsrisiko, finansieringsrisiko, markeds- og valutarisiko, operasjonell risiko og annen risiko knyttet til de enkelte virksomhetsområdene. Vurderingen skal omfatte risikoeksponering som følge av at foretakets eiendeler blir overdratt til eller stilt som sikkerhet overfor andre finansforetak.\n3 (3) Et finansforetak skal vurdere kapitalbehovet på kort og lengre sikt og hvordan dette kapitalbehovet kan tilfredsstilles. Vurderingen av kapitalbehov skal omfatte størrelsen på, og sammensetningen og fordelingen av, kapitalen sammenholdt med arten og omfanget av den risiko som til enhver tid er knyttet til virksomheten, og til den risiko som vil kunne oppstå.\n4 (4) Styret skal overvåke og styre finansforetakets samlede risiko og jevnlig vurdere om finansforetakets styrings- og kontrollordninger er tilpasset risikonivå og omfang av virksomheten. Foretaket skal ha et risikoutvalg oppnevnt av styret som skal forberede styrebehandlingen. Bare styremedlemmer som ikke inngår i den faktiske ledelsen av virksomheten, kan være medlem av risikoutvalget. Departementet kan i forskrift eller enkeltvedtak gjøre unntak fra plikten til å ha risikoutvalg.\n5 (5) Banker, kredittforetak og finansieringsforetak samt holdingforetak i finanskonsern hvor slikt foretak inngår, skal jevnlig beregne foretakets kjernekapital som andel av verdien av dets eiendeler og ikke balanseførte forpliktelser beregnet uten risikovekting.\n6 (6) Et forsikringsforetak skal jevnlig vurdere foretakets risikoprofil og ansvarlige kapital, herunder samlet kapitalbehov, ut fra risiko foretaket er eller kan bli utsatt for på kortere og lengre sikt, foretakets løpende etterlevelse av kapitalkravene og krav til forsikringstekniske avsetninger, samt avvik mellom foretakets risikoprofil og de forutsetninger som er lagt til grunn ved beregning av solvenskapitalkravet.\n7 (7) Departementet kan i forskrift fastsette bestemmelser om overvåking, vurdering, styring og kontroll av risiko og kapitalbehov, herunder regler om fremgangsmåten for fastsettelse av høyere kapitalkrav eller virksomhetsbegrensninger for å sikre at ansvarlig kapital er i samsvar med foretakets risikoeksponering. Finanstilsynet kan i enkeltvedtak fastsette høyere kapitalkrav eller virksomhetsbegrensninger for å sikre at ansvarlig kapital er i samsvar med foretakets risikoeksponering. Departementet kan i forskrift gjøre unntak fra reglene i denne paragrafen for pensjonsforetak og foretak som omfattes av § 14-15."
+     },
+     {
+      "rettskilde": "Lov om Finanstilsynet (finanstilsynsloven)",
+      "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+      "eid": "§3-1",
+      "etikett": "§ 3-1",
+      "tekst": "1 (1) Foretak under tilsyn plikter å gi alle opplysninger som Finanstilsynet krever, og skal utlevere dokumentasjon og opplysninger på den måten Finanstilsynet fastsetter.\n2 (2) Hvis opplysningsplikten etter første ledd ikke oppfylles, kan Finanstilsynet pålegge de enkelte tillitsvalgte og ansatte i foretaket å gi opplysningene. Foretaket skal i slike tilfeller som hovedregel varsles.\n3 (3) Foretak under tilsyn skal så raskt som mulig gi Finanstilsynet opplysninger om forhold som kan være avgjørende for om virksomheten kan fortsette sin drift.\n4 (4) Denne lovens bestemmelser om opplysningsplikt og rapporteringsplikt gjelder uten hinder av taushetsplikt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al015",
+   "skjema": "Søknad om undersøkelsestillatelse",
+   "beskrivelse": "Søknad om undersøkelsestillatelse",
+   "tema": null,
+   "url": "https://dmf.apps.altinn.no/dmf/undersokelsestillatelse-soknad/",
+   "utgiver": [
+    "Direktoratet for mineralforvaltning"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for mineralforvaltning",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om mineralvirksomhet og forvaltning av mineralressurser (mineralloven)",
+      "eli": "https://lovdata.no/eli/lov/2025/06/20/107/nor",
+      "eid": "§1-1",
+      "etikett": "§ 1-1",
+      "tekst": "1 Loven skal sikre bærekraftig mineralvirksomhet og forvaltning av mineralressurser som legger til rette for høyest mulig samlet verdiskaping og å ivareta samfunnets behov for mineraler.\n2 Mineralvirksomhet og forvaltning av mineralressurser skal skje i et langsiktig perspektiv og skal ivareta hensynet til klima og miljø, annen næringsvirksomhet, lokalmiljøet ellers og naturgrunnlaget for samisk kultur, næringsutøvelse og samfunnsliv."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al016",
+   "skjema": "Ny fagskoleutdanning på fullmakt",
+   "beskrivelse": "Dette skjemaet skal brukes av fagskoler for å melde om opprettelse av ny fagskoleutdanning innenfor et akkreditert fagområde.",
+   "tema": null,
+   "url": "https://nokut.apps.altinn.no/nokut/hyu-utdanning-fullmakt/",
+   "utgiver": [
+    "NOKUT (Nasjonalt organ for kvalitet i utdanningen)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "NOKUT (Nasjonalt organ for kvalitet i utdanningen)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om akkreditering av og tilsyn med høyere yrkesfaglig utdanning (fagskoletilsynsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2020/04/23/853/nor",
+      "eid": "§5-1",
+      "etikett": "§ 5-1",
+      "tekst": "1 Fagskolen skal melde fra til NOKUT om\n2 Meldeplikten gjelder alle fagskoleutdanninger, og meldingen skal sendes før endringen gjennomføres. For endringer som gjelder utdanninger som ikke inngår i et akkreditert fagområde, vurderer NOKUT om endringene gjør det nødvendig å søke om ny akkreditering."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al017",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-0829)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://ssb.apps.altinn.no/ssb/ra0829-01/",
+   "utgiver": [
+    "Statistisk sentralbyrå"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statistisk sentralbyrå",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al018",
+   "skjema": "Rapport om brannårsak",
+   "beskrivelse": "Brukes av Politiet for å rapportere om brannårsak etter etterforskning av brann.",
+   "tema": null,
+   "url": "https://dsb.apps.altinn.no/dsb/brannaarsak/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven)",
+      "eli": "https://lovdata.no/eli/lov/2002/06/14/20/nor",
+      "eid": "§33/ledd-3",
+      "etikett": "§ 33 tredje ledd",
+      "tekst": "Opplysninger om branner, ulykker og uhell som har skjedd på områder som omfattes av loven kan kreves fra politi og forsikringsselskaper uten hinder av den taushetsplikt som ellers gjelder. Opplysningsplikten gjelder bare opplysninger som er nødvendige for at tilsynsmyndigheten skal kunne sammenstille nasjonale statistiske oversikter til bruk i samfunnssikkerhetsarbeidet. Departementet kan gi forskrifter om opplysningsplikt etter dette ledd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al019",
+   "skjema": "KRT-1092 Minstekrav til risikovekt for utlån med pant i eiendom - ikke konsolidert",
+   "beskrivelse": "Se Finanstilsynets siderFor å fylle ut og sende inn dette skjemaet trenger du tilgangspakken Regnskap og økonomirapportering.Du kan se hvilke tilganger du har på siden for tilgangsstyring. Om du ikke har tilgang, må du få noen med rettigheter til å delegere det til deg.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1092a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om Finanstilsynet (finanstilsynsloven)",
+      "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+      "eid": "§3-1",
+      "etikett": "§ 3-1",
+      "tekst": "1 (1) Foretak under tilsyn plikter å gi alle opplysninger som Finanstilsynet krever, og skal utlevere dokumentasjon og opplysninger på den måten Finanstilsynet fastsetter.\n2 (2) Hvis opplysningsplikten etter første ledd ikke oppfylles, kan Finanstilsynet pålegge de enkelte tillitsvalgte og ansatte i foretaket å gi opplysningene. Foretaket skal i slike tilfeller som hovedregel varsles.\n3 (3) Foretak under tilsyn skal så raskt som mulig gi Finanstilsynet opplysninger om forhold som kan være avgjørende for om virksomheten kan fortsette sin drift.\n4 (4) Denne lovens bestemmelser om opplysningsplikt og rapporteringsplikt gjelder uten hinder av taushetsplikt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al020",
+   "skjema": "Digital innsending til domstolene",
+   "beskrivelse": "Innsending av konkurs, tvangsbegjæringer og stevninger for selvprosederende.",
+   "tema": null,
+   "url": "https://din.apps.altinn.no/din/innsending/",
+   "utgiver": [
+    "Domstolene i Norge"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Domstolene i Norge",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al021",
+   "skjema": "KRT-1227 Melding om livsforsikrings- eller pensjonsprodukt og pristariff",
+   "beskrivelse": "Forsikringsforetak og pensjonskasser som tilbyr livsforsikrings- og pensjonsprodukter.Innskuddspensjonsforetak, forvaltningsselskap for verdipapirfond og banker som tilbyr pensjonssparing etter lov om innskuddspensjon i arbeidsforhold.For å bruke tjenesten må du ha fullmakt til enten enkelttjenesten eller tilgangspakken Dokumentbasert Tilsyn. Les mer på hjelpesidene.Du kan se hvilke fullmakter du har på siden for tilgangsstyring. Hvis du ikke har nødvendig fullmakt, må du få den delegert av en person som har rettighet til å delegere fullmakter.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1227a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om Finanstilsynet (finanstilsynsloven)",
+      "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+      "eid": "§3-1",
+      "etikett": "§ 3-1",
+      "tekst": "1 (1) Foretak under tilsyn plikter å gi alle opplysninger som Finanstilsynet krever, og skal utlevere dokumentasjon og opplysninger på den måten Finanstilsynet fastsetter.\n2 (2) Hvis opplysningsplikten etter første ledd ikke oppfylles, kan Finanstilsynet pålegge de enkelte tillitsvalgte og ansatte i foretaket å gi opplysningene. Foretaket skal i slike tilfeller som hovedregel varsles.\n3 (3) Foretak under tilsyn skal så raskt som mulig gi Finanstilsynet opplysninger om forhold som kan være avgjørende for om virksomheten kan fortsette sin drift.\n4 (4) Denne lovens bestemmelser om opplysningsplikt og rapporteringsplikt gjelder uten hinder av taushetsplikt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al022",
+   "skjema": "Godkjenning av utenlandske yrkeskvalifikasjoner",
+   "beskrivelse": "Direktoratet for samfunnssikkerhet og beredskap kan godkjenne utenlandsk utdanning som tilsvarende yrkesutdanning ved Brann- og redningsskolen. Dette gjelder også utdanning i utførelse av oppgaver innenfor feiing og tilsyn med fyringsanlegg. Søknaden kan sendes inn av yrkesutøver eller arbeidsgiver til Direktoratet for samfunnssikkerhet og beredskap.",
+   "tema": null,
+   "url": "https://dsb.apps.altinn.no/dsb/regulerte-yrker/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven)",
+      "eli": "https://lovdata.no/eli/lov/2002/06/14/20/nor",
+      "eid": "§18",
+      "etikett": "§ 18",
+      "tekst": "1 Det skal kreves uttømmende politiattest etter politiregisterloven § 41 og god vandel ved ansettelse i brann- og redningsvesenet. Ved pålegg om tjenesteplikt i brann- og redningsvesenet kan det kreves uttømmende politiattest dersom dette anses nødvendig for å ivareta de oppgavene vedkommende skal ha. Det samme gjelder for personell i virksomheter som etter avtale helt eller delvis utfører brann- og redningsvesenets oppgaver.\n2 Departementet kan gi forskrift om kravet til god vandel ved ansettelse i brann- og redningsvesenet."
+     },
+     {
+      "rettskilde": "Forskrift om organisering, bemanning og utrustning av brann- og redningsvesen og nødmeldesentralene (brann- og redningsvesenforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2021/09/15/2755/nor",
+      "eid": "§36/ledd-2",
+      "etikett": "§ 36 andre ledd",
+      "tekst": "Norges brannskole skal gi tilbud om yrkesutdanning fastsatt i medhold av denne forskriften. Sentral tilsynsmyndighet kan godkjenne yrkesutdanning fra annen utdanningsinstitusjon."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al023",
+   "skjema": "Søknad om kommunal vielse",
+   "beskrivelse": "Dette skjemaet brukes for å søke om kommunal/borgerlig vielse. Alle som fyller vilkårene for å inngå ekteskap i Norge, kan gifte seg i Nordre Follo kommune.",
+   "tema": null,
+   "url": "https://nfk.apps.altinn.no/nfk/kommunal-vielse-soknad/",
+   "utgiver": [
+    "Nordre Follo kommune"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Nordre Follo kommune",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al024",
+   "skjema": "KRT-1162 Registrering av AIF-forvalter og registrering/opphør av AIF-fond",
+   "beskrivelse": "Søknadsskjemaet skal brukes av AIF-forvaltere etter aifl. § 1-4.For å bruke tjenesten må du ha fullmakt til enten enkelttjenesten eller tilgangspakken Starte, endre og avvikle virksomhet. Les mer på hjelpesidene.Du kan se hvilke fullmakter du har på siden for tilgangsstyring. Hvis du ikke har nødvendig fullmakt, må du få den delegert av en person som har rettighet til å delegere fullmakter.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1162a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om forvaltning av alternative investeringsfond",
+      "eli": "https://lovdata.no/eli/lov/2014/06/20/28/nor",
+      "eid": "§1-4",
+      "etikett": "§ 1-4",
+      "tekst": "1 (1) For forvaltere som forvalter alternative investeringsfond med samlet forvaltningskapital tilsvarende et beløp i norske kroner som er lavere enn:\n2 (2) Forvaltere som nevnt i første ledd skal registreres i et register ført av Finanstilsynet. Ved registreringen skal forvalteren informere Finanstilsynet om de alternative investeringsfondene som forvaltes, herunder gi opplysninger om fondenes investeringsstrategier.\n3 (3) Forvaltere som nevnt i første ledd skal regelmessig informere Finanstilsynet om investeringsstrategiene, hovedkategoriene av instrumenter som handles, og de største engasjementer og konsentrasjoner for de alternative investeringsfondene som forvaltes.\n4 (4) Forvalteren skal gi Finanstilsynet informasjon om vesentlige endringer i de opplysninger som er gitt etter annet ledd.\n5 (5) En forvalter som ikke lenger oppfyller vilkårene i første ledd, skal straks gi melding til Finanstilsynet. Forvalteren skal søke om tillatelse etter § 2-2 innen 30 dager fra den dagen vilkårene for unntak etter første ledd ikke lenger var oppfylt.\n6 (6) Unntaket i første ledd gjelder ikke for forvaltere som forvalter andre alternative investeringsfond enn nasjonale fond som skal markedsføres til ikke-profesjonelle kunder.\n7 (7) Forvaltere som er unntatt fra krav om tillatelse etter første ledd, kan søke om tillatelse etter § 2-2 for å få fulle rettigheter og plikter etter denne loven.\n8 (8) Departementet kan i forskrift gi nærmere regler om beregning av forvaltningskapital, registrering, rapportering, informasjon og søknad om tillatelse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al025",
+   "skjema": "KRT-3010 Finansforetakets meldeplikt ved inngåelse og opphør av avtale om låneformidling",
+   "beskrivelse": "For å bruke tjenesten må du ha fullmakt til enten enkelttjenesten eller tilgangspakken Starte, endre og avvikle virksomhet. Les mer på hjelpesidene.Du kan se hvilke fullmakter du har på siden for tilgangsstyring. Hvis du ikke har nødvendig fullmakt, må du få den delegert av en person som har rettighet til å delegere fullmakter.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-3010a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al026",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-0824)",
+   "beskrivelse": "SSB trenger opplysninger for å lage statistikk som beskriver økonomisk aktivitet i ulike næringer. Dere skal gi opplysninger samlet for hele foretaket (den juridiske enheten). For foretak som har to eller flere virksomheter, skal dere fordele opplysningene på de enkelte virksomhetene (underenhetene). Da får vi en oversikt over det norske næringslivet både på geografisk nivå og etter næring. Viktige brukere av statistikken er planleggere, aktører i næringslivet og interesseorganisasjoner. Også i den politiske debatten og i den økonomiske politikken er den av stor betydning. Ikke minst er statis …",
+   "tema": null,
+   "url": "https://ssb.apps.altinn.no/ssb/ra0824-02/",
+   "utgiver": [
+    "Statistisk sentralbyrå"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statistisk sentralbyrå",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al027",
+   "skjema": "Statistikk",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://nkr.apps.altinn.no/nkr/faststatistikk/",
+   "utgiver": [
+    "Kulturdirektoratet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Kulturdirektoratet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al028",
+   "skjema": "Anonym (Test)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://udir.apps.altinn.no/udir/pbu-test-anonym/",
+   "utgiver": [
+    "Utdanningsdirektoratet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Utdanningsdirektoratet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al029",
+   "skjema": "KRT-1226 Gjenopprettingsplaner",
+   "beskrivelse": "For å bruke tjenesten må du ha fullmakt til enten enkelttjenesten, tilgangspakken Beredskap eller Sikkerhet og internkontroll. Les mer på hjelpesidene.Du kan se hvilke fullmakter du har på siden for tilgangsstyring. Hvis du ikke har nødvendig fullmakt, må du få den delegert av en person som har rettighet til å delegere fullmakter.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1226a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om finansforetak og finanskonsern (finansforetaksloven)",
+      "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+      "eid": "§13-6",
+      "etikett": "§ 13-6",
+      "tekst": "1 (1) Et finansforetak skal til enhver tid ha oversikt over, og med jevne mellomrom vurdere, hvilke enkelte risikoer og samlet risiko som er knyttet til virksomheten. Et finansforetak skal til enhver tid ha ansvarlig kapital som er forsvarlig ut fra risikoen ved og omfanget av den virksomhet institusjonen driver.\n2 (2) Ved vurderingen av risiko knyttet til virksomheten og samlet risikoeksponering skal det tas hensyn til kredittrisiko, likviditetsrisiko, finansieringsrisiko, markeds- og valutarisiko, operasjonell risiko og annen risiko knyttet til de enkelte virksomhetsområdene. Vurderingen skal omfatte risikoeksponering som følge av at foretakets eiendeler blir overdratt til eller stilt som sikkerhet overfor andre finansforetak.\n3 (3) Et finansforetak skal vurdere kapitalbehovet på kort og lengre sikt og hvordan dette kapitalbehovet kan tilfredsstilles. Vurderingen av kapitalbehov skal omfatte størrelsen på, og sammensetningen og fordelingen av, kapitalen sammenholdt med arten og omfanget av den risiko som til enhver tid er knyttet til virksomheten, og til den risiko som vil kunne oppstå.\n4 (4) Styret skal overvåke og styre finansforetakets samlede risiko og jevnlig vurdere om finansforetakets styrings- og kontrollordninger er tilpasset risikonivå og omfang av virksomheten. Foretaket skal ha et risikoutvalg oppnevnt av styret som skal forberede styrebehandlingen. Bare styremedlemmer som ikke inngår i den faktiske ledelsen av virksomheten, kan være medlem av risikoutvalget. Departementet kan i forskrift eller enkeltvedtak gjøre unntak fra plikten til å ha risikoutvalg.\n5 (5) Banker, kredittforetak og finansieringsforetak samt holdingforetak i finanskonsern hvor slikt foretak inngår, skal jevnlig beregne foretakets kjernekapital som andel av verdien av dets eiendeler og ikke balanseførte forpliktelser beregnet uten risikovekting.\n6 (6) Et forsikringsforetak skal jevnlig vurdere foretakets risikoprofil og ansvarlige kapital, herunder samlet kapitalbehov, ut fra risiko foretaket er eller kan bli utsatt for på kortere og lengre sikt, foretakets løpende etterlevelse av kapitalkravene og krav til forsikringstekniske avsetninger, samt avvik mellom foretakets risikoprofil og de forutsetninger som er lagt til grunn ved beregning av solvenskapitalkravet.\n7 (7) Departementet kan i forskrift fastsette bestemmelser om overvåking, vurdering, styring og kontroll av risiko og kapitalbehov, herunder regler om fremgangsmåten for fastsettelse av høyere kapitalkrav eller virksomhetsbegrensninger for å sikre at ansvarlig kapital er i samsvar med foretakets risikoeksponering. Finanstilsynet kan i enkeltvedtak fastsette høyere kapitalkrav eller virksomhetsbegrensninger for å sikre at ansvarlig kapital er i samsvar med foretakets risikoeksponering. Departementet kan i forskrift gjøre unntak fra reglene i denne paragrafen for pensjonsforetak og foretak som omfattes av § 14-15."
+     },
+     {
+      "rettskilde": "Lov om finansforetak og finanskonsern (finansforetaksloven)",
+      "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+      "eid": "§20-5",
+      "etikett": "§ 20-5",
+      "tekst": "1 (1) Et foretak skal ha en plan som angir hvilke tiltak foretaket kan sette i verk for å gjenopprette sin finansielle stilling når denne har blitt betydelig svekket, herunder når vilkår for inngripen etter § 20-11 er oppfylt. Gjenopprettingsplanen skal:\n2 (2) Gjenopprettingsplanen skal godkjennes av styret i foretaket og oversendes til Finanstilsynet. Finanstilsynet skal innen seks måneder vurdere om planen tilfredsstiller kravene i første ledd, om planlagte tiltak vil være tilstrekkelige til å gjenopprette foretakets finansielle stilling, og om planen vil la seg gjennomføre raskt og med minst mulig skadevirkninger for kunder, andre finansforetak og den finansielle stabiliteten. Har foretaket filial med vesentlig virksomhet i annen EØS-stat, skal Finanstilsynet konsultere tilsynsmyndigheten der.\n3 (3) Dersom Finanstilsynet finner vesentlige mangler ved gjenopprettingsplanen, skal Finanstilsynet kreve at foretaket oversender en revidert plan senest innen tre måneder. Dersom Finanstilsynet finner at manglene ikke er tilstrekkelig avhjulpet i den reviderte planen, kan Finanstilsynet pålegge foretaket å gjøre endringer i planen. Dersom foretaket ikke oversender en revidert plan, eller den reviderte planen eller pålagte endringer i planen ikke i tilstrekkelig grad avhjelper manglene, kan Finanstilsynet kreve at foretaket innen en rimelig frist angir hvilke virksomhetsendringer det kan gjennomføre for å avhjelpe manglene. Dersom foretaket ikke angir endringer, eller Finanstilsynet finner at de angitte endringene ikke vil være tilstrekkelige, kan Finanstilsynet gi foretaket pålegg som nevnt i § 14-6 tredje ledd.\n4 (4) Morselskap i norsk finanskonsern skal ha en gjenopprettingsplan etter første til tredje ledd som angir hvilke tiltak som kan settes i verk for å gjenopprette konsernets og de enkelte konsernforetakenes finansielle stilling. Finanstilsynet kan kreve at et norsk konsernforetak har en egen gjenopprettingsplan og, i samråd med tilsynsmyndighet i annen EØS-stat, at det samme skal gjelde konsernforetak etablert der. Finanstilsynets vurdering og oppfølging av konsernets gjenopprettingsplan skal foretas i samråd med tilsynsutvalget for konsernet når datterforetak er etablert i annen EØS-stat. Har konsernet filial med vesentlig virksomhet etablert i annen EØS-stat, skal Finanstilsynet konsultere tilsynsmyndigheten der.\n5 (5) Finanstilsynet kan kreve at de enkelte foretakene skal ha oppdaterte registre over finansielle kontrakter og etablerte prosedyrer for hurtig å kunne fremlegge en oversikt over foretakets økonomiske og finansielle forhold, samt at morselskap i norsk finanskonsern skal ha oppdatert oversikt over foretakene i konsernet som omfattes av konsolidert tilsyn.\n6 (6) Departementet kan i forskrift gi regler med nærmere krav til foretakenes gjenopprettingsplaner."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al030",
+   "skjema": "Test skjemafunksjoner",
+   "beskrivelse": "Test skjemafunksjoner",
+   "tema": null,
+   "url": "https://staf.apps.altinn.no/staf/test-skjemafunksjoner/",
+   "utgiver": [
+    "statsforvalter"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "statsforvalter",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al031",
+   "skjema": "KRT-1050 Internoppgjør",
+   "beskrivelse": "Dette er en kvartalsvis rapportering med rapporteringsfrist innen 10. virkedag ipåfølgende måned.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1050a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al032",
+   "skjema": "KRT-1132 Svindelrapportering",
+   "beskrivelse": "Banker, kredittinstitusjoner, e-pengeforetak, betalingsforetak, opplysningsfullmektiger og filialer av slike foretak med hovedsete i annen EØS-stat.For å fylle ut og sende inn dette skjemaet trenger du tilgangspakken Rapportering av statistikk.Du kan se hvilke tilganger du har på siden for tilgangsstyring. Om du ikke har tilgang, må du få noen med rettigheter til å delegere det til deg.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1132a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om systemer for betalingstjenester",
+      "eli": "https://lovdata.no/eli/forskrift/2019/02/15/152/nor",
+      "eid": "§2",
+      "etikett": "§ 2",
+      "tekst": "1 Betalingstjenestetilbydere skal gjennomføre risiko- og sårbarhetsvurderinger før en ny betalingstjeneste lanseres og ved hendelser eller endringer av betydning for sikkerhetsnivået.\n2 Betalingstjenestetilbydere skal ha systemer og kontrollmekanismer for operasjonell og sikkerhetsmessig risiko knyttet til ytelsen av betalingstjenester. Systemene skal sikre etterlevelse av regelverk, avtaler og interne rutiner. Elektroniske betalingstjenester skal overvåkes for å kunne avdekke og hindre uautorisert bruk av tjenesten.\n3 Betalingstjenestetilbydere skal minst årlig gi Finanstilsynet en samlet vurdering av operasjonell risiko og sikkerhetsrisiko knyttet til tilbyderens betalingstjenester, samt om tilbyderens tiltak er tilstrekkelige.\n4 Betalingstjenestetilbydere skal minst årlig rapportere statistikk om svindel knyttet til betalingstjenestene til Finanstilsynet, på den måten Finanstilsynet angir."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al033",
+   "skjema": "Jegerprøveinstruktør - autorisasjon",
+   "beskrivelse": "Det kreves autorisasjon fra Landbruksdirektoratet for å undervise som jegerprøveinstruktør på obligatorisk jegerprøvekurs. Autorisasjon gis på bakgrunn av fullført utdanning som meldes inn i dette skjemaet. Skjemaet brukes av NaturConsult Larsson AS, og for å fylle ut og sende inn dette skjemaet i Altinn må du på forhånd være godkjent. Det kreves minimum sikkerhetsnivå 2 for utfylling og signering av skjemaet.",
+   "tema": null,
+   "url": "https://brg.apps.altinn.no/brg/jegerproveinstruktor-au-040924/",
+   "utgiver": [
+    "Brønnøysundregistrene"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Brønnøysundregistrene",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§28",
+      "etikett": "§ 28",
+      "tekst": "1 Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen).\n2 For enkeltvedtak som er truffet av forvaltningsorgan opprettet i medhold av lov om kommuner og fylkeskommuner, er klageinstansen kommunestyret eller fylkestinget, eller etter disses bestemmelse, formannskapet eller fylkesutvalget eller en eller flere særskilte klagenemnder oppnevnt av kommunestyret eller fylkestinget. For enkeltvedtak som er truffet av egne rettssubjekter som har fått overført myndighet fra kommunen eller fylkeskommunen, er klageinstansen én eller flere særskilte klagenemnder som er oppnevnt av det øverste organet i rettssubjektet. Departementet er likevel klageinstans når vedtak er truffet av kommunestyret eller fylkestinget eller av det øverste organet i et eget rettssubjekt som har fått overført myndighet fra kommunen eller fylkeskommunen. Vedkommende statlige organ er klageinstans når vedtak er truffet i henhold til myndighet delegert fra et statlig forvaltningsorgan.\n3 Med mindre Kongen bestemmer annerledes, kan klageinstansens vedtak i klagesak ikke påklages. Klageinstansens vedtak om å avvise klagen kan likevel påklages, unntatt:\n4 For særskilte saksområder kan Kongen fastsette klageregler som utfyller eller avviker fra reglene i dette kapittel. Forskrift som begrenser klageretten eller som ellers vesentlig endrer reglene til skade for partsinteresser, kan bare gis når tungtveiende grunner taler for det."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al034",
+   "skjema": "Årsregnskap for ideelle organisasjoner med aktivitetsregnskap RR-0010",
+   "beskrivelse": "Innsending av årsregnskap til Regnskapsregisteret.",
+   "tema": null,
+   "url": "https://brg.apps.altinn.no/brg/aarsregnskap-ideelle-202402/",
+   "utgiver": [
+    "Brønnøysundregistrene"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Brønnøysundregistrene",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om årsregnskap m.v. (regnskapsloven)",
+      "eli": "https://lovdata.no/eli/lov/1998/07/17/56/nor",
+      "eid": "§1-2",
+      "etikett": "§ 1-2",
+      "tekst": "1 (1) Regnskapspliktige etter denne loven er:\n2 (2) Foretak som er omfattet av første ledd nr. 4, 7, 9 eller 11 og som har drevet virksomhet i mer enn ett år, er regnskapspliktig først når vilkår om å overskride beløpsgrenser eller grense for antall ansatte er oppfylt to år på rad.\n3 (3) Foretak som har hatt regnskapsplikt etter første ledd nr. 4, 7, 9 eller 11, men som ett år ikke oppfyller vilkår om beløpsgrense eller antall ansatte, har fortsatt regnskapsplikt fram til vilkårene ikke er oppfylt to år på rad.\n4 (4) Departementet kan i forskrift gi regler om beregning av salgsinntekter og eiendelenes verdi etter første ledd nr. 4, 7, 9 og 11."
+     },
+     {
+      "rettskilde": "Lov om årsregnskap m.v. (regnskapsloven)",
+      "eli": "https://lovdata.no/eli/lov/1998/07/17/56/nor",
+      "eid": "§3-7/ledd-4",
+      "etikett": "§ 3-7 fjerde ledd",
+      "tekst": "(4) Departementet kan i enkeltvedtak gjøre tilsvarende unntak fra konsernregnskapsplikten når morselskapet hører hjemme i annen stat enn EØS-stat."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al035",
+   "skjema": "RF-1560 Søknad for person med skriftlig fullmakt til å representere part i skatteforhold",
+   "beskrivelse": "Skjemaet sendes inn ved behov.",
+   "tema": null,
+   "url": "https://skd.apps.altinn.no/skd/rf-1560/",
+   "utgiver": [
+    "Skatteetaten"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Skatteetaten",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al036",
+   "skjema": "bergrettigheter-forlengelse-ut",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dmf.apps.altinn.no/dmf/bergrettigheter-forlengelse-ut/",
+   "utgiver": [
+    "Direktoratet for mineralforvaltning"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for mineralforvaltning",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al037",
+   "skjema": "Varsel om tilbakekalling av godkjenning som bemanningsforetak",
+   "beskrivelse": "Skjema for varsel om tilbakekalling av godkjenning som bemanningsforetak",
+   "tema": null,
+   "url": "https://dat.apps.altinn.no/dat/bemanning-varseltilbakekalling/",
+   "utgiver": [
+    "Arbeidstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Arbeidstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al038",
+   "skjema": "KRT-1133 Rapporteringsskjema for forbrukslån",
+   "beskrivelse": "Det er kun et utvalg banker og finansieringsforetak som deltar i undersøkelsen. De som skal fylle ut skjemaet finner det i sin innboks i Altinn.For å fylle ut og sende inn dette skjemaet trenger du tilgangspakken Rapportering av statistikk.Du kan se hvilke tilganger du har på siden for tilgangsstyring. Om du ikke har tilgang, må du få noen med rettigheter til å delegere det til deg.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1133a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om Finanstilsynet (finanstilsynsloven)",
+      "eli": "https://lovdata.no/eli/lov/2024/06/21/41/nor",
+      "eid": "§3-1",
+      "etikett": "§ 3-1",
+      "tekst": "1 (1) Foretak under tilsyn plikter å gi alle opplysninger som Finanstilsynet krever, og skal utlevere dokumentasjon og opplysninger på den måten Finanstilsynet fastsetter.\n2 (2) Hvis opplysningsplikten etter første ledd ikke oppfylles, kan Finanstilsynet pålegge de enkelte tillitsvalgte og ansatte i foretaket å gi opplysningene. Foretaket skal i slike tilfeller som hovedregel varsles.\n3 (3) Foretak under tilsyn skal så raskt som mulig gi Finanstilsynet opplysninger om forhold som kan være avgjørende for om virksomheten kan fortsette sin drift.\n4 (4) Denne lovens bestemmelser om opplysningsplikt og rapporteringsplikt gjelder uten hinder av taushetsplikt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al039",
+   "skjema": "Kompetanse- og tenesteutviklingstilskudd - Søknad",
+   "beskrivelse": "Skjema for å søke om tilskudd til kompetansehevende tiltak og utviklingsarbeid innenfor helse- og omsorg i kommuner, fylkeskommuner og interkommunale selskaper, ut fra lokale forutsetninger og behov. Tilskuddet er gitt av Helsedirektoratet og forvaltes av Statsforvalteren.",
+   "tema": null,
+   "url": "https://staf.apps.altinn.no/staf/ktu-tilskudd-soknad/",
+   "utgiver": [
+    "statsforvalter"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "statsforvalter",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al040",
+   "skjema": "Søknad om autorisasjon som fiskehelsebiolog",
+   "beskrivelse": "Skjemaet skal brukes av deg som ønsker å praktisere som fiskehelsebiolog i Norge, og trenger autorisasjon eller lisens for dette.",
+   "tema": null,
+   "url": "https://mat.apps.altinn.no/mat/mattilsynet-fiskehelsebiolog/",
+   "utgiver": [
+    "Mattilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Mattilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om rett til å arbeide som dyrehelsepersonell eller seminpersonell etter EØS-avtalen mv.",
+      "eli": "https://lovdata.no/eli/forskrift/2009/01/19/77/nor",
+      "eid": "§4-1",
+      "etikett": "§ 4-1",
+      "tekst": "1 Person som er lovlig etablert som veterinær, fiskehelsebiolog, dyrepleier eller seminpersonell i et annet EØS-land, har rett til å arbeide som slikt personell uten norsk autorisasjon under midlertidig opphold i Norge. Dersom yrket ikke er lovregulert i etableringslandet, må vedkommende ha utøvet yrket der i minst ett år i løpet av de siste ti årene for å ha rett til midlertidig tjenesteytelse.\n2 Arbeidets midlertidige karakter skal vurderes fra sak til sak på bakgrunn av arbeidets varighet, hyppighet, regelmessighet og kontinuitet."
+     },
+     {
+      "rettskilde": "Lov om veterinærer og annet dyrehelsepersonell [dyrehelsepersonelloven]",
+      "eli": "https://lovdata.no/eli/lov/2001/06/15/75/nor",
+      "eid": "§25",
+      "etikett": "§ 25",
+      "tekst": "1 Dyrehelsepersonell som vil utøve privat virksomhet, skal stille sikkerhet for det ansvar de kan pådra seg i sin virksomhet. Forsikringen skal også omfatte skade voldt av eventuelle arbeidstakere.\n2 Departementet kan gi nærmere forskrifter om hvor stor sikkerhet som bør kreves."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al041",
+   "skjema": "Endringsmelding for fagskoleutdanning",
+   "beskrivelse": "Fagskoler skal bruke skjemaet når de skal melde fra til NOKUT om endringer i akkrediterte fagskoleutdanningers navn, samlet læringsutbytte, utdanningsform og/eller studiesteder.",
+   "tema": null,
+   "url": "https://nokut.apps.altinn.no/nokut/hyu-endring/",
+   "utgiver": [
+    "NOKUT (Nasjonalt organ for kvalitet i utdanningen)"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "NOKUT (Nasjonalt organ for kvalitet i utdanningen)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om akkreditering av og tilsyn med høyere yrkesfaglig utdanning (fagskoletilsynsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2020/04/23/853/nor",
+      "eid": "§5-1",
+      "etikett": "§ 5-1",
+      "tekst": "1 Fagskolen skal melde fra til NOKUT om\n2 Meldeplikten gjelder alle fagskoleutdanninger, og meldingen skal sendes før endringen gjennomføres. For endringer som gjelder utdanninger som ikke inngår i et akkreditert fagområde, vurderer NOKUT om endringene gjør det nødvendig å søke om ny akkreditering."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al042",
+   "skjema": "Fullmakt til søknad om rettferdsvederlag",
+   "beskrivelse": "Skjemaet kan kun fylles ut av privatperson.",
+   "tema": null,
+   "url": "https://srf.apps.altinn.no/srf/fullmakt-rettferdsvederlag/",
+   "utgiver": [
+    "Statens Sivilrettsforvaltning"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Statens Sivilrettsforvaltning",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al043",
+   "skjema": "Månedlig rapportering for bruk av rensefisk",
+   "beskrivelse": "Innehavere av akvakulturtillatelser som bruker rensefisk for lusebekjempelse på matfisklokalitet. (Gjelder alle typer akvakulturtillatelser, også f.eks. FoU- visnings-, utviklings- og stamfisktillatelser for fisk med produksjon i sjøvann.For å få tilgang til denne tjenesten trenger du Altinn-rollen \"Utfyller/innsender\", \"Privatperson\", \"Basisrolle\" eller \"Primærnæring og næringsmiddel\".Mangler du disse rollene må du få noen til å gi dem til deg. Se hjelpesidene våre for veiledning om roller og rettigheter.",
+   "tema": null,
+   "url": "https://mat.apps.altinn.no/mat/rensefisk-rapportering/",
+   "utgiver": [
+    "Mattilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Mattilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om drift av akvakulturanlegg (akvakulturdriftsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2008/06/17/822/nor",
+      "eid": "§44",
+      "etikett": "§ 44",
+      "tekst": "1 Fra akvakulturanlegg i sjø med fisk skal det månedlig rapporteres om tidspunkt for brakklegging av lokaliteten. I tillegg skal det for hver produksjonsenhet som er i drift rapporteres om følgende opplysninger:\n2 I tillegg til årsklasse nevnt i første ledd bokstav b skal det for stamfisk av laks, ørret og regnbueørret i sjø fremgå av den månedlige rapporten om fisken er satt ut vår eller høst. Ved samlokalisering, hvor en tillatelse til akvakultur av stamfisk av laks, ørret og regnbueørret inngår, skal det fremgå av den månedlige rapporten hvilken tillatelse opplysningene refererer seg til. Dette gjelder selv om innehaveren av de ulike tillatelsene er den samme.\n3 Fra akvakulturanlegg i sjø skal følgende opplysninger rapporteres månedlig:\n4 Rapportering skal skje på den måten tilsynsmyndighetene bestemmer. Frist for innsendelse av kalendermånedlige opplysninger settes til den 7. i påfølgende måned.\n5 Ved samdrift skal det sendes inn felles rapport."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al044",
+   "skjema": "SIV-1010 Sivilforsvarets taushetserklæring",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dsb.apps.altinn.no/dsb/siv-1010-taushetserklaering/",
+   "utgiver": [
+    "Direktoratet for samfunnssikkerhet og beredskap"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al045",
+   "skjema": "Avløpsvann - akutt utslipp",
+   "beskrivelse": "For kommuner og bedrifter (skadevolder) som skal varsle om akutte utslipp fra avløpsanlegg med tillatelse etter kap.14 i forurensningsforskriften der utslippet har miljømessig betydning.",
+   "tema": null,
+   "url": "https://staf.apps.altinn.no/staf/avlopsvann-akutt-utslipp/",
+   "utgiver": [
+    "statsforvalter"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "statsforvalter",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al046",
+   "skjema": "KRT-1120 Søknad om konsesjon som betalingsforetak med begrenset tillatelse til å yte betalingstjenesten pengeoverføringer i Norge",
+   "beskrivelse": "Søknad om konsesjon som betalingsforetak med begrenset tillatelse til å yte betalingstjenesten pengeoverføringer i Norge.",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-1120a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om finansforetak og finanskonsern (finansforetaksloven)",
+      "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+      "eid": "§2-10/ledd-3",
+      "etikett": "§ 2-10 tredje ledd",
+      "tekst": "(3) Et betalingsforetak kan også gis tillatelse til å drive virksomhet som finansieringsforetak, med mindre hensynet til foretakets risikostyring og soliditet eller andre tilsynsmessige hensyn tilsier at slik virksomhet drives i eget foretak."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al047",
+   "skjema": "Application for Low-flying permit - HR SPO",
+   "beskrivelse": "Dette skjemaet brukes til å søke om tillatelse til å gjennomføre VFR-flyginger under minimumshøyden spesifisert i SERA.5005(f)(2) for High Risk Specialized Operations (HR SPO) i norsk luftrom.",
+   "tema": null,
+   "url": "https://lt.apps.altinn.no/lt/low-flying-permit/",
+   "utgiver": [
+    "Luftfartstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Luftfartstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "al048",
+   "skjema": "KRT-3001 Søknad om godkjenning som statsautorisert revisor og eventuelt/eller tilleggsgodkjenning som bærekraftsrevisor",
+   "beskrivelse": "Søknadsskjemaet skal kun benyttes for personlig søknad om konsesjon som statsautorisert revisor og/eller tilleggsgodkjenning som bærekraftsrevisorFor å fylle ut og sende inn dette skjemaet trenger du tilgangspakken Privatperson (alle har dette).",
+   "tema": null,
+   "url": "https://krt.apps.altinn.no/krt/krt-3001a-1/",
+   "utgiver": [
+    "Finanstilsynet"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Finanstilsynet",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§33",
+      "etikett": "§ 33",
+      "tekst": "1 Om forberedelse m.m. av klagesaker gjelder kapittel IV og V tilsvarende, når ikke annet følger av reglene i denne paragraf.\n2 Underinstansen skal foreta de undersøkelser klagen gir grunn til. Den kan oppheve eller endre vedtaket dersom den finner klagen begrunnet. Dersom vilkårene for å behandle klagen ikke foreligger, skal underinstansen avvise saken, jfr. dog § 31.\n3 Når noen reknes som motpart i saken skal underinstansen varsle vedkommende snarest mulig, jfr. likevel § 16 tredje ledd. Samtidig skal settes frist for å gi uttalelse. Varsles klagemotparten ved brev, skal kopi av klagen vedlegges med mindre parten etter § 19 kan nektes adgang til den.\n4 Blir det ikke truffet avgjørelse som nevnt i annet ledd, skal sakens dokumenter sendes klageinstansen så snart saken er tilrettelagt. Dersom underinstansen gir til klageinstansen uttalelse som partene kan kreve å få se uten hinder av § 19, skal den sende kopi til partene med mindre Kongen er klageinstans.\n5 Klageinstansen skal påse at saken er så godt opplyst som mulig før vedtak treffes. Den kan pålegge underinstansen å foreta nærmere undersøkelser m.m."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al049",
+   "skjema": "Ny publisering av EP-søknad og validering av EP-patent (PS-104)",
+   "beskrivelse": "Bruk dette skjemaet hvis du skal be om publisering av en europeisk patentsøknad (EP-søknad), eller når du skal validere et europeisk patent (EP-patent). En EP-søknad er en søknad om patent som er levert til det europeiske patentverket (EPO); et EP-patent er et patent som er meddelt av EPO.",
+   "tema": null,
+   "url": "https://pat.apps.altinn.no/pat/ep-validering/",
+   "utgiver": [
+    "Patentstyret"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Patentstyret",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til patentloven (patentforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2007/12/14/1417/nor",
+      "eid": "§59",
+      "etikett": "§ 59",
+      "tekst": "1 Ved innsendelse av en oversettelse av patentkravene i en europeisk søknad etter patentloven § 66g første ledd skal det samtidig gis opplysninger om søknadens nummer og søkerens navn eller foretaksnavn og adresse. Mangler slike opplysninger, anses oversettelse for ikke å være sendt inn.\n2 Ved innsendelse av oversettelse etter patentloven § 66c første ledd første punktum skal det samtidig gis opplysninger om søknadens nummer og patenthaverens navn eller foretaksnavn og adresse. Ved innsendelse av oversettelse etter patentloven § 66 første ledd annet punktum jf. første punktum skal det samtidig gis opplysninger om patentets nummer og patenthaverens navn eller foretaksnavn og adresse. Mangler opplysninger som nevnt i første eller annet punktum, anses oversettelse for ikke å være sendt inn."
+     }
+    ]
+   }
+  },
+  {
+   "id": "al050",
+   "skjema": "Søknad om midlertidig tillatelse for reparasjon og vedlikehold rundt kraftverk",
+   "beskrivelse": "NVE kan gi midlertidig tillatelse etter vannressursloven § 8 til å fravike gjeldende reglement når formålet er behov for reparasjoner, opprensking og naturfaglige undersøkelser.",
+   "tema": null,
+   "url": "https://nve.apps.altinn.no/nve/nve-0052/",
+   "utgiver": [
+    "Norges vassdrags- og energidirektorat"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "Norges vassdrags- og energidirektorat",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vassdrag og grunnvann (vannressursloven)",
+      "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+      "eid": "§8",
+      "etikett": "§ 8",
+      "tekst": "1 Ingen må iverksette vassdragstiltak som kan være til nevneverdig skade eller ulempe for noen allmenne interesser i vassdraget eller sjøen, uten at det skjer i medhold av reglene i § 12 eller § 15, eller med konsesjon fra vassdragsmyndigheten.\n2 Vassdragsmyndigheten kan i forskrift eller i det enkelte tilfelle fastsette at tiltak utenfor vassdraget som kan ha påtakelige virkninger for et vassdrag, må ha konsesjon. I så fall gjelder også lovens øvrige regler om vassdragstiltak unntatt adgangen etter § 18 til å begjære forhåndsavgjørelse av om tiltaket er konsesjonspliktig.\n3 Dersom et vassdragstiltak som går inn under første ledd må iverksettes straks for å hindre vesentlig skade, skal det gis melding til vassdragsmyndigheten så snart som mulig. Vassdragsmyndigheten kan om nødvendig gi pålegg om utførelsen og om retting.\n4 Om konsesjonsplikt og konsesjonsbehandling gjelder ellers nærmere regler i kapittel 3."
+     }
+    ]
+   }
+  }
+ ]
+}
