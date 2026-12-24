@@ -111,6 +111,18 @@ kjøring ga 0 nye. Reglene fra runde 2 tar bort noen hundre klasse- og områdeta
 6. Eksporter nettsiden på nytt: `python -I nettside/tools/eksporter-taggeksempel.py --database regelide --api http://localhost:5187 --bruker-id <id>`.
 7. [Ny, 2026-12-24] Eksporter begrepsregisteret (§9): `python -I nettside/tools/eksporter-begrepsregister.py --api http://localhost:5187 --bruker-id <id>`.
 
+**[Ny, 2026-12-25] Rettingen av hale-parentesen i M1-termene (§10).** Etter fletting og omstart av appen på master, etter trinn 1–5 over:
+
+8. `POST /api/begrepsforekomster/rett-haleparentes` (tørrkjøring). Forventet fra testkopien 2026-12-25: 127 begreper rettet, 0 slått sammen,
+   192 forekomster rettet, 164 tagger rettet, 0 flyttet, 0 duplikater arkivert, 0 foreldet, 7 beholdt (fire begreper og tre forekomster der
+   parentesen hører til termen eller er ubalansert), 0 nye kortformer.
+9. `POST /api/begrepsforekomster/rett-haleparentes?skriv=true`. Samme tall.
+10. `POST /api/begrepsforekomster/rett-haleparentes` igjen. Forventet: 0 i alle tallene unntatt `beholdt` (7).
+11. `POST /api/tagging/alle-lag` (tørrkjøring). Forventet: 529 nye tagger, alle i laget `forekomst-bruk` (bruken av de rettede termene, for
+    eksempel «verdipapirfond» og «sameiet»), 0 nye begreper og 0 i de andre lagene.
+12. `POST /api/tagging/alle-lag?skriv=true`, så `POST /api/tagging/alle-lag` igjen. Forventet: 0 nye.
+13. Eksporter begrepsregisteret på nytt (trinn 7).
+
 ## 8. Presisjon
 
 **Runde 2** (2026-12-23, etter avgjørelsen om geografisk «kommunen», frø 1223, `runde2-jurist.md`):
@@ -157,6 +169,27 @@ med på nettsiden, merket «maskinelt foreslått», etter at presisjonen er mål
   kriterier: reelt definert begrep, termen riktig avgrenset, hjemmelen riktig og eieren riktig. M1 (definisjonslister): 43/45, 0,96
   (0,85–0,99). M11 (egne definisjonsbestemmelser): 25/25, 1,00 (0,87–1,00). Begge feilene er en parentes rett før kolon som er tatt med i termen
   («rettsgebyr (R)»); 131 av 4 312 M1-termer slutter med en parentes. Ingen uenighet sto igjen etter svaret (`svar-modellerer.md`).
+  [ENDRET 2026-12-25] Etter rettingen (§10): M1 102/103, 0,99 (0,95–1,00). Det er 59 av 60 rettede termer (frø 2413,
+  `runde2-haleparentes/`) og de 43 termene fra runde 1 som rettingen ikke endret. Den ene feilen er «nivå (eksponering)» → «nivå».
 - **Terskelen** er den samme som for skjemaene (docs/09 §66): en regel under 0,9, eller med nedre grense under 0,8, kommer ikke på nettsiden som
   begreper. Eksporten teller dem i `underTerskel` med grunnen. Per 2026-12-24 er ingen under terskelen.
+
+## 10. Hale-parentesen i M1-termene (2026-12-25)
+
+Juristrunde 1 på begrepsregisteret fant én feil: en parentes rett før kolon i en definisjonsliste ble med i termen («rettsgebyr (R): …»). I den
+delte basen gjaldt det 131 av 4 312 M1-termer.
+
+- **Uttrekket** (`BegrepsoppdagelseSveipTjeneste.M1TermSpenn` og `UtenHaleparentes`) tar bort én eller flere balanserte parenteser helt til
+  slutt, også med nøsting. Parentesen står når den henger direkte på ordet og bare har sifre («MSC.81(70)», «A(8)»), når termen bare er
+  parentesen, og når parentesene er ubalanserte («(A((8))», CLAUDE.md §8).
+- **Kortformen** lagres ikke som egen betegnelse. `BegrepEntitet` har ikke noe felt for alternativ term (skos:altLabel), og navneformgrunnen
+  «kortform» gjelder bare aktører. Parentesen står i begrepets begrunnelse og i proveniensen (`kilde_referanser.retting = m1-haleparentes`).
+  Juristrunde 2 viser at et slikt felt trengs: taggingen finner ikke bruken av kortformene (SOLAS, G, PFSP).
+- **Rettingen av basen** (`POST /api/begrepsforekomster/rett-haleparentes`, `BegrepHaleparentesRettingTjeneste`) retter de maskinelt foreslåtte
+  begrepene (id beholdes), forekomstene (status Venter) og spennet på taggene (id og kilde beholdes), og skriver proveniens. En dublett er et
+  annet gjeldende faktabegrep hos samme eier med samme term i samme rettskilde (samme regel som §4 punkt 3). Den slås sammen, og taggene og
+  forekomstene flyttes. Samme term i en annen rettskilde er et eget begrep, fordi definisjonen gjelder der den står. I testkopien ga det 0
+  sammenslåinger: der den rettede termen alt fantes hos samme eier (26 par i den delte basen 2026-12-24, for eksempel «sjøsikkerhetskonvensjonen» og «flyplass»), står den i en annen kilde.
+- **Kjent feil:** en parentes som sier hvilken betydning som defineres, hører til termen («nivå (eksponering)»). Regelen skiller den ikke fra en
+  forklarende parentes («normal beregningsmåte D (anvendelse av parallelltakst)»), og vi gjetter ikke. 1 av 60 i runde 2.
 
