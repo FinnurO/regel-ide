@@ -1,0 +1,456 @@
+{
+  "svar": {
+    "b016897db9e3b57a": {
+      "id": "b016897db9e3b57a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§10",
+        "§6",
+        "§2"
+      ],
+      "begrunnelse": "Endring av støttetildelinger i Støtteregisteret gjelder ikke frivillighetsregisteret; § 10 om endringsmelding og § 6 om registreringspliktige opplysninger er nærmest, men loven omfatter ikke støtteregisteret direkte."
+    },
+    "b0a20a95a2dc289d": {
+      "id": "b0a20a95a2dc289d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§3-7"
+      ],
+      "begrunnelse": "Sentralbankloven inneholder ingen bestemmelse om utbetaling av deponerte bankinnskudd, men § 3-7 om Norges Banks tjenester for staten kan være relevant."
+    },
+    "b0c730afdb6d4d74": {
+      "id": "b0c730afdb6d4d74",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-1/ledd-1",
+        "§2-1/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsene i skatteloven utdraget fastsetter skatteplikt og bosetning, men grunnlaget for selve skattemeldingen (opplysnings-/rapporteringsplikten) fremgår ikke av utdraget."
+    },
+    "b150966266f60612": {
+      "id": "b150966266f60612",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-12/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§5-12 gjelder offentliggjøring og innsending av opplysninger, men ingen bestemmelse i utdraget gir grunnlag for notifikasjon om utsatt offentliggjøring etter markedsmisbruksforordningen."
+    },
+    "b2582617ab487ca4": {
+      "id": "b2582617ab487ca4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§28-3 gjelder departementets godkjenning av låneopptak og årsbudsjett for ROBEK-kommuner, ikke kommunal garanti godkjent av statsforvalter."
+    },
+    "b269a152dac39125": {
+      "id": "b269a152dac39125",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-1",
+        "§11-2/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§11-3",
+        "§2-1"
+      ],
+      "begrunnelse": "§11-1 og §11-2 første ledd gir grunnlaget for tvangsdekning i realregistrert formuesgode, men etter §11-3 og §2-1 er namsmyndigheten namsfogden og tingretten, ikke tingretten alene."
+    },
+    "b276b2e70e33f0ed": {
+      "id": "b276b2e70e33f0ed",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§8",
+        "§9",
+        "§34"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget omtaler egenerklæring om vaksine; nærmest ligger pålegg om tjenesteplikt (§8) og innkalling til tjeneste (§9), eventuelt påleggskompetansen i §34."
+    },
+    "b30ca0ccee263364": {
+      "id": "b30ca0ccee263364",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§13a-1",
+        "§12-1",
+        "§9-1"
+      ],
+      "begrunnelse": "Ingen foreslått bestemmelse gjelder rapportering av flytimer; nærmest ligger opplysningsplikten i §13a-1 og varslingsplikten i §12-1, eventuelt forskriftskompetansen i §9-1."
+    },
+    "b3d91a91bae13761": {
+      "id": "b3d91a91bae13761",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 10-2 pålegger årlig vederlag til staten også for utvinningsrett, mens innkrevingen er lagt til staten og ikke uttrykkelig til direktoratet."
+    },
+    "b555c9006aa4d51b": {
+      "id": "b555c9006aa4d51b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et pålegg fra SSB om å gi opplysninger til offisiell statistikk, jf. § 10 første ledd, og plikten legges til SSB."
+    },
+    "b5a1dc979af90e8c": {
+      "id": "b5a1dc979af90e8c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§20 gir departementet og kommunen hjemmel til å gi forskrift om foreldrebetaling og inntektsgradering, men selve søknadsplikten og vedtaksgrunnlaget ligger i forskrift, ikke i lovteksten."
+    },
+    "b5ac23f75e6c1ba6": {
+      "id": "b5ac23f75e6c1ba6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§8"
+      ],
+      "begrundelse": "§ 9 om innkalling og tjeneste er relevant for tjenestepliktige, men utdraget inneholder ingen bestemmelse om fritak; §8 om pålegg om tjenesteplikt kan belyse."
+    },
+    "b5e6d549848c7203": {
+      "id": "b5e6d549848c7203",
+      "hjemmel": "ja",
+      "valgt": [
+        "§22/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§22 første ledd gir ektefellen rett til å kreve skilsmisse etter samlivsbrudd, og kompetansen til å avgjøre saken ligger hos statsforvalteren etter generell myndighetsbestemmelse."
+    },
+    "b63ec3018b3dae0a": {
+      "id": "b63ec3018b3dae0a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§3-1/ledd-1 gjelder søknad om tillatelse etter finansforetaksloven, men ikke spesifikt registrering av låneformidlingsvirksomhet."
+    },
+    "b65d6140a3a7bd84": {
+      "id": "b65d6140a3a7bd84",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§30/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§30/ledd-1 gir Mattilsynet kompetanse til enkeltvedtak, men selve godkjenningsordningen for dyretransportører og -midler følger av forskrift gitt i medhold av loven."
+    },
+    "b676bcb4c6e67ae4": {
+      "id": "b676bcb4c6e67ae4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§4A-5",
+        "§7-6",
+        "§4A-6"
+      ],
+      "begrunnelse": "Skjemaet gjelder melding til statsforvalteren om vedtak etter § 4A-5, men den foreslåtte § 4A-4 gjelder gjennomføring av helsehjelpen og ikke selve vedtaket eller meldeplikten."
+    },
+    "b6771292adf20fef": {
+      "id": "b6771292adf20fef",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Beskrivelsen viser at SSB krever opplysninger om omsetning, kostnader og investeringer, som er opplysningsplikt etter § 10 første ledd."
+    },
+    "b6b48269a6a9b6c0": {
+      "id": "b6b48269a6a9b6c0",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§56",
+        "§63",
+        "§64"
+      ],
+      "begrunnelse": "Digital vergefullmakt gjelder fremtidsfullmakter etter kapittel 79 flg., og utdraget har ingen bestemmelse om endring av slik fullmakt."
+    },
+    "b787f17b5036e270": {
+      "id": "b787f17b5036e270",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§26/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§27"
+      ],
+      "begrunnelse": "§26/ledd-2 gir departementet forskriftshjemmel for vilkår for melding, rapportering og drift av formidlingsvirksomhet, men godkjenningsplikten for bemanningsforetak reguleres i §27 om utleie av arbeidstakere."
+    },
+    "b7d733fba2b49ffb": {
+      "id": "b7d733fba2b49ffb",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§8",
+        "§19",
+        "§7"
+      ],
+      "begrunnelse": "Registrering av støttetildelinger i Støtteregisteret har ikke grunnlag i stiftelsesloven; § 8 om Stiftelsesregisteret og § 19 om utdeling er bare beslektet."
+    },
+    "b83495308d69124c": {
+      "id": "b83495308d69124c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistikkloven § 10 gir Statistisk sentralbyrå hjemmel til å pålegge opplysninger for offisiell statistikk, som er grunnlaget for den årlige innrapporteringen."
+    },
+    "b86c6342cc7bfa07": {
+      "id": "b86c6342cc7bfa07",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§19",
+        "§15",
+        "§16"
+      ],
+      "begrunnelse": "Søknaden gjelder rentemidler av skogfond, og §16 sier at skogeieren ikke har krav på renter; §19 om tilskott og §15 om bruk av skogfondet er beslektet."
+    },
+    "b9793925d444ca81": {
+      "id": "b9793925d444ca81",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§27"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget gjelder årlig melding for godkjent renholdsvirksomhet, og § 27 om utleie av arbeidstakere er bare beslektet."
+    },
+    "b9ed93c426fb37e4": {
+      "id": "b9ed93c426fb37e4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er rapportering av hydrogenopplysninger til offisiell statistikk, som omfattes av opplysningsplikten i § 10 første ledd og SSBs adgang til å pålegge opplysningsplikt i annet ledd."
+    },
+    "ba1841fd8c8f2107": {
+      "id": "ba1841fd8c8f2107",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrundelse": "Forvaltningsloven § 28 første ledd gir retten til å klage på enkeltvedtak, og klageinstansen er den nærmeste overordnede myndighet – her Sivilforsvarets myndigheter."
+    },
+    "ba75663d5a7854ca": {
+      "id": "ba75663d5a7854ca",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§2",
+        "§60",
+        "§66"
+      ],
+      "begrunnelse": "Utdraget inneholder ingen bestemmelse om oppbudsbegjæring; konkursloven § 60 og § 66 gjelder konkursbegjæring, mens § 2 gjelder begjæring om gjeldsforhandling."
+    },
+    "ba7c7f76f7299701": {
+      "id": "ba7c7f76f7299701",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§25",
+        "§20"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 25 gir statsforvalteren ansvar for digital gravferdsmelding og § 20 samme myndighets tillatelse til privat gravsted, men ingen av dem fastsetter selve skjemaplikten eller skjemainnholdet."
+    },
+    "bab36f5b2175c924": {
+      "id": "bab36f5b2175c924",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§14-19",
+        "§28-3"
+      ],
+      "begrunnelse": "§ 14-4 gjelder økonomiplan og årsbudsjett, ikke godkjenning av kommunal garanti; § 14-19 om garantier og § 28-3 om departementets kontroll kan være relevante."
+    },
+    "bad6cf4e7776a702": {
+      "id": "bad6cf4e7776a702",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§1-1",
+        "§2-1",
+        "§14-1"
+      ],
+      "begrunnelse": "Skatteloven inneholder ikke bestemmelse om plikt til å levere skattemelding; plikten følger av skatteforvaltningsloven, mens de viste paragrafene bare fastsetter skatteplikt og inntektsperiode."
+    },
+    "bb095f7c5b67b679": {
+      "id": "bb095f7c5b67b679",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§77/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§77/ledd-1 gjelder rettens oppnevnelse av bostyrer ved konkursåpning, ikke skjemaet for konkursbehandling, og legger kompetansen til retten, ikke Brønnøysundregistrene."
+    },
+    "bb9f434a3ac97bde": {
+      "id": "bb9f434a3ac97bde",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§21/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§10",
+        "§17"
+      ],
+      "begrunnelse": "§ 21 er en forskriftshjemmel om EØS-statistikk, ikke selve grunnlaget for den maskinelle innrapporteringen fra hoteller; plikten til å gi opplysninger følger av § 10 og SSBs oppgaver av § 17."
+    },
+    "bba017d5ef7b3489": {
+      "id": "bba017d5ef7b3489",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11-7",
+        "§11-13",
+        "§13-8"
+      ],
+      "begrunnelse": "§11-1 definerer bare fremmedkapital; melde- og rapporteringspliktene for OMF-utstedelser ligger i §11-7, §11-13 og §13-8."
+    },
+    "bcadbf3570e2f5ee": {
+      "id": "bcadbf3570e2f5ee",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-3/ledd-1",
+        "§3-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Havenergilova § 3-3 første ledd fastsetter at konsesjonssøknad etter § 3-1 skal sendes departementet, og § 3-1 gir departementet kompetansen til å gi konsesjon for produksjonsanlegg."
+    },
+    "bcdea7b5c351cda5": {
+      "id": "bcdea7b5c351cda5",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-1a"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 9-1 a gir departementet forskriftskompetanse om restriksjonsområder i luftrommet, men selve dispensasjonsadgangen for droneføring følger av forskrift, ikke direkte av lovteksten."
+    },
+    "bd76ef9b60cb03f8": {
+      "id": "bd76ef9b60cb03f8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§22-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§22-2 gir rett til direkte oppgjør etter avtale med Arbeids- og velferdsetaten og Helsedirektoratet, og avtalen inngås med disse; Helsedirektoratet er dermed en av de kompetente myndighetene."
+    },
+    "bf2f867a4801ddea": {
+      "id": "bf2f867a4801ddea",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§29-2",
+        "§1-2",
+        "§28-6"
+      ],
+      "begrunnelse": "Ingen av de oppgitte paragrafene gjelder melding fra norske skoler i utlandet; nærmest er reglene om statsforvalterens tilsyn og lovens verkeområde."
+    },
+    "bf4a27938718d25b": {
+      "id": "bf4a27938718d25b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-3/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5-3 gir departementet hjemmel til å pålegge opplysningsplikt, men opplysningsplikten gjelder foretak i finansiell sektor og ikke direkte utlån til ikke-finansielle foretak."
+    },
+    "bf5fa995402ea612": {
+      "id": "bf5fa995402ea612",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§16-1",
+        "§9-1",
+        "§15-3"
+      ],
+      "begrunnelse": "Deklarasjon av samsvar med forordning (EU) 2019/947 for STS har ikke grunnlag i utdraget; §16-1 er kun en forskriftsfullmakt for EØS-regler."
+    },
+    "bf88e3939c6b9ec7": {
+      "id": "bf88e3939c6b9ec7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-5/ledd-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10-5 tredje ledd gir Arbeidstilsynet myndighet til å samtykke i gjennomsnittsberegning av alminnelig arbeidstid etter søknad."
+    },
+    "bfe3233995efb716": {
+      "id": "bfe3233995efb716",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§17-1/ledd-2",
+        "§17-1/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§21-6"
+      ],
+      "begrunnelse": "§17-1 gir hjemmel for forskrift om EMIR og unntak, men selve unntaksmeldingen følger av forskrift, ikke direkte av lovteksten."
+    },
+    "bff745ee07fb8a8e": {
+      "id": "bff745ee07fb8a8e",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-3/ledd-5"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 3-3 ledd 5 er en forskriftshjemmel om godkjenning av bedriftshelsetjeneste, men selve endringsmeldingen følger av forskrift."
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "svar": {
+    "60b0fce32445c23f": {
+      "id": "60b0fce32445c23f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "15",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Arbeidsgiver plikter å melde inn helsepersonell til Helsedirektoratet."
+    },
+    "60d6b4f23a5a7df4": {
+      "id": "60d6b4f23a5a7df4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "kommuneloven",
+          "lovdata_id": "LOV-2018-06-22-83",
+          "paragraf": "16-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering om lokale folkerøystingar til SSB er hjemlet i kommuneloven § 16-1."
+    },
+    "60efcd15289eb110": {
+      "id": "60efcd15289eb110",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "motorferdselloven",
+          "lovdata_id": "LOV-1977-06-10-82",
+          "paragraf": "3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om motorferdsel i verneområde behandles av statsforvalteren etter motorferdselloven."
+    },
+    "612e64d38f51919f": {
+      "id": "612e64d38f51919f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "tingretten",
+      "hjemler": [
+        {
+          "lov": "konkursloven",
+          "lovdata_id": "LOV-1984-06-08-58",
+          "paragraf": "4-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Begjæring om oppbud etter konkursloven."
+    },
+    "61756ecbed3a1687": {
+      "id": "61756ecbed3a1687",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "16",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Obligatorisk oppgaveplikt til SSB for statistikkproduksjon."
+    },
+    "6189e7f359f0d5d5": {
+      "id": "6189e7f359f0d5d5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": "45",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Driftsplan er rapporteringsplikt for mineralvirksomhet etter mineralloven."
+    },
+    "61c7ef005802bb4f": {
+      "id": "61c7ef005802bb4f",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Portal for brukere, ikke et skjema."
+    },
+    "62116ed87a86ac76": {
+      "id": "62116ed87a86ac76",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Tolletaten",
+      "hjemler": [
+        {
+          "lov": "EØS-avtalen vedlegg V kapittel I og II (om opprinnelsesregler)",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Eksportørers erklæring om preferanseopprinnelse (EUR.1) som grunnlag for tollbehandling etter opprinnelsesreglene i EØS-avtalen."
+    },
+    "623f978670a83830": {
+      "id": "623f978670a83830",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finanstilsynsloven",
+          "lovdata_id": "LOV-2024-06-21-41",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Foretak kan sende Finanstilsynet informasjon som ledd i tilsynet."
+    },
+    "635f1bbe14458dd9": {
+      "id": "635f1bbe14458dd9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for byggkvalitet",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "21-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Supplering av byggesøknad inngår i saksbehandling etter plan- og bygningsloven."
+    },
+    "6424ba254e349539": {
+      "id": "6424ba254e349539",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens sivilrettsforvaltning",
+      "hjemler": [
+        {
+          "lov": "politiloven",
+          "lovdata_id": "LOV-1995-08-04-53",
+          "paragraf": "17",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Varslingsordning for politietaten; nærmere hjemmel for varslingsombudet er usikker."
+    },
+    "64991166384e7552": {
+      "id": "64991166384e7552",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Sjåføravtale for ansatte er et internt personaladministrativt skjema for kommunen."
+    },
+    "65cc0493884a9530": {
+      "id": "65cc0493884a9530",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-06-10-28",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Årsrapport fra forsikringsagenter til Finanstilsynet, hjemmel usikker."
+    },
+    "661ffd1a8063f13a": {
+      "id": "661ffd1a8063f13a",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Avtalevilkår for databehandler til medarbeiderundersøkelsen er et administrativt avtaledokument for virksomhetene."
+    },
+    "66f2c102cc8db499": {
+      "id": "66f2c102cc8db499",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Reiseregning for tjenestepliktige er et internt administrativt skjema."
+    },
+    "67ec62cc8494e0e2": {
+      "id": "67ec62cc8494e0e2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "kosmetikklova",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om bivirkninger etter bruk av kosmetiske produkter inngår i Mattilsynets tilsyn etter kosmetikklova."
+    },
+    "682254be930c9035": {
+      "id": "682254be930c9035",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utvinningsrett etter mineralloven."
+    },
+    "692f5925a6849256": {
+      "id": "692f5925a6849256",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for byggkvalitet",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "21-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Svar på nabovarsel er ledd i byggesaksbehandling etter plan- og bygningsloven."
+    },
+    "696e6b1b7891c679": {
+      "id": "696e6b1b7891c679",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "23",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registreringsplikt for virksomhet med matkontaktmaterialer etter matloven."
+    },
+    "6ac96dfdce6fb1c3": {
+      "id": "6ac96dfdce6fb1c3",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Navnet sier veileder, ingen søknadsfunksjon fremgår."
+    },
+    "6b679cdd2ffe0ebf": {
+      "id": "6b679cdd2ffe0ebf",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering fra målinger av grunnen etter mineralloven."
+    },
+    "6cd4b1362086adbf": {
+      "id": "6cd4b1362086adbf",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "12",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "SSB har oppgaveplikt for næringsopplysninger etter statistikkloven."
+    },
+    "6d296b2c6cc43a01": {
+      "id": "6d296b2c6cc43a01",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Deklarasjon til Luftfartstilsynet om å tilby praktisk trening for STS."
+    },
+    "6d8d7fe5c8f332e2": {
+      "id": "6d8d7fe5c8f332e2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "regnskapsførerloven",
+          "lovdata_id": "LOV-2017-06-16-21",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Løpende rapportering om roller i regnskapsforetak etter regnskapsførerloven, behandles av Finanstilsynet."
+    },
+    "6d97adc6e7924feb": {
+      "id": "6d97adc6e7924feb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "bergverksloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om fristilling av bergrettighet er en tillatelse etter bergverksloven."
+    }
+  }
+}

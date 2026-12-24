@@ -1,0 +1,335 @@
+{
+  "svar": {
+    "a19e70735b2ade05": {
+      "id": "a19e70735b2ade05",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4-5/ledd-7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 4-5 ledd 7 er en forskriftshjemmel om rapportering av kjemikalier, men selve meldeplikten om asbest følger av forskrift."
+    },
+    "a1cf2d98f50bc85d": {
+      "id": "a1cf2d98f50bc85d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§1-2/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§1-2/ledd-1 er en virkeområdebestemmelse som er relevant for norske skoler i utlandet, men gir ikke selv grunnlaget for meldingsplikten."
+    },
+    "a1d99b6cbc16b20d": {
+      "id": "a1d99b6cbc16b20d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10 første ledd pålegger enhver opplysningsplikt til Statistisk sentralbyrå, som er den foreslåtte ansvarlige."
+    },
+    "a270827036685246": {
+      "id": "a270827036685246",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§25",
+        "§26",
+        "§27",
+        "§28"
+      ],
+      "begrunnelse": "§14 gjelder godkjenning av etablering, ikke dispensasjon fra bemannings- og språkkrav, som ellers reguleres av §§25–28."
+    },
+    "a2865a8ddcd7032a": {
+      "id": "a2865a8ddcd7032a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§10"
+      ],
+      "begrunnelse": "§20/ledd-1 gir grunnlag for tvangsmulkt ved manglende opplysninger, men selve rapporteringsplikten følger trolig av §10 Opplysningsplikt."
+    },
+    "a2a4670b85aebe56": {
+      "id": "a2a4670b85aebe56",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-5",
+        "§9-3"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§9-5 om valg og godkjenning av fosterhjem og §9-3 om krav til fosterforeldre er relevante for egenpresentasjonen, men selve grunnlaget for skjemaet ligger ikke i utdraget, og kompetansen er lagt til barnevernstjenesten i omsorgskommunen, ikke Bufdir."
+    },
+    "a32bc6472a197824": {
+      "id": "a32bc6472a197824",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§20 gir statsforvalteren kompetanse til å gi tillatelse til spredning av aske, og skjemaet er søknaden om slik tillatelse."
+    },
+    "a406e69fb54b0797": {
+      "id": "a406e69fb54b0797",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§83",
+        "§88a",
+        "§118"
+      ],
+      "begrunnelse": "Ingen vist bestemmelse gir grunnlag for skifteerklæring; skifte hører under tingretten som skiftemyndighet, ikke utgiveren."
+    },
+    "a4a9a0f6d0a0488a": {
+      "id": "a4a9a0f6d0a0488a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§7-3",
+        "§7-8",
+        "§6-36"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gjelder fritak for merverdiavgift ved innførsel av arvegods; nærliggende kandidater er §7-3 og dispensasjonsbestemmelsene."
+    },
+    "a4f75b3ee7568b72": {
+      "id": "a4f75b3ee7568b72",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12-1",
+        "§12-2"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§13a-1",
+        "§12-10",
+        "a4-duplikat-2"
+      ],
+      "begrunnelse": "§12-1 og §12-2 pålegger varsling av luftfartsulykker og er beslektet med en bekymringsmelding, men ingen bestemmelse i utdraget gir selvstendig grunnlag for en generell bekymringsmelding til Luftfartstilsynet."
+    },
+    "a516a83ce969a648": {
+      "id": "a516a83ce969a648",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§48",
+        "§51",
+        "§50"
+      ],
+      "begrunnelse": "Statsforvalteren forvalter finansielle eiendeler etter §§48 og 51, mens skjemaet gjelder bytte av bank for kapitalkonto utført av verge, et forhold som ikke reguleres i utdraget."
+    },
+    "a5ec057a4c9ff491": {
+      "id": "a5ec057a4c9ff491",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 18-1 gjelder Arbeidstilsynets tilsynsmyndighet, ikke godkjenning av bedriftshelsetjenester, og ingen paragraf i oversikten peker på godkjenning."
+    },
+    "a619351b9ace0cb1": {
+      "id": "a619351b9ace0cb1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder plikten til å gi SSB opplysninger om foretakets økonomiske aktivitet, som følger av § 10 første ledd."
+    },
+    "a68adfd189cc4f48": {
+      "id": "a68adfd189cc4f48",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§2A-1 første ledd gir arbeidstakers rett til å varsle om kritikkverdige forhold, men bestemmelsen retter seg mot arbeidsgiver/virksomhet, ikke Luftfartstilsynet."
+    },
+    "a6a2317368a5db05": {
+      "id": "a6a2317368a5db05",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§11-1 gir plikt til å beregne og betale merverdiavgift med henvisning til skatteforvaltningsloven, men grunnlaget for selve innleveringen av mva-meldingen ligger der."
+    },
+    "a762b42e3dbcce1a": {
+      "id": "a762b42e3dbcce1a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14/ledd-3"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§15"
+      ],
+      "begrunnelse": "§14 tredje ledd gjelder melding om endringer i lederansvar ved opphør av ekteskap/samboerskap, mens overføring av siidaandel til ny eier reguleres av §15."
+    },
+    "a80d683b487d3130": {
+      "id": "a80d683b487d3130",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§25"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§25 gir statsforvalteren ansvar for å legge til rette for digital gravferdsmelding, men fastsetter ikke selv plikten eller retten til å sende inn meldingen."
+    },
+    "a85a108ef7907a82": {
+      "id": "a85a108ef7907a82",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§48",
+        "§51",
+        "§53"
+      ],
+      "begrunnelse": "Ingen av de valgte bestemmelsene gjelder opprettelse av kapitalkonto; forvaltningen av finansielle eiendeler og konto ligger i §48–§51 og rapporteringsplikten i §53, der kompetansen ligger hos statsforvalteren."
+    },
+    "a86b22ef44d5d25f": {
+      "id": "a86b22ef44d5d25f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§17",
+        "§21"
+      ],
+      "begrunnelse": "Den foreslåtte §21 er bare en forskriftshjemmel om EØS-statistikk; plikten til å gi opplysninger til SSB for statistikken ligger trolig i §10."
+    },
+    "a8c6e013a56cec5d": {
+      "id": "a8c6e013a56cec5d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§66"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§79",
+        "§144"
+      ],
+      "begrunnelse": "§ 66 gjelder skriftlig konkursbegjæring til tingretten og ikke melding til Konkursregisteret, mens registrering og melding om konkursåpning følger av §§ 79 og 144."
+    },
+    "a8e157e45b23b981": {
+      "id": "a8e157e45b23b981",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder innrapportering av økonomiske opplysninger til SSB, og § 10 første ledd gir hjemmel for opplysningsplikten."
+    },
+    "aa229a85ea838ebd": {
+      "id": "aa229a85ea838ebd",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-10/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§10-22",
+        "§10-23",
+        "§7-12"
+      ],
+      "begrunnelse": "§10-10 gjelder vedtak om forhøyelse av eierandelskapital og utstedelse av egenkapitalbevis, men ikke den foreslåtte søknadsordningen for aksjekapital eller tegningsretter."
+    },
+    "aa800eec4f64d62f": {
+      "id": "aa800eec4f64d62f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§29-7/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§29-7/ledd-1 gjelder dokumentasjonsplikt for produkter, men selve samsvarserklæringen har grunnlag i forskrift gitt med hjemmel i §29-7/ledd-2, og tilsynsmyndigheten utpekes av departementet."
+    },
+    "aaa5fb652a0b6dbf": {
+      "id": "aaa5fb652a0b6dbf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1-8/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§1-8 første ledd pålegger melding til Finanstilsynet for betalingstjenestevirksomhet unntatt konsesjonsplikt, og plikten utøves av tilsynet som den foreslåtte utgiveren delegeres fra."
+    },
+    "ab6cee328dbdbbfd": {
+      "id": "ab6cee328dbdbbfd",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Utgitt paragraf § 12 er opphevet og inneholder ingen hjemmel for bestilling av WIPO DAS-kode eller prioritetsdokument/bekreftelse, og oversikten gir ingen andre aktuelle bestemmelser."
+    },
+    "acd7e86c14bb7692": {
+      "id": "acd7e86c14bb7692",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder opplysningsplikten overfor SSB om foretakets økonomiske aktivitet, jf. § 10 første ledd."
+    },
+    "ad07f8e832bea762": {
+      "id": "ad07f8e832bea762",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§10"
+      ],
+      "begrunnelse": "§ 9 gjelder informasjonssikkerhet og er relevant, men selve rapporteringsplikten følger sannsynligvis av § 10 om opplysningsplikt."
+    },
+    "ae38fab4c722a8e4": {
+      "id": "ae38fab4c722a8e4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§38"
+      ],
+      "begrunnelse": "Ingen paragraf er foreslått, og autorisasjon som landmåler reguleres av §38, der departementet tildeler landmålarbrev etter søknad."
+    },
+    "ae57e6db241237c6": {
+      "id": "ae57e6db241237c6",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§3-7",
+        "§1-10"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i sentralbankloven gjelder innløsning av deponerte fondsandeler; Norges Banks tjenester og tilleggsoppgaver kan følge av § 3-7 eller § 1-10."
+    },
+    "af4254152c4e95d5": {
+      "id": "af4254152c4e95d5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10"
+      ],
+      "begrunnelse": "§10 gjelder kommunens dokumentasjons- og rapporteringsplikt, ikke virksomheters melding om uhell med farlig stoff."
+    }
+  }
+}

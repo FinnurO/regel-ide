@@ -1,0 +1,394 @@
+{
+  "svar": {
+    "104f9023ea7ea2a9": {
+      "id": "104f9023ea7ea2a9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§19",
+        "§19a",
+        "§43"
+      ],
+      "begrunnelse": "Søknad om godkjenning som bergsprengningsleder gjelder kompetansekrav til personell, og brann- og eksplosjonsvernloven inneholder ingen slik godkjenningsordning; nærmeste relevante bestemmelser er § 19 og § 19a om sikkerhet og politiattest ved håndtering av eksplosjonsfarlig stoff."
+    },
+    "107f3599a8143347": {
+      "id": "107f3599a8143347",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§13 er en forskriftshjemmel om at departementet kan kreve sertifikater utstedt av tilsynsmyndigheten, men selve sertifikatkravet og utstedelseskompetansen følger av forskrift."
+    },
+    "10c7224a247539fd": {
+      "id": "10c7224a247539fd",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 10-4 pålegger rettighetshavere å gi opplysninger om petroleumsvirksomhet til departementet, men det konkrete grunnlaget for pris- og voluminformasjon om naturgass ligger trolig i forskrift; myndigheten ligger hos departementet (Energidepartementet)."
+    },
+    "10dede0fe6e36d0f": {
+      "id": "10dede0fe6e36d0f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 12 pålegger at søknaden sendes på høring og legges ut til offentlig ettersyn, noe som er grunnlaget for høringsuttalelser i konsesjonssaker."
+    },
+    "1156b6cd93cbfdc2": {
+      "id": "1156b6cd93cbfdc2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Psykolog er nevnt i autorisasjonsordningen i § 48/ledd-1, og Helsedirektoratet gir autorisasjon etter § 53."
+    },
+    "1210e75cbf3d32a6": {
+      "id": "1210e75cbf3d32a6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§15"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§9",
+        "§11"
+      ],
+      "begrunnelse": "Loven har ikke lenger en egen løyvekategori for transport for funksjonshemmede; § 15 gir departementet adgang til å delegere løyveoppgaver til fylkeskommunen, mens selve grunnlaget må ligge i overgangsregler eller løyvebestemmelsene."
+    },
+    "12451407f1672c17": {
+      "id": "12451407f1672c17",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§15-1/ledd-4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§15-1/ledd-4 gjelder tilbakeføring av beregnet merverdiavgift ved humanitær innsamling, men ikke den generelle tilbakebetalingen av merverdiavgift til privatpersoner og uregistrerte firmaer."
+    },
+    "12608a71b558d382": {
+      "id": "12608a71b558d382",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 5 gir etter søknad adgang til inkassobevilling, og Finanstilsynet er bevillings- og tilsynsmyndighet etter § 30."
+    },
+    "12689ac867292638": {
+      "id": "12689ac867292638",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11"
+      ],
+      "begrunnelse": "§12 regulerer innholdet i søknad etter §11, men tillatelsesgrunnlaget ligger i §11."
+    },
+    "12c3bdfba0e3bcf2": {
+      "id": "12c3bdfba0e3bcf2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 7/ledd-2 gir Kongen forskriftskompetanse om melding, registrering og godkjenning av virksomheter, men utdraget inneholder ikke selve plikten."
+    },
+    "13233c2ebffb2743": {
+      "id": "13233c2ebffb2743",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13-1/ledd-1",
+        "§13-5/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Klage over enkeltvedtak med klagerett etter § 13-1 og klagens adressat/form etter § 13-5 gir grunnlaget, og kompetansen ligger til skattemyndighetene som etter delegering utøves av Skatteetaten."
+    },
+    "13e988c0d2e1c2e1": {
+      "id": "13e988c0d2e1c2e1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1",
+        "§48a/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Søknad om autorisasjon har grunnlag i vilkårene i § 48 a, og kompetansen til å gi autorisasjon ligger etter § 53 hos Helsedirektoratet."
+    },
+    "150c8d6c8a0c23e5": {
+      "id": "150c8d6c8a0c23e5",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§34"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 34 pålegger beredskap, varsling og rapportering om forurensning, men selve meldeplikten ved anløp og avgang følger av forskrift gitt med hjemmel i loven der tilsynsmyndigheten er delegert."
+    },
+    "15916baacae792dd": {
+      "id": "15916baacae792dd",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§6",
+        "§13"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om godkjenning som fiskehelsebiolog, men ingen av de oppgitte paragrafene omhandler slik godkjenning; § 6 om kompetanse og § 13 om forsøk er nærmest."
+    },
+    "15b2a7a776c87fc6": {
+      "id": "15b2a7a776c87fc6",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§85",
+        "§101",
+        "§156"
+      ],
+      "begrunnelse": "Skjemaet gjelder bostyrers opplysningsinnlevering i konkursbo, men ingen av de foreslåtte bestemmelsene omhandler dette, og Brønnøysundregistrene er ikke tillagt kompetansen i § 77."
+    },
+    "15f6f310a9c5bc82": {
+      "id": "15f6f310a9c5bc82",
+      "hjemmel": "ja",
+      "valgt": [
+        "§16"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§16 fastsetter krav om kvalifikasjoner og personlige sertifikater for personell om bord, og tilsynsmyndigheten utsteder slike sertifikater etter delegering."
+    },
+    "16146bb3fc3db4ec": {
+      "id": "16146bb3fc3db4ec",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 48 omfatter reseptarfarmasøyt i autorisasjonsordningen og § 53 legger tildeling av autorisasjon til Helsedirektoratet."
+    },
+    "163547ff51007b79": {
+      "id": "163547ff51007b79",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14",
+        "§18"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§7",
+        "§9",
+        "§29"
+      ],
+      "begrunnelse": "§14 og §18 er relevante for opplysningsplikt og plantehelse, men selve grunnlaget for godkjenning og registrering av produksjon og omsetning må søkes i andre bestemmelser."
+    },
+    "16a8fc538dbda369": {
+      "id": "16a8fc538dbda369",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3d",
+        "§3f"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§3d og §3f gir tilsynsmyndigheten kompetanse til å fastsette vilkår og krav for personell med sikkerhetsoppgaver, noe sertifikatordningen bygger på, og tilsynsmyndigheten er etter §11 den myndighet departementet bestemmer (Statens jernbanetilsyn)."
+    },
+    "18662343b3ad7b93": {
+      "id": "18662343b3ad7b93",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 48 og § 53 gir grunnlag for søknad om autorisasjon og tildeling av autorisasjon, og Helsedirektoratet er tildelingsmyndighet."
+    },
+    "18d2f1d48cff7e46": {
+      "id": "18d2f1d48cff7e46",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§16-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§16-1 gjelder tvangsinnkreving av ansvarskrav og er relevant for solidaransvar, men utdraget inneholder ingen bestemmelse om fritak for solidaransvar; teksten sier ikke hvem som avgjør et slikt fritak."
+    },
+    "19a178d9d4a6ad76": {
+      "id": "19a178d9d4a6ad76",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4",
+        "§17"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 4 pålegger virksomheten å registrere egenmeldingsskjema i Statens vegvesens register, som etter § 17 drives av Vegdirektoratet/Statens vegvesen."
+    },
+    "19d0e3040a3a44be": {
+      "id": "19d0e3040a3a44be",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§2-4",
+        "§10",
+        "§11"
+      ],
+      "begrunnelse": "Statistikkforskriften utdraget gjelder tilgang og betaling, ikke plikt for utvalgte foretak til å levere vedleggsopplysninger; statistikklovens påleggs- og meldebestemmelser er relevante."
+    },
+    "19e1a85f64579bb3": {
+      "id": "19e1a85f64579bb3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1-7/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 1-7 første ledd gir kommunen myndighet til å gi bevilling for salg av alkoholholdig drikk, som er grunnlaget for søknadsskjemaet."
+    },
+    "19f0126d2803fcc5": {
+      "id": "19f0126d2803fcc5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§4 første ledd gir departementet kompetanse til å godkjenne samvirkeforetak som fiskesalslag, noe som etter delegering utøves av den foreslåtte utgiveren."
+    },
+    "1a2e4813f856cb9c": {
+      "id": "1a2e4813f856cb9c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-2",
+        "§2-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Folkeregisterloven § 2-1 og § 2-2 regulerer hvem som registreres og tildeles d-nummer, men gir ikke selv grunnlag for søknad for rapporteringsoppgaver."
+    },
+    "1ad051d79384211f": {
+      "id": "1ad051d79384211f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§28",
+        "§29"
+      ],
+      "begrunnelse": "Søknad om opphør eller overføring av drosjeløyve gjelder endring av løyve etter §§ 28-29, som legges til løyvestyresmakta (Statens vegvesen/fylkeskommunen), ikke Skatteetaten."
+    },
+    "1b5679986d86c348": {
+      "id": "1b5679986d86c348",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6-5/ledd-1",
+        "§6-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsene om forskuddsskatt for upersonlige skattytere er relevante, men teksten gir ikke uttrykkelig grunnlag for krav om endring av forskuddsskatt."
+    },
+    "1c0178581c7bdff2": {
+      "id": "1c0178581c7bdff2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§6 gir departementet forskriftshjemmel til å fastsette krav om godkjenning, men selve godkjenningsplikten er delegert til forskrift og ikke fastsatt direkte i lovteksten."
+    },
+    "1c6cedfb1c540151": {
+      "id": "1c6cedfb1c540151",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 2-1 gir departementet adgang til å legge skattekontorets myndighet til Innkrevingsmyndigheten, men ingen bestemmelse gjelder fristforlengelse direkte."
+    },
+    "1d79d120b05a1d2a": {
+      "id": "1d79d120b05a1d2a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13-14/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Folketrygdloven § 13-14 første ledd pålegger arbeidsgivere å sende skademelding til Arbeids- og velferdsetaten ved yrkesskade, og skjemaet gjelder melding om yrkesskade på skip eller under fiske/fangst."
+    },
+    "1db06845bc840f94": {
+      "id": "1db06845bc840f94",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§24",
+        "§21"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gjelder melding om rømt oppdrettsfisk eller avvik; rapporteringsplikten ligger trolig i forskrift, jf. § 24 om opplysningsplikt."
+    },
+    "1e461eba94636dd5": {
+      "id": "1e461eba94636dd5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18d/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 18 d første ledd fastsetter opptakskravene for søknad til fagskoleutdanningen ved Brann- og redningsskolen, som er underlagt departementet."
+    },
+    "1e71f6cba94d40d9": {
+      "id": "1e71f6cba94d40d9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Ergoterapeut er nevnt i autorisasjonsordningen i § 48 første ledd, og § 53 legger kompetansen til å gi autorisasjon til Helsedirektoratet."
+    },
+    "1f44fa89359aaa39": {
+      "id": "1f44fa89359aaa39",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§11-2",
+        "§11-12",
+        "§1-4"
+      ],
+      "begrunnelse": "Skjemaet gjelder oppsigelse av PMR-nett-tillatelse, men utdraget fra ekomloven har ingen bestemmelse om slik tillatelse eller oppsigelse av den; frekvenstillatelsesbestemmelsene er bare beslektet."
+    },
+    "1fd57efe5e40be5e": {
+      "id": "1fd57efe5e40be5e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13-1/ledd-1",
+        "§13-3/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Klageretten følger av §13-1 og klageinstansen for formues- og inntektsskatt er Skatteklagenemnda etter §13-3 annet ledd, ikke den foreslåtte utgiveren."
+    }
+  }
+}

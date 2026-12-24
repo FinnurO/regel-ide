@@ -1,0 +1,1895 @@
+{
+ "fro": "20261224:altinn:ki-hjemmel",
+ "populasjon": {
+  "altinn_ressurs": 286,
+  "altinn_skjemaoversikt": 266
+ },
+ "kort": [
+  {
+   "id": "kr001",
+   "kilde": "altinn_ressurs",
+   "skjema": "Digitalt dødsbo (Oppgjør etter dødsfall)",
+   "beskrivelse": "Digitalt dødsbo (Oppgjør etter dødsfall)",
+   "url": "https://digdir.apps.altinn.no/digdir/oed/",
+   "aktor": "Digitaliseringsdirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om arv og dødsboskifte (arveloven)",
+     "bestemmelse": "§ 88 a",
+     "eid": "https://lovdata.no/eli/lov/2019/06/14/21/nor/§88a",
+     "tekst": "1 Oppgavene som følger av lovens tredje del, kan utføres gjennom offentlige tjenester for digitalt skifte av dødsbo. Departementet kan gi forskrift om offentlige tjenester for digitalt skifte av dødsbo, bruk av infrastruktur, innhenting og formidling av opplysninger på vegne av bruker mv.\n2 Departementet kan gi forskrift om nødvendig behandling av personopplysninger i forbindelse med digitalt skifte av dødsbo etter første ledd, blant annet om behandlingsansvar, formålet med behandlingen, automatiserte avgjørelser, deling, lagring, adgangen til viderebehandling, retting og sletting.\n3 Departementet kan gi forskrift om utlevering av opplysninger til offentlige myndigheter for bruk til statistikkformål.\n4 Så langt det er nødvendig for å utføre oppgaver som følger av lovens tredje del, kan offentlige og private virksomheter, domstolene og forvaltningsorganer uten hinder av taushetsplikt dele opplysninger i forbindelse med gjennomføring av digitalt skifte av dødsbo. Departementet kan gi forskrift om plikt til å dele opplysninger uten hinder av taushetsplikt, og om at enkelte opplysninger ikke skal kunne deles etter første punktum."
+    }
+   ]
+  },
+  {
+   "id": "kr002",
+   "kilde": "altinn_ressurs",
+   "skjema": "Spesialisthelsetjenesten - balanseregnskap (RA-0851)",
+   "beskrivelse": "Årlig Svarfrist er oppgitt til høyre for skjematittelen i innboksen.",
+   "url": "https://ssb.apps.altinn.no/ssb/ra0851-01/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    },
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 fjerde ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-4",
+     "tekst": "(4) Statistisk sentralbyrå kan fastsette på hvilken måte opplysningene skal gis og hvilken dokumentasjon som skal følge med. Det kan ikke kreves vederlag for kostnader ved å oppfylle opplysningsplikten."
+    }
+   ]
+  },
+  {
+   "id": "kr003",
+   "kilde": "altinn_ressurs",
+   "skjema": "Søknad om utvidet overtid",
+   "beskrivelse": "Virksomheter som har behov for utvidet overtidsarbeid, og ikke har andre avtaler om dette, kan søke om tillatelse til dette fra Arbeidstilsynet.",
+   "url": "https://dat.apps.altinn.no/dat/overtid-soknad/",
+   "aktor": "Arbeidstilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven)",
+     "bestemmelse": "§ 10-6 sjette ledd",
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/62/nor/§10-6/ledd-6",
+     "tekst": "(6) Arbeidstilsynet kan etter søknad i særlige tilfeller tillate samlet overtidsarbeid inntil 25 timer i løpet av sju dager og 200 timer i løpet av en periode på 26 uker. Referat fra drøftingene, jf. tredje ledd, skal vedlegges søknaden. Fremmer virksomheten søknad om overtid innenfor rammen i femte ledd, skal årsaken til at saken ikke er løst ved avtale med de tillitsvalgte alltid oppgis. Arbeidstilsynet skal ved sin avgjørelse legge særlig vekt på hensynet til arbeidstakernes helse og velferd."
+    }
+   ]
+  },
+  {
+   "id": "kr004",
+   "kilde": "altinn_ressurs",
+   "skjema": "Registrering av importør/distributør/produsent av kosmetikk og tatoveringsprodukter",
+   "beskrivelse": "Skjemaet skal brukes av personer eller virksomheter for å registrere seg hos Mattilsynet hvis de skal drive med import, distribusjon (grossist) eller produksjon av kosmetikk eller tatoveringsprodukter.",
+   "url": "https://mat.apps.altinn.no/mat/mattilsynet-kosmetikk/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om kosmetikk og kroppspleieprodukt m.m. (kosmetikklova)",
+     "bestemmelse": "§ 6",
+     "eid": "https://lovdata.no/eli/lov/2005/12/21/126/nor/§6",
+     "tekst": "1 Departementet kan gi forskrifter om godkjenningsplikt og meldeplikt for bestemte typar produkt."
+    }
+   ]
+  },
+  {
+   "id": "kr005",
+   "kilde": "altinn_ressurs",
+   "skjema": "KRT-3005 Søknad om tilleggsgodkjenning som bærekraftrevisor etter overgangsregel",
+   "beskrivelse": "For å fylle ut og sende inn dette skjemaet trenger du tilgangspakken Privatperson (alle har dette).Du kan se hvilke tilganger du har på siden for tilgangsstyring.",
+   "url": "https://krt.apps.altinn.no/krt/krt-3005a-1/",
+   "aktor": "Finanstilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om revisjon og revisorer",
+     "bestemmelse": "§ 1-6 første ledd",
+     "eid": "https://lovdata.no/eli/forskrift/2020/12/18/2988/nor/§1-6/ledd-1",
+     "tekst": "(1) Finanstilsynet gir tilleggsgodkjenning som bærekraftsrevisor til person som er godkjent som statsautorisert revisor per 31. desember 2025 og har gjennomført minst 40 timer etterutdanning som minst dekker følgende fagtemaer:"
+    }
+   ]
+  },
+  {
+   "id": "kr006",
+   "kilde": "altinn_ressurs",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-1407)",
+   "beskrivelse": null,
+   "url": "https://ssb.apps.altinn.no/ssb/ra1407-01/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    },
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 andre ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2",
+     "tekst": "(2) Statistisk sentralbyrå kan gi forskrift om opplysningsplikt og pålegge opplysningsplikt i enkelttilfeller."
+    }
+   ]
+  },
+  {
+   "id": "kr007",
+   "kilde": "altinn_ressurs",
+   "skjema": "Søknad om midlertidig brukstillatelse",
+   "beskrivelse": "Søknad om midlertidig brukstillatelse",
+   "url": "https://dibk.apps.altinn.no/dibk/mb-v3/",
+   "aktor": "kommune",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 21-10 tredje ledd",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-10/ledd-3",
+     "tekst": "Når det gjenstår mindre vesentlig arbeid og kommunen finner det ubetenkelig, kan det utstedes midlertidig brukstillatelse for hele eller deler av tiltaket. I midlertidig brukstillatelse skal det framgå hvilke arbeider som gjenstår og en frist for ferdigstillelse. Kommunen kan kreve at det stilles sikkerhet for at gjenstående arbeider blir rettet. Dersom gjenstående arbeider ikke blir utført innen fristen, skal kommunen gi pålegg om ferdigstillelse, som kan gjennomføres ved sanksjoner etter kapittel 32."
+    }
+   ]
+  },
+  {
+   "id": "kr008",
+   "kilde": "altinn_ressurs",
+   "skjema": "Kartlegging av behov ved digital vergefullmakt",
+   "beskrivelse": "Skjemaet kan sendes inn av personen selv, nærstående eller andre som har informasjon om personens behov for vergemål. Skjemaet sendes inn som privatperson eller organisasjon. Skjemaet krever innlogging med sikkerhetsnivå 3 eller høyere.",
+   "url": "https://srf.apps.altinn.no/srf/fufinn-behovskartlegging/",
+   "aktor": "Statens Sivilrettsforvaltning",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om vergemål (vergemålsloven)",
+     "bestemmelse": "§ 56 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2010/03/26/9/nor/§56/ledd-1",
+     "tekst": "Statsforvalteren treffer vedtak om opprettelse eller endring av vergemål av eget tiltak eller etter begjæring fra"
+    },
+    {
+     "rettskilde": "Lov om vergemål (vergemålsloven)",
+     "bestemmelse": "§ 57 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2010/03/26/9/nor/§57/ledd-1",
+     "tekst": "Må det antas at det er behov for vergemål for en person som er innlagt i institusjon, skal institusjonen melde fra til statsforvalteren. Meldeplikten gjelder også ansvarlig for kommunens sosialtjeneste og kommunens helse- og omsorgstjeneste utenfor institusjon. Meldingen skal begrunnes."
+    }
+   ]
+  },
+  {
+   "id": "kr009",
+   "kilde": "altinn_ressurs",
+   "skjema": "Produksjon av baker- og konditorvarer",
+   "beskrivelse": "Skjemaet skal brukes av personer eller virksomheter for å registrere produksjon av baker- og konditorvarer. Dette gjelder bakerier og konditorier som produserer for salg.",
+   "url": "https://mat.apps.altinn.no/mat/mattilsynet-baker-konditorvare/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om matproduksjon og mattrygghet mv. (matloven)",
+     "bestemmelse": "§ 7 andre ledd",
+     "eid": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§7/ledd-2",
+     "tekst": "Kongen kan i forskrifter stille ytterligere krav til etablering, plassering, utforming og drift av aktiviteter i virksomheter, herunder melding, registrering, godkjenning og bortfall av godkjenning. Slike forskrifter kan også gjøres gjeldende for enhver som er ansvarlig for dyr."
+    }
+   ]
+  },
+  {
+   "id": "kr010",
+   "kilde": "altinn_ressurs",
+   "skjema": "Henvendelse til Pasient- og brukerombud",
+   "beskrivelse": "Skjemaet brukes til å formidle personsensitive opplysninger til Pasient- og brukerombudet på en sikker måte.",
+   "url": "https://hdir.apps.altinn.no/hdir/pobo-henvendelser/",
+   "aktor": "Pasient- og brukerombudet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+     "bestemmelse": "§ 8-4 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§8-4/ledd-1",
+     "tekst": "Pasient- og brukerombudet avgjør selv om en henvendelse gir tilstrekkelig grunn til å ta en sak opp til behandling. Dersom pasient- og brukerombudet ikke tar saken opp til behandling, skal den som har henvendt seg gis underretning og en kort begrunnelse for dette."
+    }
+   ]
+  },
+  {
+   "id": "kr011",
+   "kilde": "altinn_ressurs",
+   "skjema": "Merdkanttransaksjoner",
+   "beskrivelse": null,
+   "url": "https://fd.apps.altinn.no/fd/grunnrente-rapportering/",
+   "aktor": "Fiskeridirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om forvaltning av viltlevande marine ressursar (havressurslova)",
+     "bestemmelse": "§ 37",
+     "eid": "https://lovdata.no/eli/lov/2008/06/06/37/nor/§37",
+     "tekst": "1 Departementet kan av kontrollomsyn forby eller fastsetje nærare reglar om omlasting, mellom anna at den som lastar om, skal melde frå om dette innan fastsette fristar, og at omlasting berre kan skje på eller innanfor bestemte posisjonar eller i ei bestemt hamn.\n2 Departementet kan i forskrift gje pålegg om at den som tek til å hauste, skifter haustingsområde eller avsluttar haustinga, skal melde frå om dette innan fastsette fristar og framstille seg for kontroll på eller innanfor bestemte posisjonar eller i ei bestemt hamn."
+    },
+    {
+     "rettskilde": "Lov om forvaltning av viltlevande marine ressursar (havressurslova)",
+     "bestemmelse": "§ 39",
+     "eid": "https://lovdata.no/eli/lov/2008/06/06/37/nor/§39",
+     "tekst": "1 Eigaren eller brukaren av haustings- eller transportfartøy og den som tek imot fangst, skal skrive ut ein landingssetel med opplysningar om fangsten. Dette gjeld uansett om fangsten vert overført til anlegg på land, anna fartøy eller til oppbevaring i sjø.\n2 Eigaren eller brukaren av haustings- eller transportfartøy og den som kjøper fangst i første hand, skal skrive ut ein sluttsetel med opplysningar om fangsten.\n3 Departementet kan i forskrift gje nærare reglar om omfanget av pliktene i første og andre ledd, mellom anna korleis setelen skal førast, kva slags opplysningar setelen skal innehalde, og om oppbevaring og innsending av setelen.\n4 Departementet kan i forskrift fastsetje at dei som er nemnde i første og andre ledd, skal sende førehandsvarsel til styresmaktene om kvar, korleis og når landing eller mottak av fangst skal skje, kva slags opplysningar om fangsten førehandsvarselet skal innehalde, og at førehandsvarsel skal sendast ei viss tid før fangsten kan landast."
+    }
+   ]
+  },
+  {
+   "id": "kr012",
+   "kilde": "altinn_ressurs",
+   "skjema": "Kommunal vielse - ettersending av dokumentasjon",
+   "beskrivelse": null,
+   "url": "https://nfk.apps.altinn.no/nfk/kommunal-vielse-dokumentasjon/",
+   "aktor": "kommune",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om ekteskap (ekteskapsloven)",
+     "bestemmelse": "§ 12 a",
+     "eid": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12a",
+     "tekst": "1 Kommunen skal ha et tilbud om vigsel for kommunens innbyggere og personer som ikke er bosatt i Norge, men som fyller vilkårene for å inngå ekteskap i Norge etter kapittel 1.\n2 Departementet kan gi forskrift om kommunalt vigselstilbud med regler om at vigselstilbudet skal være tilgjengelig og om betaling for vigsler."
+    }
+   ]
+  },
+  {
+   "id": "kr013",
+   "kilde": "altinn_ressurs",
+   "skjema": "Innlevering av skattemelding for formue og inntekt",
+   "beskrivelse": "Skattemelding for formues- og inntektsskatt, person og næring.",
+   "url": "https://skd.apps.altinn.no/skd/formueinntekt-skattemelding-v2/",
+   "aktor": "Skatteetaten",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+     "bestemmelse": "§ 8-2",
+     "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2",
+     "tekst": "1 (1) Skattemelding med opplysninger om den skattepliktiges formue og inntekt, fradragsposter og andre opplysninger som har betydning for fastsetting av skattegrunnlaget etter kapittel 9, skal leveres av den som\n2 (2) Foreldre skal ta barns formue og inntekt med i sin skattemelding når fastsettingen skal skje samlet med foreldrenes formue og inntekt. Barn som ikke har annen inntekt eller formue, er fritatt fra å levere skattemelding.\n3 (3) Skattemyndighetene kan utstede skattemeldinger med forhåndsutfylt informasjon som har betydning for fastsetting av skattegrunnlaget etter kapittel 9. Skattemyndighetene kan endre skattemeldingen med opplysninger som nevnt i første punktum, før meldingen er levert av den skattepliktige, dersom den skattepliktige blir varslet om dette.\n4 (4) Lønnstakere og pensjonister som mottar forhåndsutfylt skattemelding for formues- og inntektsskatt, kan unnlate å levere skattemeldingen når meldingen er riktig og fullstendig utfylt. Hvis skattemeldingen ikke er levert innen leveringsfristens utløp, anses den skattepliktige for å ha gitt de opplysningene som framgår av den forhåndsutfylte skattemeldingen.\n5 (5) Skattepliktig som bare har inntekt som skattlegges etter kapittel 20 i skatteloven (kildeskatteordning), er fritatt fra å levere skattemelding."
+    }
+   ]
+  },
+  {
+   "id": "kr014",
+   "kilde": "altinn_ressurs",
+   "skjema": "Melding om elulykke",
+   "beskrivelse": "Brukes av privatpersoner og virksomheter for å rapportere alle ulykker og uhell forårsaket av strøm eller lysbue, samt skader på anlegg eller eiendom forårsaket av elektrisitet, når hendelsen har eller kunne ha fått konsekvenser for liv, helse, miljø eller materielle verdier.",
+   "url": "https://dsb.apps.altinn.no/dsb/melding-om-elulykke/",
+   "aktor": "Direktoratet for samfunnssikkerhet og beredskap",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om tilsyn med elektriske anlegg og elektrisk utstyr (el-tilsynsloven)",
+     "bestemmelse": "§ 3 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1929/05/24/4/nor/§3/ledd-1",
+     "tekst": "Kongen anordner i den utstrekning det finnes nødvendig offentlig tilsyn med elektriske anlegg og elektrisk utstyr. Kongen kan bestemme hvem som på sentralt nivå skal føre tilsyn med at bestemmelsene gitt i eller i medhold av denne lov blir overholdt. Dette sentrale tilsyn er tilsynsmyndighet etter denne lov."
+    }
+   ]
+  },
+  {
+   "id": "kr015",
+   "kilde": "altinn_ressurs",
+   "skjema": "ra0820-01",
+   "beskrivelse": null,
+   "url": "https://ssb.apps.altinn.no/ssb/ra0820-01/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    },
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 andre ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2",
+     "tekst": "(2) Statistisk sentralbyrå kan gi forskrift om opplysningsplikt og pålegge opplysningsplikt i enkelttilfeller."
+    }
+   ]
+  },
+  {
+   "id": "kr016",
+   "kilde": "altinn_ressurs",
+   "skjema": "Søknad om tildeling av prosjektområder",
+   "beskrivelse": null,
+   "url": "https://oed.apps.altinn.no/oed/havvind-utsira-nord/",
+   "aktor": "Energidepartementet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om fornybar energiproduksjon til havs (havenergilova)",
+     "bestemmelse": "§ 2-3",
+     "eid": "https://lovdata.no/eli/lov/2010/06/04/21/nor/§2-3",
+     "tekst": "1 Eitt eller fleire område innanfor eit område som er opna etter § 2-2, skal som hovudregel lysast ut og tildelast gjennom konkurranse. Departementet kan i særlege tilfelle tildele eit område etter søknad utan utlysing og konkurranse. Det kan bli kravd vederlag for tildelinga.\n2 Ved utlysinga skal departementet avgjere om tildelinga av eit område skal skje ved auksjon, ved ei vurdering av søkarane på grunnlag av objektive og ikkje-diskriminerande vilkår eller ved ein kombinasjon. Ved tildeling på ein annan måte enn ved auksjon, fastset departementet storleiken på det eventuelle vederlaget.\n3 Ved tildeling av areal må søkarar ha tilfredsstillande teknisk kompetanse og finansiell styrke, og oppfylle relevante krav til helse, miljø og sikkerheit. Departementet kan krevje at aktørane som vil delta i ein konkurranse om tildeling av areal skal prekvalifiserast før deltakinga. Ved utlysing kan departementet også sette andre objektive og ikkje-diskriminerande vilkår.\n4 Den som får tildelt eit område får ein tidsavgrensa einerett til å gjennomføre ei prosjektspesifikk konsekvensutgreiing og å søke om konsesjon etter § 3-1 for produksjonsanlegg innanfor området.\n5 Departementet kan gi forskrift om vilkår for tildeling av område etter denne paragrafen."
+    }
+   ]
+  },
+  {
+   "id": "kr017",
+   "kilde": "altinn_ressurs",
+   "skjema": "Tilgang og bruk av hydrogen (RA-0843)",
+   "beskrivelse": "Statistikken skal gi oss en oversikt over tilgang og bruk av hydrogen til energiformål og andre formål i Norge. Hydrogenstatistikk er fra og med 2025 obligatorisk å rapportere til Eurostat, som er EUs statistikk kontor. Statistikken vil på sikt også inngå i Energibalansen for Norge for å få en mer komplett oversikt over alle energikilder. Energibalansen er et viktig informasjonsgrunnlag for departementer, næringsliv, forskere, politikere og media, og brukes også i utslippsberegninger for Norge.",
+   "url": "https://ssb.apps.altinn.no/ssb/ra0843-01/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    },
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 andre ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2",
+     "tekst": "(2) Statistisk sentralbyrå kan gi forskrift om opplysningsplikt og pålegge opplysningsplikt i enkelttilfeller."
+    }
+   ]
+  },
+  {
+   "id": "kr018",
+   "kilde": "altinn_ressurs",
+   "skjema": "SIV-1013 Svar på innkalling til kurs i Sivilforsvaret",
+   "beskrivelse": null,
+   "url": "https://dsb.apps.altinn.no/dsb/siv-1013-svar-kurs/",
+   "aktor": "Direktoratet for samfunnssikkerhet og beredskap",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om sivil beskyttelse og beredskap (sivilbeskyttelsesloven)",
+     "bestemmelse": "§ 9",
+     "eid": "https://lovdata.no/eli/lov/2010/06/25/45/nor/§9",
+     "tekst": "1 Tjenestepliktige innkalles til tjeneste i samsvar med Sivilforsvarets behov. Innkallingen skal inneholde informasjon om oppmøtetidspunkt, tjenestested og tjenestens lengde.\n2 De som blir innkalt plikter å møte på kurs, øvelser og innsatser og å rette seg etter ordrer og instrukser for tjenesten. Den tjenestepliktige kan ikke forlate tjenesten uten tillatelse.\n3 Tjenestepliktige kan pålegges å gjøre tjeneste som befal eller instruktør.\n4 Vernepliktige kan ikke kalles inn til eller beholdes i tjeneste i Sivilforsvaret dersom dette hindrer utførelse av militær tjenesteplikt.\n5 Departementet kan gi forskrift om gjennomføringen av sivilforsvarstjenesten, blant annet om innkalling til kurs, øvelser og innsatser, og om godtgjøring for slik tjeneste. Departementet kan gi forskrift om fritak fra tjeneste, blant annet om midlertidig fritak når samfunnsinteresser eller vektige velferdsgrunner krever det, og om midlertidig fritak for ansatte i virksomheter som ivaretar eller understøtter kritiske samfunnsfunksjoner."
+    }
+   ]
+  },
+  {
+   "id": "kr019",
+   "kilde": "altinn_ressurs",
+   "skjema": "Søknad om dispensasjon fra taushetsplikt",
+   "beskrivelse": "Skjema for virksomheter som søker om dispensasjon fra taushetsplikten for tilgang til helseopplysninger fra pasientjournaler eller helseregistre.",
+   "url": "https://hdir.apps.altinn.no/hdir/dispensasjon-fra-taushetsplikt/",
+   "aktor": "Helsedirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om helseregistre og behandling av helseopplysninger (helseregisterloven)",
+     "bestemmelse": "§ 19 e",
+     "eid": "https://lovdata.no/eli/lov/2014/06/20/43/nor/§19e",
+     "tekst": "1 Departementet kan etter søknad bestemme at helseopplysninger fra helseregistre skal tilgjengeliggjøres uten hinder av taushetsplikt etter § 17, når\n2 Det skal ikke tilgjengeliggjøres flere opplysninger enn det som er nødvendig for formålet. Opplysningene skal tilgjengeliggjøres uten navn, fødselsnummer eller andre personidentifiserende kjennetegn med mindre slike opplysninger av særlige grunner er nødvendige.\n3 Departementet kan sette som vilkår for tilgjengeliggjøring at mottakeren setter i verk særlige tiltak for å verne den registrertes grunnleggende rettigheter og interesser.\n4 Det kan bare gis dispensasjon dersom tilgjengeliggjøringen er ubetenkelig ut fra etiske, medisinske og helsefaglige hensyn og ikke vil true samfunnets evne til å verne grunnleggende verdier og funksjoner og ikke sette liv og helse i fare. For tilgjengeliggjøring til medisinsk og helsefaglig forskning skal mottakeren ha fått forhåndsgodkjenning fra den regionale komiteen for medisinsk og helsefaglig forskningsetikk, jf. helseforskningsloven § 33.\n5 Myndigheten etter første ledd kan delegeres til et underordnet forvaltningsorgan eller legges til den regionale komiteen for medisinsk og helsefaglig forskningsetikk."
+    }
+   ]
+  },
+  {
+   "id": "kr020",
+   "kilde": "altinn_ressurs",
+   "skjema": "Søknad om endring av gitt tillatelse",
+   "beskrivelse": "Søknad om endring av gitt tillatelse",
+   "url": "https://dibk.apps.altinn.no/dibk/es-v2/",
+   "aktor": "kommune",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 20-1 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-1/ledd-1",
+     "tekst": "Følgende tiltak omfattes av byggesaksbestemmelsene i denne lov:"
+    }
+   ]
+  },
+  {
+   "id": "kr021",
+   "kilde": "altinn_ressurs",
+   "skjema": "Overnattingsvirksomhet på hotell (RS-0297)",
+   "beskrivelse": "Maskinell løsning - Overnattingsvirksomhet på hotell",
+   "url": "https://ssb.apps.altinn.no/ssb/rs0297-01/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    },
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 andre ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2",
+     "tekst": "(2) Statistisk sentralbyrå kan gi forskrift om opplysningsplikt og pålegge opplysningsplikt i enkelttilfeller."
+    }
+   ]
+  },
+  {
+   "id": "kr022",
+   "kilde": "altinn_ressurs",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-0825)",
+   "beskrivelse": null,
+   "url": "https://ssb.apps.altinn.no/ssb/ra0825-01/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    }
+   ]
+  },
+  {
+   "id": "kr023",
+   "kilde": "altinn_ressurs",
+   "skjema": "Direkte opprettet kontrollerklæring",
+   "beskrivelse": "Direkte opprettet kontrollerklæring",
+   "url": "https://dibk.apps.altinn.no/dibk/ko-v2/",
+   "aktor": "Direktoratet for byggkvalitet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 24-2",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§24-2",
+     "tekst": "1 Kontroll skal gjennomføres uavhengig og helhetlig, og skal ivareta grenseflater mellom forskjellige fagområder.\n2 Kontroll skal gjennomføres på grunnlag av planer for gjennomføring av tiltaket, som også skal omfatte sluttkontroll. Omfang, detaljering og gjennomføring av kontrollen skal tilpasses arbeidets vanskelighet, risiko for og konsekvenser ved feil, og foretakenes pålitelighet og dugelighet.\n3 Tiltakshaver og de ansvarlige foretak har plikt til å gi de opplysninger som er nødvendige for gjennomføringen av kontrollen. Ved feil som er påpekt av kontrollforetaket, og som ikke blir rettet, og ved uenighet om tekniske løsninger, skal kontrollforetaket informere kommunen.\n4 Departementet gir forskrifter om gjennomføring av kontroll."
+    },
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 24-1",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§24-1",
+     "tekst": "1 Ansvarlig prosjekterende og ansvarlig utførende skal ha system for å sikre og dokumentere at plan- og bygningslovgivningens krav er oppfylt. I tillegg skal det gjennomføres uavhengig kontroll av ansvarlige kontrollforetak når:\n2 Kommunen kan gjøre unntak fra krav om uavhengig kontroll etter forskrift gitt av departementet.\n3 Departementet gir forskrift om kriterier for når det skal føres uavhengig kontroll etter første ledd bokstav a og b. Departementet kan gi forskrift om uavhengig kontroll av særskilte områder ved fare eller andre samfunnsmessig viktige forhold."
+    }
+   ]
+  },
+  {
+   "id": "kr024",
+   "kilde": "altinn_ressurs",
+   "skjema": "Klage på faktura knyttet til utskrivningsklar pasient",
+   "beskrivelse": "Dette er et skjema som kan benyttes når kommuner oppdager feil i fakturagrunnlaget for dagbot for utskrivningsklare pasienter fra Helse Møre og Romsdal HF",
+   "url": "https://hemit.apps.altinn.no/hemit/fakturaklage-hmr-hf/",
+   "aktor": "Helse Møre og Romsdal",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+     "bestemmelse": "§ 7-2 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+    }
+   ]
+  },
+  {
+   "id": "kr025",
+   "kilde": "altinn_ressurs",
+   "skjema": "Høring og offentlig ettersyn",
+   "beskrivelse": null,
+   "url": "https://dibk.apps.altinn.no/dibk/uttalelse-hoffe/",
+   "aktor": "kommune",
+   "art": "informasjon",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 12-10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§12-10/ledd-1",
+     "tekst": "Forslag til reguleringsplan sendes på høring og legges ut til offentlig ettersyn. Planforslaget gjøres tilgjengelig på internett. Frist for å gi uttalelse og eventuelt fremme innsigelse skal være minst seks uker. Dersom reguleringsplan er underlagt krav om konsekvensutredning etter § 4-2, skal konsekvensutredningen følge planforslaget."
+    }
+   ]
+  },
+  {
+   "id": "kr026",
+   "kilde": "altinn_ressurs",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-1407)",
+   "beskrivelse": "SSB trenger opplysninger for å lage statistikk som beskriver økonomisk aktivitet i ulike næringer. Dere skal gi opplysninger samlet for hele foretaket (den juridiske enheten). For foretak som har to eller flere virksomheter, skal dere fordele opplysningene på de enkelte virksomhetene (underenhetene). Da får vi en oversikt over det norske næringslivet både på geografisk nivå og etter næring. Viktige brukere av statistikken er planleggere, aktører i næringslivet og interesseorganisasjoner. Også i den politiske debatten og i den økonomiske politikken er den av stor betydning. Ikke minst er statis …",
+   "url": "https://ssb.apps.altinn.no/ssb/ra1407-02/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    },
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 andre ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2",
+     "tekst": "(2) Statistisk sentralbyrå kan gi forskrift om opplysningsplikt og pålegge opplysningsplikt i enkelttilfeller."
+    }
+   ]
+  },
+  {
+   "id": "kr027",
+   "kilde": "altinn_ressurs",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-0827)",
+   "beskrivelse": null,
+   "url": "https://ssb.apps.altinn.no/ssb/ra0827-01/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    }
+   ]
+  },
+  {
+   "id": "kr028",
+   "kilde": "altinn_ressurs",
+   "skjema": "Korrespondanse til Patentstyret (PS-002)",
+   "beskrivelse": "Bruk dette skjemaet hvis du skal sende inn svar eller andre meldinger til Patentstyret i varemerke-, design- og patentsaker. Vær oppmerksom på at det finnes egne skjemaer for å sende inn nye søknader og for enkelte andre henvendelser.",
+   "url": "https://pat.apps.altinn.no/pat/correspondence/",
+   "aktor": "Patentstyret",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om patenter (patentloven)",
+     "bestemmelse": "§ 8",
+     "eid": "https://lovdata.no/eli/lov/1967/12/15/9/nor/§8",
+     "tekst": "1 Søknad om patent inngis skriftlig til Patentstyret eller, i tilfelle som omhandles i kapittel 3, til patentmyndighet eller internasjonal organisasjon som angitt i § 28.\n2 Søknaden skal inneholde en beskrivelse av oppfinnelsen, innbefattet tegninger når slike er nødvendige, samt patentkrav som angir oppfinnelsen som søkes beskyttet ved patentet, og er klare, tydelige og har støtte i beskrivelsen. Den omstendighet at oppfinnelsen gjelder en kjemisk forbindelse, medfører ikke at en bestemt anvendelse må angis i patentkravet. Beskrivelsen skal være så tydelig at en fagperson på grunnlag av denne skal kunne utøve oppfinnelsen. En oppfinnelse som gjelder eller anvender biologisk materiale, skal i tilfelle som nevnt i § 8 a, bare anses tilstrekkelig tydelig angitt såfremt også vilkårene i § 8 a er oppfylt. Dersom oppfinnelsen gjelder eller anvender biologisk materiale som allerede forekommer i naturen, skal det fremgå tydelig av søknaden hvordan materialet kan utnyttes industrielt.\n3 Søknaden skal dessuten inneholde et sammendrag av beskrivelse og patentkrav. Sammendraget skal bare tjene som teknisk informasjon og må ikke tillegges betydning i andre henseender.\n4 I søknaden skal oppfinnerens navn angis. Søkes patent av en annen enn oppfinneren, skal søknaden inneholde en erklæring fra søkeren om at vedkommende har rett til oppfinnelsen. Hvis Patentstyret finner grunn til å tvile på at søkeren har rett til oppfinnelsen, kan retten kreves dokumentert.\n5 Søkeren skal betale fastsatt søknadsgebyr, ellers henlegges søknaden. For søknaden skal også betales fastsatt årsavgift for hvert avgiftsår som begynner før søknaden er endelig avgjort.\n6 Et avgiftsår etter denne lov omfatter ett år og regnes første gang fra den dag da søknaden ble inngitt og deretter fra den tilsvarende dag i kalenderåret."
+    }
+   ]
+  },
+  {
+   "id": "kr029",
+   "kilde": "altinn_ressurs",
+   "skjema": "Serverings-, salgs- og skjenkebevilling",
+   "beskrivelse": "Digitale Helgeland har utviklet en felles digital tjeneste i Altinn Studio for søknad om: • Serveringsbevilling – for drift av serveringssteder som tilbyr mat og/eller drikke • Salgsbevilling – for salg av alkoholholdige drikkevarer i butikk • Fast skjenkebevilling – for alkoholservering i faste lokaler • Skjenkebevilling til arrangement – for alkoholservering ved enkeltanledninger",
+   "url": "https://dihe.apps.altinn.no/dihe/soknad-bevillinger/",
+   "aktor": "kommune",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+     "bestemmelse": "§ 1-7 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7/ledd-1",
+     "tekst": "Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner."
+    }
+   ]
+  },
+  {
+   "id": "kr030",
+   "kilde": "altinn_ressurs",
+   "skjema": "Mottak og produksjon av vegetabiler",
+   "beskrivelse": "Personer eller virksomheter skal bruke skjemaet til å registrere mottak og produksjon av vegetabiler. Skjemaet skal også brukes for å søke godkjenning for produksjon av spirer.",
+   "url": "https://mat.apps.altinn.no/mat/mattilsynet-vegetabilier/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om matproduksjon og mattrygghet mv. (matloven)",
+     "bestemmelse": "§ 23 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§23/ledd-1",
+     "tekst": "Mattilsynet fører tilsyn og kan fatte nødvendige vedtak for gjennomføring av bestemmelsene gitt i eller i medhold av denne loven, herunder forby import, eksport og omsetning eller pålegge tilbaketrekning fra markedet, isolasjon, avlivning, destruksjon, kassasjon, båndlegging, merking eller særskilt behandling. Kongen kan delegere myndighet til andre offentlige eller private rettssubjekter og gi bestemmelser om hvem som er klageinstans i slike tilfeller."
+    }
+   ]
+  },
+  {
+   "id": "kr031",
+   "kilde": "altinn_ressurs",
+   "skjema": "Direkte opprettet ansvarsrett",
+   "beskrivelse": "Direkte opprettet ansvarsrett",
+   "url": "https://dibk.apps.altinn.no/dibk/an-v2/",
+   "aktor": "Direktoratet for byggkvalitet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 23-8",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§23-8",
+     "tekst": "1 Departementet kan gi utfyllende forskrifter om innholdet i erklæring om ansvarsrett, om inntreden, gjennomføring og bortfall av ansvar og ansvarsrett, og om å frata foretak ansvarsrett.\n2 Departementet kan gi forskrift om at tiltakshaver kan bygge egen bolig og fritidsbolig, og om ansvarsregler og dokumentasjon i slike tilfeller.\n3 Departementet skal gi forskrifter om ansvarlige foretaks evne til å tilfredsstille kravene til tiltak gitt i eller i medhold av denne lov. Forskriftene kan gjelde kvalifikasjoner i foretakene basert på utdanning og praksis, pålitelighet og dugelighet og rutiner for oppfyllelse av krav til tiltak. Det kan fastsettes forskjellige krav ut fra tiltakets vanskelighetsgrad og konsekvenser av feil, inndelt etter tiltaksklasser."
+    },
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 23-4",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§23-4",
+     "tekst": "1 Ansvarlig søker er tiltakshavers representant overfor kommunen, og har ansvar for at søknaden inneholder nødvendige opplysninger for at kommunen skal kunne ta stilling til om tiltaket er i samsvar med bestemmelser og tillatelser gitt i eller i medhold av denne lov.\n2 Ansvarlig søker skal samordne de ansvarlige prosjekterende, utførende og kontrollerende, og påse at alle oppgaver er belagt med ansvar.\n3 Ansvarlig søker har ansvar for at tiltaket avsluttes ved innsending av nødvendige opplysninger for kommunens utstedelse av ferdigattest."
+    }
+   ]
+  },
+  {
+   "id": "kr032",
+   "kilde": "altinn_ressurs",
+   "skjema": "Bestilling av WIPO DAS-kode, prioritetsdokument eller bekreftelse fra Patentstyret",
+   "beskrivelse": "Bruk dette skjemaet hvis du skal bestille og betale WIPO DAS-kode eller prioritetsbevis til Patentstyret i varemerke -, design- og patentsøknader. Du kan også bestille bekreftelser av varemerke- og designregistreringer. Vi gjør samtidig oppmerksom på at saksdokumenter fra og med 1. april 2012 finnes gratis i søketjenesten vår i alle allment tilgjengelige saker.",
+   "url": "https://pat.apps.altinn.no/pat/prioritetsbevis/",
+   "aktor": "Patentstyret",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om patenter (patentloven)",
+     "bestemmelse": "§ 8",
+     "eid": "https://lovdata.no/eli/lov/1967/12/15/9/nor/§8",
+     "tekst": "1 Søknad om patent inngis skriftlig til Patentstyret eller, i tilfelle som omhandles i kapittel 3, til patentmyndighet eller internasjonal organisasjon som angitt i § 28.\n2 Søknaden skal inneholde en beskrivelse av oppfinnelsen, innbefattet tegninger når slike er nødvendige, samt patentkrav som angir oppfinnelsen som søkes beskyttet ved patentet, og er klare, tydelige og har støtte i beskrivelsen. Den omstendighet at oppfinnelsen gjelder en kjemisk forbindelse, medfører ikke at en bestemt anvendelse må angis i patentkravet. Beskrivelsen skal være så tydelig at en fagperson på grunnlag av denne skal kunne utøve oppfinnelsen. En oppfinnelse som gjelder eller anvender biologisk materiale, skal i tilfelle som nevnt i § 8 a, bare anses tilstrekkelig tydelig angitt såfremt også vilkårene i § 8 a er oppfylt. Dersom oppfinnelsen gjelder eller anvender biologisk materiale som allerede forekommer i naturen, skal det fremgå tydelig av søknaden hvordan materialet kan utnyttes industrielt.\n3 Søknaden skal dessuten inneholde et sammendrag av beskrivelse og patentkrav. Sammendraget skal bare tjene som teknisk informasjon og må ikke tillegges betydning i andre henseender.\n4 I søknaden skal oppfinnerens navn angis. Søkes patent av en annen enn oppfinneren, skal søknaden inneholde en erklæring fra søkeren om at vedkommende har rett til oppfinnelsen. Hvis Patentstyret finner grunn til å tvile på at søkeren har rett til oppfinnelsen, kan retten kreves dokumentert.\n5 Søkeren skal betale fastsatt søknadsgebyr, ellers henlegges søknaden. For søknaden skal også betales fastsatt årsavgift for hvert avgiftsår som begynner før søknaden er endelig avgjort.\n6 Et avgiftsår etter denne lov omfatter ett år og regnes første gang fra den dag da søknaden ble inngitt og deretter fra den tilsvarende dag i kalenderåret."
+    },
+    {
+     "rettskilde": "Lov om patenter (patentloven)",
+     "bestemmelse": "§ 68",
+     "eid": "https://lovdata.no/eli/lov/1967/12/15/9/nor/§68",
+     "tekst": "1 Kongen fastsetter de avgifter og gebyrer som er omhandlet i denne lov, samt de nærmere reglene om betaling av disse. Han kan bestemme at ett eller flere av de første avgiftsår skal være avgiftsfrie. Ved endring av årsavgiftene kan han bestemme at de nye avgifter også skal gjelde for tidligere meddelte patenter.\n2 Kongen fastsetter også gebyrer for innføring i patentregisteret og i Patentstyrets særskilte register over europeiske patentsøknader og for utskrifter, kopier og attester som Patentstyret gir. Gebyrsatsene for utskrifter og kopier skal fastsettes slik at de samlete inntektene ikke blir større enn de faktiske omkostningene ved formidling av informasjonen, med tillegg av en rimelig fortjeneste."
+    }
+   ]
+  },
+  {
+   "id": "kr033",
+   "kilde": "altinn_ressurs",
+   "skjema": "Ny søknad om varemerke, fellesmerke eller garanti- eller kontrollmerke (PS-201)",
+   "beskrivelse": "Bruk dette skjemaet hvis du skal søke om enerett til et varemerke, fellesmerke eller garanti- eller kontrollmerke. Et varemerke er et navn, en logo eller et annet kjennetegn som du kan bruke for å skille varene og tjenestene dine fra andres.",
+   "url": "https://pat.apps.altinn.no/pat/varemerke/",
+   "aktor": "Patentstyret",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om beskyttelse av varemerker (varemerkeloven)",
+     "bestemmelse": "§ 12",
+     "eid": "https://lovdata.no/eli/lov/2010/03/26/8/nor/§12",
+     "tekst": "1 Søknad om registrering av et varemerke leveres skriftlig til Patentstyret.\n2 Søknaden skal oppgi: En søknad om registrering av et fellesmerke eller garanti- eller kontrollmerke skal dessuten angi om det gjelder et fellesmerke eller et garanti- eller kontrollmerke, og inneholde de bestemmelser som er fastsatt for bruken av merket, jf. § 12 a.\n3 Søknaden skal i tillegg oppfylle de kravene som er fastsatt av Kongen i forskrift. Det skal betales fastsatt gebyr, ellers henlegges søknaden."
+    }
+   ]
+  },
+  {
+   "id": "kr034",
+   "kilde": "altinn_ressurs",
+   "skjema": "starteogdrive",
+   "beskrivelse": null,
+   "url": "https://brg.apps.altinn.no/brg/starteogdrive/",
+   "aktor": "Brønnøysundregistrene",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om Foretaksregisteret (foretaksregisterloven)",
+     "bestemmelse": "§ 2-1 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2025/06/20/106/nor/§2-1/ledd-1",
+     "tekst": "(1) Følgende foretak skal registreres i Foretaksregisteret:"
+    }
+   ]
+  },
+  {
+   "id": "kr035",
+   "kilde": "altinn_ressurs",
+   "skjema": "Avtale om direkteoppgjør for kommuner, fylkeskommuner eller foretak",
+   "beskrivelse": "Skjemaet er aktuelt for apotek, bandasjist, privat laboratorium og røntgeninstitutt, sykehus og poliklinikk og andre institusjoner med rett til trygderefusjon.",
+   "url": "https://hdir.apps.altinn.no/hdir/avtale-om-direkteoppgjoer/",
+   "aktor": "Helsedirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om folketrygd (folketrygdloven)",
+     "bestemmelse": "§ 22-2",
+     "eid": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-2",
+     "tekst": "1 Den som gir behandling eller yter tjenester som trygden er stønadspliktig for, kan etter avtale få rett til direkte oppgjør med Arbeids- og velferdsetaten, Helsedirektoratet eller det organ Helsedirektoratet bestemmer. Stønaden blir da utbetalt direkte til behandleren eller tjenesteyteren. Medlemmets betalingsplikt blir tilsvarende redusert.\n2 Departementet gir forskrifter om direkte oppgjør og om adgang for Arbeids- og velferdsetaten og Helsedirektoratet til å nekte direkte oppgjør. Nasjonalt klageorgan for helsetjenesten er klageinstans for vedtak om å nekte direkte oppgjør fattet av Helsedirektoratet eller det organ Helsedirektoratet bestemmer."
+    }
+   ]
+  },
+  {
+   "id": "kr036",
+   "kilde": "altinn_ressurs",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-1100)",
+   "beskrivelse": null,
+   "url": "https://ssb.apps.altinn.no/ssb/ra1100-01/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    }
+   ]
+  },
+  {
+   "id": "kr037",
+   "kilde": "altinn_ressurs",
+   "skjema": "Årsrapport",
+   "beskrivelse": null,
+   "url": "https://nkr.apps.altinn.no/nkr/fastregnskapsrapportering/",
+   "aktor": "Kulturdirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om årsregnskap m.v. (regnskapsloven)",
+     "bestemmelse": "§ 2-1 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§2-1/ledd-1",
+     "tekst": "(1) Regnskapspliktige som er mellomstore eller store foretak, skal for hvert regnskapsår utarbeide årsberetning i samsvar med bestemmelsene i denne loven."
+    }
+   ]
+  },
+  {
+   "id": "kr038",
+   "kilde": "altinn_ressurs",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet (RA-0351)",
+   "beskrivelse": "SSB trenger opplysninger for å lage statistikk som beskriver økonomisk aktivitet i ulike næringer. Dere skal gi opplysninger samlet for hele foretaket (den juridiske enheten). For foretak som har to eller flere virksomheter, skal dere fordele opplysningene på de enkelte virksomhetene (underenhetene). Da får vi en oversikt over det norske næringslivet både på geografisk nivå og etter næring. Viktige brukere av statistikken er planleggere, aktører i næringslivet og interesseorganisasjoner. Også i den politiske debatten og i den økonomiske politikken er den av stor betydning. Ikke minst er statis …",
+   "url": "https://ssb.apps.altinn.no/ssb/ra0351-02/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    }
+   ]
+  },
+  {
+   "id": "kr039",
+   "kilde": "altinn_ressurs",
+   "skjema": "Driftsrapportering",
+   "beskrivelse": null,
+   "url": "https://dmf.apps.altinn.no/dmf/driftsrapportering/",
+   "aktor": "Direktoratet for mineralforvaltning",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om mineralvirksomhet og forvaltning av mineralressurser (mineralloven)",
+     "bestemmelse": "§ 7-3",
+     "eid": "https://lovdata.no/eli/lov/2025/06/20/107/nor/§7-3",
+     "tekst": "1 Tiltakshavere for et meldepliktig uttak etter § 6-1 og tiltakshavere som har driftskonsesjon etter § 6-3, skal årlig rapportere om driften til Direktoratet for mineralforvaltning med Bergmesteren for Svalbard.\n2 Når driften avsluttes eller driftskonsesjon etter § 6-3 opphører, skal tiltakshaveren levere sluttrapport til direktoratet innen tre måneder. Sluttrapporten skal inneholde den informasjonen som er nødvendig for at direktoratet skal kunne kontrollere at driften er avsluttet i samsvar med driftsplanen og krav fastsatt i eller med hjemmel i denne loven. I tillegg kan direktoratet kreve at tiltakshaveren vederlagsfritt skal overlevere et representativt utvalg av prøvematerialet. Direktoratet kan forlenge fristen med inntil seks måneder dersom det er særlige grunner til det. Rapporteringsplikten etter dette leddet gjelder tilsvarende når driftskonsesjon faller bort etter § 6-8."
+    }
+   ]
+  },
+  {
+   "id": "kr040",
+   "kilde": "altinn_ressurs",
+   "skjema": "Støyklageskjema",
+   "beskrivelse": null,
+   "url": "https://lt.apps.altinn.no/lt/noise-complaint/",
+   "aktor": "Luftfartstilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om luftfart (luftfartsloven)",
+     "bestemmelse": "§ 9-1 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1993/06/11/101/nor/§9-1/ledd-1",
+     "tekst": "Departementet gir forskrifter om"
+    }
+   ]
+  },
+  {
+   "id": "kr041",
+   "kilde": "altinn_ressurs",
+   "skjema": "Uttalelse planvarsel",
+   "beskrivelse": "Berørte parter har anledning til å gi uttalelse til planvarselet.",
+   "url": "https://dibk.apps.altinn.no/dibk/varselplanoppstartuttalelse-v3/",
+   "aktor": "kommune",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 12-8 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§12-8/ledd-1",
+     "tekst": "Når planarbeidet igangsettes, skal berørte offentlige organer og andre interesserte varsles. Når forslagsstilleren er en annen enn planmyndigheten selv, skal planspørsmålet først legges fram for planmyndigheten i møte. Kommunen kan gi råd om hvordan planen bør utarbeides, og kan bistå i planarbeidet. Det skal skrives referat fra møtet. Dersom det er uenighet på vesentlige punkter i oppstartsmøtet om det videre planarbeidet, kan forslagsstilleren kreve spørsmålet forelagt kommunestyret til vurdering."
+    }
+   ]
+  },
+  {
+   "id": "kr042",
+   "kilde": "altinn_ressurs",
+   "skjema": "KRT 1160 AIF-rapportering",
+   "beskrivelse": "Skjemaet benyttes av AIF-forvaltere som har tillatelse fra Finantilsynet til å forvalte alternative investeringsfond og registreringspliktige AIF-forvaltere. Skjemaet benyttes til rapportering for hvert enkelt investeringsfond.",
+   "url": "https://krt.apps.altinn.no/krt/krt-1160a-1/",
+   "aktor": "Finanstilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om verdipapirfond (verdipapirfondloven)",
+     "bestemmelse": "§ 8-6",
+     "eid": "https://lovdata.no/eli/lov/2011/11/25/44/nor/§8-6",
+     "tekst": "1 (1) Departementet kan i forskrift fastsette regler om forvaltningsselskaps plikt til å gi informasjon om verdipapirfond til informasjonsordning for finansielle tjenester."
+    }
+   ]
+  },
+  {
+   "id": "kr043",
+   "kilde": "altinn_ressurs",
+   "skjema": "Søknad om supplerende beskyttelsessertifikat (SPC) og søknad om forlengelse av supplerende beskyttelsessertifikat til Patentstyret (PS-105)",
+   "beskrivelse": "Bruk dette skjemaet hvis du skal søke om supplerende beskyttelsessertifikat for legemidler eller plantefarmasøytiske produkter. Du kan også bruke skjemaet til å søke om forlenget gyldighetstid for supplerende beskyttelsessertifikat for legemidler.",
+   "url": "https://pat.apps.altinn.no/pat/spc/",
+   "aktor": "Patentstyret",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om patenter (patentloven)",
+     "bestemmelse": "a8/ledd-1",
+     "eid": "https://lovdata.no/eli/lov/1967/12/15/9/nor/a8/ledd-1",
+     "tekst": "1. En søknad om sertifikat skal inneholde:"
+    },
+    {
+     "rettskilde": "Lov om patenter (patentloven)",
+     "bestemmelse": "a8/ledd-3",
+     "eid": "https://lovdata.no/eli/lov/1967/12/15/9/nor/a8/ledd-3",
+     "tekst": "3. Søknaden om forlengelse av gyldighetstiden til et allerede utstedt sertifikat skal inneholde opplysningene nevnt i nr. 1 bokstav d) samt en kopi av det utstedte sertifikatet."
+    }
+   ]
+  },
+  {
+   "id": "kr044",
+   "kilde": "altinn_ressurs",
+   "skjema": "Drosjeløyve",
+   "beskrivelse": "Nasjonalt digitalt søknadsskjema for å drive drosjetransport",
+   "url": "https://vigo.apps.altinn.no/vigo/drosjeloyve/",
+   "aktor": "fylkeskommune",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om yrkestransport med motorvogn og fartøy (yrkestransportlova)",
+     "bestemmelse": "§ 4 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2002/06/21/45/nor/§4/ledd-1",
+     "tekst": "(1) Den som mot vederlag vil drive nasjonal eller internasjonal persontransport med motorvogn registrert for meir enn 9 personar, må ha løyve. Det same gjeld den som utfører persontransport mot vederlag på liknande måte som drosje når tilbod om transport vert retta til ålmenta på offentleg plass eller via digitale plattformer."
+    }
+   ]
+  },
+  {
+   "id": "kr045",
+   "kilde": "altinn_ressurs",
+   "skjema": "Forhåndsgodkjenning av innreise for kjærestebesøk",
+   "beskrivelse": null,
+   "url": "https://udi.apps.altinn.no/udi/kjaerestebesok/",
+   "aktor": "Utlendingsdirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om utlendingers adgang til riket og deres opphold her (utlendingsloven)",
+     "bestemmelse": "§ 9",
+     "eid": "https://lovdata.no/eli/lov/2008/05/15/35/nor/§9",
+     "tekst": "1 Utlendinger må ha visum til Norge for å kunne reise inn i riket, med mindre Kongen i forskrift har gjort unntak fra dette kravet. En utlending som er på norsk grense og som søker beskyttelse (asyl) etter reglene i kapittel 4, eller for øvrig gir opplysninger som tyder på at vernet mot utsendelse etter § 73 vil komme til anvendelse, har likevel rett til innreise uten visum, med mindre\n2 Utlendinger som har oppholdstillatelse utstedt av et land som deltar i Schengensamarbeidet (Schengenland), slik dette er definert i forskrift, og har gyldig reisedokument, er unntatt fra visumplikt.\n3 Visum utstedt av et Schengenland gir rett til innreise og opphold i riket i den perioden visumet gjelder for, når denne retten fremgår av visumet.\n4 Samlet oppholdstid på Schengenterritoriet for en utlending som er unntatt fra visumplikten i medhold av første eller annet ledd, eller som har adgang til innreise og opphold etter tredje ledd, kan ikke overstige tre måneder i løpet av en periode på seks måneder.\n5 Kongen kan gi nærmere regler i forskrift, herunder om hvem som er unntatt fra visumplikt etter annet ledd og om tidsberegningen i fjerde ledd.\n6 Beslutninger som treffes av Kongen i statsråd i medhold av første ledd bokstav a, skal fortrinnsvis gjelde for to uker og maksimalt seks uker. Det gjelder ikke plikt til forhåndsvarsling etter forvaltningsloven § 37. Beslutningene kan bare fornyes én gang, men ytterligere én gang dersom behovet oppstår når Stortinget ikke er samlet.\n7 Avgjørelse om tillatelse til innreise etter første ledd bokstav a og b kan treffes av politiet og anses ikke som enkeltvedtak."
+    },
+    {
+     "rettskilde": "Lov om utlendingers adgang til riket og deres opphold her (utlendingsloven)",
+     "bestemmelse": "§ 10",
+     "eid": "https://lovdata.no/eli/lov/2008/05/15/35/nor/§10",
+     "tekst": "1 En søker har rett til visum for besøk inntil tre måneder i løpet av en periode på seks måneder når følgende vilkår er oppfylt: For øvrig må det være i samsvar med kriteriene for visumutstedelse som følger av Schengensamarbeidet å utstede visum. Kongen kan gi utfyllende bestemmelser i forskrift, herunder om krav til reise- og sykeforsikring som følger av Schengensamarbeidet.\n2 Det kan gjøres unntak fra retten til visum etter første ledd dersom innvandringsregulerende hensyn taler mot at visum gis, eller det foreligger omstendigheter som ville gitt grunn til å nekte utlendingen adgang til riket eller opphold i medhold av andre bestemmelser i loven.\n3 I avveiningen etter annet ledd skal det særlig legges vekt på barns behov for kontakt med foreldrene.\n4 Visum kan nektes dersom det er sannsynlig at søkeren eller dennes særkullsbarn vil bli mishandlet eller grovt utnyttet.\n5 Visum kan gis for en eller flere innreiser. Bestemmelsen i § 9 fjerde ledd gjelder tilsvarende.\n6 Kongen kan i forskrift gi utfyllende regler om vilkårene for å innvilge visum etter første ledd og om varigheten og innholdet av slikt visum. Kongen kan også gi regler i forskrift om transittvisum og lufthavntransittvisum, og om visum til familiemedlemmer til utlendinger som er omfattet av EØS-avtalen eller EFTA-konvensjonen."
+    }
+   ]
+  },
+  {
+   "id": "kr046",
+   "kilde": "altinn_ressurs",
+   "skjema": "KRT-3011 Søknad om tillatelse og melding om registrering av låneformidlingsvirksomhet",
+   "beskrivelse": "For å fylle ut og sende inn dette skjemaet trenger du tilgangspakken Starte, endre og avvikle virksomhet.Du kan se hvilke tilganger du har på siden for tilgangsstyring. Om du ikke har tilgang, må du få noen med rettigheter til å delegere det til deg.",
+   "url": "https://krt.apps.altinn.no/krt/krt-3011a-1/",
+   "aktor": "Finanstilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om finansforetak og finanskonsern (finansforetaksloven)",
+     "bestemmelse": "§ 3-1 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2015/04/10/17/nor/§3-1/ledd-1",
+     "tekst": "(1) Søknad om tillatelse, godkjennelse eller samtykke etter denne loven sendes Finanstilsynet."
+    }
+   ]
+  },
+  {
+   "id": "kr047",
+   "kilde": "altinn_ressurs",
+   "skjema": "Statistikk",
+   "beskrivelse": null,
+   "url": "https://nkr.apps.altinn.no/nkr/faststatistikk/",
+   "aktor": "Kulturdirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    }
+   ]
+  },
+  {
+   "id": "kr048",
+   "kilde": "altinn_ressurs",
+   "skjema": "Krav om salær til rettshjelp",
+   "beskrivelse": "Krav om salær til rettshjelp",
+   "url": "https://staf.apps.altinn.no/staf/rapp-advokat-arbeidsoppgave/",
+   "aktor": "statsforvalter",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om fri rettshjelp [rettshjelploven]",
+     "bestemmelse": "§ 3",
+     "eid": "https://lovdata.no/eli/lov/1980/06/13/35/nor/§3",
+     "tekst": "1 Kongen fastsetter regler om godtgjøring for bistand etter denne lov.\n2 For arbeid som betales av det offentlige kan det ikke kreves eller mottas ytterligere vederlag av klienten.\n3 I saker for domstolene betaler ikke det offentlige merutgifter som følge av at det er valgt advokat med kontor utenfor rettskretsen. I andre saker betaler ikke det offentlige merutgifter som følge av at det er valgt advokat eller rettshjelper utenfor rimelig nærhet av rettshjelpsmottagerens bosted eller oppholdssted.\n4 Departementet kan i forskrift gi regler om unntak fra tredje ledd."
+    }
+   ]
+  },
+  {
+   "id": "kr049",
+   "kilde": "altinn_ressurs",
+   "skjema": "Søknad om godkjenning for refusjon for medisinsk forbruksmateriell eller næringsmidler",
+   "beskrivelse": null,
+   "url": "https://hdir.apps.altinn.no/hdir/fjerning-av-produkter/",
+   "aktor": "Helsedirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om folketrygd (folketrygdloven)",
+     "bestemmelse": "§ 5-14",
+     "eid": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§5-14",
+     "tekst": "1 Trygden yter stønad til dekning av utgifter til\n2 Det er et vilkår for rett til stønad at medlemmet har behov for langvarig bruk av legemidlet, det medisinske utstyret eller forbruksmateriellet.\n3 Legemidlet, det medisinske utstyret og forbruksmateriellet må være forskrevet av lege til bruk utenom sykehus.\n4 Departementet gir forskrifter om stønad etter denne paragrafen."
+    },
+    {
+     "rettskilde": "Lov om folketrygd (folketrygdloven)",
+     "bestemmelse": "§ 21-11 a",
+     "eid": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11a",
+     "tekst": "1 Helsedirektoratet skal forvalte kapittel 5, sikre rett ytelse til den enkelte og ha ansvaret for å følge opp og kontrollere tjenester, ytelser og utbetalinger.\n2 Vedtak om ytelser etter kapittel 5 fattes av Helsedirektoratet. Helsedirektoratet kan delegere vedtakskompetansen til underliggende organer eller, etter godkjenning fra departementet, til Arbeids- og velferdsdirektoratet. Nasjonalt klageorgan for helsetjenesten er klageinstans. Når slike vedtak er lite inngripende overfor den enkelte, kan vedtakene være utelukkende basert på automatisert behandling av helseopplysninger eller andre personopplysninger. Bestemmelsene om Helsedirektoratet i tredje og fjerde ledd gjelder tilsvarende for det organet Helsedirektoratet delegerer vedtakskompetanse til, og for Nasjonalt klageorgan for helsetjenesten.\n3 Arbeids- og velferdsforvaltningsloven § 6 og § 7 første og tredje ledd gjelder tilsvarende for Helsedirektoratet ved behandling av saker etter kapittel 5. Den særskilte taushetsplikten gjelder likevel bare for opplysninger om stønadstakere og andre privatpersoner.\n4 Arbeids- og velferdsetaten plikter uten hinder av taushetsplikt å opplyse til Helsedirektoratet om et medlem er minstepensjonist.\n5 Helsedirektoratet plikter å utlevere opplysninger til Kommunalt pasient- og brukerregister som bestemt i forskrift etter sjuende ledd og helseregisterloven § 11 andre ledd bokstav j. Utleveringen kan skje uten hinder av taushetsplikt.\n6 Pasientjournalloven og helseregisterloven får ikke anvendelse på behandling av helseopplysninger i saker etter kapittel 5.\n7 Ved behandling av personopplysninger i saker etter kapittel 5 er Helsedirektoratet behandlingsansvarlig, jf. personvernforordningen artikkel 4 nr. 7. Nasjonalt klageorgan for helsetjenesten er behandlingsansvarlig ved behandling av klage på vedtak etter kapittel 5. Departementet kan i forskrift gi nærmere regler om behandlingsansvaret til Helsedirektoratet og Nasjonalt klageorgan for helsetjenesten.\n8 Departementet kan i forskrift gi nærmere bestemmelser om behandling av opplysningene i saker etter kapittel 5, blant annet om automatiserte vedtak, informasjonssikkerhet, internkontroll og utlevering av opplysninger til Kommunalt pasient- og brukerregister. Forskriften kan gi adgang til å fatte automatiserte vedtak selv om vedtaket ikke er lite inngripende overfor den enkelte.\n9 Innkrevingsmyndigheten eller den Helsedirektoratet bestemmer, opptrer på vegne av staten ved tvangsforretning for namsfogden og annen rettslig inndriving og sikring av krav som skriver seg fra direktoratets forvaltning av kapittel 5 samt forhandlinger etter gjeldsordningsloven."
+    }
+   ]
+  },
+  {
+   "id": "kr050",
+   "kilde": "altinn_ressurs",
+   "skjema": "Registrering",
+   "beskrivelse": "Tjenesten kan brukes av alle privatpersoner og virksomheter, men krever at du logger inn med ID-porten (sikkerhetsnivå 3 eller høyere).",
+   "url": "https://brg.apps.altinn.no/brg/virksomhetsregistrering/",
+   "aktor": "Brønnøysundregistrene",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om Enhetsregisteret (enhetsregisterloven)",
+     "bestemmelse": "§ 5-1",
+     "eid": "https://lovdata.no/eli/lov/2025/06/20/105/nor/§5-1",
+     "tekst": "1 (1) Registreringspliktige enheter skal meldes til og registreres i Enhetsregisteret senest samtidig med at enheten registreres i tilknyttet register.\n2 (2) Melding om nyregistrering i Enhetsregisteret kan sendes til Enhetsregisteret eller til tilknyttet register der enheten har registreringsplikt.\n3 (3) Melding om nyregistrering skal inneholde opplysninger som nevnt i kapittel 4.\n4 (4) Hvis Enhetsregisteret mottar en melding om nyregistrering som inneholder opplysninger som et tilknyttet register har ansvaret for å kontrollere, skal Enhetsregisteret videresende meldingen til dette registeret.\n5 (5) Hvis et tilknyttet register mottar melding om nyregistrering, jf. andre ledd, eller får tilsendt slik melding fra Enhetsregisteret, jf. fjerde ledd, skal det tilknyttede registeret sende opplysninger som nevnt i kapittel 4 til Enhetsregisteret straks det tilknyttede registeret har kontrollert opplysningene og funnet disse i orden.\n6 (6) Melding om nyregistrering av utenlandsk foretak skal behandles av Enhetsregisteret innen ti virkedager etter at meldingen kom inn til registeret. Dersom fristen i første punktum ikke kan overholdes, skal Enhetsregisteret straks underrette innsenderen om forsinkelsen og årsaken til denne."
+    },
+    {
+     "rettskilde": "Lov om Enhetsregisteret (enhetsregisterloven)",
+     "bestemmelse": "§ 3-1",
+     "eid": "https://lovdata.no/eli/lov/2025/06/20/105/nor/§3-1",
+     "tekst": "1 (1) Følgende enheter skal registreres i Enhetsregisteret hvis de registreres i et tilknyttet register:\n2 (2) Registreringsplikten etter første ledd bokstav a gjelder ikke dødsbo og felleseiebo som identifiseres ved fødselsnummer, og indre selskaper.\n3 (3) Andre enheter enn de som er nevnt i første ledd, skal registreres i Enhetsregisteret dersom dette er fastsatt i eller i medhold av lov."
+    }
+   ]
+  },
+  {
+   "id": "ko001",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Ajourhold av reindriftens arealbrukskart",
+   "beskrivelse": "Distriktsstyret utnevner en ajourholdsansvarlig som får tilgang til å oppdatere i arealbrukskartet. Distrikter/reinlag som ikke har en ajourholdsansvarlig kan kontakte statsforvalteren i sitt område.",
+   "url": "https://info.altinn.no/skjemaoversikt/landbruksdirektoratet/ajourhold-av-reindriftskart/",
+   "aktor": "Landbruksdirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om reindrift (reindriftsloven)",
+     "bestemmelse": "§ 62 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2007/06/15/40/nor/§62/ledd-1",
+     "tekst": "Distriktsstyret skal utarbeide forslag til distriktsplan for distriktet som skal inneholde de opplysninger om virksomheten i distriktet som er nødvendig for den offentlige planlegging. Distriktsplanen skal vedtas av årsmøtet, jf. § 50 første ledd nr. 3."
+    },
+    {
+     "rettskilde": "Lov om reindrift (reindriftsloven)",
+     "bestemmelse": "§ 62 andre ledd",
+     "eid": "https://lovdata.no/eli/lov/2007/06/15/40/nor/§62/ledd-2",
+     "tekst": "Distriktsplanen skal inneholde:"
+    }
+   ]
+  },
+  {
+   "id": "ko002",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Driftskonsesjon for uttak av mineralforekomster",
+   "beskrivelse": "Foretak som ønsker driftskonsesjon for uttak av mineralforekomster på mer enn 10 000 m3 masse. For å benytte denne tjenesten kreves rollen Utfyller/innsender",
+   "url": "https://info.altinn.no/skjemaoversikt/direktoratet-for-mineralforvaltning-med-bergmesteren-for-svalbard/driftskonsesjon-for-uttak-av-mineralforekomster/",
+   "aktor": "Direktoratet for mineralforvaltning med Bergmesteren for Svalbard",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om mineralvirksomhet og forvaltning av mineralressurser (mineralloven)",
+     "bestemmelse": "§ 6-4 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2025/06/20/107/nor/§6-4/ledd-1",
+     "tekst": "En søknad om driftskonsesjon skal inneholde all informasjon som er nødvendig for å ta stilling til om vilkårene i § 6-3 er oppfylt, inkludert"
+    }
+   ]
+  },
+  {
+   "id": "ko003",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Innfin-Tilleggsspesifikasjoner",
+   "beskrivelse": "Årlig. For ORBOF og PORT er 31. mars innleveringsfristen for år. For FORT er innleveringsfristen for år 15. april.",
+   "url": "https://info.altinn.no/skjemaoversikt/statistisk-sentralbyra/innfin-tilleggsspesifikasjoner/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10",
+     "tekst": "1 (1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum.\n2 (2) Statistisk sentralbyrå kan gi forskrift om opplysningsplikt og pålegge opplysningsplikt i enkelttilfeller.\n3 (3) Opplysninger kan nektes utlevert etter første ledd når unntak er påkrevet av hensyn til nasjonale forsvars- og sikkerhetsinteresser eller politiets kriminalitetsbekjempende virksomhet.\n4 (4) Statistisk sentralbyrå kan fastsette på hvilken måte opplysningene skal gis og hvilken dokumentasjon som skal følge med. Det kan ikke kreves vederlag for kostnader ved å oppfylle opplysningsplikten.\n5 (5) Før Statistisk sentralbyrå beslutter å pålegge opplysningsplikt, skal det foreligge en vurdering av nytten ved å få inn opplysningene, veid opp mot omkostningene for den opplysningspliktige og hvor inngripende behandlingen anses å være for den opplysningene gjelder. Vurderingen skal offentliggjøres.\n6 (6) Departementet kan gi forskrift om opplysningsplikt etter denne bestemmelsen, blant annet om begrensninger i opplysningsplikten."
+    }
+   ]
+  },
+  {
+   "id": "ko004",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Søknad om godkjenning av kjemiske produkter til behandling av drikkevann",
+   "beskrivelse": "Alle som skal behandle drikkevann med kjemiske produkter.",
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/soknad-om-godkjenning-av-kjemiske-produkter-til-behandling-av-drikkevann/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om vannforsyning og drikkevann (drikkevannsforskriften)",
+     "bestemmelse": "§ 14 andre ledd",
+     "eid": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§14/ledd-2",
+     "tekst": "Produsenter og importører skal søke Mattilsynet om godkjenning av vannbehandlingskjemikalier. Søknaden skal minst inneholde den dokumentasjonen som er beskrevet i vedlegg 3. Vannbehandlingskjemikalier kan bare godkjennes dersom bruken ikke medfører helsefarlige mengder stoffer i drikkevannet. Desinfeksjonsmidler skal godkjennes i samsvar med biocidforskriften. Mattilsynet kan trekke tilbake godkjenningen dersom ny informasjon tilsier det."
+    }
+   ]
+  },
+  {
+   "id": "ko005",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Melding om flernasjonale konserns fordeling av inntekt, skatt m.v. som vedlegg (RF-1352)",
+   "beskrivelse": "Du finner mer informasjon på Skatteetaten sin skjemaside.",
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/melding-om-flernasjonale-konserns-fordeling-av-inntekt-skatt-mv-som-vedlegg/",
+   "aktor": "Skatteetaten",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om skatt av formue og inntekt (skatteloven)",
+     "bestemmelse": "§ 10-60 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/03/26/14/nor/§10-60/ledd-1",
+     "tekst": "Bestemmelsene i §§ 10-61 til 10-68 gjelder for deltaker i norsk-kontrollert aksjeselskap og likestilt selskap eller sammenslutning, jf. § 10-1, som er hjemmehørende i lavskattland. Reglene gjelder videre for skattyter som alene eller sammen med andre direkte eller indirekte kontrollerer annen selvstendig innretning eller formuesmasse hjemmehørende i lavskattland, og som skattyteren direkte eller indirekte har fordeler av."
+    }
+   ]
+  },
+  {
+   "id": "ko006",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Klage på myndighetenes fastsetting av formues- og inntektsskatt (RF-1117)",
+   "beskrivelse": "Du finner mer informasjon på Skatteetaten sin skjemaside.",
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/klage-pa-myndighetenes-fastsetting-av-formues-og-inntektsskatt/",
+   "aktor": "Skatteetaten",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+     "bestemmelse": "§ 13-3 andre ledd",
+     "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§13-3/ledd-2",
+     "tekst": "(2) Skatteklagenemnda er klageinstans ved klage over vedtak om fastsetting av formues- og inntektsskatt, Jan Mayen-skatt, artistskatt, merverdiavgift, petroleumsskatt som ikke er omfattet av fjerde ledd, finansskatt på lønn, arbeidsgiveravgift og suppleringsskatt. Det samme gjelder klage over vedtak om registrering eller sletting i Merverdiavgiftsregisteret, når det samtidig klages over vedtak etter § 12-1 som har direkte sammenheng med registrerings- eller slettingsvedtaket. Skatteklagenemnda skal ikke være klageinstans ved klager over vedtak om liten skatteevne etter skatteloven § 17-4. Departementet kan gi forskrift om at Skattedirektoratet gjøres til klageinstans ved klager over vedtak om fastsetting av formues- og inntektsskatt, merverdiavgift og arbeidsgiveravgift når klagen gjelder mindre beløp. Saker som skal avgjøres av Skatteklagenemnda, forberedes for nemnda av sekretariatet for Skatteklagenemnda."
+    }
+   ]
+  },
+  {
+   "id": "ko007",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Godkjenning som trafikkskole",
+   "beskrivelse": "Alle som ønsker å drive med trafikkopplæring.",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-vegvesen/godkjenning-som-trafikkskole/",
+   "aktor": "Statens vegvesen",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om trafikkopplæring og førerprøve m.m. (trafikkopplæringsforskriften)",
+     "bestemmelse": "§ 5-14 første ledd",
+     "eid": "https://lovdata.no/eli/forskrift/2004/10/01/1339/nor/§5-14/ledd-1",
+     "tekst": "For behandling av søknad om godkjenning som trafikkskole eller kursarrangør, skal det betales et gebyr."
+    }
+   ]
+  },
+  {
+   "id": "ko008",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Melding om flytting til vandreplass",
+   "beskrivelse": "Gjelder birøktere som flytter bier/bikuber",
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/melding-om-flytting-til-vandreplass/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om dyrevelferd",
+     "bestemmelse": "§ 7",
+     "eid": "https://lovdata.no/eli/lov/2009/06/19/97/nor/§7",
+     "tekst": "1 Kongen kan i forskrifter stille krav til etablering, plassering, utforming og drift av aktiviteter omfattet av denne loven, herunder om tillatelse og tilbaketrekking av tillatelse, melding, registrering og godkjenning og om bortfall av godkjenning."
+    }
+   ]
+  },
+  {
+   "id": "ko009",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Klinisk ernæringsfysiolog",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltpersoner. Søknaden skal leveres elektronisk via tjenesten Søknad om autorisasjon og lisens som helsepersonell.",
+   "url": "https://info.altinn.no/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/klinisk-ernaringsfysiolog/",
+   "aktor": "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+     "bestemmelse": "§ 48 a første ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1",
+     "tekst": "Rett til autorisasjon etter søknad har den som"
+    },
+    {
+     "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+     "bestemmelse": "§ 48 a andre ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-2",
+     "tekst": "Søkeren må i tillegg"
+    }
+   ]
+  },
+  {
+   "id": "ko010",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Søknad om unntak fra arbeidsgiveransvar for sykepenger til en arbeidstaker som lider av en langvarig eller kronisk sykdom  (NAV 08-20.05)",
+   "beskrivelse": "Arbeidsgivere",
+   "url": "https://info.altinn.no/skjemaoversikt/arbeids-og-velferdsetaten-nav/soknad-om-unntak-fra-arbeidsgiveransvar-for-sykepenger-til-en-arbeidstaker-som-lider-av-en-langvarig-eller-kronisk-sykdom/",
+   "aktor": "Arbeids- og velferdsetaten (Nav)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om folketrygd (folketrygdloven)",
+     "bestemmelse": "§ 8-20 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§8-20/ledd-1",
+     "tekst": "Dersom en arbeidstaker har langvarig eller kronisk sykdom som medfører risiko for særlig stort sykefravær, kan arbeidstakeren selv eller arbeidsgiveren søke om at trygden dekker utgiftene til sykepenger i arbeidsgiverperioden. Det samme gjelder for en arbeidstaker som har en sykdom som medfører risiko for gjentatte sykefravær i en begrenset periode. Blir søknaden innvilget, får avgjørelsen virkning fra den dag Arbeids- og velferdsetaten mottok søknaden."
+    }
+   ]
+  },
+  {
+   "id": "ko011",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Bestilling av opplysninger om skatt og avgift (RF-1507)",
+   "beskrivelse": "Du finner mer informasjon på Skatteetaten sin skjemaside.",
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/bestilling-av-opplysninger-om-skatt-og-avgift-rf-1507/",
+   "aktor": "Skatteetaten",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+     "bestemmelse": "§ 5-4",
+     "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§5-4",
+     "tekst": "1 (1) Enhver har rett til å gjøre seg kjent med saksdokumenter i sin egen sak.\n2 (2) Skattemyndighetene kan likevel holde tilbake dokument\n3 (3) Selv om et dokument eller deler av det er unntatt etter annet ledd bokstav a, har vedkommende rett til å gjøre seg kjent med de deler av det som inneholder faktiske opplysninger eller sammendrag eller annen bearbeidelse av faktum. Dette gjelder likevel ikke faktiske opplysninger uten betydning for avgjørelsen og heller ikke når opplysningene eller bearbeidelsen finnes i et annet dokument som den som ber om innsyn, har tilgang til.\n4 (4) Når det er adgang til å gjøre unntak fra innsyn, skal skattemyndighetene likevel vurdere å gi helt eller delvis innsyn. Innsyn bør gis dersom hensynet til den som ber om innsyn, veier tyngre enn behovet for unntak.\n5 (5) Den som ber om innsyn, har ikke krav på å gjøre seg kjent med opplysninger som angår andres tekniske innretninger, produksjonsmetoder, forretningsmessige analyser og beregninger og forretningshemmeligheter ellers, når opplysningene er av en slik art at andre kan utnytte dem i sin egen næringsvirksomhet.\n6 (6) Skattemyndighetene bestemmer ut fra hensynet til en forsvarlig saksbehandling hvordan dokumentet eller deler av dokumentet skal gjøres kjent for den som ber om innsyn. På anmodning skal det gis kopi av dokument. Har vedkommende krav på innsyn i deler av et dokument, kan opplysningene gis ved utdrag.\n7 (7) Blir krav om å få gjøre seg kjent med et bestemt dokument eller en bestemt opplysning avslått, skal det opplyses om hvilken bestemmelse avslaget er hjemlet i. Avslaget skal opplyse om retten til å klage etter åttende ledd og klagefristen.\n8 (8) Avslag på krav om innsyn kan påklages i samsvar med reglene i kapittel 13. Klagefristen er likevel tre uker."
+    },
+    {
+     "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+     "bestemmelse": "§ 3-1",
+     "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§3-1",
+     "tekst": "1 (1) Enhver som har eller har hatt verv, stilling eller oppdrag knyttet til skattemyndighetene, skal hindre at uvedkommende får adgang eller kjennskap til det vedkommende i sitt arbeid har fått vite om noens formues- eller inntektsforhold eller andre økonomiske, bedriftsmessige eller personlige forhold. Den som tiltrer verv, stilling eller oppdrag, skal gi skriftlig erklæring om at vedkommende kjenner og vil overholde taushetsplikten.\n2 (2) Taushetsplikten omfatter ikke"
+    }
+   ]
+  },
+  {
+   "id": "ko012",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Skattemelding for formue- og inntektsskatt - lønnstakere og pensjonister mv. (RF-1030)",
+   "beskrivelse": "Skattemeldingen skal leveres av lønnstakere og pensjonister. For å fylle ut Skattemelding for formues- og inntektsskatt ̶ lønnstakere og pensjonister mv. kreves Altinn-rollen Privatperson begrensede rettigheter , Skatteforhold for privatpersoner eller Regnskapsfører uten signeringsrett. Signering krever rollen Begrenset signeringsrettighet eller Regnskapsfører med signeringsrett. Om du ikke har disse rollene, må du få noen som har rollene til å delegere dem til deg.Se hjelpesidene våre for veiledning om roller og rettigheter. Kontroller at du har de nødvendige rollene i god tid før innlevering …",
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/skattemelding-for-formues-og-inntektsskatt-lonnstakere-og-pensjonister-mv/",
+   "aktor": "Skatteetaten",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+     "bestemmelse": "§ 8-2 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2/ledd-1",
+     "tekst": "(1) Skattemelding med opplysninger om den skattepliktiges formue og inntekt, fradragsposter og andre opplysninger som har betydning for fastsetting av skattegrunnlaget etter kapittel 9, skal leveres av den som"
+    },
+    {
+     "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+     "bestemmelse": "§ 8-2 fjerde ledd",
+     "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2/ledd-4",
+     "tekst": "(4) Lønnstakere og pensjonister som mottar forhåndsutfylt skattemelding for formues- og inntektsskatt, kan unnlate å levere skattemeldingen når meldingen er riktig og fullstendig utfylt. Hvis skattemeldingen ikke er levert innen leveringsfristens utløp, anses den skattepliktige for å ha gitt de opplysningene som framgår av den forhåndsutfylte skattemeldingen."
+    }
+   ]
+  },
+  {
+   "id": "ko013",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Endre informasjon om import av biprodukter",
+   "beskrivelse": "For å ha tilgang til tjenesten må du ha rollen Primærnæring og næringsmidler, eller tilgang via lokal rolle eller enkeltrettighet. Tjenesten krever innlogging med ID-porten (sikkerhetsnivå 3 eller høyere).",
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/endre-informasjon-om-import-av-biprodukter/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om matproduksjon og mattrygghet mv. (matloven)",
+     "bestemmelse": "§ 23 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§23/ledd-1",
+     "tekst": "Mattilsynet fører tilsyn og kan fatte nødvendige vedtak for gjennomføring av bestemmelsene gitt i eller i medhold av denne loven, herunder forby import, eksport og omsetning eller pålegge tilbaketrekning fra markedet, isolasjon, avlivning, destruksjon, kassasjon, båndlegging, merking eller særskilt behandling. Kongen kan delegere myndighet til andre offentlige eller private rettssubjekter og gi bestemmelser om hvem som er klageinstans i slike tilfeller."
+    }
+   ]
+  },
+  {
+   "id": "ko014",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Søknad om D-nummer for rapporteringsoppgaver i Altinn",
+   "beskrivelse": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/soknad-om-d-nummer-for-rapporteringsoppgaver-i-altinn/",
+   "aktor": "Skatteetaten",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om folkeregistrering (folkeregisterloven)",
+     "bestemmelse": "§ 2-2",
+     "eid": "https://lovdata.no/eli/lov/2016/12/09/88/nor/§2-2",
+     "tekst": "1 Ved første gangs registrering i Folkeregisteret tildeles en person som er bosatt eller født i Norge, et fødselsnummer. Fødselsnummer kan også tildeles norsk statsborger bosatt i utlandet. For andre personer kan det tildeles et d-nummer etter regler fastsatt i forskrift.\n2 Fødselsnummeret består av elleve siffer. De seks første sifrene er personens fødselsdato i rekkefølge to siffer for dag, to for måned og to for år. De fem siste sifrene er individsiffer og kontrollsiffer. D-nummer er bygget opp på samme måte, likevel slik at første siffer er tillagt fire.\n3 Fødselsnummeret skal endres når fødselsdato eller kjønn endres, eller dersom det er besluttet i medhold av reglene i politiloven. Fødselsnummer kan ellers endres når adopsjonsmyndigheten har bedt om nytt fødselsnummer der det er innvilget adopsjon av spedbarn etter adopsjonsloven § 14.\n4 Det kan registreres fødselsnummer til bruk ved etablering av dekkidentitet til politiet eller forsvarspersonell, når det er besluttet av kompetent politi- eller forsvarsmyndighet.\n5 Departementet kan gi forskrift om oppbygging av individ- og kontrollsiffer, hvem som kan tildeles d-nummer og krav til dokumentasjon og saksbehandling."
+    },
+    {
+     "rettskilde": "Lov om folkeregistrering (folkeregisterloven)",
+     "bestemmelse": "§ 2-1",
+     "eid": "https://lovdata.no/eli/lov/2016/12/09/88/nor/§2-1",
+     "tekst": "1 I Folkeregisteret registreres alle personer som:"
+    }
+   ]
+  },
+  {
+   "id": "ko015",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Personellsertifikater og opplæringskrav innen skipsfart",
+   "beskrivelse": "Personell som skal tjenestegjøre på skip.",
+   "url": "https://info.altinn.no/skjemaoversikt/sjofartsdirektoratet/personellsertifikater-og-opplaringskrav-innen-skipsfart/",
+   "aktor": "Sjøfartsdirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om skipssikkerhet (skipssikkerhetsloven)",
+     "bestemmelse": "§ 16",
+     "eid": "https://lovdata.no/eli/lov/2007/02/16/9/nor/§16",
+     "tekst": "1 Den som har sitt arbeid om bord, må ha de kvalifikasjoner og eventuelle sertifikater som kreves for den aktuelle stillingen eller det arbeidet som skal utføres. Sertifikatet skal vise at de nødvendige kravene var oppfylt ved sertifikatets utstedelse, herunder krav til alder, tjeneste, helsetilstand, utdanning, språk og opplæring for stillingen.\n2 Departementet kan gi forskrifter med nærmere bestemmelser om sertifikatpliktige stillinger og om kvalifikasjoner, herunder om:"
+    }
+   ]
+  },
+  {
+   "id": "ko016",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Radiograf",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltpersoner. Søknaden skal leveres elektronisk via tjenesten Søknad om autorisasjon og lisens som helsepersonell.",
+   "url": "https://info.altinn.no/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/radiograf/",
+   "aktor": "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+     "bestemmelse": "§ 48 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48/ledd-1",
+     "tekst": "Autorisasjonsordningen etter denne lov omfatter følgende grupper helsepersonell:"
+    }
+   ]
+  },
+  {
+   "id": "ko017",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Melding om yrkesskade eller yrkessykdom som er påført i forbindelse med petroleumsvirksomhet til havs (NAV 13-06.05)",
+   "beskrivelse": "Alle arbeidsgivere ved meldepliktig personskade/yrkessykdom som inntreffer på norsk skip eller under fiske/fangst.",
+   "url": "https://info.altinn.no/skjemaoversikt/arbeids-og-velferdsetaten-nav/melding-om-yrkesskade-eller-yrkessykdom-som-er-pafort-i-forbindelse-med-petroleumsvirksomhet-til-havs/",
+   "aktor": "Arbeids- og velferdsetaten (Nav)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om folketrygd (folketrygdloven)",
+     "bestemmelse": "§ 13-14 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§13-14/ledd-1",
+     "tekst": "Arbeidsgivere, rektorer, forlegningssjefer og andre i tilsvarende stilling plikter snarest å sende elektronisk skademelding til Arbeids- og velferdsetaten når en arbeidstaker, elev, student, tjenestepliktig i Forsvaret osv. blir påført en skade eller sykdom som kan gi rett til yrkesskadedekning. Opplysningene skal leveres elektronisk til den mottakssentralen som Arbeids- og velferdsetaten fastsetter. Dersom melder ikke har tilgang til innloggingsløsninger for elektronisk melding eller mulighet for å ta i bruk et elektronisk skademeldingssystem, og i andre særlige tilfeller, kan melding leveres på papir."
+    }
+   ]
+  },
+  {
+   "id": "ko018",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Innrapportering om status og planer  for utrulling av AMS (NVE-0012)",
+   "beskrivelse": "Nettselskap.",
+   "url": "https://info.altinn.no/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/innrapportering-om-status-og-planer-for-utrulling-av-ams/",
+   "aktor": "Norges vassdrags- og energidirektorat (NVE)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)",
+     "bestemmelse": "§ 10-1 tredje ledd",
+     "eid": "https://lovdata.no/eli/lov/1990/06/29/50/nor/§10-1/ledd-3",
+     "tekst": "Enhver plikter uten hinder av taushetsplikt å gi departementet, reguleringsmyndigheten eller klagenemnda de opplysninger som er nødvendige for utøvelse av myndighet etter denne loven. Uten hinder av lovbestemt taushetsplikt skal informasjon utleveres til EFTAs faste komité, EFTAs overvåkningsorgan eller EU-kommisjonen når det er fremmet en begrunnet forespørsel og informasjonen er nødvendig og forholdsmessig for gjennomføringen av oppgaver pålagt gjennom EØS-avtalen."
+    },
+    {
+     "rettskilde": "Lov om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)",
+     "bestemmelse": "§ 10-1 sjuende ledd",
+     "eid": "https://lovdata.no/eli/lov/1990/06/29/50/nor/§10-1/ledd-7",
+     "tekst": "Til dekning av departementets kostnader til tilsyns- og kontrollarbeid knyttet til kapittel 3 og 5, innkreves et gebyr eller en sektoravgift. Departementet kan gi forskrift om gebyr eller sektoravgift og om innrapportering av opplysninger som er nødvendige for beregning av gebyret eller sektoravgiften."
+    }
+   ]
+  },
+  {
+   "id": "ko019",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Omsetning, kostnader og investeringer i næringslivet",
+   "beskrivelse": "Årlig.Svarfrist er oppgitt i tilknytning til skjemaelementet i innboksen.",
+   "url": "https://info.altinn.no/skjemaoversikt/statistisk-sentralbyra/omsetning-kostnader-og-investeringer-i-naringlivet/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    }
+   ]
+  },
+  {
+   "id": "ko020",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Søknad om tildeling av prosjektområder for havvind i Utsira Nord",
+   "beskrivelse": "Skjema kan leveres av en privatperson eller på vegne av en organisasjon. Hvis du ønsker å representere en organisasjon trenger du Altinn-rollen Energi, miljø og klima. Du kan se hvilke roller du har for en aktør på siden Profil, gå inn på Skjema og tjenester du har rettigheter til. Om du ikke har disse rollene, må du få noen som har rollene til å delegere dem til deg Her kan du lese mer om hvordan virksomheter tildeler rettigheter og roller i Altinn.",
+   "url": "https://info.altinn.no/skjemaoversikt/energidepartementet/soknad-om-tildeling-av-prosjektomrader-for-havvind-i-utsira-nord/",
+   "aktor": "Energidepartementet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om fornybar energiproduksjon til havs (havenergilova)",
+     "bestemmelse": "§ 2-3",
+     "eid": "https://lovdata.no/eli/lov/2010/06/04/21/nor/§2-3",
+     "tekst": "1 Eitt eller fleire område innanfor eit område som er opna etter § 2-2, skal som hovudregel lysast ut og tildelast gjennom konkurranse. Departementet kan i særlege tilfelle tildele eit område etter søknad utan utlysing og konkurranse. Det kan bli kravd vederlag for tildelinga.\n2 Ved utlysinga skal departementet avgjere om tildelinga av eit område skal skje ved auksjon, ved ei vurdering av søkarane på grunnlag av objektive og ikkje-diskriminerande vilkår eller ved ein kombinasjon. Ved tildeling på ein annan måte enn ved auksjon, fastset departementet storleiken på det eventuelle vederlaget.\n3 Ved tildeling av areal må søkarar ha tilfredsstillande teknisk kompetanse og finansiell styrke, og oppfylle relevante krav til helse, miljø og sikkerheit. Departementet kan krevje at aktørane som vil delta i ein konkurranse om tildeling av areal skal prekvalifiserast før deltakinga. Ved utlysing kan departementet også sette andre objektive og ikkje-diskriminerande vilkår.\n4 Den som får tildelt eit område får ein tidsavgrensa einerett til å gjennomføre ei prosjektspesifikk konsekvensutgreiing og å søke om konsesjon etter § 3-1 for produksjonsanlegg innanfor området.\n5 Departementet kan gi forskrift om vilkår for tildeling av område etter denne paragrafen."
+    }
+   ]
+  },
+  {
+   "id": "ko021",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Nabovarsel",
+   "beskrivelse": "For å bruke tjenesten trenger du fullmakt til enten enkelttjenesten eller tilgangpakken tjenesten ligger i. Les mer på hjelpesidene.",
+   "url": "https://info.altinn.no/skjemaoversikt/kommunene/nabovarsel/",
+   "aktor": "kommune",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 21-3 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-3/ledd-1",
+     "tekst": "Før søknad sendes inn, skal naboer og gjenboere varsles av søker hvis ikke disse skriftlig har meddelt at de ikke har merknader til søknaden. I varselet skal det gis melding om at mulige merknader må være kommet til søker innen en frist på minst 2 uker etter at varselet er sendt og grunnlagsmaterialet for søknaden er gjort tilgjengelig. Dersom grunneiers adresse ikke er kjent eller ikke finnes i matrikkelen, kan varsling unnlates."
+    }
+   ]
+  },
+  {
+   "id": "ko022",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Bioingeniør",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltpersoner. Søknaden skal leveres elektronisk via tjenesten Søknad om autorisasjon og lisens som helsepersonell.",
+   "url": "https://info.altinn.no/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/bioingenior/",
+   "aktor": "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+     "bestemmelse": "§ 48 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48/ledd-1",
+     "tekst": "Autorisasjonsordningen etter denne lov omfatter følgende grupper helsepersonell:"
+    },
+    {
+     "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+     "bestemmelse": "§ 48 a",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a",
+     "tekst": "1 Rett til autorisasjon etter søknad har den som\n2 Søkeren må i tillegg\n3 Departementet kan i forskrift fastsette krav om praktisk tjeneste og tilleggskrav for autorisasjon for den enkelte helsepersonellgruppe og gjennomføring av slike krav. Departementet kan også bestemme at kravene skal gjelde for dem som allerede har autorisasjon eller offentlig godkjenning når forskriften trer i kraft."
+    }
+   ]
+  },
+  {
+   "id": "ko023",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Søknad om endring eller stans av utleggstrekk (det vil si trekk i lønn, pensjon eller andre ytelser) (RF-1526)",
+   "beskrivelse": "Du finner mer informasjon på Skatteetaten sin skjemaside.",
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/soknad-om-endring-eller-stans-av-utleggstrekk-det-vil-si-trekk-i-lonn-pensjon-eller-andre-ytelser/",
+   "aktor": "Skatteetaten",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om fordringshavernes dekningsrett (dekningsloven)",
+     "bestemmelse": "§ 2-7",
+     "eid": "https://lovdata.no/eli/lov/1984/06/08/59/nor/§2-7",
+     "tekst": "1 Utlegg kan tas i form av utleggstrekk i skyldnerens krav på forfalt eller uforfalt lønn etter fradrag av forskuddstrekk i den utstrekning lønnen overstiger det som med rimelighet trengs til underhold av skyldneren og skyldnerens husstand. Kongen kan i forskrift fastsette satser for beregningen av det som med rimelighet trengs til underhold av skyldneren og skyldnerens husstand. Kongen kan i forskrift dessuten angi hvordan utleggstrekk kan fastsettes. Videre kan Kongen i forskrift gi regler om beregning og gjennomføring av utleggstrekk i lotter og parter.\n2 Første ledd gjelder tilsvarende for:\n3 Ved utleggstrekk i godtgjørelse for arbeid eller oppdrag utført som ledd i selvstendig næringsvirksomhet kan trekk tas i inntil 20 prosent av bruttogodtgjørelsen. Skyldneren kan samtykke til en høyere trekkprosent.\n4 Bortsett fra ved innfordring av krav som nevnt i § 2-8 første ledd bokstav a til d, kan utlegg i lønnskrav mv. ikke tas dersom skyldneren gjør hva denne evner for å betale sine fordringshavere og heller ikke utilbørlig begunstiger noen av dem."
+    },
+    {
+     "rettskilde": "Lov om fordringshavernes dekningsrett (dekningsloven)",
+     "bestemmelse": "§ 2-8",
+     "eid": "https://lovdata.no/eli/lov/1984/06/08/59/nor/§2-8",
+     "tekst": "1 Dersom flere krav mot samme skyldner skal dekkes ved utleggstrekk, deltar alle kravene i det samme trekket. Dersom trekket ikke er tilstrekkelig til å dekke alle kravene, har kravene prioritet som følger:\n2 Fortrinnsretten etter første ledd bokstav a til d gjelder tilsvarende for krav som bygger på ansvar for slike krav samt for renter, kostnader og gebyrer som angitt i trekkbeslutningen. Er det besluttet dekning ved trekk for krav som bygger på ansvar for trekk, har kravet prioritet etter arten av det kravet som har best prioritet i det opprinnelige trekket så lenge dette ikke er dekket.\n3 Dersom de krav som ikke kan dekkes samtidig er likt prioritert etter første og annet ledd, dekkes kravene forholdsmessig ut fra kravenes størrelse. Ved beregningen legges til grunn et kravs størrelse på det tidspunkt det ble besluttet trekk for kravet tillagt renter, gebyrer og kostnader som var påløpt på det tidspunktet.\n4 For krav som nevnt i første ledd bokstav a, c og d og krav som nevnt i annet ledd som knytter seg til slike krav, kan Kongen ved forskrift fastsette en annen fordeling enn den som følger av tredje ledd."
+    }
+   ]
+  },
+  {
+   "id": "ko024",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Dispensasjon for import av kjæledyr",
+   "beskrivelse": "For å ha tilgang til tjenesten må du ha rollen Primærnæring og næringsmidler, eller tilgang via lokal rolle eller enkeltrettighet. Tjenesten krever innlogging med ID-porten (sikkerhetsnivå 3 eller høyere).",
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/dispensasjon-for-import-av-kjaledyr/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om matproduksjon og mattrygghet mv. (matloven)",
+     "bestemmelse": "§ 32",
+     "eid": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§32",
+     "tekst": "1 Tilsynsmyndigheten kan i særlige tilfelle dispensere fra bestemmelsene gitt i eller i medhold av kapittel 2 og 3 i denne loven forutsatt at det ikke vil stride mot Norges internasjonale forpliktelser, herunder EØS-avtalen."
+    }
+   ]
+  },
+  {
+   "id": "ko025",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Godkjenning av embryoinnsamlingsgruppe/embryoproduksjonsgruppe",
+   "beskrivelse": "Alle som skal opprette embryoinnsamlingsgruppe/embryoproduksjonsgruppe.",
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/godkjenning-av-embryoinnsamlingsgruppeembryoproduksjonsgruppe/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om avlsmateriale fra holdte landdyr (avlsmaterialeforskriften)",
+     "bestemmelse": "a3",
+     "eid": "https://lovdata.no/eli/forskrift/2022/04/06/630/nor/a3",
+     "tekst": "1 Driftsansvarlige for følgende anlegg for avlsmateriale fra storfe, svin, sau, geit og hestedyr skal i samsvar med artikkel 94 nr. 1 bokstav b) i forordning (EU) 2016/429 søke vedkommende myndighet om godkjenning til å flytte forsendelser av avlsmateriale fra slike dyr til andre medlemsstater:"
+    }
+   ]
+  },
+  {
+   "id": "ko026",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Klage på vedtak om tilskudd eller personlig sertifikat (KS-0072)",
+   "beskrivelse": "Alle som har mottatt enkeltvedtak elektronisk i Altinn fra Sjøfartsdirektoratet. For å fylle ut dette skjemaet trenger du Altinn-rollen Samferdsel for det selskap du skal representere. Du kan se hvilke roller du har for en aktør på siden Profil. Om du ikke har denne rollen må du få noen som har rollen til å delegere den til deg.",
+   "url": "https://info.altinn.no/skjemaoversikt/sjofartsdirektoratet/klage-pa-vedtak-om-tilskudd-eller-personlig-sertifikat/",
+   "aktor": "Sjøfartsdirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+     "bestemmelse": "§ 28 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-1",
+     "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+    },
+    {
+     "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+     "bestemmelse": "§ 32",
+     "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§32",
+     "tekst": "1 Erklæring om klage skal:\n2 Erklæringene bør også nevne de grunner klagen støtter seg til.\n3 Inneholder en erklæring om klage feil eller mangler, setter forvaltningsorganet en kort frist for rettelse eller utfylling."
+    }
+   ]
+  },
+  {
+   "id": "ko027",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Faglig leder for trafikkskole",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltperson. Søknaden kan leveres ved en trafikkstasjon eller sendes per post til Statens vegvesen.",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-vegvesen/faglig-leder-for-trafikkskole/",
+   "aktor": "Statens vegvesen",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om trafikkopplæring og førerprøve m.m. (trafikkopplæringsforskriften)",
+     "bestemmelse": "§ 5-3",
+     "eid": "https://lovdata.no/eli/forskrift/2004/10/01/1339/nor/§5-3",
+     "tekst": "1 Trafikkskolene må ha en faglig leder som er godkjent i samsvar med § 6-14.\n2 Trafikkskolene må disponere kontor på sitt faste forretningssted. Flere trafikkskoler kan ha felles kontorlokaler og betjening av kontoret.\n3 Trafikkskolene må melde fra skriftlig til Statens vegvesen om åpningstid og være tilgjengelig for tilsyn etter nærmere avtale med Statens vegvesen.\n4 Elevfortegnelsen og undervisningsplanene skal være tilgjengelige for tilsynsmyndighetene på skolens kontor. Det samme gjelder opplæringskort for elever som har fullført eller avsluttet opplæringen.\n5 Trafikkskoler som ønsker å drive virksomhet fra mer enn ett sted, må på forhånd melde fra skriftlig til Statens vegvesen.\n6 Ved opphør eller flytting av trafikkskoler, samt skifte av eier, faglig leder eller andre forhold som har hatt betydning for godkjenningen, skal skriftlig melding straks sendes til Statens vegvesen.\n7 Trafikkskolene skal melde fra skriftlig til Statens vegvesen innen to uker når undervisningspersonell begynner eller slutter ved skolen.\n8 Det skal utarbeides skriftlig informasjon som gir elevene de opplysningene som har betydning for opplæringen, herunder opplysning om skolens navn, regler for bestilling og avbestilling av undervisningstimer samt varighet og pris på en kjøretime og på eventuelle kurs. Informasjonen skal gis elevene før opplæringen starter.\n9 Eieren av trafikkskolen har det overordnede ansvar for skolevirksomheten og skal legge forholdene til rette for opplæringen, herunder medvirke til at faglig leder uhindret kan oppfylle sine plikter."
+    }
+   ]
+  },
+  {
+   "id": "ko028",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Ortopediingeniør",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltpersoner. Søknaden skal leveres elektronisk via tjenesten Søknad om autorisasjon og lisens som helsepersonell.",
+   "url": "https://info.altinn.no/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/ortopediingenior/",
+   "aktor": "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+     "bestemmelse": "§ 48 a første ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1",
+     "tekst": "Rett til autorisasjon etter søknad har den som"
+    },
+    {
+     "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+     "bestemmelse": "§ 48 a andre ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-2",
+     "tekst": "Søkeren må i tillegg"
+    }
+   ]
+  },
+  {
+   "id": "ko029",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Felles vedleggsløsning (RA-1000)",
+   "beskrivelse": "Skjemaet skal kun brukes i tråd med mottatt informasjon fra Statistisk sentralbyrå.",
+   "url": "https://info.altinn.no/skjemaoversikt/statistisk-sentralbyra/apen-vedleggslosning/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10",
+     "tekst": "1 (1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum.\n2 (2) Statistisk sentralbyrå kan gi forskrift om opplysningsplikt og pålegge opplysningsplikt i enkelttilfeller.\n3 (3) Opplysninger kan nektes utlevert etter første ledd når unntak er påkrevet av hensyn til nasjonale forsvars- og sikkerhetsinteresser eller politiets kriminalitetsbekjempende virksomhet.\n4 (4) Statistisk sentralbyrå kan fastsette på hvilken måte opplysningene skal gis og hvilken dokumentasjon som skal følge med. Det kan ikke kreves vederlag for kostnader ved å oppfylle opplysningsplikten.\n5 (5) Før Statistisk sentralbyrå beslutter å pålegge opplysningsplikt, skal det foreligge en vurdering av nytten ved å få inn opplysningene, veid opp mot omkostningene for den opplysningspliktige og hvor inngripende behandlingen anses å være for den opplysningene gjelder. Vurderingen skal offentliggjøres.\n6 (6) Departementet kan gi forskrift om opplysningsplikt etter denne bestemmelsen, blant annet om begrensninger i opplysningsplikten."
+    }
+   ]
+  },
+  {
+   "id": "ko030",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Godkjenning av dyreforsøk",
+   "beskrivelse": "Alle som skal drive med dyreforsøk.",
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/godkjenning-av-dyreforsok/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om dyrevelferd",
+     "bestemmelse": "§ 7",
+     "eid": "https://lovdata.no/eli/lov/2009/06/19/97/nor/§7",
+     "tekst": "1 Kongen kan i forskrifter stille krav til etablering, plassering, utforming og drift av aktiviteter omfattet av denne loven, herunder om tillatelse og tilbaketrekking av tillatelse, melding, registrering og godkjenning og om bortfall av godkjenning."
+    }
+   ]
+  },
+  {
+   "id": "ko031",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Innmelding av kvikkleiresoner (NVE-0037)",
+   "beskrivelse": "Geotekniske konsulenter eller kommuner.",
+   "url": "https://info.altinn.no/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/innmelding-av-kvikkleiresoner/",
+   "aktor": "Norges vassdrags- og energidirektorat (NVE)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 2-4 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§2-4/ledd-1",
+     "tekst": "Den som har gjennomført en grunnundersøkelse eller naturfareutredning, skal innen tre måneder melde data og rapporter fra undersøkelsen eller utredningen elektronisk til myndigheten som fører register over slike data og rapporter, med unntak av taushetsbelagte opplysninger og opplysninger som etter regler fastsatt i medhold av offentleglova § 10 tredje ledd ikke skal gjøres tilgjengelige på internett. Departementet kan gi forskrift om innmeldingspliktens omfang, hva meldingen skal inneholde, hvem som skal melde inn, beregningen av tidsfristen for innmelding, hvem som er registermyndighet, adgangen til viderebruk av innmeldte data og rapporter og om tekniske krav til innmeldingstjenesten."
+    }
+   ]
+  },
+  {
+   "id": "ko032",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Godkjenning av virksomheter i fiskeindustrien",
+   "beskrivelse": "Alle som skal motta og/eller tilvirke fisk og sjømat.",
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/godkjenning-av-virksomheter-i-fiskeindustrien/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om matproduksjon og mattrygghet mv. (matloven)",
+     "bestemmelse": "§ 23 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§23/ledd-1",
+     "tekst": "Mattilsynet fører tilsyn og kan fatte nødvendige vedtak for gjennomføring av bestemmelsene gitt i eller i medhold av denne loven, herunder forby import, eksport og omsetning eller pålegge tilbaketrekning fra markedet, isolasjon, avlivning, destruksjon, kassasjon, båndlegging, merking eller særskilt behandling. Kongen kan delegere myndighet til andre offentlige eller private rettssubjekter og gi bestemmelser om hvem som er klageinstans i slike tilfeller."
+    }
+   ]
+  },
+  {
+   "id": "ko033",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Godkjenning av fiskesalgslag",
+   "beskrivelse": "Samvirkeforetak som ønsker å starte et fiskesalgslag.Det er bare fiskere eller organisasjoner av fiskere som kan være medlemmer i et fiskesalgslag.",
+   "url": "https://info.altinn.no/skjemaoversikt/narings-og-fiskeridepartementet/godkjenning-av-fiskesalgslag/",
+   "aktor": "Nærings- og fiskeridepartementet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om førstehandsomsetning av viltlevande marine ressursar (fiskesalslagslova)",
+     "bestemmelse": "§ 4 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2013/06/21/75/nor/§4/ledd-1",
+     "tekst": "Departementet kan godkjenne eit samvirkeforetak, jf. samvirkelova, som fiskesalslag. Berre fiskarar eller organisasjonar av fiskarar kan vere medlemmer i eit fiskesalslag."
+    }
+   ]
+  },
+  {
+   "id": "ko034",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Rapportering av skogfond og måleopplysninger (SLF-918)",
+   "beskrivelse": "Gjelder førstehånds tømmeromsetning når dette ikke blir målt av tømmermålingsforening samt direktesalg til forbruker.",
+   "url": "https://info.altinn.no/skjemaoversikt/landbruksdirektoratet/rapportering-av-skogfond-og-maleopplysninger/",
+   "aktor": "Landbruksdirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om skogbruk (skogbrukslova)",
+     "bestemmelse": "§ 11",
+     "eid": "https://lovdata.no/eli/lov/2005/05/27/31/nor/§11",
+     "tekst": "1 Når det er nødvendig for å halde kontroll med at lova blir følgt, kan kommunen eller anna skogbruksstyresmakt gjere vedtak om at skogeigarar skal ha plikt til å melde inn planar om hogst og tiltak knytt til forynging og stell av skog. Denne meldeplikta kan gjelde ein eller fleire skogeigarar i heile eller delar av kommunen.\n2 Meldinga skal vere skriftleg og gi opplysningar om dei planane eigaren har for hogst eller tiltak. Meldinga skal sendast til kommunen seinast 3 veker før hogsten eller tiltaket skal setjast i verk.\n3 Har kommunen ikkje gitt svar på meldinga innan 3 veker frå den dagen da meldinga kom fram til kommunen, eller gjort vedtak med heimel i §§ 6 tredje ledd, 8 andre ledd eller forskrift i medhald av §§ 4 eller 7, kan det meldte tiltaket setjast i verk i samsvar med dei reglane som gjeld etter lova. Om kommunen treng meir tid for å ta stilling til tiltaket, kan fristen forlengjast med inntil 14 dagar. Tillatelsen gjeld for 10 år."
+    }
+   ]
+  },
+  {
+   "id": "ko035",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Energimerking av boliger og bygninger",
+   "beskrivelse": "Eieren av bygningen har plikt til å gjennomføre energimerking og energivurdering.Privatpersoner logger seg på fra www.energimerking.no.For å bruke tjenesten trenger du fullmakt til enten enkelttjenesten eller tilgangpakken tjenesten ligger i. Les mer på hjelpesidene.",
+   "url": "https://info.altinn.no/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/energimerking-av-boliger-og-bygninger/",
+   "aktor": "Norges vassdrags- og energidirektorat (NVE)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)",
+     "bestemmelse": "§ 8-2",
+     "eid": "https://lovdata.no/eli/lov/1990/06/29/50/nor/§8-2",
+     "tekst": "1 Eieren av en bygning skal innhente energiattest ved salg eller utleie. Energiattesten skal legges fram for kjøperen eller leietakeren før avtale om salg eller utleie blir inngått.\n2 Eieren av en ny bygning skal innhente energiattest ved ferdigstilling. Som ny bygning regnes også hovedombygging av en eksisterende bygning.\n3 Dersom en bygning som nevnt i første eller annet ledd har et samlet bruksareal på mer enn 500 kvadratmeter og ofte besøkes av allmennheten, skal eieren sørge for at et sammendrag av energiattesten plasseres synlig for brukerne av bygningen."
+    }
+   ]
+  },
+  {
+   "id": "ko036",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Meldeskjema for periodisk innrapportering",
+   "beskrivelse": "Alle vannforsyningssystem skal levere melding. For å ha tilgang til tjenesten må du ha rollen Primærnæring og næringsmidler, eller tilgang via lokal rolle eller enkeltrettighet. Tjenesten krever innlogging med ID-porten (sikkerhetsnivå 3 eller høyere).",
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/meldeskjema-for-periodisk-innrapportering/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om vannforsyning og drikkevann (drikkevannsforskriften)",
+     "bestemmelse": "§ 25",
+     "eid": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§25",
+     "tekst": "1 Ved vannforsyningssystem med produsert vann per døgn på minst 10 m3 skal vannverkseieren rapportere analyseresultatene fra råvannsprøvene i § 20 og drikkevannsprøvene i § 21. Vannverkseieren skal også rapportere andre relevante data som er nødvendige for å ivareta Norges internasjonale rapporteringsforpliktelser. Rapporteringen skal gjøres på skjema fastsatt av Mattilsynet innen 15. februar påfølgende år."
+    },
+    {
+     "rettskilde": "Forskrift om vannforsyning og drikkevann (drikkevannsforskriften)",
+     "bestemmelse": "§ 17",
+     "eid": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§17",
+     "tekst": "1 Vannverkseieren skal registrere vannforsyningssystemet på skjema fastsatt av Mattilsynet.\n2 Vannverkseieren skal registrere vannforsyningssystemer som ikke er registrert per 1. juli 2017, innen 1. juli 2018.\n3 Nye vannforsyningssystemer skal registreres før byggestart. Registreringen kan utløse krav om en plangodkjenning i samsvar med § 18.\n4 Følgende opplysninger skal registreres:\n5 Vannverkseieren skal sikre at de registrerte opplysningene er oppdaterte. Endringer i fjerde ledd bokstav d kan utløse krav om plangodkjenning i samsvar med § 18."
+    }
+   ]
+  },
+  {
+   "id": "ko037",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Avfall fra tjenesteytende næringer (RA-0649)",
+   "beskrivelse": "Årlig. Svarfrist er oppgitt til høyre for skjematittelen i innboksen.",
+   "url": "https://info.altinn.no/skjemaoversikt/statistisk-sentralbyra/avfall-fra-tjenesteytende-naringer/",
+   "aktor": "Statistisk sentralbyrå",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+     "bestemmelse": "§ 10 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+     "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+    }
+   ]
+  },
+  {
+   "id": "ko038",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Næringsoppgave 3 for forsikringsselskap, pensjonskasser mv. (RF-1170)Vedlegg",
+   "beskrivelse": "Næringsoppgave 3 for forsikringsselskaper, pensjonskasser mv. (RF-1170) skal leveres av alle foretak som omfattes av forskrift 16.12.1998 nr 1241 om årsregnskap m.m. for forsikringsselskaper (årsregnskapsforskriften for forsikringsselskaper) § 1-1. Dette innebærer at forsikringsselskap som har sitt hovedsete og er underlagt tilsyn i Norge, jf. lov av 10. juni 1988 nr 39 om forsikringsvirksomhet (forsikringsvirksomhetsloven) og holdingselskaper med hovedsete her i riket som eier forsikringsselskap skal levere RF-1170. Filialer av utenlandske forsikringsselskap som er etablert i Norge etter fina …",
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/naringsoppgave-3-for-forsikringsselskap-pensjonskasser-mv/",
+   "aktor": "Skatteetaten",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+     "bestemmelse": "§ 8-2 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2/ledd-1",
+     "tekst": "(1) Skattemelding med opplysninger om den skattepliktiges formue og inntekt, fradragsposter og andre opplysninger som har betydning for fastsetting av skattegrunnlaget etter kapittel 9, skal leveres av den som"
+    }
+   ]
+  },
+  {
+   "id": "ko039",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Parkeringsregisteret",
+   "beskrivelse": "Parkeringstilbydere som er omfattet av parkeringsforskriften er pålagt å bruke tjenesten. Tjenesten brukes som foretak/bedrift.For å bruke tjenesten trenger du fullmakt til enten enkelttjenesten eller tilgangpakken tjenesten ligger i. Les mer på hjelpesidene.Du kan se hvilke fullmakter du har for en aktør på siden Tilgangsstyring.Skjemaet krever innlogging med sikkerhetsnivå 2 eller høyere.",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-vegvesen/parkeringsregisteret/",
+   "aktor": "Statens vegvesen",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)",
+     "bestemmelse": "§ 4",
+     "eid": "https://lovdata.no/eli/forskrift/2016/03/18/260/nor/§4",
+     "tekst": "1 For å tilby vilkårsparkering må virksomheten registrere utfylt egenmeldingsskjema i Statens vegvesens register.\n2 Det enkelte parkeringsområde må tilfredsstille kravene i § 16, og kapittel 5 og 10."
+    },
+    {
+     "rettskilde": "Forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)",
+     "bestemmelse": "§ 17",
+     "eid": "https://lovdata.no/eli/forskrift/2016/03/18/260/nor/§17",
+     "tekst": "1 Vegdirektoratet er ansvarlig for etablering og drift av et elektronisk register for opplysninger om den enkelte virksomhet, skiltplan og tilleggsinformasjon for det enkelte parkeringsområde etter § 16. Registeret kan for øvrig kun inneholde opplysninger som er nødvendig for gjennomføring av Statens vegvesens oppgaver etter denne forskrift.\n2 Vegdirektoratet kan ved forskrift fastsette gebyr for dekning av kostnader til etablering og drift av registeret.\n3 Vegdirektoratet kan pålegge virksomheten å innlevere informasjon til registeret i den grad informasjonen er nødvendig og ikke uten vesentlig ulempe kan finnes på annen måte.\n4 Allmenheten skal sikres tilstrekkelig tilgang til informasjon om alle innmeldte virksomheter og skiltplaner som omfattes av denne forskrift."
+    }
+   ]
+  },
+  {
+   "id": "ko040",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Autorisert eiendomslandsmåler",
+   "beskrivelse": "Skjema brukes både av de som søker om autorisasjon etter matrikkelforskriften og godkjenning etter yrkeskvalifikasjonsloven. Søknaden kan kun sendes inn av yrkesutøver/enkeltperson. Autorisasjonskravene gjelder for alle norske statsborgere og for statsborgere i land utenfor EØS-området og Sveits. For disse gjelder kravene til utdanning og praksis m.m. som nevnt i matrikkellova § 38 og matrikkelforskriften kapittel 14 a fullt ut. Statsborgere fra EØS eller Sveits kan på nærmere vilkår oppfylle kravene til å få autorisasjon eller midlertidig tillatelse i medhold av yrkeskvalifikasjonsloven.",
+   "url": "https://info.altinn.no/skjemaoversikt/kartverket/autorisert-eiendomslandsmaler/",
+   "aktor": "Kartverket",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om eigedomsregistrering (matrikkellova)",
+     "bestemmelse": "§ 38 første ledd",
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/101/nor/§38/ledd-1",
+     "tekst": "Departementet kan etter søknad tildele landmålarbrev til personar som"
+    }
+   ]
+  },
+  {
+   "id": "ko041",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Godkjenning av verksteder",
+   "beskrivelse": "Informasjon om hva som skal legges ved finner du både i den digitale søknadsløsningen hos Statens vegvesen: Din side og i søknadsskjemaet.",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-vegvesen/godkjenning-av-verksteder/",
+   "aktor": "Statens vegvesen",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om periodisk kontroll av kjøretøy",
+     "bestemmelse": "§ 7",
+     "eid": "https://lovdata.no/eli/forskrift/2009/05/13/591/nor/§7",
+     "tekst": "1 Godkjenning av kontrollorgan blir gitt av Statens vegvesen for følgende kategorier:\n2 Godkjenning som kontrollorgan nevnt i første ledd inkluderer også kontroll av tilhengere i kategori O1 og O2.\n3 Statens vegvesen registrerer opplysninger om kontrollorgan i Statens vegvesens elektroniske register."
+    },
+    {
+     "rettskilde": "Forskrift om periodisk kontroll av kjøretøy",
+     "bestemmelse": "§ 10",
+     "eid": "https://lovdata.no/eli/forskrift/2009/05/13/591/nor/§10",
+     "tekst": "1 Kontrollorgan skal ha en teknisk leder med stedfortreder som er godkjent av Statens vegvesen. Statens vegvesen kan ved godkjenning av kontrollorgan gjøre unntak fra kravet til stedfortreder når kravet vil virke urimelig av hensyn til virksomhetens størrelse.\n2 Teknisk leder er ansvarlig for virksomheten og skal være heltidsbeskjeftiget. Teknisk leder skal delta aktivt i arbeidet ved å veilede kontrollørene og påse at kontrollene utføres i samsvar med krav fastsatt i lov og forskrift. Teknisk leder er ansvarlig for at kontrollvirksomheten drives i samsvar med denne forskriften, skal samordne kontrollvirksomheten og er kontrollorganets kontaktperson i forhold til Statens vegvesen.\n3 I teknisk leders fravær påhviler dennes plikter og ansvar stedfortreder. Stedfortreder må ha godkjenning som teknisk leder, jf. § 11.\n4 Statens vegvesen registrerer opplysninger, herunder personopplysninger, om tekniske ledere og stedfortredere i Statens vegvesens elektroniske register i forbindelse med søknader, godkjenninger, tilsyn og reaksjoner."
+    }
+   ]
+  },
+  {
+   "id": "ko042",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Registreringsdokument for sporing av skjell, pigghuder og snegler",
+   "beskrivelse": "Skjemaet skal benyttes av dyrkere av muslinger m.m. som skal sende/transportere muslingene m.m. etter høsting. For å ha tilgang til tjenesten må du ha rollen Primærnæring og næringsmidler, eller tilgang via lokal rolle eller enkeltrettighet. Tjenesten krever innlogging med ID-porten (sikkerhetsnivå 3 eller høyere).",
+   "url": "https://info.altinn.no/skjemaoversikt/mattilsynet/registreringsdokument-for-sporing-av-skjell-pigghuder-og-snegler/",
+   "aktor": "Mattilsynet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om matproduksjon og mattrygghet mv. (matloven)",
+     "bestemmelse": "§ 11",
+     "eid": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§11",
+     "tekst": "1 Kongen kan gi forskrifter om sporbarhet for innsatsvarer, planter, dyr eller næringsmidler, samt om sporbarhet for materialer og gjenstander som er bestemt til å komme i kontakt med, eller kan ha innvirkning på innsatsvarer eller næringsmidler."
+    }
+   ]
+  },
+  {
+   "id": "ko043",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Sykepleier",
+   "beskrivelse": "Søknaden kan kun sendes inn av yrkesutøver/enkeltpersoner. Søknaden skal leveres elektronisk via tjenesten Søknad om autorisasjon og lisens som helsepersonell.",
+   "url": "https://info.altinn.no/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/sykepleier/",
+   "aktor": "Helsedirektoratet (godkjenning av utenlandske yrkeskvalifikasjoner)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+     "bestemmelse": "§ 48 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48/ledd-1",
+     "tekst": "Autorisasjonsordningen etter denne lov omfatter følgende grupper helsepersonell:"
+    },
+    {
+     "rettskilde": "Lov om helsepersonell m.v. (helsepersonelloven)",
+     "bestemmelse": "§ 53",
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§53",
+     "tekst": "1 Helsedirektoratet eller den det bemyndiger gir autorisasjon, lisens og spesialistgodkjenning mot nærmere fastsatt godtgjørelse. Helsedirektoratet eller den det bemyndiger gir også rett til å utøve yrke som helsepersonell midlertidig i Norge uten norsk autorisasjon, lisens eller spesialistgodkjenning, jf. § 52 første ledd. Departementet kan i forskrift pålegge den enkelte utdanningsinstitusjon og andre med utdanningsansvar å gi autorisasjon for utdanninger der det ikke kreves praktisk tjeneste, jf. § 48 a andre ledd bokstav c og 48 a tredje ledd.\n2 Helsedirektoratet eller den det bemyndiger kan nekte en søker autorisasjon, lisens, spesialistgodkjenning eller rett til å utøve yrke som helsepersonell midlertidig i Norge uten norsk autorisasjon, lisens eller spesialistgodkjenning, hvis det foreligger omstendigheter som ville gitt grunnlag for tilbakekall etter § 57.\n3 Vedtak etter bestemmelsens første og andre ledd er enkeltvedtak etter forvaltningsloven.\n4 Hvis det er grunn til å tro at tilbakekallsgrunn foreligger, kan Helsedirektoratet eller den det bemyndiger pålegge helsepersonell å underkaste seg undersøkelser som omtalt i § 60."
+    }
+   ]
+  },
+  {
+   "id": "ko044",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Skjenkebevilling for skjenking av alkoholholdig drikke",
+   "beskrivelse": "Alle virksomheter som ønsker å skjenke alkoholholdig drikk må kontakte den aktuelle kommune for søknadsskjema.",
+   "url": "https://info.altinn.no/skjemaoversikt/kommunene/skjenkebevilling-for-skjenking-av-alkoholholdig-drikke/",
+   "aktor": "kommune",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)",
+     "bestemmelse": "§ 1-7",
+     "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7",
+     "tekst": "1 Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner.\n2 Før kommunestyret avgjør søknaden, skal det innhentes uttalelse fra sosialtjenesten og politiet. Det kan også innhentes uttalelse fra skatte- og avgiftsmyndighetene. I kommuner som har militær øvingsplass, skal uttalelse innhentes fra vedkommende militære avdeling.\n3 Kommunen kan pålegge søkeren å dokumentere de opplysninger som er nødvendige for å kunne ta stilling til om kravene i §§ 1-7b og 1-7c er oppfylt, herunder ved behov pålegge søkeren å legge frem finansieringsplan, driftsbudsjett og likviditetsbudsjett for virksomheten.\n4 Melding om gitte bevillinger sendes politiet og skatte- og avgiftsmyndighetene.\n5 Kommunen kan delegere bevillingsmyndigheten til en interkommunal sammenslutning. Avgjørelser fattet av den interkommunale sammenslutningen kan påklages til vertskommunens klageorgan."
+    }
+   ]
+  },
+  {
+   "id": "ko045",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Tilbakebetaling av merverdiavgift for privatpersoner og uregistrerte firmaer (RF-1365)",
+   "beskrivelse": null,
+   "url": "https://info.altinn.no/skjemaoversikt/skatteetaten/refusjon-av-avgift-for-uregistrerte-pa-mva/",
+   "aktor": "Skatteetaten",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om merverdiavgift (merverdiavgiftsloven)",
+     "bestemmelse": "§ 15-1 fjerde ledd",
+     "eid": "https://lovdata.no/eli/lov/2009/06/19/58/nor/§15-1/ledd-4",
+     "tekst": "(4) Departementet kan treffe enkeltvedtak om at merverdiavgift som beregnes ved omsetning av elektroniske kommunikasjonstjenester i forbindelse med en humanitær innsamlingsaksjon, ikke skal føres i skattemeldingen, eller at beregnet merverdiavgift kan tilbakeføres."
+    }
+   ]
+  },
+  {
+   "id": "ko046",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Innmelding av naturfareutredninger (NVE-0055)",
+   "beskrivelse": "Skjemaet skal brukes av konsulenter som har utført naturfareutredninger. Skjemaet kan også brukes av kommuner for å sende inn tidligere naturfareutredninger utført i sin kommune.",
+   "url": "https://info.altinn.no/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/innmelding-av-naturfareutredninger/",
+   "aktor": "Norges vassdrags- og energidirektorat (NVE)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "bestemmelse": "§ 2-4",
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§2-4",
+     "tekst": "1 Den som har gjennomført en grunnundersøkelse eller naturfareutredning, skal innen tre måneder melde data og rapporter fra undersøkelsen eller utredningen elektronisk til myndigheten som fører register over slike data og rapporter, med unntak av taushetsbelagte opplysninger og opplysninger som etter regler fastsatt i medhold av offentleglova § 10 tredje ledd ikke skal gjøres tilgjengelige på internett. Departementet kan gi forskrift om innmeldingspliktens omfang, hva meldingen skal inneholde, hvem som skal melde inn, beregningen av tidsfristen for innmelding, hvem som er registermyndighet, adgangen til viderebruk av innmeldte data og rapporter og om tekniske krav til innmeldingstjenesten.\n2 Registermyndigheten skal gjøre innmeldte data og rapporter tilgjengelig på internett, med unntak for opplysninger som etter første ledd første punktum ikke omfattes av meldeplikten. Tilgjengeliggjorte data og rapporter skal vederlagsfritt kunne brukes av enhver.\n3 Dersom innmeldingsplikten etter første ledd ikke etterleves, eller innmeldte data eller rapporter ikke oppfyller kravene fastsatt i eller i medhold av første ledd, kan registermyndigheten treffe vedtak om retting og vedtak om tvangsmulkt etter forvaltningsloven § 51. Tvangsmulkten begynner å løpe når den fastsatte fristen for retting av forholdet oversittes.\n4 Registermyndigheten kan ilegge overtredelsesgebyr etter forvaltningsloven §§ 44 flg. til den som forsettlig eller uaktsomt unnlater å oppfylle kravene etter første ledd, plikter fastsatt i forskrift gitt i medhold av første ledd dersom det er fastsatt i forskriften at overtredelse kan medføre overtredelsesgebyr, eller et vedtak om retting etter tredje ledd. Et foretak kan ilegges overtredelsesgebyr etter første punktum dersom overtredelsen begås av noen som handler på vegne av foretaket. Et endelig vedtak om overtredelsesgebyr er tvangsgrunnlag for utlegg. Departementet kan gi forskrift om ileggelse og utmåling av overtredelsesgebyr og om renter."
+    }
+   ]
+  },
+  {
+   "id": "ko047",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Kompetansebevis for fører av utrykningskjøretøy",
+   "beskrivelse": "Alle som ønsker kompetansebevis for utrykningskjøretøy.",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-vegvesen/kompetansebevis-for-forer-av-utrykningskjoretoy/",
+   "aktor": "Statens vegvesen",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Lov om vegtrafikk (vegtrafikkloven)",
+     "bestemmelse": "§ 24 første ledd",
+     "eid": "https://lovdata.no/eli/lov/1965/06/18/4/nor/§24/ledd-1",
+     "tekst": "Den som skal føre motorvogn må ha førerett og ha ervervet førerkort der dette kreves, samt eventuelt gyldig kompetansebevis, for vedkommende gruppe av motorvogner. Under kjøring skal fører alltid ha førerkort og kompetansebevis med seg."
+    },
+    {
+     "rettskilde": "Lov om vegtrafikk (vegtrafikkloven)",
+     "bestemmelse": "§ 24 sjette ledd",
+     "eid": "https://lovdata.no/eli/lov/1965/06/18/4/nor/§24/ledd-6",
+     "tekst": "Departementet kan gi forskrift om førerkort og kompetansebevis, herunder gebyr, førerkortklasser, gyldighetstid, utferdigelse, utskifting, unntak fra førerkortplikt, midlertidig kjøretillatelse, aldersbevis og bevis for å ha gjennomgått bestemt trafikkopplæring."
+    }
+   ]
+  },
+  {
+   "id": "ko048",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Faglig ansvarlig for drift og vedlikehold av arbeidsgiverens egne elektriske lavspenningsanlegg",
+   "beskrivelse": "Søknaden kan sendes inn av yrkesutøver selv eller arbeidsgiver og skal sendes til Direktoratet for samfunnssikkerhet og beredskap.",
+   "url": "https://info.altinn.no/skjemaoversikt/direktoratet-for-samfunnssikkerhet-og-beredskap/faglig-ansvarlig-for-drift-og-vedlikehold-av-arbeidsgiverens-egne-elektriske-lavspenningsanlegg/",
+   "aktor": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om elektroforetak og kvalifikasjonskrav for arbeid knyttet til elektriske anlegg og elektrisk utstyr",
+     "bestemmelse": "§ 14 a andre ledd",
+     "eid": "https://lovdata.no/eli/forskrift/2013/06/19/739/nor/§14a/ledd-2",
+     "tekst": "Gebyret etter første ledd gjelder for behandling av søknader om godkjenning av yrkeskvalifikasjoner i forbindelse med etablering i Norge og ved forhåndskontroll av yrkeskvalifikasjonene ved midlertidig tjenesteytelse etter lov 16. juni 2017 nr. 69 om godkjenning av yrkeskvalifikasjoner kapittel 2 og 3."
+    }
+   ]
+  },
+  {
+   "id": "ko049",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Ditt førerkort (NA-0201)",
+   "beskrivelse": null,
+   "url": "https://info.altinn.no/skjemaoversikt/statens-vegvesen/ditt-forerkort/",
+   "aktor": "Statens vegvesen",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om førerkort m.m. (førerkortforskriften)",
+     "bestemmelse": "§ 5-2 første ledd",
+     "eid": "https://lovdata.no/eli/forskrift/2004/01/19/298/nor/§5-2/ledd-1",
+     "tekst": "Førerkort utstedes bare til en person som har oppnådd minstealder og førerett i Norge i den aktuelle klassen. For å erverve førerett må førerprøven for den aktuelle klassen være bestått, jf. trafikkopplæringsforskriften. Alternativt må det forevises dokumentasjon på utenlandsk førerett etter reglene for duplikat eller innbytte, jf. kap. 7 og 10 og vilkårene der. Førerett kan også erverves ved fullført obligatorisk kurs der hvor det er adgang til dette etter trafikkopplæringsforskriften."
+    },
+    {
+     "rettskilde": "Forskrift om førerkort m.m. (førerkortforskriften)",
+     "bestemmelse": "§ 15-5 første ledd",
+     "eid": "https://lovdata.no/eli/forskrift/2004/01/19/298/nor/§15-5/ledd-1",
+     "tekst": "Statens vegvesens selvbetjeningstjenester for førerkort på internett er samlet på Din side."
+    }
+   ]
+  },
+  {
+   "id": "ko050",
+   "kilde": "altinn_skjemaoversikt",
+   "skjema": "Betaling for søknad om autorisasjon og lisens",
+   "beskrivelse": "De som skal bruke dette skjemaet vil få det tilsendt i meldingsboksen i Altinn og de vil bli varslet på e-post. En bruker skal ikke kunne instansiere dette skjemaet selv. Dette skjemaet vil kun instansieres ved hjelp av et preutfylt skjema fra Helsedirektoratet. Tjenesten krever sikkerhetsnivå 2 eller høyere.",
+   "url": "https://info.altinn.no/skjemaoversikt/helsedirektoratet/betaling-for-soknad-om-autorisasjon-og-lisens/",
+   "aktor": "Helsedirektoratet",
+   "art": "myndighetsutovelse",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om gebyr ved behandling av søknad om autorisasjon, lisens, spesialistgodkjenning og godkjenning av etterutdanning for spesialister",
+     "bestemmelse": "§ 2 første ledd",
+     "eid": "https://lovdata.no/eli/forskrift/2023/02/09/190/nor/§2/ledd-1",
+     "tekst": "For behandling av søknad om autorisasjon og lisens betales følgende gebyr: Søknad om autorisasjon fra norskutdannede – automatisk saksbehandling | Kr 750\nSøknad om autorisasjon fra norskutdannede – manuelle saker | Kr 2 000\nSøknad om autorisasjon fra utdannede innenfor EU/EØS | Kr 1 665\nSøknad om autorisasjon fra utdannede utenfor EU/EØS | Kr 1 665\nSøknad om autorisasjon fra utdannede i Storbritannia og Nord-Irland | Kr 1 665\nSøknad om lisens fra helsepersonell over 80 år | Kr 2 000\nSøknad om fagområdelisens fra leger utdannet utenfor EU/EØS | Kr 3 500"
+    }
+   ]
+  }
+ ]
+}

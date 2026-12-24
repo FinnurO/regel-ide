@@ -249,8 +249,54 @@ To testkort er tatt ut fordi testregelen utelater dem fra hele populasjonen. Akt
 kilden holder ikke målet og er av (k4-07). Rettelsene i planen er ikke regnet med i målingen. Juristens hjemler er 79 regler i
 `altinn/regler.json`, laget av `altinn/lag_regler.py` (id `jurist-<kilde>-<kort>`). Målingen lages av `altinn/mal.py`. Hjemler juristen selv kalte antakelser, er holdt utenfor.
 
-**Resultatet.** Aktøren er sikker for alle 1 212. Hjemmelen er sikker for 83 skjema (44 og 39), og alle kommer fra juristreglene. Resten har
-usikker hjemmel til KI-stegene kan kjøres: samme kall med `kiKall=true` når kontoen er fylt på. Anslaget er 0,85 euro.
+**Resultatet uten KI** (#588): aktøren var sikker for alle 1 212, og hjemmelen var sikker for 83 skjema (44 og 39). Alle de sikre
+hjemlene kom fra juristreglene.
+
+**KI-stegene** (kjørt mot en testkopi 2026-12-24). Steg A, B og B2 ble kjørt med `kiKall=true` for skjemaene uten regel. Modellen var
+`deepseek-ai/DeepSeek-V4.1-Flash-1214`, og den står i oppdagelseskilden per rad. Svarene ligger i `ki-utdata/altinn_ressurs/` og
+`ki-utdata/altinn_skjemaoversikt/`, og forbruket står i `kall.json`.
+
+| | ressurs | skjemaoversikt | sum |
+|---|---|---|---|
+| Kall (A / B / B2) | 43 / 80 / 18 | 51 / 77 / 17 | 286 |
+| Tokens inn / ut | 2,21 M / 0,11 M | 2,16 M / 0,12 M | 4,37 M / 0,23 M |
+| Euro etter V4-Flash-listeprisen | 0,68 | 0,67 | 1,35 |
+
+Modellen koster omtrent dobbelt så mye som V4-Flash, så den reelle kostnaden er cirka 2,7 euro. Steg B koster mest: en batch på fem skjema
+med lovtekst er 25–30 000 tokens. For å holde meg under 3 euro stoppet jeg før de siste 13 B-batchene. Derfor står 62 skjema i skjemaoversikten
+uten steg B (kontrollen mot lovteksten). De kjøres ikke senere: med presisjon 0,50 kunne de ikke blitt sikre uten en ny måling, og hjemmelen
+deres er usikker. En ny kjøring med `kiKall=true` ville tatt dem.
+
+**Målingen** (`altinn/ki-maling/`). `lag_utvalg.py` trakk 50 skjema per kilde med fast frø. Utvalget er enkelt tilfeldig blant skjemaene der
+KI ga hjemmel: 286 i ressursregisteret og 266 i skjemaoversikten. Utvalget er trukket uten strata og uten å se på kontrollsvaret.
+
+To uavhengige juristagenter fikk skjemaet, aktøren og bestemmelsen med lovteksten. De fikk ikke modellens begrunnelse, konfidens eller
+kontrollsvar (`instruks.md`). Et kort teller som riktig bare når begge sier «riktig». Delvis, feil og uavklart teller som feil (`mal.py`,
+`maling.json`).
+
+| Kilde | Hjemmel fra KI | Jurist a | Jurist b |
+|---|---|---|---|
+| altinn_ressurs | 25/50 = 0,50 [0,37–0,63] | 25/50 | 25/50 |
+| altinn_skjemaoversikt | 25/50 = 0,50 [0,37–0,63] | 25/50 | 26/50 |
+
+Hjemmelen fra KI holder ikke målet og forblir usikker, som for kildene 1–3. Der kontrollen sa ja, var 23 av 28 og 22 av 32 riktige
+(0,82 [0,64–0,92] og 0,69 [0,51–0,82]). De tallene er bare beskrivende: delmengden er valgt etter resultatet, og den er heller ikke over målet.
+Ingen skjema går fra usikker til sikker hjemmel.
+
+**Aktøren etter KI.** Kildelaget gjør eieren til sikker aktør, med mindre kontrollen mot lovteksten legger kompetansen til en annen (§4).
+Med KI-svarene ble derfor 121 aktører usikre: 88 i ressursregisteret og 33 i skjemaoversikten. Disse er ikke målt. Aktørmålingen over
+(0,94 og 0,92) gjelder eieren i kilden.
+
+**Resultatet med KI:**
+
+| | ressurs | skjemaoversikt |
+|---|---|---|
+| Koblet (aktør og hjemmel sikre) | 44 | 39 |
+| Aktør sikker, hjemmel usikker | 431 | 577 |
+| Aktør usikker | 88 | 33 |
+
+Art: 956 myndighetsutøvelse, 102 annet, 90 tilskudd, 33 intern og 31 informasjon. Andre kjøring uten `kiKall` ga 0 nye, 0 oppdaterte og
+1 045 og 1 108 uendrede rader.
 
 **Kallrekkefølge mot den delte basen:**
 
@@ -259,4 +305,6 @@ usikker hjemmel til KI-stegene kan kjøres: samme kall med `kiKall=true` når ko
    0 nye og 0 endrede.
 3. `POST /api/skjema/aktor-hjemmel?kilde=altinn_ressurs&skriv=true` og `?kilde=altinn_skjemaoversikt&skriv=true` (uten `kiKall`), så de
    samme kallene en gang til. Det skal gi 0 nye og 0 oppdaterte.
-4. Senere, når kontoen hos HostYourAI er fylt på: samme kall med `kiKall=true`.
+4. Etter KI-stegene: de samme to kallene, fortsatt uten `kiKall`. Svarene ligger i repoet. Så kalles de en gang til. På testkopien,
+   som var en kopi av den delte basen etter trinn 3, ga det første kallet 474 nye, 482 oppdaterte og 37 foreldede rader for
+   `altinn_ressurs`, og 434 nye, 595 oppdaterte og 15 foreldede for `altinn_skjemaoversikt`. Det andre kallet ga 0 nye og 0 oppdaterte.

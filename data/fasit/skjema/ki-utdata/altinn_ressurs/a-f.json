@@ -1,0 +1,440 @@
+{
+  "svar": {
+    "f0038cdc43c6ff5d": {
+      "id": "f0038cdc43c6ff5d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "arveloven",
+          "lovdata_id": "LOV-2019-06-14-21",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skifteerklæring er en erklæring i dødsbobehandlingen, men utgiver er Digdir som IT-leverandør og nøyaktig hjemmel er usikker."
+    },
+    "f039c7cc1c7e42ec": {
+      "id": "f039c7cc1c7e42ec",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "3-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Godkjenning av bedriftshelsetjeneste gis av Arbeidstilsynet etter arbeidsmiljøloven § 3-3."
+    },
+    "f0d6222b939da69d": {
+      "id": "f0d6222b939da69d",
+      "art": "informasjon",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Veileder for vurdering av aksjeselskap er en informasjonsside."
+    },
+    "f0ee40f2787e9c62": {
+      "id": "f0ee40f2787e9c62",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Kartverket",
+      "hjemler": [
+        {
+          "lov": "lov om eigedomsregistrering (matrikkellova)",
+          "lovdata_id": "LOV-2005-06-17-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Vedlegg til søknad om autorisasjon som landmåler; nærmere hjemmel i matrikkellova er usikker."
+    },
+    "f15330b122252959": {
+      "id": "f15330b122252959",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Utlendingsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "utlendingsloven",
+          "lovdata_id": "LOV-2008-05-15-35",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Forhåndsgodkjenning av innreise for kjærestebesøk er en søknad om opphold etter utlendingsloven."
+    },
+    "f1e2be4d1c4765cf": {
+      "id": "f1e2be4d1c4765cf",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Lotteri- og stiftelsestilsynet",
+      "hjemler": [
+        {
+          "lov": "lotteriloven",
+          "lovdata_id": "LOV-1992-02-24-11",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tillatelse eller autorisasjon på bingo- og lotteriområdet etter lotteriloven."
+    },
+    "f33c0a24ebece2fe": {
+      "id": "f33c0a24ebece2fe",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sivil klareringsmyndighet",
+      "hjemler": [
+        {
+          "lov": "sikkerhetsloven",
+          "lovdata_id": "LOV-2018-06-01-24",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Personopplysningsblankett brukes i klareringssak etter sikkerhetsloven."
+    },
+    "f37d40584776754e": {
+      "id": "f37d40584776754e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Kvalitetsrapport til SSB er oppgavepliktig rapportering etter statistikkloven."
+    },
+    "f5e4e3956d12d2c7": {
+      "id": "f5e4e3956d12d2c7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "konkursloven",
+          "lovdata_id": "LOV-1984-06-08-58",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet er en testapp for innsending av tilleggsinformasjon i konkursbo, men beskrivelsen er mangelfull."
+    },
+    "f622881437e64b68": {
+      "id": "f622881437e64b68",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for byggkvalitet",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "24",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Samsvarserklæring knyttet til kontroll og ansvarsrett etter plan- og bygningsloven."
+    },
+    "f65b2f50f5f75f28": {
+      "id": "f65b2f50f5f75f28",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "enhetsregisterloven",
+          "lovdata_id": "LOV-1994-06-03-15",
+          "paragraf": "4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering i Virksomhetsregisteret/Enhetsregisteret etter enhetsregisterloven."
+    },
+    "f67fccd917c8883a": {
+      "id": "f67fccd917c8883a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "46",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Oppdatering av godkjenning som jegerprøveinstruktør er en registrering etter viltloven."
+    },
+    "f6e009fcd6d6aa1b": {
+      "id": "f6e009fcd6d6aa1b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finanstilsynsloven",
+          "lovdata_id": "LOV-2024-06-21-41",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "solvens II-forskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Kvantitativ årsrapportering under Solvens II til Finanstilsynet."
+    },
+    "f787c60c89149aaa": {
+      "id": "f787c60c89149aaa",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "16",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Obligatorisk oppgaveplikt til SSB for statistikkproduksjon."
+    },
+    "f7db8085e4ed1d24": {
+      "id": "f7db8085e4ed1d24",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "16",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Obligatorisk oppgaveplikt til SSB for statistikkproduksjon."
+    },
+    "f7dc6fcd714a78ca": {
+      "id": "f7dc6fcd714a78ca",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Veileder for valg av organisasjonsform."
+    },
+    "f9e6a33667173a22": {
+      "id": "f9e6a33667173a22",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt oppgave til SSB for statistikk etter statistikkloven."
+    },
+    "fa6130c7c16c917f": {
+      "id": "fa6130c7c16c917f",
+      "art": "intern",
+      "ansvarlig": "Digitale Helgeland",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Bestilling av time til økonomisk rådgivning er en kommunal/ interkommunal tjenestebestilling uten hjemmel i lov eller forskrift for skjemaet."
+    },
+    "fad28b3454089ad3": {
+      "id": "fad28b3454089ad3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Utdanningsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Elevundersøkelsen er en undersøkelse blant elever, men hjemmelen i opplæringslova er usikker."
+    },
+    "faea3d9c8ec82af7": {
+      "id": "faea3d9c8ec82af7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "enhetsregisterloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "LPID-appen i Brønnøysundregistrene gjelder registrering av juridiske personidentifikatorer, men hjemmelen er usikker."
+    },
+    "fc058daa3d67c081": {
+      "id": "fc058daa3d67c081",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "frivillighetsregisterloven",
+          "lovdata_id": "LOV-2018-06-15-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Endring av støttetildeling i Støtteregisteret er melding til Brønnøysundregistrene etter frivillighetsregisterloven."
+    },
+    "fc7486e70b50a82f": {
+      "id": "fc7486e70b50a82f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Oppgaveplikt for næringsdrivende til å gi opplysninger til SSB etter statistikkloven."
+    },
+    "fd3a6ebed45099e4": {
+      "id": "fd3a6ebed45099e4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "9",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "SSB har lovpålagt oppgaveplikt for statistikk etter statistikkloven."
+    },
+    "fd7994db51527122": {
+      "id": "fd7994db51527122",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Habilitetskartlegging av eksterne oppdragstakere er et internt administrativt skjema uten lovhjemmel."
+    },
+    "fda3c085d6bfa732": {
+      "id": "fda3c085d6bfa732",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "folketrygdloven",
+          "lovdata_id": "LOV-1997-02-28-19",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning for refusjon av medisinsk forbruksmateriell eller næringsmidler behandles av Helsedirektoratet."
+    },
+    "fe357811507f1e4b": {
+      "id": "fe357811507f1e4b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Barnesakkyndig kommisjon",
+      "hjemler": [
+        {
+          "lov": "barnevernsloven",
+          "lovdata_id": "LOV-2021-06-18-97",
+          "paragraf": "12-10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Sakkyndige rapporter i barnevernssaker skal gjennomgås av Barnesakkyndig kommisjon."
+    },
+    "fe62b5da55467e20": {
+      "id": "fe62b5da55467e20",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Maskinell rapportering av byggesaksdata til SSB er oppgaveplikt etter statistikkloven."
+    },
+    "feb26a499a6bdd10": {
+      "id": "feb26a499a6bdd10",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "ekspropriasjonserstatningsloven",
+          "lovdata_id": "LOV-1984-04-06-17",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Utbetaling av deponert ekspropriasjonserstatning fra Norges Bank."
+    },
+    "fef1a33a7ac66f8e": {
+      "id": "fef1a33a7ac66f8e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": "35",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsavgift for utvinningsretter er en rapporterings- og betalingsplikt etter mineralloven, behandles av Direktoratet for mineralforvaltning."
+    },
+    "fefeb3e882babc4b": {
+      "id": "fefeb3e882babc4b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Ressursrapportering til statsforvalter er en rapporteringsplikt, men hjemmelen er ikke identifisert."
+    },
+    "ffd314b0f214789d": {
+      "id": "ffd314b0f214789d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "sivilbeskyttelsesloven",
+          "lovdata_id": "LOV-2010-06-25-45",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Oppdatering av personopplysninger til Sivilforsvaret, knyttet til sivilbeskyttelsesloven, men usikker på hjemmel."
+    }
+  }
+}

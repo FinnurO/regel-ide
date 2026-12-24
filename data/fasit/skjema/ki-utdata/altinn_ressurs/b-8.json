@@ -1,0 +1,245 @@
+{
+  "svar": {
+    "800885deef43d04a": {
+      "id": "800885deef43d04a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd gir hjemmel for pålegg om å gi opplysninger, som utføres av Statistisk sentralbyrå etter delegering, men skjemaet gjelder næringskode til utgiveren."
+    },
+    "80e9b664d88b9079": {
+      "id": "80e9b664d88b9079",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-7/ledd-4",
+        "§11-7/ledd-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11-7 fjerde ledd gir søknads- og meldeplikt til Finanstilsynet ved OMF-utstedelser, og tredje ledd gir meldeplikt før første utstedelse."
+    },
+    "80ff6af2c75b8736": {
+      "id": "80ff6af2c75b8736",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Engasjementsrapportering til Finanstilsynet er omfattet av foretakenes plikt til å gi alle opplysninger Finanstilsynet krever etter § 3-1 første ledd, og kompetansen utøves av utgiveren."
+    },
+    "8226aba4697c2da4": {
+      "id": "8226aba4697c2da4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første og annet ledd gir Statistisk sentralbyrå grunnlag for å pålegge opplysningsplikt, som er det skjemaet gjelder."
+    },
+    "82500a5577aa53fe": {
+      "id": "82500a5577aa53fe",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-1b",
+        "§9-5"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 3-1 b regulerer frister for idriftsettelse og § 9-5 en forskriftshjemmel for meldeplikt ved igangsetting av anleggsarbeid, men ingen bestemmelse gir direkte grunnlag for melding om idriftsettelse av solkraftanlegg."
+    },
+    "828105b23078f57d": {
+      "id": "828105b23078f57d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-2",
+        "§10/ledd-4"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistisk sentralbyrå kan pålegge opplysningsplikt og fastsette hvordan opplysningene skal gis, og byrået er den foreslåtte ansvarlige."
+    },
+    "8490d5104904e39c": {
+      "id": "8490d5104904e39c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§21-2",
+        "§23-2",
+        "§21-4"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget regulerer tiltakshavers samtykke; nabovarselet i § 21-3 gjelder søkers varsling av naboer og gjenboere."
+    },
+    "84e94b28c4c3daf9": {
+      "id": "84e94b28c4c3daf9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§1-14",
+        "§7-1"
+      ],
+      "begrunnelse": "§1-14 er en forskriftshjemmel om statistikk og §7-1 gjelder gebyr, ikke den årlige omsetningsoppgaven til kommunen."
+    },
+    "850713c1060a783a": {
+      "id": "850713c1060a783a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-2",
+        "§2A-7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§2A-2 gir arbeidstaker rett til ekstern varsling til offentlig myndighet, og §2A-7 pålegger tilsynsmyndigheter og andre offentlige myndigheter taushetsplikt ved mottak av eksternt varsel, noe som dekker Statsforvalterens mottak av varsel."
+    },
+    "85a3830c6a0ef86b": {
+      "id": "85a3830c6a0ef86b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-6"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Energiloven har ingen bestemmelse om fjernvarme sektoravgift; § 10-6 er en forskriftshjemmel til departementet, ikke selve grunnlaget for skjemaet."
+    },
+    "866ace6c96819494": {
+      "id": "866ace6c96819494",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§3-7"
+      ],
+      "begrunnelse": "Sentralbankloven har ingen bestemmelse om utbetaling av deponerte eiendomsmidler; § 3-7 om statens bank er nærmest, men gjelder statslån og statsgjeld."
+    },
+    "869f83e442bd2c60": {
+      "id": "869f83e442bd2c60",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 2-3 gir departementet kompetanse til å lyse ut og tildele områder, og departementet er den foreslåtte ansvarlige."
+    },
+    "86f1107b38d70d6c": {
+      "id": "86f1107b38d70d6c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Plan- og bygningsloven inneholder ingen bestemmelse om tiltakshavers samtykke i utdraget; de nærmeste reglene gjelder søknad og samtykke fra kommunen selv."
+    },
+    "879369eec6839702": {
+      "id": "879369eec6839702",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§30"
+      ],
+      "begrunnelse": "Dyrevelferdsloven § 7 første ledd er en forskriftshjemmel om krav til godkjenning og tillatelse, mens selve godkjenningskompetansen for dyretransportører trolig følger av forskrift og tilsynsbestemmelsen i § 30."
+    },
+    "88f5397a707f6f38": {
+      "id": "88f5397a707f6f38",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 5 gir grunnlag for forhåndsmelding ved midlertidig tjenesteytelse, men utdraget sier ikke hvem som er ansvarlig myndighet."
+    },
+    "896fe3a0c23684dc": {
+      "id": "896fe3a0c23684dc",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§38",
+        "§39"
+      ],
+      "begrunnelse": "Utdraget gjelder fjerning av motorvogn og varsling, ikke klage på parkeringsgebyr eller borttauing."
+    },
+    "8ce430c0657a3daa": {
+      "id": "8ce430c0657a3daa",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-2/ledd-1",
+        "§4-3/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§4-2 og §4-3 gir Finanstilsynet kompetanse til å utstede eiendomsmeglerbrev og tillatelse for jurister, og den foreslåtte er Finanstilsynet."
+    },
+    "8cf5436834348737": {
+      "id": "8cf5436834348737",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-3/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§5-3/ledd-1 gir retten til å la seg representere av fullmektig, som er grunnlaget for egenerklæringen, og kompetansen ligger hos skattemyndighetene som utøves av utgiveren."
+    },
+    "8d3f4e032a8bed92": {
+      "id": "8d3f4e032a8bed92",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10/ledd-1 pålegger opplysningsplikt overfor Statistisk sentralbyrå, som er utgiveren av skjemaet."
+    },
+    "8d57a5b941d188fc": {
+      "id": "8d57a5b941d188fc",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§24-2",
+        "§24-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 24-1 og § 24-2 regulerer kontroll og kvalitetssikring, som kontrollerklæringen bygger på, men selve erklæringen har ikke direkte hjemmel her."
+    },
+    "8e0f7aab39bab17b": {
+      "id": "8e0f7aab39bab17b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§21-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 21-2 gjelder søknad om tillatelse, men ikke uttrykkelig søknad om endring av allerede gitt tillatelse."
+    },
+    "8e1a30387ac1bdc7": {
+      "id": "8e1a30387ac1bdc7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 3 første ledd gir Kongen kompetanse til å anordne tilsyn og bestemme sentral tilsynsmyndighet, men inneholder ingen plikt til å melde elulykker; en slik plikt må følge av forskrift."
+    },
+    "8ee17c32e485350e": {
+      "id": "8ee17c32e485350e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§21-3/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 21-3 første ledd pålegger søker å sende nabovarsel, mens kommunen bare har kompetanse til å kreve varsling etter andre ledd, ikke selv plikten."
+    }
+  }
+}

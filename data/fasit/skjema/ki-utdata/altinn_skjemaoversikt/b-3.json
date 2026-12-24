@@ -1,0 +1,259 @@
+{
+  "svar": {
+    "31a44829c7662d1a": {
+      "id": "31a44829c7662d1a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§14",
+        "§29",
+        "§29a"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir grunnlag for å endre virksomhetsopplysninger; § 14 om opplysningsplikt og § 29/§ 29a om registre kan være relevante."
+    },
+    "31d2123f5e83293b": {
+      "id": "31d2123f5e83293b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7",
+        "§10"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§7 gir Statens vegvesen kompetanse til å godkjenne kontrollorgan, og §10 gir tilsvarende godkjenning av teknisk leder, som er det skjemaet gjelder."
+    },
+    "320df46cc914aa78": {
+      "id": "320df46cc914aa78",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1",
+        "§48a/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§48a gir vilkårene og retten til autorisasjon etter søknad for klinisk ernæringsfysiolog, mens §53 legger tildelingen til Helsedirektoratet."
+    },
+    "32e0199b9bca5f44": {
+      "id": "32e0199b9bca5f44",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-1/ledd-1",
+        "§4-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 4-1 og § 4-2 pålegger registreringspliktige foretak å melde nyregistrering og endringer til Foretaksregisteret, og registerføreren er en generell myndighet som etter delegering utøves av utgiveren (Brønnøysundregistrene)."
+    },
+    "332dcb30ac3329b4": {
+      "id": "332dcb30ac3329b4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1-7"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 1-7 første punktum legger kompetansen til å gi bevilling for salg og skjenking til kommunen, som er foreslått ansvarlig."
+    },
+    "338aa843805ddd01": {
+      "id": "338aa843805ddd01",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§48a"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 48 første ledd omfatter ambulansearbeider i autorisasjonsordningen, § 48 a gir søknadsretten, og § 53 legger tildelingen til Helsedirektoratet."
+    },
+    "33e73895f49a7133": {
+      "id": "33e73895f49a7133",
+      "hjemmel": "ja",
+      "valgt": [
+        "§88a"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§88a gir grunnlag for offentlige tjenester for digitalt skifte av dødsbo, og kompetansen legges til departementet som kan gi forskrift, ikke direkte til Digitaliseringsdirektoratet."
+    },
+    "3586af86dca04c3e": {
+      "id": "3586af86dca04c3e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10 første ledd gir Statistisk sentralbyrå grunnlag for å pålegge opplysninger, som skjemaet er knyttet til."
+    },
+    "363c9f19a289e4f0": {
+      "id": "363c9f19a289e4f0",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§13"
+      ],
+      "begrunnelse": "§ 6 definerer bare forurensning; meldeplikten for virksomhet som kan medføre store forurensningsproblemer står i § 13, som ikke er i utdraget."
+    },
+    "367b5e376c94d161": {
+      "id": "367b5e376c94d161",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-3/ledd-2",
+        "§9-3/ledd-4"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§4-51"
+      ],
+      "begrunnelse": "§ 9-3 gir de materielle skattefritaksreglene for salg av bolig og fritidsbolig, men ikke grunnlaget for opplysningsplikten på RF-1318."
+    },
+    "37c6d09b6eebab92": {
+      "id": "37c6d09b6eebab92",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10 fastsetter at inngrep skal foretas i privat sykehus som er godkjent av statsforvalteren, som er den foreslåtte ansvarlige."
+    },
+    "37ceddb8d8f94368": {
+      "id": "37ceddb8d8f94368",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 14 andre ledd pålegger produsenter og importører å søke Mattilsynet om godkjenning av vannbehandlingskjemikalier."
+    },
+    "37dc75d4307e038b": {
+      "id": "37dc75d4307e038b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§31"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§16"
+      ],
+      "begrunnelse": "§31 gir Kongen myndighet til å utpeke sentral tilsynsmyndighet, men skjemaet om operatør på nødmeldesentral har trolig grunnlag i §16 om nødalarmeringssentral."
+    },
+    "387777c7556c7a61": {
+      "id": "387777c7556c7a61",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 11-2 krever tillatelse fra departementet for bruk av frekvenser, og § 14-5 viser at Nasjonal kommunikasjonsmyndighet avgjør søknader om frekvenstillatelse."
+    },
+    "38e5cee8e9ea928b": {
+      "id": "38e5cee8e9ea928b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11-2",
+        "§11-5"
+      ],
+      "begrunnelse": "§6-1 om sterk markedsstilling gjelder ikke tillatelse til PMR-nett; frekvenstillatelse og vilkår følger trolig av §11-2 og §11-5."
+    },
+    "39c6212df9b6bacd": {
+      "id": "39c6212df9b6bacd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistisk sentralbyrå kan etter pålegg kreve opplysninger nødvendige for offisiell statistikk og pålegge opplysningsplikt."
+    },
+    "3a4181ea77e133f1": {
+      "id": "3a4181ea77e133f1",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skattebetalingsloven har ingen bestemmelse om betalingsutsettelse eller betalingsavtale i utdraget; §10-1 gjelder ubetinget betalingsplikt, og myndigheten er lagt til skattekontoret/departementet (jf. §2-1)."
+    },
+    "3bc4e93e929fd032": {
+      "id": "3bc4e93e929fd032",
+      "hjemmel": "ja",
+      "valgt": [
+        "§25-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Arbeidsgiverens plikt til å føre sykefraværsstatistikk følger av § 25-2 første ledd, og tjenesten forvaltes av Arbeids- og velferdsetaten."
+    },
+    "3c5dc56d927547d9": {
+      "id": "3c5dc56d927547d9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 10 gir pålegg om opplysningsplikt fra Statistisk sentralbyrå, som utøves av utgiveren (SSB) etter delegering/forskrift."
+    },
+    "3c6afbaa57a5bbe9": {
+      "id": "3c6afbaa57a5bbe9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§1-2a",
+        "§2-3",
+        "§8-2"
+      ],
+      "begrunnelse": "Den foreslåtte § 3-9 gjelder anvendelse av internasjonale regnskapsstandarder, mens ESG-rapporteringsplikten følger av §§ 1-2a og 2-3 og innsendingen av § 8-2, som ikke legger kompetansen til Finanstilsynet."
+    },
+    "3d01f0ab77ccba76": {
+      "id": "3d01f0ab77ccba76",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Animaliehygieneforskriften regulerer hygienekrav til næringsmidler og inneholder ingen bestemmelse om flyttemelding av svin eller småfe."
+    },
+    "3d811ec92ed1bdb3": {
+      "id": "3d811ec92ed1bdb3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Utdraget om utsatt forfall sier ingenting om livsopphold ved ulovfestet motregning, og ingen bestemmelse gir grunnlag for skjemaet."
+    },
+    "3dee5f584b9393db": {
+      "id": "3dee5f584b9393db",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§20",
+        "§15",
+        "§38"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gjelder tilbakebetaling av engangsavgift ved eksport; §20 om utenlandsk motorvogn og §38 om panterett er nærmest, men avgiftsreglene ligger trolig i annen lov."
+    },
+    "3e9b216d087a4073": {
+      "id": "3e9b216d087a4073",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§3-18",
+        "§3-4"
+      ],
+      "begrunnelse": "Skjemaet gjelder flyskjøte, men de oppgitte paragrafene om registrering av luftfartøy gjelder registrering, ikke skjøte; § 3-18 og § 3-4 om dokumentkrav kan være grunnlaget."
+    }
+  }
+}

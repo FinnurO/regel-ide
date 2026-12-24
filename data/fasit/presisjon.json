@@ -2394,25 +2394,40 @@
     },
     {
       "id": "skjemakobling-altinn-ressurs-hjemmel",
-      "navn": "Skjemakoblingen, ressursregisteret i Altinn: hjemmel fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
+      "navn": "Skjemakoblingen, ressursregisteret i Altinn: hjemmel fra KI, før det fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
       "art": "ki",
       "nokler": [],
       "maling": {
-        "riktige": 12,
-        "n": 25,
-        "presisjon": 0.48,
+        "riktige": 25,
+        "n": 50,
+        "presisjon": 0.5,
         "wilson95": [
-          0.3,
-          0.67
+          0.37,
+          0.63
         ],
         "dato": "2026-12-24",
-        "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_ressurs/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
-        "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på bestemmelsene kilden selv viser til (kildelaget), de 25 med slike",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
+        "kilde": "data/fasit/skjema/altinn/ki-maling/ (utvalg.json, nokkel.json, runde1-a-*.json, runde1-b-*.json; mal.py, maling.json)",
+        "utvalg": "50 tilfeldige av de 286 skjemaene der KI ga hjemmel (ingen regel), fast frø (altinn/ki-maling/lag_utvalg.py). To uavhengige juristagenter fikk skjemaet, aktøren og den foreslåtte bestemmelsen med lovteksten, uten modellens begrunnelse, konfidens eller kontrollsvar. Riktig bare når begge sa «riktig»; delvis, feil og uavklart teller som feil",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4, KI-stegene",
         "malt_av": "ki-jurist"
       },
-      "tidligere": [],
-      "merknad": "Under målet: hjemmelen fra kilden publiseres ikke som sikker (hjemmel_fra_kilden er av). Juristens hjemler er regler i data/fasit/skjema/altinn/regler.json."
+      "tidligere": [
+        {
+          "riktige": 12,
+          "n": 25,
+          "presisjon": 0.48,
+          "wilson95": [
+            0.3,
+            0.67
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_ressurs/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
+          "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på bestemmelsene kilden selv viser til (kildelaget), de 25 med slike. Gjaldt hjemmelen fra kilden (kildelaget), før KI-stegene var kjørt",
+          "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Under målet (0,9, nedre Wilson-grense 0,8): hjemmelen fra KI publiseres som usikker, og hjemmelen fra kilden er fortsatt av. KI-svarene (steg A, B og B2) er fra deepseek-ai/DeepSeek-V4.1-Flash-1214 (HostYourAI), lagret i data/fasit/skjema/ki-utdata/altinn_ressurs/; modellen står også i oppdagelseskilden per rad. Juristene hver for seg: a 25/50, b 25/50. Delmengden der kontrollen sa ja er bare beskrivende (valgt etter resultatet, se maling.json) og er heller ikke over målet. De sikre hjemlene kommer bare fra juristreglene i data/fasit/skjema/altinn/regler.json."
     },
     {
       "id": "skjemakobling-altinn-skjemaoversikt-aktor",
@@ -2438,25 +2453,40 @@
     },
     {
       "id": "skjemakobling-altinn-skjemaoversikt-hjemmel",
-      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: hjemmel fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
+      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: hjemmel fra KI, før det fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
       "art": "ki",
       "nokler": [],
       "maling": {
-        "riktige": 4,
-        "n": 25,
-        "presisjon": 0.16,
+        "riktige": 25,
+        "n": 50,
+        "presisjon": 0.5,
         "wilson95": [
-          0.06,
-          0.35
+          0.37,
+          0.63
         ],
         "dato": "2026-12-24",
-        "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_skjemaoversikt/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
-        "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på bestemmelsene kilden selv viser til (kildelaget), de 25 med slike",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
+        "kilde": "data/fasit/skjema/altinn/ki-maling/ (utvalg.json, nokkel.json, runde1-a-*.json, runde1-b-*.json; mal.py, maling.json)",
+        "utvalg": "50 tilfeldige av de 266 skjemaene der KI ga hjemmel (ingen regel), fast frø (altinn/ki-maling/lag_utvalg.py). To uavhengige juristagenter fikk skjemaet, aktøren og den foreslåtte bestemmelsen med lovteksten, uten modellens begrunnelse, konfidens eller kontrollsvar. Riktig bare når begge sa «riktig»; delvis, feil og uavklart teller som feil",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4, KI-stegene",
         "malt_av": "ki-jurist"
       },
-      "tidligere": [],
-      "merknad": "Under målet: hjemmelen fra kilden publiseres ikke som sikker (hjemmel_fra_kilden er av). Juristens hjemler er regler i data/fasit/skjema/altinn/regler.json."
+      "tidligere": [
+        {
+          "riktige": 4,
+          "n": 25,
+          "presisjon": 0.16,
+          "wilson95": [
+            0.06,
+            0.35
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_skjemaoversikt/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
+          "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på bestemmelsene kilden selv viser til (kildelaget), de 25 med slike. Gjaldt hjemmelen fra kilden (kildelaget), før KI-stegene var kjørt",
+          "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Under målet (0,9, nedre Wilson-grense 0,8): hjemmelen fra KI publiseres som usikker, og hjemmelen fra kilden er fortsatt av. KI-svarene (steg A, B og B2) er fra deepseek-ai/DeepSeek-V4.1-Flash-1214 (HostYourAI), lagret i data/fasit/skjema/ki-utdata/altinn_skjemaoversikt/; modellen står også i oppdagelseskilden per rad. Juristene hver for seg: a 25/50, b 26/50. Delmengden der kontrollen sa ja er bare beskrivende (valgt etter resultatet, se maling.json) og er heller ikke over målet. De sikre hjemlene kommer bare fra juristreglene i data/fasit/skjema/altinn/regler.json."
     },
     {
       "id": "skjemakobling-fylkeskommune-dialogtjeneste-aktor",

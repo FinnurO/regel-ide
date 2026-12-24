@@ -1,0 +1,210 @@
+{
+  "svar": {
+    "e04d5a73f6ce8456": {
+      "id": "e04d5a73f6ce8456",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§48",
+        "§53",
+        "§18"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gjelder innmelding av helsepersonell til Helsedirektoratet; §15 gjelder krav til attester, og meldeplikt etter §18 gjelder melding til kommune eller regionalt helseforetak."
+    },
+    "e0f2a85f822c5e6a": {
+      "id": "e0f2a85f822c5e6a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§13a-1",
+        "§9-1",
+        "§9-5"
+      ],
+      "begrunnelse": "Luftfartsloven har ingen bestemmelse om transport av farlig gods; kun generelle forskrifts- og opplysningsplikter og dokumentkrav er relevante."
+    },
+    "e43f6c6a236a9d79": {
+      "id": "e43f6c6a236a9d79",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget omtaler logopedi eller et tjenestetilbud ved skolen; skjemaet har karakter av et søknads- eller oppfølgingsskjema for en tjeneste natur, ikke hjemlet i opplæringsloven."
+    },
+    "e45378fbb696f784": {
+      "id": "e45378fbb696f784",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-23/ledd-1",
+        "§10-22/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§10-23/ledd-1 gir grunnlag for søknad om godkjennelse av tegningsretter og §10-22/ledd-1 om forhøyelse av eierandelskapitalen, og kompetansen er lagt til Finanstilsynet som utøver den etter delegering."
+    },
+    "e47b74369395dcaf": {
+      "id": "e47b74369395dcaf",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5-1",
+        "§5-2",
+        "§6-3"
+      ],
+      "begrunnelse": "LPID er ikke omtalt i enhetsregisterloven; meldinger om registrering, endringer og registrering av opplysninger er de nærmeste bestemmelsene."
+    },
+    "e4ce69661a90267a": {
+      "id": "e4ce69661a90267a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et pålegg om å gi opplysninger til SSB, som er hjemlet i opplysningsplikten i § 10 første ledd og lagt til Statistisk sentralbyrå."
+    },
+    "e561a5b4b42c3c10": {
+      "id": "e561a5b4b42c3c10",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§6 er en forskriftshjemmel om godkjennings- og meldeplikt for produkter, ikke selve grunnlaget for registrering av virksomheter."
+    },
+    "e57da662f760fbd7": {
+      "id": "e57da662f760fbd7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-1/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10-1 første ledd gir rettighetshaver rett til å søke tollmyndighetene (Tolletaten) om bistand til å holde tilbake varer ved mistanke om inngrep i immaterialrettigheter."
+    },
+    "e5a2d9a3d476f500": {
+      "id": "e5a2d9a3d476f500",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 3 gir Kongen myndighet til å fastsette regler om godtgjøring for bistand, men selve kravet om salær for tolk bygger på forskrift gitt i medhold av bestemmelsen."
+    },
+    "e66e42b11caac5fa": {
+      "id": "e66e42b11caac5fa",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Ekspropriasjonserstatningslova regulerer bare vederlagets størrelse og inneholder ingen bestemmelse om utbetaling av deponert erstatning."
+    },
+    "e687537ffa51888e": {
+      "id": "e687537ffa51888e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 10-2 pålegger årlig vederlag til staten for undersøkelsestillatelse, mens innkrevingen er lagt til staten og ikke uttrykkelig til direktoratet."
+    },
+    "e7e27c3a0017edcd": {
+      "id": "e7e27c3a0017edcd",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§27 gjelder informasjonsplikt ved omsetning av dyr og forskriftshjemmel for Kongen, men sier ikke noe om kompetansebevis for dyretransportsjåfører."
+    },
+    "e87c4feb605a86eb": {
+      "id": "e87c4feb605a86eb",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§19"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§20"
+      ],
+      "begrunnelse": "§19 gir kommunen plikt til å yte tilskudd til private barnehager, men refusjon av moderasjonsordninger og redusert foreldrebetaling følger trolig av §20 om foreldrebetaling."
+    },
+    "ea4ea973cef89f5d": {
+      "id": "ea4ea973cef89f5d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10/ledd-1 pålegger opplysningsplikt overfor Statistisk sentralbyrå, som er utgiveren av skjemaet."
+    },
+    "ea4f2c1682ae263e": {
+      "id": "ea4f2c1682ae263e",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 7 er en forskriftshjemmel om krav til tillatelse, ikke selve grunnlaget, og myndigheten er lagt til Kongen."
+    },
+    "eacb7187a8da3f54": {
+      "id": "eacb7187a8da3f54",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-12/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§7-12 gjør Finanstilsynet til prospektmyndighet, og skjemaet gjelder godkjennelse av prospekt."
+    },
+    "ec507cf7a699105b": {
+      "id": "ec507cf7a699105b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6-2",
+        "§6-4"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 6-2 krever driftskonsesjon for utvinning over 10 000 m3 og § 6-4 regulerer søknaden, og konsesjonen gis av Direktoratet for mineralforvaltning med Bergmesteren for Svalbard."
+    },
+    "ed91aed1bf1e6e43": {
+      "id": "ed91aed1bf1e6e43",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 28 første ledd gir retten til å klage over enkeltvedtak til nærmeste overordnede organ, og klageinstansen kan etter delegering utøves av Helsedirektoratet."
+    },
+    "ed9a52108a987d58": {
+      "id": "ed9a52108a987d58",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§6 gir kommunen myndighet til etter søknad å gi tillatelse til motorferdsel når særlige grunner foreligger."
+    },
+    "ee2dc5770704d478": {
+      "id": "ee2dc5770704d478",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§15",
+        "§53",
+        "§66"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget regulerer utstedelse av CCPS; §15 om attester og §53 om tildeling av autorisasjon er nærliggende, og §66 om informasjon til andre land kan være relevant."
+    }
+  }
+}

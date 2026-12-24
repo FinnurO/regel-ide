@@ -1,0 +1,339 @@
+{
+  "svar": {
+    "1078e4057024ea5c": {
+      "id": "1078e4057024ea5c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§17",
+        "§12",
+        "§8"
+      ],
+      "begrunnelse": "Ingen paragraf er foreslått, og loven har ingen bestemt bestemmelse om søknad om godkjenning av lovregulerte yrker utenfor EØS-borgere; ordningen fremgår trolig av forskrift med hjemmel i §17 eller §12."
+    },
+    "10a523cac922e046": {
+      "id": "10a523cac922e046",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 5-2 gir rett til å søke Direktoratet for mineralforvaltning med Bergmesteren for Svalbard om utvinningsrett til statens mineraler, industrimineraler og lette metaller."
+    },
+    "113689c18b508983": {
+      "id": "113689c18b508983",
+      "hjemmel": "ja",
+      "valgt": [
+        "§26/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§26 første ledd pålegger rapporteringspliktige å oversende opplysninger til Økokrim ved mistanke, og Økokrims myndighet kan etter delegering utøves av den foreslåtte."
+    },
+    "119221c2109a0ce4": {
+      "id": "119221c2109a0ce4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-3/ledd-5"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§18-1"
+      ],
+      "begrunnelse": "§3-3 femte ledd er bare en forskriftshjemmel for departementet til å gi regler om at bedriftshelsetjenester må godkjennes av Arbeidstilsynet; selve godkjenningsordningen følger av forskrift, ikke av lovteksten."
+    },
+    "11a69e968bcc788d": {
+      "id": "11a69e968bcc788d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-4"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10/ledd-1 pålegger opplysningsplikt etter pålegg fra Statistisk sentralbyrå, og §10/ledd-4 gir byrået kompetanse til å fastsette måten opplysningene skal gis."
+    },
+    "11f07eee613a21e4": {
+      "id": "11f07eee613a21e4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§24-5"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§11-6",
+        "§11-7",
+        "§11-13"
+      ],
+      "begrunnelse": "§24-5 gjelder samtykke til individuelt tilrettelagd opplæring, men det egentlige grunnlaget for spesialpedagogisk hjelp ligger trolig i §§11-6, 11-7 og 11-13, og teksten peker ikke på kommunen som ansvarlig for samtykkeskjemaet."
+    },
+    "12762da83bf49873": {
+      "id": "12762da83bf49873",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§16/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§20"
+      ],
+      "begrunnelse": "§ 16 gjelder SSBs databehandling på vegne av andre myndigheter, ikke innhenting av opplysninger fra foretak; grunnlaget ligger trolig i § 10 og tvangsmulkt i § 20."
+    },
+    "130946602141e220": {
+      "id": "130946602141e220",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Utdraget gjelder dyrehelsepersonell og pasientjournaler og inneholder ingen bestemmelse om innsyn i Dødsårsaksregisteret eller om Folkehelseinstituttets kompetanse etter dødsårsaksregisterloven."
+    },
+    "13b6cce6c1d95846": {
+      "id": "13b6cce6c1d95846",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8-2 første ledd pålegger innsending av årsregnskapet til Regnskapsregisteret, som føres av Brønnøysundregistrene."
+    },
+    "14ab372dc7f41ef8": {
+      "id": "14ab372dc7f41ef8",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§38",
+        "§39",
+        "§36"
+      ],
+      "begrunnelse": "§10 gjelder godkjenning av yrkeskvalifikasjoner og er ikke grunnlag for klage på parkeringsgebyr, kontrollsanksjon eller borttauing; klageordningen er lagt til virksomheten og parkeringsklagenemnda, ikke kommunen."
+    },
+    "14ae90b851db2a61": {
+      "id": "14ae90b851db2a61",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§16-1",
+        "§9-1",
+        "§15-3"
+      ],
+      "begrunnelse": "Deklarasjon for å tilby praktisk trening etter STS-forordningen har ikke grunnlag i utdraget; §16-1 er kun en forskriftsfullmakt for EØS-regler."
+    },
+    "14e7f118f06fde31": {
+      "id": "14e7f118f06fde31",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "[§7]",
+        "[§14]"
+      ],
+      "begrunnelse": "Matloven § 23 gjelder tilsyn og vedtak, ikke registreringsplikten for baker- og konditorvirksomheter, som må ligge i forskrift gitt med hjemmel i §§ 7 eller 14."
+    },
+    "159f236e5b37f015": {
+      "id": "159f236e5b37f015",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-4/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8-4 første ledd gir pasient- og brukerombudet kompetanse til å behandle henvendelser, og skjemaet formidler slike henvendelser til ombudet."
+    },
+    "15e06e41b284dfbe": {
+      "id": "15e06e41b284dfbe",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§50"
+      ],
+      "begrunnelse": "Plikten til å legge frem helseerklæring for barn før barnehagestart står i § 50, som er kun oppført i oversikten og pålegger foresatte å gi erklæringen til barnehagen, ikke den foreslåtte ansvarlige."
+    },
+    "15f199eff89f0e78": {
+      "id": "15f199eff89f0e78",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§8 gir grunnlag for skriftlig korrespondanse til Patentstyret, som er den foreslåtte ansvarlige."
+    },
+    "1647628e365ac805": {
+      "id": "1647628e365ac805",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er SSBs innhenting av opplysninger om omsetning, kostnader og investeringer, hjemlet i opplysningsplikten i § 10 første ledd."
+    },
+    "171acfa8a0ad2531": {
+      "id": "171acfa8a0ad2531",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9c"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§9c gjelder erstatning til tjenestepliktige ved skade og sykdom, men ikke dekning av tapt arbeidsinntekt, og kompetansen ligger til Sivilforsvarets myndigheter."
+    },
+    "1773af85a4049ad9": {
+      "id": "1773af85a4049ad9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§13-8",
+        "§14-12",
+        "§22-3"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget pålegger forsikringsagenter årsrapportering; de nærmeste er rapporterings- og informasjonsplikter for finansforetak generelt."
+    },
+    "17d1fc2699637292": {
+      "id": "17d1fc2699637292",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet innhenter opplysninger fra næringslivet etter pålegg fra Statistisk sentralbyrå, og § 10 første ledd gir hjemmel for opplysningsplikten."
+    },
+    "1843befa6b867f2e": {
+      "id": "1843befa6b867f2e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§68"
+      ],
+      "begrunnelse": "§ 17 gjelder opplysningsplikt om fare, og ingen av de oppgitte bestemmelsene gir grunnlag for klage på vedtak om autorisasjon og lisens; § 68 om helsepersonellnemnda kan være relevant."
+    },
+    "1880bce819f6aab2": {
+      "id": "1880bce819f6aab2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§16-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§16-1/ledd-1 pålegger kommuner og fylkeskommuner å rapportere om lokale folkeavstemninger, men plikten ligger til kommunen/fylkeskommunen og ikke til Statistisk sentralbyrå."
+    },
+    "1a103e039932f65a": {
+      "id": "1a103e039932f65a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20-2",
+        "§20-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Søknadsplikten og hvilke tiltak den omfatter fremgår av §§ 20-1 og 20-2, men søknaden sendes kommunen, ikke utgiveren."
+    },
+    "1a23bc338bddae31": {
+      "id": "1a23bc338bddae31",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§20 er en forskriftshjemmel om foreldrebetaling og inntektsgradering, men grunnlaget for søknad om redusert foreldrebetaling følger av forskrift."
+    },
+    "1a645c85750fcc88": {
+      "id": "1a645c85750fcc88",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-6/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen regulerer elevenes deltakelsesplikt og kommunens oppfølgingsplikt ved fravær, men gir ikke selv grunnlag for søknad om permisjon."
+    },
+    "1c1c5b4fa71fdd95": {
+      "id": "1c1c5b4fa71fdd95",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistikkloven § 10 pålegger opplysningsplikt til Statistisk sentralbyrå for opplysninger nødvendige for offisiell statistikk, og SSB kan fastsette hvordan opplysningene skal gis."
+    },
+    "1c4027707c5bb4b7": {
+      "id": "1c4027707c5bb4b7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-8/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 12-8 første ledd gir grunnlag for varsel ved planoppstart og retten til å uttale seg, men plikten er lagt til forslagsstilleren, ikke kommunen."
+    },
+    "1c547aeda62f107a": {
+      "id": "1c547aeda62f107a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger enhver å gi Statistisk sentralbyrå opplysninger til offisiell statistikk, og skjemaet er en årlig innberetning av medlemstall og arbeidskonflikter til byrået."
+    },
+    "1d2eec2c6249ad23": {
+      "id": "1d2eec2c6249ad23",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§37",
+        "§39"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 37 og § 39 regulerer omlasting og landings-/sluttsetler ved merdkanttransaksjoner, men grunnlaget er gitt i forskrift med hjemmel i disse og departementet, ikke direkte Fiskeridirektoratet."
+    },
+    "1ee8284f15ece3ba": {
+      "id": "1ee8284f15ece3ba",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§21-2",
+        "§21-4"
+      ],
+      "begrunnelse": "§20-1 avgrenser hvilke tiltak byggesaksreglene gjelder for, men sier ikke selv noe om søknad om endring av gitt tillatelse; grunnlaget ligger trolig i søknads- og saksbehandlingsreglene i kapittel 21 (og kommunen er vedtaksmyndighet, ikke den foreslåtte)."
+    },
+    "1faf2dd2c172d591": {
+      "id": "1faf2dd2c172d591",
+      "hjemmel": "ja",
+      "valgt": [
+        "§21-2/ledd-1",
+        "§21-2/ledd-5"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 21-2 gir regler om søknad og oppdeling i ramme- og igangsettingstillatelse, men legger søknadsplikten til tiltakshaver og vedtakskompetansen til kommunen, ikke den foreslåtte ansvarlige."
+    },
+    "1ffd854bebdf7e23": {
+      "id": "1ffd854bebdf7e23",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§128/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§120"
+      ],
+      "begrunnelse": "§128/ledd-1 regulerer slutning av boet og sluttutlodning, men teksten omtaler ikke innberetning og legger ikke plikten til Brønnøysundregistrene."
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "svar": {
+    "20d5c061776e4e36": {
+      "id": "20d5c061776e4e36",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 2-4 pålegger den som har utført naturfareutredning å melde data og rapporter, og teksten viser til melding til en generell myndighet (NVE etter delegering)."
+    },
+    "20e7dc31e0b7f646": {
+      "id": "20e7dc31e0b7f646",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Utdraget fra naturskadeloven gjelder kommunale sikringstiltak og inneholder ingen bestemmelse om søknad eller vedtak om statlig naturskadeerstatning."
+    },
+    "22a833bd6aef7c6b": {
+      "id": "22a833bd6aef7c6b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Ingen av de gjengitte bestemmelsene (§ 66 og § 7) gjelder godkjenning eller søknad til Advokattilsynet; ordningen med yrkesutøver og Advokattilsynet fremgår ikke av utdraget."
+    },
+    "234012b8fa2aa0f7": {
+      "id": "234012b8fa2aa0f7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-7",
+        "§2-8"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsene regulerer utleggstrekk i lønn, men legger ikke kompetansen til Skatteetaten eller gir grunnlag for søknad om endring eller stans av trekket."
+    },
+    "239f3f1b32d8f6cc": {
+      "id": "239f3f1b32d8f6cc",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsene i utdraget regulerer meldeplikt om trekk mv. og levering av skattemelding, ikke skattekort til arbeidsgiver."
+    },
+    "2408aa2d94583009": {
+      "id": "2408aa2d94583009",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§19b",
+        "§19a",
+        "§43"
+      ],
+      "begrunnelse": "Vegtrafikkloven har ingen bestemmelse om verkstedkort til fartsskriververksteder; nærmest er § 19 b om godkjente verksteder og § 43 om forskriftshjemmel."
+    },
+    "243b9d8f782de4bc": {
+      "id": "243b9d8f782de4bc",
+      "hjemmel": "ja",
+      "valgt": [
+        "a3",
+        "a94"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Artikkel 3 pålegger driftsansvarlige å søke vedkommende myndighet om godkjenning av anlegg for avlsmateriale, og artikkel 94 gir myndigheten godkjenningskompetansen."
+    },
+    "2498504a3e7417f6": {
+      "id": "2498504a3e7417f6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§48 første ledd omfatter radiograf i autorisasjonsordningen, og §53 legger tildelingen til Helsedirektoratet."
+    },
+    "24bba5d250e15682": {
+      "id": "24bba5d250e15682",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger opplysningsplikt etter pålegg fra Statistisk sentralbyrå, som er foreslått ansvarlig."
+    },
+    "24c651a2aa6fc526": {
+      "id": "24c651a2aa6fc526",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§25",
+        "§38",
+        "§6"
+      ],
+      "begrunnelse": "§23 gir grunnlaget for utlegg, men klageadgangen over utleggspant følger av tvangsfullbyrdelsesloven §5-16 og §38, ikke av innkrevingsloven."
+    },
+    "2586869e3410831b": {
+      "id": "2586869e3410831b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "DORA-forskriften inneholder ingen bestemmelse om innrapportering av betydelige cybertrusler; § 7 om IKT-hendelser gjelder hendelser, ikke trusler."
+    },
+    "2666e350fe77bdd8": {
+      "id": "2666e350fe77bdd8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§22"
+      ],
+      "begrunnelse": "Skjemaet gjelder refusjonskrav for arbeidsmarkedstiltak, og §12 om arbeidsmarkedstiltak er relevant, men en konkret refusjonsbestemmelse eller plikt til å kreve refusjon fremgår ikke av utdraget."
+    },
+    "26cd552a54abdb7a": {
+      "id": "26cd552a54abdb7a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4",
+        "§7/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 4 gir krav om ervervstillatelse gitt av departementet, og § 7/ledd-1 gjelder søknad om ervervstillatelse; kompetansen ligger hos departementet/Kongen og utøves etter delegering av Fiskeridirektoratet."
+    },
+    "2775971474b8002a": {
+      "id": "2775971474b8002a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§49"
+      ],
+      "begrunnelse": "§ 49 gjelder pålegg om tiltak ved manglende etterlevelse av krav, ikke søknad om påtegning, og myndigheten er tilsynsmyndigheten."
+    },
+    "28847b987ba510a8": {
+      "id": "28847b987ba510a8",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§2-9",
+        "§6-2"
+      ],
+      "begrunnelse": "Betalingssystemloven gjelder interbanksystemer og betalingstjenester, ikke MREL/TLAC-rapportering, og ingen bestemmelse retter seg mot Finanstilsynet."
+    },
+    "28f4e34b9166c0bd": {
+      "id": "28f4e34b9166c0bd",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§9-9"
+      ],
+      "begrunnelse": "Ingen av de oppgitte paragrafene omhandler refusjon til utenlandske næringsdrivende; den nærmeste er §10-1, men den gjelder næringsdrivende uten forretningssted og er ikke i utdraget, og refusjonsordningen er trolig forskriftsregulert."
+    },
+    "2930774e7d94536f": {
+      "id": "2930774e7d94536f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 48 første ledd omfatter fotterapeut i autorisasjonsordningen, og § 53 legger tildelingen av autorisasjon til Helsedirektoratet."
+    },
+    "295d7d4b7d0c91f1": {
+      "id": "295d7d4b7d0c91f1",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§15-12"
+      ],
+      "begrunnelse": "Skjemaet gjelder motregning i fremtidige bidrag, mens barnevernsloven bare har bestemmelse om kommunens adgang til å kreve oppfostringsbidrag."
+    },
+    "2984a8e3b7c87d64": {
+      "id": "2984a8e3b7c87d64",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§10"
+      ],
+      "begrunnelse": "§ 11/ledd-1 dreier seg om meldeplikt til SSB om IT-systemer, mens grunnlaget for kvartalsvis prisrapportering er opplysningsplikten i § 10."
+    },
+    "299a7b680723d5c8": {
+      "id": "299a7b680723d5c8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-4/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 2-4/ledd-1 pålegger innmelding av grunnundersøkelser til registermyndigheten, som etter forskrift er NVE."
+    },
+    "29bb44f3c200419b": {
+      "id": "29bb44f3c200419b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Bidragsinnkrevingsloven gjelder innkreving av underholdsbidrag, ikke trekkoppgjør fra NAV-ytelser, og utdraget har ingen bestemmelse om slik rapportering."
+    },
+    "2a451e3b4d20a745": {
+      "id": "2a451e3b4d20a745",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 7 pålegger at innesluttet bruk av genmodifiserte organismer skal meldes eller godkjennes etter forskrift gitt av Kongen."
+    },
+    "2ab75326d883b185": {
+      "id": "2ab75326d883b185",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Verken § 1-2 eller § 10-2 omhandler kontonummer for utbetaling av skatt, og ingen bestemmelse gir grunnlag for skjemaet."
+    },
+    "2aca202db9caeaff": {
+      "id": "2aca202db9caeaff",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5-2 første ledd gir departementet kompetanse til å gi skjenkebevilling på tog og fly, som etter delegering utøves av den foreslåtte ansvarlige."
+    },
+    "2bc83ad08decc3c4": {
+      "id": "2bc83ad08decc3c4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-1/ledd-1",
+        "§2-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 2-1 krever tillatelse fra Finanstilsynet og § 2-2 gir regler om søknaden som avgjøres av Finanstilsynet."
+    },
+    "2c844db30bd992af": {
+      "id": "2c844db30bd992af",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§4-5",
+        "§5-4"
+      ],
+      "begrunnelse": "Arbeidsmiljøloven har ingen bestemmelse om STAMIs tilbud for registrering av målinger av lufteksponering."
+    },
+    "2c952352808b8099": {
+      "id": "2c952352808b8099",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§9",
+        "§25",
+        "§12"
+      ],
+      "begrunnelse": "Den foreslåtte § 8 gjelder konkurranse ved tildeling av løyve, mens søknad om drosjeløyve har grunnlaget i § 9 og tildelingskompetansen i § 25 (jf. § 12), der løyvestyresmakta ikke er navngitt som fylkeskommunen."
+    },
+    "2cc3b4764c83fd01": {
+      "id": "2cc3b4764c83fd01",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13-8",
+        "§18-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 13-8 gir rapporteringsplikt til Finanstilsynet, og § 18-2 gir grunnlag for konsolidert rapportering av kapitalkrav."
+    },
+    "2d4657c912ef77c4": {
+      "id": "2d4657c912ef77c4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§11-2",
+        "§11-5"
+      ],
+      "begrunnelse": "Forslaget §13-2 gjelder forbud mot forstyrrelsesutstyr, mens frekvenstillatelse for kringkastingsnett har grunnlag i §§ 11-2 og 11-5 der tillatelse gis av departementet."
+    },
+    "2d8c4480e3a07e14": {
+      "id": "2d8c4480e3a07e14",
+      "hjemmel": "ja",
+      "valgt": [
+        "§19a"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 19 a krever godkjenning av kontrollører for periodisk kjøretøykontroll, og godkjenningen håndteres av Statens vegvesen."
+    },
+    "2d8e449ca6ea6dc2": {
+      "id": "2d8e449ca6ea6dc2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14a/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§12",
+        "§11"
+      ],
+      "begrunnelse": "§ 14a gjelder bare gebyret for godkjenning av yrkeskvalifikasjoner, mens selve godkjenningsgrunnlaget ligger i § 12 (og § 11 for EØS)."
+    },
+    "2da93d5e0e8c889b": {
+      "id": "2da93d5e0e8c889b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-15",
+        "§8-16"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 7-15 og § 8-16 er forskriftshjemler for leveringsfrist, men selve adgangen til å gi utsatt frist for skattemelding følger av forskrift, ikke direkte av lovteksten."
+    },
+    "2de641f4737f16a9": {
+      "id": "2de641f4737f16a9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 48 a gir vilkårene for autorisasjon etter søknad og § 53 legger tildelingen til Helsedirektoratet."
+    },
+    "2de770a8c9aff02a": {
+      "id": "2de770a8c9aff02a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§11-2",
+        "§11-12",
+        "§1-4"
+      ],
+      "begrunnelse": "Skjemaet gjelder oppsigelse av frekvenstillatelse for radiolinje, og utdraget har ingen bestemmelse om oppsigelse av frekvenstillatelser; § 11-2 om tillatelsesplikt er bare beslektet."
+    },
+    "2e71eed61023e7fe": {
+      "id": "2e71eed61023e7fe",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13/ledd-2",
+        "§25/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Fylkeskommunen gir løyve til rutetransport etter §§ 6 og 7, og § 25 gir grunnlaget for tildeling av løyve."
+    },
+    "2eb16e153f055c2f": {
+      "id": "2eb16e153f055c2f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§18a/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 18 a annet ledd gir departementet forskriftskompetanse om kvalifikasjonskrav, men selve grunnlaget for godkjenning av leder av forebyggende avdeling fremgår ikke av utdraget."
+    }
+  }
+}

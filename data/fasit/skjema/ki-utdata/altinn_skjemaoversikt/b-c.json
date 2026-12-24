@@ -1,0 +1,308 @@
+{
+  "svar": {
+    "c0a31e50b8a441bd": {
+      "id": "c0a31e50b8a441bd",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§10",
+        "§11",
+        "§17"
+      ],
+      "begrunnelse": "Utdraget gir ikke grunnlaget for den årlige KOSTRA-rapporteringen; opplysnings- og meldeplikt samt Statistisk sentralbyrås oppgaver ligger i oversikten."
+    },
+    "c122f080ccc819c4": {
+      "id": "c122f080ccc819c4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Petroleumsloven har ingen bestemmelse om plikt til å rapportere data til nasjonalbudsjettet; slik rapportering følger trolig av forskrift eller instruks."
+    },
+    "c1fcab13eb6dc715": {
+      "id": "c1fcab13eb6dc715",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§14"
+      ],
+      "begrunnelse": "Skjemaet gjelder fellesskapsløyver for gods- og turvogn, men ingen av de oppgitte paragrafene omtaler slike fellesskapsløyver; § 10 og § 14 gjelder internasjonal transport og kan være grunnlaget."
+    },
+    "c2a35667b095e22a": {
+      "id": "c2a35667b095e22a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13-14/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Folketrygdloven § 13-14 første ledd pålegger arbeidsgivere å sende skademelding til Arbeids- og velferdsetaten ved yrkesskade, og skjemaet gjelder melding om yrkesskade i petroleumsvirksomhet til havs."
+    },
+    "c2e55c478d78ceed": {
+      "id": "c2e55c478d78ceed",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§8-8",
+        "§7-1",
+        "§8-15"
+      ],
+      "begrunnelse": "Skjemaet gjelder utlevering av skattekort til arbeidsgiver, mens foreslått §5-4 handler om partsinnsyn; nærmeste grunnlag kan være reglene om trekk og levering av meldinger i oversikten."
+    },
+    "c389931067d29033": {
+      "id": "c389931067d29033",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-1/ledd-3",
+        "§10-1/ledd-7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 10-1 tredje og syvende ledd gir generell opplysnings- og innrapporteringsplikt, men ikke en spesifikk plikt til å rapportere om AMS-utrulling."
+    },
+    "c46a4194e95902cb": {
+      "id": "c46a4194e95902cb",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§1",
+        "§2",
+        "§86"
+      ],
+      "begrunnelse": "Utdraget gjelder utvinningstillatelser og petroleumsvirksomhet, mens godkjenning av petroleumsleger eller dykkerleger ikke er regulert der; eventuell myndighet kan ligge i virkeområde-, definisjons- eller delegeringsbestemmelsene."
+    },
+    "c55ab31472f997a0": {
+      "id": "c55ab31472f997a0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 8 pålegger arbeidsgiver meldeplikt til Arbeids- og velferdsetaten ved masseoppsigelser og permitteringer, som er skjemaets grunnlag."
+    },
+    "c5d4747bc4dc372e": {
+      "id": "c5d4747bc4dc372e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§67",
+        "§66",
+        "§7"
+      ],
+      "begrunnelse": "Utdraget gjelder advokatbevilling, advokatfullmektig og disiplinærsaker, ikke søknad om bruk av juristtittelen."
+    },
+    "c67668f4ef534de1": {
+      "id": "c67668f4ef534de1",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§11"
+      ],
+      "begrunnelse": "§7 om doble etternavn er bare en materiell navneregel; meldeplikten og skattekontorets kompetanse til å avgjøre navnesaker følger av §11."
+    },
+    "c7c888997ab20b11": {
+      "id": "c7c888997ab20b11",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§43/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 43 er en forskriftshjemmel om bl.a. krav til opplæring og sertifikater, ikke selv grunnlaget for søknaden."
+    },
+    "c85387fe3cbc9bcc": {
+      "id": "c85387fe3cbc9bcc",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 12 annet ledd gir fylkeskommunen kompetanse til å gi løyve etter § 9, som drosjeløyve."
+    },
+    "c87757eb3a5af7da": {
+      "id": "c87757eb3a5af7da",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Næringsoppgaven er vedlegg til skattemeldingen for forsikringsselskaper, og plikten til å levere skattemelding følger av § 8-2 første ledd; teksten legger oppgaven til skattemyndighetene (Skattekontoret/Skattedirektoratet)."
+    },
+    "c92722f944085a28": {
+      "id": "c92722f944085a28",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Ingen bestemmelse i skipssikkerhetsloven om nasjonalitetskrav eller dispensasjon fra dette er vist, og lovteksten nevner ikke slikt krav."
+    },
+    "c99b419532641814": {
+      "id": "c99b419532641814",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§15"
+      ],
+      "begrunnelse": "Utdraget inneholder bare en delegeringsbestemmelse uten grunnlag for godkjenning av læresteder."
+    },
+    "c9d0f82c9b72fdec": {
+      "id": "c9d0f82c9b72fdec",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Tanntekniker omfattes av autorisasjonsordningen i § 48 første ledd, og Helsedirektoratet gir autorisasjon etter § 53."
+    },
+    "ca5b96722a3e49dc": {
+      "id": "ca5b96722a3e49dc",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 6 annet ledd pålegger den ansvarlige for prosjektering å utstede erklæring om samsvar, men plikten er ikke lagt til DSB."
+    },
+    "cb7a3e45a69586e2": {
+      "id": "cb7a3e45a69586e2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-4"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger enhver å gi Statistisk sentralbyrå opplysninger nødvendige for offisiell statistikk, og fjerde ledd gir byrået myndighet til å fastsette hvordan opplysningene skal gis."
+    },
+    "cb8a9eff505cb3c3": {
+      "id": "cb8a9eff505cb3c3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§10-2 om utsatt forfall gjelder fristberegning, ikke søknad om endring av avregning i ytelse."
+    },
+    "cd2171cc2bfe2512": {
+      "id": "cd2171cc2bfe2512",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-4",
+        "§3-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsene regulerer partsinnsyn og taushetsplikt/når opplysninger kan gjøres kjent, som er relevante for en bestilling av opplysninger, men fastsetter ikke selve retten til å bestille dem."
+    },
+    "cd613c17c00636b4": {
+      "id": "cd613c17c00636b4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistisk sentralbyrå kan etter pålegg kreve opplysninger nødvendige for offisiell statistikk og pålegge opplysningsplikt."
+    },
+    "cd6ce3f6bf64c6d7": {
+      "id": "cd6ce3f6bf64c6d7",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§8-8",
+        "§7-1",
+        "§8-15"
+      ],
+      "begrunnelse": "Systeminnsending av skattekort til arbeidsgiver har ikke grunnlag i foreslått §5-4 om partsinnsyn; relevante bestemmelser om trekk og levering ligger i oversikten."
+    },
+    "cdce0a270f362c52": {
+      "id": "cdce0a270f362c52",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10",
+        "§11"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Søknad om godkjenning av utsetting følger av § 10, og § 11 stiller krav til søknadens innhold; kompetansen ligger hos Kongen."
+    },
+    "cdd5aeb987af6c70": {
+      "id": "cdd5aeb987af6c70",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§1-2a",
+        "§2-5",
+        "§8-2"
+      ],
+      "begrunnelse": "Den foreslåtte § 3-9 gjelder anvendelse av internasjonale regnskapsstandarder, mens konsolidert ESG-rapportering følger av §§ 1-2a og 2-5 og innsendingen av § 8-2, som ikke legger kompetansen til Finanstilsynet."
+    },
+    "cde7217e4af1961c": {
+      "id": "cde7217e4af1961c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§62/ledd-1",
+        "§62/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Distriktsstyret skal utarbeide og årsmøtet vedta distriktsplanen med arealbrukskart, men Landbruksdirektoratet tillegges ikke kompetanse i utdraget."
+    },
+    "ceab977f76ffa614": {
+      "id": "ceab977f76ffa614",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§5",
+        "§48"
+      ],
+      "begrunnelse": "Mannskapslisten er en dokumentasjons-/registreringsordning; ingen av de viste bestemmelsene pålegger eller hjemler denne, mens §5 om innsendelse av opplysninger kan være grunnlaget."
+    },
+    "cf320aefbcb66ef3": {
+      "id": "cf320aefbcb66ef3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§11-2/ledd-1 krever tillatelse fra departementet for bruk av frekvenser, og kompetansen utøves etter delegering av Nkom."
+    },
+    "cf6c556baebb5d65": {
+      "id": "cf6c556baebb5d65",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§24/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§24/ledd-1 gir påleggsbasert opplysningsplikt til tildelings- og tilsynsmyndigheten, men ikke direkte plikt til å melde rømt fisk."
+    },
+    "cfa94440e6fa7108": {
+      "id": "cfa94440e6fa7108",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Tillatelse til bruk av frekvenser kreves etter §11-2 første ledd, og kompetansen ligger hos departementet, som etter delegering utøves av Nkom."
+    }
+  }
+}

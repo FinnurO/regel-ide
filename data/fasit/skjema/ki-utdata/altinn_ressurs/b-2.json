@@ -1,0 +1,405 @@
+{
+  "svar": {
+    "205f128e70051fc0": {
+      "id": "205f128e70051fc0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-10"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§2-10 pålegger departementet å informere velgerne om stemmerett, og oppgaven kan være delegert til Valgdirektoratet."
+    },
+    "208788105d1cf5f3": {
+      "id": "208788105d1cf5f3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10/ledd-1 pålegger opplysningsplikt overfor Statistisk sentralbyrå, som er utgiveren av skjemaet."
+    },
+    "212660b75eacef63": {
+      "id": "212660b75eacef63",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6-5",
+        "§6-4"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Driftsplanen er kravet innholdsmessig i §6-5 og inngår i søknad om driftskonsesjon etter §6-4, som Direktoratet for mineralforvaltning behandler."
+    },
+    "213f17e0e3b72f57": {
+      "id": "213f17e0e3b72f57",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§44",
+        "§45"
+      ],
+      "begrunnelse": "§ 12 gjelder plikter ved trafikkuhell, men ikke rapportering av uhell med farlig gods til DSB; undersøkelsesmyndighet og varsling følger av § 44 og § 45 og er ikke lagt til DSB i utdraget."
+    },
+    "2158a2211d8c19f6": {
+      "id": "2158a2211d8c19f6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§14 gjelder varslingsplikt ved mistanke om usikre produkter, men ikke melding av bivirkninger etter bruk, og tilsynsorganet er en generell myndighet."
+    },
+    "21d2e7b2a8cdaa93": {
+      "id": "21d2e7b2a8cdaa93",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§33"
+      ],
+      "begrunnelse": "Matloven § 14 gir bare en generell opplysnings- og rapporteringsplikt på tilsynsmyndighetens krav; plikten til å levere slaktingsskjema må trolig følge av forskrift gitt i medhold av § 33."
+    },
+    "22356734c514301e": {
+      "id": "22356734c514301e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistisk sentralbyrå kan etter pålegg kreve opplysninger nødvendige for offisiell statistikk, og kan fastsette måten opplysningene skal gis etter fjerde ledd."
+    },
+    "223d810260f0607b": {
+      "id": "223d810260f0607b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§3-7"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget regulerer utbetaling av deponerte forsikringsoppgjør; § 3-7 om statens bank er bare beslektet."
+    },
+    "23c79b93e71fbd41": {
+      "id": "23c79b93e71fbd41",
+      "hjemmel": "ja",
+      "valgt": [
+        "a8/ledd-1",
+        "a8/ledd-3"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Artikkel 8 gir innholdskrav til søknad om sertifikat og forlengelse, men sier ikke hvem som mottar søknaden."
+    },
+    "240b5e0c0e99cb55": {
+      "id": "240b5e0c0e99cb55",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 11-6 gjelder elevens rett til individuelt tilrettelagt opplæring, ikke samtykke til spesialpedagogisk hjelp."
+    },
+    "24303be64a748979": {
+      "id": "24303be64a748979",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§48/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 48 første ledd angir hvilke grupper som omfattes av autorisasjonsordningen, mens innmeldingsplikten for virksomheter ikke fremgår av utdraget."
+    },
+    "2436b1f02351c0c4": {
+      "id": "2436b1f02351c0c4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et pålegg om å gi opplysninger til SSB, som er hjemlet i opplysningsplikten i § 10 første ledd og lagt til Statistisk sentralbyrå."
+    },
+    "247e152a5f83f953": {
+      "id": "247e152a5f83f953",
+      "hjemmel": "ja",
+      "valgt": [
+        "§21-10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§21-10 første ledd pålegger at søknadspliktige tiltak avsluttes med ferdigattest som utstedes av kommunen."
+    },
+    "2488db49c03db713": {
+      "id": "2488db49c03db713",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10/ledd-1 pålegger opplysningsplikt overfor Statistisk sentralbyrå, som er utgiveren av skjemaet."
+    },
+    "248f37b4f8e0a148": {
+      "id": "248f37b4f8e0a148",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§10-4",
+        "§6-1"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir grunnlag for reklassifisering av brønnbanens formål; §10-4 om opplysninger og §6-1 om Petroleumsregisteret er nærmest."
+    },
+    "2533bbc9682ed31d": {
+      "id": "2533bbc9682ed31d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§56",
+        "§57",
+        "§94"
+      ],
+      "begrunnelse": "Utgitt paragraf (§15) gjelder tilbakelevering ved ugyldig disposisjon og er ikke grunnlag for kartleggingsskjemaet, men §56 (rett til å begjære vergemål), §57 (meldeplikt) og §94 (nærståendes representasjonsrett) kan være aktuelle."
+    },
+    "253b46e648204110": {
+      "id": "253b46e648204110",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§139/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 139 er en generell forskriftshjemmel til Kongen, ikke grunnlaget for unntak fra karantenehotell."
+    },
+    "266ab7d77d4994c3": {
+      "id": "266ab7d77d4994c3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-6/ledd-6"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10-6 sjette ledd gir Arbeidstilsynet kompetanse til å tillate utvidet overtidsarbeid etter søknad."
+    },
+    "26d1c131fde34d8a": {
+      "id": "26d1c131fde34d8a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§18-3",
+        "§18-6"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget gjelder årlig melding for godkjent virksomhet; § 18-3 og § 18-6 om gebyrer og pålegg er bare beslektet."
+    },
+    "277ac75a82a08dba": {
+      "id": "277ac75a82a08dba",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13-8"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§14-12",
+        "§14-16",
+        "§14-15"
+      ],
+      "begrunnelse": "§13-8 pålegger finansforetak å rapportere til Finanstilsynet, men gjelder ikke spesifikt EIOPA-rapportering for små pensjonsforetak."
+    },
+    "27a71ad87773f4ab": {
+      "id": "27a71ad87773f4ab",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et pålegg fra SSB om opplysninger til offisiell statistikk, hjemlet i § 10 første ledd."
+    },
+    "290787d22b9e4714": {
+      "id": "290787d22b9e4714",
+      "hjemmel": "ja",
+      "valgt": [
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§53 legger til Helsedirektoratet å gi spesialistgodkjenning, mens §48 gjelder autorisasjon og §51 er forskriftshjemmel."
+    },
+    "2995074de8fe4f73": {
+      "id": "2995074de8fe4f73",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§6",
+        "§2",
+        "§21"
+      ],
+      "begrunnelse": "Registrering av nye støtteordninger i Støtteregisteret faller utenfor frivillighetsregisterloven; § 6 om registreringspliktige opplysninger og § 21 om forskrifter er bare beslektet."
+    },
+    "29d9be1a5a850088": {
+      "id": "29d9be1a5a850088",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Generelt vedleggsskjema for innsending av informasjon til Finanstilsynet er grunnlagt i foretakenes plikt til å gi opplysninger etter § 3-1 første ledd, og Finanstilsynets kompetanse utøves av utgiveren."
+    },
+    "2ad768b9ce34a964": {
+      "id": "2ad768b9ce34a964",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§14-18"
+      ],
+      "begrunnelse": "§ 14-18 gjelder innsending av arbeidsreglement til Arbeidstilsynet, ikke årlig melding om bemanning, og plikten ligger uansett på arbeidsgiveren."
+    },
+    "2af280cd6e7d03cd": {
+      "id": "2af280cd6e7d03cd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§9"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrundelse": "§ 9 regulerer innkalling til og gjennomføring av tjeneste i Sivilforsvaret, som er grunnlaget for svaret på innkallingen til kurs."
+    },
+    "2b1202fabdfe4f92": {
+      "id": "2b1202fabdfe4f92",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistikkloven § 10 første og annet ledd pålegger opplysningsplikt overfor Statistisk sentralbyrå, som er den foreslåtte ansvarlige."
+    },
+    "2b2f01b6eace2c41": {
+      "id": "2b2f01b6eace2c41",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1-7/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§1-7 første ledd gir kommunen kompetanse til å gi salgs- og skjenkebevilling, som dekker de to av tre bevillingstyper i skjemaet."
+    },
+    "2b48d43adaa52126": {
+      "id": "2b48d43adaa52126",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et vedleggsskjema under Statistisk sentralbyrås opplysningsplikt, og § 10 gir SSB kompetanse til å pålegge opplysninger og fastsette måten de skal gis på."
+    },
+    "2b4fe18e20267726": {
+      "id": "2b4fe18e20267726",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§20/ledd-1 forutsetter opplysningsplikt etter loven og gir tvangsmulkt, men selve grunnlaget for opplysningsplikten står i andre paragrafer."
+    },
+    "2bb469d79531a7b3": {
+      "id": "2bb469d79531a7b3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder opplysningsplikt til SSB etter pålegg, jf. § 10 første ledd, og kompetansen er lagt til Statistisk sentralbyrå."
+    },
+    "2bbadafc1c7b92ea": {
+      "id": "2bbadafc1c7b92ea",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 28 tredje ledd pålegger den ansvarlige å varsle myndigheten ved skade eller fare for skade på biologisk mangfold fra fremmede organismer, og myndigheten etter loven kan etter delegering være kommunen."
+    },
+    "2bddcd2c837b0407": {
+      "id": "2bddcd2c837b0407",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§18-5",
+        "§18-6",
+        "§18-9"
+      ],
+      "begrunnelse": "Arbeidsmiljøloven har ingen bestemmelse om innkvartering; nærmest er Arbeidstilsynets opplysnings- og påleggskompetanse i kapittel 18."
+    },
+    "2d1b5b94daebf053": {
+      "id": "2d1b5b94daebf053",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Innrapportering av timeverk og omsetning til offisiell statistikk faller under opplysningsplikten i § 10 første ledd og SSBs kompetanse til å pålegge opplysningsplikt etter annet ledd."
+    },
+    "2d9ecd0f82453abf": {
+      "id": "2d9ecd0f82453abf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 7-1 pålegger tiltakshavere å rapportere fra målinger av grunnen, og plikten utøves overfor Direktoratet for mineralforvaltning, mens utgiveren er en generell myndighet."
+    },
+    "2e0d626ee72b4bf6": {
+      "id": "2e0d626ee72b4bf6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Innrapportering av opplysninger til SSB etter pålegg har grunnlag i § 10 første ledd, og plikten er lagt til Statistisk sentralbyrå."
+    },
+    "2e3d8e421817b191": {
+      "id": "2e3d8e421817b191",
+      "hjemmel": "ja",
+      "valgt": [
+        "§19a",
+        "§19c"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 19 a gir rett til å søke om tilgjengeliggjøring av helseopplysninger og § 19 c om sammenstilling, men teksten sier ikke hvem den dataansvarlige er."
+    },
+    "2e3e8c83a740b099": {
+      "id": "2e3e8c83a740b099",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Pasient- og brukerrettighetsloven § 5-1 første ledd gir retten til innsyn i journalen, som skjemaet gjelder, men teksten legger retten til pasienten og brukeren og ikke til den foreslåtte virksomheten."
+    }
+  }
+}

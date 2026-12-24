@@ -1,0 +1,473 @@
+{
+ "del": "kr",
+ "jurist": "b",
+ "runde": 1,
+ "vurdert_av": "ki-jurist",
+ "vurderinger": [
+  {
+   "id": "kr001",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Arveloven § 88 a åpner for at oppgavene i lovens tredje del kan utføres gjennom offentlige tjenester for digitalt skifte av dødsbo, og er det særskilte grunnlaget for Digitalt dødsbo."
+  },
+  {
+   "id": "kr002",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Skjemaet er en SSB-oppgave, og opplysningsplikten følger av statistikkloven § 10 første ledd. Fjerde ledd om måten opplysningene gis på er utfyllende og ikke misvisende."
+  },
+  {
+   "id": "kr003",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Arbeidsmiljøloven § 10-6 sjette ledd gir Arbeidstilsynet kompetanse til etter søknad å tillate utvidet overtid, som er det skjemaet gjelder."
+  },
+  {
+   "id": "kr004",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Kosmetikklova § 6 er bare forskriftshjemmelen for melde- og godkjenningsplikt. Registreringsplikten for importører, distributører og produsenter følger av forskriftene, for tatoveringsprodukter forskrift om tatoveringsprodukter (FOR-2008-11-03-1189) § 19, og kosmetikkforskriften finnes ikke i korpuset."
+  },
+  {
+   "id": "kr005",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Revisorforskriften § 1-6 første ledd er overgangsregelen som gir Finanstilsynet adgang til å gi tilleggsgodkjenning som bærekraftsrevisor til statsautoriserte revisorer, som er det skjemaet gjelder."
+  },
+  {
+   "id": "kr006",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "SSB-oppgave der opplysningsplikten følger av statistikkloven § 10 første ledd. Andre ledd om pålegg og forskrift er beslektet og ikke misvisende."
+  },
+  {
+   "id": "kr007",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Plan- og bygningsloven § 21-10 tredje ledd gir kommunen kompetanse til å utstede midlertidig brukstillatelse."
+  },
+  {
+   "id": "kr008",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Skjemaet er en kartlegging av behov som kan sendes av personen selv, nærstående eller andre, ikke en formell begjæring. Vergemålsloven § 56 første ledd om hvem som kan begjære vergemål og § 57 om meldeplikt er riktig regelverk, men det er uklart at noen av dem er grunnlaget for en slik kartlegging."
+  },
+  {
+   "id": "kr009",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "forskrift om næringsmiddelhygiene (FOR-2008-12-22-1623) § 2, jf. forordning (EF) nr. 852/2004 artikkel 6 nr. 2",
+   "grunnlag": "Matloven § 7 andre ledd er forskriftshjemmelen for registrering. Selve registreringsplikten for næringsmiddelvirksomheter følger av næringsmiddelhygieneforskriften, som gjennomfører forordning 852/2004 artikkel 6."
+  },
+  {
+   "id": "kr010",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "pasient- og brukerrettighetsloven (LOV-1999-07-02-63) § 8-3 andre ledd",
+   "grunnlag": "Retten for enhver til å henvende seg til pasient- og brukerombudet står i § 8-3 andre ledd. § 8-4 første ledd gjelder ombudets vurdering av om saken skal tas opp, og er bare beslektet."
+  },
+  {
+   "id": "kr011",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil",
+    "feil"
+   ],
+   "riktig_hjemmel": "forskrift til skatteloven (FOR-1999-11-19-1158) § 19-5-9 første ledd",
+   "grunnlag": "Merdkanttransaksjoner rapporteres for fastsetting av skatteavregningspris i grunnrenteskatten på havbruk etter skatteloven § 19-5, med opplysningsplikt i FSFIN § 19-5-9. Havressurslova §§ 37 og 39 om omlasting og landingsseddel gjelder viltlevende fangst og gir ikke grunnlaget."
+  },
+  {
+   "id": "kr012",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Ekteskapsloven § 12 a pålegger kommunen å ha et vigselstilbud, og ettersending av dokumentasjon er en del av å bruke dette tilbudet."
+  },
+  {
+   "id": "kr013",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Skatteforvaltningsloven § 8-2 fastsetter plikten til å levere skattemelding for formues- og inntektsskatt."
+  },
+  {
+   "id": "kr014",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "forskrift om elektriske lavspenningsanlegg (FOR-1998-11-06-1060) § 15 første ledd",
+   "grunnlag": "El-tilsynsloven § 3 første ledd gjelder det offentlige tilsynet generelt. Meldeplikten for skader forårsaket av elektrisitet står i forskriftene, særlig FEL § 15 første ledd, FSE (FOR-2006-04-28-458) § 8 og forskrift om elektriske forsyningsanlegg § 3-4."
+  },
+  {
+   "id": "kr015",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "SSB-oppgave der opplysningsplikten følger av statistikkloven § 10 første ledd. Andre ledd er beslektet og ikke misvisende."
+  },
+  {
+   "id": "kr016",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Havenergilova § 2-3 regulerer tildeling av områder for fornybar energiproduksjon til havs gjennom utlysing og konkurranse, som søknaden om prosjektområder i Utsira Nord gjelder."
+  },
+  {
+   "id": "kr017",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "SSB-oppgave der opplysningsplikten følger av statistikkloven § 10 første ledd. Andre ledd er beslektet og ikke misvisende."
+  },
+  {
+   "id": "kr018",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Sivilbeskyttelsesloven § 9 regulerer innkalling av tjenestepliktige og plikten til å møte på kurs, som svaret på innkallingen gjelder."
+  },
+  {
+   "id": "kr019",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": "helseregisterloven (LOV-2014-06-20-43) § 19 e første ledd og helsepersonelloven (LOV-1999-07-02-64) § 29 e første ledd",
+   "grunnlag": "Helseregisterloven § 19 e er grunnlaget for dispensasjon for opplysninger fra helseregistre, men skjemaet gjelder også pasientjournaler, der grunnlaget er helsepersonelloven § 29 e. Forslaget dekker derfor bare en del av det skjemaet gjelder."
+  },
+  {
+   "id": "kr020",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Plan- og bygningsloven § 20-1 første ledd angir bare hvilke tiltak som er omfattet av byggesaksreglene. Søknad om endring av gitt tillatelse bygger på søknadsplikten og kommunens behandling etter §§ 20-2 til 21-4, uten at én bestemmelse peker seg ut som grunnlaget."
+  },
+  {
+   "id": "kr021",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "SSB-oppgave der opplysningsplikten følger av statistikkloven § 10 første ledd. Andre ledd er beslektet og ikke misvisende."
+  },
+  {
+   "id": "kr022",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "SSB-oppgave der opplysningsplikten følger av statistikkloven § 10 første ledd."
+  },
+  {
+   "id": "kr023",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": "byggesaksforskriften (FOR-2010-03-26-488) § 12-5 første ledd bokstav b",
+   "grunnlag": "Pbl. § 24-2 om gjennomføring av kontroll og § 24-1 om krav til uavhengig kontroll er riktig lov. Plikten til å avgi kontrollerklæring følger av byggesaksforskriften § 12-5 første ledd bokstav b, gitt med hjemmel i § 24-2 fjerde ledd."
+  },
+  {
+   "id": "kr024",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil"
+   ],
+   "riktig_hjemmel": "helse- og omsorgstjenesteloven (LOV-2011-06-24-30) § 11-4 første ledd",
+   "grunnlag": "Skjemaet gjelder kommuners innsigelser mot faktura for døgnpris for utskrivningsklare pasienter. Det bygger på kommunens betalingsplikt etter helse- og omsorgstjenesteloven § 11-4 og forskriften om utskrivningsklare pasienter, ikke på pasienters klagerett etter pasient- og brukerrettighetsloven § 7-2."
+  },
+  {
+   "id": "kr025",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Plan- og bygningsloven § 12-10 første ledd fastsetter høring og offentlig ettersyn av reguleringsplanforslag med frist for å gi uttalelse, som er det tjenesten gjelder."
+  },
+  {
+   "id": "kr026",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "SSB-oppgave der opplysningsplikten følger av statistikkloven § 10 første ledd. Andre ledd er beslektet og ikke misvisende."
+  },
+  {
+   "id": "kr027",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "SSB-oppgave der opplysningsplikten følger av statistikkloven § 10 første ledd."
+  },
+  {
+   "id": "kr028",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "ingen",
+   "grunnlag": "Skjemaet er en generell kanal for svar og andre meldinger i varemerke-, design- og patentsaker og trenger ikke egen hjemmel. Patentloven § 8 om innlevering og innhold i patentsøknad er bare beslektet for patentsakene og gir ikke grunnlaget."
+  },
+  {
+   "id": "kr029",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": "alkoholloven (LOV-1989-06-02-27) § 1-7 første ledd og serveringsloven (LOV-1997-06-13-55) § 3 første ledd",
+   "grunnlag": "Alkoholloven § 1-7 første ledd er grunnlaget for kommunens salgs- og skjenkebevilling. Skjemaet gjelder også serveringsbevilling, som har grunnlag i serveringsloven, og forslaget dekker derfor bare en del av skjemaet."
+  },
+  {
+   "id": "kr030",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "forskrift om næringsmiddelhygiene (FOR-2008-12-22-1623) § 2, jf. forordning (EF) nr. 852/2004 artikkel 6",
+   "grunnlag": "Matloven § 23 første ledd er Mattilsynets generelle tilsyns- og vedtakskompetanse. Registrering av vegetabilvirksomhet og godkjenning av spireproduksjon følger av næringsmiddelhygieneforskriften med de innlemmede forordningene (852/2004 art. 6 og 210/2013)."
+  },
+  {
+   "id": "kr031",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": "plan- og bygningsloven (LOV-2008-06-27-71) § 23-3 andre ledd",
+   "grunnlag": "Erklæring om ansvarsrett sendes kommunen etter pbl. § 23-3 andre ledd, med nærmere krav i byggesaksforskriften. § 23-8 er en forskriftshjemmel, og § 23-4 gjelder ansvarlig søkers ansvar. Begge er bare beslektet."
+  },
+  {
+   "id": "kr032",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Bestilling av WIPO DAS-kode, prioritetsdokument og registreringsbekreftelser i patent-, varemerke- og designsaker har ikke grunnlag i patentloven § 8 om patentsøknaden. § 68 om avgifter og gebyrer gjelder bare betalingen."
+  },
+  {
+   "id": "kr033",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Varemerkeloven § 12 regulerer søknad om registrering av varemerke, fellesmerke og garanti- eller kontrollmerke til Patentstyret."
+  },
+  {
+   "id": "kr034",
+   "hjemmel": "uavklart",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Kortet sier ikke annet om tjenesten enn det tekniske navnet «starteogdrive», så det lar seg ikke avgjøre om den gjelder registrering i Foretaksregisteret eller veiledning ved oppstart. Foretaksregisterloven § 2-1 første ledd er relevant hvis tjenesten gjelder registrering."
+  },
+  {
+   "id": "kr035",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Folketrygdloven § 22-2 gir behandlere og tjenesteytere rett til direkte oppgjør etter avtale, og det er avtalen skjemaet gjelder."
+  },
+  {
+   "id": "kr036",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "SSB-oppgave der opplysningsplikten følger av statistikkloven § 10 første ledd."
+  },
+  {
+   "id": "kr037",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Årsrapporteringen til Kulturdirektoratet gjelder institusjoner med fast statstilskudd og bygger på tilskuddsvilkårene og økonomiregelverket for staten. Regnskapsloven § 2-1 om årsberetning i mellomstore og store foretak gir ikke grunnlaget."
+  },
+  {
+   "id": "kr038",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "SSB-oppgave der opplysningsplikten følger av statistikkloven § 10 første ledd."
+  },
+  {
+   "id": "kr039",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Mineralloven 2025 § 7-3 pålegger tiltakshavere med meldepliktig uttak eller driftskonsesjon å rapportere årlig om driften til Direktoratet for mineralforvaltning."
+  },
+  {
+   "id": "kr040",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "ingen",
+   "grunnlag": "Et støyklageskjema er en henvendelseskanal og trenger ikke egen hjemmel. Luftfartsloven § 9-1 om forskrifter for å unngå støy fra luftfart er bare beslektet og gir ikke grunnlaget for å klage."
+  },
+  {
+   "id": "kr041",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Plan- og bygningsloven § 12-8 første ledd krever at berørte organer og andre interesserte varsles ved oppstart av planarbeid, og uttalelsen er svaret på dette varselet."
+  },
+  {
+   "id": "kr042",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil"
+   ],
+   "riktig_hjemmel": "AIF-loven (LOV-2014-06-20-28) § 4-6 første ledd",
+   "grunnlag": "AIF-rapporteringen til Finanstilsynet følger av AIF-loven § 4-6 med tilhørende forskrift. Verdipapirfondloven § 8-6 om informasjon om verdipapirfond til en informasjonsordning gjelder et annet regelverk."
+  },
+  {
+   "id": "kr043",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Artikkel 8 i SPC-forordningen, som er gjort til norsk rett gjennom patentloven, angir hva søknaden om sertifikat og søknaden om forlenget gyldighetstid skal inneholde, og dette er det skjemaet gjelder."
+  },
+  {
+   "id": "kr044",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "yrkestransportlova (LOV-2002-06-21-45) § 9 første ledd",
+   "grunnlag": "Kravet om drosjeløyve står i yrkestransportlova § 9 første ledd. § 4 første ledd gjelder løyve for persontransport med motorvogn for mer enn ni personer, altså selskapsvognløyve."
+  },
+  {
+   "id": "kr045",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Forhåndsgodkjenning av kjærestebesøk var en ordning under de midlertidige innreiserestriksjonene av hensyn til folkehelsen, ikke en visumsøknad. Utlendingsloven §§ 9 og 10 om visum er bare beslektet."
+  },
+  {
+   "id": "kr046",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil"
+   ],
+   "riktig_hjemmel": "låneformidlingsloven (LOV-2022-12-16-91) § 2-2 første ledd",
+   "grunnlag": "Tillatelse til og registrering av låneformidlingsvirksomhet reguleres av låneformidlingsloven § 2-2 (tillatelse) og § 2-4 (registrering). Finansforetaksloven § 3-1 gjelder søknader etter finansforetaksloven."
+  },
+  {
+   "id": "kr047",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Opplysningsplikten etter statistikkloven § 10 første ledd gjelder pålegg fra Statistisk sentralbyrå. Kulturdirektoratets statistikkinnhenting fra tilskuddsmottakere bygger på tilskuddsvilkårene, ikke på denne bestemmelsen."
+  },
+  {
+   "id": "kr048",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Rettshjelploven § 3 første ledd er bare hjemmelen for å fastsette regler om godtgjøring. Salærkravet behandles etter salærforskriften, stykkprisforskriften og rettshjelpsforskriften, og kortet sier ikke hvilken ordning det gjelder."
+  },
+  {
+   "id": "kr049",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": "blåreseptforskriften (FOR-2007-06-28-814) § 14 første ledd",
+   "grunnlag": "Folketrygdloven § 5-14 gir stønaden, og § 21-11 a legger forvaltningen til Helsedirektoratet. Leverandørens rett til å søke godkjenning av produkter for refusjon står i blåreseptforskriften § 14 første ledd (endring av refusjonsstatus i § 17 fjerde ledd)."
+  },
+  {
+   "id": "kr050",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Enhetsregisterloven § 5-1 regulerer melding om nyregistrering i Enhetsregisteret, og § 3-1 om registreringsplikt er utfyllende og ikke misvisende."
+  }
+ ]
+}
