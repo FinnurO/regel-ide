@@ -1,0 +1,12 @@
+{
+ "kilde": "kommune_tjeneste",
+ "navn": "Kommunenes skjemakataloger",
+ "fil": null,
+ "indeks": "skjema/kommune_tjeneste/indeks.json",
+ "skjema": 15256,
+ "koblet": 6875,
+ "aktor": 8361,
+ "usikker": 20,
+ "aktor_sikker": 15236,
+ "hjemmel_sikker": null
+}

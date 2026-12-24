@@ -101,6 +101,14 @@ def main():
             "presisjon": {"aktor": maling(presisjon, f"skjemakobling-{kilde.replace('_', '-')}-aktor"),
                           "hjemmel": maling(presisjon, f"skjemakobling-{kilde.replace('_', '-')}-hjemmel")},
         })
+    # Kildene som deles per aktør (kommune_tjeneste) har sin egen eksport, som skriver oppføringen i UT/<kilde>/kilde.json.
+    for kilde in REKKEFOLGE:
+        egen = UT / kilde / "kilde.json"
+        if egen.exists() and not any(k["kilde"] == kilde for k in kilder):
+            k = json.loads(egen.read_text(encoding="utf-8"))
+            k["presisjon"] = {"aktor": maling(presisjon, f"skjemakobling-{kilde.replace('_', '-')}-aktor"),
+                              "hjemmel": maling(presisjon, f"skjemakobling-{kilde.replace('_', '-')}-hjemmel")}
+            kilder.append(k)
     register = {
         "_kilde": "nettside/tools/eksporter-skjemakobling.py fra data/fasit/skjema/ (rapportene, uklarhetene) og data/fasit/presisjon.json",
         "_lisens": LISENS,

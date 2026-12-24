@@ -97,6 +97,34 @@
     </div>
   </section>
 
+  <!-- [Kilde 5, kommune_tjeneste, docs/40 §8] Kommunenes skjema, delt per kommune: nettside/data/skjema/kommune_tjeneste/indeks.json
+       (kommunene, klyngene, reglene) og <orgnr>.json per kommune (nettside/tools/eksporter-skjemakobling-kommune.py). Hjemmelen er avgjort
+       per klynge; velg en klynge for å se «Denne skjematypen hos N kommuner, med hjemmel X». -->
+  <section class="section" id="kommunene" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Kommunene</span>
+        <h2>Kommunenes skjema</h2>
+        <p id="kommune-tekst"></p>
+      </div>
+      <div class="filter-bar">
+        <select class="filter-select" id="k-kommune" aria-label="Velg kommune"><option value="">Velg kommune …</option></select>
+        <select class="filter-select" id="k-klynge" aria-label="Velg skjematype (klynge)"><option value="">Alle skjematyper</option></select>
+        <select class="filter-select" id="k-status" aria-label="Filtrer på status">
+          <option value="">Alle statuser</option><option value="koblet">Koblet</option><option value="aktor">Hjemmel usikker</option><option value="usikker">Aktør usikker</option>
+        </select>
+        <span class="filter-count" id="k-antall"></span>
+      </div>
+      <div id="k-klyngeinfo"></div>
+      <div class="table-scroll">
+        <table class="ds-table data-table skjema-tabell" id="k-tabell">
+          <thead><tr><th scope="col">Skjema</th><th scope="col">Ansvarlig aktør</th><th scope="col">Hjemmel</th><th scope="col">Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
       <div class="section-head">
@@ -200,7 +228,7 @@
 (function () {
   'use strict';
   var S = DigRettSite;
-  var ART = { myndighetsutovelse: 'Myndighetsutøvelse', tilskudd: 'Tilskudd', informasjon: 'Informasjon', intern: 'Intern', annet: 'Annet' };
+  var ART = { myndighetsutovelse: 'Myndighetsutøvelse', tilskudd: 'Tilskudd', informasjon: 'Informasjon', intern: 'Intern', annet: 'Annet', uavklart: 'Uavklart' };
   var SIDE = 100;
   var alle = [], register = null, kildenavn = {}, liste = 'koblet', vist = SIDE;
 
@@ -304,12 +332,14 @@
         presisjon(k.presisjon.aktor) + '</td><td>' + presisjon(k.presisjon.hjemmel) + '</td></tr>';
     }).join('');
     var fk = document.getElementById('f-kilde');
-    r.kilder.forEach(function (k) {
+    // Kildene med en indeks per kommune (kommune_tjeneste) har ingen samlet fil; de vises i seksjonen «Kommunene».
+    var medFil = r.kilder.filter(function (k) { return k.fil; });
+    medFil.forEach(function (k) {
       kildenavn[k.kilde] = k.navn;
       var o = document.createElement('option'); o.value = k.kilde; o.textContent = k.navn; fk.appendChild(o);
     });
     tegnUklarheter();
-    return Promise.all(r.kilder.map(function (k) { return S.fetchData(k.fil); }));
+    return Promise.all(medFil.map(function (k) { return S.fetchData(k.fil); }));
   }).then(function (filer) {
     filer.forEach(function (f) { f.skjema.forEach(function (e) { e._kilde = f.kilde; alle.push(e); }); });
     var aktorer = {};
@@ -331,6 +361,100 @@
     document.getElementById(id).addEventListener(id === 'q' ? 'input' : 'change', S.debounce(function () { vist = SIDE; tegn(); }, 150));
   });
   document.getElementById('vis-flere').addEventListener('click', function () { vist += SIDE; tegn(); });
+})();
+</script>
+<script>
+(function () {
+  'use strict';
+  // [Kilde 5] Kommunene: indeksen lastes når registeret har kilden; kommunefilene lastes når en kommune velges.
+  var S = DigRettSite;
+  var ART = { myndighetsutovelse: 'Myndighetsutøvelse', tilskudd: 'Tilskudd', informasjon: 'Informasjon', intern: 'Intern', annet: 'Annet', uavklart: 'Uavklart' };
+  var STATUS = { koblet: ['success', 'Koblet'], aktor: ['warning', 'Hjemmel usikker'], usikker: ['danger', 'Aktør usikker'] };
+  var ind = null, klyngePer = {}, kommunePer = {}, lastet = {}, valgt = null;
+
+  function hjemmelTekst(r) {
+    if (r.hjemler.length) return r.hjemler.map(function (h) {
+      var url = S.lovdataLenke(h.eid), navn = (h.kortnavn || h.rettskilde) + ' ' + h.etikett;
+      return url ? '<a href="' + S.esc(url) + '" target="_blank" rel="noopener">' + S.esc(navn) + '</a>' : S.esc(navn);
+    }).join('<br>');
+    return '<span class="meta">' + (r.uten_lovhjemmel ? 'Uten hjemmel i lov eller forskrift' : 'Ikke avgjort') + '</span>';
+  }
+  function klyngeInfo(id) {
+    var k = klyngePer[id]; if (!k) return '';
+    var r = ind.regler[k.regel];
+    return '<div class="uklarhet"><h3>' + S.esc(k.navn) + '</h3><p>Denne skjematypen hos <strong>' + k.kommuner + '</strong> ' +
+      (k.kommuner === 1 ? 'kommune' : 'kommuner') + ' (' + k.skjema + ' skjema), med hjemmel ' + hjemmelTekst(r) +
+      ' <span class="pill" data-tone="' + (r.hjemmel_sikker ? 'success' : 'warning') + '">' + (r.hjemmel_sikker ? 'sikker' : 'usikker') + '</span>' +
+      ' <span class="meta">' + S.esc(ART[r.art] || r.art) + (r.ansvarlig ? ' · ansvarlig: ' + S.esc(r.ansvarlig) : '') + '</span></p>' +
+      (r.hjemmel_grunn ? '<p class="meta">' + S.esc(r.hjemmel_grunn) + '</p>' : '') +
+      '<p class="meta">' + S.esc(r.begrunnelse) + '</p>' +
+      '<p class="meta">Kommunene: ' + k.kommuneliste.slice(0, 60).map(function (kid) {
+        var km = kommunePer[kid]; return km ? '<a href="#kommunene" data-kommune="' + S.esc(kid) + '">' + S.esc(km.navn) + '</a>' : '';
+      }).join(', ') + (k.kommuneliste.length > 60 ? ' og ' + (k.kommuneliste.length - 60) + ' til' : '') + '</p></div>';
+  }
+  function rad(e, kommune) {
+    var r = ind.regler[e.regel] || {}, st = STATUS[e.status];
+    var aktor = e.aktor ? e.aktor.map(function (a) {
+      return a.klasse ? 'klassen «' + S.esc(a.navn) + '»' : '<a href="../aktorer/?id=' + encodeURIComponent(a.id) + '#' + encodeURIComponent(a.id) + '">' + S.esc(a.navn) + '</a>';
+    }).join('<br>') : '<a href="../aktorer/?id=' + encodeURIComponent(kommune.id) + '#' + encodeURIComponent(kommune.id) + '">' + S.esc(kommune.navn) + '</a>';
+    return '<tr><td>' + (e.url ? '<a href="' + S.esc(e.url) + '" target="_blank" rel="noopener">' + S.esc(e.navn) + '</a>' : S.esc(e.navn)) +
+      '<span class="meta">' + S.esc((klyngePer[e.klynge] || {}).navn || e.klynge) + '</span></td>' +
+      '<td>' + aktor + (r.aktor_grunn ? '<span class="grunn">' + S.esc(r.aktor_grunn) + '</span>' : '') + '</td>' +
+      '<td>' + hjemmelTekst(r) + (r.hjemmel_grunn ? '<span class="grunn">' + S.esc(r.hjemmel_grunn) + '</span>' : '') + '</td>' +
+      '<td><span class="pill" data-tone="' + st[0] + '">' + st[1] + '</span><span class="meta">' + S.esc(ART[r.art] || r.art || '') + '</span></td></tr>';
+  }
+  function tegn() {
+    var kid = document.getElementById('k-kommune').value, kl = document.getElementById('k-klynge').value, st = document.getElementById('k-status').value;
+    document.getElementById('k-klyngeinfo').innerHTML = kl ? klyngeInfo(kl) : '';
+    var tb = document.querySelector('#k-tabell tbody');
+    if (!kid) { tb.innerHTML = '<tr><td colspan="4">Velg en kommune for å se skjemaene.</td></tr>'; document.getElementById('k-antall').textContent = ''; return; }
+    var f = lastet[kid];
+    if (!f) { tb.innerHTML = '<tr><td colspan="4">Laster …</td></tr>'; return; }
+    var rader = f.skjema.filter(function (e) { return (!kl || e.klynge === kl) && (!st || e.status === st); });
+    document.getElementById('k-antall').textContent = rader.length + ' skjema';
+    tb.innerHTML = rader.map(function (e) { return rad(e, f.kommune); }).join('') || '<tr><td colspan="4">Ingen skjema passer filteret.</td></tr>';
+  }
+  function velgKommune(kid) {
+    document.getElementById('k-kommune').value = kid; valgt = kid;
+    if (kid && !lastet[kid]) S.fetchData(kommunePer[kid].fil).then(function (f) { lastet[kid] = f; if (valgt === kid) tegn(); });
+    tegn();
+    var p = new URLSearchParams(location.search); if (kid) p.set('kommune', kommunePer[kid].orgnr); else p.delete('kommune');
+    history.replaceState(null, '', '?' + p.toString() + location.hash);
+  }
+
+  S.fetchData('skjema/register.json').then(function (reg) {
+    var k = reg.kilder.filter(function (x) { return x.indeks; })[0];
+    if (!k) return null;
+    return S.fetchData(k.indeks);
+  }).then(function (i) {
+    if (!i) return;
+    ind = i;
+    document.getElementById('kommunene').hidden = false;
+    var t = i.tall;
+    document.getElementById('kommune-tekst').textContent = t.skjema + ' skjema fra ' + t.kommuner + ' kommuner, i ' + t.klynger +
+      ' skjematyper (klynger). Aktøren er kommunen som har skjemaet, eller etaten skjemaet lenker til når loven legger saken dit. Hjemmelen er avgjort per klynge: ' +
+      t.klynger_sikre + ' klynger med ' + t.skjema_i_sikre_klynger + ' skjema har sikker aktør og hjemmel. Koblet: ' + t.koblet + ', hjemmel usikker: ' + t.aktor + ', aktør usikker: ' + t.usikker + '.';
+    var fk = document.getElementById('k-kommune'), fl = document.getElementById('k-klynge');
+    i.kommuner.forEach(function (km) {
+      kommunePer[km.id] = km;
+      var o = document.createElement('option'); o.value = km.id; o.textContent = km.navn + ' (' + km.skjema + ')'; fk.appendChild(o);
+    });
+    i.klynger.forEach(function (kl) {
+      klyngePer[kl.id] = kl;
+      if (kl.regel === 'kommune-restklynger') return;
+      var o = document.createElement('option'); o.value = kl.id; o.textContent = kl.navn + ' (' + kl.kommuner + ' kommuner)'; fl.appendChild(o);
+    });
+    var p = new URLSearchParams(location.search);
+    if (p.get('klynge')) fl.value = p.get('klynge');
+    var orgnr = p.get('kommune'), km = orgnr && i.kommuner.filter(function (x) { return x.orgnr === orgnr; })[0];
+    velgKommune(km ? km.id : '');
+  }).catch(function (err) { S.renderError(document.getElementById('k-klyngeinfo'), err); });
+
+  document.getElementById('k-kommune').addEventListener('change', function (e) { velgKommune(e.target.value); });
+  ['k-klynge', 'k-status'].forEach(function (id) { document.getElementById(id).addEventListener('change', tegn); });
+  document.getElementById('k-klyngeinfo').addEventListener('click', function (e) {
+    var a = e.target.closest('[data-kommune]'); if (a) { e.preventDefault(); velgKommune(a.getAttribute('data-kommune')); }
+  });
 })();
 </script>
 <script src="../assets/js/feedback.js"></script>
