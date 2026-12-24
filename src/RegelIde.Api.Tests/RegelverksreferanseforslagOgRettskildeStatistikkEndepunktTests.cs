@@ -36,11 +36,20 @@ public class RegelverksreferanseforslagOgRettskildeStatistikkEndepunktTests
         return brukere!.Single(b => b.Rolle == "Jurist");
     }
 
+    /// <summary>
+    /// [ENDRET 2026-12-24, ustabil i CI etter #588] Slår opp alkoholloven på ELI-en, som RettskilderEndepunktTests gjør. Før tok den det første
+    /// treffet på «alkohol» i tittelen fra <c>GET /api/rettskilder</c>, som ikke har noen rekkefølge (<c>RettskildeRepository.AlleRettskilderAsync</c>
+    /// har ingen ORDER BY). <c>HandbokEndepunktTests</c> oppretter rundskrivet «Alkoholloven med kommentarer» uten noder i den delte basen. Når
+    /// Postgres returnerte det først, fikk kjøringen null kandidatparagrafer og null forslag, og
+    /// <c>Kjor_oppretter_ventende_forslag_som_kan_godkjennes_og_avvises</c> feilet på <c>AntallNyeForslag &gt; 0</c> (104 ms i CI, ingen KI-runde).
+    /// </summary>
     private async Task<Guid> HentAlkohollovenIdAsync()
     {
         var rettskilder = await _client.GetFromJsonAsync<List<RettskildeSammendrag>>("/api/rettskilder", JsonInnstillinger);
-        return rettskilder!.First(r => r.Tittel.Contains("alkohol", StringComparison.OrdinalIgnoreCase)).Id;
+        return rettskilder!.Single(r => r.Eli == AlkohollovenEli).Id;
     }
+
+    private const string AlkohollovenEli = "https://lovdata.no/eli/lov/1989/06/02/27/nor";
 
     private static HttpRequestMessage MedBruker(HttpMethod metode, string url, Guid brukerId, object? body = null)
     {
@@ -71,8 +80,14 @@ public class RegelverksreferanseforslagOgRettskildeStatistikkEndepunktTests
         // robust mot at seed-korpuset endrer seg over tid (se RettskildeRepository.StatistikkAsync sin
         // doc-kommentar for nøyaktig samme telledefinisjon gjentatt her).
         await using var db = _fixture.NyDbContext();
+        // [ENDRET 2026-12-24] Tjenester via handlingene telles også (issue #290, RettskildeRepository.StatistikkAsync). Kontrollen manglet dette
+        // leddet, men det syntes ikke så lenge testen tilfeldigvis slo opp en lokal forskrift uten handlingsreferanser. Med den ekte
+        // alkoholloven har HandlingRegelverksreferanseforslagEndepunktTests godkjent handlingsreferanser til den.
         var forventetTjenester = await db.TjenesteRegelverksreferanser
-            .Where(r => r.TilRettskildeId == rettskildeId).Select(r => r.TjenesteId).Distinct().CountAsync();
+            .Where(r => r.TilRettskildeId == rettskildeId).Select(r => r.TjenesteId)
+            .Union(db.HandlingRegelverksreferanser.Where(r => r.TilRettskildeId == rettskildeId)
+                .Join(db.Handlinger, r => r.HandlingId, h => h.Id, (r, h) => h.TjenesteId))
+            .Distinct().CountAsync();
         var forventetBegrep = await db.TekstTagger
             .Where(t => t.RettskildeId == rettskildeId && t.Kind == "begrep" && t.RefId != null && t.Entitetsstatus == "gjeldende")
             .Select(t => t.RefId!.Value).Distinct().CountAsync();
