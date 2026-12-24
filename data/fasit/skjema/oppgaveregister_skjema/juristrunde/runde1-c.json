@@ -1,0 +1,390 @@
+{
+  "kilde": "oppgaveregister_skjema",
+  "del": "c",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "op071",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "verdipapirfondforskriften (FOR-2011-12-21-1467) § 11-2 første ledd; verdipapirfondloven (LOV-2011-11-25-44) § 11-3 første ledd",
+      "grunnlag": "Finanstilsynet mottar kvartalsoppgaven. Plikten står i verdipapirfondforskriften § 11-2 første ledd (forvaltningsselskap skal sende kvartalsoppgave for verdipapirfond til Finanstilsynet), med lovgrunnlag i verdipapirfondloven § 11-3.",
+      "uklarhet": "Registeret viser til finanstilsynsloven 1956, som er erstattet av finanstilsynsloven 2024 (LOV-2024-06-21-41, i kraft 1. april 2025)."
+    },
+    {
+      "id": "op072",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "feil",
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": "Kommunen der landbruksveien skal bygges",
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om planlegging og godkjenning av landbruksveier (FOR-2015-05-28-550) § 2-1 første og andre ledd; skogbrukslova (LOV-2005-05-27-31) § 7 første ledd; jordlova (LOV-1995-05-12-23) § 11 tredje ledd",
+      "grunnlag": "Søknaden sendes til og avgjøres av kommunen (landbruksveiforskriften § 2-1 første og andre ledd, § 3-2 andre ledd). Landbruksdirektoratet fastsetter bare skjemaet. Skogbrukslova § 17 gjelder forskningsavgift på skogsvirke og er misvisende. Jordlova § 3 er ansvarsfordeling og § 11 tredje ledd forskriftshjemmel. Grunnlaget er forskriften, jf. skogbrukslova § 7.",
+      "uklarhet": "Registerets «§ 17 A» i skogbrukslova finnes ikke i korpuset; vegbyggingsbestemmelsen er § 7. Kommunen har ikke ett orgnr, så aktøren må knyttes til hver enkelt kommune."
+    },
+    {
+      "id": "op073",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om luftfartsoperasjoner (FOR-2013-08-07-956) § 1 første ledd, jf. forordning (EU) nr. 965/2012 vedlegg III (ORO.FC.105); forskrift om tilleggskrav for ervervsmessige luftfartsoperasjoner på kortbanelufthavner (FOR-2018-09-17-1339) § 11 første ledd",
+      "grunnlag": "Luftfartstilsynet er ansvarlig myndighet for luftfartsoperatører (forskrift om luftfartsoperasjoner § 3). Luftfartsloven § 7-11 tredje ledd gjelder vilkår for godkjenning av landingsplass, altså flyplassoperatøren, mens skjemaet gjelder krav til luftfartsoperatører som flyr til flyplasser i kategori B og C.",
+      "uklarhet": "Uten beskrivelse er det uklart om skjemaet er en søknad om godkjenning eller en erklæring. Kategori B/C er begreper fra veiledningsmaterialet (AMC) til ORO.FC.105, ikke fra norsk forskriftstekst."
+    },
+    {
+      "id": "op074",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om sertifisering av flyplasser (FOR-2015-08-25-1000) § 1 første ledd, jf. forordning (EU) nr. 139/2014 vedlegg III ADR.OR.B.060; § 3",
+      "grunnlag": "Luftfartstilsynet er ansvarlig myndighet etter forordning (EU) nr. 139/2014 (forskrift om sertifisering av flyplasser § 3). Ytere av oppstillingsplattformtjenester skal sende erklæring etter forordningens ADR.OR.B.060, som er gjennomført ved forskriftens § 1.",
+      "uklarhet": null
+    },
+    {
+      "id": "op075",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Registreringsplikten står i § 9 første ledd. Registeret føres av Registerenheten i Brønnøysund (forskriften § 3-1 første ledd).",
+      "uklarhet": null
+    },
+    {
+      "id": "op076",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om utførelse av arbeid (FOR-2011-12-06-1357) § 4-4 første ledd; arbeidsmiljøloven (LOV-2005-06-17-62) § 4-5 sjuende ledd",
+      "grunnlag": "Arbeidstilsynet gir tillatelsen. Grunnlaget er forskrift om utførelse av arbeid § 4-4 første ledd (krav om tillatelse fra Arbeidstilsynet), med hjemmel i arbeidsmiljøloven § 4-5 sjuende ledd. Aml. § 4-1 er en generell forsvarlighetsnorm, og forskriften § 4-3 gjelder kartlegging av asbest før riving, ikke tillatelsen.",
+      "uklarhet": null
+    },
+    {
+      "id": "op077",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": "Skattedirektoratet",
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "valutaregisterloven (LOV-2004-05-28-29) § 4 første ledd; valutaregisterforskriften (FOR-2004-12-06-1573) § 10 første ledd og § 6",
+      "grunnlag": "Behandlingsansvarlig for valutaregisteret er Skattedirektoratet (valutaregisterforskriften § 1). Selve rapporteringsplikten står i valutaregisterloven § 4 første ledd. Rapportering av norskutstedte kort brukt i utlandet står i forskriften § 10. Lovens § 5 regulerer innholdet, forskriften § 6 fristen og § 7 informasjon til kunden. Ingen av dem er selve plikten.",
+      "uklarhet": "Skattedirektoratet har ikke eget orgnr i aktørregisteret (974761076 er Skatteetaten), så aktøren kan ikke angis med orgnr."
+    },
+    {
+      "id": "op078",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "finansforetaksloven (LOV-2015-04-10-17) § 13-8; § 18-2 første ledd; finanstilsynsloven (LOV-2024-06-21-41) § 3-1 første ledd",
+      "grunnlag": "Finanstilsynet mottar soliditetsrapporteringen. Finansforetaksloven § 13-8 pålegger finansforetak å rapportere ansvarlig kapital og kapitalkrav til Finanstilsynet, og § 18-2 krever at kravene anvendes på konsolidert basis.",
+      "uklarhet": "Ikke kontrollert om tverrsektorielle grupper (finansielle konglomerater) har et særskilt rapporteringsgrunnlag i finansforetaksforskriften."
+    },
+    {
+      "id": "op079",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om registrering av skip i norsk ordinært skipsregister (FOR-1992-07-30-593) § 7 tredje ledd bokstav c; sjøloven (LOV-1994-06-24-39) § 13 tredje ledd; forskrift om registrering av skip i Norsk Internasjonalt Skipsregister (FOR-1992-07-30-592)",
+      "grunnlag": "Skipsregistrene føres av registerfører i Sjøfartsdirektoratet (NOR-forskriften § 3). Bilbrev (byggebevis) skal følge melding om innføring som hjemmelsdokument (NOR-forskriften § 7 tredje ledd bokstav c; sjøloven § 13 tredje ledd).",
+      "uklarhet": null
+    },
+    {
+      "id": "op080",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om trygdedekning for asylsøkere og deres familiemedlemmer (FOR-2008-05-14-460) § 2 første ledd; forvaltningsloven (LOV-1967-02-10) § 13 a nr. 1",
+      "grunnlag": "Helfo administrerer stønaden etter folketrygdloven kapittel 5 for asylsøkere. Forskriften § 2 gir asylsøkere rett til ytelser, og folketrygdloven § 5-4 gjelder bare legehjelp. Ingen av dem gir grunnlag for en samtykkeerklæring.",
+      "uklarhet": "Det er uklart hva samtykket gjelder. Gjelder det utveksling av opplysninger mellom Helfo og mottaket, er grunnlaget samtykke etter taushetspliktreglene og ikke stønadsretten. Forvaltningslovens Lovdata-id er ikke kontrollert."
+    },
+    {
+      "id": "op081",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "verdipapirhandelloven (LOV-2007-06-29-75) § 19-2 første ledd; finanstilsynsloven (LOV-2024-06-21-41) § 3-1 første ledd",
+      "grunnlag": "Finanstilsynet mottar kapitaldekningsrapporten. Verdipapirhandelloven § 9-46 (konsolidering) og § 9-41 (beregningsgrunnlag) er materielle kapitalregler. Rapporteringsplikten følger av § 19-2 første ledd.",
+      "uklarhet": "Skjemaet gjelder også forvaltningsselskaper og AIF-forvaltere, med grunnlag i andre lover (verdipapirfondloven § 11-3, AIF-loven). Kapitalkravene for verdipapirforetak er endret ved LOV-2026-02-06-3, så CRD IV-skjemaet kan være utdatert."
+    },
+    {
+      "id": "op082",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "finanstilsynsloven (LOV-2024-06-21-41) § 3-1 første ledd; revisorloven (LOV-2020-11-20-128) § 13-1 første ledd",
+      "grunnlag": "Finanstilsynet fører tilsyn med statsautoriserte revisorer og revisjonsselskaper (finanstilsynsloven § 1-2 første ledd). Foretak under tilsyn plikter å gi de opplysningene Finanstilsynet krever (§ 3-1 første ledd). Kvalitetskontrollen etter revisorloven § 13-1 bygger på risikovurdering, som egenmeldingen tjener.",
+      "uklarhet": "Registeret viser til revisorloven 1999 og revisorforskriften 1999, som begge er erstattet (revisorloven 2020, forskrift FOR-2020-12-18-2988)."
+    },
+    {
+      "id": "op083",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "per_hjemmel": [
+        "feil"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "finansforetaksloven (LOV-2015-04-10-17) § 13-8; § 14-1 første ledd; CRR/CRD-forskriften (FOR-2014-08-22-1097)",
+      "grunnlag": "Finanstilsynet mottar rapporten. Finansforetaksloven § 14-9 gjelder ansvarlig kapital i forsikringsforetak (Solvens II), mens CRD IV gjelder banker, kredittforetak og finansieringsforetak. Rapporteringsplikten står i § 13-8, og kapitalkravet i § 14-1.",
+      "uklarhet": null
+    },
+    {
+      "id": "op084",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "lov om elektroniske tillitstjenester (LOV-2018-06-15-44) § 1 første ledd, jf. forordning (EU) nr. 910/2014 artikkel 21 nr. 1; § 3 andre ledd",
+      "grunnlag": "Kvalifiserte tillitstjenesteytere skal melde seg til tilsynsorganet etter eIDAS artikkel 21 nr. 1, som gjelder som lov etter tillitstjenesteloven § 1. Nkom er tilsynsorganet etter § 3 første ledd.",
+      "uklarhet": "Utpekingen av Nkom som tilsynsorgan etter § 3 første ledd er ikke kontrollert i korpuset."
+    },
+    {
+      "id": "op085",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "matloven (LOV-2003-12-19-124) § 23 første ledd; animaliehygieneforskriften (FOR-2008-12-22-1624), jf. gjennomføringsforordning (EU) 2019/627",
+      "grunnlag": "Mattilsynet er kontrollmyndighet (matloven § 23). Matloven § 16 forbyr omsetning av utrygge næringsmidler og er relevant regelverk. Grunnlaget for prøvetaking og analyse av E. coli i levende muslinger er kontrollregelverket (gjennomføringsforordning (EU) 2019/627 om klassifisering og overvåking av produksjonsområder).",
+      "uklarhet": "Animaliekontrollforskriften (FOR-2008-12-22-1622), som registeret viser til, ligger bare som utkast i korpuset og er trolig opphevet. Fylles følgeskjemaet ut av Mattilsynets egne prøvetakere, er det ingen oppgaveplikt for private."
+    },
+    {
+      "id": "op086",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag",
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Pengespillforskriften § 45 første ledd bokstav j krever et nøyaktig regnskap til Lotteritilsynet senest fire måneder etter at pengespillet er avsluttet. § 71 og § 75 gir tilsvarende regnskapsrapport for bingo og TV-bingo etter endt tillatelsesperiode.",
+      "uklarhet": "Forslaget peker på hele § 45. Grunnlaget er bokstav j (eId §45/ledd-1/punkt-10)."
+    },
+    {
+      "id": "op087",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "SSB kan pålegge opplysningsplikt for offisiell statistikk etter statistikkloven § 10 første ledd.",
+      "uklarhet": "Registeret viser til statistikkloven 1989, som er opphevet. Forslaget peker riktig på loven fra 2019."
+    },
+    {
+      "id": "op088",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "relevant",
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskriften § 8 første ledd pålegger de avgiftspliktige å sende oppgaver over avgiftsgrunnlaget til Landbruksdirektoratet. Lovens § 5 er forskriftshjemmelen og gir oppkreveren rett til å kreve opplysninger. Hele kjeden er med, og ingen bestemmelse er misvisende.",
+      "uklarhet": null
+    },
+    {
+      "id": "op089",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "finansforetaksloven (LOV-2015-04-10-17) § 13-7 andre ledd; § 13-8; CRR/CRD-forskriften (FOR-2014-08-22-1097)",
+      "grunnlag": "Finanstilsynet mottar LCR-rapporteringen. Finansforetaksloven § 13-7 andre ledd lar Finanstilsynet fastsette rapporteringskrav for likviditet, og § 13-8 gir den alminnelige rapporteringsplikten. LCR-kravet følger av CRR, som er gjennomført ved CRR/CRD-forskriften.",
+      "uklarhet": null
+    },
+    {
+      "id": "op090",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om sertifisering av besetningsmedlemmer (FOR-2015-11-28-1365) § 1 første ledd, jf. forordning (EU) nr. 1178/2011 vedlegg VII ORA.GEN.115; § 3",
+      "grunnlag": "Luftfartstilsynet er ansvarlig myndighet etter forordning (EU) nr. 1178/2011 (forskrift om sertifisering av besetningsmedlemmer § 3). Søknad om godkjenning som ATO følger av forordningens vedlegg VII (Part-ORA, ORA.GEN.115), som er gjennomført ved forskriftens § 1.",
+      "uklarhet": null
+    },
+    {
+      "id": "op091",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om ubemannede luftfartøyer (BSL A 7-2) (FOR-2024-11-01-2777) § 4 første ledd, jf. forordning (EU) 2019/947 vedlegg del C (UAS.LUC.010); § 5",
+      "grunnlag": "Luftfartstilsynet er ansvarlig myndighet etter forordning (EU) 2019/947 (BSL A 7-2 § 5). LUC utstedes etter forordningens del C (UAS.LUC), som er gjennomført ved forskriftens § 4.",
+      "uklarhet": null
+    },
+    {
+      "id": "op092",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "relevant",
+        "grunnlag",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Energiloven § 10-1 tredje ledd pålegger enhver å gi departementet eller reguleringsmyndigheten nødvendige opplysninger, og NVE utøver departementets myndighet etter delegering. Første ledd (pålegg og kontroll) og § 10-3 (tvangsmulkt) er tilknyttede bestemmelser, men ikke misvisende.",
+      "uklarhet": "Uten beskrivelse kan skjemaet også gjelde energikartlegging for store foretak (energiloven § 8-5 og energikartleggingsforskriften FOR-2024-09-25-2262). Da ville det grunnlaget gå foran § 10-1."
+    },
+    {
+      "id": "op093",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "sjøloven (LOV-1994-06-24-39) § 7 tredje ledd; forskrift om skips navn, kjenningssignal, merking og hjemsted mv. (FOR-2002-06-27-754) § 4 andre ledd",
+      "grunnlag": "Skipsregistrene i Sjøfartsdirektoratet reserverer navn. Grunnlaget er sjøloven § 7 tredje ledd (skipsnavn kan reserveres ved melding til Skipsregistrene), utfylt av navneforskriften § 4. Sjøloven §§ 12 og 13 gjelder melding om innføring og endringer.",
+      "uklarhet": null
+    },
+    {
+      "id": "op094",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag",
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Petroleumsforskriften § 50 a pålegger rapportering til nasjonalbudsjettprosessen til departementet og Sokkeldirektoratet, med hjemmel i petroleumsloven § 10-4.",
+      "uklarhet": "Forskriften nevner to mottakere, departementet og Sokkeldirektoratet. Sokkeldirektoratet er riktig som den som tar imot og spesifiserer rapporteringen."
+    },
+    {
+      "id": "op095",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om luftfartøy som ikke har fører om bord mv. (FOR-2015-11-30-1404) § 29 første ledd; § 37 første ledd",
+      "grunnlag": "Operatører av type RO 2 og RO 3 må ha tillatelse fra Luftfartstilsynet (forskrift om luftfartøy som ikke har fører om bord § 29 første ledd og § 37 første ledd).",
+      "uklarhet": "Forskriften gjelder ikke luftfart som reguleres av BSL A 7-2 (§ 2 andre ledd). RO 2/RO 3-ordningen har derfor trolig liten eller ingen anvendelse lenger, og skjemaet kan være foreldet."
+    },
+    {
+      "id": "op096",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forsikringsformidlingsloven (LOV-2021-12-22-163) § 7-1 første ledd; § 7-2 første ledd; forsikringsformidlingsforskriften (FOR-2021-12-22-3872) § 3-1",
+      "grunnlag": "Finanstilsynet tar imot dokumentasjonen. § 10-1 er bare tilsynsbestemmelsen. Plikten til ansvarsforsikring står i forsikringsformidlingsloven § 7-1 første ledd og § 7-2 første ledd, og minstedekningen i forskriften § 3-1.",
+      "uklarhet": null
+    },
+    {
+      "id": "op097",
+      "aktor": "feil",
+      "hjemmel": "feil",
+      "per_hjemmel": [],
+      "riktig_aktor": "Politiet",
+      "riktig_aktor_regel": "orgnr:915429785",
+      "riktig_hjemmel": "våpenforskrifta (FOR-2021-05-07-1452) § 9-6 tredje ledd; våpenlova (LOV-2018-04-20-7) § 23 første og fjerde ledd",
+      "grunnlag": "Kvartalsoppgaven over lager av løyvepliktige skytevåpen skal sendes til politiet (våpenforskrifta § 9-6 tredje ledd), ikke Politidirektoratet. Skjemaet har klar hjemmel, så «uten lovhjemmel» er feil.",
+      "uklarhet": null
+    },
+    {
+      "id": "op098",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 gir SSB rett til å pålegge opplysningsplikt. § 20 (tvangsmulkt) er en tilknyttet sanksjonsbestemmelse og ikke misvisende.",
+      "uklarhet": null
+    },
+    {
+      "id": "op099",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 gir SSB rett til å pålegge opplysningsplikt for offisiell statistikk.",
+      "uklarhet": null
+    },
+    {
+      "id": "op100",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsloven (LOV-2022-03-11-9) § 3-2 første ledd; vareførselsforskriften (FOR-2022-10-27-1901)",
+      "grunnlag": "Deklarasjonen leveres til tollmyndighetene i den operative etaten, ikke til hovedkontoret (orgnr 974761343). Vareførselsloven § 3-2 første ledd krever deklarasjon for alle varer som skal underlegges en tollprosedyre. Loven legger særskilt kompetanse til Tolldirektoratet bare enkelte steder (for eksempel § 8-15).",
+      "uklarhet": "Registeret viser til tolloven 2007 og tollforskriften, som er erstattet av vareførselsloven og tollavgiftsloven fra 1. januar 2023. «Enhetsdokumentet» er trolig et utgått skjema."
+    }
+  ]
+}

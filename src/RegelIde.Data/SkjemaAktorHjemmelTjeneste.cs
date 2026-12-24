@@ -87,7 +87,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         var skjema = await LesSkjemaAsync(kilde, ct);
         // Forarbeidet for kilden (data/fasit/skjema/forarbeid/<kilde>/, README der), når det finnes: eieren per handling og kildens egne
         // lovreferanser. Kildene 1–2 har ikke noe forarbeid; kildene 3–5 har.
-        var forarbeid = Skjemaforarbeid.Les(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(utdatamappe))!, "forarbeid", kilde));
+        var forarbeid = Skjemaforarbeid.Les(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(utdatamappe))!, "forarbeid", kilde), kk.Dokumentreferanser);
         if (forarbeid is not null)
         {
             var aktorer = await db.Virksomheter.AsNoTracking().Where(v => forarbeid.AktorIder.Contains(v.Id))
@@ -748,7 +748,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
 
     /// <summary>Den ansvarlige som aktører: utgiverne (én per handling) når forslaget er utgiveren, ellers aktøren eller klassen navnet peker på.
     /// Uløst navn gir tom liste og navnet tilbake.</summary>
-    private static (List<SkjemaAktorUt> Aktorer, bool ErUtgiver, string? Uloest) LosAktor(SkjemaInn s, string? ansvarlig, SkjemaKildeKonfig kk, Aktoroppslag ao)
+    internal static (List<SkjemaAktorUt> Aktorer, bool ErUtgiver, string? Uloest) LosAktor(SkjemaInn s, string? ansvarlig, SkjemaKildeKonfig kk, Aktoroppslag ao)
     {
         var a = (ansvarlig ?? "").Trim();
         var treff = a.Length == 0 ? null : ao.Finn(a);
@@ -760,6 +760,9 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         if (erUtgiver)
             return (s.Utgivere.Select(u => new SkjemaAktorUt(u.Utfall, u.VirksomhetId, u.Navn, u.Orgnr, u.HandlingId)).ToList(), true, null);
         if (treff is null) return ([], false, a);
+        // [Ny, kilde 3] Et navn som slås opp til utgiveren selv (en navneform, som «Statistisk sentralbyrå» for STATISTISK SENTRALBYRÅ), er utgiveren.
+        if (treff.Value.Utfall == Skjemakoblinger.UtfallAktor && s.Utgivere.Count > 0 && s.Utgivere.All(u => u.VirksomhetId == treff.Value.Id))
+            return (s.Utgivere.Select(u => new SkjemaAktorUt(Skjemakoblinger.UtfallAktor, u.VirksomhetId, u.Navn, u.Orgnr, u.HandlingId)).ToList(), true, null);
         return (s.Utgivere.Select(u => new SkjemaAktorUt(treff.Value.Utfall, treff.Value.Id, treff.Value.Navn, treff.Value.Orgnr, u.HandlingId)).ToList(), false, null);
     }
 
@@ -1001,6 +1004,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             var perId = virk.ToDictionary(v => v.Id);
             var perOrgnr = virk.Where(v => v.Organisasjonsnummer != null).ToDictionary(v => v.Organisasjonsnummer!);
             foreach (var v in virk) o.Legg(v.Navn, Skjemakoblinger.UtfallAktor, v.Id, v.Navn, v.Organisasjonsnummer);
+            // [Ny, kilde 3] «orgnr:<nummer>» i en regel peker på aktøren entydig, også når to aktører har samme navn (Tolletaten: etaten og hovedkontoret).
+            foreach (var v in virk.Where(v => v.Organisasjonsnummer != null)) o.Legg("orgnr:" + v.Organisasjonsnummer, Skjemakoblinger.UtfallAktor, v.Id, v.Navn, v.Organisasjonsnummer);
             var former = await db.Begreper.AsNoTracking()
                 .Where(b => b.Begrepskategori == "virksomhet" && b.VirksomhetReferanseId != null && b.Navneformgrunn != "generisk"
                             && b.Entitetsstatus == "gjeldende" && b.Godkjenning != Strukturkanter.Avvist)
@@ -1155,7 +1160,9 @@ public sealed class Skjemaforarbeid
     public string? Klynge(IEnumerable<Guid> handlinger) =>
         handlinger.Select(h => _klynge.GetValueOrDefault(h)).FirstOrDefault(k => k is not null);
 
-    public static Skjemaforarbeid? Les(string mappe)
+    /// <param name="medDokument">[Ny, kilde 3] Ta også med referansene som bare peker på dokumentet (eller ikke finnes i korpuset): ELI-en, eller
+    /// teksten alene, som hint til KI. Av som standard.</param>
+    public static Skjemaforarbeid? Les(string mappe, bool medDokument = false)
     {
         if (!Directory.Exists(mappe)) return null;
         var eier = new Dictionary<Guid, (Guid, string)>();
@@ -1177,8 +1184,11 @@ public sealed class Skjemaforarbeid
             var rot = JsonNode.Parse(File.ReadAllText(refFil));
             var liste = rot as JsonArray ?? rot?["referanser"] as JsonArray ?? rot?["lovreferanser"] as JsonArray;
             foreach (var x in liste ?? [])
-                if (Guid.TryParse((string?)x?["ekstern_kilde_id"], out var e) && (string?)x?["node_eid"] is { } n && (bool?)x?["i_korpus"] == true)
-                    refs.Add((e, n, (string?)x?["tekst"]));
+            {
+                if (!Guid.TryParse((string?)x?["ekstern_kilde_id"], out var e)) continue;
+                if ((string?)x?["node_eid"] is { } n && (bool?)x?["i_korpus"] == true) refs.Add((e, n, (string?)x?["tekst"]));
+                else if (medDokument && (string?)x?["tekst"] is { } t) refs.Add((e, (string?)x?["eli"] ?? "(ikke i korpus)", t));
+            }
         }
         return new Skjemaforarbeid(eier, refs.ToLookup(r => r.Item1, r => (r.Item2, r.Item3)), klynge);
     }

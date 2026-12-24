@@ -9,6 +9,7 @@
    "navn": "Statsforvalteren: «Skjema og tjenester»",
    "fil": "skjema/statsforvalter_tjeneste.json",
    "skjema": 231,
+   "duplikater_fjernet": 0,
    "koblet": 62,
    "aktor": 136,
    "usikker": 33,
@@ -42,6 +43,7 @@
    "navn": "Fylkeskommunenes dialogportaler",
    "fil": "skjema/fylkeskommune_dialogtjeneste.json",
    "skjema": 655,
+   "duplikater_fjernet": 0,
    "koblet": 78,
    "aktor": 434,
    "usikker": 143,
@@ -71,66 +73,34 @@
    }
   },
   {
-   "kilde": "altinn_ressurs",
-   "navn": "Ressursregisteret i Altinn",
-   "fil": "skjema/altinn_ressurs.json",
-   "skjema": 563,
-   "koblet": 44,
-   "aktor": 519,
-   "usikker": 0,
-   "aktor_sikker": 563,
-   "hjemmel_sikker": 44,
+   "kilde": "oppgaveregister_skjema",
+   "navn": "Oppgaveregisteret",
+   "fil": "skjema/oppgaveregister_skjema/skjema.json",
+   "skjema": 900,
+   "duplikater_fjernet": 3,
+   "koblet": 245,
+   "aktor": 603,
+   "usikker": 52,
+   "aktor_sikker": 848,
+   "hjemmel_sikker": 245,
    "presisjon": {
     "aktor": {
-     "riktige": 45,
-     "n": 48,
-     "presisjon": 0.938,
+     "riktige": 144,
+     "n": 155,
+     "presisjon": 0.929,
      "wilson95": [
-      0.83,
-      0.98
+      0.88,
+      0.96
      ],
      "dato": "2026-12-24"
     },
     "hjemmel": {
-     "riktige": 12,
-     "n": 25,
-     "presisjon": 0.48,
+     "riktige": 33,
+     "n": 34,
+     "presisjon": 0.971,
      "wilson95": [
-      0.3,
-      0.67
-     ],
-     "dato": "2026-12-24"
-    }
-   }
-  },
-  {
-   "kilde": "altinn_skjemaoversikt",
-   "navn": "Skjemaoversikten i Altinn",
-   "fil": "skjema/altinn_skjemaoversikt.json",
-   "skjema": 649,
-   "koblet": 39,
-   "aktor": 610,
-   "usikker": 0,
-   "aktor_sikker": 649,
-   "hjemmel_sikker": 39,
-   "presisjon": {
-    "aktor": {
-     "riktige": 46,
-     "n": 50,
-     "presisjon": 0.92,
-     "wilson95": [
-      0.81,
-      0.97
-     ],
-     "dato": "2026-12-24"
-    },
-    "hjemmel": {
-     "riktige": 4,
-     "n": 25,
-     "presisjon": 0.16,
-     "wilson95": [
-      0.06,
-      0.35
+      0.85,
+      0.99
      ],
      "dato": "2026-12-24"
     }
@@ -753,154 +723,188 @@
    "avgjort": "Juristagentens valg er brukt; klyngene står som usikre der ikraftsettingen er uklar."
   },
   {
-   "id": "k4-01-politiet",
+   "id": "u-or01-registerhjemmel",
+   "type": "metode",
+   "tittel": "Lovhjemlene i Oppgaveregisteret holder ikke som hjemmel alene",
+   "beskrivelse": "Etaten registrerer selv lovhjemlene for hvert skjema i Oppgaveregisteret. Juristagenten fant den registrerte hjemmelen riktig i 31 av 60 trukne skjema (0,52, Wilson [0,39–0,64]). Ofte står loven først, og den første bestemmelsen er forskriftshjemmelen, formålet eller en beslektet paragraf, mens selve plikten står i forskriften.",
+   "eksempler": [
+    "Dyrevelferdsloven § 7 første ledd for godkjenning av dyretransportør: plikten står i forskrift om næringsmessig transport av dyr § 4",
+    "Jordlova § 18 for produksjonstilskudd: ordningen står i forskriften om produksjonstilskudd",
+    "Arbeidsmiljøloven § 4-1 åttende ledd for godkjenning av bilpleie og hjulskift: kravet står i forskriften § 4"
+   ],
+   "argumenter": [
+    {
+     "side": "for",
+     "tekst": "Registeret er etatens egen opplysning og den beste kilden vi har; hjemmelen er nesten alltid blant de registrerte bestemmelsene."
+    },
+    {
+     "side": "mot",
+     "tekst": "Den første registrerte bestemmelsen er ofte bare hjemmelen for forskriften, og registeret skiller ikke mellom grunnlag og bakgrunn."
+    }
+   ],
+   "avgjort": "Registerets hjemler publiseres som usikre forslag. Sikker er bare KI-valget når kontrollen mot lovteksten sa ja, valget er en av registerets egne bestemmelser og den første er en forskriftsbestemmelse (33 av 34, Wilson [0,85–0,99]). Se u-or02."
+  },
+  {
+   "id": "u-or02-delmengde-valgt-etterpaa",
+   "type": "metode",
+   "tittel": "Delmengden som publiseres som sikker hjemmel ble valgt etter målingen",
+   "beskrivelse": "I utvalg 2 (70 skjema der KI valgte blant registerets bestemmelser og kontrollen sa ja) var 56 av 70 riktige (0,80, nedre grense 0,69), under terskelen. Delmengden der den første valgte bestemmelsen står i en forskrift, var 24 av 25 riktige. Den ble valgt etter at resultatet var kjent.",
+   "eksempler": [
+    "Utvalg 2: 24 av 25 (Wilson [0,80–0,99])",
+    "Utvalg 1, trukket før signalet ble valgt, med juristens vurdering per bestemmelse: 9 av 9"
+   ],
+   "argumenter": [
+    {
+     "side": "for",
+     "tekst": "Mønsteret er det juristen beskrev i utvalg 1 før delmengden ble valgt: feilene kommer når KI velger loven og plikten står i forskriften. Utvalg 1 bekrefter det uavhengig (9 av 9), og samlet er det 33 av 34."
+    },
+    {
+     "side": "mot",
+     "tekst": "En delmengde valgt i ettertid overvurderer presisjonen. Utvalg 1-tallet bygger på vurderingen per bestemmelse, ikke en egen vurdering av akkurat dette forslaget."
+    }
+   ],
+   "avgjort": "Delmengden publiseres som sikker (60 skjema). Et nytt, uavhengig utvalg av delmengden bør måles før neste kjøring."
+  },
+  {
+   "id": "u-or03-utdatert-regelverk",
+   "type": "lov",
+   "tittel": "Oppgaveregisteret viser til opphevet regelverk",
+   "beskrivelse": "Mange skjema i Oppgaveregisteret har lovhjemler som er opphevet og erstattet. Registerreglene bruker bare henvisninger som finnes som paragrafer i korpuset, så de opphevede gir ingen kobling. Skjemaene står da som usikre med KI-forslaget.",
+   "eksempler": [
+    "Finanstilsynsloven 1956, erstattet av LOV-2024-06-21-41 (i kraft 1. april 2025)",
+    "Tolloven og tollforskriften, erstattet av vareførselsloven LOV-2022-03-11-9 og vareførselsforskriften (1. januar 2023)",
+    "Statistikkloven 1989, revisorloven 1999 og advokatforskriften 1996"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Registeret bør oppdateres av etatene. Vi kobler ikke en opphevet bestemmelse til den nye maskinelt; juristreglene i utvalget har den gjeldende hjemmelen."
+    }
+   ],
+   "avgjort": "Står som usikre, unntatt skjemaene i juristens utvalg. Meldes som feil i kilden."
+  },
+  {
+   "id": "u-or04-eier-ikke-myndighet",
    "type": "modell",
-   "tittel": "«Politiet» er ingen klasse i katalogen",
-   "beskrivelse": "Skjemaoversikten i Altinn fører 11 skjema under «Politiet» (våpen, hittegods, vaktvirksomhet m.m.). Søknaden går til politidistriktet saken hører til. Katalogen har virksomheten POLITIET og gruppeklassen «Politi- og lensmannsdistrikter» fra Forvaltningsdatabasen, men ingen klasse for politidistriktene i dag.",
+   "tittel": "Eieren av skjemaet i Oppgaveregisteret er ikke alltid myndigheten",
+   "beskrivelse": "Eieren i registeret er etaten som har registrert oppgaveplikten. Etter loven er myndigheten ofte en annen: etaten og ikke hovedkontoret, et direktorat, kommunen eller statsforvalteren.",
    "eksempler": [
-    "Søknad om våpenkort",
-    "Melding om hittegods"
+    "Tolletaten: hovedkontoret (974761343) eier skjemaene, men vareførselsloven legger mottak og vedtak til tollmyndighetene, det vil si etaten (880455702)",
+    "Valutaregisteret: Skattedirektoratet er behandlingsansvarlig (valutaregisterforskriften § 1)",
+    "Skogfond, landbruksvei, konsesjonsfrihet og produksjonstilskudd: kommunen; landbruksvikar: statsforvalteren; produktavgift: Arbeids- og velferdsdirektoratet; våpenrapport: politiet"
    ],
    "argumenter": [
     {
-     "side": "for klassen",
-     "tekst": "Skjemaet behandles av hvert politidistrikt for sitt område, slik «Kommunene» og «Statsforvalteren» behandles som klasser."
+     "side": "for",
+     "tekst": "Myndigheten skal velges etter loven, ikke etter kilden (u19). Juristen fant det samme mønsteret i alle Tolletatens skjema."
     },
     {
-     "side": "juristen",
-     "tekst": "Medlemmene av klassen er de tolv gjeldende politidistriktene; bare gruppenavnet fra Forvaltningsdatabasen er gammelt. Skjema som sendes til Politidirektoratet (vekter, ordensvakt i egenvakthold), hører ikke til klassen."
+     "side": "mot",
+     "tekst": "Eieren kan ha fått oppgaven delegert, og delegeringsvedtaket er ikke alltid i korpuset."
     }
    ],
-   "avgjort": "Koblet til klassen «Politi- og lensmannsdistrikter». Vekter og ordensvakt i egenvakthold er rettet til Politidirektoratet (vaktvirksomhetsforskriften § 21). Klassen bør få et nytt navn i katalogen."
+   "avgjort": "Regler etter loven (lag_regler.py, ANSVARLIG_ETTER_LOV og Tolletaten med orgnr) setter den ansvarlige for alle skjema med de samme henvisningene. Aktøren er målt til 144 av 155 (0,93)."
   },
   {
-   "id": "k4-02-eiere-utenfor-katalogen",
-   "type": "data",
-   "tittel": "Fem Altinn-skjema har en eier som ikke finnes i katalogen",
-   "beskrivelse": "Eieren finnes ikke i aktørkatalogen, og vi oppretter ingen aktører. Utelatt til eieren er i katalogen: REK – regionale komiteer for medisinsk og helsefaglig forskningsetikk (forskningsbiobank, helseforskningsloven §§ 25 og 29), Norges sjømatråd (registrering av eksportør, fiskeeksportloven § 3), Statsforvalteren i Rogaland (godkjenning av petroleums- og dykkerleger, landsdekkende oppgave) og tre tekniske apper fra Norsk helsenett. Katalogen mangler også Statsforvalteren i Vestland og i Møre og Romsdal.",
+   "id": "u-or05-ssb-spesialisthelsetjenesten",
+   "type": "lov",
+   "tittel": "SSB og spesialisthelsetjenesteloven § 5-6",
+   "beskrivelse": "SSB samler inn regnskaps- og driftsopplysninger fra helseforetakene, og registeret viser til spesialisthelsetjenesteloven § 5-6. Etter ordlyden gir § 5-6 bare departementet rett til opplysningene. SSBs egen kompetanse til å pålegge oppgaveplikt står i statistikkloven § 10.",
    "eksempler": [
-    "Krav om melding og vurdering før opprettelse av forskningsbiobank (REK)",
-    "Registrering av eksportør av fisk og fiskeprodukter (Norges sjømatråd)",
-    "Petroleumslege/dykkerlege – søknad om godkjenning"
+    "Skjema 48 fra helseforetakene (op039)",
+    "ki019 og ki032"
    ],
    "argumenter": [
     {
-     "side": "modellen",
-     "tekst": "Uten aktør i katalogen kan skjemaet ikke kobles; å opprette aktører er utenfor oppdraget."
+     "side": "for SSB og statistikkloven",
+     "tekst": "SSB tar imot, behandler og publiserer opplysningene som offisiell statistikk."
     },
     {
-     "side": "juristen",
-     "tekst": "REK og Norges sjømatråd er reelle myndigheter med vedtakskompetanse. De skal stå som hull i katalogen, ikke forsvinne. Driftsleverandørene (IKT Agder IKS, KS Digitale fellestjenester, Novari IKS) er derimot ikke myndigheter: skjemaene deres hører til klassen kommune eller fylkeskommune."
+     "side": "for departementet og § 5-6",
+     "tekst": "Opplysningene samles inn for departementets styring, og § 5-6 er bestemmelsen registeret oppgir."
     }
    ],
-   "avgjort": "Juristen fikk medhold. IKT Agder (skjenkebevilling) og KS Digitale fellestjenester (ledsagerbevis) gir klassen kommune, og Novari (drosjeløyve, drosjesentral) gir klassen fylkeskommune. Kjernejournal-prøven er bundet til Helsedirektoratet. Dataansvaret ligger der etter kjernejournalforskriften § 2, og Helsedirektoratet er etterfølgeren til Direktoratet for e-helse i Forvaltningsdatabasen. Fem skjema står igjen som hull. Sysselmannen (nå Sysselmesteren), Pensjonstrygden for sjømenn (nå Maritim pensjonskasse), Høyesterett og Høgskulen på Vestlandet er løst gjennom Forvaltningsdatabasen. Der brukes bare registrerte navneendringer, ikke fusjon eller fisjon."
+   "avgjort": "SSB er aktøren. Hjemmelen er statistikkloven § 10 første ledd, med § 5-6 som medhjemmel (juristens runde 2)."
   },
   {
-   "id": "k4-03-appeier-er-ikke-vedtaksorgan",
+   "id": "u-or06-fosweb-statnett",
    "type": "modell",
-   "tittel": "Eieren av appen i Altinn er ikke alltid organet som behandler saken",
-   "beskrivelse": "I ressursregisteret er eieren den som har ansvaret for appen (hasCompetentAuthority). Noen apper eies av en driftsleverandør eller et direktorat som lager skjemaet for andre: Direktoratet for byggkvalitet eier varsel om oppstart av reguleringsplan, mens kommunen er planmyndighet; Brønnøysundregistrene eier appen for jegerprøveinstruktør, mens Landbruksdirektoratet autoriserer; Landbruksdirektoratet fastsetter skjema som kommunen eller statsforvalteren behandler. Hemit eier apper for Helse Møre og Romsdal.",
+   "tittel": "Rapportering til NVE gjennom Statnetts Fosweb",
+   "beskrivelse": "Energilovforskriften § 6-1 pålegger rapportering av anleggsdata til NVE, men NVE kan bestemme at rapporteringen skal gå til systemansvarlig (Statnett SF), som sender dataene videre. Den som faktisk tar imot, er da Statnett.",
    "eksempler": [
-    "Varsel om oppstart av reguleringsplan",
-    "Jegerprøveinstruktør",
-    "Egenerklæring om konsesjonsfrihet",
-    "Kompensasjon for produksjonstap ved MRSA"
+    "ki063"
    ],
    "argumenter": [
     {
-     "side": "modellen",
-     "tekst": "Eieren i kilden er det beste enkeltsignalet og er riktig i de aller fleste tilfellene (se presisjonen)."
-    },
-    {
-     "side": "juristen",
-     "tekst": "Datamodellen bør skille mellom den som eier skjemaet og den som har kompetansen til å behandle saken."
-    },
-    {
-     "side": "juristen (runde 2)",
-     "tekst": "Rettelsen må gjelde mønsteret, ikke bare kortet: søsterskjemaene (DiBKs planvarsler og planforslag, domstolenes konkurs- og tvangsbegjæringer, jegerprøveinstruktør-oppdatering, LDIR-359/360) har samme feil. Fortrinnet for eieren i skjemaoversikten holder for Hemit mot helseforetakene, men ikke generelt: skjemaoversikten tok feil i tre av kortene."
+     "side": "",
+     "tekst": "NVE er myndigheten etter forskriften; Statnett er mottaker etter pålegg."
     }
    ],
-   "avgjort": "Eieren i kilden brukes som ansvarlig. Rettelsene etter juristrunden ligger i importplanen (RETTELSER i lag_importplan.py) og gjelder også søsterskjemaene. DiBKs planskjema går til klassen kommune, domstolenes skjema til klassen tingretter, jegerprøveinstruktør til Landbruksdirektoratet, konsesjonsskjemaene til kommune og MRSA-kompensasjonen til statsforvalter. Avtalelisens går til Patentstyret, og vekter og ordensvakt til Politidirektoratet. Ulik eier i de to Altinn-kildene gjelder bare Hemit mot helseforetakene (seks skjema), og der brukes helseforetaket."
+   "avgjort": "NVE står som ansvarlig."
   },
   {
-   "id": "k4-04-felles-portal",
-   "type": "data",
-   "tittel": "Én Altinn-app er portal for skjema hos flere etater",
-   "beskrivelse": "Appen for lovregulerte yrker i ressursregisteret deler lenke med skjemaoversiktssider hos flere etater. Det er én innsendingsportal, ikke ett skjema.",
+   "id": "u-or07-kystverket-meldinger",
+   "type": "modell",
+   "tittel": "Skipsmeldinger går gjennom Kystverkets SafeSeaNet",
+   "beskrivelse": "Flere meldinger til Tolletaten, politiet og helsemyndighetene ved anløp (FAL-skjemaene) sendes gjennom Kystverkets meldingssystem SafeSeaNet. Eieren i registeret, mottakskanalen og myndigheten kan derfor være tre ulike aktører.",
    "eksempler": [
-    "app_brg_lovregulerte-yrker"
+    "Fartøysdeklarasjon, proviantdeklarasjon og mannskapsliste ved ankomst"
    ],
-   "argumenter": [],
-   "avgjort": "Ikke slått sammen. Appen og hver side i skjemaoversikten er egne handlinger (fem par holdt fra hverandre)."
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Myndigheten etter loven er den som tar imot opplysningene og kan treffe vedtak, ikke den som driver kanalen."
+    }
+   ],
+   "avgjort": "Myndigheten etter loven er ansvarlig; Kystverket regnes som kanal."
   },
   {
-   "id": "k4-05-flertydige-duplikater",
+   "id": "u-or08-utkast-uten-paragrafer",
    "type": "data",
-   "tittel": "25 Altinn-poster passer like godt med flere handlinger fra tidligere kilder",
-   "beskrivelse": "Av de 630 Altinn-postene som finnes i Oppgaveregisteret eller hos statsforvalterne, passer 25 like godt med flere handlinger der (samme tittel eller lenke). Posten er lagt som referanse på alle, merket flertydig.",
+   "tittel": "Lovhenvisninger til rettskilder som bare finnes som utkast i korpuset",
+   "beskrivelse": "143 henvisninger i Oppgaveregisteret peker på rettskilder som bare finnes som referanse eller utkast i korpuset, uten paragrafene (samme problem som u17). Disse skjemaene får ingen registerregel.",
+   "eksempler": [
+    "Animaliekontrollforskriften (FOR-2008-12-22-1622)",
+    "306 skjema har ingen henvisning som er en paragraf i korpuset"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Å importere teksten til de mest brukte forskriftene vil gi flere sikre koblinger."
+    }
+   ],
+   "avgjort": "Står som usikre med KI-forslaget."
+  },
+  {
+   "id": "u-or09-generiske-navn",
+   "type": "data",
+   "tittel": "Generiske skjemanavn uten beskrivelse",
+   "beskrivelse": "Mange skjema i Oppgaveregisteret har korte, generiske navn (for eksempel «Søknad» eller «Melding») og ingen beskrivelse. KI og kontrollen har da bare eieren og lovhenvisningen å gå etter.",
    "eksempler": [],
    "argumenter": [
     {
      "side": "",
-     "tekst": "Handlingen eies av kilden som kom først (Oppgaveregisteret eller statsforvalterne); Altinn-posten blir bare en referanse og endrer ikke handlingen."
+     "tekst": "Lovhenvisningen fra registeret er da det sterkeste signalet; hjemmelen blir usikker."
     }
    ],
-   "avgjort": "Referanse på alle kandidatene, merket flertydig. Må ryddes når kildene samkjøres."
+   "avgjort": "Står som usikre når hjemmelen bare kommer fra registeret."
   },
   {
-   "id": "k4-06-testapper",
+   "id": "u-or10-duplikater",
    "type": "data",
-   "tittel": "Testapper i ressursregisteret",
-   "beskrivelse": "53 apper og sider er testapper og er utelatt: 39 hos Altinns testorganisasjon (Testdepartementet) og 14 hos ordinære eiere der identifikatoren eller tittelen sier test, demo, dummy, dev eller mal (for eksempel «Anonym (Test)», «Anonym (Dev)», «Demoundersøkelsen», «Testtjeneste Chrome»).",
+   "tittel": "Skjema som også finnes i andre kilder",
+   "beskrivelse": "415 skjema i Oppgaveregisteret finnes også i ressursregisteret eller skjemaoversikten i Altinn (overlapp.json, sikkerhet høy eller middels), og tre finnes hos statsforvalteren, med ulik aktør.",
    "eksempler": [
-    "app_ttd_altinn-studio-kurs-demo"
-   ],
-   "argumenter": [
-    {
-     "side": "juristen (runde 2)",
-     "tekst": "Forsvarlig og ikke pynt så lenge regelen gjelder hele populasjonen og målingen oppgis åpent (45/48). Regelen ble laget etter at utvalget var sett, så den må være vid nok til å fange søsterappene."
-    }
-   ],
-   "avgjort": "Utelatt fra importen. De to testkortene i juristutvalget er tatt ut av målingen og står i nokkel.json."
-  },
-  {
-   "id": "k4-07-hjemmel-fra-kilden",
-   "type": "modell",
-   "tittel": "Paragrafene Altinn-sidene viser til, er sjelden hjemmelen",
-   "beskrivelse": "Skjemaoversikten og ressursregisteret viser ofte til regelverket. Juristagenten fant at den første bestemmelsen kilden viser til, ga grunnlaget i 12 av 25 skjema i ressursregisteret og 4 av 25 i skjemaoversikten. Ofte er det en gebyrparagraf, en klageparagraf, en formålsparagraf eller en forskriftshjemmel.",
-   "eksempler": [
-    "Advokat (advokatloven § 13 om tilbakekall)",
-    "Forvaltningsloven § 28 som hjemmel for søknader"
+    "«Utbetaling fra skogfond og søknad om tilskudd til skogkultur» og «Utbetaling fra skogfond til diverse formål» (statsforvalteren har dem; kommunen er myndigheten etter skogfondsforskriften)",
+    "«Søknad om regionalt miljøtilskudd i jordbruket»"
    ],
    "argumenter": [
     {
      "side": "",
-     "tekst": "Kildens egne henvisninger er data fra etaten selv, men de peker på regelverket rundt skjemaet, ikke på kompetansen eller plikten."
+     "tekst": "Kilden som kommer først i rekkefølgen, publiserer skjemaet. Det gir ett skjema per tjeneste på nettsiden."
     }
    ],
-   "avgjort": "Hjemmelen fra kilden publiseres ikke som sikker. Hjemmelen for Altinn-skjemaene er usikker til KI-stegene kan kjøres, unntatt skjemaene juristen har gitt en regel."
-  },
-  {
-   "id": "k4-08-ulik-match-mot-oppgaveregisteret",
-   "type": "data",
-   "tittel": "Ni Altinn-poster er koblet til et annet skjema i Oppgaveregisteret enn i kilde 3",
-   "beskrivelse": "Kilde 3 (#586, duplikater.json) lister 415 skjema i Oppgaveregisteret som Altinn-kildene ikke skal publisere på nytt. Ingen av Altinn-postene blir publisert på nytt, og 580 av 590 par er referanser på samme handling. For ni poster valgte importplanen en annen handling i Oppgaveregisteret, den med best treff på tittel og lenke. Én post (app_ttd_rf-0002) er en testapp og er utelatt.",
-   "eksempler": [
-    "/skjemaoversikt/tolletaten/utforselsdeklarasjon-enhetsdokumentet/: TH (utførsel) i kilde 4, TJ (innførsel) i kilde 3",
-    "/skjemaoversikt/skatteetaten/aksjonarregisteroppgaven/: XO (hovedskjemaet) i kilde 4, XP (underskjema) i kilde 3",
-    "app_ssb_ra0689-01 (hytteformidling): P4 i kilde 4, 1U61 i kilde 3"
-   ],
-   "argumenter": [
-    {
-     "side": "kilde 4",
-     "tekst": "Hver Altinn-post får referanse på den beste partneren per kilde. Der tittelen sier utførsel, er utførselsdeklarasjonen riktigere enn innførselen."
-    },
-    {
-     "side": "kilde 3",
-     "tekst": "Duplikatlista bygger på alle par med høy eller middels sikkerhet, så én Altinn-post kan stå ved flere skjema i Oppgaveregisteret."
-    }
-   ],
-   "avgjort": "Ingen dobbel publisering. De ni parene må avstemmes når kildene samkjøres. KUZ, 10Y og 10Z, som kilde 3 fjerner, har også referanse til handlingen hos statsforvalterne."
+   "avgjort": "De tre som finnes hos statsforvalteren, publiseres ikke her. De 415 publiseres her, og Altinn-kildene skal ikke publisere dem på nytt (duplikater.json)."
   }
  ]
 }

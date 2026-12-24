@@ -1,0 +1,78 @@
+{
+ "kilde": "oppgaveregister_skjema",
+ "runde": "svar-utvalg2",
+ "av": "modellereren",
+ "beskrivelse": "Modellererens svar på juristens runde 1 for utvalg 2 (runde1-e og runde1-f, CLAUDE.md §23 punkt 2). Modellereren er enig i alle vurderingene, så det er ingen uenighet å ta til runde 2 (replikk). Kort som ikke står her, er godtatt uten kommentar.",
+ "svar": [
+  {
+   "id": "ki004",
+   "svar": "aksepter",
+   "tekst": "Godtatt: Skattedirektoratet er behandlingsansvarlig etter valutaregisterforskriften § 1, og plikten står i valutaregisterloven § 4 første ledd. Juristregelen bruker juristens aktør og hjemmel."
+  },
+  {
+   "id": "ki034",
+   "svar": "aksepter",
+   "tekst": "Godtatt: egenerklæringen sendes kommunen etter forskriften FOR-2003-12-08-1434 § 4. Regelen setter kommunen som ansvarlig for alle skjema med henvisning til denne forskriften."
+  },
+  {
+   "id": "ki051",
+   "svar": "aksepter",
+   "tekst": "Godtatt: mottaket av terminoppgaven er lagt til Arbeids- og velferdsdirektoratet i produktavgiftsforskriften. Regelen gjelder alle skjema med henvisning til forskriften."
+  },
+  {
+   "id": "ki060",
+   "svar": "aksepter",
+   "tekst": "Godtatt: kommunen administrerer produksjonstilskuddet etter forskriften § 9 første ledd."
+  },
+  {
+   "id": "ki069",
+   "svar": "aksepter",
+   "tekst": "Godtatt: søknaden sendes statsforvalteren, som gjør vedtak (forskriften § 3 andre ledd og § 5 første ledd)."
+  },
+  {
+   "id": "ki005",
+   "svar": "aksepter",
+   "tekst": "Godtatt: § 5 gjelder brukerens rett til stønad, ikke leverandørens begjæring. Dette er det eneste feilet i delmengden der KI valgte en forskriftsbestemmelse (24 av 25)."
+  },
+  {
+   "id": "ki006",
+   "svar": "aksepter",
+   "tekst": "Godtatt: KI valgte loven (forskriftshjemmelen eller en generell plikt), mens plikten står i forskriften eller en annen bestemmelse. Det er det samme mønsteret som i utvalg 1, og grunnen til at bare KI-valg av en forskriftsbestemmelse publiseres som sikker."
+  },
+  {
+   "id": "ki025",
+   "svar": "aksepter",
+   "tekst": "Godtatt: KI valgte loven (forskriftshjemmelen eller en generell plikt), mens plikten står i forskriften eller en annen bestemmelse. Det er det samme mønsteret som i utvalg 1, og grunnen til at bare KI-valg av en forskriftsbestemmelse publiseres som sikker."
+  },
+  {
+   "id": "ki043",
+   "svar": "aksepter",
+   "tekst": "Godtatt: KI valgte loven (forskriftshjemmelen eller en generell plikt), mens plikten står i forskriften eller en annen bestemmelse. Det er det samme mønsteret som i utvalg 1, og grunnen til at bare KI-valg av en forskriftsbestemmelse publiseres som sikker."
+  },
+  {
+   "id": "ki049",
+   "svar": "aksepter",
+   "tekst": "Godtatt: KI valgte loven (forskriftshjemmelen eller en generell plikt), mens plikten står i forskriften eller en annen bestemmelse. Det er det samme mønsteret som i utvalg 1, og grunnen til at bare KI-valg av en forskriftsbestemmelse publiseres som sikker."
+  },
+  {
+   "id": "ki061",
+   "svar": "aksepter",
+   "tekst": "Godtatt: KI valgte loven (forskriftshjemmelen eller en generell plikt), mens plikten står i forskriften eller en annen bestemmelse. Det er det samme mønsteret som i utvalg 1, og grunnen til at bare KI-valg av en forskriftsbestemmelse publiseres som sikker."
+  },
+  {
+   "id": "ki019",
+   "svar": "aksepter",
+   "tekst": "Godtatt: KI valgte loven (forskriftshjemmelen eller en generell plikt), mens plikten står i forskriften eller en annen bestemmelse. Det er det samme mønsteret som i utvalg 1, og grunnen til at bare KI-valg av en forskriftsbestemmelse publiseres som sikker."
+  },
+  {
+   "id": "ki032",
+   "svar": "aksepter",
+   "tekst": "Godtatt: KI valgte loven (forskriftshjemmelen eller en generell plikt), mens plikten står i forskriften eller en annen bestemmelse. Det er det samme mønsteret som i utvalg 1, og grunnen til at bare KI-valg av en forskriftsbestemmelse publiseres som sikker."
+  },
+  {
+   "id": "ki067",
+   "svar": "aksepter",
+   "tekst": "Godtatt: KI valgte loven (forskriftshjemmelen eller en generell plikt), mens plikten står i forskriften eller en annen bestemmelse. Det er det samme mønsteret som i utvalg 1, og grunnen til at bare KI-valg av en forskriftsbestemmelse publiseres som sikker."
+  }
+ ]
+}

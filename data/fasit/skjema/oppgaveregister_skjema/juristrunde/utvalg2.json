@@ -1,0 +1,1881 @@
+{
+ "kilde": "oppgaveregister_skjema",
+ "kort": [
+  {
+   "id": "ki001",
+   "skjema": "Kvartalsregnskap for narkotika og psykotrope stoffer",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "DIREKTORATET FOR MEDISINSKE PRODUKTER (974761122)",
+   "registerets_lovhjemler": [
+    "LOV-1992-12-04-132 Legemiddelloven | § 23",
+    "FOR-2013-02-14-199 Forskrift om narkotika m.v. (Narkotikalisten) | § 13"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "DIREKTORATET FOR MEDISINSKE PRODUKTER",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om narkotika (narkotikaforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2013/02/14/199/nor",
+      "eid": "§13/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2013/02/14/199/nor/§13/ledd-1",
+      "tekst": "Virksomheter som innfører eller utfører narkotika skal levere regnskap til departementet over foregående kvartals innførsel og utførsel av narkotika, unntatt for blandinger oppført i forskriften § 10. Dersom virksomheten har flere avdelinger eller filialer, skal ett regnskap leveres. Apotek som har innført eller utført narkotika skal levere regnskap etter denne bestemmelse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki002",
+   "skjema": "Søknad om å drive forsikringsformidling",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "FINANSTILSYNET (840747972)",
+   "registerets_lovhjemler": [
+    "LOV-2021-12-22-163 Lov om forsikringsformidling  | §§ 3-2 og 3-4"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FINANSTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om forsikringsformidling (forsikringsformidlingsloven)",
+      "eli": "https://lovdata.no/eli/lov/2021/12/22/163/nor",
+      "eid": "§3-2/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2021/12/22/163/nor/§3-2/ledd-1",
+      "tekst": "Søknad om å drive forsikringsformidling sendes til Finanstilsynet. Søknaden skal angi hva det søkes om, og skal inneholde de opplysninger som må anses å være av betydning for behandlingen av søknaden, herunder"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki003",
+   "skjema": "Skjema for eierskap/eigarskap i medier",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MEDIETILSYNET (974760886)",
+   "registerets_lovhjemler": [
+    "LOV-2016-06-17-64 Lov om åpenhet om eierskap i medier | § 4 Opplysningsplikt"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MEDIETILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om åpenhet om eierskap i medier",
+      "eli": "https://lovdata.no/eli/lov/2016/06/17/64/nor",
+      "eid": "§4/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2016/06/17/64/nor/§4/ledd-1",
+      "tekst": "Enhver plikter å gi Medietilsynet de opplysninger tilsynet krever for å kunne utføre sine oppgaver etter loven. Opplysningsplikten omfatter både opplysninger om eierskap i norske medier og opplysninger om samarbeidsavtaler som gir en avtalepart tilsvarende innflytelse over det redaksjonelle produktet som eierskap. Opplysninger kan kreves gitt skriftlig eller muntlig innen en fastsatt frist."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki004",
+   "skjema": "Overføring av betalingsmidler gjennom bank",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2004-05-28-29 Valutaregisterloven    | § 5",
+    "FOR-2004-12-06-1573 Valutaregisterforskriften | §§ 6,7,8,9,10,11,12 og 13"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om register over opplysninger om valutaveksling og overføring av betalingsmidler inn og ut av Norge (valutaregisterloven)",
+      "eli": "https://lovdata.no/eli/lov/2004/05/28/29/nor",
+      "eid": "§5/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2004/05/28/29/nor/§5/ledd-1",
+      "tekst": "Rapport om valutaveksling og om overføring av betalingsmidler inn og ut av Norge skal leveres elektronisk og inneholde opplysninger som identifiserer person eller foretak som mottar og sender, eller fører betalingsmidler inn eller ut av Norge, samt opplysninger om transaksjonen og betalingsmiddelet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki005",
+   "skjema": "EExcelskjema for fjerning - for produkter som er oppført i produkt- og prislistene",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "HELFO (986965610)",
+   "registerets_lovhjemler": [
+    "LOV-1997-02-28-19 Lov om folketrygd | § 5-14",
+    "FOR-2007-06-28-814 Forskrift om stønad til dekning av utgifter til viktige legemidler mv.  | §§ 5 og 6"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "HELFO",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om stønad til dekning av utgifter til viktige legemidler mv. (blåreseptforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor",
+      "eid": "§5/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§5/ledd-1",
+      "tekst": "Det ytes stønad til medisinsk forbruksmateriell som er oppført på produkt- og prislisten for den aktuelle indikasjonen dersom det medisinske forbruksmateriellet er rekvirert i samsvar med gjeldende vilkår:"
+     },
+     {
+      "rettskilde": "Forskrift om stønad til dekning av utgifter til viktige legemidler mv. (blåreseptforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor",
+      "eid": "§5/ledd-2",
+      "eid_full": "https://lovdata.no/eli/forskrift/2007/06/28/814/nor/§5/ledd-2",
+      "tekst": "Det ytes ikke stønad til andre produkter enn de som er oppført på gjeldende produkt- og prisliste for relevant indikasjon. Helsedirektoratet, eller det organ Helsedirektoratet bestemmer, gir nærmere retningslinjer om vilkår for stønad, herunder krav til antallsbegrensning og særskilte rekvireringskrav."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki006",
+   "skjema": "Dyretransport. Søknad om godkjenning av dyretransportør og/eller dyretransportmiddel",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2009-06-19-97 Dyrevelferdsloven | https://lovdata.no/lov/2009-06-19-97/§7",
+    "FOR-2012-02-08-139 \tForskrift om næringsmessig transport av dyr | https://lovdata.no/forskrift/2012-02-08-139/a5 og https://lovdata.no/forskrift/2012-02-08-139/a7 og  https://lovdata.no/forskrift/2012-02-08-139/§6 og https://lovdata.no/forskrift/2012-02-08-139/§5"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om dyrevelferd",
+      "eli": "https://lovdata.no/eli/lov/2009/06/19/97/nor",
+      "eid": "§7/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2009/06/19/97/nor/§7/ledd-1",
+      "tekst": "Kongen kan i forskrifter stille krav til etablering, plassering, utforming og drift av aktiviteter omfattet av denne loven, herunder om tillatelse og tilbaketrekking av tillatelse, melding, registrering og godkjenning og om bortfall av godkjenning."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki007",
+   "skjema": "Månedlig undersøkelse for campingplasser",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven) | § 10 og § 20"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki008",
+   "skjema": "Søknadsskjema godkjenning for bruk av varebetegnelsen avløpsslambasert gjødsel med særskilte bruksvilkår",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) |",
+    "FOR-2025-01-29-116 Forskrift om produksjon, omsetning og import av gjødselvarer av organisk opphav og visse uorganiske gjødselvarer (gjødselvareforskriften) | § 11"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om produksjon, omsetning og import av gjødselvarer av organisk opphav og visse uorganiske gjødselvarer (gjødselvareforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2025/01/29/116/nor",
+      "eid": "§11/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2025/01/29/116/nor/§11/ledd-1",
+      "tekst": "Mattilsynet skal etter søknad gi virksomheter godkjenning for bruk av varebetegnelsene «sterilisert avløpsslam» og «avløpsslambasert gjødsel med særskilte bruksvilkår». Slik godkjenning skal bare gis dersom vilkårene i andre eller tredje ledd er oppfylt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki009",
+   "skjema": "Kollektivtransport - buss kommersiell kjøring kvartal",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå | § 10"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki010",
+   "skjema": "Rapportering av direktesalg av egg for omsetningsavgift, forskningsavgift og distriktstilskudd",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-1936-07-10-6 Lov til å fremja umsetnaden av jordbruksvaror | § 8",
+    "FOR-1996-12-20-1343 Forskrift om innkreving av omsetningsavgift og overproduksjonsavgift | § 5",
+    "LOV-1970-06-26-74 Lov om forskningsavgift på landbruksprodukter | § 5",
+    "FOR-2012-12-20-1417 Forskrift om forskningsavgift på landbruksprodukter | § 8"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om forskningsavgift på landbruksprodukter",
+      "eli": "https://lovdata.no/eli/forskrift/2012/12/20/1417/nor",
+      "eid": "§8/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2012/12/20/1417/nor/§8/ledd-1",
+      "tekst": "Avgiftspliktige skal avgi oppgaver over avgiftsgrunnlaget til Landbruksdirektoratet. Oppgavene skal være attestert av den avgiftspliktiges revisor. Landbruksdirektoratet kan fastsette nærmere bestemmelser om oppgaver de avgiftspliktige skal avgi."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki011",
+   "skjema": "Priser for distribusjonsvirksomhet for bedriftsmakredet",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå | § 10, vedtak om opplysningsplikt og § 20, vedtak om tvangsmulkt",
+    "FOR-1990-02-13-105 Forskrift om statistikkloven |",
+    "FOR-1990-02-13-1228 Delegering til SSB etter statistikkloven |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki012",
+   "skjema": "Application for marketing authorisation of medicinal product for human",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "DIREKTORATET FOR MEDISINSKE PRODUKTER (974761122)",
+   "registerets_lovhjemler": [
+    "LOV-1992-12-04-132 Legemiddelloven | §§ 8,9 og 10",
+    "FOR-2009-12-18-1839 Forskrift om legemidler |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "DIREKTORATET FOR MEDISINSKE PRODUKTER",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om legemidler m.v. (legemiddelloven)",
+      "eli": "https://lovdata.no/eli/lov/1992/12/04/132/nor",
+      "eid": "§8/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/1992/12/04/132/nor/§8/ledd-1",
+      "tekst": "Følgende legemidler må ha markedsføringstillatelse før de kan omsettes:"
+     },
+     {
+      "rettskilde": "Lov om legemidler m.v. (legemiddelloven)",
+      "eli": "https://lovdata.no/eli/lov/1992/12/04/132/nor",
+      "eid": "§8/ledd-3",
+      "eid_full": "https://lovdata.no/eli/lov/1992/12/04/132/nor/§8/ledd-3",
+      "tekst": "Markedsføringstillatelse gis på grunnlag av en vurdering av preparatets kvalitet, sikkerhet og effekt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki013",
+   "skjema": "Miljøvernutgifter for olje- og gassfelt på norsk kontinentalsokkel",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Statistikkloven av 21. juni 2019 nr. 32 | § 10. Opplysningsplikt og § 20. Tvangsmulkt"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki014",
+   "skjema": "Omsetningsoppgave",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (Statistikkloven) | § 10 og $20"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki015",
+   "skjema": "Jernbanetransport år",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven) | § 10, § 20"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki016",
+   "skjema": "Årsregnskap",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "REGISTERENHETEN I BRØNNØYSUND (974760673)",
+   "registerets_lovhjemler": [
+    "LOV-1998-07-17-56 Lov om årsregnskap m.v. (regnskapsloven) | § 8-2",
+    "FOR-2006-09-07-1062 Forskrift til utfylling og gjennomføring mv. av regnskapsloven |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "REGISTERENHETEN I BRØNNØYSUND",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om årsregnskap m.v. (regnskapsloven)",
+      "eli": "https://lovdata.no/eli/lov/1998/07/17/56/nor",
+      "eid": "§8-2/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-2/ledd-1",
+      "tekst": "(1) Senest én måned etter fastsetting av årsregnskapet skal regnskapspliktige sende et eksemplar av årsregnskapet, årsberetningen, revisjonsberetningen, attestasjonsuttalelsen om bærekraftsrapporteringen og eventuelt rapport om betalinger til myndigheter mv. etter § 2-10 til Regnskapsregisteret, vedlagt et oversendelsesbrev. Det skal opplyses når årsregnskapet er fastsatt."
+     },
+     {
+      "rettskilde": "Lov om årsregnskap m.v. (regnskapsloven)",
+      "eli": "https://lovdata.no/eli/lov/1998/07/17/56/nor",
+      "eid": "§8-2/ledd-6",
+      "eid_full": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-2/ledd-6",
+      "tekst": "(6) Departementet kan gi forskrifter om at visse regnskapspliktige skal være fritatt fra plikten etter første ledd. Departementet kan fastsette nærmere regler om innsending til Regnskapsregisteret og krav til innholdet i oversendelsesbrevet som nevnt i første ledd og kan gi regler som pålegger de regnskapspliktige elektronisk innsending. Departementet kan videre gi regler om at bestemmelser fastsatt i eller i medhold av § 8-1, skal gjelde tilsvarende for opplysninger den regnskapspliktige har sendt til Regnskapsregisteret i oversendelsesbrevet eller på annen måte."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki017",
+   "skjema": "Innsending av opplysninger om et kosttilskudd som er tilsatt visse \"andre stoffer\"",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Matloven | §§ 9 og 10 og §§ 15 og 16",
+    "FOR-2010-02-26-247 Forskrift om vitamintilsetning mv. til næringsmidler | § 11"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "https://lovdata.no/eli/forskrift/2010/02/26/247/nor",
+      "eli": "https://lovdata.no/eli/forskrift/2010/02/26/247/nor",
+      "eid": "§11/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2010/02/26/247/nor/§11/ledd-1",
+      "tekst": "EØS-produsenten, EØS-importøren eller andre, som er ansvarlig for den første omsetningen i Norge av et næringsmiddel, herunder kosttilskudd, som er tilsatt «andre stoffer» i samsvar med kravene i vedlegg 3, skal før næringsmidlet omsettes i Norge, sende opplysninger om virksomhetens navn og postadresse, produktets navn, ingrediensliste og næringsdeklarasjon til Mattilsynet. For kosttilskudd skal virksomheten sende inn opplysninger om deklarasjon av mengdeinnhold etter § 8 i forskrift 20. mai 2004 nr. 755 om kosttilskudd, i stedet for opplysninger om næringsdeklarasjon. For kosttilskudd skal virksomhetene i tillegg til opplysninger om ingrediensliste, også sende inn opplysninger om navnet på de kategorier av næringsstoffer eller andre stoffer med ernæringsmessig eller fysiologisk effekt som kjennetegner produktet eller en angivelse av arten av disse, jf. § 7 tredje ledd nr. 1 i forskrift 20. mai 2004 nr. 755 om kosttilskudd. Dette leddet gjelder ikke for virksomheter som etter § 9 har meldt eller etter § 10 har søkt om tillatelse til, tilsetning av «andre stoffer» til næringsmidler, herunder kosttilskudd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki018",
+   "skjema": "Registrering av plantevernmiddelvirksomhet",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) | § 5.Etterlevelsesplikt og systematiske kontrolltiltak",
+    "FOR-2015-05-06-455 Forskrift om plantevernmidler | § 10.Registrering av forhandlere, importører og produsenter"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om plantevernmidler",
+      "eli": "https://lovdata.no/eli/forskrift/2015/05/06/455/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2015/05/06/455/nor/§10/ledd-1",
+      "tekst": "Alle forhandlere, importører og produsenter av plantevernmidler, med unntak av forhandlere som bare omsetter bruksferdige hobbypreparater, skal registreres hos Mattilsynet før de omsetter, importerer eller produserer plantevernmidler. Registreringen skal skje på den måten Mattilsynet bestemmer."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki019",
+   "skjema": "Utdrag resultatregnskap for private institusjoner innen spes helse tj",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-1999-07-02-61 Spesialisthelsetjenesteloven | § 5-6",
+    "FOR-2001-12-18-1539 Forskrift om godkjenning, sykehusfunksjoner |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om spesialisthelsetjenesten m.m. (spesialisthelsetjenesteloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/61/nor",
+      "eid": "§5-6/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§5-6/ledd-1",
+      "tekst": "Departementet kan kreve seg forelagt budsjett, regnskap og andre opplysninger om drift av offentlig finansiert spesialisthelsetjeneste."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki020",
+   "skjema": "Ny produksjon og omsetning  av planter, planteprodukter, trelast og treemballasje",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. | § 14. Opplysnings og rapporteringsplikt",
+    "FOR-2000-12-01-1333 Forskrift om planter og tiltak mot planteskadegjørere | § 7. Registrering av virksomheter"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om planter og tiltak mot planteskadegjørere",
+      "eli": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor",
+      "eid": "§7/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor/§7/ledd-1",
+      "tekst": "Den som vil drive følgende virksomhet skal registrere virksomheten hos Mattilsynet før oppstart:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki021",
+   "skjema": "Salgsrapport våtgass",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "ENERGIDEPARTEMENTET (977161630)",
+   "registerets_lovhjemler": [
+    "LOV-1963-06-21-12 Lov om undersjøiske naturforekomster |",
+    "FOR-1976-06-25-5 Forskrift om fastsetting av normpriser | §9",
+    "LOV-1975-06-13-35 Petroleumsskatteloven - petrsktl. |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ENERGIDEPARTEMENTET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om fastsetting av normpriser",
+      "eli": "https://lovdata.no/eli/forskrift/1976/06/25/5/nor",
+      "eid": "§9/ledd-2",
+      "eid_full": "https://lovdata.no/eli/forskrift/1976/06/25/5/nor/§9/ledd-2",
+      "tekst": "Opplysninger om salg m.v. av petroleum produsert på den norske kontinentalsokkel kan bl.a. kreves gitt på særskilt prisoppgaveskjema som fastsettes av departementet. Prisoppgaven skal insendes til departementet hver måned. Frist for innsendelse av slik prisoppgave fastsettes av departementet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki022",
+   "skjema": "Registreringsskjema ved funn av floghavre",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matporduksjon og mattrygghet (matloven) | § 14 Opplysnings- og rapporteringsplikt",
+    "FOR-2015-06-22-752 Forskrift om floghavre | § 3 Meldeplikt"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om floghavre",
+      "eli": "https://lovdata.no/eli/forskrift/2015/06/22/752/nor",
+      "eid": "§3/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2015/06/22/752/nor/§3/ledd-1",
+      "tekst": "Den driftsansvarlige for landbrukseiendom skal straks melde fra til kommunen ved kjennskap til eller mistanke om at det finnes floghavre på eiendommen. Meldingen skal følges av en planteprøve. Kommunen videresender planteprøven til det laboratoriet som Mattilsynet har bestemt. Laboratoriet sender analyseresultatet til Mattilsynet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki023",
+   "skjema": "Kollektivtransport - passasjerbåt kvartal",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå | § 10"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     },
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-4",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-4",
+      "tekst": "(4) Statistisk sentralbyrå kan fastsette på hvilken måte opplysningene skal gis og hvilken dokumentasjon som skal følge med. Det kan ikke kreves vederlag for kostnader ved å oppfylle opplysningsplikten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki024",
+   "skjema": "Arbeidstilbud",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "UTLENDINGSDIREKTORATET (974760746)",
+   "registerets_lovhjemler": [
+    "LOV-2008-05-15-35 Utlendingsloven | § 23 (5)",
+    "FOR-2009-10-15-1286 Utlendingsforskriften | § 6-9 (1)"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "UTLENDINGSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2009/10/15/1286/nor",
+      "eid": "§6-9/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2009/10/15/1286/nor/§6-9/ledd-1",
+      "tekst": "Arbeidsgivere som har fremsatt konkret tilbud om arbeid til arbeidstakere som søker tillatelse etter § 6-1 til § 6-7, er ansvarlige for å fremlegge de nødvendige opplysningene om arbeidsforholdet på fastsatt arbeidstilbudsskjema. Skjemaet skal undertegnes av arbeidsgiveren og søkeren selv, dersom ikke Utlendingsdirektoratet har fastsatt annet i retningslinjer."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki025",
+   "skjema": "Søknad om godkjenning av virksomhet som tilbyr bilpleie, hjulskift og hjullagring",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "ARBEIDSTILSYNET (974761211)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-62 Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) | §4-1",
+    "FOR-2022-02-11-206 Forskrift om offentlig godkjenning av virksomheter som tilbyr bilpleie, hjulskift og hjullagring, og om kjøp av slike tjenester | §4"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ARBEIDSTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven)",
+      "eli": "https://lovdata.no/eli/lov/2005/06/17/62/nor",
+      "eid": "§4-1/ledd-8",
+      "eid_full": "https://lovdata.no/eli/lov/2005/06/17/62/nor/§4-1/ledd-8",
+      "tekst": "(8) Når hensynet til helse, miljø og sikkerhet tilsier det, kan departementet i forskrift gi bestemmelser om at virksomheter som tilbyr renholdstjenester eller tjenester i forbindelse med vedlikehold og reparasjon av motorvogn, må godkjennes av Arbeidstilsynet, og om det nærmere innholdet i en slik godkjenningsordning. Når det stilles krav om slik godkjenning, vil det være ulovlig å benytte tjenester fra virksomheter uten godkjenning."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki026",
+   "skjema": "Havnestatistikk, små havner",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå | https://lovdata.no/dokument/NL/lov/2019-06-21-32/KAPITTEL_3#%C2%A710"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki027",
+   "skjema": "Hytteformidling",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven) | § 10 og 20",
+    "FOR-2020-12-11-2731 Forskrift om statistikkloven |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki028",
+   "skjema": "Arbeidsgivers oppfølgingsplan for sykmeldte",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "ARBEIDS- OG VELFERDSETATEN (889640782)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-62 Lov om arbeidsmiljø, arbeidstid og stillingsvern m.v. (arbeidsmiljøloven) | § 4-6 tredje og fjerde ledd",
+    "LOV-1997-02-28-19 Lov om folketrygd (folketrygdloven) | § 25-2"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ARBEIDS- OG VELFERDSETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om folketrygd (folketrygdloven)",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§25-2/ledd-2",
+      "eid_full": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§25-2/ledd-2",
+      "tekst": "Arbeidsgiver plikter å utarbeide oppfølgingsplan og gjennomføre dialogmøte etter arbeidsmiljøloven § 4-6 tredje og fjerde ledd og delta i dialogmøte etter folketrygdloven § 8-7 a andre og tredje ledd."
+     },
+     {
+      "rettskilde": "Lov om folketrygd (folketrygdloven)",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§25-2/ledd-3",
+      "eid_full": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§25-2/ledd-3",
+      "tekst": "Arbeidsgiver skal sende oppdatert oppfølgingsplan til Arbeids- og velferdsetaten senest en uke før det avholdes dialogmøter etter folketrygdloven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki029",
+   "skjema": "Jernbanetransport kvartal",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven) | § 10, § 20"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki030",
+   "skjema": "Elektronisk innlevering av: Skattemelding upersonlig skattepliktig",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Lov om skatteforvaltning | §8-2"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor",
+      "eid": "§8-2/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2/ledd-1",
+      "tekst": "(1) Skattemelding med opplysninger om den skattepliktiges formue og inntekt, fradragsposter og andre opplysninger som har betydning for fastsetting av skattegrunnlaget etter kapittel 9, skal leveres av den som"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki031",
+   "skjema": "Statistikk for akvakultur, Andre fiskearter, settefisktillatelser",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "FISKERIDIREKTORATET (971203420)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-79 Lov om akvakultur (akvakulturloven) | § 24"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FISKERIDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om akvakultur (akvakulturloven)",
+      "eli": "https://lovdata.no/eli/lov/2005/06/17/79/nor",
+      "eid": "§24/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2005/06/17/79/nor/§24/ledd-1",
+      "tekst": "Etter pålegg fra tildelings- og tilsynsmyndigheten plikter enhver som søker om eller driver aktiviteter som omfattes av denne lov, å gi opplysninger, dokumenter, prøvemateriale eller annet materiale som er nødvendig for at tildelings- og tilsynsmyndigheten skal kunne utføre sine oppgaver etter loven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki032",
+   "skjema": "Balanseregnskap",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-1999-07-02-61 Spesialisthelsetjenesteloven | § 5-6"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om spesialisthelsetjenesten m.m. (spesialisthelsetjenesteloven)",
+      "eli": "https://lovdata.no/eli/lov/1999/07/02/61/nor",
+      "eid": "§5-6/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§5-6/ledd-1",
+      "tekst": "Departementet kan kreve seg forelagt budsjett, regnskap og andre opplysninger om drift av offentlig finansiert spesialisthelsetjeneste."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki033",
+   "skjema": "Månedlig undersøkelse for hytteformidling",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven) | § 10 og § 20"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki034",
+   "skjema": "Egenerklæring om konsesjonsfrihet ved erverv av fast eiendom mv",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-2003-11-28-98 Konsesjonsloven | §§ 4 og 5",
+    "FOR-2003-11-28-1401 Forskrift om egenerklæring ved konsensjonsfrie erverv |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)",
+      "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+      "eid": "§4/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2003/11/28/98/nor/§4/ledd-1",
+      "tekst": "Konsesjon er ikke nødvendig ved erverv av:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki035",
+   "skjema": "Pris på teknisk prøving og analyse",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og statistisk senteralbyrå | § 10, vedtak om opplysningsplikt og § 20, vedtak om tvangsmulkt"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki036",
+   "skjema": "Nye flerboliger, pris",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven) | § 10"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki037",
+   "skjema": "Kollektivtransport - passasjerbåt år",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå | § 10"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     },
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-4",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-4",
+      "tekst": "(4) Statistisk sentralbyrå kan fastsette på hvilken måte opplysningene skal gis og hvilken dokumentasjon som skal følge med. Det kan ikke kreves vederlag for kostnader ved å oppfylle opplysningsplikten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki038",
+   "skjema": "Ny importør av levende dyr, avlsprodukter og levende akvatiske dyr",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Matloven |",
+    "FOR-1998-12-31-1484 Forskrift om handel med levende dyr m.v. | § 7"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om tilsyn og kontroll ved import og eksport av levende dyr, annet avlsmateriale og animalsk avfall innen EØS, og ved import av levende dyr fra tredjestater",
+      "eli": "https://lovdata.no/eli/forskrift/1998/12/31/1484/nor",
+      "eid": "§7/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/1998/12/31/1484/nor/§7/ledd-1",
+      "tekst": "Importør og første mottaker av forsendelsen, skal være registrert hos Mattilsynet før innførsel finner sted."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki039",
+   "skjema": "Arbeidstimer utført på innretninger på den norske kontinentalsokkel",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "HAVINDUSTRITILSYNET (986174613)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-62 Lov om arbeidsmiljø, arbeidstid og stillingsvern (Arbeidsmiljøloven) | §§ 5-1, 5-2 og 5-3",
+    "FOR-2010-04-29-611 Styringsforskriften | § 27"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HAVINDUSTRITILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2010/04/29/611/nor",
+      "eid": "§27/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2010/04/29/611/nor/§27/ledd-1",
+      "tekst": "Operatøren skal sikre at antall arbeidstimer blir rapportert til Havindustritilsynet for det arbeidet som utføres på en innretning eller et landanlegg som omfattes av petroleumsloven. Rapporten skal sendes senest 14 dager etter utgangen av hvert halvår."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki040",
+   "skjema": "Månedsrapport settefisk",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven)  | § 14.Opplysnings- og rapporteringsplikt",
+    "FOR-2008-06-17-822 Akvakulturdriftsforskriften | § 58.Rapportering og melding"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om drift av akvakulturanlegg (akvakulturdriftsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2008/06/17/822/nor",
+      "eid": "§58/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2008/06/17/822/nor/§58/ledd-1",
+      "tekst": "Fra akvakulturanlegg med settefisk skal det månedlig rapporteres til Mattilsynet om følgende opplysninger for hver produksjonsenhet som er i drift med startfôringsyngel eller eldre fisk: antall fisk, snittvekt og dødelighet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki041",
+   "skjema": "Kontrollopplysninger fra formidlere av drosjetjenester",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Lov om skatteforvaltning (skatteforvaltningsloven) | § 7-5 syvende ledd.",
+    "FOR-2016-11-23-1360 Skatteforvaltningsforskriften | § 7-5-18 til § 7-5-22"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor",
+      "eid": "§7-5/ledd-7",
+      "eid_full": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§7-5/ledd-7",
+      "tekst": "(7) Formidler av drosjetjenester og driftsansvarlig for kontrollutrustning skal gi opplysninger fra skiftlappen for løyvehavere som er tilknyttet virksomheten eller kontrollutrustningen. Departementet kan gi forskrift om at formidlere av drosjetjenester som anvender digitale plattformer, skal ha plikter etter § 7-11."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki042",
+   "skjema": "Kollektivtransport - T-bane / trikk år",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå | § 10"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki043",
+   "skjema": "Internasjonal transport, CEMT-søknad",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATENS VEGVESEN (971032081)",
+   "registerets_lovhjemler": [
+    "LOV-2002-06-21-45 Lov om yrkestransport med motorvogn og fartøy | § 10 nr. 1"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATENS VEGVESEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om yrkestransport med motorvogn og fartøy (yrkestransportlova)",
+      "eli": "https://lovdata.no/eli/lov/2002/06/21/45/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2002/06/21/45/nor/§10/ledd-1",
+      "tekst": "(1) Den som har forretningsstad i Noreg og som vil utføre transport av personar eller gods mot vederlag til eller frå utlandet, må ha rett til å utføre tilsvarande transport innanlands og dessutan ha særskilt samtykke frå vedkommande stat dersom dette krevst."
+     },
+     {
+      "rettskilde": "Lov om yrkestransport med motorvogn og fartøy (yrkestransportlova)",
+      "eli": "https://lovdata.no/eli/lov/2002/06/21/45/nor",
+      "eid": "§10/ledd-2",
+      "eid_full": "https://lovdata.no/eli/lov/2002/06/21/45/nor/§10/ledd-2",
+      "tekst": "(2) Den som har forretningsstad i utlandet og som vil utføre transport av personar eller gods mot vederlag til eller frå Noreg, må ha særskilt samtykke frå Noreg når ikkje anna følgjer av internasjonal avtale der Noreg er part."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki044",
+   "skjema": "Slakting av oppdrettsfisk",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) | § 16.Næringsmiddeltrygghet",
+    "FOR-2000-01-27-65 Forskrift om kontrolltiltak for restmengder av visse stoffer i animalske næringsmidler, produksjonsdyr og fisk for å sikre helsemessig trygge næringsmidler | § 9a.Melding om slakting av fisk"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om kontrolltiltak for restmengder av visse stoffer i animalske næringsmidler, produksjonsdyr og fisk for å sikre helsemessig trygge næringsmidler",
+      "eli": "https://lovdata.no/eli/forskrift/2000/01/27/65/nor",
+      "eid": "§9a/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2000/01/27/65/nor/§9a/ledd-1",
+      "tekst": "Oppdretter plikter å underrette Mattilsynet om slakting i god tid før opptak, senest når fisken er satt til sulting. Underretning skal skje skriftlig eller elektronisk på skjema fastsatt av Mattilsynet. Frist for innsending av skjema er torsdag kl. 24.00 i uken før slakting skal skje."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki045",
+   "skjema": "Avfallsdeklarering",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MILJØDIREKTORATET (999601391)",
+   "registerets_lovhjemler": [
+    "LOV-1981-03-13-6 Forurensningsloven | § 31",
+    "FOR-2004-06-01-930 Avfallsforskriften | § 11-12 og 16-9"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MILJØDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om gjenvinning og behandling av avfall (avfallsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+      "eid": "§11-12/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor/§11-12/ledd-1",
+      "tekst": "Virksomhet som leverer farlig avfall skal gi tilstrekkelige opplysninger om avfallets opprinnelse, innhold og egenskaper, slik at den videre håndteringen av avfallet kan skje på en forsvarlig måte. Når avfallet leveres til den som etter § 11-6 og § 11-7 kan håndtere avfallet, skal virksomheten som leverer avfallet fylle ut et deklarasjonsskjema som er godkjent av Miljødirektoratet. Emballasjen skal merkes tydelig med deklarasjonsskjemaets løpenummer. Merkingen må tåle fysiske og klimatiske påvirkninger. Ved bruk av ekstern transportør inntrer deklarasjonsplikten i det avfallet leveres til transportøren."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki046",
+   "skjema": "Registrere små vannforsyningssystem",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) | § 7",
+    "FOR-2016-12-22-1868 Forskrift om vannforsyning og drikkevann (drikkevannsforskriften) | § 17"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om vannforsyning og drikkevann (drikkevannsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor",
+      "eid": "§17/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§17/ledd-1",
+      "tekst": "Vannverkseieren skal registrere vannforsyningssystemet på skjema fastsatt av Mattilsynet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki047",
+   "skjema": "Statistikk for akvakultur, Tillatelser for alger",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "FISKERIDIREKTORATET (971203420)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-79 Lov om akvakultur | § 24"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FISKERIDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om akvakultur (akvakulturloven)",
+      "eli": "https://lovdata.no/eli/lov/2005/06/17/79/nor",
+      "eid": "§24/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2005/06/17/79/nor/§24/ledd-1",
+      "tekst": "Etter pålegg fra tildelings- og tilsynsmyndigheten plikter enhver som søker om eller driver aktiviteter som omfattes av denne lov, å gi opplysninger, dokumenter, prøvemateriale eller annet materiale som er nødvendig for at tildelings- og tilsynsmyndigheten skal kunne utføre sine oppgaver etter loven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki048",
+   "skjema": "Søknad om dispensasjon",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2005-12-21-126 Kosmetikklova | § 19",
+    "LOV-2003-12-19-124 Matloven | § 32"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om matproduksjon og mattrygghet mv. (matloven)",
+      "eli": "https://lovdata.no/eli/lov/2003/12/19/124/nor",
+      "eid": "§32/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§32/ledd-1",
+      "tekst": "Tilsynsmyndigheten kan i særlige tilfelle dispensere fra bestemmelsene gitt i eller i medhold av kapittel 2 og 3 i denne loven forutsatt at det ikke vil stride mot Norges internasjonale forpliktelser, herunder EØS-avtalen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki049",
+   "skjema": "Melding til skipsbyggingsregisteret",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SJØFARTSDIREKTORATET (974761262)",
+   "registerets_lovhjemler": [
+    "LOV-1987-06-12-48 Lov om norsk internasjonalt skipsregister |",
+    "FOR-1992-07-30-592 Forskrift om registrering av skip i norsk internasjonalt skipsregister |",
+    "LOV-1982-12-17-86 Lov om rettsgebyr |",
+    "LOV-1994-06-24-39 Lov om sjøfarten (sjøloven) | §§ 12 og 13",
+    "FOR-1992-07-30-593 Forskrift om registrering av skip i norsk ordinært skipsregister (NOR) |",
+    "FOR-2002-06-27-754 Forskrift om skips navn, kjenningssignal og hjemsted mv. |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SJØFARTSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om sjøfarten (sjøloven)",
+      "eli": "https://lovdata.no/eli/lov/1994/06/24/39/nor",
+      "eid": "§13",
+      "eid_full": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§13",
+      "tekst": "1 Skipsregisteret skal inneholde opplysninger om skipenes navn, kjenningssignal, brutto og netto tonnasje, eventuelt lengde, bredde og dybde for så vidt gjelder ikke målepliktige fartøy, byggested og -år, hjemsted, eierforhold og eierens nasjonalitet. Eies et skip av et partrederi eller annet selskap som nevnt i § 1 nr 2, skal registeret inneholde opplysninger om hvem som er bestyrende reder. Eies et skip av person, selskap eller virksomhet som nevnt i § 1 tredje ledd, skal registeret inneholde opplysninger om hvem som driver skipet fra Norge.\n2 Inntrer det endring i noe av det som er nevnt i første ledd, skal skipets eier gi melding til registerføreren med mindre annet følger av forskrift gitt av departementet. Det samme gjelder dersom skipet er gått tapt eller hugget opp. Meldingen skal gis snarest mulig og senest innen 30 dager etter endringen eller hendelsen. Registerføreren kan forlenge fristen. Reglene i § 12 annet ledd gjelder tilsvarende. Ved salg gis melding av både kjøperen og selgeren, men av selgeren hvis salget medfører at skipet ikke lenger er å anse som norsk.\n3 Melding vedrørende eierforholdet skal legitimeres ved bilbrev, skjøte fra tidligere eier, tvangssalgsskjøte eller liknende. Kongen kan gi nærmere forskrifter om dette og om meldingers innhold og form og om de vedlegg som skal følge med. Er skipet ervervet fra utlandet, kan det ikke registreres med mindre det vedlegges attest fra vedkommende myndighet i det fremmede land om at skipet ikke er innført i skipsregisteret eller skipsbyggingsregisteret der, eller at det vil bli slettet når det registreres i et annet land. Slik attest må også fremlegges for at et skip som ikke har vært å anse som norsk fordi det har vært innført i et utenlandsk register, jfr. §§ 1 og 4, skal kunne innføres i skipsregisteret.\n4 Sjøfartsdirektoratet skal, uten hinder av taushetsplikt, ha tilgang til opplysninger i Folkeregisteret som er nødvendige for utførelsen av oppgaver etter denne loven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki050",
+   "skjema": "Crude Oil Sales Information Report",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "ENERGIDEPARTEMENTET (977161630)",
+   "registerets_lovhjemler": [
+    "LOV-1975-06-13-35 Petroleumsskatteloven - petrsktl. |",
+    "LOV-1963-06-21-12 Lov om undersjøiske naturforekomster |",
+    "FOR-1976-06-25-5 Forskrift om fastsetting av normpriser | §9"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ENERGIDEPARTEMENTET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om fastsetting av normpriser",
+      "eli": "https://lovdata.no/eli/forskrift/1976/06/25/5/nor",
+      "eid": "§9/ledd-2",
+      "eid_full": "https://lovdata.no/eli/forskrift/1976/06/25/5/nor/§9/ledd-2",
+      "tekst": "Opplysninger om salg m.v. av petroleum produsert på den norske kontinentalsokkel kan bl.a. kreves gitt på særskilt prisoppgaveskjema som fastsettes av departementet. Prisoppgaven skal insendes til departementet hver måned. Frist for innsendelse av slik prisoppgave fastsettes av departementet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki051",
+   "skjema": "Terminoppgave for produktavgift til folketrygden",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "ARBEIDS- OG VELFERDSETATEN (889640782)",
+   "registerets_lovhjemler": [
+    "LOV-1997-02-28-19 Lov om folketrygd | § 23-5 tredje ledd"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ARBEIDS- OG VELFERDSETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om folketrygd (folketrygdloven)",
+      "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+      "eid": "§23-5/ledd-3",
+      "eid_full": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§23-5/ledd-3",
+      "tekst": "Departementet gir forskrifter om beregning, innkreving og kontroll av produktavgiften."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki052",
+   "skjema": "Registrering av ny eksportør av planter og plantemateriale mm.",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) | § 5.Etterlevelsesplikt og systematiske kontrolltiltak",
+    "FOR-2000-12-01-1333 Forskrift om planter og tiltak mot planteskadegjørere | § 7.Registrering av virksomheter"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om planter og tiltak mot planteskadegjørere",
+      "eli": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor",
+      "eid": "§7/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor/§7/ledd-1",
+      "tekst": "Den som vil drive følgende virksomhet skal registrere virksomheten hos Mattilsynet før oppstart:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki053",
+   "skjema": "Investeringer i utlandet",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå | § 10",
+    "FOR-2020-12-11-2732 Forskrift om statistikkloven |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki054",
+   "skjema": "Meldeskjema for settepotet",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) |",
+    "FOR-1996-07-02-1447 Forskrift om settepotet | § 3a. Melding om virksomhet"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om settepoteter",
+      "eli": "https://lovdata.no/eli/forskrift/1996/07/02/1447/nor",
+      "eid": "§3a/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/1996/07/02/1447/nor/§3a/ledd-1",
+      "tekst": "Enhver som vil etablere og drive virksomhet som settepotetforretning, laboratorium for in vitro-formering, prebasissenter eller drive avl av klasse prebasis, skal på forhånd melde fra om dette til Mattilsynet. Meldingen skal gis på den måten Mattilsynet bestemmer og inneholde nødvendige opplysninger om virksomheten, herunder navn, adresse, foretaks- eller personnummer, driftsansvarlig, hvilke aktiviteter virksomheten skal omfatte og andre opplysninger som er nødvendige for å beskrive virksomhetens art og omfang. Endringer i disse opplysningene, herunder opphør av virksomhet, skal meldes til Mattilsynet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki055",
+   "skjema": "Bidrag i valgår",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-102 Lov om visse forhold vedrørende de politiske partiene (partiloven) | § 18 (4)"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om visse forhold vedrørende de politiske partiene (partiloven)",
+      "eli": "https://lovdata.no/eli/lov/2005/06/17/102/nor",
+      "eid": "§18/ledd-4",
+      "eid_full": "https://lovdata.no/eli/lov/2005/06/17/102/nor/§18/ledd-4",
+      "tekst": "(4) Alle partier og partiledd har i valgår plikt til særskilt å innberette bidrag som til sammen utgjør en verdi av 15 000 kroner eller mer fra hver enkelt bidragsyter, og som er mottatt i perioden 1. januar til og med fredag før valgdagen. Innberetningen skal skje innen fire uker etter at bidraget er mottatt. Bidrag mottatt senere enn fire uker før utløp av innberetningspliktig periode i første punktum skal være innberettet innen utløpet av fredag før valgdag."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki056",
+   "skjema": "Oppdragstilbudsskjema",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "UTLENDINGSDIREKTORATET (974760746)",
+   "registerets_lovhjemler": [
+    "LOV-2008-05-15-35 Utlendingsloven | § 24 (3)",
+    "FOR-2009-10-15-1286 Utlendingsforskriften | § 6-16 (3)"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "UTLENDINGSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2009/10/15/1286/nor",
+      "eid": "§6-16/ledd-3",
+      "eid_full": "https://lovdata.no/eli/forskrift/2009/10/15/1286/nor/§6-16/ledd-3",
+      "tekst": "Oppdragsgiveren er ansvarlig for å fremlegge nødvendige opplysninger om oppdraget og om arbeidsforholdet i utlandet på fastsatt oppdragstilbudsskjema. Skjemaet skal undertegnes av oppdragsgiveren, arbeidsgiveren i utlandet og søkeren selv, dersom ikke Utlendingsdirektoratet har fastsatt annet i retningslinjer. I tillegg skal kontrakten mellom oppdragsgiveren og oppdragstakeren i utlandet, og søkerens arbeidskontrakt med arbeidsgiveren i utlandet, fremlegges."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki057",
+   "skjema": "Fellesrapportering månedlig omsetning for varehandel og bilverksteder",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven) | §10 og 20",
+    "FOR-2020-12-11-2731 Forskrift om statistikkloven |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki058",
+   "skjema": "Tredjepartsopplysninger for boligselskap",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Lov om skatteforvaltning (skatteforvaltningsloven) | § 7-10 bokstav d",
+    "FOR-2016-11-23-1360 Skatteforvaltningsforskriften | §7-10-18 til § 7-10-22"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-10-18/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-10-18/ledd-1",
+      "tekst": "Boligselskap, herunder borettslag og boligaksjeselskap, som ikke er eget skattesubjekt, jf. skatteloven § 7-3 første til fjerde ledd, skal gi opplysninger etter reglene i § 7-10-18 til § 7-10-21. Opplysningsplikten inntrer fra og med den skattleggingsperioden borettslaget blir lovlig stiftet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki059",
+   "skjema": "Fellesrapportering, kvartalsvise investeringer",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven) | § 10 og 20",
+    "FOR-2020-12-11-2731 Forskrift om statistikkloven |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki060",
+   "skjema": "Produksjonstilskudd og avløsertilskudd i jordbruket",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-1995-05-12-23 Lov om jord | § 3, § 18",
+    "FOR-2014-12-19-1817 Forskrift om produksjonstilskudd og avløsertilskudd i jordbruket |"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om jord (jordlova)",
+      "eli": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
+      "eid": "§18",
+      "eid_full": "https://lovdata.no/eli/lov/1995/05/12/23/nor/§18",
+      "tekst": "1 Etter retningsliner fastsett av Stortinget, kan departementet fastsetja føresegner om fordeling og vilkår for utbetaling og formidling av tilskot etter jordbruksavtalen eller liknande tilskot, herunder atterhald og avkorting av tilskot, utestenging frå ei ordning, og rente ved krav om tilbakebetaling.\n2 Er det gitt tilskot med heimel i føresegn etter første ledd, og det er fatta endeleg vedtak om å betale tilskotet tilbake, er vedtaket tvangsgrunnlag for utlegg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki061",
+   "skjema": "Teknisk anleggsregister for anlegg i regionalt distribusjonsnett",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE) (970205039)",
+   "registerets_lovhjemler": [
+    "LOV-1990-06-29-50 Lov om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven) | 10-1",
+    "FOR-1990-12-07-959 Forskrift om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energilovforskriften) | 9-3"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)",
+      "eli": "https://lovdata.no/eli/lov/1990/06/29/50/nor",
+      "eid": "§10-1/ledd-3",
+      "eid_full": "https://lovdata.no/eli/lov/1990/06/29/50/nor/§10-1/ledd-3",
+      "tekst": "Enhver plikter uten hinder av taushetsplikt å gi departementet, reguleringsmyndigheten eller klagenemnda de opplysninger som er nødvendige for utøvelse av myndighet etter denne loven. Uten hinder av lovbestemt taushetsplikt skal informasjon utleveres til EFTAs faste komité, EFTAs overvåkningsorgan eller EU-kommisjonen når det er fremmet en begrunnet forespørsel og informasjonen er nødvendig og forholdsmessig for gjennomføringen av oppgaver pålagt gjennom EØS-avtalen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki062",
+   "skjema": "Rapportering for AIF-forvalter",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "FINANSTILSYNET (840747972)",
+   "registerets_lovhjemler": [
+    "LOV-2014-06-20-28 Lov om forvaltning av alternative investeringsfond | § 1-4 og § 4-6"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FINANSTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om forvaltning av alternative investeringsfond",
+      "eli": "https://lovdata.no/eli/lov/2014/06/20/28/nor",
+      "eid": "§4-6/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2014/06/20/28/nor/§4-6/ledd-1",
+      "tekst": "(1) Forvalteren skal regelmessig rapportere til Finanstilsynet om de viktigste markedene og instrumentene forvalteren handler i på vegne av de alternative investeringsfondene."
+     },
+     {
+      "rettskilde": "Lov om forvaltning av alternative investeringsfond",
+      "eli": "https://lovdata.no/eli/lov/2014/06/20/28/nor",
+      "eid": "§4-6/ledd-2",
+      "eid_full": "https://lovdata.no/eli/lov/2014/06/20/28/nor/§4-6/ledd-2",
+      "tekst": "(2) Forvalteren skal for hvert fond som er etablert i EØS som forvaltes, og for hvert fond som markedsføres i EØS, gi følgende informasjon til Finanstilsynet:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki063",
+   "skjema": "Fosweb - Innmelding av anleggsdata",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE) (970205039)",
+   "registerets_lovhjemler": [
+    "LOV-1990-06-29-50 Energiloven | § 7-1",
+    "FOR-1990-12-07-959 Forskrift om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energilovforskriften) | § 6-1.Rapportering av anleggsdata før idriftsettelse",
+    "FOR-2002-05-07-448 Forskrift om systemansvaret i kraftsystemet | § 23 opplysningsplikt. § 24 Systemansvarliges informasjonsplikt"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energilovforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/1990/12/07/959/nor",
+      "eid": "§6-1/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/1990/12/07/959/nor/§6-1/ledd-1",
+      "tekst": "Konsesjonær for anlegg i eller tilknyttet regional- eller transmisjonsnettet plikter å rapportere kraftsystem-, anleggs-, tilstands-, kostnads- og geografiske data for anlegget til Norges vassdrags- og energidirektorat. Første punktum gjelder tilsvarende for eiere av produksjonsanlegg som ikke er konsesjonspliktig etter § 3-1 annet og tredje ledd, dersom anlegget er tilknyttet regional- eller transmisjonsnettet."
+     },
+     {
+      "rettskilde": "Forskrift om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energilovforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/1990/12/07/959/nor",
+      "eid": "§6-1/ledd-2",
+      "eid_full": "https://lovdata.no/eli/forskrift/1990/12/07/959/nor/§6-1/ledd-2",
+      "tekst": "Eiere av produksjonsanlegg tilknyttet distribusjonsnettet plikter å rapportere anleggs-, tilstands-, kostnads- og geografiske data for anlegget til Norges vassdrags- og energidirektorat. Eier av produksjonsanlegg som ikke er konsesjonspliktig etter § 3-1 annet og tredje ledd, skal rapportere til Norges vassdrags- og energidirektorat tidspunkt for når anlegget har fått endelig tillatelse etter plan- og bygningsloven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki064",
+   "skjema": "Kjøp fra primærnæring - frukt, bær, poteter og grønnsaker (jord- og hagebruk)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Lov om skatteforvaltning (skatteforvaltningsloven) | § 7-5 femte ledd",
+    "FOR-2016-11-23-1360 Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften) | § 7-5-10 til § 7-5-12"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-5-10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-5-10/ledd-1",
+      "tekst": "Næringsdrivende som utøver næring ved å kjøpe og omsette levende dyr, slakt (herunder fjørfeslakt), huder eller skinn, ull, pelsskinn, melk, egg, poteter, korn, frø, erter, frukt, bær, grønnsaker og tømmer, skal gi opplysninger om all omsetning med produsentene."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki065",
+   "skjema": "Prisindeks på lagring",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå | § 10, vedtak om opplysningsplikt og § 20, vedtak om tvangsmulkt",
+    "FOR-1990-02-13-105 Forskrift om statistikkloven |",
+    "FOR-1990-02-13-1228 Delegering til SSB etter statistikkloven |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki066",
+   "skjema": "Flybevegelse på lufthavn",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "STATISTISK SENTRALBYRÅ (971526920)",
+   "registerets_lovhjemler": [
+    "LOV-2019-06-21-32 Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven) | § 10 og 20 (tvangsmulkt)"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "STATISTISK SENTRALBYRÅ",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+      "tekst": "(1) Enhver skal uten hinder av taushetsplikt og etter pålegg fra Statistisk sentralbyrå gi opplysninger som er nødvendige for utvikling, utarbeiding eller formidling av offisiell statistikk. Plikten gjelder opplysninger om den opplysningspliktige og andre opplysninger som den opplysningspliktige har råderett over. Det kan settes en tidsfrist for å gi opplysninger. Taushetsplikt som nevnt i straffeprosessloven § 119 første og annet ledd og tvisteloven § 22-5 første ledd går foran opplysningsplikten etter første punktum."
+     },
+     {
+      "rettskilde": "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/06/21/32/nor",
+      "eid": "§10/ledd-2",
+      "eid_full": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2",
+      "tekst": "(2) Statistisk sentralbyrå kan gi forskrift om opplysningsplikt og pålegge opplysningsplikt i enkelttilfeller."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki067",
+   "skjema": "Meldeplikt etter Verdipapirsentralloven",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "FINANSTILSYNET (840747972)",
+   "registerets_lovhjemler": [
+    "LOV-2019-03-15-6 Verdipapirsentralloven | 6-7, 10-1, 10-2, 11-4"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FINANSTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om verdipapirsentraler og verdipapiroppgjør mv. (verdipapirsentralloven)",
+      "eli": "https://lovdata.no/eli/lov/2019/03/15/6/nor",
+      "eid": "§6-7/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/2019/03/15/6/nor/§6-7/ledd-1",
+      "tekst": "Dersom en verdipapirsentral beslutter helt eller delvis å avvikle ordningen med kontoførere, skal den sende skriftlig melding til Finanstilsynet og de berørte kontoførerne senest tolv måneder før endringen trer i kraft."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki068",
+   "skjema": "Søknad om tilskudd til å fremme hestesport, -hold og -avl",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-2022-03-18-12 Lov om pengespill (pengespilloven) | §14",
+    "FOR-2023-03-13-327 Forskrift om fordeling av overskuddet fra pengespill på hest | §5"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om fordeling av overskuddet fra pengespill på hest",
+      "eli": "https://lovdata.no/eli/forskrift/2023/03/13/327/nor",
+      "eid": "§5/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2023/03/13/327/nor/§5/ledd-1",
+      "tekst": "Etter søknad tildeles inntil 3 prosent av overskuddet omtalt i § 3 andre ledd til andre organisasjoner enn de som er nevnt i § 4. Tilskudd gis til ikke-fortjenestebaserte organisasjoner som arbeider for å fremme norsk hesteavl, hestehold og hestesport, og uansett i tråd med statsstøtteregelverket. Landbruks- og matdepartementet kan gi nærmere bestemmelser om tilskudd etter denne paragrafen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki069",
+   "skjema": "Søknad om tilskudd til landbruksvikarvirksomhet",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-1995-05-12-23 Lov om jord (jordlova) | § 18",
+    "FOR-2007-10-22-1167 Forskrift om tilskot til landbruksvikarverksemd | § 6"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om jord (jordlova)",
+      "eli": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
+      "eid": "§18/ledd-1",
+      "eid_full": "https://lovdata.no/eli/lov/1995/05/12/23/nor/§18/ledd-1",
+      "tekst": "Etter retningsliner fastsett av Stortinget, kan departementet fastsetja føresegner om fordeling og vilkår for utbetaling og formidling av tilskot etter jordbruksavtalen eller liknande tilskot, herunder atterhald og avkorting av tilskot, utestenging frå ei ordning, og rente ved krav om tilbakebetaling."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ki070",
+   "skjema": "Søknad om dispensasjon for innførsel av planter mm.",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Matloven | § 5 Etterlevelsesplikt og systematiske kontrolltiltak",
+    "FOR-2000-12-01-1333 Forskrift om planter og tiltak mot planteskadegjørere | § 41 Dispensasjon"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om planter og tiltak mot planteskadegjørere",
+      "eli": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor",
+      "eid": "§41/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor/§41/ledd-1",
+      "tekst": "Mattilsynet kan i særlige tilfelle dispensere fra bestemmelsene i denne forskriften forutsatt at det ikke vil stride mot Norges internasjonale forpliktelser herunder EØS-avtalen."
+     }
+    ]
+   }
+  }
+ ]
+}

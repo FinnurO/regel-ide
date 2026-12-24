@@ -1,0 +1,190 @@
+{
+ "kilde": "oppgaveregister_skjema",
+ "beskrivelse": "Uklarhetene for kilde 3, Oppgaveregisteret (docs/40 §7 og §8.1). Samme form som data/fasit/skjema/uklarheter.json; eksporten fletter dem inn i lista på nettsiden.",
+ "uklarheter": [
+  {
+   "id": "u-or01-registerhjemmel",
+   "type": "metode",
+   "tittel": "Lovhjemlene i Oppgaveregisteret holder ikke som hjemmel alene",
+   "beskrivelse": "Etaten registrerer selv lovhjemlene for hvert skjema i Oppgaveregisteret. Juristagenten fant den registrerte hjemmelen riktig i 31 av 60 trukne skjema (0,52, Wilson [0,39–0,64]). Ofte står loven først, og den første bestemmelsen er forskriftshjemmelen, formålet eller en beslektet paragraf, mens selve plikten står i forskriften.",
+   "eksempler": [
+    "Dyrevelferdsloven § 7 første ledd for godkjenning av dyretransportør: plikten står i forskrift om næringsmessig transport av dyr § 4",
+    "Jordlova § 18 for produksjonstilskudd: ordningen står i forskriften om produksjonstilskudd",
+    "Arbeidsmiljøloven § 4-1 åttende ledd for godkjenning av bilpleie og hjulskift: kravet står i forskriften § 4"
+   ],
+   "argumenter": [
+    {
+     "side": "for",
+     "tekst": "Registeret er etatens egen opplysning og den beste kilden vi har; hjemmelen er nesten alltid blant de registrerte bestemmelsene."
+    },
+    {
+     "side": "mot",
+     "tekst": "Den første registrerte bestemmelsen er ofte bare hjemmelen for forskriften, og registeret skiller ikke mellom grunnlag og bakgrunn."
+    }
+   ],
+   "avgjort": "Registerets hjemler publiseres som usikre forslag. Sikker er bare KI-valget når kontrollen mot lovteksten sa ja, valget er en av registerets egne bestemmelser og den første er en forskriftsbestemmelse (33 av 34, Wilson [0,85–0,99]). Se u-or02."
+  },
+  {
+   "id": "u-or02-delmengde-valgt-etterpaa",
+   "type": "metode",
+   "tittel": "Delmengden som publiseres som sikker hjemmel ble valgt etter målingen",
+   "beskrivelse": "I utvalg 2 (70 skjema der KI valgte blant registerets bestemmelser og kontrollen sa ja) var 56 av 70 riktige (0,80, nedre grense 0,69), under terskelen. Delmengden der den første valgte bestemmelsen står i en forskrift, var 24 av 25 riktige. Den ble valgt etter at resultatet var kjent.",
+   "eksempler": [
+    "Utvalg 2: 24 av 25 (Wilson [0,80–0,99])",
+    "Utvalg 1, trukket før signalet ble valgt, med juristens vurdering per bestemmelse: 9 av 9"
+   ],
+   "argumenter": [
+    {
+     "side": "for",
+     "tekst": "Mønsteret er det juristen beskrev i utvalg 1 før delmengden ble valgt: feilene kommer når KI velger loven og plikten står i forskriften. Utvalg 1 bekrefter det uavhengig (9 av 9), og samlet er det 33 av 34."
+    },
+    {
+     "side": "mot",
+     "tekst": "En delmengde valgt i ettertid overvurderer presisjonen. Utvalg 1-tallet bygger på vurderingen per bestemmelse, ikke en egen vurdering av akkurat dette forslaget."
+    }
+   ],
+   "avgjort": "Delmengden publiseres som sikker (60 skjema). Et nytt, uavhengig utvalg av delmengden bør måles før neste kjøring."
+  },
+  {
+   "id": "u-or03-utdatert-regelverk",
+   "type": "lov",
+   "tittel": "Oppgaveregisteret viser til opphevet regelverk",
+   "beskrivelse": "Mange skjema i Oppgaveregisteret har lovhjemler som er opphevet og erstattet. Registerreglene bruker bare henvisninger som finnes som paragrafer i korpuset, så de opphevede gir ingen kobling. Skjemaene står da som usikre med KI-forslaget.",
+   "eksempler": [
+    "Finanstilsynsloven 1956, erstattet av LOV-2024-06-21-41 (i kraft 1. april 2025)",
+    "Tolloven og tollforskriften, erstattet av vareførselsloven LOV-2022-03-11-9 og vareførselsforskriften (1. januar 2023)",
+    "Statistikkloven 1989, revisorloven 1999 og advokatforskriften 1996"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Registeret bør oppdateres av etatene. Vi kobler ikke en opphevet bestemmelse til den nye maskinelt; juristreglene i utvalget har den gjeldende hjemmelen."
+    }
+   ],
+   "avgjort": "Står som usikre, unntatt skjemaene i juristens utvalg. Meldes som feil i kilden."
+  },
+  {
+   "id": "u-or04-eier-ikke-myndighet",
+   "type": "modell",
+   "tittel": "Eieren av skjemaet i Oppgaveregisteret er ikke alltid myndigheten",
+   "beskrivelse": "Eieren i registeret er etaten som har registrert oppgaveplikten. Etter loven er myndigheten ofte en annen: etaten og ikke hovedkontoret, et direktorat, kommunen eller statsforvalteren.",
+   "eksempler": [
+    "Tolletaten: hovedkontoret (974761343) eier skjemaene, men vareførselsloven legger mottak og vedtak til tollmyndighetene, det vil si etaten (880455702)",
+    "Valutaregisteret: Skattedirektoratet er behandlingsansvarlig (valutaregisterforskriften § 1)",
+    "Skogfond, landbruksvei, konsesjonsfrihet og produksjonstilskudd: kommunen; landbruksvikar: statsforvalteren; produktavgift: Arbeids- og velferdsdirektoratet; våpenrapport: politiet"
+   ],
+   "argumenter": [
+    {
+     "side": "for",
+     "tekst": "Myndigheten skal velges etter loven, ikke etter kilden (u19). Juristen fant det samme mønsteret i alle Tolletatens skjema."
+    },
+    {
+     "side": "mot",
+     "tekst": "Eieren kan ha fått oppgaven delegert, og delegeringsvedtaket er ikke alltid i korpuset."
+    }
+   ],
+   "avgjort": "Regler etter loven (lag_regler.py, ANSVARLIG_ETTER_LOV og Tolletaten med orgnr) setter den ansvarlige for alle skjema med de samme henvisningene. Aktøren er målt til 144 av 155 (0,93)."
+  },
+  {
+   "id": "u-or05-ssb-spesialisthelsetjenesten",
+   "type": "lov",
+   "tittel": "SSB og spesialisthelsetjenesteloven § 5-6",
+   "beskrivelse": "SSB samler inn regnskaps- og driftsopplysninger fra helseforetakene, og registeret viser til spesialisthelsetjenesteloven § 5-6. Etter ordlyden gir § 5-6 bare departementet rett til opplysningene. SSBs egen kompetanse til å pålegge oppgaveplikt står i statistikkloven § 10.",
+   "eksempler": [
+    "Skjema 48 fra helseforetakene (op039)",
+    "ki019 og ki032"
+   ],
+   "argumenter": [
+    {
+     "side": "for SSB og statistikkloven",
+     "tekst": "SSB tar imot, behandler og publiserer opplysningene som offisiell statistikk."
+    },
+    {
+     "side": "for departementet og § 5-6",
+     "tekst": "Opplysningene samles inn for departementets styring, og § 5-6 er bestemmelsen registeret oppgir."
+    }
+   ],
+   "avgjort": "SSB er aktøren. Hjemmelen er statistikkloven § 10 første ledd, med § 5-6 som medhjemmel (juristens runde 2)."
+  },
+  {
+   "id": "u-or06-fosweb-statnett",
+   "type": "modell",
+   "tittel": "Rapportering til NVE gjennom Statnetts Fosweb",
+   "beskrivelse": "Energilovforskriften § 6-1 pålegger rapportering av anleggsdata til NVE, men NVE kan bestemme at rapporteringen skal gå til systemansvarlig (Statnett SF), som sender dataene videre. Den som faktisk tar imot, er da Statnett.",
+   "eksempler": [
+    "ki063"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "NVE er myndigheten etter forskriften; Statnett er mottaker etter pålegg."
+    }
+   ],
+   "avgjort": "NVE står som ansvarlig."
+  },
+  {
+   "id": "u-or07-kystverket-meldinger",
+   "type": "modell",
+   "tittel": "Skipsmeldinger går gjennom Kystverkets SafeSeaNet",
+   "beskrivelse": "Flere meldinger til Tolletaten, politiet og helsemyndighetene ved anløp (FAL-skjemaene) sendes gjennom Kystverkets meldingssystem SafeSeaNet. Eieren i registeret, mottakskanalen og myndigheten kan derfor være tre ulike aktører.",
+   "eksempler": [
+    "Fartøysdeklarasjon, proviantdeklarasjon og mannskapsliste ved ankomst"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Myndigheten etter loven er den som tar imot opplysningene og kan treffe vedtak, ikke den som driver kanalen."
+    }
+   ],
+   "avgjort": "Myndigheten etter loven er ansvarlig; Kystverket regnes som kanal."
+  },
+  {
+   "id": "u-or08-utkast-uten-paragrafer",
+   "type": "data",
+   "tittel": "Lovhenvisninger til rettskilder som bare finnes som utkast i korpuset",
+   "beskrivelse": "143 henvisninger i Oppgaveregisteret peker på rettskilder som bare finnes som referanse eller utkast i korpuset, uten paragrafene (samme problem som u17). Disse skjemaene får ingen registerregel.",
+   "eksempler": [
+    "Animaliekontrollforskriften (FOR-2008-12-22-1622)",
+    "306 skjema har ingen henvisning som er en paragraf i korpuset"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Å importere teksten til de mest brukte forskriftene vil gi flere sikre koblinger."
+    }
+   ],
+   "avgjort": "Står som usikre med KI-forslaget."
+  },
+  {
+   "id": "u-or09-generiske-navn",
+   "type": "data",
+   "tittel": "Generiske skjemanavn uten beskrivelse",
+   "beskrivelse": "Mange skjema i Oppgaveregisteret har korte, generiske navn (for eksempel «Søknad» eller «Melding») og ingen beskrivelse. KI og kontrollen har da bare eieren og lovhenvisningen å gå etter.",
+   "eksempler": [],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Lovhenvisningen fra registeret er da det sterkeste signalet; hjemmelen blir usikker."
+    }
+   ],
+   "avgjort": "Står som usikre når hjemmelen bare kommer fra registeret."
+  },
+  {
+   "id": "u-or10-duplikater",
+   "type": "data",
+   "tittel": "Skjema som også finnes i andre kilder",
+   "beskrivelse": "415 skjema i Oppgaveregisteret finnes også i ressursregisteret eller skjemaoversikten i Altinn (overlapp.json, sikkerhet høy eller middels), og tre finnes hos statsforvalteren, med ulik aktør.",
+   "eksempler": [
+    "«Utbetaling fra skogfond og søknad om tilskudd til skogkultur» og «Utbetaling fra skogfond til diverse formål» (statsforvalteren har dem; kommunen er myndigheten etter skogfondsforskriften)",
+    "«Søknad om regionalt miljøtilskudd i jordbruket»"
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Kilden som kommer først i rekkefølgen, publiserer skjemaet. Det gir ett skjema per tjeneste på nettsiden."
+    }
+   ],
+   "avgjort": "De tre som finnes hos statsforvalteren, publiseres ikke her. De 415 publiseres her, og Altinn-kildene skal ikke publisere dem på nytt (duplikater.json)."
+  }
+ ]
+}

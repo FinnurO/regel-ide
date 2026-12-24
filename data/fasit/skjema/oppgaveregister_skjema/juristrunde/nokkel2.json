@@ -1,0 +1,635 @@
+{
+ "kilde": "oppgaveregister_skjema",
+ "nokkel": [
+  {
+   "id": "ki001",
+   "ekstern_kilde_id": "28b9f16f-3ea4-44f2-b82b-8a70cc24b395",
+   "ekstern_id": "AU",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki002",
+   "ekstern_kilde_id": "50f2bd08-fe2a-433c-8750-1dfa92146e09",
+   "ekstern_id": "1RPC",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki003",
+   "ekstern_kilde_id": "180188a4-fb6e-42f1-a8f6-882cf0380240",
+   "ekstern_id": "64",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki004",
+   "ekstern_kilde_id": "6da5d5d8-0d43-4668-81bc-ba3cd941eda8",
+   "ekstern_id": "9CO",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "Skattedirektoratet"
+  },
+  {
+   "id": "ki005",
+   "ekstern_kilde_id": "6caec9aa-5330-4811-bb61-604f4a3ab12d",
+   "ekstern_id": "5FC",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki006",
+   "ekstern_kilde_id": "e22f4f38-b989-4559-9430-ebcab52cd94d",
+   "ekstern_id": "180D",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki007",
+   "ekstern_kilde_id": "e43bac52-ea95-42c8-9f95-10cfaf738ab4",
+   "ekstern_id": "1U5V",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki008",
+   "ekstern_kilde_id": "69d1ef38-23e4-4c13-b426-8ea9a9043c72",
+   "ekstern_id": "16IB",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki009",
+   "ekstern_kilde_id": "c87e9836-f0c4-475f-a51f-bfd196770be9",
+   "ekstern_id": "5G8",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki010",
+   "ekstern_kilde_id": "71fd55fe-336e-44b8-bb28-922156f7b30f",
+   "ekstern_id": "MEX",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki011",
+   "ekstern_kilde_id": "aedd843a-acd1-43ff-8fb1-31cb243ad394",
+   "ekstern_id": "RM",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki012",
+   "ekstern_kilde_id": "274949b5-eb94-40b4-a335-6f16a8eb48b0",
+   "ekstern_id": "AX",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki013",
+   "ekstern_kilde_id": "9956b39e-97bb-4b9b-a179-a319430da7f4",
+   "ekstern_id": "R0B",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki014",
+   "ekstern_kilde_id": "ce5f61c1-4f06-4323-bd26-45d04c42b7a6",
+   "ekstern_id": "O5",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki015",
+   "ekstern_kilde_id": "1b13d2d2-5283-4766-82cb-ed1c3f4cc367",
+   "ekstern_id": "17A7",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki016",
+   "ekstern_kilde_id": "7f216f2b-be92-4509-aad3-eaf6f308549b",
+   "ekstern_id": "3VE",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki017",
+   "ekstern_kilde_id": "7ac8f299-cb97-4dd9-a48c-fab1f87bcb5a",
+   "ekstern_id": "1LXM",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki018",
+   "ekstern_kilde_id": "b7f62e6a-2c0a-4427-8259-85a1d0551a59",
+   "ekstern_id": "16I3",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki019",
+   "ekstern_kilde_id": "5eab7327-b2e4-4f7c-a3b8-4dbce1b901e9",
+   "ekstern_id": "QN",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki020",
+   "ekstern_kilde_id": "b095d5da-fd6c-44fc-8080-3dab9acb5907",
+   "ekstern_id": "180T",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki021",
+   "ekstern_kilde_id": "b93b0138-7ef0-4d12-b336-9ce0c4f1ee92",
+   "ekstern_id": "4N",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki022",
+   "ekstern_kilde_id": "83652c32-8ad4-4f2c-8f59-336875670dc4",
+   "ekstern_id": "17ZO",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki023",
+   "ekstern_kilde_id": "6055de3b-8137-4951-b4f7-aae1dfacf03d",
+   "ekstern_id": "5G6",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki024",
+   "ekstern_kilde_id": "22caeeb6-fceb-4133-83df-12bef2d63d11",
+   "ekstern_id": "6U",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki025",
+   "ekstern_kilde_id": "62ffd7a3-2230-44c1-bbbb-3b223e445215",
+   "ekstern_id": "1ROP",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki026",
+   "ekstern_kilde_id": "8bf9a7db-7964-4b6d-9e09-5244881be853",
+   "ekstern_id": "PM",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki027",
+   "ekstern_kilde_id": "742af29c-480b-4a8b-a7a8-b991ceb4a8d4",
+   "ekstern_id": "P4",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki028",
+   "ekstern_kilde_id": "f8eb6f5e-d9a1-45ff-a770-a6b79297f0b4",
+   "ekstern_id": "12LG",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki029",
+   "ekstern_kilde_id": "bd84a6b0-c78a-4de7-839c-fbc0b1afd620",
+   "ekstern_id": "17A9",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki030",
+   "ekstern_kilde_id": "ddb20bf3-e1f4-499e-a080-1aebc99f0216",
+   "ekstern_id": "1T5B",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki031",
+   "ekstern_kilde_id": "62002e83-21a2-4545-bf2e-99eaa30607cb",
+   "ekstern_id": "CB",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki032",
+   "ekstern_kilde_id": "7306cf22-9044-4c44-8586-d89c1078a7f2",
+   "ekstern_id": "NXD",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki033",
+   "ekstern_kilde_id": "cdb5b927-5b9d-4d8e-b811-51d813d1464f",
+   "ekstern_id": "1U61",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki034",
+   "ekstern_kilde_id": "e46bd19d-bf9f-4035-a4f1-342a81836fa7",
+   "ekstern_id": "119",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki035",
+   "ekstern_kilde_id": "db20e57b-d0e2-404e-b024-74db586469a1",
+   "ekstern_id": "K3P",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki036",
+   "ekstern_kilde_id": "4e3560b3-ec71-434f-b6f1-3c45480ac4d0",
+   "ekstern_id": "G7K",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki037",
+   "ekstern_kilde_id": "50dfab9e-9866-4339-9cce-8e27686205a6",
+   "ekstern_id": "5GC",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki038",
+   "ekstern_kilde_id": "ce0ad505-b557-4c71-8734-803f1ba29ab8",
+   "ekstern_id": "19KM",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki039",
+   "ekstern_kilde_id": "4d2cf35b-e8cf-4078-828b-26562b843732",
+   "ekstern_id": "FD",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki040",
+   "ekstern_kilde_id": "c0e0ac97-7f31-4fae-aad7-837ad6bd49db",
+   "ekstern_id": "14YT",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki041",
+   "ekstern_kilde_id": "14ad21b6-0c40-4ff9-afa1-e82e9aa0d923",
+   "ekstern_id": "YRA",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki042",
+   "ekstern_kilde_id": "9dba1db7-11ef-4540-aa8a-80c04081e705",
+   "ekstern_id": "5GE",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki043",
+   "ekstern_kilde_id": "fe8a91d8-632a-4ed2-b631-9068edcde234",
+   "ekstern_id": "YZ",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki044",
+   "ekstern_kilde_id": "ae8dff5d-d6d6-46a0-a580-49b6a9d95407",
+   "ekstern_id": "1809",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki045",
+   "ekstern_kilde_id": "6a3e2cff-4274-4b97-8a1a-325f99a4cebc",
+   "ekstern_id": "DX5",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki046",
+   "ekstern_kilde_id": "760171b6-676f-451e-8fbc-282441ad8c4e",
+   "ekstern_id": "16GI",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki047",
+   "ekstern_kilde_id": "d2241d7a-578b-40f4-b831-8eb25907189d",
+   "ekstern_id": "D4N",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki048",
+   "ekstern_kilde_id": "e0087ceb-e98a-4cc6-931d-ff85f3ffe80a",
+   "ekstern_id": "1CM2",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki049",
+   "ekstern_kilde_id": "80a47dc6-46df-4ad0-9a68-c61197c728d5",
+   "ekstern_id": "82",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki050",
+   "ekstern_kilde_id": "4a0c055d-57a6-4617-a35f-92411f3e3772",
+   "ekstern_id": "4L",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki051",
+   "ekstern_kilde_id": "bd47e5d5-9be1-401f-8fa6-ba8ae6e274e7",
+   "ekstern_id": "E3",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki052",
+   "ekstern_kilde_id": "c700ca26-d7ff-479e-be0c-57b264850b1f",
+   "ekstern_id": "16I7",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki053",
+   "ekstern_kilde_id": "6874f2de-21e6-4453-9c59-ea2f6406ffd6",
+   "ekstern_id": "R8",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki054",
+   "ekstern_kilde_id": "10288212-3870-4b5e-8df8-ec232a0ce575",
+   "ekstern_id": "1RXN",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki055",
+   "ekstern_kilde_id": "58ec3707-f016-4db0-a8b5-3903a6487958",
+   "ekstern_id": "NYO",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki056",
+   "ekstern_kilde_id": "56f7bdd7-c32d-48fb-abe8-11cbcf473b37",
+   "ekstern_id": "JB3",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki057",
+   "ekstern_kilde_id": "2db7ef19-6f92-45bd-9711-e0e48ecc4024",
+   "ekstern_id": "GZE",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki058",
+   "ekstern_kilde_id": "a96c78b4-1f9a-4db4-a1c5-fde0dc00c588",
+   "ekstern_id": "YR6",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki059",
+   "ekstern_kilde_id": "a937483e-610b-4ee6-a310-28cfa3605892",
+   "ekstern_id": "16HM",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki060",
+   "ekstern_kilde_id": "6c7c98ee-0a2c-425c-b765-dfe30d4d801d",
+   "ekstern_id": "EOJ",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki061",
+   "ekstern_kilde_id": "72b48d78-c71a-4b5a-8f2a-6d4db3254484",
+   "ekstern_id": "X7I",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki062",
+   "ekstern_kilde_id": "4de65b4c-ea91-49f5-b3fa-26c3ceff94b3",
+   "ekstern_id": "K4A",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki063",
+   "ekstern_kilde_id": "897c4880-d39b-474a-ae1a-52aa6db2ff7b",
+   "ekstern_id": "9W",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki064",
+   "ekstern_kilde_id": "8d6925ea-0ab6-431c-bccd-dbf098c95a73",
+   "ekstern_id": "1RMW",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki065",
+   "ekstern_kilde_id": "a4807e3e-1139-4a44-a9aa-72544c4014bc",
+   "ekstern_id": "QV",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki066",
+   "ekstern_kilde_id": "36da828d-223d-41fd-b391-d58318b529b6",
+   "ekstern_id": "RV",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki067",
+   "ekstern_kilde_id": "aea00f74-d412-4fb2-b159-dc61543c7267",
+   "ekstern_id": "1SG0",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki068",
+   "ekstern_kilde_id": "01e75904-3201-4f2c-bb3b-e20d2a75437a",
+   "ekstern_id": "1UEJ",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki069",
+   "ekstern_kilde_id": "c0c168a0-49a6-4a8d-a34f-d4f63d4d5246",
+   "ekstern_id": "11V1",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  },
+  {
+   "id": "ki070",
+   "ekstern_kilde_id": "f51d87f4-058a-40fd-8c27-97dd8ee26580",
+   "ekstern_id": "1810",
+   "stratum": "ki_i_register",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "ansvarlig_regel": "utgiver"
+  }
+ ]
+}

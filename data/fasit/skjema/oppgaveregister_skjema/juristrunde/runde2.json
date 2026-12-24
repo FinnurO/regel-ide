@@ -1,0 +1,119 @@
+{
+ "kilde": "oppgaveregister_skjema",
+ "del": "replikk",
+ "runde": 2,
+ "vurdert_av": "ki-jurist",
+ "lesing": "Den første foreslåtte bestemmelsen må selv gi grunnlaget (per_hjemmel «grunnlag»); er den bare forskriftshjemmel, formålsparagraf eller en annen beslektet bestemmelse, blir hjemmelen «delvis» selv om grunnlaget står lenger ned, og «riktig» krever i tillegg at ingen av de øvrige er misvisende.",
+ "vurderinger": [
+  {
+   "id": "op039",
+   "replikk": "presiserer",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "statistikkloven (LOV-2019-06-21-32) § 10 første ledd; spesialisthelsetjenesteloven (LOV-1999-07-02-61) § 5-6",
+   "grunnlag": "Jeg godtar at SSB er aktøren: SSB tar imot skjema 48 fra helseforetakene, behandler opplysningene og publiserer dem som offisiell statistikk (tabell 13849), og § 5-6 gjør ikke departementet til mottaker. Men SSBs egen kompetanse til å pålegge oppgaveplikt følger av statistikkloven; § 5-6 gir bare departementet rett til opplysninger og er derfor en relevant medhjemmel (SSB oppgir selv § 5-6 sammen med statistikkloven for spesialisthelsetjenestestatistikken), ikke SSBs grunnlag alene. Hjemmelen blir «delvis», ikke «feil».",
+   "uklarhet": "SSB oppgir en kombinert hjemmel (spesialisthelsetjenesteloven § 5-6 og statistikkloven) og sender tallene videre til Helsedirektoratet; samler SSB i realiteten bare inn på oppdrag for departementet etter § 5-6, er aktøren Helse- og omsorgsdepartementet (orgnr:983887406) og § 5-6 riktig hjemmel."
+  },
+  {
+   "id": "op037",
+   "replikk": "fastholder",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om landtransport av farlig gods (FOR-2009-04-01-384) § 10 første ledd",
+   "grunnlag": "Etter den valgte lesingen må den første bestemmelsen selv være grunnlaget. Brann- og eksplosjonsvernloven § 43 er bare forskriftshjemmelen; meldeplikten til DSB står i forskriften § 10 første ledd annet punktum, som kommer som nummer to."
+  ,"uklarhet": null
+  },
+  {
+   "id": "op040",
+   "replikk": "fastholder",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "legemiddelforskriften (FOR-2009-12-18-1839) § 15-3 fjerde ledd; legemiddelloven (LOV-1992-12-04-132) § 10 fjerde ledd",
+   "grunnlag": "Legemiddelloven § 10, som står først og er angitt uten ledd, er forskriftshjemmelen. Grunnlaget for å kreve legemiddelleverandøravgift, som innberetningen beregner, er legemiddelforskriften § 15-3 fjerde ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "op058",
+   "replikk": "fastholder",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "eksplosivforskriften (FOR-2017-06-15-844) § 81 andre ledd; § 81 tredje, fjerde og femte ledd",
+   "grunnlag": "Brann- og eksplosjonsvernloven § 19 gjelder virksomhetens generelle sikkerhets- og opplæringsplikt og er ikke grunnlaget for innmeldingen. Plikten til å være meldt inn til DSB som under opplæring står i eksplosivforskriften § 81 andre til femte ledd, som kommer som nummer to.",
+   "uklarhet": null
+  },
+  {
+   "id": "op068",
+   "replikk": "fastholder",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "mateksportforskriften (FOR-2020-06-18-1547) § 7 første ledd",
+   "grunnlag": "Matloven § 1 er en formålsparagraf, som instruksen uttrykkelig nevner som «delvis»; den gir ikke engang forskriftshjemmelen. Søknaden om helsesertifikat reguleres av mateksportforskriften § 7 første ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "op057",
+   "replikk": "fastholder",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om formidling av pristilskudd i landbrukssektoren (FOR-2008-12-19-1491) § 5; forskrift om forskningsavgift på landbruksprodukter (FOR-2012-12-20-1417) § 8 første ledd",
+   "grunnlag": "Jordlova § 18 er forskriftshjemmelen for tilskuddsforskriftene og står først; rapporteringsplikten følger av pristilskuddsforskriften § 5 (og forskningsavgiftsforskriften § 8). Forskningsavgiftsloven § 5 er også bare forskriftshjemmel.",
+   "uklarhet": null
+  },
+  {
+   "id": "op015",
+   "replikk": "godtar",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "drikkevannsforskriften (FOR-2016-12-22-1868) § 17 femte ledd; § 17 første ledd",
+   "grunnlag": "Med lik lesing for hele utvalget endres runde 1: matloven § 7 står først og er bare forskriftshjemmelen (annet ledd). Plikten til å registrere og holde opplysningene oppdatert står i drikkevannsforskriften § 17, som kommer som nummer to.",
+   "uklarhet": null
+  },
+  {
+   "id": "op023",
+   "replikk": "godtar",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om krav til taksametre (FOR-2009-10-01-1226) § 38 annet ledd",
+   "grunnlag": "Med lik lesing endres runde 1: måleloven § 17 står først og gir bare forskriftshjemmel og en generell tilretteleggingsplikt. Plikten til å oppgi plombens identitetsmerke til Justervesenet står i taksameterforskriften § 38 annet ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "op088",
+   "replikk": "godtar",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om forskningsavgift på landbruksprodukter (FOR-2012-12-20-1417) § 8 første ledd",
+   "grunnlag": "Med lik lesing endres runde 1: forskningsavgiftsloven § 5 står først og er forskriftshjemmelen. Plikten til å sende oppgaver over avgiftsgrunnlaget til Landbruksdirektoratet står i forskriften § 8 første ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "op092",
+   "replikk": "godtar",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "energiloven (LOV-1990-06-29-50) § 10-1 tredje ledd",
+   "grunnlag": "Med lik lesing endres runde 1: § 10-1 første ledd (pålegg og kontroll) står først, men opplysningsplikten overfor departementet og reguleringsmyndigheten følger av tredje ledd, som kommer som nummer to. § 10-3 om tvangsmulkt er bare sanksjon.",
+   "uklarhet": "Uten beskrivelse kan skjemaet også gjelde energikartlegging for store foretak (energiloven § 8-5 og energikartleggingsforskriften FOR-2024-09-25-2262); da går det grunnlaget foran § 10-1."
+  }
+ ]
+}

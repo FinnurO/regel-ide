@@ -1,0 +1,475 @@
+{
+  "kilde": "oppgaveregister_skjema",
+  "del": "a",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "op001",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Sktfvl. § 7-3 første ledd pålegger banker og andre finansforetak å gi opplysninger til skattemyndighetene om innskudd, utlån og renter; annet ledd angir innholdet. Mottaker er skattemyndighetene, dvs. Skatteetaten.",
+      "uklarhet": null
+    },
+    {
+      "id": "op002",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag",
+        "grunnlag",
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Sktfvl. § 7-5 femte ledd gir opplysningsplikten for den som kjøper landbruksprodukter fra produsentene, og skatteforvaltningsforskriften §§ 7-5-10 og 7-5-11 nevner egg uttrykkelig og angir innholdet. Opplysningene gis til skattemyndighetene.",
+      "uklarhet": null
+    },
+    {
+      "id": "op003",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "statistikkloven (LOV-2019-06-21-32) § 10 første ledd",
+      "grunnlag": "Statistikkloven § 3 er en definisjonsbestemmelse og statistikkforskriften § 4 gjelder tvangsmulkt; ingen av dem gir opplysningsplikten. Grunnlaget er statistikkloven § 10 første ledd (pålegg fra SSB), eventuelt med forskrift etter § 10 annet ledd.",
+      "uklarhet": null
+    },
+    {
+      "id": "op004",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Petroleumsforskriften § 79 a pålegger omgående varsling til Sokkeldirektoratet ved hendelser som gir nedstengning eller redusert utvinning, og gir departementet adgang til å fastsette nærmere bestemmelser om varsling og rapportering. Mottaker er Sokkeldirektoratet.",
+      "uklarhet": null
+    },
+    {
+      "id": "op005",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "verdipapirhandelloven (LOV-2007-06-29-75) § 3-1 første ledd (markedsmisbruksforordningen art. 19); verdipapirhandelloven (LOV-2007-06-29-75) § 3-3 tredje ledd",
+      "grunnlag": "Vphl. § 19-2 er den alminnelige opplysningsplikten for verdipapirforetak, markedsoperatører m.fl. overfor Finanstilsynet. Finanstilsynets skjema for «meldeplikt etter verdipapirhandelloven» er etter alt å dømme meldeplikten for personer med ledelsesansvar (primærinnsidere), som følger av MAR art. 19 inkorporert ved vphl. § 3-1, jf. § 3-3 tredje ledd; § 19-2 gir ikke den plikten.",
+      "uklarhet": "Skjemanavnet er generisk og kortet mangler beskrivelse; gjelder skjemaet i stedet meldeplikten i § 19-2 tredje, fjerde eller sjuende ledd, er § 19-2 grunnlaget."
+    },
+    {
+      "id": "op006",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "advokatforskriften (FOR-2024-10-22-2546) § 29 første ledd; advokatloven (LOV-2022-05-12-28) § 42 annet og tredje ledd",
+      "grunnlag": "Advokattilsynet kan etter advokatforskriften § 29 første ledd frita en ansatt advokat fra ansvaret for gjennomføringen av regnskapsplikten etter advokatloven § 42, som også omfatter revisjonsplikten (§ 42 annet ledd); § 42 tredje ledd hjemler forskrift om fritak. Mottaker og vedtaksorgan er Advokattilsynet.",
+      "uklarhet": "Registerets hjemler viser til domstolloven og advokatforskriften av 1996, som er opphevet; skjemaet kan være laget for den gamle ordningen."
+    },
+    {
+      "id": "op007",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "apotekforskriften (FOR-2001-02-26-178) § 29 annet ledd; apotekloven (LOV-2000-06-02-39) § 5-5 annet og tredje ledd",
+      "grunnlag": "Apotekloven § 5-5 tredje ledd gir bare en alminnelig plikt til å gjøre regnskapet tilgjengelig for departementet og en forskriftshjemmel. Selve plikten til å sende utdrag av apotekets regnskap på fastsatt blankett til Direktoratet for medisinske produkter står i apotekforskriften § 29 annet ledd. Direktoratet er riktig mottaker etter forskriften.",
+      "uklarhet": null
+    },
+    {
+      "id": "op008",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": "Skattedirektoratet",
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "valutaregisterloven (LOV-2004-05-28-29) § 4 første ledd; valutaregisterforskriften (FOR-2004-12-06-1573) § 1 og § 6",
+      "grunnlag": "Plikten til å rapportere valutaveksling og overføringer følger av valutaregisterloven § 4 første ledd; § 5 regulerer bare innholdet og formen, forskriften § 6 fristene og § 7 informasjon til kunden. Etter valutaregisterforskriften § 1 er Skattedirektoratet behandlingsansvarlig for registeret, og etter § 6 fastsetter direktoratet tidspunktene og formen for rapportene.",
+      "uklarhet": "Skattedirektoratet har ikke orgnr i virksomhetstabellen, og i praksis tar Skatteetaten imot rapportene. Om dette er feil aktør avhenger av hvor skarpt modellen skiller direktoratet fra etaten."
+    },
+    {
+      "id": "op009",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om skips navn, kjenningssignal, merking og hjemsted mv. (FOR-2002-06-27-754) § 4 annet ledd; sjøloven (LOV-1994-06-24-39) § 7",
+      "grunnlag": "Sjøloven §§ 12 og 13 gjelder innføring i og endringer i skipsregisteret, ikke navneattest. Grunnlaget er sjøloven § 7 om skipsnavn og reservasjon og forskrift om skips navn mv. § 4 annet ledd: «Skriftlig søknad om navneattest etter sjøloven § 7» fremlegges for Sjøfartsdirektoratet.",
+      "uklarhet": null
+    },
+    {
+      "id": "op010",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "CRR/CRD-forskriften (FOR-2014-08-22-1097) § 2 første ledd (forordning (EU) nr. 575/2013 art. 394); finanstilsynsloven (LOV-2024-06-21-41) § 3-1 første ledd",
+      "grunnlag": "Ffl. § 13-12 (store engasjementer) og § 18-2 (konsolidering) er det materielle regelverket, men gir ikke rapporteringsplikten. Plikten til å rapportere store engasjementer følger av CRR art. 394, som gjelder som forskrift etter CRR/CRD-forskriften § 2, og av Finanstilsynets alminnelige adgang til å kreve opplysninger etter finanstilsynsloven § 3-1 første ledd.",
+      "uklarhet": null
+    },
+    {
+      "id": "op011",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd gir plikt til å gi opplysninger etter pålegg fra SSB til offisiell statistikk, og annet ledd gir SSB adgang til å pålegge plikten ved forskrift eller i enkelttilfeller. SSB er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "op012",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "vedlikeholdsforskriften (FOR-2015-05-07-488) § 1 (forordning (EU) nr. 1321/2014 vedlegg II og Vc) og § 3; luftfartsloven (LOV-1993-06-11-101) § 4-10 første ledd",
+      "grunnlag": "EASA Form 4 brukes til å godkjenne nominerte ledere i godkjente vedlikeholds- og luftdyktighetsorganisasjoner (Part-145, Part-CAMO o.l.). Luftfartsloven § 4-1 om luftdyktighet er bare beslektet. § 4-10 er lovhjemmelen for godkjent bedrift, men selve kravet følger av forordning (EU) nr. 1321/2014, gjennomført ved vedlikeholdsforskriften § 1; der er Luftfartstilsynet ansvarlig myndighet (§ 3).",
+      "uklarhet": "EASA Form 4 brukes også for produksjons- og designorganisasjoner (sertifiseringsforskriften) og for opplæringsorganisasjoner. Grunnlaget avhenger av hvilken godkjenning skjemaet gjelder."
+    },
+    {
+      "id": "op013",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Sktfvl. § 8-3 første ledd bokstav b–d pålegger mottakere med omvendt avgiftsplikt (fjernleverbare tjenester, klimakvoter, gull) å levere skattemelding for merverdiavgift. § 8-15 sier bare hvem som leverer for den skattepliktige og er ikke misvisende. Mottaker er skattekontoret (Skatteetaten).",
+      "uklarhet": null
+    },
+    {
+      "id": "op014",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag",
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Ftrl. § 8-36 gir selvstendig næringsdrivende rett til å tegne forsikring for tillegg til sykepenger, og § 8-39 gir frilansere samme rett. Søknaden går til Arbeids- og velferdsetaten, jf. ordlyden «den dag Arbeids- og velferdsetaten mottok søknaden».",
+      "uklarhet": null
+    },
+    {
+      "id": "op015",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "relevant",
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Drikkevannsforskriften § 17 pålegger vannverkseieren å registrere vannforsyningssystemet på skjema fastsatt av Mattilsynet og å holde opplysningene oppdatert (femte ledd). Matloven § 7 annet ledd er forskriftshjemmelen for registreringskravet. Mottaker er Mattilsynet.",
+      "uklarhet": null
+    },
+    {
+      "id": "op016",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag",
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Ftrl. § 21-4 gir Arbeids- og velferdsetaten rett til å hente inn opplysninger fra arbeidsgiver, og det er hjemmelen for inntektsmeldingen. § 22-3 (refusjon til arbeidsgiver) og § 8-30 (sykepengegrunnlaget) er relevante for innholdet, men ikke misvisende.",
+      "uklarhet": null
+    },
+    {
+      "id": "op017",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "per_hjemmel": [
+        "relevant",
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "folketrygdloven (LOV-1997-02-28-19) § 13-14 første ledd",
+      "grunnlag": "Plikten til å melde yrkesskade eller yrkessykdom til Arbeids- og velferdsetaten følger av ftrl. § 13-14 første ledd, som registeret har oppgitt, men forslaget har utelatt. Aml. § 5-1 gjelder arbeidsgivers interne registrering og § 5-2 varsling til Arbeidstilsynet og politiet. Styringsforskriften § 31 gjelder bare melding til Havindustritilsynet i petroleumsvirksomheten.",
+      "uklarhet": null
+    },
+    {
+      "id": "op018",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd gir opplysningsplikt til offisiell statistikk etter pålegg fra SSB. SSB er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "op019",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag",
+        "grunnlag",
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Sktfvl. § 7-10 første ledd bokstav c pålegger selskaper, stiftelser og sammenslutninger etter skatteloven § 6-50 å gi opplysninger om gaver som gir giveren rett til fradrag. Skatteforvaltningsforskriften §§ 7-10-9 og 7-10-10 utfyller plikten. Mottaker er skattemyndighetene.",
+      "uklarhet": null
+    },
+    {
+      "id": "op020",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om miljødeklarasjon i forbindelse med miljødifferensiering for skip og flyttbare innretninger (FOR-2000-11-28-1194) § 5 første ledd og § 6 første ledd; skatteloven (LOV-1999-03-26-14) § 8-16 første ledd",
+      "grunnlag": "Skatteloven § 8-16 første ledd annet punktum åpner bare for reduserte tonnasjeskattesatser for skip som oppfyller miljøkrav fastsatt av Sjøfartsdirektoratet. Beregningsskjemaet og innsendingen følger av forskrift om miljødeklarasjon: miljøfaktoren beregnes på skjema fra Sjøfartsdirektoratet (§ 5), og deklarasjonen sendes direktoratet til registrering (§ 6). Sjøfartsdirektoratet er mottaker.",
+      "uklarhet": "Ordningen er frivillig etter forskriften § 1, så skjemaet er en søknad om en fordel og ikke en plikt."
+    },
+    {
+      "id": "op021",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Prisundersøkelser til SSBs tjenesteprisindekser bygger på opplysningsplikten i statistikkloven § 10 første ledd. Registeret viser til den opphevede statistikkloven av 1989, men forslaget peker riktig på gjeldende lov.",
+      "uklarhet": null
+    },
+    {
+      "id": "op022",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 gir opplysningsplikt til offisiell statistikk etter pålegg fra SSB. SSB er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "op023",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "relevant",
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Taksameterforskriften § 38 annet ledd pålegger brukeren å oppgi plombens unike identitetsmerke til Justervesenet når plombebrudd meldes. Måleloven § 17 om ansvarliges plikt til å legge til rette for kontroll er lovgrunnlaget, men ikke selve plikten. Justervesenet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "op024",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "regnskapsførerloven (LOV-2022-12-16-90) § 2-5 første ledd; regnskapsførerloven (LOV-2022-12-16-90) § 2-2 første ledd",
+      "grunnlag": "Regnskapsførerloven § 6-2 gjelder Finanstilsynets tilbakekall og suspensjon av godkjenningen som reaksjon, ikke selskapets ønske om å bli slettet. Den frivillige slettingen knytter seg til godkjenningen etter § 2-2 og registeret Finanstilsynet fører etter § 2-5.",
+      "uklarhet": "Loven har ingen uttrykkelig regel om frivillig avkall på godkjenning som regnskapsselskap (bare § 2-4 om statsautoriserte regnskapsførere), så det kan diskuteres om skjemaet trenger særskilt hjemmel."
+    },
+    {
+      "id": "op025",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Finanstilsynsloven § 3-1 første ledd pålegger foretak under tilsyn å gi alle opplysninger Finanstilsynet krever, på den måten tilsynet fastsetter. Det dekker årlig rapportering av klager. Finanstilsynet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "op026",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "sjøloven (LOV-1994-06-24-39) § 1 første ledd nr. 4, jf. tredje ledd; NIS-loven (LOV-1987-06-12-48) § 1 første ledd",
+      "grunnlag": "Erklæringen dokumenterer at nasjonalitetsvilkårene for selskap med begrenset ansvar er oppfylt. Det vilkåret står i sjøloven § 1 første ledd nr. 4; tredje ledd gjelder bare likestillingen av EØS-eiere. NIS-loven § 1 første ledd er relevant for NIS-registrering. Registerfører (Skipsregistrene) ligger i Sjøfartsdirektoratet.",
+      "uklarhet": null
+    },
+    {
+      "id": "op027",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag",
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Aml. § 3-3 første ledd forutsetter at bedriftshelsetjenesten er godkjent av Arbeidstilsynet, og forskrift om administrative ordninger § 2-1 pålegger bedriftshelsetjenesten å hente inn godkjenning fra Arbeidstilsynet. Arbeidstilsynet er vedtaksorgan.",
+      "uklarhet": null
+    },
+    {
+      "id": "op028",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "ingen",
+      "grunnlag": "Søknad om tilskudd fra Norges forskningsråd bygger på Stortingets bevilgning og statens økonomiregelverk og krever ikke lovhjemmel. Forskningsrådet er tilskuddsforvalter og mottaker.",
+      "uklarhet": "Skjemanavnet «Søknadsskjema» sier ikke hvilken ordning det gjelder. Registeret oppgir reglement for økonomistyring i staten, som ikke er lov."
+    },
+    {
+      "id": "op029",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 gir opplysningsplikt til SSBs kostnadsindekser etter pålegg fra SSB. SSB er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "op030",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Kommunen der skogeiendommen ligger",
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om skogfond o.a. (FOR-2006-07-03-881) § 12 første og tredje ledd; skogbrukslova (LOV-2005-05-27-31) § 14",
+      "grunnlag": "Etter skogfondsforskriften § 12 første ledd skal krav om utbetaling fra skogfondet sendes kommunen, og § 12 tredje ledd regulerer dekning av udekte investeringer. Kommunen kontrollerer og avgjør (§ 17), med klage til statsforvalteren (§ 18). Landbruksdirektoratet forvalter fondssystemet, men behandler ikke kravet.",
+      "uklarhet": "Kommunen er ikke én bestemt aktør med orgnr, og Landbruksdirektoratet står for selve utbetalingen. Modellen må avgjøre om mottaker er kommunen (saksbehandler) eller direktoratet (utbetaler)."
+    },
+    {
+      "id": "op031",
+      "aktor": "riktig",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "ressursforskriften (FOR-2017-12-13-2004) § 13 annet ledd; petroleumsloven (LOV-1996-11-29-72) § 10-4 annet ledd",
+      "grunnlag": "Ressursforskriften § 13 første og annet ledd: Sokkeldirektoratet fastsetter betegnelse, klassifisering og registreringsnummer for brønner, og søknaden skal sendes direktoratet senest to uker før borestart. Lovgrunnlaget er petroleumsloven § 10-4.",
+      "uklarhet": null
+    },
+    {
+      "id": "op032",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Næringsspesifikasjonen er en del av skattemeldingen for formues- og inntektsskatt, som skal leveres etter sktfvl. § 8-2 første ledd. Skatteetaten er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "op033",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "statistikkloven (LOV-2019-06-21-32) § 10 første ledd",
+      "grunnlag": "Spesialisthelsetjenesteloven § 5-6 gir bare departementet rett til å kreve budsjett, regnskap og driftsopplysninger. SSBs innsamling av institusjonsstatistikk for offisiell statistikk bygger på statistikkloven § 10.",
+      "uklarhet": "Hvis SSB samler inn opplysningene på oppdrag fra departementet med delegert myndighet etter § 5-6, kan § 5-6 være grunnlaget. Det har jeg ikke funnet i korpuset."
+    },
+    {
+      "id": "op034",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Grossistforskriften § 33 pålegger den avgiftspliktige grossisten å innberette legemiddeldetaljistavgiften per termin på særskilt skjema. Direktoratet for medisinske produkter mottar og kontrollerer innberetningen (fjerde ledd) og fakturerer avgiften.",
+      "uklarhet": null
+    },
+    {
+      "id": "op035",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Partiloven § 18 andre ledd pålegger partier og partiledd å levere årlige innberetninger om inntekter, kostnader, eiendeler og gjeld til det sentrale registeret (femte ledd). Etter partilovforskriften § 2-1 er SSB registerfører.",
+      "uklarhet": null
+    }
+  ]
+}

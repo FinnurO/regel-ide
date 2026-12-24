@@ -1,0 +1,898 @@
+{
+  "svar": {
+    "c099cd4ae27d02b4": {
+      "id": "c099cd4ae27d02b4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Opplysningsplikt for innovasjonsundersøkelsen er hjemlet i statistikkloven § 10."
+    },
+    "c0af4b5ccdee0494": {
+      "id": "c0af4b5ccdee0494",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Kilden viser til en eldre lov, men gjeldende hjemmel er statistikkloven (2019) §10."
+    },
+    "c0b779f9dbf4b599": {
+      "id": "c0b779f9dbf4b599",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "NVE",
+      "hjemler": [
+        {
+          "lov": "vannressursloven",
+          "lovdata_id": "LOV-2000-11-24-82",
+          "paragraf": "53",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om idriftsettelse av vannkraftverk er hjemlet i vannressursloven § 53."
+    },
+    "c0e2bf47469e740b": {
+      "id": "c0e2bf47469e740b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        },
+        {
+          "lov": "klimakvoteloven",
+          "lovdata_id": "LOV-2004-12-17-99",
+          "paragraf": "5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet gjelder tillatelse og rapportering etter klimakvoteforskriften, med hjemmel i forurensningsloven § 11 og klimakvoteloven §§ 5, 8 og 14."
+    },
+    "c0f61f156b3ef929": {
+      "id": "c0f61f156b3ef929",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet gjelder årsregnskap for verdipapirfond, hjemmel kan være finansforetaksloven, men nøyaktig paragraf er ikke angitt."
+    },
+    "c0f97f685b9fd487": {
+      "id": "c0f97f685b9fd487",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "tolloven",
+          "lovdata_id": "LOV-2006-05-19-16",
+          "paragraf": "13.1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjent eksportør, hjemmel i tolloven § 13.1, behandles av Tolletaten."
+    },
+    "c1153a9d80b1d1a3": {
+      "id": "c1153a9d80b1d1a3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skattebetalingsloven",
+          "lovdata_id": "LOV-2005-06-17-67",
+          "paragraf": "14-5",
+          "ledd": null
+        },
+        {
+          "lov": "skattebetalingsforskriften",
+          "lovdata_id": "FOR-2007-12-21-1766",
+          "paragraf": "14-5-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Skjemaet gjelder oppgjørsliste for påleggstrekk, med klar hjemmel i skattebetalingsloven § 14-5 og forskriften § 14-5-3."
+    },
+    "c1387288717e8c3f": {
+      "id": "c1387288717e8c3f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sjøfartsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "skipsarbeidsloven",
+          "lovdata_id": "LOV-2007-02-16-9",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsrapport fra kontrollforetak er en rapporteringsplikt etter skipsarbeidsloven § 41."
+    },
+    "c1402a7e36d0f04e": {
+      "id": "c1402a7e36d0f04e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-15",
+          "paragraf": "7-6",
+          "ledd": null
+        },
+        {
+          "lov": "skatteforvaltningsforskriften",
+          "lovdata_id": "FOR-2016-11-23-1360",
+          "paragraf": "7-6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Skjemaet gjelder opplysninger om oppdrag, hjemlet i skatteforvaltningsloven § 7-6."
+    },
+    "c16487dcbeb9be06": {
+      "id": "c16487dcbeb9be06",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Skjemaet er rapportering med opplysningsplikt, hjemlet i statistikkloven § 10, og behandles av SSB."
+    },
+    "c1b26800107fd411": {
+      "id": "c1b26800107fd411",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Medietilsynet",
+      "hjemler": [
+        {
+          "lov": "forskrift om konsernaviser",
+          "lovdata_id": "FOR-2014-03-25-332",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet gjelder registrering av konsernaviser, men hjemmelen er usikker; forskriftens § 7 kan være relevant."
+    },
+    "c20b2ca90f4ba782": {
+      "id": "c20b2ca90f4ba782",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "14-7",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "FINREP-rapportering etter finansforetaksloven § 14-7."
+    },
+    "c2dc8b5a02001638": {
+      "id": "c2dc8b5a02001638",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "5-22",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder behandlingsbekreftelse for infertilitetsbehandling, med hjemmel i pasient- og brukerrettighetsloven § 5-22."
+    },
+    "c2e2020bdabca1c6": {
+      "id": "c2e2020bdabca1c6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Medietilsynet",
+      "hjemler": [
+        {
+          "lov": "kringkastingsloven",
+          "lovdata_id": "LOV-1992-12-04-127",
+          "paragraf": "2-11",
+          "ledd": null
+        },
+        {
+          "lov": "kringkastingsforskriften",
+          "lovdata_id": "FOR-1997-02-28-153",
+          "paragraf": "7-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Konsesjon for TV har hjemmel i kringkastingsloven og forskriften."
+    },
+    "c37d1b65ea559c61": {
+      "id": "c37d1b65ea559c61",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om nødvendig tillatelse er myndighetsutøvelse, hjemmel i matloven, men paragraf er usikker."
+    },
+    "c37f0f90533f45db": {
+      "id": "c37f0f90533f45db",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "5",
+          "ledd": null
+        },
+        {
+          "lov": "forskrift om planter og tiltak mot planteskadegjørere",
+          "lovdata_id": "FOR-2000-12-01-1333",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Registrering av importør er påkrevd etter planteforskriften § 7, med hjemmel i matloven § 5."
+    },
+    "c382118acfa39014": {
+      "id": "c382118acfa39014",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": "9-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innleie av luftfartøy krever tillatelse etter luftfartsloven § 9-1 nr. 4."
+    },
+    "c3ce2ffb3c79eab1": {
+      "id": "c3ce2ffb3c79eab1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": "7-10",
+          "ledd": null
+        },
+        {
+          "lov": "skatteforvaltningsforskriften",
+          "lovdata_id": "FOR-2016-11-23-1360",
+          "paragraf": "7-10-34",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet gjelder opplysningsplikt om opsjoner i oppstartselskap, hjemlet i skatteforvaltningsloven § 7-10 og forskriften."
+    },
+    "c3d2e882814b0475": {
+      "id": "c3d2e882814b0475",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-06-19-65",
+          "paragraf": "8-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder behandling av klientmidler, og Finanstilsynet er tilsynsmyndighet med hjemmel i finansforetaksloven § 8-1."
+    },
+    "c4fdc16fcbf4fcfe": {
+      "id": "c4fdc16fcbf4fcfe",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeids- og velferdsetaten",
+      "hjemler": [
+        {
+          "lov": "folketrygdloven",
+          "lovdata_id": "LOV-1997-02-28-19",
+          "paragraf": "8-20",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Arbeidsgiverens krav om refusjon er hjemlet i folketrygdloven § 8-20, og NAV behandler kravet."
+    },
+    "c5191343742c4c91": {
+      "id": "c5191343742c4c91",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-1989-06-16-54",
+          "paragraf": "2-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapporteringsplikt etter statistikkloven, behandlet av SSB."
+    },
+    "c544ee9889f7d400": {
+      "id": "c544ee9889f7d400",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om godkjenning av flygeskole (ATO), hjemlet i luftfartsloven."
+    },
+    "c631f2456c3ce3fd": {
+      "id": "c631f2456c3ce3fd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-1989-06-16-54",
+          "paragraf": "2-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapporteringsplikt etter statistikkloven, behandlet av SSB."
+    },
+    "c6803cc162f9ffa6": {
+      "id": "c6803cc162f9ffa6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "10-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om gjennomsnittsberegning av arbeidstid er hjemlet i arbeidsmiljøloven § 10-5, men paragraf er ikke oppgitt i kilden."
+    },
+    "c69e55c3897670b6": {
+      "id": "c69e55c3897670b6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sjøfartsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "sjøloven",
+          "lovdata_id": "LOV-1994-06-24-39",
+          "paragraf": "1",
+          "ledd": 3
+        },
+        {
+          "lov": "loven om norsk internasjonalt skipsregister",
+          "lovdata_id": "LOV-1987-06-12-48",
+          "paragraf": "1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Erklæring om nasjonalitet mv. har hjemmel i sjøloven § 1 tredje ledd og NIS-loven § 1 første ledd."
+    },
+    "c7021749e18b8def": {
+      "id": "c7021749e18b8def",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet er en rapporteringsplikt pålagt etter statistikkloven § 10, og SSB er mottaker."
+    },
+    "c72bf49932320634": {
+      "id": "c72bf49932320634",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Rekvisisjon av attest for eksport er antakelig hjemlet i matloven, men paragraf er ukjent."
+    },
+    "c774a86fc40ebfb7": {
+      "id": "c774a86fc40ebfb7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Garantikassen for fiskere",
+      "hjemler": [
+        {
+          "lov": "forskrift om garantilott",
+          "lovdata_id": "FOR-1990-01-26-68",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om garantilott er hjemlet i forskrift, men paragraf ikke oppgitt; grunnloven er ikke relevant."
+    },
+    "c7d9f563bbb50aa1": {
+      "id": "c7d9f563bbb50aa1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "ligningsloven",
+          "lovdata_id": "LOV-1980-06-13-24",
+          "paragraf": "6-6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet er en beholdningsoppgave for fond, med hjemmel i ligningsloven § 6-6 og tilhørende forskrift."
+    },
+    "c7df033532edb2a8": {
+      "id": "c7df033532edb2a8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        },
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "20",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Skjemaet er en rapportering etter statistikkloven § 10 og § 20."
+    },
+    "c820234d5687880d": {
+      "id": "c820234d5687880d",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "reindriftsloven",
+          "lovdata_id": "LOV-2007-06-15-40",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "forskrift om tilskudd til reinbeitedistrikter og reinlag",
+          "lovdata_id": "FOR-2018-06-26-1031",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet er en søknad om tilskudd, hjemlet i reindriftsloven og forskrift om tilskudd."
+    },
+    "c88d98c1b1721669": {
+      "id": "c88d98c1b1721669",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for medisinske produkter",
+      "hjemler": [
+        {
+          "lov": "legemiddelloven",
+          "lovdata_id": "LOV-1992-12-04-132",
+          "paragraf": "6",
+          "ledd": null
+        },
+        {
+          "lov": "legemiddelforskriften",
+          "lovdata_id": "FOR-2009-12-18-1839",
+          "paragraf": "12-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet gjelder melding om priser på legemidler, hjemlet i legemiddelloven § 6 og legemiddelforskriften kapittel 12."
+    },
+    "c8a8ba3ca1807fe7": {
+      "id": "c8a8ba3ca1807fe7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "regnskapsførerloven",
+          "lovdata_id": "LOV-1993-06-18-109",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Sletting av autorisasjon for selskap følger samme lov som individ, men loven er opphevet og ny lov er ikke angitt."
+    },
+    "c8b09e3219bc1769": {
+      "id": "c8b09e3219bc1769",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Medietilsynet",
+      "hjemler": [
+        {
+          "lov": "kringkastingsloven",
+          "lovdata_id": "LOV-1992-12-04-127",
+          "paragraf": "2-11",
+          "ledd": null
+        },
+        {
+          "lov": "kringkastingsforskriften",
+          "lovdata_id": "FOR-1997-02-28-153",
+          "paragraf": "7-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Konsesjon for radio har hjemmel i kringkastingsloven og forskriften."
+    },
+    "c8bb6e4e377e1e8d": {
+      "id": "c8bb6e4e377e1e8d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for medisinske produkter",
+      "hjemler": [
+        {
+          "lov": "apotekloven",
+          "lovdata_id": "LOV-2000-06-02-39",
+          "paragraf": "5-5",
+          "ledd": null
+        },
+        {
+          "lov": "apotekforskriften",
+          "lovdata_id": "FOR-2001-02-26-178",
+          "paragraf": "28-29",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Regnskapsrapportering er hjemlet i apotekloven § 5-5 og apotekforskriften §§ 28-29."
+    },
+    "c960ec848c33788d": {
+      "id": "c960ec848c33788d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om gjensidig godkjenning av plantevernmiddel er en søknad etter matloven."
+    },
+    "c9c5fd96adaa3488": {
+      "id": "c9c5fd96adaa3488",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Registerenheten i Brønnøysund",
+      "hjemler": [
+        {
+          "lov": "regnskapsloven",
+          "lovdata_id": "LOV-1998-07-17-56",
+          "paragraf": "8-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Årsregnskap innsendes til Regnskapsregisteret i medhold av regnskapsloven § 8-2."
+    },
+    "ca67904b5c8f94fe": {
+      "id": "ca67904b5c8f94fe",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "forsikringsvirksomhetsloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "8-5",
+          "ledd": 0
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapporteringsplikt for Solvens II-foretak følger forsikringsvirksomhetsloven, trolig § 8-5."
+    },
+    "cb52886421b617a9": {
+      "id": "cb52886421b617a9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "revisorloven",
+          "lovdata_id": "LOV-2020-11-20-128",
+          "paragraf": "9-3",
+          "ledd": 0
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Sletting av godkjenning for revisor følger samme bestemmelse som for selskap."
+    },
+    "cb91a337cbd29c2d": {
+      "id": "cb91a337cbd29c2d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Politidirektoratet",
+      "hjemler": [
+        {
+          "lov": "våpenforskriften",
+          "lovdata_id": "FOR-2021-05-07-1452",
+          "paragraf": "77",
+          "ledd": null
+        },
+        {
+          "lov": "våpenloven",
+          "lovdata_id": "LOV-2018-04-20-7",
+          "paragraf": "20",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Melding om leveranse til våpenforhandler krever tillatelse/registrering hos Politidirektoratet, men paragraf er usikker."
+    },
+    "cbd33e2492c66e65": {
+      "id": "cbd33e2492c66e65",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "valutaregisterloven",
+          "lovdata_id": "LOV-2004-05-28-29",
+          "paragraf": "5",
+          "ledd": null
+        },
+        {
+          "lov": "valutaregisterforskriften",
+          "lovdata_id": "FOR-2004-12-06-1573",
+          "paragraf": "6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Rapporteringsplikt for korttransaksjoner, hjemlet i valutaregisterloven og -forskriften."
+    },
+    "cc79a8d643197263": {
+      "id": "cc79a8d643197263",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "DSB",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "43",
+          "ledd": null
+        },
+        {
+          "lov": "forskrift om sikkerhetsrådgiver",
+          "lovdata_id": "FOR-2009-04-01-384",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om sikkerhetsrådgiver er en oppgaveplikt etter brann- og eksplosjonsvernloven § 43 og forskriften § 10, med DSB som mottaker."
+    },
+    "cc7f12875f07d38b": {
+      "id": "cc7f12875f07d38b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Skjemaet er rapportering med opplysningsplikt, hjemlet i statistikkloven § 10, og behandles av SSB."
+    },
+    "ccd771c3ddb82225": {
+      "id": "ccd771c3ddb82225",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Opplysningsplikt for priser, hjemmel i statistikkloven."
+    },
+    "cd1d9f3c9990a959": {
+      "id": "cd1d9f3c9990a959",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "14",
+          "ledd": null
+        },
+        {
+          "lov": "forskrift om import av næringsmidler",
+          "lovdata_id": "FOR-1998-12-23-1471",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Import av næringsmidler krever forhåndsvarsel eller tillatelse etter matloven § 14 og forskriftens § 7."
+    },
+    "cd4762ddecb6c535": {
+      "id": "cd4762ddecb6c535",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sokkeldirektoratet",
+      "hjemler": [
+        {
+          "lov": "petroleumsloven",
+          "lovdata_id": "LOV-1996-11-29-72",
+          "paragraf": "10-4",
+          "ledd": null
+        },
+        {
+          "lov": "rammeforskriften",
+          "lovdata_id": "FOR-2017-12-13-2004",
+          "paragraf": "13",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Registrering av brønner er påkrevd etter petroleumsloven § 10-4 og rammeforskriften § 13."
+    },
+    "cda4e4830042babb": {
+      "id": "cda4e4830042babb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "7",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt ved avslutning av aktivitet, hjemlet i matloven § 7 andre ledd, med Mattilsynet som tilsynsmyndighet."
+    },
+    "cde8a3c60756418e": {
+      "id": "cde8a3c60756418e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Fiskeridirektoratet",
+      "hjemler": [
+        {
+          "lov": "akvakulturloven",
+          "lovdata_id": "LOV-2005-06-17-79",
+          "paragraf": "24",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering for matfisk-, stamfisk og FoU-tillatelser, hjemlet i akvakulturloven § 24."
+    },
+    "ceaadcc4f8ee8f38": {
+      "id": "ceaadcc4f8ee8f38",
+      "art": "tilskudd",
+      "ansvarlig": "Arbeids- og velferdsetaten",
+      "hjemler": [
+        {
+          "lov": "arbeidsmarkedsloven",
+          "lovdata_id": "LOV-2004-12-10-76",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "forskrift om arbeidsrettede tiltak",
+          "lovdata_id": "FOR-2009-01-01-1320",
+          "paragraf": "6-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder refusjon av lønnstilskudd, som er et tilskudd etter arbeidsmarkedsloven og forskrift om arbeidsrettede tiltak."
+    },
+    "cebc290be08aa720": {
+      "id": "cebc290be08aa720",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeids- og velferdsetaten",
+      "hjemler": [
+        {
+          "lov": "folketrygdloven",
+          "lovdata_id": "LOV-1997-02-28-19",
+          "paragraf": "23-5",
+          "ledd": 3
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Terminoppgave for produktavgift til folketrygden er en oppgaveplikt hjemlet i folketrygdloven."
+    },
+    "cf211da95cd0cc72": {
+      "id": "cf211da95cd0cc72",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Energidepartementet",
+      "hjemler": [
+        {
+          "lov": "forskrift om innsamling av opplysninger om råolje og petroleumsprodukter",
+          "lovdata_id": "FOR-1976-06-25-5",
+          "paragraf": "9",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapporteringsplikt for råoljesalg etter forskriftens § 9, men lovhjemmel er uklar."
+    },
+    "cf400eb38710f9ed": {
+      "id": "cf400eb38710f9ed",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-1989-06-16-54",
+          "paragraf": "3-2",
+          "ledd": null
+        },
+        {
+          "lov": "forsikringsvirksomhetsloven (1956)",
+          "lovdata_id": "LOV-1956-12-07-1",
+          "paragraf": "1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Kvartalsresultat er en rapporteringsplikt etter finansforetaksloven § 3-2 og forsikringsvirksomhetsloven § 1."
+    }
+  }
+}

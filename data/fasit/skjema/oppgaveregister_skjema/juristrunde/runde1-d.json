@@ -1,0 +1,195 @@
+{
+  "kilde": "oppgaveregister_skjema",
+  "del": "d",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "tl101",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsforskriften (FOR-2022-10-27-1901) § 4-4-3 første ledd; vareførselsloven (LOV-2022-03-11-9) § 4-4 første og andre ledd",
+      "grunnlag": "Tollmyndighetene gir tillatelse til opprettelse og drift av tollager etter vareførselsforskriften § 4-4-3 første ledd, med hjemmel i vfl. § 4-4. Offentlighetsloven § 13 i registeret gjelder taushetsplikt og er ikke grunnlag. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    },
+    {
+      "id": "tl102",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsloven (LOV-2022-03-11-9) § 2-3 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 2-3-2 første ledd bokstav a; vareførselsloven (LOV-2022-03-11-9) § 5-3 første ledd",
+      "grunnlag": "Fartøysdeklarasjonen er førerens melding om fartøyet ved ankomst (vfl. § 2-3 første ledd, forskriften § 2-3-2 første ledd bokstav a), og ved avreise etter § 5-3. Registerets hjemler i tolloven 2007 og tollforskriften er utdaterte; begge er avløst av vareførselsloven og -forskriften fra 1. januar 2023. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": "Opplysningene gis i SafeSeaNet Norway, som Kystverket drifter, men forskriften sier at de overføres til tollmyndighetene."
+    },
+    {
+      "id": "tl103",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsloven (LOV-2022-03-11-9) § 2-1 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 2-1-1; vareførselsloven (LOV-2022-03-11-9) § 5-1 første ledd",
+      "grunnlag": "Forhåndsmeldingen er forhåndsvarselet om varer til tollmyndighetene etter vfl. § 2-1 første ledd (innførsel) med forskriften § 2-1-1, og § 5-1 ved utførsel. Registerets hjemler i tolloven 2007 og tollforskriften er utdaterte; begge er avløst av vareførselsloven og -forskriften fra 1. januar 2023. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    },
+    {
+      "id": "tl104",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsforskriften (FOR-2022-10-27-1901) § 4-3-1 første ledd; vareførselsloven (LOV-2022-03-11-9) § 4-3 andre ledd",
+      "grunnlag": "Garantien er sikkerhetsstillelse for transittering etter transitteringskonvensjonen vedlegg I, som gjelder som forskrift etter vareførselsforskriften § 4-3-1 første ledd. Forslaget peker på avsnittet § 4-3 i forskriften (overskriftsnode uten tekst), ikke på bestemmelsen som gir grunnlaget. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    },
+    {
+      "id": "tl105",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsforskriften (FOR-2022-10-27-1901) § 4-3-1 første ledd; vareførselsloven (LOV-2022-03-11-9) § 4-3 andre ledd",
+      "grunnlag": "Universalgarantien (samlet garanti for flere transitteringer, godkjent av tollmyndighetene) bygger på transitteringskonvensjonen vedlegg I, gjort til forskrift i vareførselsforskriften § 4-3-1 første ledd. Avsnittsnoden § 4-3 er riktig regelverk, men ikke selve grunnlaget. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    },
+    {
+      "id": "tl106",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsforskriften (FOR-2022-10-27-1901) § 4-3-1 første ledd; vareførselsloven (LOV-2022-03-11-9) § 4-3 første ledd",
+      "grunnlag": "Grensepasseringsattesten er konvensjonens passeringsattest (TC 10) ved transittering, og grunnlaget er transitteringskonvensjonen vedlegg I, gjort til forskrift i vareførselsforskriften § 4-3-1 første ledd. Registerets hjemler i tolloven 2007 og tollforskriften er utdaterte; begge er avløst av vareførselsloven og -forskriften fra 1. januar 2023. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": "Det er antatt at skjemaet er TC 10 i transitteringskonvensjonen. I NCTS brukes den i praksis bare i reserveprosedyren."
+    },
+    {
+      "id": "tl107",
+      "aktor": "feil",
+      "hjemmel": "feil",
+      "per_hjemmel": [
+        "feil"
+      ],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsloven (LOV-2022-03-11-9) § 2-3 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 2-3-2 første ledd bokstav b; vareførselsforskriften (FOR-2022-10-27-1901) § 5-3-2 første ledd bokstav b",
+      "grunnlag": "Lastedeklarasjonen er førerens opplysninger om last ved melding om ankomst (vfl. § 2-3 første ledd og forskriften § 2-3-2 første ledd bokstav b, som registeret selv viser til). Vfl. § 3-2 første ledd gjelder deklarasjon av varer til en tollprosedyre, som er en annen plikt med et annet pliktsubjekt. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    },
+    {
+      "id": "tl108",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsloven (LOV-2022-03-11-9) § 2-3 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 2-3-4 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 2-3-2 første ledd bokstav b",
+      "grunnlag": "Lastelisten gir opplysninger om varer som bringes med som last ved ankomst. Plikten følger av vfl. § 2-3 første ledd med forskriften § 2-3-4 første ledd (andre transportmidler) eller § 2-3-2 første ledd bokstav b (fartøy). Registerets hjemler i tolloven 2007 og tollforskriften er utdaterte; begge er avløst av vareførselsloven og -forskriften fra 1. januar 2023. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": "Registeret sier ikke hvilket transportmiddel eller hvilken retning lastelisten gjelder. Ved avreise er grunnlaget § 5-3 med forskriften § 5-3-2."
+    },
+    {
+      "id": "tl109",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsloven (LOV-2022-03-11-9) § 2-3 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 2-3-2 første ledd bokstav d",
+      "grunnlag": "Proviantdeklarasjonen er førerens opplysninger om proviant ved melding om ankomst med fartøy, vareførselsforskriften § 2-3-2 første ledd bokstav d, med hjemmel i vfl. § 2-3. Registerets hjemler i tolloven 2007 og tollforskriften er utdaterte; begge er avløst av vareførselsloven og -forskriften fra 1. januar 2023. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": "Gjelder skjemaet i stedet deklarering av avgiftsfri proviant på skjema RD 0041, er grunnlaget vareførselsforskriften § 4-1-6 sjuende ledd."
+    },
+    {
+      "id": "tl110",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsloven (LOV-2022-03-11-9) § 7-7 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 7-7-1 første ledd",
+      "grunnlag": "Tollmyndighetene kan etter søknad autorisere foretak (AEO) etter vfl. § 7-7 første ledd og vareførselsforskriften § 7-7-1 første ledd. Registerets vfl. § 7-10 og offentlighetsloven § 13 gjelder taushetsplikt og er ikke grunnlag. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    },
+    {
+      "id": "tl111",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsforskriften (FOR-2022-10-27-1901) § 5-11-4 første ledd; vareførselsloven (LOV-2022-03-11-9) § 5-11 andre ledd",
+      "grunnlag": "Autorisasjon som godkjent eksportør gis av tollmyndighetene etter vareførselsforskriften § 5-11-4 første ledd, som i andre ledd bokstav a også krever søknadsskjema RD 0003. Hjemmelen i loven er vfl. § 5-11 andre ledd. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    },
+    {
+      "id": "tl112",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsforskriften (FOR-2022-10-27-1901) § 4-1-4 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 5-9-3",
+      "grunnlag": "Tillatelse til at flere forsendelser deklareres på samme deklarasjon gis av tollmyndighetene etter vareførselsforskriften § 4-1-4 første ledd (innførsel), og § 5-9-3 gjelder utførsel. Registerets tollavgiftsloven § 8 og vfl. § 7-10 gir ikke grunnlaget. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": "Det er antatt at «samlet deklarering» er ordningen i § 4-1-4. Gjelder skjemaet flere mottakere, er grunnlaget § 4-1-5."
+    },
+    {
+      "id": "tl113",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsforskriften (FOR-2022-10-27-1901) § 2-4-7 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 5-4-4; vareførselsloven (LOV-2022-03-11-9) § 2-4 andre ledd",
+      "grunnlag": "Søknad om generell tillatelse til vareførsel på vei uten tollsted eller utenom åpningstid sendes tollmyndighetene etter vareførselsforskriften § 2-4-7 første og fjerde ledd, slik registeret viser til. § 5-4-4 er bestemmelsen for utførsel. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": "«Transporttillatelse» kan også bety tillatelse til videre transport i tollområdet etter vfl. § 2-5 og forskriften § 2-5-1. Registerets henvisning til § 2-4-7 taler for den første tolkningen."
+    },
+    {
+      "id": "tl114",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsforskriften (FOR-2022-10-27-1901) § 4-1-2 første ledd bokstav d; vareførselsforskriften (FOR-2022-10-27-1901) § 4-1-1 første ledd bokstav h; vareførselsloven (LOV-2022-03-11-9) § 6-2",
+      "grunnlag": "Vfl. § 4-1 tredje ledd er bare forskriftshjemmelen. Plikten til å dokumentere tollverdien følger av vareførselsforskriften § 4-1-2 første ledd bokstav d (dokumenter tollmyndighetene trenger for å bestemme verdien) og § 4-1-1 første ledd bokstav h, og verdien fastsettes etter vfl. § 6-2 flg. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    },
+    {
+      "id": "tl115",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant",
+        "grunnlag"
+      ],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsloven (LOV-2022-03-11-9) § 3-2 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 4-3-3 første ledd; vareførselsloven (LOV-2022-03-11-9) § 4-3 første ledd",
+      "grunnlag": "Den første foreslåtte bestemmelsen, vfl. § 4-3 andre ledd, er en forskriftshjemmel. § 4-3 første ledd etablerer prosedyren transittering, og deklarasjonsplikten følger av vfl. § 3-2 første ledd med vareførselsforskriften § 4-3-3 første ledd. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    },
+    {
+      "id": "tl116",
+      "aktor": "feil",
+      "hjemmel": "ingen_forslag",
+      "per_hjemmel": [],
+      "riktig_aktor": "Tolletaten",
+      "riktig_aktor_regel": "orgnr:880455702",
+      "riktig_hjemmel": "vareførselsloven (LOV-2022-03-11-9) § 5-6 første ledd; vareførselsforskriften (FOR-2022-10-27-1901) § 5-9-1 første ledd",
+      "grunnlag": "Utførselsdeklarasjonen leveres etter vfl. § 5-6 første ledd, og innholdet følger av vareførselsforskriften § 5-9-1. Registeret viser til tolloven § 4-11, som er opphevet. Vareførselsloven og -forskriften legger mottak og vedtak til «tollmyndighetene», det vil si etaten Tolletaten (FDB 55150, orgnr 880455702); ingen bestemmelse legger saken til hovedkontoret (FDB 1408, orgnr 974761343, tidligere direktoratet), som bare eier skjemaet i registeret.",
+      "uklarhet": null
+    }
+  ]
+}
