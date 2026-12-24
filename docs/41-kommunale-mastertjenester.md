@@ -108,7 +108,10 @@ uendrede; instanser 0 nye forslag (11 850 fantes), uendret fordi skjemakoblingen
 oppdaterte, 25 historiske og 14 nye instanser, kontroll 1 741 uendrede. Samme rekkefølge gjelder mot den delte basen; migrasjonen er
 allerede kjørt.
 
-[Ny, nivårunden 2026-12-24] KJORING_NIVARUNDEN
+[Ny, nivårunden 2026-12-24] Samme rekkefølge gjelder etter nivårunden. Ventet utfall: mastere oppdaterer nivå, hjemmel for lokal
+forskrift, formål, resultat, målgruppe og merknader (lokalt skjønn, betinget og «målt sikre» for formål og resultat); instanser
+uendret, fordi skjemakoblingen fortsatt er under terskelen; avvik endres for postene som er koblet på nytt (§6). Kjøringen mot
+testkopien er ikke gjort: disken hadde under 10 GB ledig (CLAUDE.md §25). Testen `Den_ekte_fasitfila_leses...` leser den nye fasitfila.
 
 ## 6. Lokale regler fra kommunenes egne nettsider
 
