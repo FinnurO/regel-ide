@@ -1,0 +1,83 @@
+import { useEffect, useState } from 'react';
+import { Link as RouterLink } from 'react-router';
+import { Alert, Card, Heading, Link, Spinner, Table, Tag } from '@digdir/designsystemet-react';
+import { ApiError, api } from '../api/client';
+import type { KommunensTjenesteDto, KommunensTjenesterDto } from '../api/types';
+import { Metatekst } from '../entitet/Metatekst';
+import { AvvikListe } from '../tjeneste/KommuneDekningKort';
+import { NIVA_TEKST, pliktartTekst } from '../tjeneste/kommunetjenester';
+
+function Rader({ rader }: { rader: KommunensTjenesteDto[] }) {
+  return (
+    <Table data-size="sm" style={{ marginBottom: '0.75rem' }}>
+      <Table.Head>
+        <Table.Row>
+          <Table.HeaderCell>Tjeneste</Table.HeaderCell>
+          <Table.HeaderCell>Variasjon</Table.HeaderCell>
+          <Table.HeaderCell>Skjema</Table.HeaderCell>
+          <Table.HeaderCell>Avvik</Table.HeaderCell>
+        </Table.Row>
+      </Table.Head>
+      <Table.Body>
+        {rader.map((r) => (
+          <Table.Row key={r.masterId}>
+            <Table.Cell>
+              <Link asChild><RouterLink to={`/tjenester/${r.tjenesteId ?? r.masterId}`}>{r.tittel}</RouterLink></Link>
+              {r.omrade && <Metatekst style={{ margin: 0 }}>{r.omrade}</Metatekst>}
+            </Table.Cell>
+            <Table.Cell>{r.lokalVariasjonNiva ? NIVA_TEKST[r.lokalVariasjonNiva] : '—'}</Table.Cell>
+            <Table.Cell>
+              {r.tjenesteId ? r.skjema : (
+                <>{r.foreslatteSkjema} <Tag data-size="sm" data-color="warning" title="Forslag som venter i køen, ikke godkjent">foreslått</Tag></>
+              )}
+            </Table.Cell>
+            <Table.Cell><AvvikListe avvik={r.avvik} /></Table.Cell>
+          </Table.Row>
+        ))}
+      </Table.Body>
+    </Table>
+  );
+}
+
+/**
+ * [Ny, kommunale mastertjenester 2026-12-24, docs/41 §7] Kommunens tjenester fra de felles masterne: de lovpålagte (og kompetansene) og
+ * tilleggstjenestene (kommunens egne tilbud, merket «ikke lovpålagt»). Bare der kommunen har en instans eller ventende skjemaforslag; de
+ * øvrige lovpålagte masterne gjelder kommunen likevel, og antallet står i metateksten. Vises bare for kommuner. Ren lesing.
+ */
+export function KommunensTjenesterKort({ virksomhetId }: { virksomhetId: string }) {
+  const [d, setD] = useState<KommunensTjenesterDto | null>(null);
+  const [feil, setFeil] = useState<string | null>(null);
+
+  useEffect(() => {
+    let aktiv = true;
+    api.hentKommunensTjenester(virksomhetId)
+      .then((r) => { if (aktiv) setD(r); })
+      .catch((e) => { if (aktiv) setFeil(e instanceof ApiError ? e.message : 'Kunne ikke hente tjenestene.'); });
+    return () => { aktiv = false; };
+  }, [virksomhetId]);
+
+  if (d && !d.erKommune) return null;
+  const lovpalagte = d?.tjenester.filter((t) => t.pliktart !== 'tillegg') ?? [];
+  const tillegg = d?.tjenester.filter((t) => t.pliktart === 'tillegg') ?? [];
+  return (
+    <Card style={{ padding: '1rem', marginBottom: '1rem' }}>
+      <Heading level={2} data-size="sm" style={{ marginBottom: '0.35rem' }}>Kommunens tjenester</Heading>
+      {feil && <Alert data-color="danger" data-size="sm">{feil}</Alert>}
+      {!d && !feil && <Spinner aria-label="Laster tjenestene …" data-size="sm" />}
+      {d && (
+        <>
+          <Metatekst style={{ marginBottom: '0.75rem' }}>
+            {d.lovpalagteMastere} lovpålagte mastertjenester gjelder alle kommunene. Her står de der kommunen har skjema, et forslag eller et
+            avvik; de andre {d.lovpalagteUtenInstans} gjelder kommunen likevel.
+          </Metatekst>
+          <Heading level={3} data-size="xs" style={{ marginBottom: '0.4rem' }}>Lovpålagte tjenester og kompetanser ({lovpalagte.length})</Heading>
+          {lovpalagte.length === 0 ? <Metatekst style={{ marginBottom: '0.75rem' }}>Ingen med skjema eller avvik ennå.</Metatekst> : <Rader rader={lovpalagte} />}
+          <Heading level={3} data-size="xs" style={{ marginBottom: '0.4rem' }}>
+            Tilleggstjenester ({tillegg.length}) <Tag data-size="sm" data-color="neutral">{pliktartTekst('tillegg', false)}</Tag>
+          </Heading>
+          {tillegg.length === 0 ? <Metatekst>Ingen registrert.</Metatekst> : <Rader rader={tillegg} />}
+        </>
+      )}
+    </Card>
+  );
+}

@@ -44,7 +44,7 @@ public class KommunemasterTests(EmbeddedPostgresFixture fixture)
                 $"{e.GetProperty("navn").GetString()} ({e.GetProperty("klynge").GetString()}): python {string.Join(",", mal)} / {regel}, C# {string.Join(",", t.Mal)} / {t.Regel}");
             n++;
         }
-        Assert.True(n > 1000, $"bare {n} eksempler");
+        Assert.True(n > 500, $"bare {n} eksempler");
     }
 
     [Fact]

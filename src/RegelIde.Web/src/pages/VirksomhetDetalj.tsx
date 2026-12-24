@@ -21,6 +21,7 @@ import { AktortypeTag, AktortypeVelger, OrdningstypeTag, OrdningstypeVelger } fr
 import { AktoridentitetKort, erForslag, Registerdata, UtsagnKilde } from '../virksomhet/Aktoridentitet';
 import { GodkjenningTag, KunnskapsstatusTag } from '../strukturkant/Utsagnsstatus';
 import { AktorHjemmelKort } from '../virksomhet/AktorHjemmelKort';
+import { KommunensTjenesterKort } from '../virksomhet/KommunensTjenesterKort';
 import { AktorRettskilder } from '../virksomhet/AktorRettskilder';
 import { Etterfolgerlinje } from '../virksomhet/Etterfolgerlinje';
 
@@ -357,6 +358,8 @@ export default function VirksomhetDetalj() {
           <AktoridentitetKort virksomhet={virksomhet} navneformer={begrep} rettskilder={rettskilder}
             onEndret={() => { lastAlt(); oppdaterVirksomheter(); setAktortypeOverstyrt(undefined); }} />
           <AktorRettskilder virksomhetId={id} svar={aktorRettskilder} feil={aktorRettskilderFeil} onEndret={lastAlt} />
+          {/* [Ny, kommunale mastertjenester 2026-12-24, docs/41 §7] Kommunens lovpålagte tjenester og tilleggstjenester fra masterne. */}
+          {forvaltningsniva === 'kommune' && <KommunensTjenesterKort virksomhetId={id} />}
         </>
       )}
 
