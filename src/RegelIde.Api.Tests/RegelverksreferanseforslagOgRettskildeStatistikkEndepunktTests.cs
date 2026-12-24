@@ -80,8 +80,14 @@ public class RegelverksreferanseforslagOgRettskildeStatistikkEndepunktTests
         // robust mot at seed-korpuset endrer seg over tid (se RettskildeRepository.StatistikkAsync sin
         // doc-kommentar for nøyaktig samme telledefinisjon gjentatt her).
         await using var db = _fixture.NyDbContext();
+        // [ENDRET 2026-12-24] Tjenester via handlingene telles også (issue #290, RettskildeRepository.StatistikkAsync). Kontrollen manglet dette
+        // leddet, men det syntes ikke så lenge testen tilfeldigvis slo opp en lokal forskrift uten handlingsreferanser. Med den ekte
+        // alkoholloven har HandlingRegelverksreferanseforslagEndepunktTests godkjent handlingsreferanser til den.
         var forventetTjenester = await db.TjenesteRegelverksreferanser
-            .Where(r => r.TilRettskildeId == rettskildeId).Select(r => r.TjenesteId).Distinct().CountAsync();
+            .Where(r => r.TilRettskildeId == rettskildeId).Select(r => r.TjenesteId)
+            .Union(db.HandlingRegelverksreferanser.Where(r => r.TilRettskildeId == rettskildeId)
+                .Join(db.Handlinger, r => r.HandlingId, h => h.Id, (r, h) => h.TjenesteId))
+            .Distinct().CountAsync();
         var forventetBegrep = await db.TekstTagger
             .Where(t => t.RettskildeId == rettskildeId && t.Kind == "begrep" && t.RefId != null && t.Entitetsstatus == "gjeldende")
             .Select(t => t.RefId!.Value).Distinct().CountAsync();
