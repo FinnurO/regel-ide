@@ -1,0 +1,1756 @@
+{
+ "runde": 1,
+ "dato": "2026-12-24",
+ "rader": [
+  {
+   "nr": "M1-01",
+   "begrep_id": "66181c8a-03d2-44a4-bcf9-7a9dfe692e1a",
+   "monster": "M1",
+   "term": "grunnlagsår",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskriften betyr» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Arbeids- og inkluderingsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-02",
+   "begrep_id": "87f64acd-f1d0-4c94-ab4a-ee2c04b82fcc",
+   "monster": "M1",
+   "term": "byggherre",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Arbeids- og inkluderingsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-03",
+   "begrep_id": "0d8a6f2c-c4e9-4fa3-96f3-5f0a340859be",
+   "monster": "M1",
+   "term": "kirkelig fellesråd",
+   "eier": "Barne- og familiedepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskriften forstås med:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Barne- og familiedepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Forskriften er fastsatt av Kirkemøtet (Lovdata: fastsatt_av = Kirkemøtet); departementet i metadataene er Barne- og familiedepartementet, så eier følger regelen. Utvidende definisjon (termen omfatter også menighetsråd med fellesrådsfunksjoner)."
+  },
+  {
+   "nr": "M1-04",
+   "begrep_id": "3fe89849-0566-4c5e-9a4b-12d245db8094",
+   "monster": "M1",
+   "term": "gjeldsopplysning",
+   "eier": "Barne- og familiedepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne loven menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Barne- og familiedepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Definisjon ved henvisning til gjeldsinformasjonsloven § 2 bokstav d; lagret definisjon har avsluttende komma fra listen."
+  },
+  {
+   "nr": "M1-05",
+   "begrep_id": "f04a3cac-7bb8-449c-b428-0f1764fd76ac",
+   "monster": "M1",
+   "term": "elektromagnetisk kompatibilitet",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Digitaliserings- og forvaltningsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-06",
+   "begrep_id": "88b01bc6-8320-48fb-8ab9-5d72e3fc9733",
+   "monster": "M1",
+   "term": "utstyr",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Digitaliserings- og forvaltningsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-07",
+   "begrep_id": "9bb4e36b-8a34-4ed8-a660-38c7bd7ee9ca",
+   "monster": "M1",
+   "term": "markedsdeltakere",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Digitaliserings- og forvaltningsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Samlebegrep (oppramsing av fire andre definerte roller), men det er en reell definisjon."
+  },
+  {
+   "nr": "M1-08",
+   "begrep_id": "8b711027-c352-4c03-ba1d-a48aed8d62b7",
+   "monster": "M1",
+   "term": "kvalitet",
+   "eier": "ENERGIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskrift betyr:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Energidepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Eier kontrollert mot Lovdata-metadataene i basen: Energidepartementet (fastsatt ved kgl.res.)."
+  },
+  {
+   "nr": "M1-09",
+   "begrep_id": "511a8ba7-10f9-4a5a-9bd8-e59d7c0f137d",
+   "monster": "M1",
+   "term": "forsyning",
+   "eier": "ENERGIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne loven forstås med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Energidepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-10",
+   "begrep_id": "09c33e71-d9f5-4f88-8e4a-8ff749ac7b03",
+   "monster": "M1",
+   "term": "nettselskap",
+   "eier": "ENERGIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskrift forstås:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Energidepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-11",
+   "begrep_id": "9ca98875-313e-45da-a05c-e56940dc8b9a",
+   "monster": "M1",
+   "term": "betalingskort",
+   "eier": "Finansdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I dette kapittel menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Finansdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Definisjonen gjelder bare «i dette kapittel» (delkapittel 5-3 i bokføringsforskriften), mens sveipen setter virkeområdet til hele dokumentet. Tagging av bruken i hele forskriften blir for vid. Lagret definisjon har avsluttende komma."
+  },
+  {
+   "nr": "M1-12",
+   "begrep_id": "eabf43c3-c661-4864-93c6-7a19397903e2",
+   "monster": "M1",
+   "term": "offentlig virksomhet",
+   "eier": "Finansdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «(1) I denne loven menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Finansdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon har avsluttende komma fra listen."
+  },
+  {
+   "nr": "M1-13",
+   "begrep_id": "8222ac7b-e06f-4eb3-be2b-a172211d941b",
+   "monster": "M1",
+   "term": "spesialfond",
+   "eier": "Finansdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «(1) I denne lov forstås med:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Finansdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-14",
+   "begrep_id": "d7c7ba43-9126-43c3-bf14-597b77254e7f",
+   "monster": "M1",
+   "term": "informasjon om bunnforhold",
+   "eier": "Forsvarsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften menes med:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Forsvarsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-15",
+   "begrep_id": "d89c02ac-d2ce-489b-bab5-d8833fc7e7c2",
+   "monster": "M1",
+   "term": "internasjonale operasjoner",
+   "eier": "Forsvarsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne loven menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Forsvarsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-16",
+   "begrep_id": "1fb0d9a2-57dd-4e91-8f1a-3051f61876d4",
+   "monster": "M1",
+   "term": "protokolltillegg",
+   "eier": "Helse- og omsorgsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Helse- og omsorgsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon har avsluttende semikolon fra listen."
+  },
+  {
+   "nr": "M1-17",
+   "begrep_id": "85e760dd-8682-4537-a953-d9e1c71e933f",
+   "monster": "M1",
+   "term": "representativ aktivitet",
+   "eier": "Helse- og omsorgsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften forstås med:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Helse- og omsorgsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-18",
+   "begrep_id": "55c5554f-d6ad-459d-8c96-f80ebfeade58",
+   "monster": "M1",
+   "term": "korttidsopphold",
+   "eier": "Helse- og omsorgsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften her menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Helse- og omsorgsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-19",
+   "begrep_id": "485c3755-90ae-4925-ad6f-77a107eb7eac",
+   "monster": "M1",
+   "term": "salveplan",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Justis- og beredskapsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-20",
+   "begrep_id": "0923062e-2dd9-4b05-9a99-01bbbcca4bcc",
+   "monster": "M1",
+   "term": "tjeneste",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne lov menes med:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Justis- og beredskapsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-21",
+   "begrep_id": "1e042a73-5ed8-44f5-996a-40573d44d1bf",
+   "monster": "M1",
+   "term": "skjermingsverdige verdier",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskriften menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Justis- og beredskapsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-22",
+   "begrep_id": "fead7adc-1630-4cd4-973e-178c37d8c2ca",
+   "monster": "M1",
+   "term": "undervannsfartøy",
+   "eier": "Klima- og miljødepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskrift forstås med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Klima- og miljødepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-23",
+   "begrep_id": "c3ebbf8e-6983-44bf-8c6e-c2a60cf6728e",
+   "monster": "M1",
+   "term": "lavkarbon hydrogen",
+   "eier": "Klima- og miljødepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskriften menes med:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Klima- og miljødepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-24",
+   "begrep_id": "8d684668-a633-4ef2-80b4-53c0f558464f",
+   "monster": "M1",
+   "term": "forurensning",
+   "eier": "Klima- og miljødepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskriften menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Klima- og miljødepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Definisjon ved henvisning til svalbardmiljøloven § 3 første ledd bokstav a."
+  },
+  {
+   "nr": "M1-25",
+   "begrep_id": "792a4886-7800-4694-b16c-162de15da20f",
+   "monster": "M1",
+   "term": "representant",
+   "eier": "Kommunal- og distriktsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskrift menes med:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kommunal- og distriktsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-26",
+   "begrep_id": "53be9872-69b2-4257-8001-06463699f127",
+   "monster": "M1",
+   "term": "behandling av opplysninger",
+   "eier": "Kommunal- og distriktsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskriften betyr:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kommunal- og distriktsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-27",
+   "begrep_id": "4eb4dc1c-b643-4f68-b704-13311d13d429",
+   "monster": "M1",
+   "term": "bildeprogramdistributør",
+   "eier": "Kultur- og likestillingsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne loven forstås med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kultur- og likestillingsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-28",
+   "begrep_id": "cc9d06b4-2968-449f-b242-a85939226717",
+   "monster": "M1",
+   "term": "deponere",
+   "eier": "Kultur- og likestillingsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I lova her gjeld følgjande definisjonar:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kultur- og likestillingsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-29",
+   "begrep_id": "4425e0ac-d31c-48dd-8871-104e06e4e8aa",
+   "monster": "M1",
+   "term": "lovregulert yrke",
+   "eier": "Kunnskapsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskriften forstås med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kunnskapsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-30",
+   "begrep_id": "23efec2d-29e8-40df-afc7-a71a56c1ef56",
+   "monster": "M1",
+   "term": "yrkeskvalifikasjoner",
+   "eier": "Kunnskapsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne loven betyr» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kunnskapsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-31",
+   "begrep_id": "d33cb74c-58bf-4a59-b0bb-61b7317d2378",
+   "monster": "M1",
+   "term": "hundeholder",
+   "eier": "Landbruks- og matdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne lov forstås ved» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Landbruks- og matdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-32",
+   "begrep_id": "57b611f4-af56-4295-b043-91a9c64dd5de",
+   "monster": "M1",
+   "term": "slaktekylling",
+   "eier": "Landbruks- og matdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskriften betyr» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Landbruks- og matdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Definisjonen er delvis sirkulær («slaktekylling fra én ukes alder»), men den avgrenser termen og er en reell definisjon."
+  },
+  {
+   "nr": "M1-33",
+   "begrep_id": "108fa2b0-e15f-4b08-be67-ac9cb62c4d0a",
+   "monster": "M1",
+   "term": "rettsgebyr (R)",
+   "eier": "Landbruks- og matdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskrift menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "feil",
+    "grunn": "Termen tar med forkortelsen i parentes («rettsgebyr (R)»). Det definerte begrepet er «rettsgebyr»; «R» er en forkortelse som bør lagres som alternativ term, ikke som del av termen."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Landbruks- og matdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "feil",
+   "sidefunn": "Lagret definisjon tar med andre setning om rettsgebyrloven, som er en opplysning, ikke del av definisjonen."
+  },
+  {
+   "nr": "M1-34",
+   "begrep_id": "69a6685e-5d89-4607-9423-a9130d39be94",
+   "monster": "M1",
+   "term": "norskfanget fisk",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskrift menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Nærings- og fiskeridepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-35",
+   "begrep_id": "983e9283-d63d-4cae-95a3-42c224c464cd",
+   "monster": "M1",
+   "term": "havneterminalens sikkerhets- og terrorberedskapsplan (Port facility security Plan, PFSP)",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskrift betyr:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "feil",
+    "grunn": "Termen tar med den engelske parallelltermen og akronymet i parentes («(Port facility security Plan, PFSP)»). Det definerte begrepet er «havneterminalens sikkerhets- og terrorberedskapsplan»; den engelske termen og PFSP bør være alternative termer."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Nærings- og fiskeridepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "feil",
+   "sidefunn": "Forskriften er fastsatt av Sjøfartsdirektoratet; Lovdata-departementet er Nærings- og fiskeridepartementet, så eier følger regelen."
+  },
+  {
+   "nr": "M1-36",
+   "begrep_id": "292711c5-d18c-429c-af47-e3f9e295da7f",
+   "monster": "M1",
+   "term": "havneanlegg",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne loven menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Nærings- og fiskeridepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-37",
+   "begrep_id": "5593a49d-4656-4743-8b5b-b4d8fa845b45",
+   "monster": "M1",
+   "term": "drift",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne loven forstås med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Nærings- og fiskeridepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-38",
+   "begrep_id": "75a0d77d-33a6-4bbd-ac16-99a8f23fa838",
+   "monster": "M1",
+   "term": "tankskip",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskrift betyr:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Nærings- og fiskeridepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-39",
+   "begrep_id": "ae79b23e-ad46-42c6-aaae-410d601634ed",
+   "monster": "M1",
+   "term": "passasjerplass",
+   "eier": "Samferdselsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «Ellers gjelder følgende definisjoner for denne forskriften:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Samferdselsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-40",
+   "begrep_id": "2ed10f49-099e-4841-a037-0f6ed9cf2759",
+   "monster": "M1",
+   "term": "kontrollrapport",
+   "eier": "Samferdselsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskriften legges dessuten følgende definisjoner til grunn:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Samferdselsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M1-41",
+   "begrep_id": "0f6e3dcf-2bde-4ede-816f-cba2d2f04701",
+   "monster": "M1",
+   "term": "skifting",
+   "eier": "Samferdselsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I forskriften her forstås med:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Samferdselsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon har avsluttende komma fra listen."
+  },
+  {
+   "nr": "M1-42",
+   "begrep_id": "307cbed5-884c-4959-ad82-831abbfdd151",
+   "monster": "M1",
+   "term": "godkjenningsvilkår",
+   "eier": "Samferdselsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forskrift menes med:» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Samferdselsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Forskriften er fastsatt av Luftfartstilsynet; departementet i metadataene er Samferdselsdepartementet."
+  },
+  {
+   "nr": "M1-43",
+   "begrep_id": "071ac6c6-dce3-4b37-a397-d3cb96ecea1a",
+   "monster": "M1",
+   "term": "frysing av penger",
+   "eier": "UTENRIKSDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forordningen menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Noden er artikkel 1 i den andre innarbeidede forordningen (EU) nr. 356/2010, der definisjonen står. Selve eId-en er syntetisk («a1-duplikat-2») og sier ikke hvilken forordning det gjelder, men den peker på rett node."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Utenriksdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "eId-en «a1-duplikat-2» er et importartefakt og ikke en stabil Lovdata-referanse; brukere kan ikke se hvilken forordning det er. Definisjonen gjelder bare «i denne forordningen» (356/2010), ikke forordning 147/2003 eller resten av forskriften, mens virkeområdet settes til hele dokumentet. Samme term finnes også som eget begrep i andre sanksjonsforskrifter (jf. M1-45)."
+  },
+  {
+   "nr": "M1-44",
+   "begrep_id": "8c59fb78-a5b9-4153-92e0-39974ca9314e",
+   "monster": "M1",
+   "term": "formuesgoder",
+   "eier": "UTENRIKSDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forordning menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Utenriksdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Definisjonen gjelder bare «i denne forordning» (den innarbeidede EU-forordningen), mens virkeområdet settes til hele dokumentet. Lagret definisjon har avsluttende komma."
+  },
+  {
+   "nr": "M1-45",
+   "begrep_id": "b9d76f0a-3b87-4476-a051-aa2d9d6fae52",
+   "monster": "M1",
+   "term": "frysing av penger",
+   "eier": "UTENRIKSDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Punktet står i en definisjonsliste innledet med «I denne forordning menes med» og angir hva termen betyr i kilden."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er hele uttrykket foran kolon, uten bokstavnummer eller tegnsetting."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er punktnoden der definisjonen står, under definisjonsleddet."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Utenriksdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Samme term og definisjon som M1-43 i en annen sanksjonsforskrift; ett begrep per kilde er riktig etter docs/39 §4, men det er en kandidat for kobling. Definisjonen gjelder bare den innarbeidede forordningen. Lagret definisjon har avsluttende komma."
+  },
+  {
+   "nr": "M11-46",
+   "begrep_id": "235372de-899f-497d-8fd5-7bdd7b10fa41",
+   "monster": "M11",
+   "term": "barn",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Arbeids- og inkluderingsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M11-47",
+   "begrep_id": "b06685d4-8a68-40b4-8aec-42c6882ca059",
+   "monster": "M11",
+   "term": "gjensidighetsavtale",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Arbeids- og inkluderingsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Eier kontrollert mot Lovdata-metadataene i basen: Arbeids- og inkluderingsdepartementet (fastsatt av tidligere Sosial- og helsedepartementet, Trygdeavdelingen)."
+  },
+  {
+   "nr": "M11-48",
+   "begrep_id": "d374699a-b695-46c4-a950-e4d604a6a213",
+   "monster": "M11",
+   "term": "nattarbeid",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Arbeids- og inkluderingsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M11-49",
+   "begrep_id": "805b9fcc-99ad-4cbf-bdbb-ad536b0d3f64",
+   "monster": "M11",
+   "term": "anonym grav",
+   "eier": "Barne- og familiedepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Barne- og familiedepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Eier kontrollert mot Lovdata-metadataene i basen: Barne- og familiedepartementet, Forbruker-, tros- og livssynsavdelingen."
+  },
+  {
+   "nr": "M11-50",
+   "begrep_id": "b82ef1d2-e89a-49ac-a09f-ded5f9104421",
+   "monster": "M11",
+   "term": "eCall",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Digitaliserings- og forvaltningsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon er hele leddet og tar med pliktsetningen før definisjonen («Tilbyder … plikter å rute eCall …»). Termen «eCall» har riktig bevart skrivemåte."
+  },
+  {
+   "nr": "M11-51",
+   "begrep_id": "77702682-dacd-4da8-b283-33a35e51d25c",
+   "monster": "M11",
+   "term": "forsikringsmegling",
+   "eier": "Finansdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Finansdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M11-52",
+   "begrep_id": "1438e865-a617-462c-9877-4228330c4fc9",
+   "monster": "M11",
+   "term": "aksessorisk forsikringsagentvirksomhet",
+   "eier": "Finansdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Finansdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon er avkuttet: den slutter med «følgende vilkår er oppfylt:», og de fire vilkårene i bokstav a–d (punktene under leddet) mangler."
+  },
+  {
+   "nr": "M11-53",
+   "begrep_id": "de822a3f-f85d-456d-b514-cadc0069debe",
+   "monster": "M11",
+   "term": "godkjent denaturering",
+   "eier": "Finansdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Finansdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon er bare innledningen «Med godkjent denaturering menes:»; selve innholdet står i tre punkter under leddet og mangler. Basen har dessuten to gjeldende kopier av §3-3-5 og alle undernodene (duplikate noder)."
+  },
+  {
+   "nr": "M11-54",
+   "begrep_id": "9e1a15d4-3b82-4e0e-901d-e6b14d0f35df",
+   "monster": "M11",
+   "term": "militære etterforskere",
+   "eier": "Forsvarsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Forsvarsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M11-55",
+   "begrep_id": "73d88f37-e3ba-4d87-975e-7a61ecd4f945",
+   "monster": "M11",
+   "term": "kurs i nasjonale fag",
+   "eier": "Helse- og omsorgsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Helse- og omsorgsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon er hele leddet og tar med første setning om vilkår for autorisasjon, som ikke er del av definisjonen."
+  },
+  {
+   "nr": "M11-56",
+   "begrep_id": "3e2c6f72-cada-47a8-95fd-b73215f2c9ea",
+   "monster": "M11",
+   "term": "internkontroll",
+   "eier": "Helse- og omsorgsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Helse- og omsorgsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M11-57",
+   "begrep_id": "66b38569-032d-477a-bfd3-08c869f319b5",
+   "monster": "M11",
+   "term": "behandlingsansvarlig",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Justis- og beredskapsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Definisjonen står i kapittel 1 A om behandling av personopplysninger og er i realiteten knyttet til det kapitlet, mens virkeområdet settes til hele loven."
+  },
+  {
+   "nr": "M11-58",
+   "begrep_id": "e8feac70-e44e-425b-8d64-6bfe49620219",
+   "monster": "M11",
+   "term": "de nærmeste",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Justis- og beredskapsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon er bare «Med de nærmeste menes»; de seks punktene (ektefelle, slektninger osv.) og utvidelsene i annet til fjerde ledd mangler."
+  },
+  {
+   "nr": "M11-59",
+   "begrep_id": "77022f64-0190-4b1b-9419-1716a9a8b1a4",
+   "monster": "M11",
+   "term": "ilandføring fra det åpne hav",
+   "eier": "Klima- og miljødepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Klima- og miljødepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M11-60",
+   "begrep_id": "b6b6aeea-58ba-4e22-8131-43e667d1dbf0",
+   "monster": "M11",
+   "term": "arealplan",
+   "eier": "Kommunal- og distriktsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kommunal- og distriktsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon er avkuttet etter «En arealplan omfatter»; de to punktene (plankart og bestemmelser) mangler."
+  },
+  {
+   "nr": "M11-61",
+   "begrep_id": "f9c2ca15-cbfa-4aac-9def-f36f29e961f9",
+   "monster": "M11",
+   "term": "inntektsbortfall",
+   "eier": "Kultur- og likestillingsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kultur- og likestillingsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon tar med beregningsregelen i andre setning; den kan leses som del av definisjonen."
+  },
+  {
+   "nr": "M11-62",
+   "begrep_id": "e4f86f17-40d7-46e5-bfa6-3ab1113a5cee",
+   "monster": "M11",
+   "term": "direkte forskjellsbehandling",
+   "eier": "Kultur- og likestillingsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kultur- og likestillingsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M11-63",
+   "begrep_id": "e29a85f8-d38b-4276-931f-d714f282f557",
+   "monster": "M11",
+   "term": "fellesgrader",
+   "eier": "Kunnskapsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kunnskapsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Forskriften er fastsatt av styret ved Nord universitet; Lovdata-departementet er Kunnskapsdepartementet, så eier følger regelen. Den faktiske forvalteren av begrepet er institusjonen."
+  },
+  {
+   "nr": "M11-64",
+   "begrep_id": "16e1c2af-2e40-4e2a-89b9-67e70d039388",
+   "monster": "M11",
+   "term": "studierett",
+   "eier": "Kunnskapsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Kunnskapsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon begynner med leddnummeret «(1)». Forskriften er fastsatt av styret for Universitetet i Agder; Lovdata-departementet er Kunnskapsdepartementet."
+  },
+  {
+   "nr": "M11-65",
+   "begrep_id": "1b1aaaf7-3c12-49c9-8f3a-8870c43bdb49",
+   "monster": "M11",
+   "term": "siida",
+   "eier": "Landbruks- og matdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Landbruks- og matdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon er hele leddet og tar med setningene om sommersiida og vintersiida, som er tilleggsbegreper."
+  },
+  {
+   "nr": "M11-66",
+   "begrep_id": "21f7279e-5195-4f2c-a765-b619f4ca77b4",
+   "monster": "M11",
+   "term": "produsentsammenslutning",
+   "eier": "Landbruks- og matdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Landbruks- og matdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M11-67",
+   "begrep_id": "7d05610b-d35f-415b-b00a-f5a0f2491586",
+   "monster": "M11",
+   "term": "maritimt sikringsnivå",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Nærings- og fiskeridepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon begynner med «(1)» og tar med setningen om at Kystverket fastsetter sikringsnivået. Samme term og definisjon finnes i M11-68 (forskrift om sikring av havner); kandidat for kobling."
+  },
+  {
+   "nr": "M11-68",
+   "begrep_id": "7e1b76a6-3221-46ac-ac52-88d3934002bc",
+   "monster": "M11",
+   "term": "maritimt sikringsnivå",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Nærings- og fiskeridepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": "Lagret definisjon begynner med «(1)» og tar med setningen om at Kystverket fastsetter sikringsnivået. Samme begrep som M11-67 i søsterforskriften."
+  },
+  {
+   "nr": "M11-69",
+   "begrep_id": "ffff424b-25aa-4810-be92-7b01d44273bd",
+   "monster": "M11",
+   "term": "ikke-leverbar postsending",
+   "eier": "Samferdselsdepartementet",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Samferdselsdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  },
+  {
+   "nr": "M11-70",
+   "begrep_id": "b592b2bd-c46f-419a-a4cd-151c33abbc3e",
+   "monster": "M11",
+   "term": "overgangsperioden",
+   "eier": "UTENRIKSDEPARTEMENTET",
+   "definert_begrep": {
+    "dom": "holder",
+    "grunn": "Leddet bruker den eksplisitte definisjonsformelen «Med … menes/forstås» om termen, som også er paragrafoverskriften."
+   },
+   "term_avgrensning": {
+    "dom": "holder",
+    "grunn": "Termen er nøyaktig uttrykket mellom «Med» og «menes/forstås» i teksten."
+   },
+   "hjemmel": {
+    "dom": "holder",
+    "grunn": "Hjemmelen er leddet der «Med … menes»-setningen står."
+   },
+   "eier_vurdering": {
+    "dom": "holder",
+    "grunn": "Utenriksdepartementet er eneste ansvarlige departement for kilden; det er rett forvalter."
+   },
+   "samlet": "riktig",
+   "sidefunn": null
+  }
+ ]
+}

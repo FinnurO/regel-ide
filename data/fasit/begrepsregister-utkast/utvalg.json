@@ -1,0 +1,2003 @@
+{
+ "fro": 2412,
+ "trukket": "2026-12-24",
+ "populasjon": {
+  "M1": 4312,
+  "M11": 111
+ },
+ "fordeling": {
+  "M1 Arbeids- og inkluderingsdepartementet": 2,
+  "M1 Barne- og familiedepartementet": 2,
+  "M1 Digitaliserings- og forvaltningsdepartementet": 3,
+  "M1 ENERGIDEPARTEMENTET": 3,
+  "M1 Finansdepartementet": 3,
+  "M1 Forsvarsdepartementet": 2,
+  "M1 Helse- og omsorgsdepartementet": 3,
+  "M1 JUSTIS- OG BEREDSKAPSDEPARTEMENTET": 3,
+  "M1 Klima- og miljødepartementet": 3,
+  "M1 Kommunal- og distriktsdepartementet": 2,
+  "M1 Kultur- og likestillingsdepartementet": 2,
+  "M1 Kunnskapsdepartementet": 2,
+  "M1 Landbruks- og matdepartementet": 3,
+  "M1 NÆRINGS- OG FISKERIDEPARTEMENTET": 5,
+  "M1 Samferdselsdepartementet": 4,
+  "M1 UTENRIKSDEPARTEMENTET": 3,
+  "M11 Arbeids- og inkluderingsdepartementet": 3,
+  "M11 Barne- og familiedepartementet": 1,
+  "M11 Digitaliserings- og forvaltningsdepartementet": 1,
+  "M11 Finansdepartementet": 3,
+  "M11 Forsvarsdepartementet": 1,
+  "M11 Helse- og omsorgsdepartementet": 2,
+  "M11 JUSTIS- OG BEREDSKAPSDEPARTEMENTET": 2,
+  "M11 Klima- og miljødepartementet": 1,
+  "M11 Kommunal- og distriktsdepartementet": 1,
+  "M11 Kultur- og likestillingsdepartementet": 2,
+  "M11 Kunnskapsdepartementet": 2,
+  "M11 Landbruks- og matdepartementet": 2,
+  "M11 NÆRINGS- OG FISKERIDEPARTEMENTET": 2,
+  "M11 Samferdselsdepartementet": 1,
+  "M11 UTENRIKSDEPARTEMENTET": 1
+ },
+ "rader": [
+  {
+   "nr": "M1-01",
+   "begrep_id": "66181c8a-03d2-44a4-bcf9-7a9dfe692e1a",
+   "monster": "M1",
+   "term": "grunnlagsår",
+   "lagret_definisjon": "kalenderåret tilskuddsforvalteren krever dokumentasjon for, i utlysningen av tilskuddet.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2025/11/30/2373/nor/§1-4/ledd-1/punkt-2",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "rettskilde": "Forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner",
+   "eli": "https://lovdata.no/eli/forskrift/2025/11/30/2373/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Arbeids- og inkluderingsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2025/11/30/2373/nor/§1-4/ledd-1/punkt-2",
+   "term_i_teksten": "grunnlagsår",
+   "nodetekst": "grunnlagsår: kalenderåret tilskuddsforvalteren krever dokumentasjon for, i utlysningen av tilskuddet.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften betyr"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-02",
+   "begrep_id": "87f64acd-f1d0-4c94-ab4a-ee2c04b82fcc",
+   "monster": "M1",
+   "term": "byggherre",
+   "lagret_definisjon": "enhver fysisk eller juridisk person som får utført et bygge- eller anleggsarbeid.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§4/ledd-1/punkt-2",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "rettskilde": "Forskrift om sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplasser (byggherreforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Arbeids- og inkluderingsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2009/08/03/1028/nor/§4/ledd-1/punkt-2",
+   "term_i_teksten": "byggherre",
+   "nodetekst": "byggherre: enhver fysisk eller juridisk person som får utført et bygge- eller anleggsarbeid.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-03",
+   "begrep_id": "0d8a6f2c-c4e9-4fa3-96f3-5f0a340859be",
+   "monster": "M1",
+   "term": "kirkelig fellesråd",
+   "lagret_definisjon": "kirkelig fellesråd og menighetsråd med fellesrådsfunksjoner.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§3/ledd-1/punkt-5",
+   "eier": "Barne- og familiedepartementet",
+   "rettskilde": "Forskrift om Den norske kirkes medlemsregister",
+   "eli": "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Barne- og familiedepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2021/11/14/3326/nor/§3/ledd-1/punkt-5",
+   "term_i_teksten": "kirkelig fellesråd",
+   "nodetekst": "kirkelig fellesråd: kirkelig fellesråd og menighetsråd med fellesrådsfunksjoner.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften forstås med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-04",
+   "begrep_id": "3fe89849-0566-4c5e-9a4b-12d245db8094",
+   "monster": "M1",
+   "term": "gjeldsopplysning",
+   "lagret_definisjon": "opplysninger som nevnt i gjeldsinformasjonsloven § 2 bokstav d,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2019/12/20/109/nor/§3/ledd-1/punkt-3",
+   "eier": "Barne- og familiedepartementet",
+   "rettskilde": "Lov om behandling av opplysninger i kredittopplysningsvirksomhet (kredittopplysningsloven)",
+   "eli": "https://lovdata.no/eli/lov/2019/12/20/109/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Barne- og familiedepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2019/12/20/109/nor/§3/ledd-1/punkt-3",
+   "term_i_teksten": "gjeldsopplysning",
+   "nodetekst": "gjeldsopplysning: opplysninger som nevnt i gjeldsinformasjonsloven § 2 bokstav d,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-05",
+   "begrep_id": "f04a3cac-7bb8-449c-b428-0f1764fd76ac",
+   "monster": "M1",
+   "term": "elektromagnetisk kompatibilitet",
+   "lagret_definisjon": "den evne et utstyr har til å fungere tilfredsstillende i sitt elektromagnetiske miljø uten å forårsake uakseptabel elektromagnetisk forstyrrelse for annet utstyr i dette miljøet",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2016/04/15/378/nor/§3/ledd-1/punkt-4",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "rettskilde": "Forskrift om EØS-krav til elektromagnetisk kompatibilitet (EMC) for utstyr til elektronisk kommunikasjon",
+   "eli": "https://lovdata.no/eli/forskrift/2016/04/15/378/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Digitaliserings- og forvaltningsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2016/04/15/378/nor/§3/ledd-1/punkt-4",
+   "term_i_teksten": "elektromagnetisk kompatibilitet",
+   "nodetekst": "elektromagnetisk kompatibilitet: den evne et utstyr har til å fungere tilfredsstillende i sitt elektromagnetiske miljø uten å forårsake uakseptabel elektromagnetisk forstyrrelse for annet utstyr i dette miljøet",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-06",
+   "begrep_id": "88b01bc6-8320-48fb-8ab9-5d72e3fc9733",
+   "monster": "M1",
+   "term": "utstyr",
+   "lagret_definisjon": "ethvert apparat eller fast installasjon",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2016/04/15/378/nor/§3/ledd-1/punkt-1",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "rettskilde": "Forskrift om EØS-krav til elektromagnetisk kompatibilitet (EMC) for utstyr til elektronisk kommunikasjon",
+   "eli": "https://lovdata.no/eli/forskrift/2016/04/15/378/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Digitaliserings- og forvaltningsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2016/04/15/378/nor/§3/ledd-1/punkt-1",
+   "term_i_teksten": "utstyr",
+   "nodetekst": "utstyr: ethvert apparat eller fast installasjon",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-07",
+   "begrep_id": "9bb4e36b-8a34-4ed8-a660-38c7bd7ee9ca",
+   "monster": "M1",
+   "term": "markedsdeltakere",
+   "lagret_definisjon": "produsent, autorisert representant, importør og distributør",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2016/04/15/378/nor/§3/ledd-1/punkt-15",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "rettskilde": "Forskrift om EØS-krav til elektromagnetisk kompatibilitet (EMC) for utstyr til elektronisk kommunikasjon",
+   "eli": "https://lovdata.no/eli/forskrift/2016/04/15/378/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Digitaliserings- og forvaltningsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2016/04/15/378/nor/§3/ledd-1/punkt-15",
+   "term_i_teksten": "markedsdeltakere",
+   "nodetekst": "markedsdeltakere: produsent, autorisert representant, importør og distributør",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-08",
+   "begrep_id": "8b711027-c352-4c03-ba1d-a48aed8d62b7",
+   "monster": "M1",
+   "term": "kvalitet",
+   "lagret_definisjon": "Produkts, tjenestes eller aktivitets overensstemmelse med spesifiserte krav.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/1988/03/25/250/nor/§3/ledd-1/punkt-9",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikkerhet for undersøkelse og leteboring etter petroleumsforekomster på Svalbard.",
+   "eli": "https://lovdata.no/eli/forskrift/1988/03/25/250/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/1988/03/25/250/nor/§3/ledd-1/punkt-9",
+   "term_i_teksten": "Kvalitet",
+   "nodetekst": "Kvalitet: Produkts, tjenestes eller aktivitets overensstemmelse med spesifiserte krav.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-09",
+   "begrep_id": "511a8ba7-10f9-4a5a-9bd8-e59d7c0f137d",
+   "monster": "M1",
+   "term": "forsyning",
+   "lagret_definisjon": "levering eller salg av naturgass, også LNG, til kunder.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2002/06/28/61/nor/§3/ledd-1/punkt-4",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Lov om felles regler for det indre marked for naturgass (naturgassloven)",
+   "eli": "https://lovdata.no/eli/lov/2002/06/28/61/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2002/06/28/61/nor/§3/ledd-1/punkt-4",
+   "term_i_teksten": "forsyning",
+   "nodetekst": "forsyning: levering eller salg av naturgass, også LNG, til kunder.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven forstås med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-10",
+   "begrep_id": "09c33e71-d9f5-4f88-8e4a-8ff749ac7b03",
+   "monster": "M1",
+   "term": "nettselskap",
+   "lagret_definisjon": "Omsetningskonsesjonær som eier overføringsnett eller har ansvar for nettjenester.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2022/10/27/1806/nor/§2/ledd-1/punkt-1",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Midlertidig forskrift om bruk av flaskehalsinntekter",
+   "eli": "https://lovdata.no/eli/forskrift/2022/10/27/1806/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2022/10/27/1806/nor/§2/ledd-1/punkt-1",
+   "term_i_teksten": "Nettselskap",
+   "nodetekst": "Nettselskap: Omsetningskonsesjonær som eier overføringsnett eller har ansvar for nettjenester.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift forstås:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-11",
+   "begrep_id": "9ca98875-313e-45da-a05c-e56940dc8b9a",
+   "monster": "M1",
+   "term": "betalingskort",
+   "lagret_definisjon": "debetkort, kredittkort og faktureringskort,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/12/01/1558/nor/§5-3-1/ledd-1/punkt-2",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Forskrift om bokføring",
+   "eli": "https://lovdata.no/eli/forskrift/2004/12/01/1558/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2004/12/01/1558/nor/§5-3-1/ledd-1/punkt-2",
+   "term_i_teksten": "betalingskort",
+   "nodetekst": "betalingskort: debetkort, kredittkort og faktureringskort,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I dette kapittel menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-12",
+   "begrep_id": "eabf43c3-c661-4864-93c6-7a19397903e2",
+   "monster": "M1",
+   "term": "offentlig virksomhet",
+   "lagret_definisjon": "statlig, kommunal og fylkeskommunal virksomhet,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2009/06/19/58/nor/§1-3/ledd-1/punkt-11",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Lov om merverdiavgift (merverdiavgiftsloven)",
+   "eli": "https://lovdata.no/eli/lov/2009/06/19/58/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2009/06/19/58/nor/§1-3/ledd-1/punkt-11",
+   "term_i_teksten": "offentlig virksomhet",
+   "nodetekst": "offentlig virksomhet: statlig, kommunal og fylkeskommunal virksomhet,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "(1) I denne loven menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-13",
+   "begrep_id": "8222ac7b-e06f-4eb3-be2b-a172211d941b",
+   "monster": "M1",
+   "term": "spesialfond",
+   "lagret_definisjon": "verdipapirfond som følger reglene i §§ 7-2 til 7-7.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2011/11/25/44/nor/§1-2/ledd-1/punkt-6",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Lov om verdipapirfond (verdipapirfondloven)",
+   "eli": "https://lovdata.no/eli/lov/2011/11/25/44/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2011/11/25/44/nor/§1-2/ledd-1/punkt-6",
+   "term_i_teksten": "Spesialfond",
+   "nodetekst": "Spesialfond: verdipapirfond som følger reglene i §§ 7-2 til 7-7.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "(1) I denne lov forstås med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-14",
+   "begrep_id": "d7c7ba43-9126-43c3-bf14-597b77254e7f",
+   "monster": "M1",
+   "term": "informasjon om bunnforhold",
+   "lagret_definisjon": "dybdedata, batymetri, hardhetsdata og annen informasjon som sier noe om havbunnens fysiske egenskaper",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2023/12/15/2061/nor/§2/ledd-1/punkt-1",
+   "eier": "Forsvarsdepartementet",
+   "rettskilde": "Forskrift om opptak og annen bruk av informasjon om bestemt angitte bunnforhold",
+   "eli": "https://lovdata.no/eli/forskrift/2023/12/15/2061/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Forsvarsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2023/12/15/2061/nor/§2/ledd-1/punkt-1",
+   "term_i_teksten": "informasjon om bunnforhold",
+   "nodetekst": "informasjon om bunnforhold: dybdedata, batymetri, hardhetsdata og annen informasjon som sier noe om havbunnens fysiske egenskaper",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-15",
+   "begrep_id": "d89c02ac-d2ce-489b-bab5-d8833fc7e7c2",
+   "monster": "M1",
+   "term": "internasjonale operasjoner",
+   "lagret_definisjon": "bruk av militære styrker i utlandet for å skape, bevare eller gjenopprette fred og stabilitet.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2016/08/12/77/nor/§3/ledd-1/punkt-3",
+   "eier": "Forsvarsdepartementet",
+   "rettskilde": "Lov om verneplikt og tjeneste i Forsvaret m.m. (forsvarsloven)",
+   "eli": "https://lovdata.no/eli/lov/2016/08/12/77/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Forsvarsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2016/08/12/77/nor/§3/ledd-1/punkt-3",
+   "term_i_teksten": "internasjonale operasjoner",
+   "nodetekst": "internasjonale operasjoner: bruk av militære styrker i utlandet for å skape, bevare eller gjenopprette fred og stabilitet.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-16",
+   "begrep_id": "1fb0d9a2-57dd-4e91-8f1a-3051f61876d4",
+   "monster": "M1",
+   "term": "protokolltillegg",
+   "lagret_definisjon": "en skriftlig beskrivelse av en eller flere forandringer av, eller en formell oppklaring av protokollen;",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2009/10/30/1321/nor/§1-5/ledd-1/punkt-18",
+   "eier": "Helse- og omsorgsdepartementet",
+   "rettskilde": "Forskrift om klinisk utprøving av legemidler til mennesker",
+   "eli": "https://lovdata.no/eli/forskrift/2009/10/30/1321/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Helse- og omsorgsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2009/10/30/1321/nor/§1-5/ledd-1/punkt-18",
+   "term_i_teksten": "protokolltillegg",
+   "nodetekst": "protokolltillegg: en skriftlig beskrivelse av en eller flere forandringer av, eller en formell oppklaring av protokollen;",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-17",
+   "begrep_id": "85e760dd-8682-4537-a953-d9e1c71e933f",
+   "monster": "M1",
+   "term": "representativ aktivitet",
+   "lagret_definisjon": "virksomhetens beregnede gjennomsnittsverdi av administrert aktivitet for en typisk nukleærmedisinsk undersøkelse.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§4/ledd-1/punkt-19",
+   "eier": "Helse- og omsorgsdepartementet",
+   "rettskilde": "Forskrift om strålevern og bruk av stråling (strålevernforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Helse- og omsorgsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§4/ledd-1/punkt-19",
+   "term_i_teksten": "Representativ aktivitet",
+   "nodetekst": "Representativ aktivitet: virksomhetens beregnede gjennomsnittsverdi av administrert aktivitet for en typisk nukleærmedisinsk undersøkelse.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften forstås med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-18",
+   "begrep_id": "55c5554f-d6ad-459d-8c96-f80ebfeade58",
+   "monster": "M1",
+   "term": "korttidsopphold",
+   "lagret_definisjon": "Tidsavgrenset opphold i institusjon gitt som døgnopphold, dagopphold eller nattopphold.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/§1/ledd-3/punkt-1",
+   "eier": "Helse- og omsorgsdepartementet",
+   "rettskilde": "Forskrift om egenandel for kommunale helse- og omsorgstjenester",
+   "eli": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Helse- og omsorgsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/§1/ledd-3/punkt-1",
+   "term_i_teksten": "korttidsopphold",
+   "nodetekst": "korttidsopphold: Tidsavgrenset opphold i institusjon gitt som døgnopphold, dagopphold eller nattopphold.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften her menes med"
+   },
+   "paragraf": {
+    "overskrift": "Vilkår og definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-19",
+   "begrep_id": "485c3755-90ae-4925-ad6f-77a107eb7eac",
+   "monster": "M1",
+   "term": "salveplan",
+   "lagret_definisjon": "skriftlig plan som beskriver hvordan boring, lading, tenning og dekking av den enkelte salven skal være, slik at sikkerheten blir ivaretatt som planlagt og beskrevet i sprengningsplanen.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor/§4/ledd-1/punkt-26",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "rettskilde": "Forskrift om sivil håndtering av eksplosjonsfarlige stoffer (eksplosivforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Justis- og beredskapsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor/§4/ledd-1/punkt-26",
+   "term_i_teksten": "salveplan",
+   "nodetekst": "salveplan: skriftlig plan som beskriver hvordan boring, lading, tenning og dekking av den enkelte salven skal være, slik at sikkerheten blir ivaretatt som planlagt og beskrevet i sprengningsplanen.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-20",
+   "begrep_id": "0923062e-2dd9-4b05-9a99-01bbbcca4bcc",
+   "monster": "M1",
+   "term": "tjeneste",
+   "lagret_definisjon": "kurs, øvelser og innsatser.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2010/06/25/45/nor/§3/ledd-1/punkt-6",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "rettskilde": "Lov om sivil beskyttelse og beredskap (sivilbeskyttelsesloven)",
+   "eli": "https://lovdata.no/eli/lov/2010/06/25/45/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Justis- og beredskapsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2010/06/25/45/nor/§3/ledd-1/punkt-6",
+   "term_i_teksten": "Tjeneste",
+   "nodetekst": "Tjeneste: kurs, øvelser og innsatser.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne lov menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-21",
+   "begrep_id": "1e042a73-5ed8-44f5-996a-40573d44d1bf",
+   "monster": "M1",
+   "term": "skjermingsverdige verdier",
+   "lagret_definisjon": "skjermingsverdig informasjon, skjermingsverdige informasjonssystemer, skjermingsverdig infrastruktur og skjermingsverdige objekter",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2018/12/20/2053/nor/§2/ledd-1/punkt-1",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "rettskilde": "Forskrift om virksomheters arbeid med forebyggende sikkerhet (virksomhetsikkerhetsforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2018/12/20/2053/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Justis- og beredskapsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2018/12/20/2053/nor/§2/ledd-1/punkt-1",
+   "term_i_teksten": "skjermingsverdige verdier",
+   "nodetekst": "skjermingsverdige verdier: skjermingsverdig informasjon, skjermingsverdige informasjonssystemer, skjermingsverdig infrastruktur og skjermingsverdige objekter",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-22",
+   "begrep_id": "fead7adc-1630-4cd4-973e-178c37d8c2ca",
+   "monster": "M1",
+   "term": "undervannsfartøy",
+   "lagret_definisjon": "bemannet motorisert fartøy til bruk under vann.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2002/06/24/723/nor/§3/ledd-1/punkt-10",
+   "eier": "Klima- og miljødepartementet",
+   "rettskilde": "Forskrift om motorferdsel på Svalbard",
+   "eli": "https://lovdata.no/eli/forskrift/2002/06/24/723/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Klima- og miljødepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2002/06/24/723/nor/§3/ledd-1/punkt-10",
+   "term_i_teksten": "undervannsfartøy",
+   "nodetekst": "undervannsfartøy: bemannet motorisert fartøy til bruk under vann.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift forstås med"
+   },
+   "paragraf": {
+    "overskrift": "(definisjoner)",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-23",
+   "begrep_id": "c3ebbf8e-6983-44bf-8c6e-c2a60cf6728e",
+   "monster": "M1",
+   "term": "lavkarbon hydrogen",
+   "lagret_definisjon": "hydrogen hvor energiinnholdet stammer fra ikke-fornybare kilder, og som oppfyller krav til reduksjon av klimagassutslipp i § 6.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2026/05/12/793/nor/§3/ledd-1/punkt-8",
+   "eier": "Klima- og miljødepartementet",
+   "rettskilde": "Forskrift om krav til klimagassintensitet for skip som brukes i forbindelse med petroleumsvirksomhet",
+   "eli": "https://lovdata.no/eli/forskrift/2026/05/12/793/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Klima- og miljødepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2026/05/12/793/nor/§3/ledd-1/punkt-8",
+   "term_i_teksten": "Lavkarbon hydrogen",
+   "nodetekst": "Lavkarbon hydrogen: hydrogen hvor energiinnholdet stammer fra ikke-fornybare kilder, og som oppfyller krav til reduksjon av klimagassutslipp i § 6.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-24",
+   "begrep_id": "8d684668-a633-4ef2-80b4-53c0f558464f",
+   "monster": "M1",
+   "term": "forurensning",
+   "lagret_definisjon": "det som er definert som forurensning i svalbardmiljøloven § 3 første ledd bokstav a)",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2020/07/03/1517/nor/§1-3/ledd-1/punkt-3",
+   "eier": "Klima- og miljødepartementet",
+   "rettskilde": "Forskrift om forurensning og avfall på Svalbard",
+   "eli": "https://lovdata.no/eli/forskrift/2020/07/03/1517/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Klima- og miljødepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2020/07/03/1517/nor/§1-3/ledd-1/punkt-3",
+   "term_i_teksten": "forurensning",
+   "nodetekst": "forurensning: det som er definert som forurensning i svalbardmiljøloven § 3 første ledd bokstav a)",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "(definisjoner)",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-25",
+   "begrep_id": "792a4886-7800-4694-b16c-162de15da20f",
+   "monster": "M1",
+   "term": "representant",
+   "lagret_definisjon": "enhver fysisk eller juridisk person etablert innenfor EØS som har fått skriftlig fullmakt fra en installatør eller produsent til å handle på dennes vegne i forbindelse med nærmere angitte oppgaver",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2016/04/13/373/nor/§3/ledd-1/punkt-8",
+   "eier": "Kommunal- og distriktsdepartementet",
+   "rettskilde": "Forskrift om omsetning og dokumentasjon av heiser og sikkerhetskomponenter for heiser",
+   "eli": "https://lovdata.no/eli/forskrift/2016/04/13/373/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kommunal- og distriktsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2016/04/13/373/nor/§3/ledd-1/punkt-8",
+   "term_i_teksten": "representant",
+   "nodetekst": "representant: enhver fysisk eller juridisk person etablert innenfor EØS som har fått skriftlig fullmakt fra en installatør eller produsent til å handle på dennes vegne i forbindelse med nærmere angitte oppgaver",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-26",
+   "begrep_id": "53be9872-69b2-4257-8001-06463699f127",
+   "monster": "M1",
+   "term": "behandling av opplysninger",
+   "lagret_definisjon": "enhver bruk av opplysninger hentet fra grunnboken og matrikkelen, som f.eks. sammenstilling, lagring, visning, viderebruk og utlevering eller en kombinasjon av slike bruksmåter",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2013/12/18/1599/nor/§2/ledd-1/punkt-5",
+   "eier": "Kommunal- og distriktsdepartementet",
+   "rettskilde": "Forskrift om utlevering, viderebruk og annen behandling av opplysninger fra grunnboken og matrikkelen",
+   "eli": "https://lovdata.no/eli/forskrift/2013/12/18/1599/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kommunal- og distriktsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2013/12/18/1599/nor/§2/ledd-1/punkt-5",
+   "term_i_teksten": "behandling av opplysninger",
+   "nodetekst": "behandling av opplysninger: enhver bruk av opplysninger hentet fra grunnboken og matrikkelen, som f.eks. sammenstilling, lagring, visning, viderebruk og utlevering eller en kombinasjon av slike bruksmåter",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-27",
+   "begrep_id": "4eb4dc1c-b643-4f68-b704-13311d13d429",
+   "monster": "M1",
+   "term": "bildeprogramdistributør",
+   "lagret_definisjon": "den som har, eller har ervervet, rettighetene til tilgjengeliggjøring av bildeprogrammet på det norske markedet",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2015/02/06/7/nor/§2/ledd-1/punkt-5",
+   "eier": "Kultur- og likestillingsdepartementet",
+   "rettskilde": "Lov om beskyttelse av mindreårige mot skadelige bildeprogram mv.",
+   "eli": "https://lovdata.no/eli/lov/2015/02/06/7/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kultur- og likestillingsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2015/02/06/7/nor/§2/ledd-1/punkt-5",
+   "term_i_teksten": "bildeprogramdistributør",
+   "nodetekst": "bildeprogramdistributør: den som har, eller har ervervet, rettighetene til tilgjengeliggjøring av bildeprogrammet på det norske markedet",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven forstås med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-28",
+   "begrep_id": "cc9d06b4-2968-449f-b242-a85939226717",
+   "monster": "M1",
+   "term": "deponere",
+   "lagret_definisjon": "overføre arkiv mellombels til ein bevaringsinstitusjon, der organ held fram med å ha råderetten over arkiva sine og arkiveigarar held fram med å ha eigedomsretten til privatarkiva sine",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2025/06/20/96/nor/§2/ledd-1/punkt-4",
+   "eier": "Kultur- og likestillingsdepartementet",
+   "rettskilde": "Lov om dokumentasjon og arkiv (arkivlova)",
+   "eli": "https://lovdata.no/eli/lov/2025/06/20/96/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kultur- og likestillingsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2025/06/20/96/nor/§2/ledd-1/punkt-4",
+   "term_i_teksten": "deponere",
+   "nodetekst": "deponere: overføre arkiv mellombels til ein bevaringsinstitusjon, der organ held fram med å ha råderetten over arkiva sine og arkiveigarar held fram med å ha eigedomsretten til privatarkiva sine",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I lova her gjeld følgjande definisjonar:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjonar",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-29",
+   "begrep_id": "4425e0ac-d31c-48dd-8871-104e06e4e8aa",
+   "monster": "M1",
+   "term": "lovregulert yrke",
+   "lagret_definisjon": "en eller flere former for yrkesvirksomhet som er underlagt lov- eller forskriftsfestede krav om bestemte yrkeskvalifikasjoner, eller hvor bruken av en yrkestittel ved lov eller forskrift er begrenset til innehavere av en gitt yrkeskvalifikasjon.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2008/09/12/1071/nor/§2/ledd-1/punkt-3",
+   "eier": "Kunnskapsdepartementet",
+   "rettskilde": "Forskrift om godkjenning av yrkeskvalifikasjoner for styrer og pedagogisk leder i barnehage fra annen stat",
+   "eli": "https://lovdata.no/eli/forskrift/2008/09/12/1071/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kunnskapsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2008/09/12/1071/nor/§2/ledd-1/punkt-3",
+   "term_i_teksten": "lovregulert yrke",
+   "nodetekst": "lovregulert yrke: en eller flere former for yrkesvirksomhet som er underlagt lov- eller forskriftsfestede krav om bestemte yrkeskvalifikasjoner, eller hvor bruken av en yrkestittel ved lov eller forskrift er begrenset til innehavere av en gitt yrkeskvalifikasjon.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften forstås med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-30",
+   "begrep_id": "23efec2d-29e8-40df-afc7-a71a56c1ef56",
+   "monster": "M1",
+   "term": "yrkeskvalifikasjoner",
+   "lagret_definisjon": "kvalifikasjoner bekreftet ved et kvalifikasjonsbevis, et kursbevis eller yrkeserfaring",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2017/06/16/69/nor/§3/ledd-1/punkt-2",
+   "eier": "Kunnskapsdepartementet",
+   "rettskilde": "Lov om godkjenning av yrkeskvalifikasjoner (yrkeskvalifikasjonsloven)",
+   "eli": "https://lovdata.no/eli/lov/2017/06/16/69/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kunnskapsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2017/06/16/69/nor/§3/ledd-1/punkt-2",
+   "term_i_teksten": "yrkeskvalifikasjoner",
+   "nodetekst": "yrkeskvalifikasjoner: kvalifikasjoner bekreftet ved et kvalifikasjonsbevis, et kursbevis eller yrkeserfaring",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven betyr"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-31",
+   "begrep_id": "d33cb74c-58bf-4a59-b0bb-61b7317d2378",
+   "monster": "M1",
+   "term": "hundeholder",
+   "lagret_definisjon": "den som eier eller har tatt omsorg for eller hånd om en hund for kortere eller lengre tid",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2003/07/04/74/nor/§2/ledd-1/punkt-1",
+   "eier": "Landbruks- og matdepartementet",
+   "rettskilde": "Lov om forsvarlig hundehold (hundeloven)",
+   "eli": "https://lovdata.no/eli/lov/2003/07/04/74/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Landbruks- og matdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2003/07/04/74/nor/§2/ledd-1/punkt-1",
+   "term_i_teksten": "hundeholder",
+   "nodetekst": "hundeholder: den som eier eller har tatt omsorg for eller hånd om en hund for kortere eller lengre tid",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne lov forstås ved"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-32",
+   "begrep_id": "57b611f4-af56-4295-b043-91a9c64dd5de",
+   "monster": "M1",
+   "term": "slaktekylling",
+   "lagret_definisjon": "slaktekylling fra én ukes alder.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/04/01/611/nor/§4/ledd-1/punkt-1",
+   "eier": "Landbruks- og matdepartementet",
+   "rettskilde": "Forskrift om regulering av svine- og fjørfeproduksjonen",
+   "eli": "https://lovdata.no/eli/forskrift/2004/04/01/611/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Landbruks- og matdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2004/04/01/611/nor/§4/ledd-1/punkt-1",
+   "term_i_teksten": "slaktekylling",
+   "nodetekst": "slaktekylling: slaktekylling fra én ukes alder.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften betyr"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-33",
+   "begrep_id": "108fa2b0-e15f-4b08-be67-ac9cb62c4d0a",
+   "monster": "M1",
+   "term": "rettsgebyr (R)",
+   "lagret_definisjon": "betalingsenhet for tjenester i offentlig virksomhet. Rettsgebyrets størrelse er fastsatt i lov 17. desember 1982 nr. 86 om rettsgebyr.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2014/06/30/925/nor/§3/ledd-1/punkt-5",
+   "eier": "Landbruks- og matdepartementet",
+   "rettskilde": "Forskrift om overtredelsesgebyr etter dyrevelferdsloven",
+   "eli": "https://lovdata.no/eli/forskrift/2014/06/30/925/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Landbruks- og matdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2014/06/30/925/nor/§3/ledd-1/punkt-5",
+   "term_i_teksten": "rettsgebyr (R)",
+   "nodetekst": "rettsgebyr (R): betalingsenhet for tjenester i offentlig virksomhet. Rettsgebyrets størrelse er fastsatt i lov 17. desember 1982 nr. 86 om rettsgebyr.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-34",
+   "begrep_id": "69a6685e-5d89-4607-9423-a9130d39be94",
+   "monster": "M1",
+   "term": "norskfanget fisk",
+   "lagret_definisjon": "fisk mv., inkludert deler, produkter og biprodukter av slik fisk, fanget av norsk fartøy, og omsatt gjennom salgslaget og omfattet av salgslagets omsetningsrett, jf. forskrift 30. april 2010 nr. 641 om omsetning i første hand av viltlevande marine ressursar.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§2/ledd-1/punkt-3",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om fangstsertifikat mv.",
+   "eli": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2009/12/18/1693/nor/§2/ledd-1/punkt-3",
+   "term_i_teksten": "norskfanget fisk",
+   "nodetekst": "norskfanget fisk: fisk mv., inkludert deler, produkter og biprodukter av slik fisk, fanget av norsk fartøy, og omsatt gjennom salgslaget og omfattet av salgslagets omsetningsrett, jf. forskrift 30. april 2010 nr. 641 om omsetning i første hand av viltlevande marine ressursar.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-35",
+   "begrep_id": "983e9283-d63d-4cae-95a3-42c224c464cd",
+   "monster": "M1",
+   "term": "havneterminalens sikkerhets- og terrorberedskapsplan (Port facility security Plan, PFSP)",
+   "lagret_definisjon": "Plan utviklet for å sikre bruk av relevante sikkerhets- og terrorberedskapstiltak til beskyttelse av havneterminalen, fartøy, last, personer og forsyninger til fartøy.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor/§2/ledd-1/punkt-10",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor/§2/ledd-1/punkt-10",
+   "term_i_teksten": "Havneterminalens sikkerhets- og terrorberedskapsplan (Port facility security Plan, PFSP)",
+   "nodetekst": "Havneterminalens sikkerhets- og terrorberedskapsplan (Port facility security Plan, PFSP): Plan utviklet for å sikre bruk av relevante sikkerhets- og terrorberedskapstiltak til beskyttelse av havneterminalen, fartøy, last, personer og forsyninger til fartøy.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-36",
+   "begrep_id": "292711c5-d18c-429c-af47-e3f9e295da7f",
+   "monster": "M1",
+   "term": "havneanlegg",
+   "lagret_definisjon": "arealer, bygninger, innretninger og annen infrastruktur som brukes i havnevirksomhet, herunder kaier, terminalbygninger, laste-, losse- og omlastningsinnretninger og lager- og administrasjonsbygninger",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2019/06/21/70/nor/§3/ledd-1/punkt-5",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Lov om havner og farvann (havne- og farvannsloven)",
+   "eli": "https://lovdata.no/eli/lov/2019/06/21/70/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2019/06/21/70/nor/§3/ledd-1/punkt-5",
+   "term_i_teksten": "havneanlegg",
+   "nodetekst": "havneanlegg: arealer, bygninger, innretninger og annen infrastruktur som brukes i havnevirksomhet, herunder kaier, terminalbygninger, laste-, losse- og omlastningsinnretninger og lager- og administrasjonsbygninger",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-37",
+   "begrep_id": "5593a49d-4656-4743-8b5b-b4d8fa845b45",
+   "monster": "M1",
+   "term": "drift",
+   "lagret_definisjon": "utvinning samt knusing og annen bearbeiding direkte knyttet til utvinningen og transport av masser i utvinningsområdet",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2025/06/20/107/nor/§1-7/ledd-1/punkt-6",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Lov om mineralvirksomhet og forvaltning av mineralressurser (mineralloven)",
+   "eli": "https://lovdata.no/eli/lov/2025/06/20/107/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2025/06/20/107/nor/§1-7/ledd-1/punkt-6",
+   "term_i_teksten": "drift",
+   "nodetekst": "drift: utvinning samt knusing og annen bearbeiding direkte knyttet til utvinningen og transport av masser i utvinningsområdet",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven forstås med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-38",
+   "begrep_id": "75a0d77d-33a6-4bbd-ac16-99a8f23fa838",
+   "monster": "M1",
+   "term": "tankskip",
+   "lagret_definisjon": "Et lasteskip som er bygget eller innredet for transport av flytende brannfarlig last i bulk.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2002/04/25/422/nor/§2/ledd-1/punkt-14",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sveising, sveiseutstyr, varmt arbeid og oppbevaring av gassflasker på skip",
+   "eli": "https://lovdata.no/eli/forskrift/2002/04/25/422/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2002/04/25/422/nor/§2/ledd-1/punkt-14",
+   "term_i_teksten": "Tankskip",
+   "nodetekst": "Tankskip: Et lasteskip som er bygget eller innredet for transport av flytende brannfarlig last i bulk.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-39",
+   "begrep_id": "ae79b23e-ad46-42c6-aaae-410d601634ed",
+   "monster": "M1",
+   "term": "passasjerplass",
+   "lagret_definisjon": "Plass som er beregnet for transport av passasjerer.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2009/12/03/1438/nor/§2/ledd-2/punkt-2",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om universell utforming av motorvogn i løyvepliktig transport mv.",
+   "eli": "https://lovdata.no/eli/forskrift/2009/12/03/1438/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2009/12/03/1438/nor/§2/ledd-2/punkt-2",
+   "term_i_teksten": "Passasjerplass",
+   "nodetekst": "Passasjerplass: Plass som er beregnet for transport av passasjerer.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "Ellers gjelder følgende definisjoner for denne forskriften:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-40",
+   "begrep_id": "2ed10f49-099e-4841-a037-0f6ed9cf2759",
+   "monster": "M1",
+   "term": "kontrollrapport",
+   "lagret_definisjon": "dokument som utstedes av kontrolløren ved avsluttet teknisk kontroll langs veg.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2017/10/13/1615/nor/§2/ledd-2/punkt-8",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om kontroll av kjøretøy langs veg",
+   "eli": "https://lovdata.no/eli/forskrift/2017/10/13/1615/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2017/10/13/1615/nor/§2/ledd-2/punkt-8",
+   "term_i_teksten": "kontrollrapport",
+   "nodetekst": "kontrollrapport: dokument som utstedes av kontrolløren ved avsluttet teknisk kontroll langs veg.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften legges dessuten følgende definisjoner til grunn:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-41",
+   "begrep_id": "0f6e3dcf-2bde-4ede-816f-cba2d2f04701",
+   "monster": "M1",
+   "term": "skifting",
+   "lagret_definisjon": "flytting av kjøretøy som ikke er tog,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2014/12/10/1574/nor/§3/ledd-1/punkt-11",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om krav til museumsbane (museumsbaneforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2014/12/10/1574/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2014/12/10/1574/nor/§3/ledd-1/punkt-11",
+   "term_i_teksten": "skifting",
+   "nodetekst": "skifting: flytting av kjøretøy som ikke er tog,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften her forstås med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-42",
+   "begrep_id": "307cbed5-884c-4959-ad82-831abbfdd151",
+   "monster": "M1",
+   "term": "godkjenningsvilkår",
+   "lagret_definisjon": "De vilkår Luftfartstilsynet kan stille i en teknisk/operativ godkjenning i henhold til luftfartsloven § 7-11.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/04/27/670/nor/§3/ledd-1/punkt-5",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om plasstjeneste (BSL E 4-2)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/04/27/670/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2004/04/27/670/nor/§3/ledd-1/punkt-5",
+   "term_i_teksten": "Godkjenningsvilkår",
+   "nodetekst": "Godkjenningsvilkår: De vilkår Luftfartstilsynet kan stille i en teknisk/operativ godkjenning i henhold til luftfartsloven § 7-11.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-43",
+   "begrep_id": "071ac6c6-dce3-4b37-a397-d3cb96ecea1a",
+   "monster": "M1",
+   "term": "frysing av penger",
+   "lagret_definisjon": "å forhindre flytting, overføring, endring eller bruk av, tilgang til eller håndtering av penger på noen måte som kan medføre endringer i volum, mengde, plassering, eierskap, besittelse, art eller formål eller andre endringer som kan gjøre det mulig å bruke pengene, herunder porteføljeforvaltning,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/1992/02/07/77/nor/a1-duplikat-2/ledd-1/punkt-2",
+   "eier": "UTENRIKSDEPARTEMENTET",
+   "rettskilde": "Forskrift om sanksjoner i lys av situasjonen i Somalia",
+   "eli": "https://lovdata.no/eli/forskrift/1992/02/07/77/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Utenriksdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/1992/02/07/77/nor/a1-duplikat-2/ledd-1/punkt-2",
+   "term_i_teksten": "«frysing av penger»",
+   "nodetekst": "«frysing av penger»: å forhindre flytting, overføring, endring eller bruk av, tilgang til eller håndtering av penger på noen måte som kan medføre endringer i volum, mengde, plassering, eierskap, besittelse, art eller formål eller andre endringer som kan gjøre det mulig å bruke pengene, herunder porteføljeforvaltning,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forordningen menes med"
+   },
+   "paragraf": {
+    "overskrift": "",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-44",
+   "begrep_id": "8c59fb78-a5b9-4153-92e0-39974ca9314e",
+   "monster": "M1",
+   "term": "formuesgoder",
+   "lagret_definisjon": "alle typer aktiva, materielle eller immaterielle, fast eiendom eller løsøre, som ikke er penger, men som kan benyttes til å skaffe penger, varer eller tjenester,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2015/09/18/1061/nor/a1/ledd-1/punkt-5",
+   "eier": "UTENRIKSDEPARTEMENTET",
+   "rettskilde": "Forskrift om sanksjoner og restriktive tiltak vedrørende situasjonen i Den sentralafrikanske republikk",
+   "eli": "https://lovdata.no/eli/forskrift/2015/09/18/1061/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Utenriksdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2015/09/18/1061/nor/a1/ledd-1/punkt-5",
+   "term_i_teksten": "«formuesgoder»",
+   "nodetekst": "«formuesgoder»: alle typer aktiva, materielle eller immaterielle, fast eiendom eller løsøre, som ikke er penger, men som kan benyttes til å skaffe penger, varer eller tjenester,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forordning menes med"
+   },
+   "paragraf": {
+    "overskrift": "",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M1-45",
+   "begrep_id": "b9d76f0a-3b87-4476-a051-aa2d9d6fae52",
+   "monster": "M1",
+   "term": "frysing av penger",
+   "lagret_definisjon": "å forhindre flytting, overføring, endring eller bruk av, tilgang til eller håndtering av penger på noen måte som kan medføre endringer i volum, mengde, plassering, eierskap, besittelse, art eller formål eller andre endringer som kan gjøre det mulig å bruke pengene, herunder porteføljeforvaltning,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2015/12/11/1436/nor/a1/ledd-1/punkt-2",
+   "eier": "UTENRIKSDEPARTEMENTET",
+   "rettskilde": "Forskrift om restriktive tiltak mot visse personer i lys av situasjonen i Tunisia",
+   "eli": "https://lovdata.no/eli/forskrift/2015/12/11/1436/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Utenriksdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2015/12/11/1436/nor/a1/ledd-1/punkt-2",
+   "term_i_teksten": "«frysing av penger»",
+   "nodetekst": "«frysing av penger»: å forhindre flytting, overføring, endring eller bruk av, tilgang til eller håndtering av penger på noen måte som kan medføre endringer i volum, mengde, plassering, eierskap, besittelse, art eller formål eller andre endringer som kan gjøre det mulig å bruke pengene, herunder porteføljeforvaltning,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forordning menes med"
+   },
+   "paragraf": {
+    "overskrift": "",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-46",
+   "begrep_id": "235372de-899f-497d-8fd5-7bdd7b10fa41",
+   "monster": "M11",
+   "term": "barn",
+   "lagret_definisjon": "Med barn menes i denne loven en person under 18 år.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§1-6/ledd-1",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "rettskilde": "Lov om folketrygd (folketrygdloven)",
+   "eli": "https://lovdata.no/eli/lov/1997/02/28/19/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Arbeids- og inkluderingsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/1997/02/28/19/nor/§1-6/ledd-1",
+   "term_i_teksten": "barn",
+   "nodetekst": "Med barn menes i denne loven en person under 18 år.",
+   "overordnet_ledd": {
+    "overskrift": "Barn",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Formål og definisjoner m.m.",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-47",
+   "begrep_id": "b06685d4-8a68-40b4-8aec-42c6882ca059",
+   "monster": "M11",
+   "term": "gjensidighetsavtale",
+   "lagret_definisjon": "Med gjensidighetsavtale menes avtale mellom Norge og et annet land mv som gir medlemmer av det ene landets trygdeordning rett til dekning av utgifter til helsetjenester mv etter det andre landets regler under opphold eller bosetting der.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/1997/04/15/316/nor/§1/ledd-1",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "rettskilde": "Forskrift om bortfall av rett til dekning av utgifter til helsetjenester mv på grunn av gjensidighetsavtale med annet land.",
+   "eli": "https://lovdata.no/eli/forskrift/1997/04/15/316/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Arbeids- og inkluderingsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/1997/04/15/316/nor/§1/ledd-1",
+   "term_i_teksten": "gjensidighetsavtale",
+   "nodetekst": "Med gjensidighetsavtale menes avtale mellom Norge og et annet land mv som gir medlemmer av det ene landets trygdeordning rett til dekning av utgifter til helsetjenester mv etter det andre landets regler under opphold eller bosetting der.",
+   "overordnet_ledd": {
+    "overskrift": "Gjensidighetsavtale",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": null,
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-48",
+   "begrep_id": "d374699a-b695-46c4-a950-e4d604a6a213",
+   "monster": "M11",
+   "term": "nattarbeid",
+   "lagret_definisjon": "Med nattarbeid menes arbeid mellom klokken 2300 og 0600.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2022/06/03/969/nor/§14/ledd-1",
+   "eier": "Arbeids- og inkluderingsdepartementet",
+   "rettskilde": "Forskrift om arbeid i arbeidsgivers hjem og husholdning",
+   "eli": "https://lovdata.no/eli/forskrift/2022/06/03/969/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Arbeids- og inkluderingsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2022/06/03/969/nor/§14/ledd-1",
+   "term_i_teksten": "nattarbeid",
+   "nodetekst": "Med nattarbeid menes arbeid mellom klokken 2300 og 0600.",
+   "overordnet_ledd": {
+    "overskrift": "Nattarbeid",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "– Arbeidstid mv.",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-49",
+   "begrep_id": "805b9fcc-99ad-4cbf-bdbb-ad536b0d3f64",
+   "monster": "M11",
+   "term": "anonym grav",
+   "lagret_definisjon": "Med anonym grav forstås grav som ikke har noen ansvarlig, og hvor gravens plassering bare er kjent for gravplassmyndigheten.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/1997/01/10/16/nor/§15/ledd-1",
+   "eier": "Barne- og familiedepartementet",
+   "rettskilde": "Forskrift til lov om gravplasser, kremasjon og gravferd (gravplassforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/1997/01/10/16/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Barne- og familiedepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/1997/01/10/16/nor/§15/ledd-1",
+   "term_i_teksten": "anonym grav",
+   "nodetekst": "Med anonym grav forstås grav som ikke har noen ansvarlig, og hvor gravens plassering bare er kjent for gravplassmyndigheten.",
+   "overordnet_ledd": {
+    "overskrift": "Anonym grav",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Graver",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-50",
+   "begrep_id": "b82ef1d2-e89a-49ac-a09f-ded5f9104421",
+   "monster": "M11",
+   "term": "eCall",
+   "lagret_definisjon": "Tilbyder av offentlig elektronisk kommunikasjonstjeneste plikter å rute eCall og sikre overføring av datasett til utpekt mottakssentral for nødkommunikasjon. Med eCall menes et system for automatisk eller manuell varsling av trafikkulykker eller andre nødsituasjoner fra kjøretøy til en mottakssentral.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2024/12/13/76/nor/§2-11/ledd-1",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "rettskilde": "Lov om elektronisk kommunikasjon (ekomloven)",
+   "eli": "https://lovdata.no/eli/lov/2024/12/13/76/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Digitaliserings- og forvaltningsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2024/12/13/76/nor/§2-11/ledd-1",
+   "term_i_teksten": "eCall",
+   "nodetekst": "Tilbyder av offentlig elektronisk kommunikasjonstjeneste plikter å rute eCall og sikre overføring av datasett til utpekt mottakssentral for nødkommunikasjon. Med eCall menes et system for automatisk eller manuell varsling av trafikkulykker eller andre nødsituasjoner fra kjøretøy til en mottakssentral.",
+   "overordnet_ledd": {
+    "overskrift": "eCall",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Krav til tilbyder av elektroniske kommunikasjonsnett og -tjenester",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-51",
+   "begrep_id": "77702682-dacd-4da8-b283-33a35e51d25c",
+   "monster": "M11",
+   "term": "forsikringsmegling",
+   "lagret_definisjon": "Med forsikringsmegling menes forsikringsformidling som består i å gi kunden råd ut fra en analyse av et så stort antall av de på markedet disponible forsikringsløsninger som mulig, eller å presentere kunden for forsikringsløsninger fra ett eller flere forsikringsforetak, uten at det er inngått uttrykkelig avtale med forsikringsforetakene om dette.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2021/12/22/163/nor/§2-1/ledd-1",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Lov om forsikringsformidling (forsikringsformidlingsloven)",
+   "eli": "https://lovdata.no/eli/lov/2021/12/22/163/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2021/12/22/163/nor/§2-1/ledd-1",
+   "term_i_teksten": "forsikringsmegling",
+   "nodetekst": "Med forsikringsmegling menes forsikringsformidling som består i å gi kunden råd ut fra en analyse av et så stort antall av de på markedet disponible forsikringsløsninger som mulig, eller å presentere kunden for forsikringsløsninger fra ett eller flere forsikringsforetak, uten at det er inngått uttrykkelig avtale med forsikringsforetakene om dette.",
+   "overordnet_ledd": {
+    "overskrift": "Forsikringsmegling",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "De ulike typer forsikringsformidling",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-52",
+   "begrep_id": "1438e865-a617-462c-9877-4228330c4fc9",
+   "monster": "M11",
+   "term": "aksessorisk forsikringsagentvirksomhet",
+   "lagret_definisjon": "Med aksessorisk forsikringsagentvirksomhet menes forsikringsformidling som består i å tilby forsikringsavtaler på vegne av ett eller flere forsikringsforetak, og der følgende vilkår er oppfylt:",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2021/12/22/163/nor/§2-4/ledd-1",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Lov om forsikringsformidling (forsikringsformidlingsloven)",
+   "eli": "https://lovdata.no/eli/lov/2021/12/22/163/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2021/12/22/163/nor/§2-4/ledd-1",
+   "term_i_teksten": "aksessorisk forsikringsagentvirksomhet",
+   "nodetekst": "Med aksessorisk forsikringsagentvirksomhet menes forsikringsformidling som består i å tilby forsikringsavtaler på vegne av ett eller flere forsikringsforetak, og der følgende vilkår er oppfylt:",
+   "overordnet_ledd": {
+    "overskrift": "Aksessorisk forsikringsagentvirksomhet",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "De ulike typer forsikringsformidling",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-53",
+   "begrep_id": "de822a3f-f85d-456d-b514-cadc0069debe",
+   "monster": "M11",
+   "term": "godkjent denaturering",
+   "lagret_definisjon": "Med godkjent denaturering menes:",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2001/12/11/1451/nor/§3-3-5/ledd-1",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Forskrift om særavgifter",
+   "eli": "https://lovdata.no/eli/forskrift/2001/12/11/1451/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2001/12/11/1451/nor/§3-3-5/ledd-1",
+   "term_i_teksten": "godkjent denaturering",
+   "nodetekst": "Med godkjent denaturering menes:",
+   "overordnet_ledd": {
+    "overskrift": "Godkjent denaturering",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Omsetning, bruk og avgift på teknisk etanol (etylalkohol) og etanolholdige preparater",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-54",
+   "begrep_id": "9e1a15d4-3b82-4e0e-901d-e6b14d0f35df",
+   "monster": "M11",
+   "term": "militære etterforskere",
+   "lagret_definisjon": "Med militære etterforskere menes etterforskere ved militærpolitiets spesialiserte etterforskningsenheter.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2023/11/24/85/nor/§21/ledd-1",
+   "eier": "Forsvarsdepartementet",
+   "rettskilde": "Lov om militær politimyndighet (militærpolitiloven)",
+   "eli": "https://lovdata.no/eli/lov/2023/11/24/85/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Forsvarsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2023/11/24/85/nor/§21/ledd-1",
+   "term_i_teksten": "militære etterforskere",
+   "nodetekst": "Med militære etterforskere menes etterforskere ved militærpolitiets spesialiserte etterforskningsenheter.",
+   "overordnet_ledd": {
+    "overskrift": "Militære etterforskere",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Etterforskning",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-55",
+   "begrep_id": "73d88f37-e3ba-4d87-975e-7a61ecd4f945",
+   "monster": "M11",
+   "term": "kurs i nasjonale fag",
+   "lagret_definisjon": "Bestått kurs i nasjonale fag er et vilkår for å få rett til autorisasjon for alle helsepersonellgrupper etter helsepersonelloven § 48 først ledd. Med kurs i nasjonale fag menes kurs i oppbygning og organisering av norsk helse- og omsorgstjeneste, helse-, trygde- og sosialrett, kulturforståelse og nasjonale satsningsområder.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2016/12/19/1732/nor/§5/ledd-1",
+   "eier": "Helse- og omsorgsdepartementet",
+   "rettskilde": "Forskrift om tilleggskrav for autorisasjon for helsepersonell med yrkeskvalifikasjoner fra land utenfor EØS og Sveits",
+   "eli": "https://lovdata.no/eli/forskrift/2016/12/19/1732/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Helse- og omsorgsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2016/12/19/1732/nor/§5/ledd-1",
+   "term_i_teksten": "kurs i nasjonale fag",
+   "nodetekst": "Bestått kurs i nasjonale fag er et vilkår for å få rett til autorisasjon for alle helsepersonellgrupper etter helsepersonelloven § 48 først ledd. Med kurs i nasjonale fag menes kurs i oppbygning og organisering av norsk helse- og omsorgstjeneste, helse-, trygde- og sosialrett, kulturforståelse og nasjonale satsningsområder.",
+   "overordnet_ledd": {
+    "overskrift": "Kurs i nasjonale fag",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": null,
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-56",
+   "begrep_id": "3e2c6f72-cada-47a8-95fd-b73215f2c9ea",
+   "monster": "M11",
+   "term": "internkontroll",
+   "lagret_definisjon": "Med internkontroll menes systematiske tiltak som fremmer god forskning og som sikrer at forskningen planlegges, organiseres, gjennomføres og avsluttes i samsvar med krav fastsatt i eller i medhold av helseforskningsloven.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2009/07/01/955/nor/§4/ledd-1",
+   "eier": "Helse- og omsorgsdepartementet",
+   "rettskilde": "Forskrift om organisering av medisinsk og helsefaglig forskning",
+   "eli": "https://lovdata.no/eli/forskrift/2009/07/01/955/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Helse- og omsorgsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2009/07/01/955/nor/§4/ledd-1",
+   "term_i_teksten": "internkontroll",
+   "nodetekst": "Med internkontroll menes systematiske tiltak som fremmer god forskning og som sikrer at forskningen planlegges, organiseres, gjennomføres og avsluttes i samsvar med krav fastsatt i eller i medhold av helseforskningsloven.",
+   "overordnet_ledd": {
+    "overskrift": "Internkontroll",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": null,
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-57",
+   "begrep_id": "66b38569-032d-477a-bfd3-08c869f319b5",
+   "monster": "M11",
+   "term": "behandlingsansvarlig",
+   "lagret_definisjon": "Med behandlingsansvarlig menes den som etter lov eller forskrift, alene eller sammen med andre, bestemmer formålet med behandlingen og hvilke hjelpemidler som skal brukes.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§4b/ledd-1",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "rettskilde": "Lov om gjennomføring av straff mv. (straffegjennomføringsloven)",
+   "eli": "https://lovdata.no/eli/lov/2001/05/18/21/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Justis- og beredskapsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2001/05/18/21/nor/§4b/ledd-1",
+   "term_i_teksten": "behandlingsansvarlig",
+   "nodetekst": "Med behandlingsansvarlig menes den som etter lov eller forskrift, alene eller sammen med andre, bestemmer formålet med behandlingen og hvilke hjelpemidler som skal brukes.",
+   "overordnet_ledd": {
+    "overskrift": "Behandlingsansvarlig",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Kapittel 1 A. Behandling av personopplysninger i kriminalomsorgen",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-58",
+   "begrep_id": "e8feac70-e44e-425b-8d64-6bfe49620219",
+   "monster": "M11",
+   "term": "de nærmeste",
+   "lagret_definisjon": "Med de nærmeste menes",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2005/05/20/28/nor/§9/ledd-1",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "rettskilde": "Lov om straff (straffeloven)",
+   "eli": "https://lovdata.no/eli/lov/2005/05/20/28/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Justis- og beredskapsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2005/05/20/28/nor/§9/ledd-1",
+   "term_i_teksten": "de nærmeste",
+   "nodetekst": "Med de nærmeste menes",
+   "overordnet_ledd": {
+    "overskrift": "De nærmeste",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Legaldefinisjoner mv.",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-59",
+   "begrep_id": "77022f64-0190-4b1b-9419-1716a9a8b1a4",
+   "monster": "M11",
+   "term": "ilandføring fra det åpne hav",
+   "lagret_definisjon": "Med ilandføring fra det åpne hav forstås transport til en stat av eksemplarer av arter fanget i havområder, inkludert luftrommet over havet, havbunnen og undergrunnen under havet, som ikke er underlagt noen stats nasjonale jurisdiksjon.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2018/06/15/889/nor/§6/ledd-1",
+   "eier": "Klima- og miljødepartementet",
+   "rettskilde": "Forskrift om innførsel, utførsel, besittelse mv. av truede arter av vill fauna og flora (CITES-forskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2018/06/15/889/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Klima- og miljødepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2018/06/15/889/nor/§6/ledd-1",
+   "term_i_teksten": "ilandføring fra det åpne hav",
+   "nodetekst": "Med ilandføring fra det åpne hav forstås transport til en stat av eksemplarer av arter fanget i havområder, inkludert luftrommet over havet, havbunnen og undergrunnen under havet, som ikke er underlagt noen stats nasjonale jurisdiksjon.",
+   "overordnet_ledd": {
+    "overskrift": "Ilandføring fra det åpne hav",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Innførsel, utførsel, innenlands besittelse mv.",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-60",
+   "begrep_id": "b6b6aeea-58ba-4e22-8131-43e667d1dbf0",
+   "monster": "M11",
+   "term": "arealplan",
+   "lagret_definisjon": "Med arealplan menes en reguleringsplan, arealdelen til kommuneplanen eller en regional plan med arealsoner. En arealplan omfatter",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2025/01/20/52/nor/§9/ledd-1",
+   "eier": "Kommunal- og distriktsdepartementet",
+   "rettskilde": "Forskrift om kart, stedfestet informasjon, arealformål og kommunalt planregister (kart- og planforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2025/01/20/52/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kommunal- og distriktsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2025/01/20/52/nor/§9/ledd-1",
+   "term_i_teksten": "arealplan",
+   "nodetekst": "Med arealplan menes en reguleringsplan, arealdelen til kommuneplanen eller en regional plan med arealsoner. En arealplan omfatter",
+   "overordnet_ledd": {
+    "overskrift": "Arealplan",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Framstilling av arealplan",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-61",
+   "begrep_id": "f9c2ca15-cbfa-4aac-9def-f36f29e961f9",
+   "monster": "M11",
+   "term": "inntektsbortfall",
+   "lagret_definisjon": "Med inntektsbortfall menes differansen mellom budsjetterte inntekter og de faktiske inntektene. Ved beregning av inntektsbortfallet skal bortfalte kostnader og kostnader som kompenseres gjennom andre offentlige tilskuddsordninger knyttet til covid-19, trekkes fra.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§2-2/ledd-1",
+   "eier": "Kultur- og likestillingsdepartementet",
+   "rettskilde": "Forskrift om midlertidig kompensasjonsordning for frivillighets- og idrettssektoren som følge av covid-19-utbruddet",
+   "eli": "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kultur- og likestillingsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2020/10/16/2084/nor/§2-2/ledd-1",
+   "term_i_teksten": "inntektsbortfall",
+   "nodetekst": "Med inntektsbortfall menes differansen mellom budsjetterte inntekter og de faktiske inntektene. Ved beregning av inntektsbortfallet skal bortfalte kostnader og kostnader som kompenseres gjennom andre offentlige tilskuddsordninger knyttet til covid-19, trekkes fra.",
+   "overordnet_ledd": {
+    "overskrift": "Inntektsbortfall",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Vilkår for tilskudd",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-62",
+   "begrep_id": "e4f86f17-40d7-46e5-bfa6-3ab1113a5cee",
+   "monster": "M11",
+   "term": "direkte forskjellsbehandling",
+   "lagret_definisjon": "Med direkte forskjellsbehandling menes at en person behandles dårligere enn andre blir, har blitt eller ville blitt behandlet i en tilsvarende situasjon, på grunn av forhold som nevnt i § 6 første ledd.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2017/06/16/51/nor/§7/ledd-1",
+   "eier": "Kultur- og likestillingsdepartementet",
+   "rettskilde": "Lov om likestilling og forbud mot diskriminering (likestillings- og diskrimineringsloven)",
+   "eli": "https://lovdata.no/eli/lov/2017/06/16/51/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kultur- og likestillingsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2017/06/16/51/nor/§7/ledd-1",
+   "term_i_teksten": "direkte forskjellsbehandling",
+   "nodetekst": "Med direkte forskjellsbehandling menes at en person behandles dårligere enn andre blir, har blitt eller ville blitt behandlet i en tilsvarende situasjon, på grunn av forhold som nevnt i § 6 første ledd.",
+   "overordnet_ledd": {
+    "overskrift": "Direkte forskjellsbehandling",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Forbud mot å diskriminere",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-63",
+   "begrep_id": "e29a85f8-d38b-4276-931f-d714f282f557",
+   "monster": "M11",
+   "term": "fellesgrader",
+   "lagret_definisjon": "Med fellesgrader menes et samarbeid mellom flere institusjoner der alle i fellesskap har ansvar for opptak, veiledning, gradstildeling og annet som er beskrevet i forskriften. Samarbeidet organiseres normalt i et konsortium og reguleres i avtale mellom konsortiedeltakerne.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2026/05/07/1167/nor/§21-2/ledd-1",
+   "eier": "Kunnskapsdepartementet",
+   "rettskilde": "Forskrift for graden philosophiae doctor (ph.d.) ved Nord universitet",
+   "eli": "https://lovdata.no/eli/forskrift/2026/05/07/1167/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kunnskapsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2026/05/07/1167/nor/§21-2/ledd-1",
+   "term_i_teksten": "fellesgrader",
+   "nodetekst": "Med fellesgrader menes et samarbeid mellom flere institusjoner der alle i fellesskap har ansvar for opptak, veiledning, gradstildeling og annet som er beskrevet i forskriften. Samarbeidet organiseres normalt i et konsortium og reguleres i avtale mellom konsortiedeltakerne.",
+   "overordnet_ledd": {
+    "overskrift": "Fellesgrader",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": null,
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-64",
+   "begrep_id": "16e1c2af-2e40-4e2a-89b9-67e70d039388",
+   "monster": "M11",
+   "term": "studierett",
+   "lagret_definisjon": "(1) Med studierett menes adgang til all undervisning innen studieprogrammet eller emnet i henhold til studieplanen eller emnebeskrivelsen, samt rett og normalt plikt til å gjennomføre eksamen i henhold til den vurderingsform som er fastsatt for studenter, jf. § 19 sjette ledd.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2005/06/22/833/nor/§17/ledd-1",
+   "eier": "Kunnskapsdepartementet",
+   "rettskilde": "Forskrift om studier og eksamen ved Universitetet i Agder",
+   "eli": "https://lovdata.no/eli/forskrift/2005/06/22/833/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Kunnskapsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2005/06/22/833/nor/§17/ledd-1",
+   "term_i_teksten": "studierett",
+   "nodetekst": "(1) Med studierett menes adgang til all undervisning innen studieprogrammet eller emnet i henhold til studieplanen eller emnebeskrivelsen, samt rett og normalt plikt til å gjennomføre eksamen i henhold til den vurderingsform som er fastsatt for studenter, jf. § 19 sjette ledd.",
+   "overordnet_ledd": {
+    "overskrift": "Studierett",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Studierett. Tap av studierett",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-65",
+   "begrep_id": "1b1aaaf7-3c12-49c9-8f3a-8870c43bdb49",
+   "monster": "M11",
+   "term": "siida",
+   "lagret_definisjon": "Med siida forstås i denne lov en gruppe av reineiere som utøver reindrift i fellesskap på bestemte arealer. Denne lov skiller mellom sommersiida og vintersiida. En sommersiida utøver reindrift i fellesskap i hovedsak på sommer- og høstbeiteområdene. En vintersiida utøver reindrift i fellesskap i hovedsak på vinter- og vårbeiteområdene.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2007/06/15/40/nor/§51/ledd-1",
+   "eier": "Landbruks- og matdepartementet",
+   "rettskilde": "Lov om reindrift (reindriftsloven)",
+   "eli": "https://lovdata.no/eli/lov/2007/06/15/40/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Landbruks- og matdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2007/06/15/40/nor/§51/ledd-1",
+   "term_i_teksten": "siida",
+   "nodetekst": "Med siida forstås i denne lov en gruppe av reineiere som utøver reindrift i fellesskap på bestemte arealer. Denne lov skiller mellom sommersiida og vintersiida. En sommersiida utøver reindrift i fellesskap i hovedsak på sommer- og høstbeiteområdene. En vintersiida utøver reindrift i fellesskap i hovedsak på vinter- og vårbeiteområdene.",
+   "overordnet_ledd": {
+    "overskrift": "Siida",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Siida",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-66",
+   "begrep_id": "21f7279e-5195-4f2c-a765-b619f4ca77b4",
+   "monster": "M11",
+   "term": "produsentsammenslutning",
+   "lagret_definisjon": "Med produsentsammenslutning menes samarbeid mellom enkeltprodusenter med det formålet å samordne leveranser av poteter og grønnsaker.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/12/21/1745/nor/§2/ledd-1",
+   "eier": "Landbruks- og matdepartementet",
+   "rettskilde": "Forskrift om tilskudd til etablering og drift av produsentsammenslutninger for potet- og grønnsaksprodusenter.",
+   "eli": "https://lovdata.no/eli/forskrift/2004/12/21/1745/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Landbruks- og matdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2004/12/21/1745/nor/§2/ledd-1",
+   "term_i_teksten": "produsentsammenslutning",
+   "nodetekst": "Med produsentsammenslutning menes samarbeid mellom enkeltprodusenter med det formålet å samordne leveranser av poteter og grønnsaker.",
+   "overordnet_ledd": {
+    "overskrift": "Produsentsammenslutning",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": null,
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-67",
+   "begrep_id": "7d05610b-d35f-415b-b00a-f5a0f2491586",
+   "monster": "M11",
+   "term": "maritimt sikringsnivå",
+   "lagret_definisjon": "(1) Med maritimt sikringsnivå menes en angivelse av graden av risiko for at en sikringshendelse vil bli forsøkt utført eller vil inntreffe. Kystverket fastsetter det maritime sikringsnivå som havneanlegg skal operere på.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2013/05/29/538/nor/§4/ledd-1",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikring av havneanlegg",
+   "eli": "https://lovdata.no/eli/forskrift/2013/05/29/538/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2013/05/29/538/nor/§4/ledd-1",
+   "term_i_teksten": "maritimt sikringsnivå",
+   "nodetekst": "(1) Med maritimt sikringsnivå menes en angivelse av graden av risiko for at en sikringshendelse vil bli forsøkt utført eller vil inntreffe. Kystverket fastsetter det maritime sikringsnivå som havneanlegg skal operere på.",
+   "overordnet_ledd": {
+    "overskrift": "Maritimt sikringsnivå",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "– Generelle bestemmelser",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-68",
+   "begrep_id": "7e1b76a6-3221-46ac-ac52-88d3934002bc",
+   "monster": "M11",
+   "term": "maritimt sikringsnivå",
+   "lagret_definisjon": "(1) Med maritimt sikringsnivå menes en angivelse av graden av risiko for at en sikringshendelse vil bli forsøkt utført eller vil inntreffe. Kystverket fastsetter det maritime sikringsnivå som havner skal operere på.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2013/05/29/539/nor/§5/ledd-1",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikring av havner",
+   "eli": "https://lovdata.no/eli/forskrift/2013/05/29/539/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/forskrift/2013/05/29/539/nor/§5/ledd-1",
+   "term_i_teksten": "maritimt sikringsnivå",
+   "nodetekst": "(1) Med maritimt sikringsnivå menes en angivelse av graden av risiko for at en sikringshendelse vil bli forsøkt utført eller vil inntreffe. Kystverket fastsetter det maritime sikringsnivå som havner skal operere på.",
+   "overordnet_ledd": {
+    "overskrift": "Maritimt sikringsnivå",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "– Generelle bestemmelser",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-69",
+   "begrep_id": "ffff424b-25aa-4810-be92-7b01d44273bd",
+   "monster": "M11",
+   "term": "ikke-leverbar postsending",
+   "lagret_definisjon": "Tilbyderen skal sikre forsvarlig behandling av ikke-leverbar postsending. Med ikke-leverbar postsending menes postsending som grunnet feilaktig eller mangelfull adressering ikke kan formidles til verken mottakeren eller avsenderen.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2015/09/04/91/nor/§27/ledd-1",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Lov om posttjenester (postloven)",
+   "eli": "https://lovdata.no/eli/lov/2015/09/04/91/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2015/09/04/91/nor/§27/ledd-1",
+   "term_i_teksten": "ikke-leverbar postsending",
+   "nodetekst": "Tilbyderen skal sikre forsvarlig behandling av ikke-leverbar postsending. Med ikke-leverbar postsending menes postsending som grunnet feilaktig eller mangelfull adressering ikke kan formidles til verken mottakeren eller avsenderen.",
+   "overordnet_ledd": {
+    "overskrift": "Ikke-leverbar postsending",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": "Generelle bestemmelser",
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  },
+  {
+   "nr": "M11-70",
+   "begrep_id": "b592b2bd-c46f-419a-a4cd-151c33abbc3e",
+   "monster": "M11",
+   "term": "overgangsperioden",
+   "lagret_definisjon": "Med overgangsperioden menes i loven her perioden fra Storbritannias uttreden av EU til og med 31. desember 2020.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2019/03/29/8/nor/§2/ledd-1",
+   "eier": "UTENRIKSDEPARTEMENTET",
+   "rettskilde": "Lov om en overgangsperiode ved Storbritannias uttreden av EU",
+   "eli": "https://lovdata.no/eli/lov/2019/03/29/8/nor",
+   "doctype": "act",
+   "ansvarlig_departement": [
+    "Utenriksdepartementet"
+   ],
+   "vedtatt_av": null,
+   "forekomst_node_eid": "https://lovdata.no/eli/lov/2019/03/29/8/nor/§2/ledd-1",
+   "term_i_teksten": "overgangsperioden",
+   "nodetekst": "Med overgangsperioden menes i loven her perioden fra Storbritannias uttreden av EU til og med 31. desember 2020.",
+   "overordnet_ledd": {
+    "overskrift": "Overgangsperioden",
+    "tekst": null
+   },
+   "paragraf": {
+    "overskrift": null,
+    "tekst": ""
+   },
+   "antall_forekomster": 1
+  }
+ ]
+}

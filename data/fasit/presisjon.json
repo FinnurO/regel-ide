@@ -37,6 +37,60 @@
       "merknad": "Ikke målt på regelen som er bygget. Forslagene regnes ut ved lesing og lagres ikke, så ingen nøkkel finnes i basen. Juristen sa i runde 2 at den presiserte regelen ville gitt 8 forslag, 5 riktige, på de samme dataene (en gjennomgang på papiret, ikke en måling)."
     },
     {
+      "id": "begrepsregister-forekomst-m1",
+      "navn": "Begreper fra definisjonslister (mønster M1, «I loven her menes med: a) X: …»), laget av taggingen (#574)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "begreper.oppdagelses_kilde",
+          "prefiks": "forekomst:M1"
+        }
+      ],
+      "maling": {
+        "riktige": 43,
+        "n": 45,
+        "presisjon": 0.956,
+        "wilson95": [
+          0.85,
+          0.99
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/begrepsregister-utkast/runde1-jurist.md",
+        "utvalg": "45 begreper trukket stratifisert per departement (minst 2 per departement) av 4 312 i den delte basen 2026-12-24 (frø 2412, begrepsregister-utkast/utvalg.json). Hvert begrep er vurdert på fire kriterier: reelt definert begrep, termen riktig avgrenset, hjemmelen riktig og eieren riktig. Riktig betyr at alle fire holder.",
+        "sak": "begrepsregisteret på nettsiden",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Begge feilene er termen: en forkortelse eller en engelsk term i parentes rett før kolon er tatt med i termen («rettsgebyr (R)»). 131 av de 4 312 termene slutter med en parentes (telt i den delte basen 2026-12-24), så feilen er systematisk og kan rettes i uttrekket. Definisjon, hjemmel og eier holdt i alle 45. Sidefunn: virkeområdet settes til hele dokumentet også når definisjonen gjelder et kapittel eller en forordning."
+    },
+    {
+      "id": "begrepsregister-forekomst-m11",
+      "navn": "Begreper fra egne definisjonsbestemmelser (mønster M11, «Med X menes …»), laget av taggingen (#574)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "begreper.oppdagelses_kilde",
+          "prefiks": "forekomst:M11"
+        }
+      ],
+      "maling": {
+        "riktige": 25,
+        "n": 25,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.87,
+          1.0
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/begrepsregister-utkast/runde1-jurist.md",
+        "utvalg": "25 begreper trukket stratifisert per departement (minst 1 per departement) av 111 i den delte basen 2026-12-24 (frø 2412, begrepsregister-utkast/utvalg.json). Samme fire kriterier som M1.",
+        "sak": "begrepsregisteret på nettsiden",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ingen feil. Sidefunn: den lagrede definisjonen er hele leddet (med pliktsetninger) i 6 av 25, og bare innledningen før en punktliste i 4 av 25."
+    },
+    {
       "id": "disposisjonstype",
       "navn": "Disposisjonstype for rettskilden (oppretting, nedleggelse, delegering …) (#395)",
       "art": "maskinregel",

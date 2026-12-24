@@ -109,6 +109,7 @@ generisk 26 261, klasse 4 865, rolle 7, område 16 299, geografisk kommune 487, 
 kjøring ga 0 nye. Reglene fra runde 2 tar bort noen hundre klasse- og områdetagger (anslag), så tallene i tørrkjøringen blir noe lavere.
 
 6. Eksporter nettsiden på nytt: `python -I nettside/tools/eksporter-taggeksempel.py --database regelide --api http://localhost:5187 --bruker-id <id>`.
+7. [Ny, 2026-12-24] Eksporter begrepsregisteret (§9): `python -I nettside/tools/eksporter-begrepsregister.py --api http://localhost:5187 --bruker-id <id>`.
 
 ## 8. Presisjon
 
@@ -140,3 +141,22 @@ som feil. Wilson 95 % står i `data/fasit/presisjon.json` (`tagging-alle-lag-*`)
 
 Sperrene `omradebetydning`, `institusjon_foran` og `lovtittel` kom etter målingen. De ville ha stoppet 9 av de 16 feilene og usikre i utvalget (klasse-03, -07, -09, -12, -18 og -24, aktor-25, omrade-21 og -24), og
 er ikke målt på nytt. Det åpne modellspørsmålet: dekker klassen «kommune» også kommunens territorium? Gjør den det, er 5 av klassefeilene riktige.
+
+## 9. Begrepsregisteret på nettsiden (oppdraget 2026-12-24)
+
+Begrepene som §4 lager av definisjonsbestemmelsene, har status `utkast` og godkjenning `maskinelt_foreslatt`, og `GET /api/begreper` viser dem
+ikke (den viser brukerens egne begreper og de delte nodebegrepene, fordi den mater taggvelgeren). Prosjekteierens avgjørelse 2026-12-24: de skal
+med på nettsiden, merket «maskinelt foreslått», etter at presisjonen er målt.
+
+- **Leseendepunktene** (`BegrepsregisterLeseTjeneste`, bare lesing, krever ingen bruker): `GET /api/begreper/register` gir alle begrepene unntatt
+  aktørenes navneformer og de avviste, med visningsstatus (`maskinelt_foreslatt` går foran `publisert`, ellers statusen), eier, rettskilden
+  begrepet er definert i, antall delte tagger og rettskilder (kilde fasit, mønster, KI eller forekomst, §2) og merket med målt presisjon
+  (`LeddMerke.ForBegrep`, presisjonsfeltet `begreper.oppdagelses_kilde`). `GET /api/begreper/register/tagget-i` gir per begrep rettskildene og
+  leddene med antall tagger. Begge tar `?eier=<id>` eller `?eier=ingen`. `GET /api/begreper` er uendret.
+- **Presisjonen** er målt av juristagenten på 70 begreper, stratifisert per departement (frø 2412, `data/fasit/begrepsregister-utkast/`), på fire
+  kriterier: reelt definert begrep, termen riktig avgrenset, hjemmelen riktig og eieren riktig. M1 (definisjonslister): 43/45, 0,96
+  (0,85–0,99). M11 (egne definisjonsbestemmelser): 25/25, 1,00 (0,87–1,00). Begge feilene er en parentes rett før kolon som er tatt med i termen
+  («rettsgebyr (R)»); 131 av 4 312 M1-termer slutter med en parentes. Ingen uenighet sto igjen etter svaret (`svar-modellerer.md`).
+- **Terskelen** er den samme som for skjemaene (docs/09 §66): en regel under 0,9, eller med nedre grense under 0,8, kommer ikke på nettsiden som
+  begreper. Eksporten teller dem i `underTerskel` med grunnen. Per 2026-12-24 er ingen under terskelen.
+
