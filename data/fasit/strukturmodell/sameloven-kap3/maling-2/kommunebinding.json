@@ -1,0 +1,225 @@
+{
+ "beskrivelse": "M-kantene fra enkeltkommuner og fylkeskommuner til gruppene i forvaltningsområdet for samiske språk i den delte basen 2026-12-24 (kommunebinding.sql). Kontrolleres mot forskrift 2005-06-17-657 § 1.",
+ "kanter": [
+  {
+   "gruppe": "forvaltningsområdet for samiske språk",
+   "medlem": "FINNMARK FYLKESKOMMUNE",
+   "kommunenummer": null,
+   "organisasjonsnummer": "830090282",
+   "forvaltningsniva": "fylkeskommune",
+   "status": "manuelt_foreslatt",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2"
+  },
+  {
+   "gruppe": "forvaltningsområdet for samiske språk",
+   "medlem": "NORDLAND FYLKESKOMMUNE",
+   "kommunenummer": null,
+   "organisasjonsnummer": "964982953",
+   "forvaltningsniva": "fylkeskommune",
+   "status": "manuelt_foreslatt",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2"
+  },
+  {
+   "gruppe": "forvaltningsområdet for samiske språk",
+   "medlem": "TROMS FYLKESKOMMUNE",
+   "kommunenummer": null,
+   "organisasjonsnummer": "930068128",
+   "forvaltningsniva": "fylkeskommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2"
+  },
+  {
+   "gruppe": "forvaltningsområdet for samiske språk",
+   "medlem": "TRØNDELAG FYLKESKOMMUNE",
+   "kommunenummer": null,
+   "organisasjonsnummer": "817920632",
+   "forvaltningsniva": "fylkeskommune",
+   "status": "manuelt_foreslatt",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2"
+  },
+  {
+   "gruppe": "fylkeskommune i forvaltningsområdet for samiske språk",
+   "medlem": "FINNMARK FYLKESKOMMUNE",
+   "kommunenummer": null,
+   "organisasjonsnummer": "830090282",
+   "forvaltningsniva": "fylkeskommune",
+   "status": "maskinelt_foreslatt",
+   "oppdagelses_kilde": "fasit:sameloven-kap3:m06",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2"
+  },
+  {
+   "gruppe": "fylkeskommune i forvaltningsområdet for samiske språk",
+   "medlem": "NORDLAND FYLKESKOMMUNE",
+   "kommunenummer": null,
+   "organisasjonsnummer": "964982953",
+   "forvaltningsniva": "fylkeskommune",
+   "status": "maskinelt_foreslatt",
+   "oppdagelses_kilde": "fasit:sameloven-kap3:m07",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2"
+  },
+  {
+   "gruppe": "fylkeskommune i forvaltningsområdet for samiske språk",
+   "medlem": "TROMS FYLKESKOMMUNE",
+   "kommunenummer": null,
+   "organisasjonsnummer": "930068128",
+   "forvaltningsniva": "fylkeskommune",
+   "status": "maskinelt_foreslatt",
+   "oppdagelses_kilde": "fasit:sameloven-kap3:m05",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2"
+  },
+  {
+   "gruppe": "fylkeskommune i forvaltningsområdet for samiske språk",
+   "medlem": "TRØNDELAG FYLKESKOMMUNE",
+   "kommunenummer": null,
+   "organisasjonsnummer": "817920632",
+   "forvaltningsniva": "fylkeskommune",
+   "status": "maskinelt_foreslatt",
+   "oppdagelses_kilde": "fasit:sameloven-kap3:m08",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-2"
+  },
+  {
+   "gruppe": "språkstimuleringskommuner",
+   "medlem": "SALTDAL KOMMUNE",
+   "kommunenummer": "1840",
+   "organisasjonsnummer": "972417734",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkutviklingskommuner",
+   "medlem": "DEANU GIELDA / TANA KOMMUNE",
+   "kommunenummer": "5628",
+   "organisasjonsnummer": "943505527",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkutviklingskommuner",
+   "medlem": "GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE",
+   "kommunenummer": "5612",
+   "organisasjonsnummer": "945475056",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkutviklingskommuner",
+   "medlem": "KARASJOGA GIELDA / KARASJOK KOMMUNE",
+   "kommunenummer": "5610",
+   "organisasjonsnummer": "963376030",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkutviklingskommuner",
+   "medlem": "UNJARGGA GIELDA / NESSEBY KOMMUNE",
+   "kommunenummer": "5636",
+   "organisasjonsnummer": "839953062",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkvitaliseringskommuner",
+   "medlem": "DIELDDANUORI SUOHKAN - TJELDSUND KOMMUNE",
+   "kommunenummer": "5512",
+   "organisasjonsnummer": "959469326",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkvitaliseringskommuner",
+   "medlem": "GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI",
+   "kommunenummer": "5540",
+   "organisasjonsnummer": "940363586",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkvitaliseringskommuner",
+   "medlem": "HAMARØY KOMMUNE",
+   "kommunenummer": "1875",
+   "organisasjonsnummer": "970542507",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkvitaliseringskommuner",
+   "medlem": "HATTFJELLDAL KOMMUNE",
+   "kommunenummer": "1826",
+   "organisasjonsnummer": "944716904",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkvitaliseringskommuner",
+   "medlem": "LAVANGEN KOMMUNE LOABÁGA SUOHKAN",
+   "kommunenummer": "5518",
+   "organisasjonsnummer": "959469881",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkvitaliseringskommuner",
+   "medlem": "PORSANGER KOMMUNE",
+   "kommunenummer": "5622",
+   "organisasjonsnummer": "959411735",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkvitaliseringskommuner",
+   "medlem": "RØROS KOMMUNE",
+   "kommunenummer": "5025",
+   "organisasjonsnummer": "939898743",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkvitaliseringskommuner",
+   "medlem": "RØYRVIK KOMMUNE",
+   "kommunenummer": "5043",
+   "organisasjonsnummer": "964982120",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  },
+  {
+   "gruppe": "språkvitaliseringskommuner",
+   "medlem": "SNÅSA KOMMUNE",
+   "kommunenummer": "5041",
+   "organisasjonsnummer": "964982031",
+   "forvaltningsniva": "kommune",
+   "status": "godkjent",
+   "oppdagelses_kilde": "manuell",
+   "hjemmel_eid": "https://lovdata.no/eli/forskrift/2005/06/17/657/nor/§1/ledd-1"
+  }
+ ]
+}
