@@ -1,0 +1,1019 @@
+{
+ "agent": "a2",
+ "dato": "2026-12-24",
+ "vurderinger": [
+  {
+   "id": "k01",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-2 første ledd første punktum: «skal oversettes ... av det departementet som har ansvaret for loven eller forskriften». Klassen departement, skal, objekt med vilkåret «av særlig interesse» og avgrensningen til eget ansvarsområde stemmer. Fortolkning er forsvarlig fordi passivformen ikke er en ordform i typetabellen."
+  },
+  {
+   "id": "k03",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-2 annet ledd: kunngjøringer som særlig retter seg mot befolkningen i forvaltningsområdet, skal skje på samisk og norsk; ansvaret hos organet som kunngjør. Klassen etter § 3-1 nr. 2 er riktig, og til = forvaltningsområdet er gruppen plikten gjelder etter konvensjonen."
+  },
+  {
+   "id": "k04",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-2 tredje ledd: skjema til bruk overfor offentlig organ i forvaltningsområdet, ansvaret hos organet som utarbeider skjemaet. Unntaket for landsomfattende organer er lest som skjema til bruk overfor slike organer, noe ordlyden («Dette gjelder») bærer best. Fortolkning passer fordi unntaket må tolkes."
+  },
+  {
+   "id": "k05",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-3 første ledd første punktum gir rett til skriftlig svar ved henvendelse til språkutviklingskommune. F hos kommunekategorien, modalitet null og fortolkning følger konvensjonen; fjerde ledd om språket er riktig tatt med."
+  },
+  {
+   "id": "k06",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Samme som k05 for språkvitaliseringskommunene, som teksten nevner uttrykkelig i § 3-3 første ledd første punktum."
+  },
+  {
+   "id": "k08",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-3 første ledd annet punktum: statlig organ med språkutviklings- eller språkvitaliseringskommune i tjenestekretsen. Klassen er presis (ikke språkstimuleringskommuner), og unntaket for landsomfattende organer i femte ledd er tatt med."
+  },
+  {
+   "id": "k11",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-3 annet ledd annet punktum: lokalt statlig organ med tjenestekrets i en språkutviklingskommune skal gi samtidig muntlig svar. til = språkutviklingskommuner skiller dette fra tredje ledd; unntaket for oppdrag utenfor kontoret (tredje punktum) er med."
+  },
+  {
+   "id": "k12",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-3 tredje ledd første punktum: muntlig svar (ikke samtidig) ved henvendelse til språkvitaliseringskommune. Unntaket i tredje punktum og språket etter fjerde ledd er riktig gjengitt; «uten krav om samtidig svar» er en forsvarlig motsetningsslutning fra annet ledd."
+  },
+  {
+   "id": "k13",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-3 tredje ledd annet punktum: fylkeskommunal tannklinikk med tjenestekrets i språkvitaliseringskommune skal gi muntlig svar. Klasse, til, ledd og unntak stemmer."
+  },
+  {
+   "id": "k14",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-3 tredje ledd annet punktum for lokalt statlig organ med tjenestekrets i språkvitaliseringskommune. Klasse, til = språkvitaliseringskommuner, ledd og unntak stemmer."
+  },
+  {
+   "id": "k15",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-3 a: organer omfattet av § 3-3 skal aktivt informere om retten til å bruke samisk; språkutviklingskommunene er omfattet av § 3-3 første og annet ledd. F veiledning med skal er riktig (informasjon til dem som skal bruke rettighetene)."
+  },
+  {
+   "id": "k17",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Fylkeskommunene i forvaltningsområdet er omfattet av § 3-3 første ledd og dermed av informasjonsplikten i § 3-3 a. Klasse, type og modalitet stemmer."
+  },
+  {
+   "id": "k18",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Statlige organer med språkutviklings- eller språkvitaliseringskommune i tjenestekretsen er omfattet av § 3-3 første ledd og dermed § 3-3 a. Riktig klasse; fortolkning passer fordi hvem som er omfattet, må utledes via henvisningen."
+  },
+  {
+   "id": "k21",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Domstolene i § 3-4 er uttrykkelig nevnt i henvisningen i § 3-3 a. Riktig."
+  },
+  {
+   "id": "k22",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Husleietvistutvalget er omfattet av § 3-4 a, som § 3-3 a viser til. Riktig navngitt aktør."
+  },
+  {
+   "id": "k25",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 første ledd nr. 1 første punktum: enhver kan inngi prosesskriv mv. på samisk. F hos domstolen med modalitet null følger konvensjonen; oversettelsesplikten i annet punktum hører til en egen kant."
+  },
+  {
+   "id": "k27",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 første ledd nr. 2: muntlig henvendelse på samisk der rettergangslovgivningen tillater det, og krav om nedtegnelse på samisk. Objektet nevner ikke uttrykkelig vilkåret «Har domstolen plikt til å nedtegne», men «nedtegnelse» forutsetter det; fristregelen og henvisningen til nr. 1 er med."
+  },
+  {
+   "id": "k28",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 første ledd nr. 3: rett til å tale samisk i rettsmøter, tolk når noen som ikke kan samisk deltar. Riktig gjengitt."
+  },
+  {
+   "id": "k29b",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 første ledd nr. 3 annet punktum: «en tolk som retten har oppnevnt eller godkjent». Godkjenningen av tolken er K godkjenning hos retten; normalisering passer fordi ordet «godkjent» står i teksten."
+  },
+  {
+   "id": "k30",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 første ledd nr. 4: rettens leder kan bestemme at forhandlingsspråket skal være samisk når en part begjærer det. K beslutning (domstolsavgjørelser er ikke enkeltvedtak); fra = domstolen med rettens leder i avgrensningen er akseptabelt."
+  },
+  {
+   "id": "k31",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 første ledd nr. 5 første punktum: rettens leder kan bestemme at rettsboken føres på samisk når forhandlingsspråket er samisk. Vilkåret er gjengitt; K beslutning er riktig."
+  },
+  {
+   "id": "k33",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 første ledd nr. 6: «Domstolen sørger for at rettsbøker ... oversettes til samisk når en part krever det». Normativ presens av «sørger for» gir skal og normalisering; fristregelen er med."
+  },
+  {
+   "id": "k35",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 a første punktum: § 3-4 nr. 1 og 2 gjelder også i Husleietvistutvalget. Objektet gjengir innholdet i nr. 1 og 2, også oversettelsen ved formidling til motpart."
+  },
+  {
+   "id": "k36",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 a annet punktum: nr. 3 og 4 gjelder så langt de passer ved muntlig behandling eller mekling; vilkåret er med. Nr. 4 er egentlig en avgjørelseskompetanse (forhandlingsspråk), men F-kanten gjengir bare henvisningen og påstår ingen K; godtatt."
+  },
+  {
+   "id": "k37",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 b nr. 1: rett til å tale samisk i avhør på organets kontor. Klassen gjengir tjenestekretsvilkåret i § 3-4 b innledningen. Riktig."
+  },
+  {
+   "id": "k38",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 b nr. 2: rett til å bruke samisk ved muntlig anmeldelse og rettsmiddelerklæring. Riktig gjengitt."
+  },
+  {
+   "id": "k39",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 c nr. 1: innsatte kan bruke samisk ved muntlig rettsmiddelerklæring til fengselsmyndigheten; gjelder kriminalomsorgens anstalter i Troms og Finnmark. Riktig klasse og objekt."
+  },
+  {
+   "id": "k41",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-4 c nr. 3: § 3-5 gjelder tilsvarende for innsatte, dvs. rett til å bli betjent på samisk for å ivareta egne interesser. Riktig; sitatet er kort, men leddet er riktig og bærer kanten."
+  },
+  {
+   "id": "k42",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-5 første ledd: offentlige helse- og omsorgsinstitusjoner og barnevernsinstitusjoner i språkutviklings- og språkvitaliseringskommuner. til = språkutviklingskommuner etter konvensjonen; unntaket i annet ledd er med."
+  },
+  {
+   "id": "k43",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Som k42 for språkvitaliseringskommunene. Riktig."
+  },
+  {
+   "id": "k44",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-6: individuelle kirkelige tjenester på samisk i Den norske kirkes menigheter i språkutviklingskommuner. Menighetene som bærer følger tekstens ord (jf. at kirkeordningen § 42a tredje ledd legger tilretteleggingen på kirkelige organer, som er en egen kilde). til = språkutviklingskommuner etter konvensjonen."
+  },
+  {
+   "id": "k45",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Som k44 for språkvitaliseringskommunene. Riktig."
+  },
+  {
+   "id": "k49",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-9 første ledd første punktum: i språkutviklingskommuner skal samisk være likestilt med norsk internt i administrasjonen og i kommunestyret. skal og objekt stemmer."
+  },
+  {
+   "id": "k51",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-9 annet ledd: i øvrige kommuner kan kommunestyret selv bestemme likestilling i hele eller deler av intern administrasjon og i folkevalgte organer, med unntakene. Avgrensningen («kommuner som ikke er språkutviklingskommuner») følger ordlyden «øvrige kommuner»; «kommunestyret selv» gir uttrykkelig_forbudt."
+  },
+  {
+   "id": "k53",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-11 første ledd annet punktum: statsforvalteren er klageinstans når klagen gjelder kommunale organer; K klage med til = språkutviklingskommuner er én av gruppekantene. Riktig."
+  },
+  {
+   "id": "k53d",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-11 første ledd annet punktum for fylkeskommunale organer, også tannklinikkene. Riktig gruppe og type."
+  },
+  {
+   "id": "k56",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-12 annet ledd: «Sametinget tildeler midler til kommuner og fylkeskommuner». til = fylkeskommune (alle) følger teksten, som ikke avgrenser til forvaltningsområdet; K beslutning (tildeling) er forsvarlig. Riktig aktør (Sametinget)."
+  },
+  {
+   "id": "k63",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-15 første ledd: Kongen gir forskrift om hvilke kommuner og fylkeskommuner som inngår, og kommunekategoriene. K normgivning, normform forskrift, ikke_regulert/trolig_delegerbar for «Kongen» stemmer; delegeringsvedtaket 2009-06-26-869 nevner ikke § 3-15, så slutningen er riktig merket."
+  },
+  {
+   "id": "k64",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-15 annet ledd: Kongen kan gi forskrift om utvidelse til andre statlige organer, fylkeskommunale enheter og private rettssubjekter når de treffer enkeltvedtak eller gir forskrift på vegne av det offentlige. Vilkåret er riktig knyttet til private rettssubjekter."
+  },
+  {
+   "id": "k65",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Forskrift 2003-01-07-13 § 1 annet ledd: «plikter å sørge for at reglene blir fulgt». skal og normalisering er riktig. Klassen etter § 3-1 nr. 2 dekker hovedgruppen; organene som bare er med via forskriften § 3, er dekket av egne kanter."
+  },
+  {
+   "id": "k66",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Forskriften § 1 tredje ledd: «Hvert organ har ansvaret for at det har kompetent samiskspråklig personell». «har ansvaret for» gir modalitet null; F sorge_for og normalisering stemmer."
+  },
+  {
+   "id": "k68",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Forskriften § 2 tredje ledd annet punktum: etaten kan frafalle refusjonskravet når sterke velferds- eller tjenestemessige grunner foreligger. K beslutning og vilkåret er riktig gjengitt."
+  },
+  {
+   "id": "k69",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Forskriften § 3 første ledd gjør § 3-2 og § 3-3 første ledd gjeldende for Sametinget. Objektet bygger på ordlyden av § 3-3 første ledd da forskriften ble gitt (lokale organer: svar på samisk), som ikke står i korpuset, men er en forsvarlig statisk lesning siden dagens § 3-3 er omstrukturert; usikkerheten er uttrykkelig merket i avgrensningen og kunnskapsstatus er fortolkning."
+  },
+  {
+   "id": "k70",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Forskriften § 3 første ledd gjør § 3-7 gjeldende for Sametinget: permisjon med lønn for å lære samisk når organet har behov for det. Riktig."
+  },
+  {
+   "id": "k71",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Som k69 for Samisk høgskole (SÁMI ALLASKUVLA SAMISK HØGSKOLE), som forskriften § 3 første ledd nevner. Riktig aktør; sitatet er bare navnet, men leddet bærer kanten."
+  },
+  {
+   "id": "k72",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Forskriften § 3 første ledd, § 3-7 for Samisk høgskole. Riktig aktør og innhold."
+  },
+  {
+   "id": "k75",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "«statlige samiske skoler» i forskriften § 3 første ledd er bundet til Samisk videregående skole og reindriftsskole, Kautokeino, som er en av de to statlige samiske skolene. Innholdet som k69, med samme forsvarlige og merkede statiske lesning av henvisningen til § 3-3 første ledd."
+  },
+  {
+   "id": "k76",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Forskriften § 3 første ledd, § 3-7 for Samisk videregående skole og reindriftsskole, Kautokeino. Riktig binding og innhold."
+  },
+  {
+   "id": "k77",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Forskriften § 3 annet ledd gjør § 3-2 og § 3-3 andre ledd gjeldende for Universitetet i Tromsø (nå UiT Norges arktiske universitet). Kortet leser henvisningen statisk (skriftlig svar fra regionale organer) og merker uttrykkelig at dagens annet ledd (samtidig muntlig svar i språkutviklingskommuner) ikke passer; det er den rimelige lesningen."
+  },
+  {
+   "id": "k80",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Helse- og omsorgstjenesteloven § 3-10 fjerde ledd: kommuner i forvaltningsområdet skal sørge for at samiske pasienters behov vektlegges, også den utvidede retten etter sameloven § 3-5. Riktig for språkutviklingskommunene; skal og normalisering stemmer."
+  },
+  {
+   "id": "k82",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Samme ledd for språkstimuleringskommunene. Avgrensningen om at § 3-5 bare gjelder institusjoner i språkutviklings- og språkvitaliseringskommuner, følger av sameloven § 3-5 første ledd. Riktig."
+  },
+  {
+   "id": "k84",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Finnmarksloven § 44: sameloven § 3-4 første ledd gjelder også for Finnmarkskommisjonen. Riktig aktør (FINNMARKSKOMMISJONEN); objektet gjengir henvisningen. Som i k36 er forhandlingsspråket egentlig en avgjørelseskompetanse, men F-kanten påstår ingen K."
+  },
+  {
+   "id": "k85",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Opplæringslova § 3-2 annet ledd første punktum: alle elever som bor i språkutviklingskommuner, har rett til opplæring i og på samisk. F hos kommunen med modalitet null følger konvensjonen."
+  },
+  {
+   "id": "k86",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Som k85 for språkvitaliseringskommunene. Riktig."
+  },
+  {
+   "id": "k87",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Opplæringslova § 3-2 annet ledd annet punktum: språkutviklingskommuner kan gi forskrift om grunnleggende opplæring i samisk språk og kultur. K normgivning, normform forskrift, normalisering stemmer."
+  },
+  {
+   "id": "k88",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Som k87 for språkvitaliseringskommunene. Riktig."
+  },
+  {
+   "id": "m02",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 3-1 nr. 2: offentlig organ omfatter organ for kommune med tjenestekrets i en kommune i forvaltningsområdet; en språkvitaliseringskommune er dermed medlem av klassen. Fortolkning passer fordi medlemskapet utledes av definisjonen."
+  },
+  {
+   "id": "m05",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 annet ledd nevner Troms fylkeskommune. Riktig virksomhet (orgnr. 930068128), tekstfunn."
+  },
+  {
+   "id": "m07",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 1 annet ledd nevner Nordland fylkeskommune. Riktig virksomhet (orgnr. 964982953), tekstfunn."
+  },
+  {
+   "id": "m08",
+   "svar": "riktig",
+   "dimensjoner": {
+    "aktor": "ok",
+    "rolle": "ok",
+    "omrade": "ok",
+    "kompetanse": "ok",
+    "hjemmel": "ok"
+   },
+   "feilmonster": null,
+   "begrunnelse": "§ 1 annet ledd nevner Trøndelag fylkeskommune. Riktig virksomhet (orgnr. 817920632), tekstfunn."
+  }
+ ],
+ "kommunebinding": [
+  {
+   "medlem": "FINNMARK FYLKESKOMMUNE",
+   "gruppe": "forvaltningsområdet for samiske språk",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 annet ledd nevner Finnmark fylkeskommune. Riktig virksomhet (orgnr. 830090282), riktig ledd. Direkte medlemskap i forvaltningsområdet er riktig etter § 1 annet ledd («består i tillegg av»)."
+  },
+  {
+   "medlem": "NORDLAND FYLKESKOMMUNE",
+   "gruppe": "forvaltningsområdet for samiske språk",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 annet ledd nevner Nordland fylkeskommune. Riktig virksomhet (orgnr. 964982953), riktig ledd. Direkte medlemskap i forvaltningsområdet er riktig etter § 1 annet ledd («består i tillegg av»)."
+  },
+  {
+   "medlem": "TROMS FYLKESKOMMUNE",
+   "gruppe": "forvaltningsområdet for samiske språk",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 annet ledd nevner Troms fylkeskommune. Riktig virksomhet (orgnr. 930068128), riktig ledd. Direkte medlemskap i forvaltningsområdet er riktig etter § 1 annet ledd («består i tillegg av»)."
+  },
+  {
+   "medlem": "TRØNDELAG FYLKESKOMMUNE",
+   "gruppe": "forvaltningsområdet for samiske språk",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 annet ledd nevner Trøndelag fylkeskommune. Riktig virksomhet (orgnr. 817920632), riktig ledd. Direkte medlemskap i forvaltningsområdet er riktig etter § 1 annet ledd («består i tillegg av»)."
+  },
+  {
+   "medlem": "FINNMARK FYLKESKOMMUNE",
+   "gruppe": "fylkeskommune i forvaltningsområdet for samiske språk",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 annet ledd nevner Finnmark fylkeskommune. Riktig virksomhet (orgnr. 830090282), riktig ledd."
+  },
+  {
+   "medlem": "NORDLAND FYLKESKOMMUNE",
+   "gruppe": "fylkeskommune i forvaltningsområdet for samiske språk",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 annet ledd nevner Nordland fylkeskommune. Riktig virksomhet (orgnr. 964982953), riktig ledd."
+  },
+  {
+   "medlem": "TROMS FYLKESKOMMUNE",
+   "gruppe": "fylkeskommune i forvaltningsområdet for samiske språk",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 annet ledd nevner Troms fylkeskommune. Riktig virksomhet (orgnr. 930068128), riktig ledd."
+  },
+  {
+   "medlem": "TRØNDELAG FYLKESKOMMUNE",
+   "gruppe": "fylkeskommune i forvaltningsområdet for samiske språk",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 annet ledd nevner Trøndelag fylkeskommune. Riktig virksomhet (orgnr. 817920632), riktig ledd."
+  },
+  {
+   "medlem": "SALTDAL KOMMUNE",
+   "gruppe": "språkstimuleringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Saltdal som språkstimuleringskommune. Riktig virksomhet (kommunenr. 1840, orgnr. 972417734, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "DEANU GIELDA / TANA KOMMUNE",
+   "gruppe": "språkutviklingskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Tana som språkutviklingskommune. Riktig virksomhet (kommunenr. 5628, orgnr. 943505527, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE",
+   "gruppe": "språkutviklingskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Kautokeino som språkutviklingskommune. Riktig virksomhet (kommunenr. 5612, orgnr. 945475056, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "KARASJOGA GIELDA / KARASJOK KOMMUNE",
+   "gruppe": "språkutviklingskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Karasjok som språkutviklingskommune. Riktig virksomhet (kommunenr. 5610, orgnr. 963376030, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "UNJARGGA GIELDA / NESSEBY KOMMUNE",
+   "gruppe": "språkutviklingskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Nesseby som språkutviklingskommune. Riktig virksomhet (kommunenr. 5636, orgnr. 839953062, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "DIELDDANUORI SUOHKAN - TJELDSUND KOMMUNE",
+   "gruppe": "språkvitaliseringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Tjeldsund som språkvitaliseringskommune. Riktig virksomhet (kommunenr. 5512, orgnr. 959469326, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI",
+   "gruppe": "språkvitaliseringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Kåfjord som språkvitaliseringskommune. Riktig virksomhet (kommunenr. 5540, orgnr. 940363586, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "HAMARØY KOMMUNE",
+   "gruppe": "språkvitaliseringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Hamarøy som språkvitaliseringskommune. Riktig virksomhet (kommunenr. 1875, orgnr. 970542507, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "HATTFJELLDAL KOMMUNE",
+   "gruppe": "språkvitaliseringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Hattfjelldal som språkvitaliseringskommune. Riktig virksomhet (kommunenr. 1826, orgnr. 944716904, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "LAVANGEN KOMMUNE LOABÁGA SUOHKAN",
+   "gruppe": "språkvitaliseringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Lavangen som språkvitaliseringskommune. Riktig virksomhet (kommunenr. 5518, orgnr. 959469881, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "PORSANGER KOMMUNE",
+   "gruppe": "språkvitaliseringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Porsanger som språkvitaliseringskommune. Riktig virksomhet (kommunenr. 5622, orgnr. 959411735, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "RØROS KOMMUNE",
+   "gruppe": "språkvitaliseringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Røros som språkvitaliseringskommune. Riktig virksomhet (kommunenr. 5025, orgnr. 939898743, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "RØYRVIK KOMMUNE",
+   "gruppe": "språkvitaliseringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Røyrvik som språkvitaliseringskommune. Riktig virksomhet (kommunenr. 5043, orgnr. 964982120, eneste treff i virksomhetsregisteret), riktig ledd."
+  },
+  {
+   "medlem": "SNÅSA KOMMUNE",
+   "gruppe": "språkvitaliseringskommuner",
+   "svar": "riktig",
+   "begrunnelse": "Forskrift 2005-06-17-657 § 1 første ledd nevner Snåsa som språkvitaliseringskommune. Riktig virksomhet (kommunenr. 5041, orgnr. 964982031, eneste treff i virksomhetsregisteret), riktig ledd."
+  }
+ ],
+ "kommunebinding_mangler_eller_overskudd": [
+  "Ingen mangler: alle 14 kommuner i § 1 første ledd (4 språkutviklings-, 9 språkvitaliserings- og 1 språkstimuleringskommune) og alle 4 fylkeskommuner i § 1 annet ledd er bundet, hver i riktig kategori.",
+  "Intet overskudd: ingen kommune eller fylkeskommune utenfor forskriften er med, og ingen kommune står i mer enn én kategori.",
+  "Kommunenumrene følger inndelingen fra 1.1.2024 (Finnmark 56xx, Troms 55xx), og hver kommune har bare én virksomhet i registeret (ingen dubletter etter sammenslåingene av Tjeldsund og Hamarøy).",
+  "Merknad, ikke feil: fylkeskommunene er medlem både direkte av forvaltningsområdet (manuelle kanter) og av klassen «fylkeskommune i forvaltningsområdet» (maskinelle). Kommunene er bare medlem av kategoriene og når forvaltningsområdet via dem. Det er overlapp, ikke motstrid.",
+  "Merknad, ikke feil: virksomhetsregisteret har aktiv = false på alle de 14 kommunene og de 4 fylkeskommunene (356 av 357 kommuner har det). Det ser ut til å være et internt appflagg og ikke rettslig status, men bør ikke leses som at enhetene er nedlagt."
+ ],
+ "navngitte_aktorer_i_utvalget": [
+  {
+   "id": "k75",
+   "svar": "riktig",
+   "begrunnelse": "«statlige samiske skoler» (forskrift 2003-01-07-13 § 3 første ledd) er riktig bundet til Samisk videregående skole og reindriftsskole, Kautokeino. Den andre statlige samiske skolen, Samisk videregående skole, Karasjok, finnes i registeret og må ha tilsvarende kanter; den er ikke med i utvalget og er ikke kontrollert her."
+  },
+  {
+   "id": "k76",
+   "svar": "riktig",
+   "begrunnelse": "Samme binding som k75, for § 3-7 (permisjon)."
+  },
+  {
+   "id": "k69",
+   "svar": "riktig",
+   "begrunnelse": "SAMEDIGGI / SAMETINGET (orgnr. 974760347) er nevnt uttrykkelig i forskriften § 3 første ledd."
+  },
+  {
+   "id": "k70",
+   "svar": "riktig",
+   "begrunnelse": "Sametinget, forskriften § 3 første ledd."
+  },
+  {
+   "id": "k56",
+   "svar": "riktig",
+   "begrunnelse": "Sametinget, sameloven § 3-12 annet ledd («Sametinget tildeler midler»)."
+  },
+  {
+   "id": "k71",
+   "svar": "riktig",
+   "begrunnelse": "«Samisk høgskole» er bundet til SÁMI ALLASKUVLA SAMISK HØGSKOLE (orgnr. 971519363)."
+  },
+  {
+   "id": "k72",
+   "svar": "riktig",
+   "begrunnelse": "Samme binding som k71."
+  },
+  {
+   "id": "k77",
+   "svar": "riktig",
+   "begrunnelse": "«Universitetet i Tromsø» er bundet til UNIVERSITETET I TROMSØ - NORGES ARKTISKE UNIVERSITET (orgnr. 970422528), som er den samme institusjonen under nytt navn."
+  },
+  {
+   "id": "k84",
+   "svar": "riktig",
+   "begrunnelse": "Finnmarksloven § 44 er bundet til FINNMARKSKOMMISJONEN (orgnr. 926721836)."
+  },
+  {
+   "id": "k22",
+   "svar": "riktig",
+   "begrunnelse": "Husleietvistutvalget (sameloven § 3-4 a via § 3-3 a). Aktøren står i registeret uten orgnr. (maskinelt forslag). Bindingen er riktig, men identiteten er ikke knyttet til Enhetsregisteret."
+  },
+  {
+   "id": "k35",
+   "svar": "riktig",
+   "begrunnelse": "Husleietvistutvalget, § 3-4 a første punktum."
+  },
+  {
+   "id": "k36",
+   "svar": "riktig",
+   "begrunnelse": "Husleietvistutvalget, § 3-4 a annet punktum."
+  },
+  {
+   "id": "k63",
+   "svar": "riktig",
+   "begrunnelse": "«Kongen» i § 3-15 første ledd er bundet til Kongen i statsråd, som er samme aktør etter prosjektets vedtak. Delegeringsslutningen trolig_delegerbar er riktig for ordet «Kongen»."
+  },
+  {
+   "id": "k64",
+   "svar": "riktig",
+   "begrunnelse": "Som k63, § 3-15 annet ledd."
+  },
+  {
+   "id": "m05",
+   "svar": "riktig",
+   "begrunnelse": "Troms fylkeskommune (930068128), forskrift 2005-06-17-657 § 1 annet ledd."
+  },
+  {
+   "id": "m07",
+   "svar": "riktig",
+   "begrunnelse": "Nordland fylkeskommune (964982953), § 1 annet ledd."
+  },
+  {
+   "id": "m08",
+   "svar": "riktig",
+   "begrunnelse": "Trøndelag fylkeskommune (817920632), § 1 annet ledd."
+  },
+  {
+   "id": "(ingen)",
+   "svar": "riktig",
+   "begrunnelse": "Ingen kort i utvalget binder en plikt til en enkeltkommune. Pliktene er lagt på kommunekategoriene og når kommunene via M-kantene, som er riktige."
+  }
+ ]
+}
