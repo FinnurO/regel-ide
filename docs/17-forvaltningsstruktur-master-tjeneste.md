@@ -775,6 +775,9 @@ uten å røre eksisterende rader.
 
 ## 12. [ENDRET] Barnehagedemoen, desember 2026 (Johanns avgjørelser 2026-12-02)
 
+> [Ny, 2026-12-24] Kommunale mastertjenester for hele gruppen «kommunene», med variasjonsnivå, lokal pris og avvik på kommunens instans
+> (`tjeneste_avvik`), står i [docs/41](41-kommunale-mastertjenester.md).
+
 - **«Organisasjonstype» i dette notatet leses som `Virksomhet.Forvaltningsniva`.** docs/20 §0 punkt 2 (2026-08-22) slo de to aksene
   sammen og opphevet §3 her. Kodelista §11 krever, er KL-FORVALTNINGSNIVA (en `KodelisteEntitet`, seedet i `OrganisasjonsregisterSeed`).
   Det bygges ingen egen organisasjonstype-tabell. Kommune og fylkeskommune settes fra Brreg-formene KOMM og FYLK (docs/20 §4).

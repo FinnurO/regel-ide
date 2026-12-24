@@ -1871,3 +1871,23 @@ egen variant.
   rettskildene (tagget)»: rettskildene med flest tagger først, 50 om gangen, og de første 25 leddene per rettskilde med lenke til paragrafen.
   En rettskilde som har en eksempelside med lovteksten og taggene, lenker dit (`../rettskilder/eksempel/#<nøkkel>`), de andre til Lovdata. En
   klasse, rolle eller et område med en klasseside har «Se medlemmene →».
+
+## 68. Kommunale mastertjenester i appen og på nettsiden (oppdraget 2026-12-24, docs/41)
+
+- **Ord for variasjonsnivået** (felles i `tjeneste/kommunetjenester.ts` og på nettsiden): «Lik i hele landet», «Lokalt skjønn», «Kan ha lokal
+  forskrift» og «Skal ha lokal forskrift». Lokal pris er et eget fasett («Lokal pris: <hjemmel>») og vises aldri som et nivå.
+- **Pliktart som merke:** «Lovpålagt» (`accent`), «Kompetanse (kommunen velger)» og «Ikke lovpålagt» (`neutral`) for tilleggstjenestene.
+- **Masterens oversikt** (`/tjenester/:id`, bare når masteren gjelder kommunene): kortet «Kommunene» (`KommuneDekningKort`) står øverst i
+  oversikten. Merkene (pliktart, nivå, «Styres av lokal plan», myndighetskilde), en metatekst med «gjelder alle N kommunene», antall
+  instanser og ventende forslag, hjemmel for lokal forskrift og lokal pris, merknadene som liste, og en tabell Kommune | Skjema | Avvik.
+  Kommuner med bare ventende forslag har «foreslått» (`warning`) og «Ingen instans ennå». En kommune uten instans er ikke et hull og står
+  ikke som rad.
+- **Avvik** (`AvvikListe`) er merker med typen og tittelen («Lokal forskrift: …»), lenke til kilden når den har adresse, og hjemmel, dato,
+  merknad, kilde og godkjenning i `title`. Maskinelt foreslått er `info`, godkjent `neutral`.
+- **Aktørsiden for en kommune** (oversikten, under rettskildene): kortet «Kommunens tjenester» (`KommunensTjenesterKort`) med to tabeller,
+  «Lovpålagte tjenester og kompetanser» og «Tilleggstjenester», kolonnene Tjeneste | Variasjon | Skjema | Avvik. Metateksten sier at de
+  andre lovpålagte masterne gjelder kommunen likevel.
+- **Nettsiden** (`kommunetjenester/`) følger §66: KI-sporet uten bryter, banner med målingene og terskelen i klartekst. Hver dimensjon i
+  målingen (hjemmel, variasjonsnivå, formål og resultat) har sitt eget «usikker»-merke. En lokal regel fra kommunens egne sider er
+  «Mulig lokal regel» med stiplet ramme og teksten «gyldighet ikke kontrollert». Kommunen velges med `?kommune=<kommunenummer>`, og en
+  master åpnes med `#m-<id>`.
