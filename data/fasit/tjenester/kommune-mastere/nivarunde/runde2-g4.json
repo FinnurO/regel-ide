@@ -1,0 +1,57 @@
+{
+ "replikker": [
+  {
+   "id": "lb-nydyrking",
+   "svar": "presiserer",
+   "begrunnelse": "Godtar lokalt_skjonn etter den presiserte regelen. Godkjenningen er begunstigende og uten rettskrav: § 4 første ledd sier «Nydyrking kan bare skje etter plan godkjent av kommunen», uten noe «skal godkjennes». Henvisningene må rettes. Vilkårsadgangen står i § 4 andre ledd («Det kan settes vilkår for godkjenningen»). «særlig vekt på ... natur- og kulturlandskapsverdiene» står i § 5 første ledd, og «om det ut fra jordloven § 1 er ønskelig å styrke driftsgrunnlaget» står i § 5 andre ledd.",
+   "endelig_forslag": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Godkjenning av nydyrkingsplan uten rettskrav, etter en avveining der det skal legges særlig vekt på natur- og kulturlandskapsverdier og om det er ønskelig å styrke driftsgrunnlaget; kommunen kan sette vilkår (forskrift om nydyrking § 4 andre ledd, § 5 første og andre ledd)."
+   }
+  },
+  {
+   "id": "lb-landbruksveg",
+   "svar": "godtar",
+   "begrunnelse": "Godtar lokalt_skjonn. Tillatelsen er begunstigende og uten rettskrav. § 3-2 andre ledd sier at kommunen skal «enten fatte vedtak om å godkjenne ..., sette vilkår for godkjenningen ... eller nekte», etter «landbruksfaglige og miljøfaglige vurderinger» (§ 3-2 første ledd). § 3-3 tredje ledd gir vid vilkårsadgang: «vilkår som er påkrevd av hensyn til de formålene denne forskriften skal tjene».",
+   "endelig_forslag": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Tillatelse uten rettskrav etter landbruksfaglige og miljøfaglige vurderinger; kommunen kan godkjenne, sette vilkår eller nekte (forskrift om planlegging og godkjenning av landbruksveier § 3-2 første og andre ledd, § 3-3)."
+   }
+  },
+  {
+   "id": "vilt-ettersok",
+   "svar": "godtar",
+   "begrunnelse": "Godtar lokalt_skjonn. § 55 første ledd («skal i rimelig utstrekning sørge for ettersøk») gir brukeren ikke rettskrav og lar kommunen bestemme omfanget. At kostnadene kan dekkes av kommunens viltfond (§ 55 tredje ledd), støtter at det er kommunens egen ressursprioritering. Teksten er god.",
+   "endelig_forslag": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Kommunen avgjør hvor langt ettersøksordningen strekker seg («i rimelig utstrekning», viltressursloven § 55 første ledd)."
+   }
+  },
+  {
+   "id": "lb-vernskog",
+   "svar": "fastholder",
+   "begrunnelse": "Korpuset støtter ikke at kommunen kan «nekte eller sette vilkår» etter skjønn. Lovgrunnlaget er skogbrukslova § 12 andre ledd: statsforvalterens forskrift skal «gi reglar for forvaltninga av skogen» og kan fastsette «reglar om meldeplikt». Ingen regional vernskogforskrift finnes i korpuset (sokalle vernskog gir bare § 12). Den presiserte regelen peker dessuten mot nasjonalt_lik: hogst er eierens rett, og et nei eller vilkår til meldt hogst er et inngrep kommunen treffer når forskriftens vilkår er oppfylt, ikke et begunstigende «kan»-vedtak. Etter mønsteret i § 11 tredje ledd kan tiltaket settes i verk om kommunen ikke svarer innen fristen. Det er samme mekanisme som RMP, der variasjonen skyldes statsforvalterens forskrift og står i betinget. Kan ikke bekreftes uten de regionale forskriftene. Om nivået beholdes, bør uenigheten stå på uklarhetslista.",
+   "endelig_forslag": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null,
+    "betinget": "Gjelder bare skog som statsforvalteren har fastsatt som vernskog i regional forskrift (skogbrukslova § 12); vilkår og meldeplikt varierer mellom forskriftene."
+   }
+  },
+  {
+   "id": "lb-rmp",
+   "svar": "godtar",
+   "begrunnelse": "Godtar nasjonalt_lik med regional variasjon i betinget og hjemmel_usikker. Det kan ikke kontrolleres i korpuset (ingen regional miljøforskrift er funnet).",
+   "endelig_forslag": null
+  },
+  {
+   "id": "forurenset-grunn",
+   "svar": "godtar",
+   "begrunnelse": "Godtar at konflikten går til uklarhetslista og at nivået står. Grunnlaget er forskrift om kommunens myndighet etter forurensningsloven: § 6 første ledd nr. 3 gjelder bare gebyr, og § 7 nevner ikke kapittel 2. Gebyrhjemmelen bør tas ut av hjemmel_lokal_forskrift, siden den allerede står i lokal_pris.",
+   "endelig_forslag": null
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "beskrivelse": "Ny, uavhengig måling av variasjonsnivået og formål/resultat etter nivårunden 2026-12-24. To nye juristagenter som ikke så nivårunden, rettelser.json eller tidligere målinger; de fikk bare navn, hjemmel, nivået med hjemmelen for lokal forskrift, formål og resultat, definisjonene og korpuset. Riktig = begge sier riktig; usikker teller som feil.",
+ "dato": "2026-12-25",
+ "fro": 20261229,
+ "populasjon": 177,
+ "n": 60,
+ "dimensjoner": {
+  "niva": {
+   "begge": {
+    "riktige": 51,
+    "n": 60,
+    "presisjon": 0.85,
+    "wilson95": [
+     0.739,
+     0.919
+    ],
+    "over_terskel": false
+   },
+   "c1": {
+    "riktige": 53,
+    "n": 60,
+    "presisjon": 0.883,
+    "wilson95": [
+     0.778,
+     0.942
+    ],
+    "over_terskel": false
+   },
+   "c2": {
+    "riktige": 51,
+    "n": 60,
+    "presisjon": 0.85,
+    "wilson95": [
+     0.739,
+     0.919
+    ],
+    "over_terskel": false
+   },
+   "begge_riktig": [
+    "avl-slam",
+    "bhg-plass",
+    "bhg-skyss",
+    "bhg-tilrettelegging",
+    "bhg-tilsyn",
+    "bolig-startlan",
+    "bolig-tilskudd",
+    "brann-feiing",
+    "bv-fosterhjem",
+    "gjodsel",
+    "gravferd-kommune",
+    "gravferd-uenighet",
+    "ho-helsestasjon",
+    "ho-hjemmesykepleie",
+    "ho-parorende-veiledning",
+    "ho-rehab",
+    "ho-stottekontakt",
+    "krisesenter",
+    "lb-konsesjon",
+    "lb-landbruksveg",
+    "lb-nmsk",
+    "lb-omdisponering",
+    "lb-skogfond",
+    "matr-adresse",
+    "matr-arealoverforing",
+    "matr-eiendomsinfo",
+    "matr-klarlegging",
+    "matr-retting",
+    "mhv-klage",
+    "oljetank",
+    "park-beboer",
+    "park-forflytningshemmede",
+    "pbl-forhandskonferanse",
+    "pbl-refusjon",
+    "renovasjon",
+    "serv-bevilling",
+    "skole-bortvising",
+    "skole-forsikring",
+    "skole-fravaer",
+    "skole-fritak-vurdering",
+    "skole-kulturskole",
+    "skole-leksehjelp",
+    "skole-permisjon",
+    "skole-punktskrift",
+    "skole-samisk",
+    "skole-skolemiljo",
+    "skole-skyss",
+    "skole-voksne",
+    "sos-okonomisk",
+    "veg-byggegrense",
+    "vilt-fond"
+   ],
+   "ikke_riktig": {
+    "vilt-skadefelling": {
+     "c1": "feil",
+     "c2": "feil",
+     "c1_begrunnelse": "Viltforskriften § 3-5 første ledd: «kan kommunen etter søknad gi tillatelse til uttak», og § 3-3 første ledd: «kan etter søknad gi tillatelse ... hvis følgende vilkår er oppfylt». Vilkårene er nasjonale, men de er minstevilkår, ikke et rettskrav. Etter definisjonene er et begunstigende kan-vedtak uten rettskrav lokalt_skjonn, ikke nasjonalt_lik.",
+     "c2_begrunnelse": "Viltforskriften § 3-5 første ledd: «Dersom vilkårene i § 3-3 er oppfylt, og det er nødvendig ..., kan kommunen etter søknad gi tillatelse til uttak av bestemte individ». Det er et begunstigende kan-vedtak uten rettskrav, og etter definisjonene er det lokalt_skjonn, selv om minstevilkårene er nasjonale. Annet og tredje ledd (uttak av eget tiltak) er også kan-bestemmelser. Ingen lokal forskriftshjemmel; viltressursloven § 46 andre ledd gir den til Kongen. Riktig nivå er lokalt_skjonn, ikke nasjonalt_lik."
+    },
+    "havn-tiltak": {
+     "c1": "riktig",
+     "c2": "usikker",
+     "c1_begrunnelse": "Havne- og farvannsloven § 14 første ledd tredje punktum: «Det kan ikke gis tillatelse til tiltak som vil stride mot bestemmelser gitt i eller i medhold av denne loven». Kommunale forskrifter etter § 9 første ledd («Kommunen kan ... gi forskrift ... om» ankring, snøtømming i sjø, dykking, sjøfly) og § 8 første ledd (ferdsel med fritidsfartøy) blir dermed vilkår for tillatelsen. Sterkest hjemmel er § 9; koblingen via § 8 er svakere, men nivået lokal_forskrift_mulig holder.",
+     "c2_begrunnelse": "Havne- og farvannsloven § 8 første ledd («Kommunen kan gi forskrift om regulering av ferdsel med fritidsfartøy») og § 9 første ledd («kan ... gi forskrift ... om» ankring, snøtømming, dykking m.m.) er i kraft, men regulerer ferdsel og bruk av sjøområdet, ikke tillatelsesordningen i § 14. Koblingen går bare via § 14 første ledd tredje punktum («Det kan ikke gis tillatelse til tiltak som vil stride mot bestemmelser gitt i eller i medhold av denne loven»). Om hjemlene «gjelder brukerne av denne tjenesten», er tvilsomt; alternativt er tillatelsen etter § 14 en skjønnsmessig vurdering (lokalt_skjonn). Hjemmelen bør i alle fall angi § 9 første ledd bokstav."
+    },
+    "brann-bekymring": {
+     "c1": "feil",
+     "c2": "feil",
+     "c1_begrunnelse": "Oppfølgingen av en melding er tilsyn som kommunen prioriterer selv. Forskrift om brannforebygging § 18 sier at tilsyn «skal gjennomføres og prioriteres på bakgrunn av» risiko og «effekten av tilsyn sammenlignet med andre brannforebyggende tiltak», og § 15 at kommunen «skal fastsette satsingsområder». Bevl. § 13 fjerde ledd (som masteren selv viser til): «Kommunen kan ved enkeltvedtak bestemme at det skal føres tilsyn med andre byggverk», og «Kommunestyret selv kan fastsette lokal forskrift om tilsyn med andre byggverk». Etter definisjonene («tilsyn prioritert etter risiko») er dette minst lokalt_skjonn, ikke nasjonalt_lik. Det kan også argumenteres for lokal_forskrift_mulig etter § 13 fjerde ledd andre punktum.",
+     "c2_begrunnelse": "Masteren selv viser til bevl. § 13 fjerde ledd: «Kommunen kan ved enkeltvedtak bestemme at det skal føres tilsyn med andre byggverk ... Kommunestyret selv kan fastsette lokal forskrift om tilsyn med andre byggverk m.m. enn de som er omfattet av første ledd.» Om et meldt forhold i et vanlig byggverk følges opp med tilsyn, kan dermed bero på lokal forskrift eller på kommunens skjønn. Etter regelen om sterkeste hjemmel blir nivået minst lokalt_skjonn, og mest treffende lokal_forskrift_mulig med hjemmel § 13 fjerde ledd andre punktum. nasjonalt_lik er ikke riktig."
+    },
+    "skole-plass": {
+     "c1": "usikker",
+     "c2": "usikker",
+     "c1_begrunnelse": "Opplæringslova § 2-6 første ledd, som er den bestemmelsen som gjelder tildeling av skoleplass, er en «kan»-hjemmel: «Kommunen kan gi forskrift om skolekrinsar». Påbudene i § 10-7 første ledd (skolereglar), § 14-1 andre ledd (skolerute) og § 15-2 første ledd (hovudmål) gjelder gjennomføringen av opplæringen for elevene, ikke vilkårene for å få skoleplass. Hvis tjenesten er selve tildelingen (innskriving og skolebytte), er riktig nivå lokal_forskrift_mulig etter § 2-6 første ledd andre punktum. Hvis den omfatter hele grunnskoletilbudet, holder påkrevd-nivået. Å liste § 2-6 som en påkrevd hjemmel er i alle fall misvisende.",
+     "c2_begrunnelse": "Masteren gjelder innskriving og skolebytte. For tildeling av skoleplass er hjemmelen § 2-6 første ledd: «Kommunen kan gi forskrift om skolekrinsar» – altså mulig, ikke påkrevd. Påkrevd-nivået hviler på § 10-7 (skolereglar), § 14-1 andre ledd (skolerute) og § 15-2 første ledd (hovudmål), som regulerer opplæringen og skoledriften, ikke tildelingen av plass. Leses tjenesten som hele grunnskoletilbudet på nærskolen, er påkrevd forsvarlig. Med navnet «innskriving og skolebytte» er lokal_forskrift_mulig (§ 2-6 første ledd andre punktum) mer treffende. Hjemmellisten blander kan- og skal-hjemler."
+    },
+    "bhg-driftsgodkjenning": {
+     "c1": "riktig",
+     "c2": "usikker",
+     "c1_begrunnelse": "Barnehageloven § 20 a («Kommunen kan gi forskrift om krav til åpningstider for barnehagene i kommunen») og § 26 andre ledd tredje punktum («Kommunen kan gi forskrift om krav til høyere bemanning») gir lokale krav til driften som barnehageeierne må oppfylle = lokal_forskrift_mulig. Hjemmelen er riktig angitt.",
+     "c2_begrunnelse": "Bhl. § 14 a første ledd: godkjenning «etter en vurdering av barnehagens egnethet ut fra formål og innhold, jf. §§ 1, 1 a og 2»; andre ledd: kommunen «kan ... sette krav om antall barn, barnas alder og oppholdstid». Hjemlene § 20 a (åpningstid) og § 26 andre ledd (høyere bemanning) regulerer driften av godkjente barnehager, men er ikke vilkår for godkjenning etter § 14 a. Det er derfor tvilsomt om de gjelder denne tjenesten; vurderingen etter § 14 a peker heller mot lokalt_skjonn."
+    },
+    "lb-vernskog": {
+     "c1": "usikker",
+     "c2": "usikker",
+     "c1_begrunnelse": "Skogbrukslova § 12 første og andre ledd: «Statsforvaltaren kan gi forskrift om at skog skal vere vernskog ... Det kan også fastsetjast reglar om meldeplikt.» Reglene om melding og godkjenning står i regionale vernskogforskrifter fra statsforvalteren, og de finnes ikke i korpuset. Om kommunen der har et kan-skjønn (godkjenne eller nekte, sette vilkår) eller bare anvender faste regler, kan ikke kontrolleres. Det er riktig at det ikke finnes kommunal forskriftshjemmel. Valget mellom nasjonalt_lik og lokalt_skjonn kan ikke avgjøres ut fra korpuset.",
+     "c2_begrunnelse": "Skogbrukslova § 12 første og andre ledd: «Statsforvaltaren kan gi forskrift om at skog skal vere vernskog»; forskrifta skal «gi reglar for forvaltninga av skogen» og kan fastsette «reglar om meldeplikt». Reglene er regionale statlige forskrifter, som ikke ligger i korpuset. Hva kommunen selv kan bestemme ved melding (nekte hogst, sette vilkår etter skjønn), avhenger av disse forskriftene og kan ikke kontrolleres. nasjonalt_lik kan være riktig, men lokalt_skjonn er like sannsynlig."
+    },
+    "ho-bpa": {
+     "c1": "feil",
+     "c2": "usikker",
+     "c1_begrunnelse": "Pbrl § 2-1 d gir rettskrav bare på organiseringsformen, og bare for personer under 67 år med langvarig og stort behov («minst 32 timer per uke»). Selv der er det et kommunalt kostnadsforbehold for 25–32 timer («med mindre kommunen kan dokumentere at slik organisering vil medføre vesentlig økt kostnad»). Omfanget av assistansen er det kommunen som fastsetter, ut fra «nødvendige» tjenester etter hol § 3-2 første ledd nr. 6 bokstav b. Utenfor rettighetsgruppen er BPA et kommunalt tilbud uten rettskrav (hol § 3-8: «Kommunen skal ha tilbud om ... brukerstyrt personlig assistanse»). Etter definisjonene (nødvendige tjenester over en nasjonal minstestandard, og begunstigende tildeling uten rettskrav) er dette lokalt_skjonn, slik masterne for hjemmesykepleie og støttekontakt også er satt. Nasjonalt_lik dekker bare selve organiseringsretten.",
+     "c2_begrunnelse": "Pbrl § 2-1 d gir rett til å få tjenestene «organisert som brukerstyrt personlig assistanse» for personer under 67 år med stort og langvarig behov (32 timer), så organiseringen er et rettskrav. Men omfanget (timetallet) bestemmes etter kommunens vurdering av nødvendig hjelp, i 25–32-timersbåndet kan kommunen avslå ved «vesentlig økt kostnad», og utenfor rettighetsgruppen tilbys BPA etter hol § 3-8 etter kommunens skjønn. Etter definisjonene peker dette mot lokalt_skjonn, i samsvar med ho-hjemmesykepleie og ho-stottekontakt."
+    },
+    "ho-utlendingsinternat": {
+     "c1": "usikker",
+     "c2": "usikker",
+     "c1_begrunnelse": "Hol § 3-9 a: «I de kommunene hvor det ligger utlendingsinternat skal kommunen ha tilbud om helse- og omsorgstjenester for de internerte.» Plikten og målgruppen er nasjonale. Omfanget og innholdet av tjenestene fastsettes likevel av kommunen etter samme standard («nødvendige») som de andre hol-tjenestene, og de er satt til lokalt_skjonn (hjemmesykepleie, støttekontakt, rehabilitering). Siden bare vertskommunen for internatet har plikten, har sammenligningen mellom kommuner lite innhold. Nasjonalt_lik er forsvarlig, men inkonsistent med de andre hol-masterne.",
+     "c2_begrunnelse": "Hol § 3-9 a: «skal kommunen ha tilbud om helse- og omsorgstjenester for de internerte» (bare kommuner med internat – betinget). Innholdet er de alminnelige nødvendige helse- og omsorgstjenestene, og definisjonene plasserer omfang over minstestandarden («nødvendige» og «forsvarlige») i lokalt_skjonn, slik som ho-hjemmesykepleie. nasjonalt_lik er derfor tvilsomt og inkonsistent med de øvrige hol-masterne."
+    },
+    "pbl-ulovlighet": {
+     "c1": "feil",
+     "c2": "feil",
+     "c1_begrunnelse": "Hjemmelen som er oppgitt, pbl § 33-1 («Kommunestyret selv kan gi forskrift om gebyr»), er en prishjemmel og skal etter definisjonene verken løfte nivået eller oppgis som hjemmel for lokal forskrift. Uten den er det ingen kommunal forskriftshjemmel for ulovlighetsoppfølging. Pbl § 32-1 andre ledd («Er overtredelsen av mindre betydning, kan kommunen avstå fra å forfølge ulovligheten») gir uttrykkelig adgang til å la være å forfølge = lokalt_skjonn, med hjemmel_lokal_forskrift null.",
+     "c2_begrunnelse": "Oppgitt hjemmel pbl § 33-1 er gebyrforskrift («Kommunestyret selv kan gi forskrift om gebyr»), som etter definisjonene er pris og ikke skal løfte nivået. Uten den finnes ingen lokal forskriftshjemmel for tjenesten. § 32-1 andre ledd: «Er overtredelsen av mindre betydning, kan kommunen avstå fra å forfølge ulovligheten» – uttrykkelig adgang til å la være å forfølge, altså lokalt_skjonn med hjemmel_lokal_forskrift null."
+    }
+   }
+  },
+  "formal_resultat": {
+   "begge": {
+    "riktige": 56,
+    "n": 60,
+    "presisjon": 0.933,
+    "wilson95": [
+     0.841,
+     0.974
+    ],
+    "over_terskel": true
+   },
+   "c1": {
+    "riktige": 56,
+    "n": 60,
+    "presisjon": 0.933,
+    "wilson95": [
+     0.841,
+     0.974
+    ],
+    "over_terskel": true
+   },
+   "c2": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "begge_riktig": [
+    "avl-slam",
+    "bhg-driftsgodkjenning",
+    "bhg-plass",
+    "bhg-skyss",
+    "bhg-tilrettelegging",
+    "bhg-tilsyn",
+    "bolig-startlan",
+    "bolig-tilskudd",
+    "brann-bekymring",
+    "brann-feiing",
+    "bv-fosterhjem",
+    "gjodsel",
+    "gravferd-kommune",
+    "gravferd-uenighet",
+    "havn-tiltak",
+    "ho-bpa",
+    "ho-helsestasjon",
+    "ho-hjemmesykepleie",
+    "ho-parorende-veiledning",
+    "ho-rehab",
+    "ho-stottekontakt",
+    "ho-utlendingsinternat",
+    "krisesenter",
+    "lb-landbruksveg",
+    "lb-nmsk",
+    "lb-omdisponering",
+    "matr-adresse",
+    "matr-arealoverforing",
+    "matr-eiendomsinfo",
+    "matr-klarlegging",
+    "matr-retting",
+    "oljetank",
+    "park-beboer",
+    "park-forflytningshemmede",
+    "pbl-forhandskonferanse",
+    "pbl-refusjon",
+    "pbl-ulovlighet",
+    "renovasjon",
+    "serv-bevilling",
+    "skole-bortvising",
+    "skole-forsikring",
+    "skole-fravaer",
+    "skole-fritak-vurdering",
+    "skole-kulturskole",
+    "skole-leksehjelp",
+    "skole-permisjon",
+    "skole-plass",
+    "skole-punktskrift",
+    "skole-samisk",
+    "skole-skolemiljo",
+    "skole-skyss",
+    "skole-voksne",
+    "sos-okonomisk",
+    "veg-byggegrense",
+    "vilt-fond",
+    "vilt-skadefelling"
+   ],
+   "ikke_riktig": {
+    "lb-skogfond": {
+     "c1": "usikker",
+     "c2": "usikker",
+     "c1_begrunnelse": "Formålet er snevrere enn regelverket. Forskriften § 1 sier «sikre finansiering av ei berekraftig forvaltning av skogressursane», og § 11 omfatter også skogsveier, miljøtiltak, skogbruksplanlegging, bioenergi og forsikring. «Foryngelse og stell av skog» dekker bare § 11 nr. 1. Resultatet («utbetaling fra skogfond») er riktig.",
+     "c2_begrunnelse": "Formålet «foryngelse og stell av skog» er for snevert: forskriften § 1 og skogbrukslova § 14 første ledd sier «berekraftig forvaltning av skogressursane», og § 11 omfatter også skogsveier, miljøtiltak, skogbruksplanlegging, bioenergi, forsikring m.m. Resultatet (utbetaling) er riktig."
+    },
+    "lb-vernskog": {
+     "c1": "usikker",
+     "c2": "usikker",
+     "c1_begrunnelse": "Formålet avviker fra § 12 første ledd. Loven sier «vern for annan skog eller gir vern mot naturskadar» og omfatter også sårbar skog «opp mot fjellet eller ut mot havet»; «bebyggelse» står ikke i loven. Resultatet «Godkjent hogst» forutsetter en godkjenningsordning. Loven nevner bare meldeplikt, og rettsvirkningen kan ikke kontrolleres uten de regionale forskriftene.",
+     "c2_begrunnelse": "Formålet samsvarer med § 12 første ledd. Resultatet «Godkjent hogst» forutsetter en godkjenningsordning, mens loven bare nevner «meldeplikt». Er det en ren meldeordning, er rettsvirkningen ikke et vedtak om godkjenning. Kan ikke avklares i korpuset."
+    },
+    "mhv-klage": {
+     "c1": "usikker",
+     "c2": "riktig",
+     "c1_begrunnelse": "Formålet er dekkende (§ 8 første ledd, § 14). Resultatet «Undersøkelse og eventuelt retting» beskriver kommunens egen aktivitet (gransking etter § 13), noe definisjonene sier at resultatet ikke skal gjøre. Det klageren får, er en avklaring av klagen, og eventuelt pålegg om retting overfor den ansvarlige (§ 14). Innholdet er ikke direkte galt, men formen bryter med definisjonen.",
+     "c2_begrunnelse": "§ 8 første ledd og § 14 (retting). Resultatet «Undersøkelse» beskriver delvis kommunens aktivitet; formuleringen «avklaring av klagen og eventuelt pålegg om retting» ville vært mer presis, men innholdet er ikke misvisende."
+    },
+    "lb-konsesjon": {
+     "c1": "usikker",
+     "c2": "usikker",
+     "c1_begrunnelse": "Formålet («Regulere erverv av fast eiendom») angir virkemiddelet, ikke hvorfor tjenesten finnes. § 1 sier «regulere og kontrollere omsetningen av fast eiendom for å oppnå et effektivt vern om landbrukets produksjonsarealer og slike eier- og bruksforhold som er mest gagnlige for samfunnet», med hensyn som bosetting, miljø og utbyggingsgrunn. Det er ikke galt, men ikke dekkende etter definisjonen. Resultatet (konsesjon eller fritak fra boplikt) er riktig.",
+     "c2_begrunnelse": "Formålet «Regulere erverv av fast eiendom» gjengir virkemiddelet (§ 2), ikke formålet i § 1: «effektivt vern om landbrukets produksjonsarealer og slike eier- og bruksforhold som er mest gagnlige for samfunnet» (bosetting, miljø m.m.). For vidt/upresist. Resultatet «fritak fra boplikt» er i realiteten konsesjon etter § 9 fjerde ledd; registrering av egenerklæring (forskrift om konsesjonsfrihet § 4) er ikke nevnt."
+    }
+   }
+  }
+ }
+}

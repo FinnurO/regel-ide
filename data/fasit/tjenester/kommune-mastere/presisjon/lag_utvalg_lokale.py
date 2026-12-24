@@ -2,7 +2,7 @@
 
   python data/fasit/tjenester/kommune-mastere/presisjon/lag_utvalg_lokale.py
 
-[Ny, mastere-hjemmel-runden 2026-12-27] Populasjonen er postene i avvik/lokale-regler-oversikt.json som har en lokal Lovdata-id lest fra
+[Ny, mastere-hjemmel-runden 2026-12-24] Populasjonen er postene i avvik/lokale-regler-oversikt.json som har en lokal Lovdata-id lest fra
 kommunens egen lenke (lenken er ikke fulgt) og som er koblet til minst én master. Utvalget er 60 poster (frø 20261228). En juristagent
 vurderer hver post mot kommunens egen side eller PDF (kilde-URL-en), uten å bruke lovdata.no:
   (a) er det en reell, lokal forskrift fra den kommunen;

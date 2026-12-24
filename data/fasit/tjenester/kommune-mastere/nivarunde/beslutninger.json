@@ -1,0 +1,1632 @@
+{
+ "beskrivelse": "Modellererens avgjørelser i nivårunden 2026-12-24: hva som er rettet i rettelser.json, per master (felt: fra og til, og grunnlaget). Juristenes vurderinger står i runde1-g1..g5.json og replikkene i runde2-g1..g4.json. Definisjonene står i ../presisjon/definisjoner-niva.md. Teller = antall mastere der feltet er endret.",
+ "beslutninger": {
+  "skole-skolestart": {
+   "gruppe": 1,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Om barnet kan begynne på skolen det året det fyller fem år (opplæringslova § 2-4 andre ledd «Kommunen kan»); utsatt skolestart er en rett når vilkårene er oppfylt (første ledd «skal»)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-samisk": {
+   "gruppe": 1,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokal_forskrift_mulig"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": null,
+     "til": "opplæringslova § 3-2 andre ledd"
+    },
+    "formal": {
+     "fra": "Ivareta samiske elevers rett til samisk opplæring.",
+     "til": "Ivareta retten til opplæring i samisk og i og på samisk."
+    },
+    "resultat": {
+     "fra": "Opplæring i samisk.",
+     "til": "Opplæring i samisk, og i og på samisk der retten gjelder."
+    },
+    "malgruppe": {
+     "fra": [
+      "Samiske elever"
+     ],
+     "til": [
+      "Samiske elever",
+      "Alle elever i språkutviklings- og språkvitaliseringskommuner",
+      "Grupper på minst ti elever i andre kommuner som krever opplæring i og på samisk"
+     ]
+    },
+    "betinget": {
+     "fra": null,
+     "til": "Forskriftshjemmelen gjelder bare språkutviklings- og språkvitaliseringskommuner (opplæringslova § 3-2 andre ledd)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-kvensk": {
+   "gruppe": 1,
+   "endret": {
+    "formal": {
+     "fra": "Ivareta retten til kvensk opplæring i Troms og Finnmark.",
+     "til": "Ivareta retten til opplæring i kvensk eller finsk i Troms og Finnmark."
+    },
+    "resultat": {
+     "fra": "Opplæring i kvensk.",
+     "til": "Opplæring i kvensk eller finsk."
+    },
+    "malgruppe": {
+     "fra": [
+      "Elever med kvensk-finsk bakgrunn i Troms og Finnmark"
+     ],
+     "til": [
+      "Elever med kvensk/norskfinsk bakgrunn i grunnskoler i Troms og Finnmark"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-tegnsprak": {
+   "gruppe": 1,
+   "endret": {
+    "formal": {
+     "fra": "Gi elever med tegnspråk som førstespråk opplæring på tegnspråk.",
+     "til": "Gi elever med hørselshemming opplæring i og på norsk tegnspråk."
+    },
+    "malgruppe": {
+     "fra": [
+      "Døve og hørselshemmede elever"
+     ],
+     "til": [
+      "Elever med hørselshemming"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-skyss": {
+   "gruppe": 1,
+   "endret": {
+    "niva": {
+     "fra": "lokalt_skjonn",
+     "til": "nasjonalt_lik"
+    },
+    "lokalt_skjonn": {
+     "fra": "Vurdering av farlig skolevei",
+     "til": null
+    },
+    "formal": {
+     "fra": "Sikre trygg skolevei.",
+     "til": "Gi grunnskoleelever med særlig farlig eller vanskelig skolevei gratis skyss."
+    },
+    "resultat": {
+     "fra": "Vedtak om skyss eller reisegodtgjøring.",
+     "til": "Vedtak om gratis skyss."
+    },
+    "malgruppe": {
+     "fra": [
+      "Grunnskoleelever"
+     ],
+     "til": [
+      "Grunnskoleelever med særlig farlig eller vanskelig skolevei"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-sfo": {
+   "gruppe": 1,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "opplæringslova § 4-5 sjette ledd («Kommunen gir forskrift om skolefritidsordninga»)",
+     "til": "opplæringslova § 4-5 sjette ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": "Pris, opptak og åpningstid i lokal forskrift",
+     "til": "Opptaksmyndighet, opptakskriterier, opptaksperiode og oppsigelse, åpningstid og daglig oppholdstid, arealer og bemanning fastsettes i kommunens forskrift"
+    },
+    "formal": {
+     "fra": "Gi omsorg og tilsyn før og etter skoletid.",
+     "til": "Gi barna omsorg og tilsyn og et tilbud om lek og kultur- og fritidsaktiviteter før og etter skoletid."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-sfo-betaling": {
+   "gruppe": 1,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_pakrevd",
+     "til": "nasjonalt_lik"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "opplæringslova § 4-5 sjette ledd",
+     "til": null
+    },
+    "resultat": {
+     "fra": "Redusert pris eller gratis timer.",
+     "til": "Vedtak om redusert foreldrebetaling (høyst seks prosent av husholdningens inntekt); gratis SFO-timer følger direkte av loven og forskriften."
+    },
+    "malgruppe": {
+     "fra": [
+      "Foreldre med lav inntekt; elever på 1.–2. trinn"
+     ],
+     "til": [
+      "Elever på 1.–3. trinn (12 timer gratis per uke)",
+      "Elever med særlige behov på 5.–7. trinn (gratis SFO)",
+      "Husholdninger med elever på 1.–4. trinn der foreldrebetalingen overstiger seks prosent av inntekten"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-kulturskole": {
+   "gruppe": 1,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Tilbud, opptak og pris fastsettes lokalt",
+     "til": "Kommunen fastsetter tilbudet (fag og omfang) og opptak; loven gir ingen rett til plass"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-voksne": {
+   "gruppe": 1,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokal_forskrift_mulig"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": null,
+     "til": "opplæringslova § 20-3 første ledd"
+    },
+    "formal": {
+     "fra": "Gi voksne uten fullført grunnskole forberedende opplæring.",
+     "til": "Gi voksne som trenger det, forberedende opplæring i fag eller grunnleggende ferdigheter."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-fritak-vurdering": {
+   "gruppe": 1,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Rektor kan etter søknad frita fra eksamen ved tungtveiende grunner (opplæringsforskrifta § 9-24); fritak fra vurdering med karakter er ellers en rett"
+    },
+    "formal": {
+     "fra": "Unnta elever med særlige behov fra karaktervurdering.",
+     "til": "Gi elever fritak fra vurdering med karakter (og eksamen) når vilkårene i forskriften er oppfylt."
+    },
+    "malgruppe": {
+     "fra": [
+      "Elever"
+     ],
+     "til": [
+      "Elever med individuelt tilrettelagt opplæring",
+      "Elever med innføringsopplæring og minoritetsspråklige elever som starter i siste halvdel av skoleåret",
+      "Elever med rett til fritak i sidemål",
+      "Elever som ikke kan vurderes med karakter i kroppsøving"
+     ]
+    }
+   },
+   "grunnlag": "Runde 2: begunstigende «kan»-vedtak uten rettskrav (§ 9-24) gir lokalt_skjonn."
+  },
+  "skole-heimeopplaering": {
+   "gruppe": 1,
+   "endret": {
+    "formal": {
+     "fra": "Føre kontroll med hjemmeundervisning.",
+     "til": "Sikre at barn som får privat grunnskoleopplæring i hjemmet, får opplæring som oppfyller lovens krav."
+    },
+    "resultat": {
+     "fra": "Mottak av melding og tilsyn.",
+     "til": "Opplæringsplikten kan oppfylles i hjemmet etter melding til kommunen; oppfyller opplæringen ikke kravene, treffes vedtak om at barnet skal gå på skolen."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-forsikring": {
+   "gruppe": 1,
+   "endret": {
+    "malgruppe": {
+     "fra": [
+      "Elever"
+     ],
+     "til": [
+      "Elever og voksne deltakere (ikke leksehjelp, SFO eller kulturskole)"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "bibliotek": {
+   "gruppe": 1,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Reglement fastsettes av kommunen (§ 4 tredje ledd)",
+     "til": "Tilbud, omfang og åpningstid fastsettes av kommunen, og kommunen fastsetter reglement for biblioteket (folkebibliotekloven § 4 første og tredje ledd)"
+    }
+   },
+   "grunnlag": "Runde 2: lokalt_skjonn, ikke påkrevd forskrift; loven sier «reglement», og korpuset viser ikke at det binder brukerne som forskrift (uklarhet)."
+  },
+  "vigsel": {
+   "gruppe": 1,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Tider, steder og betaling for ikke-bosatte (forskriften § 2–§ 4: «egne bestemmelser»)",
+     "til": "Tid og sted for vigsel innenfor kravet om å dekke etterspørselen (forskrift om kommunale vigsler § 1), og om kommunen tilbyr vigsel til andre kommuners innbyggere (§ 3)"
+    },
+    "formal": {
+     "fra": "Gi alle et tilgjengelig vigselstilbud.",
+     "til": "Gi et tilgjengelig og gratis vigselstilbud til kommunens innbyggere og personer bosatt i utlandet."
+    },
+    "malgruppe": {
+     "fra": [
+      "Brudepar"
+     ],
+     "til": [
+      "Kommunens innbyggere",
+      "Personer som ikke er bosatt i Norge, men fyller vilkårene for å inngå ekteskap her"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-innforing": {
+   "gruppe": 1,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Om kommunen gir innføringsopplæring i særskilte grupper, klasser eller skoler, og for hvor lenge (høyst ett år om gangen og to år i alt)"
+    },
+    "malgruppe": {
+     "fra": [
+      "Elever"
+     ],
+     "til": [
+      "Elever som har bodd kort tid i Norge og har vedtak om særskilt språkopplæring"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "skole-bortvising": {
+   "gruppe": 1,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "opplæringslova § 10-7",
+     "til": "opplæringslova § 10-7 første og andre ledd, § 13-1 første ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Om bortvising kan brukes, for hvilke brudd på skolereglene og om lærere kan vise bort (§ 13-1 første og fjerde ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g1.json)."
+  },
+  "ho-praktisk-bistand": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Egenandel innenfor selvkost og inntektsgrense (egenandelsforskriften § 8)",
+     "til": "Tildelingskriterier, innhold og omfang av praktisk bistand og opplæring innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-bpa": {
+   "gruppe": 2,
+   "endret": {
+    "malgruppe": {
+     "fra": [
+      "Personer under 67 år med stort behov for bistand"
+     ],
+     "til": [
+      "Personer under 67 år med langvarig (over 2 år) og stort behov (minst 32, eventuelt 25 timer per uke) for personlig assistanse",
+      "Personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne (avlastning)",
+      "Personer over 67 år som fikk BPA innvilget før de fylte 67"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-stottekontakt": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Tildelingskriterier, form (individuell eller gruppe) og omfang av støttekontakt innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-avlastning": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Form (institusjon, hjemme, privat avlaster) og omfang av avlastning innenfor «nødvendig pårørendestøtte» (hol § 3-6 første ledd; pbrl § 2-8)"
+    },
+    "malgruppe": {
+     "fra": [
+      "Pårørende med tyngende omsorgsarbeid"
+     ],
+     "til": [
+      "Personer med særlig tyngende omsorgsarbeid"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-omsorgsstonad": {
+   "gruppe": 2,
+   "endret": {
+    "malgruppe": {
+     "fra": [
+      "Pårørende med tyngende omsorgsarbeid"
+     ],
+     "til": [
+      "Personer med særlig tyngende omsorgsarbeid"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-parorende-veiledning": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Form og omfang av opplæring og veiledning innenfor «nødvendig pårørendestøtte» (hol § 3-6 første ledd nr. 1)"
+    },
+    "malgruppe": {
+     "fra": [
+      "Pårørende"
+     ],
+     "til": [
+      "Personer med særlig tyngende omsorgsarbeid"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-korttid": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Tildelingskriterier, formål og varighet av korttidsopphold innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-dagaktivitet-demens": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Tildelingskriterier, innhold og omfang (antall dager) av dagaktivitetstilbudet innenfor «nødvendige» tjenester (hol § 3-1 første ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-hjelpemidler": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Utvalg og utlånstid i korttidslageret og vurderingen av «nødvendige hjelpemidler» (forskrift om habilitering, rehabilitering og koordinator § 9)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-rehab": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Innhold, omfang og form (institusjon, hjemmebasert, poliklinisk) av habilitering og rehabilitering innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-psykisk-rus": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Innretning, innhold og omfang av psykiske helse- og rustjenester, også lavterskeltilbud, innenfor «nødvendige» tjenester (hol § 3-1 første og andre ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-barnekoordinator": {
+   "gruppe": 2,
+   "endret": {
+    "formal": {
+     "fra": "Gi familier med barn med alvorlig sykdom eller funksjonsnedsettelse én koordinator.",
+     "til": "Gi familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne én koordinator for det samlede tjenestetilbudet."
+    },
+    "malgruppe": {
+     "fra": [
+      "Familier med barn med alvorlig sykdom eller funksjonsnedsettelse"
+     ],
+     "til": [
+      "Familier som har eller venter barn under 18 år med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-vaksine": {
+   "gruppe": 2,
+   "endret": {
+    "malgruppe": {
+     "fra": [
+      "Barn, unge og risikogrupper"
+     ],
+     "til": [
+      "Barn i førskole- og grunnskolealder (barnevaksinasjonsprogrammet)",
+      "Gravide (kikhostevaksine)",
+      "Personer som er 65 år eller eldre",
+      "Risikogrupper definert av Folkehelseinstituttet"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-tuberkulose": {
+   "gruppe": 2,
+   "endret": {
+    "malgruppe": {
+     "fra": [
+      "Personer med plikt til undersøkelse (f.eks. innvandrere)"
+     ],
+     "til": [
+      "Personer med plikt til tuberkuloseundersøkelse etter tuberkuloseforskriften § 3-1: personer fra land med høy forekomst som skal oppholde seg mer enn tre måneder, flyktninger og asylsøkere, personer som skal arbeide i helse-, omsorgs- eller barnerettede stillinger etter opphold i høyforekomstland, og andre med medisinsk mistanke om smitterisiko"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-innsatte": {
+   "gruppe": 2,
+   "endret": {
+    "betinget": {
+     "fra": null,
+     "til": "Bare kommuner med fengsel (hol § 3-9)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-omsorgsbolig": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kriterier og husleie lokalt",
+     "til": "Kommunen vurderer om søkeren er vanskeligstilt og hvilken bistand som skal gis, også tildeling av omsorgsbolig etter egne kriterier (boligsosialloven § 6 andre og fjerde ledd)"
+    },
+    "malgruppe": {
+     "fra": [
+      "Personer med omsorgsbehov"
+     ],
+     "til": [
+      "Vanskeligstilte på boligmarkedet som trenger bolig med særlig tilpasning og hjelpe- og vernetiltak på grunn av alder, funksjonsnedsettelse eller andre årsaker"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "sos-midlertidig-bolig": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Type, standard og varighet av det midlertidige botilbudet"
+    },
+    "malgruppe": {
+     "fra": [
+      "Bostedsløse"
+     ],
+     "til": [
+      "Personer som ikke klarer å skaffe seg midlertidig botilbud selv"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "sos-kvp": {
+   "gruppe": 2,
+   "endret": {
+    "malgruppe": {
+     "fra": [
+      "Personer 18–67 år med vesentlig nedsatt arbeidsevne"
+     ],
+     "til": [
+      "Personer mellom 18 og 67 år med vesentlig nedsatt arbeids- og inntektsevne og ingen eller svært begrensede ytelser til livsopphold etter folketrygdloven eller arbeidsmarkedsloven"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-helsehjelp-uten-samtykke": {
+   "gruppe": 2,
+   "endret": {
+    "formal": {
+     "fra": "Gi nødvendig helsehjelp for å hindre vesentlig helseskade når pasienten mangler samtykkekompetanse og motsetter seg.",
+     "til": "Gi nødvendig helsehjelp for å hindre vesentlig helseskade når pasienten mangler beslutningskompetanse og motsetter seg helsehjelpen."
+    },
+    "malgruppe": {
+     "fra": [
+      "Pasienter"
+     ],
+     "til": [
+      "Pasienter over 16 år som mangler beslutningskompetanse og motsetter seg helsehjelpen (ikke undersøkelse og behandling av psykisk lidelse)"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "ho-utlendingsinternat": {
+   "gruppe": 2,
+   "endret": {
+    "betinget": {
+     "fra": null,
+     "til": "Bare vertskommunen for utlendingsinternat (hol § 3-9 a)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g2.json)."
+  },
+  "bhg-tegnsprak": {
+   "gruppe": 3,
+   "endret": {
+    "formal": {
+     "fra": "Gi døve og hørselshemmede barn tegnspråkopplæring.",
+     "til": "Gi barn under opplæringspliktig alder som har tegnspråk som førstespråk eller behov for det, opplæring i tegnspråk."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bhg-miljo": {
+   "gruppe": 3,
+   "endret": {
+    "formal": {
+     "fra": "Sikre at barn som opplever krenkelser får hjelp.",
+     "til": "Sikre at barn i barnehagen har et trygt og godt psykososialt barnehagemiljø."
+    },
+    "resultat": {
+     "fra": "Tiltak etter melding om barnehagemiljø.",
+     "til": "Undersøkelse og egnede tiltak når barnet ikke har et trygt og godt barnehagemiljø, med skriftlig plan for tiltakene."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bhg-etablering": {
+   "gruppe": 3,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommunen kan avslå ut fra lokale forhold (§ 14 andre ledd)",
+     "til": "Kommunen «kan godkjenne» og skal legge vekt på «behovet for nye barnehageplasser og barnehagestrukturen i kommunen» (§ 14 første ledd); den kan stille vilkår (§ 14 andre ledd)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bhg-tilskudd-private": {
+   "gruppe": 3,
+   "endret": {
+    "formal": {
+     "fra": "Likebehandle private og kommunale barnehager.",
+     "til": "Gi private barnehager med rett til tilskudd offentlig finansiering som likebehandler private og kommunale barnehager."
+    },
+    "resultat": {
+     "fra": "Driftstilskudd til private barnehager.",
+     "til": "Enkeltvedtak om kommunalt tilskudd: grunntilskudd (driftstilskudd), pensjonstilskudd og eiendomstilskudd."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bhg-tilsyn": {
+   "gruppe": 3,
+   "endret": {
+    "formal": {
+     "fra": "Kontrollere at barnehagene følger loven.",
+     "til": "Kontrollere at barnehagene drives i samsvar med barnehageloven med forskrifter og rammene for godkjenningen."
+    },
+    "resultat": {
+     "fra": "Tilsynsrapport og eventuelle pålegg.",
+     "til": "Pålegg om retting av uforsvarlige eller ulovlige forhold, og eventuelt vedtak om stenging eller om å holde tilbake, redusere eller kreve tilbake tilskudd."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bhg-disp-utdanning": {
+   "gruppe": 3,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen «kan innvilge dispensasjon» for inntil ett år når stillingen har vært utlyst uten kvalifisert søker (forskrift om pedagogisk bemanning og dispensasjon § 3 første og andre ledd)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bhg-disp-pedagognorm": {
+   "gruppe": 3,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_mulig",
+     "til": "lokalt_skjonn"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "barnehageloven, leddet om kommunens forskrift om pedagogisk bemanning (overskrevet ved en inkurie ved lov 19. juni 2026 nr. 59, jf. vakten, ingen hjemmel i kraft per 2026-12-24)",
+     "til": null
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen «kan innvilge dispensasjon» for inntil ett år når «særlige hensyn tilsier det» (forskrift om pedagogisk bemanning og dispensasjon § 2)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bolig-bistand": {
+   "gruppe": 3,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Tildelingskriterier og husleie lokalt",
+     "til": "Kommunen vurderer hvilken bistand som skal gis (boligsosialloven § 6 andre ledd); tildeling av kommunalt disponert bolig skjer etter kommunens egne kriterier."
+    },
+    "resultat": {
+     "fra": "Vedtak om bistand, f.eks. kommunal bolig.",
+     "til": "Enkeltvedtak om individuelt tilpasset bistand til å skaffe eller beholde en egnet bolig, for eksempel råd og veiledning eller hjelp til å søke kommunalt disponert bolig."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bolig-startlan": {
+   "gruppe": 3,
+   "endret": {
+    "resultat": {
+     "fra": "Lån til kjøp eller refinansiering.",
+     "til": "Vedtak om startlån til kjøp, oppføring, utbedring eller tilpasning av bolig, eller til refinansiering av dyre lån (§ 5-3)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bv-undersokelse": {
+   "gruppe": 3,
+   "endret": {
+    "resultat": {
+     "fra": "Undersøkelse og konklusjon.",
+     "til": "Avklaring av meldingen (henleggelse eller undersøkelse), og etter undersøkelsen vedtak om henleggelse, vedtak om tiltak eller begjæring om tiltak til barneverns- og helsenemnda."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "int-intro": {
+   "gruppe": 3,
+   "endret": {
+    "formal": {
+     "fra": "Gi nyankomne flyktninger grunnleggende kvalifisering for arbeid og utdanning.",
+     "til": "Gi nyankomne innvandrere grunnleggende kvalifisering for arbeid eller utdanning og økonomisk selvstendighet."
+    },
+    "malgruppe": {
+     "fra": [
+      "Flyktninger 18–55 år bosatt etter avtale"
+     ],
+     "til": [
+      "Innvandrere 18–55 år med oppholdstillatelse etter integreringsloven § 9 (flyktninger, kollektiv beskyttelse, familiemedlemmer m.fl.) som er bosatt i kommunen etter avtale eller unntatt fra avtalekravet, og som har bodd i en kommune i mindre enn to år"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "int-fritak": {
+   "gruppe": 3,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Fritak «kan» gis når særlige helsemessige eller andre tungtveiende årsaker hindrer deltakelse (integreringsloven § 29 andre ledd); kommunen «kan beslutte» at fritaket også gir bortfall av retten (integreringsforskriften § 23 tredje ledd, § 24 andre ledd)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "eskatt-klage": {
+   "gruppe": 3,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "eigedomsskattelova § 10 (skattevedtekter; usikkert om dette er forskrift)",
+     "til": "eigedomsskattelova § 10"
+    },
+    "lokalt_skjonn": {
+     "fra": "Sats, bunnfradrag og fritak vedtas lokalt",
+     "til": null
+    },
+    "resultat": {
+     "fra": "Ny behandling av takst eller skatt.",
+     "til": "Avgjørelse av klagen på utskrevet eiendomsskatt eller takst (kommunen tar klagen til følge, eller klagenemnda avgjør den), eller ny takst ved omtaksering."
+    },
+    "malgruppe": {
+     "fra": [
+      "Eiere i kommuner med eiendomsskatt"
+     ],
+     "til": [
+      "Skattytere i kommuner med eiendomsskatt, også leietaker som svarer skatten"
+     ]
+    }
+   },
+   "grunnlag": "Runde 2: klagen prøves mot «satsar og reglar» kommunestyret fastsetter (§ 10); selve klageordningen er nasjonal, så ikke skjønn."
+  },
+  "eskatt-ettergivelse": {
+   "gruppe": 3,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Formannskapet «kan» sette ned eller ettergi skatten når særlige grunner gjør full innkreving «særs urimeleg» (eigedomsskattelova § 28)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "eskatt-fritak": {
+   "gruppe": 3,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "eigedomsskattelova § 10",
+     "til": "eigedomsskattelova § 7 første ledd; § 10"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "bhg-ask": {
+   "gruppe": 3,
+   "endret": {
+    "resultat": {
+     "fra": "Enkeltvedtak om ASK.",
+     "til": "Bruk av egnede kommunikasjonsformer og nødvendige kommunikasjonsmidler i barnehagen; opplæring i ASK gis som del av vedtak om spesialpedagogisk hjelp (§ 35)."
+    },
+    "malgruppe": {
+     "fra": [
+      "Barn i barnehagealder"
+     ],
+     "til": [
+      "Barn som helt eller delvis mangler funksjonell tale og har behov for ASK"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g3.json)."
+  },
+  "alk-salg": {
+   "gruppe": 4,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "alkoholloven § 3-7 andre ledd (salgstider, ofte i lokal forskrift)",
+     "til": "alkoholloven § 3-7 andre ledd"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "serv-bevilling": {
+   "gruppe": 4,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "serveringsloven § 15 (åpningstider)",
+     "til": "serveringsloven § 15 første ledd"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "oljetank": {
+   "gruppe": 4,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "forskrift om kommunens myndighet § 4 første ledd bokstav a og § 7",
+     "til": "forskrift om kommunens myndighet etter forurensningsloven § 4 første ledd bokstav a, § 7"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "gjodsel": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen «kan etter søknad» godkjenne innmarksbeite som spredeareal og gi tidsavgrenset dispensasjon etter en vurdering der det legges «særlig vekt på» virkninger for natur- og kulturlandskapsverdier (forskrift om lagring og bruk av gjødsel § 17 andre ledd og § 32 første ledd), og dispensasjon krever en «samlet vurdering» (§ 32 tredje ledd)."
+    },
+    "formal": {
+     "fra": "Hindre forurensning fra gjødsel.",
+     "til": "Sikre at husdyrgjødsel og andre gjødselvarer spres på egnet areal uten forurensning eller skade på natur- og kulturlandskapsverdier."
+    },
+    "resultat": {
+     "fra": "Godkjenning av innmarksbeite som spredeareal (§ 17 andre ledd) og vedtak om unntak.",
+     "til": "Vedtak om godkjenning av innmarksbeite som spredeareal (§ 17 andre ledd), eller tidsavgrenset dispensasjon til å spre gjødsel på annet areal som ledd i etablering av innmarksbeite (§ 32 første ledd)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "brann-feiing": {
+   "gruppe": 4,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Gebyr og hyppighet",
+     "til": "Kommunen avgjør etter egen risikovurdering hvor ofte feiing og tilsyn skjer («ved behov», forskrift om brannforebygging § 17 første og andre ledd)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "brann-bal": {
+   "gruppe": 4,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "forskrift om brannforebygging § 3 tredje ledd, § 3 fjerde ledd",
+     "til": "forskrift om brannforebygging § 3 tredje ledd bokstav b, § 3 fjerde ledd, § 3 femte ledd"
+    },
+    "resultat": {
+     "fra": "Melding eller tillatelse.",
+     "til": "Tillatelse til å gjøre opp ild i eller nær skog og annen utmark i perioden 15. april–15. september (forskrift om brannforebygging § 3 tredje ledd bokstav a)."
+    }
+   },
+   "grunnlag": "Resultatet forenklet fra forslaget; hjemmelen for lokal forskrift presisert (annet)."
+  },
+  "brann-fyrverkeri-avfyring": {
+   "gruppe": 4,
+   "endret": {
+    "malgruppe": {
+     "fra": [
+      "Arrangører"
+     ],
+     "til": [
+      "Arrangører og andre som vil sette opp og avfyre fyrverkeri klasse II, III og IV i tettbebyggelse eller nær brannfarlige omgivelser"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "brann-arrangement": {
+   "gruppe": 4,
+   "endret": {
+    "formal": {
+     "fra": "Sikre brannsikkerhet ved arrangement og overnatting.",
+     "til": "Sikre brannsikkerheten ved store arrangementer i byggverk eller på områder som normalt ikke brukes til slike arrangementer."
+    },
+    "resultat": {
+     "fra": "Mottatt melding og eventuelle krav.",
+     "til": "Mottatt melding og eventuelle krav om brannsikringstiltak og begrensninger (bevl. § 7 andre ledd)."
+    },
+    "malgruppe": {
+     "fra": [
+      "Arrangører"
+     ],
+     "til": [
+      "Ansvarlige for store arrangementer"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "lb-driveplikt": {
+   "gruppe": 4,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Fritak er et «kan»-vedtak der kommunen vektlegger hevd, bruksstørrelse, avkastningsevne, behovet for tilleggsjord i området og søkerens livssituasjon (jordlova § 8a)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "lb-deling": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Samtykke beror på en samlet vurdering av bruksstruktur, vern av arealressursene, driftsmessige løsninger og ulemper for landbruket i området, og kan gis av hensyn til «busetjinga i området» (jordlova § 12 tredje og fjerde ledd)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "lb-omdisponering": {
+   "gruppe": 4,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Dispensasjon gis «i særlege høve» etter «ei samla vurdering», der det skal takast omsyn til godkjende planar etter plan- og bygningslova og ulemper for landbruket i området (jordlova § 9 andre ledd)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "lb-konsesjon": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_mulig",
+     "til": "lokalt_skjonn"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "konsesjonsloven § 7 første ledd, § 7 sjette ledd (statlig forskrift etter anmodning fra kommunen)",
+     "til": null
+    },
+    "lokalt_skjonn": {
+     "fra": "Nedsatt konsesjonsgrense gjelder i enkelte kommuner",
+     "til": "Ved konsesjon for landbrukseiendom skal kommunen legge særlig vekt på blant annet bosettingen i området, driftsmessig god løsning og helhetlig ressursforvaltning og kulturlandskap (konsesjonsloven § 9 første ledd), og ved søknad om fritak fra boplikt også søkerens tilknytning og livssituasjon (§ 9 fjerde ledd)."
+    },
+    "betinget": {
+     "fra": null,
+     "til": "Nedsatt konsesjonsgrense gjelder bare i kommuner med statlig forskrift etter konsesjonsloven § 7."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "lb-nydyrking": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Godkjenning etter en avveining av natur- og kulturlandskapsverdier og om det er ønskelig å styrke driftsgrunnlaget (forskrift om nydyrking § 5 første og andre ledd); kommunen kan sette vilkår (§ 4 andre ledd)"
+    }
+   },
+   "grunnlag": "Runde 2: godkjenning etter avveining uten rettskrav, likt med gjødsel § 17."
+  },
+  "lb-landbruksveg": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Godkjenning etter landbruksfaglige og miljøfaglige vurderinger; kommunen kan godkjenne, sette vilkår eller nekte (forskrift om planlegging og godkjenning av landbruksveier § 3-2, § 3-3)"
+    }
+   },
+   "grunnlag": "Runde 2: godkjenning etter avveining uten rettskrav, likt med gjødsel § 17."
+  },
+  "lb-vernskog": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "lokalt_skjonn",
+     "til": "nasjonalt_lik"
+    },
+    "betinget": {
+     "fra": null,
+     "til": "Bare skog som statsforvalteren har fastsatt som vernskog (skogbrukslova § 12); vilkårene står i den regionale forskriften."
+    }
+   },
+   "grunnlag": "Runde 2: juristen fastholdt; et nei eller vilkår til meldt hogst er et inngrep etter vilkårene i statsforvalterens forskrift, ikke kommunens skjønn. Modellereren godtar; den regionale variasjonen står i betinget."
+  },
+  "lb-avlosning": {
+   "gruppe": 4,
+   "endret": {
+    "formal": {
+     "fra": "Sikre drift når gårdbrukeren er syk.",
+     "til": "Medvirke til å dekke kostnadene til avløsning ved egen eller barns sykdom, svangerskap, fødsel, adopsjon eller omsorgsovertakelse, og ved dødsfall."
+    },
+    "malgruppe": {
+     "fra": [
+      "Gårdbrukere"
+     ],
+     "til": [
+      "Jordbruksforetak",
+      "Gjenlevende ektefelle, samboer, forelder eller barn etter avdød jordbruker"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "vilt-fellingstillatelse": {
+   "gruppe": 4,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5",
+     "til": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5, § 6 første ledd"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "vilt-vald": {
+   "gruppe": 4,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5",
+     "til": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5, § 6 første ledd"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "vilt-skadefelling": {
+   "gruppe": 4,
+   "endret": {
+    "resultat": {
+     "fra": "Tillatelse til skadefelling.",
+     "til": "Tillatelse til uttak av bestemte individ av arter nevnt i viltforskriften § 3-5 første ledd."
+    },
+    "malgruppe": {
+     "fra": [
+      "Grunneiere"
+     ],
+     "til": [
+      "Skadelidte (eiere av avling, husdyr, tamrein, skog, fisk, vann eller annen eiendom)"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "motorferdsel": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_mulig",
+     "til": "lokalt_skjonn"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "motorferdselloven § 4a andre ledd; forskrift for bruk av motorkjøretøyer i utmark § 4a andre ledd",
+     "til": null
+    },
+    "lokalt_skjonn": {
+     "fra": "Snøscooterløyper, gebyr og lokale begrensninger",
+     "til": "Tillatelse etter forskrift for bruk av motorkjøretøyer i utmark § 5 er et «kan»-vedtak, og § 6 gir tillatelse «I unntakstilfelle» der søkeren påviser «et særlig behov» som vurderes mot «et mål om å redusere motorferdselen til et minimum»; motorferdselloven § 6 krever «særlige grunner»."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "brann-bekymring": {
+   "gruppe": 4,
+   "endret": {
+    "resultat": {
+     "fra": "Undersøkelse, tilsyn og eventuelt pålegg.",
+     "til": "Avklaring av meldingen: forholdet blir vurdert og, om nødvendig, fulgt opp med pålegg eller bruksforbud overfor den ansvarlige (bevl. § 37)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "vilt-ettersok": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen avgjør hvor langt ettersøksordningen strekker seg («i rimelig utstrekning», viltressursloven § 55 første ledd)"
+    }
+   },
+   "grunnlag": "Runde 2: «i rimelig utstrekning» overlater omfanget til kommunens prioritering."
+  },
+  "vilt-fond": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_mulig",
+     "til": "lokalt_skjonn"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "viltressursloven § 9 fjerde ledd",
+     "til": null
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen fordeler tilskudd fra viltfondet etter egne prioriteringer innenfor formålene i forskrift om kommunale og fylkeskommunale viltfond § 5."
+    },
+    "formal": {
+     "fra": "Finansiere viltforvaltning med fellingsavgiftene.",
+     "til": "Fremme viltforvaltningen i kommunen (viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond § 1)."
+    },
+    "resultat": {
+     "fra": "Tilskudd fra viltfondet og fastsatt fellingsavgift.",
+     "til": "Tilskudd fra det kommunale viltfondet til tiltak som fremmer viltforvaltning, kunnskap om vilt, jaktorganisering eller forebygging av hjorteviltskader."
+    },
+    "malgruppe": {
+     "fra": [
+      "Jaktrettshavere"
+     ],
+     "til": [
+      "Organisasjoner, vald, jaktrettshavere og enkeltpersoner som gjennomfører viltforvaltningstiltak"
+     ]
+    },
+    "lokal_pris": {
+     "fra": null,
+     "til": {
+      "hjemmel": "viltressursloven § 9 fjerde ledd",
+      "form": "forskrift"
+     }
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "lb-rmp": {
+   "gruppe": 4,
+   "endret": {
+    "betinget": {
+     "fra": null,
+     "til": "Vilkår og satser fastsettes i statsforvalterens regionale forskrift og varierer mellom fylkene."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g4.json)."
+  },
+  "pbl-privat-plan": {
+   "gruppe": 5,
+   "endret": {
+    "resultat": {
+     "fra": "Oppstartsmøte, referat og vedtak om planen.",
+     "til": "Oppstartsmøte med referat, og avgjørelse om forslaget skal fremmes til høring og offentlig ettersyn (eventuelt stopp av initiativet)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "pbl-medvirkning": {
+   "gruppe": 5,
+   "endret": {
+    "resultat": {
+     "fra": "Høring og offentlig ettersyn.",
+     "til": "Adgang til å gi innspill og uttalelse til planforslag under høring og offentlig ettersyn."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "seksjonering": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Seksjoneringsgebyr fastsatt av kommunen (§ 15), ikke forskrift",
+     "til": null
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "matr-deling": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Planbestemmelser; matrikkelgebyr etter regulativ (§ 32)",
+     "til": "Delingstillatelsen etter pbl § 20-1 første ledd bokstav m styres av kommuneplan og reguleringsplaner"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "matr-arealoverforing": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Gebyrregulativ (matrikkellova § 32)",
+     "til": "Løyve etter pbl (matrikkellova § 15 første ledd, pbl § 20-1 første ledd bokstav m) styres av kommuneplan og reguleringsplaner"
+    },
+    "styres_av_lokal_plan": {
+     "fra": false,
+     "til": true
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "matr-grensejustering": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Gebyrregulativ (matrikkellova § 32)",
+     "til": null
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "matr-sammenslaing": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Gebyrregulativ (matrikkellova § 32)",
+     "til": "Kommunen kan gjøre unntak fra kravet om sammenhengende enhet når sammenslåing gir mer oversiktlige eiendomsforhold, og kan nekte sammenslåing ved ulike gårdsnummer (matrikkelforskriften § 43 andre og tredje ledd)"
+    },
+    "styres_av_lokal_plan": {
+     "fra": false,
+     "til": true
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "matr-klarlegging": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Gebyrregulativ (matrikkellova § 32)",
+     "til": null
+    },
+    "malgruppe": {
+     "fra": [
+      "Grunneiere"
+     ],
+     "til": [
+      "Hjemmelshavere (eiere og festere)",
+      "Stat, fylkeskommune og kommune"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "matr-adresse": {
+   "gruppe": 5,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "matrikkellova § 21 andre ledd; matrikkelforskriften § 59",
+     "til": "matrikkelforskriften § 59"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "matr-eiendomsinfo": {
+   "gruppe": 5,
+   "endret": {
+    "niva": {
+     "fra": "lokalt_skjonn",
+     "til": "nasjonalt_lik"
+    },
+    "lokalt_skjonn": {
+     "fra": "Gebyrregulativ (§ 32); pris for meglerpakke",
+     "til": null
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "veg-avkjorsel": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Reguleringsplan eller kommuneplanens arealdel avgjør; uten plan gir kommunen som vegstyremakt løyve etter skjønn (veglova § 40 første og andre ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "veg-byggegrense": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Byggegrensen kan følge av kommuneplan eller reguleringsplan (veglova § 29 første og andre ledd); ellers gir kommunen som vegstyremakt særskilt løyve etter skjønn (§ 30 første ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "park-beboer": {
+   "gruppe": 5,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_mulig",
+     "til": "lokal_forskrift_pakrevd"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "vegtrafikkloven § 8 andre ledd; parkeringsforskriften § 29 andre ledd",
+     "til": "parkeringsforskriften § 29 andre ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": "Sone, pris og kriterier",
+     "til": "Kommunen avgjør om ordningen innføres, avgrenser sonene og fastsetter tildelingsvilkårene i den lokale forskriften (parkeringsforskriften § 29 første og andre ledd)"
+    },
+    "malgruppe": {
+     "fra": [
+      "Beboere i ordningens område"
+     ],
+     "til": [
+      "Beboere i ordningens område",
+      "Andre med særlig behov for parkering i området"
+     ]
+    },
+    "betinget": {
+     "fra": null,
+     "til": "Bare kommuner som har innført boligsoneparkering ved lokal forskrift (parkeringsforskriften § 29)."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "havn-tiltak": {
+   "gruppe": 5,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "havne- og farvannsloven § 8, § 9",
+     "til": "havne- og farvannsloven § 8 første ledd, § 9 første ledd"
+    },
+    "styres_av_lokal_plan": {
+     "fra": false,
+     "til": true
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "va-tilknytning": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Abonnementsvilkår og gebyr",
+     "til": "Krav til bruk av vann og til påslipp ved enkeltvedtak (§ 7 tredje ledd, § 8 tredje ledd); abonnementsvilkår"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "va-privat-anlegg": {
+   "gruppe": 5,
+   "endret": {
+    "formal": {
+     "fra": "Sikre at private vann- og avløpsanlegg er forsvarlige.",
+     "til": "Avklare når et privat vann- eller avløpsanlegg kan etableres, slås sammen eller utvides i stedet for tilknytning til kommunalt anlegg, og sikre at nye anlegg eies av brukerne."
+    },
+    "malgruppe": {
+     "fra": [
+      "Eiere"
+     ],
+     "til": [
+      "Eiere av eiendommer som skal betjenes av anlegget",
+      "Partslag eid av brukerne"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "avl-utslipp": {
+   "gruppe": 5,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "forskrift om kommunens myndighet etter forurensningsloven § 7",
+     "til": "forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav c"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "avl-oljeholdig": {
+   "gruppe": 5,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "forskrift om kommunens myndighet § 7",
+     "til": "forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav e og f"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "avl-slam": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Tømmefrekvens og gebyr",
+     "til": "Tømmefrekvens og ordning for tømming fastsatt i lokal forskrift"
+    },
+    "resultat": {
+     "fra": "Tømming og gebyr.",
+     "til": "Regelmessig tømming av slamavskiller, samlekum eller tett tank."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "renovasjon": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Sortering, beholdere og gebyr",
+     "til": "Innsamlingsområde, sortering, beholdere og tømmeordning fastsatt i lokal forskrift; fritak for bestemte eiendommer etter søknad (§ 30 andre ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "mhv-badeanlegg": {
+   "gruppe": 5,
+   "endret": {
+    "resultat": {
+     "fra": "Mottatt melding og tilsyn.",
+     "til": "Mottatt og vurdert melding; eventuelt pålegg om retting."
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "mhv-stoy": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen prioriterer tilsynet etter helserisiko (folkehelseloven § 7a første ledd) og avgjør etter en forholdsmessighetsvurdering om retting skal pålegges (§ 14 første ledd)"
+    },
+    "resultat": {
+     "fra": "Vurdering etter folkehelseloven, eventuelt pålegg om retting.",
+     "til": "Eventuelt pålegg om retting eller stans av helseskadelig støy fra bygge- og anleggsvirksomheten."
+    },
+    "malgruppe": {
+     "fra": [
+      "Entreprenører"
+     ],
+     "til": [
+      "Den som er ansvarlig for bygge- og anleggsvirksomheten (tiltakshaver eller entreprenør)",
+      "Berørte naboer"
+     ]
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "mhv-klage": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen prioriterer tilsynet etter helserisiko (folkehelseloven § 7a første ledd) og avgjør etter en forholdsmessighetsvurdering om retting skal pålegges (§ 14 første ledd)"
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  },
+  "pbl-refusjon": {
+   "gruppe": 5,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Refusjonspliktig areal følger av reguleringsplan (pbl § 18-6 fjerde ledd); kommunen avgjør etter skjønn om bebyggelse er saneringsmoden (§ 18-6 andre ledd) og kan foreta skjønnsmessig reduksjon (§ 18-8 andre ledd)"
+    },
+    "malgruppe": {
+     "fra": [
+      "Grunneiere"
+     ],
+     "til": [
+      "Refusjonspliktige grunneiere og festere",
+      "Tiltakshaver som krever refusjon"
+     ]
+    },
+    "styres_av_lokal_plan": {
+     "fra": false,
+     "til": true
+    }
+   },
+   "grunnlag": "Juristens forslag i runde 1 (runde1-g5.json)."
+  }
+ },
+ "teller": {
+  "niva": 22,
+  "hjemmel_lokal_forskrift": 22,
+  "lokalt_skjonn": 54,
+  "formal": 21,
+  "resultat": 24,
+  "malgruppe": 33,
+  "styres_av_lokal_plan": 4,
+  "betinget": 7,
+  "lokal_pris": 1
+ },
+ "etter_malingen": {
+  "beskrivelse": "Rettet etter den uavhengige målingen 2026-12-25 (presisjon/maling-niva.json); ikke målt på nytt (rettet_etter_maling).",
+  "beslutninger": {
+   "vilt-skadefelling": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Kommunen «kan» etter søknad gi tillatelse til uttak av bestemte individ (viltforskriften § 3-5); et begunstigende «kan»-vedtak uten rettskrav"
+     }
+    },
+    "grunnlag": "Begge måleagentene: begunstigende «kan»-vedtak uten rettskrav, altså lokalt_skjonn."
+   },
+   "brann-bekymring": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Kommunen prioriterer tilsynet etter risiko (forskrift om brannforebygging § 15, § 18) og avgjør om forholdet skal følges opp med pålegg eller bruksforbud (bevl. § 37)"
+     }
+    },
+    "grunnlag": "Begge måleagentene: tilsynet prioriteres etter risiko, så nivået er minst lokalt_skjonn."
+   },
+   "ho-bpa": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Omfanget av assistansen innenfor «nødvendige» tjenester, og kommunen kan avslå ved 25–32 timer når organiseringen gir vesentlig økt kostnad (pbrl § 2-1 d fjerde ledd)"
+     }
+    },
+    "grunnlag": "Måleagentene (feil og usikker): omfanget er «nødvendige» tjenester, som for de andre tjenestene etter helse- og omsorgstjenesteloven. Runde 2 i nivårunden mente det motsatte."
+   },
+   "ho-utlendingsinternat": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Innhold og omfang av nødvendige helse- og omsorgstjenester (hol § 3-1, § 3-9 a)"
+     }
+    },
+    "grunnlag": "Begge måleagentene usikre: i strid med de andre tjenestene etter helse- og omsorgstjenesteloven. Rettet likt med dem."
+   },
+   "ho-innsatte": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Innhold og omfang av nødvendige helse- og omsorgstjenester (hol § 3-1, § 3-9)"
+     }
+    },
+    "grunnlag": "Samme mekanisme som utlendingsinternat (ikke i utvalget); rettet for konsekvens."
+   },
+   "lb-skogfond": {
+    "endret": {
+     "formal": {
+      "fra": "Sikre midler til foryngelse og stell av skog.",
+      "til": "Sikre finansiering av en bærekraftig forvaltning av skogressursene."
+     }
+    },
+    "grunnlag": "Begge måleagentene: formålet var for snevert (forskriften § 1 og § 11)."
+   },
+   "lb-konsesjon": {
+    "endret": {
+     "formal": {
+      "fra": "Regulere erverv av fast eiendom.",
+      "til": "Verne landbrukets produksjonsarealer og sikre eier- og bruksforhold som er mest gagnlige for samfunnet (konsesjonsloven § 1)."
+     }
+    },
+    "grunnlag": "Begge måleagentene: formålet gjenga virkemiddelet, ikke formålet i § 1."
+   },
+   "lb-vernskog": {
+    "endret": {
+     "formal": {
+      "fra": "Verne skog som beskytter annen skog eller bebyggelse.",
+      "til": "Verne skog som gir vern for annen skog eller mot naturskader (skogbrukslova § 12)."
+     },
+     "resultat": {
+      "fra": "Godkjent hogst.",
+      "til": "Avklaring av hogsten etter melding til kommunen."
+     }
+    },
+    "grunnlag": "Begge måleagentene: «bebyggelse» står ikke i § 12, og loven nevner bare meldeplikt, ikke godkjenning."
+   },
+   "mhv-klage": {
+    "endret": {
+     "resultat": {
+      "fra": "Undersøkelse og eventuelt retting.",
+      "til": "Avklaring av klagen, og eventuelt pålegg om retting overfor den ansvarlige."
+     }
+    },
+    "grunnlag": "Måleagent C1: resultatet beskrev kommunens egen aktivitet."
+   }
+  }
+ }
+}
