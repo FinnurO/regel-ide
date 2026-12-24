@@ -35,14 +35,20 @@ public static class FasitRunde4Seed
     {
         if (await db.Vilkar.AnyAsync(v => v.Tittel == MarkorVilkar, ct)) return;
 
-        var testkommunen = await db.Virksomheter.FirstOrDefaultAsync(v => v.Navn == "Testkommunen", ct);
-        if (testkommunen is null) return;
-        // Skopet på testkommunen.Id, ikke bare Tittel — samme begrunnelse som skopingen i
-        // Byggesteg2InnholdSeed/Byggesteg4VilkarstreSeed: ellers kan et uskopet oppslag treffe en
-        // "Alminnelig skjenkebevilling"-rad fra en helt annen, uavhengig test i denne delte databasen.
-        var tjeneste = await db.Tjenester.FirstOrDefaultAsync(
-            t => t.Tittel == "Alminnelig skjenkebevilling" && t.VirksomhetId == testkommunen.Id, ct);
-        if (tjeneste?.RotnodeId is null) return; // byggesteg 2/4-seedingen må ha kjørt først
+        // [ENDRET, #577] Testkommunen avledes fra tjenesten som byggesteg 4 faktisk har bygget vilkårstreet på, ikke fra et eget
+        // navneoppslag. Før: FirstOrDefault(Navn == "Testkommunen") uten sortering. I den delte testbasen finnes over hundre rader med
+        // det navnet, og et oppslag uten ORDER BY ga en annen rad enn byggesteg 2/4 hadde brukt tidligere i kjøringen (målt i CI-run
+        // 51465388958: vilkårstreet på én Testkommunen, oppslaget her på en annen uten rotnode). Seedingen returnerte da stille, og
+        // ServeringsbevillingModellSeedTests feilet avhengig av radenes fysiske rekkefølge. I appen finnes én Testkommunen, og
+        // utfallet er det samme som før.
+        var tjeneste = await db.Tjenester
+            .Where(t => t.Tittel == "Alminnelig skjenkebevilling" && t.RotnodeId != null
+                        && db.Virksomheter.Any(v => v.Id == t.VirksomhetId && v.Navn == "Testkommunen")
+                        && db.Regelnoder.Any(r => r.Id == t.RotnodeId && r.Tittel == RotnodeTittel))
+            .OrderBy(t => t.OpprettetTidspunkt).ThenBy(t => t.Id)
+            .FirstOrDefaultAsync(ct);
+        if (tjeneste is null) return; // byggesteg 2/4-seedingen må ha kjørt først
+        var testkommunen = await db.Virksomheter.FirstAsync(v => v.Id == tjeneste.VirksomhetId, ct);
 
         var rRoot = await db.Regelnoder.FirstOrDefaultAsync(r => r.Id == tjeneste.RotnodeId && r.Tittel == RotnodeTittel, ct);
         var vandelsvilkar = await db.Vilkar.FirstOrDefaultAsync(v => v.Tittel == "Vandelsvilkår", ct);
