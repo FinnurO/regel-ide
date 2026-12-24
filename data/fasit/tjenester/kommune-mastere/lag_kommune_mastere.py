@@ -344,11 +344,11 @@ def tolk_hjemler(tekst, lover, noder, kilder):
 DIMENSJONER = {"hjemmel": "b_hjemmel", "niva": "c_niva", "formal_resultat": "d_formal_resultat"}
 
 
-def malestatus(mid, maling, maling_hjemmel=None, hjemmel_usikker=None):
+def malestatus(mid, maling, maling_hjemmel=None, hjemmel_usikker=None, maling_niva=None):
     """Status per dimensjon fra den uavhengige målingen (presisjon/maling.json): «sikker» bare når lista som helhet holder terskelen
     (0,9 og nedre grense 0,8); ellers «usikker». kontrollert = masteren var i utvalget og begge juristagentene sa riktig.
 
-    [ENDRET, hjemmelsrunden 2026-12-27] Hjemmelen har en ny måling etter rettingen (presisjon/maling-hjemmel.json, 60 av alle 177 mastere,
+    [ENDRET, hjemmelsrunden 2026-12-24] Hjemmelen har en ny måling etter rettingen (presisjon/maling-hjemmel.json, 60 av alle 177 mastere,
     frø 20261227). Den erstatter den gamle for hjemmelen. En master med hjemmel_usikker i rettelser.json (hjemmelen kan ikke kontrolleres i
     korpuset) får «usikker» selv om lista holder terskelen."""
     if not maling:
@@ -362,9 +362,16 @@ def malestatus(mid, maling, maling_hjemmel=None, hjemmel_usikker=None):
         ut["hjemmel"] = {"status": "sikker" if maling_hjemmel["begge"]["over_terskel"] and not hjemmel_usikker else "usikker",
                          "kontrollert": mid in maling_hjemmel["begge_riktig"],
                          "i_utvalget": mid in set(maling_hjemmel["begge_riktig"]) | set(maling_hjemmel["ikke_riktig"]),
-                         "maling": "hjemmelsrunden 2026-12-27"}
+                         "maling": "hjemmelsrunden 2026-12-24"}
         if hjemmel_usikker:
             ut["hjemmel"]["grunn"] = hjemmel_usikker
+    # [Ny, nivårunden 2026-12-24] Variasjonsnivået og formål/resultat har en ny måling etter nivårunden (presisjon/maling-niva.json, 60 av
+    # alle 177 mastere, frø 20261229). Den erstatter den gamle for de to dimensjonene.
+    if maling_niva:
+        for navn in ("niva", "formal_resultat"):
+            d = maling_niva["dimensjoner"][navn]
+            ut[navn] = {"status": "sikker" if d["begge"]["over_terskel"] else "usikker", "kontrollert": mid in d["begge_riktig"],
+                        "i_utvalget": mid in set(d["begge_riktig"]) | set(d["ikke_riktig"]), "maling": "nivårunden 2026-12-24"}
     return ut
 
 
@@ -418,6 +425,8 @@ def main():
     maling = json.loads(malingsfil.read_text(encoding="utf-8")) if malingsfil.exists() else None
     hjemmelfil = MAPPE / "presisjon" / "maling-hjemmel.json"
     maling_hjemmel = json.loads(hjemmelfil.read_text(encoding="utf-8")) if hjemmelfil.exists() else None
+    nivafil = MAPPE / "presisjon" / "maling-niva.json"
+    maling_niva = json.loads(nivafil.read_text(encoding="utf-8")) if nivafil.exists() else None
     kilder = {}
     mastere, ikke_mastere = [], []
     rm = rettelser.get("mastere", {})
@@ -459,7 +468,7 @@ def main():
         if pris:
             pris = {**pris, "hjemler": tolk_hjemler(pris["hjemmel"], lover, noder, kilder)[0]}
         merknader = [x for x in [k.get("merknad")] if x] + r.get("merknader", [])
-        # [Ny, hjemmelsrunden 2026-12-27] Statusen for hjemmelen følger masteren inn i basen som merknad (basen har ikke status per master).
+        # [Ny, hjemmelsrunden 2026-12-24] Statusen for hjemmelen følger masteren inn i basen som merknad (basen har ikke status per master).
         if maling_hjemmel:
             mh = maling_hjemmel["begge"]
             if r.get("hjemmel_usikker"):
@@ -468,6 +477,15 @@ def main():
                 tall = [f"{x:.2f}".replace(".", ",") for x in (mh["presisjon"], *mh["wilson95"])]
                 merknader.append(f"Hjemmelen er målt sikker for lista {maling_hjemmel['dato']} (kommunemaster-hjemmel: {mh['riktige']}/{mh['n']} = "
                                  f"{tall[0]}, Wilson 95 % {tall[1]}–{tall[2]}; to juristagenter, KI).")
+        # [Ny, nivårunden 2026-12-24] Samme for variasjonsnivået og formål/resultat, når den nye målingen holder terskelen.
+        if maling_niva:
+            for navn, tekst, regel in (("niva", "Variasjonsnivået er målt sikkert", "kommunemaster-niva"),
+                                       ("formal_resultat", "Formål og resultat er målt sikre", "kommunemaster-formal-resultat")):
+                mn = maling_niva["dimensjoner"][navn]["begge"]
+                if mn["over_terskel"]:
+                    tall = [f"{x:.2f}".replace(".", ",") for x in (mn["presisjon"], *mn["wilson95"])]
+                    merknader.append(f"{tekst} for lista {maling_niva['dato']} ({regel}: {mn['riktige']}/{mn['n']} = {tall[0]}, "
+                                     f"Wilson 95 % {tall[1]}–{tall[2]}; to juristagenter, KI).")
         for under in ikke_mastere:
             if under.get("under") == mid:
                 merknader.append(f"Handling under denne masteren: {under['tittel']} ({under['grunn']})")
@@ -490,7 +508,7 @@ def main():
             "type": ROLLE_TIL_TYPE.get(k["rolle"]),
             "formal": k["formal"],
             "resultat": k["resultat"],
-            "malgruppe": [k["malgruppe"]] if k.get("malgruppe") else [],
+            "malgruppe": (k["malgruppe"] if isinstance(k.get("malgruppe"), list) else [k["malgruppe"]]) if k.get("malgruppe") else [],
             "hjemmel_tekst": k["hjemmel"],
             "hjemler": hjemler,
             "hjemler_uloste": uloste,
@@ -508,10 +526,13 @@ def main():
             "vakter": r.get("vakter", []),
             "rettet_i_juristrunden": mid in rm and not rm[mid].get("fjern"),
             "rettet_etter_maling": bool(r.get("rettet_etter_maling") or k.get("rettet_etter_maling")),
-            # [Ny, hjemmelsrunden 2026-12-27] Hjemmelen, hjemmelen for lokal forskrift eller lokal pris er rettet i hjemmelsrunden
+            # [Ny, hjemmelsrunden 2026-12-24] Hjemmelen, hjemmelen for lokal forskrift eller lokal pris er rettet i hjemmelsrunden
             # (hjemmelsrunde/beslutninger.json). Den nye målingen (presisjon/maling-hjemmel.json) er gjort etter rettingen.
             "rettet_i_hjemmelsrunden": bool(r.get("rettet_i_hjemmelsrunden")),
-            "maling": malestatus(mid, maling, maling_hjemmel, r.get("hjemmel_usikker")),
+            # [Ny, nivårunden 2026-12-24] Nivået, hjemmelen for lokal forskrift, lokalt skjønn, formål, resultat eller målgruppe er rettet i
+            # nivårunden (nivarunde/beslutninger.json). Den nye målingen (presisjon/maling-niva.json) er gjort etter rettingen.
+            "rettet_i_nivarunden": bool(r.get("rettet_i_nivarunden")),
+            "maling": malestatus(mid, maling, maling_hjemmel, r.get("hjemmel_usikker"), maling_niva),
             "hjemmel_usikker": r.get("hjemmel_usikker"),
             "klynger": [x["klynge"] for x in k.get("skjemaklynger", [])] + flytt_klynger.get(mid, []),
             "ytre_lister": k.get("ytre_lister", []),
@@ -613,7 +634,7 @@ def main():
         "uklarheter": rettelser.get("uklarheter", []),
     }
 
-    # [Ny, hjemmelsrunden 2026-12-27] Den nye målingen av hjemmelen erstatter den gamle i maling.mastere.hjemmel; den gamle står som tidligere.
+    # [Ny, hjemmelsrunden 2026-12-24] Den nye målingen av hjemmelen erstatter den gamle i maling.mastere.hjemmel; den gamle står som tidligere.
     if fasit["maling"] and maling_hjemmel:
         gammel = fasit["maling"]["mastere"]["hjemmel"]
         fasit["maling"]["mastere"]["hjemmel"] = {**maling_hjemmel["begge"], "a1": maling_hjemmel["a1"]["presisjon"],
@@ -621,6 +642,15 @@ def main():
                                                  "populasjon": maling_hjemmel["populasjon"], "dato": maling_hjemmel["dato"],
                                                  "beskrivelse": maling_hjemmel["beskrivelse"], "tidligere": {**gammel, "fro": maling["mastere"]["fro"],
                                                  "dato": "2026-12-24", "merknad": "Før hjemmelsrunden (60 av 166 lovpålagte)."}}
+    # [Ny, nivårunden 2026-12-24] Den nye målingen av nivået og formål/resultat erstatter den gamle; den gamle står som tidligere.
+    if fasit["maling"] and maling_niva:
+        for navn in ("niva", "formal_resultat"):
+            d = maling_niva["dimensjoner"][navn]
+            gammel = fasit["maling"]["mastere"][navn]
+            fasit["maling"]["mastere"][navn] = {**d["begge"], "c1": d["c1"]["presisjon"], "c2": d["c2"]["presisjon"], "fro": maling_niva["fro"],
+                                                "populasjon": maling_niva["populasjon"], "dato": maling_niva["dato"],
+                                                "beskrivelse": maling_niva["beskrivelse"], "tidligere": {**gammel, "fro": maling["mastere"]["fro"],
+                                                "dato": "2026-12-24", "merknad": "Før nivårunden (60 av 166 lovpålagte)."}}
     # Tilskuddsklyngene fra forarbeidet: også t:-klynger med juristens art «tilskudd» som ingen master bruker.
     arter = collections.defaultdict(set)
     for rg in regler:
@@ -663,6 +693,9 @@ def main():
         "rettet_etter_maling": sum(1 for m in mastere if m["rettet_etter_maling"]),
         "rettet_i_hjemmelsrunden": sum(1 for m in mastere if m["rettet_i_hjemmelsrunden"]),
         "hjemmel_sikker": sum(1 for m in mastere if (m["maling"] or {}).get("hjemmel", {}).get("status") == "sikker"),
+        "rettet_i_nivarunden": sum(1 for m in mastere if m["rettet_i_nivarunden"]),
+        "niva_sikker": sum(1 for m in mastere if (m["maling"] or {}).get("niva", {}).get("status") == "sikker"),
+        "formal_resultat_sikker": sum(1 for m in mastere if (m["maling"] or {}).get("formal_resultat", {}).get("status") == "sikker"),
         "lovpalagte_per_myndighetskilde": dict(collections.Counter(m["myndighetskilde"] for m in lovp)),
         "lovpalagte_med_lokal_pris": sum(1 for m in lovp if m["lokal_pris"]),
         "lovpalagte_styres_av_lokal_plan": sum(1 for m in lovp if m["lokal_variasjon"]["styres_av_lokal_plan"]),

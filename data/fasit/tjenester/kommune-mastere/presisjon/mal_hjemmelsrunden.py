@@ -1,4 +1,4 @@
-"""Regner ut de to målingene etter hjemmelsrunden 2026-12-27 (docs/41 §7).
+"""Regner ut de to målingene etter hjemmelsrunden 2026-12-24 (docs/41 §7).
 
   python data/fasit/tjenester/kommune-mastere/presisjon/mal_hjemmelsrunden.py
 
@@ -32,10 +32,10 @@ def hjemmel():
     assert set(ider) == set(a1) == set(a2), "svarene dekker ikke utvalget"
     begge = sorted(i for i in ider if a1[i]["svar"] == "riktig" and a2[i]["svar"] == "riktig")
     ut = {
-        "beskrivelse": "Ny, uavhengig måling av hjemmelen etter hjemmelsrunden 2026-12-27. To nye juristagenter som ikke så rettingsrunden, "
+        "beskrivelse": "Ny, uavhengig måling av hjemmelen etter hjemmelsrunden 2026-12-24. To nye juristagenter som ikke så rettingsrunden, "
                        "rettelser.json eller tidligere målinger; de fikk bare navn, formål, resultat og hjemmel, og korpuset. Riktig = begge sier "
                        "riktig; usikker teller som feil.",
-        "dato": "2026-12-27", "fro": u["fro"], "populasjon": u["populasjon"],
+        "dato": "2026-12-24", "fro": u["fro"], "populasjon": u["populasjon"],
         "begge": maal(len(begge), len(ider)),
         "a1": maal(sum(a1[i]["svar"] == "riktig" for i in ider), len(ider)),
         "a2": maal(sum(a2[i]["svar"] == "riktig" for i in ider), len(ider)),
@@ -59,9 +59,9 @@ def lokale():
         return svar[i][k]["dom"] == "riktig"
     ab = [i for i in ider if ok(i, "a_reell") and ok(i, "b_kobling")]
     ut = {
-        "beskrivelse": "Måling 2026-12-27 av de lokale forskriftene med lokal Lovdata-id lest fra kommunens egen lenke og koblet til en master. "
+        "beskrivelse": "Måling 2026-12-24 av de lokale forskriftene med lokal Lovdata-id lest fra kommunens egen lenke og koblet til en master. "
                        "Én juristagent per post (to agenter, 30 poster hver), mot kommunens egen side eller PDF, uten lovdata.no.",
-        "dato": "2026-12-27", "fro": u["fro"], "populasjon": u["populasjon"], "n": len(ider),
+        "dato": "2026-12-24", "fro": u["fro"], "populasjon": u["populasjon"], "n": len(ider),
         "a_reell": maal(sum(ok(i, "a_reell") for i in ider), len(ider)),
         "b_kobling": maal(sum(ok(i, "b_kobling") for i in ider), len(ider)),
         "a_og_b": maal(len(ab), len(ider)),

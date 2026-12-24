@@ -1,0 +1,6 @@
+{"replikker": [
+ {"id": "eskatt-klage",
+  "svar": "presiserer",
+  "begrunnelse": "Godtar lokal_forskrift_mulig og hjemmelen «eigedomsskattelova § 10». Klagen gjelder «den utskrivne eigedomsskatten» (§ 19 første ledd), og utskrivingen skjer etter de «satsar og reglar» kommunestyret fastsetter hvert år (§ 10). Det er samme behandling som for eskatt-fritak og bhg-tilsyn. Presisering: feltet lokalt_skjonn («Sats, bunnfradrag og fritak vedtas lokalt») beskriver de samme generelle reglene som nå står som hjemmel for lokal forskrift, ikke skjønn i klagebehandlingen. Klageordningen selv er nasjonal (§ 19, § 20). Feltet bør derfor settes til null, så samme regel ikke telles både som forskrift og som skjønn.",
+  "endelig_forslag": {"niva": "lokal_forskrift_mulig", "hjemmel_lokal_forskrift": "eigedomsskattelova § 10", "lokalt_skjonn": null}}
+]}

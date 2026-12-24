@@ -1,0 +1,548 @@
+{
+ "fro": 20261229,
+ "n": 60,
+ "populasjon": 177,
+ "populasjon_beskrivelse": "Alle masterne i kommune-mastere.json (lovpålagte og kompetanser), etter nivårunden 2026-12-24.",
+ "utvalg": [
+  {
+   "id": "vilt-fond",
+   "navn": "Kommunalt viltfond og fellingsavgift",
+   "hjemmel": "viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond § 5, § 6",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Fremme viltforvaltningen i kommunen (viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond § 1).",
+   "resultat": "Tilskudd fra det kommunale viltfondet til tiltak som fremmer viltforvaltning, kunnskap om vilt, jaktorganisering eller forebygging av hjorteviltskader."
+  },
+  {
+   "id": "veg-byggegrense",
+   "navn": "Dispensasjon fra byggegrense mot kommunal veg",
+   "hjemmel": "veglova § 30",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Åpne for bygging nær veg når trafikksikkerheten tillater det.",
+   "resultat": "Dispensasjon."
+  },
+  {
+   "id": "ho-hjemmesykepleie",
+   "navn": "Helsetjenester i hjemmet (hjemmesykepleie)",
+   "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi nødvendig helsehjelp i hjemmet.",
+   "resultat": "Vedtak om hjemmesykepleie."
+  },
+  {
+   "id": "lb-omdisponering",
+   "navn": "Omdisponering av dyrka jord",
+   "hjemmel": "jordlova § 9",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Verne dyrka jord.",
+   "resultat": "Samtykke til omdisponering."
+  },
+  {
+   "id": "gravferd-uenighet",
+   "navn": "Avgjørelse ved uenighet om gravferd",
+   "hjemmel": "gravplassloven § 9 tredje ledd, § 9 fjerde ledd",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Avgjøre hvem som skal sørge for gravferden når de pårørende er uenige.",
+   "resultat": "Avgjørelse om hvem som sørger for gravferden."
+  },
+  {
+   "id": "vilt-skadefelling",
+   "navn": "Skadefelling av vilt",
+   "hjemmel": "viltforskriften § 3-5; viltressursloven § 46 andre ledd",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Avverge skade fra vilt.",
+   "resultat": "Tillatelse til uttak av bestemte individ av arter nevnt i viltforskriften § 3-5 første ledd."
+  },
+  {
+   "id": "pbl-refusjon",
+   "navn": "Fastsetting av refusjon for opparbeidet infrastruktur",
+   "hjemmel": "pbl § 18-8, § 18-9",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Fordele kostnadene ved opparbeidet infrastruktur mellom grunneierne.",
+   "resultat": "Vedtak om refusjon."
+  },
+  {
+   "id": "havn-tiltak",
+   "navn": "Tillatelse til tiltak i sjø",
+   "hjemmel": "havne- og farvannsloven § 14",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "havne- og farvannsloven § 8 første ledd, § 9 første ledd",
+   "formal": "Sikre ferdsel og forsvarlig bruk av farvannet.",
+   "resultat": "Tillatelse."
+  },
+  {
+   "id": "sos-okonomisk",
+   "navn": "Økonomisk stønad (sosialhjelp)",
+   "hjemmel": "sotjl § 18",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre livsopphold for dem som ikke kan forsørge seg selv.",
+   "resultat": "Vedtak om økonomisk stønad."
+  },
+  {
+   "id": "skole-leksehjelp",
+   "navn": "Gratis leksehjelp",
+   "hjemmel": "opplæringslova § 4-4",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi elever hjelp med skolearbeid.",
+   "resultat": "Tilbud om leksehjelp."
+  },
+  {
+   "id": "brann-bekymring",
+   "navn": "Melding om brannfarlige forhold",
+   "hjemmel": "brann- og eksplosjonsvernloven § 32, § 37, § 13 fjerde ledd",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Følge opp forhold som kan gi fare for brann.",
+   "resultat": "Avklaring av meldingen: forholdet blir vurdert og, om nødvendig, fulgt opp med pålegg eller bruksforbud overfor den ansvarlige (bevl. § 37)."
+  },
+  {
+   "id": "avl-slam",
+   "navn": "Tømming av slamavskillere (slamtømming)",
+   "hjemmel": "forurensningsloven § 26 første ledd, § 26 fjerde ledd, § 34",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd",
+   "formal": "Sikre jevnlig tømming av private avløpsanlegg.",
+   "resultat": "Regelmessig tømming av slamavskiller, samlekum eller tett tank."
+  },
+  {
+   "id": "skole-fravaer",
+   "navn": "Fravær som ikke føres på vitnemålet",
+   "hjemmel": "opplæringsforskrifta § 9-44 tredje ledd",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Unnta dokumentert fravær fra vitnemålet.",
+   "resultat": "Vedtak om at fravær ikke føres."
+  },
+  {
+   "id": "renovasjon",
+   "navn": "Innsamling av husholdningsavfall (renovasjon)",
+   "hjemmel": "forurensningsloven § 30, § 34",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+   "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+   "resultat": "Avfallsabonnement og tømming."
+  },
+  {
+   "id": "gjodsel",
+   "navn": "Husdyrgjødsel: spredeareal og unntak",
+   "hjemmel": "forskrift om lagring og bruk av gjødsel § 17 andre ledd, § 32 første ledd",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre at husdyrgjødsel og andre gjødselvarer spres på egnet areal uten forurensning eller skade på natur- og kulturlandskapsverdier.",
+   "resultat": "Vedtak om godkjenning av innmarksbeite som spredeareal (§ 17 andre ledd), eller tidsavgrenset dispensasjon til å spre gjødsel på annet areal som ledd i etablering av innmarksbeite (§ 32 første ledd)."
+  },
+  {
+   "id": "skole-plass",
+   "navn": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+   "hjemmel": "opplæringslova § 2-1, § 2-6",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "opplæringslova § 2-6 første ledd, § 10-7, § 14-1 andre ledd, § 15-2 første ledd",
+   "formal": "Oppfylle retten og plikten til grunnskoleopplæring på nærskolen.",
+   "resultat": "Vedtak om skoleplass."
+  },
+  {
+   "id": "bhg-driftsgodkjenning",
+   "navn": "Godkjenning av barnehagedriften",
+   "hjemmel": "bhl § 14 a; forskrift om familiebarnehager",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "bhl § 20 a, § 26 andre ledd",
+   "formal": "Sikre at barnehager drives forsvarlig.",
+   "resultat": "Driftsgodkjenning."
+  },
+  {
+   "id": "bhg-skyss",
+   "navn": "Skyss til spesialpedagogisk hjelp",
+   "hjemmel": "bhl § 36",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre at barn kommer seg til spesialpedagogisk hjelp.",
+   "resultat": "Gratis skyss, og reisefølge, tilsyn og innlosjering ved behov (bhl. § 36 andre ledd)."
+  },
+  {
+   "id": "skole-skyss",
+   "navn": "Skoleskyss (farlig eller vanskelig skolevei)",
+   "hjemmel": "opplæringslova § 28-7 første ledd (delt ansvar med fylkeskommunen)",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi grunnskoleelever med særlig farlig eller vanskelig skolevei gratis skyss.",
+   "resultat": "Vedtak om gratis skyss."
+  },
+  {
+   "id": "lb-skogfond",
+   "navn": "Skogfond",
+   "hjemmel": "forskrift om skogfond o.a. § 11, § 12, § 17; skogbrukslova § 14",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre midler til foryngelse og stell av skog.",
+   "resultat": "Utbetaling fra skogfond."
+  },
+  {
+   "id": "pbl-forhandskonferanse",
+   "navn": "Forhåndskonferanse i byggesak",
+   "hjemmel": "pbl § 21-1; byggesaksforskriften § 6-1",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Avklare rammer før søknad sendes.",
+   "resultat": "Møte og referat."
+  },
+  {
+   "id": "gravferd-kommune",
+   "navn": "Gravferd når ingen andre sørger for den",
+   "hjemmel": "gravplassloven § 9 femte ledd",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre gravferd for alle.",
+   "resultat": "Gravferd besørget av kommunen."
+  },
+  {
+   "id": "lb-vernskog",
+   "navn": "Melding om hogst i vernskog",
+   "hjemmel": "skogbrukslova § 12",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Verne skog som beskytter annen skog eller bebyggelse.",
+   "resultat": "Godkjent hogst."
+  },
+  {
+   "id": "mhv-klage",
+   "navn": "Klage på helseskadelige miljøforhold",
+   "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Følge opp forhold som kan skade helsen.",
+   "resultat": "Undersøkelse og eventuelt retting."
+  },
+  {
+   "id": "ho-stottekontakt",
+   "navn": "Støttekontakt",
+   "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav b",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi personer en meningsfull fritid.",
+   "resultat": "Vedtak om støttekontakt."
+  },
+  {
+   "id": "skole-fritak-vurdering",
+   "navn": "Fritak fra vurdering med karakter",
+   "hjemmel": "opplæringsforskrifta § 9-19, § 9-20, § 9-21, § 9-23, § 9-24",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi elever fritak fra vurdering med karakter (og eksamen) når vilkårene i forskriften er oppfylt.",
+   "resultat": "Vedtak om fritak."
+  },
+  {
+   "id": "skole-permisjon",
+   "navn": "Permisjon fra opplæringen",
+   "hjemmel": "opplæringslova § 2-2 fjerde ledd",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "opplæringslova § 2-2 fjerde ledd («Kommunen gir forskrift om permisjon»)",
+   "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+   "resultat": "Vedtak om permisjon."
+  },
+  {
+   "id": "bhg-tilrettelegging",
+   "navn": "Individuelt tilrettelagt barnehagetilbud",
+   "hjemmel": "bhl § 37",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre at barn med nedsatt funksjonsevne kan nyttiggjøre seg barnehagetilbudet.",
+   "resultat": "Tilrettelegging av barnehagetilbudet."
+  },
+  {
+   "id": "skole-voksne",
+   "navn": "Grunnskole og forberedende opplæring for voksne",
+   "hjemmel": "opplæringslova § 18-2, § 28-1 første ledd",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "opplæringslova § 20-3 første ledd",
+   "formal": "Gi voksne som trenger det, forberedende opplæring i fag eller grunnleggende ferdigheter.",
+   "resultat": "Vedtak om opplæring."
+  },
+  {
+   "id": "lb-nmsk",
+   "navn": "Tilskudd til nærings- og miljøtiltak i skogbruket (NMSK)",
+   "hjemmel": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 3 første ledd, § 4–8",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Fremme skogbruk og miljøverdier.",
+   "resultat": "Tilskudd."
+  },
+  {
+   "id": "park-forflytningshemmede",
+   "navn": "Parkeringstillatelse for forflytningshemmede",
+   "hjemmel": "forskrift om parkering for forflytningshemmede § 3, § 5",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi personer med nedsatt gangfunksjon tilgang til parkering.",
+   "resultat": "Parkeringskort."
+  },
+  {
+   "id": "matr-eiendomsinfo",
+   "navn": "Innsyn i matrikkel og eiendomsinformasjon",
+   "hjemmel": "matrikkellova § 29 første ledd, § 30, § 32 andre ledd; matrikkelforskriften § 11",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi tilgang til opplysninger om eiendommer.",
+   "resultat": "Innsyn i matrikkelopplysninger (gratis innsyn etter § 32 andre ledd)."
+  },
+  {
+   "id": "skole-forsikring",
+   "navn": "Ulykkesforsikring for elever",
+   "hjemmel": "opplæringslova § 28-8",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre elever ved ulykker.",
+   "resultat": "Forsikringsdekning."
+  },
+  {
+   "id": "oljetank",
+   "navn": "Nedgravde oljetanker: registrering og sanering",
+   "hjemmel": "forurensningsforskriften kap. 1; forskrift om kommunens myndighet § 4, § 7",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 4 første ledd bokstav a, § 7",
+   "formal": "Hindre forurensning fra gamle oljetanker.",
+   "resultat": "Registrering eller godkjent sanering."
+  },
+  {
+   "id": "bhg-plass",
+   "navn": "Barnehageplass",
+   "hjemmel": "bhl § 10 andre ledd, § 16, § 17; forskrift om saksbehandling ved barnehageopptak",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "bhl § 20a (åpningstider), § 26 andre ledd (høyere bemanning)",
+   "formal": "Sikre at barn under skolealder får et barnehagetilbud i kommunen de bor i.",
+   "resultat": "Plass i barnehage fra august (eller innen fødselsmåneden), endring og oppsigelse."
+  },
+  {
+   "id": "park-beboer",
+   "navn": "Beboerparkering",
+   "hjemmel": "vegtrafikkloven § 8 andre ledd; parkeringsforskriften § 29",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "parkeringsforskriften § 29 andre ledd",
+   "formal": "Reservere parkering for beboere.",
+   "resultat": "Parkeringstillatelse."
+  },
+  {
+   "id": "skole-punktskrift",
+   "navn": "Opplæring i punktskrift",
+   "hjemmel": "opplæringslova § 3-5, § 28-1 første ledd",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi blinde og sterkt svaksynte elever nødvendig opplæring i punktskrift.",
+   "resultat": "Enkeltvedtak om opplæring i punktskrift."
+  },
+  {
+   "id": "ho-bpa",
+   "navn": "Brukerstyrt personlig assistanse (BPA)",
+   "hjemmel": "hol § 3-8; pbrl § 2-1d",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi brukeren styring over egen praktisk bistand.",
+   "resultat": "Vedtak om BPA."
+  },
+  {
+   "id": "ho-rehab",
+   "navn": "Habilitering og rehabilitering",
+   "hjemmel": "hol § 3-1, § 3-2 første ledd nr. 5, § 3-2 andre ledd; forskrift om habilitering, rehabilitering og koordinator",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi hjelp til å gjenvinne eller utvikle funksjonsevne.",
+   "resultat": "Rehabiliteringstilbud (også i hjemmet)."
+  },
+  {
+   "id": "bolig-tilskudd",
+   "navn": "Tilskudd til etablering og tilpasning av bolig",
+   "hjemmel": "Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Hjelpe vanskeligstilte å etablere seg eller tilpasse boligen.",
+   "resultat": "Tilskudd."
+  },
+  {
+   "id": "matr-adresse",
+   "navn": "Tildeling av offisiell adresse",
+   "hjemmel": "matrikkellova § 21",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 59",
+   "formal": "Gi alle bygninger og eiendommer en entydig adresse.",
+   "resultat": "Adressevedtak."
+  },
+  {
+   "id": "lb-landbruksveg",
+   "navn": "Bygging av landbruksveg",
+   "hjemmel": "forskrift om planlegging og godkjenning av landbruksveier § 2-1; skogbrukslova § 7",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre at landbruksveier planlegges forsvarlig.",
+   "resultat": "Tillatelse."
+  },
+  {
+   "id": "serv-bevilling",
+   "navn": "Serveringsbevilling",
+   "hjemmel": "serveringsloven § 3, § 8",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "serveringsloven § 15 første ledd",
+   "formal": "Sikre at serveringssteder drives av skikkede personer.",
+   "resultat": "Serveringsbevilling."
+  },
+  {
+   "id": "ho-utlendingsinternat",
+   "navn": "Helse- og omsorgstjenester til internerte på utlendingsinternat",
+   "hjemmel": "hol § 3-9 a",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre internerte nødvendige helse- og omsorgstjenester.",
+   "resultat": "Helse- og omsorgstjenester på internatet."
+  },
+  {
+   "id": "bv-fosterhjem",
+   "navn": "Fosterhjem: godkjenning, tilsyn og oppfølging",
+   "hjemmel": "bvl § 9-5, § 9-6, § 9-10; fosterhjemsforskriften § 6, § 16, § 19",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre barn som bor i fosterhjem.",
+   "resultat": "Godkjent fosterhjem, oppfølging og tilsynsfører."
+  },
+  {
+   "id": "skole-skolemiljo",
+   "navn": "Trygt og godt skolemiljø (aktivitetsplikt)",
+   "hjemmel": "opplæringslova § 12-4",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Sikre at elever som ikke har det trygt, får hjelp.",
+   "resultat": "Tiltak etter melding om skolemiljø."
+  },
+  {
+   "id": "matr-retting",
+   "navn": "Retting av matrikkelen",
+   "hjemmel": "matrikkellova § 26",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Rette feil i matrikkelen.",
+   "resultat": "Rettet matrikkel."
+  },
+  {
+   "id": "ho-helsestasjon",
+   "navn": "Helsestasjonstjeneste 0–5 år",
+   "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav b; forskrift om helsestasjons- og skolehelsetjenesten",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Fremme helse og forebygge sykdom hos små barn.",
+   "resultat": "Konsultasjoner, vaksiner og oppfølging."
+  },
+  {
+   "id": "ho-parorende-veiledning",
+   "navn": "Opplæring og veiledning til pårørende",
+   "hjemmel": "hol § 3-6 første ledd nr. 1",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Støtte pårørende med tyngende omsorgsarbeid.",
+   "resultat": "Opplæring og veiledning."
+  },
+  {
+   "id": "bhg-tilsyn",
+   "navn": "Kommunens tilsyn med barnehager",
+   "hjemmel": "bhl § 10 første ledd, § 53",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "bhl § 20 a, § 26 andre ledd",
+   "formal": "Kontrollere at barnehagene drives i samsvar med barnehageloven med forskrifter og rammene for godkjenningen.",
+   "resultat": "Pålegg om retting av uforsvarlige eller ulovlige forhold, og eventuelt vedtak om stenging eller om å holde tilbake, redusere eller kreve tilbake tilskudd."
+  },
+  {
+   "id": "skole-samisk",
+   "navn": "Opplæring i og på samisk",
+   "hjemmel": "opplæringslova § 3-2",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "opplæringslova § 3-2 andre ledd",
+   "formal": "Ivareta retten til opplæring i samisk og i og på samisk.",
+   "resultat": "Opplæring i samisk, og i og på samisk der retten gjelder."
+  },
+  {
+   "id": "krisesenter",
+   "navn": "Krisesentertilbud",
+   "hjemmel": "krisesenterlova § 2, § 3",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi beskyttelse og hjelp til personer utsatt for vold i nære relasjoner.",
+   "resultat": "Rådgivning, botilbud og oppfølging."
+  },
+  {
+   "id": "brann-feiing",
+   "navn": "Feiing og tilsyn med fyringsanlegg",
+   "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Forebygge brann i fyringsanlegg.",
+   "resultat": "Feiing, tilsyn og registrering av ildsted."
+  },
+  {
+   "id": "matr-arealoverforing",
+   "navn": "Arealoverføring",
+   "hjemmel": "matrikkellova § 15",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+   "formal": "Overføre areal mellom eiendommer.",
+   "resultat": "Matrikkelført arealoverføring."
+  },
+  {
+   "id": "skole-kulturskole",
+   "navn": "Kulturskole",
+   "hjemmel": "opplæringslova § 26-1",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Gi barn og unge opplæring i kunst- og kulturfag.",
+   "resultat": "Plass i kulturskolen."
+  },
+  {
+   "id": "skole-bortvising",
+   "navn": "Bortvising fra undervisningen",
+   "hjemmel": "opplæringslova § 13-1, § 10-7",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "opplæringslova § 10-7 første og andre ledd, § 13-1 første ledd",
+   "formal": "Gi skolen et virkemiddel ved alvorlige brudd på skolereglene, innenfor rammene i forskriften om skolereglar.",
+   "resultat": "Vedtak om bortvising."
+  },
+  {
+   "id": "pbl-ulovlighet",
+   "navn": "Oppfølging av ulovlige byggetiltak",
+   "hjemmel": "pbl § 32-1",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "pbl § 33-1",
+   "formal": "Sikre at ulovlige forhold rettes.",
+   "resultat": "Pålegg, tvangsmulkt eller annen reaksjon."
+  },
+  {
+   "id": "lb-konsesjon",
+   "navn": "Konsesjon og boplikt",
+   "hjemmel": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 fjerde ledd, § 12; forskrift om konsesjonsfrihet § 4",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Regulere erverv av fast eiendom.",
+   "resultat": "Konsesjon eller fritak fra boplikt."
+  },
+  {
+   "id": "matr-klarlegging",
+   "navn": "Klarlegging av eksisterende grense",
+   "hjemmel": "matrikkellova § 17",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+   "formal": "Klarlegge grenser som er usikre.",
+   "resultat": "Matrikkelført grense."
+  },
+  {
+   "id": "bolig-startlan",
+   "navn": "Startlån",
+   "hjemmel": "forskrift om lån fra Husbanken §§ 5-1–5-4",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "formal": "Hjelpe personer med langvarige finansieringsproblemer inn i egen bolig.",
+   "resultat": "Vedtak om startlån til kjøp, oppføring, utbedring eller tilpasning av bolig, eller til refinansiering av dyre lån (§ 5-3)."
+  }
+ ]
+}

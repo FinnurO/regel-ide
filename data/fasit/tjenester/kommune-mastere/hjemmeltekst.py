@@ -39,7 +39,7 @@ def paragrafer(del_):
     tekst = re.sub(r"\([^)]*\)", "", del_)
     tekst = re.split(r"\bjf\.", tekst)[0]
     # Paragrafnummer: 10, 14 a, 2-1, 2-1a, 15A-4, 7-2 a. Område bare med tankestrek (–), aldri bindestrek, som står i selve nummeret.
-    # [ENDRET, mastere-hjemmel-runden 2026-12-27] Stor bokstav også etter kapittelnummeret (§ 2-10A i forskrift om håndtering av
+    # [ENDRET, mastere-hjemmel-runden 2026-12-24] Stor bokstav også etter kapittelnummeret (§ 2-10A i forskrift om håndtering av
     # eksplosjonsfarlig stoff), slik korpuset skriver eId-en.
     nummer_rx = r"(\d+[A-Z]?(?:-\d+[A-Z]?)?(?:\s?[a-z](?![a-zæøå]))?)"
     ordenstall = "|".join(ORDENSTALL)

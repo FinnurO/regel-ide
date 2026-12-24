@@ -1,0 +1,635 @@
+{
+ "gruppe": 1,
+ "vurderinger": [
+  {
+   "id": "skole-plass",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Bindende påkrevd følges. § 2-6 første ledd («Kommunen kan gi forskrift om skolekrinsar») er valgfri, men skoledriften eleven møter er regulert av pliktige forskrifter: § 10-7 første ledd («Kommunen ... gir forskrift om ... orden og oppførsel (skolereglar)»), § 14-1 andre ledd (skolerute) og § 15-2 første ledd (hovudmål). Alle i kraft (lova fra 2024-08-01). Lokalt skjønn (skolekretsgrenser) er reelt."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 2-1 og § 2-6 første ledd: rett til grunnskole «i nærmiljøet»; vedtak om skoleplass er det brukeren får."
+   },
+   "bindende_konflikt": null,
+   "annet": "§ 1-6 andre og sjette ledd («Kommunen kan gi forskrift om» flytting av inntil ti prosent av timane / opplæring utover minstetimetalet) gjelder også grunnskoleopplæringa generelt og kunne stått i hjemmelsfeltet; endrer ikke nivået."
+  },
+  {
+   "id": "skole-skolestart",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Om barnet kan begynne på skolen det året det fyller fem år (opplæringslova § 2-4 andre ledd «Kommunen kan»); utsatt skolestart er en rett når vilkårene er oppfylt (første ledd «skal»)."
+    },
+    "begrunnelse": "Masteren dekker to avgjørelser. Utsatt skolestart er rettsanvendelse (§ 2-4 første ledd: «Kommunen skal la eit barn byrje ... dersom ...»). Tidlig skolestart er et «kan»-vedtak (andre ledd: «Kommunen kan la eit barn byrje på skolen det året barnet fyller fem år ... dersom ... det er forsvarleg»): selv når vilkårene er oppfylt, kan kommunen si nei, og praksis kan lovlig variere. Etter regelen om sterkeste mekanisme blir nivået lokalt_skjonn. Ingen forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål, resultat (vedtak) og målgruppe (foreldra søkjer eller samtykkjer) stemmer med § 2-4."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen bør presiseres til «opplæringslova § 2-4 første og andre ledd»."
+  },
+  {
+   "id": "skole-permisjon",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 2-2 fjerde ledd andre punktum: «Kommunen gir forskrift om permisjon frå skolen» er et påbud; nivå påkrevd og hjemmel er riktige."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Første punktum: permisjon «dersom eleven får ei opplæring som samla sett er forsvarleg» stemmer med formålet; vedtak om permisjon."
+   },
+   "bindende_konflikt": null,
+   "annet": "Retten til permisjon på trussamfunnets helgedager (§ 2-2 femte ledd) er en nasjonal rett som hører naturlig hit."
+  },
+  {
+   "id": "skole-ito",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 11-6 og § 11-7: rett «dersom dei treng det for å få tilfredsstillande utbytte»; nasjonale vilkår, ingen forskriftshjemmel for kommunen."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Enkeltvedtak etter sakkyndig vurdering (§ 11-7 første ledd) og målgruppe stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-ppt",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 11-13 første ledd «skal ha ei pedagogisk-psykologisk teneste»; bare departementet kan gi forskrift (fjerde ledd; bhl § 33 tredje ledd). Nasjonalt lik."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Sakkyndig vurdering er det brukeren får (§ 11-13 tredje ledd, § 11-8; bhl § 33 første ledd, § 34). Formålet er formulert som aktivitet, men er dekkende nok."
+   },
+   "bindende_konflikt": null,
+   "annet": "bhl § 34 kan legges til hjemmelen som parallell til § 11-8."
+  },
+  {
+   "id": "skole-sprak",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 3-6 første ledd: rett «til dei kan norsk godt nok»; nasjonale vilkår. Tredje ledd (morsmål på annen skole) er organisering."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål, vedtak og målgruppe («anna morsmål enn norsk og samisk») stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-samisk",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "opplæringslova § 3-2 andre ledd",
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "§ 3-2 andre ledd andre punktum: «Språkutviklingskommunar og språkvitaliseringskommunar kan gi forskrift om at elevane skal ha grunnleggjande opplæring i samisk språk og samisk kultur.» Det er en kommunal forskriftshjemmel om innholdet i samiskopplæringen, i kraft. Sterkeste mekanisme avgjør, så nivået blir lokal_forskrift_mulig; hjemmelen gjelder bare disse kommunene (bør stå i «betinget»). For andre kommuner er retten nasjonal (første og tredje ledd)."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Ivareta retten til opplæring i samisk og i og på samisk.",
+     "resultat": "Opplæring i samisk, og i og på samisk der retten gjelder.",
+     "malgruppe": [
+      "Samiske elever",
+      "Alle elever i språkutviklings- og språkvitaliseringskommuner",
+      "Grupper på minst ti elever i andre kommuner som krever opplæring i og på samisk"
+     ]
+    },
+    "begrunnelse": "Målgruppen er for snever: andre ledd gir «Alle elevar» i språkutviklings- og språkvitaliseringskommunar rett til opplæring «i og på samisk», og tredje ledd gir rett når «minst ti elevar» i andre kommuner krever det, uten krav om samisk bakgrunn. Resultatet nevner bare opplæring «i» samisk, ikke «på» samisk."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-kvensk",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 3-3: rett for elever med kvensk/norskfinsk bakgrunn i Troms og Finnmark; ingen forskriftshjemmel for kommunen. Geografisk avgrensning hører i «betinget»."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Ivareta retten til opplæring i kvensk eller finsk i Troms og Finnmark.",
+     "resultat": "Opplæring i kvensk eller finsk.",
+     "malgruppe": [
+      "Elever med kvensk/norskfinsk bakgrunn i grunnskoler i Troms og Finnmark"
+     ]
+    },
+    "begrunnelse": "Loven gir rett til opplæring «i kvensk eller finsk», og foreldra (8.–10. trinn eleven) velger språket. Resultat og formål nevner bare kvensk og er derfor ufullstendige."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-tegnsprak",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 3-4 første ledd: «Elevar med høyrselshemming har rett»; andre ledd («Kommunen kan fastsetje kva skole») gjelder organisering og løfter ikke nivået."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi elever med hørselshemming opplæring i og på norsk tegnspråk.",
+     "malgruppe": [
+      "Elever med hørselshemming"
+     ]
+    },
+    "begrunnelse": "Formålet bygger på gammel lov («tegnspråk som førstespråk»). Ny lov § 3-4 første ledd har bare vilkåret «Elevar med høyrselshemming», og foreldra velger (8.–10. trinn eleven selv). Målgruppen bør følge lovens ordlyd."
+   },
+   "bindende_konflikt": null,
+   "annet": "Usikker på om det treffes eget vedtak: § 3-4 sier at foreldra «vel»; resultatet «Vedtak om tegnspråkopplæring» kan stå, men kan også formuleres «Opplæring i og på norsk tegnspråk»."
+  },
+  {
+   "id": "skole-skyss",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "nasjonalt_lik",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "Retten følger av § 4-1 andre ledd: «Elevar har rett til gratis skyss dersom ein del av vegen er særleg farleg eller vanskeleg.» «Særleg farleg eller vanskeleg» er en rettslig standard som skal tolkes likt, og eleven har rettskrav; § 28-7 første ledd andre punktum legger bare ansvaret på kommunen. Ingen forskriftshjemmel for kommunen (§ 28-7 sjette ledd: departementet). Etter definisjonen er dette nasjonalt_lik, ikke lokalt_skjonn."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi grunnskoleelever med særlig farlig eller vanskelig skolevei gratis skyss.",
+     "resultat": "Vedtak om gratis skyss.",
+     "malgruppe": [
+      "Grunnskoleelever med særlig farlig eller vanskelig skolevei"
+     ]
+    },
+    "begrunnelse": "Formålet «Sikre trygg skolevei» er for vidt. «Reisegodtgjøring» har ikke grunnlag i korpuset for grunnskolen: opplæringsforskrifta § 8-1 (skyssgodtgjersle) gjelder fylkeskommunen og elever etter § 9-1 (vidaregåande)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen bør være «opplæringslova § 4-1 andre ledd, § 28-7 første ledd»."
+  },
+  {
+   "id": "skole-sfo",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_pakrevd",
+     "hjemmel_lokal_forskrift": "opplæringslova § 4-5 sjette ledd",
+     "lokalt_skjonn": "Opptaksmyndighet, opptakskriterier, opptaksperiode og oppsigelse, åpningstid og daglig oppholdstid, arealer og bemanning fastsettes i kommunens forskrift"
+    },
+    "begrunnelse": "Nivå og hjemmel er riktige (§ 4-5 sjette ledd: «Kommunen gir forskrift om skolefritidsordninga. Forskrifta skal ha reglar om ...»). Men feltet lokalt_skjonn begynner med «Pris», som etter definisjonen ikke hører hjemme der (nr. 5 foreldrebetaling er lokal_pris)."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi barna omsorg og tilsyn og et tilbud om lek og kultur- og fritidsaktiviteter før og etter skoletid."
+    },
+    "begrunnelse": "§ 4-5 tredje ledd: kommunen «skal leggje til rette for leik og kultur- og fritidsaktivitetar»; formålet nevner bare omsorg og tilsyn. Resultat og målgruppe stemmer med første ledd."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-sfo-betaling",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "nasjonalt_lik",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "Eneste lokale hjemmel som er oppgitt, § 4-5 sjette ledd nr. 5 («foreldrebetaling»), er pris og skal ikke løfte nivået. Selve ytelsene er nasjonale rettigheter: § 4-5 andre ledd «rett til 12 timar gratis», opplæringsforskrifta § 2-3 («skal gi tilbod om gratis skolefritidsordning» for særlege behov 5.–7. trinn) og § 2-4 («skal etter søknad redusere foreldrebetalinga ... maksimalt seks prosent av inntektene»). Departementet gir forskriften (§ 4-5 sjuande ledd). Nasjonalt_lik."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Vedtak om redusert foreldrebetaling (høyst seks prosent av husholdningens inntekt); gratis SFO-timer følger direkte av loven og forskriften.",
+     "malgruppe": [
+      "Elever på 1.–3. trinn (12 timer gratis per uke)",
+      "Elever med særlige behov på 5.–7. trinn (gratis SFO)",
+      "Husholdninger med elever på 1.–4. trinn der foreldrebetalingen overstiger seks prosent av inntekten"
+     ]
+    },
+    "begrunnelse": "Målgruppen «elever på 1.–2. trinn» er feil: § 4-5 andre ledd gjelder «1. til 3. trinn», og § 2-3 gir gratis SFO for særlege behov på 5.–7. trinn. Reduksjonen gjelder 1.–4. trinn (§ 2-4). Gratistimene inntrer uten vedtak, mens redusert betaling gis «etter søknad» (vedtak, § 2-5)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen bør være «opplæringslova § 4-5 andre ledd; opplæringsforskrifta § 2-2, § 2-3, § 2-4, § 2-5». § 4-5 sjette ledd nr. 5 hører i lokal_pris."
+  },
+  {
+   "id": "skole-leksehjelp",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4-4: «Kommunen skal ha tilbod om gratis leksehjelp»; opplæringsforskrifta § 2-1: «minst åtte timar kvar veke. Kommunen fordeler timane fritt på alle trinna». Kommunen fastsetter omfang over minstestandarden og fordeling på trinn; reelt lokalt skjønn, ingen kommunal forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tilbud om leksehjelp til grunnskoleelever stemmer med § 4-4."
+   },
+   "bindende_konflikt": null,
+   "annet": "lokalt_skjonn bør presiseres til «Fordeling av timene på trinnene og omfang ut over minst åtte timer per uke (opplæringsforskrifta § 2-1)»; «organisering» alene teller ikke. Forskriften § 2-1 bør stå i hjemmelen."
+  },
+  {
+   "id": "skole-kulturskole",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen fastsetter tilbudet (fag og omfang) og opptak; loven gir ingen rett til plass"
+    },
+    "begrunnelse": "Nivået er riktig: § 26-1 sier bare «Kommunen skal ha eit tilbod om kulturskole»; innhold, omfang og opptak er overlatt til kommunen, uten forskriftshjemmel. Men lokalt_skjonn nevner «pris», som etter definisjonen hører i lokal_pris."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat stemmer med § 26-1 («til barn og unge»)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-voksne",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "opplæringslova § 20-3 første ledd",
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "§ 20-3 første ledd: «Kommunen og fylkeskommunen kan gi forskrift om lokale reglar for opplæringa for vaksne, mellom anna om orden og oppførsel (ordensreglar).» Hjemmelen gjelder deltakerne i nettopp denne tjenesten, er i kraft, og dekker etter ordlyden «lokale reglar for opplæringa», ikke bare orden. Definisjonen regner ordensregler som grunnlag for lokal_forskrift_mulig, og skoleplass (grunnskolen) er satt til påkrevd på grunnlag av den parallelle § 10-7 (skolereglar). Samme mekanisme bør gi samme behandling. Dette avviker fra forrige måling (A1/A2), som mente ordensregler ikke løfter nivået; den vurderingen er i strid med gjeldende definisjon."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi voksne som trenger det, forberedende opplæring i fag eller grunnleggende ferdigheter."
+    },
+    "begrunnelse": "Målgruppen er rettet, men formålet sier fortsatt «voksne uten fullført grunnskole». § 18-2 gir rett til alle som «treng førebuande opplæring i fag eller i grunnleggjande ferdigheiter» og ikke har rett etter § 2-1, også etter skade eller sykdom (andre ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": "§ 20-4 (bortvising av vaksne, i forskrift etter § 20-3) bekrefter at forskriften gjelder deltakerne."
+  },
+  {
+   "id": "skole-skolemiljo",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 12-4: aktivitetsplikt med nasjonale krav; ingen kommunal forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Undersøkelse og «eigna tiltak» er det eleven får (andre ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Resultatet kunne nevne skriftlig plan for tiltakene (§ 12-4 tredje ledd), og at plikten utløses også ved mistanke, ikke bare melding."
+  },
+  {
+   "id": "skole-fritak-livssyn",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 14-6: «Elevar har rett til fritak»; nasjonal rett."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Fritak etter «skriftleg melding» uten grunngiving; resultat og målgruppe stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-fritak-vurdering",
+   "niva": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Kjernen er nasjonale rettigheter: § 9-19 («skal få fritak ... dersom elevane eller foreldra ber om det»), § 9-20 og § 9-21 («har rett til fritak»), § 9-23 («har rett»). Men masteren tar også med § 9-24: «Rektor sjølv kan etter søknad frita elevar i grunnskolen frå eksamen dersom det ligg føre tungtvegande grunnar», et «kan»-vedtak. Etter regelen om sterkeste mekanisme ville det gi lokalt_skjonn. Enten flyttes § 9-24 ut, eller nivået må vurderes som lokalt_skjonn; prosjektet bør velge, og behandle det likt med tidlig skolestart (§ 2-4 andre ledd)."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi elever fritak fra vurdering med karakter (og eksamen) når vilkårene i forskriften er oppfylt.",
+     "malgruppe": [
+      "Elever med individuelt tilrettelagt opplæring",
+      "Elever med innføringsopplæring og minoritetsspråklige elever som starter i siste halvdel av skoleåret",
+      "Elever med rett til fritak i sidemål",
+      "Elever som ikke kan vurderes med karakter i kroppsøving"
+     ]
+    },
+    "begrunnelse": "Formålet «elever med særlige behov» er for snevert: § 9-20 gjelder minoritetsspråklige elever og elever i innføringsopplæring, og § 9-21 gjelder blant andre elever som ikke har gått på norsk ungdomsskole eller har hatt særskild språkopplæring."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 9-34 første ledd: «har rett til særskild tilrettelegging»; kommunen velger tiltak i den enkelte saken (tredje ledd), som er saksbehandling."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vedtak om tilrettelegging, målgruppe elever (privatister er ikke kommunens ansvar i grunnskolen)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-fravaer",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 9-44 tredje ledd: eleven eller foreldra «kan krevje» at fravær ikke føres når vilkårene er oppfylt; rettskrav, nasjonale vilkår."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Fravær føres fra 8. trinn (første ledd), så målgruppen ungdomsskolen stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": "Fjerde ledd (fravær ut over tre dager, unntak ved kronisk sykdom) bør stå i hjemmelen fordi det avgrenser retten."
+  },
+  {
+   "id": "skole-heimeopplaering",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 22-5: nasjonale krav (andre ledd); «kan krevje ... prøver» (tredje ledd) er et tilsynsverktøy, ikke skjønn over brukerens rett."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Sikre at barn som får privat grunnskoleopplæring i hjemmet, får opplæring som oppfyller lovens krav.",
+     "resultat": "Opplæringsplikten kan oppfylles i hjemmet etter melding til kommunen; oppfyller opplæringen ikke kravene, treffes vedtak om at barnet skal gå på skolen."
+    },
+    "begrunnelse": "Formål («Føre kontroll») og resultat («Mottak av melding og tilsyn») beskriver kommunens aktivitet, ikke hva brukeren får. Etter § 22-5 første ledd er det bare «plikt til å melde frå», ingen tillatelse; § 22-5 fjerde ledd: oppfyller opplæringen ikke kravene, «skal barnet gå på skolen»."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-forsikring",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 28-8: «skal sørgje for ulykkesforsikring»; bare departementet kan gi forskrift (tredje ledd)."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Elever og voksne deltakere (ikke leksehjelp, SFO eller kulturskole)"
+     ]
+    },
+    "begrunnelse": "§ 28-8 første ledd omfatter «elevar og vaksne deltakarar», og andre ledd unntar leksehjelpordninga, skolefritidsordninga og kulturskolen. Målgruppen «Elever» er ufullstendig (også påpekt i forrige måling)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "bibliotek",
+   "niva": {
+    "dom": "usikker",
+    "forslag": {
+     "niva": "lokal_forskrift_pakrevd",
+     "hjemmel_lokal_forskrift": "folkebibliotekloven § 4 tredje ledd",
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "Feltet lokalt_skjonn beskriver ikke skjønn, men en regelkompetanse: § 4 tredje ledd «Kommunen fastsetter reglement for folkebiblioteket» er et påbud om generelle regler. Gjelder reglementet brukerne (lånevilkår, ordensregler, utestengning), er det etter definisjonen en pliktig lokal forskrift, og nivået blir lokal_forskrift_pakrevd. Ordlyden sier «reglement», ikke «forskrift», og korpuset avklarer ikke om reglementet er ment å binde brukerne eller bare gjelder intern organisering; derfor usikker. Uten bindende reglement er det reelle skjønnet kommunens innhold og omfang over § 1 (tilbud, åpningstid), som da bør stå i lokalt_skjonn."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 1 første og andre ledd: opplysning, utdanning og kultur, bøker og medier «gratis til disposisjon», «uavhengig møteplass». Målgruppen er etter loven «alle som bor i landet», ikke bare egne innbyggere; liten presisering."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "vigsel",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Tid og sted for vigsel innenfor kravet om å dekke etterspørselen (forskrift om kommunale vigsler § 1), og om kommunen tilbyr vigsel til andre kommuners innbyggere (§ 3)"
+    },
+    "begrunnelse": "Nivået er riktig: ekteskapsloven § 12 a og forskriften § 1 krever et tilbud som «skal dekke etterspørselen i kommunen på en god måte», uten kommunal forskriftshjemmel; tid og sted er reelt skjønn. Feltet lokalt_skjonn er feil: «egne bestemmelser» (§ 4) gjelder bare betaling, som er pris, og personer «som ikke er bosatt i Norge» skal ha gratis tilbud (§ 2 første ledd). Det er andre kommuners innbyggere som kan avkreves betaling (§ 3)."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi et tilgjengelig og gratis vigselstilbud til kommunens innbyggere og personer bosatt i utlandet.",
+     "malgruppe": [
+      "Kommunens innbyggere",
+      "Personer som ikke er bosatt i Norge, men fyller vilkårene for å inngå ekteskap her"
+     ]
+    },
+    "begrunnelse": "§ 12 a første ledd og forskriften § 2 første ledd avgrenser tilbudet til «kommunens innbyggere og personer som ikke er bosatt i Norge». Formålet «alle» og målgruppen «Brudepar» er for vide."
+   },
+   "bindende_konflikt": null,
+   "annet": "Forskriften § 2 andre ledd, § 3 og § 4 hører i lokal_pris."
+  },
+  {
+   "id": "valg",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Valgloven gir nasjonale regler; at valgstyret «bestemmer selv» åpningstider og steder (§ 7-1 første ledd, § 7-2 andre ledd, § 9-3 andre ledd) er organisering, og ingen kommunal forskriftshjemmel. Valgloven 2023 er oppført med ikraft=ukjent i korpuset (fra 2024-05-01); vurdert som gjeldende."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Stemmegivning og retting av manntall (§ 2-8) er det velgeren får."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "innbyggerforslag",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Kommuneloven § 12-1: nasjonale terskler («to prosent», «300 underskrifter») og frist; ingen forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Kommunestyret «plikter selv å ta stilling til forslaget» innen seks måneder (første og andre ledd); målgruppen innbyggerne stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-punktskrift",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 3-5: «rett til nødvendig opplæring i punktskrift»; nasjonal rett."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet bruker lovens vilkår «blinde eller sterkt svaksynte»."
+   },
+   "bindende_konflikt": null,
+   "annet": "Målgruppen kunne presiseres til «Elever som er blinde eller sterkt svaksynte»."
+  },
+  {
+   "id": "skole-innforing",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Om kommunen gir innføringsopplæring i særskilte grupper, klasser eller skoler, og for hvor lenge (høyst ett år om gangen og to år i alt)"
+    },
+    "begrunnelse": "§ 3-7 første ledd: «Kommunen kan gi elevar som har budd kort tid i Noreg ... heile eller delar av opplæringa i særskilde grupper», og andre ledd: «kan gjere vedtak ... for opp til eitt år om gongen». Eleven har ingen rett til tilbudet, og vedtaket kan gjøre unntak fra læreplanen, så det er mer enn intern organisering. Et «kan»-vedtak etter kommunens vurdering gir lokalt_skjonn, likt med tidlig skolestart."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Elever som har bodd kort tid i Norge og har vedtak om særskilt språkopplæring"
+     ]
+    },
+    "begrunnelse": "§ 3-7 første ledd avgrenser til elever som «har budd kort tid i Noreg og har fått vedtak om særskild språkopplæring»; «Elever» er for vidt. Formål og resultat (vedtak med samtykke) stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-reisefolge",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4-2 («rett til reisefølgje og tilsyn ... dersom dei treng det») og § 4-3 fjerde ledd («rett til losji») er rettigheter med nasjonale vilkår; § 28-7 andre ledd legger ansvaret på kommunen."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": "Målgruppen kunne presiseres: elever som får skyss (§ 4-2), og elever som ikke kan skysses forsvarlig (§ 4-3 fjerde ledd)."
+  },
+  {
+   "id": "skole-assistanse",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 11-4: «rett til den personlege assistansen dei treng»; nasjonal rett."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Stemmer med § 11-4."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-fysisk-tilrettelegging",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 11-5 første og andre ledd: rettigheter med nasjonale vilkår."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat dekker begge ledd."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-ask",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 11-12: elever som mangler funksjonell tale «skal få bruke» ASK og «har ... rett til» opplæring; nasjonalt."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Stemmer med § 11-12."
+   },
+   "bindende_konflikt": null,
+   "annet": "Målgruppen kunne presiseres til «Elever som helt eller delvis mangler funksjonell tale»."
+  },
+  {
+   "id": "skole-bortvising",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_pakrevd",
+     "hjemmel_lokal_forskrift": "opplæringslova § 10-7 første og andre ledd, § 13-1 første ledd",
+     "lokalt_skjonn": "Om bortvising kan brukes, for hvilke brudd på skolereglene og om lærere kan vise bort (§ 13-1 første og fjerde ledd)"
+    },
+    "begrunnelse": "Nivå påkrevd står seg: skolereglene som bruddet gjelder, er en pliktig forskrift (§ 10-7 første ledd «gir forskrift om ... orden og oppførsel»). Men hjemmelsfeltet mangler selve hjemmelen for bortvising: § 13-1 første ledd «kan fastsetje i forskrift om skolereglar ... at elevane kan visast bort», og § 10-7 andre ledd («kan i slike skolereglar angi kva tiltak»). Feltet lokalt_skjonn er tomt, men kommunen avgjør om tiltaket finnes i det hele tatt."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat stemmer med § 13-1; rektor vedtar (fjerde ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-skolebytte",
+   "niva": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "§ 13-2 første ledd: «Kommunen ... kan gjere vedtak om at ein elev skal flyttast ... dersom oppførselen ... går alvorleg ut over tryggleiken eller læringa». Vilkår og skranker (andre ledd) er nasjonale, og det er ingen forskriftshjemmel. Det formelle «kan» gir kommunen frihet til ikke å bruke inngrepet, men dette er et inngrepsvedtak der «kan» først og fremst verner eleven (mindre inngripende tiltak går foran). Jeg holder nasjonalt_lik som rimelig, men prosjektet bør ta en felles avgjørelse om «kan»-vedtak (jf. tidlig skolestart og innføringsopplæring, som jeg har satt til lokalt_skjonn fordi de er begunstigende tilbud uten rettskrav)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat stemmer med § 13-2; vedtaket kan ikke delegeres til skolen (tredje ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "skole-fritak-opplaering",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringsforskrifta § 1-10 og § 1-11: elevene «er fritatt»; nasjonal forskrift, ingen kommunal kompetanse."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Resultatet sier riktig at fritaket inntrer uten vedtak, og målgruppen stemmer med § 1-10 første ledd og § 1-11 første ledd."
+   },
+   "bindende_konflikt": null,
+   "annet": "Pliktart «plikt» og rolle «myndighetsutovelse» passer dårlig når ingen avgjørelse treffes; § 1-10 andre ledd (forsterket opplæring i stedet) kunne nevnes i resultatet."
+  }
+ ]
+}

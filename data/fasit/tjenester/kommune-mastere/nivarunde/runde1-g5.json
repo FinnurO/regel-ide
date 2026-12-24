@@ -1,0 +1,682 @@
+{
+ "gruppe": 5,
+ "vurderinger": [
+  {
+   "id": "pbl-tillatelse",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel for byggesaken i pbl utover gebyr (§ 33-1, pris). Utfallet styres av kommuneplan og reguleringsplan (pbl § 1-6 andre ledd: tiltak kan bare skje dersom de ikke er i strid med «kommuneplanens arealdel og reguleringsplan»). lokalt_skjonn er derfor riktig, og feltet beskriver noe reelt."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ett-trinns- eller rammetillatelse til tiltakshaver er det brukeren får; formålet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "pbl-uten-ansvarsrett",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel (§ 20-4 andre ledd: «Departementet kan gi forskrift»). Reelt skjønn både gjennom plan og gjennom § 20-4 første ledd bokstav e: «andre mindre tiltak som etter kommunens skjønn kan forestås av tiltakshaver». Nivået er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tillatelse er riktig resultat; formålet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": "Feltet lokalt_skjonn («Planbestemmelser») kan med fordel suppleres med pbl § 20-4 første ledd bokstav e («etter kommunens skjønn»), som er en egen kilde til lokal variasjon. Ikke en feil."
+  },
+  {
+   "id": "pbl-dispensasjon",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 19-2 første ledd: «Kommunen kan gi varig eller midlertidig dispensasjon»; forskriftskompetansen i fjerde ledd ligger hos departementet. Reelt «kan»-skjønn innenfor vilkårene i andre ledd, og det dispenseres fra lokale planer. lokalt_skjonn er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vedtak om dispensasjon; formål og målgruppe er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "pbl-forhandskonferanse",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 21-1 første ledd: forhåndskonferanse «kan kreves av tiltakshaver»; forskriftskompetansen (andre ledd) er departementets. Ingen lokal forskriftshjemmel og ikke reelt skjønn. Gebyr er pris. nasjonalt_lik er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Møte og referat er det tiltakshaver får (jf. byggesaksforskriften § 6-1 om referat)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "pbl-ulovlighet",
+   "niva": {
+    "dom": "feil",
+    "forslag": null,
+    "begrunnelse": "Nivået følger den bindende avgjørelsen, men den eneste oppgitte hjemmelen, pbl § 33-1, gjelder bare gebyr: «Kommunestyret selv kan gi forskrift om gebyr». Etter definisjonene teller pris ikke og skal ikke oppgis som hjemmel for lokal forskrift. pbl har ingen annen hjemmel for kommunal forskrift om ulovlighetsoppfølging (søk i korpuset på forskrift + kommune i pbl gir bare departementets og Kongens hjemler). Kommunen har derimot reelt skjønn: § 32-1 andre ledd: «Er overtredelsen av mindre betydning, kan kommunen avstå fra å forfølge ulovligheten». Se bindende_konflikt; nivået er latt stå."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pålegg, tvangsmulkt eller annen reaksjon er rettsvirkningen; formålet («ulovlige forhold rettes») er dekkende for § 32-1 første ledd («Kommunen skal forfølge overtredelser»)."
+   },
+   "bindende_konflikt": "Den bindende avgjørelsen (lokal_forskrift_mulig) hviler på pbl § 33-1, som etter ordlyden bare gir kompetanse til «forskrift om gebyr». Definisjonene sier at gebyr «skal verken løfte nivået eller oppgis som hjemmel for lokal forskrift». Uten § 33-1 finnes ingen hjemmel for lokal forskrift; skjønnet ligger i § 32-1 andre ledd («kan kommunen avstå fra å forfølge»), som peker mot lokalt_skjonn. hjemmel_lokal_forskrift («pbl § 33-1») bør uansett fjernes, siden den allerede står i lokal_pris.",
+   "annet": "Masteren har samme mekanisme som de andre pbl-masterne (lokalt_skjonn); nivået er inkonsistent med gruppen bare på grunn av gebyrhjemmelen."
+  },
+  {
+   "id": "pbl-privat-plan",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel (gebyr etter § 33-1 første ledd bokstav c er pris). Reelt skjønn: § 12-8 andre ledd «Finner kommunen at et privat planinitiativ ikke bør føre frem, kan kommunen beslutte at initiativet skal stoppes», og § 12-11 første ledd (kommunen avgjør om forslaget skal fremmes). lokalt_skjonn er riktig."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Oppstartsmøte med referat, og avgjørelse om forslaget skal fremmes til høring og offentlig ettersyn (eventuelt stopp av initiativet)."
+    },
+    "begrunnelse": "«Vedtak om planen» er upresist: forslagsstilleren har ikke krav på planvedtak. Det loven gir forslagsstilleren, er oppstartsmøte med referat (§ 12-8 første ledd: «Det skal skrives referat fra møtet») og en avgjørelse innen fristen om forslaget skal fremmes (§ 12-11 første ledd: «senest innen tolv uker ... avgjøre om forslaget skal fremmes»), eventuelt en beslutning om å stoppe initiativet (§ 12-8 andre ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "pbl-medvirkning",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel for kommunen i § 5-1 eller § 5-2; kravene til medvirkning, høring og ettersyn er nasjonale (§ 5-2 fjerde ledd viser til bestemmelsene for den enkelte plantype). nasjonalt_lik er forsvarlig."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Adgang til å gi innspill og uttalelse til planforslag under høring og offentlig ettersyn."
+    },
+    "begrunnelse": "«Høring og offentlig ettersyn» beskriver kommunens aktivitet, ikke det innbyggeren får. Etter § 5-2 andre ledd skal forslaget være «lett tilgjengelig for alle, slik at enhver kan sette seg inn i det», og etter første ledd sendes det ut «til uttalelse innen en fastsatt frist». For brukeren er resultatet adgang til å sette seg inn i og uttale seg om planforslaget."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "seksjonering",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "nasjonalt_lik",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "Nivået nasjonalt_lik er riktig: § 7 første ledd «En søker har krav på tillatelse til å seksjonere», og § 12 andre ledd «Kommunen skal avslå søknaden dersom vilkårene i § 7 ikke er oppfylt». Feltet lokalt_skjonn er feil: det beskriver bare seksjoneringsgebyret (§ 15 «Kommunen kan fastsette et seksjoneringsgebyr»), som er pris og står i lokal_pris. Feltet skal være tomt. (Unntaket i § 7 fjerde ledd krever samtykke fra Kartverket og er snevert.)"
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Seksjoneringsvedtak og tinglysing er riktig resultat."
+   },
+   "bindende_konflikt": null,
+   "annet": "Målgruppen kan presiseres til hjemmelshaver (§ 11 første ledd: «Hjemmelshaver til eiendommen kan søke»). Ikke en feil."
+  },
+  {
+   "id": "matr-deling",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+     "lokalt_skjonn": "Delingstillatelsen etter pbl § 20-1 første ledd bokstav m styres av kommuneplan og reguleringsplaner"
+    },
+    "begrunnelse": "Nivå og hjemmel er riktige og i samsvar med den bindende avgjørelsen: matrikkelforskriften § 18 tredje ledd «Kommunestyret selv kan i forskrift vedta at fristen ikke løper i en bestemt tid om vinteren»; definisjonene regner frister med. I kraft. Feltet lokalt_skjonn er delvis feil: «matrikkelgebyr etter regulativ (§ 32)» er pris og hører bare til lokal_pris. Planstyringen er reell (pbl § 20-1 første ledd bokstav m)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tillatelse og matrikkelføring av ny eiendom er riktig resultat; formålet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "matr-arealoverforing",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+     "lokalt_skjonn": "Løyve etter pbl (matrikkellova § 15 første ledd, pbl § 20-1 første ledd bokstav m) styres av kommuneplan og reguleringsplaner"
+    },
+    "begrunnelse": "Nivået følger den bindende avgjørelsen og har hjemmel: vinterfristen i matrikkelforskriften § 18 tredje ledd gjelder saker som krever oppmålingsforretning, og definisjonen av lokal_forskrift_mulig nevner uttrykkelig «frister». Feltet lokalt_skjonn er feil: «Gebyrregulativ (matrikkellova § 32)» er pris. Det reelle skjønnet er planstyringen: § 15 første ledd «må det vere gitt løyve som for oppretting av ny matrikkeleining», og pbl § 20-1 første ledd bokstav m nevner «arealoverføring»."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkelført arealoverføring er riktig resultat; målgruppen er dekkende (§ 15 andre ledd jf. § 9 første ledd bokstav a og f)."
+   },
+   "bindende_konflikt": null,
+   "annet": "styres_av_lokal_plan bør være true, slik som for deling: arealoverføring krever tillatelse etter pbl (matrikkellova § 15 første ledd; pbl § 20-1 første ledd bokstav m), og den styres av arealplan."
+  },
+  {
+   "id": "matr-grensejustering",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "Nivå og hjemmel følger den bindende avgjørelsen (vinterfrist, matrikkelforskriften § 18 tredje ledd; grensejustering krever oppmålingsforretning). Feltet lokalt_skjonn («Gebyrregulativ (matrikkellova § 32)») er pris og skal ikke stå der. Grensejustering krever ikke pbl-tillatelse (pbl § 20-5 fjerde ledd bokstav d), men kan ikke skje «i strid med føresegner gitt i eller i medhald av anna lovgiving» (matrikkellova § 16 første ledd); det er rettsanvendelse, ikke skjønn."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkelført grensejustering er riktig resultat."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "matr-sammenslaing",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen kan gjøre unntak fra kravet om sammenhengende enhet når sammenslåing gir mer oversiktlige eiendomsforhold, og kan nekte sammenslåing ved ulike gårdsnummer (matrikkelforskriften § 43 andre og tredje ledd)"
+    },
+    "begrunnelse": "Nivået er riktig, men feltet lokalt_skjonn er feil. «Gebyrregulativ (matrikkellova § 32)» er pris, og sammenslåing er dessuten gebyrfri (merknaden). Det reelle skjønnet står i matrikkelforskriften § 43 andre ledd bokstav c («kommunen finner at sammenslåing vil gi mer oversiktlige eiendomsforhold») og tredje ledd («Kommunen kan nekte sammenslåing av matrikkelenheter med forskjellig gårdsnummer»). Vinterfristen gjelder ikke, fordi sammenslåing ikke krever oppmålingsforretning."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkelført sammenslåing er riktig resultat."
+   },
+   "bindende_konflikt": null,
+   "annet": "Etter matrikkelforskriften § 43 tredje ledd kan sammenslåing ikke skje «i strid med en rettslig bindende arealplan»; styres_av_lokal_plan kan derfor settes til true."
+  },
+  {
+   "id": "matr-klarlegging",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "Nivå og hjemmel følger den bindende avgjørelsen (vinterfrist i matrikkelforskriften § 18 tredje ledd; klarlegging som særskild forretning krever oppmålingsforretning). Feltet lokalt_skjonn («Gebyrregulativ (matrikkellova § 32)») er pris og skal være tomt; vilkårene i matrikkellova § 17 er nasjonale."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Hjemmelshavere (eiere og festere)",
+      "Stat, fylkeskommune og kommune"
+     ]
+    },
+    "begrunnelse": "Målgruppen «Grunneiere» er for snever. § 17 første ledd: klarlegging kan kreves av «nokon som har grunnboksheimel som eigar eller festar» og av «staten, statsføretak, fylkeskommune eller kommune». Formål og resultat er riktige."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "matr-retting",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 26 fjerde ledd: organet «skal rette opplysningane når ein part set fram krav om det og kan dokumentere» grunnlaget; forskriftskompetansen (sjuende ledd) er departementets. Ingen lokal forskrift og ikke reelt skjønn. nasjonalt_lik er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Rettet matrikkel (eventuelt sletting av matrikkelenhet etter første ledd) med underretning til partene (femte ledd) er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "matr-adresse",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "matrikkelforskriften § 59",
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "Nivået er riktig: matrikkelforskriften § 59 «Kommunen kan i forskrift fastsette utfyllende regler om adressetildeling og skilting» (i kraft; ett ledd). Hjemmelsfeltet er feil fordi det også oppgir matrikkellova § 21 andre ledd, som gir departementet, ikke kommunen, kompetanse: «Departementet kan gi forskrift om ... kommunen sitt høve til å fastsetje utfyllande lokale forskrifter»."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Adressevedtak; formålet om entydig adresse er dekkende. Partene får uttale seg før vedtak (§ 21 første ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "matr-eiendomsinfo",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "nasjonalt_lik",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "Nivået hviler bare på pris («Gebyrregulativ (§ 32); pris for meglerpakke»), som ikke teller. Innsynsretten er nasjonal: matrikkellova § 29 første ledd «Alle har rett til innsyn i matrikkelen»; matrikkelforskriften § 11 sjuende ledd «Innsyn ... skal gis vederlagsfritt». Utlevering etter § 30 følger nasjonale vilkår, og forskriftskompetansen er departementets (§ 29 tredje ledd, § 30 sjuende ledd). Ingen hjemmel for lokal forskrift og ikke reelt lokalt skjønn."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Innsyn i matrikkelopplysninger er riktig resultat. Gratis innsyn følger også av matrikkelforskriften § 11 sjuende ledd."
+   },
+   "bindende_konflikt": null,
+   "annet": "Meglerpakke og situasjonskart er ikke lovpålagte og bør ikke styre nivået (jf. merknadene)."
+  },
+  {
+   "id": "veg-avkjorsel",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Reguleringsplan eller kommuneplanens arealdel avgjør; uten plan gir kommunen som vegstyremakt løyve etter skjønn (veglova § 40 første og andre ledd)"
+    },
+    "begrunnelse": "Nivået er riktig, men feltet lokalt_skjonn er tomt og beskriver ikke skjønnet. Veglova § 40 første ledd: avkjørsel «må berre byggast eller nyttast etter reguleringsplan eller arealdel av kommuneplan»; andre ledd: uten plan kreves «løyve frå vegstyremakta». Ingen kommunal forskriftshjemmel i § 40."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Avkjørselstillatelse; formålet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "veg-graving",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel: veglova § 32 andre ledd gir departementet kompetanse, og forskrift om ledninger i offentlig veg skal sikre «et ensartet og landsdekkende regelverk» (§ 1 første ledd). Løyve etter veglova § 57 andre ledd bokstav a og vilkår etter ledningsforskriften § 5 andre ledd («kan stille nærmere vilkår») gir reelt skjønn, og lokale graveregler (ikke forskrift) er kommunens egne retningslinjer. lokalt_skjonn er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Gravetillatelse er riktig resultat. Søknadsplikten ligger på ledningseier (ledningsforskriften § 4 første ledd), så målgruppen er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": "Forskrift om ledninger i offentlig veg § 4 og § 5 kan tas med i hjemmelsfeltet."
+  },
+  {
+   "id": "veg-byggegrense",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Byggegrensen kan følge av kommuneplan eller reguleringsplan (veglova § 29 første og andre ledd); ellers gir kommunen som vegstyremakt særskilt løyve etter skjønn (§ 30 første ledd)"
+    },
+    "begrunnelse": "Nivået er riktig, men feltet lokalt_skjonn er tomt. Veglova § 29 andre ledd: 15 meter fra kommunal veg «dersom ikkje anna følgjer» av plan (første ledd); § 30 første ledd: byggverk kan ikke plasseres innenfor byggegrensen «utan særskilt løyve frå vegstyremakta». Ingen kommunal forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Resultatet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": "Loven bruker «særskilt løyve» (§ 30 første ledd), ikke «dispensasjon». Resultatet kan skrives «Løyve til å plassere byggverk innenfor byggegrensen», men det er en presisering, ikke en feil."
+  },
+  {
+   "id": "park-forflytningshemmede",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om parkeringstillatelse for forflytningshemmede § 3 første ledd: «Bostedskommunen gir etter søknad parkeringstillatelse» når nasjonale vilkår er oppfylt («særlig behov», rettslig standard). Statlig forskrift; ingen kommunal forskriftshjemmel. nasjonalt_lik er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Parkeringstillatelse (parkeringskort) for 2–5 år (§ 4 andre ledd); formålet samsvarer med § 1 («et tilgjengelig parkeringstilbud»)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Målgruppen kan utvides med institusjoner med spesialinnredet motorvogn (§ 5). Ikke en feil."
+  },
+  {
+   "id": "park-beboer",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_pakrevd",
+     "hjemmel_lokal_forskrift": "parkeringsforskriften § 29 andre ledd",
+     "lokalt_skjonn": "Kommunen avgjør om ordningen innføres, avgrenser sonene og fastsetter tildelingsvilkårene i den lokale forskriften (parkeringsforskriften § 29 første og andre ledd)"
+    },
+    "begrunnelse": "Parkeringsforskriften § 29 andre ledd: «Innføring av boligsoneparkering skjer ved særskilt lokal forskrift. Forskriften skal fastsette på hvilke vilkår man får tildelt boligsoneparkering.» Tjenesten finnes bare der kommunen har gitt slik forskrift, og forskriften er påbudt; det er lokal_forskrift_pakrevd (betinget av at kommunen innfører ordningen, jf. første ledd «Kommunen kan»). Vegtrafikkloven § 8 andre ledd gir bare Kongen forskriftskompetanse («Kongen kan gi forskrift om kommunens adgang») og skal ikke stå som hjemmel for lokal forskrift. «Pris» i lokalt_skjonn er pris og teller ikke."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Beboere i ordningens område",
+      "Andre med særlig behov for parkering i området"
+     ]
+    },
+    "begrunnelse": "§ 29 første ledd: parkering kan reserveres «for parkerende bosatt i området eller for andre med særlig behov for slik parkering». Målgruppen er for snever. Formål og resultat er riktige."
+   },
+   "bindende_konflikt": null,
+   "annet": "Feltet betinget bør angi at ordningen bare gjelder kommuner som har innført boligsoneparkering ved lokal forskrift (står nå bare i merknadene)."
+  },
+  {
+   "id": "park-gebyrklage",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Klagereglene er nasjonale (forskrift om offentlig parkeringsgebyr § 7; parkeringsforskriften § 44). Ettergivelse «dersom særlige grunner ... tilsier det» (§ 7 tredje ledd) er snever rettsanvendelse. nasjonalt_lik er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Avgjørelse i klagesaken med begrunnelse; videre kan klageren kreve saken forelagt tingretten (§ 7 fjerde ledd). Dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen blander to ordninger: parkeringsforskriften § 44 gjelder klage på kontrollsanksjon ved vilkårsparkering, mens forskrift om offentlig parkeringsgebyr § 7 gjelder klage på offentlig parkeringsgebyr. Målgruppen bør også omfatte eiere (§ 44 første ledd: «Eier og fører kan klage»)."
+  },
+  {
+   "id": "havn-tiltak",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "havne- og farvannsloven § 8 første ledd, § 9 første ledd",
+     "lokalt_skjonn": null
+    },
+    "begrunnelse": "Nivået er riktig: § 8 første ledd «Kommunen kan gi forskrift om regulering av ferdsel med fritidsfartøy» og § 9 første ledd «Kommunen kan fatte enkeltvedtak eller gi forskrift» om ankring, dykking, sjøfly m.m. Slike forskrifter slår inn i tillatelsessaken gjennom § 14 første ledd («Det kan ikke gis tillatelse til tiltak som vil stride mot bestemmelser gitt i eller i medhold av denne loven»). I kraft. Hjemmelen mangler ledd, som definisjonen krever for lokal_forskrift_mulig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tillatelse er riktig resultat; formålet samsvarer med § 14 første ledd (sikkerhet og ferdsel)."
+   },
+   "bindende_konflikt": null,
+   "annet": "styres_av_lokal_plan bør være true: § 14 fjerde ledd «Tillatelse ... kan ikke gis i strid med vedtatte arealplaner etter plan- og bygningsloven uten etter dispensasjon». Merk også at kommunen bare er tillatelsesmyndighet i kommunens sjøområde og ikke for tiltakene i § 14 tredje ledd."
+  },
+  {
+   "id": "va-tilknytning",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+     "lokalt_skjonn": "Krav til bruk av vann og til påslipp ved enkeltvedtak (§ 7 tredje ledd, § 8 tredje ledd); abonnementsvilkår"
+    },
+    "begrunnelse": "Nivå og hjemmel er riktige: § 7 tredje ledd «Kommunen kan gi forskrift eller gjere enkeltvedtak om krav til bruk av vatn», § 8 tredje ledd (påslipp) og § 9 «Kommunen kan gi forskrift om unntak frå dette forbodet» (ett ledd). Lov 2025-06-06-26 er i kraft. Feltet lokalt_skjonn nevner «gebyr», som er pris (§ 4) og bare hører til lokal_pris."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tilknytning og abonnement; eier er gebyrpliktig (§ 4 andre ledd). Formålet samsvarer med § 1 og § 7–8 første ledd."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "va-privat-anlegg",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 3 første ledd: «Kommunen kan etter søknad gi løyve ... dersom» blant annet «andre særlege omsyn talar for» det; tredje ledd: «Kommunen avgjer om det elles skal stillast særlege vilkår». Ingen kommunal forskriftshjemmel (§ 18 gir departementet). Reelt skjønn; lokalt_skjonn er riktig."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Avklare når et privat vann- eller avløpsanlegg kan etableres, slås sammen eller utvides i stedet for tilknytning til kommunalt anlegg, og sikre at nye anlegg eies av brukerne.",
+     "malgruppe": [
+      "Eiere av eiendommer som skal betjenes av anlegget",
+      "Partslag eid av brukerne"
+     ]
+    },
+    "begrunnelse": "Formålet «sikre at private anlegg er forsvarlige» stemmer ikke med § 3. Bestemmelsen gjelder om et privat anlegg kan etableres, slås sammen eller utvides når kommunalt anlegg ligger langt unna, tilknytning blir «urimeleg» dyrt eller «andre særlege omsyn» taler for det, og andre ledd krever at nye anlegg «skal organiserast som partslag eigde av brukarane». Teknisk-hygienisk forsvarlighet reguleres ikke her. Resultatet (løyve, eventuelt med særlige vilkår) er riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "avl-utslipp",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om kommunens myndighet etter forurensningsloven § 7 første ledd bokstav c: kommunen kan fastsette forskrift etter forurensningsloven § 9 om «§ 12-6 om krav til utslipp av sanitært avløpsvann fra bolighus, hytter og lignende». Det gjelder vilkårene for tillatelsen. I kraft (2025-01-01). Gebyrhjemmelen (§ 6 bokstav b) er riktig holdt i lokal_pris. lokal_forskrift_mulig er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Utslippstillatelse til eier er riktig resultat; formålet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen kan presiseres til «forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav c». Kommunen er forurensningsmyndighet etter kap. 12 ved § 1 bokstav a nr. 4 i samme forskrift (myndighetskilde bør være forskrift_tillagt, slik hjemmelsrunden sa)."
+  },
+  {
+   "id": "avl-oljeholdig",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om kommunens myndighet § 7 første ledd bokstav e og f: lokal forskrift etter forurensningsloven § 9 om forurensningsforskriften «§ 15-6 om oljeholdig avløpsvann» og «§ 15A-4 om påslipp». I kraft. Kommunen er myndighet etter kap. 15 og 15A (§ 1 bokstav a nr. 6 og 7). Selve forurensningsforskriften er bare metadata i korpuset, så innholdet i § 15-6 og § 15A-4 kan ikke kontrolleres, men kompetansen kan. lokal_forskrift_mulig er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tillatelse til virksomheter er riktig resultat; formålet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen kan presiseres til «forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav e og f»."
+  },
+  {
+   "id": "avl-slam",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd",
+     "lokalt_skjonn": "Tømmefrekvens og ordning for tømming fastsatt i lokal forskrift"
+    },
+    "begrunnelse": "Nivå og hjemmel er riktige: § 26 fjerde ledd «Reglene i § 30 om kommunal avfallsinnsamling ... får tilsvarende anvendelse ved tømming av slamavskillere», og § 30 tredje ledd «Kommunen kan gi forskrifter som er nødvendig for å få til en hensiktsmessig og hygienisk ... innsamling og transport». Feltet lokalt_skjonn nevner «gebyr», som er pris (§ 34) og bare hører til lokal_pris. Merk at § 30 andre ledds adgang til å begrense ordningen til tettbygd strøk ikke gjelder slamavskillere: «Kommunens plikter etter første ledd skal likevel gjelde både i og utenfor tettbygde strøk» (§ 26 fjerde ledd)."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Regelmessig tømming av slamavskiller, samlekum eller tett tank."
+    },
+    "begrunnelse": "«Gebyr» er ikke noe brukeren får, men en betalingsplikt (§ 34 fjerde ledd) som hører til lokal_pris. Det brukeren får, er tømming: § 26 første ledd «Kommunen skal sørge for tømming av mindre renseinnretninger som slamavskillere og samlekummer» og «oppsamlingstanker»."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "renovasjon",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+     "lokalt_skjonn": "Innsamlingsområde, sortering, beholdere og tømmeordning fastsatt i lokal forskrift; fritak for bestemte eiendommer etter søknad (§ 30 andre ledd)"
+    },
+    "begrunnelse": "Nivå og hjemmel er riktige: § 30 andre ledd «Kommunen kan gi forskrifter om at den kommunale innsamling bare skal gjelde i tettbygd strøk, ... og at visse slag avfall skal holdes adskilt», og tredje ledd «Kommunen kan gi forskrifter som er nødvendig for å få til en hensiktsmessig og hygienisk oppbevaring, innsamling og transport». Feltet lokalt_skjonn nevner «gebyr», som er pris (§ 34) og bare hører til lokal_pris."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Avfallsabonnement og tømming for husholdninger er dekkende; gebyrplikten ligger på eier (§ 34 fjerde ledd) og står i lokal_pris."
+   },
+   "bindende_konflikt": null,
+   "annet": "Området «Vann og avløp» passer dårlig; tjenesten hører til avfall (påpekt også i forrige måling)."
+  },
+  {
+   "id": "avfall-farlig",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Avfallsforskriften § 11-10 første ledd: «Kommunen skal sørge for at det eksisterer et tilstrekkelig tilbud for mottak av farlig avfall fra husholdninger»; andre ledd: «skal det ikke tas vederlag». Ingen kommunal forskriftshjemmel (forurensningsloven § 29 tredje ledd gir forurensningsmyndigheten kompetansen). Hvordan mottaket organiseres, er intern organisering. nasjonalt_lik er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Mottak er riktig resultat; formålet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": "Resultatet kan presiseres til «Vederlagsfritt mottak av farlig avfall (inntil 1000 kg per år)» (§ 11-10 første og andre ledd). Plikten omfatter også virksomheter med mindre mengder farlig avfall, men da uten krav om gratis mottak."
+  },
+  {
+   "id": "mhv-skole-bhg",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger § 15 første ledd: «Før oppstart av driften skal virksomheten være godkjent av kommunen». Kravene er nasjonale (§ 4–14); forskriften gir ikke kommunen forskriftskompetanse. nasjonalt_lik er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Godkjenning til virksomhetens eier (§ 3 første ledd) er riktig; formålet samsvarer med § 1."
+   },
+   "bindende_konflikt": null,
+   "annet": "Målgruppen kan utvides med eiere av SFO og leksehjelpordninger (§ 1 og § 2). Ikke en feil."
+  },
+  {
+   "id": "mhv-frisor",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet § 5 tredje ledd (melding) og fjerde ledd (godkjenning for tatovering og hulltaking). Kravene er nasjonale; ingen kommunal forskriftshjemmel. nasjonalt_lik er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "«Mottatt melding eller godkjenning» samsvarer med § 5 tredje og fjerde ledd; formålet samsvarer med § 1 («forebygge overføring av smittsomme sykdommer»)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "mhv-badeanlegg",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift for badeanlegg, bassengbad og badstu § 6 første ledd: eieren skal «legge frem for kommunen melding» før anlegget tas i bruk. Kravene er nasjonale. Dispensasjon «i særskilte tilfeller» (§ 20 andre ledd) er enkeltvedtak, ikke forskriftskompetanse. nasjonalt_lik er riktig og samsvarer med den bindende avgjørelsen."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Mottatt og vurdert melding; eventuelt pålegg om retting."
+    },
+    "begrunnelse": "«Tilsyn» beskriver kommunens aktivitet, ikke det eieren får (definisjonene nevner «tilsyn» som eksempel på det resultatet ikke skal være). Eieren leverer melding (§ 6 første ledd), og rettsvirkningen kan være pålegg om retting (§ 20 første ledd: «Kommunen kan foreta granskning, retting, stansing»). Samme feil ble rettet for mhv-kjoletarn."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "mhv-meldeplikt",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om miljørettet helsevern § 14 første ledd fastsetter de meldepliktige virksomhetene nasjonalt; fjerde ledd gir departementet, ikke kommunen, kompetanse til å endre listen. Ingen kommunal forskriftshjemmel. nasjonalt_lik er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Mottatt melding; eventuelt krav om retting før oppstart (§ 14 andre ledd) og godkjenning bare der departementet har bestemt det (§ 14 fjerde ledd). Dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "mhv-kjoletarn",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om miljørettet helsevern § 11c: meldeplikt og femårsvurdering er nasjonale. Unntaket i tredje ledd («Kommunen kan gi unntak ... der vurderingen ... viser at vekstbetingelsene for Legionella ikke er til stede») er bundet faglig vurdering. Ingen kommunal forskriftshjemmel. nasjonalt_lik er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Resultat og målgruppe er nå i samsvar med § 11c første til fjerde ledd («Virksomheter med kjøletårn og luftskrubbere skal melde»; kommunen «kan kreve fremlagt ny vurdering»)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "mhv-stoy",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen prioriterer tilsynet etter helserisiko (folkehelseloven § 7a første ledd) og avgjør etter en forholdsmessighetsvurdering om retting skal pålegges (§ 14 første ledd)"
+    },
+    "begrunnelse": "Nivået er riktig: folkehelseloven og forskrift om miljørettet helsevern gir bare departementet forskriftskompetanse (§ 7a femte ledd, § 8 tredje ledd), mens kommunen har reelt skjønn: «Kommunen skal prioritere sin tilsynsvirksomhet etter en vurdering av helserisiko» (§ 7a) og «Kommunen kan pålegge ... rettet» når ulempene «står i rimelig forhold» (§ 14 første ledd). Feltet lokalt_skjonn er tomt og skal beskrive dette. Forskrift om å begrense utslipp fra bygge- og anleggsplasser gir kommunen forskriftskompetanse bare om nullutslipp (§ 1), ikke om støy."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Eventuelt pålegg om retting eller stans av helseskadelig støy fra bygge- og anleggsvirksomheten.",
+     "malgruppe": [
+      "Den som er ansvarlig for bygge- og anleggsvirksomheten (tiltakshaver eller entreprenør)",
+      "Berørte naboer"
+     ]
+    },
+    "begrunnelse": "«Vurdering etter folkehelseloven» er kommunens aktivitet. Rettsvirkningen er et eventuelt pålegg, som etter § 14 andre ledd «skal rettes til den som er ansvarlig for forholdet, eller til virksomheten som sådan». Det kan være tiltakshaver like gjerne som entreprenør, og naboene er de som får hjelp."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "mhv-klage",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen prioriterer tilsynet etter helserisiko (folkehelseloven § 7a første ledd) og avgjør etter en forholdsmessighetsvurdering om retting skal pålegges (§ 14 første ledd)"
+    },
+    "begrunnelse": "Nivået er riktig og konsekvent med mhv-stoy (samme mekanisme): «Kommunen skal prioritere sin tilsynsvirksomhet etter en vurdering av helserisiko» (§ 7a første ledd), og «Kommunen kan pålegge forhold ... rettet» bare når ulempene «står i rimelig forhold» til de helsemessige hensynene (§ 14 første ledd; jf. forskrift om miljørettet helsevern § 4 tredje ledd). Ingen kommunal forskriftshjemmel. Feltet lokalt_skjonn er tomt og skal beskrive skjønnet."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "For den som klager, er resultatet kommunens undersøkelse og eventuelt pålegg om retting til den ansvarlige (§ 14). Formål og målgruppe er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "pbl-refusjon",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Refusjonspliktig areal følger av reguleringsplan (pbl § 18-6 fjerde ledd); kommunen avgjør etter skjønn om bebyggelse er saneringsmoden (§ 18-6 andre ledd) og kan foreta skjønnsmessig reduksjon (§ 18-8 andre ledd)"
+    },
+    "begrunnelse": "Ingen kommunal forskriftshjemmel (§ 18-8 fjerde ledd: «Departementet kan gi forskrifter»), men loven gir kommunen uttrykkelig skjønn: areal med bebyggelse som «etter kommunens skjønn er saneringsmoden» regnes som ubebygd (§ 18-6 andre ledd), og kommunen «kan ... foreta en skjønnsmessig reduksjon av refusjonskravet, eller la det bortfalle» (§ 18-8 andre ledd). Hvilket areal som belastes, følger dessuten av reguleringsplanen: arealene som «etter reguleringsplan skal tjene» (§ 18-6 fjerde ledd). Like tilfeller kan derfor lovlig få ulikt utfall i ulike kommuner; nivået bør være lokalt_skjonn. styres_av_lokal_plan bør settes til true."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Refusjonspliktige grunneiere og festere",
+      "Tiltakshaver som krever refusjon"
+     ]
+    },
+    "begrunnelse": "Målgruppen «Grunneiere» er for snever. Etter § 18-8 første ledd sendes materialet til «berørte grunneiere og festere», og tiltakshaveren er part som refusjonskreditor (§ 18-9 første ledd). Formål og resultat («Vedtak om refusjon», § 18-9 andre ledd: «Deretter treffes refusjonsvedtaket av kommunen») er riktige."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  }
+ ]
+}

@@ -366,19 +366,6 @@
    "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
   },
   {
-   "id": "fa0bc3563334:park-beboer",
-   "kommunenummer": "1108",
-   "organisasjonsnummer": null,
-   "master": "park-beboer",
-   "type": "lokal_forskrift",
-   "tittel": "Forskrift om vedtekt om frikjøp for parkeringsplass på egen grunn, Sandnes kommune, Rogaland - Lovdata",
-   "kilde_url": "https://www.sandnes.kommune.no/artikkel/okonomireglement",
-   "dato": "1994-11-02",
-   "hjemmel": "vegtrafikkloven § 8 og parkeringsforskriften [utledet, usikker]",
-   "utfort_av": null,
-   "merknad": "Lokal forskrift (parkering) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet."
-  },
-  {
    "id": "2978910672f3:va-tilknytning",
    "kommunenummer": "1111",
    "organisasjonsnummer": null,
@@ -1832,7 +1819,7 @@
    "dato": "2005-06-17",
    "hjemmel": "hjemmel i lov av 17. juni 2005 nr 101 om eigedomsregistrering (matrikkellova) §21, 2.ledd, med tilhøyrande forskrift av 26. juni 2009 nr 864 §59 og lov av 18. mai 1990 nr. 11 om stadnamn med forskrift av 01. juni 2007 nr 592. Kommunen si…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, navn/adresse). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:matr-adresse."
+   "merknad": "Mulig lokal regel (forskrift, navn/adresse). Gyldighet ikke kontrollert. Koblet med regelen tittel:matr-adresse."
   },
   {
    "id": "3b2c32c33ec6:va-tilknytning",
@@ -4315,7 +4302,7 @@
    "dato": "2021-12-15",
    "hjemmel": "motorferdselloven § 4a [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:motorferdsel."
+   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:motorferdsel."
   },
   {
    "id": "744ead269409:brann-feiing",
@@ -6749,6 +6736,19 @@
    "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
+   "id": "ccd80f2dfbf3:skole-voksne",
+   "kommunenummer": "3203",
+   "organisasjonsnummer": null,
+   "master": "skole-voksne",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om ordensregler for voksenopplæringen, Asker kommune,",
+   "kilde_url": "https://www.asker.kommune.no/globalassets/skole-og-utdanning/forskrift-om-ordensregler-for-voksenopplaringen_med-endringer.pdf",
+   "dato": "2023-06-09",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 20-3. § 1. Formål Ordensreglene skal bidra til at deltakerne i voksenopplæringen i Asker kommune har et trygt og godt skolemiljø,…",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "40d080a794c7:avl-utslipp",
    "kommunenummer": "3203",
    "organisasjonsnummer": null,
@@ -9037,6 +9037,19 @@
    "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
+   "id": "ef254f2bb7f7:vilt-fond",
+   "kommunenummer": "3301",
+   "organisasjonsnummer": null,
+   "master": "vilt-fond",
+   "type": "egenbetaling",
+   "tittel": "Forslag - Forskrift om adgang til jakt på elg, hjort og rådyr og fastsetting av fellingsavgift for elg og hjort",
+   "kilde_url": "https://www.drammen.kommune.no/globalassets/politikk-og-samfunn/kunngjoringer/dokumenter/2026/horing---forskrift-om-adgang-til-jakt-pa-elg-hjort-og-radyr-og-fastsetting-av-fellingsavgifter-for-elg-og-hjort/forslag---forskrift-om-adgang-til-jakt-pa-elg-hjort-og-radyr-og-fastsetting-av-fellingsavgift-for-elg-og-hjort.pdf",
+   "dato": "2025-06-20",
+   "hjemmel": "hjemmel i Lov 20. juni 2025 nr. 102 om jakt, fangst og felling av vilt mv. (viltressursloven) § 9 fjerde ledd og § 42 første ledd, forskrift 8. januar 2016 nr. 12 om forvaltning av hjortevilt § 5 og § 6, og forskrift 15. mai 2011 nr. 537…",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, landbruk/skog). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "61904e2c1786:skole-sfo",
    "kommunenummer": "3301",
    "organisasjonsnummer": null,
@@ -9931,7 +9944,7 @@
    "dato": "2022-09-21",
    "hjemmel": "hjemmel i lov 28. november 2003 nr. 98 om konsesjon for erverv av fast eiendom (konsesjonsloven) mv. § 7 første ledd, jf. delegeringsvedtak av 28. november 2003 nr. 1401 jf. forskrift av 8. desember 2003 nr. 1479 § 6. § 1 Konsesjonsfrihe…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, landbruk/skog). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:lb-konsesjon."
+   "merknad": "Mulig lokal regel (forskrift, landbruk/skog). Gyldighet ikke kontrollert. Koblet med regelen tittel:lb-konsesjon."
   },
   {
    "id": "cf67bace8876:lb-konsesjon",
@@ -12521,6 +12534,19 @@
    "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:bhg-plass."
   },
   {
+   "id": "26c1f4c642f9:vilt-fond",
+   "kommunenummer": "3448",
+   "organisasjonsnummer": null,
+   "master": "vilt-fond",
+   "type": "egenbetaling",
+   "tittel": "Forskrift om åpning av jakt og fastsetting av minsteareal for elg, hjort og rådyr og fastsetting av fellingsavgifter for elg og hjort, Nordre Land kommune kommune, Innlandet. pdf, 129 kB.",
+   "kilde_url": "https://www.nordre-land.kommune.no/download/18.4903adb619d24ef640b31c4/1774860529319/Forslag%20til%20forskrift%20om%20%C3%A5pning%20av%20jakt.pdf",
+   "dato": "2025-06-20",
+   "hjemmel": "hjemmel i lov 20. juni 2025 nr. 102 om jakt, fangst og felling av vilt mv. (viltressursloven) § 9 fjerde ledd og § 42 første ledd og forskrift 8. januar 2016 nr. 12 om forvaltning av hjortevilt § 5 og § 6. § 1. Adgang til jakt Det åpnes …",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, landbruk/skog). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "062948a1d017:bhg-plass",
    "kommunenummer": "3449",
    "organisasjonsnummer": null,
@@ -12636,19 +12662,6 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
-  },
-  {
-   "id": "d66854379cdb:skole-skyss",
-   "kommunenummer": "3451",
-   "organisasjonsnummer": null,
-   "master": "skole-skyss",
-   "type": "egne_vilkar",
-   "tittel": "Retningslinjer for skoleskyss ved særlig farlig eller vanskelig skoleveg (24.10.24)",
-   "kilde_url": "https://www.nord-aurdal.kommune.no/_f/p1/i2ae135a9-ac4f-4283-979f-b67a0d75942b/retningslinjer-for-sarlig-farlig-eller-vanskelig-skoleveg-komprimert.pdf",
-   "dato": "2024-10-24",
-   "hjemmel": null,
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (retningslinje, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-skyss."
   },
   {
    "id": "d9ea2b444486:skole-sfo",
@@ -13754,19 +13767,6 @@
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (gebyrregulativ, gebyr/betaling). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
-  },
-  {
-   "id": "9114475a767a:skole-skyss",
-   "kommunenummer": "3911",
-   "organisasjonsnummer": null,
-   "master": "skole-skyss",
-   "type": "egne_vilkar",
-   "tittel": "Veiledende retningslinjer for skoleskyss i Vestfold grunnskolen og den videregående skolen",
-   "kilde_url": "https://www.vkt.no/media/jnrbpv2q/2024-retningslinjer-skoleskyss-grunnskole.pdf",
-   "dato": null,
-   "hjemmel": null,
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (retningslinje, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-skyss."
   },
   {
    "id": "91ac636b9a4e:bhg-plass",
@@ -17029,7 +17029,20 @@
    "dato": "1977-06-10",
    "hjemmel": "hjemmel i lov 10. juni 1977 nr. 82 om motorferdsel i utmark og vassdrag (motorferdselloven), forskrift 15. mai 1988 nr. 356 for bruk av motorkjøretøyer i utmark og på islagte vassdrag",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, vann). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:motorferdsel."
+   "merknad": "Mulig lokal regel (forskrift, vann). Gyldighet ikke kontrollert. Koblet med regelen tittel:motorferdsel."
+  },
+  {
+   "id": "3305676ee68b:vilt-fond",
+   "kommunenummer": "4612",
+   "organisasjonsnummer": null,
+   "master": "vilt-fond",
+   "type": "egenbetaling",
+   "tittel": "Framlegg til lokal forskrift om jakt, minsteareal og fellingsavgifter",
+   "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/0d7739a3-dd7b-488a-826c-7713cb9e9929.pdf",
+   "dato": "2025-06-20",
+   "hjemmel": "hjemmel i lov 20. juni 2025 nr. 102 om jakt, fangst og felling av vilt mv. (viltressursloven) § 9 fjerde ledd og § 42 første ledd og forskrift 8. januar 2016 nr. 12 om forvaltning av hjortevilt § 5 og § 6. § 1. Tilgang til jakt Det vert …",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, landbruk/skog). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "1499c31de413:va-tilknytning",
@@ -19382,20 +19395,7 @@
    "dato": null,
    "hjemmel": "hjemmel i lov 10. juni 1977 nr. 82 om motorferdsel i utmark og vassdrag (motorferdselloven) § 4a og forskrift 15. mai 1988 nr. 356 for bruk av motorkjøretøyer i utmark og på islagte vassdrag § 4a",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, motorferdsel). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:motorferdsel."
-  },
-  {
-   "id": "5e122d46a0b3:motorferdsel",
-   "kommunenummer": "5028",
-   "organisasjonsnummer": null,
-   "master": "motorferdsel",
-   "type": "lokal_forskrift",
-   "tittel": "Les forskriften",
-   "kilde_url": "https://www.melhus.kommune.no/download/18.66bed07819afcffbc2ea8b/1765283225663/Forskrift+om+kommunalt+l%C3%B8ypenett+for+sn%C3%B8scooter+vedtatt+16-09-25.pdf",
-   "dato": "1977-06-10",
-   "hjemmel": "hjemmel i lov 10. juni 1977 nr. 82 om motorferdsel i utmark og vassdrag (motorferdselloven) § 4a og forskrift 15. mai 1988 nr. 356 for bruk av motorkjøretøyer i utmark og på islagte vassdrag § 4a",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, vann). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+   "merknad": "Mulig lokal regel (forskrift, motorferdsel). Gyldighet ikke kontrollert. Koblet med regelen tittel:motorferdsel."
   },
   {
    "id": "36aec3e41949:skole-plass",
@@ -19513,19 +19513,6 @@
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (gebyrregulativ, vann). Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
-  },
-  {
-   "id": "299397d404e2:skole-skyss",
-   "kommunenummer": "5028",
-   "organisasjonsnummer": null,
-   "master": "skole-skyss",
-   "type": "egne_vilkar",
-   "tittel": "Retningslinjer for skoleskyss ved særlig farlig eller vanskelig skoleveg med vedlegg",
-   "kilde_url": "https://www.melhus.kommune.no/tjenester/barn-og-opplaering/skole/skoleskyss/retningslinjer-for-skoleskyss-ved-saerlig-farlig-eller-vanskelig-skoleveg-med-vedlegg",
-   "dato": null,
-   "hjemmel": null,
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (retningslinje, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-skyss."
   },
   {
    "id": "d220cf8bcb97:lb-nmsk",
@@ -20240,7 +20227,7 @@
    "dato": "2017-01-26",
    "hjemmel": "motorferdselloven § 4a [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:motorferdsel."
+   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:motorferdsel."
   },
   {
    "id": "0cbbf85e07bd:va-tilknytning",
@@ -20305,7 +20292,7 @@
    "dato": "2016-12-13",
    "hjemmel": "motorferdselloven § 4a [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:motorferdsel."
+   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:motorferdsel."
   },
   {
    "id": "da747075fc19:matr-adresse",
@@ -21241,7 +21228,7 @@
    "dato": null,
    "hjemmel": "hjemmel i konsesjonsloven av 28. november 2003 nr. 98. Forskriften gjelder for erverv av eiendom med de eiendomskategorier som nevnt i konsesjonsloven § 7 første ledd nr. 1 og nr. 2. Landbruksdirektoratet er gitt myndighet til å fastsett…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, landbruk/skog). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:lb-konsesjon."
+   "merknad": "Mulig lokal regel (forskrift, landbruk/skog). Gyldighet ikke kontrollert. Koblet med regelen tittel:lb-konsesjon."
   },
   {
    "id": "72f733dfef88:skole-permisjon",
