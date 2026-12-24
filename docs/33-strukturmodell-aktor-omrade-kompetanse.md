@@ -1105,6 +1105,13 @@ med de flyttede radene. De to nye mønstrene treffer 3 utsagn fasiten ikke har (
 kommunen/RHF skal samordne) — sannsynlige fasitutelatelser, ikke målt som riktige. KI-tallene er de lagrede utdataene fra
 #308 konvertert med samme skript, ikke en ny kjøring med den nye instruksen.
 
+**[Ny, 2026-12-24] Kantfila for sameloven kapittel 3** (docs/37 §17) er målt på nytt etter rettingene, slik kantene står i den delte basen:
+59 av 60, presisjon 0,98 (Wilson 95 %: 0,91–1,00), med to uavhengige juristagenter i fem dimensjoner (aktør, rolle, område, kompetanse,
+hjemmel), riktig bare når begge sier riktig (docs/37 §17.5, `data/fasit/strukturmodell/sameloven-kap3/maling-2/`). Runde 1 målte forslaget
+før rettingene (0,61). Målingen er over terskelen, men statusen på kantene endres ikke: de står som `maskinelt_foreslatt` i KI-sporet, og
+tilliten er den målte presisjonen i registeret (§4.6). Alle 22 medlemskapene fra enkeltkommunene og fylkeskommunene i forskrift 2005-06-17-657
+§ 1 er riktige.
+
 ### 5.5 Anbefalt fordeling mellom mønster og KI (#308)
 
 Fordelingen bygger på tallene over: én kjøring, en fasit som ikke er verifisert (#309) og én modell.
