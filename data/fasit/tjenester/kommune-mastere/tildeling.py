@@ -6,10 +6,12 @@ KommunemastereTests.Tildeling_er_lik_python_for_eksemplene sjekker eksemplene i 
 Rekkefølgen:
 1. Handlingen er utelatt (en lenke til en statlig tjeneste der juristagenten har funnet en annen ansvarlig enn kommunen).
 2. Klyngen er delt mellom flere mastere: reglene per skjemanavn (modus «forste» eller «alle»), etter utelat-mønsteret.
-3. Klyngen hører til én master.
-4. Klyngen er en hel tilleggstype (for eksempel ledsagerbevis).
-5. Klyngen er en tilskuddsklynge: navnet avgjør typen; statlige ordninger utelates; ellers «andre lokale tilskudd».
-6. Ellers er skjemaet ikke tildelt.
+3. Klyngen hører til én master (også klynger flyttet fra en kandidat som ble handling eller dublett i juristrunden).
+4. Klyngen tilhørte en kandidat som er tatt ut uten en master å flytte til, eller en intern plikt: ikke tildelt, med grunnen.
+5. Klyngen er en hel tilleggstype (for eksempel ledsagerbevis).
+6. Klyngen er en tilskuddsklynge: et navn som hører til en lovpålagt master (viltfond), går dit; statlige ordninger utelates; ellers navnet
+   avgjør typen, og resten blir «andre lokale tilskudd».
+7. Ellers er skjemaet ikke tildelt.
 """
 import re
 
@@ -34,6 +36,8 @@ def bygg_indeks(fasit):
         "klynge_til_master": klynge_til_master,
         "hele": hele,
         "tillegg_klynger": set(sr["tillegg_klynger"]),
+        "fjernede": sr.get("fjernede_klynger", {}),
+        "tillegg_til_master": sr.get("tillegg_til_master", []),
         "tillegg_utelat": sr.get("tillegg_utelat"),
         "tillegg_navn": [(t["id"], t["navn"]) for t in fasit["tilleggstyper"] if t.get("navn")],
         "tillegg_rest": sr["tillegg_rest"],
@@ -65,9 +69,14 @@ def tildel(indeks, handling_id, navn, klynge):
     if klynge in indeks["klynge_til_master"]:
         m = indeks["klynge_til_master"][klynge]
         return list(m), f"klynge:{klynge}", None
+    if klynge in indeks["fjernede"]:
+        return [], f"fjernet:{klynge}", indeks["fjernede"][klynge]
     if klynge in indeks["hele"]:
         return [indeks["hele"][klynge]], f"tillegg-klynge:{klynge}", None
     if klynge in indeks["tillegg_klynger"]:
+        for t in indeks["tillegg_til_master"]:
+            if re.search(t["navn"], navn, FLAGG):
+                return [t["master"]], f"tillegg-til-master:{t['master']}", None
         u = indeks["tillegg_utelat"]
         if u and re.search(u["navn"], navn, FLAGG):
             return [], "tillegg:utelat", u["grunn"]

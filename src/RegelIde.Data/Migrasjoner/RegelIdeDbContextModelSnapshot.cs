@@ -4931,6 +4931,14 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnType("text")
                         .HasColumnName("lokal_forskrift_hjemmel");
 
+                    b.Property<string>("LokalPrisForm")
+                        .HasColumnType("text")
+                        .HasColumnName("lokal_pris_form");
+
+                    b.Property<string>("LokalPrisHjemmel")
+                        .HasColumnType("text")
+                        .HasColumnName("lokal_pris_hjemmel");
+
                     b.Property<string>("LokalVariasjonNiva")
                         .HasColumnType("text")
                         .HasColumnName("lokal_variasjon_niva");
@@ -4958,6 +4966,10 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnType("text[]")
                         .HasColumnName("merknader")
                         .HasDefaultValueSql("'{}'");
+
+                    b.Property<string>("Myndighetskilde")
+                        .HasColumnType("text")
+                        .HasColumnName("myndighetskilde");
 
                     b.Property<string>("OppdagelsesKilde")
                         .HasColumnType("text")
@@ -5005,6 +5017,10 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnType("text")
                         .HasDefaultValue("utkast")
                         .HasColumnName("status");
+
+                    b.Property<bool?>("StyresAvLokalPlan")
+                        .HasColumnType("boolean")
+                        .HasColumnName("styres_av_lokal_plan");
 
                     b.Property<string>("Tittel")
                         .IsRequired()
@@ -5069,6 +5085,8 @@ namespace RegelIde.Data.Migrasjoner
                             t.HasCheckConstraint("ck_tjenester_godkjenning", "godkjenning IS NULL OR godkjenning IN ('godkjent', 'faglig_vurdert', 'maskinelt_foreslatt', 'manuelt_foreslatt', 'avvist')");
 
                             t.HasCheckConstraint("ck_tjenester_lokal_variasjon_niva", "lokal_variasjon_niva IS NULL OR lokal_variasjon_niva IN ('nasjonalt_lik', 'lokalt_skjonn', 'lokal_forskrift_mulig', 'lokal_forskrift_pakrevd')");
+
+                            t.HasCheckConstraint("ck_tjenester_myndighetskilde", "myndighetskilde IS NULL OR myndighetskilde IN ('lov_direkte', 'forskrift_tillagt', 'delegert_statlig')");
 
                             t.HasCheckConstraint("ck_tjenester_nivaa_konsistens", "(tjenestenivaa = 'master' AND virksomhet_id IS NULL AND gjelder_forvaltningsniva IS NOT NULL AND master_tjeneste_id IS NULL) OR (tjenestenivaa = 'instans' AND virksomhet_id IS NOT NULL AND gjelder_forvaltningsniva IS NULL)");
 

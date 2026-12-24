@@ -57,12 +57,19 @@ public sealed record KommunemasterFil(
     string? Presisjon);
 
 public sealed record KommunemasterRad(
-    string Id, string Tittel, string? Gjenbruk, string? Omrade, string Pliktart, bool Lovpalagt, string? Rolle, string? Type, string? Formal,
-    string? Resultat, IReadOnlyList<string>? Malgruppe, string? HjemmelTekst, IReadOnlyList<TjenestefasitHjemmel> Hjemler,
-    IReadOnlyList<string>? HjemlerUloste, KommuneLokalVariasjon LokalVariasjon, IReadOnlyList<string> Klynger, IReadOnlyList<string>? YtreLister,
-    IReadOnlyList<string>? Merknader);
+    string Id, string Tittel, string? Gjenbruk, string? Omrade, string Pliktart, bool Lovpalagt, string? Myndighetskilde, string? Rolle, string? Type,
+    string? Formal, string? Resultat, IReadOnlyList<string>? Malgruppe, string? HjemmelTekst, IReadOnlyList<TjenestefasitHjemmel> Hjemler,
+    IReadOnlyList<string>? HjemlerUloste, KommuneLokalVariasjon LokalVariasjon, KommuneLokalPris? LokalPris, string? Betinget,
+    IReadOnlyList<KommuneVakt>? Vakter, IReadOnlyList<string> Klynger, IReadOnlyList<string>? YtreLister, IReadOnlyList<string>? Merknader);
 
-public sealed record KommuneLokalVariasjon(string Niva, string? Etikett, string? HjemmelLokalForskrift, string? LokaltSkjonn);
+public sealed record KommuneLokalVariasjon(string Niva, string? Etikett, string? HjemmelLokalForskrift, string? LokaltSkjonn, bool StyresAvLokalPlan);
+
+/// <summary>[Juristrunden 2026-12-24, avgjørelse 6] Prisen i egen fasett: gebyr- eller egenbetalingsregulativ, med heimel og form
+/// (forskrift, regulativ eller vedtak). Trekker ikke variasjonsnivået opp.</summary>
+public sealed record KommuneLokalPris(string Hjemmel, string? Form);
+
+/// <summary>[Juristrunden 2026-12-24, avgjørelse 2] En vedtatt endring som ikke er satt i kraft. Lagres som merknad med dato.</summary>
+public sealed record KommuneVakt(string Dato, string Tekst);
 
 public sealed record KommuneTilleggstype(string Id, string Tittel, string? Navn, IReadOnlyList<string> HeleKlynger, IReadOnlyList<string>? Merknader);
 
@@ -72,7 +79,11 @@ public sealed record KommuneSkjemaregler(
     KommuneTilleggUtelat? TilleggUtelat,
     string TilleggRest,
     IReadOnlyDictionary<string, string> IkkeTjenesteKlynger,
-    IReadOnlyDictionary<string, string> UtelatHandlinger);
+    IReadOnlyDictionary<string, string> UtelatHandlinger,
+    IReadOnlyDictionary<string, string>? FjernedeKlynger,
+    IReadOnlyList<KommuneTilleggTilMaster>? TilleggTilMaster);
+
+public sealed record KommuneTilleggTilMaster(string Navn, string Master);
 
 public sealed record KommuneDeltKlynge(string Modus, string? Utelat, string? UtelatGrunn, IReadOnlyList<KommuneDeltRegel> Regler);
 
@@ -101,6 +112,32 @@ public sealed record KommuneinstansRapport(
 public sealed record KommuneAvvikRapport(bool Skrevet, int Poster, int Nye, int Oppdaterte, int Uendrede, int Historiske, int NyeInstanser,
     int IkkeImportert, IReadOnlyList<string> Hull);
 
+public sealed record AvvikDto(Guid Id, string Type, string Tittel, string? KildeUrl, DateOnly? Dato, string? Hjemmel, Guid? UtfortAvVirksomhetId,
+    string? Merknad, string Godkjenning, string OppdagelsesKilde)
+{
+    public static AvvikDto Fra(TjenesteAvvikEntitet a) =>
+        new(a.Id, a.Type, a.Tittel, a.KildeUrl, a.Dato, a.Hjemmel, a.UtfortAvVirksomhetId, a.Merknad, a.Godkjenning, a.OppdagelsesKilde);
+}
+
+public sealed record KommuneinstansDto(Guid TjenesteId, Guid VirksomhetId, string Kommune, string? Kommunenummer, string? Godkjenning, int Skjema,
+    IReadOnlyList<AvvikDto> Avvik);
+
+public sealed record KommunemasterDekning(Guid MasterId, string Tittel, bool? Lovpalagt, string? Pliktart, string? Myndighetskilde,
+    string? LokalVariasjonNiva, string? LokalForskriftHjemmel, bool StyresAvLokalPlan, string? LokalPrisHjemmel, string? LokalPrisForm,
+    IReadOnlyList<string> Merknader, IReadOnlyList<string> YtreLister, int KommunerIAlt, int VentendeForslag,
+    IReadOnlyList<KommuneForslagDto> Foreslatte, IReadOnlyList<KommuneinstansDto> Instanser);
+
+/// <summary>En kommune med skjema som er foreslått koblet til masteren (handling_masterforslag, «Venter»), men ennå ikke godkjent.</summary>
+public sealed record KommuneForslagDto(Guid VirksomhetId, string Kommune, string? Kommunenummer, int Skjema);
+
+/// <summary>En av kommunens tjenester fra en master. <see cref="TjenesteId"/> er null når kommunen bare har ventende forslag
+/// (<see cref="ForeslatteSkjema"/>), ikke en instans.</summary>
+public sealed record KommunensTjeneste(Guid MasterId, Guid? TjenesteId, string Tittel, string? Omrade, bool? Lovpalagt, string? Pliktart,
+    string? LokalVariasjonNiva, string? Godkjenning, int Skjema, int ForeslatteSkjema, IReadOnlyList<AvvikDto> Avvik);
+
+public sealed record KommunensTjenester(Guid VirksomhetId, string Navn, bool ErKommune, int LovpalagteMastere, int LovpalagteUtenInstans,
+    IReadOnlyList<KommunensTjeneste> Tjenester);
+
 /// <summary>Inngangen for avvik (docs/41 §5): én post per avvik. Laget av konverteringen fra lf-biblioteket eller for hånd.</summary>
 public sealed record KommuneAvvikFil(string Kilde, IReadOnlyList<KommuneAvvikPost> Avvik);
 
@@ -116,6 +153,9 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     public const string Fasitfil = "kommune-mastere.json";
     public const string Kildeprefiks = "fasit:" + TjenestefasitImport.Mappe + "/" + Fasitfil + ":";
     public const string Forslagsregel = "kommune-mastere:";
+
+    /// <summary>Kilden for en instans laget av importen. Ikke samme prefiks som masterne, så presisjonen for lista ikke arves av instansene.</summary>
+    public const string Instansprefiks = "kommune-mastere:instans:";
     public const string Forvaltningsniva = "kommune";
     public const double Terskel = 0.9;
     public const double NedreGrense = 0.8;
@@ -176,10 +216,13 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         }
         var mastere = fil.Mastere.Where(m => m.Klynger.Contains(klynge)).Select(m => m.Id).ToList();
         if (mastere.Count > 0) return new(mastere, $"klynge:{klynge}", null);
+        if (sr.FjernedeKlynger?.TryGetValue(klynge, out var fjernetGrunn) == true) return new([], $"fjernet:{klynge}", fjernetGrunn);
         var hel = fil.Tilleggstyper.FirstOrDefault(t => t.HeleKlynger.Contains(klynge));
         if (hel is not null) return new([hel.Id], $"tillegg-klynge:{klynge}", null);
         if (sr.TilleggKlynger.Contains(klynge))
         {
+            var tilMaster = sr.TilleggTilMaster?.FirstOrDefault(x => Regex.IsMatch(navn, x.Navn, Flagg));
+            if (tilMaster is not null) return new([tilMaster.Master], $"tillegg-til-master:{tilMaster.Master}", null);
             if (sr.TilleggUtelat is { } tu && Regex.IsMatch(navn, tu.Navn, Flagg)) return new([], "tillegg:utelat", tu.Grunn);
             var t = fil.Tilleggstyper.FirstOrDefault(x => x.Navn is { } rx && Regex.IsMatch(navn, rx, Flagg));
             var id = t?.Id ?? sr.TilleggRest;
@@ -341,9 +384,15 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         Sett(t.Pliktart, m.Pliktart, v => t.Pliktart = v);
         Sett(t.LokalVariasjonNiva, m.LokalVariasjon.Niva, v => t.LokalVariasjonNiva = v);
         Sett(t.LokalForskriftHjemmel, m.LokalVariasjon.HjemmelLokalForskrift, v => t.LokalForskriftHjemmel = v);
+        Sett(t.StyresAvLokalPlan, m.LokalVariasjon.StyresAvLokalPlan ? true : (bool?)null, v => t.StyresAvLokalPlan = v);
+        Sett(t.Myndighetskilde, m.Myndighetskilde, v => t.Myndighetskilde = v);
+        Sett(t.LokalPrisHjemmel, m.LokalPris?.Hjemmel, v => t.LokalPrisHjemmel = v);
+        Sett(t.LokalPrisForm, m.LokalPris?.Form, v => t.LokalPrisForm = v);
         SettListe(t.YtreLister, [.. m.YtreLister ?? []], v => t.YtreLister = v);
         var merknader = new List<string>(m.Merknader ?? []);
         if (m.LokalVariasjon.LokaltSkjonn is { } s) merknader.Add($"Lokalt skjønn: {s}");
+        if (m.Betinget is { } b) merknader.Add($"Betinget: {b}");
+        foreach (var v in m.Vakter ?? []) merknader.Add($"Ikrafttredelsesvakt ({v.Dato}): {v.Tekst}");
         SettListe(t.Merknader, merknader, v => t.Merknader = v);
         if (m.Gjenbruk is not null) return endret;
         Sett(t.Tittel, m.Tittel, v => t.Tittel = v);
@@ -458,7 +507,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                     {
                         Id = Guid.NewGuid(), VirksomhetId = s.AktorId, Tittel = master.Tittel, Status = "utkast", OpprettetAv = brukernavn,
                         OpprettetTidspunkt = DateTimeOffset.UtcNow, Tjenestenivaa = Tjenestenivaer.Instans, MasterTjenesteId = master.Id,
-                        OppdagelsesKilde = Kildeprefiks + malId + ":instans", Godkjenning = "maskinelt_foreslatt", Kanaler = [], Sprak = [],
+                        OppdagelsesKilde = Instansprefiks + malId, Godkjenning = "maskinelt_foreslatt", Kanaler = [], Sprak = [],
                         Lovpalagt = master.Lovpalagt, Pliktart = master.Pliktart,
                     };
                     instanser[(master.Id, s.AktorId)] = instans;
@@ -546,7 +595,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 {
                     Id = Guid.NewGuid(), VirksomhetId = kid, Tittel = master.Tittel, Status = "utkast", OpprettetAv = brukernavn,
                     OpprettetTidspunkt = DateTimeOffset.UtcNow, Tjenestenivaa = Tjenestenivaer.Instans, MasterTjenesteId = master.Id,
-                    OppdagelsesKilde = Kildeprefiks + rad.Id + ":instans", Godkjenning = "maskinelt_foreslatt", Kanaler = [], Sprak = [],
+                    OppdagelsesKilde = Instansprefiks + rad.Id, Godkjenning = "maskinelt_foreslatt", Kanaler = [], Sprak = [],
                     Lovpalagt = master.Lovpalagt, Pliktart = master.Pliktart,
                 };
                 nyeInstanser[(master.Id, kid)] = instans;
@@ -605,6 +654,78 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         return Avvikstyper.Contains(t) ? t : null;
     }
 
+    // -------------------------------------------------------------- Lesing ---------------------------------------------------------------
+
+    /// <summary>Dekningen for én master: kommunene som har en instans, med antall skjema og avvikene. Bare lesing.</summary>
+    public async Task<KommunemasterDekning?> DekningAsync(Guid masterId, CancellationToken ct = default)
+    {
+        var m = await db.Tjenester.AsNoTracking().FirstOrDefaultAsync(t => t.Id == masterId && t.Tjenestenivaa == Tjenestenivaer.Master, ct);
+        if (m is null) return null;
+        var kommuner = await db.Virksomheter.CountAsync(v => v.Forvaltningsniva == Forvaltningsniva && v.Aktiv, ct);
+        var inst = await db.Tjenester.AsNoTracking().Where(t => t.MasterTjenesteId == masterId && t.Entitetsstatus == "gjeldende" && t.VirksomhetId != null)
+            .Join(db.Virksomheter, t => t.VirksomhetId, v => v.Id, (t, v) => new { t.Id, t.VirksomhetId, v.Navn, v.Kommunenummer, t.Godkjenning })
+            .ToListAsync(ct);
+        var ider = inst.Select(i => i.Id).ToList();
+        var skjema = await db.HandlingTjenester.Where(h => ider.Contains(h.TjenesteId)).GroupBy(h => h.TjenesteId)
+            .Select(g => new { g.Key, N = g.Count() }).ToDictionaryAsync(x => x.Key, x => x.N, ct);
+        var avvik = (await db.TjenesteAvvik.AsNoTracking().Where(a => ider.Contains(a.TjenesteId) && a.Entitetsstatus == "gjeldende").ToListAsync(ct))
+            .ToLookup(a => a.TjenesteId);
+        var forslag = await db.HandlingMasterforslag.CountAsync(f => f.MasterTjenesteId == masterId && f.Status == "Venter", ct);
+        // Kommunene med ventende forslag (skjema som er foreslått koblet til masteren, men ikke godkjent): eieren av handlingens plassholdertjeneste.
+        var foreslatte = await db.HandlingMasterforslag.Where(f => f.MasterTjenesteId == masterId && f.Status == "Venter")
+            .Join(db.Handlinger, f => f.HandlingId, h => h.Id, (f, h) => h.TjenesteId)
+            .Join(db.Tjenester, tid => tid, t => t.Id, (tid, t) => t.VirksomhetId)
+            .Join(db.Virksomheter, vid => vid, v => v.Id, (vid, v) => new { v.Id, v.Navn, v.Kommunenummer })
+            .GroupBy(x => new { x.Id, x.Navn, x.Kommunenummer })
+            .Select(g => new { g.Key.Id, g.Key.Navn, g.Key.Kommunenummer, N = g.Count() }).ToListAsync(ct);
+        return new KommunemasterDekning(m.Id, m.Tittel, m.Lovpalagt, m.Pliktart, m.Myndighetskilde, m.LokalVariasjonNiva, m.LokalForskriftHjemmel,
+            m.StyresAvLokalPlan == true, m.LokalPrisHjemmel, m.LokalPrisForm, m.Merknader, m.YtreLister,
+            kommuner, forslag,
+            foreslatte.OrderBy(f => f.Navn).Select(f => new KommuneForslagDto(f.Id, f.Navn, f.Kommunenummer, f.N)).ToList(),
+            inst.OrderBy(i => i.Navn).Select(i => new KommuneinstansDto(i.Id, i.VirksomhetId!.Value, i.Navn, i.Kommunenummer, i.Godkjenning,
+                skjema.GetValueOrDefault(i.Id), avvik[i.Id].Select(AvvikDto.Fra).ToList())).ToList());
+    }
+
+    /// <summary>En kommunes tjenester fra masterne: instansene (lovpålagte, kompetanse og tilleggstyper) og hvor mange lovpålagte mastere som gjelder
+    /// kommunen uten egen instans. Bare lesing.</summary>
+    public async Task<KommunensTjenester?> KommuneAsync(Guid virksomhetId, CancellationToken ct = default)
+    {
+        var v = await db.Virksomheter.AsNoTracking().FirstOrDefaultAsync(x => x.Id == virksomhetId, ct);
+        if (v is null) return null;
+        var erKommune = v.Forvaltningsniva == Forvaltningsniva;
+        var mastere = await db.Tjenester.AsNoTracking().Where(t => t.Tjenestenivaa == Tjenestenivaer.Master && t.GjelderForvaltningsniva == Forvaltningsniva
+                                                                   && t.Entitetsstatus == "gjeldende")
+            .Select(t => new { t.Id, t.Tittel, t.Lovpalagt, t.Pliktart, t.LokalVariasjonNiva, t.Tjenesteomrade }).ToListAsync(ct);
+        var masterIder = mastere.Select(m => m.Id).ToList();
+        var inst = await db.Tjenester.AsNoTracking().Where(t => t.VirksomhetId == virksomhetId && t.MasterTjenesteId != null
+                                                                && masterIder.Contains(t.MasterTjenesteId.Value) && t.Entitetsstatus == "gjeldende")
+            .Select(t => new { t.Id, t.MasterTjenesteId, t.Godkjenning }).ToListAsync(ct);
+        var ider = inst.Select(i => i.Id).ToList();
+        var skjema = await db.HandlingTjenester.Where(h => ider.Contains(h.TjenesteId)).GroupBy(h => h.TjenesteId)
+            .Select(g => new { g.Key, N = g.Count() }).ToDictionaryAsync(x => x.Key, x => x.N, ct);
+        var avvik = (await db.TjenesteAvvik.AsNoTracking().Where(a => ider.Contains(a.TjenesteId) && a.Entitetsstatus == "gjeldende").ToListAsync(ct))
+            .ToLookup(a => a.TjenesteId);
+        var perMaster = mastere.ToDictionary(m => m.Id);
+        var harInstans = inst.Select(i => i.MasterTjenesteId!.Value).ToHashSet();
+        var foreslatt = await db.HandlingMasterforslag.Where(f => masterIder.Contains(f.MasterTjenesteId) && f.Status == "Venter")
+            .Join(db.Handlinger, f => f.HandlingId, h => h.Id, (f, h) => new { f.MasterTjenesteId, h.TjenesteId })
+            .Join(db.Tjenester.Where(t => t.VirksomhetId == virksomhetId), x => x.TjenesteId, t => t.Id, (x, t) => x.MasterTjenesteId)
+            .GroupBy(m => m).Select(g => new { g.Key, N = g.Count() }).ToListAsync(ct);
+        var rader = inst.Select(i =>
+        {
+            var m = perMaster[i.MasterTjenesteId!.Value];
+            return new KommunensTjeneste(m.Id, i.Id, m.Tittel, m.Tjenesteomrade, m.Lovpalagt, m.Pliktart, m.LokalVariasjonNiva, i.Godkjenning,
+                skjema.GetValueOrDefault(i.Id), 0, avvik[i.Id].Select(AvvikDto.Fra).ToList());
+        }).Concat(foreslatt.Where(f => !harInstans.Contains(f.Key)).Select(f =>
+        {
+            var m = perMaster[f.Key];
+            return new KommunensTjeneste(m.Id, null, m.Tittel, m.Tjenesteomrade, m.Lovpalagt, m.Pliktart, m.LokalVariasjonNiva, null, 0, f.N, []);
+        })).OrderBy(r => r.Pliktart == "tillegg").ThenBy(r => r.Omrade).ThenBy(r => r.Tittel).ToList();
+        var lovpalagte = mastere.Count(m => m.Lovpalagt == true);
+        var medInstans = rader.Count(r => r.Lovpalagt == true);  // instans eller forslag
+        return new KommunensTjenester(v.Id, v.Navn, erKommune, erKommune ? lovpalagte : 0, erKommune ? lovpalagte - medInstans : 0, rader);
+    }
+
     // -------------------------------------------------------------- Modell ---------------------------------------------------------------
 
     /// <summary>Modellen for de nye feltene og tabellen, kalt fra <see cref="RegelIdeDbContext"/>.</summary>
@@ -616,6 +737,10 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
             e.Property(x => x.Pliktart).HasColumnName("pliktart");
             e.Property(x => x.LokalVariasjonNiva).HasColumnName("lokal_variasjon_niva");
             e.Property(x => x.LokalForskriftHjemmel).HasColumnName("lokal_forskrift_hjemmel");
+            e.Property(x => x.StyresAvLokalPlan).HasColumnName("styres_av_lokal_plan");
+            e.Property(x => x.Myndighetskilde).HasColumnName("myndighetskilde");
+            e.Property(x => x.LokalPrisHjemmel).HasColumnName("lokal_pris_hjemmel");
+            e.Property(x => x.LokalPrisForm).HasColumnName("lokal_pris_form");
             e.Property(x => x.YtreLister).HasColumnName("ytre_lister").HasDefaultValueSql("'{}'");
             e.Property(x => x.Merknader).HasColumnName("merknader").HasDefaultValueSql("'{}'");
             e.ToTable(t =>
@@ -623,6 +748,8 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 t.HasCheckConstraint("ck_tjenester_lokal_variasjon_niva",
                     "lokal_variasjon_niva IS NULL OR lokal_variasjon_niva IN ('nasjonalt_lik', 'lokalt_skjonn', 'lokal_forskrift_mulig', 'lokal_forskrift_pakrevd')");
                 t.HasCheckConstraint("ck_tjenester_pliktart", "pliktart IS NULL OR pliktart IN ('plikt', 'kompetanse', 'tillegg')");
+                t.HasCheckConstraint("ck_tjenester_myndighetskilde",
+                    "myndighetskilde IS NULL OR myndighetskilde IN ('lov_direkte', 'forskrift_tillagt', 'delegert_statlig')");
             });
         });
         b.Entity<TjenesteAvvikEntitet>(e =>

@@ -1,0 +1,1377 @@
+{
+ "beskrivelse": "Juristutfordring av mst-kandidater.json, 2026-12-24. Utvalget er 60 av 163 plikt-kandidater, trukket med random.seed(20261224) og random.sample(plikt_i_filrekkefolge, 60). Usikre svar telles som feil i presisjonen. Paragraftekst er lest i den delte basen (rettskilder.akn_xml), ikke på lovdata.no.",
+ "presisjon": {
+  "a_plikt": {
+   "riktig": 57,
+   "feil": 0,
+   "usikker": 3,
+   "n": 60,
+   "presisjon": 0.95,
+   "wilson95": [
+    0.863,
+    0.983
+   ]
+  },
+  "b_hjemmel": {
+   "riktig": 50,
+   "feil": 6,
+   "usikker": 4,
+   "n": 60,
+   "presisjon": 0.833,
+   "wilson95": [
+    0.72,
+    0.907
+   ]
+  },
+  "c_lokal_variasjon": {
+   "riktig": 54,
+   "feil": 5,
+   "usikker": 1,
+   "n": 60,
+   "presisjon": 0.9,
+   "wilson95": [
+    0.799,
+    0.953
+   ]
+  },
+  "d_formal_resultat": {
+   "riktig": 53,
+   "feil": 1,
+   "usikker": 6,
+   "n": 60,
+   "presisjon": 0.883,
+   "wilson95": [
+    0.778,
+    0.942
+   ]
+  }
+ },
+ "kort": [
+  {
+   "id": "mst:kommune:skole-kulturskole",
+   "navn": "Kulturskole",
+   "hjemmel_i_forslaget": "opplæringslova § 26-1",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Oppl. § 26-1: «Kommunen skal ha eit tilbod om kulturskole»."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "§ 26-1 og § 26-2 dekker tilbodet."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel i kap. 26; pris og opptak er lokalt skjønn."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:pbl-privat-plan",
+   "navn": "Privat forslag til reguleringsplan (planinitiativ og oppstartsmøte)",
+   "hjemmel_i_forslaget": "pbl § 12-8, § 12-11; forskrift om behandling av private forslag til detaljregulering",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Pbl. § 12-8 og § 12-11 pålegger kommunen å ta imot og behandle private planinitiativ og planforslag."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Pbl. § 12-8, § 12-11 og forskrift om behandling av private forslag til detaljregulering er riktige."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Pbl. § 33-1 første ledd nr. 3 gir uttrykkelig heimel for gebyrforskrift for private planforslag."
+   },
+   "d_formal_resultat": {
+    "svar": "usikker",
+    "begrunnelse": "Formålet «Behandle private planforslag» beskriver en aktivitet. Det bør si hva forslagsstilleren får, for eksempel rett til oppstartsmøte og avklaring innen frister."
+   }
+  },
+  {
+   "id": "mst:kommune:gjodsel",
+   "navn": "Husdyrgjødsel: spredeareal og unntak",
+   "hjemmel_i_forslaget": "forskrift om lagring og bruk av gjødsel § 17",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Gjødselforskriften 2025 § 17 andre ledd og § 32: kommunen behandler søknader om spredeareal og dispensasjon."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om lagring og bruk av gjødsel mv. (2025) § 17 er kontrollert. Merk at forskriften bare er delvis i kraft."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen lokal forskriftsheimel; kommunen har vedtaksmyndighet etter nasjonale kriterier."
+   },
+   "d_formal_resultat": {
+    "svar": "usikker",
+    "begrunnelse": "Resultatet «Vedtak om unntak» dekker ikke godkjenning av innmarksbeite som spredeareal (§ 17 andre ledd), som er hovedvedtaket."
+   }
+  },
+  {
+   "id": "mst:kommune:motorferdsel",
+   "navn": "Dispensasjon for motorferdsel i utmark",
+   "hjemmel_i_forslaget": "motorferdselloven 2026 (usikker paragraf); forskrift for bruk av motorkjøretøyer i utmark § 5, § 6",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen er vedtaksmyndighet etter søknad (1977-loven § 6 og nasjonal forskrift § 5 og § 6) og må behandle søknadene."
+   },
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Hovedheimelen er motorferdselloven 2026, som ikke er i kraft («Kongen bestemmer»). Gjeldende heimel er motorferdselloven 1977 § 6 og forskrift for bruk av motorkjøretøyer i utmark § 5 og § 6. 2026-loven § 40 og §§ 28–39 er framtidig heimel."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Lokal forskrift er mulig: 1977-loven § 4a andre ledd (snøscooterløyper) og § 5 (landing og småsjøer). 2026-loven § 8, § 26, § 27 og § 43 viderefører dette."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:mhv-stoy",
+   "navn": "Overskridelse av støygrenser ved anleggsvirksomhet",
+   "hjemmel_i_forslaget": "forskrift om miljørettet helsevern § 9",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "usikker",
+    "begrunnelse": "Det finnes ingen lovfestet tillatelsesordning for å overskride støygrenser ved anleggsvirksomhet. Kommunen følger opp etter folkehelseloven § 9 og § 14 og statlig retningslinje (T-1442), ikke ved søknadsvedtak."
+   },
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Forskrift om miljørettet helsevern § 9 er et generelt krav til virksomheter og gir ingen heimel for å gi «tillatelse»."
+   },
+   "c_lokal_variasjon": {
+    "svar": "feil",
+    "begrunnelse": "Nivået bør være lokalt_skjonn. Praksis styres av retningslinjer og eventuelt politivedtekt, ikke av nasjonalt like vilkår.",
+    "foreslatt_niva": "lokalt_skjonn"
+   },
+   "d_formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Resultatet «Vedtak om tillatelse» mangler rettslig grunnlag. Riktig resultat er en vurdering etter folkehelseloven med eventuelt pålegg om retting."
+   }
+  },
+  {
+   "id": "mst:kommune:sos-radgivning",
+   "navn": "Opplysning, råd og veiledning (økonomisk rådgivning)",
+   "hjemmel_i_forslaget": "sotjl § 17",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Sotjl. § 17: «Kommunen skal gi opplysning, råd og veiledning»."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bhg-skyss",
+   "navn": "Skyss til spesialpedagogisk hjelp",
+   "hjemmel_i_forslaget": "bhl § 36",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Bhl. § 36 tredje ledd: kommunen skal fatte vedtak og oppfylle retten."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "usikker",
+    "begrunnelse": "Resultatet bør også omfatte reisefølge, tilsyn og innlosjering (§ 36 andre ledd)."
+   }
+  },
+  {
+   "id": "mst:kommune:int-norsk",
+   "navn": "Opplæring i norsk og samfunnskunnskap",
+   "hjemmel_i_forslaget": "integreringsloven § 26, § 30",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Integreringsloven § 30 legger ansvaret på kommunen."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "§ 26 (målgruppe) og § 30 (ansvar) er riktige."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:gravferd-kommune",
+   "navn": "Gravferd når ingen andre sørger for den",
+   "hjemmel_i_forslaget": "gravplassloven § 9 femte ledd",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Gravplassloven § 9 femte ledd: gravferden «skal ... besørges av kommunen»."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:ho-avlastning",
+   "navn": "Avlastning",
+   "hjemmel_i_forslaget": "hol § 3-6 første ledd nr. 2; pbrl § 2-8",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Hol. § 3-6 nr. 2."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Tildelingskriterier og omfang er lokalt skjønn; ingen forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bhg-plass",
+   "navn": "Barnehageplass",
+   "hjemmel_i_forslaget": "bhl § 10 andre ledd, § 16, § 17; forskrift om saksbehandling ved barnehageopptak",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Bhl. § 10 andre ledd og § 16."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "§ 16 (rett til plass) og § 17 (samordnet opptak) er kontrollert. § 18 (prioritet) bør legges til."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Bhl. § 20 a (åpningstider) og § 26 andre ledd (høyere bemanning) gir heimel for lokal forskrift."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:lb-landbruksveg",
+   "navn": "Bygging av landbruksveg",
+   "hjemmel_i_forslaget": "forskrift om planlegging og godkjenning av landbruksveier § 2-1; skogbrukslova § 7",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om landbruksveier § 2-1: tiltak krever tillatelse fra kommunen."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:vilt-vald",
+   "navn": "Godkjenning av vald",
+   "hjemmel_i_forslaget": "forskrift om forvaltning av hjortevilt § 10, § 11",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Hjorteviltforskriften § 11: kommunen skal behandle søknaden innen 15. juni. Plikten gjelder bare der jakt er åpnet."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Hjorteviltforskriften § 10 og § 11, jf. viltressursloven § 42."
+   },
+   "c_lokal_variasjon": {
+    "svar": "feil",
+    "begrunnelse": "Nivået bør være lokal_forskrift_pakrevd (betinget). Etter viltressursloven § 42 første ledd er jakt bare tillatt «dersom kommunen har gitt forskrift». Hjorteviltforskriften § 5 sier: «Kommunen fastsetter forskrift om åpning av jakt». Uten lokal forskrift finnes ikke tjenesten.",
+    "foreslatt_niva": "lokal_forskrift_pakrevd"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:ho-rehab",
+   "navn": "Habilitering og rehabilitering",
+   "hjemmel_i_forslaget": "hol § 3-2 første ledd nr. 5; forskrift om habilitering, rehabilitering og koordinator",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Hol. § 3-2 første ledd nr. 5."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:skole-sprak",
+   "navn": "Særskilt språkopplæring",
+   "hjemmel_i_forslaget": "opplæringslova § 3-6",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Oppl. § 3-6."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:ho-helsestasjon",
+   "navn": "Helsestasjonstjeneste 0–5 år",
+   "hjemmel_i_forslaget": "hol § 3-2 første ledd nr. 1 bokstav b; forskrift om helsestasjons- og skolehelsetjenesten",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Detaljert nasjonal forskrift; ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bv-ettervern",
+   "navn": "Ettervern",
+   "hjemmel_i_forslaget": "bvl kap. 8 (usikker paragraf)",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Bvl. § 3-6 fjerde ledd legger ansvaret på barnevernstjenesten i kommunen."
+   },
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Riktig heimel er bvl. § 3-6 (hjelpetiltak til ungdom over 18 år; avgjørelsen er enkeltvedtak). Kapittel 8 gjelder oppfølging, og § 8-5 gjelder bare oppfølging etter vedtak. «Usikker paragraf» kan dermed lukkes."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bv-fosterhjem",
+   "navn": "Fosterhjem: godkjenning, tilsyn og oppfølging",
+   "hjemmel_i_forslaget": "bvl § 9-10; fosterhjemsforskriften § 19",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Godkjenning følger av bvl. § 9-5 og ligger hos omsorgskommunen. Tilsyn følger av § 9-10 og ligger hos kommunen der fosterhjemmet ligger. Fosterhjemsforskriften § 19 gjelder bare tilsynsrapporten. § 9-5 mangler i heimelen."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "usikker",
+    "begrunnelse": "Masteren blander to kommuneroller med ulike ansvarlige kommuner, godkjenning og tilsyn, og to målgrupper. Bør deles eller modelleres med to roller."
+   }
+  },
+  {
+   "id": "mst:kommune:mhv-frisor",
+   "navn": "Melding om frisør-, hudpleie- og tatoveringsvirksomhet",
+   "hjemmel_i_forslaget": "forskrift om hygienekrav for frisørvirksomhet m.v. § 5",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Hygieneforskriften § 5: melding eller godkjenning til kommunen."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:lb-produksjonstilskudd",
+   "navn": "Produksjonstilskudd og avløsertilskudd",
+   "hjemmel_i_forslaget": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Forskriften § 9: «Vedtak om tilskudd fattes av kommunen»."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:lb-omdisponering",
+   "navn": "Omdisponering av dyrka jord",
+   "hjemmel_i_forslaget": "jordlova § 9",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Jordlova § 9 andre ledd; myndigheten er lagt til kommunen ved forskrift 8. desember 2003 nr. 1479."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Lovteksten sier «departementet». Delegeringsforskriften bør stå i heimelen."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:lb-nmsk",
+   "navn": "Tilskudd til nærings- og miljøtiltak i skogbruket (NMSK)",
+   "hjemmel_i_forslaget": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen er vedtaksmyndighet etter forskriften."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunal tiltaksstrategi er skjønn, ikke forskrift."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:skole-karakterklage",
+   "navn": "Klage på standpunktkarakter",
+   "hjemmel_i_forslaget": "opplæringsforskrifta § 10-4, § 10-7",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "usikker",
+    "begrunnelse": "Skolen forbereder klagen, men statsforvalteren avgjør den. Kommunen er ikke vedtaksorgan i klageomgangen. Etter forslagets egen kornethetsregel er klage en handling, ikke en master."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskrifta 2024 § 10-4 er riktig. § 10-7 gjelder skriftlig eksamen og har en annen saksgang."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:matr-eiendomsinfo",
+   "navn": "Innsyn i matrikkel og eiendomsinformasjon",
+   "hjemmel_i_forslaget": "matrikkellova § 30; kart- og planforskriften",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "usikker",
+    "begrunnelse": "Matrikkellova § 30 sier at opplysninger «kan utleverast». Retten til gratis innsyn følger av § 32 andre ledd. Meglerpakke og situasjonskart er ikke lovpålagte produkter."
+   },
+   "b_hjemmel": {
+    "svar": "usikker",
+    "begrunnelse": "Matrikkellova § 30 og § 32 andre ledd. Kart- og planforskriften er ikke kontrollert."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "usikker",
+    "begrunnelse": "Resultatet bør skille lovpålagt innsyn fra kommersielle produkter, som er tilleggstjenester."
+   }
+  },
+  {
+   "id": "mst:kommune:alk-salg",
+   "navn": "Salgsbevilling for alkohol",
+   "hjemmel_i_forslaget": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Alkoholloven § 3-7 andre ledd: kommunestyret kan «generelt for kommunen» endre salgstidene. En generell regel er forskrift etter fvl. § 2."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:skole-fritak-livssyn",
+   "navn": "Fritak fra aktiviteter i opplæringen",
+   "hjemmel_i_forslaget": "opplæringslova § 14-6",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppl. § 14-6."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:skole-fritak-vurdering",
+   "navn": "Fritak fra vurdering med karakter",
+   "hjemmel_i_forslaget": "opplæringsforskrifta § 9-19, § 9-21",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "usikker",
+    "begrunnelse": "§ 9-19 og § 9-21 er riktige, men ufullstendige. § 9-20 (innføringsopplæring), § 9-23 (kroppsøving) og § 9-24 (fritak fra eksamen) mangler. Fritak fra opplæring etter § 1-10 og § 1-11 er en egen vedtakstype."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "usikker",
+    "begrunnelse": "Målgruppen er bare elever med individuelt tilrettelagt opplæring, mens § 9-21 gjelder sidemål for andre elever."
+   }
+  },
+  {
+   "id": "mst:kommune:va-tilknytning",
+   "navn": "Tilknytning til kommunalt vann og avløp",
+   "hjemmel_i_forslaget": "vass- og avløpsanleggslova § 7, § 8",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 7 første ledd: kommunen har plikt til å levere drikkevann til tilknyttede eiendommer."
+   },
+   "b_hjemmel": {
+    "svar": "usikker",
+    "begrunnelse": "Rett og plikt til tilknytning følger av pbl. § 27-1 og § 27-2, som mangler. § 7 og § 8 gjelder levering og bruk."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "§ 4 (gebyr), § 7 tredje ledd og § 8 tredje ledd gir heimel for lokal forskrift."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:mhv-klage",
+   "navn": "Klage på helseskadelige miljøforhold",
+   "hjemmel_i_forslaget": "folkehelseloven § 14; forurensningsloven § 37 (usikker)",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Folkehelseloven § 9 (tilsyn) og § 14 (retting)."
+   },
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Forurensningsloven § 37 gjelder pålegg om å rydde opp avfall, ikke helseskadelige miljøforhold. Riktig heimel er folkehelseloven § 9 og §§ 13–14 med forskrift om miljørettet helsevern."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bhg-etablering",
+   "navn": "Etableringsgodkjenning av privat barnehage",
+   "hjemmel_i_forslaget": "bhl § 14",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Bhl. § 14: kommunen skal behandle søknaden. Godkjenning er skjønn («kan»)."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "§ 14 gir lokalt skjønn om behov og struktur, men ingen forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:lb-nydyrking",
+   "navn": "Godkjenning av nydyrking",
+   "hjemmel_i_forslaget": "forskrift om nydyrking § 4",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Nydyrkingsforskriften § 4: plan «godkjent av kommunen»."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:int-fritak",
+   "navn": "Fritak fra opplæring i norsk og samfunnskunnskap",
+   "hjemmel_i_forslaget": "integreringsloven § 29",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Integreringsloven § 29."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bhg-tilskudd-private",
+   "navn": "Tilskudd til private barnehager",
+   "hjemmel_i_forslaget": "bhl § 19; forskrift om tildeling av tilskudd til private barnehager",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Bhl. § 19 første ledd: «Kommunen skal gi tilskudd»."
+   },
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Forskrift om tildeling av tilskudd til private barnehager (2015) oppheves 31. desember 2026. Fra tilskuddsåret 2027 gjelder finansieringsforskriften (forskrift 23. mars 2026 nr. 454, i kraft 1. august 2026, jf. § 25). Heimel er også bhl. §§ 19 a–19 c."
+   },
+   "c_lokal_variasjon": {
+    "svar": "feil",
+    "begrunnelse": "Nivået bør være lokal_forskrift_pakrevd. Finansieringsforskriften § 1 sier: «Kommunen gir forskrift om satser for beregning av grunntilskudd». Dette gjelder fra tilskuddsåret 2027.",
+    "foreslatt_niva": "lokal_forskrift_pakrevd"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:ho-legevakt",
+   "navn": "Legevakt",
+   "hjemmel_i_forslaget": "hol § 3-2 første ledd nr. 3, § 3-5; akuttmedisinforskriften",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:ho-bpa",
+   "navn": "Brukerstyrt personlig assistanse (BPA)",
+   "hjemmel_i_forslaget": "hol § 3-8; pbrl § 2-1d",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Hol. § 3-8."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel. Timepris og organisering er skjønn, men nasjonalt_lik er forsvarlig."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:lb-driveplikt",
+   "navn": "Fritak fra driveplikt",
+   "hjemmel_i_forslaget": "jordlova § 8a",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Jordlova § 8 a; myndigheten er delegert til kommunen."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Delegeringsforskriften (2003 nr. 1479) bør stå i heimelen."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:ho-dagaktivitet-demens",
+   "navn": "Dagaktivitetstilbud for hjemmeboende med demens",
+   "hjemmel_i_forslaget": "hol § 3-2 første ledd nr. 7",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Hol. § 3-2 første ledd nr. 7."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:brann-feiing",
+   "navn": "Feiing og tilsyn med fyringsanlegg",
+   "hjemmel_i_forslaget": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Brannforebyggingsforskriften § 17."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Bevl. § 28 andre ledd: «lokal forskrift om gebyr»."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:skole-sfo",
+   "navn": "Skolefritidsordning (SFO)",
+   "hjemmel_i_forslaget": "opplæringslova § 4-5",
+   "niva_i_forslaget": "lokal_forskrift_pakrevd",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Oppl. § 4-5 sjette ledd: «Kommunen gir forskrift»."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bhg-disp-pedagognorm",
+   "navn": "Dispensasjon fra pedagognormen",
+   "hjemmel_i_forslaget": "forskrift om pedagogisk bemanning og dispensasjon i barnehager",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om pedagogisk bemanning og dispensasjon § 2: kommunen behandler søknaden."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "§ 2 er riktig. Paragrafen bør angis i heimelen."
+   },
+   "c_lokal_variasjon": {
+    "svar": "usikker",
+    "begrunnelse": "Bhl. § 25 tredje ledd ga kommunen heimel til å gi forskrift om pedagogisk bemanning utover nasjonal norm. Ved en inkurie ble leddet overskrevet av lov 19. juni 2026 nr. 59; begge endringene trådte i kraft 1. august 2026. Om heimelen gjelder, er uavklart. Nivået er derfor usikkert, mellom nasjonalt_lik og lokal_forskrift_mulig.",
+    "foreslatt_niva": "lokal_forskrift_mulig (usikker)"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:matr-deling",
+   "navn": "Deling eller oppretting av grunneiendom",
+   "hjemmel_i_forslaget": "matrikkellova § 9; pbl § 20-1 første ledd bokstav m",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Pbl. § 20-1 første ledd bokstav m og matrikkellova § 9."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Pbl. § 33-1 og matrikkelforskriften § 18 tredje ledd gir heimel for lokal forskrift."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:skole-skyss",
+   "navn": "Skoleskyss (farlig eller vanskelig skolevei)",
+   "hjemmel_i_forslaget": "opplæringslova § 28-7 første ledd (delt ansvar med fylkeskommunen)",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Oppl. § 28-7 første ledd andre punktum."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Riktig for ansvaret. Rettigheten står i § 4-1 andre ledd, som bør legges til."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:mhv-meldeplikt",
+   "navn": "Melding om virksomhet som kan påvirke helsen",
+   "hjemmel_i_forslaget": "forskrift om miljørettet helsevern § 14; folkehelseloven § 10",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om miljørettet helsevern § 14 og folkehelseloven § 10."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:ho-ergo",
+   "navn": "Ergoterapi",
+   "hjemmel_i_forslaget": "hol § 3-2 andre ledd",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Plikten følger av hol. § 3-1 og § 3-2 første ledd nr. 4–5."
+   },
+   "b_hjemmel": {
+    "svar": "usikker",
+    "begrunnelse": "Hol. § 3-2 andre ledd krever bare at kommunen har knyttet til seg ergoterapeut. Tjenesteplikten står i § 3-1 og § 3-2 første ledd nr. 5."
+   },
+   "c_lokal_variasjon": {
+    "svar": "feil",
+    "begrunnelse": "Nivået bør være lokalt_skjonn, som for rehabilitering og hjemmetjenester. Prioritering og venteliste er lokale, og nasjonalt_lik overdriver likheten.",
+    "foreslatt_niva": "lokalt_skjonn"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bhg-spesped",
+   "navn": "Spesialpedagogisk hjelp",
+   "hjemmel_i_forslaget": "bhl § 31, § 34 (sakkyndig vurdering)",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Bhl. § 31 fjerde ledd."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "§ 31 og § 34. § 35 (vedtak) bør legges til."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:alk-kunnskapsprove",
+   "navn": "Kunnskapsprøven etter alkoholloven",
+   "hjemmel_i_forslaget": "alkoholloven § 1-7c; alkoholforskriften § 5-2",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Alkoholforskriften § 5-2: «Kommunen er ansvarlig for å avholde kunnskapsprøver»."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:matr-grensejustering",
+   "navn": "Grensejustering",
+   "hjemmel_i_forslaget": "matrikkellova § 16",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Matrikkellova § 16."
+   },
+   "c_lokal_variasjon": {
+    "svar": "feil",
+    "begrunnelse": "Nivået bør være lokal_forskrift_mulig. Grensejustering gjennomføres som oppmålingsforretning. Matrikkelforskriften § 18 tredje ledd sier: «Kommunestyret selv kan i forskrift vedta at fristen ikke løper i en bestemt tid om vinteren».",
+    "foreslatt_niva": "lokal_forskrift_mulig"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:pbl-dispensasjon",
+   "navn": "Dispensasjon etter plan- og bygningsloven",
+   "hjemmel_i_forslaget": "pbl § 19-1, § 19-2",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Pbl. § 33-1 (gebyrforskrift)."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:renovasjon",
+   "navn": "Innsamling av husholdningsavfall (renovasjon)",
+   "hjemmel_i_forslaget": "forurensningsloven § 30, § 34",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Forurensningsloven § 30."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Forurensningsloven § 30 andre og tredje ledd."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:skole-kvensk",
+   "navn": "Opplæring i kvensk/norskfinsk",
+   "hjemmel_i_forslaget": "opplæringslova § 3-3",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Oppl. § 3-3, som gjelder grunnskoler i Troms og Finnmark."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:sos-okonomisk",
+   "navn": "Økonomisk stønad (sosialhjelp)",
+   "hjemmel_i_forslaget": "sotjl § 18",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Sotjl. § 18."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:mhv-kjoletarn",
+   "navn": "Melding om kjøletårn og luftskrubbere",
+   "hjemmel_i_forslaget": "forskrift om miljørettet helsevern § 11c",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om miljørettet helsevern § 11c: melding til kommunen."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:alk-ambulerende",
+   "navn": "Ambulerende skjenkebevilling (sluttet selskap)",
+   "hjemmel_i_forslaget": "alkoholloven § 4-5",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Alkoholloven § 4-5."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:krisesenter",
+   "navn": "Krisesentertilbud",
+   "hjemmel_i_forslaget": "krisesenterlova § 2, § 3",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Krisesenterlova § 2: «Kommunen skal sørgje for»."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:brann-fyrverkeri-handel",
+   "navn": "Tillatelse til handel med og oppbevaring av fyrverkeri",
+   "hjemmel_i_forslaget": "forskrift om fyrverkeri og pyrotekniske varer § 9-2",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Forskriften § 9-2 andre ledd. I korpuset heter den «forskrift om håndtering av eksplosjonsfarlig stoff»."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "§ 9-2 andre ledd (lokal gebyrforskrift) og § 2-10A (lokale bruksforbud). Heimelen i bevl. er § 43 nr. 5, ikke «bokstav e»."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:ho-stottekontakt",
+   "navn": "Støttekontakt",
+   "hjemmel_i_forslaget": "hol § 3-2 første ledd nr. 6 bokstav b",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:ho-svangerskap",
+   "navn": "Svangerskaps- og barselomsorg (jordmor)",
+   "hjemmel_i_forslaget": "hol § 3-2 første ledd nr. 2",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bolig-bistand",
+   "navn": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+   "hjemmel_i_forslaget": "boligsosialloven § 6, § 7",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Boligsosialloven § 6."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:avl-utslipp",
+   "navn": "Utslippstillatelse for mindre avløpsanlegg",
+   "hjemmel_i_forslaget": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen er forurensningsmyndighet etter forskrift om kommunens myndighet etter forurensningsloven § 1 nr. 1."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forurensningsforskriften kap. 12 er ikke kontrollerbar på paragrafnivå, men forskriften om kommunens myndighet (2024) er i korpuset og bekrefter myndigheten."
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om kommunens myndighet § 6 nr. 2 og § 7 nr. 3."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  },
+  {
+   "id": "mst:kommune:bibliotek",
+   "navn": "Folkebibliotek",
+   "hjemmel_i_forslaget": "folkebibliotekloven § 1, § 4",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "a_plikt": {
+    "svar": "riktig",
+    "begrunnelse": "Folkebibliotekloven § 4: «skal alle kommuner ha et folkebibliotek»."
+   },
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   },
+   "c_lokal_variasjon": {
+    "svar": "riktig",
+    "begrunnelse": "§ 4 tredje ledd: «reglement», ikke forskrift."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": ""
+   }
+  }
+ ]
+}

@@ -54,6 +54,10 @@
    "eli": "https://lovdata.no/eli/lov/1987/05/15/21/nor",
    "tittel": "Lov om film og videogram"
   },
+  "finansieringsforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2026/03/23/454/nor",
+   "tittel": "Forskrift om finansiering av private barnehager (finansieringsforskriften)"
+  },
   "folkebibliotekloven": {
    "eli": "https://lovdata.no/eli/lov/1985/12/20/108/nor",
    "tittel": "Lov om folkebibliotek (folkebibliotekloven)"
@@ -102,6 +106,10 @@
    "eli": "https://lovdata.no/eli/forskrift/2013/10/03/1199/nor",
    "tittel": "Forskrift om pyrotekniske artikler"
   },
+  "forskrift om habilitering, rehabilitering og koordinator": {
+   "eli": "https://lovdata.no/eli/forskrift/2011/12/16/1256/nor",
+   "tittel": "Forskrift om habilitering, rehabilitering og koordinator"
+  },
   "forskrift om helse og miljø i barnehager, skoler og SFO": {
    "eli": "https://lovdata.no/eli/forskrift/2023/03/28/449/nor",
    "tittel": "Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger"
@@ -109,6 +117,10 @@
   "forskrift om hygienekrav for frisørvirksomhet m.v.": {
    "eli": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor",
    "tittel": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v."
+  },
+  "forskrift om individuell plan": {
+   "eli": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor",
+   "tittel": "Forskrift om individuell plan ved ytelse av velferdstjenester"
   },
   "forskrift om kommunale vigsler": {
    "eli": "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor",
@@ -157,6 +169,10 @@
   "forskrift om spesielle miljøtiltak i jordbruket": {
    "eli": "https://lovdata.no/eli/forskrift/2004/02/04/448/nor",
    "tittel": "Forskrift om tilskudd til spesielle miljøtiltak i jordbruket"
+  },
+  "forskrift om tildeling av tilskudd til private barnehager": {
+   "eli": "https://lovdata.no/eli/forskrift/2015/10/09/1166/nor",
+   "tittel": "Forskrift om tildeling av tilskudd til private barnehager"
   },
   "forskrift om tilskudd til drenering av jordbruksjord": {
    "eli": "https://lovdata.no/eli/forskrift/2013/06/25/769/nor",
@@ -222,6 +238,10 @@
    "eli": "https://lovdata.no/eli/lov/2005/06/17/101/nor",
    "tittel": "Lov om eigedomsregistrering (matrikkellova)"
   },
+  "motorferdselloven": {
+   "eli": "https://lovdata.no/eli/lov/1977/06/10/82/nor",
+   "tittel": "Lov om motorferdsel i utmark og vassdrag (motorferdselloven)"
+  },
   "offentleglova": {
    "eli": "https://lovdata.no/eli/lov/2006/05/19/16/nor",
    "tittel": "Lov om rett til innsyn i dokument i offentleg verksemd (offentleglova)"
@@ -274,6 +294,10 @@
    "eli": "https://lovdata.no/eli/lov/2009/12/18/131/nor",
    "tittel": "Lov om sosiale tjenester i arbeids- og velferdsforvaltningen (sosialtjenesteloven)"
   },
+  "tuberkuloseforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2009/02/13/205/nor",
+   "tittel": "Forskrift om tuberkulosekontroll"
+  },
   "valgloven": {
    "eli": "https://lovdata.no/eli/lov/2023/06/16/62/nor",
    "tittel": "Lov om valg til Stortinget, fylkesting og kommunestyrer (valgloven)"
@@ -299,10 +323,5 @@
    "tittel": "Lov om jakt, fangst og felling av vilt mv. (viltressursloven)"
   }
  },
- "uloste": {
-  "forurensningsforskriften": {
-   "sok": "tittel ILIKE Forskrift om begrensning av forurensning%",
-   "treff": []
-  }
- }
+ "uloste": {}
 }

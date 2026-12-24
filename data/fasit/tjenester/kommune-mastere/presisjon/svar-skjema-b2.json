@@ -1,0 +1,313 @@
+{
+ "agent": "B2",
+ "vurderinger": [
+  {
+   "id": "3b88f657-0972-4f42-a28a-a07ce377267d",
+   "svar": "riktig",
+   "begrunnelse": "Ferdigmelding av arbeid på VA-anlegg er siste steg i tilknytningssaken (sanitærmelding/ferdigmelding)."
+  },
+  {
+   "id": "f666b013-6125-4270-add2-1377d68aca46",
+   "svar": "riktig",
+   "begrunnelse": "Nabovarsel er et ledd i søknad om tillatelse til tiltak (pbl § 21-3)."
+  },
+  {
+   "id": "2889c7cf-2cf5-4b2b-92b7-952ed022a4a3",
+   "svar": "feil",
+   "begrunnelse": "Spørsmål og interpellasjoner er politiske virkemidler for kommunestyremedlemmer (kommuneloven § 11-2), ikke innspill i planprosess etter pbl.",
+   "burde_vaert": "Politisk deltakelse / spørsmål og interpellasjoner til kommunestyret (kommuneloven § 11-2); eventuelt ikke en innbyggertjeneste"
+  },
+  {
+   "id": "a2891a03-3d40-4587-8a17-763cd757af77",
+   "svar": "riktig",
+   "begrunnelse": "Tilskudd til frivillige i helse- og sosialfeltet er kommunens eget tilskudd."
+  },
+  {
+   "id": "7253cdf5-c38c-4aeb-9108-1e18bbfc5c23",
+   "svar": "riktig",
+   "begrunnelse": "Registrering/sanering av nedgravd oljetank."
+  },
+  {
+   "id": "c52cbf07-b016-4734-bab0-4b4a7051c745",
+   "svar": "riktig",
+   "begrunnelse": "Gårdssalg er en salgsbevilling etter alkoholloven § 3-1 (gruppe 2)."
+  },
+  {
+   "id": "f50c2d2c-a848-4a3f-b81c-1c54788a1732",
+   "svar": "riktig",
+   "begrunnelse": "Klage/endring på eiendomsskatt."
+  },
+  {
+   "id": "99ce784e-48fe-4213-99ce-30b78a7ceb09",
+   "svar": "feil",
+   "begrunnelse": "Vannmåleravlesning gjelder beregning av forbruksgebyr for et eksisterende abonnement, ikke tilknytning til kommunalt vann og avløp.",
+   "burde_vaert": "Vann- og avløpsgebyr / måleravlesning (forskrift om kommunale vann- og avløpsgebyrer)"
+  },
+  {
+   "id": "1cdf02c3-fb4e-4b16-b42a-0812720cf306",
+   "svar": "riktig",
+   "begrunnelse": "Legeerklæring er vedlegg til søknad om parkeringstillatelse for forflytningshemmede."
+  },
+  {
+   "id": "4bf34371-3f06-4f3f-b809-d5a9a7d66b40",
+   "svar": "riktig",
+   "begrunnelse": "Krav om sammenslåing av matrikkelenheter."
+  },
+  {
+   "id": "24a72f66-006a-49b5-9a15-768a4330e950",
+   "svar": "riktig",
+   "begrunnelse": "Gravetillatelse/gravemelding i kommunal veg og grunn."
+  },
+  {
+   "id": "8f36a8b5-ee16-4a24-86e0-4586cb41c826",
+   "svar": "riktig",
+   "begrunnelse": "Overnatting i lokaler som ikke er beregnet for det meldes til brannvesenet; passer tjenesten for arrangement og overnatting. Navnet sier ikke uttrykkelig at det er brannmelding, men det er den naturlige lesningen."
+  },
+  {
+   "id": "e3838123-131c-43c6-8165-83b02adc9cbf",
+   "svar": "riktig",
+   "begrunnelse": "Tilskudd til barne- og ungdomsaktivitet er kulturmidler til lag og foreninger."
+  },
+  {
+   "id": "10a82ce0-636d-4d67-819d-d7d6e9a50801",
+   "svar": "riktig",
+   "begrunnelse": "Permisjon fra grunnskoleopplæringen."
+  },
+  {
+   "id": "e2dcd137-3225-4947-81a5-f2c3466f6e92",
+   "svar": "riktig",
+   "begrunnelse": "Omsetningsoppgave er en plikt som følger av skjenkebevillingen og grunnlag for bevillingsgebyret."
+  },
+  {
+   "id": "aede8fb4-3809-44a5-b74c-3b151951c6b3",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om deling (fradeling) og rekvisisjon av oppmåling."
+  },
+  {
+   "id": "9bbec82e-0157-4220-8de8-b5afe536561f",
+   "svar": "riktig",
+   "begrunnelse": "Dispensasjon fra utdanningskravet for barnehagepersonale."
+  },
+  {
+   "id": "a6ff1839-8d55-4fda-aa11-70fcb67ac0e8",
+   "svar": "riktig",
+   "begrunnelse": "Salgsbevilling for alkohol."
+  },
+  {
+   "id": "03728d46-cb04-45be-b989-c2134d65ebaa",
+   "svar": "riktig",
+   "begrunnelse": "Redusert foreldrebetaling i SFO."
+  },
+  {
+   "id": "9e91e894-2188-43b2-8dbd-0c3aaf0134d5",
+   "svar": "riktig",
+   "begrunnelse": "Kulturmidler."
+  },
+  {
+   "id": "f1e8c5d1-226f-4b2c-8138-46ea43fa03c1",
+   "svar": "riktig",
+   "begrunnelse": "Generelt høringsskjema; i praksis mest brukt for plansaker. Kan også brukes for andre høringer (forskrifter o.l.), men planmedvirkning er den naturlige mastertjenesten."
+  },
+  {
+   "id": "d7429855-86be-4992-a5e6-c29fee981f5d",
+   "svar": "riktig",
+   "begrunnelse": "Samleskjema for serverings- og skjenkebevilling; begge tildelte er med."
+  },
+  {
+   "id": "26c45ea9-f306-4344-a236-26da6fc884a5",
+   "svar": "riktig",
+   "begrunnelse": "Melding om ildsted går til feiervesenet for registrering og tilsyn."
+  },
+  {
+   "id": "1c94e619-f9a5-4da7-8c79-bbbafb0492df",
+   "svar": "riktig",
+   "begrunnelse": "Sjekkliste/kontrollerklæring ved installasjon av ildsted sendes feiervesenet."
+  },
+  {
+   "id": "d38140d8-672a-4d8b-8482-13ea387bdbed",
+   "svar": "riktig",
+   "begrunnelse": "Driftstilskudd til lag og organisasjoner."
+  },
+  {
+   "id": "3f75cc67-e089-405d-a72f-4bbcd696b34c",
+   "svar": "riktig",
+   "begrunnelse": "Utslippstillatelse for sanitært avløpsvann fra hus og hytter."
+  },
+  {
+   "id": "1ffa22ec-d221-48df-a12a-110ad16770a2",
+   "svar": "riktig",
+   "begrunnelse": "Kommunal forskuttering av spillemidler hører til spillemiddelordningen."
+  },
+  {
+   "id": "b7eb5edb-097d-4c5b-962d-8a39bac81e52",
+   "svar": "riktig",
+   "begrunnelse": "Salgsbevilling (alkohol)."
+  },
+  {
+   "id": "d02b3039-ec21-4548-98c0-4f0209c0b5e8",
+   "svar": "feil",
+   "begrunnelse": "Permisjon fra introduksjonsprogram og opplæring i norsk reguleres av integreringsloven/integreringsforskriften, ikke opplæringslova § 2-2.",
+   "burde_vaert": "Introduksjonsprogram / opplæring i norsk og samfunnskunnskap (integreringsloven) – permisjon"
+  },
+  {
+   "id": "43eed9eb-1d0f-47b9-9de9-04529001b563",
+   "svar": "riktig",
+   "begrunnelse": "Omsetningsoppgave knyttet til skjenkebevilling."
+  },
+  {
+   "id": "c9eade16-34d7-4209-841e-2936241e7fe6",
+   "svar": "riktig",
+   "begrunnelse": "Etablering av flytende innretning i sjø krever tillatelse etter havne- og farvannsloven § 14 (i tillegg til eventuelt pbl). Kan også ha et leie-/avtaleelement med havna."
+  },
+  {
+   "id": "c80c0e90-9a07-4f80-908e-58462eaece3e",
+   "svar": "riktig",
+   "begrunnelse": "Endrede vilkår for én anledning er en bevilling for enkelt anledning (alkoholloven § 1-6 andre ledd)."
+  },
+  {
+   "id": "cab5cd36-2ebd-440c-832d-f1d276a00efa",
+   "svar": "riktig",
+   "begrunnelse": "Permisjon fra undervisning i grunnskolen."
+  },
+  {
+   "id": "c72c30e1-a091-416f-8f0e-310feeb97e9a",
+   "svar": "riktig",
+   "begrunnelse": "Omsetningsoppgave knyttet til skjenkebevilling."
+  },
+  {
+   "id": "c7f1755f-3f36-43bd-8103-3c363b42f70d",
+   "svar": "feil",
+   "begrunnelse": "Det er ikke adgang til å dispensere fra bemanningsnormen (grunnbemanningen) etter bhl § 26. «Dispensasjon fra norm om bemanning» i praksis er dispensasjon fra utdanningskravet, slik at stillingen kan regnes med i pedagognormen. Skjemaet kan ikke åpnes uten innlogging, så innholdet er ikke bekreftet.",
+   "burde_vaert": "bhg-disp-utdanning (Dispensasjon fra utdannings- og norskkravet)"
+  },
+  {
+   "id": "30fa495f-9d8a-46b1-b99a-de19ff48c508",
+   "svar": "feil",
+   "begrunnelse": "Egenvurdering fylles ut av barnehagene som en del av kommunens tilsyn som barnehagemyndighet. Det er ikke en søknad om barnehageplass.",
+   "burde_vaert": "Tilsyn med barnehager (kommunen som barnehagemyndighet, bhl § 53); internt/eierrettet, ikke innbyggertjeneste"
+  },
+  {
+   "id": "df1e432c-82b8-43f1-a76f-3cba9ba2a1d5",
+   "svar": "riktig",
+   "begrunnelse": "Innskriving av nye skoleelever."
+  },
+  {
+   "id": "2a35f52c-26e0-41ca-a902-11610db67e8c",
+   "svar": "riktig",
+   "begrunnelse": "Kontaktinformasjon og samtykker fra foreldre ved oppstart; administrativt ledd i barnehageplassen."
+  },
+  {
+   "id": "53fe61b0-91b3-4d04-9169-7385857ec040",
+   "svar": "riktig",
+   "begrunnelse": "Godkjenning etter forskrift om miljørettet helsevern i barnehager og skoler."
+  },
+  {
+   "id": "38bf76c5-fd8a-4630-abda-42ac87e35f8a",
+   "svar": "riktig",
+   "begrunnelse": "Ledsagerbevis."
+  },
+  {
+   "id": "1be14b18-4f24-4365-8dcc-2ac0c5e36c41",
+   "svar": "riktig",
+   "begrunnelse": "Kommunalt næringsfond."
+  },
+  {
+   "id": "6c851e1a-d139-4bcf-a2da-d957ae41dcb8",
+   "svar": "riktig",
+   "begrunnelse": "Ledsagerbevis."
+  },
+  {
+   "id": "531b8f5a-788f-4378-9c69-0860cf6f5898",
+   "svar": "feil",
+   "begrunnelse": "Skjemaet rekrutterer personer som vil påta seg oppdrag som fritidskontakt eller støttekontakt. Det er en jobbsøknad eller oppdragsrekruttering, ikke en søknad om tjenesten fra en som trenger den.",
+   "burde_vaert": "Rekruttering av oppdragstakere (internt/HR), ikke en innbyggertjeneste"
+  },
+  {
+   "id": "03e5b20a-a405-47cc-8275-bd18a653a3c2",
+   "svar": "riktig",
+   "begrunnelse": "Regionalt miljøtilskudd i jordbruket (RMP)."
+  },
+  {
+   "id": "0438f5c6-a357-4e3d-a698-08e73d88cacc",
+   "svar": "feil",
+   "begrunnelse": "Samme forhold som for Nes: det gis ikke dispensasjon fra grunnbemanningen eller fra pedagognormen. Det som kan dispenseres er utdanningskravet (og norskkravet). Tildelingen av grunnbemanning og pedagognorm er derfor feil.",
+   "burde_vaert": "Bare bhg-disp-utdanning (Dispensasjon fra utdannings- og norskkravet)"
+  },
+  {
+   "id": "016a19b4-d7f0-4bf4-a7b4-6665dc7f2e53",
+   "svar": "riktig",
+   "begrunnelse": "Kulturmidler til frivillige lag."
+  },
+  {
+   "id": "ccc6b73f-6ba3-4e4b-8e15-35dd7a81d1e1",
+   "svar": "riktig",
+   "begrunnelse": "Tillatelse til handel med og oppbevaring av fyrverkeri."
+  },
+  {
+   "id": "55008cae-9f83-404d-a97d-0aaa726690ed",
+   "svar": "riktig",
+   "begrunnelse": "Fritak for eiendomsskatt."
+  },
+  {
+   "id": "35398e79-a3d6-49f6-86b8-d78dd6bdaab9",
+   "svar": "riktig",
+   "begrunnelse": "Permisjon fra grunnskoleopplæringen."
+  },
+  {
+   "id": "63422398-0230-4678-b6e6-befd4b9eec7d",
+   "svar": "riktig",
+   "begrunnelse": "Registrering av fyringsanlegg til feiervesenet."
+  },
+  {
+   "id": "5b2ce86a-956d-4c85-be38-eea857fe4fcf",
+   "svar": "feil",
+   "begrunnelse": "Spesialundervisning for voksne er en egen rettighet (individuelt tilrettelagt opplæring, tidligere opplæringslova § 4A-2). Den gis ofte uten tilknytning til grunnskolefag, for eksempel ved ervervet hjerneskade eller utviklingshemming. Det er ikke det samme som ordinær grunnskoleopplæring for voksne.",
+   "burde_vaert": "Spesialundervisning / individuelt tilrettelagt opplæring for voksne"
+  },
+  {
+   "id": "fb4ef0b9-f111-4265-ad3e-a0e4acc98a24",
+   "svar": "riktig",
+   "begrunnelse": "Innmelding i skole."
+  },
+  {
+   "id": "0fe01eea-e6dd-41a1-9735-84ea66dec141",
+   "svar": "riktig",
+   "begrunnelse": "Dispensasjon fra norskkravet for styrer eller pedagogisk leder."
+  },
+  {
+   "id": "a559dcd3-bd12-41fa-9826-f4a903b9fde0",
+   "svar": "riktig",
+   "begrunnelse": "Abonnement på kommunalt avløp er tilknytning til kommunalt avløp."
+  },
+  {
+   "id": "fda8d650-84ba-4733-9f91-ba801bdaab68",
+   "svar": "riktig",
+   "begrunnelse": "Parkeringstillatelse for forflytningshemmede."
+  },
+  {
+   "id": "68e31e8e-d911-4373-959a-f36ad6932a00",
+   "svar": "riktig",
+   "begrunnelse": "Utslippstillatelse for avløp (nasjonal løsning brukt av kommunen)."
+  },
+  {
+   "id": "ee899105-5849-4794-91bd-50464f7d2586",
+   "svar": "riktig",
+   "begrunnelse": "Utslippstillatelse for sanitært avløpsvann."
+  },
+  {
+   "id": "dff04742-8c89-4113-a706-1d47d33bf6f3",
+   "svar": "riktig",
+   "begrunnelse": "Ordinær grunnskoleopplæring for voksne."
+  },
+  {
+   "id": "4fb32336-7b7e-47c1-8023-7ec25d97ad80",
+   "svar": "riktig",
+   "begrunnelse": "Høringsinnspill til reguleringsplanforslag."
+  },
+  {
+   "id": "de4e942f-d50a-4154-8e22-10111ad3204e",
+   "svar": "riktig",
+   "begrunnelse": "Samleskjema for omsorgstjenester; hjemmesykepleie og praktisk bistand er naturlig blant tjenestene."
+  }
+ ]
+}

@@ -19,6 +19,18 @@ namespace RegelIde.Data.Migrasjoner
                 nullable: true);
 
             migrationBuilder.AddColumn<string>(
+                name: "lokal_pris_form",
+                table: "tjenester",
+                type: "text",
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "lokal_pris_hjemmel",
+                table: "tjenester",
+                type: "text",
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
                 name: "lokal_variasjon_niva",
                 table: "tjenester",
                 type: "text",
@@ -38,9 +50,21 @@ namespace RegelIde.Data.Migrasjoner
                 defaultValueSql: "'{}'");
 
             migrationBuilder.AddColumn<string>(
+                name: "myndighetskilde",
+                table: "tjenester",
+                type: "text",
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
                 name: "pliktart",
                 table: "tjenester",
                 type: "text",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "styres_av_lokal_plan",
+                table: "tjenester",
+                type: "boolean",
                 nullable: true);
 
             migrationBuilder.AddColumn<List<string>>(
@@ -96,6 +120,11 @@ namespace RegelIde.Data.Migrasjoner
                 sql: "lokal_variasjon_niva IS NULL OR lokal_variasjon_niva IN ('nasjonalt_lik', 'lokalt_skjonn', 'lokal_forskrift_mulig', 'lokal_forskrift_pakrevd')");
 
             migrationBuilder.AddCheckConstraint(
+                name: "ck_tjenester_myndighetskilde",
+                table: "tjenester",
+                sql: "myndighetskilde IS NULL OR myndighetskilde IN ('lov_direkte', 'forskrift_tillagt', 'delegert_statlig')");
+
+            migrationBuilder.AddCheckConstraint(
                 name: "ck_tjenester_pliktart",
                 table: "tjenester",
                 sql: "pliktart IS NULL OR pliktart IN ('plikt', 'kompetanse', 'tillegg')");
@@ -128,11 +157,23 @@ namespace RegelIde.Data.Migrasjoner
                 table: "tjenester");
 
             migrationBuilder.DropCheckConstraint(
+                name: "ck_tjenester_myndighetskilde",
+                table: "tjenester");
+
+            migrationBuilder.DropCheckConstraint(
                 name: "ck_tjenester_pliktart",
                 table: "tjenester");
 
             migrationBuilder.DropColumn(
                 name: "lokal_forskrift_hjemmel",
+                table: "tjenester");
+
+            migrationBuilder.DropColumn(
+                name: "lokal_pris_form",
+                table: "tjenester");
+
+            migrationBuilder.DropColumn(
+                name: "lokal_pris_hjemmel",
                 table: "tjenester");
 
             migrationBuilder.DropColumn(
@@ -148,7 +189,15 @@ namespace RegelIde.Data.Migrasjoner
                 table: "tjenester");
 
             migrationBuilder.DropColumn(
+                name: "myndighetskilde",
+                table: "tjenester");
+
+            migrationBuilder.DropColumn(
                 name: "pliktart",
+                table: "tjenester");
+
+            migrationBuilder.DropColumn(
+                name: "styres_av_lokal_plan",
                 table: "tjenester");
 
             migrationBuilder.DropColumn(

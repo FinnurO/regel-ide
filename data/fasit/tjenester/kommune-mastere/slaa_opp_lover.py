@@ -29,7 +29,16 @@ SOK = {
     "matrikkellova": ("kortnavn", "Matrikkellova"),
     "matrikkelforskriften": ("kortnavn", "Matrikkelforskriften"),
     "forurensningsloven": ("kortnavn", "Forurensningsloven%"),
-    "forurensningsforskriften": ("tittel", "Forskrift om begrensning av forurensning%"),
+    # Forurensningsforskriften har ingen noder i korpuset; juristrunden (2026-12-24) viser til forskrift om kommunens myndighet etter
+    # forurensningsloven (2024), som har nodene og de lokale forskriftsheimlene (§ 6 og § 7).
+    # [Ny, juristrunden 2026-12-24] Motorferdselloven 2026 er ikke i kraft; 1977-loven gjelder. Finansieringsforskriften (2026) avløser
+    # forskriften fra 2015 fra tilskuddsåret 2027.
+    "motorferdselloven": ("eli", "https://lovdata.no/eli/lov/1977/06/10/82/nor"),
+    "tuberkuloseforskriften": ("eli", "https://lovdata.no/eli/forskrift/2009/02/13/205/nor"),
+    "finansieringsforskriften": ("eli", "https://lovdata.no/eli/forskrift/2026/03/23/454/nor"),
+    "forskrift om tildeling av tilskudd til private barnehager": ("eli", "https://lovdata.no/eli/forskrift/2015/10/09/1166/nor"),
+    "forskrift om individuell plan": ("eli", "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor"),
+    "forskrift om habilitering, rehabilitering og koordinator": ("eli", "https://lovdata.no/eli/forskrift/2011/12/16/1256/nor"),
     "kommuneloven": ("kortnavn", "Kommuneloven"),
     "brann- og eksplosjonsvernloven": ("kortnavn", "Brann- og eksplosjonsvernloven%"),
     "forskrift om foreldrebetaling i barnehager": ("tittel", "Forskrift om foreldrebetaling i barnehager"),

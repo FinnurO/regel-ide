@@ -100,6 +100,7 @@ builder.Services.AddScoped<KantfilImportTjeneste>(); // [Ny, sameloven kap. 3, 2
 builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b]
 builder.Services.AddScoped<SkjemaAktorHjemmelTjeneste>(); // [Ny, oppdraget 2026-12-23, docs/40]
 builder.Services.AddScoped<KommuneskjemaDomeneretting>(); // [Ny, kilde 5, docs/40 §8: Herøy-skjemaene]
+builder.Services.AddScoped<KommunemasterTjeneste>(); // [Ny, kommunale mastertjenester 2026-12-24, docs/41]
 builder.Services.AddScoped<KommunaltReglementImport>(); // [Ny, barnehagedemoen PR 6]
 builder.Services.AddScoped<KommunaltOrganImport>(); // [Ny, barnehagedemoen PR 6] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
 builder.Services.AddScoped<OmradeTilhorighetTjeneste>(); // [Ny, issue #390] «Område og tilhørighet» sett fra aktøren
@@ -4688,6 +4689,73 @@ app.MapPost("/api/skjema/kommune-tjeneste/domeneretting", async (bool? skriv, Ht
     .WithName("KommuneskjemaDomeneretting")
     .WithSummary("Flytter kommuneskjema som ligger under feil kommune (domenet tilhører en annen kommune, forarbeidet for kommune_tjeneste) til riktig " +
         "kommunes plassholdertjeneste, og til kildeposten med riktig organisasjonsnummer. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
+
+// [Ny, kommunale mastertjenester 2026-12-24, docs/41 §5] Lovpålagte kommunale mastere og tilleggstyper fra data/fasit/tjenester/kommune-mastere.json,
+// instanser per kommune der kommunen har skjema, og lokale avvik. Rekkefølgen: mastere → instanser → avvik. Alle er tørrkjøring som standard
+// (?skriv=true skriver), idempotente og skriver proveniens. Bare regler, ingen KI.
+string KommunemasterMappe(IConfiguration konfig, IWebHostEnvironment miljo) => konfig["RegelIde:Tjenestefasitmappe"]
+    ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "tjenester"));
+
+app.MapPost("/api/kommunetjenester/mastere", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, KommunemasterTjeneste tjeneste,
+        IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var fil = Path.Combine(KommunemasterMappe(konfig, miljo), KommunemasterTjeneste.Fasitfil);
+        if (!File.Exists(fil)) return Results.BadRequest(new { feil = $"Fant ikke fasitfila ({fil})." });
+        return Results.Ok(await tjeneste.MastereAsync(KommunemasterTjeneste.Les(fil), skriv == true, bruker.Navn, ct));
+    })
+    .WithName("KommunemastereImport")
+    .WithSummary("Kommunale mastertjenester (docs/41): de lovpålagte masterne og tilleggstypene fra kommune-mastere.json, for gruppen «kommunene». " +
+        "Gjenbrukte mastere (barnehageloven.json, sykt-barn.json) får bare de nye feltene. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
+
+app.MapPost("/api/kommunetjenester/instanser", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, KommunemasterTjeneste tjeneste,
+        IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var fil = Path.Combine(KommunemasterMappe(konfig, miljo), KommunemasterTjeneste.Fasitfil);
+        var skjemamappe = konfig["RegelIde:Skjemakobling:Mappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "skjema"));
+        var eiere = Path.Combine(skjemamappe, "forarbeid", KommuneTjenesteHenter.Kildetype, "eiere.json");
+        if (!File.Exists(fil) || !File.Exists(eiere)) return Results.BadRequest(new { feil = $"Fant ikke fasitfila ({fil}) eller forarbeidet ({eiere})." });
+        var fasit = KommunemasterTjeneste.Les(fil);
+        var (direkte, grunn) = KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, fasit.Presisjon);
+        return Results.Ok(await tjeneste.InstanserAsync(fasit, KommunemasterTjeneste.LesSkjema(eiere), direkte, grunn, skriv == true, bruker.Navn, ct));
+    })
+    .WithName("KommuneinstanserFraSkjema")
+    .WithSummary("Kommunale mastertjenester (docs/41): instans per kommune × master der kommunen har skjema, og skjemaet (handlingen) koblet til " +
+        "instansen. Over presisjonsterskelen (0,9, nedre grense 0,8) kobles skjemaet direkte; ellers blir det et forslag i handling_masterforslag. " +
+        "Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
+
+app.MapPost("/api/kommunetjenester/avvik", async (string fil, bool? skriv, HttpRequest request, RegelIdeDbContext db, KommunemasterTjeneste tjeneste,
+        IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var mappe = KommunemasterMappe(konfig, miljo);
+        // Bare filer i data/fasit/tjenester/kommune-mastere/avvik/, ved navn (ingen stier fra kallet).
+        if (fil.Contains('/') || fil.Contains('\\') || fil.Contains("..") || !fil.EndsWith(".json", StringComparison.Ordinal))
+            return Results.BadRequest(new { feil = "?fil= er et filnavn i data/fasit/tjenester/kommune-mastere/avvik/, for eksempel lf-avvik.json." });
+        var sti = Path.Combine(mappe, "kommune-mastere", "avvik", fil);
+        if (!File.Exists(sti)) return Results.BadRequest(new { feil = $"Fant ikke avviksfila ({sti})." });
+        var fasit = KommunemasterTjeneste.Les(Path.Combine(mappe, KommunemasterTjeneste.Fasitfil));
+        return Results.Ok(await tjeneste.AvvikAsync(fasit, KommunemasterTjeneste.LesAvvik(sti), skriv == true, bruker.Navn, ct));
+    })
+    .WithName("KommuneavvikImport")
+    .WithSummary("Kommunale mastertjenester (docs/41 §5): lokale avvik (lokal forskrift, egne vilkår, egenbetaling, vertskommune, annet) fra en fil i " +
+        "kommune-mastere/avvik/. Oppretter instansen ved behov. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
+
+app.MapGet("/api/kommunetjenester/mastere/{id:guid}/dekning", async (Guid id, KommunemasterTjeneste tjeneste, CancellationToken ct) =>
+        await tjeneste.DekningAsync(id, ct) is { } d ? Results.Ok(d) : Results.NotFound(new { feil = $"Ingen master med id '{id}'." }))
+    .WithName("KommunemasterDekning")
+    .WithSummary("Kommunale mastertjenester (docs/41): kommunene som har en instans av masteren, med antall skjema og avvikene.");
+
+app.MapGet("/api/kommunetjenester/kommuner/{virksomhetId:guid}", async (Guid virksomhetId, KommunemasterTjeneste tjeneste, CancellationToken ct) =>
+        await tjeneste.KommuneAsync(virksomhetId, ct) is { } k ? Results.Ok(k) : Results.NotFound(new { feil = $"Ingen virksomhet med id '{virksomhetId}'." }))
+    .WithName("KommunensTjenester")
+    .WithSummary("Kommunale mastertjenester (docs/41): kommunens lovpålagte tjenester og tilleggstjenester (instansene), og hvor mange lovpålagte " +
+        "mastere som gjelder kommunen uten egen instans.");
 
 // [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §10] Ressursregisteret og skjemaoversikten i Altinn til handlinger, etter importplanen
 // (data/fasit/skjema/import/altinn/importplan.json). Kjøres før skjemakoblingen for altinn_ressurs og altinn_skjemaoversikt.

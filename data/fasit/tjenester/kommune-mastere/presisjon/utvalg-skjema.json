@@ -1,0 +1,1055 @@
+{
+ "fro": 20261226,
+ "n": 60,
+ "populasjon": 11092,
+ "utvalg": [
+  {
+   "id": "3b88f657-0972-4f42-a28a-a07ce377267d",
+   "skjemanavn": "Ferdigmelding av arbeid på vann- og avløpsanlegg",
+   "url": "https://skjema.birkenes.kommune.no/skjema/BIR0108/Ferdigmelding_av_arbeid_p_vann_og_avlpsanlegg",
+   "kommune": "BIRKENES KOMMUNE",
+   "klynge": "k:va-tilknytning",
+   "regel": "klynge:k:va-tilknytning",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "lovpalagt": true,
+     "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+     "hjemmel": "vass- og avløpsanleggslova § 7, § 8; pbl § 27-1, § 27-2"
+    }
+   ]
+  },
+  {
+   "id": "f666b013-6125-4270-add2-1377d68aca46",
+   "skjemanavn": "Nabovarsel (PDF, 329 kB)",
+   "url": "https://www.aure.kommune.no/_f/p1/ia8768bc1-7491-48ee-951a-261e197e9002/nabovarsel.pdf",
+   "kommune": "AURE KOMMUNE",
+   "klynge": "k:nabovarsel",
+   "regel": "klynge:k:nabovarsel",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "lovpalagt": true,
+     "formal": "Sikre at byggetiltak følger plan og regelverk.",
+     "hjemmel": "pbl § 20-2, § 20-3, § 21-2, § 21-7; byggesaksforskriften"
+    }
+   ]
+  },
+  {
+   "id": "2889c7cf-2cf5-4b2b-92b7-952ed022a4a3",
+   "skjemanavn": "Spørsmål, uttalelser og interpellasjoner",
+   "url": "https://dialog.sortland.kommune.no/dialogue/SKO-63",
+   "kommune": "SORTLAND KOMMUNE / SUORTTÁ SOUHKAN",
+   "klynge": "k:horingssvar",
+   "regel": "klynge:k:horingssvar",
+   "tildelt": [
+    {
+     "id": "pbl-medvirkning",
+     "tittel": "Medvirkning og innspill i planprosesser",
+     "lovpalagt": true,
+     "formal": "Sikre at innbyggere kan påvirke planene.",
+     "hjemmel": "pbl § 5-1, § 5-2"
+    }
+   ]
+  },
+  {
+   "id": "a2891a03-3d40-4587-8a17-763cd757af77",
+   "skjemanavn": "Søknad om tilskudd til frivillige organisasjoner innen helse- og sosialområdet",
+   "url": "https://dialog.gjesdal.kommune.no/dialogue/GJK-34",
+   "kommune": "GJESDAL KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-helse-velferd",
+   "tildelt": [
+    {
+     "id": "tl-helse-velferd",
+     "tittel": "Helse- og velferdstilskudd til frivillige",
+     "lovpalagt": false,
+     "formal": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "7253cdf5-c38c-4aeb-9108-1e18bbfc5c23",
+   "skjemanavn": "Oljetank - registrering/sanering av nedgravd tank",
+   "url": "https://skjema.no/hjartdal/705440",
+   "kommune": "HJARTDAL KOMMUNE",
+   "klynge": "k:oljetank",
+   "regel": "klynge:k:oljetank",
+   "tildelt": [
+    {
+     "id": "oljetank",
+     "tittel": "Nedgravde oljetanker: registrering og sanering",
+     "lovpalagt": false,
+     "formal": "Hindre forurensning fra gamle oljetanker.",
+     "hjemmel": "forurensningsforskriften kap. 1; forskrift om kommunens myndighet § 4, § 7"
+    }
+   ]
+  },
+  {
+   "id": "c52cbf07-b016-4734-bab0-4b4a7051c745",
+   "skjemanavn": "Salgsbevilling - søknad om utvidet bevilling for gårdssalg (alkohol gr. 2)",
+   "url": "https://dialog.nes.kommune.no/dialogue/NKO-51",
+   "kommune": "NES KOMMUNE",
+   "klynge": "k:salgsbevilling-gardssalg",
+   "regel": "klynge:k:salgsbevilling-gardssalg",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "lovpalagt": true,
+     "formal": "Regulere salg av alkohol i butikk.",
+     "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)"
+    }
+   ]
+  },
+  {
+   "id": "f50c2d2c-a848-4a3f-b81c-1c54788a1732",
+   "skjemanavn": "Eiendomsskatt - klage/endring",
+   "url": "https://dialog.moss.kommune.no/dialogue/MKO-39",
+   "kommune": "MOSS KOMMUNE",
+   "klynge": "k:eiendomsskatt-klage",
+   "regel": "klynge:k:eiendomsskatt-klage",
+   "tildelt": [
+    {
+     "id": "eskatt-klage",
+     "tittel": "Klage på eiendomsskatt og omtaksering",
+     "lovpalagt": false,
+     "formal": "Sikre riktig takst og utskriving.",
+     "hjemmel": "eigedomsskattelova § 19, § 20"
+    }
+   ]
+  },
+  {
+   "id": "99ce784e-48fe-4213-99ce-30b78a7ceb09",
+   "skjemanavn": "Vannmåleravlesning",
+   "url": "https://www.sunndal.kommune.no/webskjema/vannmaleravlesning.11872.aspx",
+   "kommune": "SUNNDAL KOMMUNE",
+   "klynge": "k:vannmaler",
+   "regel": "klynge:k:vannmaler",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "lovpalagt": true,
+     "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+     "hjemmel": "vass- og avløpsanleggslova § 7, § 8; pbl § 27-1, § 27-2"
+    }
+   ]
+  },
+  {
+   "id": "1cdf02c3-fb4e-4b16-b42a-0812720cf306",
+   "skjemanavn": "Legeerklæring til parkeringstillatelse for forflytningshemmede",
+   "url": "https://dialog.moss.kommune.no/dialogue/MKO-92",
+   "kommune": "MOSS KOMMUNE",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "klynge:k:parkering-forflytningshemmede",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "lovpalagt": true,
+     "formal": "Gi personer med nedsatt gangfunksjon tilgang til parkering.",
+     "hjemmel": "forskrift om parkering for forflytningshemmede § 3, § 5"
+    }
+   ]
+  },
+  {
+   "id": "4bf34371-3f06-4f3f-b809-d5a9a7d66b40",
+   "skjemanavn": "Tinglyste matrikkelenheter - krav om sammenslåing",
+   "url": "https://skjema.no/kongsberg/kreg2_705806",
+   "kommune": "KONGSBERG KOMMUNE",
+   "klynge": "k:matrikkel-sammenslaing",
+   "regel": "klynge:k:matrikkel-sammenslaing",
+   "tildelt": [
+    {
+     "id": "matr-sammenslaing",
+     "tittel": "Sammenslåing av matrikkelenheter",
+     "lovpalagt": true,
+     "formal": "Slå sammen eiendommer.",
+     "hjemmel": "matrikkellova § 18; matrikkelforskriften § 43"
+    }
+   ]
+  },
+  {
+   "id": "24a72f66-006a-49b5-9a15-768a4330e950",
+   "skjemanavn": "Gravetillatelse/gravemelding",
+   "url": "https://skjema.no/vaga/705430_2",
+   "kommune": "VÅGÅ KOMMUNE",
+   "klynge": "k:graving-kommunal-veg",
+   "regel": "klynge:k:graving-kommunal-veg",
+   "tildelt": [
+    {
+     "id": "veg-graving",
+     "tittel": "Gravetillatelse i kommunal veg og grunn",
+     "lovpalagt": true,
+     "formal": "Ivareta veg og ledninger ved graving.",
+     "hjemmel": "veglova § 32, § 57"
+    }
+   ]
+  },
+  {
+   "id": "8f36a8b5-ee16-4a24-86e0-4586cb41c826",
+   "skjemanavn": "Søknad om overnatting/Ohcamuš ijastallamii",
+   "url": "https://www.kafjord.kommune.no/download/18.7a6d0b7c19afcc25df914864/1764851573713/S%C3%B8knad+om+overnatting%202024.pdf",
+   "kommune": "GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI",
+   "klynge": "k:overnatting-brann",
+   "regel": "klynge:k:overnatting-brann",
+   "tildelt": [
+    {
+     "id": "brann-arrangement",
+     "tittel": "Melding om store arrangement og overnatting i lokaler",
+     "lovpalagt": true,
+     "formal": "Sikre brannsikkerhet ved arrangement og overnatting.",
+     "hjemmel": "brann- og eksplosjonsvernloven § 7"
+    }
+   ]
+  },
+  {
+   "id": "e3838123-131c-43c6-8165-83b02adc9cbf",
+   "skjemanavn": "Kultur - Tilskudd til barne - og ungdomsaktivitet",
+   "url": "https://dialog.nannestad.kommune.no/dialogue/NKO-37",
+   "kommune": "NANNESTAD KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturmidler",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "lovpalagt": false,
+     "formal": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "10a82ce0-636d-4d67-819d-d7d6e9a50801",
+   "skjemanavn": "Søknad om permisjon/fri fra opplæring i grunnskolen",
+   "url": "https://skjema.beiarn.kommune.no/skjema/BEI027/Sknad_om_permisjonfri_fra_opplring_i_grunnskolen_",
+   "kommune": "BEIARN KOMMUNE",
+   "klynge": "k:skole-permisjon",
+   "regel": "klynge:k:skole-permisjon",
+   "tildelt": [
+    {
+     "id": "skole-permisjon",
+     "tittel": "Permisjon fra opplæringen",
+     "lovpalagt": true,
+     "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+     "hjemmel": "opplæringslova § 2-2 fjerde ledd"
+    }
+   ]
+  },
+  {
+   "id": "e2dcd137-3225-4947-81a5-f2c3466f6e92",
+   "skjemanavn": "Omsetningsoppgave for alkohol - skjenkebevilling",
+   "url": "https://skjema.no/rollag/702440",
+   "kommune": "ROLLAG KOMMUNE",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "klynge:k:alkohol-omsetningsoppgave",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "lovpalagt": true,
+     "formal": "Regulere skjenking av alkohol.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    }
+   ]
+  },
+  {
+   "id": "aede8fb4-3809-44a5-b74c-3b151951c6b3",
+   "skjemanavn": "Søknad om deling og rekvisisjon av oppmåling",
+   "url": "https://skjema.frosta.kommune.no/skjema/FRK065/Sknad_om_deling_og_rekvisisjon_av_oppmling",
+   "kommune": "FROSTA KOMMUNE",
+   "klynge": "k:matrikkel-deling",
+   "regel": "klynge:k:matrikkel-deling",
+   "tildelt": [
+    {
+     "id": "matr-deling",
+     "tittel": "Deling eller oppretting av grunneiendom",
+     "lovpalagt": true,
+     "formal": "Opprette nye eiendommer.",
+     "hjemmel": "matrikkellova § 9; pbl § 20-1 første ledd bokstav m"
+    }
+   ]
+  },
+  {
+   "id": "9bbec82e-0157-4220-8de8-b5afe536561f",
+   "skjemanavn": "Søknad om dispensasjon - utdanningskrav for barnehagepersonale",
+   "url": "https://dialog.askvoll.kommune.no/dialogue/AKO-47",
+   "kommune": "ASKVOLL KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:3",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "lovpalagt": true,
+     "formal": "Åpne for midlertidige unntak fra kompetansekravene.",
+     "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2, § 3"
+    }
+   ]
+  },
+  {
+   "id": "a6ff1839-8d55-4fda-aa11-70fcb67ac0e8",
+   "skjemanavn": "Salgsbevilling for alkoholholdig drikk",
+   "url": "https://dialog.krodsherad.kommune.no/dialogue/KKO-28",
+   "kommune": "KRØDSHERAD KOMMUNE",
+   "klynge": "k:salgsbevilling",
+   "regel": "klynge:k:salgsbevilling",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "lovpalagt": true,
+     "formal": "Regulere salg av alkohol i butikk.",
+     "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)"
+    }
+   ]
+  },
+  {
+   "id": "03728d46-cb04-45be-b989-c2134d65ebaa",
+   "skjemanavn": "SFO - søknad om redusert foreldrebetaling",
+   "url": "https://skjema.no/flesberg/701704",
+   "kommune": "FLESBERG KOMMUNE",
+   "klynge": "k:sfo-redusert-betaling",
+   "regel": "klynge:k:sfo-redusert-betaling",
+   "tildelt": [
+    {
+     "id": "skole-sfo-betaling",
+     "tittel": "Redusert foreldrebetaling og gratis SFO",
+     "lovpalagt": true,
+     "formal": "Gjøre SFO tilgjengelig uavhengig av inntekt.",
+     "hjemmel": "opplæringsforskrifta § 2-4; opplæringslova § 4-5"
+    }
+   ]
+  },
+  {
+   "id": "9e91e894-2188-43b2-8dbd-0c3aaf0134d5",
+   "skjemanavn": "Kulturmidler",
+   "url": "https://dialog.os.kommune.no/dialogue/OSK-40",
+   "kommune": "OS KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturmidler",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "lovpalagt": false,
+     "formal": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "f1e8c5d1-226f-4b2c-8138-46ea43fa03c1",
+   "skjemanavn": "Uttale / innspel til  sak på høyring",
+   "url": "https://dialog.gloppen.kommune.no/dialogue/GKO-74",
+   "kommune": "GLOPPEN KOMMUNE",
+   "klynge": "k:horingssvar",
+   "regel": "klynge:k:horingssvar",
+   "tildelt": [
+    {
+     "id": "pbl-medvirkning",
+     "tittel": "Medvirkning og innspill i planprosesser",
+     "lovpalagt": true,
+     "formal": "Sikre at innbyggere kan påvirke planene.",
+     "hjemmel": "pbl § 5-1, § 5-2"
+    }
+   ]
+  },
+  {
+   "id": "d7429855-86be-4992-a5e6-c29fee981f5d",
+   "skjemanavn": "Serverings- og skjenkebevilling",
+   "url": "https://skjema.farsund.kommune.no/skjema/FKO080/Serverings_og_skjenkebevilling",
+   "kommune": "FARSUND KOMMUNE",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "delt:k:serverings-og-skjenkebevilling:0+1",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "lovpalagt": true,
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "lovpalagt": true,
+     "formal": "Regulere skjenking av alkohol.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    }
+   ]
+  },
+  {
+   "id": "26c45ea9-f306-4344-a236-26da6fc884a5",
+   "skjemanavn": "Meldeskjema for ildsted",
+   "url": "https://dialog.ringerike.kommune.no/dialogue/RKO-72",
+   "kommune": "RINGERIKE KOMMUNE",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "klynge:k:feiing-fyringsanlegg",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "lovpalagt": true,
+     "formal": "Forebygge brann i fyringsanlegg.",
+     "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28"
+    }
+   ]
+  },
+  {
+   "id": "1c94e619-f9a5-4da7-8c79-bbbafb0492df",
+   "skjemanavn": "Sjekkliste/kontrollerklæring for installasjon av ildsted (PDF, 42 kB)",
+   "url": "https://www.rodoy.kommune.no/_f/p2/i46c2c403-739f-4b56-8557-3e41d26a4d6f/meldingsskjema-ildsted.pdf",
+   "kommune": "RØDØY KOMMUNE",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "klynge:k:feiing-fyringsanlegg",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "lovpalagt": true,
+     "formal": "Forebygge brann i fyringsanlegg.",
+     "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28"
+    }
+   ]
+  },
+  {
+   "id": "d38140d8-672a-4d8b-8482-13ea387bdbed",
+   "skjemanavn": "Driftstilskudd til lag og organisasjoner",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=1136&externalId=5061",
+   "kommune": "RINDAL KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturmidler",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "lovpalagt": false,
+     "formal": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "3f75cc67-e089-405d-a72f-4bbcd696b34c",
+   "skjemanavn": "Søknad om utslepp av sanitært og kommunalt avløpsvatn frå hus og hytter",
+   "url": "https://dialog.stad.kommune.no/dialogue/SKO-98",
+   "kommune": "STAD KOMMUNE",
+   "klynge": "k:utslippstillatelse-avlop",
+   "regel": "klynge:k:utslippstillatelse-avlop",
+   "tildelt": [
+    {
+     "id": "avl-utslipp",
+     "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+     "lovpalagt": true,
+     "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+     "hjemmel": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven"
+    }
+   ]
+  },
+  {
+   "id": "1ffa22ec-d221-48df-a12a-110ad16770a2",
+   "skjemanavn": "Forskotering av spelemiddelfond",
+   "url": "https://skjema.orsta.kommune.no/skjema/ORS145/Forskotering_av_spelemiddelfond",
+   "kommune": "ØRSTA KOMMUNE",
+   "klynge": "k:spillemidler",
+   "regel": "tillegg-klynge:k:spillemidler",
+   "tildelt": [
+    {
+     "id": "tl-spillemidler",
+     "tittel": "Spillemidler til idrettsanlegg og nærmiljøanlegg",
+     "lovpalagt": false,
+     "formal": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "b7eb5edb-097d-4c5b-962d-8a39bac81e52",
+   "skjemanavn": "Søknad om salgsbevilling",
+   "url": "https://skjema.tvedestrand.kommune.no/skjema/TVE0017/Sknad_om_salgsbevilling",
+   "kommune": "TVEDESTRAND KOMMUNE",
+   "klynge": "k:salgsbevilling",
+   "regel": "klynge:k:salgsbevilling",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "lovpalagt": true,
+     "formal": "Regulere salg av alkohol i butikk.",
+     "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)"
+    }
+   ]
+  },
+  {
+   "id": "d02b3039-ec21-4548-98c0-4f0209c0b5e8",
+   "skjemanavn": "Søknad om permisjon integreringsprogram og/eller opplæring i norsk",
+   "url": "https://multiform.kf.no/cng/IKTNH/Permisjon_integr_Norsk_AK3",
+   "kommune": "AUSTEVOLL KOMMUNE",
+   "klynge": "k:skole-permisjon",
+   "regel": "klynge:k:skole-permisjon",
+   "tildelt": [
+    {
+     "id": "skole-permisjon",
+     "tittel": "Permisjon fra opplæringen",
+     "lovpalagt": true,
+     "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+     "hjemmel": "opplæringslova § 2-2 fjerde ledd"
+    }
+   ]
+  },
+  {
+   "id": "43eed9eb-1d0f-47b9-9de9-04529001b563",
+   "skjemanavn": "Omsetningsoppgave for alkohol - skjenkebevilling",
+   "url": "https://skjema.no/lom/702440",
+   "kommune": "LOM KOMMUNE",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "klynge:k:alkohol-omsetningsoppgave",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "lovpalagt": true,
+     "formal": "Regulere skjenking av alkohol.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    }
+   ]
+  },
+  {
+   "id": "c9eade16-34d7-4209-841e-2936241e7fe6",
+   "skjemanavn": "Søknad om etablering av flytende badstue i Kittelsbukt ved Arendal gjestehavn",
+   "url": "https://dialog.arendal.kommune.no/dialogue/AKO-88",
+   "kommune": "ARENDAL KOMMUNE",
+   "klynge": "k:tiltak-i-sjo",
+   "regel": "klynge:k:tiltak-i-sjo",
+   "tildelt": [
+    {
+     "id": "havn-tiltak",
+     "tittel": "Tillatelse til tiltak i sjø",
+     "lovpalagt": true,
+     "formal": "Sikre ferdsel og forsvarlig bruk av farvannet.",
+     "hjemmel": "havne- og farvannsloven § 14"
+    }
+   ]
+  },
+  {
+   "id": "c80c0e90-9a07-4f80-908e-58462eaece3e",
+   "skjemanavn": "Skjenkebevilling - søknad om endrede vilkår for én enkelt anledning (når søker allerede har bevilling)",
+   "url": "https://skjema.no/skjaak/702433",
+   "kommune": "SKJÅK KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning",
+   "regel": "klynge:k:skjenkebevilling-enkelt-anledning",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "lovpalagt": true,
+     "formal": "Tillate skjenking ved ett arrangement.",
+     "hjemmel": "alkoholloven § 1-6 andre ledd"
+    }
+   ]
+  },
+  {
+   "id": "cab5cd36-2ebd-440c-832d-f1d276a00efa",
+   "skjemanavn": "Skole - Permisjon fra undervisning - søknad",
+   "url": "https://skjema.no/fitjar/701519",
+   "kommune": "FITJAR KOMMUNE",
+   "klynge": "k:skole-permisjon",
+   "regel": "klynge:k:skole-permisjon",
+   "tildelt": [
+    {
+     "id": "skole-permisjon",
+     "tittel": "Permisjon fra opplæringen",
+     "lovpalagt": true,
+     "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+     "hjemmel": "opplæringslova § 2-2 fjerde ledd"
+    }
+   ]
+  },
+  {
+   "id": "c72c30e1-a091-416f-8f0e-310feeb97e9a",
+   "skjemanavn": "Omsetningsoppgave for alkohol - skjenkebevilling",
+   "url": "https://skjema.no/skjaak/702440",
+   "kommune": "SKJÅK KOMMUNE",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "klynge:k:alkohol-omsetningsoppgave",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "lovpalagt": true,
+     "formal": "Regulere skjenking av alkohol.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    }
+   ]
+  },
+  {
+   "id": "c7f1755f-3f36-43bd-8103-3c363b42f70d",
+   "skjemanavn": "Dispensasjon fra norm om bemanning i barnehage",
+   "url": "https://dialog.nes.kommune.no/dialogue/NKO-95",
+   "kommune": "NES KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:2",
+   "tildelt": [
+    {
+     "id": "bhg-disp-grunnbemanning",
+     "tittel": "Dispensasjon fra grunnbemanningen",
+     "lovpalagt": true,
+     "formal": "Åpne for midlertidige unntak fra bemanningsnormen.",
+     "hjemmel": "bhl § 26; forskrift om pedagogisk bemanning og dispensasjon i barnehager"
+    }
+   ]
+  },
+  {
+   "id": "30fa495f-9d8a-46b1-b99a-de19ff48c508",
+   "skjemanavn": "Egenvurderingsskjema for barnehagene",
+   "url": "https://www.indrefosen.kommune.no/Handlers/Skjema.ashx?skjemaid=9&MId1=5392",
+   "kommune": "INDRE FOSEN KOMMUNE",
+   "klynge": "k:barnehage-plass",
+   "regel": "klynge:k:barnehage-plass",
+   "tildelt": [
+    {
+     "id": "bhg-plass",
+     "tittel": "Barnehageplass",
+     "lovpalagt": true,
+     "formal": "Sikre at barn under skolealder får et barnehagetilbud i kommunen de bor i.",
+     "hjemmel": "bhl § 10 andre ledd, § 16, § 17; forskrift om saksbehandling ved barnehageopptak"
+    }
+   ]
+  },
+  {
+   "id": "df1e432c-82b8-43f1-a76f-3cba9ba2a1d5",
+   "skjemanavn": "Innskriving av nye skoleelever",
+   "url": "https://dialog.rauma.kommune.no/dialogue/RKO-85",
+   "kommune": "RAUMA KOMMUNE",
+   "klynge": "k:skole-innmelding",
+   "regel": "klynge:k:skole-innmelding",
+   "tildelt": [
+    {
+     "id": "skole-plass",
+     "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+     "lovpalagt": true,
+     "formal": "Oppfylle retten og plikten til grunnskoleopplæring på nærskolen.",
+     "hjemmel": "opplæringslova § 2-1, § 2-6"
+    }
+   ]
+  },
+  {
+   "id": "2a35f52c-26e0-41ca-a902-11610db67e8c",
+   "skjemanavn": "Barnehage - kontaktinformasjon og samtykke fra foreldre",
+   "url": "https://skjema.no/stord/701629",
+   "kommune": "STORD KOMMUNE",
+   "klynge": "k:barnehage-plass",
+   "regel": "klynge:k:barnehage-plass",
+   "tildelt": [
+    {
+     "id": "bhg-plass",
+     "tittel": "Barnehageplass",
+     "lovpalagt": true,
+     "formal": "Sikre at barn under skolealder får et barnehagetilbud i kommunen de bor i.",
+     "hjemmel": "bhl § 10 andre ledd, § 16, § 17; forskrift om saksbehandling ved barnehageopptak"
+    }
+   ]
+  },
+  {
+   "id": "53fe61b0-91b3-4d04-9169-7385857ec040",
+   "skjemanavn": "Godkjenning etter miljøretta helsevern – barnehagar, skular og SFO",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL196/Godkjenning_etter_miljretta_helsevern__barnehagar_skular_og_SFO",
+   "kommune": "VOLDA KOMMUNE",
+   "klynge": "k:skole-barnehage-godkjenning-miljo",
+   "regel": "klynge:k:skole-barnehage-godkjenning-miljo",
+   "tildelt": [
+    {
+     "id": "mhv-skole-bhg",
+     "tittel": "Godkjenning av skoler og barnehager (helse og miljø)",
+     "lovpalagt": true,
+     "formal": "Sikre helsemessig forsvarlige skoler og barnehager.",
+     "hjemmel": "forskrift om helse og miljø i barnehager, skoler og SFO § 15"
+    }
+   ]
+  },
+  {
+   "id": "38bf76c5-fd8a-4630-abda-42ac87e35f8a",
+   "skjemanavn": "Ledsagerbevis - søknad",
+   "url": "https://dialog.aukra.kommune.no/dialogue/AKO-24",
+   "kommune": "AUKRA KOMMUNE",
+   "klynge": "k:ledsagerbevis",
+   "regel": "tillegg-klynge:k:ledsagerbevis",
+   "tildelt": [
+    {
+     "id": "tl-ledsagerbevis",
+     "tittel": "Ledsagerbevis",
+     "lovpalagt": false,
+     "formal": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "1be14b18-4f24-4365-8dcc-2ac0c5e36c41",
+   "skjemanavn": "Søknad: Flekkefjord kommunes næringsfond",
+   "url": "https://dialog.flekkefjord.kommune.no/dialogue/FLK-22",
+   "kommune": "FLEKKEFJORD KOMMUNE",
+   "klynge": "k:naeringsfond",
+   "regel": "tillegg:tl-naeringsfond",
+   "tildelt": [
+    {
+     "id": "tl-naeringsfond",
+     "tittel": "Næringsfond og næringstilskudd",
+     "lovpalagt": false,
+     "formal": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "6c851e1a-d139-4bcf-a2da-d957ae41dcb8",
+   "skjemanavn": "Ledsagerbevis - søknad",
+   "url": "https://skjema.no/stord/700903",
+   "kommune": "STORD KOMMUNE",
+   "klynge": "k:ledsagerbevis",
+   "regel": "tillegg-klynge:k:ledsagerbevis",
+   "tildelt": [
+    {
+     "id": "tl-ledsagerbevis",
+     "tittel": "Ledsagerbevis",
+     "lovpalagt": false,
+     "formal": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "531b8f5a-788f-4378-9c69-0860cf6f5898",
+   "skjemanavn": "Vil du bli fritidskontakt?",
+   "url": "https://dialog.sondre-land.kommune.no/dialogue/SLK-48",
+   "kommune": "SØNDRE LAND KOMMUNE",
+   "klynge": "k:stottekontakt",
+   "regel": "klynge:k:stottekontakt",
+   "tildelt": [
+    {
+     "id": "ho-stottekontakt",
+     "tittel": "Støttekontakt",
+     "lovpalagt": true,
+     "formal": "Gi personer en meningsfull fritid.",
+     "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav b"
+    }
+   ]
+  },
+  {
+   "id": "03e5b20a-a405-47cc-8275-bd18a653a3c2",
+   "skjemanavn": "Regionalt miljøtilskudd",
+   "url": "https://skjema.lund.kommune.no/skjema/LUN038/Regionalt_miljtilskudd",
+   "kommune": "LUND KOMMUNE",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "delt:k:landbruk-tilskudd:5",
+   "tildelt": [
+    {
+     "id": "lb-rmp",
+     "tittel": "Regionale miljøtilskudd i jordbruket (RMP)",
+     "lovpalagt": true,
+     "formal": "Redusere miljøbelastningen fra jordbruket.",
+     "hjemmel": "regionale forskrifter om miljøtilskudd fastsatt av statsforvalteren (utenfor korpus)"
+    }
+   ]
+  },
+  {
+   "id": "0438f5c6-a357-4e3d-a698-08e73d88cacc",
+   "skjemanavn": "Søknad om dispensasjon fra krav til norm for personale i barnehage",
+   "url": "https://skjema.porsgrunn.kommune.no/skjema/POR0099/Sknad_om_dispensasjon_fra_krav_til_norm_for_personale_i_barnehage",
+   "kommune": "PORSGRUNN KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:4",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "lovpalagt": true,
+     "formal": "Åpne for midlertidige unntak fra kompetansekravene.",
+     "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2, § 3"
+    },
+    {
+     "id": "bhg-disp-pedagognorm",
+     "tittel": "Dispensasjon fra pedagognormen",
+     "lovpalagt": true,
+     "formal": "Åpne for midlertidige unntak fra pedagognormen.",
+     "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager"
+    },
+    {
+     "id": "bhg-disp-grunnbemanning",
+     "tittel": "Dispensasjon fra grunnbemanningen",
+     "lovpalagt": true,
+     "formal": "Åpne for midlertidige unntak fra bemanningsnormen.",
+     "hjemmel": "bhl § 26; forskrift om pedagogisk bemanning og dispensasjon i barnehager"
+    }
+   ]
+  },
+  {
+   "id": "016a19b4-d7f0-4bf4-a7b4-6665dc7f2e53",
+   "skjemanavn": "Kulturmidlar til frivillige lag og organisasjonar",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL038/Kulturmidlar_til_frivillige_lag_og_organisasjonar_",
+   "kommune": "VOLDA KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturmidler",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "lovpalagt": false,
+     "formal": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "ccc6b73f-6ba3-4e4b-8e15-35dd7a81d1e1",
+   "skjemanavn": "Søknad om tillatelse til salg og oppbevaring av fyrverkeri",
+   "url": "https://skjema.porsgrunn.kommune.no/skjema/POR0128/Sknad_om_tillatelse_til_salg_og_oppbevaring_av_fyrverkeri",
+   "kommune": "PORSGRUNN KOMMUNE",
+   "klynge": "k:fyrverkeri-handel",
+   "regel": "klynge:k:fyrverkeri-handel",
+   "tildelt": [
+    {
+     "id": "brann-fyrverkeri-handel",
+     "tittel": "Tillatelse til handel med og oppbevaring av fyrverkeri",
+     "lovpalagt": true,
+     "formal": "Sikre trygg handel med fyrverkeri.",
+     "hjemmel": "forskrift om fyrverkeri og pyrotekniske varer § 9-2"
+    }
+   ]
+  },
+  {
+   "id": "55008cae-9f83-404d-a97d-0aaa726690ed",
+   "skjemanavn": "Søknad om fritak for eiendomsskatt",
+   "url": "https://dialog.eidsvoll.kommune.no/dialogue/EKO-75",
+   "kommune": "EIDSVOLL KOMMUNE",
+   "klynge": "k:eiendomsskatt-fritak",
+   "regel": "klynge:k:eiendomsskatt-fritak",
+   "tildelt": [
+    {
+     "id": "eskatt-fritak",
+     "tittel": "Fritak for eiendomsskatt",
+     "lovpalagt": false,
+     "formal": "Frita eiendommer kommunestyret har valgt å frita.",
+     "hjemmel": "eigedomsskattelova § 7"
+    }
+   ]
+  },
+  {
+   "id": "35398e79-a3d6-49f6-86b8-d78dd6bdaab9",
+   "skjemanavn": "Søknad om permisjon fra pliktig undervisning i grunnskolen",
+   "url": "https://dialog.stor-elvdal.kommune.no/dialogue/SEK-13",
+   "kommune": "STOR-ELVDAL KOMMUNE",
+   "klynge": "k:skole-permisjon",
+   "regel": "klynge:k:skole-permisjon",
+   "tildelt": [
+    {
+     "id": "skole-permisjon",
+     "tittel": "Permisjon fra opplæringen",
+     "lovpalagt": true,
+     "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+     "hjemmel": "opplæringslova § 2-2 fjerde ledd"
+    }
+   ]
+  },
+  {
+   "id": "63422398-0230-4678-b6e6-befd4b9eec7d",
+   "skjemanavn": "Fyringsanlegg - registrering",
+   "url": "https://skjema.no/hol/702237",
+   "kommune": "HOL KOMMUNE",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "klynge:k:feiing-fyringsanlegg",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "lovpalagt": true,
+     "formal": "Forebygge brann i fyringsanlegg.",
+     "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28"
+    }
+   ]
+  },
+  {
+   "id": "5b2ce86a-956d-4c85-be38-eea857fe4fcf",
+   "skjemanavn": "Voksenopplæring - Spesialundervisning (KF-225)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=623&externalId=5516&languageCode=nb",
+   "kommune": "GRATANGEN KOMMUNE",
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "regel": "delt:k:skole-spesialundervisning-ppt:0",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "lovpalagt": true,
+     "formal": "Gi voksne uten fullført grunnskole forberedende opplæring.",
+     "hjemmel": "opplæringslova § 18-2, § 19-5"
+    }
+   ]
+  },
+  {
+   "id": "fb4ef0b9-f111-4265-ad3e-a0e4acc98a24",
+   "skjemanavn": "Innmelding skole",
+   "url": "https://skjema.kf.no/more/wizard/wizard.jsp?wizardid=227&ouref=5630",
+   "kommune": "BERLEVÅG KOMMUNE",
+   "klynge": "k:skole-innmelding",
+   "regel": "klynge:k:skole-innmelding",
+   "tildelt": [
+    {
+     "id": "skole-plass",
+     "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+     "lovpalagt": true,
+     "formal": "Oppfylle retten og plikten til grunnskoleopplæring på nærskolen.",
+     "hjemmel": "opplæringslova § 2-1, § 2-6"
+    }
+   ]
+  },
+  {
+   "id": "0fe01eea-e6dd-41a1-9735-84ea66dec141",
+   "skjemanavn": "Søknadsskjema om midlertidig dispensasjon fra norskferdigheter for personer med utenlandske yrkeskvalifikasjoner som styrer eller pedagogisk leder",
+   "url": "https://skjema.no/stavanger/1103_354",
+   "kommune": "STAVANGER KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:3",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "lovpalagt": true,
+     "formal": "Åpne for midlertidige unntak fra kompetansekravene.",
+     "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2, § 3"
+    }
+   ]
+  },
+  {
+   "id": "a559dcd3-bd12-41fa-9826-f4a903b9fde0",
+   "skjemanavn": "Søknad om sanitærabonnement-avløp",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=3651&externalId=1566",
+   "kommune": "SURNADAL KOMMUNE",
+   "klynge": "k:va-tilknytning",
+   "regel": "klynge:k:va-tilknytning",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "lovpalagt": true,
+     "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+     "hjemmel": "vass- og avløpsanleggslova § 7, § 8; pbl § 27-1, § 27-2"
+    }
+   ]
+  },
+  {
+   "id": "fda8d650-84ba-4733-9f91-ba801bdaab68",
+   "skjemanavn": "Parkeringtillatelse for forflytningshemmede",
+   "url": "https://dialog.grong.kommune.no/dialogue/GKO-48",
+   "kommune": "GRONG KOMMUNE",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "klynge:k:parkering-forflytningshemmede",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "lovpalagt": true,
+     "formal": "Gi personer med nedsatt gangfunksjon tilgang til parkering.",
+     "hjemmel": "forskrift om parkering for forflytningshemmede § 3, § 5"
+    }
+   ]
+  },
+  {
+   "id": "68e31e8e-d911-4373-959a-f36ad6932a00",
+   "skjemanavn": "Søk om utslippstillatelse - Avlopnorge.no",
+   "url": "https://avlopnorge.no/soknad-om-utslippstillatelse/",
+   "kommune": "NESNA KOMMUNE",
+   "klynge": "k:utslippstillatelse-avlop",
+   "regel": "klynge:k:utslippstillatelse-avlop",
+   "tildelt": [
+    {
+     "id": "avl-utslipp",
+     "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+     "lovpalagt": true,
+     "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+     "hjemmel": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven"
+    }
+   ]
+  },
+  {
+   "id": "ee899105-5849-4794-91bd-50464f7d2586",
+   "skjemanavn": "Søknad om utslipp av sanitært avløpsvann fra hus og hytter",
+   "url": "https://skjema.sortland.kommune.no/skjema/SLK176/Sknad_om_utslipp_av_sanitrt_avlpsvann_fra_hus_og_hytter",
+   "kommune": "SORTLAND KOMMUNE / SUORTTÁ SOUHKAN",
+   "klynge": "k:utslippstillatelse-avlop",
+   "regel": "klynge:k:utslippstillatelse-avlop",
+   "tildelt": [
+    {
+     "id": "avl-utslipp",
+     "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+     "lovpalagt": true,
+     "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+     "hjemmel": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven"
+    }
+   ]
+  },
+  {
+   "id": "dff04742-8c89-4113-a706-1d47d33bf6f3",
+   "skjemanavn": "Grunnskuleopplæring vaksen - ordinær",
+   "url": "https://skjema.sande.kommune.no/skjema/SAN040/Grunnskuleopplring_vaksen__ordinr",
+   "kommune": "SANDE KOMMUNE",
+   "klynge": "k:voksen-grunnskole",
+   "regel": "klynge:k:voksen-grunnskole",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "lovpalagt": true,
+     "formal": "Gi voksne uten fullført grunnskole forberedende opplæring.",
+     "hjemmel": "opplæringslova § 18-2, § 19-5"
+    }
+   ]
+  },
+  {
+   "id": "4fb32336-7b7e-47c1-8023-7ec25d97ad80",
+   "skjemanavn": "Høring - Offentlig ettersyn av reguleringsplanforslag for Nordbyveien 1",
+   "url": "https://skjema.no/nordrefollo/NFK199",
+   "kommune": "NORDRE FOLLO KOMMUNE",
+   "klynge": "k:horingssvar",
+   "regel": "klynge:k:horingssvar",
+   "tildelt": [
+    {
+     "id": "pbl-medvirkning",
+     "tittel": "Medvirkning og innspill i planprosesser",
+     "lovpalagt": true,
+     "formal": "Sikre at innbyggere kan påvirke planene.",
+     "hjemmel": "pbl § 5-1, § 5-2"
+    }
+   ]
+  },
+  {
+   "id": "de4e942f-d50a-4154-8e22-10111ad3204e",
+   "skjemanavn": "Søknadsskjema omsorgstjenester (PDF, 225 kB)",
+   "url": "https://www.rodoy.kommune.no/_f/p2/i66b45f64-831a-4708-90e7-a3f231067a6b/soknadsskjema.pdf",
+   "kommune": "RØDØY KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "lovpalagt": true,
+     "formal": "Gi nødvendig helsehjelp i hjemmet.",
+     "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1a"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "lovpalagt": true,
+     "formal": "Gi hjelp til daglige gjøremål.",
+     "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav b; forskrift om egenandel § 8–§ 10"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,916 @@
+{
+ "agent": "A2",
+ "vurderinger": [
+  {
+   "id": "mhv-kjoletarn",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om miljørettet helsevern § 11c gir meldeplikt «ved første gangs oppstart» og femårlig vurdering; dekker tjenesten. Lovgrunnlaget folkehelseloven § 10 kunne vært nevnt, men er ikke avgjørende."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel for kommunen (fhl. § 8 tredje ledd og § 10 gir bare departementet forskriftsmyndighet). Unntaket i § 11c tredje ledd er snevert faglig skjønn."
+   },
+   "d_formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Resultatet «Registrering og tilsyn» beskriver kommunens aktivitet, ikke hva virksomheten får (mottatt melding, eventuelt unntak fra femårskravet eller krav om ny vurdering). Målgruppen utelater luftskrubbere; pliktsubjektet er «Virksomheter med kjøletårn og luftskrubbere»."
+   }
+  },
+  {
+   "id": "bhg-tilrettelegging",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "bhl. § 37: kommunen «skal sikre» et egnet individuelt tilrettelagt tilbud og «fatter vedtak». Riktig og tilstrekkelig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen heimel for lokal forskrift. Uforholdsmessig byrde-vurderingen er en rettslig standard, ikke lokalt politisk skjønn."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål og målgruppe stemmer med § 37. Resultatet burde vært formulert som vedtak om tilrettelagt tilbud (§ 37 andre ledd), men beskriver et tilbud, ikke en aktivitet."
+   }
+  },
+  {
+   "id": "ho-svangerskap",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "hol. § 3-2 første ledd nr. 2 «Svangerskaps- og barselomsorgstjenester» og andre ledd (jordmor) er riktig og i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen heimel for lokal forskrift om vilkår eller innhold."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Kontroller og barseloppfølging er et tilbud; målgruppen gravide og foreldre er riktig."
+   }
+  },
+  {
+   "id": "ho-avlastning",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "hol. § 3-6 første ledd nr. 2 (avlastningstiltak) og pbrl. § 2-8 (kan «kreve at ... treffer vedtak») er riktig og dekker rettskravet."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel; kommunen avgjør art og omfang av avlastning etter skjønn. Merk at feltet lokalt_skjonn er tomt selv om nivået er lokalt_skjonn."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, vedtak og målgruppe (personer med særlig tyngende omsorgsarbeid) stemmer med § 3-6 og pbrl. § 2-8."
+   }
+  },
+  {
+   "id": "lb-drenering",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "§ 12 gir bare kompetanse («Vedtak om tilskudd fattes av kommunen»). Vilkårene i § 3 (hvem, plan, påbegynt tiltak) og satsen i § 4 mangler, og de er sentrale for avgjørelsen."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Satsene er nasjonale (§ 4) og forskriften har ingen heimel for lokal forskrift."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet samsvarer med § 1 (økt kvalitet på jord, mindre erosjon og avrenning). Tilskudd er en ytelse. Målgruppen er riktig i hovedsak, men § 3 sier eier eller leier (foretak)."
+   }
+  },
+  {
+   "id": "vilt-fellingstillatelse",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "viltressursloven § 42 første ledd: «Jakt på elg, hjort eller rådyr krever fellingstillatelse fra kommunen». Hjorteviltforskriften (2016) gir tildelingsreglene (§§ 18, 20). Den står i kraft i korpuset, men er hjemlet i viltloven, og overgangsforskriften 2026/1158 kan ikke kontrolleres der. Paragraf bør angis."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Loven pålegger ikke kommunen å åpne for jakt, men der tjenesten finnes, er lokal forskrift om åpning (forskriften § 5) og minsteareal (§ 6) påkrevd. Med betinget satt er påkrevd forsvarlig."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Fellingstillatelse til godkjente vald er riktig resultat og målgruppe; formålet samsvarer med § 42 tredje ledd og forskriften § 1."
+   }
+  },
+  {
+   "id": "bhg-spesped",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "bhl. § 31 (rett, kommunen skal oppfylle) og § 34 (sakkyndig vurdering) er riktig. § 35 om vedtakets innhold bør tilføyes, men retten og plikten er dekket."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen heimel for lokal forskrift."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen samsvarer med § 31 («under opplæringspliktig alder», også barn som ikke går i barnehage); enkeltvedtak er riktig."
+   }
+  },
+  {
+   "id": "lb-vernskog",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "skogbrukslova § 11 gjelder generell meldeplikt kommunen kan vedta. Vernskog følger av § 12: «Statsforvaltaren kan gi forskrift om at skog skal vere vernskog», og meldeplikten står i den forskriften. «Forskrift om miljøtiltak i skogbruket» er en tilskuddsforskrift uten betydning her."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "Vilkårene settes i regionale vernskogforskrifter fra statsforvalteren og varierer etter område. Kommunen behandler meldingen etter skjønn innenfor rammen. «Nasjonalt lik» er misvisende; det er ingen kommunal forskriftsheimel.",
+    "foreslatt_niva": "lokalt_skjonn"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål og målgruppe er dekkende (skogeiere i vernskog). Resultatet er klarert hogst etter melding."
+   }
+  },
+  {
+   "id": "skole-voksne",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "§ 18-2 (rett) er riktig, men kommunens ansvar i § 28-1 («Kommunen skal oppfylle retten til grunnskoleopplæring og førebuande opplæring for vaksne») mangler. § 19-5 om tilrettelegging er ikke sentral for tildelingen."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "§ 20-3 gjelder ordensreglar om «orden og oppførsel». Det er ikke heimel for lokal forskrift om vilkår for tildeling eller innholdet i opplæringen.",
+    "foreslatt_niva": "nasjonalt_lik"
+   },
+   "d_formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Målgruppen er for snever. Retten gjelder alle som «treng førebuande opplæring i fag eller i grunnleggjande ferdigheiter», også de med fullført grunnskole (for eksempel ny opplæring etter sykdom). Formålet gjentar bare aktiviteten."
+   }
+  },
+  {
+   "id": "ho-stottekontakt",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "hol. § 3-2 første ledd nr. 6 bokstav b er riktig for kommunens plikt. Resultatet er et vedtak, men rettskravsgrunnlaget pbrl. § 2-1 a andre ledd mangler, og det er vedtakshjemmelen for individuelle helse- og omsorgstjenester. Andre mastere (hjemmesykepleie, BPA) tar den med."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen lokal forskriftsheimel (§ 3-2 a gjelder bare langtidsopphold). Kommunen har reelt skjønn over form og omfang."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vedtak om støttekontakt er riktig resultat. Målgruppen er dekkende."
+   }
+  },
+  {
+   "id": "alk-ambulerende",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "alkoholloven § 4-5 gir kommunestyret adgang til å gi ambulerende bevilling for sluttet selskap. Generelle regler i § 1-7 og § 1-7a følger av sammenhengen."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "§ 4-4 andre ledd lar kommunestyret «generelt for kommunen» innskrenke eller utvide skjenketiden, vanligvis i lokal forskrift. Det regulerer innholdet i bevillingen."
+   },
+   "d_formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Målgruppen er feil. Ambulerende bevilling er ikke knyttet til person eller skjenkested; det er arrangøren av det sluttede selskapet som søker om å bruke den for en enkelt anledning. Resultatet bør være godkjenning av skjenking for en anledning, ikke «Ambulerende bevilling»."
+   }
+  },
+  {
+   "id": "pbl-dispensasjon",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "pbl. § 19-1 (søknad, varsling) og § 19-2 (vilkår, «Fordelene ... klart større enn ulempene») er riktig og tilstrekkelig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel. Utfallet styres av planene det dispenseres fra og av kommunens «kan»-skjønn. Gebyret er riktig plassert i lokal_pris."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vedtak om dispensasjon; målgruppe og formål er dekkende."
+   }
+  },
+  {
+   "id": "renovasjon",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "forurensningsloven § 30 («Kommunen skal sørge for innsamling av husholdningsavfall») og § 34 (gebyr) er riktig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "§ 30 andre og tredje ledd: kommunen «kan gi forskrifter» om innsamlingsområde, sortering, oppbevaring og transport. Det regulerer innholdet. Gebyret er riktig plassert i lokal_pris."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Abonnement og tømming er en ytelse; husholdninger er riktig målgruppe, men gebyrpliktig er eieren (§ 34 fjerde ledd). Merk: området «Vann og avløp» er feilplassert (avfall)."
+   }
+  },
+  {
+   "id": "mhv-stoy",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "folkehelseloven § 9 er opphevet i korpuset (overskrift «(Opphevet)»). Tilsynsplikten står nå i § 7 a: «Kommunen skal føre tilsyn med virksomhet og eiendom». Kravet i § 8 og gransking i § 13 mangler. Bare § 14 (retting) er riktig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen kommunal forskriftsheimel. Kommunen har reelt skjønn («kan pålegge», risikobasert prioritering i § 7 a) og bruker ofte egne støyretningslinjer."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Et eventuelt pålegg om retting er et vedtak. Målgruppen (entreprenører som pliktsubjekt) er forsvarlig, men berørte naboer er de som får hjelp."
+   }
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "bhl. §§ 19 a–19 c og finansieringsforskriften § 1 er riktige. Den gamle forskriften (2015/1166) oppheves 31.12.2026 etter § 25, så det er riktig å vise til begge i overgangen. bhl. § 19 (rett til tilskudd med etableringsgodkjenning) bør tilføyes."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Finansieringsforskriften § 1: «Kommunen gir forskrift om satser for beregning av grunntilskudd». Satsen er innholdet i ytelsen, ikke egenbetaling, så påkrevd er riktig (fra tilskuddsåret 2027)."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet om likebehandling samsvarer med § 19 a sjuende ledd og § 19 tredje ledd. Resultatet bør også nevne pensjons- og eiendomstilskudd (§§ 19 b, 19 c). Målgruppen er private barnehager med rett til tilskudd."
+   }
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "hol. § 3-1 (ansvar for «rusmiddelproblem») og § 3-2 andre ledd (psykolog) er riktig. Resultatet sier «vedtak om tjenester», men pbrl. § 2-1 a andre ledd mangler, og den er vedtakshjemmelen for individuelle tjenester."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel; kommunen organiserer tilbudet etter skjønn."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Tilbud og vedtak; målgruppen samsvarer med § 3-1 andre ledd."
+   }
+  },
+  {
+   "id": "ho-hjelpemidler",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Hjemmelen er markert «(usikker)», og den sentrale bestemmelsen mangler: forskrift om habilitering, rehabilitering og koordinator § 9: «Kommunen skal sørge for formidling av nødvendige hjelpemidler». hol. § 3-2 nr. 5 gir bare et indirekte grunnlag."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel. Kommunen har skjønn over utvalg og varighet, og grensen mot Nav (folketrygdloven) er ikke lovfestet i kommuneloven."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Utlån av hjelpemiddel er en ytelse; målgruppen med midlertidig behov er riktig avgrenset."
+   }
+  },
+  {
+   "id": "ho-hjemmesykepleie",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "hol. § 3-2 første ledd nr. 6 bokstav a («helsetjenester i hjemmet») og pbrl. § 2-1 a er riktig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel (§ 3-2 a gjelder langtidsopphold). Tildelingskriterier og omfang er kommunalt skjønn."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vedtak er riktig. Målgruppen «Personer som oppholder seg i kommunen» er virkeområdet i § 3-1 og er vid, men sammen med formålet (nødvendig helsehjelp) er den dekkende."
+   }
+  },
+  {
+   "id": "ho-vaksine",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "smittevernloven § 3-8 første ledd: «Kommunen skal tilby befolkningen dette programmet». Forskrift om nasjonalt vaksinasjonsprogram § 2 utfyller. Riktig og i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Programmet fastsettes nasjonalt (§ 3, FHI-retningslinjer); ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vaksine er en ytelse. Målgruppen bør også nevne gravide (kikhostevaksine, forskriften § 4 a) og voksenvaksinasjon (§ 5), men «risikogrupper» dekker det meste."
+   }
+  },
+  {
+   "id": "mhv-klage",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "folkehelseloven § 9 er opphevet i korpuset. Tilsyn og enkeltvedtak er nå hjemlet i § 7 a. §§ 13 og 14 er riktige; § 8 (kravet om helsemessig forsvarlig drift) bør med. Forskriften er oppgitt uten paragraf."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "Samme struktur som mhv-stoy, som er satt til lokalt_skjonn: kommunen prioriterer tilsyn etter helserisiko (§ 7 a) og «kan» pålegge retting etter en forholdsmessighetsvurdering. De to masterne er inkonsistente; lokalt_skjonn passer best for begge.",
+    "foreslatt_niva": "lokalt_skjonn"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Undersøkelse og eventuelt pålegg om retting; målgruppen «Alle innbyggere» er riktig for klageadgangen."
+   }
+  },
+  {
+   "id": "lb-smil",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "§ 8 gir bare vedtakskompetanse og plikt til prioriteringsretningslinjer. Vilkårene for tilskudd (hvem, hvilke tiltak) i forskriftens øvrige paragrafer mangler, og de er sentrale for avgjørelsen."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "§ 8 andre ledd: «Kommunen skal fastsette overordnede retningslinjer for prioritering». Det er retningslinjer, ikke forskrift, så det er lokalt skjønn. Begrepet «tiltaksstrategi» er utdatert, og styres_av_lokal_plan burde vurderes satt."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, tilskudd og målgruppe er dekkende."
+   }
+  },
+  {
+   "id": "pbl-tillatelse",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Den sentrale vedtaksparagrafen pbl. § 21-4 mangler: kommunen «skal ... gi tillatelse dersom tiltaket ikke er i strid med» plan og regelverk. Den gir også grunnlag for rammetillatelse (fjerde ledd). § 20-1 (hvilke tiltak) mangler også. § 20-3 gjelder bare krav til ansvarlige foretak."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel for vilkår. Kommuneplan og reguleringsplaner styrer utfallet, og styres_av_lokal_plan er satt."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Ett-trinns- eller rammetillatelse er riktig resultat; målgruppen tiltakshavere er riktig."
+   }
+  },
+  {
+   "id": "ho-helsestasjon",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "hol. § 3-2 første ledd nr. 1 bokstav b («helsestasjonstjeneste») og forskrift om helsestasjons- og skolehelsetjenesten (2018/1584) er riktig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nasjonalt regulert innhold; ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Konsultasjoner og oppfølging er et tilbud; målgruppen er riktig."
+   }
+  },
+  {
+   "id": "seksjonering",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "De sentrale bestemmelsene mangler: § 7 («En søker har krav på tillatelse ... dersom») og § 12 (kommunens behandling: avvisning eller avslag). § 11 gjelder bare innholdet i søknaden."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "Begrunnelsen er bare gebyret (§ 15), som hører til lokal_pris og ikke skal trekke nivået opp. Vilkårene i § 7 er nasjonale, og søkeren har «krav på tillatelse»; kommunen har ikke reelt skjønn.",
+    "foreslatt_niva": "nasjonalt_lik"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Seksjoneringsvedtak og tinglysing er riktig resultat; målgruppen bør presiseres til hjemmelshaver (§ 11)."
+   }
+  },
+  {
+   "id": "alk-salg",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "alkoholloven § 1-7 (kommunal bevilling) og § 3-1 er riktige. § 3-1 b gjelder salg av drikk tilvirket i egen virksomhet; merkelappen «gårdssalg» er unøyaktig. Skjønnsgrunnlaget i § 1-7 a kunne vært tatt med."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "§ 3-7 andre ledd lar kommunestyret innskrenke eller utvide salgstiden generelt for kommunen, vanligvis i lokal forskrift. Det gjelder innholdet. I tillegg kommer fritt skjønn om antall bevillinger og den alkoholpolitiske handlingsplanen (§ 1-7 d)."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Salgsbevilling er riktig. Varigheten følger av § 1-6 («inntil fire år»). Målgruppen er riktig."
+   }
+  },
+  {
+   "id": "ho-fastlege",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "hol. § 3-2 første ledd nr. 4 og tredje ledd og fastlegeforskriften er riktig. Fastlegeforskriften 2025/2405 står med ikraftstatus «ukjent» i korpuset. Rettighetsgrunnlaget pbrl. § 2-1 c bør tilføyes, men kommunens plikt er dekket."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nasjonal regulering; ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Fastlege på liste er en ytelse. Målgruppen er alle som er registrert bosatt."
+   }
+  },
+  {
+   "id": "sos-radgivning",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "sotjl. § 17: «Kommunen skal gi opplysning, råd og veiledning som kan bidra til å løse eller forebygge sosiale problemer». Riktig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Råd og veiledning er tilbudet; gjeldsrådgivning er etablert forvaltningspraksis under § 17. Målgruppen er riktig."
+   }
+  },
+  {
+   "id": "sos-kvp",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "§ 29 (vilkår) er riktig, men kommunens plikt til å iverksette (§ 31, «senest innen seks måneder») og retten til kvalifiseringsstønad (§ 35) mangler. Stønaden står i resultatet, så § 35 er sentral."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nasjonale vilkår og satser (§ 35 andre ledd); ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vedtak om program og stønad er riktig. Målgruppen mangler vilkåret «ingen eller svært begrensede ytelser til livsopphold» i § 29, men alder og arbeidsevne er riktig."
+   }
+  },
+  {
+   "id": "int-intro",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "§ 8 (målgruppe) og § 12 (ansvar og vedtak) er riktige, men resultatet omfatter stønad, og retten til introduksjonsstønad står i § 19 («Deltagere ... har rett til introduksjonsstønad»), som mangler."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nasjonalt regulert; ingen lokal forskriftsheimel for vilkår eller innhold."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vedtak om program og stønad er riktig. Målgruppen er i loven «innvandrere» med oppholdstillatelse etter § 9 (ikke bare flyktninger), og § 8 andre ledd gir unntak fra kravet om bosetting etter avtale. Det er en forenkling, men ikke vesentlig feil."
+   }
+  },
+  {
+   "id": "skole-fritak-opplaering",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskrifta § 1-10 og § 1-11 er de riktige bestemmelsene for fritak fra framandspråk og sidemål på 8. til 10. trinn, og de er i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Fritakene følger direkte av nasjonal forskrift; ingen lokal variasjon."
+   },
+   "d_formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Fritaket gjelder elever med samisk, kvensk eller finsk, tegnspråk eller særskild språkopplæring, ikke «elever med særlige behov». Det inntrer automatisk («er fritatt»), så det treffes ikke vedtak om fritak. Både målgruppe og resultat er feil."
+   }
+  },
+  {
+   "id": "skole-ito",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "opplæringslova § 11-6 (rett) og § 11-7 (sakkyndig vurdering og vedtak) er riktige og i kraft; kommunens ansvar følger av § 28-1."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Enkeltvedtak, målgruppe og formål samsvarer med § 11-6."
+   }
+  },
+  {
+   "id": "krisesenter",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "krisesenterlova § 2: «Kommunen skal sørgje for eit krisesentertilbod». § 3 gir individuell tilrettelegging. Riktig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Lovfastsatt minimumsinnhold (§ 2 andre ledd); ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Rådgivning, botilbud og oppfølging samsvarer med § 2 andre ledd; målgruppen er riktig."
+   }
+  },
+  {
+   "id": "ho-bpa",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "hol. § 3-8 og pbrl. § 2-1 d er riktige og tilstrekkelige."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "Vilkårene for retten er nasjonale, men kommunen fastsetter omfanget av assistansen etter skjønn. Ved 25–32 timer kan kommunen avslå hvis organiseringen gir «vesentlig økt kostnad for kommunen» (pbrl. § 2-1 d fjerde ledd). Det er samme type skjønn som i støttekontakt og hjemmesykepleie, som er satt til lokalt_skjonn.",
+    "foreslatt_niva": "lokalt_skjonn"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vedtak om BPA er riktig; målgruppen samsvarer med § 2-1 d (under 67 år, langvarig og stort behov)."
+   }
+  },
+  {
+   "id": "va-tilknytning",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "vass- og avløpsanleggslova § 7 og § 8 (leveringsplikt ved tilknytning) og pbl. §§ 27-1 og 27-2 (tilknytningsplikt) er riktige og i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Loven gir heimel for lokal forskrift om bruk av vann (§ 7 tredje ledd), krav til påslipp (§ 8 tredje ledd) og unntak fra forbudet mot kvernet matavfall (§ 9). Det gjelder innholdet i abonnementet. Gebyret (§ 4) er riktig plassert i lokal_pris."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Tilknytning og abonnement; eiere er riktig målgruppe (§ 4 andre ledd)."
+   }
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskrifta § 9-34 tredje ledd: «Kommunen eller fylkeskommunen avgjer kva slags tilretteleggingstiltak». Riktig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nasjonal regel; ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vedtak om tilrettelegging; målgruppen er elever (privatister er ikke relevant i grunnskolen)."
+   }
+  },
+  {
+   "id": "bhg-plass",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "bhl. § 10 andre ledd (plikt), § 16 (rett) og § 17 (samordnet opptak) samt forskrift om saksbehandling ved barnehageopptak er riktige."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Loven gir kommunen heimel til å gi forskrift om åpningstider (§ 20 a) og høyere bemanning (§ 26 andre ledd). Det gjelder innholdet i plassen. Søknadsfrist og opptakskriterier er i tillegg lokalt skjønn."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Plass, endring og oppsigelse samsvarer med § 16. Rettighetshaveren er barnet, men å rette tilbudet til foreldrene er forsvarlig."
+   }
+  },
+  {
+   "id": "bhg-driftsgodkjenning",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "bhl. § 14 a (driftsgodkjenning) og forskrift om familiebarnehager (§ 14 fjerde ledd) er riktige."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Lokal forskrift etter § 20 a og § 26 andre ledd setter krav til driften som godkjenningen må respektere. I tillegg kan kommunen sette krav om antall barn, alder og oppholdstid (§ 14 a andre ledd)."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Driftsgodkjenning; målgruppen barnehageeiere er riktig (gjelder både kommunale og private)."
+   }
+  },
+  {
+   "id": "lb-omdisponering",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "jordlova § 9 er riktig. Kommunens kompetanse følger av delegering fra departementet («Departementet kan ... gi dispensasjon»), og delegeringsgrunnlaget burde vært nevnt."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "§ 9 andre ledd gir kommunen et vidt skjønn («i særlege høve», «samla vurdering») og krever at det tas «omsyn til godkjende planar». Lokale planer og skjønn påvirker utfallet direkte.",
+    "foreslatt_niva": "lokalt_skjonn"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Samtykke eller dispensasjon til omdisponering; eiere er riktig målgruppe."
+   }
+  },
+  {
+   "id": "lb-driveplikt",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "jordlova § 8 a er riktig; kompetansen er delegert fra departementet, og delegeringsgrunnlaget bør nevnes."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "«kan etter søknad gi fritak», med lokale momenter som behovet for tilleggsjord i området og søkerens livssituasjon. Det er reelt skjønn, på linje med andre «kan»-vedtak i utvalget som er satt til lokalt_skjonn.",
+    "foreslatt_niva": "lokalt_skjonn"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vedtak om fritak og målgruppe er riktig. Formålet beskriver driveplikten, ikke fritaket, men det er akseptabelt."
+   }
+  },
+  {
+   "id": "skole-fritak-livssyn",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "opplæringslova § 14-6 er riktig og i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten følger direkte av loven; ingen lokal variasjon."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Fritaket inntrer etter «skriftleg melding» uten grunngiving, så resultat og målgruppe er riktige."
+   }
+  },
+  {
+   "id": "brann-feiing",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om brannforebygging § 17 («Kommunen skal sørge for at røykkanaler ... blir feiet ved behov») er dekkende, og § 6 gir eierens meldeplikt. Lovgrunnlaget brann- og eksplosjonsvernloven § 11 første ledd bokstav h burde vært nevnt. § 28 andre ledd gjelder gebyr."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Hyppigheten «ved behov» avgjøres etter kommunal risikovurdering, som er reelt skjønn. Den lokale gebyrforskriften (§ 28 andre ledd) hører til lokal_pris og trekker ikke nivået opp."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Feiing og tilsyn er en ytelse; målgruppen er riktig."
+   }
+  },
+  {
+   "id": "ho-tuberkulose",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Bare «tuberkuloseforskriften» uten paragraf, og ingen ELI er funnet, selv om forskriften (2009/205) finnes i korpuset. Sentrale bestemmelser: § 2-1 (kontrollprogram), § 3-1 (undersøkelsesplikt), § 4-1 (kommunens ansvar) og § 4-9 (gratis). Lovgrunnlaget i smittevernloven mangler også."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nasjonale kriterier; programmet tilpasses lokale forhold, men det er ingen forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Undersøkelse og oppfølging; målgruppen samsvarer i hovedsak med § 3-1 (også helsepersonell og andre med opphold i høyforekomstland)."
+   }
+  },
+  {
+   "id": "mhv-skole-bhg",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger § 15 («skal virksomheten være godkjent av kommunen») er riktig. Lovgrunnlaget fhl. § 10 kan tilføyes."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nasjonale krav; ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Godkjenning; målgruppen bør også omfatte SFO, men er dekkende."
+   }
+  },
+  {
+   "id": "bhg-etablering",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "bhl. § 14 er riktig og i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "§ 14 første ledd: kommunen «kan godkjenne» og «skal legge vekt på behovet for nye barnehageplasser og barnehagestrukturen i kommunen». Det er reelt lokalt skjønn. Vilkår kan settes etter andre ledd."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet samsvarer med § 19 første ledd (etableringsgodkjenning gir rett til tilskudd); vedtak og målgruppe er riktig."
+   }
+  },
+  {
+   "id": "vigsel",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "ekteskapsloven § 12 første ledd bokstav b og forskrift om kommunale vigsler § 1 («Kommunen skal ha et tilgjengelig vigselstilbud») er riktige."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen bestemmer tid og sted innenfor kravet om å «dekke etterspørselen». Det er reelt skjønn. Betaling (§§ 2–4) er pris og bør flyttes til lokal_pris, ikke begrunne nivået."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vigsel er en ytelse; målgruppen er riktig."
+   }
+  },
+  {
+   "id": "matr-klarlegging",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "matrikkellova § 17 er riktig og i kraft."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "Matrikkelforskriften § 18 tredje ledd lar kommunestyret vedta at fristen «ikke løper i en bestemt tid om vinteren». Det er en saksbehandlingsfrist, ikke vilkår eller innhold. Gebyret (§ 32) er pris.",
+    "foreslatt_niva": "nasjonalt_lik"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Matrikkelført grense; målgruppen er heimelshavere (eier eller fester) og offentlige organer etter § 17."
+   }
+  },
+  {
+   "id": "matr-arealoverforing",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "matrikkellova § 15 er riktig. Paragrafen forutsetter «løyve som for oppretting av ny matrikkeleining» (pbl. § 20-1 første ledd bokstav m), og det kunne vært vist til."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "Samme svakhet som klarlegging: vinterfristen i matrikkelforskriften § 18 tredje ledd er en saksbehandlingsregel, ikke vilkår eller innhold. Planstyringen skjer i den separate pbl.-tillatelsen.",
+    "foreslatt_niva": "nasjonalt_lik"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Matrikkelført arealoverføring; målgruppen er riktig."
+   }
+  },
+  {
+   "id": "forurenset-grunn",
+   "b_hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Den oppgitte paragrafen i korpuset (forskrift 2024/3400 § 6) gjelder kommunens myndighet til å gi forskrift om gebyr. Kommunens myndighet som forurensningsmyndighet for kapittel 2 står i § 1 nr. 1. Forurensningsforskriften kapittel 2 finnes ikke i korpuset og kan ikke kontrolleres, og den er oppgitt uten paragraf."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "§ 6 gir bare heimel for lokal gebyrforskrift. Det er pris (lokal_pris) og skal ikke trekke nivået opp. Kravene til tiltaksplan er nasjonale.",
+    "foreslatt_niva": "nasjonalt_lik"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Godkjent tiltaksplan; målgruppen tiltakshavere er riktig."
+   }
+  },
+  {
+   "id": "bhg-miljo",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "bhl. §§ 41–43 (nulltoleranse, aktivitetsplikt, skjerpet aktivitetsplikt) er riktige og i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nasjonalt regulert; ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Undersøkelse, tiltak og skriftlig plan (§ 42 femte ledd); målgruppen er riktig. Pliktsubjektet er barnehagen og eieren, også private."
+   }
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "hol. § 7-2 a er riktig. Rettighetsbestemmelsen pbrl. § 2-5 c kan tilføyes, men kommunens plikt («skal kommunen oppnevne») er fullt dekket."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Oppnevnt barnekoordinator; målgruppen bør også omfatte familier som «venter barn» og avgrenses til under 18 år (§ 7-2 a tredje ledd)."
+   }
+  },
+  {
+   "id": "skole-forsikring",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "opplæringslova § 28-8: «Kommunen og fylkeskommunen skal sørgje for ulykkesforsikring for elevar og vaksne deltakarar». Riktig."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Forsikringsdekning er en ytelse. Målgruppen bør også omfatte vaksne deltakarar, og SFO og kulturskole er unntatt (andre ledd)."
+   }
+  },
+  {
+   "id": "va-privat-anlegg",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "vass- og avløpsanleggslova § 3 er riktig og i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kommunen kan etter søknad gi løyve», med vilkår som «andre særlege omsyn» og adgang til å stille særlige vilkår (tredje ledd). Det er reelt skjønn uten forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Løyve med vilkår; målgruppen eiere er riktig. Nye anlegg skal organiseres som partslag (andre ledd)."
+   }
+  },
+  {
+   "id": "ho-rehab",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "hol. § 3-1 og § 3-2 første ledd nr. 5 og andre ledd samt forskrift om habilitering, rehabilitering og koordinator er riktige. pbrl. § 2-1 a er relevant der det fattes vedtak, men resultatet er formulert som tilbud."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen forskriftsheimel; kommunen organiserer tilbudet etter skjønn."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Rehabiliteringstilbud er en ytelse. Målgruppen bør være personer med behov for habilitering eller rehabilitering, ikke bare personer med nedsatt funksjonsevne, men den er dekkende."
+   }
+  },
+  {
+   "id": "serv-etablererprove",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "serveringsloven § 5 og forskrift om etablererprøve § 3 («Kommunen er ansvarlig for å avholde og rette etablererprøven») er riktige."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nasjonalt innhold; ingen lokal forskriftsheimel (gebyret er pris)."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Bestått eller ikke bestått prøve; målgruppen er riktig, og kommunen kan også teste kandidater uten tilknytning (§ 3 andre ledd)."
+   }
+  },
+  {
+   "id": "mhv-meldeplikt",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om miljørettet helsevern § 14 og folkehelseloven § 10 er riktige og i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Meldeplikten fastsettes nasjonalt (§ 14 fjerde ledd gir departementet, ikke kommunen, myndighet)."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Mottatt melding og eventuelt krav om retting (§ 14 andre ledd). Målgruppen samsvarer med listen i § 14 første ledd."
+   }
+  },
+  {
+   "id": "matr-sammenslaing",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "matrikkellova § 18 og matrikkelforskriften § 43 er riktige."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nivået er forsvarlig, men av en annen grunn enn oppgitt. Gebyret (§ 32) er pris. Det reelle skjønnet ligger i § 43 andre ledd («kommunen finner at sammenslåing vil gi mer oversiktlige eiendomsforhold») og tredje ledd («Kommunen kan nekte sammenslåing ... forskjellig gårdsnummer»). Feltet lokalt_skjonn bør rettes."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Matrikkelført sammenslåing; målgruppen er riktig (samme heimelshaver)."
+   }
+  },
+  {
+   "id": "pbl-refusjon",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "pbl. § 18-8 (godkjenning og foreløpig beregning) og § 18-9 (fastsetting, «treffes refusjonsvedtaket av kommunen») er riktige. § 18-3 (refusjonsberettigede tiltak) og § 18-6 (refusjonspliktig areal) gir vilkårene og bør tilføyes."
+   },
+   "c_niva": {
+    "svar": "feil",
+    "begrunnelse": "Refusjonsplikten avgrenses av reguleringsplanen (§ 18-6 fjerde ledd: arealene som «etter reguleringsplan skal tjene»). Kommunen har eksplisitt skjønn: «skjønnsmessig reduksjon» (§ 18-8 andre ledd) og saneringsmodent areal «etter kommunens skjønn» (§ 18-6 andre ledd).",
+    "foreslatt_niva": "lokalt_skjonn"
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Vedtak om refusjon er riktig. Målgruppen bør også omfatte tiltakshaveren som krever refusjon og festere, ikke bare grunneiere."
+   }
+  },
+  {
+   "id": "bv-ettervern",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "barnevernsloven § 3-6 er riktig og i kraft; avgjørelsen er enkeltvedtak etter andre ledd."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen er ungdom 18–25 år som har hatt tiltak før 18 år (§ 3-6 første og tredje ledd); resultatet er riktig."
+   }
+  },
+  {
+   "id": "bhg-tegnsprak",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "bhl. § 38 er riktig og i kraft."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Enkeltvedtak og målgruppe samsvarer med § 38 første ledd (tegnspråk som førstespråk eller behov etter sakkyndig vurdering)."
+   }
+  },
+  {
+   "id": "bhg-skyss",
+   "b_hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "bhl. § 36 er riktig. § 38 sjette ledd utvider retten til barn med tegnspråkopplæring og kan tilføyes."
+   },
+   "c_niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen lokal forskriftsheimel."
+   },
+   "d_formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet samsvarer med § 36 (gratis skyss, reisefølge, tilsyn, innlosjering; kommunen fatter vedtak). Målgruppen er riktig."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1368 @@
+{
+ "fro": 20261225,
+ "n": 60,
+ "populasjon": 166,
+ "utvalg": [
+  {
+   "id": "mhv-kjoletarn",
+   "tittel": "Melding om kjøletårn og luftskrubbere",
+   "omrade": "Miljørettet helsevern",
+   "pliktart": "plikt",
+   "rolle": "melding",
+   "formal": "Forebygge legionellasmitte.",
+   "resultat": "Registrering og tilsyn.",
+   "malgruppe": [
+    "Eiere av kjøletårn"
+   ],
+   "hjemmel": "forskrift om miljørettet helsevern § 11c",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/forskrift/2003/04/25/486/nor/§11c"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "bhg-tilrettelegging",
+   "tittel": "Individuelt tilrettelagt barnehagetilbud",
+   "omrade": "Barnehage",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre at barn med nedsatt funksjonsevne kan nyttiggjøre seg barnehagetilbudet.",
+   "resultat": "Tilrettelegging av barnehagetilbudet.",
+   "malgruppe": [
+    "Barn med nedsatt funksjonsevne"
+   ],
+   "hjemmel": "bhl § 37",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-svangerskap",
+   "tittel": "Svangerskaps- og barselomsorg (jordmor)",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Følge opp gravide og nybakte foreldre.",
+   "resultat": "Svangerskapskontroller og barseloppfølging.",
+   "malgruppe": [
+    "Gravide og foreldre"
+   ],
+   "hjemmel": "hol § 3-2 første ledd nr. 2",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-avlastning",
+   "tittel": "Avlastning",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi pårørende med særlig tyngende omsorgsarbeid fri.",
+   "resultat": "Vedtak om avlastning.",
+   "malgruppe": [
+    "Pårørende med tyngende omsorgsarbeid"
+   ],
+   "hjemmel": "hol § 3-6 første ledd nr. 2; pbrl § 2-8",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-6/ledd-1",
+    "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-8"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "lb-drenering",
+   "tittel": "Tilskudd til drenering",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Øke avlingene og redusere avrenning.",
+   "resultat": "Tilskudd.",
+   "malgruppe": [
+    "Gårdbrukere"
+   ],
+   "hjemmel": "forskrift om tilskudd til drenering av jordbruksjord § 12",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/forskrift/2013/06/25/769/nor/§12"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "vilt-fellingstillatelse",
+   "tittel": "Fellingstillatelse for hjortevilt",
+   "omrade": "Vilt",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Forvalte bestandene av elg, hjort og rådyr.",
+   "resultat": "Fellingstillatelse og kvote.",
+   "malgruppe": [
+    "Vald og jaktrettshavere"
+   ],
+   "hjemmel": "viltressursloven § 42; forskrift om forvaltning av hjortevilt",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2025/06/20/102/nor/§42"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5",
+   "lokalt_skjonn": "Minsteareal og bestandsmål",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": "Gjelder bare kommuner som har åpnet jakt ved lokal forskrift (viltressursloven § 42). Kommuner uten jakt har verken forskrift eller tjeneste; det er ikke et hull."
+  },
+  {
+   "id": "bhg-spesped",
+   "tittel": "Spesialpedagogisk hjelp",
+   "omrade": "Barnehage",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi barn under skolealder med særlige behov hjelp til utvikling og læring.",
+   "resultat": "Enkeltvedtak om spesialpedagogisk hjelp.",
+   "malgruppe": [
+    "Barn under skolealder med særlige behov"
+   ],
+   "hjemmel": "bhl § 31, § 34 (sakkyndig vurdering)",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§34"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "lb-vernskog",
+   "tittel": "Melding om hogst i vernskog",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "rolle": "melding",
+   "formal": "Verne skog som beskytter annen skog eller bebyggelse.",
+   "resultat": "Godkjent hogst.",
+   "malgruppe": [
+    "Skogeiere"
+   ],
+   "hjemmel": "skogbrukslova § 11; forskrift om miljøtiltak i skogbruket",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/05/27/31/nor/§11"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "skole-voksne",
+   "tittel": "Grunnskole og forberedende opplæring for voksne",
+   "omrade": "Grunnskole",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi voksne uten fullført grunnskole forberedende opplæring.",
+   "resultat": "Vedtak om opplæring.",
+   "malgruppe": [
+    "Voksne uten grunnskole"
+   ],
+   "hjemmel": "opplæringslova § 18-2, § 19-5",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2023/06/09/30/nor/§18-2",
+    "https://lovdata.no/eli/lov/2023/06/09/30/nor/§19-5"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "opplæringslova § 20-3 (lokale ordensregler)",
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-stottekontakt",
+   "tittel": "Støttekontakt",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi personer en meningsfull fritid.",
+   "resultat": "Vedtak om støttekontakt.",
+   "malgruppe": [
+    "Personer med behov for bistand i fritiden"
+   ],
+   "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav b",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "alk-ambulerende",
+   "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+   "omrade": "Næring og bevilling",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Tillate skjenking i sluttet selskap på ulike steder.",
+   "resultat": "Ambulerende bevilling.",
+   "malgruppe": [
+    "Skjenkesteder og cateringvirksomheter"
+   ],
+   "hjemmel": "alkoholloven § 4-5",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/1989/06/02/27/nor/§4-5"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "alkoholloven § 4-4 andre ledd",
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "pbl-dispensasjon",
+   "tittel": "Dispensasjon etter plan- og bygningsloven",
+   "omrade": "Plan og bygg",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Åpne for unntak fra plan eller lov når vilkårene er oppfylt.",
+   "resultat": "Vedtak om dispensasjon.",
+   "malgruppe": [
+    "Tiltakshavere"
+   ],
+   "hjemmel": "pbl § 19-1, § 19-2",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§19-1",
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§19-2"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Skjønn innenfor § 19-2",
+   "styres_av_lokal_plan": true,
+   "lokal_pris": "pbl § 33-1",
+   "betinget": null
+  },
+  {
+   "id": "renovasjon",
+   "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+   "omrade": "Vann og avløp",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+   "resultat": "Avfallsabonnement og tømming.",
+   "malgruppe": [
+    "Husholdninger"
+   ],
+   "hjemmel": "forurensningsloven § 30, § 34",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/1981/03/13/6/nor/§30",
+    "https://lovdata.no/eli/lov/1981/03/13/6/nor/§34"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forurensningsloven § 30",
+   "lokalt_skjonn": "Sortering, beholdere og gebyr",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": "forurensningsloven § 34",
+   "betinget": null
+  },
+  {
+   "id": "mhv-stoy",
+   "tittel": "Vurdering av støy fra bygge- og anleggsvirksomhet",
+   "omrade": "Miljørettet helsevern",
+   "pliktart": "plikt",
+   "rolle": "tilsyn",
+   "formal": "Hindre at støy fra bygge- og anleggsarbeid skader helsen.",
+   "resultat": "Vurdering etter folkehelseloven, eventuelt pålegg om retting.",
+   "malgruppe": [
+    "Entreprenører"
+   ],
+   "hjemmel": "folkehelseloven § 9, § 14",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/29/nor/§9",
+    "https://lovdata.no/eli/lov/2011/06/24/29/nor/§14"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "tittel": "Tilskudd til private barnehager",
+   "omrade": "Barnehage",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Likebehandle private og kommunale barnehager.",
+   "resultat": "Driftstilskudd til private barnehager.",
+   "malgruppe": [
+    "Private barnehager"
+   ],
+   "hjemmel": "bhl § 19 a, § 19 b, § 19 c; finansieringsforskriften § 1; forskrift om tildeling av tilskudd til private barnehager",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19c",
+    "https://lovdata.no/eli/forskrift/2026/03/23/454/nor/§1"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "finansieringsforskriften § 1",
+   "lokalt_skjonn": "Satsene beregnes fra kommunens egne utgifter",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "tittel": "Psykiske helse- og rustjenester",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi hjelp ved psykiske plager og rusproblemer.",
+   "resultat": "Samtaler, oppfølging og vedtak om tjenester.",
+   "malgruppe": [
+    "Barn, unge og voksne med psykiske plager eller rusproblemer"
+   ],
+   "hjemmel": "hol § 3-1, § 3-2; § 3-2 andre ledd (psykolog)",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-1",
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2",
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-2"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-hjelpemidler",
+   "tittel": "Korttidsutlån av tekniske hjelpemidler",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi hjelpemidler ved midlertidig behov.",
+   "resultat": "Utlån av hjelpemiddel.",
+   "malgruppe": [
+    "Personer med midlertidig funksjonsnedsettelse"
+   ],
+   "hjemmel": "hol § 3-1, § 3-2 første ledd nr. 5 (usikker)",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-1",
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-hjemmesykepleie",
+   "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi nødvendig helsehjelp i hjemmet.",
+   "resultat": "Vedtak om hjemmesykepleie.",
+   "malgruppe": [
+    "Personer som oppholder seg i kommunen"
+   ],
+   "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1a",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tildelingskriterier og omfang",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-vaksine",
+   "tittel": "Vaksinasjon i nasjonalt program",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Beskytte befolkningen mot smittsomme sykdommer.",
+   "resultat": "Vaksine.",
+   "malgruppe": [
+    "Barn, unge og risikogrupper"
+   ],
+   "hjemmel": "smittevernloven § 3-8; forskrift om nasjonalt vaksinasjonsprogram",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/1994/08/05/55/nor/§3-8"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "mhv-klage",
+   "tittel": "Klage på helseskadelige miljøforhold",
+   "omrade": "Miljørettet helsevern",
+   "pliktart": "plikt",
+   "rolle": "tilsyn",
+   "formal": "Følge opp forhold som kan skade helsen.",
+   "resultat": "Undersøkelse og eventuelt retting.",
+   "malgruppe": [
+    "Alle innbyggere"
+   ],
+   "hjemmel": "folkehelseloven § 9, § 13, § 14; forskrift om miljørettet helsevern",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/29/nor/§9",
+    "https://lovdata.no/eli/lov/2011/06/24/29/nor/§13",
+    "https://lovdata.no/eli/lov/2011/06/24/29/nor/§14"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "lb-smil",
+   "tittel": "Tilskudd til spesielle miljøtiltak i jordbruket (SMIL)",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Fremme natur- og kulturminneverdier og redusere forurensning i jordbruket.",
+   "resultat": "Tilskudd.",
+   "malgruppe": [
+    "Gårdbrukere"
+   ],
+   "hjemmel": "forskrift om spesielle miljøtiltak i jordbruket § 8",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/forskrift/2004/02/04/448/nor/§8"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunal tiltaksstrategi styrer prioriteringene",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "pbl-tillatelse",
+   "tittel": "Tillatelse til tiltak (byggesøknad)",
+   "omrade": "Plan og bygg",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Sikre at byggetiltak følger plan og regelverk.",
+   "resultat": "Ett-trinns- eller rammetillatelse.",
+   "malgruppe": [
+    "Tiltakshavere"
+   ],
+   "hjemmel": "pbl § 20-2, § 20-3, § 21-2, § 21-7; byggesaksforskriften",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-2",
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-3",
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-2",
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-7"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommuneplan og reguleringsplaner styrer utfallet",
+   "styres_av_lokal_plan": true,
+   "lokal_pris": "pbl § 33-1",
+   "betinget": null
+  },
+  {
+   "id": "ho-helsestasjon",
+   "tittel": "Helsestasjonstjeneste 0–5 år",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Fremme helse og forebygge sykdom hos små barn.",
+   "resultat": "Konsultasjoner, vaksiner og oppfølging.",
+   "malgruppe": [
+    "Barn 0–5 år og foreldre"
+   ],
+   "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav b; forskrift om helsestasjons- og skolehelsetjenesten",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "seksjonering",
+   "tittel": "Seksjonering og reseksjonering",
+   "omrade": "Plan og bygg",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Dele en eiendom i eierseksjoner.",
+   "resultat": "Seksjoneringsvedtak og tinglysing.",
+   "malgruppe": [
+    "Eiere"
+   ],
+   "hjemmel": "eierseksjonsloven § 11, § 20",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2017/06/16/65/nor/§11",
+    "https://lovdata.no/eli/lov/2017/06/16/65/nor/§20"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Seksjoneringsgebyr fastsatt av kommunen (§ 15), ikke forskrift",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": "eierseksjonsloven § 15",
+   "betinget": null
+  },
+  {
+   "id": "alk-salg",
+   "tittel": "Salgsbevilling for alkohol",
+   "omrade": "Næring og bevilling",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Regulere salg av alkohol i butikk.",
+   "resultat": "Salgsbevilling (vanligvis for fire år).",
+   "malgruppe": [
+    "Næringsdrivende"
+   ],
+   "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7",
+    "https://lovdata.no/eli/lov/1989/06/02/27/nor/§3-1",
+    "https://lovdata.no/eli/lov/1989/06/02/27/nor/§3-1b"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "alkoholloven § 3-7 andre ledd (salgstider, ofte i lokal forskrift)",
+   "lokalt_skjonn": "Antall bevillinger, alkoholpolitisk handlingsplan (§ 1-7d)",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-fastlege",
+   "tittel": "Fastlegeordning",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre at alle innbyggere har en fast allmennlege.",
+   "resultat": "Fastlege på liste.",
+   "malgruppe": [
+    "Alle innbyggere"
+   ],
+   "hjemmel": "hol § 3-2 første ledd nr. 4; fastlegeforskriften",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "sos-radgivning",
+   "tittel": "Opplysning, råd og veiledning (økonomisk rådgivning)",
+   "omrade": "Sosiale tjenester",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Forebygge og løse sosiale og økonomiske problemer.",
+   "resultat": "Råd og veiledning, også gjeldsrådgivning.",
+   "malgruppe": [
+    "Alle med behov"
+   ],
+   "hjemmel": "sotjl § 17",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2009/12/18/131/nor/§17"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "sos-kvp",
+   "tittel": "Kvalifiseringsprogram",
+   "omrade": "Sosiale tjenester",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Hjelpe personer med svak tilknytning til arbeidslivet i arbeid.",
+   "resultat": "Vedtak om program og kvalifiseringsstønad.",
+   "malgruppe": [
+    "Personer 18–67 år med vesentlig nedsatt arbeidsevne"
+   ],
+   "hjemmel": "sotjl § 29; forskrift om kvalifiseringsprogram",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2009/12/18/131/nor/§29"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "int-intro",
+   "tittel": "Introduksjonsprogram",
+   "omrade": "Integrering",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi nyankomne flyktninger grunnleggende kvalifisering for arbeid og utdanning.",
+   "resultat": "Vedtak om program og stønad.",
+   "malgruppe": [
+    "Flyktninger 18–55 år bosatt etter avtale"
+   ],
+   "hjemmel": "integreringsloven § 8, § 12",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2020/11/06/127/nor/§8",
+    "https://lovdata.no/eli/lov/2020/11/06/127/nor/§12"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "skole-fritak-opplaering",
+   "tittel": "Fritak fra opplæring i fremmedspråk, sidemål og lignende",
+   "omrade": "Grunnskole",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Gi elever med særlige behov fritak fra deler av opplæringen.",
+   "resultat": "Vedtak om fritak fra opplæring.",
+   "malgruppe": [
+    "Elever"
+   ],
+   "hjemmel": "opplæringsforskrifta § 1-10, § 1-11",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§1-10",
+    "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§1-11"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "skole-ito",
+   "tittel": "Individuelt tilrettelagt opplæring (spesialundervisning)",
+   "omrade": "Grunnskole",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi elever som ikke får tilfredsstillende utbytte, tilrettelagt opplæring.",
+   "resultat": "Enkeltvedtak om individuelt tilrettelagt opplæring.",
+   "malgruppe": [
+    "Elever med særlige behov"
+   ],
+   "hjemmel": "opplæringslova § 11-6, § 11-7",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2023/06/09/30/nor/§11-6",
+    "https://lovdata.no/eli/lov/2023/06/09/30/nor/§11-7"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "krisesenter",
+   "tittel": "Krisesentertilbud",
+   "omrade": "Sosiale tjenester",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi beskyttelse og hjelp til personer utsatt for vold i nære relasjoner.",
+   "resultat": "Rådgivning, botilbud og oppfølging.",
+   "malgruppe": [
+    "Personer utsatt for vold i nære relasjoner"
+   ],
+   "hjemmel": "krisesenterlova § 2, § 3",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2009/06/19/44/nor/§2",
+    "https://lovdata.no/eli/lov/2009/06/19/44/nor/§3"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-bpa",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi brukeren styring over egen praktisk bistand.",
+   "resultat": "Vedtak om BPA.",
+   "malgruppe": [
+    "Personer under 67 år med stort behov for bistand"
+   ],
+   "hjemmel": "hol § 3-8; pbrl § 2-1d",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-8",
+    "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-1d"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "va-tilknytning",
+   "tittel": "Tilknytning til kommunalt vann og avløp",
+   "omrade": "Vann og avløp",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+   "resultat": "Tilknytning og abonnement.",
+   "malgruppe": [
+    "Eiere"
+   ],
+   "hjemmel": "vass- og avløpsanleggslova § 7, § 8; pbl § 27-1, § 27-2",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2025/06/06/26/nor/§7",
+    "https://lovdata.no/eli/lov/2025/06/06/26/nor/§8",
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§27-1",
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§27-2"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+   "lokalt_skjonn": "Abonnementsvilkår og gebyr",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": "vass- og avløpsanleggslova § 4",
+   "betinget": null
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "tittel": "Særskilt tilrettelegging av eksamen",
+   "omrade": "Grunnskole",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Gi elever med særlige behov likeverdig eksamen.",
+   "resultat": "Vedtak om tilrettelegging.",
+   "malgruppe": [
+    "Elever"
+   ],
+   "hjemmel": "opplæringsforskrifta § 9-34",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/§9-34"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "bhg-plass",
+   "tittel": "Barnehageplass",
+   "omrade": "Barnehage",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre at barn under skolealder får et barnehagetilbud i kommunen de bor i.",
+   "resultat": "Plass i barnehage fra august (eller innen fødselsmåneden), endring og oppsigelse.",
+   "malgruppe": [
+    "Foreldre til barn 1–5 år"
+   ],
+   "hjemmel": "bhl § 10 andre ledd, § 16, § 17; forskrift om saksbehandling ved barnehageopptak",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10/ledd-2",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "bhl § 20a (åpningstider), § 26 andre ledd (høyere bemanning)",
+   "lokalt_skjonn": "Søknadsfrist (§ 16 fjerde ledd) og opptakskriterier i vedtektene (§ 8)",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "bhg-driftsgodkjenning",
+   "tittel": "Godkjenning av barnehagedriften",
+   "omrade": "Barnehage",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Sikre at barnehager drives forsvarlig.",
+   "resultat": "Driftsgodkjenning.",
+   "malgruppe": [
+    "Barnehageeiere"
+   ],
+   "hjemmel": "bhl § 14 a; forskrift om familiebarnehager",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14a"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "bhl § 20 a, § 26 andre ledd",
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "lb-omdisponering",
+   "tittel": "Omdisponering av dyrka jord",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Verne dyrka jord.",
+   "resultat": "Samtykke til omdisponering.",
+   "malgruppe": [
+    "Eiere"
+   ],
+   "hjemmel": "jordlova § 9",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/1995/05/12/23/nor/§9"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "lb-driveplikt",
+   "tittel": "Fritak fra driveplikt",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Sikre at jordbruksareal holdes i drift.",
+   "resultat": "Vedtak om fritak.",
+   "malgruppe": [
+    "Eiere av jordbruksareal"
+   ],
+   "hjemmel": "jordlova § 8a",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/1995/05/12/23/nor/§8a"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "skole-fritak-livssyn",
+   "tittel": "Fritak fra aktiviteter i opplæringen",
+   "omrade": "Grunnskole",
+   "pliktart": "plikt",
+   "rolle": "melding",
+   "formal": "Ivareta foreldres rett til fritak av livssynsgrunner.",
+   "resultat": "Fritak etter skriftlig melding.",
+   "malgruppe": [
+    "Foreldre og elever"
+   ],
+   "hjemmel": "opplæringslova § 14-6",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2023/06/09/30/nor/§14-6"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "brann-feiing",
+   "tittel": "Feiing og tilsyn med fyringsanlegg",
+   "omrade": "Brann og redning",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Forebygge brann i fyringsanlegg.",
+   "resultat": "Feiing, tilsyn og registrering av ildsted.",
+   "malgruppe": [
+    "Eiere av byggverk med fyringsanlegg"
+   ],
+   "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§17",
+    "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor/§6",
+    "https://lovdata.no/eli/lov/2002/06/14/20/nor/§28"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Gebyr og hyppighet",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": "brann- og eksplosjonsvernloven § 28 andre ledd",
+   "betinget": null
+  },
+  {
+   "id": "ho-tuberkulose",
+   "tittel": "Tuberkuloseundersøkelse",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Forebygge spredning av tuberkulose.",
+   "resultat": "Undersøkelse og oppfølging.",
+   "malgruppe": [
+    "Personer med plikt til undersøkelse (f.eks. innvandrere)"
+   ],
+   "hjemmel": "tuberkuloseforskriften",
+   "hjemler_i_korpuset": [],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "mhv-skole-bhg",
+   "tittel": "Godkjenning av skoler og barnehager (helse og miljø)",
+   "omrade": "Miljørettet helsevern",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Sikre helsemessig forsvarlige skoler og barnehager.",
+   "resultat": "Godkjenning.",
+   "malgruppe": [
+    "Skoleeiere og barnehageeiere"
+   ],
+   "hjemmel": "forskrift om helse og miljø i barnehager, skoler og SFO § 15",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/forskrift/2023/03/28/449/nor/§15"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "bhg-etablering",
+   "tittel": "Etableringsgodkjenning av privat barnehage",
+   "omrade": "Barnehage",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Avgjøre om en ny privat barnehage får rett til tilskudd.",
+   "resultat": "Vedtak om etableringsgodkjenning.",
+   "malgruppe": [
+    "Private barnehageeiere"
+   ],
+   "hjemmel": "bhl § 14",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen kan avslå ut fra lokale forhold (§ 14 andre ledd)",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "vigsel",
+   "tittel": "Borgerlig vigsel",
+   "omrade": "Sivile rettigheter",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi alle et tilgjengelig vigselstilbud.",
+   "resultat": "Vigsel.",
+   "malgruppe": [
+    "Brudepar"
+   ],
+   "hjemmel": "ekteskapsloven § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12/ledd-1",
+    "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor/§1",
+    "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor/§2",
+    "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor/§3"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tider, steder og betaling for ikke-bosatte (forskriften § 2–§ 4: «egne bestemmelser»)",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "matr-klarlegging",
+   "tittel": "Klarlegging av eksisterende grense",
+   "omrade": "Matrikkel og geodata",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Klarlegge grenser som er usikre.",
+   "resultat": "Matrikkelført grense.",
+   "malgruppe": [
+    "Grunneiere"
+   ],
+   "hjemmel": "matrikkellova § 17",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/101/nor/§17"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+   "lokalt_skjonn": "Gebyrregulativ (matrikkellova § 32)",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": "matrikkellova § 32",
+   "betinget": null
+  },
+  {
+   "id": "matr-arealoverforing",
+   "tittel": "Arealoverføring",
+   "omrade": "Matrikkel og geodata",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Overføre areal mellom eiendommer.",
+   "resultat": "Matrikkelført arealoverføring.",
+   "malgruppe": [
+    "Grunneiere"
+   ],
+   "hjemmel": "matrikkellova § 15",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/101/nor/§15"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+   "lokalt_skjonn": "Gebyrregulativ (matrikkellova § 32)",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": "matrikkellova § 32",
+   "betinget": null
+  },
+  {
+   "id": "forurenset-grunn",
+   "tittel": "Tiltaksplan for forurenset grunn",
+   "omrade": "Miljø",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Hindre spredning av forurensning ved graving.",
+   "resultat": "Godkjent tiltaksplan.",
+   "malgruppe": [
+    "Tiltakshavere"
+   ],
+   "hjemmel": "forurensningsforskriften kap. 2; forskrift om kommunens myndighet etter forurensningsloven § 6",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor/§6"
+   ],
+   "lokal_variasjon_niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 6",
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "bhg-miljo",
+   "tittel": "Trygt og godt barnehagemiljø (aktivitetsplikt)",
+   "omrade": "Barnehage",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre at barn som opplever krenkelser får hjelp.",
+   "resultat": "Tiltak etter melding om barnehagemiljø.",
+   "malgruppe": [
+    "Barn i barnehage og foreldre"
+   ],
+   "hjemmel": "bhl §§ 41–43",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§41",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42",
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§43"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "tittel": "Barnekoordinator",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi familier med barn med alvorlig sykdom eller funksjonsnedsettelse én koordinator.",
+   "resultat": "Oppnevnt barnekoordinator.",
+   "malgruppe": [
+    "Familier med barn med alvorlig sykdom eller funksjonsnedsettelse"
+   ],
+   "hjemmel": "hol § 7-2 a",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-2a"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "skole-forsikring",
+   "tittel": "Ulykkesforsikring for elever",
+   "omrade": "Grunnskole",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre elever ved ulykker.",
+   "resultat": "Forsikringsdekning.",
+   "malgruppe": [
+    "Elever"
+   ],
+   "hjemmel": "opplæringslova § 28-8",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2023/06/09/30/nor/§28-8"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "va-privat-anlegg",
+   "tittel": "Løyve til private vass- og avløpsanlegg",
+   "omrade": "Vann og avløp",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Sikre at private vann- og avløpsanlegg er forsvarlige.",
+   "resultat": "Løyve, eventuelt med særlige vilkår.",
+   "malgruppe": [
+    "Eiere"
+   ],
+   "hjemmel": "vass- og avløpsanleggslova § 3",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2025/06/06/26/nor/§3"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen kan stille særlige vilkår (§ 3 tredje ledd).",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "ho-rehab",
+   "tittel": "Habilitering og rehabilitering",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi hjelp til å gjenvinne eller utvikle funksjonsevne.",
+   "resultat": "Rehabiliteringstilbud (også i hjemmet).",
+   "malgruppe": [
+    "Personer med nedsatt funksjonsevne"
+   ],
+   "hjemmel": "hol § 3-1, § 3-2 første ledd nr. 5, § 3-2 andre ledd; forskrift om habilitering, rehabilitering og koordinator",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-1",
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1",
+    "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-2"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "serv-etablererprove",
+   "tittel": "Etablererprøven for serveringsvirksomhet",
+   "omrade": "Næring og bevilling",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Dokumentere at daglig leder kjenner regelverket.",
+   "resultat": "Bestått prøve.",
+   "malgruppe": [
+    "Daglige ledere av serveringssteder"
+   ],
+   "hjemmel": "serveringsloven § 5; forskrift om etablererprøve § 3",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/1997/06/13/55/nor/§5",
+    "https://lovdata.no/eli/forskrift/2000/01/18/46/nor/§3"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "mhv-meldeplikt",
+   "tittel": "Melding om virksomhet som kan påvirke helsen",
+   "omrade": "Miljørettet helsevern",
+   "pliktart": "plikt",
+   "rolle": "melding",
+   "formal": "Forebygge helseskader fra virksomheter.",
+   "resultat": "Mottatt melding og eventuell godkjenning.",
+   "malgruppe": [
+    "Virksomheter (asylmottak, camping, forsamlingslokaler m.m.)"
+   ],
+   "hjemmel": "forskrift om miljørettet helsevern § 14; folkehelseloven § 10",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/forskrift/2003/04/25/486/nor/§14",
+    "https://lovdata.no/eli/lov/2011/06/24/29/nor/§10"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "matr-sammenslaing",
+   "tittel": "Sammenslåing av matrikkelenheter",
+   "omrade": "Matrikkel og geodata",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Slå sammen eiendommer.",
+   "resultat": "Matrikkelført sammenslåing.",
+   "malgruppe": [
+    "Grunneiere"
+   ],
+   "hjemmel": "matrikkellova § 18; matrikkelforskriften § 43",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/101/nor/§18",
+    "https://lovdata.no/eli/forskrift/2009/06/26/864/nor/§43"
+   ],
+   "lokal_variasjon_niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Gebyrregulativ (matrikkellova § 32)",
+   "styres_av_lokal_plan": false,
+   "lokal_pris": "matrikkellova § 32",
+   "betinget": null
+  },
+  {
+   "id": "pbl-refusjon",
+   "tittel": "Fastsetting av refusjon for opparbeidet infrastruktur",
+   "omrade": "Plan og bygg",
+   "pliktart": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Fordele kostnadene ved opparbeidet infrastruktur mellom grunneierne.",
+   "resultat": "Vedtak om refusjon.",
+   "malgruppe": [
+    "Grunneiere"
+   ],
+   "hjemmel": "pbl § 18-8, § 18-9",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§18-8",
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§18-9"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "bv-ettervern",
+   "tittel": "Ettervern",
+   "omrade": "Barnevern",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Hjelpe unge voksne som har hatt barnevernstiltak.",
+   "resultat": "Vedtak om hjelpetiltak for ungdom over 18 år (enkeltvedtak).",
+   "malgruppe": [
+    "Ungdom 18–25 år"
+   ],
+   "hjemmel": "bvl § 3-6",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2021/06/18/97/nor/§3-6"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "bhg-tegnsprak",
+   "tittel": "Tegnspråkopplæring i barnehage",
+   "omrade": "Barnehage",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi døve og hørselshemmede barn tegnspråkopplæring.",
+   "resultat": "Enkeltvedtak om tegnspråkopplæring.",
+   "malgruppe": [
+    "Barn under skolealder med tegnspråk som førstespråk eller behov"
+   ],
+   "hjemmel": "bhl § 38",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§38"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  },
+  {
+   "id": "bhg-skyss",
+   "tittel": "Skyss til spesialpedagogisk hjelp",
+   "omrade": "Barnehage",
+   "pliktart": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre at barn kommer seg til spesialpedagogisk hjelp.",
+   "resultat": "Gratis skyss, og reisefølge, tilsyn og innlosjering ved behov (bhl. § 36 andre ledd).",
+   "malgruppe": [
+    "Barn med rett til spesialpedagogisk hjelp"
+   ],
+   "hjemmel": "bhl § 36",
+   "hjemler_i_korpuset": [
+    "https://lovdata.no/eli/lov/2005/06/17/64/nor/§36"
+   ],
+   "lokal_variasjon_niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "lokal_pris": null,
+   "betinget": null
+  }
+ ]
+}

@@ -30,6 +30,8 @@ viser hvilken regel oppslaget gir.
 | begrepsregister-forekomst-m1 | 0,96 (0,85–0,99) | 43/45 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra definisjonslistene, fire kriterier: begrep, term, hjemmel, eier) |
 | begrepsregister-forekomst-m11 | 1,00 (0,87–1,00) | 25/25 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra de egne definisjonsbestemmelsene) |
 | skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
+| kommunemaster-skjemakobling | 0,85 (0,74–0,92) | 51/60 | 2026-12-24 | tjenester/kommune-mastere/presisjon/maling.json (to agenter, begge må si riktig; under terskelen, så forslag) |
+| kommunemaster-liste (hjemmel) | 0,70 (0,57–0,80) | 42/60 | 2026-12-24 | samme fil; nivå 0,82 (0,70–0,89), formål og resultat 0,90 (0,80–0,95); ingen holder terskelen, 18 rettet etter målingen |
 | skjemakobling-sykt-barn | 1,00 (0,90–1,00) | 33/33 | 2026-12-11 | tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json (3 usikre utenfor nevneren) |
 | tjenestefasit-sykt-barn | 0,93 (0,86–0,96) | 103/111 | 2026-12-11 | tjenester/juristrunde/sykt-barn/runde2-utfordringer.json (før: 0,70, 69/98, runde 1) |
 | strukturfasit-sameloven-kap3 | 0,61 (0,51–0,70) | 57/94 | 2026-12-23 | strukturmodell/sameloven-kap3/juristrunde/runde1/utfordringer.json (før rettingene; 2 kontroller utenfor nevneren) |

@@ -235,9 +235,8 @@ DELTE = {
 # Navnebaserte typer innenfor tilskuddsklyngene (samme rekkefølge og mønstre som forarbeidet, bygg_mst.py), og hele klynger som er egne typer.
 TILLEGG_KLYNGER = ["k:kultur-tilskudd", "k:tilskudd-annet", "k:naeringsfond"]
 TILLEGG_UTELAT = {
-    "navn": r"bustønad|bostøtte|husbanken|tilpassing, utgreiing|skogfond|beiteområd|skog|viltfond|skuddpremie",
-    "grunn": "Statlig ordning formidlet av kommunen, eller viltfond (lovhjemlet i viltressursloven § 9). Feilplassert i en tilskuddsklynge; "
-             "ikke en tilleggstjeneste og ikke tildelt en master.",
+    "navn": r"bustønad|bostøtte|husbanken|tilpassing, utgreiing|skogfond|beiteområd|skog",
+    "grunn": "Statlig ordning formidlet av kommunen, feilplassert i en tilskuddsklynge; ikke en tilleggstjeneste og ikke tildelt en master.",
 }
 TILLEGG_NAVN = [
     ("tl-legat", "Legat", r"legat|minnefond|fond kraftkontrakten|musikkfond"),
@@ -342,6 +341,37 @@ def tolk_hjemler(tekst, lover, noder, kilder):
     return hjemler, ul
 
 
+DIMENSJONER = {"hjemmel": "b_hjemmel", "niva": "c_niva", "formal_resultat": "d_formal_resultat"}
+
+
+def malestatus(mid, maling):
+    """Status per dimensjon fra den uavhengige målingen (presisjon/maling.json): «sikker» bare når lista som helhet holder terskelen
+    (0,9 og nedre grense 0,8); ellers «usikker». kontrollert = masteren var i utvalget og begge juristagentene sa riktig."""
+    if not maling:
+        return None
+    m = maling["mastere"]
+    return {navn: {"status": "sikker" if m["dimensjoner"][d]["begge"]["over_terskel"] else "usikker",
+                   "kontrollert": mid in m["begge_riktig"][d],
+                   "i_utvalget": mid in set(m["begge_riktig"][d]) | set(m["dimensjoner"][d]["enige_feil"]) | set(m["dimensjoner"][d]["uenige"])}
+            for navn, d in DIMENSJONER.items()}
+
+
+def myndighetskilde(tekst, lover):
+    """lov_direkte, forskrift_tillagt eller delegert_statlig (juristrunden 2026-12-24). Delegert: jordlova, konsesjonsloven og skogbrukslova, der
+    loven sier «departementet» og myndigheten er lagt til kommunen ved forskrift 8. desember 2003 nr. 1479. Forskrift: alle delene av hjemmelen
+    er forskrifter. Ellers lov_direkte. Regelen kan overstyres per master i rettelser.json."""
+    if re.search(r"jordlova|konsesjonsloven|skogbrukslova", tekst):
+        return "delegert_statlig"
+    deler = [d.strip() for d in tekst.split(";") if d.strip()]
+
+    def er_forskrift(d):
+        navn = re.split(r"\s*(?:§|kap\.|\()", d)[0].strip()
+        if navn in lover:
+            return "/forskrift/" in lover[navn]["eli"]
+        return bool(re.match(r"(forskrift|regionale forskrifter)", navn)) or navn.endswith(("forskriften", "forskrifta"))
+    return "forskrift_tillagt" if deler and all(er_forskrift(d) for d in deler) else "lov_direkte"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", help="kopi av basen for kontroll av nodene (bare SELECT); uten den leses forarbeid/noder.json")
@@ -354,8 +384,11 @@ def main():
 
     # Nodene: alle eId-er hjemmeltekstene kan peke på.
     kandidat_eider = set()
-    for k in kand["kandidater"]:
-        for t in (k["hjemmel"], k["lokal_variasjon"]["hjemmel_lokal_forskrift"]):
+    tekster = [t for k in kand["kandidater"] + rettelser.get("nye_mastere", []) for t in (k["hjemmel"], k["lokal_variasjon"]["hjemmel_lokal_forskrift"])]
+    for r in rettelser.get("mastere", {}).values():
+        tekster += [r.get("hjemmel"), r.get("lokal_variasjon", {}).get("hjemmel_lokal_forskrift"), (r.get("lokal_pris") or {}).get("hjemmel")]
+    for t in tekster:
+        if t:
             for navn, eid in tolk(t)[0]:
                 if navn in lover:
                     kandidat_eider.add(f"{lover[navn]['eli']}/{eid}")
@@ -369,30 +402,67 @@ def main():
     else:
         noder = set(json.loads(nodefil.read_text(encoding="utf-8"))["finnes"]) if nodefil.exists() else None
 
+    malingsfil = MAPPE / "presisjon" / "maling.json"
+    maling = json.loads(malingsfil.read_text(encoding="utf-8")) if malingsfil.exists() else None
     kilder = {}
     mastere, ikke_mastere = [], []
+    rm = rettelser.get("mastere", {})
+    kandidater = kand["kandidater"] + rettelser.get("nye_mastere", [])
+    nye_ider = {k["id"] for k in rettelser.get("nye_mastere", [])}
+    # Kandidater som tas ut som master (handling, dublett, uklarhet, statlig): klyngene flyttes til masteren de hører under, eller blir
+    # stående uten master med grunnen.
+    fjernet = {mid: r["fjern"] for mid, r in rm.items() if r.get("fjern")}
+    flytt_klynger = collections.defaultdict(list)
+    fjernede_klynger = {}
     for k in kand["kandidater"]:
         mid = k["id"].removeprefix("mst:kommune:")
-        r = rettelser.get("mastere", {}).get(mid, {})
-        if r.get("fjern"):
+        f = fjernet.get(mid)
+        if not f:
             continue
-        k = {**k, **{f: v for f, v in r.items() if f in ("navn", "formal", "resultat", "hjemmel", "art", "rolle", "malgruppe", "merknad", "omrade")}}
+        for x in k["skjemaklynger"]:
+            if f["under"]:
+                flytt_klynger[f["under"]].append(x["klynge"])
+            else:
+                fjernede_klynger[x["klynge"]] = f["grunn"]
+        ikke_mastere.append({"id": mid, "tittel": k["navn"], "pliktart": f["som"], "omrade": k["omrade"], "hjemmel_tekst": k["hjemmel"],
+                             "under": f["under"], "grunn": f["grunn"]})
+    # Klyngene til interne plikter og aktørplikter (ikke mastere) står også uten master, med grunnen.
+    for k in kand["kandidater"]:
+        if k["art"] in ("intern", "aktorplikt"):
+            for x in k["skjemaklynger"]:
+                fjernede_klynger.setdefault(x["klynge"], "Intern plikt uten innbyggertjeneste." if k["art"] == "intern"
+                                            else "Plikt alle offentlige organer har (klage, innsyn, personvern); ikke en egen kommunemaster.")
+    for k in kandidater:
+        mid = k["id"].removeprefix("mst:kommune:")
+        if mid in fjernet:
+            continue
+        r = rm.get(mid, {})
+        k = {**k, **{f: v for f, v in r.items() if f in ("navn", "formal", "resultat", "hjemmel", "art", "rolle", "malgruppe", "omrade")}}
         lv = {**k["lokal_variasjon"], **r.get("lokal_variasjon", {})}
         hjemler, uloste = tolk_hjemler(k["hjemmel"], lover, noder, kilder)
         lf_hjemler, lf_uloste = tolk_hjemler(lv.get("hjemmel_lokal_forskrift"), lover, noder, kilder)
+        pris = r.get("lokal_pris")
+        if pris:
+            pris = {**pris, "hjemler": tolk_hjemler(pris["hjemmel"], lover, noder, kilder)[0]}
         merknader = [x for x in [k.get("merknad")] if x] + r.get("merknader", [])
+        for under in ikke_mastere:
+            if under.get("under") == mid:
+                merknader.append(f"Handling under denne masteren: {under['tittel']} ({under['grunn']})")
+        betinget = r.get("betinget") or k.get("betinget")
         if k["art"] in ("intern", "aktorplikt"):
             ikke_mastere.append({"id": mid, "tittel": k["navn"], "pliktart": k["art"], "omrade": k["omrade"], "hjemmel_tekst": k["hjemmel"],
-                                 "grunn": "Intern plikt uten innbyggertjeneste." if k["art"] == "intern"
+                                 "under": None, "grunn": "Intern plikt uten innbyggertjeneste." if k["art"] == "intern"
                                  else "Plikt alle offentlige organer har; ikke en egen kommunemaster."})
             continue
         mastere.append({
             "id": mid,
             "tittel": k["navn"],
             "gjenbruk": GJENBRUK.get(k.get("eksisterende_master") or ""),
+            "kilde_i_forarbeidet": "juristrunden" if k["id"] in nye_ider else "kandidatlista",
             "omrade": k["omrade"],
             "pliktart": k["art"],
             "lovpalagt": k["art"] == "plikt",
+            "myndighetskilde": r.get("myndighetskilde") or myndighetskilde(k["hjemmel"], lover),
             "rolle": k["rolle"],
             "type": ROLLE_TIL_TYPE.get(k["rolle"]),
             "formal": k["formal"],
@@ -408,18 +478,46 @@ def main():
                 "hjemler_lokal_forskrift": lf_hjemler,
                 "hjemler_lokal_forskrift_uloste": lf_uloste,
                 "lokalt_skjonn": lv.get("lokalt_skjonn"),
+                "styres_av_lokal_plan": bool(r.get("styres_av_lokal_plan")),
             },
-            "klynger": [x["klynge"] for x in k["skjemaklynger"]],
-            "ytre_lister": k["ytre_lister"],
-            "ytre_navn": k["ytre_navn"],
+            "lokal_pris": pris,
+            "betinget": betinget,
+            "vakter": r.get("vakter", []),
+            "rettet_i_juristrunden": mid in rm and not rm[mid].get("fjern"),
+            "rettet_etter_maling": bool(r.get("rettet_etter_maling") or k.get("rettet_etter_maling")),
+            "maling": malestatus(mid, maling),
+            "klynger": [x["klynge"] for x in k.get("skjemaklynger", [])] + flytt_klynger.get(mid, []),
+            "ytre_lister": k.get("ytre_lister", []),
+            "ytre_navn": k.get("ytre_navn", {}),
             "merknader": merknader,
         })
     master_ider = {m["id"] for m in mastere}
-    for k, d in DELTE.items():
+
+    # Delte klynger: en master som er tatt ut, peker til masteren den hører under; uten en slik blir regelen «ikke tildelt» med grunnen.
+    def remap(d):
+        regler = []
+        for rg in d["regler"]:
+            nye, grunn = [], rg.get("grunn")
+            for m in rg["mastere"]:
+                f = fjernet.get(m)
+                mal = f["under"] if f else m
+                if mal and mal not in nye:
+                    nye.append(mal)
+                if f and not f["under"]:
+                    grunn = f["grunn"]
+            ny = {**rg, "mastere": nye}
+            if not nye:
+                ny["grunn"] = grunn
+            regler.append(ny)
+        return {**d, "regler": regler}
+    delte = {k: remap(d) for k, d in {**DELTE, **rettelser.get("delte_klynger", {})}.items()}
+    for k, d in delte.items():
         for rg in d["regler"]:
             for m in rg["mastere"]:
                 assert m in master_ider, f"{k}: ukjent master {m}"
-    delte = {**DELTE, **rettelser.get("delte_klynger", {})}
+    # En klynge som er delt, står ikke også som klynge på en master.
+    for m in mastere:
+        m["klynger"] = [k for k in dict.fromkeys(m["klynger"]) if k not in delte]
 
     # Tilleggstypene.
     tillegg = []
@@ -464,18 +562,28 @@ def main():
                          "Wilson-grense minst 0,8; ellers blir koblingene forslag i handling_masterforslag.",
         },
         "presisjon": "kommunemaster-skjemakobling",
+        "maling": None if not maling else {
+            "beskrivelse": maling["beskrivelse"],
+            "mastere": {navn: {**maling["mastere"]["dimensjoner"][d]["begge"], "a1": maling["mastere"]["dimensjoner"][d]["a1"]["presisjon"],
+                               "a2": maling["mastere"]["dimensjoner"][d]["a2"]["presisjon"]} for navn, d in DIMENSJONER.items()},
+            "skjema": {**maling["skjema"]["begge"], "b1": maling["skjema"]["b1"]["presisjon"], "b2": maling["skjema"]["b2"]["presisjon"]},
+            "fro_mastere": maling["mastere"]["fro"], "fro_skjema": maling["skjema"]["fro"],
+        },
         "kilder": dict(sorted(kilder.items())),
         "mastere": mastere,
         "tilleggstyper": tillegg,
         "skjemaregler": {
             "delte_klynger": delte,
             "tillegg_klynger": TILLEGG_KLYNGER + sorted({k for t in tillegg for k in []}),
+            "tillegg_til_master": rettelser.get("tillegg_til_master", []),
             "tillegg_utelat": TILLEGG_UTELAT,
+            "fjernede_klynger": dict(sorted(fjernede_klynger.items())),
             "tillegg_rest": TILLEGG_REST[0],
             "ikke_tjeneste_klynger": IKKE_TJENESTE,
             "utelat_handlinger": dict(sorted(utelat_h.items())),
         },
         "ikke_mastere": ikke_mastere,
+        "uklarheter": rettelser.get("uklarheter", []),
     }
 
     # Tilskuddsklyngene fra forarbeidet: også t:-klynger med juristens art «tilskudd» som ingen master bruker.
@@ -485,7 +593,8 @@ def main():
             continue
         for k in rg.get("klynger") or []:
             arter[k].add(rg.get("art"))
-    brukt = {k for m in mastere for k in m["klynger"]} | {k for t in tillegg for k in t["hele_klynger"]} | set(IKKE_TJENESTE)
+    brukt = ({k for m in mastere for k in m["klynger"]} | {k for t in tillegg for k in t["hele_klynger"]} | set(IKKE_TJENESTE)
+             | set(fjernede_klynger) | set(delte))
     eiere = json.loads((SKJEMA / "forarbeid" / "kommune_tjeneste" / "eiere.json").read_text(encoding="utf-8"))
     t_klynger = sorted({s["klynge_id"] for s in eiere["skjema"] if s["klynge_id"].startswith("t:") and s["klynge_id"] not in brukt
                         and arter.get(s["klynge_id"]) == {"tilskudd"}})
@@ -495,13 +604,16 @@ def main():
     indeks = bygg_indeks(fasit)
     per_mal = collections.defaultdict(lambda: {"skjema": 0, "kommuner": set()})
     ikke = collections.Counter()
+    ukjente = collections.Counter()
     for s in eiere["skjema"]:
         mal, regel, grunn = tildel(indeks, s["handling_id"], s["navn"], s["klynge_id"])
         for m in mal:
             per_mal[m]["skjema"] += 1
             per_mal[m]["kommuner"].add(s["aktor_id"])
         if not mal:
-            ikke["ikke_tjeneste" if s["klynge_id"] in IKKE_TJENESTE else ("utelatt" if regel else "ikke_tildelt")] += 1
+            ikke["ikke_tjeneste" if s["klynge_id"] in IKKE_TJENESTE else "handling_intern_eller_tatt_ut" if (regel or "").startswith("fjernet:")
+                 else ("utelatt" if regel else "ikke_tildelt")] += 1
+            ukjente[s["klynge_id"]] += 0 if regel else 1
     for m in mastere + tillegg:
         m["skjema"] = per_mal[m["id"]]["skjema"]
         m["kommuner_med_skjema"] = len(per_mal[m["id"]]["kommuner"])
@@ -511,6 +623,12 @@ def main():
         "lovpalagte_mastere": len(lovp),
         "kompetanse_mastere": sum(1 for m in mastere if m["pliktart"] == "kompetanse"),
         "ikke_mastere": dict(collections.Counter(m["pliktart"] for m in ikke_mastere)),
+        "nye_fra_juristrunden": sum(1 for m in mastere if m["kilde_i_forarbeidet"] == "juristrunden"),
+        "rettet_i_juristrunden": sum(1 for m in mastere if m["rettet_i_juristrunden"]),
+        "rettet_etter_maling": sum(1 for m in mastere if m["rettet_etter_maling"]),
+        "lovpalagte_per_myndighetskilde": dict(collections.Counter(m["myndighetskilde"] for m in lovp)),
+        "lovpalagte_med_lokal_pris": sum(1 for m in lovp if m["lokal_pris"]),
+        "lovpalagte_styres_av_lokal_plan": sum(1 for m in lovp if m["lokal_variasjon"]["styres_av_lokal_plan"]),
         "lovpalagte_per_niva": dict(collections.Counter(m["lokal_variasjon"]["niva"] for m in lovp)),
         "gjenbrukte_mastere": sum(1 for m in mastere if m["gjenbruk"]),
         "tilleggstyper": len(tillegg),
@@ -522,6 +640,18 @@ def main():
         "hjemler_med_node": sum(len(m["hjemler"]) for m in mastere),
         "hjemler_uloste": sum(len(m["hjemler_uloste"]) for m in mastere),
     }
+    # Eksempler for testen som sjekker at C#-tildelingen (Kommunemastere.cs) gir samme svar som tildeling.py
+    # delte klyngene og tilskuddsklyngene (hvert 50. skjema, og hvert 4. i de delte klyngene og tilskuddsklyngene).
+    spesielle = set(fasit["skjemaregler"]["delte_klynger"]) | set(fasit["skjemaregler"]["tillegg_klynger"])
+    eksempler = []
+    for i, s in enumerate(sorted(eiere["skjema"], key=lambda x: x["handling_id"])):
+        if i % 50 == 0 or (s["klynge_id"] in spesielle and i % 4 == 0):
+            mal, regel, _ = tildel(indeks, s["handling_id"], s["navn"], s["klynge_id"])
+            eksempler.append({"handling_id": s["handling_id"], "navn": s["navn"], "klynge": s["klynge_id"], "mal": mal, "regel": regel})
+    (MAPPE / "tildeling-eksempler.json").write_text(json.dumps({"beskrivelse": "Laget av lag_kommune_mastere.py. Testen "
+        "KommunemasterTests.Tildelingen_er_lik_i_csharp_og_python sjekker at Kommunemastere.cs gir samme mål og regel.", "eksempler": eksempler},
+        ensure_ascii=False, separators=(",", ":")).replace("},{", "},\n{") + "\n", encoding="utf-8")
+    fasit["teller"]["storste_ikke_plasserte_klynger"] = dict(ukjente.most_common(15))
     UT.write_text(json.dumps(fasit, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(fasit["teller"], ensure_ascii=False, indent=1))
 
