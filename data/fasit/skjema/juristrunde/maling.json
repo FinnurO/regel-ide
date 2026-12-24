@@ -1,0 +1,52 @@
+{
+ "fylkeskommune_dialogtjeneste": {
+  "vurdert": 85,
+  "aktor": {
+   "riktige": 64,
+   "n": 68,
+   "presisjon": 0.941,
+   "wilson95": [
+    0.86,
+    0.98
+   ],
+   "usikre_riktige": 15,
+   "usikre_n": 17
+  },
+  "hjemmel": {
+   "riktige": 19,
+   "n": 45,
+   "presisjon": 0.422,
+   "wilson95": [
+    0.29,
+    0.57
+   ],
+   "usikre_riktige": 14,
+   "usikre_n": 40
+  }
+ },
+ "statsforvalter_tjeneste": {
+  "vurdert": 85,
+  "aktor": {
+   "riktige": 60,
+   "n": 63,
+   "presisjon": 0.952,
+   "wilson95": [
+    0.87,
+    0.98
+   ],
+   "usikre_riktige": 16,
+   "usikre_n": 22
+  },
+  "hjemmel": {
+   "riktige": 26,
+   "n": 45,
+   "presisjon": 0.578,
+   "wilson95": [
+    0.43,
+    0.71
+   ],
+   "usikre_riktige": 6,
+   "usikre_n": 40
+  }
+ }
+}

@@ -10,22 +10,6 @@
  "kanter": [
   {
    "kategori": "A",
-   "typekode": "har_sete_i",
-   "status": "godkjent",
-   "retning": "inn",
-   "annen": {
-    "aktorId": "e6d719b3-3bc9-4d87-a35f-356228338abf",
-    "begrepId": null,
-    "navn": "Hedmarken og Østerdal tingrett",
-    "kategori": null,
-    "omradetype": null,
-    "aktorside": true
-   },
-   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§8/ledd-1/punkt-5",
-   "oppdagelsesKilde": "monster:inndeling-rettssted"
-  },
-  {
-   "kategori": "A",
    "typekode": "har_ansvarsomrade",
    "status": "godkjent",
    "retning": "inn",
@@ -39,6 +23,22 @@
    },
    "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§8/ledd-1/punkt-5",
    "oppdagelsesKilde": "monster:inndeling-rettskrets"
+  },
+  {
+   "kategori": "A",
+   "typekode": "har_sete_i",
+   "status": "godkjent",
+   "retning": "inn",
+   "annen": {
+    "aktorId": "e6d719b3-3bc9-4d87-a35f-356228338abf",
+    "begrepId": null,
+    "navn": "Hedmarken og Østerdal tingrett",
+    "kategori": null,
+    "omradetype": null,
+    "aktorside": true
+   },
+   "hjemmelEid": "https://lovdata.no/eli/forskrift/2021/01/22/163/nor/§8/ledd-1/punkt-5",
+   "oppdagelsesKilde": "monster:inndeling-rettssted"
   },
   {
    "kategori": "A",

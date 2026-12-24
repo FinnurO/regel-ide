@@ -1,0 +1,1638 @@
+{
+ "kilde": "fylkeskommune_dialogtjeneste",
+ "kort": [
+  {
+   "id": "fy001",
+   "skjema": "Registrering av medlemmer i prøvenemnder",
+   "beskrivelse": null,
+   "tema": "Fagopplæring",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-60",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy002",
+   "skjema": "Landbruksløftet i Finnmark",
+   "beskrivelse": null,
+   "tema": "Næring",
+   "url": "https://dialog.ffk.no/dialogue/FFK-132",
+   "utgiver": [
+    "FINNMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "FINNMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy003",
+   "skjema": "SMI Agder samtykke til innhenting av informasjon",
+   "beskrivelse": null,
+   "tema": "Videregående skole, Samtykke, SMI-skolen",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-109",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy004",
+   "skjema": "Elevkontrakt Bardufoss vgs",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.tromsfylke.no/dialogue/TFK-81",
+   "utgiver": [
+    "TROMS FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "TROMS FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy005",
+   "skjema": "Forslag på prøvenemdsmedlem 2025-2026",
+   "beskrivelse": null,
+   "tema": "Fagopplæring",
+   "url": "https://dialog.ffk.no/dialogue/FFK-108",
+   "utgiver": [
+    "FINNMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "FINNMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy006",
+   "skjema": "Ønske om digitalt skjema",
+   "beskrivelse": null,
+   "tema": "Interne skjema, Digitalisering",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-104",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy007",
+   "skjema": "Kontakt mobbeombudet i Finnmark",
+   "beskrivelse": null,
+   "tema": "Skole og utdanning",
+   "url": "https://dialog.ffk.no/dialogue/FFK-59",
+   "utgiver": [
+    "FINNMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "FINNMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy008",
+   "skjema": "Søknad til KKG om å få godkjent utdanning tatt i utlandet",
+   "beskrivelse": null,
+   "tema": "Videregående skole",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-70",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§23-3",
+      "etikett": "§ 23-3",
+      "tekst": "1 Den som har utanlandsk fag- eller yrkesopplæring, kan søke departementet om å få ei godkjenning av opplæringa. Departementet skal godkjenne opplæring som har same nivå og omfang som den norske vidaregåande opplæringa og inneheld mange av dei vesentlege elementa i det aktuelle faget. Opplæring som er godkjent, er sidestilt med norsk fag- eller sveinebrev eller vitnemål.\n2 Departementet kan gi forskrift om vilkår for godkjenning, saksbehandling, klage og om oppnemning av klagenemnd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy009",
+   "skjema": "Timebestilling Karrieresenteret Finnmark",
+   "beskrivelse": null,
+   "tema": "Skole og utdanning",
+   "url": "https://dialog.ffk.no/dialogue/FFK-77",
+   "utgiver": [
+    "FINNMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "FINNMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy010",
+   "skjema": "Tilskudd - forebyggende trafikksikkerhetstiltak",
+   "beskrivelse": null,
+   "tema": "Transport og infrastruktur",
+   "url": "https://dialog.nfk.no/dialogue/NFK-27",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy011",
+   "skjema": "Samtykke til særskilt språkopplæring",
+   "beskrivelse": null,
+   "tema": "Opplæring i skole",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-70",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§6-5",
+      "etikett": "§ 6-5",
+      "tekst": "1 Elevar med anna morsmål enn norsk og samisk har rett til særskild språkopplæring til dei kan norsk godt nok til å følgje den vanlege opplæringa. Særskild språkopplæring skal omfatte forsterka opplæring i norsk og, om det trengst, morsmålsopplæring, tospråkleg opplæring i fag eller begge delar.\n2 Fylkeskommunen skal jamleg vurdere om ein elev som har vedtak om særskild språkopplæring kan norsk godt nok til å følgje den vanlege opplæringa.\n3 Fylkeskommunen kan gjere vedtak om at eleven skal få opplæringa i morsmål på ein annan skole enn den eleven går på."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy012",
+   "skjema": "Egenerklæring til søknad om TT-kort",
+   "beskrivelse": null,
+   "tema": "TT-kort",
+   "url": "https://dialog.ofk.no/dialogue/OFK-76",
+   "utgiver": [
+    "ØSTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ØSTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy013",
+   "skjema": "Søknad om serviceskilt eller virksomhetsvisning",
+   "beskrivelse": null,
+   "tema": "Fylkesveg",
+   "url": "https://dialog.nfk.no/dialogue/NFK-49",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy014",
+   "skjema": "Innmeldingsskjema for pasienter med rettigheter i den offentlige tannhelsetjenesten",
+   "beskrivelse": null,
+   "tema": "Tannhelse",
+   "url": "https://dialog.nfk.no/dialogue/NFK-43",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om tannhelsetjenesten (tannhelsetjenesteloven)",
+      "eli": "https://lovdata.no/eli/lov/1983/06/03/54/nor",
+      "eid": "§2-1/ledd-1",
+      "etikett": "§ 2-1 første ledd",
+      "tekst": "Alle nevnt i § 1-3 har rett til nødvendig tannhelsehjelp i den fylkeskommune der de bor eller midlertidig oppholder seg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy015",
+   "skjema": "Melding om elev som avbryter skolegang",
+   "beskrivelse": null,
+   "tema": "Skole og utdanning",
+   "url": "https://dialog.ffk.no/dialogue/FFK-47",
+   "utgiver": [
+    "FINNMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FINNMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§9-4/ledd-1",
+      "etikett": "§ 9-4 første ledd",
+      "tekst": "Fylkeskommunen skal ha ei oppfølgingsteneste. Oppfølgingstenesta skal sørgje for at dei som har rett til opplæring etter § 5-1 og ikkje er i opplæring eller arbeid, får tilbod om vidaregåande opplæring, andre kompetansefremjande tiltak eller arbeid. Ein er omfatta av tenesta fram til utgangen av det året ein fyller 24 år."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy016",
+   "skjema": "Fagskolen - Industrifagskolen søknadskjema (Ekomtekniker)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.telemarkfylke.no/dialogue/TFK-201",
+   "utgiver": [
+    "TELEMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "TELEMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om høyere yrkesfaglig utdanning (fagskoleloven)",
+      "eli": "https://lovdata.no/eli/lov/2018/06/08/28/nor",
+      "eid": "§3/ledd-1",
+      "etikett": "§ 3 første ledd",
+      "tekst": "Fylkeskommunen skal sørge for at det tilbys akkreditert fagskoleutdanning i samsvar med behovet for kompetanse lokalt, regionalt og nasjonalt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy017",
+   "skjema": "Sluttmelding for student på Fagskolen i Agder",
+   "beskrivelse": null,
+   "tema": "Fagskolen i Agder",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-220",
+   "utgiver": null,
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "Fagskolen i Agder",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy018",
+   "skjema": "Rapport - Den kulturelle spaserstokken",
+   "beskrivelse": null,
+   "tema": "Kultur og kulturminnevern",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-69",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy019",
+   "skjema": "Samtykke til fotografering og filming eksterne",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.telemarkfylke.no/dialogue/TFK-184",
+   "utgiver": [
+    "TELEMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "TELEMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy020",
+   "skjema": "VIGO Bedrift - Årlig rapportering",
+   "beskrivelse": null,
+   "tema": "Fagopplæring",
+   "url": "https://dialog.ffk.no/dialogue/FFK-70",
+   "utgiver": [
+    "FINNMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FINNMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§7-9",
+      "etikett": "§ 7-9",
+      "tekst": "1 Fylkeskommunen skal rettleie lærebedriftene og kontrollere at dei oppfyller krava i denne lova.\n2 Etter ei fagleg vurdering i yrkesopplæringsnemnda kan fylkeskommunen trekkje tilbake godkjenninga som lærebedrift dersom lærebedrifta ikkje lenger oppfyller krava. Fylkeskommunen skal leggje avgjerande vekt på den faglege vurderinga frå yrkesopplæringsnemnda.\n3 Godkjenninga som lærebedrift fell bort to år etter at den siste kontrakten om opplæring er avslutta.\n4 Departementet kan gi forskrift om tap av godkjenning."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy021",
+   "skjema": "Stipend for husflid og håndverk",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.telemarkfylke.no/dialogue/TFK-119",
+   "utgiver": [
+    "TELEMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "TELEMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy022",
+   "skjema": "Elevavtale - leieavtale",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.telemarkfylke.no/dialogue/TFK-136",
+   "utgiver": [
+    "TELEMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "TELEMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy023",
+   "skjema": "Bestillingsskjema til reise for prøvenemnder",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-113",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy024",
+   "skjema": "Søknad om fritak fra eksamen i kroppsøving",
+   "beskrivelse": null,
+   "tema": "Privatisteksamen",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-126",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy025",
+   "skjema": "Søknad på skoleplass Tana videregående skole",
+   "beskrivelse": null,
+   "tema": "Skole og utdanning",
+   "url": "https://dialog.ffk.no/dialogue/FFK-137",
+   "utgiver": [
+    "FINNMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FINNMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§5-1/ledd-6",
+      "etikett": "§ 5-1 sjette ledd",
+      "tekst": "Dei som har rett til vidaregåande opplæring, skal komme inn på eitt av tre utdanningsprogram på vidaregåande trinn 1 som dei har søkt på. Dei skal deretter komme inn på vidaregåande trinn 2 og vidaregåande trinn 3, dersom dei oppfyller vilkåra for inntak. Både trinn 2 og trinn 3 skal byggje på det førre trinnet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy026",
+   "skjema": "Tannhelse - ansvarsbekreftelse - Sikret sone og klinisk fotografering",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-134",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy027",
+   "skjema": "Søknad om fritak fra faget yrkesfaglig fordypning (YFF) på bakgrunn av relevant praksis",
+   "beskrivelse": null,
+   "tema": "Utdanning",
+   "url": "https://dialog.nfk.no/dialogue/NFK-84",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy028",
+   "skjema": "Fagskolen - EX - Risiko i elektriske anlegg",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.telemarkfylke.no/dialogue/TFK-121",
+   "utgiver": [
+    "TELEMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "TELEMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy029",
+   "skjema": "Innmelding av avvik fra operatører - demo: flere holdeplasser",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-182",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om yrkestransport med motorvogn og fartøy (yrkestransportlova)",
+      "eli": "https://lovdata.no/eli/lov/2002/06/21/45/nor",
+      "eid": "§32/ledd-1",
+      "etikett": "§ 32 første ledd",
+      "tekst": "(1) Den som i samband med næring eller verksemd han driv, sender eller tek mot gods, og dei som driv eller direkte eller indirekte formidlar transport av personar eller gods mot vederlag, skal gje dei opplysningane som departementet krev ved gjennomføringa av denne lova."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy030",
+   "skjema": "Søk om internatrom - Storsteigen vgs",
+   "beskrivelse": null,
+   "tema": "Opplæring i skole",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-111",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§9-3/ledd-1",
+      "etikett": "§ 9-3 første ledd",
+      "tekst": "Når ein elev ikkje kan nytte dagleg skyss til skolen, skal fylkeskommunen hjelpe til med å skaffe eleven ein stad å bu. Er det ikkje mogleg å skaffe eleven bustad på annan måte, skal fylkeskommunen sørgje for at det blir bygd ein elevheim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy031",
+   "skjema": "Helseerklæring BUPA",
+   "beskrivelse": null,
+   "tema": "Kompetanse",
+   "url": "https://dialog.bfk.no/dialogue/BFK-105",
+   "utgiver": [
+    "BUSKERUD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "BUSKERUD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy032",
+   "skjema": "Test - Søknad om kryssing, framføring og graving i eller langs fylkesveg",
+   "beskrivelse": null,
+   "tema": "Under testing",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-84",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vegar (veglova)",
+      "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+      "eid": "§57/ledd-2",
+      "etikett": "§ 57 andre ledd",
+      "tekst": "På eigedomsområdet til offentlig veg er det forbode utan løyve frå vegstyremakta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy033",
+   "skjema": "Henvendelse til mobbeombud",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-102",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§12-6/ledd-1",
+      "etikett": "§ 12-6 første ledd",
+      "tekst": "Dersom ein elev ikkje har eit trygt og godt skolemiljø, kan eleven eller foreldra melde saka til statsforvaltaren etter at saka er tatt opp med rektor."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy034",
+   "skjema": "Søknad om tillatelse til oppsetting av reklame",
+   "beskrivelse": null,
+   "tema": "Fylkesveg",
+   "url": "https://dialog.nfk.no/dialogue/NFK-47",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vegar (veglova)",
+      "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+      "eid": "§33",
+      "etikett": "§ 33",
+      "tekst": "1 Reklameskilt eller liknande innretning må ikkje utan løyve plasserast ved offentleg veg eller plasserast slik at dei er retta mot vegtrafikken eller er synleg for dei vegfarande. Reklameskilt eller liknande innretning som syner namnet åt ei verksemd eller kva verksemd det er, eller som på annan måte reklamerer for verksemda, kan likevel plasserast på bygningane åt verksemda utan løyve. Finn vegstyremakta at eit slikt reklameskilt eller liknande innretning er trafikkfarleg, kan ho gi påbod om å fjerne dette etter regelen i fjerde ledd.\n2 Løyve kan gjevast inntil vidare eller for ei avgrensa tid dersom vegstyremakta finn at reklameskiltet eller innretninga ikkje vil vere trafikkfarleg. Som trafikkfarleg reklame reknar ein innretning som kan takast for trafikksignal, vegskilt eller vegmerking, eller hindre den frie sikta langs vegen, eller som kan trekkje dei vegfarande si merksemd vekk frå vegen eller trafikken.\n3 Med sikte på å unngå fare for dei vegfarande, kan departementet sette forbod mot visse slag reklameskilt og liknande innretningar og mot å sette slike skilt og innretningar på visse stader eller ved visse vegstrekningar.\n4 Blir reklameskilt eller liknande innretning plassert i strid med det som er fastsett i eller med heimel i denne lova, eller blir reklameskiltet eller innretninga endra slik at desse blir i strid med lova, kan vegstyremakta straks syte for at dei blir tekne bort, flytta eller endra. Den ansvarlege lyt då bere kostnaden, dersom han ikkje sjølv syter for å ta bort, flytte eller endre reklameskiltet eller innretninga innan ein fastsett frist. Dersom vegstyremakta finn det naudsynt av omsyn til trafikktryggleiken, kan førehandsvarsel etter forvaltningslova unnlatast. Varsel som gjeld mange einskilde partar kan kunngjerast i eit blad som blir vanleg lese på staden.\n5 Avgjerd etter første, andre og fjerde ledd tar Statens vegvesen for riksvegar, fylkeskommunen for fylkesvegar og kommunen for kommunale vegar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy035",
+   "skjema": "Samtykke for lærlinger og lærekandidater",
+   "beskrivelse": null,
+   "tema": "Opplæring i bedrift",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-94",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§7-2/ledd-2",
+      "etikett": "§ 7-2 andre ledd",
+      "tekst": "Kontrakten skal godkjennast av fylkeskommunen og kan berre endrast etter samtykkje frå fylkeskommunen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy036",
+   "skjema": "Privatister - bestilling av fagdokumentasjon",
+   "beskrivelse": null,
+   "tema": "Privatister",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-80",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§23-1",
+      "etikett": "§ 23-1",
+      "tekst": "1 Den som har meldt seg til eksamen utan å delta i opplæring i faget, er privatist. I grunnskolen er det berre dei som ville hatt rett til opplæring for vaksne etter reglane i kapittel 18, som kan gå opp til eksamen som privatist."
+     },
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§25-2",
+      "etikett": "§ 25-2",
+      "tekst": "1 Den nasjonale databasen for vitnemål og annan dokumentasjon av kompetanse skal leggje til rette for\n2 Fylkeskommunar og andre som tilbyr vidaregåande opplæring, skal utan hinder av teieplikt levere alle vitnemål og kompetansebevis frå den vidaregåande opplæringa til databasen. Departementet kan i forskrift fastsetje unntak frå denne plikta.\n3 Databasen kan også innehalde vitnemål og annan dokumentasjon av kompetanse frå anna opplæring og utdanning i den mon det tener til å oppfylle eitt eller fleire av formåla i første ledd.\n4 Databasen kan dele fødselsnummeret eller D-nummeret til ein person og informasjon om kva for dokumentasjon av kompetansen til personen databasen inneheld automatisk med ein portal for deling av vitnemål og dokumentasjon av kompetanse, jf. universitets- og høyskoleloven § 15-1. Vitnemål og dokumentasjon av kompetanse kan berre delast når den registrerte har bestemt det.\n5 Departementet kan gi forskrift om behandling av personopplysningar i databasen, mellom anna om formålet med behandlinga, behandlingsansvar, kva opplysningar som kan behandlast og om kven, og tilgang til, vidarebehandling og utlevering av personopplysningar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy037",
+   "skjema": "Søknad om godkjenning av utvekslingsår",
+   "beskrivelse": null,
+   "tema": "Opplæring i skole",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-81",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy038",
+   "skjema": "Henvisning til pedagogisk psykologisk tjeneste (PPT)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.telemarkfylke.no/dialogue/TFK-109",
+   "utgiver": [
+    "TELEMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "TELEMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§11-13",
+      "etikett": "§ 11-13",
+      "tekst": "1 Kommunen og fylkeskommunen skal ha ei pedagogisk-psykologisk teneste.\n2 Den pedagogisk-psykologiske tenesta skal samarbeide med og støtte skolane i det førebyggjande arbeidet for å gi eit inkluderande opplæringstilbod til elevar som kan ha behov for tilrettelegging av opplæringa. Tenesta skal\n3 Der lova eller forskrift til lova krev sakkunnig vurdering, er det den pedagogisk-psykologiske tenesta som skal utarbeide vurderinga.\n4 Departementet kan gi forskrift om i kva andre tilfelle den pedagogisk-psykologiske tenesta skal utarbeide sakkunnige vurderingar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy039",
+   "skjema": "Søknad om TT-kort",
+   "beskrivelse": null,
+   "tema": "TT-kort",
+   "url": "https://dialog.mrfylke.no/dialogue/MRFK-142",
+   "utgiver": [
+    "MØRE OG ROMSDAL FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MØRE OG ROMSDAL FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy040",
+   "skjema": "Søknad om godkjenning av tidligere bestått videregående opplæring i Norge eller i utlandet",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-66",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy041",
+   "skjema": "Avtale om videreutdanning",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-204",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy042",
+   "skjema": "Nettundervisning ved Trysil videregående skole",
+   "beskrivelse": null,
+   "tema": "Opplæring i skole",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-33",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§14-4/ledd-2",
+      "etikett": "§ 14-4 andre ledd",
+      "tekst": "Elevane skal få fjernundervisning på skolen. I særlege tilfelle kan ein elev få fjernundervisning andre stader enn på skolen. Elevar i vidaregåande skole kan også få unntak etter avtale med rektor."
+     },
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§14-4/ledd-5",
+      "etikett": "§ 14-4 femte ledd",
+      "tekst": "Kommunen eller fylkeskommunen skal godtgjere at vilkåra i denne paragrafen er oppfylte."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy043",
+   "skjema": "Teknisk plangodkjenning",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.trondelagfylke.no/dialogue/TFK-67",
+   "utgiver": [
+    "TRØNDELAG FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "TRØNDELAG FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vegar (veglova)",
+      "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+      "eid": "§32/ledd-1",
+      "etikett": "§ 32 første ledd",
+      "tekst": "Elektrisk eller annen kraftleidning, leidning for elektronisk kommunikasjon, vass-, kloakk- eller annen leidning eller renne av alle slag, løypestreng, taubane eller privat skinnegang eller feste for leidning m.m. som nemnt, må ikkje utan særskilt løyve frå vegstyremakta leggast over, under, langs eller nærare offentlig veg enn 3 meter frå vegkant, målt vassrett. Dersom omsynet til trygg ferdsel, vegvedlikehaldet eller moglig seinare utbetring av vegen tilseier det, kan vegstyremakta for særskilt fastsatte strekningar sette ein større avstand, men ikkje større enn til byggegrensa for vedkomande veg. Desse reglane gjeld også dersom det i anna lov er gitt høve til å føre leidning eller renne over, under eller langs eigedomsområdet for offentlig veg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy044",
+   "skjema": "Søknad til kurs/modul - Fagskolen i Agder",
+   "beskrivelse": null,
+   "tema": "Fagskolen i Agder",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-83",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§18-5/ledd-1",
+      "etikett": "§ 18-5 første ledd",
+      "tekst": "Fylkeskommunen kan gi vidaregåande opplæring til dei som har brukt opp retten til vidaregåande opplæring."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy045",
+   "skjema": "Registrering av informasjon fra lærerstudenter",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-168",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy046",
+   "skjema": "Høring: 4-årig tilbudsstruktur for videregående opplæring i Agder",
+   "beskrivelse": null,
+   "tema": "Høringer, Videregående skole",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-224",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy047",
+   "skjema": "Samtykke til individuelt tilrettelagt opplæring",
+   "beskrivelse": null,
+   "tema": "Opplæring i skole",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-57",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§11-6",
+      "etikett": "§ 11-6",
+      "tekst": "1 Elevar har rett til individuelt tilrettelagd opplæring dersom dei treng det for å få tilfredsstillande utbytte av opplæringa.\n2 I vurderinga av kva for opplæringstilbod som skal givast, skal det særleg leggjast vekt på utviklingsutsiktene til eleven. Opplæringstilbodet skal utformast slik at det samla kan gi eleven tilfredsstillande utbytte av opplæringa samanlikna med andre elevar og i tråd med dei opplæringsmåla som er realistiske for eleven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy048",
+   "skjema": "Registrering av pårørende i Visma InSchool",
+   "beskrivelse": null,
+   "tema": "Utdanning",
+   "url": "https://dialog.nfk.no/dialogue/NFK-135",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy049",
+   "skjema": "Årets lærebedrift i Trøndelag",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.trondelagfylke.no/dialogue/TFK-29",
+   "utgiver": [
+    "TRØNDELAG FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "TRØNDELAG FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy050",
+   "skjema": "Kontaktskjema Kollektiv - Billetter og app",
+   "beskrivelse": null,
+   "tema": "Kollektiv",
+   "url": "https://dialog.telemarkfylke.no/dialogue/TFK-142",
+   "utgiver": [
+    "TELEMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "informasjon",
+    "ansvarlig": "TELEMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy051",
+   "skjema": "Fagskolen - Søknad om tilrettelegging",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.telemarkfylke.no/dialogue/TFK-126",
+   "utgiver": [
+    "TELEMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "TELEMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om høyere yrkesfaglig utdanning (fagskoleloven)",
+      "eli": "https://lovdata.no/eli/lov/2018/06/08/28/nor",
+      "eid": "§16b/ledd-1",
+      "etikett": "§ 16 b første ledd",
+      "tekst": "Departementet kan gi forskrift om en nasjonal samordning av opptaket til utdanninger ved fagskoler, og om nasjonale opptaksregler, blant annet om opptaksgrunnlag, rangering av søkerne og klagebehandling."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy052",
+   "skjema": "Oppmelding til fagprøve - Praksiskandidat",
+   "beskrivelse": null,
+   "tema": "Praksiskandidat",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-47",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§23-2",
+      "etikett": "§ 23-2",
+      "tekst": "1 Den som har allsidig praksis i eit lærefag som er 25 prosent lengre enn det fastsette opplæringsløpet for faget, kan melde seg til fag- eller sveineprøva som praksiskandidat, utan opplæring i skole eller bedrift. Fylkeskommunen avgjer om praksisen kan godkjennast og kan i særlege tilfelle godkjenne kortare praksis."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy053",
+   "skjema": "Medarbeidersamtale - referat",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-240",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy054",
+   "skjema": "Innmelding av behov for leskur og busslomme",
+   "beskrivelse": null,
+   "tema": "Fylkesveg",
+   "url": "https://dialog.nfk.no/dialogue/NFK-13",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy055",
+   "skjema": "Melding om behov for tilrettelegging i vgo 2026/2027",
+   "beskrivelse": null,
+   "tema": "Videregåande opplæring",
+   "url": "https://dialog.mrfylke.no/dialogue/MRFK-75",
+   "utgiver": [
+    "MØRE OG ROMSDAL FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MØRE OG ROMSDAL FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§11-5",
+      "etikett": "§ 11-5",
+      "tekst": "1 Elevar har rett til dei tekniske hjelpemidla og den fysiske tilrettelegginga dei treng for å kunne delta i opplæringa og få tilfredsstillande utbytte av ho. Elevane har også rett til nødvendig opplæring i bruk av slikt utstyr.\n2 Elevar som er blinde eller sterkt svaksynte, har rett til nødvendig opplæring i mobilitet slik at dei kan komme seg til og frå skolen og ta seg fram på skolen og i heimemiljøet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy056",
+   "skjema": "Bekreftelse på gjennomført opplæring i Yrkessjåførfaget",
+   "beskrivelse": null,
+   "tema": "Fagopplæring",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-67",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy057",
+   "skjema": "Søknad om løyve til fysiske tiltak i vassdrag",
+   "beskrivelse": null,
+   "tema": "Marin forvaltning",
+   "url": "https://dialog.mrfylke.no/dialogue/MRFK-120",
+   "utgiver": [
+    "MØRE OG ROMSDAL FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MØRE OG ROMSDAL FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy058",
+   "skjema": "Test - Tilmeldingsskjema",
+   "beskrivelse": null,
+   "tema": "Under testing",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-35",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "annet",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy059",
+   "skjema": "Søknad om mer opplæring - Karriere Innlandet",
+   "beskrivelse": null,
+   "tema": "Karriere Innlandet",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-133",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§18-3/ledd-1",
+      "etikett": "§ 18-3 første ledd",
+      "tekst": "Dei som har fullført grunnskoleopplæring eller tilsvarande opplæring, men ikkje har studiekompetanse eller yrkeskompetanse frå vidaregåande opplæring, har rett til vidaregåande opplæring for vaksne frå det skoleåret som tar til det året dei fyller 19 år. Det gjeld også dei som har fullført vidaregåande opplæring i eit anna land, men ikkje får godkjent opplæringa som studiekompetanse eller yrkeskompetanse i Noreg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy060",
+   "skjema": "Klage på vedtak for TT-kort",
+   "beskrivelse": null,
+   "tema": "TT-kort",
+   "url": "https://dialog.mrfylke.no/dialogue/MRFK-148",
+   "utgiver": [
+    "MØRE OG ROMSDAL FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MØRE OG ROMSDAL FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+      "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+      "eid": "§28/ledd-1",
+      "etikett": "§ 28 første ledd",
+      "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy061",
+   "skjema": "Søknad om serviceskilt og skilt til verksemder",
+   "beskrivelse": null,
+   "tema": "Samferdsel",
+   "url": "https://dialog.mrfylke.no/dialogue/MRFK-33",
+   "utgiver": [
+    "MØRE OG ROMSDAL FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MØRE OG ROMSDAL FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy062",
+   "skjema": "Bestilling av adgangskort",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-37",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy063",
+   "skjema": "Bestilling visittkort",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-38",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy064",
+   "skjema": "Søknad om særskilt tilrettelegging av fagprøve / svenneprøve",
+   "beskrivelse": null,
+   "tema": "Opplæring i bedrift",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-212",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§23-2/ledd-1",
+      "etikett": "§ 23-2 første ledd",
+      "tekst": "Den som har allsidig praksis i eit lærefag som er 25 prosent lengre enn det fastsette opplæringsløpet for faget, kan melde seg til fag- eller sveineprøva som praksiskandidat, utan opplæring i skole eller bedrift. Fylkeskommunen avgjer om praksisen kan godkjennast og kan i særlege tilfelle godkjenne kortare praksis."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy065",
+   "skjema": "Krav om innsyn",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.trondelagfylke.no/dialogue/TFK-45",
+   "utgiver": [
+    "TRØNDELAG FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "TRØNDELAG FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om rett til innsyn i dokument i offentleg verksemd (offentleglova)",
+      "eli": "https://lovdata.no/eli/lov/2006/05/19/16/nor",
+      "eid": "§28/ledd-1",
+      "etikett": "§ 28 første ledd",
+      "tekst": "Innsyn kan krevjast skriftleg eller munnleg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy066",
+   "skjema": "Individuell behandling (PDF)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-192",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy067",
+   "skjema": "Søknad om bytte av fag, gruppe, klasse, programområde eller utdanningsprogram",
+   "beskrivelse": null,
+   "tema": "Utdanning",
+   "url": "https://dialog.nfk.no/dialogue/NFK-131",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§5-5/ledd-1",
+      "etikett": "§ 5-5 første ledd",
+      "tekst": "Elevar og dei som har læretid i bedrift har rett til så mange omval dei ønskjer, innan søknadsfristen for inntak det kalenderåret dei fyller 19 år. Dei som ikkje har nytta retten til omval før denne fristen, har rett til eitt omval seinare."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy068",
+   "skjema": "Søknad om mer opplæring etter ikke bestått fag-/ svenneprøve eller nødvendig vg3-eksamen",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-178",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§5-3/ledd-1",
+      "etikett": "§ 5-3 første ledd",
+      "tekst": "Fylkeskommunen skal i planlegginga og utbygginga av det vidaregåande opplæringstilbodet leggje stor vekt på kva kompetanse samfunnet treng."
+     },
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§5-3/ledd-2",
+      "etikett": "§ 5-3 andre ledd",
+      "tekst": "Fylkeskommunen skal gi tilbod om praksisbrev."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy069",
+   "skjema": "Rapportering på tilskudd til tiltak for kulturarven i Finnmark",
+   "beskrivelse": null,
+   "tema": "Kultur, idrett og fritid",
+   "url": "https://dialog.ffk.no/dialogue/FFK-62",
+   "utgiver": [
+    "FINNMARK FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "FINNMARK FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy070",
+   "skjema": "Rapporteringsskjema for mottakere av prosjektstøtteordning for kystkultur og uthavner",
+   "beskrivelse": null,
+   "tema": "Kultur og kulturminnevern",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-145",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy071",
+   "skjema": "Varsle om kritikkverdige forhold i Agder fylkeskommune",
+   "beskrivelse": null,
+   "tema": "Interne skjema, Annet",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-57",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy072",
+   "skjema": "Minoritetsspråklig som søker videregående opplæring",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-15",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§6-5/ledd-1",
+      "etikett": "§ 6-5 første ledd",
+      "tekst": "Elevar med anna morsmål enn norsk og samisk har rett til særskild språkopplæring til dei kan norsk godt nok til å følgje den vanlege opplæringa. Særskild språkopplæring skal omfatte forsterka opplæring i norsk og, om det trengst, morsmålsopplæring, tospråkleg opplæring i fag eller begge delar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy073",
+   "skjema": "Timebestilling Karriere Troms",
+   "beskrivelse": null,
+   "tema": "Eksternt skjema",
+   "url": "https://dialog.tromsfylke.no/dialogue/TFK-12",
+   "utgiver": [
+    "TROMS FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "TROMS FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy074",
+   "skjema": "Arbeid med ledningsanlegg over, under eller langs offentlig veg - søknad om tillatelse",
+   "beskrivelse": null,
+   "tema": "Fylkesveg",
+   "url": "https://dialog.nfk.no/dialogue/NFK-72",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om vegar (veglova)",
+      "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+      "eid": "§32/ledd-1",
+      "etikett": "§ 32 første ledd",
+      "tekst": "Elektrisk eller annen kraftleidning, leidning for elektronisk kommunikasjon, vass-, kloakk- eller annen leidning eller renne av alle slag, løypestreng, taubane eller privat skinnegang eller feste for leidning m.m. som nemnt, må ikkje utan særskilt løyve frå vegstyremakta leggast over, under, langs eller nærare offentlig veg enn 3 meter frå vegkant, målt vassrett. Dersom omsynet til trygg ferdsel, vegvedlikehaldet eller moglig seinare utbetring av vegen tilseier det, kan vegstyremakta for særskilt fastsatte strekningar sette ein større avstand, men ikkje større enn til byggegrensa for vedkomande veg. Desse reglane gjeld også dersom det i anna lov er gitt høve til å føre leidning eller renne over, under eller langs eigedomsområdet for offentlig veg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy075",
+   "skjema": "Søknad om godkjenning som samarbeidsorgan for lærebedrifter (opplæringskontor)",
+   "beskrivelse": null,
+   "tema": "Fagopplæring / opplæring i bedrift",
+   "url": "https://dialog.nfk.no/dialogue/NFK-137",
+   "utgiver": [
+    "NORDLAND FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORDLAND FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§7-5",
+      "etikett": "§ 7-5",
+      "tekst": "1 Fylkeskommunen skal godkjenne lærebedrifter som oppfyller krava i § 7-6.\n2 Før fylkeskommunen kan godkjenne ei lærebedrift, må ho vere fagleg vurdert av yrkesopplæringsnemnda. Fylkeskommunen skal leggje avgjerande vekt på den faglege vurderinga frå yrkesopplæringsnemnda.\n3 Departementet kan gi forskrift om godkjenning av lærebedrifter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy076",
+   "skjema": "Bestilling av dokumentasjon - fagopplæring",
+   "beskrivelse": null,
+   "tema": "Opplæring i bedrift",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-29",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+      "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+      "eid": "§25-2",
+      "etikett": "§ 25-2",
+      "tekst": "1 Den nasjonale databasen for vitnemål og annan dokumentasjon av kompetanse skal leggje til rette for\n2 Fylkeskommunar og andre som tilbyr vidaregåande opplæring, skal utan hinder av teieplikt levere alle vitnemål og kompetansebevis frå den vidaregåande opplæringa til databasen. Departementet kan i forskrift fastsetje unntak frå denne plikta.\n3 Databasen kan også innehalde vitnemål og annan dokumentasjon av kompetanse frå anna opplæring og utdanning i den mon det tener til å oppfylle eitt eller fleire av formåla i første ledd.\n4 Databasen kan dele fødselsnummeret eller D-nummeret til ein person og informasjon om kva for dokumentasjon av kompetansen til personen databasen inneheld automatisk med ein portal for deling av vitnemål og dokumentasjon av kompetanse, jf. universitets- og høyskoleloven § 15-1. Vitnemål og dokumentasjon av kompetanse kan berre delast når den registrerte har bestemt det.\n5 Departementet kan gi forskrift om behandling av personopplysningar i databasen, mellom anna om formålet med behandlinga, behandlingsansvar, kva opplysningar som kan behandlast og om kven, og tilgang til, vidarebehandling og utlevering av personopplysningar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fy077",
+   "skjema": "Samtykke - endring til et mindre fullstendig opplæringsløp",
+   "beskrivelse": null,
+   "tema": "Opplæring i skole",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-76",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy078",
+   "skjema": "Samtykke til innsyn for foresatte i elevens skoleforhold (over 18 år)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-42",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy079",
+   "skjema": "Årets lærebedrift",
+   "beskrivelse": null,
+   "tema": "Prisar",
+   "url": "https://dialog.mrfylke.no/dialogue/MRFK-41",
+   "utgiver": [
+    "MØRE OG ROMSDAL FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "MØRE OG ROMSDAL FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy080",
+   "skjema": "Samtykkeerklæring til bruk av bilder og video av elever i skolesammenheng – for elever over 15 år",
+   "beskrivelse": null,
+   "tema": "Samtykke",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-74",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy081",
+   "skjema": "Registrering av prøvenemndsmedlemmer",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-91",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy082",
+   "skjema": "Bestilling av annonse",
+   "beskrivelse": null,
+   "tema": "Interne skjema",
+   "url": "https://dialog.agderfk.no/dialogue/AFK-58",
+   "utgiver": [
+    "AGDER FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "AGDER FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy083",
+   "skjema": "Registrering av brukere i biblioteksystemet",
+   "beskrivelse": null,
+   "tema": null,
+   "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-234",
+   "utgiver": [
+    "VESTFOLD FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "intern",
+    "ansvarlig": "VESTFOLD FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy084",
+   "skjema": "Søknad om ekstratilskudd for lærlinger og lærekandidater med kort botid",
+   "beskrivelse": null,
+   "tema": "Fagopplæring",
+   "url": "https://dialog.innlandetfylke.no/dialogue/IFK-55",
+   "utgiver": [
+    "INNLANDET FYLKESKOMMUNE"
+   ],
+   "foreslatt": {
+    "art": "tilskudd",
+    "ansvarlig": "INNLANDET FYLKESKOMMUNE",
+    "uten_lovhjemmel": true,
+    "hjemler": []
+   }
+  },
+  {
+   "id": "fy085",
+   "skjema": "Søknad lokalt opptak fagskolen i Nordland - Bærekraftige campingplasser - utvikling og drift",
+   "beskrivelse": null,
+   "tema": "Utdanning",
+   "url": "https://dialog.nfk.no/dialogue/NFK-133",
+   "utgiver": null,
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "fagskolen",
+    "uten_lovhjemmel": false,
+    "hjemler": []
+   }
+  }
+ ]
+}

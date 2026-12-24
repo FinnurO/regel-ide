@@ -193,6 +193,28 @@
       "merknad": "Fire av fem feil gjaldt «det departementet saken hører under»; vernet departementet_saken_horer_under kom etter målingen og tar ut én feil og tre riktige av utvalget (42/46 = 91,3 %, bare veiledende)."
     },
     {
+      "id": "generisk-departementet-kanter",
+      "navn": "Kanter der et departement er part fordi «departementet» i leddet er løst til det, vist gjennom bindingen per hjemmel (docs/37 §16)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 47,
+        "n": 50,
+        "presisjon": 0.94,
+        "wilson95": [
+          0.84,
+          0.98
+        ],
+        "dato": "2026-12-23",
+        "kilde": "docs/37-forvaltningsdatabasen-lovkoblinger.md §16.4",
+        "utvalg": "50 av 311 kanter med kilde «binding» (random.seed(20261223)), data/fasit/strukturmodell/departementet-kanter/runde1/",
+        "sak": "byggesaken 2026-12-23",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Måler aktørkoblingen: om «departementet» i leddet er løst til riktig departement, ikke rollen kanten gir departementet (den er målt per lag i §12.4). Feil: d30 og d45 (forskrift 2004-12-10-1607, Lovdatas felt viser til det gamle Arbeids- og inkluderingsdepartementet; leddet navngir Kommunal- og regionaldepartementet). Usikker: d28 (konkursloven § 144 fjerde ledd, to fullmakter). Alle 30 kortene der bindingen bygger på et ressortvedtak, er riktige. Kantene har ingen egen oppdagelseskilde, så regelen har ingen nøkkel."
+    },
+    {
       "id": "generisk-domstolsregel",
       "navn": "«retten» og «tingretten» som klassene Tingretter og alminnelige domstoler (docs/37 §14, #573)",
       "art": "maskinregel",
@@ -2241,6 +2263,94 @@
       "merknad": "Bare presisjon, ikke gjenfinning: av 25 ukoblede skjema burde 4 vært koblet (16 %, 4 tvilsomme). Målt på reglene FØR rettingene: regelfila ble rettet etter juristens fire regelforslag (t10 høring, t01 ny plass, SFO, t11–t13 som tillatt gruppe), og den rettede versjonen er ikke målt. Utvalget er stratifisert, så tallet er ikke vektet for alle 393 forslag. Per tjeneste (riktig/feil): t01 6/0, t02 1/0, t03 8/1 (+1 tvilsom), t04 6/0, t05 3/0, t06 6/0, t08 1/1, t09 1/0, t10 0/2, t11 5/0, t12 2/0, t13 1/0, t14 2/0. Vurdert av juristagenten (KI), ikke av et menneske."
     },
     {
+      "id": "skjemakobling-fylkeskommune-dialogtjeneste-aktor",
+      "navn": "Skjemakoblingen, fylkeskommunene: ansvarlig aktør (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 64,
+        "n": 68,
+        "presisjon": 0.941,
+        "wilson95": [
+          0.86,
+          0.98
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/fylkeskommune_dialogtjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): aktøren publiseres som sikker etter terskelen i data/fasit/skjema/skjemakobling.json. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
+    },
+    {
+      "id": "skjemakobling-fylkeskommune-dialogtjeneste-hjemmel",
+      "navn": "Skjemakoblingen, fylkeskommunene: hjemmel fra KI (steg A og kontrollen mot lovteksten) (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 19,
+        "n": 45,
+        "presisjon": 0.422,
+        "wilson95": [
+          0.29,
+          0.57
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/fylkeskommune_dialogtjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Under målet: hjemmelen fra KI publiseres aldri som sikker. «delvis» (riktig lov, feil paragraf eller ledd) teller som ikke riktig. De sikre hjemlene kommer fra reglene i data/fasit/skjema/regler-jurist.json, som er juristagentens egne svar og derfor ikke målt som presisjon. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
+    },
+    {
+      "id": "skjemakobling-statsforvalter-tjeneste-aktor",
+      "navn": "Skjemakoblingen, statsforvalterne: ansvarlig aktør (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 60,
+        "n": 63,
+        "presisjon": 0.952,
+        "wilson95": [
+          0.87,
+          0.98
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/statsforvalter_tjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): aktøren publiseres som sikker etter terskelen i data/fasit/skjema/skjemakobling.json. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
+    },
+    {
+      "id": "skjemakobling-statsforvalter-tjeneste-hjemmel",
+      "navn": "Skjemakoblingen, statsforvalterne: hjemmel fra KI (steg A og kontrollen mot lovteksten) (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 26,
+        "n": 45,
+        "presisjon": 0.578,
+        "wilson95": [
+          0.43,
+          0.71
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/statsforvalter_tjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Under målet: hjemmelen fra KI publiseres aldri som sikker. «delvis» (riktig lov, feil paragraf eller ledd) teller som ikke riktig. De sikre hjemlene kommer fra reglene i data/fasit/skjema/regler-jurist.json, som er juristagentens egne svar og derfor ikke målt som presisjon. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
+    },
+    {
       "id": "skjemakobling-sykt-barn",
       "navn": "Skjemakoblingen for de kommunale masterne i sykt-barn.json (avlastning, omsorgsstønad, BPA, barnekoordinator, individuell plan; docs/38 §4)",
       "art": "monster",
@@ -2337,6 +2447,33 @@
       "maling": null,
       "tidligere": [],
       "merknad": "Ikke målt: fasiten er målestokken de andre målingene regnes mot, ikke målt selv. Den er KI-annotert og «ikke menneskelig verifisert» (data/fasit/strukturmodell/README.md); deler er rettet etter juristrunder og Johanns fasitkontroll (#309, #312, #356, #368). Prefikset «fasit:» er samlepost; tjenestefasiten og den kommunale fasiten har egne poster med lengre prefiks."
+    },
+    {
+      "id": "strukturfasit-sameloven-kap3",
+      "navn": "Kantfila for sameloven kap. 3: plikter, oppgaver og kompetanse for forvaltningsområdet for samiske språk, kommunekategoriene og de offentlige organene (data/fasit/strukturmodell/sameloven-kap3)",
+      "art": "fasit",
+      "nokler": [
+        {
+          "felt": "strukturkanter.oppdagelses_kilde",
+          "prefiks": "fasit:sameloven-kap3:"
+        }
+      ],
+      "maling": {
+        "riktige": 57,
+        "n": 94,
+        "presisjon": 0.606,
+        "wilson95": [
+          0.51,
+          0.7
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/strukturmodell/sameloven-kap3/juristrunde/runde1/utfordringer.json",
+        "utvalg": "Alle 96 kort i forslaget før rettingene, uten modellererens begrunnelser; 2 kontroller (k44, k45) utenfor nevneren. Holder = riktig, innvending (1 høy, 13 middels, 23 lav) = feil.",
+        "sak": "sameloven kap. 3 (PR-en som la til fila)",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "To runder med juristagenten (en KI), ikke en menneskelig jurist. Alle innvendinger er rettet etter runde 1 eller besvart; i runde 2 godtok juristen de 7 omstridte svarene (5 godtar, 2 presiserer, 0 fastholder) og kontrollerte rettingene uten nye feil. Den rettede fila er ikke målt på nytt. Kantene skrives som maskinelt_foreslatt."
     },
     {
       "id": "tagging-alle-lag-aktor",

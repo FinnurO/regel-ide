@@ -1,0 +1,196 @@
+{
+  "svar": {
+    "812a41eec8387be5": {
+      "id": "812a41eec8387be5",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§55",
+        "§53",
+        "§56"
+      ],
+      "begrunnelse": "§ 4 definerer Statsforvalteren som vergemålsmyndighet, men selve grunnlaget for skjemaet (søknader om vergemål) ligger i andre bestemmelser."
+    },
+    "8310a4ee717e55c8": {
+      "id": "8310a4ee717e55c8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§17/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 17 gir departementet hjemmel for avgift, men skjemaet gjelder tilskudd fra rentemidler, som ikke er direkte hjemlet"
+    },
+    "833b17dd9fa125c6": {
+      "id": "833b17dd9fa125c6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir vassdragsmyndigheten kompetanse til å frita for kravet om kantvegetasjon, og skjemaet gjelder søknad om slik fjerning."
+    },
+    "83fe417ba8d7246f": {
+      "id": "83fe417ba8d7246f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen gir vassdragsmyndigheten, ikke statsforvalteren, kompetanse til å frita for kravet i første ledd."
+    },
+    "8422de6674197c0b": {
+      "id": "8422de6674197c0b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene gir hjemmel for årsrapport om kasserte kjøretøy, og § 52 gjelder kun laboratorier og analyser."
+    },
+    "845e1a0574914b3d": {
+      "id": "845e1a0574914b3d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-2"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder søknad om forlenget åpning av snøskuterløyper, men § 5 gir kommunen myndighet til å gi forskrift, og søknadsprosessen er ikke direkte hjemlet i utdraget."
+    },
+    "8540ae016ae89cd0": {
+      "id": "8540ae016ae89cd0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er en del av forurensningsmyndigheten etter § 81."
+    },
+    "8701063968abf958": {
+      "id": "8701063968abf958",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§7-2 første ledd gir pasienter og brukere rett til å klage til statsforvalteren, og skjemaet gjelder slike klager."
+    },
+    "871a7d40b681d28c": {
+      "id": "871a7d40b681d28c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§57"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "§ 57 om valg av forliksrådsmedlemmer er relevant, men ikke hjemmelen for å melde fra om medlemmer."
+    },
+    "88aea9289d8e429e": {
+      "id": "88aea9289d8e429e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§7-2 første ledd gir pasienter og brukere rett til å klage til statsforvalteren, og skjemaet gjelder slike klager."
+    },
+    "89c6f1041b8d6466": {
+      "id": "89c6f1041b8d6466",
+      "hjemmel": "ja",
+      "valgt": [
+        "§49/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten hjemmel til å pålegge opplysningsplikt, og statsforvalteren er forurensningsmyndighet for slike bedrifter."
+    },
+    "89c7cdaa5cc5a363": {
+      "id": "89c7cdaa5cc5a363",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er en del av forurensningsmyndigheten etter § 81."
+    },
+    "8a2246ee9534fd19": {
+      "id": "8a2246ee9534fd19",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten, som er Statsforvalteren, hjemmel til å gi slik tillatelse etter søknad."
+    },
+    "8a67e4c28a87e38a": {
+      "id": "8a67e4c28a87e38a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er en del av forurensningsmyndigheten etter § 81."
+    },
+    "8ae8b82ed4cdf4cb": {
+      "id": "8ae8b82ed4cdf4cb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å gi tillatelse, og statsforvalteren er en del av denne myndigheten etter delegering."
+    },
+    "8c1c8c8e6939a93d": {
+      "id": "8c1c8c8e6939a93d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§53/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 53 gir hjemmel for rapporteringsplikt, men den konkrete plikten er i forskrift, og skjemaet gjelder økonomisk status, ikke regnskap."
+    },
+    "8cc7e19220ea0548": {
+      "id": "8cc7e19220ea0548",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er del av forurensningsmyndigheten."
+    },
+    "8ced4e5aff3675f5": {
+      "id": "8ced4e5aff3675f5",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§48a/ledd-3"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen gir hjemmel for forskrift om praktisk tjeneste, men skjemaet er ikke direkte hjemlet i loven."
+    },
+    "8d54f786572e982f": {
+      "id": "8d54f786572e982f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§40/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen gir vassdragsmyndigheten hjemmel til å pålegge tiltak, men skjemaet er et rapporteringsskjema for elvefangst, som ikke direkte faller inn under denne bestemmelsen om alvorlige faresituasjoner."
+    },
+    "8e04b1e349e1a6a6": {
+      "id": "8e04b1e349e1a6a6",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Vedlegget gjelder rapportering etter tillatelser, ikke gebyrer, så § 52a er ikke grunnlaget."
+    },
+    "8e23398eeac42c69": {
+      "id": "8e23398eeac42c69",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir grunnlag for dommerforsikring for forliksrådsmedlemmer."
+    }
+  }
+}

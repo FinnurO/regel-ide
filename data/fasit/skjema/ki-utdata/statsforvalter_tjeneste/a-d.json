@@ -1,0 +1,407 @@
+{
+  "svar": {
+    "d045a0d01d2a12e4": {
+      "id": "d045a0d01d2a12e4",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er søknad om tilskudd, og tilskuddet er hjemlet i budsjettvedtak, ikke i lov eller forskrift."
+    },
+    "d089995fb8e67170": {
+      "id": "d089995fb8e67170",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "forskrift om tilskudd til avløsning ved sykdom og fødsel m.m.",
+          "lovdata_id": null,
+          "paragraf": "1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om velferdsordning for avløsning, hjemlet i forskrift om tilskudd til avløsning."
+    },
+    "d0dcf5d7847513af": {
+      "id": "d0dcf5d7847513af",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": 1
+        },
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "22",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en søknad om tillatelse etter forurensningsloven og forskrift."
+    },
+    "d1c783f1e6d932df": {
+      "id": "d1c783f1e6d932df",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "29-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en melding etter forurensningsforskriften kapittel 29, som krever melding til Statsforvalteren."
+    },
+    "d2ffdd33ae167f54": {
+      "id": "d2ffdd33ae167f54",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "rettshjelpsloven",
+          "lovdata_id": "LOV-1980-06-13-35",
+          "paragraf": "1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet er en egenerklæring for søknad om fri rettshjelp (rettshjelpsloven)."
+    },
+    "d3a64d4bb0a64294": {
+      "id": "d3a64d4bb0a64294",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "49",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapporteringsplikten for egenkontroll følger av forurensningsloven § 49, men skjemaet ligger hos Miljødirektoratet."
+    },
+    "d43058853132537a": {
+      "id": "d43058853132537a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "29-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikten for skipsverft og overflatebehandling er regulert i forurensningsforskriften kapittel 29."
+    },
+    "d464cf0f261da8d6": {
+      "id": "d464cf0f261da8d6",
+      "art": "tilskudd",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om tilskudd til tiltak for å ta vare på naturen, basert på tilskuddsordning, ikke lovhjemlet."
+    },
+    "d472e14f1fad3d79": {
+      "id": "d472e14f1fad3d79",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "52 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsrapportering for omlastings- og sorteringsanlegg er en rapporteringsplikt etter forurensningsloven, og statsforvalteren er forurensningsmyndighet."
+    },
+    "d4dbdbf45fd541e9": {
+      "id": "d4dbdbf45fd541e9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "51",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om å bli verge for mindreårig asylsøker, hjemlet i vergemålsloven."
+    },
+    "d4f9a1ae21c4682e": {
+      "id": "d4f9a1ae21c4682e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "29-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for mekanisk overflatebehandling etter forurensningsforskriften kapittel 29."
+    },
+    "d5e9ea5981f33e4d": {
+      "id": "d5e9ea5981f33e4d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "lakse- og innlandsfiskloven",
+          "lovdata_id": "LOV-1992-05-15-47",
+          "paragraf": "22",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av fiske etter laksefisk er meldeplikt etter lakse- og innlandsfiskloven § 22."
+    },
+    "d6594191e8d6d100": {
+      "id": "d6594191e8d6d100",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10-00",
+          "paragraf": "13 b",
+          "ledd": 5
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om fritak fra taushetsplikt for å vitne, hjemlet i forvaltningsloven § 13 b femte ledd."
+    },
+    "d72dbf179fb17123": {
+      "id": "d72dbf179fb17123",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "49",
+          "ledd": 0
+        },
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "16-4",
+          "ledd": 0
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig rapportering for avløp er pålagt etter forurensningsloven og nærmere regulert i forurensningsforskriften."
+    },
+    "d826aac666b24077": {
+      "id": "d826aac666b24077",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "20",
+          "ledd": 1
+        },
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "26",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om separasjon og skilsmisse; statsforvalteren behandler etter ekteskapsloven §§ 20 og 26."
+    },
+    "d86bc0d03e3d7fbe": {
+      "id": "d86bc0d03e3d7fbe",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "16",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Meldeplikt for fiskeforedlingsbedrifter med utslipp i sjø etter forurensningsloven."
+    },
+    "d89b32c8b3bf67ff": {
+      "id": "d89b32c8b3bf67ff",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Tilskudd til beitelag basert på årlige budsjettvedtak, ikke direkte hjemmel i lov eller forskrift."
+    },
+    "d8aade8454fe669a": {
+      "id": "d8aade8454fe669a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "70",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet gjelder godtgjøring for verger/representanter for enslige mindreårige asylsøkere, som er en del av vergemålsforvaltningen."
+    },
+    "d93da7616e531752": {
+      "id": "d93da7616e531752",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "24-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om virksomhet etter kapittel 24 om asfaltverk."
+    },
+    "d950de616edc1c18": {
+      "id": "d950de616edc1c18",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "52",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsrapport for ordinært avfall, rapporteringsplikt etter forurensningsloven."
+    },
+    "db376fec450651e2": {
+      "id": "db376fec450651e2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Samme som S8, nynorsk versjon."
+    },
+    "db3be00818f27b19": {
+      "id": "db3be00818f27b19",
+      "art": "intern",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Skjema for deltakelse og opptrening er internt verktøy uten direkte hjemmel."
+    },
+    "db828171466f592c": {
+      "id": "db828171466f592c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "18 a",
+          "ledd": 3
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Samme søknad som S1, bare i Word-format."
+    },
+    "dc176370e2c16c18": {
+      "id": "dc176370e2c16c18",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet er søknad om utslippstillatelse der statsforvalteren er myndighet etter forurensningsloven."
+    },
+    "dddc86bf61ecb3b6": {
+      "id": "dddc86bf61ecb3b6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "12-2",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om eigengodkjent arealplan, hjemmel i plan- og bygningsloven om kommunal planlegging, men statsforvalteren har tilsynsrolle."
+    },
+    "de02b35f625cc5d9": {
+      "id": "de02b35f625cc5d9",
+      "art": "informasjon",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Veiledning, ikke et skjema."
+    },
+    "de5aae41d1a03a3d": {
+      "id": "de5aae41d1a03a3d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "33-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en meldeplikt etter forurensningsforskriften kapittel 33, behandles av statsforvalteren."
+    },
+    "df06463cd9056423": {
+      "id": "df06463cd9056423",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tillatelse til mudring, dumping og utfylling, hjemlet i forurensningsloven."
+    }
+  }
+}

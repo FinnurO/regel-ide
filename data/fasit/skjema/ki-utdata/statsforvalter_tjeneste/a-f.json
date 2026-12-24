@@ -1,0 +1,274 @@
+{
+  "svar": {
+    "f07e1d90259c02c2": {
+      "id": "f07e1d90259c02c2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vannressursloven",
+          "lovdata_id": "LOV-2000-11-24-82",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en søknad om tillatelse til å fjerne kantvegetasjon, som krever tillatelse etter vannressursloven."
+    },
+    "f0ac52f6fbf98681": {
+      "id": "f0ac52f6fbf98681",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Dette er en veileder til rapporteringen, ikke selve rapporteringsskjemaet, derfor ingen hjemmel."
+    },
+    "f1069c22b4b3b9be": {
+      "id": "f1069c22b4b3b9be",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vannressursloven",
+          "lovdata_id": "LOV-2000-11-24-82",
+          "paragraf": "8",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er søknad om tillatelse til fysiske tiltak i vassdrag etter vannressursloven § 8."
+    },
+    "f1a60731c0513f5d": {
+      "id": "f1a60731c0513f5d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "2 A-2",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Ekstern varsling til offentlige myndigheter er hjemlet i arbeidsmiljøloven § 2 A-2 første ledd."
+    },
+    "f2279e0b4bfec2eb": {
+      "id": "f2279e0b4bfec2eb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "24-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om asfaltverk er hjemlet i forurensningsforskriften kapittel 24, jf. § 24-4 første ledd."
+    },
+    "f2e667ed9dac56a4": {
+      "id": "f2e667ed9dac56a4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "52 a",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsrapportering fra avfallsanlegg er pliktig etter forurensningsloven § 52 a, og skjemaet mottas av statsforvalteren."
+    },
+    "f4296a69d56b9fe5": {
+      "id": "f4296a69d56b9fe5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "domstolloven",
+          "lovdata_id": "LOV-1915-08-13-5",
+          "paragraf": "103",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Dommerforsikring for forliksrådsmedlemmer er regulert i domstolloven."
+    },
+    "f46b7f92a9d39af0": {
+      "id": "f46b7f92a9d39af0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "skogbrukslova",
+          "lovdata_id": "LOV-2005-05-27-31",
+          "paragraf": "6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om løyve til utsetting av utanlandske treslag, hjemlet i skogbrukslova og forskrift om utsetting av utanlandske treslag."
+    },
+    "f47cbaf368eb3095": {
+      "id": "f47cbaf368eb3095",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "20",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om separasjon og skilsmisse behandles av statsforvalteren etter ekteskapsloven § 20."
+    },
+    "f620212b6f7580c3": {
+      "id": "f620212b6f7580c3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nibio",
+      "hjemler": [
+        {
+          "lov": "skogbrukslova",
+          "lovdata_id": "LOV-2005-05-27-31",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om skogskader er en plikt etter skogbrukslova § 10, og Nibio mottar meldingene."
+    },
+    "f76feb1cbf1b1b55": {
+      "id": "f76feb1cbf1b1b55",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet er søknad om tilskudd til vassmiljøtiltak, men hjemmel er ikke spesifisert og kan bygge på budsjettvedtak."
+    },
+    "f783e03447ea5188": {
+      "id": "f783e03447ea5188",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Nordland",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "33-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for betongproduksjon etter forurensningsforskriften kapittel 33."
+    },
+    "f847a8b63463ae20": {
+      "id": "f847a8b63463ae20",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "18 a",
+          "ledd": 3
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjema er en søknad om anerkjennelse av utenlandsk ekteskap, behandles av statsforvalteren etter ekteskapsloven § 18 a tredje ledd."
+    },
+    "fa04e335180bdcdd": {
+      "id": "fa04e335180bdcdd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "rettshjelpsloven",
+          "lovdata_id": "LOV-1980-06-13-35",
+          "paragraf": "1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om fri rettshjelp, hjemlet i rettshjelpsloven."
+    },
+    "fb7738b0aac3265d": {
+      "id": "fb7738b0aac3265d",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Rammebehov for tilskuddsmidler er en intern rapportering fra kommuner til statsforvalteren, ikke et søknadsskjema."
+    },
+    "fcb94ad93e363045": {
+      "id": "fcb94ad93e363045",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "9",
+          "ledd": null
+        },
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Nynorsk versjon av søknad om mudring, dumping og utfylling, samme hjemler som bokmålsversjonen."
+    },
+    "fe5c06b61eaf29ab": {
+      "id": "fe5c06b61eaf29ab",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": 0
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om tillatelse til deponi er klart hjemlet i forurensningsloven § 11."
+    },
+    "fe7d44692bf35a33": {
+      "id": "fe7d44692bf35a33",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "33-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en melding etter forurensningsforskriften kapittel 33, som krever melding til Statsforvalteren."
+    },
+    "ff303303e4e95a56": {
+      "id": "ff303303e4e95a56",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om løyve til landbasert industri etter forurensningsloven."
+    }
+  }
+}

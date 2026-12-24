@@ -1,0 +1,454 @@
+{
+  "svar": {
+    "707d662af832e33f": {
+      "id": "707d662af832e33f",
+      "art": "intern",
+      "ansvarlig": "Fagskolen i Agder",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Sluttmelding for student er et internt administrativt skjema som ikke krever lovhjemmel."
+    },
+    "70d3dcb9437a5426": {
+      "id": "70d3dcb9437a5426",
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Testskjema, ingen reell funksjon."
+    },
+    "70e536aa5f78c4cb": {
+      "id": "70e536aa5f78c4cb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-9",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om reservert skoleplass etter opplæringslova § 3-9."
+    },
+    "70f1db6c4f71c489": {
+      "id": "70f1db6c4f71c489",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Troms fylkeskommune",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skoleskyssgodtgjørelse og kontantskyss reguleres av opplæringslova § 4-3, som gir rett til skyss for elever."
+    },
+    "716f697993a9bbed": {
+      "id": "716f697993a9bbed",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "vannressursloven",
+          "lovdata_id": "LOV-2000-11-24-82",
+          "paragraf": "20",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om løyve til fysiske tiltak i vassdrag krever tillatelse etter vannressursloven."
+    },
+    "718bfed9c0fdfd5a": {
+      "id": "718bfed9c0fdfd5a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Vedlegg til søknad om videregående opplæring, jf. opplæringslova § 3-1."
+    },
+    "72a1531b5cc8b95a": {
+      "id": "72a1531b5cc8b95a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-13",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig rapportering fra lærebedrifter er en del av fagopplæringen, og fylkeskommunen er ansvarlig for å føre tilsyn og godkjenne lærebedrifter."
+    },
+    "731faffc0160171c": {
+      "id": "731faffc0160171c",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Nominasjon til pris er et internt skjema uten hjemmel."
+    },
+    "73d67e82debbd821": {
+      "id": "73d67e82debbd821",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Internt reisebestillingsskjema for prøvenemndsmedlemmer, administrasjon."
+    },
+    "74256d6a2a7c3fc5": {
+      "id": "74256d6a2a7c3fc5",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Kontrakt for utlån av elev-PC er en intern avtale mellom skole og elev."
+    },
+    "744f3074da1765f8": {
+      "id": "744f3074da1765f8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "11-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Tilrettelegging og opplæring ved skole krever enkeltvedtak etter opplæringslova § 11-1."
+    },
+    "74cf6b5409a9d32d": {
+      "id": "74cf6b5409a9d32d",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Dette er en intern bestilling av grafiske tjenester, uten hjemmel i lov."
+    },
+    "7592c81af3becd55": {
+      "id": "7592c81af3becd55",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Elevkontrakt er en intern avtale for skoledeltakelse."
+    },
+    "765b1ec3f30ab7de": {
+      "id": "765b1ec3f30ab7de",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Vedlegg til søknad om fortrinn eller individuell behandling i inntak, hjemlet i opplæringslova."
+    },
+    "778116eda00835bd": {
+      "id": "778116eda00835bd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10-00",
+          "paragraf": "36",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Tilbakebetaling av eksamensavgift er en søknad om tilbakebetaling, og forvaltningsloven gir hjemmel for tilbakebetaling etter enkeltvedtak."
+    },
+    "77816dff00666481": {
+      "id": "77816dff00666481",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-17",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder oppmelding til fagprøve for praksiskandidater, hjemlet i opplæringslova."
+    },
+    "77d0fe6428bbcd35": {
+      "id": "77d0fe6428bbcd35",
+      "art": "intern",
+      "ansvarlig": "Vestfold fylkeskommune",
+      "hjemler": [],
+      "konfidens": "høy",
+      "begrunnelse": "Registrering av droner og kamera er et internt administrasjonsskjema."
+    },
+    "77dc341d9c08fa5a": {
+      "id": "77dc341d9c08fa5a",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Tilskudd til ungdomskassa er en lokal støtteordning uten klar lovhjemmel."
+    },
+    "787411c2c7405d7d": {
+      "id": "787411c2c7405d7d",
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet er merket som test, ikke et reelt skjema."
+    },
+    "79007d355018fca0": {
+      "id": "79007d355018fca0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "14",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om jakt på kystsel er en tillatelse etter viltloven."
+    },
+    "798b9c2db8387862": {
+      "id": "798b9c2db8387862",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "16",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Sluttrapport for jakt på kystsel er en rapporteringsplikt etter viltloven og forskrift om seljakt."
+    },
+    "7a23239d6114f318": {
+      "id": "7a23239d6114f318",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en demoside, ikke et reelt skjema."
+    },
+    "7a80ee2810af36de": {
+      "id": "7a80ee2810af36de",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Telemark fylkeskommune",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "12-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er for å melde skolemiljøsaker etter opplæringslova § 12-4."
+    },
+    "7ad950515748567a": {
+      "id": "7ad950515748567a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-17",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder oppmelding til fagprøve for praksiskandidater, som er en del av fagopplæringen etter opplæringslova."
+    },
+    "7b5e4a3ad02f09d0": {
+      "id": "7b5e4a3ad02f09d0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "forskrift om innlandsfiske",
+          "lovdata_id": "FOR-2004-06-18-935",
+          "paragraf": "14",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Utsetting av innlandsfisk krever tillatelse fra fylkeskommunen etter forskrift om innlandsfiske."
+    },
+    "7c056ac2e6ad9d0d": {
+      "id": "7c056ac2e6ad9d0d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "10-7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Internatplass er en rettighet for elever som har lang skolevei, etter opplæringslova."
+    },
+    "7c08864d44a5bcdf": {
+      "id": "7c08864d44a5bcdf",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-17",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av vitnemål eller kompetansebevis er en søknad om dokumentasjon, hjemlet i opplæringslova."
+    },
+    "7c44603d2034010f": {
+      "id": "7c44603d2034010f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om endring i læreforhold er en melding i fagopplæringen, og fylkeskommunen er ansvarlig myndighet."
+    },
+    "7cd784e3d6a6d9ca": {
+      "id": "7cd784e3d6a6d9ca",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering på tilskudd, hjemmel i vedtak/tilsagn, ikke i lov."
+    },
+    "7cdc043a1ca63000": {
+      "id": "7cdc043a1ca63000",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkestinget",
+      "hjemler": [
+        {
+          "lov": "kommuneloven",
+          "lovdata_id": "LOV-2018-06-22-83",
+          "paragraf": "11-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder innsending av interpellasjoner og spørsmål til fylkestinget, som er en del av folkevalgt styring."
+    },
+    "7cf8ff8c679d1d44": {
+      "id": "7cf8ff8c679d1d44",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-28",
+          "paragraf": "3-6",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på ikke bestått fag-/svenne- eller kompetanseprøve er en klage på vurdering, hjemlet i opplæringslova § 3-6 andre ledd."
+    },
+    "7e8eff93e5d13a4d": {
+      "id": "7e8eff93e5d13a4d",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Samtykke til ombud er intern ordning."
+    },
+    "7ecc88ef22cc2255": {
+      "id": "7ecc88ef22cc2255",
+      "art": "tilskudd",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Rekrutterings- og kvotefondet er et tilskudd som trolig bygger på fylkeskommunalt næringsvedtak, ikke på en konkret lovhjemmel."
+    },
+    "7ee8226c4ecd80a6": {
+      "id": "7ee8226c4ecd80a6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-1998-07-17-61",
+          "paragraf": "3-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Bestilling av fagdokumentasjon er en del av eksamens- og vitnemålsbehandlingen, hjemlet i opplæringsloven."
+    },
+    "7f68535601a55cd9": {
+      "id": "7f68535601a55cd9",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Samtykke til bilder er intern administrativ ordning uten lovhjemmel."
+    },
+    "7f8abb2f20c7ad2b": {
+      "id": "7f8abb2f20c7ad2b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "10-2",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av kontaktinformasjon til foresatte er nødvendig for å oppfylle opplæringslovas krav om samarbeid med foresatte."
+    },
+    "7f9a80780adee103": {
+      "id": "7f9a80780adee103",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10",
+          "paragraf": "28",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på gebyr er en klage på enkeltvedtak, og forvaltningsloven § 28 gir klagerett."
+    }
+  }
+}

@@ -1285,11 +1285,194 @@ Kjørt mot `regelide_test`, tatt fra den delte basen etter at domstolsklassene o
 - **Nedlagte:** 31 nedlagte aktører, 20 med ansvar. 9 er ført helt videre, 6 delvis, og 11 har noe som ikke kan føres videre (11 funn).
   230 eierskapsrader er arvet, fordelt på 10 aktører som lever. Ingen nedlagt aktør har K- eller P-kanter, så ingen koblinger er arvet ennå.
 - **Bundne kanter:** 33 (29 hos Helse- og omsorgsdepartementet). Bindingene i §14 er navneformbindinger; bare kanter med rollen «departementet»
-  som part vises som bundet.
+  som part vises som bundet. [ENDRET 2026-12-23] Nå 472: også kantene der lasteren alt har gjort ordet om til departementet (§16).
 - **Instansmerket:** 7 aktører (Høyesterett og seks lagmannsretter) har «arvet fra generisk klasse, instans ikke bestemt»; Høyesterett arver 14
   kanter fra «alminnelige domstoler».
 - **Filstørrelse:** 17,8 MB i alt (før: 11,8 MB). `register.json` er 565 kB (før: 437 kB); største aktørfil 644 kB. Siden henter aktørfila først
   når aktøren åpnes.
+
+## 16. «departementet» på kantene (byggesaken 2026-12-23)
+
+**Oppdraget.** #573 bandt «departementet» i 1 317 rettskilder til departementet som menes (`navneform_bindinger`), men aktørlista viste bare 33
+kanter som «som «departementet»», 29 av dem hos Helse- og omsorgsdepartementet (§15.7). Prosjekteieren har bestemt at «departementet» alltid skal
+bindes til departementet som menes, og at aktørsiden skal vise det.
+
+### 16.1 Hvordan kantene lagrer «departementet» (delt base 2026-12-23, bare SELECT)
+
+| Variant | Kanter | Hva aktørlista viste før |
+|---|---:|---|
+| Departementet selv som part: lasteren (`Aktorklassifiserer.ForekomstAsync`) løste ordet med standardregelen da kanten ble laget, og leddet sier «departementet» uten å nevne departementet med navn | 474 (ikke avviste) | blant de egne koblingene, «aktøren er nevnt med navn» |
+| – der bindingen for rettskilden peker på samme departement | 311 | |
+| – der «departementet» er et funn i rettskilden | 132 (103 fra fasit, mest energiloven) | |
+| – rettskilden har verken binding eller funn | 31 | |
+| Rollen «departementet» i helse- og omsorgstjenesteloven (fasit) | 30 (+2 avviste) | som bundet hos Helse- og omsorgsdepartementet (29 med hjemmel som gjelder) |
+| Klassen «departement» (M `medlem_av`) | 7 | 4 av dem feilaktig hos Statsministerens kontor (standardregelen i en kilde der ordet er et funn) |
+| Den generiske navneformen som part | 0 | (kan ikke være part; navneformen er ikke en node) |
+
+**Ikke lastet**, talt i de lagrede KI-svarene og fasitene (utsagn med «departementet» som fra eller til; lastet = det finnes en kant med
+departementet eller rollen på samme ledd):
+
+| Kilde | Utsagn | Lastet | Ikke lastet, binding i rettskilden | Ikke lastet, funn | Ikke lastet, verken eller |
+|---|---:|---:|---:|---:|---:|
+| Sveipet for aktører uten hjemmel (§12) | 504 | 197 | 213 | 84 | 10 |
+| Sveipet for prioriterte lover | 76 | 63 | 5 | 8 | 0 |
+| Sveipet for kommuner med navn (§13) | 7 | 1 | 6 | 0 | 0 |
+| Fasitene (fem lover) | 226 | 172 | 28 | 24 | 0 |
+
+Av de 213 i sveipet for aktører uten hjemmel er 162 «departementet» med kompetanse uten motpart. De ble ikke lastet fordi sveipet bare laster
+utsagn der en aktør i målgruppen er part (§12.2), ikke fordi bindingen manglet: standardregelen gir allerede samme departement som bindingen.
+Hvorfor fasitradene ikke er lastet, er ikke kontrollert her. Å laste de 252 i rettskilder med binding er et nytt sveip med «departementet» som
+målgruppe og må måles for seg; det er ikke gjort her. Utsagnene i rettskilder der ordet er et funn, blir stående som funn.
+
+### 16.2 Løsningen: oppløst ved lesing, ingenting skrives
+
+`BundneKanter.DirekteAsync` finner kantene der et departement er part, leddet sier «departementet» (også genitiv), og leddet ikke nevner
+departementet med navn (registernavnet eller en navneform som ikke er generisk; «Finansdepartements» teller). Svaret per kant:
+- bindingen for hele rettskilden (verket etter ELI, ikke avvist) peker på samme departement: kilde `binding` med bindingens status;
+- «departementet» er et funn i rettskilden (#573, `departementet-binding:<ELI>`): kilde `funn` med funnets tittel. Kanten er ikke bundet, og det
+  gjettes ikke (punkt 3 i oppdraget); den vises med en advarsel;
+- bindingen peker på et annet departement, eller det finnes verken binding eller funn: kanten står blant de egne som før.
+
+`AktorLovkoblingTjeneste` viser disse kantene blant de bundne («som «departementet»» med rettskilden) og ikke lenger blant de egne, så «egne
+koblinger» betyr det overskriften sier: aktøren er nevnt med navn. `Lovkobling.Som` har feltene `direkte` og `funn`.
+
+To rettinger i `BundneKanter.ByggAsync` (kanter med et begrep som part): medlemskap og rolleinnehav tas ikke med (de er veien til klassen), og
+standardregelens svar for «departementet» brukes ikke i en rettskilde der ordet er et funn. Det fjerner de fire medlemskapene i klassen
+«departement» som sto hos Statsministerens kontor.
+
+### 16.3 Antall per departement (delt base 2026-12-23, lest med skrivebeskyttet tilkobling)
+
+| Departement | Egne før | Bundne før | Egne etter | Bundne etter (binding/funn/regel) |
+|---|---:|---:|---:|---|
+| Arbeids- og inkluderingsdepartementet | 181 | 0 | 160 | 21 (18/3/0) |
+| Barne- og familiedepartementet | 105 | 0 | 75 | 30 (30/0/0) |
+| Digitaliserings- og forvaltningsdepartementet | 14 | 0 | 13 | 1 (1/0/0) |
+| Energidepartementet | 142 | 0 | 37 | 105 (6/99/0) |
+| Finansdepartementet | 222 | 0 | 138 | 84 (72/12/0) |
+| Helse- og omsorgsdepartementet | 150 | 29 | 62 | 117 (86/2/29) |
+| Justis- og beredskapsdepartementet | 91 | 0 | 65 | 26 (15/11/0) |
+| Klima- og miljødepartementet | 107 | 0 | 99 | 8 (7/1/0) |
+| Kommunal- og distriktsdepartementet | 77 | 0 | 64 | 13 (13/0/0) |
+| Kultur- og likestillingsdepartementet | 83 | 0 | 77 | 6 (5/1/0) |
+| Kunnskapsdepartementet | 66 | 0 | 30 | 36 (36/0/0) |
+| Landbruks- og matdepartementet | 40 | 0 | 38 | 2 (0/2/0) |
+| Nærings- og fiskeridepartementet | 188 | 0 | 176 | 12 (12/0/0) |
+| Samferdselsdepartementet | 107 | 0 | 97 | 10 (9/1/0) |
+| Utenriksdepartementet | 16 | 0 | 15 | 1 (1/0/0) |
+| Statsministerens kontor | 6 | 4 | 6 | 0 |
+| **Sum** | | **33** | | **472 (311/132/29)** |
+
+Forsvarsdepartementet har ingen kanter fra «departementet». Egne koblinger i hele lista: 10 434 før, 9 991 etter (443 flyttet til de bundne).
+
+### 16.4 Måling (juristrunde 1 og 2, 2026-12-23)
+
+50 av de 311 kantene med kilde `binding`, tilfeldig trukket (`random.seed(20261223)`), i `data/fasit/strukturmodell/departementet-kanter/runde1/`.
+Spørsmålet er aktørkoblingen: om «departementet» i leddet er løst til riktig departement. Rollen kanten gir departementet, er målt per lag før
+(§12.4).
+
+| Riktig | Feil | Usikker | Presisjon (Wilson 95 %) |
+|---:|---:|---:|---|
+| 47 | 2 | 1 | **0,94** (0,84–0,98) |
+
+- **Feil:** d30 og d45, forskrift 2004-12-10-1607 om delegering etter sameloven § 2-11. Lovdatas felt viser til det gamle Arbeids- og
+  inkluderingsdepartementet (2006–2009), og leddet navngir Kommunal- og regionaldepartementet (nå Kommunal- og distriktsdepartementet). Vernet
+  «annet departement navngitt» slo ikke til fordi navnet ikke finnes i katalogen (kjent mangel, §14.3). Begge kantene er fra fasiten for sameloven.
+- **Usikker:** d28, konkursloven § 144 fjerde ledd. Leddet gir to fullmakter, og gebyrforskriften for Brønnøysundregistrene er fastsatt av
+  Nærings- og fiskeridepartementet med hjemmel i § 144.
+- Alle de 30 kortene der bindingen bygger på et ressortvedtak, er riktige; avvikene bygger på Lovdatas felt.
+- **Rollefeil** (ikke en del av presisjonen): d23, d37 og d43 gir departementet en rolle teksten ikke gir det (KI-laget).
+- **Uenighet:** ingen. Juristen godtok etter replikken at d37 telles som riktig aktørkobling (rollefeilen står som merknad), for samme
+  måte å telle på som d23 og d43.
+
+Registeret: `generisk-departementet-kanter` i `data/fasit/presisjon.json`.
+
+### 16.5 Kallrekkefølge mot delt base
+
+Endringen er bare lesing, så ingen skrivekall trengs for at aktørsiden skal vise kantene. Etter fletting og omstart av API-et på master:
+1. `pwsh nettside/tools/eksporter-data.ps1 -BaseUrl http://localhost:5187 -BrukerId <id> -BareAktorliste`, og sjekk inn `nettside/data/aktorer/`.
+
+Forslag som krever prosjekteierens ja (skriver til delt base):
+2. Avvis bindingen for forskrift 2004-12-10-1607 (d30, d45): `POST /api/navneform-bindinger/635ddc18-a915-4ca6-94c7-f12142cc8463/avvis` med
+   `{ "begrunnelse": "Leddet navngir Kommunal- og regionaldepartementet; Lovdatas felt viser til det gamle Arbeids- og inkluderingsdepartementet (docs/37 §16.4)." }`.
+   Uten et funn står de fire kantene i forskriften da blant de egne hos Arbeids- og inkluderingsdepartementet; et funn med nøkkelen
+   `departementet-binding:forskrift/2004/12/10/1607/nor` (`POST /api/funn`, grunn `annet_departement_navngitt`) gjør at de vises med advarsel.
+   Fasitkantene u281 og u282 i sameloven har selv feil departement og bør rettes i fasiten.
+3. Eksporter på nytt (punkt 1).
+
+## 17. Sameloven kapittel 3: pliktene på gruppene (oppdraget 2026-12-23)
+
+§15.1 fant at gruppene i forvaltningsområdet for samiske språk har null hjemmelskanter, fordi pliktene i sameloven kapittel 3 ikke var
+modellert. Prosjekteieren ville at Kautokeino, Karasjok og de andre skal vise pliktene sine. Kantene står nå i en kantfil,
+`data/fasit/strukturmodell/sameloven-kap3/kanter.json` (README-en der har formatet, innholdet og juristrundene).
+
+### 17.1 Modellen
+
+- **Parten er gruppen loven peker på.** Der gruppen ikke fantes som node, er det laget en klasse med definisjonen fra loven (ti i alt): «offentlig
+  organ i forvaltningsområdet for samiske språk» (§ 3-1 nr. 2), «fylkeskommune i forvaltningsområdet for samiske språk», statlige og lokale
+  statlige organer, tannklinikker, domstoler, politi og påtalemyndighet, kriminalomsorgens anstalter, institusjoner og menigheter i
+  kategoriene. Kommunekategoriene og de fire fylkeskommunene er medlemmer av klassen «offentlig organ» (M), så pliktene i § 3-2, § 3-7 og
+  forskrift til samelovens språkregler § 1 når dem gjennom klassen.
+- **Rettigheter for den enkelte** («har rett til svar på samisk») er ført som F hos organet retten retter seg mot, med kunnskapsstatus
+  `fortolkning` og uten modalitet. Plikten står i forskrift til samelovens språkregler § 1 annet ledd og forutsettes i § 3-11. Den private
+  begunstigede hører til regellaget (begrepsmanualen §F).
+- **Forskriften fra 2003 viser til § 3-3 slik den lød da.** Henvisningene er lest etter innholdet de hadde (juristrunde 1, k69 og k77): Sametinget,
+  Samisk høgskole og de statlige samiske skolene har svar muntlig og skriftlig, UiT bare skriftlig.
+- **Sameloven § 2-11 (utenfor kapittel 3):** i den delte basen står fasitkantene u281 og u282 med Arbeids- og inkluderingsdepartementet som
+  innehaver. Fasitfila er riktig («departementet» er Kommunal- og regionaldepartementet etter delegeringsvedtaket 2004-12-10-1607), men u279
+  (Kongen → det departementet) finnes ikke i basen. Kantfila har kantene slik de gjelder i dag: s01 (R har_delegert_til fra Kongen) og s02 (K
+  normgivning), begge hos Kommunal- og distriktsdepartementet, med kjeden departementene imellom i avgrensningen. u282 bør revideres eller
+  avvises når s02 er skrevet; u280 og u281 bør avvises fordi annet ledd bare gjengir forarbeidene. Funnet kom fra arbeidet med
+  «departementet»-kantene (#580); juristen kontrollerte s01 og s02 (`juristrunde/tillegg-s01-s02/`, to lave innvendinger, rettet).
+- **Forvaltningsansvaret** for kapittel 3: Arbeids- og inkluderingsdepartementet (2006–2009) til 31.12.2009 (delegeringsvedtaket 2009-06-26-869
+  punkt 1), Fornyings-, administrasjons- og kirkedepartementet fra 1.1.2010 (ressortvedtaket 2009-12-18-1582 vedlegg 3). Kjeden videre er ikke
+  modellert.
+
+### 17.2 Import
+
+`POST /api/fasit/kantfil/import?fil=sameloven-kap3` er tørrkjøring; `&skriv=true` skriver (`KantfilImportTjeneste`, src/RegelIde.Data/Kantfil.cs).
+Kantene får status `maskinelt_foreslatt` og oppdagelseskilden `fasit:sameloven-kap3:<id>`, som presisjonsregisteret slår opp på
+(`strukturfasit-sameloven-kap3`). Finnes ikke en node, en hjemmel eller et sitat nøyaktig, skrives ingenting. En kant fra en tidligere kjøring
+skrives ikke på nytt, og en endret rad gir en melding i stedet for en ny kant.
+
+### 17.3 Uklarheter
+
+Ting som ikke er avgjort, og som ikke er modellert eller er modellert med forbehold:
+- **Tilsynet (fasiten u270)** etter forskrift til samelovens språkregler § 1 første ledd peker på dagens Arbeids- og inkluderingsdepartementet.
+  Ordlyden er fra departementet med det navnet 2006–2009, og ansvaret gikk til Fornyings-, administrasjons- og kirkedepartementet i 2010.
+  Forvaltningsdatabasen fører det gamle departementet «nedlagt til» dagens AID, så en etterfølgerkjede derfra gir feil subjekt.
+- **Delegeringsvedtaket 2009-06-26-869 punkt 2 første punktum** viser til Kongens myndighet etter §§ 3-2, 3-3, 3-7, 3-10 og 3-12 i den gamle
+  nummereringen og delegerer den til det nedlagte departementet. Ikke modellert. Annet punktum (§ 3-8 til Kunnskapsdepartementet) er modellert.
+- **Henvisningene i forskriften fra 2003** til § 3-3 første og andre ledd: hvilket ledd i dagens § 3-3 de svarer til, er uavklart.
+- **Reindriftsforvaltningen og Direktoratet for naturforvaltning** (forskriften § 3) er nedlagt (Forvaltningsdatabasen) og ikke aktører.
+- **Den norske kirke** har også en plikt etter kirkeordningen § 42a tredje ledd («Kirkelige organer»), men finnes ikke som aktør. Kantene står
+  på menighetene (sameloven § 3-6).
+- **Rettens leder og kommunestyret** finnes ikke som noder. Kompetansen står på domstolsklassen og kommunekategorien med organet i
+  avgrensningen; kantene bør flyttes når rollene finnes.
+- **§ 3-11 første ledd** («nærmest overordnet») og **annet ledd** (klagerett for organisasjoner) har ingen node.
+- **Helseforetaksloven § 35 tredje ledd** viser til «§ 3-1 bokstav b», som ikke finnes i dagens § 3-1.
+- **Overgangsregler:** korpuset har ingen overgangsregler for kapittel 3 og ingen § 2 i forskriften om forvaltningsområdet.
+- **§ 1-5** (likeverdige språk) har ingen aktør.
+
+Kilde for Forvaltningsdatabasen: Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 23. desember 2026, fra
+https://forvaltningsdatabasen.sikt.no/
+
+### 17.4 Måling
+
+Kjørt mot `regelide_test` (kopi av den delte basen 2026-12-23, etter #574), API på 5395, aktørsiden fra en eksport av kopien på 5381.
+- **Import:** tørrkjøring 10 klasser og 101 kanter, ingenting skrevet; skriving 10 og 101 (alle `maskinelt_foreslatt`, med proveniens); andre
+  kjøring 0 nye (10 klasser og 101 kanter finnes). Kjørt på nytt i en ny kopi etter at s01 og s02 kom til; tallene for aktørene under er fra første
+  kopi (s01 og s02 gjelder departementet, ikke gruppene).
+- **Kautokeino og Karasjok kommune:** før 214 koblinger via «kommune» og 0 via gruppene, 3 rettskilder. Etter: 14 via
+  språkutviklingskommunene, 7 via «offentlig organ i forvaltningsområdet for samiske språk», 2 via forvaltningsområdet og 216 via «kommune»
+  (k51 og k55); 4 rettskilder. «Ikke modellert ennå» er borte for gruppene; den står bare igjen på rollen «lokal barnehagemyndighet».
+- **Troms fylkeskommune:** før 0 via forvaltningsområdet og 16 via «fylkeskommune». Etter: 4 via «fylkeskommune i forvaltningsområdet», 7 via
+  «offentlig organ», 2 via forvaltningsområdet og 18 via «fylkeskommune».
+- **Saltdal kommune** (språkstimuleringskommune): 4 via kategorien, 7 via «offentlig organ», 2 via forvaltningsområdet.
+- **Grupper med «Ikke modellert ennå» i hele eksporten:** fra 8 til 4. Språkutviklings-, språkvitaliserings- og språkstimuleringskommunene og
+  forvaltningsområdet er ute; Lagmannsrettene, lokal barnehagemyndighet og reguleringsmyndighet (to) står igjen.
+- Merket på kantene er «KI-forslag, 0,61 (0,51–0,70), n=94, målt av KI-jurist 2026-12-23».
+
+Testkopien er slettet.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 

@@ -1,0 +1,110 @@
+{
+  "svar": {
+    "40e4465c31bd7e46": {
+      "id": "40e4465c31bd7e46",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "29-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en meldeplikt etter forurensningsforskriften kapittel 29, behandles av statsforvalteren."
+    },
+    "4283370159055a84": {
+      "id": "4283370159055a84",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "7-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Samme som for S11."
+    },
+    "43811daf16b65e0e": {
+      "id": "43811daf16b65e0e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "2-15",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Klage på gjennomføring av eksamen er behandlet av statsforvalteren etter opplæringslova."
+    },
+    "45a9ddca7b20fa4f": {
+      "id": "45a9ddca7b20fa4f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "skogbrukslova",
+          "lovdata_id": "LOV-2005-05-27-31",
+          "paragraf": "14",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skogfond og utbetaling reguleres av skogbrukslova § 14; skjemaet behandles av Landbruksdirektoratet."
+    },
+    "46aa42cdd9bc4762": {
+      "id": "46aa42cdd9bc4762",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "38",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er søknad om godtgjøring for verge, hjemlet i vergemålsloven § 38."
+    },
+    "49ad033ef293057d": {
+      "id": "49ad033ef293057d",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering på tilskudd, hjemlet i tilskuddsbrevet, ikke i lov eller forskrift."
+    },
+    "49eb6684b0b94824": {
+      "id": "49eb6684b0b94824",
+      "art": "tilskudd",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet er en søknad om grunntilskudd til besøkssentre, som er et tilskudd basert på budsjett, ikke en lovhjemmel."
+    },
+    "4fc430794597e827": {
+      "id": "4fc430794597e827",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet brukes for å vurdere om det kreves særskilt tillatelse etter forurensningsloven § 11, og Statsforvalteren er myndighet."
+    }
+  }
+}

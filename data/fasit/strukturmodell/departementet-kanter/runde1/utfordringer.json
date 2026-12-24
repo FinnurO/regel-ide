@@ -1,0 +1,1282 @@
+[
+ {
+  "id": "d1",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§48a/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d2",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d3",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnelova er Barne- og familiedepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Barnelova ble flyttet fra Justisdepartementet (jf. FOR-1981-11-20-8986 og FOR-1985-04-12-842), men ansvaret ligger i dag samlet i BFD, og leddet navngir ikke noe annet departement. Forskriften om fastsetjing og endring av fostringstilskot (FOR-2003-01-15-123, hjemmel § 74) er fastsatt av BFD.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1981/04/08/7/nor/§74/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1981/04/08/7/nor: Barne- og familiedepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2003-01-15-123 (fastsetjing og endring av fostringstilskot), fastsatt av Barne- og familiedepartementet med hjemmel i barnelova § 71 og § 74",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d4",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§7a/ledd-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d5",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Delegeringsvedtaket er fastsatt av Energidepartementet (Lovdata: «Fastsatt av Energidepartementet 26. juni 2025»), og «departementet» i vedtaket er det delegerende departementet. Olje- og energidepartementet ble Energidepartementet i 2024 (navneendring, samme departement).",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2025/06/26/1340/nor kap-I/ledd-9",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2025/06/26/1340/nor: Energidepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2025-06-26-1340, hjemmelsfeltet: fastsatt av Energidepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d6",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Både «endelig avgjort av departementet» og «departementet eller den departementet bemyndiger» sikter til departementet med konsesjonsmyndighet etter energiloven, det vil si Energidepartementet (tidligere Olje- og energidepartementet, samme departement). Vedtaket er fastsatt av Energidepartementet.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2025/06/26/1340/nor kap-I/ledd-8",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2025/06/26/1340/nor: Energidepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2025-06-26-1340, hjemmelsfeltet: fastsatt av Energidepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d7",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Finanstilsynsloven er Finansdepartementets lov, og Finanstilsynet er underlagt FIN.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2024/06/21/41/nor/§6-3/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2024/06/21/41/nor: Finansdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d8",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Merverdiavgiftsloven 1969 var Finansdepartementets lov, og delegeringen er fastsatt av Finansdepartementet. Loven er opphevet, men det endrer ikke hvem «departementet» var.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2007/12/20/1604/nor/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2007/12/20/1604/nor: Finansdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2007-12-20-1604, hjemmelsfeltet: fastsatt av Finansdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d9",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§57/ledd-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d10",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Spesialisthelsetjenesteloven er Helse- og omsorgsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement. Redningstjenesten er riktignok Justis- og beredskapsdepartementets ansvarsområde, men kompetansen til å pålegge lege å delta i lokal redningssentral er lagt til «departementet» i helselovgivningen og er HODs. Ingen delegering av § 2-1d annet ledd er funnet i korpuset.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§2-1d/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1999/07/02/61/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": "«Pålegge lege å delta» er et pålegg til en enkelt lege (enkeltvedtak), ikke instruksjon i et underordningsforhold. [slutning] Typen bør vurderes, men det er ikke målt her."
+ },
+ {
+  "id": "d11",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19b/ledd-5",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d12",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Forskriften ble fastsatt av Fornyings- og administrasjonsdepartementet i 2009, men ansvaret for Statens pensjonskasse ligger nå i Arbeids- og inkluderingsdepartementet (Lovdatas felt; Forvaltningsdatabasen bekrefter at SPK har AID som overordnet). «Departementet fører kontroll med Statens pensjonskasse» viser til det overordnede departementet, så AID er riktig. Det er den nåværende AID (Sikt-id 41000), ikke det nedlagte AID 2006–2009.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2009/12/22/1804/nor/§7/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2009/12/22/1804/nor: Arbeids- og inkluderingsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2009-12-22-1804, hjemmelsfeltet: fastsatt av Fornyings- og administrasjonsdepartementet 22. desember 2009",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen, enhet 7802 Statens pensjonskasse, overordnet: Arbeids- og inkluderingsdepartementet (Sikt, hentet 23.12.2026; verifikasjon, ikke hjemmel)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d13",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Spesialisthelsetjenesteloven er Helse- og omsorgsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§5-5/ledd-3",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1999/07/02/61/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d14",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnelova er Barne- og familiedepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Barnelova ble flyttet fra Justisdepartementet (jf. FOR-1981-11-20-8986 og FOR-1985-04-12-842), men ansvaret ligger i dag samlet i BFD, og leddet navngir ikke noe annet departement. Forskrift om fastsetjing av medmorskap (FOR-2008-12-15-1362, hjemmel § 4a) er fastsatt av Barne- og likestillingsdepartementet, som i dag er Barne- og familiedepartementet (navneendring, samme departement).",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1981/04/08/7/nor/§4a/ledd-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1981/04/08/7/nor: Barne- og familiedepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2008-12-15-1362 (fastsetjing av medmorskap), fastsatt av Barne- og likestillingsdepartementet med hjemmel i barnelova § 4a",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d15",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Spesialisthelsetjenesteloven er Helse- og omsorgsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§3-6/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1999/07/02/61/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d16",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19a/ledd-8",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d17",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnelova er Barne- og familiedepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Barnelova ble flyttet fra Justisdepartementet (jf. FOR-1981-11-20-8986 og FOR-1985-04-12-842), men ansvaret ligger i dag samlet i BFD, og leddet navngir ikke noe annet departement. «retten» i første punktum er domstolen og er ikke part i denne kanten.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1981/04/08/7/nor/§24/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1981/04/08/7/nor: Barne- og familiedepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d18",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnelova er Barne- og familiedepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Barnelova ble flyttet fra Justisdepartementet (jf. FOR-1981-11-20-8986 og FOR-1985-04-12-842), men ansvaret ligger i dag samlet i BFD, og leddet navngir ikke noe annet departement. Bidragsdelen (kap. 8) ligger hos BFD; innkrevingen (bidragsinnkrevingsloven, NAV) er en annen lov og endrer ikke hvem «departementet» er her. Ingen forskrift med hjemmel i § 80 er funnet i korpuset (søk på hjemmelsfeltet), så bindingen hviler på ressorten for loven.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1981/04/08/7/nor/§80/ledd-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1981/04/08/7/nor: Barne- og familiedepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d19",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Pengespilloven er Kultur- og likestillingsdepartementets lov, og Lotterinemnda er underlagt KUD.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2022/03/18/12/nor/§30/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2022/03/18/12/nor: Kultur- og likestillingsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d20",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§20/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d21",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§19c/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d22",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement. § 30 gjelder politiattest; forskriften om politiattest i barnehager (FOR-2015-11-11-1285) er fastsatt av Kunnskapsdepartementet, så ordet er brukt av KD i praksis.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§30/ledd-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2015-11-11-1285 (forskrift om politiattest i barnehager), fastsatt av Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d23",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending mot aktørkoblingen. Forskriften er fastsatt av Arbeidsdepartementet (2012), i dag Arbeids- og inkluderingsdepartementet (samme departement, Sikt-id 41000). Arbeids- og velferdsdirektoratet er underlagt AID, og «i samråd med departementet» sikter til AID.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2012/10/31/1016/nor/§15/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2012/10/31/1016/nor: Arbeids- og inkluderingsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2012-10-31-1016, hjemmelsfeltet: fastsatt av Arbeidsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": "Klart feil type og retning: leddet gir to kanter, K beslutning fra AID (objekt: evaluering), og K beslutning fra Arbeids- og velferdsdirektoratet med P konsultasjon («i samråd med») fra direktoratet til AID. En beslutning om evaluering er ikke enkeltvedtak (fvl. § 2), så «vedtak» er feil, og AID er ikke mottaker av beslutningen."
+ },
+ {
+  "id": "d24",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Spesialisthelsetjenesteloven er Helse- og omsorgsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§3-1/ledd-5",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1999/07/02/61/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d25",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Spesialisthelsetjenesteloven er Helse- og omsorgsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement. Helsedirektoratet er underlagt HOD, så både bindingen og motparten stemmer.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§7-3/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1999/07/02/61/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d26",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Skattebetalingsforskriften er fastsatt av Finansdepartementet, og «Departementets myndighet etter skattebetalingsloven kapittel 6» er FINs.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2007/12/21/1766/nor/§6/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2007/12/21/1766/nor: Finansdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2007-12-21-1766, hjemmelsfeltet: fastsatt av Finansdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d27",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Pasientskadeloven er HODs lov, og Pasientskadenemnda er underlagt HOD.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2001/06/15/53/nor/§16/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2001/06/15/53/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d28",
+  "dom": "kontroller",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Kontroller. Leddet har to deler. Hvilke opplysninger som skal tas med i utskrift, er regulert av Justisdepartementet (forskrift om konkursregisteret, FOR-1993-08-23-824, hjemmel blant annet § 144), så JD stemmer for den delen. Gebyret for utskrift fastsettes derimot i forskrift om gebyr til Brønnøysundregistrene (FOR-2015-12-11-1668), fastsatt av Nærings- og fiskeridepartementet med hjemmel i blant annet konkursloven § 144 (§ 11 regulerer gebyr for utskrift fra Konkursregisteret). Det tyder på at «departementet» i gebyrdelen i praksis er NFD. Jeg har ikke funnet et ressort- eller delegeringsvedtak som legger gebyrdelen til NFD. Kanten samler begge deler i ett objekt, så aktørkoblingen kan ikke avgjøres entydig. Det bør bli et funn (flere departementer i samme ledd), eller kanten bør deles.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1984/06/08/58/nor/§144/ledd-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1984/06/08/58/nor: Justis- og beredskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "https://lovdata.no/eli/lov/1984/06/08/58/nor/§144/ledd-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-1993-08-23-824 (forskrift om konkursregisteret), fastsatt av Justis- og politidepartementet med hjemmel i konkursloven § 144",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2015-12-11-1668 (forskrift om gebyr til Brønnøysundregistrene) § 11, fastsatt av Nærings- og fiskeridepartementet med hjemmel i blant annet konkursloven § 144",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Ressort- eller delegeringsvedtak som legger gebyrdelen av § 144 fjerde ledd til NFD",
+    "funksjon": "ikke_funnet"
+   }
+  ],
+  "aktorkobling": "usikker",
+  "riktig_departement": null,
+  "kanttype_merknad": "Klart feil type: å bestemme hva utskrifter skal inneholde og fastsette gebyr er generelle regler, ikke enkeltvedtak (fvl. § 2). Det bør være K normgivning."
+ },
+ {
+  "id": "d29",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Spesialisthelsetjenesteloven er Helse- og omsorgsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§3-9/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1999/07/02/61/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d30",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "Feil departement (navnekollisjon). Vedtaket delegerer Kongens myndighet etter sameloven § 2-11 til Kommunal- og regionaldepartementet, og «Departementet kan foreta mindre viktige endringer» viser til det departementet (det første «Departementet» i leddet er det som fremmet saken, også KRD). Bindingen bygger på Lovdatas felt «Arbeids- og inkluderingsdepartementet», men det er det gamle AID (2006–2009), som hadde samepolitikken etter res. 16. desember 2005. Dagens AID er en annen enhet uten samepolitikk. Ansvaret for sameloven og sametingsvalgforskriften ligger i dag hos Kommunal- og distriktsdepartementet (KRD, fra 2014 KMD, fra 2022 KDD; Lovdata for sameloven og FOR-2008-12-19-1480). Vernet «annet departement navngitt» burde også ha slått til, fordi leddet navngir KRD, som ikke er et tidligere navn på dagens AID.",
+  "retting": {
+   "fra": "Kommunal- og distriktsdepartementet"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2004/12/10/1607/nor/ledd-3",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2004/12/10/1607/nor/ledd-1 («delegeres til Kommunal- og regionaldepartementet»)",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2004-12-10-1607, hjemmelsfeltet: «Fremmet av Kommunal- og regionaldepartementet. Ansvaret for loven flyttet til Arbeids- og inkluderingsdepartementet ved res. 16 des 2005 nr. 1479»",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for sameloven (LOV-1987-06-12-56) og forskrift om valg til Sametinget (FOR-2008-12-19-1480): Kommunal- og distriktsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen: to enheter heter Arbeids- og inkluderingsdepartementet, 38000 (2004–2009, nedlagt) og 41000 (2010–); Kommunal- og regionaldepartementet er enhet 9000, i dag Kommunal- og distriktsdepartementet (Sikt, hentet 23.12.2026; verifikasjon, ikke hjemmel)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "feil",
+  "riktig_departement": "Kommunal- og distriktsdepartementet",
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d31",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Vedtaket er fastsatt av Energidepartementet, og «Departementet delegerer» er vedtaksorganet selv.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2025/06/26/1340/nor kap-I/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2025/06/26/1340/nor: Energidepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2025-06-26-1340, hjemmelsfeltet: fastsatt av Energidepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d32",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Forskriften er fastsatt av Kulturdepartementet (i dag Kultur- og likestillingsdepartementet, samme departement), og Medietilsynet og Medieklagenemnda er underlagt KUD.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2018/06/26/1033/nor/§5/ledd-5",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2018/06/26/1033/nor: Kultur- og likestillingsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2018-06-26-1033, hjemmelsfeltet: fastsatt av Kulturdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d33",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Delegeringsvedtaket er fastsatt av Kommunal- og distriktsdepartementet, som forvalter valgloven, valgforskriften og forskrift om valg til Sametinget (Lovdata: KDD for FOR-2008-12-19-1480).",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2024/11/05/2699/nor kap-I/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2024/11/05/2699/nor: Kommunal- og distriktsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2024-11-05-2699, hjemmelsfeltet: fastsatt av Kommunal- og distriktsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": "«legges til Valgdirektoratet» er en gjennomført delegering. Som i d8, d26 og d48 bør det være R har_delegert_til, ikke K delegering (adgang til å delegere)."
+ },
+ {
+  "id": "d34",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Krigspensjonsloven ligger hos Arbeids- og inkluderingsdepartementet (ressortvedtak og Lovdata stemmer), og «kan påklages til departementet» gjør AID til klageinstans over Arbeids- og velferdsdirektoratet.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1946/12/13/21/nor/§1/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1946/12/13/21/nor: Arbeids- og inkluderingsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d35",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Forskriften ble fastsatt av Sosial- og helsedepartementet i 1997. Pensjonsansvaret gikk derfra til Sosialdepartementet (2002), Arbeids- og sosialdepartementet (2004), det gamle AID (2006) og videre til dagens AID (Forvaltningsdatabasen: det gamle AID ble nedlagt til blant annet enhet 41000). Lovdatas felt sier AID. At Finanstilsynet (under FIN) kan få fullmakt, betyr ikke at «departementet» er Finansdepartementet; det er departementet som forvalter forskriften. [slutning] Ingen ressortvedtak for forskriften er kontrollert i korpuset.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/1997/04/22/374/nor/§3/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/1997/04/22/374/nor: Arbeids- og inkluderingsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-1997-04-22-374, hjemmelsfeltet: fastsatt av Sosial- og helsedepartementet 22. april 1997",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen, enhet 38000 (AID 2004–2009), nedlagt til 13000, 18000 og 41000 (Sikt, hentet 23.12.2026; verifikasjon, ikke hjemmel)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d36",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Punkt 2 i samme vedtak sier selv at myndigheten som er lagt til «departementet» etter loven, «legges til Klima- og miljødepartementet» (Lovdatas oppdaterte navn for Miljøverndepartementet, samme departement). Tekstfunn i kilden.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/1992/11/27/864/nor/punkt-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/1992/11/27/864/nor: Klima- og miljødepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "https://lovdata.no/eli/forskrift/1992/11/27/864/nor/punkt-2",
+    "funksjon": "direkte_hjemmel"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": "«delegeres til Miljødirektoratet» er en gjennomført delegering og bør være R har_delegert_til, ikke K delegering."
+ },
+ {
+  "id": "d37",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "middels",
+  "innvending": "Departementet er riktig (Finansdepartementet fastsatte mandatet), men «departementet» står ikke i rollen kanten gir det. I leddet fastsetter departementet rammen; setningen om dekning er passiv («blir ikke dekket»), og tredje ledd sier at kostnadene «kan trekkes direkte fra SFTs kapital». Etter FORMAT er fra null i en passiv setning. Å gjøre FIN til betaler er en slutning som ikke står i teksten. Kanten fra «departementet» i dette leddet er K fastsettelse av kostnadsrammen overfor Folketrygdfondet.",
+  "retting": {
+   "fra": null
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2024/08/12/2096/nor/§5-1/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2024/08/12/2096/nor: Finansdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2024/08/12/2096/nor/§5-1/ledd-3",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "data/fasit/strukturmodell/FORMAT.md: fra = null i passive setninger",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "feil",
+  "riktig_departement": null,
+  "kanttype_merknad": "P betaling negativ er mulig som tolkning, men leddet gir først og fremst K-kompetanse til departementet til å fastsette rammen (bindende for Folketrygdfondets godtgjøring)."
+ },
+ {
+  "id": "d38",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Serveringsloven er Nærings- og fiskeridepartementets lov (ressortvedtak og Lovdata stemmer).",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§2/ledd-3",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1997/06/13/55/nor: Nærings- og fiskeridepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d39",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Smittevernloven er Helse- og omsorgsdepartementets lov (ressortvedtak og Lovdata stemmer); § 3-4 er ikke lagt til et annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§3-4/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1994/08/05/55/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d40",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Konkursloven er Justis- og beredskapsdepartementets lov, og forskriften om konkursregisteret (FOR-1993-08-23-824, hjemmel blant annet § 144) er fastsatt av Justisdepartementet. At Brønnøysundregistrene (under NFD) fører registeret, endrer ikke hvem som gir bestemmelsene om innholdet.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1984/06/08/58/nor/§144/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1984/06/08/58/nor: Justis- og beredskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-1993-08-23-824 (forskrift om konkursregisteret), fastsatt av Justis- og politidepartementet med hjemmel i konkursloven § 144",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d41",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Spesialisthelsetjenesteloven er Helse- og omsorgsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§3-4a/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1999/07/02/61/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d42",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Helseforetaksloven er Helse- og omsorgsdepartementets lov, og leddet navngir ikke noe annet departement. (Kantens kilde er merket «fasit:spesialisthelsetjenesteloven:u95», men eId-en er helseforetaksloven § 25; det berører ikke aktørkoblingen.)",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2001/06/15/93/nor/§25/ledd-3",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2001/06/15/93/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d43",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending mot aktørkoblingen. Petroleumsloven § 10-4 første ledd lå hos Olje- og energidepartementet, som fastsatte vedtaket; i dag Energidepartementet (samme departement). Oljedirektoratet heter nå Sokkeldirektoratet.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/1998/10/15/4808/nor/ledd-1",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/1998/10/15/4808/nor: Energidepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-1998-10-15-4808, hjemmelsfeltet: fastsatt av Olje- og energidepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": "Klart feil type og retning: leddet beskriver at en delegering fra departementet til Oljedirektoratet ble opprettholdt. Riktig er R har_delegert_til fra Energidepartementet til Sokkeldirektoratet (som i d26 og d48), ikke K beslutning fra direktoratet med departementet som mottaker."
+ },
+ {
+  "id": "d44",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnelova er Barne- og familiedepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Barnelova ble flyttet fra Justisdepartementet (jf. FOR-1981-11-20-8986 og FOR-1985-04-12-842), men ansvaret ligger i dag samlet i BFD, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1981/04/08/7/nor/§6a/ledd-3",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1981/04/08/7/nor: Barne- og familiedepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d45",
+  "dom": "innvending",
+  "gjelder": "raden",
+  "alvor": "hoy",
+  "innvending": "Feil departement, samme navnekollisjon som d30 (Lovdatas felt viser til det gamle AID 2006–2009; i dag ligger sameloven hos Kommunal- og distriktsdepartementet). I tillegg er leddet en gjengivelse av Ot.prp. nr. 33 (1986–1987), der «departementet» er det departementet som da fremmet sameloven. Leddet gir ingen kompetanse selv; kompetansen følger av ledd 1 og 3 i vedtaket, som legger den til Kommunal- og regionaldepartementet.",
+  "retting": {
+   "fra": "Kommunal- og distriktsdepartementet"
+  },
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2004/12/10/1607/nor/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2004/12/10/1607/nor/ledd-1 («delegeres til Kommunal- og regionaldepartementet»)",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "FOR-2004-12-10-1607, hjemmelsfeltet: «Fremmet av Kommunal- og regionaldepartementet. Ansvaret for loven flyttet til Arbeids- og inkluderingsdepartementet ved res. 16 des 2005 nr. 1479»",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for sameloven (LOV-1987-06-12-56) og forskrift om valg til Sametinget (FOR-2008-12-19-1480): Kommunal- og distriktsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "Forvaltningsdatabasen: to enheter heter Arbeids- og inkluderingsdepartementet, 38000 (2004–2009, nedlagt) og 41000 (2010–); Kommunal- og regionaldepartementet er enhet 9000, i dag Kommunal- og distriktsdepartementet (Sikt, hentet 23.12.2026; verifikasjon, ikke hjemmel)",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "feil",
+  "riktig_departement": "Kommunal- og distriktsdepartementet",
+  "kanttype_merknad": "Leddet gjengir forarbeidene og er ikke hjemmel for normgivning. Kanten bør ha hjemmel i ledd 1 (delegering fra Kongen) og ledd 3 (normgivning for mindre endringer), ikke i ledd 2."
+ },
+ {
+  "id": "d46",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Vegtrafikkloven § 4 ligger hos Samferdselsdepartementet (ressortvedtak og Lovdata stemmer). Delene av vegtrafikkloven som hører under Justis- og beredskapsdepartementet, gjelder ikke trafikkregler etter § 4.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1965/06/18/4/nor/§4/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1965/06/18/4/nor: Samferdselsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d47",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Spesialisthelsetjenesteloven er Helse- og omsorgsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1999/07/02/61/nor/§3-7a/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1999/07/02/61/nor: Helse- og omsorgsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d48",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Delegeringsvedtaket er fastsatt av Barne- og familiedepartementet, og Bufdir er underlagt BFD.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/forskrift/2022/12/22/2497/nor/ledd-2",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/forskrift/2022/12/22/2497/nor: Barne- og familiedepartementet",
+    "funksjon": "forutsatt_kilde"
+   },
+   {
+    "ref": "FOR-2022-12-22-2497, hjemmelsfeltet: fastsatt av Barne- og familiedepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d49",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Barnehageloven er Kunnskapsdepartementets lov (ressortvedtak i korpus og Lovdata stemmer). Ingen del av loven er lagt til et annet departement, og leddet navngir ikke noe annet departement.",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§24/ledd-3",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/2005/06/17/64/nor: Kunnskapsdepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ },
+ {
+  "id": "d50",
+  "dom": "holder",
+  "gjelder": "raden",
+  "alvor": null,
+  "innvending": "Ingen innvending. Serveringsloven er Nærings- og fiskeridepartementets lov (ressortvedtak og Lovdata stemmer).",
+  "retting": null,
+  "ny_rad": null,
+  "implementeringsstatus": null,
+  "kilder": [
+   {
+    "ref": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§13/ledd-4",
+    "funksjon": "direkte_hjemmel"
+   },
+   {
+    "ref": "Lovdatas felt «Ansvarlig departement» for https://lovdata.no/eli/lov/1997/06/13/55/nor: Nærings- og fiskeridepartementet",
+    "funksjon": "forutsatt_kilde"
+   }
+  ],
+  "aktorkobling": "riktig",
+  "riktig_departement": null,
+  "kanttype_merknad": null
+ }
+]

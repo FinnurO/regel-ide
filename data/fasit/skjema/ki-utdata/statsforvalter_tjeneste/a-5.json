@@ -1,0 +1,221 @@
+{
+  "svar": {
+    "50e7c1cbff76f562": {
+      "id": "50e7c1cbff76f562",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "27-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om mellomstore forbrenningsanlegg er hjemlet i forurensningsforskriften kapittel 27, jf. § 27-4 første ledd."
+    },
+    "51d45a51911b838d": {
+      "id": "51d45a51911b838d",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "høy",
+      "begrunnelse": "Rapportering på stimuleringsmidler bygger på tildelingsbrev og tilskuddsordning, ikke direkte på lov eller forskrift."
+    },
+    "51f884aa0be48746": {
+      "id": "51f884aa0be48746",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "reindriftsloven",
+          "lovdata_id": "LOV-2007-06-15-40",
+          "paragraf": "35",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om reindrift, hjemmel antas i reindriftsloven om meldeplikt for flytting eller bruk av beiteområder."
+    },
+    "5242af7935f024f4": {
+      "id": "5242af7935f024f4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10",
+          "paragraf": "28",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder klager og bekymringsmeldinger, og klageadgangen følger av forvaltningsloven § 28."
+    },
+    "52bf619e15f9b7bc": {
+      "id": "52bf619e15f9b7bc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "28-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om overflatebehandling er hjemlet i forurensningsforskriften kapittel 28, jf. § 28-4 første ledd."
+    },
+    "531771d7029876c8": {
+      "id": "531771d7029876c8",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Gjelder søknad om tilskudd til utgreiings- og tilretteleggingstiltak, men hjemmel er ikke spesifisert."
+    },
+    "53da3fcee23c58ca": {
+      "id": "53da3fcee23c58ca",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-1996-06-07-32",
+          "paragraf": "9",
+          "ledd": 4
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om askespredning behandles av Statsforvalteren etter gravplassloven, og paragraf om askespredning er 9 fjerde ledd."
+    },
+    "544c7254bd518c9a": {
+      "id": "544c7254bd518c9a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": 1
+        },
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "22",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tillatelse til tiltak i sjø, samme hjemler."
+    },
+    "553be9c82e18992f": {
+      "id": "553be9c82e18992f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Nordland",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "24-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for asfaltverk etter forurensningsforskriften kapittel 24."
+    },
+    "5569868390173365": {
+      "id": "5569868390173365",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "27-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om utslipp fra mellomstore forbrenningsanlegg etter kapittel 27."
+    },
+    "58dd68b56e9ea01e": {
+      "id": "58dd68b56e9ea01e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "52",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsrapport for kasserte kjøretøy, rapporteringsplikt etter forurensningsloven."
+    },
+    "5e49d4c1d414ca6a": {
+      "id": "5e49d4c1d414ca6a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-28",
+          "paragraf": "12-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er for å melde fra om mobbing eller dårlig skolemiljø, som er en myndighetsutøvelse hvor Statsforvalteren behandler klager etter opplæringslova."
+    },
+    "5e8a3715b38e10f4": {
+      "id": "5e8a3715b38e10f4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "52",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsrapport for ordinært avfall, rapporteringsplikt etter forurensningsloven."
+    },
+    "5f0e3a9dc1d29d75": {
+      "id": "5f0e3a9dc1d29d75",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "24-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en meldeplikt etter forurensningsforskriften kapittel 24, behandles av statsforvalteren."
+    },
+    "5fcdc4ac07e9e0dd": {
+      "id": "5fcdc4ac07e9e0dd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "26-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om fiskeforedlingsvirksomhet er hjemlet i forurensningsforskriften kapittel 26, jf. § 26-4 første ledd."
+    }
+  }
+}

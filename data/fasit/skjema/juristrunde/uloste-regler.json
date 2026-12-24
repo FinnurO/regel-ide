@@ -1,0 +1,162 @@
+[
+ {
+  "id": "fy008",
+  "skjema": "Søknad til KKG om å få godkjent utdanning tatt i utlandet",
+  "grunn": "aktøren er feil eller uavklart, uten riktig aktør"
+ },
+ {
+  "id": "fy013",
+  "skjema": "Søknad om serviceskilt eller virksomhetsvisning",
+  "grunn": "aktøren er feil eller uavklart, uten riktig aktør"
+ },
+ {
+  "id": "fy071",
+  "skjema": "Varsle om kritikkverdige forhold i Agder fylkeskommune",
+  "riktig_hjemmel": "Arbeidsmiljøloven (LOV-2005-06-17-62) § 2 A-1 første ledd (rett til å varsle), jf. § 2 A-6 (plikt til rutiner for intern varsling) og § 2 A-3 første ledd (plikt til å undersøke)",
+  "grunn": "https://lovdata.no/eli/lov/2005/06/17/62/nor/§2 finnes ikke i korpuset"
+ },
+ {
+  "id": "st003",
+  "skjema": "Sikkerhetserklæring - Beredskap",
+  "riktig_hjemmel": "sikkerhetsloven (LOV-2018-06-01-24) kap. 8 (autorisasjon) eller forvaltningsloven § 13 (taushetsplikt); må avklares mot innholdet i skjemaet",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ },
+ {
+  "id": "st016",
+  "skjema": "Meldeskjema – kap. 33 – betong - nynorsk",
+  "riktig_hjemmel": "forurensningsforskriften (FOR-2004-06-01-931) § 33-16 (meldeplikt for virksomhet etter kap. 33), jf. forurensningsloven § 9",
+  "grunn": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor er ikke importert"
+ },
+ {
+  "id": "st019",
+  "skjema": "Vilttiltak",
+  "riktig_hjemmel": "Stortingets budsjettvedtak og Miljødirektoratets regelverk for tilskudd til vilttiltak. Forskrift om tilskudd til viltformål (FOR-2018-12-19-2172) er en annen ordning under Landbruksdirektoratet.",
+  "grunn": "fant ingen paragraf etter lovnavnet"
+ },
+ {
+  "id": "st022",
+  "skjema": "Melding, forurensningsforskriften kap. 28 - kjemisk/elektrolytisk overflatebehandling",
+  "riktig_hjemmel": "forurensningsforskriften (FOR-2004-06-01-931) § 28-7 (meldeplikt for virksomhet etter kap. 28), jf. forurensningsloven § 9",
+  "grunn": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor er ikke importert"
+ },
+ {
+  "id": "st026",
+  "skjema": "Meldeskjema - kap. 26 - fiskeforedlingsverksemder - nynorsk",
+  "riktig_hjemmel": "forurensningsforskriften (FOR-2004-06-01-931) § 26-8 (meldeplikt for virksomhet etter kap. 26), jf. forurensningsloven § 9",
+  "grunn": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor er ikke importert"
+ },
+ {
+  "id": "st027",
+  "skjema": "Meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
+  "riktig_hjemmel": "forurensningsforskriften (FOR-2004-06-01-931) § 27-4 (meldeplikt for virksomhet etter kap. 27), jf. forurensningsloven § 9",
+  "grunn": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor er ikke importert"
+ },
+ {
+  "id": "st030",
+  "skjema": "Klage på gjennomføring av lokal gitt eksamen",
+  "riktig_hjemmel": "forskrift til opplæringslova (2024), reglene om klage på gjennomføring av eksamen, jf. opplæringslova § 29-1 tredje ledd; forskriften er ikke i korpuset",
+  "grunn": "hjemmelen er en forskrift som ikke er identifisert («forskrift til …» uten Lovdata-id)"
+ },
+ {
+  "id": "st041",
+  "skjema": "Planting av fremmende treslag",
+  "riktig_hjemmel": "forskrift om utsetting av utenlandske treslag til skogbruksformål (FOR-2012-05-25-460) § 5 første ledd, jf. § 4 annet ledd og naturmangfoldloven § 30",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ },
+ {
+  "id": "st042",
+  "skjema": "Meldeskjema - kap. 30 - pukkverk - nynorsk",
+  "riktig_hjemmel": "forurensningsforskriften (FOR-2004-06-01-931) § 30-11 (meldeplikt for virksomhet etter kap. 30), jf. forurensningsloven § 9",
+  "grunn": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor er ikke importert"
+ },
+ {
+  "id": "st049",
+  "skjema": "Meldeskjema – kap. 33 – betong - bokmål",
+  "riktig_hjemmel": "Forurensningsforskriften § 33-16 (meldeplikt) (FOR-2004-06-01-931), jf. forurensningsloven § 9.",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ },
+ {
+  "id": "st050",
+  "skjema": "Forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
+  "riktig_hjemmel": "Forurensningsforskriften § 29-11 (meldeplikt) (FOR-2004-06-01-931).",
+  "grunn": "fant ingen paragraf etter lovnavnet"
+ },
+ {
+  "id": "st055",
+  "skjema": "Økonomisk status for person med verje",
+  "riktig_hjemmel": "Vergemålsforskriften (FOR-2013-02-15-201), bestemmelsene om vergens rapporterings- og regnskapsplikt (jf. § 20), gitt med hjemmel i vergemålsloven § 53 første ledd.",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ },
+ {
+  "id": "st057",
+  "skjema": "Klage på forvaltningsvedtak",
+  "riktig_hjemmel": "Forvaltningsloven § 27 tredje ledd (plikten til å underrette om klageadgang) og § 28 første ledd (klageretten) (LOV-1967-02-10).",
+  "grunn": "flertydig: https://lovdata.no/eli/lov/1967/02/10/nor, https://lovdata.no/eli/lov/2025/06/20/81/nor"
+ },
+ {
+  "id": "st059",
+  "skjema": "MDU - Rapporteringsskjema - SFVT - nynorsk",
+  "riktig_hjemmel": "Forurensningsforskriften § 22-9 (rapportering) (FOR-2004-06-01-931), eventuelt vilkår i tillatelsen etter forurensningsloven § 16.",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ },
+ {
+  "id": "st060",
+  "skjema": "MDU - Rapporteringsskjema - SFVT - bokmål",
+  "riktig_hjemmel": "Forurensningsforskriften § 22-9 (rapportering) (FOR-2004-06-01-931), eventuelt vilkår i tillatelsen etter forurensningsloven § 16.",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ },
+ {
+  "id": "st064",
+  "skjema": "Rovvilt, førebyggjande tiltak mot rovviltskadar",
+  "riktig_hjemmel": "Forskrift 12. desember 2024 nr. 3074 om tilskudd til forebyggende tiltak mot rovviltskader og konfliktdempende tiltak (FKT-forskriften) § 10 andre ledd og § 13 første ledd.",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ },
+ {
+  "id": "st067",
+  "skjema": "Standpunktkarakter, oversending av klagar frå skulen",
+  "riktig_hjemmel": "Forskrift til opplæringslova (FOR-2024-06-03-900) § 10-4 første ledd (statsforvalteren er klageinstans for standpunktkarakterer).",
+  "grunn": "hjemmelen er en forskrift som ikke er identifisert («forskrift til …» uten Lovdata-id)"
+ },
+ {
+  "id": "st071",
+  "skjema": "Sjekkliste avfallssortering",
+  "riktig_hjemmel": "Avfallsforskriften kapittel 10a (FOR-2004-06-01-930) om kommunens plikter til utsortering og separat innsamling, jf. forurensningsloven § 48 (tilsyn).",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ },
+ {
+  "id": "st072",
+  "skjema": "Evaluering av turnustjeneste for kandidat i fysioterapi",
+  "riktig_hjemmel": "Forskrift 9. september 2009 nr. 1175 om praktisk tjeneste (turnustjeneste) for å få autorisasjon som fysioterapeut (jf. § 13 andre ledd om evaluering), gitt med hjemmel i helsepersonelloven § 48 a.",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ },
+ {
+  "id": "st073",
+  "skjema": "Meldeskjema kap. 26 - fiskeforedling",
+  "riktig_hjemmel": "Forurensningsforskriften § 26-8 (meldeplikt) (FOR-2004-06-01-931).",
+  "grunn": "fant ingen paragraf etter lovnavnet"
+ },
+ {
+  "id": "st075",
+  "skjema": "Melding, forurensningsforskriften kap. 30 - produksjon av pukk, grus, sand og singel",
+  "riktig_hjemmel": "Forurensningsforskriften § 30-11 (meldeplikt) (FOR-2004-06-01-931).",
+  "grunn": "fant ingen paragraf etter lovnavnet"
+ },
+ {
+  "id": "st079",
+  "skjema": "Meldeskjema - kapittel 33 - betongproduksjon",
+  "riktig_hjemmel": "Forurensningsforskriften § 33-16 (meldeplikt) (FOR-2004-06-01-931).",
+  "grunn": "fant ingen paragraf etter lovnavnet"
+ },
+ {
+  "id": "st081",
+  "skjema": "Meldeskjema - kapittel 26 - fiskeforedlingsbedrifter",
+  "riktig_hjemmel": "Forurensningsforskriften § 26-8 (meldeplikt) (FOR-2004-06-01-931).",
+  "grunn": "fant ingen paragraf etter lovnavnet"
+ },
+ {
+  "id": "st084",
+  "skjema": "Avløp - årlig rapportering",
+  "riktig_hjemmel": "Forurensningsforskriften § 14-15 (rapportering) og § 11-5 (FOR-2004-06-01-931), eventuelt vilkår i utslippstillatelsen etter forurensningsloven § 16.",
+  "grunn": "paragrafen står ikke rett etter lovnavnet"
+ }
+]

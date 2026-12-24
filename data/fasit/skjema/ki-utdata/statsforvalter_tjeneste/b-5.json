@@ -1,0 +1,321 @@
+{
+  "svar": {
+    "5022dd7d220cde59": {
+      "id": "5022dd7d220cde59",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§59",
+        "§27"
+      ],
+      "begrunnelse": "Skjemaet gjelder oppnevning av stadfortreder i forliksråd, men § 107 om inhabilitet er ikke relevant, og §§ 59 eller 27 kan gi hjemmel."
+    },
+    "50c85531a236bf0c": {
+      "id": "50c85531a236bf0c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Selv om § 9 gir hjemmel for forskrifter om mudring og dumping, er det § 11 første ledd som gir direkte hjemmel for søknad og tillatelse til slike forurensende tiltak, noe statsforvalteren som forurensningsmyndighet behandler."
+    },
+    "517ae4f87e659b9b": {
+      "id": "517ae4f87e659b9b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11",
+        "§18"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsene gir hjemmel for registrering og melding om siidaandel, og statsforvalteren er nevnt som registreringsmyndighet."
+    },
+    "51f169731a3df0d6": {
+      "id": "51f169731a3df0d6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-9"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Skjemaet gjelder barns klagerett, og § 12-9 gir klageadgang til statsforvalteren, som er den foreslåtte ansvarlige."
+    },
+    "52f956f3e0438021": {
+      "id": "52f956f3e0438021",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å gi utslippstillatelse, og statsforvalteren er generell myndighet som utøver denne."
+    },
+    "537d958138cdfd14": {
+      "id": "537d958138cdfd14",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skogbrukslova § 7 gjelder vegbygging, ikke utsetting av utenlandske treslag, og hjemmelen for slik utsetting ligger i forskrift om utenlandske treslag, ikke i utdraget."
+    },
+    "53c55956c80b0ab2": {
+      "id": "53c55956c80b0ab2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse til forurensende tiltak, og statsforvalteren er forurensningsmyndighet etter delegasjon fra Miljødirektoratet."
+    },
+    "54cd3343a738b9a2": {
+      "id": "54cd3343a738b9a2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§84"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 84 gir statsforvalteren kompetanse til å stadfeste ikrafttredelsen av en fremtidsfullmakt, og skjemaet gjelder varsling i forbindelse med stadfesting."
+    },
+    "550a3f5d6a01b038": {
+      "id": "550a3f5d6a01b038",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§57"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 57 gir grunnlaget for valg av forliksrådsmedlemmer, men oppgaven er lagt til kommunestyret, ikke statsforvalteren."
+    },
+    "55418f9173514a22": {
+      "id": "55418f9173514a22",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-2/ledd-2"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen gir arbeidstaker rett til å varsle eksternt til en offentlig myndighet, men angir ikke hvem som mottar varselet."
+    },
+    "5541a5f82d6b76d7": {
+      "id": "5541a5f82d6b76d7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§52/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 52 gjelder laboratorier og analysemetoder, ikke årsrapportering for ordinært avfall; § 49 om opplysningsplikt er mer relevant."
+    },
+    "55a8e1fc96a3f648": {
+      "id": "55a8e1fc96a3f648",
+      "hjemmel": "ja",
+      "valgt": [
+        "§22/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen krever utvisning for fiske med faststående redskap i sjøen, og statsforvalteren er ansvarlig for slik utvisning."
+    },
+    "55ce59e87dc613fc": {
+      "id": "55ce59e87dc613fc",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§29",
+        "§20a"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet skal rapportere på kvalifiseringsprogram og aktivitetsplikt, men §§ 29 og 20a gir ikke hjemmel for rapporteringen, og de legger ansvaret til kommunen."
+    },
+    "5629b0c48ad80ecd": {
+      "id": "5629b0c48ad80ecd",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder melding om eigengodkjent arealplan, men de oppgitte bestemmelsene omhandler reguleringsplaner og gir ikke hjemmel for slik melding til statsforvalteren."
+    },
+    "5672a3e9fb06b268": {
+      "id": "5672a3e9fb06b268",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§11 tredje ledd gir vassdragsmyndigheten adgang til å frita for kravet om kantvegetasjon, og statsforvalteren kan være vassdragsmyndighet etter delegering fra Kongen."
+    },
+    "5721433f7305eb4d": {
+      "id": "5721433f7305eb4d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18a/ledd-1"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen gir grunnlaget for anerkjennelse av ekteskap, men uten å angi hvilken myndighet som har kompetansen."
+    },
+    "572e933b4b52ee95": {
+      "id": "572e933b4b52ee95",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§21",
+        "§24",
+        "§23"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om spredning av aske, og § 20 gir statsforvalteren hjemmel til å gi tillatelse, men annen forskrift kan inneholde nærmere regler."
+    },
+    "578bb0c5de4b3f13": {
+      "id": "578bb0c5de4b3f13",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "begrunnelse": "§ 52a gjelder gebyrer og gir ikke hjemmel for årsrapportering for omlastings- og sorteringsanlegg."
+    },
+    "584bc64806d61d19": {
+      "id": "584bc64806d61d19",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir ektefeller rett til å kreve separasjon, og skjemaet gjelder søknad om separasjon og skilsmisse som behandles av statsforvalteren."
+    },
+    "58bd71cdcbe7a3ec": {
+      "id": "58bd71cdcbe7a3ec",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5-4"
+      ],
+      "begrunnelse": "Skjemaet gjelder klage på vedtak etter §4-4, men verken §4-4 eller andre bestemmelser i utdraget gir hjemmel for klagebehandling hos statsforvalteren; klagebestemmelsen finnes i §5-4 i oversikten."
+    },
+    "58f18d80e04758b6": {
+      "id": "58f18d80e04758b6",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§15-13",
+        "§15-2",
+        "§16-7"
+      ],
+      "begrunnelse": "Skjemaet gjelder rapportering om stimuleringsmidler, men ingen av de viste paragrafene gir hjemmel for slik rapportering."
+    },
+    "59605462b9d7f368": {
+      "id": "59605462b9d7f368",
+      "hjemmel": "ja",
+      "valgt": [
+        "§30"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§30 gir verger krav på godtgjøring og utgiftsdekning, men angir ikke hvem som skal motta søknad; statsforvalteren er en myndighet som kan være ansvarlig etter delegasjon."
+    },
+    "5999a88c22dc9a26": {
+      "id": "5999a88c22dc9a26",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-6"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 12-6 hjemler adgangen til å melde saker om skolemiljø til statsforvalteren."
+    },
+    "5accee34d9bc126b": {
+      "id": "5accee34d9bc126b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten, som er Statsforvalteren, hjemmel til å gi slik tillatelse etter søknad."
+    },
+    "5b0ac65ff43d0661": {
+      "id": "5b0ac65ff43d0661",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Skjemaet gjelder rapportering om mudring, dumping og utfylling, men § 11 gir bare hjemmel for tillatelse til forurensende tiltak og sier ikke at Statsforvalteren har rapporteringsansvar."
+    },
+    "5b6461b63dba4206": {
+      "id": "5b6461b63dba4206",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir forurensningsmyndigheten kompetanse til å tillate forurensende virksomhet, og statsforvalteren utgjør denne myndigheten for deponi av rene masser."
+    },
+    "5c3a322768517294": {
+      "id": "5c3a322768517294",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-6"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 12-6 gir eleven eller foreldrene rett til å melde saken til statsforvalteren etter behandling hos rektor, som er grunnlaget for skjemaet."
+    },
+    "5ca35c4cf9c21ba3": {
+      "id": "5ca35c4cf9c21ba3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1",
+        "§20/ledd-2"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsene regulerer retten til å kreve separasjon, som skjemaet gjelder, men angir ikke hvem som behandler søknaden."
+    },
+    "5cbb0b372f7b65d4": {
+      "id": "5cbb0b372f7b65d4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir grunnlag for separasjon, og statsforvalteren er rette myndighet for slike søknader."
+    },
+    "5d27d69443369e27": {
+      "id": "5d27d69443369e27",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder søknad om motorferdsel i verneområde, men § 47 handler kun om skjøtsel og gir ikke hjemmel for å søke motorferdsel; nærmere bestemmelse finnes trolig i verneforskriften, som ikke er i utdraget."
+    },
+    "5d63042e0eb43cac": {
+      "id": "5d63042e0eb43cac",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "Bestemmelsen gir pasienter rett til å klage til statsforvalteren, som er den foreslåtte ansvarlige."
+    },
+    "5d9d891e4d8deb0e": {
+      "id": "5d9d891e4d8deb0e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§1 første ledd forbyr å sette i verk visse fysiske tiltak i vassdrag uten tillatelse fra statsforvalteren eller fylkeskommunen, og et søknadsskjema er naturlig for å søke slik tillatelse."
+    },
+    "5de009d4a88ef5de": {
+      "id": "5de009d4a88ef5de",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 tredje ledd gir vassdragsmyndigheten, som statsforvalteren er, hjemmel til å frita for kravet om kantvegetasjon."
+    },
+    "5e2d418151a93a33": {
+      "id": "5e2d418151a93a33",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6/ledd-5"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen gir departementet forskriftshjemmel, men ikke statsforvalteren kompetanse til å behandle søknader om planting av fremmede treslag."
+    }
+  }
+}

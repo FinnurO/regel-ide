@@ -1,0 +1,492 @@
+{
+  "svar": {
+    "60c430d5ccffc0a6": {
+      "id": "60c430d5ccffc0a6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "veglova",
+          "lovdata_id": "LOV-1963-06-21-23",
+          "paragraf": "32",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Gravetillatelse langs fylkesveg krever samtykke etter veglova § 32."
+    },
+    "60da4bb530e01215": {
+      "id": "60da4bb530e01215",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om ny faglig leder er en melding i fagopplæringen, og fylkeskommunen er ansvarlig."
+    },
+    "60f9a3de2766a9b9": {
+      "id": "60f9a3de2766a9b9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "14",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering av fangst av kystsel er en meldeplikt etter viltloven og forskrift."
+    },
+    "6169fc1f9dcb9352": {
+      "id": "6169fc1f9dcb9352",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Samtykke samarbeid heim-skole er et administrativt samtykkeskjema uten klar lovhjemmel."
+    },
+    "6283db56d2ebe1ee": {
+      "id": "6283db56d2ebe1ee",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Prisutdeling internt i fylkeskommunen."
+    },
+    "63cfdf1324612295": {
+      "id": "63cfdf1324612295",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om meir grunnskoleopplæring for minoritetsspråklege er en rettighet etter opplæringslova."
+    },
+    "643660e32d1924fc": {
+      "id": "643660e32d1924fc",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering på tilskudd til friluftslivets ferdselsårer."
+    },
+    "6447bc85af9f8954": {
+      "id": "6447bc85af9f8954",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Avtale om videreutdanning er et internt administrativt skjema for virksomheten, uten hjemmel i lov."
+    },
+    "64754ece90189218": {
+      "id": "64754ece90189218",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Nominasjon til pris, ikke myndighetsutøvelse."
+    },
+    "64be3d058863a779": {
+      "id": "64be3d058863a779",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Samarbeidsavtale om deltakelse i fagråd er en intern organisatorisk avtale uten lovhjemmel."
+    },
+    "64ca53189f837d2a": {
+      "id": "64ca53189f837d2a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "vannressursloven",
+          "lovdata_id": "LOV-2000-11-24-82",
+          "paragraf": "20",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Fysiske tiltak i vassdrag krever tillatelse etter vannressursloven."
+    },
+    "64ddd1ee54f2c754": {
+      "id": "64ddd1ee54f2c754",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Fjerning av krypsiv er tiltak mot forurensning; usikker hjemmel."
+    },
+    "657f85ef0ec98460": {
+      "id": "657f85ef0ec98460",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om meir opplæring for elever og lærlinger er regulert i opplæringslova."
+    },
+    "659a2c6b0d973ab2": {
+      "id": "659a2c6b0d973ab2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-6",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Fritak fra yrkesfaglig fordypning på grunn av praksis er en fritaksbestemmelse."
+    },
+    "65dc8e8113463751": {
+      "id": "65dc8e8113463751",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "veglova",
+          "lovdata_id": "LOV-1963-06-21-23",
+          "paragraf": "30",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Oppsetting av reklame langs fylkesveg krever tillatelse etter veglova."
+    },
+    "65ecd11cfcdf1cfb": {
+      "id": "65ecd11cfcdf1cfb",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Intensjonsavtale for praksis er frivillig avtale, ikke søknad etter lov."
+    },
+    "669e282f32c1e29d": {
+      "id": "669e282f32c1e29d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "11-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Henvisning til PPT, hjemmel i opplæringslova."
+    },
+    "66b0111335e5c45f": {
+      "id": "66b0111335e5c45f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "veglova",
+          "lovdata_id": "LOV-1963-06-21-23",
+          "paragraf": "32",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av byggeplan for trafikksikkerhetstiltak på fylkesveg, fylkeskommunen er vegansvarlig."
+    },
+    "679fe3c2cff90edd": {
+      "id": "679fe3c2cff90edd",
+      "art": "intern",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Intern bestilling av møtemat uten hjemmel i lov."
+    },
+    "685816b2d52ad1f3": {
+      "id": "685816b2d52ad1f3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om skoleplass er en søknad om rett til videregående opplæring."
+    },
+    "68a7cf8327242e50": {
+      "id": "68a7cf8327242e50",
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet er merket som test, ikke et reelt skjema."
+    },
+    "68e748e8f1291207": {
+      "id": "68e748e8f1291207",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om videregående opplæring for minoritetsspråklig, jf. opplæringslova § 3-1."
+    },
+    "698712613b8a8637": {
+      "id": "698712613b8a8637",
+      "art": "tilskudd",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Tilskudd til fagskoleutdanning er et tilskudd som bygger på budsjettvedtak, ikke på en spesifikk lov- eller forskriftshjemmel."
+    },
+    "69f50d1d79ed1595": {
+      "id": "69f50d1d79ed1595",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "veglova",
+          "lovdata_id": "LOV-1963-06-21-23",
+          "paragraf": "32",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om reklame langs veg er en søknad om tillatelse etter veglova."
+    },
+    "6b33b23d92e3e1c5": {
+      "id": "6b33b23d92e3e1c5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "fagskoleloven",
+          "lovdata_id": "LOV-2018-06-08-28",
+          "paragraf": "6",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilrettelegging er en søknad om særskilt tilrettelegging i fagskolen."
+    },
+    "6b35792f06661bc7": {
+      "id": "6b35792f06661bc7",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Internt bestillingsskjema for blomster og gavekort, som ikke er hjemlet i lov eller forskrift."
+    },
+    "6b651f5a9883fab3": {
+      "id": "6b651f5a9883fab3",
+      "art": "annet",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Melding om skade på kjøretøy kan være knyttet til erstatningskrav, men hjemmel er usikker."
+    },
+    "6c277ad37fa48b84": {
+      "id": "6c277ad37fa48b84",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-28",
+          "paragraf": "11-6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet er et vedlegg til søknad om lærekandidatplass, hjemlet i opplæringslova § 11-6 om rett til opplæring for lærekandidater."
+    },
+    "6c691e80939ee31f": {
+      "id": "6c691e80939ee31f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "11",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om fellingsløyve for kystsel er en tillatelse etter viltloven."
+    },
+    "6c809bc5ad45d76c": {
+      "id": "6c809bc5ad45d76c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-1998-07-17-61",
+          "paragraf": "2-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om inntak til videregående opplæring, med hjemmel i opplæringslova (gammel)."
+    },
+    "6d0771108f2c523a": {
+      "id": "6d0771108f2c523a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om vurdering med udokumentert fravær gjelder vurdering i videregående opplæring."
+    },
+    "6e167e099607162a": {
+      "id": "6e167e099607162a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "12-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om læretid i Europa gjelder godkjenning av opplæring i utlandet etter opplæringslova."
+    },
+    "6e1990d640ee4e39": {
+      "id": "6e1990d640ee4e39",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "3-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om skoleplass etter opplæringslova § 3-1."
+    },
+    "6e261d695e44c35a": {
+      "id": "6e261d695e44c35a",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Rekvisisjon til databriller er et internt bestillingsskjema for ansatte, uten hjemmel i lov eller forskrift."
+    },
+    "6e5272395bd945d4": {
+      "id": "6e5272395bd945d4",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Utviklingssamtale for ledere er et internt HR-skjema uten hjemmel i lov."
+    },
+    "6ecf826a1b6654f8": {
+      "id": "6ecf826a1b6654f8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "veglova",
+          "lovdata_id": "LOV-1963-06-21-23",
+          "paragraf": "32",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Teknisk plangodkjenning for byggetiltak langs fylkesveg er hjemlet i veglova."
+    },
+    "6edddedf5f08444d": {
+      "id": "6edddedf5f08444d",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Samtykke til streaming/opptak av undervisning er et administrativt personvernsamtykke, ikke et vedtak."
+    },
+    "6f13b6782c0ea0e9": {
+      "id": "6f13b6782c0ea0e9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "4-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om mer opplæring etter ikke bestått prøve er en rettighet etter opplæringslova."
+    },
+    "6fa3efb5084a7b72": {
+      "id": "6fa3efb5084a7b72",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "veglova",
+          "lovdata_id": "LOV-1963-06-21-23",
+          "paragraf": "32",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Tiltak på eller nær fylkesveg krever tillatelse etter veglova § 32."
+    },
+    "6fd9d7b9eec003e0": {
+      "id": "6fd9d7b9eec003e0",
+      "art": "intern",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Kontaktskjema for Bypakke, ikke et skjema for myndighetsutøvelse."
+    }
+  }
+}

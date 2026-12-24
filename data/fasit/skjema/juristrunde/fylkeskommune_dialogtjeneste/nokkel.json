@@ -1,0 +1,770 @@
+{
+ "kilde": "fylkeskommune_dialogtjeneste",
+ "nokkel": [
+  {
+   "id": "fy001",
+   "ekstern_kilde_id": "c8c80e7b-876e-4635-ad3c-bd020c3f5438",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  },
+  {
+   "id": "fy002",
+   "ekstern_kilde_id": "ae38b9d8-623b-4e07-8830-227f0095cef3",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "fy003",
+   "ekstern_kilde_id": "6b61f915-999e-418e-b68f-4f8bce079a77",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Lovteksten sier ikke hvem som behandler skjemaet.",
+   "hjemmel_grunn": "Ingen bestemmelse er funnet."
+  },
+  {
+   "id": "fy004",
+   "ekstern_kilde_id": "34482cd1-2152-4629-a15c-486ed833ecdf",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy005",
+   "ekstern_kilde_id": "5c27b4d3-9737-4790-a76a-3c580ddf6cb7",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy006",
+   "ekstern_kilde_id": "f45e72b6-e42e-4acb-975c-2d7449abd808",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy007",
+   "ekstern_kilde_id": "d4c4fbbc-3881-4b23-ae30-358cd559bd73",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er middels."
+  },
+  {
+   "id": "fy008",
+   "ekstern_kilde_id": "68009bca-42d6-4e58-bc66-f52825ae1365",
+   "stratum": "hjemmel_sikker",
+   "aktor": "usikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy009",
+   "ekstern_kilde_id": "522e4fcf-6408-4053-8c63-cb52b17f86a9",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy010",
+   "ekstern_kilde_id": "8761cb84-7f04-49f5-be5c-f14bb185fa78",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "fy011",
+   "ekstern_kilde_id": "7fa73964-4ece-4277-b54c-69b818deab3a",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "fy012",
+   "ekstern_kilde_id": "d55cc644-b951-474b-9c31-33f1c48dc057",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Fant ikke «spesialtransportlova» i korpuset."
+  },
+  {
+   "id": "fy013",
+   "ekstern_kilde_id": "f0f74e64-0810-4150-b766-7cc1dd526de3",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Fant ikke «trafikkreglene» i korpuset."
+  },
+  {
+   "id": "fy014",
+   "ekstern_kilde_id": "f2982d48-37d8-41af-89ea-12e3835e9307",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy015",
+   "ekstern_kilde_id": "fd8ae3ed-5f60-469c-b5da-a70372559070",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy016",
+   "ekstern_kilde_id": "fd9fa45c-8e66-4030-a624-a520aab5b2f7",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Konfidensen er lav."
+  },
+  {
+   "id": "fy017",
+   "ekstern_kilde_id": "7b29f5f4-4e40-4000-b81c-2bdb0f77ce92",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Den ansvarlige, «Fagskolen i Agder», finnes ikke i katalogen.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er middels."
+  },
+  {
+   "id": "fy018",
+   "ekstern_kilde_id": "1db85e2b-829e-4544-9a7f-3fea1990ea3b",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "fy019",
+   "ekstern_kilde_id": "0f5b3663-a9bb-40f5-9e06-40cfe7dd067b",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy020",
+   "ekstern_kilde_id": "cb92045e-69ce-49d7-a2ba-5e677b35658f",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy021",
+   "ekstern_kilde_id": "a89fefd6-a957-4e16-915c-4b04f46a600d",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "fy022",
+   "ekstern_kilde_id": "6699ead4-b0a4-449f-aedf-083b0971c654",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy023",
+   "ekstern_kilde_id": "7642fe27-6725-44c1-90ca-2738c48faf53",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy024",
+   "ekstern_kilde_id": "ad8e8916-bb03-447d-bd1a-1c5df6db14af",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Ingen bestemmelse er funnet."
+  },
+  {
+   "id": "fy025",
+   "ekstern_kilde_id": "5570f64f-c75a-46e9-b007-37924a1d21e9",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy026",
+   "ekstern_kilde_id": "d017a3de-fb06-4f65-a6ea-0a62f2719e87",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Ingen bestemmelse er funnet."
+  },
+  {
+   "id": "fy027",
+   "ekstern_kilde_id": "b9a9cb8b-8962-4ef7-adab-1f50e2724a24",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Ingen bestemmelse er funnet."
+  },
+  {
+   "id": "fy028",
+   "ekstern_kilde_id": "29372de2-5965-4f7b-95e4-725d35d8fe14",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy029",
+   "ekstern_kilde_id": "3ba1175b-2812-4664-be8c-441769cae30c",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy030",
+   "ekstern_kilde_id": "32d032dc-cfdb-4b37-8743-45014a1968a4",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy031",
+   "ekstern_kilde_id": "f16a19ab-cd38-4442-a073-d23d3b389ed8",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy032",
+   "ekstern_kilde_id": "2c628a51-f6fb-401d-9a3f-9c9c368ae5d4",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy033",
+   "ekstern_kilde_id": "7b8f165c-8de4-4e46-82ad-319e4d5ae285",
+   "stratum": "hjemmel_sikker",
+   "aktor": "usikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy034",
+   "ekstern_kilde_id": "615e5e17-0732-43c9-8bcc-c17c47c31ef3",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy035",
+   "ekstern_kilde_id": "f75d1044-4e40-4da3-9aaf-d910469cac8d",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "fy036",
+   "ekstern_kilde_id": "edbc24db-302a-4668-8786-eebdb5b3dfd0",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "fy037",
+   "ekstern_kilde_id": "391f9b5e-a962-44de-8582-ca6b2c5379d3",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  },
+  {
+   "id": "fy038",
+   "ekstern_kilde_id": "49571a43-c849-4d53-9b5e-da5e36294155",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy039",
+   "ekstern_kilde_id": "c0a9a67f-c966-47ad-ace0-0e969ae754aa",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Fant ikke «pasienttransportforskriften» i korpuset."
+  },
+  {
+   "id": "fy040",
+   "ekstern_kilde_id": "49bd75dd-8ace-4619-9011-d33863796719",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  },
+  {
+   "id": "fy041",
+   "ekstern_kilde_id": "d3bd1cde-ca57-4e18-a8cb-d15d7e7ae34d",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy042",
+   "ekstern_kilde_id": "216ee04c-3231-492b-b210-e3637e8a73c6",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy043",
+   "ekstern_kilde_id": "15cf16fe-23da-499d-82ea-417dcec48429",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy044",
+   "ekstern_kilde_id": "f7dc134f-24b8-482e-8002-c994c373c0b7",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy045",
+   "ekstern_kilde_id": "167aa496-5e79-45c2-928f-bb9d328e0531",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  },
+  {
+   "id": "fy046",
+   "ekstern_kilde_id": "88489f04-d735-4174-91fc-f70109e22417",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  },
+  {
+   "id": "fy047",
+   "ekstern_kilde_id": "fc460725-0ca7-4b07-97c7-2ede149d4945",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy048",
+   "ekstern_kilde_id": "c6973349-24d4-4e0d-a9dd-9918877058da",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  },
+  {
+   "id": "fy049",
+   "ekstern_kilde_id": "b87b998a-db88-4a72-8333-9b21a1a554f6",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy050",
+   "ekstern_kilde_id": "e6634722-ef1b-4c09-8738-74799b68b148",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er middels."
+  },
+  {
+   "id": "fy051",
+   "ekstern_kilde_id": "e3757f24-ac25-4323-88b2-d46a847d9813",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.",
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "fy052",
+   "ekstern_kilde_id": "e4e1a07a-13bf-4a30-8a0e-612d4dc4fd41",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy053",
+   "ekstern_kilde_id": "0dc94ac4-26fa-4f1a-a3b4-eb78c7ec3afd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy054",
+   "ekstern_kilde_id": "bf730941-b4c2-49c2-bc47-2018646b4017",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  },
+  {
+   "id": "fy055",
+   "ekstern_kilde_id": "9292a994-9c56-40cf-ab0f-cdc5cc82c467",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "fy056",
+   "ekstern_kilde_id": "fdd2d65a-bb40-4b81-afc1-f6e2c23fccd8",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  },
+  {
+   "id": "fy057",
+   "ekstern_kilde_id": "fc5147c2-32d8-4421-b600-17f3144f46e4",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Ingen bestemmelse er funnet."
+  },
+  {
+   "id": "fy058",
+   "ekstern_kilde_id": "dfb64d80-b4e1-4874-a37a-a378eaae7bc0",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  },
+  {
+   "id": "fy059",
+   "ekstern_kilde_id": "97b45c8b-38b2-499f-8f43-e5947cf96417",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy060",
+   "ekstern_kilde_id": "c9bf252a-6818-4e28-9ed2-bf05db09e747",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy061",
+   "ekstern_kilde_id": "3ded7df7-85a9-475b-9e04-3f1ac2b3295c",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Fant ikke «trafikkreglene» i korpuset."
+  },
+  {
+   "id": "fy062",
+   "ekstern_kilde_id": "9fe5d631-355a-4236-98c3-102330c9ea92",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy063",
+   "ekstern_kilde_id": "1a1ab8d0-b8d5-4af5-a6c1-f727f070e653",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy064",
+   "ekstern_kilde_id": "556053bd-12f0-48a3-8cdd-2f49f039a99e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy065",
+   "ekstern_kilde_id": "3da3659b-feea-4e23-a5b2-13e9c68e2475",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy066",
+   "ekstern_kilde_id": "a4f0beb8-1f10-4ca4-ab15-c7155c817d4a",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Fant ikke «forskrift om skyss til og frå skule for elevar og lærlingar i vidaregåande opplæring» i korpuset."
+  },
+  {
+   "id": "fy067",
+   "ekstern_kilde_id": "fcfc390b-6a32-4a16-bfea-caeeed213229",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy068",
+   "ekstern_kilde_id": "4af07767-f79c-459f-9837-6e2f83a55c96",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "fy069",
+   "ekstern_kilde_id": "ae9bdae9-420e-40e3-bb1a-a3a8e16d7f91",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "fy070",
+   "ekstern_kilde_id": "8d77d21b-228f-45b2-b148-80b728067b3e",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "fy071",
+   "ekstern_kilde_id": "66a9b21e-e00c-49e9-9131-d3356562d7d1",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy072",
+   "ekstern_kilde_id": "e79db2f7-245b-4136-8ab2-ba5eb076574c",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy073",
+   "ekstern_kilde_id": "d3f31a31-039e-4c98-b046-16daa5da9703",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy074",
+   "ekstern_kilde_id": "462794ff-2cea-4358-9d08-dd3a1d29f720",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy075",
+   "ekstern_kilde_id": "1a6f3877-7136-4a90-8f52-17e132151662",
+   "stratum": "aktor_sikker_hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": "Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget."
+  },
+  {
+   "id": "fy076",
+   "ekstern_kilde_id": "327b33f4-bd25-405d-b0cf-ed3533327fc3",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy077",
+   "ekstern_kilde_id": "001f92da-eb51-43ba-9434-81a6cd8bf8eb",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Lovteksten sier ikke hvem som behandler skjemaet.",
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  },
+  {
+   "id": "fy078",
+   "ekstern_kilde_id": "69984c81-2bb6-4d43-9188-7064c79de251",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy079",
+   "ekstern_kilde_id": "169535fd-33be-4f62-ab85-fe691d6d4c38",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy080",
+   "ekstern_kilde_id": "024baa6c-83b5-4daf-b55b-488b51291b09",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy081",
+   "ekstern_kilde_id": "95df55eb-32d3-4879-abd3-52c482b35608",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Ingen hjemmel oppgitt, og konfidensen er lav."
+  },
+  {
+   "id": "fy082",
+   "ekstern_kilde_id": "4ff2f100-10fc-4910-8c0c-fa8dd657f98e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy083",
+   "ekstern_kilde_id": "e7315f95-a71c-44eb-aea5-907b702ddd7f",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker",
+   "aktor_grunn": null,
+   "hjemmel_grunn": null
+  },
+  {
+   "id": "fy084",
+   "ekstern_kilde_id": "077516b8-34f2-4ebc-a114-3cc7e6b14895",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Konfidensen er lav.",
+   "hjemmel_grunn": "Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene)."
+  },
+  {
+   "id": "fy085",
+   "ekstern_kilde_id": "bc26ccb7-7cda-4ba0-b87d-a54ff3524bb0",
+   "stratum": "aktor_usikker",
+   "aktor": "usikker",
+   "hjemmel": "usikker",
+   "aktor_grunn": "Den ansvarlige, «fagskolen», finnes ikke i katalogen.",
+   "hjemmel_grunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer."
+  }
+ ]
+}

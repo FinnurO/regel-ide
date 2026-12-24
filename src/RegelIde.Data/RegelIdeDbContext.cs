@@ -114,6 +114,7 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
     public DbSet<KodelisteKodeEntitet> KodelisteKoder => Set<KodelisteKodeEntitet>();
     public DbSet<TjenestePremissEntitet> TjenestePremisser => Set<TjenestePremissEntitet>();
     public DbSet<HandlingMasterforslagEntitet> HandlingMasterforslag => Set<HandlingMasterforslagEntitet>();
+    public DbSet<SkjemakoblingEntitet> Skjemakoblinger => Set<SkjemakoblingEntitet>(); // [Ny, oppdraget 2026-12-23, docs/40]
     public DbSet<DatasettEntitet> Datasett => Set<DatasettEntitet>();
     public DbSet<DatasettVerdiEntitet> DatasettVerdier => Set<DatasettVerdiEntitet>();
     public DbSet<VilkarEntitet> Vilkar => Set<VilkarEntitet>();
@@ -1889,6 +1890,59 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.HasOne<TjenesteEntitet>().WithMany().HasForeignKey(x => x.MasterTjenesteId).OnDelete(DeleteBehavior.Cascade);
             e.HasIndex(x => new { x.HandlingId, x.MasterTjenesteId }).IsUnique().HasDatabaseName("ux_handling_masterforslag");
             e.HasIndex(x => x.MasterTjenesteId).HasDatabaseName("ix_handling_masterforslag_master");
+        });
+
+        // [Ny, oppdraget 2026-12-23 «skjema til aktør og hjemmel», docs/40] Ansvarlig aktør og hjemmel for et høstet skjema, som maskinelt forslag.
+        b.Entity<SkjemakoblingEntitet>(e =>
+        {
+            e.ToTable("skjemakoblinger", t =>
+            {
+                t.HasCheckConstraint("ck_skjemakoblinger_lag", "lag IN ('aktor', 'hjemmel')");
+                t.HasCheckConstraint("ck_skjemakoblinger_utfall", "utfall IN ('aktor', 'klasse', 'hjemmel', 'uten_lovhjemmel')");
+                t.HasCheckConstraint("ck_skjemakoblinger_sikkerhet", "sikkerhet IN ('sikker', 'usikker')");
+                t.HasCheckConstraint("ck_skjemakoblinger_godkjenning",
+                    "godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist')");
+                t.HasCheckConstraint("ck_skjemakoblinger_entitetsstatus", "entitetsstatus IN ('gjeldende', 'foreldet')");
+                t.HasCheckConstraint("ck_skjemakoblinger_mal",
+                    "(utfall = 'aktor' AND virksomhet_id IS NOT NULL) OR (utfall = 'klasse' AND begrep_id IS NOT NULL) "
+                    + "OR (utfall = 'hjemmel' AND rettskilde_id IS NOT NULL AND eid IS NOT NULL) OR utfall = 'uten_lovhjemmel'");
+            });
+            e.HasKey(x => x.Id).HasName("skjemakoblinger_pkey");
+            e.Property(x => x.HandlingId).HasColumnName("handling_id");
+            e.Property(x => x.EksternKildeId).HasColumnName("ekstern_kilde_id");
+            e.Property(x => x.Kildetype).HasColumnName("kildetype");
+            e.Property(x => x.Lag).HasColumnName("lag");
+            e.Property(x => x.Nokkel).HasColumnName("nokkel");
+            e.Property(x => x.Utfall).HasColumnName("utfall");
+            e.Property(x => x.Art).HasColumnName("art");
+            e.Property(x => x.VirksomhetId).HasColumnName("virksomhet_id");
+            e.Property(x => x.BegrepId).HasColumnName("begrep_id");
+            e.Property(x => x.RettskildeId).HasColumnName("rettskilde_id");
+            e.Property(x => x.Eid).HasColumnName("eid");
+            e.Property(x => x.StotteKantId).HasColumnName("stotte_kant_id");
+            e.Property(x => x.Sikkerhet).HasColumnName("sikkerhet");
+            e.Property(x => x.Grunn).HasColumnName("grunn");
+            e.Property(x => x.Grunnlag).HasColumnName("grunnlag");
+            e.Property(x => x.Konfidens).HasColumnName("konfidens");
+            e.Property(x => x.Regel).HasColumnName("regel");
+            e.Property(x => x.Godkjenning).HasColumnName("godkjenning").HasDefaultValue("maskinelt_foreslatt");
+            e.Property(x => x.OppdagelsesKilde).HasColumnName("oppdagelses_kilde");
+            e.Property(x => x.Proveniens).HasColumnName("proveniens");
+            e.Property(x => x.Entitetsstatus).HasColumnName("entitetsstatus").HasDefaultValue("gjeldende");
+            e.Property(x => x.OpprettetAv).HasColumnName("opprettet_av");
+            e.Property(x => x.OpprettetTidspunkt).HasColumnName("opprettet_tidspunkt").StandardNaa(sqlite);
+            e.Property(x => x.SistEndretTidspunkt).HasColumnName("sist_endret_tidspunkt");
+            e.HasOne<HandlingEntitet>().WithMany().HasForeignKey(x => x.HandlingId).OnDelete(DeleteBehavior.Cascade);
+            e.HasOne<EksternKildeEntitet>().WithMany().HasForeignKey(x => x.EksternKildeId).OnDelete(DeleteBehavior.SetNull);
+            e.HasOne<Virksomhet>().WithMany().HasForeignKey(x => x.VirksomhetId).OnDelete(DeleteBehavior.Cascade);
+            e.HasOne<BegrepEntitet>().WithMany().HasForeignKey(x => x.BegrepId).OnDelete(DeleteBehavior.Cascade);
+            e.HasOne<RettskildeEntitet>().WithMany().HasForeignKey(x => x.RettskildeId).OnDelete(DeleteBehavior.Cascade);
+            e.HasOne<StrukturkantEntitet>().WithMany().HasForeignKey(x => x.StotteKantId).OnDelete(DeleteBehavior.SetNull);
+            e.HasIndex(x => new { x.HandlingId, x.Lag, x.Nokkel }).IsUnique().HasDatabaseName("ux_skjemakoblinger");
+            e.HasIndex(x => x.Kildetype).HasDatabaseName("ix_skjemakoblinger_kildetype");
+            e.HasIndex(x => x.EksternKildeId).HasDatabaseName("ix_skjemakoblinger_ekstern_kilde");
+            e.HasIndex(x => x.VirksomhetId).HasDatabaseName("ix_skjemakoblinger_virksomhet");
+            e.HasIndex(x => x.RettskildeId).HasDatabaseName("ix_skjemakoblinger_rettskilde");
         });
 
         b.Entity<KodelisteKodeEntitet>(e =>

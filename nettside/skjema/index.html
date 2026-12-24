@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skjema, aktør og hjemmel — DigRett showcase</title>
+<meta name="description" content="Høstede offentlige skjema koblet til ansvarlig aktør og hjemmel i lov eller forskrift: de koblede, de usikre og uklarhetene.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/skjema/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../">Forside</a>
+      <a href="../rettskilder/">Rettskilder</a>
+      <a href="../virksomheter/">Virksomheter</a>
+      <a href="../aktorer/">Aktører</a>
+      <a href="../grupper/">Grupper</a>
+      <a href="../koblinger/">Koblinger</a>
+      <a href="../kjeden/">Kjeden</a>
+      <a href="../strukturmodell/">Strukturmodellen</a>
+      <a href="../funn/">Funn til vurdering</a>
+      <a href="../profil/">Profilforslag</a>
+      <a href="../pilot-barnehageloven/">Pilot</a>
+      <a href="../begreper/">Begreper</a>
+      <a href="../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap page-head">
+    <span class="eyebrow">Skjema, aktør og hjemmel</span>
+    <h1>Hvem har ansvaret for skjemaet, og hva er hjemmelen?</h1>
+    <p class="lead">De høstede skjemaene fra statsforvalterne og fylkeskommunene, koblet til aktøren som behandler dem og til bestemmelsen i lov eller forskrift som gir grunnlaget. Alt er maskinelle forslag: en KI foreslår, en ny KI-runde kontrollerer forslaget mot lovteksten i korpuset, og en juristagent har målt presisjonen på et utvalg. Ingenting er godkjent av et menneske. Oppgaveregisteret, Altinn og kommunene kommer senere.</p>
+  </div>
+
+  <!-- [Ny, oppdraget 2026-12-23 «skjema til aktør og hjemmel», docs/40] Data: nettside/data/skjema/ (nettside/tools/eksporter-skjemakobling.py fra
+       data/fasit/skjema/rapport/ og uklarheter.json). Tre lister: koblede (begge lag sikre), usikre (minst ett lag under terskelen, med grunnen),
+       uklarheter. Aktøren lenker til aktorer/?id=<id>#<id>, hjemmelen til Lovdata (S.lovdataLenke). -->
+  <div class="wrap">
+    <p class="fine" id="eksportert">Laster eksporten …</p>
+  </div>
+
+  <div class="wrap">
+    <div class="spor-banner" data-spor="ki" role="status">
+      <strong>KI-sporet: maskinelt laget, ikke kvalitetssikret.</strong>
+      <span class="meta" id="terskel"></span>
+    </div>
+  </div>
+  <style>
+    .spor-banner{ display:flex; flex-direction:column; gap: var(--ds-size-1); padding: var(--ds-size-3) var(--ds-size-4); margin-block: var(--ds-size-4);
+      border-radius: var(--ds-border-radius-md); background: var(--ds-color-warning-surface-tinted); border:1px solid var(--ds-color-warning-border-default); }
+    .faner{ display:flex; gap: var(--ds-size-2); flex-wrap:wrap; margin: var(--ds-size-4) 0; }
+    .skjema-tabell td{ vertical-align: top; }
+    .skjema-tabell .grunn{ display:block; margin-top: var(--ds-size-1); font-size: var(--ds-body-xs-font-size); color: var(--ds-color-text-subtle); }
+    .skjema-tabell .meta, .data-table .meta{ display:block; font-size: var(--ds-body-xs-font-size); color: var(--ds-color-text-subtle); }
+    .uklarhet{ margin: 0 0 var(--ds-size-6); padding: var(--ds-size-4); border:1px solid var(--ds-color-neutral-border-subtle); border-radius: var(--ds-border-radius-md); }
+    .uklarhet h3{ margin: 0 0 var(--ds-size-2); }
+    .uklarhet ul{ margin: var(--ds-size-2) 0; }
+  </style>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Kildene</span>
+        <h2>Hvor mange skjema er koblet?</h2>
+        <p>«Koblet» betyr at både aktøren og hjemmelen er over terskelen for sikker. Presisjonen for aktøren er andelen riktige i juristagentens utvalg blant de sikre forslagene fra KI, med usikkerheten (Wilson, 95 %) i parentes. Hjemmelen fra KI holdt ikke målet om 0,9 og er aldri sikker; de sikre hjemlene kommer fra reglene juristagenten har gitt eller bekreftet, så de er ikke målt som presisjon.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table data-table" id="kilde-tabell">
+          <thead><tr><th scope="col">Kilde</th><th scope="col">Skjema</th><th scope="col">Koblet</th><th scope="col">Aktør funnet, hjemmel usikker</th><th scope="col">Aktør usikker</th><th scope="col">Presisjon, aktør</th><th scope="col">Presisjon, hjemmel fra KI</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Listene</span>
+        <h2 id="liste-tittel">Koblede skjema</h2>
+        <p id="liste-tekst"></p>
+      </div>
+      <div class="faner" role="group" aria-label="Velg liste">
+        <button type="button" class="ds-button" data-size="sm" data-variant="primary" data-liste="koblet" aria-pressed="true">Koblede</button>
+        <button type="button" class="ds-button" data-size="sm" data-variant="secondary" data-liste="aktor" aria-pressed="false">Hjemmel usikker</button>
+        <button type="button" class="ds-button" data-size="sm" data-variant="secondary" data-liste="usikker" aria-pressed="false">Aktør usikker</button>
+        <button type="button" class="ds-button" data-size="sm" data-variant="secondary" data-liste="uklarheter" aria-pressed="false">Uklarheter</button>
+      </div>
+      <div id="liste-omrade">
+        <div class="filter-bar">
+          <input type="search" class="filter-input" id="q" placeholder="Søk i skjemanavn, aktør eller lov …" aria-label="Søk i skjemaene">
+          <select class="filter-select" id="f-kilde" aria-label="Filtrer på kilde"><option value="">Alle kilder</option></select>
+          <select class="filter-select" id="f-aktor" aria-label="Filtrer på aktør"><option value="">Alle aktører</option></select>
+          <select class="filter-select" id="f-art" aria-label="Filtrer på art">
+            <option value="">Alle arter</option>
+            <option value="utenintern">Uten interne skjema</option>
+            <option value="myndighetsutovelse">Myndighetsutøvelse</option>
+            <option value="tilskudd">Tilskudd</option>
+            <option value="informasjon">Informasjon</option>
+            <option value="intern">Interne</option>
+            <option value="annet">Annet</option>
+          </select>
+          <span class="filter-count" id="result-count"></span>
+        </div>
+        <div class="table-scroll">
+          <table class="ds-table data-table skjema-tabell" id="skjema-tabell">
+            <thead><tr><th scope="col">Skjema</th><th scope="col">Ansvarlig aktør</th><th scope="col">Hjemmel</th><th scope="col">Status</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <button type="button" class="ds-button" data-variant="secondary" id="vis-flere" hidden>Vis flere</button>
+      </div>
+      <div id="uklarhet-omrade" hidden></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../">Forside</a></li>
+        <li><a href="../rettskilder/">Rettskilder</a></li>
+        <li><a href="../virksomheter/">Virksomheter</a></li>
+        <li><a href="../grupper/">Grupper</a></li>
+        <li><a href="../koblinger/">Koblinger</a></li>
+        <li><a href="../kjeden/">Kjeden</a></li>
+        <li><a href="../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../funn/">Funn til vurdering</a></li>
+        <li><a href="../profil/">Profilforslag</a></li>
+        <li><a href="../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../begreper/">Begreper</a></li>
+        <li><a href="../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/nettside/data/README.md" target="_blank" rel="noopener">Datakontrakt</a></li>
+      </ul>
+    </div>
+    <p class="fine">Data eksportert fra en kjørende lokal instans på et gitt tidspunkt — ikke sanntid.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/js/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var S = DigRettSite;
+  var ART = { myndighetsutovelse: 'Myndighetsutøvelse', tilskudd: 'Tilskudd', informasjon: 'Informasjon', intern: 'Intern', annet: 'Annet' };
+  var SIDE = 100;
+  var alle = [], register = null, kildenavn = {}, liste = 'koblet', vist = SIDE;
+
+  function tall(x) { return x.toFixed(2).replace('.', ','); }
+  function presisjon(m) {
+    if (!m) return '<span class="meta">ikke målt</span>';
+    return tall(m.presisjon) + ' <span class="meta">(' + m.wilson95.map(tall).join('–') + '; ' + m.riktige + ' av ' + m.n + ')</span>';
+  }
+  function aktorHtml(e) {
+    var a;
+    if (!e.aktorer.length) a = '<span class="meta">' + S.esc(e.ansvarlig_forslag || 'ikke funnet') + '</span>';
+    else {
+      a = e.aktorer.slice(0, 3).map(function (x) {
+        return x.klasse ? 'klassen «' + S.esc(x.navn) + '»'
+          : '<a href="../aktorer/?id=' + encodeURIComponent(x.id) + '#' + encodeURIComponent(x.id) + '">' + S.esc(x.navn) + '</a>';
+      }).join('<br>');
+      if (e.aktorer.length > 3) a += '<span class="meta">og ' + (e.aktorer.length - 3) + ' andre med samme skjema</span>';
+    }
+    return a + (e.aktor_grunn ? '<span class="grunn">' + S.esc(e.aktor_grunn) + '</span>' : '');
+  }
+  function hjemmelHtml(e) {
+    var h;
+    if (e.hjemler.length) {
+      h = e.hjemler.map(function (x) {
+        var url = S.lovdataLenke(x.eid);
+        var navn = (x.kortnavn || x.rettskilde) + ' ' + x.etikett;
+        return url ? '<a href="' + S.esc(url) + '" target="_blank" rel="noopener">' + S.esc(navn) + '</a>' : S.esc(navn);
+      }).join('<br>');
+    } else if (e.uten_lovhjemmel) {
+      h = '<span class="meta">Uten hjemmel i lov eller forskrift</span>';
+    } else {
+      h = '<span class="meta">Ingen bestemmelse funnet' + (e.ikke_funnet.length ? ': ' + S.esc(e.ikke_funnet.join('; ')) : '') + '</span>';
+    }
+    return h + (e.hjemmel_grunn ? '<span class="grunn">' + S.esc(e.hjemmel_grunn) + '</span>' : '');
+  }
+  function statusHtml(e) {
+    var st = { koblet: ['success', 'Koblet'], aktor: ['warning', 'Hjemmel usikker'], usikker: ['danger', 'Aktør usikker'] }[e.status];
+    return '<span class="pill" data-tone="' + st[0] + '">' + st[1] + '</span>' +
+      '<span class="meta">' + S.esc(ART[e.art] || e.art) + '</span>';
+  }
+  function filtrert() {
+    var q = document.getElementById('q').value, kilde = document.getElementById('f-kilde').value,
+        aktor = document.getElementById('f-aktor').value, art = document.getElementById('f-art').value;
+    return alle.filter(function (e) {
+      if (e.status !== liste) return false;
+      if (kilde && e._kilde !== kilde) return false;
+      if (aktor && !e.aktorer.some(function (a) { return a.id === aktor; })) return false;
+      if (art === 'utenintern' ? e.art === 'intern' : (art && e.art !== art)) return false;
+      return S.matches(q, [e.navn, e.tema, e.aktorer.map(function (a) { return a.navn; }).join(' '),
+        e.hjemler.map(function (h) { return (h.kortnavn || '') + ' ' + h.rettskilde + ' ' + h.etikett; }).join(' ')]);
+    });
+  }
+  function tegn() {
+    var rader = filtrert();
+    document.getElementById('result-count').textContent = rader.length + ' skjema';
+    document.querySelector('#skjema-tabell tbody').innerHTML = rader.slice(0, vist).map(function (e) {
+      return '<tr><td>' + (e.url ? '<a href="' + S.esc(e.url) + '" target="_blank" rel="noopener">' + S.esc(e.navn) + '</a>' : S.esc(e.navn)) +
+        '<span class="meta">' + S.esc(kildenavn[e._kilde]) + (e.tema ? ' · ' + S.esc(e.tema) : '') + '</span>' +
+        (liste !== 'koblet' && e.begrunnelse ? '<span class="grunn">Forslaget: ' + S.esc(e.begrunnelse) + '</span>' : '') + '</td>' +
+        '<td>' + aktorHtml(e) + '</td><td>' + hjemmelHtml(e) + '</td><td>' + statusHtml(e) + '</td></tr>';
+    }).join('') || '<tr><td colspan="4">Ingen skjema passer filteret.</td></tr>';
+    document.getElementById('vis-flere').hidden = rader.length <= vist;
+  }
+  function tegnUklarheter() {
+    document.getElementById('uklarhet-omrade').innerHTML = register.uklarheter.map(function (u) {
+      return '<div class="uklarhet" id="' + S.esc(u.id) + '"><h3>' + S.esc(u.tittel) + ' <span class="pill" data-tone="neutral">' + S.esc(u.type) + '</span></h3>' +
+        '<p>' + S.esc(u.beskrivelse) + '</p>' +
+        (u.eksempler && u.eksempler.length ? '<strong>Eksempler</strong><ul>' + u.eksempler.map(function (x) { return '<li>' + S.esc(x) + '</li>'; }).join('') + '</ul>' : '') +
+        (u.argumenter && u.argumenter.length ? '<strong>Argumentene</strong><ul>' + u.argumenter.map(function (a) {
+          return '<li>' + (a.side ? '<em>' + S.esc(a.side) + ':</em> ' : '') + S.esc(a.tekst) + '</li>'; }).join('') + '</ul>' : '') +
+        '<p><strong>Foreløpig avgjort:</strong> ' + S.esc(u.avgjort) + '</p></div>';
+    }).join('');
+  }
+  var TEKST = {
+    koblet: ['Koblede skjema', 'Både aktøren og hjemmelen er over terskelen for sikker. Klikk på aktøren for å se lovkoblingene, og på hjemmelen for å lese den på Lovdata.'],
+    aktor: ['Aktøren er funnet, hjemmelen er usikker', 'Aktøren er over terskelen for sikker. Hjemmelen er KI-ens forslag etter kontrollen mot lovteksten, eller ingen; den er ikke sikker. Grunnen og KI-ens begrunnelse står under forslaget.'],
+    usikker: ['Aktøren er usikker', 'Aktøren er under terskelen. Forslaget står likevel, med grunnen til at det er usikkert og KI-ens begrunnelse.'],
+    uklarheter: ['Uklarheter', 'Spørsmål om modellen, dataene eller loven som er avgjort foreløpig, eller ikke kan avgjøres maskinelt, med eksempler og argumentene for og mot.']
+  };
+  function velg(l) {
+    liste = l; vist = SIDE;
+    document.querySelectorAll('[data-liste]').forEach(function (b) {
+      var p = b.getAttribute('data-liste') === l;
+      b.setAttribute('aria-pressed', p ? 'true' : 'false'); b.setAttribute('data-variant', p ? 'primary' : 'secondary');
+    });
+    document.getElementById('liste-tittel').textContent = TEKST[l][0];
+    document.getElementById('liste-tekst').textContent = TEKST[l][1];
+    document.getElementById('liste-omrade').hidden = l === 'uklarheter';
+    document.getElementById('uklarhet-omrade').hidden = l !== 'uklarheter';
+    if (l !== 'uklarheter') tegn();
+    var p = new URLSearchParams(location.search); p.set('liste', l);
+    history.replaceState(null, '', '?' + p.toString() + location.hash);
+  }
+
+  S.fetchData('skjema/register.json').then(function (r) {
+    register = r;
+    document.getElementById('eksportert').textContent = 'Eksportert ' + r.eksportert + '. Lisens: ' + r._lisens + '.';
+    document.getElementById('terskel').textContent = r.terskel;
+    document.querySelector('#kilde-tabell tbody').innerHTML = r.kilder.map(function (k) {
+      return '<tr><td>' + S.esc(k.navn) + '</td><td>' + k.skjema + '</td><td>' + k.koblet + '</td><td>' + k.aktor + '</td><td>' + k.usikker + '</td><td>' +
+        presisjon(k.presisjon.aktor) + '</td><td>' + presisjon(k.presisjon.hjemmel) + '</td></tr>';
+    }).join('');
+    var fk = document.getElementById('f-kilde');
+    r.kilder.forEach(function (k) {
+      kildenavn[k.kilde] = k.navn;
+      var o = document.createElement('option'); o.value = k.kilde; o.textContent = k.navn; fk.appendChild(o);
+    });
+    tegnUklarheter();
+    return Promise.all(r.kilder.map(function (k) { return S.fetchData(k.fil); }));
+  }).then(function (filer) {
+    filer.forEach(function (f) { f.skjema.forEach(function (e) { e._kilde = f.kilde; alle.push(e); }); });
+    var aktorer = {};
+    alle.forEach(function (e) { e.aktorer.forEach(function (a) { if (!a.klasse) aktorer[a.id] = a.navn; }); });
+    var fa = document.getElementById('f-aktor');
+    Object.keys(aktorer).sort(function (a, b) { return aktorer[a].localeCompare(aktorer[b], 'nb'); }).forEach(function (id) {
+      var o = document.createElement('option'); o.value = id; o.textContent = aktorer[id]; fa.appendChild(o);
+    });
+    var p = new URLSearchParams(location.search);
+    if (p.get('aktor')) fa.value = p.get('aktor');
+    if (p.get('kilde')) document.getElementById('f-kilde').value = p.get('kilde');
+    var l = p.get('liste');
+    velg(['koblet', 'aktor', 'usikker', 'uklarheter'].indexOf(l) >= 0 ? l : (location.hash.indexOf('#u') === 0 ? 'uklarheter' : 'koblet'));
+    if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+  }).catch(function (err) { S.renderError(document.getElementById('liste-omrade'), err); });
+
+  document.querySelectorAll('[data-liste]').forEach(function (b) { b.addEventListener('click', function () { velg(b.getAttribute('data-liste')); }); });
+  ['q', 'f-kilde', 'f-aktor', 'f-art'].forEach(function (id) {
+    document.getElementById(id).addEventListener(id === 'q' ? 'input' : 'change', S.debounce(function () { vist = SIDE; tegn(); }, 150));
+  });
+  document.getElementById('vis-flere').addEventListener('click', function () { vist += SIDE; tegn(); });
+})();
+</script>
+<script src="../assets/js/feedback.js"></script>
+</body>
+</html>

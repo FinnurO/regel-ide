@@ -1,0 +1,5758 @@
+{
+ "svar": {
+  "k:alkohol-bevilling-generell": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl"
+   ],
+   "begrunnelse_a": "Søknad om alkoholbevilling behandles av kommunen etter alkoholloven.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7b",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder alkoholbevilling, og §1-7 gir hovedhjemmelen for bevillinger, mens §1-7a og §1-7b regulerer kommunens skjønn og vandelskrav, som er sentrale for behandlingen av søknaden."
+  },
+  "k:alkohol-omsetningsoppgave": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf"
+   ],
+   "begrunnelse_a": "Omsetningsoppgave for alkohol er en pliktig rapportering til kommunen i forbindelse med bevilling, og inngår i kommunens kontroll og vedtak.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§1-14",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-15",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Omsetningsoppgaven er et rapporteringsskjema for alkoholomsetning, og §1-14 gir hjemmel for å kreve opplysninger til statistiske formål, mens §1-15 gir generell opplysnings- og meldeplikt for bevillingshavere."
+  },
+  "k:ansvarsrett": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Erklæring om ansvarsrett er en del av byggesaksbehandlingen etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§22-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§23-3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§6-8",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder erklæring om ansvarsrett, og hjemmelen for å påta seg ansvarsrett finnes i plan- og bygningsloven § 22-1 (sentral godkjenning) og § 23-3 (krav til ansvarlig foretak). For selvbygger av egen bolig er byggesaksforskriften § 6-8 om selvbygger relevant."
+  },
+  "k:arbeidsgiver-internt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er interne skjema for arbeidsgiver og ansatte, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:avkjorsel": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "vegl"
+   ],
+   "begrunnelse_a": "Søknad om avkjørsel fra kommunal veg behandles etter veglova, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "vegl",
+     "paragraf": "§1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "vegl",
+     "paragraf": "§2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "vegl",
+     "paragraf": "§3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om avkjørsel fra kommunal veg reguleres av veglova, hvor §1 definerer lovens virkeområde, §2 gir hjemmel for å kreve tillatelse til avkjørsel, og §3 omhandler krav til avkjørsel og er derfor relevant for vurderingen."
+  },
+  "k:avlastning": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om avlastning, som er et vedtak etter helse- og omsorgstjenesteloven.",
+   "hjemler": [
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-8",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om avlastning gjelder kommunens plikt til å tilby nødvendige helse- og omsorgstjenester etter §3-2, og §3-6 gir rett til avlastning for pårørende ved tyngende omsorgsoppgaver. §3-8 er relevant for brukerstyrt personlig assistanse, som kan være en variant av avlastning."
+  },
+  "k:badeanlegg": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "mhvf"
+   ],
+   "begrunnelse_a": "Melding om badeanlegg, basseng og badstu er en meldepliktig virksomhet etter forskrift om miljørettet helsevern, og kommunen treffer vedtak om godkjenning.",
+   "hjemler": [
+    {
+     "lov": "mhvf",
+     "paragraf": "§11c",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "mhvf",
+     "paragraf": "§11b",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "mhvf",
+     "paragraf": "§14",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "§11c gir hjemmel for meldeplikten for badeanlegg, basseng og badstu, mens §11b utfyller krav til innretningene. §14 er kontekst fordi den generelt lister meldepliktige virksomheter, men er ikke direkte hjemmel for dette spesifikke skjemaet."
+  },
+  "k:bal-brenning": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl"
+   ],
+   "begrunnelse_a": "Søknad om bålbrenning krever tillatelse etter forurensningsloven eller lokal forskrift, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§9",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "§7 gir den alminnelige plikten til å unngå forurensning, som er grunnlaget for å kreve tillatelse. §11 gir hjemmel for å kreve særskilt tillatelse for forurensende tiltak, og §9 er kontekst fordi den åpner for forskrifter om forurensning, som ofte regulerer bålbrenning."
+  },
+  "k:barnehage-dispensasjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bhl"
+   ],
+   "begrunnelse_a": "Dispensasjon fra utdanningskrav, norskkrav eller bemanningsnorm i barnehage gis etter barnehageloven, og kommunen er myndighet.",
+   "hjemler": [
+    {
+     "lov": "bhl",
+     "paragraf": "§28",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§25",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknadene gjelder dispensasjon fra norskkravet for personer med utenlandske yrkeskvalifikasjoner (hjemmel i §28) og fra utdanningskravet for pedagogisk bemanning (hjemmel i §25)."
+  },
+  "k:barnehage-godkjenning": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bhl"
+   ],
+   "begrunnelse_a": "Søknad om godkjenning av barnehage er en søknad om enkeltvedtak etter barnehageloven, og kommunen er godkjenningsmyndighet.",
+   "hjemler": [
+    {
+     "lov": "bhl",
+     "paragraf": "§6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§14",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§14a",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om godkjenning av barnehage hjemles i barnehageloven §6, som pålegger virksomheten plikt til å søke godkjenning, og §§14 og 14a som regulerer henholdsvis etablerings- og driftsgodkjenning av private og kommunale barnehager."
+  },
+  "k:barnehage-miljo": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bhl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder melding om krenkelser i barnehagen, som kan føre til vedtak om sanksjoner etter barnehageloven.",
+   "hjemler": [
+    {
+     "lov": "bhl",
+     "paragraf": "§42",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§43",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder melding om psykososialt barnehagemiljø, og §42 og §43 i barnehageloven regulerer aktivitetsplikten og den skjerpede aktivitetsplikten ved krenkelser, som er de sentrale hjemlene for slike varsler."
+  },
+  "k:barnehage-plass": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bhl",
+    "fbf"
+   ],
+   "begrunnelse_a": "Tildeling av barnehageplass er et enkeltvedtak etter barnehageloven, og foreldrebetaling reguleres av forskrift.",
+   "hjemler": [
+    {
+     "lov": "bhl",
+     "paragraf": "§16",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§17",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§18",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om barnehageplass reguleres av retten til plass (§16), den samordnede opptaksprosessen (§17) og prioriteringsreglene ved opptak (§18)."
+  },
+  "k:barnehage-redusert-betaling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bhl",
+    "fbf"
+   ],
+   "begrunnelse_a": "Søknaden gjelder redusert foreldrebetaling og gratis kjernetid, som er enkeltvedtak etter barnehageloven og forskrift om foreldrebetaling.",
+   "hjemler": [
+    {
+     "lov": "fbf",
+     "paragraf": "§3b",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "fbf",
+     "paragraf": "§3c",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "fbf",
+     "paragraf": "§3d",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder reduksjon i foreldrebetaling ved lav inntekt og gratis kjernetid, som er hjemlet i forskriftens §§3b og 3c. §3d regulerer selve søknadsprosessen."
+  },
+  "k:barnehage-skyss": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "bhl"
+   ],
+   "begrunnelse_a": "Søknad om skyss for barn med rett til spesialpedagogisk hjelp er en søknad om enkeltvedtak etter opplæringsloven og barnehageloven.",
+   "hjemler": [
+    {
+     "lov": "bhl",
+     "paragraf": "§36",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§31",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "§36 gir direkte hjemmel for rett til skyss for barn med rett til spesialpedagogisk hjelp, mens §31 etablerer retten til spesialpedagogisk hjelp som er forutsetningen for skyssen."
+  },
+  "k:barnehage-spesialpedagogisk": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bhl",
+    "oppl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om spesialpedagogisk hjelp og tilrettelegging, som er et enkeltvedtak etter barnehageloven og opplæringsloven.",
+   "hjemler": [
+    {
+     "lov": "bhl",
+     "paragraf": "§31",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§34",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§36",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder spesialpedagogisk hjelp i barnehage, og §31 gir retten til slik hjelp, §34 regulerer sakkyndig vurdering, og §36 gir rett til skyss for barn med slik rett."
+  },
+  "k:barnehage-tilskudd-private": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bhl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om tilskudd til private barnehager, som er et enkeltvedtak etter barnehageloven.",
+   "hjemler": [
+    {
+     "lov": "bhl",
+     "paragraf": "§19",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§19a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§23",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "§19 gir kommunen hjemmel til å gi tilskudd til private barnehager, og §19a regulerer driftstilskuddet som søknadene gjelder. §23 er relevant som kontekst fordi den stiller krav til bruk av offentlige tilskudd, noe som er sentralt for rapportering og søknader."
+  },
+  "k:barnevern-bekymring": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bvl"
+   ],
+   "begrunnelse_a": "Bekymringsmelding til barneverntjenesten starter en sak som kan føre til vedtak etter barnevernsloven.",
+   "hjemler": [
+    {
+     "lov": "bvl",
+     "paragraf": "§2-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bvl",
+     "paragraf": "§13-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet er en bekymringsmelding, og §2-1 gir barnevernstjenesten plikt til å gjennomgå slike meldinger, mens §13-2 gir meldeplikt for offentlige myndigheter. Disse paragrafene er sentrale for behandlingen av meldingen."
+  },
+  "k:beboerparkering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "vtl",
+    "parkf",
+    "pgebf"
+   ],
+   "begrunnelse_a": "Søknad om beboerparkering og parkeringstillatelser er en søknad om tillatelse etter vegtrafikkloven og parkeringsforskriftene, og kommunen fatter vedtak.",
+   "hjemler": [
+    {
+     "lov": "vtl",
+     "paragraf": "§8",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "vtl",
+     "paragraf": "§9",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pgebf",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Vegtrafikkloven §8 gir hjemmel for vilkårsparkering, og §9 gir kommunen hjemmel til å regulere trafikk, herunder parkering. Forskrift om offentlig parkeringsgebyr §7 regulerer klage på parkeringsgebyr, som er relevant for klageskjemaet."
+  },
+  "k:bevilling-endring": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "servl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder endringer i salgs-, skjenke- eller serveringsbevilling, som er et vedtak etter alkoholloven og serveringsloven.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§1-10",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "servl",
+     "paragraf": "§14",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder melding om endringer i bevilling, og §1-10 i alkoholloven regulerer overdragelse, død og konkurs for salgs- og skjenkebevillinger, mens §14 i serveringsloven omhandler melding om endringer ved serveringsstedet."
+  },
+  "k:bevilling-styrer-stedfortreder": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf",
+    "servl"
+   ],
+   "begrunnelse_a": "Endring av styrer eller stedfortreder er en del av bevillingssaken etter alkoholloven og serveringsloven, og kommunen er bevillingsmyndighet.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7c",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "servl",
+     "paragraf": "§14",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Endring av styrer eller stedfortreder for salgs- og skjenkebevilling hjemles i alkoholloven §1-7c, som stiller krav til styrer og stedfortreder. For serveringsbevilling gir serveringsloven §14 hjemmel for melding om endringer ved serveringsstedet."
+  },
+  "k:bibliotek": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaene gjelder bibliotektjenester som lån, bestillinger, og kontrakter, som er privatrettslige eller administrative, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:bli-stottekontakt-avlaster": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "sotjl"
+   ],
+   "begrunnelse_a": "Registrering som støttekontakt/avlaster er en søknad om tildeling av tjeneste etter helse- og omsorgstjenesteloven eller sosialtjenesteloven, som er enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§5-4",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Kommunens vedtak om registrering av støttekontakt/avlaster/besøkshjem hjemles i kommunens ansvar for helse- og omsorgstjenester etter §3-2, og krav om politiattest for slike tjenester følger av §5-4."
+  },
+  "k:boligspesifikasjon-matrikkel": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "matrl",
+    "matrf"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder innrapportering av boligspesifikasjon til matrikkelen, som er en del av matrikkelføringen etter matrikkelloven og matrikkelforskriften.",
+   "hjemler": [
+    {
+     "lov": "matrl",
+     "paragraf": "§25",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrf",
+     "paragraf": "§60",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder innrapportering av bygningsopplysninger til matrikkelen, og matrikkellova §25 gir hjemmel for matrikkelføring av bygningsopplysninger, mens matrikkelforskriften §60 utfyller dette med nærmere regler om føring av bygningsopplysninger."
+  },
+  "k:boplikt-konsesjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "konsl",
+    "jordl"
+   ],
+   "begrunnelse_a": "Søknad om konsesjon eller fritak fra boplikt behandles av kommunen etter konsesjonsloven og jordloven.",
+   "hjemler": [
+    {
+     "lov": "konsl",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "konsl",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "konsl",
+     "paragraf": "§5",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder konsesjon eller fritak fra boplikt, og §7 gir hjemmel for nedsatt konsesjonsgrense for bebygd eiendom, mens §12 regulerer søknad om konsesjon. §5 er relevant som kontekst for unntak basert på erververens stilling, som kan gi fritak."
+  },
+  "k:bosetting-flyktninger": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet gjelder utleie av private boliger til kommunen, som er privatrettslig, og melding om bosetting er ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:bostotte": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bustl",
+    "hbf"
+   ],
+   "begrunnelse_a": "Søknad om bostøtte er en søknad om økonomisk støtte etter bustøttelova, som krever enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "bustl",
+     "paragraf": "§3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bustl",
+     "paragraf": "§6",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om bostøtte hjemles i bustøtteloven §3 om vilkår for rett til bostøtte og §6 om utrekning av bostøtte, som er de sentrale bestemmelsene for å vurdere søknaden."
+  },
+  "k:bpa": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "pbrl"
+   ],
+   "begrunnelse_a": "Søknad om BPA er en søknad om helse- og omsorgstjeneste etter helse- og omsorgstjenesteloven, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§3-8",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbrl",
+     "paragraf": "§2-1d",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder brukerstyrt personlig assistanse (BPA), og hjemmelen for kommunens vedtak om BPA finnes i helse- og omsorgstjenesteloven §3-8, mens brukerens rett til BPA er regulert i pasient- og brukerrettighetsloven §2-1d."
+  },
+  "k:brannfarlige-forhold-bekymring": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bff",
+    "bel"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder bekymringsmelding om brannfarlige forhold, som er en del av brannforebyggende arbeid etter brann- og eksplosjonsvernloven og brannforebyggingsforskriften.",
+   "hjemler": [
+    {
+     "lov": "bel",
+     "paragraf": "§5",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bff",
+     "paragraf": "§3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Bekymringsmeldingen gjelder brannfarlige forhold, og hjemmelen for kommunens behandling finnes i brann- og eksplosjonsvernloven §5 om den enkeltes plikt til å forebygge brann, samt forskrift om brannforebygging §3 om generelle krav til aktsomhet."
+  },
+  "k:bruksendring": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Søknad om bruksendring er et byggesakstiltak som krever tillatelse etter plan- og bygningsloven, og vedtak treffes av kommunen.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§20-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§20-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§2-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om bruksendring er et søknadspliktig tiltak etter pbl. §20-1 og §20-2, og sak10 §2-1 definerer nærmere hva som regnes som varig og tidsbestemt bruksendring."
+  },
+  "k:byggegrense-veg-dispensasjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "vegl",
+    "pbl"
+   ],
+   "begrunnelse_a": "Dispensasjon fra byggegrense mot kommunal veg er et vedtak etter veglova og plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "vegl",
+     "paragraf": "§29",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§19-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§19-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Veglova §29 gir hjemmel for byggegrense mot veg, og dispensasjon fra denne krever søknad. Plan- og bygningsloven §§19-1 og 19-2 gir kommunen hjemmel til å gi dispensasjon fra byggegrenser fastsatt i plan eller lov."
+  },
+  "k:byggesoknad": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Byggesøknad behandles etter plan- og bygningsloven, og kommunen gir tillatelse til tiltak.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§21-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§20-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§5-4",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om tillatelse til tiltak har hjemmel i plan- og bygningsloven § 21-2, som regulerer søknadens innhold og krav. Søknadsplikten for tiltak følger av § 20-2, og byggesaksforskriften § 5-4 gir nærmere bestemmelser om opplysninger som skal gis i søknaden."
+  },
+  "k:deling-landbruk": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "jordl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om deling av landbrukseiendom, som er et vedtak etter jordlova.",
+   "hjemler": [
+    {
+     "lov": "jordl",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder deling av landbrukseiendom, og jordlova §12 er den sentrale bestemmelsen som regulerer krav om delingssamtykke. De øvrige paragrafene er ikke direkte relevante for selve delingsvedtaket."
+  },
+  "k:dispensasjon-pbl": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om dispensasjon etter plan- og bygningsloven, som er et vedtak kommunen treffer.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§19-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§19-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om dispensasjon behandles etter plan- og bygningsloven §19-1, som gir adgang til å gi dispensasjon, og §19-2, som regulerer dispensasjonsvedtaket. Disse paragrafene er de sentrale hjemlene for kommunens behandling av en slik søknad."
+  },
+  "k:driveplikt-fritak": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "jordl",
+    "konsl"
+   ],
+   "begrunnelse_a": "Søknad om fritak fra driveplikt er en sak der kommunen treffer vedtak etter jordloven og konsesjonsloven.",
+   "hjemler": [
+    {
+     "lov": "jordl",
+     "paragraf": "§8a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "jordl",
+     "paragraf": "§8",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder fritak fra driveplikt, og §8a gir hjemmel for å gi slikt fritak. §8 oppstiller selve driveplikten og er derfor relevant som kontekst."
+  },
+  "k:eiendomsinformasjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av eiendomsinformasjon er en utlevering av opplysninger, ikke et vedtak, og er derfor ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:eiendomsskatt-ettergivelse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "eskl"
+   ],
+   "begrunnelse_a": "Søknad om nedsettelse eller ettergivelse av eiendomsskatt er en søknad om enkeltvedtak etter eiendomsskatteloven, og kommunen er skatteoppkrever.",
+   "hjemler": [
+    {
+     "lov": "eskl",
+     "paragraf": "§28",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder søknad om nedsettelse eller ettergivelse av eiendomsskatt av rimelighetshensyn, og §28 i eigedomsskattelova er den relevante hjemmelen for slike vedtak."
+  },
+  "k:eiendomsskatt-fritak": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "eskl"
+   ],
+   "begrunnelse_a": "Søknad om fritak for eiendomsskatt behandles av kommunen etter eiendomsskatteloven.",
+   "hjemler": [
+    {
+     "lov": "eskl",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder fritak for eiendomsskatt, og §7 i eiendomsskatteloven er den sentrale bestemmelsen om fritak for visse eiendommer. De andre paragrafene i listen er ikke direkte relevante for fritakssøknader."
+  },
+  "k:eiendomsskatt-klage": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "eskl"
+   ],
+   "begrunnelse_a": "Klage på eiendomsskatt gjelder et vedtak om eiendomsskatt, som treffes av kommunen etter eigedomsskattelova.",
+   "hjemler": [
+    {
+     "lov": "eskl",
+     "paragraf": "§8A-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "eskl",
+     "paragraf": "§8A-3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "eskl",
+     "paragraf": "§8A-4",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Klage på eiendomsskatt gjelder ofte verdsettelsen av eiendommen, og §§8A-2 og 8A-3 fastsetter verdsettelsesreglene. §8A-4 gir hjemmel for kontorjustering, som er en relevant klageadgang."
+  },
+  "k:familie-henvendelse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er en henvendelse for å få informasjon eller samtale, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:feiing-fyringsanlegg": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bff",
+    "bel"
+   ],
+   "begrunnelse_a": "Melding om fyringsanlegg og fritak fra feiing er knyttet til brannvern og vedtak etter brann- og eksplosjonsvernloven og forskrift.",
+   "hjemler": [
+    {
+     "lov": "bff",
+     "paragraf": "§17",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bel",
+     "paragraf": "§6",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder registrering, melding og fritak fra feiing, som er regulert i forskrift om brannforebygging §17 om feiing og tilsyn med fyringsanlegg. Brann- og eksplosjonsvernloven §6 gir kommunen hjemmel til å stille krav om forebyggende sikringstiltak og vedlikehold, som er relevant for fritak fra feiing."
+  },
+  "k:feilmelding-tips": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er et kontaktskjema for å melde feil eller gi tips, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:felling-traer-kommunal-grunn": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "nml"
+   ],
+   "begrunnelse_a": "Søknad om felling av trær på kommunal grunn er et vedtak etter naturmangfoldloven.",
+   "hjemler": [
+    {
+     "lov": "nml",
+     "paragraf": "§21",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "nml",
+     "paragraf": "§7",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "§21 gir hjemmel for uttak av planter (trær) og sopp, og er derfor relevant for søknad om felling. §7 er kontekst fordi den angir prinsipper for offentlig beslutningstaking som skal vurderes ved slike vedtak."
+  },
+  "k:ferdigattest-brukstillatelse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Søknad om ferdigattest eller midlertidig brukstillatelse er et vedtak etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§21-10",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§8-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om ferdigattest eller midlertidig brukstillatelse hjemles i plan- og bygningsloven § 21-10 om sluttkontroll og ferdigattest, og byggesaksforskriften § 8-1 om ferdigstillelse av tiltak."
+  },
+  "k:fiske": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet omfatter søknader om dispensasjon og tilskudd som er enkeltvedtak, men hjemmelen er ikke i katalogen.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:folkevalgte-opplysninger": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Registrering av opplysninger om folkevalgte er intern administrasjon, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:forhandskonferanse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Forhåndskonferanse er en del av byggesaksbehandlingen etter plan- og bygningsloven, der kommunen gir råd og avklaringer før søknad.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§21-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§6-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Forhåndskonferanse er regulert i plan- og bygningsloven §21-1, som gir hjemmel for å be om slik konferanse. Byggesaksforskriften §6-1 utfyller bestemmelsen om forhåndskonferanse."
+  },
+  "k:forurenset-grunn": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl"
+   ],
+   "begrunnelse_a": "Godkjenning av tiltaksplan for forurenset grunn er et vedtak etter forurensningsloven.",
+   "hjemler": [
+    {
+     "lov": "forurl",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurl",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Tiltaksplan for forurenset grunn krever godkjenning etter forurensningsloven §11, og §7 gir den generelle plikten til å unngå forurensning som tiltaksplanen skal oppfylle."
+  },
+  "k:fosterhjem": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bvl"
+   ],
+   "begrunnelse_a": "Tilsynsrapporter i fosterhjem er en del av barnevernets oppfølging, som er myndighetsutøvelse.",
+   "hjemler": [
+    {
+     "lov": "bvl",
+     "paragraf": "§9-10",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bvl",
+     "paragraf": "§9-6",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "§9-10 gir hjemmel for tilsyn med barn i fosterhjem, og §9-6 omhandler oppfølging av barn i fosterhjem og fosterfamilien, som er relevant for tilsynsrapporten."
+  },
+  "k:frisor-tatovering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hygf"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder melding eller søknad om godkjenning av lokaler, som er et vedtak etter forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet.",
+   "hjemler": [
+    {
+     "lov": "hygf",
+     "paragraf": "§5",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Paragrafen angir krav til virksomhetens lokaler og bestemmelser om melding eller godkjenning, som er direkte relevant for skjemaets formål."
+  },
+  "k:fritak-politiske-verv": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kl"
+   ],
+   "begrunnelse_a": "Fritak fra politiske verv er et vedtak etter kommuneloven.",
+   "hjemler": [
+    {
+     "lov": "kommuneloven",
+     "paragraf": "§7-9",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "kommuneloven",
+     "paragraf": "§8-3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om fritak fra politiske verv hjemles i kommuneloven §7-9 om uttreden og fritak, og krav om erstatning for tap av inntekt hjemles i §8-3 om dekning av utgifter og økonomisk tap."
+  },
+  "k:frivillighet-registrering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Registrering i foreningsregister eller som frivillig er en administrativ registrering, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:fyrverkeri-avfyring": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bel",
+    "bff"
+   ],
+   "begrunnelse_a": "Melding om avfyring av fyrverkeri er en forhåndsmelding etter brann- og eksplosjonsvernloven, og kommunen er myndighet.",
+   "hjemler": [
+    {
+     "lov": "bff",
+     "paragraf": "§3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bel",
+     "paragraf": "§5",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Melding om avfyring av fyrverkeri er en søknad om tillatelse til å avfyre pyrotekniske varer, og hjemmelen for kommunens behandling finnes i brann- og eksplosjonsvernloven §5 om den enkeltes plikt til å forebygge og begrense skadevirkningene, samt forskrift om brannforebygging §3 om generelle krav til aktsomhet."
+  },
+  "k:fyrverkeri-handel": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "eksplf"
+   ],
+   "begrunnelse_a": "Tillatelse til handel med fyrverkeri gis etter eksplosivforskriften, og kommunen er myndighet.",
+   "hjemler": [
+    {
+     "lov": "eksplf",
+     "paragraf": "§21",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "eksplf",
+     "paragraf": "§22",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "eksplf",
+     "paragraf": "§34",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder tillatelse til handel med og oppbevaring av fyrverkeri, som er en pyroteknisk vare. §21 gir hjemmel for krav om tillatelse, §22 angir hvem som kan få tillatelse, og §34 gir hjemmel for tillatelse til oppbevaring av eksplosiver."
+  },
+  "k:fysio-ergo-logoped": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "pbrl"
+   ],
+   "begrunnelse_a": "Henvisning til fysioterapi, ergoterapi eller logoped er en del av saksbehandlingen etter helse- og omsorgstjenesteloven, der kommunen fatter vedtak om tjenester.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbrl",
+     "paragraf": "§2-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Kommunens plikt til å tilby nødvendige helse- og omsorgstjenester, herunder fysioterapi, ergoterapi eller logopedi, er hjemlet i helse- og omsorgstjenesteloven §3-2, og pasientens rett til nødvendig hjelp fra kommunen er hjemlet i pasient- og brukerrettighetsloven §2-1."
+  },
+  "k:gjennomforingsplan": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Gjennomføringsplan er et dokument som kreves i byggesaker etter plan- og bygningsloven, og kommunen behandler og godkjenner den.",
+   "hjemler": [
+    {
+     "lov": "sak10",
+     "paragraf": "§5-3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Gjennomføringsplan er et skjema som brukes i byggesaker, og §5-3 i byggesaksforskriften regulerer krav til gjennomføringsplanen. Den gir hjemmel for kommunens krav om at søkeren skal levere en slik plan."
+  },
+  "k:graving-kommunal-veg": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "vegl"
+   ],
+   "begrunnelse_a": "Gravetillatelse i kommunal veg er et vedtak etter veglova.",
+   "hjemler": [
+    {
+     "lov": "vegl",
+     "paragraf": "§32",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "vegl",
+     "paragraf": "§27",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Gravetillatelse i kommunal veg krever tillatelse etter veglova §32, som gir kommunen hjemmel til å gi tillatelse til graving i offentlig veg. §27 gir hjemmel for krav om sikring og varsling av arbeid på veg, som er relevant for planen for varsling og sikring."
+  },
+  "k:gravplass": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "gravl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder forvaltning av gravplasser, herunder feste, gravminne og gravlegging, som er kommunale vedtak etter gravplassloven.",
+   "hjemler": [
+    {
+     "lov": "gravl",
+     "paragraf": "§14",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "gravl",
+     "paragraf": "§15",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "gravl",
+     "paragraf": "§16",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder feste av gravsted, herunder bestilling, endring, oppsigelse av stellavtale, overdragelse og sletting. §14 gir hjemmel for feste, §15 regulerer festerens rettigheter og plikter, og §16 gjelder overføring av feste, som er sentrale for de aktuelle handlingene."
+  },
+  "k:helse-omsorg-klage": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "pbrl",
+    "fvl"
+   ],
+   "begrunnelse_a": "Klage på vedtak om helse- og omsorgstjenester er en klage på et enkeltvedtak, som er myndighetsutøvelse.",
+   "hjemler": [
+    {
+     "lov": "pbrl",
+     "paragraf": "§7-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "fvl",
+     "paragraf": "§28",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§3-2",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Klage på vedtak om helse- og omsorgstjenester hjemles i pasient- og brukerrettighetsloven §7-2, som gir rett til å klage på enkeltvedtak, og forvaltningsloven §28, som regulerer klageadgangen. Helse- og omsorgstjenesteloven §3-2 gir kontekst om kommunens ansvar for tjenestene."
+  },
+  "k:helse-omsorgstjenester": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "pbrl"
+   ],
+   "begrunnelse_a": "Søknad om helse- og omsorgstjenester er en søknad om tjenester etter helse- og omsorgstjenesteloven, som er et enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "pbrl",
+     "paragraf": "§2-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§3-1",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder rett til nødvendig helse- og omsorgshjelp, hjemlet i pasient- og brukerrettighetsloven §2-1, og kommunens plikt til å yte slike tjenester etter helse- og omsorgstjenesteloven §3-2. Kommunens overordnede ansvar i §3-1 gir kontekst for plikten."
+  },
+  "k:helsestasjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er for helseopplysninger og samtykke, ikke for vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:hjemmetjenester": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Søknad om hjemmetjenester er en søknad om tjenester etter helse- og omsorgstjenesteloven, som krever enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§4-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§3-1",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Søknad om hjemmetjenester hjemles i kommunens ansvar for helse- og omsorgstjenester etter §3-2, og forsvarlighetskravet i §4-1 er sentralt for vurderingen. §3-1 gir kontekst om kommunens overordnede ansvar."
+  },
+  "k:horingssvar": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Høringssvar er et innspill, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:hund": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hundl"
+   ],
+   "begrunnelse_a": "Melding om hundehold og søknad om hundeport er knyttet til kommunens myndighet etter hundeloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder melding om hundehold og søknad om hundeport, men ingen av de oppgitte paragrafene i hundeloven gir direkte hjemmel for slike administrative prosedyrer. Paragrafene omhandler hovedsakelig sikring, aktsomhet og straff, ikke melde- eller søknadsplikt."
+  },
+  "k:husdyrgjodsel": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl"
+   ],
+   "begrunnelse_a": "Søknad om godkjenning av spredeareal og utsatt frist er forurensningsmyndighet etter forurensningsloven.",
+   "hjemler": [
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§16",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§7",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Søknad om spredeareal og unntak for husdyrgjødsel krever tillatelse etter forurensningsloven §11, og kommunen kan sette vilkår etter §16. §7 gir den generelle plikten til å unngå forurensning som ligger til grunn for vurderingen."
+  },
+  "k:igangsettingstillatelse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Igangsettingstillatelse er et vedtak etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§20-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§21-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§20-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om igangsettingstillatelse er et søknadspliktig tiltak etter pbl. §20-1 og §20-2, og søknaden behandles etter pbl. §21-2. Disse paragrafene gir hjemmel for kommunens vedtak om igangsettingstillatelse."
+  },
+  "k:individuell-plan-koordinator": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "pbrl",
+    "ipf"
+   ],
+   "begrunnelse_a": "Søknad om individuell plan og koordinator er en søknad om tjenester etter helse- og omsorgstjenesteloven, og kommunen er ansvarlig.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§7-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§7-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§7-2a",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder søknad om individuell plan, koordinator og barnekoordinator, og disse paragrafene i helse- og omsorgstjenesteloven gir kommunens plikt til å utarbeide individuell plan og oppnevne koordinator/barnekoordinator."
+  },
+  "k:innsyn-offentleglova": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Innsynskrav er en begjæring om innsyn, ikke et vedtak, og behandles etter offentleglova, men er ikke myndighetsutøvelse i seg selv.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:introduksjonsprogram": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "intl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder introduksjonsprogram, som er et vedtak etter integreringsloven.",
+   "hjemler": [
+    {
+     "lov": "intl",
+     "paragraf": "§8",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "intl",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "intl",
+     "paragraf": "§47",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "§8 definerer målgruppen for introduksjonsprogrammet, §12 gir kommunen ansvar for programmet, og §47 gir klageadgang på vedtak."
+  },
+  "k:kartbestilling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av kart er en tjenesteytelse, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:kjoletarn": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "mhvf"
+   ],
+   "begrunnelse_a": "Melding om kjøletårn og luftskrubbere er en sak der kommunen treffer vedtak etter forskrift om miljørettet helsevern.",
+   "hjemler": [
+    {
+     "lov": "mhvf",
+     "paragraf": "§11c",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "mhvf",
+     "paragraf": "§11b",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "mhvf",
+     "paragraf": "§11a",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Melding om kjøletårn og luftskrubbere er en meldeplikt til kommunen, hjemlet i §11c. §11b gir nærmere krav til innretningene, og §11a angir virkeområdet for disse bestemmelsene."
+  },
+  "k:klage-enkeltvedtak": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "fvl"
+   ],
+   "begrunnelse_a": "Klage på vedtak er en klage på et enkeltvedtak, behandlet etter forvaltningsloven.",
+   "hjemler": [
+    {
+     "lov": "fvl",
+     "paragraf": "§28",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "fvl",
+     "paragraf": "§29",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "fvl",
+     "paragraf": "§33",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Klage på enkeltvedtak har hjemmel i forvaltningsloven §28, som gir rett til å klage. Klagefristen følger av §29, og §33 regulerer saksforberedelsen i klagesaken."
+  },
+  "k:klage-forhold": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl",
+    "nml"
+   ],
+   "begrunnelse_a": "Klage på bomiljø, forurensning eller nabo kan føre til vedtak etter forurensningsloven eller naturmangfoldloven.",
+   "hjemler": [
+    {
+     "lov": "forurl",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurl",
+     "paragraf": "§28",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Klage på forurensning og forsøpling hjemles i forurensningslovens §7 om plikt til å unngå forurensning og §28 om forbud mot forsøpling. Disse paragrafene gir kommunen hjemmel til å håndtere slike klager."
+  },
+  "k:kommunal-bolig": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bososl",
+    "husleiel"
+   ],
+   "begrunnelse_a": "Søknad om kommunal bolig innebærer vedtak om tildeling av bolig etter boligsosialloven, og utleie er privatrettslig, men tildelingen er myndighetsutøvelse.",
+   "hjemler": [
+    {
+     "lov": "bososl",
+     "paragraf": "§4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bososl",
+     "paragraf": "§6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "husleiel",
+     "paragraf": "§11-1",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Søknad om kommunal bolig gjelder vanskeligstilte på boligmarkedet, og §4 definerer målgruppen, mens §6 gir kommunen plikt til å gi individuelt tilpasset bistand. Husleieloven §11-1 om boliger til vanskeligstilte er relevant som kontekst for utleie av kommunale boliger."
+  },
+  "k:kommunale-avgifter": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "eskl"
+   ],
+   "begrunnelse_a": "Søknad om fritak og klage på kommunale eiendomsavgifter er vedtak etter eigedomsskattelova.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder kommunale eiendomsavgifter og gebyrer, men eigedomsskattelova regulerer eiendomsskatt, ikke kommunale avgifter/gebyrer. Ingen paragraf i listen gir hjemmel for slike avgifter."
+  },
+  "k:kontaktskjema": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er et generelt kontaktskjema for henvendelser, ikke et skjema som starter en sak med vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:kultur-tilskudd": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kulml",
+    "fhl"
+   ],
+   "begrunnelse_a": "Søknad om tilskudd til kulturformål er en søknad om en ytelse fra kommunen, som er et enkeltvedtak etter forvaltningsloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder søknad om kulturmidler/tilskudd, men verken kulturminneloven eller folkehelseloven inneholder hjemler for slike tilskudd. Ingen av paragrafene passer."
+  },
+  "k:kulturpris-forslag": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Forslag til kulturpris er en nominasjon, ikke et vedtak om myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:kulturskole": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Søknad om plass i kulturskolen er en påmelding til et kommunalt tilbud, ikke et enkeltvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:kunnskapsprove-etablererprove": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf",
+    "etabf"
+   ],
+   "begrunnelse_a": "Oppmelding til kunnskapsprøven eller etablererprøven er en del av bevillingssaken etter alkoholloven og serveringsloven, og kommunen er myndighet.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7c",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "etabf",
+     "paragraf": "§1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkf",
+     "paragraf": "§4-1",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder oppmelding til kunnskapsprøven/etablererprøven, som er et krav for styrer/stedfortreder etter alkoholloven §1-7c. Etablererprøven er nærmere regulert i etablererprøveforskriften §1, og alkoholforskriften §4-1 gir kontekst om krav til styrer/stedfortreder."
+  },
+  "k:landbruk-tilskudd": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "smilf"
+   ],
+   "begrunnelse_a": "Søknad om tilskudd i landbruket, som SMIL og drenering, er et vedtak etter forskrift om tilskudd til spesielle miljøtiltak i jordbruket.",
+   "hjemler": [
+    {
+     "lov": "smilf",
+     "paragraf": "§6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "smilf",
+     "paragraf": "§3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om SMIL-tilskudd hjemles i forskriftens §6 om søknad og dokumentasjon, mens §3 fastsetter de generelle vilkårene for tilskudd."
+  },
+  "k:landbruksveg": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "jordl",
+    "skogl",
+    "konsl"
+   ],
+   "begrunnelse_a": "Søknad om bygging av landbruksveg behandles etter jordlova, skogbrukslova og konsesjonsloven, og kommunen fatter vedtak.",
+   "hjemler": [
+    {
+     "lov": "skogl",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "jordl",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder bygging av landbruksveg, som reguleres av skogbrukslova §7 om vegbygging i skog og jordlova §11 om driftsvegar. Disse gir hjemmel for kommunens behandling av søknaden."
+  },
+  "k:ledsagerbevis": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "pbrl"
+   ],
+   "begrunnelse_a": "Søknad om ledsagerbevis er en søknad om en ytelse som kommunen tildeler etter helse- og omsorgstjenesteloven, og er et enkeltvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder ledsagerbevis, som ikke er regulert i helse- og omsorgstjenesteloven eller pasient- og brukerrettighetsloven. Ledsagerbevis er et kommunalt tilbud som ofte hjemles i forskrift om ledsagerbevis, men ingen av de oppgitte paragrafene gir direkte hjemmel."
+  },
+  "k:legevakt-lege": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet gjelder etableringstilskudd, sykeforsikring, timelister og legeerklæringer, som er administrative eller helsefaglige forhold, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:leie-lokaler-anlegg": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Leie av lokaler er privatrettslig, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:leksehjelp": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Påmelding til leksehjelp er en påmelding til et tilbud, ikke en søknad om myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:matrikkel-arealoverforing": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "matrl",
+    "matrf"
+   ],
+   "begrunnelse_a": "Arealoverføring er en matrikkelføringssak etter matrikkellova, og kommunen treffer vedtak om matrikkelføring.",
+   "hjemler": [
+    {
+     "lov": "matrl",
+     "paragraf": "§15",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrf",
+     "paragraf": "§33",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Arealoverføring er direkte regulert i matrikkellova §15 og matrikkelforskriften §33, som gir hjemmel for kommunens behandling av slike saker."
+  },
+  "k:matrikkel-deling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "matrl"
+   ],
+   "begrunnelse_a": "Søknad om deling av grunneiendom behandles etter matrikkelloven, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "matrikkellova",
+     "paragraf": "§35",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrikkellova",
+     "paragraf": "§6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrikkellova",
+     "paragraf": "§9",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder deling av grunneiendom, som krever oppmålingsforretning etter §6, og §35 gir hjemmel for rekvisisjon av slik forretning. §9 angir hvem som kan kreve matrikulering, som er relevant for søkerens rett."
+  },
+  "k:matrikkel-grensejustering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "matrl",
+    "matrf"
+   ],
+   "begrunnelse_a": "Grensejustering er en oppmålingsforretning som kommunen utfører etter matrikkellova.",
+   "hjemler": [
+    {
+     "lov": "matrl",
+     "paragraf": "§16",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrf",
+     "paragraf": "§34",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Grensejustering er hjemlet i matrikkellova § 16, og matrikkelforskriften § 34 gir nærmere regler om gjennomføringen av slike saker."
+  },
+  "k:matrikkel-klarlegging-grense": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "matrl",
+    "matrf"
+   ],
+   "begrunnelse_a": "Klarlegging av eksisterende grense er en oppmålingsforretning etter matrikkellova, og kommunen fører saken og treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "matrl",
+     "paragraf": "§17",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrf",
+     "paragraf": "§36",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder klarlegging av eksisterende grenser, som er direkte hjemlet i matrikkellova § 17 og nærmere regulert i matrikkelforskriften § 36."
+  },
+  "k:matrikkel-retting": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "matrl",
+    "matrf"
+   ],
+   "begrunnelse_a": "Krav om retting av matrikkelen er en sak der kommunen treffer vedtak etter matrikkelloven og matrikkelforskriften.",
+   "hjemler": [
+    {
+     "lov": "matrl",
+     "paragraf": "§26",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrf",
+     "paragraf": "§10",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder krav om retting av matrikkelen, og matrikkellova § 26 gir hjemmel for retting av opplysninger i matrikkelen. Matrikkelforskriften § 10 utfyller bestemmelsen om retting, endring eller tilføying av opplysninger i matrikkelen."
+  },
+  "k:matrikkel-sammenslaing": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "matrl",
+    "matrf"
+   ],
+   "begrunnelse_a": "Krav om sammenslåing av matrikkelenheter behandles av kommunen etter matrikkelloven og matrikkelforskriften.",
+   "hjemler": [
+    {
+     "lov": "matrl",
+     "paragraf": "§18",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrf",
+     "paragraf": "§43",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Matrikkellova §18 gir hjemmel for samanslåing av eksisterande matrikkeleiningar, og matrikkelforskriften §43 utfyller denne bestemmelsen med nærmere regler for sammenslåing. Disse to paragrafene er de sentrale hjemlene for krav om sammenslåing av matrikkelenheter."
+  },
+  "k:meddommer": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "dl"
+   ],
+   "begrunnelse_a": "Forslag til meddommere er en del av utvelgelsesprosessen for domstolene, og kommunen har en rolle i å foreslå kandidater.",
+   "hjemler": [
+    {
+     "lov": "domstolloven",
+     "paragraf": "§54",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "domstolloven",
+     "paragraf": "§55",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "domstolloven",
+     "paragraf": "§56",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Disse paragrafene regulerer utvelgelse og valg av meddommere, lagrettemedlemmer og skjønnsmedlemmer, og gir hjemmel for kommunens behandling av slike saker."
+  },
+  "k:meldepliktig-virksomhet-mhv": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "mhvf"
+   ],
+   "begrunnelse_a": "Melding om asylmottak, hospits, campingplass og forsamlingslokale er meldepliktig etter forskrift om miljørettet helsevern, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "mhvf",
+     "paragraf": "§14",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "mhvf",
+     "paragraf": "§11c",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "mhvf",
+     "paragraf": "§4",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "§14 angir hvilke virksomheter som er meldepliktige, og §11c gir nærmere bestemmelser om meldeplikten for innretninger som asylmottak og hospits. §4 er kontekst fordi den fastsetter kommunens ansvar og tilsyn, som er relevant for meldeskjemaets formål."
+  },
+  "k:motorferdsel": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "mfl",
+    "mff"
+   ],
+   "begrunnelse_a": "Søknad om motorferdsel i utmark er en søknad om tillatelse etter motorferdselloven, som er et enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "mfl",
+     "paragraf": "§6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "mfl",
+     "paragraf": "§5",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "mfl",
+     "paragraf": "§3",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder motorferdsel i utmark, hvor hovedregelen er forbud etter §3. Kommunen kan gi tillatelse etter søknad når særlige grunner foreligger, jf. §6, eller etter vedtak for visse formål, jf. §5. §3 er kontekst for å vise forbudet som søknaden er et unntak fra."
+  },
+  "k:nabovarsel": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Nabovarsel er en del av byggesaksbehandlingen etter plan- og bygningsloven og byggesaksforskriften.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§21-3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§5-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Nabovarsel er hjemlet i plan- og bygningsloven § 21-3, som stiller krav om nabovarsel for søknadspliktige tiltak, og byggesaksforskriften § 5-2 gir nærmere regler om varsel til naboer og gjenboere."
+  },
+  "k:naeringsfond": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kl"
+   ],
+   "begrunnelse_a": "Søknad om tilskudd fra kommunalt næringsfond er en søknad om økonomisk støtte, og kommunen fatter vedtak etter kommuneloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Ingen av de oppgitte paragrafene i kommuneloven gir direkte hjemmel for søknad om tilskudd fra kommunalt næringsfond. Slike tilskudd reguleres vanligvis av andre lover, som nærings- eller landbrukslover, eller kommunale forskrifter."
+  },
+  "k:norsk-samfunnskunnskap": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Påmelding til opplæring i norsk og samfunnskunnskap er en påmelding til et tilbud, ikke et enkeltvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:norsk-samfunnskunnskap-fritak": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "intl"
+   ],
+   "begrunnelse_a": "Søknad om fritak fra opplæring i norsk og samfunnskunnskap er en sak der kommunen treffer vedtak etter integreringsloven.",
+   "hjemler": [
+    {
+     "lov": "intl",
+     "paragraf": "§29",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "intl",
+     "paragraf": "§26",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "§29 gir hjemmel for fritak fra plikt til deltagelse i opplæring i norsk og samfunnskunnskap, som er det søknaden gjelder. §26 definerer målgruppen for opplæringen og er relevant for å forstå søknadens kontekst."
+  },
+  "k:nydyrking": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "jordl",
+    "nydf"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder godkjenning av nydyrking, som er et vedtak etter jordloven og nydyrkingsforskriften.",
+   "hjemler": [
+    {
+     "lov": "jordl",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "nydf",
+     "paragraf": "§4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "nydf",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder godkjenning av nydyrking, som krever hjemmel i jordlova §11 om nydyrking og forskriftens §4 om godkjenning. §7 i forskriften regulerer søknadens innhold, som er direkte relevant for skjemaet."
+  },
+  "k:okonomisk-sosialhjelp": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "sotjl"
+   ],
+   "begrunnelse_a": "Søknad om økonomisk sosialhjelp er et vedtak etter sosialtjenesteloven.",
+   "hjemler": [
+    {
+     "lov": "sotjl",
+     "paragraf": "§18",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sotjl",
+     "paragraf": "§19",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sotjl",
+     "paragraf": "§20",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om økonomisk sosialhjelp hjemles i sosialtjenesteloven §§18 og 19, som gir rett til stønad til livsopphold og i særlige tilfeller. §20 om bruk av vilkår er relevant for kommunens adgang til å sette vilkår for stønaden."
+  },
+  "k:oljetank": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl"
+   ],
+   "begrunnelse_a": "Registrering eller sanering av oljetank er et forurensningsmessig tiltak som krever vedtak etter forurensningsloven.",
+   "hjemler": [
+    {
+     "lov": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+     "paragraf": "§51a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "Lov om vern mot forurensninger og om avfall (forurensningsloven)",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "§51a gir hjemmel for kommunen til å registrere forurensning i eller på fast eiendom, noe som er relevant for registrering av oljetanker. §7 pålegger plikt til å unngå forurensning, som er grunnlaget for krav om sanering av nedgravde oljetanker."
+  },
+  "k:omdisponering-jord": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "jordl"
+   ],
+   "begrunnelse_a": "Søknad om omdisponering av dyrka jord er en søknad etter jordlova, og kommunen eller fylkeskommunen kan gi tillatelse, men kommunen er førstelinje.",
+   "hjemler": [
+    {
+     "lov": "jordl",
+     "paragraf": "§9",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "jordl",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder omdisponering av dyrka jord, som krever tillatelse etter jordlova §9. Dersom søknaden også omfatter deling, er §12 relevant som hjemmel for delingstillatelse."
+  },
+  "k:omsorgsbolig": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Søknad om tildeling av omsorgsbolig er et enkeltvedtak etter helse- og omsorgstjenesteloven.",
+   "hjemler": [
+    {
+     "lov": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+     "paragraf": "§3-2a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+     "paragraf": "§1-1",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Søknad om omsorgsbolig eller trygdebolig er en søknad om kommunal helse- og omsorgstjeneste. §3-2a gir kommunen plikt til å tilby opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester, og §3-2 gir kommunen det generelle ansvaret for helse- og omsorgstjenester. §1-1 angir lovens formål og gir kontekst for vurderingen."
+  },
+  "k:omsorgsstonad": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Søknad om omsorgsstønad er en søknad om en tjeneste etter helse- og omsorgstjenesteloven, som krever enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om omsorgsstønad er en søknad om helse- og omsorgstjenester, og §3-6 gir kommunens ansvar overfor pårørende, som er direkte relevant for omsorgsstønad. §3-2 gir kommunens generelle ansvar for helse- og omsorgstjenester, som er nødvendig for å forstå hjemmelen for å yte slik stønad."
+  },
+  "k:oppmalingsforretning": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "matrl",
+    "matrf"
+   ],
+   "begrunnelse_a": "Rekvisisjon av oppmålingsforretning fører til matrikkelføring, som er et vedtak etter matrikkellova.",
+   "hjemler": [
+    {
+     "lov": "matrl",
+     "paragraf": "§35",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrf",
+     "paragraf": "§23",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "matrl",
+     "paragraf": "§6",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Rekvisisjon av oppmålingsforretning er hjemlet i matrikkellova § 35, som regulerer rekvisisjon og fullføring av oppmålingsforretning, og utfylles av matrikkelforskriften § 23 om rekvisisjon. Matrikkellova § 6 gir kontekst ved å stille krav om oppmålingsforretning før matrikkelføring."
+  },
+  "k:overnatting-brann": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bff"
+   ],
+   "begrunnelse_a": "Melding om overnatting i lokaler er en søknad om tillatelse etter brann- og eksplosjonsvernloven, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "bff",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bff",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Melding om overnatting er en plikt for å sikre brannsikker bruk av byggverk, og brukerens systematiske sikkerhetsarbeid omfatter å melde fra om slik virksomhet."
+  },
+  "k:pamelding-arrangement": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Påmelding til arrangement er ikke myndighetsutøvelse, men en praktisk påmelding.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:parkering-forflytningshemmede": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "parkf",
+    "vtl"
+   ],
+   "begrunnelse_a": "Søknad om parkeringstillatelse for forflytningshemmede er en søknad om tillatelse etter parkeringsforskriften, som er et enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "parkf",
+     "paragraf": "§3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "parkf",
+     "paragraf": "§4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "parkf",
+     "paragraf": "§5",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Forskriftens §§3 og 4 gir hjemmel for å søke om og utstede parkeringstillatelse for forflytningshemmede, mens §5 gjelder spesialtilfellet for institusjoner. Disse paragrafene er de sentrale hjemlene for kommunens behandling av søknaden."
+  },
+  "k:parkeringsgebyr-klage": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pgebf",
+    "vtl"
+   ],
+   "begrunnelse_a": "Klage på parkeringsgebyr behandles av kommunen etter forskrift om offentlig parkeringsgebyr og vegtrafikkloven.",
+   "hjemler": [
+    {
+     "lov": "pgebf",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "vtl",
+     "paragraf": "§31a",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Klage på parkeringsgebyr hjemles i forskrift om offentlig parkeringsgebyr §7, som regulerer klageadgangen. Vegtrafikkloven §31a gir hjemmel for gebyr ved parkeringsovertredelser, og er derfor relevant som hjemmel for selve gebyret."
+  },
+  "k:personopplysninger-rettigheter": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "popl"
+   ],
+   "begrunnelse_a": "Innsyn, retting, sletting og protest er krav etter personopplysningsloven, som er enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "popl",
+     "paragraf": "§15",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "popl",
+     "paragraf": "§16",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "popl",
+     "paragraf": "§21",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder innsyn, retting, sletting og protest, som er rettigheter etter personvernforordningen. Paragrafene i personopplysningsloven som er relevante for disse rettighetene er §15 (innsyn), §16 (retting og sletting) og §21 (protest)."
+  },
+  "k:plassering-ferdigstilt-tiltak": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Melding om plassering av byggetiltak er en del av byggesaksbehandlingen etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§20-5",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§4-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder melding om plassering av byggetiltak etter ferdigstillelse, og §20-5 i plan- og bygningsloven angir tiltak som er unntatt fra søknadsplikt, mens §4-1 i byggesaksforskriften spesifiserer tiltak som ikke krever søknad og tillatelse."
+  },
+  "k:psykisk-helse-rus": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er et kontaktskjema for henvendelse, ikke en søknad om vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:reguleringsplan-oppstart": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder oppstart av reguleringsplan, som er et vedtak etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§12-8",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§12-11",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder oppstartsmøte for reguleringsplan, og §12-8 gir hjemmel for oppstart av reguleringsplanarbeid, mens §12-11 regulerer behandling av private reguleringsplanforslag, som er relevant for privat planinitiativ."
+  },
+  "k:renovasjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om fritak eller endring i renovasjon, som er et vedtak kommunen treffer etter forurensningsloven.",
+   "hjemler": [
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§30",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§34",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "§30 gir kommunen hjemmel til å kreve at husholdningsavfall leveres til kommunal innsamling, og §34 gir hjemmel til å kreve gebyr for renovasjonstjenester. Disse er sentrale for søknader om fritak, endring av beholder og hjemmekompostering."
+  },
+  "k:riving": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om riving, som krever tillatelse etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§20-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§31-5",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§5-4",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om riving er søknadspliktig etter pbl §20-2, og kommunen kan avslå riving inntil nytt tiltak er igangsettingstillatt etter pbl §31-5. Byggesaksforskriften §5-4 gir nærmere krav til søknadens innhold."
+  },
+  "k:salgsbevilling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf"
+   ],
+   "begrunnelse_a": "Søknad om salgsbevilling for alkohol er en søknad om tillatelse etter alkoholloven, som er et enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§1-4a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§3-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7a",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om salgsbevilling krever hjemmel i alkoholloven §1-4a som fastsetter bevillingsplikt, og §3-1 som regulerer retten til salg. Kommunens skjønnsutøvelse ved behandling av søknaden er hjemlet i §1-7a."
+  },
+  "k:salgsbevilling-gardssalg": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf"
+   ],
+   "begrunnelse_a": "Søknad om salgsbevilling for gårdssalg behandles av kommunen etter alkoholloven og alkoholforskriften.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§3-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om salgsbevilling for gårdssalg (gruppe 2) hjemles i alkoholloven §3-1 som gir rett til salg, og §1-7a om kommunens skjønnsutøvelse ved behandling av søknaden. §3-2 gir hjemmel for å knytte vilkår til bevillingen."
+  },
+  "k:samleside-skjema": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Samleside eller generisk skjema er ikke et konkret skjema, og det kan ikke avgjøres om det inngår i myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:seksjonering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "eiersl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder seksjonering, som er et vedtak etter eierseksjonsloven.",
+   "hjemler": [
+    {
+     "lov": "eiersl",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "eiersl",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "eiersl",
+     "paragraf": "§13",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om seksjonering eller reseksjonering behandles av kommunen, og §§ 11-13 gir hjemmel for krav til søknaden, kommunens behandling og vedtak. Disse paragrafene er de sentrale hjemlene for kommunens vedtak i slike saker."
+  },
+  "k:serverings-og-skjenkebevilling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf",
+    "servl"
+   ],
+   "begrunnelse_a": "Søknad om serverings- og skjenkebevilling er en søknad om tillatelse etter alkoholloven og serveringsloven, som er et enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§4-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "servl",
+     "paragraf": "§3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder serverings- og skjenkebevilling. Hjemmel for skjenkebevilling finnes i alkoholloven §1-7, og omfanget av bevillingen reguleres i §4-2. For serveringsbevilling er hjemmelen i serveringsloven §3."
+  },
+  "k:serveringsbevilling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "servl",
+    "etabf"
+   ],
+   "begrunnelse_a": "Serveringsbevilling er et vedtak etter serveringsloven og etablererprøveforskriften.",
+   "hjemler": [
+    {
+     "lov": "servl",
+     "paragraf": "§3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "servl",
+     "paragraf": "§8",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "servl",
+     "paragraf": "§5",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om serveringsbevilling krever bevillingshjemmel i §3, krav til søknaden i §8, og etablererprøve i §5. §5 er hjemmel for kravet om etablererprøve, som er en del av søknadsvurderingen."
+  },
+  "k:sfo-plass": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "opplf"
+   ],
+   "begrunnelse_a": "Søknad om SFO-plass er et enkeltvedtak etter opplæringsloven og forskrift.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§4-5",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "opplf",
+     "paragraf": "§2-4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "opplf",
+     "paragraf": "§2-5",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder søknad om SFO-plass, endring, oppsigelse og betalingsreduksjon. Opplæringslova §4-5 gir kommunen plikt til å tilby SFO, og forskriften §§2-4 og 2-5 regulerer redusert foreldrebetaling og behandling av søknader om dette."
+  },
+  "k:sfo-redusert-betaling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "opplf"
+   ],
+   "begrunnelse_a": "Søknad om redusert foreldrebetaling i SFO er et enkeltvedtak etter opplæringsloven og tilhørende forskrift.",
+   "hjemler": [
+    {
+     "lov": "opplf",
+     "paragraf": "§2-4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "opplf",
+     "paragraf": "§2-5",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Forskriftens §2-4 gir hjemmel for redusert foreldrebetaling i SFO ved lav inntekt, og §2-5 regulerer behandlingen av søknader om dette."
+  },
+  "k:skadedyr": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl",
+    "smvl"
+   ],
+   "begrunnelse_a": "Melding om skadedyr kan utløse kommunens myndighet etter forurensningsloven eller smittevernloven.",
+   "hjemler": [
+    {
+     "lov": "forurl",
+     "paragraf": "§28",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurl",
+     "paragraf": "§37",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder skadedyr og rotter, som kan være knyttet til forsøpling eller forurensning. Forurensningsloven §28 forbyr forsøpling, og §37 gir kommunen hjemmel til å pålegge opprydding, noe som er relevant for klager på skadedyr."
+  },
+  "k:skatteattest": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av skatteattest er en bestilling av et dokument, ikke en søknad om myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:skjenkebevilling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf"
+   ],
+   "begrunnelse_a": "Skjenkebevilling er et vedtak etter alkoholloven og alkoholforskriften.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§4-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7b",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om alminnelig skjenkebevilling hjemles i alkoholloven §1-7a om kommunens skjønnsutøvelse, §4-2 om bevillingens omfang, og §1-7b om vandelskrav."
+  },
+  "k:skjenkebevilling-ambulerende": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf"
+   ],
+   "begrunnelse_a": "Søknad om ambulerende skjenkebevilling behandles etter alkoholloven og alkoholforskriften, og kommunen gir tillatelse.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§4-5",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§4-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "§4-5 gir direkte hjemmel for ambulerende skjenkebevilling, §1-7a regulerer kommunens skjønnsutøvelse ved behandling av søknaden, og §4-2 fastsetter omfanget av bevillingen."
+  },
+  "k:skjenkebevilling-enkelt-anledning": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf"
+   ],
+   "begrunnelse_a": "Skjenkebevilling for enkelt anledning er et vedtak etter alkoholloven.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§4-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§4-3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjenkebevilling for enkelt anledning er hjemlet i alkoholloven §4-2 om bevillingens omfang, og kommunens skjønn ved behandling av søknaden følger §1-7a. Vilkår for bevillingen kan fastsettes etter §4-3."
+  },
+  "k:skjenkebevilling-enkelt-anledning-ambulerende": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf"
+   ],
+   "begrunnelse_a": "Søknad om skjenkebevilling for enkelt anledning eller ambulerende er et vedtak etter alkoholloven.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§4-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§4-5",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7a",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder skjenkebevilling for enkelt anledning eller ambulerende, og §4-2 regulerer omfanget av skjenkebevillingen, mens §4-5 spesifikt omhandler ambulerende skjenkebevilling. §1-7a gir kommunen hjemmel for skjønnsutøvelse ved behandling av søknaden."
+  },
+  "k:skjenkebevilling-utvidelse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "alkf"
+   ],
+   "begrunnelse_a": "Søknad om utvidet skjenketid eller skjenkeareal er en sak der kommunen treffer vedtak etter alkoholloven og alkoholforskriften.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§4-4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7a",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder utvidet skjenketid, som reguleres av alkoholloven §4-4 om tidsinnskrenkninger for skjenking. Kommunens skjønnsutøvelse ved behandling av søknaden er hjemlet i §1-7a."
+  },
+  "k:skole-barnehage-godkjenning-miljo": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hmbsf",
+    "mhvf"
+   ],
+   "begrunnelse_a": "Søknad om godkjenning av skole, barnehage eller SFO er en myndighetsutøvelse der kommunen treffer vedtak etter forskrift om helse og miljø.",
+   "hjemler": [
+    {
+     "lov": "hmbsf",
+     "paragraf": "§15",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hmbsf",
+     "paragraf": "§4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "mhvf",
+     "paragraf": "§10",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder godkjenning av virksomhet etter forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger, hvor §15 gir hjemmel for godkjenning og §4 stiller krav til helsemessig tilfredsstillende virksomhet. Forskrift om miljørettet helsevern §10 utfyller krav til helsemessige forhold i virksomheter og eiendommer."
+  },
+  "k:skole-bytte": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl"
+   ],
+   "begrunnelse_a": "Søknad om bytte av skole behandles etter opplæringsloven, og kommunen fatter vedtak om skoleplass.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§2-6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§13-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "§2-6 regulerer hvilken grunnskole eleven skal gå på, og er hjemmelen for kommunens vedtak om skoleplass. §13-2 om pålagt skolebytte er relevant som hjemmel for vedtak om bytte av skole."
+  },
+  "k:skole-eksamen-tilrettelegging": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "opplf"
+   ],
+   "begrunnelse_a": "Søknad om særskilt tilrettelegging av eksamen er en søknad om enkeltvedtak etter opplæringsloven, og kommunen er skoleeier.",
+   "hjemler": [
+    {
+     "lov": "opplf",
+     "paragraf": "§9-34",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "opplf",
+     "paragraf": "§9-62",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§11-5",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder særskilt tilrettelegging av eksamen, og hjemmelen for slik tilrettelegging finnes i opplæringsforskriften §9-34 for elever i grunnskolen og videregående opplæring, samt §9-62 for fag- og sveineprøver. Opplæringsloven §11-5 gir generell hjemmel for fysisk tilrettelegging og tekniske hjelpemidler, som kan være relevant for tilretteleggingsbehovet."
+  },
+  "k:skole-fravaer-vitnemal": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "opplf"
+   ],
+   "begrunnelse_a": "Krav om at fravær ikke føres på vitnemålet er et enkeltvedtak etter opplæringsloven og forskriften.",
+   "hjemler": [
+    {
+     "lov": "opplf",
+     "paragraf": "§9-44",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "opplf",
+     "paragraf": "§9-53",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Paragrafene om føring av fravær i grunnskolen og videregående opplæring gir hjemmel for kommunens vedtak om fravær på vitnemålet."
+  },
+  "k:skole-fritak-livssyn": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder fritak fra aktiviteter i opplæringen, som er et vedtak etter opplæringsloven.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§14-6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§14-5",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "§14-6 gir direkte hjemmel for fritak fra aktiviteter i opplæringen på grunn av livssyn, mens §14-5 om forbud mot forkynning er relevant kontekst for vurderingen av slike fritak."
+  },
+  "k:skole-fritak-vurdering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "opplf"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om fritak fra vurdering eller opplæring i fag, som er et enkeltvedtak etter opplæringsloven.",
+   "hjemler": [
+    {
+     "lov": "opplf",
+     "paragraf": "§9-18",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "opplf",
+     "paragraf": "§9-19",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "opplf",
+     "paragraf": "§9-21",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder fritak fra vurdering med karakter, og §9-18 gir fellesregler for slikt fritak. §9-19 og §9-21 gir spesifikke hjemler for fritak for elever med individuelt tilrettelagt opplæring og fritak i ett av de norske skriftspråkene, som er relevante for søknadens varianter."
+  },
+  "k:skole-generell": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "kommunen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet kan omfatte både vedtak (klage, utmelding) og ikke-vedtak (samtykke, lån), så det er uavklart.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:skole-innmelding": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl"
+   ],
+   "begrunnelse_a": "Innmelding i skole er en søknad om skoleplass, som er et enkeltvedtak etter opplæringsloven.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§2-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§2-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§2-6",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder innmelding i grunnskolen, og §§2-1 og 2-2 gir henholdsvis rett og plikt til grunnskoleopplæring, mens §2-6 bestemmer hvilken skole eleven skal gå på, som er relevant for innmeldingen."
+  },
+  "k:skole-karakterklage": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "fvl"
+   ],
+   "begrunnelse_a": "Klage på karakter i grunnskolen behandles av kommunen etter opplæringsloven og forvaltningsloven.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§29-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "fvl",
+     "paragraf": "§28",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "fvl",
+     "paragraf": "§29",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Klage på karakter er et enkeltvedtak, og opplæringslova §29-1 gir klageinstans for enkeltvedtak. Forvaltningsloven §28 og §29 regulerer henholdsvis hvilke vedtak som kan påklages og klagefristen."
+  },
+  "k:skole-permisjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "opplf"
+   ],
+   "begrunnelse_a": "Søknad om permisjon fra undervisningen er et enkeltvedtak etter opplæringsloven og forskrift.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§10-6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§10-7",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Permisjon fra undervisningen reguleres av opplæringsloven §10-6 om elevens plikt til å delta, og §10-7 om skolereglar, som gir hjemmel for å fastsette regler om permisjon."
+  },
+  "k:skole-sarskilt-sprakopplaring": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om særskilt språkopplæring, som er et enkeltvedtak etter opplæringsloven.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§3-6",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder særskilt språkopplæring i grunnskolen, og §3-6 i opplæringslova er den direkte hjemmelen for slike vedtak."
+  },
+  "k:skole-skolemiljo": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder melding om skolemiljø, som er en sak der kommunen kan treffe vedtak etter opplæringsloven.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§12-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§12-4",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder melding om utrygt skolemiljø, og §12-2 gir eleven rett til et trygt og godt skolemiljø, mens §12-4 pålegger skolen aktivitetsplikt og dokumentasjonsplikt for å sikre dette. Disse paragrafene er de sentrale hjemlene for kommunens behandling av slike meldinger."
+  },
+  "k:skole-spesialundervisning-ppt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "opplf"
+   ],
+   "begrunnelse_a": "Henvisning til PPT og individuelt tilrettelagt opplæring er en del av saksbehandlingen etter opplæringsloven, der kommunen fatter vedtak om spesialundervisning.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§11-6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§11-7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§11-13",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder henvisning til PP-tjenesten og vedtak om individuelt tilrettelagt opplæring. §11-6 gir retten til individuelt tilrettelagt opplæring, §11-7 stiller krav om sakkyndig vurdering og vedtak, og §11-13 regulerer PP-tjenestens rolle."
+  },
+  "k:skoleskyss": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "opplf"
+   ],
+   "begrunnelse_a": "Søknad om skoleskyss er et enkeltvedtak etter opplæringsloven og forskrift.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§4-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§9-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om skoleskyss gjelder rett til skyss for elever i grunnskolen (opplæringslova §4-1) og i videregående opplæring (opplæringslova §9-1). Disse paragrafene gir hjemmel for kommunens vedtak om skoleskyss."
+  },
+  "k:skolestart-utsatt-tidlig": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl",
+    "opplf"
+   ],
+   "begrunnelse_a": "Søknad om utsatt eller tidlig skolestart er en søknad om enkeltvedtak etter opplæringsloven, og kommunen er skoleeier.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§2-4",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Paragrafen regulerer utsatt og tidlig skolestart, som er det søknaden gjelder."
+  },
+  "k:slamtomming": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl"
+   ],
+   "begrunnelse_a": "Søknad om fritak for slamgebyr og melding om bruk av avløpsslam er forurensningsmyndighet etter forurensningsloven.",
+   "hjemler": [
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§26",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§34",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "§26 gir kommunen hjemmel til å kreve slamtømming og fastsette gebyr, mens §34 gir hjemmel for avfallsgebyr, som er relevant for fritakssøknader."
+  },
+  "k:spillemidler": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kulml"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om spillemidler, som er et vedtak etter kulturminneloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder søknad om spillemidler, som er hjemlet i andre regelverk (f.eks. lov om tomtefeste og spillemiddelforvaltning), ikke i kulturminneloven. Ingen av paragrafene i kulturminneloven gir hjemmel for slike vedtak."
+  },
+  "k:sporsmal-politikere": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er et skjema for å stille spørsmål til politikere, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:startlan": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hbf"
+   ],
+   "begrunnelse_a": "Søknad om startlån er en sak der kommunen treffer vedtak etter forskrift om lån fra Husbanken.",
+   "hjemler": [
+    {
+     "lov": "hbf",
+     "paragraf": "§5-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hbf",
+     "paragraf": "§5-3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hbf",
+     "paragraf": "§5-4",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder søknad om startlån, og §5-2 angir hvem som kan få startlån, §5-3 hva det kan gis lån til, og §5-4 tildeling av startlån. Disse paragrafene utgjør hjemmelen for kommunens behandling av søknaden."
+  },
+  "k:store-arrangement-brann": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bff",
+    "bel"
+   ],
+   "begrunnelse_a": "Melding om store arrangement til brannvesenet er et krav etter brann- og eksplosjonsvernloven og brannforebyggingsforskriften.",
+   "hjemler": [
+    {
+     "lov": "bel",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bff",
+     "paragraf": "§14",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Brann- og eksplosjonsvernloven §7 gir kommunen hjemmel til å stille krav ved store arrangementer, og forskrift om brannforebygging §14 om kartlegging av risiko er relevant for sikkerhetsplanen."
+  },
+  "k:stottekontakt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "sotjl"
+   ],
+   "begrunnelse_a": "Søknad om støttekontakt er en sak der kommunen treffer vedtak etter helse- og omsorgstjenesteloven eller sosialtjenesteloven.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§3-8",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§4-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om støttekontakt er en helse- og omsorgstjeneste etter helse- og omsorgstjenesteloven §3-2, og §3-8 gir hjemmel for brukerstyrt personlig assistanse som kan omfatte støttekontakt. §4-1 stiller krav til forsvarlighet ved tildeling av tjenesten."
+  },
+  "k:stoy-anlegg": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl",
+    "pbl"
+   ],
+   "begrunnelse_a": "Søknad om overskridelse av støygrenser ved anleggsvirksomhet behandles etter forurensningsloven og plan- og bygningsloven, og kommunen fatter vedtak.",
+   "hjemler": [
+    {
+     "lov": "forurl",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurl",
+     "paragraf": "§16",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurl",
+     "paragraf": "§7",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder overskridelse av støygrenser, som er en form for forurensning. Forurensningsloven §11 gir hjemmel for å søke om særskilt tillatelse til forurensende tiltak, og §16 gir hjemmel for å fastsette vilkår i tillatelsen. §7 er relevant som kontekst fordi den fastsetter den alminnelige plikten til å unngå forurensning, som søknaden er et unntak fra."
+  },
+  "k:sykehjem": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "pbrl"
+   ],
+   "begrunnelse_a": "Søknad om opphold i sykehjem er en tildeling av helse- og omsorgstjeneste etter helse- og omsorgstjenesteloven, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "pbrl",
+     "paragraf": "§2-1e",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§3-2a",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om opphold i sykehjem eller korttidsopphold reguleres av pasient- og brukerrettighetsloven §2-1e som gir rett til opphold, og helse- og omsorgstjenesteloven §3-2a som pålegger kommunen å tilby slikt opphold."
+  },
+  "k:testskjema": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er et testskjema uten tilknytning til myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:tilskudd-annet": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "fhl",
+    "kulml"
+   ],
+   "begrunnelse_a": "Søknad om tilskudd til andre formål er en søknad om en ytelse fra kommunen, som er et enkeltvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder søknad om tilskudd, men ingen av de oppgitte paragrafene i folkehelseloven eller kulturminneloven gir hjemmel for slike tilskudd."
+  },
+  "k:tilskudd-bolig": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hbf",
+    "bososl"
+   ],
+   "begrunnelse_a": "Søknad om tilskudd til etablering eller tilpasning av bolig er en søknad om kommunalt tilskudd etter forskrift om lån fra Husbanken og boligsosialloven, og kommunen treffer vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder tilskudd, men de oppgitte paragrafene i forskriften omhandler lån, og boligsosialloven gir ikke hjemmel for tilskudd. Ingen paragraf passer."
+  },
+  "k:tiltak-i-sjo": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hfl"
+   ],
+   "begrunnelse_a": "Søknad om tillatelse til tiltak i sjø er en søknad om tillatelse etter havne- og farvannsloven, og kommunen er myndighet for slike tiltak.",
+   "hjemler": [
+    {
+     "lov": "hfl",
+     "paragraf": "§14",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hfl",
+     "paragraf": "§9",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om tillatelse til tiltak i sjø krever hjemmel i §14, som regulerer tiltak som krever tillatelse. §9 gir kommunen myndighet til å regulere bruk av sjøområdet, og er relevant for vurderingen av søknaden."
+  },
+  "k:tiltak-uten-ansvarsrett": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Søknad om tillatelse til tiltak uten ansvarsrett er et byggesaksvedtak etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§20-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§21-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§5-4",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om tillatelse til tiltak uten ansvarsrett krever hjemmel i plan- og bygningsloven §20-2 om søknadsplikt og §21-2 om søknad om tillatelse. Byggesaksforskriften §5-4 gir nærmere regler om opplysninger som skal gis i søknaden."
+  },
+  "k:torg-salgsplass": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om bruk av offentlig areal, som krever tillatelse etter plan- og bygningsloven, og kommunen treffer vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder søknad om salgsplass, torgplass eller bruk av offentlig areal, men ingen av de oppgitte paragrafene i plan- og bygningsloven gir direkte hjemmel for slike vedtak. Slike forhold reguleres vanligvis av politivedtekter eller andre lokale forskrifter, ikke av pbl."
+  },
+  "k:trygghetsalarm": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Søknad om trygghetsalarm er en søknad om en tjeneste etter helse- og omsorgstjenesteloven, som krever enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§4-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Kommunens plikt til å tilby nødvendige helse- og omsorgstjenester etter §3-2 er hjemmelen for å innvilge trygghetsalarm, mens forsvarlighetskravet i §4-1 er relevant for vurderingen av om alarmen er nødvendig og forsvarlig."
+  },
+  "k:tt-kort": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "fylkeskommunen",
+   "lover": [
+    "ftrl"
+   ],
+   "begrunnelse_a": "TT-kort er en ytelse etter folketrygdloven, og vedtak treffes av fylkeskommunen.",
+   "hjemler": [],
+   "begrunnelse_b": "Ingen av paragrafene i folketrygdloven gir hjemmel for kommunens vedtak om TT-kort, da dette er en kommunal tjeneste etter pasient- og brukerrettighetsloven og helse- og omsorgstjenesteloven, ikke en folketrygdytelse."
+  },
+  "k:ulovlig-tiltak-tips": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Melding om mulig ulovlig byggetiltak er en forhåndsmelding om ulovlighet etter plan- og bygningsloven, og kommunen er bygningsmyndighet.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§32-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§32-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§32-3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder melding om mulig ulovlig byggetiltak, og §32-1 pålegger kommunen å forfølge ulovligheter, mens §32-2 og §32-3 gir hjemmel for forhåndsvarsel og pålegg om retting/stans."
+  },
+  "k:utslipp-oljeholdig": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl"
+   ],
+   "begrunnelse_a": "Søknad om utslipp av oljeholdig avløpsvann er en sak der kommunen treffer vedtak etter forurensningsloven.",
+   "hjemler": [
+    {
+     "lov": "forurl",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurl",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurl",
+     "paragraf": "§16",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om utslipp av oljeholdig avløpsvann krever særskilt tillatelse etter forurensningsloven §11, og søknadens innhold reguleres av §12. Kommunens vedtak om tillatelse med vilkår hjemles i §16."
+  },
+  "k:utslippstillatelse-avlop": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl"
+   ],
+   "begrunnelse_a": "Søknad om utslippstillatelse for avløp er et vedtak etter forurensningsloven.",
+   "hjemler": [
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§22",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder utslippstillatelse for avløp, og §11 gir hjemmel for å kreve særskilt tillatelse for forurensende tiltak. §12 regulerer søknadens innhold, og §22 stiller krav til utførelse av avløpsanlegg, som er sentrale for vurderingen."
+  },
+  "k:va-tilknytning": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "val"
+   ],
+   "begrunnelse_a": "Tilknytning til kommunalt vann- og avløpsnett krever vedtak etter vass- og avløpsanleggsloven.",
+   "hjemler": [
+    {
+     "lov": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)",
+     "paragraf": "§8",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder tilknytning, frakobling og abonnement for vann og avløp, og §§7 og 8 gir hjemmel for kommunens krav til levering og bruk av henholdsvis kommunale vann- og avløpstjenester, som er relevante for slike vedtak."
+  },
+  "k:valg-manntall": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "valgl"
+   ],
+   "begrunnelse_a": "Manntallsretting og stemmegivning er regulert i valgloven, og kommunen treffer vedtak om manntallsføring.",
+   "hjemler": [
+    {
+     "lov": "valgl",
+     "paragraf": "§2-8",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "valgl",
+     "paragraf": "§2-6",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder manntall, og §2-8 gir hjemmel for krav om retting av manntallet, mens §2-6 angir hvilken kommune velgeren skal manntallsføres i, noe som er relevant for søknad om innføring fra person bosatt i utlandet."
+  },
+  "k:vannmaler": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Registrering og avlesing av vannmåler er en praktisk oppgave, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:varsling-kritikkverdige": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Varsling om kritikkverdige forhold er en intern varslingskanal, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "k:verge": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "statlig etat: Statsforvalteren",
+   "lover": [
+    "vgml"
+   ],
+   "begrunnelse_a": "Vergemål er et vedtak truffet av Statsforvalteren etter vergemålsloven.",
+   "hjemler": [
+    {
+     "lov": "vgml",
+     "paragraf": "§20",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "vgml",
+     "paragraf": "§25",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "vgml",
+     "paragraf": "§56",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder behov for verge og søknad om vergemål. §20 angir vilkårene for alminnelig vergemål, §25 hjemler oppnevning av verge, og §56 gir rett til å begjære vergemål."
+  },
+  "k:vernskog-hogst": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "skogl"
+   ],
+   "begrunnelse_a": "Melding om hogst i vernskog er en søknad om tillatelse etter skogbrukslova, og kommunen fatter vedtak.",
+   "hjemler": [
+    {
+     "lov": "skogl",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "skogl",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Melding om hogst i vernskog krever hjemmel i §12 om vernskog, og §11 om meldeplikt gir grunnlag for meldingen."
+  },
+  "k:vigsel": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "el"
+   ],
+   "begrunnelse_a": "Vigsel er en myndighetshandling etter ekteskapsloven, og kommunen foretar vielsen.",
+   "hjemler": [
+    {
+     "lov": "ekteskapsloven",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "ekteskapsloven",
+     "paragraf": "§12a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "ekteskapsloven",
+     "paragraf": "§17",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Bestilling eller registrering av vigsel i kommunen krever hjemmel i ekteskapsloven for selve vigselshandlingen, kommunens vigsler og registrering av ekteskapet."
+  },
+  "k:vigsel-provingsattest": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "el"
+   ],
+   "begrunnelse_a": "Ettersending av prøvingsattest er en del av vigselsprosessen, hvor kommunen treffer vedtak om å gjennomføre vigsel.",
+   "hjemler": [
+    {
+     "lov": "el",
+     "paragraf": "§6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "el",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "el",
+     "paragraf": "§10",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder ettersending av prøvingsattest, som er et bevis for at ekteskapsvilkårene er prøvet. §6 angir når og hvem som skal foreta prøvingen, §7 omhandler bevis for at vilkårene er oppfylt, og §10 gir hjemmel for å utstede attest om at vilkårene er prøvet."
+  },
+  "k:vilt-felling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "viltl"
+   ],
+   "begrunnelse_a": "Søknad om skadefelling eller fellingstillatelse behandles av kommunen etter viltressursloven.",
+   "hjemler": [
+    {
+     "lov": "viltl",
+     "paragraf": "§46",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "viltl",
+     "paragraf": "§45",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder skadefelling, som har hjemmel i viltressursloven §46. §45 om lisensfelling er relevant kontekst for å skille mellom de to fellingsordningene."
+  },
+  "k:voksen-grunnskole": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl"
+   ],
+   "begrunnelse_a": "Søknad om grunnskoleopplæring for voksne er et vedtak etter opplæringslova.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§18-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§19-5",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknaden gjelder forberedende opplæring for voksne, og §18-2 gir retten til slik opplæring. §19-5 omhandler tilpasset opplæring og individuell tilrettelegging for voksne deltakere, som er relevant for søknadsvariantene om individuelt tilrettelagt opplæring."
+  },
+  "t:altinn-tilgang": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er for å bestille tilgang til Altinn, som er en intern administrativ handling, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:ansatte-bilder-bruk-film-samtykke": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Samtykke til bruk av bilder er en privatrettslig avtale, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:ansatte-bilder-bruk-samtykke-video": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Samtykke til bruk av video er en privatrettslig avtale, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:arbeidsfortjeneste-tapt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Søknad om tapt arbeidsfortjeneste er en ytelse etter helse- og omsorgstjenesteloven, og kommunen treffer vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet 'Tapt arbeidsfortjeneste' gjelder økonomisk kompensasjon, men ingen av de oppgitte paragrafene i helse- og omsorgstjenesteloven gir hjemmel for slik ytelse. Tapt arbeidsfortjeneste reguleres i andre lover, som pasient- og brukerrettighetsloven."
+  },
+  "t:arbeidsgiva-nytilsette-opplysninga": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er for å gi opplysninger til arbeidsgiver, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:arbeidsgjeva-sjekkliste-trusla-vald": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Sjekkliste for arbeidsgiver er et internt verktøy, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:autorisasjon-helsepersonell-lisens-privat-virksomhet": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Melding om helsepersonell med autorisasjon/lisens i privat virksomhet er en opplysningsplikt som inngår i kommunens tilsyn og godkjenning etter helse- og omsorgstjenesteloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder melding fra helsepersonell i privat virksomhet, men ingen av de oppgitte paragrafene i helse- og omsorgstjenesteloven gir direkte hjemmel for en slik meldeplikt. Meldeplikten for helsepersonell er regulert i helsepersonelloven, som ikke er inkludert i listen."
+  },
+  "t:avlop-tilbakeslagsventil": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "val"
+   ],
+   "begrunnelse_a": "Melding om tilbakeslagsventil er en søknad om tillatelse etter vass- og avløpsanleggsloven, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)",
+     "paragraf": "§3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)",
+     "paragraf": "§8",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Melding om tilbakeslagsventil for avløp gjelder et privat avløpsanlegg eller tiltak på kommunalt nett, og §3 krever kommunalt løyve for private anlegg. §8 regulerer krav til levering og bruk av kommunale avløpstjenester, som er relevant for tilbakeslagsventilens funksjon."
+  },
+  "t:avslutte-tilgange": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er for å avslutte tilganger, en intern administrativ handling.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:avstandserklaering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Avstandserklæring er nødvendig for å dokumentere avstandskrav i byggesaker etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§29-4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§21-3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Avstandserklæring er en erklæring som brukes for å dokumentere at naboer samtykker til at et tiltak plasseres nærmere nabogrensen enn det som følger av plan- og bygningsloven § 29-4. Nabovarsel etter § 21-3 er prosessen der naboer gis anledning til å samtykke."
+  },
+  "t:avstandserklaering-nabosamtykke": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Avstandserklæring/nabosamtykke er en del av byggesaksbehandlingen etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§21-3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§29-4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§5-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Avstandserklæring/nabosamtykke er nødvendig for å fravike avstandskravet i §29-4, og §21-3 og §5-2 i byggesaksforskriften regulerer nabovarsel og samtykke."
+  },
+  "t:avtale-jord-leie": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Avtale om leie av jord er en privatrettslig avtale mellom parter, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:avtale-tjenestetelefon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er en privatrettslig avtale om telefon, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:badeplasse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er for å melde inn badeplasser, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:barn-funksjonsevne-nedsatt-tilrettelegging": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Søknad om tilrettelegging for barn med nedsatt funksjonsevne er en tjeneste etter helse- og omsorgstjenesteloven, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§7-2a",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om tilrettelegging for barn med nedsatt funksjonsevne hjemles i kommunens generelle ansvar for helse- og omsorgstjenester etter §3-2, og retten til barnekoordinator etter §7-2a er relevant for koordinering av tjenester til barnet."
+  },
+  "t:barnehage-arsrapport": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er en rapport, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:barnehage-pedagogisk-rapport": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bhl"
+   ],
+   "begrunnelse_a": "Skjemaet brukes i forbindelse med sakkyndig vurdering av barns behov for spesialpedagogisk hjelp, som er et enkeltvedtak etter barnehageloven.",
+   "hjemler": [
+    {
+     "lov": "bhl",
+     "paragraf": "§31",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§34",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bhl",
+     "paragraf": "§35",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Pedagogisk rapport for barnehage brukes i forbindelse med vurdering av rett til spesialpedagogisk hjelp, hvor §§31, 34 og 35 gir hjemmel for henholdsvis retten, sakkyndig vurdering og vedtak."
+  },
+  "t:batplass-tvedestrand": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "val"
+   ],
+   "begrunnelse_a": "Tildeling av kommunal båtplass er et enkeltvedtak etter vass- og avløpsanleggsloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder søknad om kommunal båtplass, som ikke er regulert i lov om kommunale vass- og avløpsanlegg. Ingen av paragrafene gir hjemmel for tildeling av båtplass."
+  },
+  "t:bedrift-forslag-kandidate-arets": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Forslag til kandidat er en nominasjon, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:bedriftshelsetjeneste-bestillingsskjema-gruppetiltak-ledere": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er en bestilling av tjenester fra bedriftshelsetjenesten, ikke en søknad om myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:bedriftshelsetjeneste-bestillingsskjema-individuelle-ledere-": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er en bestilling av individuelle tjenester, ikke en søknad om myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:behov-helsetjeneste": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Melding om behov for helsetjenester er en søknad om tjenester etter helse- og omsorgstjenesteloven, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§4-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder melding om behov for helsetjenester, og §3-2 angir kommunens ansvar for å sørge for nødvendige helse- og omsorgstjenester. §4-1 stiller krav til forsvarlighet, som er relevant for vurderingen av behovet."
+  },
+  "t:beskjaere-felle-grunn-traer": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl"
+   ],
+   "begrunnelse_a": "Felling eller beskjæring av trær på kommunal grunn krever tillatelse etter plan- og bygningsloven.",
+   "hjemler": [],
+   "begrunnelse_b": null,
+   "feil": "HTTP Error 429: Too Many Requests"
+  },
+  "t:bestille-endre-tilgange": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": null,
+   "myndighet": null,
+   "lover": [],
+   "begrunnelse_a": null,
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:betalingsavtale": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Betalingsavtale er en privatrettslig avtale om betaling, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:bevilling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl",
+    "servl"
+   ],
+   "begrunnelse_a": "Søknad om bevilling gjelder alkohol- eller serveringsbevilling, som er et vedtak.",
+   "hjemler": [
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "alkl",
+     "paragraf": "§1-7b",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om bevilling for salg eller skjenking av alkoholholdig drikk hjemles i alkoholloven §1-7, som fastsetter bevillingsplikten, og §1-7a og §1-7b, som regulerer kommunens skjønnsutøvelse og krav til vandel ved behandling av slike søknader."
+  },
+  "t:bevillinge-eksisterende-endrede-godkjenning-vilkar": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl"
+   ],
+   "begrunnelse_a": "Endring av vilkår for eksisterende alkoholbevilling er et vedtak etter alkoholloven.",
+   "hjemler": [],
+   "begrunnelse_b": null,
+   "feil": "HTTP Error 429: Too Many Requests"
+  },
+  "t:bilder-bruk-bruker-innbygge-samtykke-video": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er et samtykke til bruk av bilder og video, ikke en søknad om myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:bokkasse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av bokkasse er en bibliotektjeneste, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:boligtomt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kl",
+    "pbl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om tildeling av boligtomt, som er et enkeltvedtak etter kommuneloven og plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§20-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§21-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om boligtomt er et søknadspliktig tiltak etter plan- og bygningsloven, og §20-2 angir hvilke tiltak som krever søknad. §21-2 regulerer selve søknaden om tillatelse, som er relevant for behandlingen av søknaden."
+  },
+  "t:brann-nettside-nordmore-redning-se-sine": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er en henvisning til eksterne nettsider, ikke et skjema for myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:brannobjekte-grunnlagsdata-saerskilte": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "bff",
+    "bel"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder registrering av særskilte brannobjekter, som er en oppgave etter brann- og eksplosjonsvernloven og brannforebyggingsforskriften.",
+   "hjemler": [
+    {
+     "lov": "bel",
+     "paragraf": "§13",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "bff",
+     "paragraf": "§18",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder registrering av særskilte brannobjekter, som er hjemlet i brann- og eksplosjonsvernloven §13. Forskrift om brannforebygging §18 om risikobasert tilsyn er relevant for kommunens oppfølging av slike objekter."
+  },
+  "t:broyting-private-vegar": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "vegl"
+   ],
+   "begrunnelse_a": "Søknad om kommunal brøyting av private veger er et vedtak etter veglova.",
+   "hjemler": [
+    {
+     "lov": "vegl",
+     "paragraf": "§21",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "vegl",
+     "paragraf": "§22",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om brøyting av private vegar gjelder kommunens plikt til å brøyte eller vedlikeholde private veger, og hjemmelen finnes i veglova §§21 og 22 som omhandler kommunens ansvar for vintervedlikehold og brøyting av private veger."
+  },
+  "t:bruk-grunn": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kl"
+   ],
+   "begrunnelse_a": "Søknad om bruk av kommunal grunn er et enkeltvedtak etter kommuneloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder bruk av kommunal grunn, men ingen av de oppgitte paragrafene i kommuneloven gir direkte hjemmel for slike vedtak. Kommuneloven regulerer kommunens organisasjon og økonomi, ikke tildeling av grunn."
+  },
+  "t:bruk-publikumsbilete-samtykke": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er et samtykke til bruk av publikumsbilder, ikke en søknad om myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:bruker-eadm-manuell": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er en intern bestilling av brukerkonto, ikke en søknad om myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:busskort-flytting-gratis-grimstad-melder-som-studente": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er en søknad om et gode (gratis busskort), ikke et myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:bustadstomt-naeringstomt-reservasjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kl",
+    "pbl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad/reservasjon om nærings- eller bustadtomt, som er et enkeltvedtak etter kommuneloven og plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§11-5",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§12-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om nærings- eller boligtomt er et tiltak som krever tillatelse etter plan- og bygningsloven, og kommunens vedtak om tildeling av tomt er hjemlet i bestemmelsene om kommuneplanens arealdel og reguleringsplan."
+  },
+  "t:bustadtomt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kl",
+    "pbl"
+   ],
+   "begrunnelse_a": "Søknad om bustadtomt er et enkeltvedtak etter kommuneloven og plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§20-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§21-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om bustadtomt er et søknadspliktig tiltak etter plan- og bygningsloven, og §20-2 angir hvilke tiltak som krever søknad. §21-2 regulerer selve søknaden om tillatelse."
+  },
+  "t:cittaslowsertifisert-verta": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er en søknad om sertifisering, ikke et myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:deg-du-er-helsepersonell-her-registre-tilgjengelig": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er en registrering for tilgjengelig helsepersonell, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:digitale-skjemae": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er en oversikt over digitale skjemaer, ikke et skjema for myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:digitaliseringsmidle": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kl"
+   ],
+   "begrunnelse_a": "Søknad om digitaliseringsmidler er et vedtak om tildeling av tilskudd, som er enkeltvedtak etter kommuneloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder søknad om digitaliseringsmidler, men ingen av de oppgitte paragrafene i kommuneloven gir direkte hjemmel for slike søknader. Kommuneloven regulerer kommunens organisering og økonomiforvaltning, ikke spesifikke tilskuddsordninger."
+  },
+  "t:din-mening-plansake-si": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er for å gi innspill til plansaker, ikke for å søke om vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:droftingsteam-innmelding-tverrfagleg": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er en innmelding til et tverrfaglig team, ikke en søknad om myndighetsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:edialog": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "eDialog er en generell innsendingskanal, og skjemaets innhold er ukjent.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:egenbetaling-inntektsforhold-oppgave-over": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Skjemaet brukes for å oppgi inntektsforhold for å fastsette egenbetaling for helse- og omsorgstjenester, som er et enkeltvedtak.",
+   "hjemler": [
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§11-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder egenbetaling for helse- og omsorgstjenester, og §11-2 regulerer vederlag for slike tjenester, som er hjemmelen for å kreve inntektsopplysninger."
+  },
+  "t:egenmelding-fravaer-kvalifiseringsprogram": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er en intern egenmelding for fravær, ikke et søknadsskjema.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:eiendom-kjop": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Kjøp av kommunal eiendom er en privatrettslig transaksjon, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:eiendom-skjote": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjøte er et privatrettslig dokument for overdragelse av eiendom, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:eierskifte": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Melding om eierskifte er en informasjonsplikt, ikke et søknadsskjema.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:eigenbetaling-inntekstforhold-oppgave-over": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Samme som for nynorsk variant, brukes for å fastsette egenbetaling.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§11-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder egenbetaling for helse- og omsorgstjenester, og §11-2 regulerer vederlag for slike tjenester. Oppgaven over inntektsforhold er nødvendig for å fastsette vederlaget."
+  },
+  "t:eigenbetaling-inntektsforhold-oppgave-over": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Samme som for bokmål, brukes for å fastsette egenbetaling.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§11-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder egenbetaling for helse- og omsorgstjenester, og §11-2 regulerer vederlag for slike tjenester, som er hjemmelen for kommunens krav på inntektsopplysninger."
+  },
+  "t:eining-koordinerande": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Melding til koordinerende enhet gjelder individuelle helse- og omsorgstjenester, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§7-3",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder melding til koordinerende enhet, og §7-3 regulerer koordinerende enhet i kommunen. Denne paragrafen gir hjemmel for kommunens vedtak om å motta og behandle slike meldinger."
+  },
+  "t:eksisterande-fettutskiljara-nye": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "forurl"
+   ],
+   "begrunnelse_a": "Registrering av fettutskillere er knyttet til utslippstillatelser etter forurensningsloven.",
+   "hjemler": [
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§22",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "forurensningsloven",
+     "paragraf": "§24",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Registrering av fettutskiljarar er knytt til plikta til å unngå forureining (§7) og krav til utføring av avløpsanlegg (§22), samt drift og vedlikehald (§24)."
+  },
+  "t:elektroniske": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av elektroniske skjema er en intern bestilling, ikke et søknadsskjema.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:endring-kontonumme-tilgodebelop-utbetaling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjemaet er for å endre kontonummer for utbetaling av tilgodebeløp, som er en administrativ oppgave uten vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:endring-overflytting-plass": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Søknad om plass i institusjon eller bolig er en søknad om helse- og omsorgstjenester, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-2a",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "helse- og omsorgstjenesteloven",
+     "paragraf": "§3-8",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om ny plass, endring eller overflytting gjelder tildeling av helse- og omsorgstjenester, hvor §3-2 gir kommunens generelle ansvar, §3-2a regulerer rett til sykehjemsplass, og §3-8 omhandler brukerstyrt personlig assistanse som kan være aktuell ved endring."
+  },
+  "t:ettergivelse-nedsettelse-skatt-utsettelse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "statlig etat: Skatteetaten",
+   "lover": [
+    "sktfvl"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder søknad om nedsettelse, ettergivelse eller utsettelse av skatt, som er et vedtak etter skatteforvaltningsloven.",
+   "hjemler": [
+    {
+     "lov": "sktfvl",
+     "paragraf": "§9-9",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder nedsettelse/ettergivelse/utsettelse av skatt, og §9-9 i skatteforvaltningsloven omhandler betalingsnedsettelse og betalingsutsettelse (lempning), som er den relevante hjemmelen for kommunens vedtak."
+  },
+  "t:familiens-henvisning-hus": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "sotjl"
+   ],
+   "begrunnelse_a": "Henvisning/søknad til Familiens hus gjelder tjenester etter helse- og omsorgstjenesteloven og sosialtjenesteloven, som krever vedtak.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§3-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§7-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder henvisning/søknad til Familiens hus, som er en kommunal helse- og omsorgstjeneste. §§ 3-1 og 3-2 gir kommunen det overordnede ansvaret for å tilby nødvendige helse- og omsorgstjenester, og § 7-1 om individuell plan er relevant for søknader om koordinerte tjenester."
+  },
+  "t:fastboende-reisekort-skjaergarden": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Reisekort for fastboende er en privatrettslig ordning, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:ferdigstillelse-oppstart-tiltak": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Melding om oppstart/ferdigstillelse av tiltak er en del av byggesaksbehandlingen etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§20-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§20-3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§20-4",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder melding om oppstart/ferdigstillelse av tiltak, og §§20-2 til 20-4 regulerer søknadsplikt og unntak fra søknadsplikt, som er sentrale for å vurdere om et tiltak krever melding eller søknad."
+  },
+  "t:filmfremvisning-konsesjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "alkl"
+   ],
+   "begrunnelse_a": "Konsesjon for filmfremvisning er en tillatelse etter alkoholloven, og kommunen gir konsesjon for skjenking og salg.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder filmfremvisning, som ikke er omfattet av alkoholloven. Ingen av paragrafene gir hjemmel for konsesjon til filmfremvisning."
+  },
+  "t:flyttemelding-folkeregisteret-skatteetaten": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "statlig etat: Skatteetaten",
+   "lover": [
+    "folkrl"
+   ],
+   "begrunnelse_a": "Flyttemelding er en melding til folkeregisteret, som er en offentlig myndighet som registrerer flytting etter folkeregisterloven.",
+   "hjemler": [
+    {
+     "lov": "folkrl",
+     "paragraf": "§6-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "folkrl",
+     "paragraf": "§4-1",
+     "rolle": "kontekst"
+    }
+   ],
+   "begrunnelse_b": "Flyttemeldingen gir hjemmel for å melde flytting, og §4-1 om bosted er relevant for å vurdere om flyttingen skal registreres."
+  },
+  "t:folkehelsemidle": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "fhl"
+   ],
+   "begrunnelse_a": "Søknad om folkehelsemidler er en søknad om tilskudd, og kommunen treffer vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder søknad om folkehelsemidler, men ingen av paragrafene i folkehelseloven gir hjemmel for tildeling av slike midler. Loven regulerer kommunens ansvar og oppgaver, men ikke søknadsbasert tildeling av midler."
+  },
+  "t:forfall-mote-politisk": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Forfall til politisk møte er en intern melding, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:forfall-moter-politiske": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Melding om forfall til politiske møter er intern saksbehandling, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:fritak-opplaering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl"
+   ],
+   "begrunnelse_a": "Melding om fritak fra opplæring er en søknad om fritak etter opplæringsloven, som krever vedtak.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§14-6",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder fritak fra opplæring, og §14-6 gir hjemmel for fritak fra aktiviteter i opplæringen på grunn av livssyn, som er den mest relevante bestemmelsen for slike meldinger."
+  },
+  "t:fullmakt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Fullmakt er et generelt dokument, ikke et skjema for myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:godkjenning-natur-vald": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "viltl"
+   ],
+   "begrunnelse_a": "Søknad om godkjenning av vald er et vedtak etter viltloven.",
+   "hjemler": [
+    {
+     "lov": "viltl",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "viltl",
+     "paragraf": "§42",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Kommunens godkjenning av vald er en oppgave etter viltressursloven §7, og §42 gir hjemmel for å åpne for jakt på hjortevilt og krav om fellingstillatelse, som er relevant for valdgodkjenning."
+  },
+  "t:godkjenning-vald": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "viltl"
+   ],
+   "begrunnelse_a": "Søknad om godkjenning av vald er et vedtak etter viltloven.",
+   "hjemler": [
+    {
+     "lov": "viltl",
+     "paragraf": "§36",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "viltl",
+     "paragraf": "§35",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om godkjenning av vald gjelder rett til jakt i sameie mellom eiendommer, og §36 regulerer jakt og fangst i sameie. §35 om grunneiers adgang til å overlate retten til jakt og fangst er relevant for godkjenning av vald."
+  },
+  "t:gravstell": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av gravstell er en tjenestebestilling, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:helsefaglig-kompetanse": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "uavklart",
+   "lover": [],
+   "begrunnelse_a": "Registrering av kompetanse kan være intern eller i forbindelse med søknad, men navnet alene avgjør ikke.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:helsepersonell": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol"
+   ],
+   "begrunnelse_a": "Registrering av helsepersonell er en del av kommunens oppgaver etter helse- og omsorgstjenesteloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder registrering av helsepersonell, men ingen av de oppgitte paragrafene i helse- og omsorgstjenesteloven gir direkte hjemmel for slik registrering. Registrering av helsepersonell er regulert i helsepersonelloven, som ikke er inkludert i listen."
+  },
+  "t:husbanken-lan": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "statlig etat: Husbanken",
+   "lover": [
+    "hbf"
+   ],
+   "begrunnelse_a": "Søknad om lån fra Husbanken er myndighetsutøvelse etter forskrift om lån fra Husbanken.",
+   "hjemler": [
+    {
+     "lov": "hbf",
+     "paragraf": "§2-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hbf",
+     "paragraf": "§7-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hbf",
+     "paragraf": "§7-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "§2-2 angir hvem som kan få lån, §7-1 stiller generelle krav for å få lån, og §7-2 regulerer søknadsløsning og dokumentasjon, som er sentrale for søknadsprosessen."
+  },
+  "t:it-utstyr": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av IT-utstyr er en intern administrativ handling, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:jordleieavtale": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er en privatrettslig avtale mellom grunneier og leier, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:kaiplass": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av kaiplass er en privatrettslig leieavtale, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:kantina-mat-radhuset": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av mat i kantina er intern tjenestebestilling, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:kjop-naeringstomt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "konsl",
+    "jordl"
+   ],
+   "begrunnelse_a": "Kjøp av næringstomt kan kreve konsesjon etter konsesjonsloven og jordloven, og kommunen treffer vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder kjøp av næringstomt, men ingen av de oppgitte paragrafene i konsesjonsloven eller jordlova gir direkte hjemmel for kommunens vedtak om salg av næringstomt. Konsesjonsloven gjelder erverv av fast eiendom, men næringstomt er ikke nødvendigvis konsesjonspliktig, og jordlova gjelder jordbrukseiendommer. Uten nærmere opplysninger om tomtens karakter eller erververens stilling kan ingen paragraf utpekes som hjemmel."
+  },
+  "t:kjop-tilleggsareal": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "konsl",
+    "jordl"
+   ],
+   "begrunnelse_a": "Kjøp av tilleggsareal kan kreve konsesjon etter konsesjonsloven og jordloven, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "jordl",
+     "paragraf": "§12",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Kjøp av tilleggsareal innebærer en deling av eiendom, og jordlova §12 regulerer deling av landbrukseiendommer, som er den relevante hjemmelen for kommunens behandling av søknaden."
+  },
+  "t:kompetansetillegg": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "uavklart",
+   "lover": [],
+   "begrunnelse_a": "Søknad om kompetansetillegg kan være arbeidsgiverskjema eller offentlig ytelse, men navnet alene avgjør ikke.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:komplettering-mangelfull": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "uavklart",
+   "lover": [],
+   "begrunnelse_a": "Komplettering kan være i forbindelse med søknad, men navnet alene avgjør ikke.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:kontrollerklaering-sluttrapport": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Kontrollerklæring med sluttrapport er en del av byggesaksbehandling etter plan- og bygningsloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet 'Kontrollerklæring med sluttrapport' er ikke et vedtak eller en søknad, men en erklæring fra et kontrollerende foretak. Ingen av de oppgitte paragrafene gir direkte hjemmel for et slikt skjema."
+  },
+  "t:kontrollskjema-tilbakestroymingsvern-vk4": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Skjemaet gjelder kontroll av tilbakestrøymingsvern i byggesaker, som krever kommunal godkjenning etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§27-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "pbl",
+     "paragraf": "§28-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Kontrollskjemaet gjelder tilbakestrøymingsvern, som er et krav knyttet til avløpsanlegg og byggegrunn. §27-2 om avløp og §28-1 om byggegrunn og miljøforhold er de mest relevante hjemlene for kommunens kontroll med slike installasjoner."
+  },
+  "t:kragero-tilvalgsfag-trinn-ungdomsskole-valgfag": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Valg av valgfag er en pedagogisk beslutning, ikke et enkeltvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:kvalifiseringsprogram": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "sotjl"
+   ],
+   "begrunnelse_a": "Søknad om kvalifiseringsprogram er et vedtak etter sosialtjenesteloven.",
+   "hjemler": [
+    {
+     "lov": "sotjl",
+     "paragraf": "§29",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sotjl",
+     "paragraf": "§30",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sotjl",
+     "paragraf": "§35",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om kvalifiseringsprogram hjemles i sosialtjenesteloven §29 som gir rett til programmet, §30 som regulerer innholdet, og §35 som fastsetter kvalifiseringsstønaden som utbetales under programmet."
+  },
+  "t:laereplass": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "fylkeskommunen",
+   "lover": [
+    "oppl"
+   ],
+   "begrunnelse_a": "Søknad om læreplass gjelder rett til videregående opplæring, som fylkeskommunen har ansvar for.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§5-6",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§7-7",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om læreplass er hjemlet i retten til læreplass etter §5-6, og kommunens plikt til å formidle læreplass etter §7-7."
+  },
+  "t:landbrukskontoret-skjemae": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Navnet er generisk og kan omfatte ulike skjemaer, både søknader og andre henvendelser.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:matrikkelskjema": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "matrl",
+    "matrf"
+   ],
+   "begrunnelse_a": "Matrikkelskjema brukes for å melde eiendomsendringer som kommunen registrerer i matrikkelen, noe som er myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet er et matrikkelskjema, men ingen spesifikk paragraf er angitt som hjemmel for et konkret vedtak eller en rettighet. Uten nærmere kontekst om hva søkeren krever eller hva kommunen har vedtatt, kan ingen paragraf utpekes som hjemmel."
+  },
+  "t:mine": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er en oversikt over egne skjemaer, ikke et skjema for myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:motegodtgjering-politisk": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er et skjema for utbetaling av møtegodtgjøring til politikere, som er intern administrasjon.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:naboerklaering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Naboerklæring er en del av byggesaksbehandlingen etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§21-3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§5-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Naboerklæring er et dokument som brukes for å bekrefte at naboer er varslet og har samtykket til et tiltak. Hjemmelen for nabovarsel finnes i plan- og bygningsloven § 21-3, og byggesaksforskriften § 5-2 gir nærmere regler om varsel til naboer og gjenboere."
+  },
+  "t:nabosamtykke": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "pbl",
+    "sak10"
+   ],
+   "begrunnelse_a": "Nabosamtykke er en erklæring som kreves i byggesaker etter plan- og bygningsloven.",
+   "hjemler": [
+    {
+     "lov": "pbl",
+     "paragraf": "§21-3",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sak10",
+     "paragraf": "§5-2",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Nabosamtykke-skjemaet gjelder kravet om nabovarsel og samtykke fra naboer ved søknad om tiltak. Plan- og bygningsloven §21-3 og byggesaksforskriften §5-2 regulerer nabovarsel og krav til samtykke."
+  },
+  "t:naeringstomt-reservasjon": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Reservasjon av næringstomt er en privatrettslig avtale, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:nodforing-radyr": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "viltl"
+   ],
+   "begrunnelse_a": "Søknad om nødforing av rådyr krever tillatelse etter viltloven.",
+   "hjemler": [
+    {
+     "lov": "viltl",
+     "paragraf": "§55",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om nødforing av rådyr faller inn under offentlig ettersøk av sykt eller skadd vilt utenom jaktutøvelse, da nødforing er et tiltak for å hjelpe vilt i nød. Paragrafen gir hjemmel for kommunens behandling av slike søknader."
+  },
+  "t:nynorsk-tilgjengelegheitserklaering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Dette er en erklæring om tilgjengelighet, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:oppdragstake-rapport": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Rapport fra oppdragstaker er et internt dokument for å rapportere utført arbeid, ikke en søknad eller melding som utløser vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:opplaering-samisk": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "oppl"
+   ],
+   "begrunnelse_a": "Søknad om samisk opplæring gjelder rettigheter etter opplæringsloven, og kommunen treffer vedtak.",
+   "hjemler": [
+    {
+     "lov": "oppl",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "oppl",
+     "paragraf": "§1-5",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om samisk opplæring hjemles i retten til opplæring i og på samisk i grunnskolen (§3-2), og formålet med samisk innhold i opplæringen (§1-5) gir kontekst for retten."
+  },
+  "t:opplysninge-overforing-samtykke": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Samtykke til overføring av opplysninger er en privatrettslig disposisjon, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:oppstartsmote": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av oppstartsmøte er en forberedende handling, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:papa-sjekkliste": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Sjekkliste PAPA er et internt verktøy for planlegging og oppfølging, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:post-send-sikker": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Sending av sikker elektronisk post er en teknisk tjeneste, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:provebo": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "sotjl"
+   ],
+   "begrunnelse_a": "Søknad om prøvebolig er en søknad om tildeling av bolig, som er et enkeltvedtak etter helse- og omsorgstjenesteloven eller sosialtjenesteloven.",
+   "hjemler": [
+    {
+     "lov": "sotjl",
+     "paragraf": "§27",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sotjl",
+     "paragraf": "§15",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Prøvebo-søknad gjelder midlertidig botilbud, som reguleres av sosialtjenesteloven §27. Kommunens ansvar for boliger til vanskeligstilte i §15 gir også relevant hjemmel for vurderingen."
+  },
+  "t:samarbeid-samtykke-tverrfaglig": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "pbrl",
+    "sotjl"
+   ],
+   "begrunnelse_a": "Samtykke til tverrfaglig samarbeid er nødvendig for at kommunen kan utveksle taushetsbelagte opplysninger i forbindelse med vedtak om helse- og omsorgstjenester eller sosiale tjenester.",
+   "hjemler": [
+    {
+     "lov": "pbrl",
+     "paragraf": "§4-1",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§3-4",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "sotjl",
+     "paragraf": "§13",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder samtykke til tverrfaglig samarbeid, og hjemmelen for samtykke finnes i pasient- og brukerrettighetsloven §4-1. Kommunens plikt til samarbeid og samordning er hjemlet i helse- og omsorgstjenesteloven §3-4, og sosialtjenesteloven §13 pålegger samarbeid med andre tjenesteytere."
+  },
+  "t:samtykkeerklaering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Samtykkeerklæring kan brukes i ulike sammenhenger, og formålet er ikke klart.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:samtykkeskjema": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "uavklart",
+   "lover": [],
+   "begrunnelse_a": "Samtykkeskjema kan brukes i mange sammenhenger, både i saker med myndighetsutøvelse og i rent private forhold, så det kan ikke avgjøres uten mer kontekst.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:senior-arets": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Årets senior er en hedersbevisning eller kåring, ikke en søknad om en rettighet eller plikt.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:senioravtale": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "aml"
+   ],
+   "begrunnelse_a": "Søknad om senioravtale er en søknad om en arbeidstidsordning som kommunen som arbeidsgiver må godkjenne, og som har hjemmel i arbeidsmiljøloven.",
+   "hjemler": [
+    {
+     "lov": "aml",
+     "paragraf": "§15-13a",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om senioravtale gjelder rett til å stå i stilling etter fylte 62 år, som er hjemlet i arbeidsmiljøloven §15-13a."
+  },
+  "t:skjote": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skjøte er et privatrettslig dokument for overdragelse av fast eiendom, ikke et forvaltningsvedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:skoyte": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Skøyte er et kontaktskjema eller påmelding, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:skuddpremie-utbetaling": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "viltl"
+   ],
+   "begrunnelse_a": "Utbetaling av skuddpremie er en økonomisk ytelse som kommunen utbetaler etter vedtak med hjemmel i viltloven.",
+   "hjemler": [
+    {
+     "lov": "viltl",
+     "paragraf": "§52",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Skjemaet gjelder utbetaling av skuddpremie, og §52 i viltressursloven regulerer skuddpremieordninger. Dette er den direkte hjemmelen for kommunens vedtak om utbetaling."
+  },
+  "t:soknadsskjemae": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "uavklart",
+   "myndighet": "uavklart",
+   "lover": [],
+   "begrunnelse_a": "Søknadsskjemaer er en generell samleside for mange ulike søknader, og det er ikke mulig å avgjøre om de enkelte skjemaene innebærer myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:solarie": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "smvl"
+   ],
+   "begrunnelse_a": "Melding om solarium er en registrering etter smittevernloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder melding for solarier, men ingen av paragrafene i smittevernloven gir direkte hjemmel for et slikt meldeskjema. Solarier reguleres av strålevernforskriften, som ikke er i listen."
+  },
+  "t:solarievirksomhete": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "smvl"
+   ],
+   "begrunnelse_a": "Melding om solarievirksomhet er en registrering etter smittevernloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder solarievirksomheter, som ikke er omfattet av smittevernloven. Ingen av paragrafene gir hjemmel for et slikt meldeskjema."
+  },
+  "t:tilbakestroymingsvern": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "val"
+   ],
+   "begrunnelse_a": "Melding om tilbakestrøymingsvern er en melding som kommunen behandler for å godkjenne installasjoner, med hjemmel i vass- og avløpsanleggsloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder melding om tilbakestrøymingsvern, men ingen av de oppgitte paragrafene i vass- og avløpsanleggslova gir direkte hjemmel for et slikt krav eller en slik melding. Paragrafene omhandler kommunalt eierskap, gebyrer, leveringskrav og pålegg, men ikke spesifikt tilbakestrøymingsvern."
+  },
+  "t:tildeling-tomt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "kl"
+   ],
+   "begrunnelse_a": "Tildeling av tomt er et enkeltvedtak etter kommuneloven.",
+   "hjemler": [],
+   "begrunnelse_b": "Skjemaet gjelder tildeling av tomt, men ingen av de oppgitte paragrafene i kommuneloven gir direkte hjemmel for slike vedtak. Tildeling av tomt reguleres av andre lover, som plan- og bygningsloven eller tomtefestede lover, som ikke er i listen."
+  },
+  "t:tilgjengelegheitserklaering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Tilgjengelegheitserklæring er en informasjonsplikt, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:tilgjengelighetserklaering": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Tilgjengelighetserklæring er en informasjonsplikt, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:tjeneste": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "hol",
+    "sotjl",
+    "bvl"
+   ],
+   "begrunnelse_a": "Søknad om tjenester er en søknad om kommunale tjenester som krever enkeltvedtak, for eksempel helse- og omsorgstjenester, sosiale tjenester eller barnevernstiltak.",
+   "hjemler": [
+    {
+     "lov": "hol",
+     "paragraf": "§3-2",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§3-8",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "hol",
+     "paragraf": "§7-1",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Søknad om tjenester etter helse- og omsorgstjenesteloven hjemles i kommunens ansvar for helse- og omsorgstjenester (§3-2), retten til brukerstyrt personlig assistanse (§3-8) og retten til individuell plan (§7-1)."
+  },
+  "t:tomt": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Søknad om tomt er en privatrettslig søknad om å kjøpe eller leie en kommunal tomt, ikke en søknad om et offentlig vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:treningstide": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Søknad om treningstider er en privatrettslig avtale, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:valg-verneombud": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Valg av verneombud er en intern arbeidsmiljøprosess i virksomheten, ikke et enkeltvedtak fra kommunen.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:vannabonnente": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "ja",
+   "myndighet": "kommunen",
+   "lover": [
+    "val"
+   ],
+   "begrunnelse_a": "Registrering av vannabonnenter er knyttet til kommunens forvaltning av vann- og avløpsanlegg.",
+   "hjemler": [
+    {
+     "lov": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)",
+     "paragraf": "§11",
+     "rolle": "hjemmel"
+    },
+    {
+     "lov": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)",
+     "paragraf": "§7",
+     "rolle": "hjemmel"
+    }
+   ],
+   "begrunnelse_b": "Registrering av vannabonnenter er nødvendig for å administrere levering av kommunale vasstenester, og §11 gir kommunen hjemmel til å pålegge opplysninger om abonnenter og tilknytning. §7 regulerer krav til levering og bruk av kommunale vasstenester, som er relevant for registreringen."
+  },
+  "t:vannavstengning": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av vannavstengning er en tjenestebestilling, ikke et vedtak.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  },
+  "t:visittkort": {
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "dato": "2026-12-23",
+   "myndighetsutovelse": "nei",
+   "myndighet": "ingen",
+   "lover": [],
+   "begrunnelse_a": "Bestilling av visittkort er en intern administrativ oppgave, ikke myndighetsutøvelse.",
+   "hjemler": [],
+   "begrunnelse_b": null
+  }
+ },
+ "kjoringer": [
+  {
+   "dato": "2026-12-23",
+   "modell": "deepseek-ai/DeepSeek-V4-Flash",
+   "kall": 232,
+   "tokens_inn": 707179,
+   "tokens_ut": 54842,
+   "kostnad_eur": 0.2243,
+   "pris": "0.29 €/M inn, 0.35 €/M ut (HostYourAI-listepris lest 2026-10-07, docs/33)",
+   "instruks_a": "Du er jurist med kommunal forvaltningsrett som fagfelt. Du får navnet på en type skjema som norske kommuner har på nettsidene\nsine, med de vanligste navnevariantene. Avgjør\n1) myndighetsutovelse: \"ja\" hvis skjemaet starter eller inngår i en sak der kommunen (eller en annen offentlig myndighet) treffer vedtak\n   eller utøver myndighet med hjemmel i lov eller forskrift; \"nei\" for kontaktskjema, tips, påmelding til kurs og aktiviteter, intern bruk,\n   arbeidsgiverskjema, høringsinnspill og privatrettslig leie; \"uavklart\" hvis det ikke kan avgjøres ut fra navnet.\n2) lover: hvilke lover eller forskrifter i katalogen som sannsynlig gir hjemmelen. Bruk bare nøklene i katalogen. Høyst tre. Tom liste\n   hvis ingen passer eller skjemaet ikke er myndighetsutøvelse.\n3) myndighet: hvem som treffer vedtaket (\"kommunen\", \"fylkeskommunen\", \"statlig etat: <navn>\", \"ingen\").\nGjett ikke. Svar bare med JSON: {\"svar\": [{\"id\": \"...\", \"myndighetsutovelse\": \"...\", \"lover\": [\"...\"], \"myndighet\": \"...\", \"begrunnelse\": \"én setning\"}]}",
+   "instruks_b": "Du er jurist med kommunal forvaltningsrett som fagfelt. Du får en type skjema som norske kommuner bruker, og paragrafene\n(med overskrift) i noen lover og forskrifter. Velg de paragrafene som gir hjemmelen for kommunens vedtak eller den retten søkeren gjør\ngjeldende, høyst tre, og eventuelt én paragraf som bare er kontekst. Bruk bare nøklene og paragrafene i listen, nøyaktig som de står.\nGjett ikke: hvis ingen paragraf passer, svar med tom liste.\nSvar bare med JSON: {\"hjemler\": [{\"lov\": \"<nøkkel>\", \"paragraf\": \"§x\", \"rolle\": \"hjemmel|kontekst\"}], \"begrunnelse\": \"én eller to setninger\"}"
+  }
+ ]
+}

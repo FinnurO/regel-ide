@@ -1,0 +1,168 @@
+{
+  "svar": {
+    "8044b9962a6ac96a": {
+      "id": "8044b9962a6ac96a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "24-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om asfaltverk er hjemlet i forurensningsforskriften kapittel 24, jf. § 24-4 første ledd."
+    },
+    "809b58eeb5b7375b": {
+      "id": "809b58eeb5b7375b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "33-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om betongproduksjon etter kapittel 33."
+    },
+    "80db75c9b71240ae": {
+      "id": "80db75c9b71240ae",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "psykisk helsevernloven",
+          "lovdata_id": "LOV-1999-07-02-62",
+          "paragraf": "4-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Klage på vedtak om behandling uten samtykke etter psykisk helsevernloven behandles av statsforvalteren."
+    },
+    "848aa1b347d0d0e2": {
+      "id": "848aa1b347d0d0e2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvaltaren i Møre og Romsdal",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "26-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for fiskeforedlingsbedrifter etter forurensningsforskriften kapittel 26."
+    },
+    "8636a2b2314972a6": {
+      "id": "8636a2b2314972a6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "28-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om overflatebehandling etter kapittel 28."
+    },
+    "874a8dff08056ea2": {
+      "id": "874a8dff08056ea2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        },
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "12",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er søknad om tillatelse etter forurensningsloven § 11, jf. forskriften, og behandles av statsforvalteren."
+    },
+    "89adb6b5b0877bb4": {
+      "id": "89adb6b5b0877bb4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "33-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Meldeplikt etter forurensningsforskriften kapittel 33."
+    },
+    "8b3f5217eb31cf21": {
+      "id": "8b3f5217eb31cf21",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Informasjonsside om videreutdanning, ikke et skjema."
+    },
+    "8bfd9c390c90f64a": {
+      "id": "8bfd9c390c90f64a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er søknad om mudring, dumping og utfylling, som krever tillatelse etter forurensningsloven."
+    },
+    "8d9bdbcee084caf5": {
+      "id": "8d9bdbcee084caf5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-1996-06-07-32",
+          "paragraf": "7",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad fra pårørende om askespredning; hjemmel i gravplassloven § 7 annet ledd."
+    },
+    "8f74de0dd6add8fd": {
+      "id": "8f74de0dd6add8fd",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "forskrift om tilskudd til avløsning ved sykdom og fødsel m.m.",
+          "lovdata_id": null,
+          "paragraf": "1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til avløsning ved sykdom og fødsel, hjemlet i forskriften."
+    }
+  }
+}

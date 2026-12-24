@@ -1,0 +1,95 @@
+[
+  {
+    "id": "k30",
+    "replikk": "godtar",
+    "tekst": "Godtatt. Rollen «rettens leder» finnes ikke som node, og rettens leder handler for domstolen i saken. Domstolsklassen som innehaver, med rettens leder i avgrensningen, gir ikke feil subjekt. Begrunnelsen sier at rollen mangler. Når a31 importeres, bør kanten flyttes til rollen.",
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 4",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k31",
+    "replikk": "godtar",
+    "tekst": "Som k30.",
+    "kilder": [
+      {
+        "ref": "sameloven § 3-4 første ledd nr. 5",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k44",
+    "replikk": "presiserer",
+    "tekst": "Kontrollen er nå gjort i korpuset, og den gir et nytt argument. Kirkeordning for Den norske kirke § 42a tredje ledd sier: «Kirkelige organer skal legge til rette for at enhver som ber om det, skal få individuelle kirkelige tjenester på samisk i Den norske kirkes menigheter i språkutviklingskommuner og språkvitaliseringskommuner.» Trossamfunnsloven § 11 annet og tredje ledd sier at både soknet og Den norske kirke er egne rettssubjekter, og at menighetsrådet opptrer for soknet og Kirkemøtet for Den norske kirke. Plikten ligger altså hos de kirkelige organene på begge nivåer, ikke bare hos menighetene. k44 kan stå som projeksjonen av sameloven § 3-6, men det trengs en rad til: F sorge_for fra Den norske kirke (fasiten a38), til = språkutviklingskommunene, objekt «tilrettelegging for individuelle kirkelige tjenester på samisk i menighetene», modalitet skal, hjemmel kirkeordningen § 42a tredje ledd, kunnskapsstatus fortolkning. «legge til rette for» er åpent spørsmål 1 i begrepsmanualen, så sorge_for står inntil videre. Uklarhetspunktet kan da lukkes.",
+    "kilder": [
+      {
+        "ref": "kirkeordning for Den norske kirke § 42a tredje ledd (https://lovdata.no/eli/forskrift/2019/03/30/2307/nor/§42a/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "trossamfunnsloven § 11 annet og tredje ledd (https://lovdata.no/eli/lov/2020/04/24/31/nor/§11/ledd-2)",
+        "funksjon": "forutsatt_kilde"
+      },
+      {
+        "ref": "sameloven § 3-6",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k45",
+    "replikk": "presiserer",
+    "tekst": "Som k44, med til = språkvitaliseringskommunene på den nye raden.",
+    "kilder": [
+      {
+        "ref": "kirkeordning for Den norske kirke § 42a tredje ledd (https://lovdata.no/eli/forskrift/2019/03/30/2307/nor/§42a/ledd-3)",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k50",
+    "replikk": "godtar",
+    "tekst": "Godtatt. Organet finnes ikke som node. Etter #418 kan kompetansen stå på klassen når organet følger av kommuneloven. «kommunestyret selv» i avgrensningen sammen med delegeringsadgang uttrykkelig_forbudt gir det samme rettslige innholdet: kommunen kan ikke la et annet organ treffe beslutningen. Koblingen til kommunekategoriene er et godt argument.",
+    "kilder": [
+      {
+        "ref": "sameloven § 3-9 første ledd",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "docs/33 §4.3 (#418)",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  },
+  {
+    "id": "k51",
+    "replikk": "godtar",
+    "tekst": "Som k50. Avgrensningen tar «øvrige kommuner» riktig.",
+    "kilder": [
+      {
+        "ref": "sameloven § 3-9 annet ledd",
+        "funksjon": "direkte_hjemmel"
+      }
+    ]
+  },
+  {
+    "id": "k53",
+    "replikk": "godtar",
+    "tekst": "Godtatt. Fire kanter til de tre kategoriene og fylkeskommunene i forvaltningsområdet er mer presist enn mitt forslag (klassen kommune). Det treffer de kommunale og fylkeskommunale organene som er offentlige organer etter § 3-1 nr. 2. Et interkommunalt organ for en kommune utenfor området, med tjenestekrets inn i området, faller utenfor. Det er et randtilfelle og hører til regelevalueringen.",
+    "kilder": [
+      {
+        "ref": "sameloven § 3-11 første ledd annet punktum",
+        "funksjon": "direkte_hjemmel"
+      },
+      {
+        "ref": "sameloven § 3-1 nr. 2",
+        "funksjon": "forutsatt_kilde"
+      }
+    ]
+  }
+]

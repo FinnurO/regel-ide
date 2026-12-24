@@ -1,0 +1,13 @@
+[
+ {
+  "id": "d37",
+  "replikk": "presiserer",
+  "tekst": "Jeg godtar at d37 telles som riktig for aktørkoblingen, og presiserer hva målet da betyr. Utgangspunktet er at dette leddet er ment for Finansdepartementet, og at bindingen ga Finansdepartementet. Bindingen satte ikke departementet inn som betaler; det gjorde KI-kanten, og den feilen er målt for KI-laget (docs/37 §12.4). Det nye argumentet er konsistens: d23 og d43 har samme slags feil, der departementet står i en rolle det ikke har i teksten (mottaker av en beslutning). Dem telte jeg selv som riktige og førte feilen som kanttype-merknad. Teller d37 som feil, blir målet skjevt. Presiseringen er at tallet da måler departementets identitet, ikke rollen. Oppdragets ordlyd («i den rollen kanten gir det») bør derfor ikke stå i rapporten uten forbehold. Rollefeilene (d23, d37, d43) bør vises som eget tall ved siden av presisjonen, så de ikke forsvinner. Tall etter dette: riktig 47, feil 2 (d30, d45), usikker 1 (d28). Det gir 47/50 = 94,0 % (Wilson 95 %: 83,8–97,9 %), eller 47/49 = 95,9 % uten det usikre kortet. Rettingen fra = null for d37 står fortsatt som merknad til kanten.\n\nSluttreplikk for Johann: Spørsmålet var om ordet «departementet» i dette leddet ble koblet til riktig departement. Det ble det: det er Finansdepartementet. Feilen i kortet er at KI-en gjorde departementet til den som betaler, selv om teksten ikke sier hvem som betaler. Kostnadene tas fra fondet. Det er en feil i hvordan kanten er bygget, ikke i hvilket departement ordet peker på. Derfor teller kortet som riktig i denne målingen, og feilen i kanten rapporteres for seg.",
+  "kilder": [
+   {"ref": "https://lovdata.no/eli/forskrift/2024/08/12/2096/nor/§5-1/ledd-2", "funksjon": "direkte_hjemmel"},
+   {"ref": "https://lovdata.no/eli/forskrift/2024/08/12/2096/nor/§5-1/ledd-3", "funksjon": "direkte_hjemmel"},
+   {"ref": "FOR-2024-08-12-2096, hjemmelsfeltet: fastsatt av Finansdepartementet", "funksjon": "forutsatt_kilde"},
+   {"ref": "docs/37-forvaltningsdatabasen-lovkoblinger.md §12.4 (måling av KI-laget) og §14.3 (målet for bindingen)", "funksjon": "forutsatt_kilde"}
+  ]
+ }
+]

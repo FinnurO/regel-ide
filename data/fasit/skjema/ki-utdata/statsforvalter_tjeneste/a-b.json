@@ -1,0 +1,192 @@
+{
+  "svar": {
+    "b4f14607663db438": {
+      "id": "b4f14607663db438",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lakk",
+      "begrunnelse": "Rapporteringsplikt for verge, hjemlet i vergemålsloven."
+    },
+    "b6218deac9eea749": {
+      "id": "b6218deac9eea749",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "29",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om avfallsanlegg etter forurensningsloven, paragraf 29."
+    },
+    "b6aed5f7e04a8bc6": {
+      "id": "b6aed5f7e04a8bc6",
+      "art": "tilskudd",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om midler til omstilling/fornying, tilskudd uten særskilt hjemmel."
+    },
+    "b6f60200a1afd1c8": {
+      "id": "b6f60200a1afd1c8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "33",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er melding om behov for vergemål for mindreårig, hjemlet i vergemålsloven § 33."
+    },
+    "b86741aba9424ee5": {
+      "id": "b86741aba9424ee5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "helse- og omsorgstjenesteloven",
+          "lovdata_id": "LOV-2011-06-24-30",
+          "paragraf": "9-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Vedtak om tvang og makt etter kapittel 9, statsforvalteren er klageinstans."
+    },
+    "b8a3714bfec6f0a7": {
+      "id": "b8a3714bfec6f0a7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "27-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er en melding etter forurensningsforskriften kapittel 27, som krever melding til Statsforvalteren."
+    },
+    "bb36e52bc463e7b2": {
+      "id": "bb36e52bc463e7b2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "26-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om fiskeforedlingsvirksomhet er hjemlet i forurensningsforskriften kapittel 26, jf. § 26-4 første ledd."
+    },
+    "bc0962de328746cb": {
+      "id": "bc0962de328746cb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skjemaet er en evaluering for turnustjeneste, men hjemmelen er usikker og kan være forskriftsbasert."
+    },
+    "bc79159bd1708f42": {
+      "id": "bc79159bd1708f42",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "spesialisthelsetjenesteloven",
+          "lovdata_id": "LOV-1999-07-02-61",
+          "paragraf": "3-3 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering etter alvorlige hendelser har hjemmel i helselovgivningen, men paragrafen er usikker."
+    },
+    "bca75177a9128e05": {
+      "id": "bca75177a9128e05",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "33-3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt for betongproduksjon etter forurensningsforskriften kapittel 33."
+    },
+    "bd59f22b0f76b67e": {
+      "id": "bd59f22b0f76b67e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "barnevernloven",
+          "lovdata_id": "LOV-2021-06-18-97",
+          "paragraf": "13-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Barns rett til å klage på barnevernet er hjemlet i barnevernloven § 13-1."
+    },
+    "bf8e034003ddb354": {
+      "id": "bf8e034003ddb354",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "skifteloven",
+          "lovdata_id": "LOV-2019-06-21-45",
+          "paragraf": "150",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om fritak for å dokumentere skifte i forbindelse med dødsfall, hjemlet i skifteloven."
+    },
+    "bfffce1b75284a27": {
+      "id": "bfffce1b75284a27",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-28",
+          "paragraf": "12-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skjemaet er for å melde fra om mobbing eller dårlig skolemiljø, og Statsforvalteren er klageinstans etter opplæringslova."
+    }
+  }
+}

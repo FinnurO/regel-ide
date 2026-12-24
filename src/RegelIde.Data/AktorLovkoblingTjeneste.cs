@@ -17,6 +17,9 @@ namespace RegelIde.Data;
 // 2. Eierskap: rettskildene aktøren forvalter (AktorEierskap), som egen seksjon.
 // 3. Arv fra nedlagte aktører: ansvaret følger etterfølgerkjeden (Etterfolgerkjeder) til aktøren som lever, merket med hvem det er arvet fra.
 // 4. Bundne kanter: en generisk betegnelse («departementet») bundet til en bestemt aktør i rettskilden (BundneKanter).
+//
+// [ENDRET, byggesaken 2026-12-23 «departementet» på kantene, docs/37 §16] Kantene der lasteren alt har gjort «departementet» om til departementet
+// (BundneKanter.DirekteAsync), står blant de bundne og ikke blant de egne: de egne er kantene der aktøren er nevnt med navn.
 
 /// <summary>Merket for én kobling: samme felter som <see cref="LeddMerke"/>, men regelen som id. Regelen står én gang i <see cref="AktorLovkoblinger.Regler"/>.</summary>
 public sealed record LovkoblingMerke(string? Godkjenning, bool Kvalitetssikret, [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] string? Kilde, bool Maskinelt, [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] string? RegelId)
@@ -38,9 +41,18 @@ public sealed record LovkoblingNode(string Type, Guid Id, string Navn, string? N
 public sealed record LovkoblingRettskilde(string Tittel, string? Kortnavn, string Kildetype, string? Eli);
 
 /// <summary>[Ny, krav 4] Kanten gjelder aktøren fordi en generisk betegnelse i rettskilden er bundet til den: «som «departementet» i X».
-/// <see cref="Kilde"/>: <c>binding</c> eller <c>regel</c>; <see cref="Rute"/>: standardregelens rute.</summary>
+/// <see cref="Kilde"/>: <c>binding</c> eller <c>regel</c>; <see cref="Rute"/>: standardregelens rute.
+/// [ENDRET, byggesaken 2026-12-23] Også <c>funn</c>: aktøren er part i kanten, men «departementet» kan ikke bindes entydig i rettskilden, og
+/// <see cref="Funn"/> er tittelen på funnet. <see cref="Direkte"/>: aktøren er selv part i kanten (ikke gjennom rollen «departementet»).</summary>
 public sealed record LovkoblingSom(string Term, string Kilde, [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] string? BindingStatus,
-    [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] string? Rute);
+    [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] string? Rute)
+{
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public bool Direkte { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? Funn { get; init; }
+}
 
 /// <summary>
 /// Én lovkobling: en strukturkant med hjemmel i korpus. <see cref="Retning"/> sier hvordan den gjelder aktøren eller klassen i fila: <c>fra</c> (aktøren
@@ -321,6 +333,10 @@ public sealed class AktorLovkoblingTjeneste(RegelIdeDbContext db, StrukturkantTj
         await Hent(eierskap.Select(e => e.RettskildeId));
         var kjeder = await Etterfolgerkjeder.ByggAsync(db, aktorer, ct);
         var bundne = await BundneKanter.ByggAsync(db, kanter, ct);
+        var sett = bundne.Select(b => (b.KantId, b.AktorId)).ToHashSet();
+        bundne.AddRange((await BundneKanter.DirekteAsync(db, kanter, ct)).Where(b => !sett.Contains((b.KantId, b.AktorId))));
+        // [Ny, byggesaken 2026-12-23] Kanter som står blant de bundne fordi aktøren bare er nevnt som «departementet», står ikke også blant de egne.
+        var direkte = bundne.Where(b => b.Direkte).Select(b => (b.KantId, b.AktorId)).ToHashSet();
         var idag = DateOnly.FromDateTime(DateTime.Today);
 
         // Forvalterne i dag per verk: aktører som lever, med forvaltningsansvar direkte (ikke arvet). Grunnlaget for å fordele ansvaret etter en
@@ -382,7 +398,7 @@ public sealed class AktorLovkoblingTjeneste(RegelIdeDbContext db, StrukturkantTj
         {
             var aktor = new LovkoblingAktor(a.Id, Navn(a.Id), a.Navn, a.Organisasjonsnummer, a.Forvaltningsniva,
                 a.Aktortype, a.Livsstatus, a.GyldigTil, a.ErstattetAvId, LovkoblingMerke.Fra(LeddMerke.ForVirksomhet(a, register)));
-            var mine = Sortert(egne.GetValueOrDefault(a.Id, []).Select(x => Kobling(x.Id, x.Retning))).ToList();
+            var mine = Sortert(egne.GetValueOrDefault(a.Id, []).Where(x => !direkte.Contains((x.Id, a.Id))).Select(x => Kobling(x.Id, x.Retning))).ToList();
             var klasser = veier.GetValueOrDefault(a.Id, [])
                 .Select(v =>
                 {
@@ -401,7 +417,7 @@ public sealed class AktorLovkoblingTjeneste(RegelIdeDbContext db, StrukturkantTj
 
             // [Krav 4] De bundne kantene.
             var mineBundne = Sortert(bundnePerAktor.GetValueOrDefault(a.Id, [])
-                .Select(b => Kobling(b.KantId, b.Posisjon) with { Som = new LovkoblingSom(b.Term, b.Kilde, b.BindingStatus, b.Rute) })).ToList();
+                .Select(b => Kobling(b.KantId, b.Posisjon) with { Som = new LovkoblingSom(b.Term, b.Kilde, b.BindingStatus, b.Rute) { Direkte = b.Direkte, Funn = b.Funn } })).ToList();
             // [Krav 3] Arven fra nedlagte aktører.
             var arvet = Sortert(arvKoblinger.GetValueOrDefault(a.Id, [])).ToList();
             var forg = forgjengere.GetValueOrDefault(a.Id, []).Select(f => new LovkoblingForgjenger(f.Key, Navn(f.Key), aktorPerId[f.Key].GyldigTil,

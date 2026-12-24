@@ -1,0 +1,229 @@
+{
+  "svar": {
+    "b031434fe808c3eb": {
+      "id": "b031434fe808c3eb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er en del av forurensningsmyndigheten etter § 81."
+    },
+    "b0588d79e845579b": {
+      "id": "b0588d79e845579b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder melding om eigengodkjent arealplan, men § 12-2 gjelder områderegulering og gir ikke hjemmel for en slik melding."
+    },
+    "b1d49387737ef864": {
+      "id": "b1d49387737ef864",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er en del av forurensningsmyndigheten etter § 81."
+    },
+    "b255abac40573bad": {
+      "id": "b255abac40573bad",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "begrunnelse": "Godtgjøring og utgiftsdekning for verje er regulert i vergemålsloven § 34, men denne paragrafen står ikke i utdraget."
+    },
+    "b284f00b1c2f7896": {
+      "id": "b284f00b1c2f7896",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse til virksomhet som kan medføre forurensning, og statsforvalteren er forurensningsmyndighet for mudring, dumping og utfylling."
+    },
+    "b2cd6fbe84b102a1": {
+      "id": "b2cd6fbe84b102a1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir hjemmel til å søke tillatelse til forurensende virksomhet, og forurensningsmyndigheten, herunder statsforvalteren, er kompetent myndighet."
+    },
+    "b340043a61d6fe3e": {
+      "id": "b340043a61d6fe3e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-2/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir arbeidstaker rett til å varsle eksternt til en offentlig myndighet, og statsforvalteren er en slik myndighet, noe som dekker skjemaets formål."
+    },
+    "b3a37f4469f14825": {
+      "id": "b3a37f4469f14825",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Skjemaet gjelder melding om reindrift, men ingen av bestemmelsene i utdraget hjemler en slik meldeplikt."
+    },
+    "b46e3e85b563ba5b": {
+      "id": "b46e3e85b563ba5b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-3"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Bestemmelsen gir vassdragsmyndigheten kompetanse til å frita for kravet om kantvegetasjon, og statsforvalteren kan være vassdragsmyndighet etter delegering fra Kongen."
+    },
+    "b477ba775c3df27e": {
+      "id": "b477ba775c3df27e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 20 første ledd gir ektefelle rett til å kreve separasjon, og skjemaet gjelder søknad om separasjon og skilsmisse."
+    },
+    "b6fe03723122b377": {
+      "id": "b6fe03723122b377",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§20"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad fra pårørende om askespredning; § 7 gjelder flytting av begravet, mens § 20 i oversikten trolig hjemler askespredning, men aktør er ikke angitt i utdraget."
+    },
+    "b77d0dcecd26cbf0": {
+      "id": "b77d0dcecd26cbf0",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for årsrapport om ordinært avfall; den foreslåtte § 52 gjelder godkjenning av laboratorier og analysemetoder."
+    },
+    "b82a13fcacd1b46d": {
+      "id": "b82a13fcacd1b46d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet er en søknad om tillatelse til mudring, og § 11 første ledd gir forurensningsmyndigheten kompetanse til å gi slik tillatelse, som omfatter statsforvalteren etter delegasjon."
+    },
+    "b903b751fd16ddd6": {
+      "id": "b903b751fd16ddd6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§48a/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§48",
+        "§53"
+      ],
+      "begrunnelse": "§ 48a krever praktisk tjeneste for fysioterapeuter, og skjemaet er en evaluering av turnustjenesten, men selve plikten til å sende evaluering fremgår ikke av utdraget."
+    },
+    "ba12cd245ce333ba": {
+      "id": "ba12cd245ce333ba",
+      "hjemmel": "ja",
+      "valgt": [
+        "§60"
+      ],
+      "aktor": "nei",
+      "begrunnelse": "Bestemmelsen krever at dommere gir skriftlig forsikring og at denne sendes til statsforvalteren, men den gjelder ikke for medlemmer i forliksrådet."
+    },
+    "ba5a0af7938052e6": {
+      "id": "ba5a0af7938052e6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7/ledd-2"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "Bestemmelsen gir gravplassmyndigheten kompetanse til å tillate flytting av aske, men angir ikke eksplisitt statsforvalteren som ansvarlig."
+    },
+    "bacb950eb378bc88": {
+      "id": "bacb950eb378bc88",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1",
+        "§28/ledd-3"
+      ],
+      "aktor": "delvis",
+      "begrunnelse": "§28 gir klagerett for enkeltvedtak og klageinstans, men skjemaet gjelder også tips og bekymringsmelding som ikke er klager, og klageinstansen kan være et annet organ enn statsforvalteren."
+    },
+    "bb7b0535f94c6865": {
+      "id": "bb7b0535f94c6865",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene gir hjemmel for årsrapport om brukt asfalt eller betong, og § 52 er ikke relevant."
+    },
+    "bbe73627f2195daa": {
+      "id": "bbe73627f2195daa",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§49"
+      ],
+      "aktor": "usikker",
+      "begrunnelse": "§ 49 gir opplysningsplikt etter pålegg, men ingen bestemmelse gir direkte hjemmel for årsrapport om ordinært avfall."
+    },
+    "bd721415f7276041": {
+      "id": "bd721415f7276041",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gir hjemmel for årsrapport om brukt asfalt og/eller brukt betong; den foreslåtte § 52 gjelder godkjenning av laboratorier og analysemetoder."
+    },
+    "bdf8b3d43459efbf": {
+      "id": "bdf8b3d43459efbf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 11 første ledd gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er forurensningsmyndighet."
+    },
+    "be5ef257b0813a68": {
+      "id": "be5ef257b0813a68",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "begrunnelse": "Første ledd i § 11 gir forurensningsmyndigheten kompetanse til å gi tillatelse etter søknad, og statsforvalteren er delegert denne myndigheten."
+    },
+    "be800a889f69560b": {
+      "id": "be800a889f69560b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§33",
+        "§32",
+        "§31"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir direkte hjemmel for årsrapport om kasserte kjøretøy."
+    },
+    "bf8d389bb400abdd": {
+      "id": "bf8d389bb400abdd",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29/ledd-1"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 29 første ledd krever tillatelse for anlegg som kan medføre forurensning, og forurensningsmyndigheten (Statsforvalteren) er kompetent til å gi denne."
+    },
+    "bfd933412f877e70": {
+      "id": "bfd933412f877e70",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder oversendelse av klage, men utdraget inneholder kun bestemmelser om krav om reisestønad, ikke om klagebehandling eller statsforvalterens rolle."
+    }
+  }
+}

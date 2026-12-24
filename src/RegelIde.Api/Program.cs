@@ -95,7 +95,9 @@ builder.Services.AddScoped<KjedeTjeneste>();
 builder.Services.AddScoped<TjenestefasitImport>(); // [Ny, barnehagedemoen PR 3]
 builder.Services.AddScoped<ApenTjenestekatalogTjeneste>(); // [Ny, pilot sykt barn, 2026-12-11]
 builder.Services.AddScoped<HelseforetakKlasserTjeneste>(); // [Ny, pilot sykt barn, 2026-12-11]
+builder.Services.AddScoped<KantfilImportTjeneste>(); // [Ny, sameloven kap. 3, 2026-12-23]
 builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b]
+builder.Services.AddScoped<SkjemaAktorHjemmelTjeneste>(); // [Ny, oppdraget 2026-12-23, docs/40]
 builder.Services.AddScoped<KommunaltReglementImport>(); // [Ny, barnehagedemoen PR 6]
 builder.Services.AddScoped<KommunaltOrganImport>(); // [Ny, barnehagedemoen PR 6] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
 builder.Services.AddScoped<OmradeTilhorighetTjeneste>(); // [Ny, issue #390] «Område og tilhørighet» sett fra aktøren
@@ -1546,6 +1548,24 @@ app.MapPost("/api/fasit/kommunal/import", async (string fil, bool? torrkjoring, 
     })
     .WithName("ImporterKommunaltOrgan")
     .WithSummary("Barnehagedemoen PR 6 — et kommunalt organ og utsagnene om det fra et reglement (faglig vurdert). Tørrkjøring er standard.");
+
+// [Ny, sameloven kap. 3, 2026-12-23] En kantfil (data/fasit/strukturmodell/<fil>/kanter.json): strukturkanter med hjemmel på leddnivå og sitat,
+// skrevet som forslag med oppdagelseskilden fasit:<fil>:<kant>. Tørrkjøring er standard; ?skriv=true skriver. Idempotent. Kjøres bare når den kalles.
+app.MapPost("/api/fasit/kantfil/import", async (string fil, bool? skriv, HttpRequest request, RegelIdeDbContext db, KantfilImportTjeneste tjeneste,
+        IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var mappe = konfig["RegelIde:Fasitmappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "strukturmodell"));
+        var sti = KantfilImportTjeneste.Sti(mappe, fil);
+        if (sti is null) return Results.BadRequest(new { feil = $"«{fil}» er ikke et gyldig kantfilnavn." });
+        if (!File.Exists(sti)) return Results.NotFound(new { feil = $"Fant ikke {sti}." });
+        try { return Results.Ok(await tjeneste.KjorAsync(sti, skriv == true, bruker.Navn, ct)); }
+        catch (InvalidOperationException ex) { return Results.Conflict(new { feil = ex.Message }); }
+    })
+    .WithName("ImporterKantfil")
+    .WithSummary("En kantfil med strukturkanter (for eksempel sameloven-kap3) som forslag. Tørrkjøring er standard; ?skriv=true skriver.");
 
 app.MapPost("/api/fasit/strukturmodell/import", async (string[]? fil, bool? torrkjoring, bool? navnekandidater, HttpRequest request,
         RegelIdeDbContext db, RegelIde.Data.Strukturkonvertering.StrukturforslagTjeneste laster, IConfiguration konfig, IWebHostEnvironment miljo,
@@ -4593,6 +4613,33 @@ app.MapPost("/api/ki-sporet/kommuner-med-navn", async (bool? skriv, bool? kiKall
     .WithSummary("KI-sveipet for kommuner og fylkeskommuner som er nevnt med egennavn (docs/37 §13): målgruppen er de 371 kommunale aktørene, søkt " +
         "bare med egennavnet («Oslo kommune», ikke «kommunen» eller «Oslo»). Ellers som /api/ki-sporet/aktorer-uten-hjemmel: mønsterlaget, så KI-laget " +
         "på resten, bare maskinelle forslag, tørrkjøring som standard og ?skriv=true for å skrive.");
+
+// [Ny, oppdraget 2026-12-23 «skjema til aktør og hjemmel», docs/40] Ansvarlig aktør og hjemmel for de høstede skjemaene, én kilde om gangen
+// (Skjemakoblinger.Rekkefolge). Regellaget og KI-svarene ligger i data/fasit/skjema/; uten ?kiKall=true leses bare de lagrede svarene, så en kjøring
+// mot den delte basen ikke kaller KI. Tørrkjøring er standard; ?skriv=true skriver skjemakoblinger, idempotent (samme mål gir samme rad, et mål
+// som ikke lenger foreslås blir foreldet).
+app.MapPost("/api/skjema/aktor-hjemmel", async (string kilde, bool? skriv, bool? kiKall, int? kiMaks, int? kiParallelle, bool? utenResultater,
+        HttpRequest request, RegelIdeDbContext db, SkjemaAktorHjemmelTjeneste tjeneste, IServiceProvider tjenester, IConfiguration konfig,
+        IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        if (kiMaks is < 0 || kiParallelle is < 1 or > 16) return Results.BadRequest(new { feil = "kiMaks må være minst 0, og kiParallelle mellom 1 og 16." });
+        var mappe = konfig["RegelIde:Skjemakobling:Mappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "skjema"));
+        var regler = SkjemakoblingKonfig.Les(Path.Combine(mappe, "skjemakobling.json"));
+        if (!regler.Kilder.ContainsKey(kilde))
+            return Results.BadRequest(new { feil = $"Ukjent kilde «{kilde}». Kjente: {string.Join(", ", regler.Kilder.Keys)}." });
+        var ki = kiKall == true ? tjenester.GetRequiredService<IKiAgentKlient>() : null;
+        var modell = konfig["RegelIde:KiAgent:Modell"] ?? "ukjent-modell";
+        var rapport = await tjeneste.KjorAsync(kilde, regler, Path.Combine(mappe, "ki-utdata"), skriv == true, bruker.Navn, ki, modell,
+            kiParallelle ?? 4, kiMaks, ct);
+        return Results.Ok(utenResultater == true ? rapport with { Resultater = [] } : rapport);
+    })
+    .WithName("SkjemaAktorHjemmel")
+    .WithSummary("Skjemakoblingen (docs/40): ansvarlig aktør og hjemmel for hvert høstet skjema i én kilde (?kilde=statsforvalter_tjeneste osv.). Kilden, " +
+        "regellaget, KI steg A og KI steg B (kontroll mot lovteksten), terskelen for sikker og usikker, og anslaget for KI. Bare maskinelle forslag. " +
+        "Tørrkjøring er standard, ?skriv=true skriver; idempotent. ?kiKall=true kaller KI for skjema uten lagret svar.");
 
 // [Ny, prosjekteierens avgjørelse 2026-12-08] Komplett aktørbilde for aktive statlige virksomheter fra Forvaltningsdatabasen (Sikt): utvalget fra
 // uttaket bak «Lag tabell» (åpent), avstemming mot katalogen (a finnes, b mangler, c tvetydig), nye aktører og koblinger som maskinelle forslag i
