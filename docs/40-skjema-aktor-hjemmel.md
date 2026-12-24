@@ -263,8 +263,9 @@ hjemlene kom fra juristreglene.
 | Euro etter V4-Flash-listeprisen | 0,68 | 0,67 | 1,35 |
 
 Modellen koster omtrent dobbelt så mye som V4-Flash, så den reelle kostnaden er cirka 2,7 euro. Steg B koster mest: en batch på fem skjema
-med lovtekst er 25–30 000 tokens. For å holde meg under 3 euro stoppet jeg før de siste 13 B-batchene, så 62 skjema i skjemaoversikten mangler
-kontrollen mot lovteksten. Hjemmelen deres er usikker uansett.
+med lovtekst er 25–30 000 tokens. For å holde meg under 3 euro stoppet jeg før de siste 13 B-batchene. Derfor står 62 skjema i skjemaoversikten
+uten steg B (kontrollen mot lovteksten). De kjøres ikke senere: med presisjon 0,50 kunne de ikke blitt sikre uten en ny måling, og hjemmelen
+deres er usikker. En ny kjøring med `kiKall=true` ville tatt dem.
 
 **Målingen** (`altinn/ki-maling/`). `lag_utvalg.py` trakk 50 skjema per kilde med fast frø. Utvalget er enkelt tilfeldig blant skjemaene der
 KI ga hjemmel: 286 i ressursregisteret og 266 i skjemaoversikten. Utvalget er trukket uten strata og uten å se på kontrollsvaret.
