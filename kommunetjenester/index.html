@@ -102,7 +102,7 @@
       <div class="section-head">
         <span class="kicker">Presisjonen</span>
         <h2>Hvor sikre er forslagene?</h2>
-        <p>To juristagenter (KI) har vurdert et fast utvalg hver for seg, uten å se hverandres svar. Et forslag teller som riktig bare når begge sier riktig; «usikker» teller som feil. Terskelen for «sikker» er presisjon minst 0,9 og nedre grense (Wilson, 95 %) minst 0,8. Etter hjemmelsrunden holder hjemmelen terskelen, og den står som sikker per master (unntatt fire der hjemmelen ikke kan kontrolleres i korpuset). Det gjør også de lokale forskriftene med lokal Lovdata-id fra kommunens egen lenke som er koblet til en master. Variasjonsnivå, formål og resultat og koblingen av skjema holder ikke terskelen; de står som usikre, og skjemakoblingen er et forslag, ikke en kobling.</p>
+        <p>To juristagenter (KI) har vurdert et fast utvalg hver for seg, uten å se hverandres svar. Et forslag teller som riktig bare når begge sier riktig; «usikker» teller som feil. Terskelen for «sikker» er presisjon minst 0,9 og nedre grense (Wilson, 95 %) minst 0,8. Tabellen viser hvilke mål som holder terskelen. Et mål over terskelen står som sikkert per master (hjemmelen unntatt fire mastere der den ikke kan kontrolleres i korpuset); et mål under terskelen står som usikkert. Holder ikke koblingen av skjema terskelen, er den et forslag, ikke en kobling.</p>
       </div>
       <div class="table-scroll">
         <table class="ds-table data-table" id="maling-tabell">
@@ -262,6 +262,13 @@
   var data = null, perId = {};
 
   function tall(x) { return x.toFixed(2).replace('.', ','); }
+  function terskelTekst(mal) {
+    var over = mal.filter(function (x) { return x[1].over_terskel; }).map(function (x) { return x[0]; });
+    if (!over.length) return 'Ingen av dem holder terskelen.';
+    if (over.length === mal.length) return 'Alle holder terskelen.';
+    var liste = over.length === 1 ? over[0] : over.slice(0, -1).join(', ') + ' og ' + over[over.length - 1];
+    return liste.charAt(0).toUpperCase() + liste.slice(1) + ' holder terskelen.';
+  }
   function maling(m) { return tall(m.presisjon) + ' (' + m.wilson95.map(tall).join('–') + ')'; }
   function pill(tone, tekst, title) {
     return '<span class="pill" data-tone="' + tone + '"' + (title ? ' title="' + S.esc(title) + '"' : '') + '>' + S.esc(tekst) + '</span>';
@@ -291,7 +298,7 @@
       if (s && s.status === 'sikker') return pill('success', DIM[d] + ': sikker', 'Over terskelen for hele lista' + kontrollert);
       return pill('warning', DIM[d] + ': usikker', (s && s.grunn) || ('Under terskelen for hele lista' + kontrollert));
     }).join(' ');
-    if (m.rettet) h += '<span class="meta">Rettet etter juristrunden, målingen eller hjemmelsrunden</span>';
+    if (m.rettet) h += '<span class="meta">Rettet etter juristrunden, målingen, hjemmelsrunden eller nivårunden</span>';
     (m.vakter || []).forEach(function (v) { h += '<span class="meta">Vedtatt endring (' + S.esc(v.dato) + '): ' + S.esc(v.tekst) + '</span>'; });
     return h;
   }
@@ -374,7 +381,7 @@
     var mm = d.maling.mastere, sk = d.maling.skjema;
     document.getElementById('terskel').textContent = 'Målt av to juristagenter (KI), ikke av jurister. Terskelen for «sikker» er 0,9 med nedre grense 0,8. ' +
       'Hjemmel ' + maling(mm.hjemmel) + ', variasjonsnivå ' + maling(mm.niva) + ', formål og resultat ' + maling(mm.formal_resultat) +
-      ', skjemakobling ' + maling(sk) + '. Bare hjemmelen holder terskelen.';
+      ', skjemakobling ' + maling(sk) + '. ' + terskelTekst([['hjemmelen', mm.hjemmel], ['variasjonsnivået', mm.niva], ['formål og resultat', mm.formal_resultat], ['skjemakoblingen', sk]]);
 
     var t = d.teller, lov = d.mastere.filter(function (m) { return m.pliktart !== 'kompetanse'; }).length;
     var komp = d.mastere.length - lov, ute = d.ikke_mastere.length;
