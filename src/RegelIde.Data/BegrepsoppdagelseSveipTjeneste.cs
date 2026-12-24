@@ -328,6 +328,87 @@ public sealed class BegrepsoppdagelseSveipTjeneste(RegelIdeDbContext db, Begreps
         return (start, slutt - start);
     }
 
+    /// <summary>Innholdet i en parentes som henger direkte på ordet og bare har sifre: «A(8)», «MSC.81(70)». Den er en del av termen.</summary>
+    private static readonly Regex DelAvTermenParentes = new(@"^\d{1,3}$");
+
+    /// <summary>
+    /// [Ny, begrepsregisteret 2026-12-24] Lengden på <paramref name="term"/> uten hale-parenteser, og parentesene som ble tatt bort (innholdet,
+    /// innerst først i den rekkefølgen de står). I en definisjonsliste står en forkortelse, en kortform, et symbol eller den engelske termen ofte
+    /// i parentes rett før kolon: «rettsgebyr (R): betalingsenhet …», «AFIS (Aerodrome Flight Information Service): …». Juristrunden på
+    /// begrepsregisteret (data/fasit/begrepsregister-utkast, 2026-12-24) fant at det var den eneste feilen i M1-termene («rettsgebyr (R)»).
+    /// <para>
+    /// <b>Hva som tas bort:</b> én eller flere balanserte parenteser helt til slutt, også med nøsting («ISM-koden (International Safety
+    /// Management (ISM) Code)», «praksisinstruktør (OJTI) (on-the-job training instructor)»).
+    /// </para>
+    /// <para>
+    /// <b>Hva som står</b> (parentesen er en del av termen, eller vi kan ikke vite det, CLAUDE.md §8):
+    /// <list type="bullet">
+    /// <item>en parentes som henger direkte på ordet og bare har sifre: «A(8)», «MSC.81(70)» (<see cref="DelAvTermenParentes"/>). En parentes
+    /// som henger på ordet med ord inni, tas bort: «ETCS(European Train Control System)»;</item>
+    /// <item>en parentes uten bokstaver foran seg (termen er parentesen);</item>
+    /// <item>ubalanserte parenteser: «Grenseverdi for daglig eksponering (A((8))» står urørt.</item>
+    /// </list>
+    /// </para>
+    /// <para>
+    /// <b>Kortformen lagres ikke som egen betegnelse</b>: <see cref="BegrepEntitet"/> har ikke noe felt for alternativ term (skos:altLabel), og
+    /// <see cref="BegrepEntitet.Navneformgrunn"/> «kortform» gjelder bare navneformer for en aktør. Parentesene returneres, så rettingen kan
+    /// skrive dem i begrunnelsen og proveniensen.
+    /// </para>
+    /// </summary>
+    internal static (int Lengde, IReadOnlyList<string> Parenteser) UtenHaleparentes(string term)
+    {
+        var slutt = term.Length;
+        var fjernet = new List<string>();
+        while (true)
+        {
+            var s = slutt;
+            while (s > 0 && char.IsWhiteSpace(term[s - 1])) s--;
+            if (s == 0 || term[s - 1] != ')') break;
+            var dybde = 0;
+            var i = s - 1;
+            for (; i >= 0; i--)
+            {
+                if (term[i] == ')') dybde++;
+                else if (term[i] == '(' && --dybde == 0) break;
+            }
+            if (i < 0) break;
+            var innhold = term[(i + 1)..(s - 1)];
+            if (i > 0 && !char.IsWhiteSpace(term[i - 1]) && DelAvTermenParentes.IsMatch(innhold)) break;
+            var rest = i;
+            while (rest > 0 && char.IsWhiteSpace(term[rest - 1])) rest--;
+            var foran = term[..rest];
+            if (!foran.Any(char.IsLetter) || !Balansert(foran)) break;
+            fjernet.Insert(0, innhold.Trim());
+            slutt = rest;
+        }
+        return (slutt, fjernet);
+    }
+
+    private static bool Balansert(string tekst)
+    {
+        var dybde = 0;
+        foreach (var c in tekst)
+        {
+            if (c == '(') dybde++;
+            else if (c == ')' && --dybde < 0) return false;
+        }
+        return dybde == 0;
+    }
+
+    /// <summary>
+    /// [Ny, begrepsregisteret 2026-12-24] Spennet til en M1-term: <see cref="TermSpenn"/>, så <see cref="UtenHaleparentes"/>, og så
+    /// <see cref="TermSpenn"/> igjen, fordi hermetegnene kan stå innenfor parentesen («bestemmelsesgrensen» (LOQ) → bestemmelsesgrensen).
+    /// </summary>
+    internal static (int Start, int Lengde, IReadOnlyList<string> Parenteser) M1TermSpenn(string raa)
+    {
+        var (start, lengde) = TermSpenn(raa);
+        if (lengde == 0) return (start, 0, []);
+        var (utenLengde, parenteser) = UtenHaleparentes(raa.Substring(start, lengde));
+        if (parenteser.Count == 0) return (start, lengde, parenteser);
+        var (s2, l2) = TermSpenn(raa.Substring(start, utenLengde));
+        return (start + s2, l2, parenteser);
+    }
+
     /// <summary>
     /// Ren, testbar funksjon uten DB-avhengighet — selve M1/M11-mønstergjenkjenningen, separert fra
     /// sveipets DB-orkestrering (samme "internal static, ingen embedded Postgres nødvendig for å teste
@@ -365,7 +446,9 @@ public sealed class BegrepsoppdagelseSveipTjeneste(RegelIdeDbContext db, Begreps
                 // pluss en start-offset regnet fra TrimStart alene — det lagret «Småfe» MED hermetegn
                 // som term i 508 målte forekomster. TermSpenn gir både den rensede termen og dens
                 // posisjon, slik at tegn-intervallet følger strengen (issue #168 punkt 2).
-                var (start, termLengde) = TermSpenn(termRaa);
+                // [ENDRET, begrepsregisteret 2026-12-24] M1TermSpenn tar også bort en hale-parentes («rettsgebyr (R)» → rettsgebyr), se
+                // UtenHaleparentes. Før denne endringen sluttet 131 av 4 312 M1-termer i den delte basen med en parentes.
+                var (start, termLengde, _) = M1TermSpenn(termRaa);
                 if (termLengde == 0) continue;
                 var term = termRaa.Substring(start, termLengde);
                 var definisjon = punkt.Tekst[(kolonIndeks + 1)..].Trim();

@@ -147,6 +147,7 @@ builder.Services.AddScoped<AktorkoSkrivTjeneste>(); // [Ny, issue #440 PR 2] skr
 builder.Services.AddScoped<AktorkoRelasjonTjeneste>(); // [Ny, issue #469] forhåndsklassifiseringens relasjoner som strukturkanter, én knapp per relasjon
 builder.Services.AddScoped<TilVurderingTjeneste>(); // [Ny, issue #517] tellingene til startsiden «Til vurdering»; bare lesing
 builder.Services.AddScoped<BegrepsoppdagelseSveipTjeneste>();
+builder.Services.AddScoped<BegrepHaleparentesRettingTjeneste>(); // [Ny, begrepsregisteret 2026-12-24]
 builder.Services.AddScoped<VilkarregisterTjeneste>();
 builder.Services.AddScoped<RegelnoderegisterTjeneste>();
 builder.Services.AddScoped<UnntaksregisterTjeneste>();
@@ -6583,6 +6584,20 @@ begrepsforekomster.MapPost("/sveip", async (HttpRequest request, SveipBegrepsfor
     .WithSummary("docs/24 §3 — M1 (eksplisitt definisjonsliste) og M11 (egen definisjonsparagraf) mot allerede " +
         "importerte rettskilde-noder (RettskildeId=null: hele det delte/nasjonale korpuset, satt: kun én " +
         "rettskilde). Idempotent (kjør flere ganger uten duplikater).");
+
+// [Ny, begrepsregisteret 2026-12-24] Retter M1-begrepene, forekomstene og taggene som fikk en hale-parentes i termen («rettsgebyr (R)»).
+// Tørrkjøring er standard; ?skriv=true lagrer. Idempotent: en ny kjøring gir 0. Ingen KI-kall og ingen nettverkskall.
+begrepsforekomster.MapPost("/rett-haleparentes", async (bool? skriv, HttpRequest request, RegelIdeDbContext db,
+        BegrepHaleparentesRettingTjeneste tjeneste, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        return Results.Ok(await tjeneste.RettAsync(skriv ?? false, bruker.Navn, ct));
+    })
+    .WithName("RettHaleparentesIM1Termer")
+    .WithSummary("Begrepsregisteret 2026-12-24 — en forkortelse, kortform eller engelsk term i parentes rett før kolon i en definisjonsliste " +
+        "(M1) ble med i termen («rettsgebyr (R)»). Retter termen på de maskinelt foreslåtte begrepene (id og tagger beholdes), forekomstene og " +
+        "spennet på taggene, slår sammen en dublett hos samme eier i samme rettskilde og skriver proveniens. ?skriv=true lagrer.");
 
 begrepsforekomster.MapPost("/{id:guid}/godkjenn", async (Guid id, HttpRequest request, GodkjennBegrepsforekomstRequest body,
         BegrepsforekomstTjeneste register, RegelIdeDbContext db, CancellationToken ct) =>
