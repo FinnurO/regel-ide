@@ -1,0 +1,308 @@
+{
+ "beskrivelse": "Navnet i hjemmelteksten → ELI i korpuset, slått opp av slaa_opp_lover.py (bare SELECT). Uløste navn har null eller flere treff.",
+ "db": "regelide_test",
+ "lover": {
+  "alkoholforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2005/06/08/538/nor",
+   "tittel": "Forskrift om omsetning av alkoholholdig drikk mv. (alkoholforskriften)"
+  },
+  "alkoholloven": {
+   "eli": "https://lovdata.no/eli/lov/1989/06/02/27/nor",
+   "tittel": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)"
+  },
+  "bhl": {
+   "eli": "https://lovdata.no/eli/lov/2005/06/17/64/nor",
+   "tittel": "Lov om barnehager (barnehageloven)"
+  },
+  "boligsosialloven": {
+   "eli": "https://lovdata.no/eli/lov/2022/12/20/121/nor",
+   "tittel": "Lov om kommunenes ansvar på det boligsosiale feltet [boligsosialloven]"
+  },
+  "brann- og eksplosjonsvernloven": {
+   "eli": "https://lovdata.no/eli/lov/2002/06/14/20/nor",
+   "tittel": "Lov om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven)"
+  },
+  "bustøttelova": {
+   "eli": "https://lovdata.no/eli/lov/2012/08/24/64/nor",
+   "tittel": "Lov om bustøtte og kommunale bustadtilskot (bustøttelova)"
+  },
+  "bvl": {
+   "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+   "tittel": "Lov om barnevern (barnevernsloven)"
+  },
+  "byggesaksforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2010/03/26/488/nor",
+   "tittel": "Forskrift om byggesak (byggesaksforskriften)"
+  },
+  "domstolloven": {
+   "eli": "https://lovdata.no/eli/lov/1915/08/13/5/nor",
+   "tittel": "Lov om domstolene (domstolloven)"
+  },
+  "eierseksjonsloven": {
+   "eli": "https://lovdata.no/eli/lov/2017/06/16/65/nor",
+   "tittel": "Lov om eierseksjoner (eierseksjonsloven)"
+  },
+  "eigedomsskattelova": {
+   "eli": "https://lovdata.no/eli/lov/1975/06/06/29/nor",
+   "tittel": "Lov om eigedomsskatt til kommunane (eigedomsskattelova)"
+  },
+  "ekteskapsloven": {
+   "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+   "tittel": "Lov om ekteskap (ekteskapsloven)"
+  },
+  "film- og videogramlova": {
+   "eli": "https://lovdata.no/eli/lov/1987/05/15/21/nor",
+   "tittel": "Lov om film og videogram"
+  },
+  "folkebibliotekloven": {
+   "eli": "https://lovdata.no/eli/lov/1985/12/20/108/nor",
+   "tittel": "Lov om folkebibliotek (folkebibliotekloven)"
+  },
+  "folkehelseloven": {
+   "eli": "https://lovdata.no/eli/lov/2011/06/24/29/nor",
+   "tittel": "Lov om folkehelsearbeid (folkehelseloven)"
+  },
+  "forskrift for badeanlegg": {
+   "eli": "https://lovdata.no/eli/forskrift/1996/06/13/592/nor",
+   "tittel": "Forskrift for badeanlegg, bassengbad og badstu m.v."
+  },
+  "forskrift for badeanlegg, bassengbad og badstu": {
+   "eli": "https://lovdata.no/eli/forskrift/1996/06/13/592/nor",
+   "tittel": "Forskrift for badeanlegg, bassengbad og badstu m.v."
+  },
+  "forskrift for bruk av motorkjøretøyer i utmark": {
+   "eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor",
+   "tittel": "Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag"
+  },
+  "forskrift om brannforebygging": {
+   "eli": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor",
+   "tittel": "Forskrift om brannforebygging"
+  },
+  "forskrift om egenandel": {
+   "eli": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor",
+   "tittel": "Forskrift om egenandel for kommunale helse- og omsorgstjenester"
+  },
+  "forskrift om etablererprøve": {
+   "eli": "https://lovdata.no/eli/forskrift/2000/01/18/46/nor",
+   "tittel": "Forskrift om etablererprøve for daglig leder av serveringssted"
+  },
+  "forskrift om foreldrebetaling i barnehager": {
+   "eli": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor",
+   "tittel": "Forskrift om foreldrebetaling i barnehager"
+  },
+  "forskrift om forvaltning av hjortevilt": {
+   "eli": "https://lovdata.no/eli/forskrift/2016/01/08/12/nor",
+   "tittel": "Forskrift om forvaltning av hjortevilt"
+  },
+  "forskrift om fyrverkeri": {
+   "eli": "https://lovdata.no/eli/forskrift/2013/10/03/1199/nor",
+   "tittel": "Forskrift om pyrotekniske artikler"
+  },
+  "forskrift om fyrverkeri og pyrotekniske varer": {
+   "eli": "https://lovdata.no/eli/forskrift/2013/10/03/1199/nor",
+   "tittel": "Forskrift om pyrotekniske artikler"
+  },
+  "forskrift om helse og miljø i barnehager, skoler og SFO": {
+   "eli": "https://lovdata.no/eli/forskrift/2023/03/28/449/nor",
+   "tittel": "Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger"
+  },
+  "forskrift om hygienekrav for frisørvirksomhet m.v.": {
+   "eli": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor",
+   "tittel": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v."
+  },
+  "forskrift om kommunale vigsler": {
+   "eli": "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor",
+   "tittel": "Forskrift om kommunale vigsler"
+  },
+  "forskrift om kommunens myndighet": {
+   "eli": "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor",
+   "tittel": "Forskrift om kommunens myndighet etter forurensningsloven"
+  },
+  "forskrift om kommunens myndighet etter forurensningsloven": {
+   "eli": "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor",
+   "tittel": "Forskrift om kommunens myndighet etter forurensningsloven"
+  },
+  "forskrift om lagring og bruk av gjødsel": {
+   "eli": "https://lovdata.no/eli/forskrift/2025/01/29/115/nor",
+   "tittel": "Forskrift om lagring og bruk av gjødsel mv."
+  },
+  "forskrift om lån fra Husbanken": {
+   "eli": "https://lovdata.no/eli/forskrift/2019/11/18/1546/nor",
+   "tittel": "Forskrift om lån fra Husbanken"
+  },
+  "forskrift om miljørettet helsevern": {
+   "eli": "https://lovdata.no/eli/forskrift/2003/04/25/486/nor",
+   "tittel": "Forskrift om miljørettet helsevern"
+  },
+  "forskrift om nydyrking": {
+   "eli": "https://lovdata.no/eli/forskrift/1997/05/02/423/nor",
+   "tittel": "Forskrift om nydyrking"
+  },
+  "forskrift om offentlig parkeringsgebyr": {
+   "eli": "https://lovdata.no/eli/forskrift/2016/03/18/261/nor",
+   "tittel": "Forskrift om offentlig parkeringsgebyr"
+  },
+  "forskrift om parkering for forflytningshemmede": {
+   "eli": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor",
+   "tittel": "Forskrift om parkeringstillatelse for forflytningshemmede"
+  },
+  "forskrift om pedagogisk bemanning og dispensasjon i barnehager": {
+   "eli": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor",
+   "tittel": "Forskrift om pedagogisk bemanning og dispensasjon i barnehager"
+  },
+  "forskrift om planlegging og godkjenning av landbruksveier": {
+   "eli": "https://lovdata.no/eli/forskrift/2015/05/28/550/nor",
+   "tittel": "Forskrift om planlegging og godkjenning av landbruksveier"
+  },
+  "forskrift om spesielle miljøtiltak i jordbruket": {
+   "eli": "https://lovdata.no/eli/forskrift/2004/02/04/448/nor",
+   "tittel": "Forskrift om tilskudd til spesielle miljøtiltak i jordbruket"
+  },
+  "forskrift om tilskudd til drenering av jordbruksjord": {
+   "eli": "https://lovdata.no/eli/forskrift/2013/06/25/769/nor",
+   "tittel": "Forskrift om tilskudd til drenering av jordbruksjord"
+  },
+  "forurensningsloven": {
+   "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+   "tittel": "Lov om vern mot forurensninger og om avfall (forurensningsloven)"
+  },
+  "forvaltningsloven": {
+   "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+   "tittel": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)"
+  },
+  "fosterhjemsforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2023/10/13/1632/nor",
+   "tittel": "Forskrift om fosterhjem"
+  },
+  "gravplassloven": {
+   "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+   "tittel": "Lov om gravplasser, kremasjon og gravferd (gravplassloven)"
+  },
+  "havne- og farvannsloven": {
+   "eli": "https://lovdata.no/eli/lov/2019/06/21/70/nor",
+   "tittel": "Lov om havner og farvann (havne- og farvannsloven)"
+  },
+  "helseberedskapsloven": {
+   "eli": "https://lovdata.no/eli/lov/2000/06/23/56/nor",
+   "tittel": "Lov om helsemessig og sosial beredskap (helseberedskapsloven)"
+  },
+  "hol": {
+   "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+   "tittel": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)"
+  },
+  "hundeloven": {
+   "eli": "https://lovdata.no/eli/lov/2003/07/04/74/nor",
+   "tittel": "Lov om forsvarlig hundehold (hundeloven)"
+  },
+  "integreringsloven": {
+   "eli": "https://lovdata.no/eli/lov/2020/11/06/127/nor",
+   "tittel": "Lov om integrering gjennom opplæring, utdanning og arbeid (integreringsloven)"
+  },
+  "jordlova": {
+   "eli": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
+   "tittel": "Lov om jord (jordlova)"
+  },
+  "kommuneloven": {
+   "eli": "https://lovdata.no/eli/lov/2018/06/22/83/nor",
+   "tittel": "Lov om kommuner og fylkeskommuner (kommuneloven)"
+  },
+  "konsesjonsloven": {
+   "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+   "tittel": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)"
+  },
+  "krisesenterlova": {
+   "eli": "https://lovdata.no/eli/lov/2009/06/19/44/nor",
+   "tittel": "Lov om kommunale krisesentertilbod (krisesenterlova)"
+  },
+  "matrikkelforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2009/06/26/864/nor",
+   "tittel": "Forskrift om eiendomsregistrering (matrikkelforskriften)"
+  },
+  "matrikkellova": {
+   "eli": "https://lovdata.no/eli/lov/2005/06/17/101/nor",
+   "tittel": "Lov om eigedomsregistrering (matrikkellova)"
+  },
+  "offentleglova": {
+   "eli": "https://lovdata.no/eli/lov/2006/05/19/16/nor",
+   "tittel": "Lov om rett til innsyn i dokument i offentleg verksemd (offentleglova)"
+  },
+  "opplæringsforskrifta": {
+   "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+   "tittel": "Forskrift om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringsforskrifta)"
+  },
+  "opplæringslova": {
+   "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+   "tittel": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)"
+  },
+  "parkeringsforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2016/03/18/260/nor",
+   "tittel": "Forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)"
+  },
+  "pbl": {
+   "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+   "tittel": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)"
+  },
+  "pbrl": {
+   "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+   "tittel": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)"
+  },
+  "personopplysningsloven": {
+   "eli": "https://lovdata.no/eli/lov/2018/06/15/38/nor",
+   "tittel": "Lov om behandling av personopplysninger (personopplysningsloven)"
+  },
+  "politiloven": {
+   "eli": "https://lovdata.no/eli/lov/1995/08/04/53/nor",
+   "tittel": "Lov om politiet (politiloven)"
+  },
+  "serveringsloven": {
+   "eli": "https://lovdata.no/eli/lov/1997/06/13/55/nor",
+   "tittel": "Lov om serveringsvirksomhet (serveringsloven)"
+  },
+  "sivilbeskyttelsesloven": {
+   "eli": "https://lovdata.no/eli/lov/2010/06/25/45/nor",
+   "tittel": "Lov om sivil beskyttelse og beredskap (sivilbeskyttelsesloven)"
+  },
+  "skogbrukslova": {
+   "eli": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
+   "tittel": "Lov om skogbruk (skogbrukslova)"
+  },
+  "smittevernloven": {
+   "eli": "https://lovdata.no/eli/lov/1994/08/05/55/nor",
+   "tittel": "Lov om vern mot smittsomme sykdommer [smittevernloven]"
+  },
+  "sotjl": {
+   "eli": "https://lovdata.no/eli/lov/2009/12/18/131/nor",
+   "tittel": "Lov om sosiale tjenester i arbeids- og velferdsforvaltningen (sosialtjenesteloven)"
+  },
+  "valgloven": {
+   "eli": "https://lovdata.no/eli/lov/2023/06/16/62/nor",
+   "tittel": "Lov om valg til Stortinget, fylkesting og kommunestyrer (valgloven)"
+  },
+  "vass- og avløpsanleggslova": {
+   "eli": "https://lovdata.no/eli/lov/2025/06/06/26/nor",
+   "tittel": "Lov om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova)"
+  },
+  "veglova": {
+   "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+   "tittel": "Lov om vegar (veglova)"
+  },
+  "vegtrafikkloven": {
+   "eli": "https://lovdata.no/eli/lov/1965/06/18/4/nor",
+   "tittel": "Lov om vegtrafikk (vegtrafikkloven)"
+  },
+  "viltforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2020/04/01/565/nor",
+   "tittel": "Forskrift om skadefelling, dødt vilt og bruk av vilt i oppdrett, forskning og dyrepark (viltforskriften)"
+  },
+  "viltressursloven": {
+   "eli": "https://lovdata.no/eli/lov/2025/06/20/102/nor",
+   "tittel": "Lov om jakt, fangst og felling av vilt mv. (viltressursloven)"
+  }
+ },
+ "uloste": {
+  "forurensningsforskriften": {
+   "sok": "tittel ILIKE Forskrift om begrensning av forurensning%",
+   "treff": []
+  }
+ }
+}

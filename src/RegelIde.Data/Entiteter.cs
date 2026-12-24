@@ -960,6 +960,26 @@ public sealed class TjenesteEntitet
     /// barnehager»). Vises som hull, ikke som data (CLAUDE.md §8).</summary>
     public List<string> KjenteHull { get; set; } = [];
 
+    /// <summary>[Ny, kommunale mastertjenester 2026-12-24, docs/41 §3] Er tjenesten lovpålagt? true for en plikt, false for en kompetanse
+    /// eller en tilleggstype (kommunens eget tilbud). NULL = ikke vurdert (alle eldre rader).</summary>
+    public bool? Lovpalagt { get; set; }
+
+    /// <summary>[Ny, docs/41 §3] plikt | kompetanse | tillegg (CHECK). Skiller «loven pålegger kommunen» fra «loven lar kommunen» og «ikke i loven».</summary>
+    public string? Pliktart { get; set; }
+
+    /// <summary>[Ny, docs/41 §3] Bare på master: hvor mye tjenesten kan variere mellom kommunene. nasjonalt_lik | lokalt_skjonn |
+    /// lokal_forskrift_mulig | lokal_forskrift_pakrevd (CHECK). Formål og resultat er de samme; det er vilkårene som varierer.</summary>
+    public string? LokalVariasjonNiva { get; set; }
+
+    /// <summary>[Ny, docs/41 §3] Bare på master: hjemmelen for en lokal forskrift, i klartekst («forurensningsloven § 30 og § 34»).</summary>
+    public string? LokalForskriftHjemmel { get; set; }
+
+    /// <summary>[Ny, docs/41 §3] De ytre listene tjenesten står i (KS, Digdir, FKB …), som koder fra fasiten. Bare til sammenligning.</summary>
+    public List<string> YtreLister { get; set; } = [];
+
+    /// <summary>[Ny, docs/41 §3] Merknader fra fasiten, for eksempel «gjelder ikke alle kommuner» (docs/17 §11: bare som merknad).</summary>
+    public List<string> Merknader { get; set; } = [];
+
     public required string Tittel { get; set; }
     public string? Beskrivelse { get; set; }
     public string? KompetentMyndighet { get; set; }

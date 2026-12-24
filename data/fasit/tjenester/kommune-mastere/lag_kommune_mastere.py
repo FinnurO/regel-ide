@@ -1,0 +1,530 @@
+"""Lager fasitfila data/fasit/tjenester/kommune-mastere.json fra forarbeidet og rettelsene.
+
+  python data/fasit/tjenester/kommune-mastere/lag_kommune_mastere.py [--db regelide_test]
+
+Kilder (alle i repoet):
+- forarbeid/kandidater.json: 197 kandidater (forarbeidet 2026-12-24, notat.md), med formål, resultat, hjemmeltekst, art og lokal variasjon;
+- forarbeid/tilleggstjenester.json: tilleggstypene;
+- forarbeid/lover.json: lovnavn → ELI (slaa_opp_lover.py);
+- forarbeid/noder.json: hvilke eId-er som finnes som node i korpuset (skrives på nytt med --db, ellers lest som den er);
+- data/fasit/skjema/forarbeid/kommune_tjeneste/eiere.json og data/fasit/skjema/kommune_tjeneste/regler.json: skjemaene, klyngene og reglene
+  per handling;
+- rettelser.json: juristrundens rettelser, per master-id (felt som overstyres) og per delt klynge. Fila er tom til juristen har svart.
+
+Fila som lages, er fasiten. Den rettes ved å endre forarbeidet eller rettelsene og kjøre skriptet på nytt; importen
+(POST /api/kommunetjenester/mastere) er idempotent. Ingen KI. Hjemmelteksten tolkes mekanisk (hjemmeltekst.py); en del som ikke kan tolkes,
+eller en eId som ikke finnes som node, står som uløst og blir et synlig hull i importen (CLAUDE.md §8).
+"""
+import argparse
+import collections
+import json
+import os
+import re
+import subprocess
+from pathlib import Path
+
+from hjemmeltekst import tolk
+from tildeling import bygg_indeks, tildel
+
+MAPPE = Path(__file__).resolve().parent
+ROT = MAPPE.parents[3]
+FORARBEID = MAPPE / "forarbeid"
+SKJEMA = ROT / "data" / "fasit" / "skjema"
+UT = MAPPE.parent / "kommune-mastere.json"
+FASITFIL = "kommune-mastere.json"
+
+# De eksisterende masterne (docs/17 §12) som kandidatene gjenbruker, per tittel i kandidatlista → fil:id. Masteren oppdateres, ikke dupliseres.
+GJENBRUK = {
+    "Barnehageplass": "barnehageloven.json:t01",
+    "Søskenmoderasjon": "barnehageloven.json:t02",
+    "Redusert foreldrebetaling ved lav inntekt": "barnehageloven.json:t03",
+    "Gratis kjernetid": "barnehageloven.json:t04",
+    "Spesialpedagogisk hjelp": "barnehageloven.json:t05",
+    "Individuelt tilrettelagt barnehagetilbud": "barnehageloven.json:t06",
+    "Tegnspråkopplæring": "barnehageloven.json:t07",
+    "Etableringsgodkjenning av privat barnehage": "barnehageloven.json:t08",
+    "Godkjenning av barnehagedriften": "barnehageloven.json:t09",
+    "Tilskudd til private barnehager": "barnehageloven.json:t10",
+    "Dispensasjon fra utdannings- og norskkravet": "barnehageloven.json:t11",
+    "Dispensasjon fra pedagognormen": "barnehageloven.json:t12",
+    "Dispensasjon fra grunnbemanningen": "barnehageloven.json:t13",
+    "Kommunens tilsyn med barnehager": "barnehageloven.json:t14",
+    "Avlastning": "sykt-barn.json:avlastning",
+    "Omsorgsstønad": "sykt-barn.json:omsorgsstonad",
+    "Brukerstyrt personlig assistanse (BPA)": "sykt-barn.json:bpa",
+    "Barnekoordinator": "sykt-barn.json:barnekoordinator",
+    "Individuell plan": "sykt-barn.json:individuell-plan",
+}
+
+ROLLE_TIL_TYPE = {"tjenesteyting": "ytelse", "myndighetsutovelse": "myndighetsutovelse", "melding": "myndighetsutovelse",
+                  "tilsyn": "myndighetsutovelse"}
+
+NIVAETIKETT = {
+    "nasjonalt_lik": "lik i hele landet",
+    "lokalt_skjonn": "lokalt skjønn",
+    "lokal_forskrift_mulig": "kan ha lokal forskrift",
+    "lokal_forskrift_pakrevd": "skal ha lokal forskrift",
+}
+
+# ---------------------------------------------------------------- Delte klynger: fordeling per skjemanavn --------------------------------
+# «forste»: den første regelen som treffer, gjelder (en regel med tom liste betyr ikke tildelt, med grunnen). «alle»: alle regler som treffer,
+# gir hver sin master (et samleskjema for flere tjenester kobles som handling til hver av dem). «utelat» sjekkes først.
+DELTE = {
+    "k:barnehage-redusert-betaling": {
+        "modus": "forste",
+        "utelat": r"refusjon|oppgjørsskjema|private barnehager",
+        "utelat_grunn": "Oppgjør og refusjon til private barnehager, ikke søknad fra foreldrene.",
+        "regler": [
+            {"navn": r"kulturskol|kulturskule|friplass", "mastere": ["skole-kulturskole"]},
+            {"navn": r"\bsfo\b|skolefritid", "mastere": ["skole-sfo-betaling"]},
+            {"navn": r"(?=.*kjernetid)(?=.*(redus|reduksjon|betaling))", "mastere": ["bhg-redusert-betaling", "bhg-gratis-kjernetid"]},
+            {"navn": r"kjernetid", "mastere": ["bhg-gratis-kjernetid"]},
+            {"navn": r"redus|reduksjon", "mastere": ["bhg-redusert-betaling"]},
+        ],
+    },
+    "k:barnehage-godkjenning": {
+        "modus": "forste",
+        "utelat": None,
+        "regler": [
+            {"navn": r"skole|skule|sfo|skolefritid|helsegodkjenning|trinn", "mastere": ["mhv-skole-bhg"]},
+            {"navn": r"familiebarnehage|driftsgodkjenning|barnehagedrift", "mastere": ["bhg-driftsgodkjenning"]},
+            {"navn": r"etablering|utvidelse|tilleggslokale", "mastere": ["bhg-etablering"]},
+            {"navn": r"godkjenning", "mastere": ["bhg-etablering", "bhg-driftsgodkjenning"]},
+        ],
+    },
+    "k:barnehage-dispensasjon": {
+        "modus": "forste",
+        "utelat": None,
+        "regler": [
+            {"navn": r"(?=.*utdanning)(?=.*(minimumsnorm|norm))", "mastere": ["bhg-disp-utdanning", "bhg-disp-pedagognorm"]},
+            {"navn": r"norm (for|om|frå|fra) pedagogisk|pedagognorm|forskrift om pedagogisk bemanning|midlertidig dispensasjon fra norm for ped",
+             "mastere": ["bhg-disp-pedagognorm"]},
+            {"navn": r"grunnbemanning|norm (for|om) bemanning|bemanningsnorm", "mastere": ["bhg-disp-grunnbemanning"]},
+            {"navn": r"utdanning|norsk|krav til personale", "mastere": ["bhg-disp-utdanning"]},
+            {"navn": r"dispensasjon", "mastere": ["bhg-disp-utdanning", "bhg-disp-pedagognorm", "bhg-disp-grunnbemanning"]},
+        ],
+    },
+    "k:skole-spesialundervisning-ppt": {
+        "modus": "forste",
+        "utelat": None,
+        "regler": [
+            {"navn": r"voksen|vaksen", "mastere": ["skole-voksne"]},
+            {"navn": r"ppt|pp-tjenest|pp-tenest|pedagogisk.psykologisk|pedagogisk rapport", "mastere": ["skole-ppt"]},
+            {"navn": r"spesialundervisning|individuel+t? tilrettelagt|\bito\b|særskilt tilrettelagt", "mastere": ["skole-ito"]},
+        ],
+    },
+    "k:hjemmetjenester": {
+        "modus": "forste",
+        "utelat": r"idrett",
+        "utelat_grunn": "Ikke en helse- og omsorgstjeneste.",
+        "regler": [
+            {"navn": r"hjelpemid", "mastere": ["ho-hjelpemidler"]},
+            {"navn": r"rehabilitering|ergoterapi|fysioterapi", "mastere": ["ho-rehab"]},
+            {"navn": r"matombring|praktisk bistand", "mastere": ["ho-praktisk-bistand"]},
+            {"navn": r"omsorgs|hjemmetjenest|heimeteneste", "mastere": ["ho-hjemmesykepleie", "ho-praktisk-bistand"]},
+        ],
+    },
+    "k:helse-omsorgstjenester": {
+        "modus": "forste",
+        "utelat": r"bekymring|tilbakemelding|etikk|adgangskort|vikar|bustad|fullmakt",
+        "utelat_grunn": "Melding, tilbakemelding eller administrativt skjema, ikke en søknad om tjenesten.",
+        "regler": [
+            {"navn": r"psykisk|rus", "mastere": ["ho-psykisk-rus"]},
+            {"navn": r"helse|omsorg|pleie", "mastere": ["ho-hjemmesykepleie", "ho-praktisk-bistand"]},
+        ],
+    },
+    "k:sykehjem": {
+        "modus": "forste",
+        "utelat": r"høring|innspill|student|gåve|ikke i drift",
+        "utelat_grunn": "Høring, innspill eller annet enn en søknad om plass.",
+        "regler": [
+            {"navn": r"langtid|heldøgn|institusjonsplass|bustad", "mastere": ["ho-langtid"]},
+        ],
+    },
+    "k:fysio-ergo-logoped": {
+        "modus": "forste",
+        "utelat": r"frisk|logoped|ernæring",
+        "utelat_grunn": "Frisklivssentral, logoped eller ernæringsfysiolog har ingen egen master i lista.",
+        "regler": [
+            {"navn": r"(?=.*fysio)(?=.*ergo)", "mastere": ["ho-fysio", "ho-ergo"]},
+            {"navn": r"fysio", "mastere": ["ho-fysio"]},
+            {"navn": r"ergo", "mastere": ["ho-ergo"]},
+        ],
+    },
+    "k:individuell-plan-koordinator": {
+        "modus": "alle",
+        "utelat": r"kreftkoordinator|rapporteringsskjema|tilleggsfunksjon",
+        "utelat_grunn": "Kreftkoordinator, rapportering eller ansattes funksjon, ikke søknad om tjenesten.",
+        "regler": [
+            {"navn": r"barnekoordinator|barnekordinator", "mastere": ["ho-barnekoordinator"]},
+            {"navn": r"(?<!barne)koordinator", "mastere": ["ho-koordinator"]},
+            {"navn": r"individuel+e? plan|\(ip\)", "mastere": ["ho-ip"]},
+        ],
+    },
+    "k:helsestasjon": {
+        "modus": "forste",
+        "utelat": r"legar|permisjon|pleiepenger|fri i forbindelse|yrkesvaksin|samarbeidsavtale|rekvisisjon|fastlege|tilsette|amming",
+        "utelat_grunn": "Skjema for ansatte, samarbeidspartnere eller andre ordninger, ikke for innbyggeren.",
+        "regler": [
+            {"navn": r"vaksin|covid|korona", "mastere": ["ho-vaksine"]},
+            {"navn": r"jordmor|svangerskap", "mastere": ["ho-svangerskap"]},
+            {"navn": r"helsestasjon|helseopplys|cos-p", "mastere": ["ho-helsestasjon"]},
+        ],
+    },
+    "k:legevakt-lege": {
+        "modus": "forste",
+        "utelat": r"timeliste|kompensasjon|etableringstilskudd|sykeforsikring|vernerunde|beredskapsgodtgjørelse|helseattest|hc-kort|legeerklæring",
+        "utelat_grunn": "Skjema for fastleger og legekontor, eller legeerklæring til en annen sak.",
+        "regler": [
+            {"navn": r"fastlege", "mastere": ["ho-fastlege"]},
+            {"navn": r"legevakt", "mastere": ["ho-legevakt"]},
+        ],
+    },
+    "k:serverings-og-skjenkebevilling": {
+        "modus": "alle",
+        "utelat": None,
+        "regler": [
+            {"navn": r"servering", "mastere": ["serv-bevilling"]},
+            {"navn": r"skjenk", "mastere": ["alk-skjenk"]},
+            {"navn": r"salg|sals", "mastere": ["alk-salg"]},
+        ],
+    },
+    "k:skjenkebevilling-enkelt-anledning-ambulerende": {
+        "modus": "alle",
+        "utelat": None,
+        "regler": [
+            {"navn": r"enkelt|einskild|bestemt anledning|enkelth|periode|lukket selskap|åpent arrangement", "mastere": ["alk-enkelt"]},
+            {"navn": r"ambuler", "mastere": ["alk-ambulerende"]},
+        ],
+    },
+    "k:kunnskapsprove-etablererprove": {
+        "modus": "alle",
+        "utelat": None,
+        "regler": [
+            {"navn": r"kunnskapspr", "mastere": ["alk-kunnskapsprove"]},
+            {"navn": r"etabler[ae]r", "mastere": ["serv-etablererprove"]},
+        ],
+    },
+    "k:landbruk-tilskudd": {
+        "modus": "forste",
+        "utelat": r"arbeidsmiljø|medarbeid|elevers|barns",
+        "utelat_grunn": "Ikke et landbruksskjema.",
+        "regler": [
+            {"navn": r"smil|spesielle miljøtiltak", "mastere": ["lb-smil"]},
+            {"navn": r"drenering", "mastere": ["lb-drenering"]},
+            {"navn": r"sykdom|sjukdom|sykdomsavløsning", "mastere": ["lb-avlosning"]},
+            {"navn": r"produksjonstilsk|produksjonstilskot", "mastere": ["lb-produksjonstilskudd"]},
+            {"navn": r"skog|nmsk", "mastere": ["lb-nmsk"]},
+            {"navn": r"regionalt miljø|\brmp\b|tidligpensjon|produksjonssvikt", "mastere": [],
+             "grunn": "Statlig ordning (statsforvalteren eller Landbruksdirektoratet), ikke en kommunal master i lista."},
+            {"navn": r".", "mastere": [], "grunn": "Kommunalt landbruksfond eller annet lokalt tilskudd; ikke en lovpålagt master."},
+        ],
+    },
+    "k:gravplass": {
+        "modus": "forste",
+        "utelat": r"stellavtale|søk på gravplass|gravminne|kremasjon",
+        "utelat_grunn": "Stell, søk eller gravminne, ikke gravlegging eller feste.",
+        "regler": [
+            {"navn": r"feste|sletting", "mastere": ["gravfeste"]},
+            {"navn": r"grav", "mastere": ["gravlegging"]},
+        ],
+    },
+}
+
+# ---------------------------------------------------------------- Tilleggstyper --------------------------------------------------------
+# Navnebaserte typer innenfor tilskuddsklyngene (samme rekkefølge og mønstre som forarbeidet, bygg_mst.py), og hele klynger som er egne typer.
+TILLEGG_KLYNGER = ["k:kultur-tilskudd", "k:tilskudd-annet", "k:naeringsfond"]
+TILLEGG_UTELAT = {
+    "navn": r"bustønad|bostøtte|husbanken|tilpassing, utgreiing|skogfond|beiteområd|skog|viltfond|skuddpremie",
+    "grunn": "Statlig ordning formidlet av kommunen, eller viltfond (lovhjemlet i viltressursloven § 9). Feilplassert i en tilskuddsklynge; "
+             "ikke en tilleggstjeneste og ikke tildelt en master.",
+}
+TILLEGG_NAVN = [
+    ("tl-legat", "Legat", r"legat|minnefond|fond kraftkontrakten|musikkfond"),
+    ("tl-rekruttering", "Rekrutterings- og bosettingsstipend", r"student|innflytter|lærling|sykepleier|bachelor|helse og sosialfag|kompetansetillegg"),
+    ("tl-barn-unge", "Forebyggende og inkluderende tiltak for barn og unge",
+     r"inkludering|sosiale entrepren|funksjonsnedsett|barne- og ungdom|barn og unge|rusforebygg|alkoholavgift|sommerjobb|ung jobb|ung i "),
+    ("tl-miljo-fiske", "Miljø-, fiske- og kalkingstilskudd", r"kalking|fisk og vilt|fiskefond|miljøtiltak i skog"),
+    ("tl-portaler", "Generelle tilskuddsordninger og prosjektmidler",
+     r"tilskuddsordning|tilskuddsportal|kommunalt tilskudd|tilskudd og erstatning|prosjekt|rapport|formannskapet|utviklingsfond|støtteregister"),
+    ("tl-beredskap", "Beredskaps- og hjertestartertilskudd", r"hjertestarter|nødstraum|aggregat"),
+    ("tl-kulturstipend", "Kulturstipend",
+     r"kulturstipend|kunstnarstipend|kunstnerstipend|stipend til unge talent|utviklingsstipend|ungdomsstipend til kultur|artist in residence|kultur- og idrettsstipend"),
+    ("tl-idrettsstipend", "Idrettsstipend", r"idrettsstipend|idrettstipend|rekrutteringsstipend"),
+    ("tl-utdanningsstipend", "Utdanningsstipend", r"utdanningsstipend|støtte til utdanning|utdanningstilskot|undervisningsformål|stipendordning"),
+    ("tl-fritidskasse", "Fritidskasse og kontingentstøtte",
+     r"fritidskort|fritidskass|kontingentkass|kontantkass|fritidsstøtte|fritidsstipend|fritidsfond|aktive? (opplevelse|på dagtid)"),
+    ("tl-arrangement", "Arrangementstilskudd og underskuddsgaranti", r"arrangement|underskuddsgaranti|17\. mai|jubileet|event"),
+    ("tl-integrering", "Integreringstilskudd til frivillige", r"integrering|innvandrarorganisasjon"),
+    ("tl-ungdomsmidler", "Ungdomsmidler", r"ungdomsmid|ungdomstiltak|ungdomsråd|ungdomsarrangement|ungdommen"),
+    ("tl-seniormidler", "Seniormidler", r"senior"),
+    ("tl-folkehelsemidler", "Folkehelsemidler", r"folkehelse"),
+    ("tl-helse-velferd", "Helse- og velferdstilskudd til frivillige", r"helse- og (sosial|velferd)|humanitær|bistandsbehov|stort hjelpebehov"),
+    ("tl-naermiljo", "Nærmiljø- og grendetilskudd", r"nærmiljø|grende|lokalsamfunn|bydelshus|velforening"),
+    ("tl-idrett", "Idrettstilskudd og anleggsstøtte", r"idrett|skiløyp|anlegg|spillemid"),
+    ("tl-kulturmidler", "Kulturmidler og driftstilskudd til lag og foreninger",
+     r"kultur|drifts?tilsk|driftstilskot|lag og (forening|organisasjon)|frivillig|aktivitetsmid|aktivitetstilsk|stimuleringstilsk|starttilsk|oppstart av nytt lag|spaserstokken"),
+    ("tl-naeringsfond", "Næringsfond og næringstilskudd", r"næring|bedrift|etablerer|gründer|lån og tilskudd"),
+    ("tl-private-veier", "Tilskudd til private veier og brøyting", r"private ve|privat veg|brøyting|vegbygging"),
+    ("tl-kulturpris", "Kulturpris og andre priser", r"pris|årets|kandidat"),
+    ("tl-digitalisering", "Digitaliserings- og kompetansemidler", r"digitalisering|kompetanse"),
+]
+TILLEGG_REST = ("tl-andre-tilskudd", "Andre lokale tilskudd")
+# Hele klynger som er en tilleggstype (ikke lovpålagt). Grunnen står i merknaden.
+TILLEGG_HELE = [
+    ("tl-kulturpris", ["k:kulturpris-forslag"], None),
+    ("tl-spillemidler", ["k:spillemidler"], ("Spillemidler til idrettsanlegg og nærmiljøanlegg",
+        "Statlig ordning (Kultur- og likestillingsdepartementet); kommunen prioriterer søknadene, men tilskuddet er ikke en kommunal plikt.")),
+    ("tl-ledsagerbevis", ["k:ledsagerbevis"], ("Ledsagerbevis", "Frivillig nasjonal ordning anbefalt av Helsedirektoratet; ingen lovplikt.")),
+    ("tl-leie-lokaler", ["k:leie-lokaler-anlegg", "t:treningstide"], ("Leie av kommunale lokaler og anlegg", "Privatrettslig utleie.")),
+    ("tl-pamelding", ["k:pamelding-arrangement"], ("Påmelding til kurs og arrangementer", "Frivillige tilbud.")),
+    ("tl-felling-traer", ["k:felling-traer-kommunal-grunn"], ("Felling av trær på kommunal grunn", "Kommunen som grunneier, ikke myndighet.")),
+    ("tl-torg", ["k:torg-salgsplass"], ("Salgsplass og torgplass", "Kommunen som grunneier; eventuelt politivedtekt.")),
+    ("tl-frivillighet", ["k:frivillighet-registrering"], ("Frivilligsentral og frivillighetsregister", "Frivillig tilbud.")),
+    ("tl-tt-kort", ["k:tt-kort"], ("TT-kort (tilrettelagt transport)", "Fylkeskommunal ordning; kommunen behandler ofte søknaden.")),
+    ("tl-utleie-bosetting", ["k:bosetting-flyktninger"], ("Utleie av private boliger til bosetting",
+        "Avtalebasert; bosettingen skjer etter avtale med IMDi.")),
+    ("tl-familiens-hus", ["k:familie-henvendelse"], ("Familiens hus og lavterskeltilbud til familier",
+        "Lavterskeltilbud; delvis dekket av helsestasjon og barnevern.")),
+    ("tl-fiske", ["k:fiske"], ("Fiskekort", "Kommunen som grunneier.")),
+    ("tl-tomt", ["t:tildeling-tomt"], ("Tildeling av kommunal tomt", "Kommunen som grunneier.")),
+]
+# Klynger som ikke er tjenester i det hele tatt (telles og vises, men får ingen type).
+IKKE_TJENESTE = {
+    "k:kontaktskjema": "Generell henvendelse.", "k:skole-generell": "Administrative skoleskjema (samtykker, elevinformasjon).",
+    "k:feilmelding-tips": "Melding om feil og tips (drift og vedlikehold).", "k:testskjema": "Testskjema.",
+    "k:samleside-skjema": "Samleside for skjema (informasjon).", "k:skatteattest": "Statlig etter 2020 (Skatteetaten).",
+    "k:alkohol-bevilling-generell": "Uspesifisert bevilling; dekkes av bevillingsmasterne, men navnet sier ikke hvilken.",
+    "k:tobakk-registrering": "Registrering hos Helsedirektoratet; kommunen fører tilsyn.",
+    "t:solarie": "Meldeplikt til DSA, ikke kommunen.", "t:solarievirksomhete": "Meldeplikt til DSA, ikke kommunen.",
+    "t:skjote": "Privatrettslig dokument.", "t:skoyte": "Privatrettslig dokument.", "t:jordleieavtale": "Privatrettslig avtale.",
+    "t:avtale-jord-leie": "Privatrettslig avtale.", "t:betalingsavtale": "Administrativt.", "t:samtykkeerklaering": "Vedlegg.",
+    "t:edialog": "Kanal, ikke tjeneste.", "t:bestille-endre-tilgange": "Internt.", "t:tilgjengelegheitserklaering": "Informasjon.",
+    "t:autorisasjon-helsepersonell-lisens-privat-virksomhet": "Rekruttering og beredskap.", "t:helsepersonell": "Rekruttering og beredskap.",
+}
+
+
+def kildenokkel(eli):
+    m = re.search(r"/eli/(lov|forskrift)/(\d{4})/(\d{2})/(\d{2})/([^/]+)/nor", eli)
+    return f"{m.group(1)}-{m.group(2)}-{m.group(3)}-{m.group(4)}-{m.group(5)}" if m else eli
+
+
+def q(db, sql):
+    env = dict(os.environ, MSYS_NO_PATHCONV="1")
+    innpakket = f"set default_transaction_read_only=on; begin read only; select coalesce(json_agg(t),'[]'::json) from ({sql}) t; commit;"
+    r = subprocess.run(["podman", "exec", "-i", "regel-ide-postgres-1", "psql", "-U", "postgres", "-d", db, "-At", "-v", "ON_ERROR_STOP=1"],
+                       input=innpakket.encode("utf-8"), capture_output=True, env=env, check=True)
+    return json.loads("\n".join(l for l in r.stdout.decode("utf-8").splitlines() if l.strip() not in ("SET", "BEGIN", "COMMIT")))
+
+
+def lit(s):
+    return "'" + s.replace("'", "''") + "'"
+
+
+def tolk_hjemler(tekst, lover, noder, kilder):
+    """Gir (hjemler, uloste). hjemler = [{kilde, eid}] som finnes som node; uloste = tekst med grunn."""
+    deler, uloste = tolk(tekst)
+    hjemler, ul = [], [f"«{u}»: kan ikke tolkes til en paragraf" for u in uloste]
+    for navn, eid in deler:
+        lov = lover.get(navn)
+        if lov is None:
+            ul.append(f"{navn} {eid}: loven er ikke funnet i korpuset")
+            continue
+        full = f"{lov['eli']}/{eid}"
+        if noder is not None and full not in noder:
+            ul.append(f"{navn} {eid}: finnes ikke som node i korpuset")
+            continue
+        nokkel = kildenokkel(lov["eli"])
+        kilder[nokkel] = lov["eli"]
+        h = {"kilde": nokkel, "eid": eid}
+        if h not in hjemler:
+            hjemler.append(h)
+    return hjemler, ul
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--db", help="kopi av basen for kontroll av nodene (bare SELECT); uten den leses forarbeid/noder.json")
+    a = ap.parse_args()
+
+    kand = json.loads((FORARBEID / "kandidater.json").read_text(encoding="utf-8"))
+    lover = json.loads((FORARBEID / "lover.json").read_text(encoding="utf-8"))["lover"]
+    rettelser_sti = MAPPE / "rettelser.json"
+    rettelser = json.loads(rettelser_sti.read_text(encoding="utf-8")) if rettelser_sti.exists() else {}
+
+    # Nodene: alle eId-er hjemmeltekstene kan peke på.
+    kandidat_eider = set()
+    for k in kand["kandidater"]:
+        for t in (k["hjemmel"], k["lokal_variasjon"]["hjemmel_lokal_forskrift"]):
+            for navn, eid in tolk(t)[0]:
+                if navn in lover:
+                    kandidat_eider.add(f"{lover[navn]['eli']}/{eid}")
+    nodefil = FORARBEID / "noder.json"
+    if a.db:
+        rader = q(a.db, "select eid from rettskilde_noder where entitetsstatus='gjeldende' and eid in (" + ",".join(lit(e) for e in sorted(kandidat_eider)) + ")")
+        noder = {r["eid"] for r in rader}
+        nodefil.write_text(json.dumps({"beskrivelse": "eId-ene hjemmeltekstene peker på, og om de finnes som gjeldende node i korpuset (lag_kommune_mastere.py --db).",
+                                       "db": a.db, "finnes": sorted(noder), "mangler": sorted(kandidat_eider - noder)},
+                                      ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    else:
+        noder = set(json.loads(nodefil.read_text(encoding="utf-8"))["finnes"]) if nodefil.exists() else None
+
+    kilder = {}
+    mastere, ikke_mastere = [], []
+    for k in kand["kandidater"]:
+        mid = k["id"].removeprefix("mst:kommune:")
+        r = rettelser.get("mastere", {}).get(mid, {})
+        if r.get("fjern"):
+            continue
+        k = {**k, **{f: v for f, v in r.items() if f in ("navn", "formal", "resultat", "hjemmel", "art", "rolle", "malgruppe", "merknad", "omrade")}}
+        lv = {**k["lokal_variasjon"], **r.get("lokal_variasjon", {})}
+        hjemler, uloste = tolk_hjemler(k["hjemmel"], lover, noder, kilder)
+        lf_hjemler, lf_uloste = tolk_hjemler(lv.get("hjemmel_lokal_forskrift"), lover, noder, kilder)
+        merknader = [x for x in [k.get("merknad")] if x] + r.get("merknader", [])
+        if k["art"] in ("intern", "aktorplikt"):
+            ikke_mastere.append({"id": mid, "tittel": k["navn"], "pliktart": k["art"], "omrade": k["omrade"], "hjemmel_tekst": k["hjemmel"],
+                                 "grunn": "Intern plikt uten innbyggertjeneste." if k["art"] == "intern"
+                                 else "Plikt alle offentlige organer har; ikke en egen kommunemaster."})
+            continue
+        mastere.append({
+            "id": mid,
+            "tittel": k["navn"],
+            "gjenbruk": GJENBRUK.get(k.get("eksisterende_master") or ""),
+            "omrade": k["omrade"],
+            "pliktart": k["art"],
+            "lovpalagt": k["art"] == "plikt",
+            "rolle": k["rolle"],
+            "type": ROLLE_TIL_TYPE.get(k["rolle"]),
+            "formal": k["formal"],
+            "resultat": k["resultat"],
+            "malgruppe": [k["malgruppe"]] if k.get("malgruppe") else [],
+            "hjemmel_tekst": k["hjemmel"],
+            "hjemler": hjemler,
+            "hjemler_uloste": uloste,
+            "lokal_variasjon": {
+                "niva": lv["niva"],
+                "etikett": NIVAETIKETT[lv["niva"]],
+                "hjemmel_lokal_forskrift": lv.get("hjemmel_lokal_forskrift"),
+                "hjemler_lokal_forskrift": lf_hjemler,
+                "hjemler_lokal_forskrift_uloste": lf_uloste,
+                "lokalt_skjonn": lv.get("lokalt_skjonn"),
+            },
+            "klynger": [x["klynge"] for x in k["skjemaklynger"]],
+            "ytre_lister": k["ytre_lister"],
+            "ytre_navn": k["ytre_navn"],
+            "merknader": merknader,
+        })
+    master_ider = {m["id"] for m in mastere}
+    for k, d in DELTE.items():
+        for rg in d["regler"]:
+            for m in rg["mastere"]:
+                assert m in master_ider, f"{k}: ukjent master {m}"
+    delte = {**DELTE, **rettelser.get("delte_klynger", {})}
+
+    # Tilleggstypene.
+    tillegg = []
+    for tid, tittel, rx in TILLEGG_NAVN:
+        hele = next((h for h in TILLEGG_HELE if h[0] == tid), None)
+        tillegg.append({"id": tid, "tittel": tittel, "lovpalagt": False, "merke": "ikke lovpålagt", "navn": rx,
+                        "hele_klynger": hele[1] if hele else [], "merknader": []})
+    tillegg.append({"id": TILLEGG_REST[0], "tittel": TILLEGG_REST[1], "lovpalagt": False, "merke": "ikke lovpålagt", "navn": None,
+                    "hele_klynger": [], "merknader": ["Restgruppe: tilskudd i tilskuddsklyngene som ingen av de andre typene passer."]})
+    for tid, klynger, meta in TILLEGG_HELE:
+        if meta is None:
+            continue
+        tillegg.append({"id": tid, "tittel": meta[0], "lovpalagt": False, "merke": "ikke lovpålagt", "navn": None, "hele_klynger": klynger,
+                        "merknader": [meta[1]]})
+
+    # Handlinger der juristagenten har gitt en annen ansvarlig enn kommunen (regler per handling i regellaget, docs/40 §9).
+    regler = json.loads((SKJEMA / "kommune_tjeneste" / "regler.json").read_text(encoding="utf-8"))["regler"]
+    utelat_h = {}
+    for rg in regler:
+        if rg.get("handlinger") and rg.get("ansvarlig") not in (None, "utgiver", "kommunen"):
+            for h in rg["handlinger"]:
+                utelat_h[h] = f"Juristagenten: ansvarlig er {rg['ansvarlig']}, ikke kommunen (regel {rg['id']})."
+
+    fasit = {
+        "beskrivelse": "Lovpålagte kommunale mastertjenester og kommunenes tilleggstyper (docs/41). Masteren gjelder hele gruppen «kommunene» "
+                       "(gjelder_forvaltningsniva = kommune). En kommune får egen instans bare der den har skjema, lokal forskrift eller et "
+                       "registrert avvik. Lovpålagte tjenester har i prinsippet likt formål og resultat; det er vilkårene som varierer lokalt.",
+        "generert_av": "data/fasit/tjenester/kommune-mastere/lag_kommune_mastere.py (ikke rediger fila for hånd: rett forarbeidet eller rettelser.json og kjør skriptet)",
+        "annotert_av": "KI-agent (Claude) 2026-12-24, fra forarbeidet (forarbeid/notat.md). Hjemlene er lest i korpuset. Importeres som "
+                       "«maskinelt_foreslatt», aldri som godkjent; juristrundens rettelser legges i rettelser.json.",
+        "kornethetsregel": kand["kornethetsregel"],
+        "format": {
+            "mastere": "Én rad per master. gjenbruk = <fil>:<id> for en master som finnes fra før (den oppdateres med feltene her, ikke "
+                       "hjemlene, som eies av den fila). pliktart: plikt (lovpålagt) eller kompetanse (kommunen velger om den har ordningen). "
+                       "lokal_variasjon.niva: nasjonalt_lik, lokalt_skjonn, lokal_forskrift_mulig, lokal_forskrift_pakrevd. hjemler: {kilde, eid} "
+                       "som finnes som node; hjemler_uloste: tekst som ikke kunne tolkes eller ikke finnes, vises som hull.",
+            "tilleggstyper": "Kommunenes egne tilbud, gruppert på tvers av kommunene og merket «ikke lovpålagt». navn = mønster på skjemanavnet "
+                             "innenfor tilskuddsklyngene; hele_klynger = klynger der alle skjema er typen.",
+            "skjemaregler": "Hvordan et skjema tildeles en master eller en type (tildeling.py og Kommunemastere.cs, samme regel). Mønstrene er "
+                            "regulære uttrykk uten skille mellom store og små bokstaver.",
+            "presisjon": "Id-en i data/fasit/presisjon.json. Importen kobler skjemaene direkte bare når målingen er minst 0,9 med nedre "
+                         "Wilson-grense minst 0,8; ellers blir koblingene forslag i handling_masterforslag.",
+        },
+        "presisjon": "kommunemaster-skjemakobling",
+        "kilder": dict(sorted(kilder.items())),
+        "mastere": mastere,
+        "tilleggstyper": tillegg,
+        "skjemaregler": {
+            "delte_klynger": delte,
+            "tillegg_klynger": TILLEGG_KLYNGER + sorted({k for t in tillegg for k in []}),
+            "tillegg_utelat": TILLEGG_UTELAT,
+            "tillegg_rest": TILLEGG_REST[0],
+            "ikke_tjeneste_klynger": IKKE_TJENESTE,
+            "utelat_handlinger": dict(sorted(utelat_h.items())),
+        },
+        "ikke_mastere": ikke_mastere,
+    }
+
+    # Tilskuddsklyngene fra forarbeidet: også t:-klynger med juristens art «tilskudd» som ingen master bruker.
+    arter = collections.defaultdict(set)
+    for rg in regler:
+        if "-lenke-" in rg["id"]:
+            continue
+        for k in rg.get("klynger") or []:
+            arter[k].add(rg.get("art"))
+    brukt = {k for m in mastere for k in m["klynger"]} | {k for t in tillegg for k in t["hele_klynger"]} | set(IKKE_TJENESTE)
+    eiere = json.loads((SKJEMA / "forarbeid" / "kommune_tjeneste" / "eiere.json").read_text(encoding="utf-8"))
+    t_klynger = sorted({s["klynge_id"] for s in eiere["skjema"] if s["klynge_id"].startswith("t:") and s["klynge_id"] not in brukt
+                        and arter.get(s["klynge_id"]) == {"tilskudd"}})
+    fasit["skjemaregler"]["tillegg_klynger"] = TILLEGG_KLYNGER + t_klynger
+
+    # Tellingen: tildelingen av alle skjemaene.
+    indeks = bygg_indeks(fasit)
+    per_mal = collections.defaultdict(lambda: {"skjema": 0, "kommuner": set()})
+    ikke = collections.Counter()
+    for s in eiere["skjema"]:
+        mal, regel, grunn = tildel(indeks, s["handling_id"], s["navn"], s["klynge_id"])
+        for m in mal:
+            per_mal[m]["skjema"] += 1
+            per_mal[m]["kommuner"].add(s["aktor_id"])
+        if not mal:
+            ikke["ikke_tjeneste" if s["klynge_id"] in IKKE_TJENESTE else ("utelatt" if regel else "ikke_tildelt")] += 1
+    for m in mastere + tillegg:
+        m["skjema"] = per_mal[m["id"]]["skjema"]
+        m["kommuner_med_skjema"] = len(per_mal[m["id"]]["kommuner"])
+    lovp = [m for m in mastere if m["lovpalagt"]]
+    fasit["teller"] = {
+        "kandidater": len(kand["kandidater"]),
+        "lovpalagte_mastere": len(lovp),
+        "kompetanse_mastere": sum(1 for m in mastere if m["pliktart"] == "kompetanse"),
+        "ikke_mastere": dict(collections.Counter(m["pliktart"] for m in ikke_mastere)),
+        "lovpalagte_per_niva": dict(collections.Counter(m["lokal_variasjon"]["niva"] for m in lovp)),
+        "gjenbrukte_mastere": sum(1 for m in mastere if m["gjenbruk"]),
+        "tilleggstyper": len(tillegg),
+        "skjema_totalt": len(eiere["skjema"]),
+        "skjema_til_lovpalagt_eller_kompetanse": sum(1 for s in eiere["skjema"] if any(x in master_ider for x in tildel(indeks, s["handling_id"], s["navn"], s["klynge_id"])[0])),
+        "skjema_til_tillegg": sum(1 for s in eiere["skjema"] if any(x.startswith("tl-") for x in tildel(indeks, s["handling_id"], s["navn"], s["klynge_id"])[0])),
+        "skjema_ikke_tildelt": dict(ikke),
+        "lovpalagte_med_skjema": sum(1 for m in lovp if m["kommuner_med_skjema"] > 0),
+        "hjemler_med_node": sum(len(m["hjemler"]) for m in mastere),
+        "hjemler_uloste": sum(len(m["hjemler_uloste"]) for m in mastere),
+    }
+    UT.write_text(json.dumps(fasit, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(fasit["teller"], ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()

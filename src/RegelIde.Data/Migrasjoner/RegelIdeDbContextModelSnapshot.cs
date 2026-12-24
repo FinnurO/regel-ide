@@ -4738,6 +4738,104 @@ namespace RegelIde.Data.Migrasjoner
                         });
                 });
 
+            modelBuilder.Entity("RegelIde.Data.TjenesteAvvikEntitet", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<DateOnly?>("Dato")
+                        .HasColumnType("date")
+                        .HasColumnName("dato");
+
+                    b.Property<string>("Entitetsstatus")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text")
+                        .HasDefaultValue("gjeldende")
+                        .HasColumnName("entitetsstatus");
+
+                    b.Property<string>("Godkjenning")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text")
+                        .HasDefaultValue("maskinelt_foreslatt")
+                        .HasColumnName("godkjenning");
+
+                    b.Property<string>("Hjemmel")
+                        .HasColumnType("text")
+                        .HasColumnName("hjemmel");
+
+                    b.Property<string>("KildeUrl")
+                        .HasColumnType("text")
+                        .HasColumnName("kilde_url");
+
+                    b.Property<string>("Merknad")
+                        .HasColumnType("text")
+                        .HasColumnName("merknad");
+
+                    b.Property<string>("OppdagelsesKilde")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("oppdagelses_kilde");
+
+                    b.Property<string>("OpprettetAv")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("opprettet_av");
+
+                    b.Property<DateTimeOffset>("OpprettetTidspunkt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("opprettet_tidspunkt")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<string>("SistEndretAv")
+                        .HasColumnType("text")
+                        .HasColumnName("sist_endret_av");
+
+                    b.Property<DateTimeOffset?>("SistEndretTidspunkt")
+                        .HasColumnType("timestamp with time zone")
+                        .HasColumnName("sist_endret_tidspunkt");
+
+                    b.Property<string>("Tittel")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("tittel");
+
+                    b.Property<Guid>("TjenesteId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("tjeneste_id");
+
+                    b.Property<string>("Type")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("type");
+
+                    b.Property<Guid?>("UtfortAvVirksomhetId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("utfort_av_virksomhet_id");
+
+                    b.HasKey("Id")
+                        .HasName("tjeneste_avvik_pkey");
+
+                    b.HasIndex("TjenesteId")
+                        .HasDatabaseName("ix_tjeneste_avvik_tjeneste");
+
+                    b.HasIndex("UtfortAvVirksomhetId");
+
+                    b.HasIndex("TjenesteId", "OppdagelsesKilde")
+                        .IsUnique()
+                        .HasDatabaseName("ux_tjeneste_avvik_kilde");
+
+                    b.ToTable("tjeneste_avvik", null, t =>
+                        {
+                            t.HasCheckConstraint("ck_tjeneste_avvik_godkjenning", "godkjenning IN ('godkjent', 'faglig_vurdert', 'maskinelt_foreslatt', 'manuelt_foreslatt', 'avvist')");
+
+                            t.HasCheckConstraint("ck_tjeneste_avvik_type", "type IN ('lokal_forskrift', 'egne_vilkar', 'egenbetaling', 'utfort_av_vertskommune', 'annet')");
+                        });
+                });
+
             modelBuilder.Entity("RegelIde.Data.TjenesteEntitet", b =>
                 {
                     b.Property<Guid>("Id")
@@ -4829,9 +4927,21 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnName("livshendelser")
                         .HasDefaultValueSql("'{}'");
 
+                    b.Property<string>("LokalForskriftHjemmel")
+                        .HasColumnType("text")
+                        .HasColumnName("lokal_forskrift_hjemmel");
+
+                    b.Property<string>("LokalVariasjonNiva")
+                        .HasColumnType("text")
+                        .HasColumnName("lokal_variasjon_niva");
+
                     b.Property<string>("LosKlassifisering")
                         .HasColumnType("text")
                         .HasColumnName("los_klassifisering");
+
+                    b.Property<bool?>("Lovpalagt")
+                        .HasColumnType("boolean")
+                        .HasColumnName("lovpalagt");
 
                     b.PrimitiveCollection<List<string>>("Malgruppe")
                         .IsRequired()
@@ -4841,6 +4951,13 @@ namespace RegelIde.Data.Migrasjoner
                     b.Property<Guid?>("MasterTjenesteId")
                         .HasColumnType("uuid")
                         .HasColumnName("master_tjeneste_id");
+
+                    b.PrimitiveCollection<List<string>>("Merknader")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text[]")
+                        .HasColumnName("merknader")
+                        .HasDefaultValueSql("'{}'");
 
                     b.Property<string>("OppdagelsesKilde")
                         .HasColumnType("text")
@@ -4860,6 +4977,10 @@ namespace RegelIde.Data.Migrasjoner
                     b.Property<string>("Output")
                         .HasColumnType("text")
                         .HasColumnName("output");
+
+                    b.Property<string>("Pliktart")
+                        .HasColumnType("text")
+                        .HasColumnName("pliktart");
 
                     b.Property<Guid?>("RotnodeId")
                         .HasColumnType("uuid")
@@ -4919,6 +5040,13 @@ namespace RegelIde.Data.Migrasjoner
                         .HasColumnType("uuid")
                         .HasColumnName("virksomhet_id");
 
+                    b.PrimitiveCollection<List<string>>("YtreLister")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("text[]")
+                        .HasColumnName("ytre_lister")
+                        .HasDefaultValueSql("'{}'");
+
                     b.HasKey("Id")
                         .HasName("tjenester_pkey");
 
@@ -4940,7 +5068,11 @@ namespace RegelIde.Data.Migrasjoner
                         {
                             t.HasCheckConstraint("ck_tjenester_godkjenning", "godkjenning IS NULL OR godkjenning IN ('godkjent', 'faglig_vurdert', 'maskinelt_foreslatt', 'manuelt_foreslatt', 'avvist')");
 
+                            t.HasCheckConstraint("ck_tjenester_lokal_variasjon_niva", "lokal_variasjon_niva IS NULL OR lokal_variasjon_niva IN ('nasjonalt_lik', 'lokalt_skjonn', 'lokal_forskrift_mulig', 'lokal_forskrift_pakrevd')");
+
                             t.HasCheckConstraint("ck_tjenester_nivaa_konsistens", "(tjenestenivaa = 'master' AND virksomhet_id IS NULL AND gjelder_forvaltningsniva IS NOT NULL AND master_tjeneste_id IS NULL) OR (tjenestenivaa = 'instans' AND virksomhet_id IS NOT NULL AND gjelder_forvaltningsniva IS NULL)");
+
+                            t.HasCheckConstraint("ck_tjenester_pliktart", "pliktart IS NULL OR pliktart IN ('plikt', 'kompetanse', 'tillegg')");
 
                             t.HasCheckConstraint("ck_tjenester_tjenestenivaa", "tjenestenivaa IN ('master', 'instans')");
                         });
@@ -6636,6 +6768,20 @@ namespace RegelIde.Data.Migrasjoner
                         .HasForeignKey("VirksomhetId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+                });
+
+            modelBuilder.Entity("RegelIde.Data.TjenesteAvvikEntitet", b =>
+                {
+                    b.HasOne("RegelIde.Data.TjenesteEntitet", null)
+                        .WithMany()
+                        .HasForeignKey("TjenesteId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("RegelIde.Data.Virksomhet", null)
+                        .WithMany()
+                        .HasForeignKey("UtfortAvVirksomhetId")
+                        .OnDelete(DeleteBehavior.SetNull);
                 });
 
             modelBuilder.Entity("RegelIde.Data.TjenesteEntitet", b =>

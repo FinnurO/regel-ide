@@ -1,0 +1,803 @@
+{
+ "beskrivelse": "Kommunenes egne tilleggstjenester (ikke lovpålagte), gruppert på tvers av kommunene som felles typer merket «ikke lovpålagt». Typene er laget med nøkkelord på skjemanavnet i tilskuddsklyngene. «kommuner» = antall kommuner med minst ett skjema av typen.",
+ "tilskudd_og_stipend": [
+  {
+   "type": "kulturmidler og driftstilskudd til lag og foreninger",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 188,
+   "skjema": 261,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Kulturmidler",
+    "Søknad om kulturmidler",
+    "Kulturformål - søknad om tilskudd",
+    "Driftstilskudd til frivillige organisasjoner - søknad",
+    "Søknad om kulturmidlar",
+    "Kulturmidlar"
+   ]
+  },
+  {
+   "type": "andre lokale tilskudd",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 95,
+   "skjema": 146,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Tilskudd til utlånsordning av tur- og fritidsutstyr",
+    "Årlig avtale om bruk av midler i USB satsningen",
+    "Søknad om tilskudd fra kommunal kompensasjonsordning i Porsanger",
+    "Kommunal kontantstønad",
+    "Kursmidlar ungdom 13 - 20 år",
+    "Søknad om tilskudd til forstudie  - Bygg Bygland"
+   ]
+  },
+  {
+   "type": "kulturpris og andre priser",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 92,
+   "skjema": 139,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:kulturpris-forslag",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Kandidat til kommunens kulturpris - forslag",
+    "Kulturpris",
+    "Kandidat til kulturpris",
+    "Kandidat til kommunens kulturpris",
+    "Grimstad kommunes frivillighetspris – forslag til kandidater",
+    "Grimstad kommunes kulturpris – forslag til kandidater"
+   ]
+  },
+  {
+   "type": "generelle tilskuddsportaler, prosjektmidler og rapportering",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 68,
+   "skjema": 118,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:naeringsfond",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Tilskuddsordninger",
+    "Søknad om tilskudd til lokalt prosjekt - Den kulturelle spaserstokken",
+    "Tilskudd og erstatninger",
+    "Støtte til aktiviteter og prosjekter innenfor kultursektoren",
+    "Kommunalt tilskudd",
+    "Tilskuddsportalen"
+   ]
+  },
+  {
+   "type": "arrangementstilskudd og underskuddsgaranti",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 55,
+   "skjema": 66,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Arrangementstilskudd/underskuddsgaranti - søknad",
+    "Arrangementstilskudd - underskuddsgaranti",
+    "Kulturarrangement",
+    "Kulturarrangement - søknad om leie av utstyr",
+    "Kulturmidler - Arrangementstilskudd / underskuddsgaranti",
+    "Kulturarrangement - tilskudd"
+   ]
+  },
+  {
+   "type": "fritidskasse og kontingentstøtte",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 54,
+   "skjema": 62,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Fritidskassa",
+    "Søknad om tilskudd fra kontingentkassa",
+    "Fritidskassen",
+    "Fritidskasse - søknad",
+    "Søknad om fritidsstøtte",
+    "Kontingentkassa"
+   ]
+  },
+  {
+   "type": "idrettstilskudd og anleggsstøtte",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 50,
+   "skjema": 63,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Kultur- og idrettstilskudd - søknad",
+    "Støtte til skiløyper",
+    "Driftstilskudd idrett",
+    "Starttilskudd-idrett",
+    "Tilskudd til idrettsanlegg og leiekostnader",
+    "Søknad om tilskudd til drift av idrettsbygg og anlegg"
+   ]
+  },
+  {
+   "type": "næringsfond og næringstilskudd",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 46,
+   "skjema": 52,
+   "klynger": [
+    "k:naeringsfond",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Kommunalt næringsfond - søknad om midler",
+    "Næringsfondet - søknad om tilskot",
+    "Næringsfondet - søknad om tilskudd",
+    "Lån og tilskudd næringsvirksomhet",
+    "Kommunalt næringsfond",
+    "Søknad om tilskudd fra næringsfond - KOMPLETT KOPI"
+   ]
+  },
+  {
+   "type": "kulturstipend",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 41,
+   "skjema": 43,
+   "klynger": [
+    "k:kultur-tilskudd"
+   ],
+   "eksempler": [
+    "Kulturstipend - søknad",
+    "Kulturstipend",
+    "Søknad om kulturstipend",
+    "Kulturstipend for ungdom",
+    "Kultur- og idrettsstipend for ungdom",
+    "Ungdomsstipend til kulturutøvere"
+   ]
+  },
+  {
+   "type": "forebyggende og inkluderende tiltak for barn og unge",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 31,
+   "skjema": 46,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Søknad om tilskudd fra Inkluderingsfondet",
+    "Tilskudd til tiltak for barn og unge i Øyer",
+    "Ung i Askvoll-midlar",
+    "Støtte til barne- og ungdomsorganisasjoner",
+    "Søknad om fritidsstipend for barn og unge i Ringebu kommune",
+    "Søknad om støtte fra alkoholavgiftfondet til rusforebyggende tiltak"
+   ]
+  },
+  {
+   "type": "legat",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 25,
+   "skjema": 44,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Søknad om legatmidler",
+    "Søknad om midler fra skipsreder O.R Føreids legat",
+    "Tilskudd, priser, legater, stipender",
+    "Legat til sosiale formål i Fredrikstad STI",
+    "Søknad om midler fra Jan Martin Møllers minnefond",
+    "Fond kraftkontrakten"
+   ]
+  },
+  {
+   "type": "ungdomsmidler",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 18,
+   "skjema": 18,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Tilskudd til ungdomstiltak - søknad",
+    "Søknad om ungdomsmidlar",
+    "Søknad om tilskudd fra ungdomsrådet",
+    "Ungdomsrådet - Økonomisk støtte",
+    "Søknad om tilskot frå Ungdomsrådet i Voss herad",
+    "Søknad om tilskudd fra ungdommens bystyre"
+   ]
+  },
+  {
+   "type": "spillemidler (statlig ordning, kommunen prioriterer)",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 17,
+   "skjema": 18,
+   "klynger": [
+    "k:spillemidler"
+   ],
+   "eksempler": [
+    "Spelemidlar - Søknad om idrettsfunksjonell førehandsgodkjenning",
+    "Innmelding av nytt anlegg for spillemiddelfinansiering",
+    "Foreløpig interessemelding for søknad om spillemidler til kulturbygg og -arenaer",
+    "Spillemidler til anlegg for idrett og fysisk aktivitet",
+    "Spelemidlar - anlegg for idrett og fysisk aktivitet",
+    "Spelemidlar - tilskot til kulturbygg"
+   ]
+  },
+  {
+   "type": "idrettsstipend",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 16,
+   "skjema": 16,
+   "klynger": [
+    "k:kultur-tilskudd"
+   ],
+   "eksempler": [
+    "Idrettsstipend",
+    "Rekrutteringsstipend",
+    "Søknad om idrettsstipend",
+    "Fredrikstad kommunes idrettstipend",
+    "Idrettsstipend - søknad",
+    "Idrettsstipend til unge, aktive idrettsutøvere"
+   ]
+  },
+  {
+   "type": "integreringstilskudd til frivillige",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 16,
+   "skjema": 16,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Tilskudd til integreringsarbeid i regi av frivillige organisasjoner",
+    "Søknad om driftstilskot for innvandrarorganisasjonar til integreringsarbeid",
+    "Tilskudd til integreringsarbeid - frivillige organisasjoner",
+    "Søknad om tilskudd til integreringsarbeid",
+    "Integreringsarbeid i regi av frivillige organisasjoner - søknad om tilskudd",
+    "Tilskudd til tiltak for integreringsarbeid i regi av frivillige organisasjoner – søknad"
+   ]
+  },
+  {
+   "type": "nærmiljø- og grendetilskudd",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 16,
+   "skjema": 19,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Nærmiljøtilskudd - søknad",
+    "Tilskudd til private bydelshus",
+    "Vedlikeholdstilskudd grendehus/samfunnshus",
+    "Støtte til drift av klubbhus/grendehus/forsamlingslokale",
+    "Søknad om tilskot til nærmiljøtiltak",
+    "Grendehus - Søknad om tilskott til drift"
+   ]
+  },
+  {
+   "type": "utdanningsstipend",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 12,
+   "skjema": 14,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Søknad om støtte til utdanning",
+    "Utdanningsstipend",
+    "Søknad om kommunalt utdanningsstipend",
+    "Ungdommen sitt kommunestyre i Luster si stipendordning - søknad",
+    "Søknad om utdanningstilskot for tilsette",
+    "Søknad om utdanningsstipend"
+   ]
+  },
+  {
+   "type": "rekrutterings- og bosettingsstipend (studenter, lærlinger, helsepersonell)",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 12,
+   "skjema": 14,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet",
+    "t:busskort-flytting-gratis-grimstad-melder-som-studente"
+   ],
+   "eksempler": [
+    "Gratis busskort for studenter som melder flytting til Grimstad kommune",
+    "Studentstipend året 2026",
+    "Søknad om stipend for sykepleiere",
+    "Lærlingstipend - søknad",
+    "Ettersendelse av dokumentasjon til søknad om innflyttertilskudd til studenter",
+    "Søknadsskjema innflyttertilskudd til studenter"
+   ]
+  },
+  {
+   "type": "viltfond og skuddpremie (viltfond er lovhjemlet, se merknad)",
+   "lovpalagt": null,
+   "merke": "feilplassert: lovhjemlet eller statlig ordning, skal flyttes til en master",
+   "kommuner": 10,
+   "skjema": 12,
+   "klynger": [
+    "k:tilskudd-annet",
+    "t:skuddpremie-utbetaling"
+   ],
+   "eksempler": [
+    "Søknad om utbetaling av tilskudd til fjerning av gamle og/eller farlige gjerder",
+    "Skjema for utbetaling av skuddpremie",
+    "Søknad om tilskot frå det kommunale viltfondet til hjortegjerding",
+    "Søknad om tilskudd fra Viltfondet, tiltaksfond for Øverdalen og Berildfondet",
+    "Søknad om støtte fra kommunalt viltfond",
+    "Tilskott frå kommunalt viltfond"
+   ]
+  },
+  {
+   "type": "statlige ordninger formidlet av kommunen (ikke tilleggstjeneste)",
+   "lovpalagt": null,
+   "merke": "feilplassert: lovhjemlet eller statlig ordning, skal flyttes til en master",
+   "kommuner": 9,
+   "skjema": 13,
+   "klynger": [
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Tilskudd til tiltak i beiteområder",
+    "Bustønad",
+    "Tilpassing, utgreiing og prosjektering - tilskot",
+    "Tilskudd og/eller uttak av skogfond",
+    "Tilskudd til vegbygging i skog",
+    "Tilskot til miljøtiltak i skog - søknad"
+   ]
+  },
+  {
+   "type": "helse- og velferdstilskudd til frivillige",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 8,
+   "skjema": 11,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Tilskudd til kulturaktiviteter for mennesker med bistandsbehov - søknad",
+    "Tilskudd til humanitære foreninger",
+    "Tilskudd til idrettstiltak for personer med bistandsbehov",
+    "Tilskudd til tilbud innen helse- og velferdsområdet - frivilligheten",
+    "Søknad om tilskudd til frivillige organisasjoner innen helse- og sosialområdet",
+    "Tilskudd til ferie for voksne personer med stort hjelpebehov. Frist for søknad: 1. mai 2026"
+   ]
+  },
+  {
+   "type": "tilskudd til private veier og brøyting",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 8,
+   "skjema": 8,
+   "klynger": [
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Søknad om tilskudd til vedlikehold av private veier",
+    "Tilskudd til private veier",
+    "Tilskot til vedlikehald av privat veg",
+    "Søknad om tilskudd til drift og vedlikehold for privat veg",
+    "Søknad om støtte til private vegar",
+    "Søknad om tilskudd til vedlikehold av privat veg"
+   ]
+  },
+  {
+   "type": "miljø-, fiske- og kalkingstilskudd",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 7,
+   "skjema": 7,
+   "klynger": [
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Femund-/Trysilvassdraget fiskefond - søknad om tilskudd",
+    "Søknad om tilskot til kalking av vassdrag",
+    "Søknadsskjema - midler fra Kongsvinger kommunale fiskefond",
+    "Søknad om tilskudd til kalking",
+    "Tilskuddsmidler til fisk og vilttiltak - Austerdalsvassdraget",
+    "Søknad om midler fra fiskefondet for Essand og Stugusjøen"
+   ]
+  },
+  {
+   "type": "digitaliserings- og kompetansemidler",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 6,
+   "skjema": 7,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet",
+    "t:digitaliseringsmidle"
+   ],
+   "eksempler": [
+    "Søknad om digitaliseringsmidler",
+    "Søke om støtte til kompetanseheving Helse og velferd",
+    "Søknad om tilskot til kompetanseheving - Bygg Bygland",
+    "Stønad til kompetanseheving",
+    "Søknad om stønad til kompetanseheving",
+    "Søknad om stipend til kompetanseutvikling - Intern"
+   ]
+  },
+  {
+   "type": "folkehelsemidler",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 5,
+   "skjema": 5,
+   "klynger": [
+    "k:kultur-tilskudd",
+    "k:tilskudd-annet",
+    "t:folkehelsemidle"
+   ],
+   "eksempler": [
+    "Folkehelsemidler - søknad",
+    "Folkehelsemidler til frivilligheten",
+    "Folkehelse - Søknad om tilskudd",
+    "Søknad om folkehelsemidler"
+   ]
+  },
+  {
+   "type": "seniormidler",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 1,
+   "skjema": 1,
+   "klynger": [
+    "k:kultur-tilskudd"
+   ],
+   "eksempler": [
+    "Seniormidler - aktivitetsmidler for seniorer"
+   ]
+  },
+  {
+   "type": "beredskaps- og hjertestartertilskudd",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "kommuner": 1,
+   "skjema": 2,
+   "klynger": [
+    "k:tilskudd-annet"
+   ],
+   "eksempler": [
+    "Søknad om tilskot til nødstraumsaggregat",
+    "Søknad om tilskudd til hjertestarter"
+   ]
+  }
+ ],
+ "andre_ikke_lovpalagte_tilbud": [
+  {
+   "type": "Ledsagerbevis",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "frivillig nasjonal ordning (anbefalt av Helsedirektoratet), ingen lovplikt",
+   "klynge": "k:ledsagerbevis",
+   "kommuner": 193,
+   "skjema": 216
+  },
+  {
+   "type": "Leie av kommunale lokaler og anlegg",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "privatrettslig utleie",
+   "klynge": "k:leie-lokaler-anlegg",
+   "kommuner": 126,
+   "skjema": 205
+  },
+  {
+   "type": "Kontaktskjema",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "generell henvendelse",
+   "klynge": "k:kontaktskjema",
+   "kommuner": 121,
+   "skjema": 174
+  },
+  {
+   "type": "Andre skoleskjema (samtykker, elevinformasjon)",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "administrative skjema",
+   "klynge": "k:skole-generell",
+   "kommuner": 110,
+   "skjema": 193
+  },
+  {
+   "type": "Påmelding til kurs og arrangement",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "frivillige tilbud",
+   "klynge": "k:pamelding-arrangement",
+   "kommuner": 100,
+   "skjema": 169
+  },
+  {
+   "type": "Felling av trær på kommunal grunn",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "grunneierrolle, ikke myndighet",
+   "klynge": "k:felling-traer-kommunal-grunn",
+   "kommuner": 99,
+   "skjema": 111
+  },
+  {
+   "type": "Melding om feil og tips",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "drift og vedlikehold",
+   "klynge": "k:feilmelding-tips",
+   "kommuner": 60,
+   "skjema": 73
+  },
+  {
+   "type": "Testskjema",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "ikke en tjeneste",
+   "klynge": "k:testskjema",
+   "kommuner": 55,
+   "skjema": 99
+  },
+  {
+   "type": "Salgsplass og torgplass",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "grunneierrolle; ev. politivedtekt",
+   "klynge": "k:torg-salgsplass",
+   "kommuner": 54,
+   "skjema": 61
+  },
+  {
+   "type": "Frivillighetsregister og frivilligsentral",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "frivillig",
+   "klynge": "k:frivillighet-registrering",
+   "kommuner": 41,
+   "skjema": 46
+  },
+  {
+   "type": "TT-kort (tilrettelagt transport)",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "fylkeskommunal ordning; kommunen behandler ofte søknaden",
+   "klynge": "k:tt-kort",
+   "kommuner": 40,
+   "skjema": 47
+  },
+  {
+   "type": "Utleie av private boliger til bosetting",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "avtalebasert; bosetting skjer etter avtale med IMDi",
+   "klynge": "k:bosetting-flyktninger",
+   "kommuner": 40,
+   "skjema": 48
+  },
+  {
+   "type": "Samleside for skjema",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "informasjon",
+   "klynge": "k:samleside-skjema",
+   "kommuner": 35,
+   "skjema": 40
+  },
+  {
+   "type": "Familietjenester og familiens hus",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "lavterskel; delvis dekket av helsestasjon/barnevern",
+   "klynge": "k:familie-henvendelse",
+   "kommuner": 23,
+   "skjema": 34
+  },
+  {
+   "type": "Skatteattest",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "statlig etter 2020 (Skatteetaten)",
+   "klynge": "k:skatteattest",
+   "kommuner": 11,
+   "skjema": 14
+  },
+  {
+   "type": "Fiskekort og fiske",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "grunneierrolle",
+   "klynge": "k:fiske",
+   "kommuner": 6,
+   "skjema": 9
+  },
+  {
+   "type": "Skjøte",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "privatrettslig dokument",
+   "klynge": "t:skjote",
+   "kommuner": 6,
+   "skjema": 6
+  },
+  {
+   "type": "Jordleieavtale",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "privatrettslig avtale (jordlova § 8 krever skriftlig avtale)",
+   "klynge": "t:jordleieavtale",
+   "kommuner": 6,
+   "skjema": 6
+  },
+  {
+   "type": "Avtale om leie av jord",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "privatrettslig avtale",
+   "klynge": "t:avtale-jord-leie",
+   "kommuner": 5,
+   "skjema": 5
+  },
+  {
+   "type": "Registrering av helsepersonell",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "rekruttering/beredskap",
+   "klynge": "t:autorisasjon-helsepersonell-lisens-privat-virksomhet",
+   "kommuner": 5,
+   "skjema": 5
+  },
+  {
+   "type": "Betalingsavtale",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "administrativt",
+   "klynge": "t:betalingsavtale",
+   "kommuner": 5,
+   "skjema": 5
+  },
+  {
+   "type": "Registrering av helsepersonell",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "rekruttering/beredskap",
+   "klynge": "t:helsepersonell",
+   "kommuner": 4,
+   "skjema": 4
+  },
+  {
+   "type": "Melding om solarium",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "meldeplikt til DSA, ikke kommunen",
+   "klynge": "t:solarie",
+   "kommuner": 3,
+   "skjema": 3
+  },
+  {
+   "type": "Melding om solarium (virksomhet)",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "meldeplikt til DSA, ikke kommunen",
+   "klynge": "t:solarievirksomhete",
+   "kommuner": 3,
+   "skjema": 3
+  },
+  {
+   "type": "Skøyte",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "privatrettslig dokument",
+   "klynge": "t:skoyte",
+   "kommuner": 3,
+   "skjema": 3
+  },
+  {
+   "type": "Tildeling av kommunal tomt",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "kommunen som grunneier",
+   "klynge": "t:tildeling-tomt",
+   "kommuner": 3,
+   "skjema": 3
+  },
+  {
+   "type": "Treningstider i kommunale haller",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "utleie",
+   "klynge": "t:treningstide",
+   "kommuner": 3,
+   "skjema": 3
+  },
+  {
+   "type": "Samtykkeerklæring",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "vedlegg",
+   "klynge": "t:samtykkeerklaering",
+   "kommuner": 3,
+   "skjema": 3
+  },
+  {
+   "type": "eDialog",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "kanal, ikke tjeneste",
+   "klynge": "t:edialog",
+   "kommuner": 3,
+   "skjema": 3
+  },
+  {
+   "type": "Tilganger",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "internt",
+   "klynge": "t:bestille-endre-tilgange",
+   "kommuner": 3,
+   "skjema": 3
+  },
+  {
+   "type": "Tilgjengelighetserklæring",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "informasjon",
+   "klynge": "t:tilgjengelegheitserklaering",
+   "kommuner": 3,
+   "skjema": 3
+  },
+  {
+   "type": "Salg av tobakk",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "registrering hos Helsedirektoratet; kommunen fører tilsyn",
+   "klynge": "k:tobakk-registrering",
+   "kommuner": 1,
+   "skjema": 1
+  },
+  {
+   "type": "Bevilling for alkohol (uspesifisert)",
+   "lovpalagt": false,
+   "merke": "ikke lovpålagt",
+   "grunn": "dekkes av bevillingsmasterne",
+   "klynge": "k:alkohol-bevilling-generell",
+   "kommuner": 1,
+   "skjema": 3
+  }
+ ]
+}
